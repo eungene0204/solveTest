@@ -1,0 +1,51 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.099, 0.518, 0.492, 0.606]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    함수 $f(x)=2x^3-9x^2+ax+5$ 는 $x=1$ 에서 극대이고, $x=b$ 에서 극소이다. $a+b$ 의 값은? (단, $a,\,b$ 는 상수이다.) [3점]
+  choices: ["12", "14", "16", "18", "20"]
+format: choice
+answer:
+  value: "14"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - { label: 함수의 극대·극소, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  $x=1$ 에서 극대이면 $f'(1)$ 은 얼마일까?
+firstIdea: |
+  다항함수가 $x=1$ 에서 극대이면 $f'(1)=0$ 이다. 이것으로 $a$ 를 구하면 $f'(x)$ 가 완전히 정해지고, 다른 근이 극소인 점 $b$ 다.
+steps:
+  - title: $a$ 를 구한다
+    body: |
+      $f'(x)=6x^2-18x+a$ 이고 $f'(1)=a-12=0$ 이므로 $a=12$.
+    why: |
+      미분가능한 함수의 극값에서 미분계수는 0이다.
+  - title: $b$ 를 구한다
+    body: |
+      $f'(x)=6(x-1)(x-2)$ 이므로 $x=2$ 에서 극소, $b=2$. 따라서 $a+b=14$.
+    why: |
+      최고차항의 계수가 양수인 삼차함수는 작은 근에서 극대, 큰 근에서 극소다.
+pitfalls:
+  - |
+    $f'(1)=0$ 대신 $f(1)=0$ 으로 식을 세우는 실수.
+related: [2024-suneung-math-7, 2025-suneung-math-19]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

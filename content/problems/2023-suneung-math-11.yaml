@@ -1,0 +1,72 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 11
+paperType: odd
+paperPage: 4
+paperCrop: [0.099, 0.128, 0.492, 0.436]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    그림과 같이 사각형 ABCD가 한 원에 내접하고
+
+    $$
+    \begin{aligned}
+    &\overline{\mathrm{AB}}=5,\quad\overline{\mathrm{AC}}=3\sqrt{5},\quad\overline{\mathrm{AD}}=7,\\
+    &\angle\mathrm{BAC}=\angle\mathrm{CAD}
+    \end{aligned}
+    $$
+
+    일 때, 이 원의 반지름의 길이는? [4점]
+  figure: 2023-suneung-math-11
+  choices: ['$\dfrac{5\sqrt{2}}{2}$', '$\dfrac{8\sqrt{5}}{5}$', '$\dfrac{5\sqrt{5}}{3}$', '$\dfrac{8\sqrt{2}}{3}$', '$\dfrac{9\sqrt{3}}{4}$']
+format: choice
+answer:
+  value: '\frac{5\sqrt{2}}{2}'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 코사인법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 사인법칙, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  한 원에서 크기가 같은 원주각에 대한 현의 길이는 어떤 관계일까? BC와 CD를 비교해 보자.
+firstIdea: |
+  $\angle\mathrm{BAC}=\angle\mathrm{CAD}$ 는 같은 원의 원주각이므로 대응하는 현 BC와 CD의 길이가 같다. 두 삼각형 ABC, ACD에서 각각 코사인법칙으로 $\overline{\mathrm{BC}}^2$, $\overline{\mathrm{CD}}^2$ 을 쓰고 같다고 놓으면 공통인 각의 코사인이 나온다.
+steps:
+  - title: $\overline{\mathrm{BC}}=\overline{\mathrm{CD}}$ 로 코사인을 구한다
+    body: |
+      $\angle\mathrm{BAC}=\angle\mathrm{CAD}=\theta$ 라 하면
+      $$
+      \begin{aligned}
+      \overline{\mathrm{BC}}^2&=25+45-30\sqrt{5}\cos\theta\\
+      \overline{\mathrm{CD}}^2&=49+45-42\sqrt{5}\cos\theta
+      \end{aligned}
+      $$
+      두 값이 같으므로 $12\sqrt{5}\cos\theta=24$, $\cos\theta=\dfrac{2}{\sqrt{5}}$.
+    why: |
+      같은 원에서 크기가 같은 원주각은 길이가 같은 현에 대한 것이다.
+  - title: 사인법칙으로 반지름을 구한다
+    body: |
+      $\sin\theta=\dfrac{1}{\sqrt{5}}$, $\overline{\mathrm{BC}}^2=70-60=10$ 이므로
+      $$
+      R=\frac{\overline{\mathrm{BC}}}{2\sin\theta}=\frac{\sqrt{10}}{2/\sqrt{5}}=\frac{5\sqrt{2}}{2}
+      $$
+    why: |
+      삼각형 ABC의 외접원이 곧 사각형의 외접원이고, 각 BAC의 대변이 BC다.
+pitfalls:
+  - |
+    AC를 지름처럼 보고 $R=\dfrac{3\sqrt{5}}{2}$ 로 두는 실수. AC가 지름이라는 조건은 없다.
+related: [2024-suneung-math-13, 2025-suneung-math-14]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

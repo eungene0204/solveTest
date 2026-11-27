@@ -1,0 +1,62 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 18
+paperType: odd
+paperPage: 7
+paperCrop: [0.099, 0.128, 0.492, 0.248]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    수열 $\{a_n\}$ 이 모든 자연수 $n$ 에 대하여
+
+    $$
+    a_n+a_{n+4}=12
+    $$
+
+    를 만족시킬 때, $\displaystyle\sum_{n=1}^{16}a_n$ 의 값을 구하시오. [3점]
+format: short
+answer:
+  value: "96"
+status: published
+difficulty: basic
+concepts:
+  - { label: 합의 기호 Σ, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  16개의 항을 두 개씩, 번호가 4 차이 나는 것끼리 짝지을 수 있을까?
+firstIdea: |
+  각 항을 몰라도 번호가 4 차이 나는 두 항의 합은 항상 12다. 16개 항을 그런 쌍 8개로 빠짐없이 나누면 합이 바로 나온다.
+steps:
+  - title: 쌍으로 나눈다
+    body: |
+      $$
+      \begin{aligned}
+      &(a_1+a_5)+(a_2+a_6)\\
+      &+(a_3+a_7)+(a_4+a_8)\\
+      &+(a_9+a_{13})+(a_{10}+a_{14})\\
+      &+(a_{11}+a_{15})+(a_{12}+a_{16})
+      \end{aligned}
+      $$
+    why: |
+      1~8번과 9~16번을 각각 앞의 네 항과 뒤의 네 항으로 짝지으면 모든 항이 한 번씩 들어간다.
+  - title: 더한다
+    body: |
+      쌍이 8개이므로 $8\times12=96$.
+    why: |
+      각 쌍의 합이 12다.
+pitfalls:
+  - |
+    $a_1+a_5,\ a_5+a_9,\dots$ 처럼 겹치게 짝지어 항을 두 번 세는 실수.
+related: [2027-suneung-math-22]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

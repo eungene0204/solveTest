@@ -1,0 +1,57 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.099, 0.228, 0.492, 0.287]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    $\sqrt[3]{5}\times25^{\frac{1}{3}}$ 의 값은? [2점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "5"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: 지수법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 거듭제곱근과 유리수 지수, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  25를 5의 거듭제곱으로 바꾸면 두 수의 밑이 같아진다.
+firstIdea: |
+  거듭제곱근과 유리수 지수가 섞여 있으면 밑을 통일하는 것이 먼저다. $25=5^2$ 이고 $\sqrt[3]{5}=5^{\frac{1}{3}}$ 이므로 밑을 5로 맞추면 지수의 덧셈 한 번으로 끝난다.
+steps:
+  - title: 밑을 5로 통일한다
+    body: |
+      $$
+      \begin{aligned}
+      \sqrt[3]{5}&=5^{\frac{1}{3}}\\
+      25^{\frac{1}{3}}&=\left(5^2\right)^{\frac{1}{3}}=5^{\frac{2}{3}}
+      \end{aligned}
+      $$
+    why: |
+      $\sqrt[n]{a}=a^{\frac{1}{n}}$, $\left(a^m\right)^n=a^{mn}$ 이다.
+  - title: 지수를 더한다
+    body: |
+      $5^{\frac{1}{3}}\times5^{\frac{2}{3}}=5^{1}=5$
+    why: |
+      밑이 같은 거듭제곱의 곱은 지수의 합이다.
+pitfalls:
+  - |
+    $\left(5^2\right)^{\frac{1}{3}}$ 을 $5^{2+\frac{1}{3}}$ 처럼 지수를 더하는 실수. 거듭제곱의 거듭제곱은 지수를 곱한다.
+related: [2026-suneung-math-1, 2027-suneung-math-1]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

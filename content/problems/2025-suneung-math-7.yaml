@@ -1,0 +1,57 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.513, 0.128, 0.902, 0.248]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    다항함수 $f(x)$ 가 모든 실수 $x$ 에 대하여
+
+    $$
+    \int_0^x f(t)\,dt=3x^3+2x
+    $$
+
+    를 만족시킬 때, $f(1)$ 의 값은? [3점]
+  choices: ["7", "9", "11", "13", "15"]
+format: choice
+answer:
+  value: "11"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - { label: 정적분으로 정의된 함수, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  위끝이 $x$ 인 정적분을 $x$ 에 대해 미분하면 무엇이 될까?
+firstIdea: |
+  $\displaystyle\frac{d}{dx}\int_0^x f(t)\,dt=f(x)$ 이므로 양변을 미분하면 $f(x)$ 가 바로 나온다.
+steps:
+  - title: 양변을 미분한다
+    body: |
+      $f(x)=9x^2+2$
+    why: |
+      위끝이 변수인 정적분의 도함수는 피적분함수에 그 변수를 넣은 것이다.
+  - title: 대입한다
+    body: |
+      $f(1)=9+2=11$
+    why: |
+      구한 식에 $x=1$ 을 넣는다.
+pitfalls:
+  - |
+    우변에 $x=1$ 을 넣은 $\displaystyle\int_0^1 f(t)\,dt=5$ 를 $f(1)$ 로 착각하는 실수.
+related: [2027-suneung-math-5]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

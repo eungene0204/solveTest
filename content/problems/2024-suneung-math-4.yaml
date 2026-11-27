@@ -1,0 +1,57 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 4
+paperType: odd
+paperPage: 1
+paperCrop: [0.513, 0.525, 0.902, 0.660]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    함수
+
+    $$
+    f(x)=\begin{cases}3x-a & (x<2)\\ x^2+a & (x\ge2)\end{cases}
+    $$
+
+    가 실수 전체의 집합에서 연속일 때, 상수 $a$ 의 값은? [3점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "1"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: 함수의 연속, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  확인할 곳은 식이 바뀌는 $x=2$ 하나뿐이다.
+firstIdea: |
+  각 부분은 다항식이라 그 구간 안에서 연속이다. 실수 전체에서 연속이려면 $x=2$ 에서 좌극한과 함숫값이 같으면 된다.
+steps:
+  - title: $x=2$ 에서의 좌극한과 함숫값
+    body: |
+      $\displaystyle\lim_{x\to2-}f(x)=6-a$, $f(2)=4+a$.
+    why: |
+      $x<2$ 에서는 $3x-a$, $x\ge2$ 에서는 $x^2+a$ 를 쓴다.
+  - title: 같다고 놓는다
+    body: |
+      $6-a=4+a$ 이므로 $a=1$.
+    why: |
+      연속의 조건은 극한값과 함숫값이 같은 것이다.
+pitfalls:
+  - |
+    $a$ 의 부호를 놓쳐 $6-a=4-a$ 처럼 세우는 실수. 두 식에서 $a$ 의 부호가 다르다.
+related: [2025-suneung-math-4]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

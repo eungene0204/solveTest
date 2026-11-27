@@ -1,0 +1,66 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 11
+paperType: odd
+paperPage: 4
+paperCrop: [0.099, 0.128, 0.492, 0.275]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    시각 $t=0$ 일 때 출발하여 수직선 위를 움직이는 점 P의 시각 $t\,(t\ge0)$ 에서의 위치 $x$ 가
+
+    $$
+    x=t^3-\frac{3}{2}t^2-6t
+    $$
+
+    이다. 출발한 후 점 P의 운동 방향이 바뀌는 시각에서의 점 P의 가속도는? [4점]
+  choices: ["6", "9", "12", "15", "18"]
+format: choice
+answer:
+  value: "9"
+  choice: 2
+  choiceOtherPaper: 4   # 짝수형 ④
+status: published
+difficulty: standard
+concepts:
+  - { label: 속도와 가속도, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  운동 방향이 바뀌는 순간에 속도는 어떻게 될까? 위치를 미분하면 속도, 속도를 미분하면 가속도다.
+firstIdea: |
+  운동 방향이 바뀌는 시각은 속도 $v(t)$ 의 부호가 바뀌는 시각이다. 그래서 위치를 미분해 속도가 0이 되는 시각을 찾고, 그 시각의 가속도를 계산한다.
+steps:
+  - title: 속도가 0이 되는 시각
+    body: |
+      $$
+      \begin{aligned}
+      v(t)&=3t^2-3t-6\\
+      &=3(t-2)(t+1)
+      \end{aligned}
+      $$
+      $t\ge0$ 에서 $t=2$ 를 지나며 속도의 부호가 음에서 양으로 바뀐다.
+    why: |
+      속도가 0이 되면서 부호가 바뀌는 순간 운동 방향이 바뀐다. $t=-1$ 은 출발 전이라 제외한다.
+  - title: 그때의 가속도
+    body: |
+      $a(t)=v'(t)=6t-3$ 이므로 $a(2)=9$.
+    why: |
+      가속도는 속도의 순간변화율이다.
+pitfalls:
+  - |
+    방향이 바뀌는 시각의 속도(0)나 위치를 답하는 실수. 묻는 것은 가속도다.
+  - |
+    짝수형은 정답 선택지가 ④다. 번호가 아니라 값 9로 확인한다.
+related: [2026-suneung-math-11, 2027-suneung-math-9]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

@@ -1,0 +1,59 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 8
+paperType: odd
+paperPage: 3
+paperCrop: [0.099, 0.128, 0.492, 0.205]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    두 실수 $a=2\log\dfrac{1}{\sqrt{10}}+\log_2 20$, $b=\log2$ 에 대하여 $a\times b$ 의 값은? [3점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "1"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: 로그의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 로그의 밑 변환, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $2\log\dfrac{1}{\sqrt{10}}$ 은 정수로 바뀐다. 그다음 $\log_2 20\times\log2$ 를 밑 변환으로 정리해 보자.
+firstIdea: |
+  $\log$ 는 밑이 10인 상용로그다. $\log_2 20=\dfrac{\log20}{\log2}$ 이므로 $b=\log2$ 를 곱하면 분모가 사라진다. 그래서 $a$ 를 두 항으로 나눠 각각 $b$ 를 곱한다.
+steps:
+  - title: 첫 항을 정리한다
+    body: |
+      $2\log\dfrac{1}{\sqrt{10}}=2\log10^{-\frac{1}{2}}=-1$ 이므로 $a=-1+\log_2 20$.
+    why: |
+      상용로그에서 $\log10^k=k$ 다.
+  - title: $b$ 를 곱한다
+    body: |
+      $$
+      \begin{aligned}
+      a\times b&=-\log2+\frac{\log20}{\log2}\times\log2\\
+      &=\log20-\log2=\log10=1
+      \end{aligned}
+      $$
+    why: |
+      밑 변환으로 $\log_2 20=\dfrac{\log20}{\log2}$ 이다. 로그의 차는 진수의 몫이다.
+pitfalls:
+  - |
+    $\log\dfrac{1}{\sqrt{10}}$ 을 $-\dfrac{1}{2}$ 이 아니라 $-2$ 나 $\dfrac{1}{2}$ 로 계산하는 실수.
+  - |
+    $\log_2 20\times\log2$ 를 $\log40$ 처럼 진수끼리 곱하는 실수. 밑 변환으로 바꿔야 한다.
+related: [2027-suneung-math-8, 2026-suneung-math-6]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

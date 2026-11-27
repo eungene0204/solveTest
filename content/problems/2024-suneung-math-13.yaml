@@ -1,0 +1,82 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 13
+paperType: odd
+paperPage: 5
+paperCrop: [0.099, 0.128, 0.492, 0.460]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    그림과 같이
+
+    $$
+    \begin{aligned}
+    &\overline{\mathrm{AB}}=3,\quad\overline{\mathrm{BC}}=\sqrt{13},\\
+    &\overline{\mathrm{AD}}\times\overline{\mathrm{CD}}=9,\quad\angle\mathrm{BAC}=\frac{\pi}{3}
+    \end{aligned}
+    $$
+
+    인 사각형 ABCD가 있다. 삼각형 ABC의 넓이를 $S_1$, 삼각형 ACD의 넓이를 $S_2$ 라 하고, 삼각형 ACD의 외접원의 반지름의 길이를 $R$ 이라 하자. $S_2=\dfrac{5}{6}S_1$ 일 때, $\dfrac{R}{\sin(\angle\mathrm{ADC})}$ 의 값은? [4점]
+  figure: 2024-suneung-math-13
+  choices: ['$\dfrac{54}{25}$', '$\dfrac{117}{50}$', '$\dfrac{63}{25}$', '$\dfrac{27}{10}$', '$\dfrac{72}{25}$']
+format: choice
+answer:
+  value: '\frac{54}{25}'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 코사인법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 사인법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 삼각형의 넓이, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  삼각형 ABC는 두 변과 끼인각이 아니라 두 변과 한 각을 알고 있다. 코사인법칙으로 AC를 먼저 구하자. 그다음 $\overline{\mathrm{AD}}\times\overline{\mathrm{CD}}=9$ 가 쓰이는 넓이 공식은 무엇일까?
+firstIdea: |
+  삼각형 ACD의 넓이는 $\dfrac{1}{2}\times\overline{\mathrm{AD}}\times\overline{\mathrm{CD}}\times\sin(\angle\mathrm{ADC})$ 이므로, $\overline{\mathrm{AD}}\times\overline{\mathrm{CD}}=9$ 와 $S_2$ 로 $\sin(\angle\mathrm{ADC})$ 가 나온다. 사인법칙 $\overline{\mathrm{AC}}=2R\sin(\angle\mathrm{ADC})$ 에서 $R$ 도 이 사인값으로 정해진다.
+steps:
+  - title: AC와 $S_1$ 을 구한다
+    body: |
+      $\overline{\mathrm{AC}}=x$ 라 하면 코사인법칙에서 $13=9+x^2-3x$, $x^2-3x-4=0$ 이므로 $x=4$.
+      $$
+      S_1=\frac{1}{2}\times3\times4\times\frac{\sqrt{3}}{2}=3\sqrt{3}
+      $$
+    why: |
+      $\overline{\mathrm{BC}}^2=\overline{\mathrm{AB}}^2+\overline{\mathrm{AC}}^2-2\times\overline{\mathrm{AB}}\times\overline{\mathrm{AC}}\cos\dfrac{\pi}{3}$ 이고, 길이는 양수라 $x=-1$ 은 버린다.
+  - title: $\sin(\angle\mathrm{ADC})$ 를 구한다
+    body: |
+      $S_2=\dfrac{5}{6}\times3\sqrt{3}=\dfrac{5\sqrt{3}}{2}$ 이고 $S_2=\dfrac{1}{2}\times9\times\sin(\angle\mathrm{ADC})$ 이므로
+      $$
+      \sin(\angle\mathrm{ADC})=\frac{5\sqrt{3}}{9}
+      $$
+    why: |
+      두 변 AD, CD와 그 끼인각 ADC로 넓이를 쓰면 곱 $\overline{\mathrm{AD}}\times\overline{\mathrm{CD}}$ 만 필요하다.
+  - title: 사인법칙으로 정리한다
+    body: |
+      $\overline{\mathrm{AC}}=2R\sin(\angle\mathrm{ADC})$ 이므로 $R=\dfrac{2}{\sin(\angle\mathrm{ADC})}$. 따라서
+      $$
+      \begin{aligned}
+      \frac{R}{\sin(\angle\mathrm{ADC})}&=\frac{2}{\sin^2(\angle\mathrm{ADC})}\\
+      &=\frac{2}{\frac{75}{81}}=\frac{54}{25}
+      \end{aligned}
+      $$
+    why: |
+      삼각형 ACD에서 각 ADC의 대변이 AC다.
+pitfalls:
+  - |
+    $\overline{\mathrm{AD}}$, $\overline{\mathrm{CD}}$ 를 각각 구하려 하면 계산이 길어진다. 필요한 것은 곱과 사인값뿐이다.
+  - |
+    $\dfrac{R}{\sin(\angle\mathrm{ADC})}$ 를 사인법칙의 $2R$ 이나 $\dfrac{\overline{\mathrm{AC}}}{\sin}$ 과 혼동하는 실수.
+related: [2025-suneung-math-14, 2026-suneung-math-14]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인. 그림 위쪽 꼭짓점 이름 D가 잘려 여백을 넓힘
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

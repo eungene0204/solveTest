@@ -1,0 +1,96 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 14
+paperType: odd
+paperPage: 5
+paperCrop: [0.513, 0.128, 0.902, 0.466]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    그림과 같이 삼각형 ABC에서 선분 AB 위에 $\overline{\mathrm{AD}}:\overline{\mathrm{DB}}=3:2$ 인 점 D를 잡고, 점 A를 중심으로 하고 점 D를 지나는 원을 $O$, 원 $O$ 와 선분 AC가 만나는 점을 E라 하자. $\sin A:\sin C=8:5$ 이고, 삼각형 ADE와 삼각형 ABC의 넓이의 비가 $9:35$ 이다. 삼각형 ABC의 외접원의 반지름의 길이가 7일 때, 원 $O$ 위의 점 P에 대하여 삼각형 PBC의 넓이의 최댓값은? (단, $\overline{\mathrm{AB}}<\overline{\mathrm{AC}}$) [4점]
+  figure: 2025-suneung-math-14
+  choices: ['$18+15\sqrt{3}$', '$24+20\sqrt{3}$', '$30+25\sqrt{3}$', '$36+30\sqrt{3}$', '$42+35\sqrt{3}$']
+format: choice
+answer:
+  value: '36+30\sqrt{3}'
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: 사인법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 코사인법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 삼각형의 넓이, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  비율 조건이 셋이다. 모두 길이의 비로 바꿔 보자. 사인의 비는 어떤 변의 비이고, 넓이의 비는 어떤 변들의 곱의 비일까?
+firstIdea: |
+  밑변 BC가 고정이므로 삼각형 PBC의 넓이가 최대인 것은 P가 직선 BC에서 가장 멀 때, 즉 (A에서 BC까지의 거리)+(원 $O$ 의 반지름)일 때다. 그래서 **삼각형 ABC의 세 변**을 구하는 것이 목표이고, 세 비율 조건과 외접원의 반지름이 그것을 정해 준다.
+steps:
+  - title: 비율 조건을 길이로 바꾼다
+    body: |
+      $\overline{\mathrm{AD}}=3k$, $\overline{\mathrm{DB}}=2k$ 로 두면 $\overline{\mathrm{AB}}=5k$ 이고, 원 $O$ 의 반지름은 $3k$ 이므로 $\overline{\mathrm{AE}}=3k$.
+      사인법칙에서 $\overline{\mathrm{BC}}:\overline{\mathrm{AB}}=\sin A:\sin C=8:5$ 이므로 $\overline{\mathrm{BC}}=8k$.
+      넓이의 비는 각 A를 공유하므로
+      $$
+      \frac{\triangle\mathrm{ADE}}{\triangle\mathrm{ABC}}=\frac{3k\times3k}{5k\times\overline{\mathrm{AC}}}=\frac{9}{35}
+      $$
+      에서 $\overline{\mathrm{AC}}=7k$.
+    why: |
+      두 삼각형이 같은 각 A를 끼고 있으면 넓이의 비는 그 각을 낀 두 변의 곱의 비다($\dfrac{1}{2}bc\sin A$).
+  - title: $\cos A$ 와 $k$ 를 구한다
+    body: |
+      $$
+      \begin{aligned}
+      \cos A&=\frac{25k^2+49k^2-64k^2}{2\times5k\times7k}=\frac{1}{7}\\
+      \sin A&=\frac{4\sqrt{3}}{7}
+      \end{aligned}
+      $$
+      외접원의 반지름이 7이므로 $\overline{\mathrm{BC}}=2\times7\times\dfrac{4\sqrt{3}}{7}=8\sqrt{3}$, 따라서 $k=\sqrt{3}$.
+    why: |
+      세 변의 비를 아니 코사인법칙으로 각 A가 정해지고, 사인법칙으로 실제 크기 $k$ 가 정해진다.
+  - title: A에서 BC까지의 거리
+    body: |
+      $$
+      \begin{aligned}
+      \triangle\mathrm{ABC}&=\frac{1}{2}\times5\sqrt{3}\times7\sqrt{3}\times\frac{4\sqrt{3}}{7}\\
+      &=30\sqrt{3}
+      \end{aligned}
+      $$
+      이므로 높이는 $\dfrac{2\times30\sqrt{3}}{8\sqrt{3}}=\dfrac{15}{2}$.
+    why: |
+      넓이를 두 가지로 쓰면 높이가 나온다.
+  - title: 넓이의 최댓값
+    body: |
+      원 $O$ 의 반지름은 $3k=3\sqrt{3}$ 이므로 P와 직선 BC 사이의 거리의 최댓값은 $\dfrac{15}{2}+3\sqrt{3}$.
+      $$
+      \begin{aligned}
+      &\frac{1}{2}\times8\sqrt{3}\times\left(\frac{15}{2}+3\sqrt{3}\right)\\
+      &=30\sqrt{3}+36
+      \end{aligned}
+      $$
+    why: |
+      원 위의 점과 직선 사이의 거리는 중심과 직선 사이의 거리에 반지름을 더한 값이 최대다.
+pitfalls:
+  - |
+    $\sin A:\sin C$ 를 $\overline{\mathrm{AB}}:\overline{\mathrm{BC}}$ 로 뒤집는 실수. 각 A의 대변은 BC, 각 C의 대변은 AB다.
+  - |
+    원 $O$ 의 반지름을 $\overline{\mathrm{AB}}$ 나 $\overline{\mathrm{DB}}$ 로 잡는 실수. 원은 D를 지나므로 반지름은 $\overline{\mathrm{AD}}=3\sqrt{3}$ 이다.
+  - |
+    최대 거리를 높이 $\dfrac{15}{2}$ 에서 멈추거나 반지름을 빼는 실수.
+related: [2026-suneung-math-14, 2027-suneung-math-10]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-27
+    note: 해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 36+30√3(④) 일치. 세 변 5√3, 7√3, 8√3과 높이 15/2 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

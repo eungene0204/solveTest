@@ -1,0 +1,64 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 19
+paperType: odd
+paperPage: 7
+paperCrop: [0.099, 0.515, 0.492, 0.610]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    함수 $f(x)=\sin\dfrac{\pi}{4}x$ 라 할 때, $0<x<16$ 에서 부등식
+
+    $$
+    f(2+x)f(2-x)<\frac{1}{4}
+    $$
+
+    을 만족시키는 모든 자연수 $x$ 의 값의 합을 구하시오. [3점]
+format: short
+answer:
+  value: "32"
+status: published
+difficulty: standard
+concepts:
+  - { label: 삼각함수의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 삼각함수를 포함한 부등식, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $f(2+x)=\sin\left(\dfrac{\pi}{2}+\dfrac{\pi}{4}x\right)$ 이다. $\dfrac{\pi}{2}$ 만큼 더하거나 뺀 각의 사인은 무엇으로 바뀔까?
+firstIdea: |
+  $f(2\pm x)=\sin\left(\dfrac{\pi}{2}\pm\dfrac{\pi}{4}x\right)=\cos\dfrac{\pi}{4}x$ 이므로 좌변은 $\cos^2\dfrac{\pi}{4}x$ 하나로 정리된다. 자연수 $x$ 에서 $\cos\dfrac{\pi}{4}x$ 가 가질 수 있는 값은 몇 개뿐이라 직접 확인할 수 있다.
+steps:
+  - title: 좌변을 정리한다
+    body: |
+      $$
+      f(2+x)f(2-x)=\cos^2\frac{\pi}{4}x
+      $$
+    why: |
+      $\sin\left(\dfrac{\pi}{2}+\theta\right)=\cos\theta$, $\sin\left(\dfrac{\pi}{2}-\theta\right)=\cos\theta$ 다.
+  - title: 부등식을 푼다
+    body: |
+      $\cos^2\dfrac{\pi}{4}x<\dfrac{1}{4}$ 이려면 $\left|\cos\dfrac{\pi}{4}x\right|<\dfrac{1}{2}$.
+      자연수 $x$ 에서 $\left|\cos\dfrac{\pi}{4}x\right|$ 는 $1,\ \dfrac{\sqrt{2}}{2},\ 0$ 중 하나이므로, 값이 0인 $x$ 만 가능하다. $\cos\dfrac{\pi}{4}x=0$ 인 것은 $x$ 가 2, 6, 10, 14일 때다.
+    why: |
+      $\dfrac{\pi}{4}x$ 가 $\dfrac{\pi}{2}$ 의 홀수배일 때 코사인이 0이다. $\dfrac{\sqrt{2}}{2}>\dfrac{1}{2}$ 이라 제외된다.
+  - title: 합을 구한다
+    body: |
+      $2+6+10+14=32$
+    why: |
+      $0<x<16$ 의 자연수 중 위의 네 수다.
+pitfalls:
+  - |
+    $f(2-x)$ 를 $-\cos\dfrac{\pi}{4}x$ 로 바꿔 좌변을 $-\cos^2$ 으로 두는 실수. 그러면 모든 $x$ 가 해가 된다.
+related: [2025-suneung-math-10]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

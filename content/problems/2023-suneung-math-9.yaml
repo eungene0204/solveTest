@@ -1,0 +1,65 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 9
+paperType: odd
+paperPage: 3
+paperCrop: [0.099, 0.482, 0.492, 0.645]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    함수
+
+    $$
+    f(x)=a-\sqrt{3}\tan2x
+    $$
+
+    가 닫힌구간 $\left[-\dfrac{\pi}{6},\,b\right]$ 에서 최댓값 7, 최솟값 3을 가질 때, $a\times b$ 의 값은? (단, $a,\,b$ 는 상수이다.) [4점]
+  choices: ['$\dfrac{\pi}{2}$', '$\dfrac{5\pi}{12}$', '$\dfrac{\pi}{3}$', '$\dfrac{\pi}{4}$', '$\dfrac{\pi}{6}$']
+format: choice
+answer:
+  value: '\frac{\pi}{3}'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: 탄젠트함수의 그래프, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 삼각함수의 최댓값과 최솟값, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $\tan2x$ 는 $-\dfrac{\pi}{4}<x<\dfrac{\pi}{4}$ 에서 증가한다. 그러면 $a-\sqrt{3}\tan2x$ 는 증가할까, 감소할까? 최댓값과 최솟값은 구간의 어느 끝에서 나올까?
+firstIdea: |
+  최댓값과 최솟값이 있으려면 구간이 탄젠트의 점근선 $x=\dfrac{\pi}{4}$ 를 넘지 않아야 하고, 그 안에서 $f$ 는 감소한다. 그래서 **왼쪽 끝에서 최댓값, 오른쪽 끝에서 최솟값**이다.
+steps:
+  - title: $f$ 는 감소한다
+    body: |
+      $-\dfrac{\pi}{6}\le x<\dfrac{\pi}{4}$ 에서 $\tan2x$ 는 증가하므로 $f(x)$ 는 감소한다. 최솟값이 있으므로 $b<\dfrac{\pi}{4}$.
+    why: |
+      $b\ge\dfrac{\pi}{4}$ 이면 $x=\dfrac{\pi}{4}$ 근처에서 $f$ 가 한없이 작아지거나 정의되지 않는다.
+  - title: 최댓값에서 $a$
+    body: |
+      $f\left(-\dfrac{\pi}{6}\right)=a-\sqrt{3}\tan\left(-\dfrac{\pi}{3}\right)=a+3=7$ 이므로 $a=4$.
+    why: |
+      $\tan\left(-\dfrac{\pi}{3}\right)=-\sqrt{3}$ 이다.
+  - title: 최솟값에서 $b$
+    body: |
+      $f(b)=4-\sqrt{3}\tan2b=3$ 이므로 $\tan2b=\dfrac{1}{\sqrt{3}}$, $2b=\dfrac{\pi}{6}$, $b=\dfrac{\pi}{12}$. 따라서 $a\times b=\dfrac{\pi}{3}$.
+    why: |
+      $-\dfrac{\pi}{3}<2b<\dfrac{\pi}{2}$ 에서 탄젠트가 $\dfrac{1}{\sqrt{3}}$ 인 각은 $\dfrac{\pi}{6}$ 하나다.
+pitfalls:
+  - |
+    $-\sqrt{3}$ 이 곱해져 감소함수가 된다는 것을 놓치고 왼쪽 끝을 최솟값으로 두는 실수.
+  - |
+    $\tan2b=\dfrac{1}{\sqrt{3}}$ 에서 $b=\dfrac{\pi}{6}$ 으로 2를 나누지 않는 실수.
+related: [2025-suneung-math-10, 2024-suneung-math-19]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인. 원문 대조 영역 위쪽이 잘려 paperCrop을 조정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

@@ -1,0 +1,52 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 5
+paperType: odd
+paperPage: 2
+paperCrop: [0.099, 0.128, 0.492, 0.236]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    $\tan\theta<0$ 이고 $\cos\left(\dfrac{\pi}{2}+\theta\right)=\dfrac{\sqrt{5}}{5}$ 일 때, $\cos\theta$ 의 값은? [3점]
+  choices: ['$-\dfrac{2\sqrt{5}}{5}$', '$-\dfrac{\sqrt{5}}{5}$', "0", '$\dfrac{\sqrt{5}}{5}$', '$\dfrac{2\sqrt{5}}{5}$']
+format: choice
+answer:
+  value: '\frac{2\sqrt{5}}{5}'
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: 삼각함수의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 삼각함수 사이의 관계, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $\cos\left(\dfrac{\pi}{2}+\theta\right)$ 를 $\sin\theta$ 로 바꾸자. 그다음 $\tan\theta<0$ 이 $\cos\theta$ 의 부호를 정해 준다.
+firstIdea: |
+  $\cos\left(\dfrac{\pi}{2}+\theta\right)=-\sin\theta$ 이므로 $\sin\theta=-\dfrac{\sqrt{5}}{5}<0$ 이다. $\tan\theta=\dfrac{\sin\theta}{\cos\theta}<0$ 이려면 $\cos\theta>0$ 이어야 하므로 양의 값을 고른다.
+steps:
+  - title: $\sin\theta$ 를 구한다
+    body: |
+      $-\sin\theta=\dfrac{\sqrt{5}}{5}$ 이므로 $\sin\theta=-\dfrac{\sqrt{5}}{5}$.
+    why: |
+      $\dfrac{\pi}{2}$ 만큼 더한 각의 코사인은 사인에 부호를 바꾼 것이다.
+  - title: $\cos\theta$ 의 크기와 부호
+    body: |
+      $\cos^2\theta=1-\dfrac{1}{5}=\dfrac{4}{5}$. $\sin\theta<0$, $\tan\theta<0$ 이므로 $\cos\theta>0$, 따라서 $\cos\theta=\dfrac{2\sqrt{5}}{5}$.
+    why: |
+      사인과 탄젠트의 부호가 같으면 코사인은 양수다.
+pitfalls:
+  - |
+    $\sin\theta=\dfrac{\sqrt{5}}{5}$ 로 부호를 놓치면 $\cos\theta<0$ 이 되어 ①을 고르게 된다.
+related: [2024-suneung-math-3, 2025-suneung-math-6]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

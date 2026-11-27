@@ -1,0 +1,54 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.099, 0.500, 0.492, 0.572]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    $\cos\left(\dfrac{\pi}{2}+\theta\right)=-\dfrac{1}{5}$ 일 때, $\dfrac{\sin\theta}{1-\cos^2\theta}$ 의 값은? [3점]
+  choices: ["$-5$", '$-\sqrt{5}$', "0", '$\sqrt{5}$', "5"]
+format: choice
+answer:
+  value: "5"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: 삼각함수의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 삼각함수 사이의 관계, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $\cos\left(\dfrac{\pi}{2}+\theta\right)$ 는 $\sin\theta$ 로 바꿀 수 있다. 분모 $1-\cos^2\theta$ 는 무엇과 같을까?
+firstIdea: |
+  $\cos\left(\dfrac{\pi}{2}+\theta\right)=-\sin\theta$ 이므로 조건이 곧 $\sin\theta$ 의 값이다. 분모도 $\sin^2\theta$ 로 바뀌므로 구하는 식은 $\dfrac{1}{\sin\theta}$ 하나로 줄어든다.
+steps:
+  - title: $\sin\theta$ 를 구한다
+    body: |
+      $\cos\left(\dfrac{\pi}{2}+\theta\right)=-\sin\theta=-\dfrac{1}{5}$ 이므로 $\sin\theta=\dfrac{1}{5}$.
+    why: |
+      $\dfrac{\pi}{2}$ 만큼 더한 각의 코사인은 원래 각의 사인에 부호를 바꾼 것이다.
+  - title: 식을 정리해 대입한다
+    body: |
+      $$
+      \frac{\sin\theta}{1-\cos^2\theta}=\frac{\sin\theta}{\sin^2\theta}=\frac{1}{\sin\theta}=5
+      $$
+    why: |
+      $\sin^2\theta+\cos^2\theta=1$ 에서 $1-\cos^2\theta=\sin^2\theta$ 다.
+pitfalls:
+  - |
+    $\cos\left(\dfrac{\pi}{2}+\theta\right)$ 를 $\sin\theta$ 로 바꿔 부호를 놓치는 실수. 그러면 $\sin\theta=-\dfrac{1}{5}$ 이 되어 ①을 고르게 된다.
+related: [2026-suneung-math-8]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

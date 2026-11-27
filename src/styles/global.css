@@ -49,6 +49,10 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   background: var(--bg);
   color: var(--text);
   font: 17px/1.7 -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
@@ -72,7 +76,7 @@ button, .btn {
 }
 button.primary, .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
 
-main { padding-block: 20px 48px; }
+main { flex: 1 0 auto; width: 100%; padding-block: 20px 48px; }
 h1 { font-size: 1.5rem; line-height: 1.35; margin: 0.2em 0 0.4em; }
 h2 { font-size: 1.15rem; margin: 2em 0 0.6em; }
 .muted { color: var(--muted); }
@@ -146,7 +150,7 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .problem { margin: 16px 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; font-size: 1.02rem; line-height: 1.75; }
 .problem-text p { margin: 0 0 8px; }
 .problem-text > p:last-child { margin-bottom: 0; }
-.problem-no { float: left; font-weight: 700; margin-right: 6px; }
+.problem-no { font-weight: 700; }
 .problem-figure { --fig-bg: var(--surface); color: var(--text); margin: 14px 0; text-align: center; }
 .problem-figure svg { max-width: 100%; height: auto; }
 .problem-conditions { border: 1px solid var(--text); padding: 10px; margin: 12px 0; position: relative; font-size: 0.95em; }
@@ -159,5 +163,7 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .cond > div { min-width: 0; flex: 1; }
 .cond p { margin: 0; }
 .choices { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(4.6em, 1fr)); gap: 6px 10px; align-items: center; }
+.choices li { white-space: nowrap; }
+.choices-wide { grid-template-columns: repeat(auto-fill, minmax(7.5em, 1fr)); }
 .choice-no { margin-right: 2px; }
 .problem-source { font-size: 0.75rem; color: var(--muted); margin: 14px 0 0; }

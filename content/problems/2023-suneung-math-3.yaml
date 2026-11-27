@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [0.513, 0.185, 0.902, 0.302]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    공비가 양수인 등비수열 $\{a_n\}$ 이
+
+    $$
+    a_2+a_4=30,\quad a_4+a_6=\frac{15}{2}
+    $$
+
+    를 만족시킬 때, $a_1$ 의 값은? [3점]
+  choices: ["48", "56", "64", "72", "80"]
+format: choice
+answer:
+  value: "48"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: 등비수열의 일반항, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $a_4+a_6$ 은 $a_2+a_4$ 에 무엇을 곱한 것일까?
+firstIdea: |
+  $a_4+a_6=(a_2+a_4)r^2$ 이므로 두 조건을 나누면 공비만 남는다. 공비를 알면 $a_2+a_4=a_1(r+r^3)$ 에서 $a_1$ 을 구한다.
+steps:
+  - title: 공비를 구한다
+    body: |
+      $r^2=\dfrac{a_4+a_6}{a_2+a_4}=\dfrac{15/2}{30}=\dfrac{1}{4}$ 이고 $r>0$ 이므로 $r=\dfrac{1}{2}$.
+    why: |
+      두 항씩 번호가 2 차이 나므로 공비를 두 번 곱한 관계다.
+  - title: 첫째항을 구한다
+    body: |
+      $a_2+a_4=a_1\left(\dfrac{1}{2}+\dfrac{1}{8}\right)=\dfrac{5}{8}a_1=30$ 이므로 $a_1=48$.
+    why: |
+      $a_2=a_1r$, $a_4=a_1r^3$ 이다.
+pitfalls:
+  - |
+    $a_2+a_4=30$ 에서 $a_2$ 를 구한 뒤 그 값을 $a_1$ 로 답하는 실수. $a_2=24$ 다.
+related: [2024-suneung-math-6, 2025-suneung-math-3]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

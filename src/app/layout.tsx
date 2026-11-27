@@ -4,7 +4,6 @@ import type { Metadata, Viewport } from 'next';
 import SearchForm from '../components/SearchForm';
 import Tracking from '../components/Tracking';
 import { pageMeta, SITE_URL } from '../lib/meta';
-import { PREVIEW } from '../lib/problems';
 import { SITE_NAME } from '../site';
 
 export const metadata: Metadata = { metadataBase: new URL(SITE_URL), ...pageMeta({ title: SITE_NAME }) };
@@ -18,14 +17,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap">
             <a className="brand" href="/">
               {SITE_NAME}
-              {PREVIEW && (
-                <span className="small" style={{ color: 'var(--warn)' }}>
-                  {' '}
-                  미리보기
-                </span>
-              )}
             </a>
-            <SearchForm button="검색" primary={false} />
+            <SearchForm />
           </div>
         </header>
         <main className="wrap">{children}</main>

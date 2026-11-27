@@ -1,0 +1,57 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 5
+paperType: odd
+paperPage: 2
+paperCrop: [0.099, 0.128, 0.492, 0.250]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    다항함수 $f(x)$ 가
+
+    $$
+    f'(x)=3x(x-2),\quad f(1)=6
+    $$
+
+    을 만족시킬 때, $f(2)$ 의 값은? [3점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "4"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - { label: 부정적분, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  $f'(x)$ 를 전개해 적분하면 적분상수 하나가 남는다. $f(1)=6$ 이 그 상수를 정한다.
+firstIdea: |
+  $f(x)=\displaystyle\int f'(x)\,dx$ 이고 적분상수 하나만 모른다. 주어진 함숫값 $f(1)=6$ 으로 그 상수를 정한다.
+steps:
+  - title: 부정적분을 구한다
+    body: |
+      $f'(x)=3x^2-6x$ 이므로 $f(x)=x^3-3x^2+C$.
+    why: |
+      곱을 전개한 뒤 항마다 적분한다.
+  - title: 적분상수를 정하고 대입한다
+    body: |
+      $f(1)=-2+C=6$ 에서 $C=8$. 따라서 $f(2)=8-12+8=4$.
+    why: |
+      $f(2)=f(1)+\displaystyle\int_1^2 f'(x)\,dx=6-2$ 로 계산해도 같다.
+pitfalls:
+  - |
+    적분상수를 빠뜨려 $f(2)=-4$ 로 답하는 실수.
+related: [2025-suneung-math-17]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

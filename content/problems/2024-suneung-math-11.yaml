@@ -1,0 +1,71 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 11
+paperType: odd
+paperPage: 4
+paperCrop: [0.099, 0.128, 0.492, 0.282]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    공차가 0이 아닌 등차수열 $\{a_n\}$ 에 대하여
+
+    $$
+    |a_6|=a_8,\quad \sum_{k=1}^{5}\frac{1}{a_ka_{k+1}}=\frac{5}{96}
+    $$
+
+    일 때, $\displaystyle\sum_{k=1}^{15}a_k$ 의 값은? [4점]
+  choices: ["60", "65", "70", "75", "80"]
+format: choice
+answer:
+  value: "60"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 등차수열의 일반항, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 여러 가지 수열의 합(부분분수), course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  공차가 0이 아니면 $a_6=a_8$ 일 수 없다. 그렇다면 $|a_6|=a_8$ 은 무엇을 뜻할까?
+firstIdea: |
+  공차가 0이 아니므로 $a_6\ne a_8$ 이고, 따라서 $a_6=-a_8$, 즉 $a_7=0$ 이다. 그러면 $a_n=(n-7)d$ 로 미지수가 공차 하나뿐이고, 분수의 합은 부분분수로 줄여 $d$ 를 구한다.
+steps:
+  - title: $a_7=0$ 을 얻는다
+    body: |
+      $a_6\ne a_8$ 이므로 $|a_6|=a_8$ 에서 $a_6=-a_8$, $a_7=\dfrac{a_6+a_8}{2}=0$. 따라서 $a_n=(n-7)d$ 이고, $a_8=d=|a_6|>0$.
+    why: |
+      등차수열에서 가운데 항은 양옆 항의 평균이다. $a_8$ 이 절댓값과 같으므로 양수다.
+  - title: 부분분수로 합을 구한다
+    body: |
+      $$
+      \begin{aligned}
+      &\sum_{k=1}^{5}\frac{1}{a_ka_{k+1}}=\frac{1}{d}\left(\frac{1}{a_1}-\frac{1}{a_6}\right)\\
+      &=\frac{1}{d}\left(-\frac{1}{6d}+\frac{1}{d}\right)=\frac{5}{6d^2}
+      \end{aligned}
+      $$
+      $\dfrac{5}{6d^2}=\dfrac{5}{96}$ 에서 $d^2=16$, $d=4$.
+    why: |
+      $\dfrac{1}{a_ka_{k+1}}=\dfrac{1}{d}\left(\dfrac{1}{a_k}-\dfrac{1}{a_{k+1}}\right)$ 로 쪼개면 가운데 항이 지워진다. $a_1=-6d$, $a_6=-d$ 다.
+  - title: 15개 항의 합
+    body: |
+      $\displaystyle\sum_{k=1}^{15}a_k=15\times a_8=15\times4=60$.
+    why: |
+      등차수열 15개 항의 합은 가운데 항(8번째 항)의 15배다.
+pitfalls:
+  - |
+    $d=-4$ 도 답으로 두는 실수. $a_8=d$ 가 절댓값과 같으므로 양수여야 한다.
+  - |
+    부분분수의 마지막 항을 $a_5$ 로 두는 실수. $k=5$ 일 때 분모는 $a_5a_6$ 이라 남는 항은 $\dfrac{1}{a_6}$ 이다.
+related: [2025-suneung-math-12, 2027-suneung-math-3]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

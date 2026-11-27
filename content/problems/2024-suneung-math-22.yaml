@@ -1,0 +1,99 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 22
+paperType: odd
+paperPage: 8
+paperCrop: [0.513, 0.128, 0.902, 0.300]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    최고차항의 계수가 1인 삼차함수 $f(x)$ 가 다음 조건을 만족시킨다.
+  conditions:
+    - |
+      함수 $f(x)$ 에 대하여
+
+      $$
+      f(k-1)f(k+1)<0
+      $$
+
+      을 만족시키는 정수 $k$ 는 $\underline{\text{존재하지 않는다}}$.
+  after: |
+    $f'\left(-\dfrac{1}{4}\right)=-\dfrac{1}{4}$, $f'\left(\dfrac{1}{4}\right)<0$ 일 때, $f(8)$ 의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "483"
+status: published
+difficulty: hard
+concepts:
+  - { label: 다항함수의 결정, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 함수의 증가와 감소, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  짝수들에서의 함숫값 $\dots,f(-2),f(0),f(2),\dots$ 를 생각하자. 조건은 이웃한 두 짝수에서 부호가 정반대일 수 없다는 뜻이다. 그런데 이 값들은 결국 음수에서 양수로 바뀌어야 한다. 그러려면 무엇이 필요할까?
+firstIdea: |
+  조건은 "**2 차이 나는 두 정수에서 함숫값의 부호가 정반대인 일은 없다**"는 뜻이다. 짝수에서의 함숫값은 음수에서 시작해 양수로 끝나므로, 그 사이 어딘가의 짝수에서 정확히 0이 되어야 한다. 홀수도 마찬가지다. 그래서 **짝수 근과 홀수 근이 하나씩** 있고, 남은 일은 세 번째 근과 두 정수 근의 위치를 정하는 것이다.
+steps:
+  - title: 짝수 근과 홀수 근이 있다
+    body: |
+      짝수 $n$ 에서의 값 $f(n)$ 은 $n\to-\infty$ 이면 음수, $n\to\infty$ 이면 양수다. 그러므로 $f(e)\le0<f(e+2)$ 인 짝수 $e$ 가 있고, $f(e)<0$ 이면 $k=e+1$ 에서 조건에 어긋나므로 $f(e)=0$. 홀수도 같다.
+      따라서 짝수 $p$, 홀수 $q$, 나머지 근 $r$ 에 대하여 $f(x)=(x-p)(x-q)(x-r)$.
+    why: |
+      $f(k-1)f(k+1)<0$ 은 $k-1$ 과 $k+1$ 에서 부호가 정반대라는 뜻이다. 0이 끼면 곱은 0이라 괜찮다.
+  - title: 세 번째 근 $r$ 은 정수가 아니다
+    body: |
+      $f'(x)=3x^2-2(p+q+r)x+(pq+qr+rp)$ 에 $x=-\dfrac{1}{4}$ 를 넣고 16을 곱하면
+      $$
+      \begin{aligned}
+      &8(p+q+r)\\
+      &+16(pq+qr+rp)=-7
+      \end{aligned}
+      $$
+      $r$ 이 정수이면 좌변은 짝수라 모순이다.
+    why: |
+      $3\times\dfrac{1}{16}+\dfrac{p+q+r}{2}+(pq+qr+rp)=-\dfrac{1}{4}$ 에 16을 곱했다.
+  - title: 세 근의 위치를 좁힌다
+    body: |
+      세 근은 서로 다르고, 각 근에서 $f$ 의 부호가 바뀐다.
+      - 짝수 근 $p$ 의 부호 변화가 홀수 $p-1$, $p+1$ 에 드러나지 않으려면 $q=p\pm1$ 이거나 $p-1<r<p+1$ 이어야 한다. 홀수 근 $q$ 도 마찬가지다. 둘 다 $r$ 로 해결하려면 $|p-q|=1$ 이어야 하므로, 어느 경우든 **$p,\ q$ 는 이웃한 두 정수 $m,\ m+1$** 이다.
+      - $n<r<n+1$ 이라 하면 $r$ 의 부호 변화도 $(n-1,\,n+1)$ 과 $(n,\,n+2)$ 두 쌍에서 0이나 다른 근으로 상쇄되어야 하므로 $m-1<r<m+2$.
+
+      한편 $f'$ 은 $x=\pm\dfrac{1}{4}$ 에서 음수이므로 $\left[-\dfrac{1}{4},\,\dfrac{1}{4}\right]$ 는 두 극값점 사이에 있고, 따라서 가장 작은 근과 가장 큰 근 사이에 있다. 그러므로 $m-1<-\dfrac{1}{4}$, $m+2>\dfrac{1}{4}$ 에서 $m=-1$ 또는 $m=0$.
+    why: |
+      한 정수 근의 양옆 정수는 그 근과 홀짝이 다르다. 그 둘 사이에 다른 근이 없으면 부호가 정반대가 된다. 극값점은 이웃한 두 근 사이에 하나씩 있다(롤의 정리).
+  - title: 두 후보를 확인한다
+    body: |
+      - $m=-1$: $f(x)=x(x+1)(x-r)$ 에서 $f'\left(-\dfrac{1}{4}\right)=-\dfrac{1}{4}$ 이면 $r=-\dfrac{1}{8}$ 인데, $f'\left(\dfrac{1}{4}\right)=\dfrac{7}{8}>0$ 이라 제외.
+      - $m=0$: $f(x)=x(x-1)(x-r)$ 에서 $f'\left(-\dfrac{1}{4}\right)=\dfrac{3}{16}+\dfrac{3}{2}r+\dfrac{1}{2}=-\dfrac{1}{4}$ 이므로 $r=-\dfrac{5}{8}$, 이때 $f'\left(\dfrac{1}{4}\right)=-\dfrac{5}{8}<0$.
+
+      $f(x)=x(x-1)\left(x+\dfrac{5}{8}\right)$ 는 정수 $n\le-1$ 에서 음수, $n\ge2$ 에서 양수, $n=0,1$ 에서 0이라 조건을 만족한다.
+    why: |
+      $f'(x)=3x^2-2(1+r)x+r$ 에 대입했다. 양수 구간 $\left(-\dfrac{5}{8},\,0\right)$ 에는 정수가 없어 부호가 정반대인 쌍이 생기지 않는다.
+  - title: $f(8)$ 을 계산한다
+    body: |
+      $$
+      f(8)=8\times7\times\frac{69}{8}=483
+      $$
+    why: |
+      $8+\dfrac{5}{8}=\dfrac{69}{8}$ 이다.
+pitfalls:
+  - |
+    조건을 "$f(k-1)$ 과 $f(k+1)$ 이 모두 0이 아니다"처럼 읽는 실수. 곱이 음수가 아니면 되므로 0이 끼어도 된다. 바로 그 0이 정수 근을 강제한다.
+  - |
+    $f'\left(\dfrac{1}{4}\right)<0$ 을 쓰지 않으면 $x(x+1)\left(x+\dfrac{1}{8}\right)$ 도 후보로 남는다.
+related: [2025-suneung-math-21, 2026-suneung-math-21]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-27
+    note: 해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 483 일치. 짝수·홀수 정수 근 전수 탐색으로 f=x(x-1)(x+5/8) 유일 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

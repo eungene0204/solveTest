@@ -1,0 +1,55 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 16
+paperType: odd
+paperPage: 6
+paperCrop: [0.513, 0.163, 0.902, 0.243]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    방정식
+
+    $$
+    \log_2(x-3)=\log_4(3x-5)
+    $$
+
+    를 만족시키는 실수 $x$ 의 값을 구하시오. [3점]
+format: short
+answer:
+  value: "7"
+status: published
+difficulty: basic
+concepts:
+  - { label: 로그방정식, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  밑을 같게 만들어 보자. $\log_4$ 를 밑이 2인 로그로 바꾸면 어떻게 될까? 진수 조건도 잊지 말자.
+firstIdea: |
+  밑이 2와 4로 다르므로 밑을 2로 통일한다. $\log_4 A=\dfrac{1}{2}\log_2 A$ 이므로 양변에 2를 곱하면 진수끼리 비교하는 방정식이 된다. 마지막에 진수 조건으로 근을 거른다.
+steps:
+  - title: 밑을 통일한다
+    body: |
+      $\log_4(3x-5)=\dfrac{1}{2}\log_2(3x-5)$ 이므로 $2\log_2(x-3)=\log_2(3x-5)$, 즉 $(x-3)^2=3x-5$.
+    why: |
+      $\log_{a^2}b=\dfrac{1}{2}\log_a b$ 이다. 같은 밑의 로그가 같으면 진수가 같다.
+  - title: 풀고 진수 조건으로 거른다
+    body: |
+      $x^2-9x+14=(x-2)(x-7)=0$. 진수 조건 $x>3$ 에서 $x=7$.
+    why: |
+      $x=2$ 이면 $x-3<0$ 이라 로그가 정의되지 않는다.
+pitfalls:
+  - |
+    진수 조건을 확인하지 않고 $x=2$ 도 답에 넣는 실수.
+related: [2027-suneung-math-16]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

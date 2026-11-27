@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 10
+paperType: odd
+paperPage: 3
+paperCrop: [0.513, 0.128, 0.902, 0.478]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    두 곡선 $y=x^3+x^2$, $y=-x^2+k$ 와 $y$ 축으로 둘러싸인 부분의 넓이를 $A$, 두 곡선 $y=x^3+x^2$, $y=-x^2+k$ 와 직선 $x=2$ 로 둘러싸인 부분의 넓이를 $B$ 라 하자. $A=B$ 일 때, 상수 $k$ 의 값은? (단, $4<k<5$) [4점]
+  choices: ['$\dfrac{25}{6}$', '$\dfrac{13}{3}$', '$\dfrac{9}{2}$', '$\dfrac{14}{3}$', '$\dfrac{29}{6}$']
+  figure: 2023-suneung-math-10
+format: choice
+answer:
+  value: '\frac{14}{3}'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: 두 곡선 사이의 넓이, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 정적분의 성질, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  두 곡선의 교점은 깔끔하게 구해지지 않는다. $A$ 에서는 어느 곡선이 위에 있고, $B$ 에서는 어느 곡선이 위에 있을까? $A=B$ 를 하나의 정적분으로 바꿀 수 있을까?
+firstIdea: |
+  $A$ 는 포물선이 위, $B$ 는 삼차곡선이 위인 넓이다. 그래서 $A-B=\displaystyle\int_0^2\{(-x^2+k)-(x^3+x^2)\}\,dx$ 로 합쳐지고, $A=B$ 는 이 정적분이 0이라는 뜻이다. 교점은 구할 필요가 없다.
+steps:
+  - title: $A=B$ 를 하나의 정적분으로 바꾼다
+    body: |
+      교점의 $x$ 좌표를 $\alpha$ 라 하면 $A=\displaystyle\int_0^\alpha\{(-x^2+k)-(x^3+x^2)\}\,dx$, $B=\displaystyle\int_\alpha^2\{(x^3+x^2)-(-x^2+k)\}\,dx$ 이므로
+      $$
+      \begin{aligned}
+      A-B&=\int_0^2(-x^3-2x^2+k)\,dx\\
+      &=0
+      \end{aligned}
+      $$
+    why: |
+      $B$ 의 피적분함수에 $-1$ 을 곱하면 $A$ 와 같은 식이 되어 구간 $[0,\alpha]$, $[\alpha,2]$ 가 이어진다.
+  - title: 적분해 $k$ 를 구한다
+    body: |
+      $$
+      -4-\frac{16}{3}+2k=0,\qquad k=\frac{14}{3}
+      $$
+    why: |
+      $\displaystyle\int_0^2x^3\,dx=4$, $\displaystyle\int_0^2 2x^2\,dx=\dfrac{16}{3}$ 이다. $\dfrac{14}{3}$ 은 $4<k<5$ 를 만족한다.
+pitfalls:
+  - |
+    교점을 구하려고 $x^3+2x^2=k$ 를 풀려 하면 막힌다. 넓이의 차를 하나의 정적분으로 합치는 것이 핵심이다.
+related: [2025-suneung-math-13, 2026-suneung-math-7]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인. 그림 라벨이 오른쪽 끝에서 잘리고 곡선과 겹쳐 위치를 옮김
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

@@ -91,7 +91,33 @@ export const EXAMS: Exam[] = [
     part: 'common',
     count: 22,
     curriculum: '2015',
-    // TODO: 평가원 공식 문제지 PDF 주소와 정답표 위치를 확인해 채운다.
+    // 평가원 수능 기출문제 게시판의 첨부파일(홀수형 문제지, 20쪽). 짝수형은 별도 파일.
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=20b8f2daf89db9ff668b257f6b51ea75',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=e6db150eafd49585cea94f1770b59326',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2024,
+    kind: 'suneung',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    // 평가원 수능 기출문제 게시판의 첨부파일. 문제지 PDF는 선택과목·짝수형까지 40쪽이며 공통 홀수형은 앞쪽.
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=23bed50b6f952ec50a0e40f376fdb358',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=bf6151b8e027981a7e251b8243ed9e39',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2023,
+    kind: 'suneung',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    // 평가원 수능 기출문제 게시판의 첨부파일. 문제지 PDF는 선택과목·짝수형까지 40쪽이며 공통 홀수형은 앞쪽.
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=4dee411efbfef1ab1b44fde9dc8f9378',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=7ed981af9e08428db993999c50a8ce3c',
     rights: { ...UNCHECKED },
   },
 ];

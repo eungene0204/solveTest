@@ -1,0 +1,54 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.099, 0.228, 0.492, 0.287]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    $\sqrt[3]{24}\times3^{\frac{2}{3}}$ 의 값은? [2점]
+  choices: ["6", "7", "8", "9", "10"]
+format: choice
+answer:
+  value: "6"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: 지수법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 거듭제곱근과 유리수 지수, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $3^{\frac{2}{3}}$ 도 세제곱근으로 쓸 수 있다. 두 세제곱근을 하나로 합쳐 보자.
+firstIdea: |
+  두 수 모두 세제곱근이다. $3^{\frac{2}{3}}=\sqrt[3]{9}$ 로 바꾸면 $\sqrt[3]{a}\times\sqrt[3]{b}=\sqrt[3]{ab}$ 로 합칠 수 있고, $24\times9$ 가 세제곱수인지 확인하면 된다.
+steps:
+  - title: 세제곱근 하나로 합친다
+    body: |
+      $$
+      \sqrt[3]{24}\times3^{\frac{2}{3}}=\sqrt[3]{24}\times\sqrt[3]{9}=\sqrt[3]{216}
+      $$
+    why: |
+      $a^{\frac{m}{n}}=\sqrt[n]{a^m}$ 이므로 $3^{\frac{2}{3}}=\sqrt[3]{3^2}$ 이다.
+  - title: 세제곱근을 계산한다
+    body: |
+      $216=6^3$ 이므로 값은 $6$.
+    why: |
+      $24\times9=2^3\times3^3$ 이다.
+pitfalls:
+  - |
+    $3^{\frac{2}{3}}$ 을 $\sqrt{3^3}$ 처럼 분모·분자를 뒤바꿔 읽는 실수. 분모 3이 거듭제곱근의 지수다.
+related: [2025-suneung-math-1, 2026-suneung-math-1]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

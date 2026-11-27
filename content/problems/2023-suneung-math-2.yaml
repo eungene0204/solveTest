@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 2
+paperType: odd
+paperPage: 1
+paperCrop: [0.099, 0.535, 0.492, 0.636]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    $\displaystyle\lim_{x\to\infty}\frac{\sqrt{x^2-2}+3x}{x+5}$ 의 값은? [2점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "4"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - { label: 함수의 극한, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  분모의 최고차항은 $x$ 다. 분모와 분자를 모두 $x$ 로 나누어 보자. $\sqrt{x^2-2}$ 를 $x$ 로 나누면 어떻게 될까?
+firstIdea: |
+  $x\to\infty$ 에서 분수식의 극한은 분모의 최고차항 $x$ 로 분모·분자를 나누어 구한다. $x>0$ 이므로 $\dfrac{\sqrt{x^2-2}}{x}=\sqrt{1-\dfrac{2}{x^2}}$ 이다.
+steps:
+  - title: 분모·분자를 $x$ 로 나눈다
+    body: |
+      $$
+      \frac{\sqrt{x^2-2}+3x}{x+5}=\frac{\sqrt{1-\frac{2}{x^2}}+3}{1+\frac{5}{x}}
+      $$
+    why: |
+      $x>0$ 이면 $x=\sqrt{x^2}$ 이라 근호 안으로 넣을 수 있다.
+  - title: 극한을 계산한다
+    body: |
+      $x\to\infty$ 일 때 $\dfrac{2}{x^2}\to0$, $\dfrac{5}{x}\to0$ 이므로 극한값은 $\dfrac{1+3}{1}=4$.
+    why: |
+      분모의 극한이 1로 0이 아니므로 각각 극한을 취해 나눈다.
+pitfalls:
+  - |
+    $\sqrt{x^2-2}$ 를 $x^2$ 처럼 2차로 보고 극한이 발산한다고 판단하는 실수. 근호 때문에 1차다.
+related: [2027-suneung-math-2]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

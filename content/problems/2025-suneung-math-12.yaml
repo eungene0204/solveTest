@@ -1,0 +1,75 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 12
+paperType: odd
+paperPage: 4
+paperCrop: [0.513, 0.128, 0.902, 0.280]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    $a_1=2$ 인 수열 $\{a_n\}$ 과 $b_1=2$ 인 등차수열 $\{b_n\}$ 이 모든 자연수 $n$ 에 대하여
+
+    $$
+    \sum_{k=1}^{n}\frac{a_k}{b_{k+1}}=\frac{1}{2}n^2
+    $$
+
+    을 만족시킬 때, $\displaystyle\sum_{k=1}^{5}a_k$ 의 값은? [4점]
+  choices: ["120", "125", "130", "135", "140"]
+format: choice
+answer:
+  value: "120"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 수열의 합과 일반항의 관계, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 등차수열의 일반항, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $n=1$ 을 넣으면 $b_2$ 가 나온다. 그러면 등차수열 $\{b_n\}$ 이 완전히 정해진다.
+firstIdea: |
+  합이 $n$ 의 식으로 주어졌으니, 이웃한 두 합의 차로 일반항 $\dfrac{a_n}{b_{n+1}}$ 을 구할 수 있다. 남은 미지수는 $\{b_n\}$ 의 공차 하나인데, $n=1$ 에서 $a_1=2$ 를 쓰면 정해진다.
+steps:
+  - title: $n=1$ 에서 $\{b_n\}$ 을 정한다
+    body: |
+      $\dfrac{a_1}{b_2}=\dfrac{1}{2}$ 이므로 $b_2=4$. $b_1=2$ 이므로 공차는 2이고 $b_n=2n$.
+    why: |
+      $n=1$ 이면 합은 첫째항 하나뿐이다.
+  - title: 합의 차로 일반항을 구한다
+    body: |
+      $n\ge2$ 일 때
+      $$
+      \frac{a_n}{b_{n+1}}=\frac{1}{2}n^2-\frac{1}{2}(n-1)^2=\frac{2n-1}{2}
+      $$
+      이고, 이 식은 $n=1$ 에서도 $\dfrac{1}{2}$ 로 맞는다. 따라서
+      $$
+      \begin{aligned}
+      a_n&=\frac{2n-1}{2}\times2(n+1)\\
+      &=(2n-1)(n+1)
+      \end{aligned}
+      $$
+    why: |
+      $n$ 항까지의 합에서 $n-1$ 항까지의 합을 빼면 제$n$항이 남는다. $b_{n+1}=2(n+1)$ 을 곱해 $a_n$ 으로 바꾼다.
+  - title: 다섯 항을 더한다
+    body: |
+      $a_1,\dots,a_5=2,\ 9,\ 20,\ 35,\ 54$ 이므로 합은 $120$.
+    why: |
+      다섯 항이라 직접 더하는 것이 가장 빠르다.
+pitfalls:
+  - |
+    합의 차를 구한 뒤 $b_{n+1}$ 을 곱하지 않고 $\dfrac{2n-1}{2}$ 을 $a_n$ 으로 쓰는 실수.
+  - |
+    $b_{n+1}$ 대신 $b_n=2n$ 을 곱하는 실수. 분모의 첨자는 $k+1$ 이다.
+related: [2026-suneung-math-20]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

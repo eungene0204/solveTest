@@ -1,0 +1,83 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 12
+paperType: odd
+paperPage: 4
+paperCrop: [0.513, 0.128, 0.902, 0.380]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    실수 전체의 집합에서 연속인 함수 $f(x)$ 가 다음 조건을 만족시킨다.
+  conditions:
+    - |
+      $n-1\le x<n$ 일 때, $|f(x)|=|6(x-n+1)(x-n)|$ 이다. (단, $n$ 은 자연수이다.)
+  after: |
+    열린구간 $(0,\,4)$ 에서 정의된 함수
+
+    $$
+    g(x)=\int_0^x f(t)\,dt-\int_x^4 f(t)\,dt
+    $$
+
+    가 $x=2$ 에서 최솟값 0을 가질 때, $\displaystyle\int_{\frac{1}{2}}^{4}f(x)\,dx$ 의 값은? [4점]
+  choices: ['$-\dfrac{3}{2}$', '$-\dfrac{1}{2}$', '$\dfrac{1}{2}$', '$\dfrac{3}{2}$', '$\dfrac{5}{2}$']
+format: choice
+answer:
+  value: '-\frac{1}{2}'
+  choice: 2
+  choiceOtherPaper: 4   # 짝수형 ④
+status: published
+difficulty: standard
+concepts:
+  - { label: 정적분으로 정의된 함수, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 정적분의 성질, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  각 구간 $[n-1,\,n]$ 에서 $f$ 는 $6(x-n+1)(x-n)$ 이거나 그 부호를 바꾼 것이다. 한 구간에서의 정적분은 $\pm1$ 중 하나다. $g'(x)$ 를 구해 $x=2$ 에서 최소가 되려면 $f$ 의 부호가 어떻게 바뀌어야 하는지 생각해 보자.
+firstIdea: |
+  $f$ 는 정수에서 0이고 연속이므로, 각 구간 $[n-1,\,n]$ 에서 포물선 $6(x-n+1)(x-n)$ 이거나 그것을 뒤집은 것 중 하나다. 그래서 **구간마다 부호만 정하면** 되고, 한 구간의 정적분은 $+1$ 또는 $-1$ 이다. $g'(x)=2f(x)$ 와 $g(2)=0$ 이 그 부호들을 정해 준다.
+steps:
+  - title: 구간마다의 정적분
+    body: |
+      $\displaystyle\int_{n-1}^{n}6(x-n+1)(x-n)\,dx=-1$ 이므로 $I_n=\displaystyle\int_{n-1}^{n}f(x)\,dx$ 는 $1$ 또는 $-1$.
+    why: |
+      $\displaystyle\int_0^1 6x(x-1)\,dx=2-3=-1$ 이다. $f$ 가 구간 안에서 부호를 바꾸면 $|f|$ 조건과 연속성 때문에 정수가 아닌 곳에서 0이 되어야 하는데, 그러면 $|f|$ 가 0이 아니라 모순이다.
+  - title: $x=2$ 에서 최소인 조건
+    body: |
+      $g(x)=2\displaystyle\int_0^x f(t)\,dt-\int_0^4 f(t)\,dt$ 이므로 $g'(x)=2f(x)$. $x=2$ 에서 최소이려면 $x=2$ 의 왼쪽에서 $f\le0$, 오른쪽에서 $f\ge0$ 이어야 하므로 $I_2=-1$, $I_3=1$.
+    why: |
+      $g(x)-g(2)=2\displaystyle\int_2^x f(t)\,dt\ge0$ 이 2 근처에서 성립해야 한다.
+  - title: 최솟값 0인 조건
+    body: |
+      $g(2)=0$ 이면 $\displaystyle\int_0^2 f=\int_2^4 f$, 즉 $I_1+I_2=I_3+I_4$. $I_1-1=1+I_4$ 이므로 $I_1=1$, $I_4=-1$.
+    why: |
+      $I_1-I_4=2$ 가 되는 경우는 $I_1=1$, $I_4=-1$ 뿐이다. 이때 다른 $x$ 에서도 $g(x)\ge0$ 임을 확인할 수 있다($\left|\int\right|$ 이 한 구간에서 1을 넘지 않는다).
+  - title: 구하는 값
+    body: |
+      $[0,1]$ 에서 $f(x)=-6x(x-1)\ge0$ 이므로
+      $$
+      \begin{aligned}
+      &\int_{\frac{1}{2}}^{4}f(x)\,dx\\
+      &=\int_{\frac{1}{2}}^{1}f(x)\,dx+I_2+I_3+I_4\\
+      &=\frac{1}{2}-1=-\frac{1}{2}
+      \end{aligned}
+      $$
+    why: |
+      $[0,1]$ 의 포물선은 $x=\dfrac{1}{2}$ 에 대해 대칭이라 절반 구간의 정적분은 $\dfrac{1}{2}$ 이다.
+pitfalls:
+  - |
+    $f(x)=6(x-n+1)(x-n)$ 하나로 고정해 부호 선택을 생각하지 않는 실수.
+  - |
+    짝수형은 정답 선택지가 ④다. 번호가 아니라 값 $-\dfrac{1}{2}$ 로 확인한다.
+related: [2025-suneung-math-9, 2025-suneung-math-7]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

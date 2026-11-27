@@ -1,0 +1,67 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 20
+paperType: odd
+paperPage: 7
+paperCrop: [0.513, 0.128, 0.902, 0.318]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    곡선 $y=\left(\dfrac{1}{5}\right)^{x-3}$ 과 직선 $y=x$ 가 만나는 점의 $x$ 좌표를 $k$ 라 하자. 실수 전체의 집합에서 정의된 함수 $f(x)$ 가 다음 조건을 만족시킨다.
+  conditions:
+    - |
+      $x>k$ 인 모든 실수 $x$ 에 대하여 $f(x)=\left(\dfrac{1}{5}\right)^{x-3}$ 이고 $f\big(f(x)\big)=3x$ 이다.
+  after: |
+    $f\left(\dfrac{1}{k^3\times5^{3k}}\right)$ 의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "36"
+status: published
+difficulty: standard
+concepts:
+  - { label: 지수함수의 그래프, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 합성함수, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $k$ 는 $\left(\dfrac{1}{5}\right)^{k-3}=k$ 를 만족한다. 이 식으로 $k^3\times5^{3k}$ 을 숫자로 바꿀 수 있을까?
+firstIdea: |
+  $x\le k$ 에서의 $f$ 는 직접 주어지지 않았지만, $f\big(f(x)\big)=3x$ 가 알려 준다. 구하는 점이 어떤 $t>k$ 에 대해 $f(t)$ 꼴이면 $f\big(f(t)\big)=3t$ 로 값이 나온다. 그래서 먼저 $\dfrac{1}{k^3\times5^{3k}}$ 을 숫자로 바꾸고, 그 수가 되는 $f(t)$ 를 찾는다.
+steps:
+  - title: $k$ 가 만족하는 식으로 정리한다
+    body: |
+      $\left(\dfrac{1}{5}\right)^{k-3}=k$ 에서 $k\times5^{k}=5^{3}$. 양변을 세제곱하면 $k^3\times5^{3k}=5^9$ 이므로
+      $$
+      \frac{1}{k^3\times5^{3k}}=5^{-9}
+      $$
+    why: |
+      $\left(\dfrac{1}{5}\right)^{k-3}=5^{3-k}$ 이므로 $k=5^{3-k}$, 즉 $k\times5^k=125$.
+  - title: $5^{-9}$ 이 되는 $f(t)$ 를 찾는다
+    body: |
+      $\left(\dfrac{1}{5}\right)^{t-3}=5^{-9}$ 에서 $t=12$. $k$ 는 2와 3 사이에 있으므로 $12>k$ 이고, $f(12)=5^{-9}$.
+    why: |
+      $\left(\dfrac{1}{5}\right)^{x-3}$ 의 식을 쓸 수 있는 것은 $x>k$ 일 때뿐이라 $t>k$ 를 확인한다. $x=2$ 에서 $5>2$, $x=3$ 에서 $1<3$ 이므로 교점의 $x$ 좌표 $k$ 는 2와 3 사이다.
+  - title: 조건으로 값을 구한다
+    body: |
+      $$
+      f\left(5^{-9}\right)=f\big(f(12)\big)=3\times12=36
+      $$
+    why: |
+      $f\big(f(x)\big)=3x$ 는 $x>k$ 에서 성립하고, $12>k$ 다.
+pitfalls:
+  - |
+    $5^{-9}<k$ 이므로 $f\left(5^{-9}\right)$ 에 $\left(\dfrac{1}{5}\right)^{x-3}$ 식을 그대로 쓰는 실수. 그 식은 $x>k$ 에서만 성립한다.
+  - |
+    $k$ 의 값을 직접 구하려고 하면 막힌다. 필요한 것은 $k\times5^k=125$ 라는 관계뿐이다.
+related: [2026-suneung-math-22]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

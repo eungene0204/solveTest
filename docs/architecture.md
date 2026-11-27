@@ -42,7 +42,7 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | `src/app/[kind]/[year]/[subject]/[[...number]]/` | `page.tsx`가 주소를 보고 `ExamView`(회차 문항 목록) 또는 `ProblemView`(문항 페이지)로 나눈다 |
 | `src/app/search/` | 검색. 색인은 빌드 시 페이지에 넣고 `SearchResults`(클라이언트)가 `?q=`를 해석 |
 | `src/app/sitemap.ts`, `robots.ts`, `not-found.tsx` | 공개 문항 기준 사이트맵, 모드별 robots, 404 |
-| `src/components/` | `ReportForm`·`AdSlot`·`Tracking`·`OpenSolutionOnHash`(클라이언트), `SearchForm` |
+| `src/components/` | `ReportForm`·`AdSlot`·`Tracking`·`OpenSolutionOnHash`(클라이언트), `SearchForm`(헤더에만 하나, `?q=`를 읽어 채움) |
 | `scripts/` | 초안 생성(`new`), 원문 대조 이미지 생성(`crop`, macOS PDFKit) |
 | `tests/` | 검색어 해석, 공개 조건 (Vitest) |
 

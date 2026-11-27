@@ -1,0 +1,49 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 17
+paperType: odd
+paperPage: 6
+paperCrop: [0.513, 0.550, 0.902, 0.594]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    함수 $f(x)$ 에 대하여 $f'(x)=4x^3-2x$ 이고 $f(0)=3$ 일 때, $f(2)$ 의 값을 구하시오. [3점]
+format: short
+answer:
+  value: "15"
+status: published
+difficulty: basic
+concepts:
+  - { label: 부정적분, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  도함수를 적분하면 적분상수가 남는다. $f(0)=3$ 이 그 상수다.
+firstIdea: |
+  $f(x)=\displaystyle\int f'(x)\,dx$ 이고, $f(0)$ 이 곧 적분상수라 바로 정해진다.
+steps:
+  - title: 부정적분
+    body: |
+      $f(x)=x^4-x^2+C$ 이고 $f(0)=C=3$.
+    why: |
+      $x=0$ 을 넣으면 상수항만 남는다.
+  - title: 대입
+    body: |
+      $f(2)=16-4+3=15$
+    why: |
+      구한 식에 2를 넣는다.
+pitfalls:
+  - |
+    적분상수를 빠뜨려 12로 답하는 실수.
+related: [2024-suneung-math-5, 2025-suneung-math-17]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

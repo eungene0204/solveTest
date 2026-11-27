@@ -1,0 +1,72 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 9
+paperType: odd
+paperPage: 3
+paperCrop: [0.099, 0.494, 0.492, 0.614]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    함수 $f(x)=3x^2-16x-20$ 에 대하여
+
+    $$
+    \int_{-2}^{a}f(x)\,dx=\int_{-2}^{0}f(x)\,dx
+    $$
+
+    일 때, 양수 $a$ 의 값은? [4점]
+  choices: ["16", "14", "12", "10", "8"]
+format: choice
+answer:
+  value: "10"
+  choice: 4
+  choiceOtherPaper: 2   # 짝수형 ②
+status: published
+difficulty: standard
+concepts:
+  - { label: 정적분의 성질, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  두 정적분의 아래끝이 같다. 좌변에서 우변을 빼면 어떤 구간의 정적분이 남을까?
+firstIdea: |
+  $\displaystyle\int_{-2}^{a}f=\int_{-2}^{0}f+\int_{0}^{a}f$ 로 나눌 수 있으므로, 조건은 $\displaystyle\int_0^a f(x)\,dx=0$ 과 같다. 아래끝 $-2$ 는 계산할 필요가 없다.
+steps:
+  - title: 조건을 $\int_0^a$ 로 바꾼다
+    body: |
+      $$
+      \begin{aligned}
+      &\int_{-2}^{a}f(x)\,dx-\int_{-2}^{0}f(x)\,dx\\
+      &=\int_{0}^{a}f(x)\,dx=0
+      \end{aligned}
+      $$
+    why: |
+      정적분은 구간을 이어 붙이거나 나눌 수 있다.
+  - title: 적분해 방정식을 푼다
+    body: |
+      $$
+      \begin{aligned}
+      &\int_0^a f(x)\,dx\\
+      &=a^3-8a^2-20a\\
+      &=a(a-10)(a+2)=0
+      \end{aligned}
+      $$
+      $a>0$ 이므로 $a=10$.
+    why: |
+      $f$ 의 부정적분 $x^3-8x^2-20x$ 에 끝값을 넣고, $a$ 로 묶어 인수분해한다.
+pitfalls:
+  - |
+    $\displaystyle\int_{-2}^{a}f$ 와 $\displaystyle\int_{-2}^{0}f$ 를 각각 계산하면 $-2$ 를 넣는 계산이 두 번 생긴다. 빼면 사라진다는 것을 먼저 본다.
+  - |
+    짝수형은 정답 선택지가 ②다. 번호가 아니라 값 10으로 확인한다.
+related: [2027-suneung-math-13]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인. 원문 대조 영역 위쪽이 잘려 paperCrop을 조정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

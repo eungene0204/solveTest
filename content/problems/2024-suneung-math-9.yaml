@@ -1,0 +1,57 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 9
+paperType: odd
+paperPage: 3
+paperCrop: [0.099, 0.515, 0.492, 0.620]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    수직선 위의 두 점 $\mathrm{P}(\log_5 3)$, $\mathrm{Q}(\log_5 12)$ 에 대하여 선분 PQ를 $m:(1-m)$ 으로 내분하는 점의 좌표가 1일 때, $4^m$ 의 값은? (단, $m$ 은 $0<m<1$ 인 상수이다.) [4점]
+  choices: ['$\dfrac{7}{6}$', '$\dfrac{4}{3}$', '$\dfrac{3}{2}$', '$\dfrac{5}{3}$', '$\dfrac{11}{6}$']
+format: choice
+answer:
+  value: '\frac{5}{3}'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: 로그의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 로그의 정의, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  내분점의 좌표를 식으로 쓰면 $m$ 에 대한 일차식이 된다. $\log_5 12-\log_5 3$ 은 무엇일까?
+firstIdea: |
+  $m:(1-m)$ 으로 내분하는 점은 $\mathrm{P}+m(\mathrm{Q}-\mathrm{P})$ 이다. $\log_5 12-\log_5 3=\log_5 4$ 이므로 식이 $m\log_5 4$ 꼴이 되고, 이는 $\log_5 4^m$ 이라 구하는 값 $4^m$ 이 진수로 바로 나온다.
+steps:
+  - title: 내분점의 좌표를 쓴다
+    body: |
+      $$
+      \begin{aligned}
+      &(1-m)\log_5 3+m\log_5 12\\
+      &=\log_5 3+m\log_5 4=1
+      \end{aligned}
+      $$
+    why: |
+      $a$ 와 $b$ 를 $m:(1-m)$ 으로 내분하는 점은 $(1-m)a+mb$ 이고, 로그의 차는 진수의 몫이다.
+  - title: $4^m$ 을 구한다
+    body: |
+      $\log_5 4^m=1-\log_5 3=\log_5\dfrac{5}{3}$ 이므로 $4^m=\dfrac{5}{3}$.
+    why: |
+      $m\log_5 4=\log_5 4^m$ 이고, 로그가 같으면 진수가 같다.
+pitfalls:
+  - |
+    내분점 공식을 $m\log_5 3+(1-m)\log_5 12$ 로 거꾸로 쓰는 실수. 그러면 $4^{1-m}=\dfrac{5}{3}$ 이 된다.
+related: [2025-suneung-math-8]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

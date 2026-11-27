@@ -1,0 +1,79 @@
+exam: { year: 2025, kind: suneung, subject: math, part: common }
+number: 13
+paperType: odd
+paperPage: 5
+paperCrop: [0.099, 0.128, 0.492, 0.532]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    최고차항의 계수가 1인 삼차함수 $f(x)$ 가
+
+    $$
+    f(1)=f(2)=0,\quad f'(0)=-7
+    $$
+
+    을 만족시킨다. 원점 O와 점 $\mathrm{P}\big(3,\,f(3)\big)$ 에 대하여 선분 OP가 곡선 $y=f(x)$ 와 만나는 점 중 P가 아닌 점을 Q라 하자. 곡선 $y=f(x)$ 와 $y$ 축 및 선분 OQ로 둘러싸인 부분의 넓이를 $A$, 곡선 $y=f(x)$ 와 선분 PQ로 둘러싸인 부분의 넓이를 $B$ 라 할 때, $B-A$ 의 값은? [4점]
+  choices: ['$\dfrac{37}{4}$', '$\dfrac{39}{4}$', '$\dfrac{41}{4}$', '$\dfrac{43}{4}$', '$\dfrac{45}{4}$']
+  figure: 2025-suneung-math-13
+format: choice
+answer:
+  value: '\frac{45}{4}'
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: 곡선과 직선 사이의 넓이, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 정적분의 성질, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  점 Q의 좌표는 깔끔하지 않다. $B-A$ 를 하나의 정적분으로 합칠 수는 없을까? 두 넓이에서 곡선과 직선 중 어느 쪽이 위에 있는지 비교해 보자.
+firstIdea: |
+  $A$ 는 $0\le x\le q$ 에서 곡선이 선분 위에, $B$ 는 $q\le x\le3$ 에서 선분이 곡선 위에 있는 넓이다($q$ 는 Q의 $x$ 좌표). 그래서 $B-A=\displaystyle\int_0^3\{(\text{직선})-f(x)\}\,dx$ 로 합쳐지고, $q$ 를 구할 필요가 없다.
+steps:
+  - title: $f(x)$ 를 정한다
+    body: |
+      $f(x)=(x-1)(x-2)(x-c)$ 로 두면 $f'(0)=2+3c=-7$ 에서 $c=-3$. 따라서
+      $$
+      \begin{aligned}
+      f(x)&=(x-1)(x-2)(x+3)\\
+      &=x^3-7x+6
+      \end{aligned}
+      $$
+    why: |
+      $f(x)=x^3-(3+c)x^2+(2+3c)x-2c$ 이므로 $f'(0)$ 은 일차항의 계수 $2+3c$ 다.
+  - title: 직선 OP
+    body: |
+      $f(3)=2\times1\times6=12$ 이므로 P$(3,\,12)$ 이고 직선 OP는 $y=4x$.
+    why: |
+      원점을 지나는 직선의 기울기는 $\dfrac{12}{3}$ 이다.
+  - title: $B-A$ 를 하나의 정적분으로 합친다
+    body: |
+      Q의 $x$ 좌표를 $q$ 라 하면 $A=\displaystyle\int_0^q\{f(x)-4x\}\,dx$, $B=\displaystyle\int_q^3\{4x-f(x)\}\,dx$ 이므로
+      $$
+      \begin{aligned}
+      B-A&=\int_0^3\{4x-f(x)\}\,dx\\
+      &=\int_0^3(-x^3+11x-6)\,dx\\
+      &=-\frac{81}{4}+\frac{99}{2}-18=\frac{45}{4}
+      \end{aligned}
+      $$
+    why: |
+      $A$ 의 피적분함수에 $-1$ 을 곱하면 $B$ 와 같은 $4x-f(x)$ 가 되어 구간이 $[0,q]$, $[q,3]$ 으로 이어진다. $q=\dfrac{-3+\sqrt{17}}{2}$ 로 복잡하지만 쓸 일이 없다.
+pitfalls:
+  - |
+    Q의 좌표를 구해 $A$ 와 $B$ 를 따로 계산하려 하면 무리수 계산이 길어진다.
+  - |
+    $B+A$ 처럼 두 넓이를 더하는 식으로 합치는 실수. 빼야 피적분함수가 같아진다.
+related: [2026-suneung-math-7]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2025학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

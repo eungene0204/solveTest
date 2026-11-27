@@ -1,0 +1,72 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 20
+paperType: odd
+paperPage: 7
+paperCrop: [0.513, 0.128, 0.902, 0.288]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    $a>\sqrt{2}$ 인 실수 $a$ 에 대하여 함수 $f(x)$ 를
+
+    $$
+    f(x)=-x^3+ax^2+2x
+    $$
+
+    라 하자. 곡선 $y=f(x)$ 위의 점 $\mathrm{O}(0,\,0)$ 에서의 접선이 곡선 $y=f(x)$ 와 만나는 점 중 O가 아닌 점을 A라 하고, 곡선 $y=f(x)$ 위의 점 A에서의 접선이 $x$ 축과 만나는 점을 B라 하자. 점 A가 선분 OB를 지름으로 하는 원 위의 점일 때, $\overline{\mathrm{OA}}\times\overline{\mathrm{AB}}$ 의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "25"
+status: published
+difficulty: standard
+concepts:
+  - { label: 접선의 방정식, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  점 A가 선분 OB를 지름으로 하는 원 위에 있다는 것은 각 OAB가 어떤 각이라는 뜻일까?
+firstIdea: |
+  지름에 대한 원주각은 직각이므로 $\angle\mathrm{OAB}=90^\circ$, 즉 직선 OA와 점 A에서의 접선이 수직이다. 직선 OA는 원점에서의 접선 그 자체라 기울기가 $f'(0)=2$ 이고, 점 A에서의 접선 기울기는 $f'(a)$ 이므로 기울기의 곱이 $-1$ 이라는 식 하나로 $a$ 가 정해진다.
+steps:
+  - title: 점 A를 구한다
+    body: |
+      원점에서의 접선은 $y=2x$ 다. $-x^3+ax^2+2x=2x$ 에서 $x^2(a-x)=0$ 이므로 A$(a,\,2a)$.
+    why: |
+      $f'(0)=2$ 이고, 접점 $x=0$ 은 중근으로 나온다.
+  - title: 수직 조건으로 $a$ 를 구한다
+    body: |
+      $f'(a)=-3a^2+2a^2+2=2-a^2$ 이고 $\angle\mathrm{OAB}=90^\circ$ 이므로
+      $$
+      2\times(2-a^2)=-1,\qquad a^2=\frac{5}{2}
+      $$
+    why: |
+      직선 OA의 기울기는 2, 점 A에서의 접선의 기울기는 $f'(a)$ 이고, 수직인 두 직선의 기울기의 곱은 $-1$ 이다. $a^2=\dfrac{5}{2}>2$ 이므로 조건 $a>\sqrt{2}$ 에 맞는다.
+  - title: 두 길이를 구한다
+    body: |
+      접선 $y-2a=-\dfrac{1}{2}(x-a)$ 가 $x$ 축과 만나는 점은 B$(5a,\,0)$.
+      $$
+      \begin{aligned}
+      \overline{\mathrm{OA}}&=\sqrt{a^2+4a^2}=\sqrt{5}\,a\\
+      \overline{\mathrm{AB}}&=\sqrt{16a^2+4a^2}=2\sqrt{5}\,a
+      \end{aligned}
+      $$
+      따라서 $\overline{\mathrm{OA}}\times\overline{\mathrm{AB}}=10a^2=25$.
+    why: |
+      $y=0$ 을 넣으면 $-2a=-\dfrac{1}{2}(x-a)$, $x=5a$ 다.
+pitfalls:
+  - |
+    $a$ 의 값을 $\sqrt{\dfrac{5}{2}}$ 로 구해 길이를 따로 계산하면 근호 계산이 늘어난다. 곱은 $10a^2$ 이라 $a^2$ 만 있으면 된다.
+  - |
+    수직 조건 대신 $\overline{\mathrm{OA}}=\overline{\mathrm{AB}}$ 처럼 원의 조건을 잘못 해석하는 실수.
+related: [2025-suneung-math-13]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

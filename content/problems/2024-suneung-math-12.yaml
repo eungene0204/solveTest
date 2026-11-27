@@ -1,0 +1,92 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 12
+paperType: odd
+paperPage: 4
+paperCrop: [0.513, 0.128, 0.902, 0.315]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    함수 $f(x)=\dfrac{1}{9}x(x-6)(x-9)$ 와 실수 $t\,(0<t<6)$ 에 대하여 함수 $g(x)$ 는
+
+    $$
+    \begin{aligned}
+    &g(x)\\
+    &=\begin{cases}f(x) & (x<t)\\ -(x-t)+f(t) & (x\ge t)\end{cases}
+    \end{aligned}
+    $$
+
+    이다. 함수 $y=g(x)$ 의 그래프와 $x$ 축으로 둘러싸인 영역의 넓이의 최댓값은? [4점]
+  choices: ['$\dfrac{125}{4}$', '$\dfrac{127}{4}$', '$\dfrac{129}{4}$', '$\dfrac{131}{4}$', '$\dfrac{133}{4}$']
+format: choice
+answer:
+  value: '\frac{129}{4}'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: 곡선과 x축 사이의 넓이, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 함수의 최대·최소, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 정적분으로 정의된 함수의 미분, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  $x\ge t$ 부분은 기울기가 $-1$ 인 직선이다. 이 직선과 $x$ 축, 직선 $x=t$ 가 만드는 도형은 어떤 모양일까? 넓이를 $t$ 의 함수로 쓰고 미분해 보자.
+firstIdea: |
+  넓이는 "$0$ 부터 $t$ 까지 곡선 아래 넓이"와 "기울기 $-1$ 인 직선이 만드는 직각이등변삼각형"의 합이다. 이것을 $t$ 의 함수 $S(t)$ 로 쓰면, 적분 부분의 미분은 $f(t)$ 이므로 $S'(t)$ 가 간단히 인수분해된다.
+steps:
+  - title: 넓이를 $t$ 의 함수로 쓴다
+    body: |
+      $0<x<6$ 에서 $f(x)>0$ 이고, $x\ge t$ 에서 직선은 $(t,\,f(t))$ 에서 기울기 $-1$ 로 내려가 $x=t+f(t)$ 에서 $x$ 축과 만난다. 따라서
+      $$
+      S(t)=\int_0^t f(x)\,dx+\frac{1}{2}\{f(t)\}^2
+      $$
+    why: |
+      기울기가 $-1$ 이라 직각을 낀 두 변의 길이가 모두 $f(t)$ 인 직각이등변삼각형이 생긴다. $x<0$ 에서는 $f(x)<0$ 이고 곡선이 $x$ 축과 다시 만나지 않아 둘러싸인 부분이 없다.
+  - title: 미분해 최대인 $t$ 를 찾는다
+    body: |
+      $$
+      \begin{aligned}
+      S'(t)&=f(t)+f(t)f'(t)\\
+      &=f(t)\{1+f'(t)\}
+      \end{aligned}
+      $$
+      $f(x)=\dfrac{1}{9}(x^3-15x^2+54x)$ 이므로
+      $$
+      \begin{aligned}
+      1+f'(t)&=\frac{t^2-10t+21}{3}\\
+      &=\frac{(t-3)(t-7)}{3}
+      \end{aligned}
+      $$
+      $0<t<6$ 에서 $f(t)>0$ 이고 $S'(t)$ 의 부호는 $t=3$ 에서 양에서 음으로 바뀐다. 따라서 $t=3$ 에서 최대.
+    why: |
+      위끝이 $t$ 인 정적분의 도함수는 $f(t)$, $\dfrac{1}{2}\{f(t)\}^2$ 의 도함수는 $f(t)f'(t)$ 다.
+  - title: 최댓값을 계산한다
+    body: |
+      $f(3)=\dfrac{1}{9}\times3\times(-3)\times(-6)=6$ 이고
+      $$
+      \begin{aligned}
+      &\int_0^3 f(x)\,dx\\
+      &=\frac{1}{9}\left(\frac{81}{4}-135+243\right)=\frac{57}{4}
+      \end{aligned}
+      $$
+      이므로 $S(3)=\dfrac{57}{4}+\dfrac{1}{2}\times36=\dfrac{129}{4}$.
+    why: |
+      $f(x)$ 의 부정적분은 $\dfrac{1}{9}\left(\dfrac{x^4}{4}-5x^3+27x^2\right)$ 이다.
+pitfalls:
+  - |
+    삼각형의 넓이를 직선과 $x$ 축의 교점 좌표로 따로 구하다가 밑변을 $f(t)-t$ 처럼 잘못 잡는 실수. 기울기 $-1$ 이면 밑변과 높이가 모두 $f(t)$ 다.
+  - |
+    $S'(t)=0$ 에서 $f(t)=0$ 인 경우까지 후보로 두는 실수. $0<t<6$ 에서는 $f(t)>0$ 이다.
+related: [2025-suneung-math-13]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

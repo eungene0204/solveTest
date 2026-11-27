@@ -2,7 +2,6 @@
 
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useMemo } from 'react';
-import SearchForm from '../../components/SearchForm';
 import { KIND_LABEL, type ExamKind } from '../../lib/exams';
 import { search, type IndexEntry } from '../../lib/query';
 import { track } from '../../lib/track';
@@ -23,7 +22,6 @@ export default function SearchResults({ index, exams }: { index: IndexEntry[]; e
 
   return (
     <>
-      <SearchForm id="q" key={q} defaultValue={q} style={{ marginBottom: 16 }} />
       <div id="out" aria-live="polite">
         {r && !redirect && <Results r={r} exams={exams} />}
       </div>

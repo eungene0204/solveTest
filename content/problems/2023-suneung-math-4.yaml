@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 4
+paperType: odd
+paperPage: 1
+paperCrop: [0.513, 0.550, 0.902, 0.656]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    다항함수 $f(x)$ 에 대하여 함수 $g(x)$ 를
+
+    $$
+    g(x)=x^2f(x)
+    $$
+
+    라 하자. $f(2)=1$, $f'(2)=3$ 일 때, $g'(2)$ 의 값은? [3점]
+  choices: ["12", "14", "16", "18", "20"]
+format: choice
+answer:
+  value: "16"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - { label: 곱의 미분법, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  $g(x)$ 는 두 함수 $x^2$ 과 $f(x)$ 의 곱이다.
+firstIdea: |
+  곱의 미분법 $(uv)'=u'v+uv'$ 을 쓰면 $f(2)$, $f'(2)$ 만으로 $g'(2)$ 가 나온다. $f(x)$ 의 식은 필요 없다.
+steps:
+  - title: 곱의 미분법을 쓴다
+    body: |
+      $g'(x)=2xf(x)+x^2f'(x)$
+    why: |
+      $(x^2)'=2x$ 이다.
+  - title: 대입한다
+    body: |
+      $g'(2)=4\times1+4\times3=16$
+    why: |
+      주어진 $f(2)$, $f'(2)$ 를 넣는다.
+pitfalls:
+  - |
+    $g'(x)=2xf'(x)$ 처럼 각자 미분해 곱하는 실수. 그러면 12가 나와 ①을 고르게 된다.
+related: [2024-suneung-math-17, 2025-suneung-math-5]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

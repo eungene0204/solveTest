@@ -1,5 +1,4 @@
 import { Suspense } from 'react';
-import SearchForm from '../../components/SearchForm';
 import { EXAMS } from '../../lib/exams';
 import { pageMeta } from '../../lib/meta';
 import { allProblems, isListed, toIndexEntry } from '../../lib/problems';
@@ -14,8 +13,8 @@ export default function SearchPage() {
   return (
     <>
       <h1>문항 검색</h1>
-      {/* 정적 HTML에는 빈 검색창이 들어가고, 브라우저에서 ?q= 를 읽어 결과를 채운다. */}
-      <Suspense fallback={<SearchForm id="q" style={{ marginBottom: 16 }} />}>
+      {/* 브라우저에서 ?q= 를 읽어 결과를 채운다. */}
+      <Suspense>
         <SearchResults index={index} exams={exams} />
       </Suspense>
     </>

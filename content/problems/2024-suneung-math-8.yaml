@@ -1,0 +1,72 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 8
+paperType: odd
+paperPage: 3
+paperCrop: [0.099, 0.128, 0.492, 0.270]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    삼차함수 $f(x)$ 가 모든 실수 $x$ 에 대하여
+
+    $$
+    xf(x)-f(x)=3x^4-3x
+    $$
+
+    를 만족시킬 때, $\displaystyle\int_{-2}^{2}f(x)\,dx$ 의 값은? [3점]
+  choices: ["12", "16", "20", "24", "28"]
+format: choice
+answer:
+  value: "16"
+  choice: 2
+  choiceOtherPaper: 4   # 짝수형 ④
+status: published
+difficulty: basic
+concepts:
+  - { label: 다항함수의 결정, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 정적분의 성질, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  좌변을 $f(x)$ 로 묶어 보자. 우변도 같은 인수로 묶을 수 있을까?
+firstIdea: |
+  좌변은 $(x-1)f(x)$ 이다. 우변 $3x^4-3x=3x(x^3-1)$ 도 $x-1$ 을 인수로 가지므로 양변을 $x-1$ 로 나누면 $f(x)$ 가 바로 나온다. 적분 구간이 대칭이라 홀수 차수 항은 사라진다.
+steps:
+  - title: $f(x)$ 를 구한다
+    body: |
+      $$
+      \begin{aligned}
+      &(x-1)f(x)\\
+      &=3x(x-1)(x^2+x+1)\\[4pt]
+      &f(x)=3x^3+3x^2+3x
+      \end{aligned}
+      $$
+    why: |
+      $x\neq1$ 에서 양변을 $x-1$ 로 나누고, 두 다항식이 무수히 많은 점에서 같으므로 다항식으로서 같다.
+  - title: 대칭 구간에서 적분한다
+    body: |
+      $$
+      \begin{aligned}
+      \int_{-2}^{2}f(x)\,dx&=2\int_0^2 3x^2\,dx\\
+      &=2\times8=16
+      \end{aligned}
+      $$
+    why: |
+      $3x^3$, $3x$ 는 홀함수라 $[-2,2]$ 에서 적분값이 0이고, 짝함수 $3x^2$ 은 $[0,2]$ 적분의 2배다.
+pitfalls:
+  - |
+    $x^3-1=(x-1)(x^2+x+1)$ 의 인수분해를 $(x-1)(x^2+1)$ 등으로 잘못 쓰는 실수.
+  - |
+    짝수형은 정답 선택지가 ④다. 번호가 아니라 값 16으로 확인한다.
+related: [2025-suneung-math-9]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

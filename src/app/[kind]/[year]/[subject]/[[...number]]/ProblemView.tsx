@@ -35,6 +35,18 @@ function ConditionBox({ items, title }: { items: string[]; title?: string }) {
   );
 }
 const fmt = (x: Date) => x.toISOString().slice(0, 10);
+/** 문항 번호를 첫 문단 안에 넣어 본문과 같은 기준선에 놓는다. 큰 수식(분수·lim)이 있는 줄에서도 번호가 위로 뜨지 않는다. */
+/** 선택지가 화면에서 차지할 대략의 글자 수. 분수는 분자·분모 중 긴 쪽만, 나머지는 LaTeX 명령·괄호·$를 뺀 길이로 어림한다. */
+const choiceLength = (c: string) =>
+  c
+    .replace(/\\d?frac\{([^{}]*)\}\{([^{}]*)\}/g, (_, n: string, d: string) => (n.length >= d.length ? n : d))
+    .replace(/\\[a-zA-Z]+/g, '')
+    .replace(/[{}$\s]/g, '').length;
+
+const withNumber = (n: number, body: string) => {
+  const no = `<span class="problem-no">${n}.</span> `;
+  return body.startsWith('<p>') ? `<p>${no}${body.slice(3)}` : `<p>${no}</p>${body}`;
+};
 /** 빌드 시점에 렌더링한 HTML(마크다운·KaTeX·SVG)을 넣는다. 원시 HTML은 renderMarkdown 단계에서 이미 막혀 있다. */
 const html = (__html: string) => ({ dangerouslySetInnerHTML: { __html } });
 
@@ -136,14 +148,14 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
         {pr && (
           <section className="problem" aria-label="문제">
-            <div className="problem-text" {...html(`<span class="problem-no">${d.number}.</span>${renderMarkdown(pr.body)}`)} />
+            <div className="problem-text" {...html(withNumber(d.number, renderMarkdown(pr.body)))} />
             {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
             {pr.conditions && <ConditionBox items={pr.conditions} title={pr.boxTitle} />}
             {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
             {pr.conditions2 && <ConditionBox items={pr.conditions2} />}
             {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
             {pr.choices && (
-              <ol className="choices">
+              <ol className={pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
                 {pr.choices.map((c, i) => (
                   <li key={i}>
                     <span className="choice-no">{CIRCLED[i]}</span> <span {...html(renderInline(c))} />

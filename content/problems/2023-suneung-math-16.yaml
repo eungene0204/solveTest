@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: math, part: common }
+number: 16
+paperType: odd
+paperPage: 6
+paperCrop: [0.513, 0.163, 0.902, 0.245]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    방정식
+
+    $$
+    \log_2(3x+2)=2+\log_2(x-2)
+    $$
+
+    를 만족시키는 실수 $x$ 의 값을 구하시오. [3점]
+format: short
+answer:
+  value: "10"
+status: published
+difficulty: basic
+concepts:
+  - { label: 로그방정식, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  우변의 2를 밑이 2인 로그로 바꾸면 두 로그를 하나로 합칠 수 있다.
+firstIdea: |
+  $2=\log_2 4$ 이므로 우변은 $\log_2 4(x-2)$ 하나로 합쳐진다. 그러면 진수끼리 비교하는 일차방정식이 되고, 마지막에 진수 조건을 확인한다.
+steps:
+  - title: 우변을 합친다
+    body: |
+      $2+\log_2(x-2)=\log_2 4(x-2)$ 이므로 $3x+2=4x-8$.
+    why: |
+      로그의 합은 진수의 곱이고, 같은 밑의 로그가 같으면 진수가 같다.
+  - title: 풀고 확인한다
+    body: |
+      $x=10$. 진수 $3x+2=32$, $x-2=8$ 이 모두 양수다.
+    why: |
+      진수 조건은 $x>2$ 다.
+pitfalls:
+  - |
+    $2+\log_2(x-2)$ 를 $\log_2(x-2+2)$ 나 $\log_2(x-2)^2$ 처럼 합치는 실수.
+related: [2025-suneung-math-16]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2023학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

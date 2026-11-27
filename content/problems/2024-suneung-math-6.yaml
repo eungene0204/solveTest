@@ -1,0 +1,61 @@
+exam: { year: 2024, kind: suneung, subject: math, part: common }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.099, 0.506, 0.492, 0.625]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+problem:
+  body: |
+    등비수열 $\{a_n\}$ 의 첫째항부터 제$n$항까지의 합을 $S_n$ 이라 하자.
+
+    $$
+    S_4-S_2=3a_4,\quad a_5=\frac{3}{4}
+    $$
+
+    일 때, $a_1+a_2$ 의 값은? [3점]
+  choices: ["27", "24", "21", "18", "15"]
+format: choice
+answer:
+  value: "18"
+  choice: 4
+  choiceOtherPaper: 2   # 짝수형 ②
+status: published
+difficulty: basic
+concepts:
+  - { label: 등비수열의 합, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 등비수열의 일반항, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $S_4-S_2$ 는 어떤 두 항의 합일까?
+firstIdea: |
+  $S_4-S_2=a_3+a_4$ 이므로 조건은 $a_3=2a_4$, 즉 공비가 $\dfrac{1}{2}$ 이라는 뜻이다. 공비를 알면 $a_5$ 에서 거꾸로 첫째항을 구할 수 있다.
+steps:
+  - title: 공비를 구한다
+    body: |
+      $S_4-S_2=a_3+a_4=3a_4$ 이므로 $a_3=2a_4$, 공비 $r=\dfrac{1}{2}$.
+    why: |
+      $a_4=a_3r$ 이므로 $r=\dfrac{a_4}{a_3}=\dfrac{1}{2}$ 이다.
+  - title: 첫째항과 둘째항
+    body: |
+      $a_5=a_1\left(\dfrac{1}{2}\right)^4=\dfrac{3}{4}$ 에서 $a_1=12$, $a_2=6$. 따라서 $a_1+a_2=18$.
+    why: |
+      $a_1=\dfrac{3}{4}\times16=12$ 이다.
+pitfalls:
+  - |
+    $S_4-S_2$ 를 $a_4-a_2$ 나 $a_4$ 하나로 두는 실수. 합의 차는 $a_3+a_4$ 두 항이다.
+  - |
+    짝수형은 정답 선택지가 ②다. 번호가 아니라 값 18로 확인한다.
+related: [2025-suneung-math-3]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 2024학년도 수학 정답표(홀·짝수형)와 값·선택지 번호 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 원문 대조 이미지와 문제 본문·그림 한 줄씩 대조 일치. 단계별 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인. 원문 대조 영역 위쪽이 잘려 paperCrop을 조정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
