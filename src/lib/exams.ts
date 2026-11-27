@@ -298,8 +298,9 @@ export function examYears(): ExamYear[] {
 const BOARD = 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=';
 const AREA_SOURCES: Record<string, { count: number; paper: string; key: string }> = {
   history: { count: 20, paper: 'cca2b1a435cf9d58b7406a2df23b7b3e', key: '3c64c17b329b8051a6eb78703385ec70' },
+  'soc-ethics': { count: 20, paper: '3124d166cad3817b213a7e2a89b65653', key: '2602da08d5c9b87a8eee86e1b38e29ea' },
 };
-export const ACTIVE_AREAS: string[] = ['history'];
+export const ACTIVE_AREAS: string[] = ['history', 'soc-ethics'];
 for (const k of ACTIVE_AREAS) {
   const src = AREA_SOURCES[k];
   EXAMS.push({
