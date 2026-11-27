@@ -64,9 +64,26 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, '2.4', out], { stdio: 'inherit' });
   }
   console.log(`생성 ${out}`);
+  // 여러 문항이 함께 쓰는 지문: passageCrops 영역들을 잘라 이어 붙인다.
+  const pc = src.match(/^passageCrops:\s*\n((?:  - \[[^\]]+\]\n?)+)/m)?.[1];
+  const sharedPassage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
+  if (pc && sharedPassage) {
+    const parts = [...pc.matchAll(/\[([^\]]+)\]/g)].map((m) => m[1].split(',').map((s) => s.trim()));
+    const files = parts.map(([pg, ...c], i) => {
+      const f = `${outDir}/${id}.pc${i}.png`;
+      execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, pg, ...c, '2.4', f], { stdio: 'inherit' });
+      return f;
+    });
+    mkdirSync(`${root}public/passages`, { recursive: true });
+    const dest = `${root}public/passages/${sharedPassage}.png`;
+    if (files.length === 1) copyFileSync(files[0], dest);
+    else execFileSync('swift', [`${root}scripts/stack-images.swift`, dest, ...files], { stdio: 'inherit' });
+    console.log(`지문 ${dest}`);
+    continue;
+  }
   // 팝업으로 보여줄 지문은 배포 폴더에도 둔다 (ADR 0007).
   const passage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
-  if (passage) {
+  if (passage && passage === id) {
     mkdirSync(`${root}public/passages`, { recursive: true });
     copyFileSync(out, `${root}public/passages/${passage}.png`);
   }

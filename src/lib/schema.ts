@@ -42,6 +42,8 @@ export const problemFields = z.object({
   /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 화면에는 쓰지 않는다. */
   paperCrop: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   /** 지문이 2단에 걸칠 때 두 번째 영역. 첫 영역 아래에 이어 붙여 팝업 이미지로 쓴다. */
+  /** 여러 문항이 함께 쓰는 지문 팝업 이미지를 만들 영역들 [쪽, x0, y0, x1, y1]. 위아래로 이어 붙인다. 지문의 첫 문항에만 적는다. */
+  passageCrops: z.array(z.tuple([z.number(), z.number(), z.number(), z.number(), z.number()])).optional(),
   paperCrop2: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   /**
    * 문제 본문. 원문 이미지 대신 텍스트·수식으로 다시 입력해 보여준다.
