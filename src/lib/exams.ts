@@ -8,7 +8,7 @@ export const EXAM_KINDS = ['suneung', 'june', 'sept'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓴다. */
-export const SUBJECTS = ['math', 'english', 'korean'] as const;
+export const SUBJECTS = ['math', 'english', 'korean', 'korean-speech', 'korean-lang'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
 export const PARTS = ['common', 'elective'] as const;
@@ -24,6 +24,8 @@ export const SUBJECT_LABEL: Record<Subject, string> = {
   math: '수학',
   english: '영어',
   korean: '국어',
+  'korean-speech': '국어(화법과 작문)',
+  'korean-lang': '국어(언어와 매체)',
 };
 export const PART_LABEL: Record<Part, string> = { common: '공통', elective: '선택' };
 /** 목록·경로 표시에 쓰는 영역 이름 */
@@ -31,6 +33,8 @@ export const AREA_LABEL: Record<Subject, string> = {
   math: '수학 공통',
   english: '영어',
   korean: '국어 공통',
+  'korean-speech': '국어 화법과 작문',
+  'korean-lang': '국어 언어와 매체',
 };
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
@@ -93,6 +97,32 @@ export const EXAMS: Exam[] = [
     count: 34,
     curriculum: '2015',
     // 공통 1~34번. 선택(화법과 작문·언어와 매체 35~45번)은 별도 영역으로 추가 예정.
+    paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_1.pdf',
+    answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_1a.pdf',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2027,
+    kind: 'suneung',
+    subject: 'korean-speech',
+    part: 'elective',
+    count: 11,
+    first: 35,
+    curriculum: '2015',
+    // 선택과목 35~45번. 정답표는 과목별로 따로 있다.
+    paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_1.pdf',
+    answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_1a.pdf',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2027,
+    kind: 'suneung',
+    subject: 'korean-lang',
+    part: 'elective',
+    count: 11,
+    first: 35,
+    curriculum: '2015',
+    // 선택과목 35~45번. 정답표는 과목별로 따로 있다.
     paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_1.pdf',
     answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_1a.pdf',
     rights: { ...UNCHECKED },
