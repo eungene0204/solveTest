@@ -45,13 +45,15 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     console.log(`건너뜀 ${id}: paperPage 또는 paperCrop 없음`);
     continue;
   }
-  const [, year, kind, subject] = id.match(/^(\d{4})-(\w+?)-([a-z]+(?:-[a-z]+)?)-\d+$/);
-  const url = paperUrl(year, kind, subject);
+  const [, year, kind, subject] = id.match(/^(\d{4})-(\w+?)-([a-z0-9]+(?:-[a-z0-9]+)?)-\d+$/);
+  const local = `${cacheDir}/${year}-${subject}.pdf`;
+  const url = existsSync(local) ? local : paperUrl(year, kind, subject);
   if (!url) {
     console.log(`건너뜀 ${id}: exams.ts에 paperUrl 없음`);
     continue;
   }
-  const pdf = await paperFile(url);
+  // zip으로만 배포되는 과목은 압축을 풀어 .cache/papers/<년도>-<과목키>.pdf 로 두면 그것을 쓴다.
+  const pdf = existsSync(local) ? local : await paperFile(url);
   const crop2 = src.match(/^paperCrop2:\s*\[([^\]]+)\]/m)?.[1]?.split(',').map((s) => s.trim());
   if (crop2) {
     // 2단에 걸친 지문: 두 영역을 잘라 위아래로 이어 붙인다.

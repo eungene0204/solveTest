@@ -8,7 +8,7 @@ export const EXAM_KINDS = ['suneung', 'june', 'sept'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓴다. */
-export const SUBJECTS = ['math', 'english', 'korean', 'korean-speech', 'korean-lang'] as const;
+export const SUBJECTS = ['math', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
 export const PARTS = ['common', 'elective'] as const;
@@ -26,6 +26,39 @@ export const SUBJECT_LABEL: Record<Subject, string> = {
   korean: '국어',
   'korean-speech': '국어(화법과 작문)',
   'korean-lang': '국어(언어와 매체)',
+  'history': '한국사',
+  'soc-ethics': '생활과 윤리',
+  'soc-thought': '윤리와 사상',
+  'soc-kgeo': '한국지리',
+  'soc-wgeo': '세계지리',
+  'soc-east': '동아시아사',
+  'soc-whist': '세계사',
+  'soc-econ': '경제',
+  'soc-law': '정치와 법',
+  'soc-culture': '사회·문화',
+  'sci-phys1': '물리학Ⅰ',
+  'sci-chem1': '화학Ⅰ',
+  'sci-bio1': '생명과학Ⅰ',
+  'sci-earth1': '지구과학Ⅰ',
+  'sci-phys2': '물리학Ⅱ',
+  'sci-chem2': '화학Ⅱ',
+  'sci-bio2': '생명과학Ⅱ',
+  'sci-earth2': '지구과학Ⅱ',
+  'voc-life': '성공적인 직업생활',
+  'voc-agri': '농업 기초 기술',
+  'voc-ind': '공업 일반',
+  'voc-biz': '상업 경제',
+  'voc-sea': '수산·해운 산업 기초',
+  'voc-human': '인간 발달',
+  'l2-de': '독일어Ⅰ',
+  'l2-fr': '프랑스어Ⅰ',
+  'l2-es': '스페인어Ⅰ',
+  'l2-zh': '중국어Ⅰ',
+  'l2-ja': '일본어Ⅰ',
+  'l2-ru': '러시아어Ⅰ',
+  'l2-ar': '아랍어Ⅰ',
+  'l2-vi': '베트남어Ⅰ',
+  'l2-han': '한문Ⅰ',
 };
 export const PART_LABEL: Record<Part, string> = { common: '공통', elective: '선택' };
 /** 목록·경로 표시에 쓰는 영역 이름 */
@@ -35,6 +68,39 @@ export const AREA_LABEL: Record<Subject, string> = {
   korean: '국어 공통',
   'korean-speech': '국어 화법과 작문',
   'korean-lang': '국어 언어와 매체',
+  'history': '한국사',
+  'soc-ethics': '사회탐구 생활과 윤리',
+  'soc-thought': '사회탐구 윤리와 사상',
+  'soc-kgeo': '사회탐구 한국지리',
+  'soc-wgeo': '사회탐구 세계지리',
+  'soc-east': '사회탐구 동아시아사',
+  'soc-whist': '사회탐구 세계사',
+  'soc-econ': '사회탐구 경제',
+  'soc-law': '사회탐구 정치와 법',
+  'soc-culture': '사회탐구 사회·문화',
+  'sci-phys1': '과학탐구 물리학Ⅰ',
+  'sci-chem1': '과학탐구 화학Ⅰ',
+  'sci-bio1': '과학탐구 생명과학Ⅰ',
+  'sci-earth1': '과학탐구 지구과학Ⅰ',
+  'sci-phys2': '과학탐구 물리학Ⅱ',
+  'sci-chem2': '과학탐구 화학Ⅱ',
+  'sci-bio2': '과학탐구 생명과학Ⅱ',
+  'sci-earth2': '과학탐구 지구과학Ⅱ',
+  'voc-life': '직업탐구 성공적인 직업생활',
+  'voc-agri': '직업탐구 농업 기초 기술',
+  'voc-ind': '직업탐구 공업 일반',
+  'voc-biz': '직업탐구 상업 경제',
+  'voc-sea': '직업탐구 수산·해운 산업 기초',
+  'voc-human': '직업탐구 인간 발달',
+  'l2-de': '제2외국어 독일어Ⅰ',
+  'l2-fr': '제2외국어 프랑스어Ⅰ',
+  'l2-es': '제2외국어 스페인어Ⅰ',
+  'l2-zh': '제2외국어 중국어Ⅰ',
+  'l2-ja': '제2외국어 일본어Ⅰ',
+  'l2-ru': '제2외국어 러시아어Ⅰ',
+  'l2-ar': '제2외국어 아랍어Ⅰ',
+  'l2-vi': '제2외국어 베트남어Ⅰ',
+  'l2-han': '제2외국어 한문Ⅰ',
 };
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
@@ -223,4 +289,28 @@ export function examYears(): ExamYear[] {
     }
   }
   return [...groups.values()].sort((a, b) => b.year - a.year);
+}
+
+/**
+ * 한국사·탐구·제2외국어 영역. 문제지는 평가원 수능 게시판의 과목별 zip 안에 있다.
+ * 문항을 작성한 영역(ACTIVE_AREAS)만 EXAMS에 등록한다. 문제지 PDF는 `.cache/papers/2027-<과목키>.pdf`에 두면 `npm run crop`이 그대로 쓴다.
+ */
+const BOARD = 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=';
+const AREA_SOURCES: Record<string, { count: number; paper: string; key: string }> = {
+  history: { count: 20, paper: 'cca2b1a435cf9d58b7406a2df23b7b3e', key: '3c64c17b329b8051a6eb78703385ec70' },
+};
+export const ACTIVE_AREAS: string[] = ['history'];
+for (const k of ACTIVE_AREAS) {
+  const src = AREA_SOURCES[k];
+  EXAMS.push({
+    year: 2027,
+    kind: 'suneung',
+    subject: k as Subject,
+    part: k === 'history' ? 'common' : 'elective',
+    count: src.count,
+    curriculum: '2015',
+    paperUrl: BOARD + src.paper,
+    answerKeyUrl: BOARD + src.key,
+    rights: { ...UNCHECKED },
+  });
 }
