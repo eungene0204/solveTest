@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { EXAM_KINDS, PARTS, SUBJECTS, findExam } from './exams';
+import { EXAM_KINDS, PARTS, SUBJECTS, findExam, firstNumber, lastNumber } from './exams';
 
 /**
  * 발행 흐름: 초안 → 정답 대조 → 풀이 검수 → 모바일 미리보기 → 공개.
@@ -20,7 +20,8 @@ const md = z.string().trim().min(1);
 /** 2015 개정(수학Ⅰ·Ⅱ)과 2022 개정(대수·미적분Ⅰ·확률과 통계) 과목명을 함께 기록해 2028 수험생 기준으로도 묶을 수 있게 한다. */
 const concept = z.object({
   label: z.string().min(1),
-  course2015: z.enum(['수학Ⅰ', '수학Ⅱ', '확률과 통계', '미적분', '기하']),
+  /** 수학은 과목명, 영어·국어는 영역명을 쓴다. */
+  course2015: z.enum(['수학Ⅰ', '수학Ⅱ', '확률과 통계', '미적분', '기하', '영어', '국어']),
   course2022: z.enum(['대수', '미적분Ⅰ', '확률과 통계', '미적분Ⅱ', '기하']).optional(),
 });
 
@@ -33,13 +34,15 @@ export const problemFields = z.object({
     subject: z.enum(SUBJECTS),
     part: z.enum(PARTS),
   }),
-  number: z.number().int().min(1).max(30),
+  number: z.number().int().min(1).max(45),
   /** 정답 선택지 번호의 기준 시험지 유형 */
   paperType: z.enum(['odd', 'even']).default('odd'),
   /** 공식 PDF에서 이 문항이 있는 쪽 */
   paperPage: z.number().int().min(1).optional(),
   /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 화면에는 쓰지 않는다. */
   paperCrop: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
+  /** 지문이 2단에 걸칠 때 두 번째 영역. 첫 영역 아래에 이어 붙여 팝업 이미지로 쓴다. */
+  paperCrop2: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   /**
    * 문제 본문. 원문 이미지 대신 텍스트·수식으로 다시 입력해 보여준다.
    * 화면 순서: body → figure → conditions(상자) → after → choices
@@ -47,6 +50,8 @@ export const problemFields = z.object({
   problem: z
     .object({
       body: md,
+      /** 긴 지문. 공식 문제지에서 잘라 public/passages/<이름>.png 로 두고, 문항 페이지에서 팝업으로 연다(ADR 0007). */
+      passage: z.string().regex(/^[\w-]+$/).optional(),
       /** src/figures/<이름>.svg 의 이름. 그래프·도형을 SVG로 다시 그린 것 */
       figure: z.string().optional(),
       /** 조건 상자의 항목. "(가) ...", "ㄱ. ..." 형태로 쓰면 라벨이 내어쓰기된다. 라벨 없는 항목은 그대로 보인다. */
@@ -75,12 +80,16 @@ export const problemFields = z.object({
   status: z.enum(['draft', 'published', 'withdrawn']),
   difficulty: z.enum(['basic', 'standard', 'hard']),
   concepts: z.array(concept).min(1),
-  hint: md,
+  /** 듣기처럼 대본이 공개되지 않아 풀이를 쓸 수 없는 문항. 문제와 공식 정답만 보여준다. */
+  answerOnly: z.boolean().optional(),
+  hint: md.optional(),
+  /** 지문의 우리말 해석(영어·국어). 풀이와 따로 접어서 보여준다. */
+  translation: md.optional(),
   /** 첫 식을 세우는 근거. 모든 해설에서 같은 위치에 보인다. */
-  firstIdea: md,
-  steps: z.array(z.object({ title: z.string().trim().min(1), body: md, why: md })).min(1),
+  firstIdea: md.optional(),
+  steps: z.array(z.object({ title: z.string().trim().min(1), body: md, why: md })).optional(),
   /** 자주 틀리는 지점. 모든 해설에서 같은 위치에 보인다. */
-  pitfalls: z.array(md).min(1),
+  pitfalls: z.array(md).optional(),
   /** 개념이 실제로 이어지는 문항 id. 공개된 문항만 화면에 표시된다. */
   related: z.array(z.string()).default([]),
   reviews: z
@@ -101,7 +110,8 @@ const bare = (s: string) => s.replace(/\$/g, '').replace(/\\dfrac/g, '\\frac').r
 export function publishBlockers(p: ProblemData): string[] {
   const out: string[] = [];
   const done = new Set(p.reviews.map((r) => r.step));
-  const required: ReviewStep[] = ['answer-check', 'solution-review', 'mobile-preview'];
+  const required: ReviewStep[] = p.answerOnly ? ['answer-check', 'mobile-preview'] : ['answer-check', 'solution-review', 'mobile-preview'];
+  if (!p.answerOnly && (!p.hint || !p.firstIdea || !p.steps?.length || !p.pitfalls?.length)) out.push('힌트·첫 발상·풀이·함정 중 빠진 항목 있음');
   if (p.difficulty === 'hard') required.push('independent-resolve');
   for (const step of required) if (!done.has(step)) out.push(`${REVIEW_LABEL[step]} 기록 없음`);
 
@@ -109,7 +119,8 @@ export function publishBlockers(p: ProblemData): string[] {
   if (!exam) out.push('exams.ts에 등록되지 않은 회차');
   else {
     if (!exam.paperUrl) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
-    if (p.number > exam.count) out.push(`문항 번호가 회차 문항 수(${exam.count})를 넘음`);
+    if (p.number < firstNumber(exam) || p.number > lastNumber(exam))
+      out.push(`문항 번호가 영역 범위(${firstNumber(exam)}~${lastNumber(exam)}번)를 벗어남`);
   }
 
   if (p.format === 'choice' && p.answer.choice == null) out.push('선택형인데 정답 선택지 번호(answer.choice) 없음');
@@ -128,7 +139,7 @@ export function publishBlockers(p: ProblemData): string[] {
   const problemText = pr
     ? [pr.body, pr.middle ?? '', pr.after ?? '', ...(pr.conditions ?? []), ...(pr.conditions2 ?? []), ...(pr.choices ?? [])]
     : [];
-  const text = [...problemText, p.hint, p.firstIdea, ...p.steps.flatMap((s) => [s.title, s.body, s.why]), ...p.pitfalls, p.answer.value];
+  const text = [...problemText, p.translation ?? '', p.hint ?? '', p.firstIdea ?? '', ...(p.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(p.pitfalls ?? []), p.answer.value];
   if (text.some((t) => TODO.test(t))) out.push('본문에 TODO가 남아 있음');
   if (p.changelog.length === 0) out.push('수정 기록(changelog) 없음');
   return out;

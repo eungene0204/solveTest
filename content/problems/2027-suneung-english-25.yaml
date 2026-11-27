@@ -1,0 +1,62 @@
+exam: { year: 2027, kind: suneung, subject: english, part: common }
+number: 25
+paperType: odd
+paperPage: 4
+paperCrop: [0.095, 0.131, 0.495, 0.485]
+problem:
+  body: |
+    다음 도표의 내용과 일치하지 않는 것은?
+  passage: 2027-suneung-english-25
+  choices: ["Among the six cities, Cairo showed a greater number of very hot days than any other city in 2023 and in 2024, respectively.", "Beijing was the only city whose number of very hot days in 2024 was smaller than that in 2023 among the cities shown in the graph.", "In 2024, the number of very hot days in Manila was greater than that in Rome.", "Santiago had the smallest number of very hot days in 2023 as well as in 2024 among the cities above.", "In Washington, D.C., the number of very hot days in 2024 was more than three times that in 2023."]
+format: choice
+answer:
+  value: "In Washington, D.C., the number of very hot days in 2024 was more than three times that in 2023."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: 도표 내용 일치·불일치, course2015: 영어 }
+translation: |
+  위 그래프는 2023년과 2024년 여섯 개 도시의 매우 더운 날의 수를 보여 준다. 매우 더운 날은 일 최고 기온이 35℃ 이상에 이르는 날로 정의한다.
+
+  ① 여섯 도시 중 Cairo는 2023년과 2024년 각각에서 다른 어느 도시보다 매우 더운 날이 많았다.
+  ② Beijing은 그래프에 나타난 도시 중 2024년의 매우 더운 날 수가 2023년보다 적은 유일한 도시였다.
+  ③ 2024년에 Manila의 매우 더운 날 수는 Rome보다 많았다.
+  ④ Santiago는 위 도시들 중 2023년과 2024년 모두 매우 더운 날 수가 가장 적었다.
+  ⑤ Washington, D.C.에서 2024년의 매우 더운 날 수는 2023년의 세 배보다 많았다.
+hint: |
+  각 선택지의 숫자 표현("가장", "유일한", "세 배")을 그래프의 막대 값과 하나씩 비교해 보자.
+firstIdea: |
+  도표 문제는 선택지를 그래프 값과 일대일로 대조해 틀린 것 하나를 찾는다. 비교·최상급·배수 표현이 있는 선택지부터 값을 읽어 확인한다.
+steps:
+  - title: 그래프 값을 읽는다
+    body: |
+      (2023, 2024) 순으로 Cairo (66, 106), Beijing (48, 36), Manila (47, 79), Rome (25, 53), Santiago (6, 10), Washington, D.C. (13, 32).
+    why: |
+      막대 위의 숫자를 그대로 읽으면 어림하지 않아도 비교가 된다.
+  - title: 선택지를 확인한다
+    body: |
+      ① 두 해 모두 Cairo가 가장 많다(66, 106). ② 2024년이 줄어든 도시는 Beijing(48→36)뿐이다. ③ Manila 79 > Rome 53. ④ Santiago가 두 해 모두 가장 적다(6, 10). ⑤ Washington, D.C.는 $13\times3=39$ 인데 2024년은 32로 세 배에 못 미친다. 따라서 일치하지 않는 것은 ⑤.
+    why: |
+      ⑤만 값과 어긋난다. 정답은 ⑤이다.
+pitfalls:
+  - |
+    ⑤의 "three times"를 어림으로 판단하면 틀린다. 13의 세 배는 39이고 32는 그보다 작다.
+  - |
+    ②의 "유일한"은 다른 도시가 모두 증가했는지까지 확인해야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 쪽 이미지와 선택지 문구를 한 줄씩 대조 일치. 해석은 문장 단위로 원문과 대조하고, 선택지별 정오 판단을 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

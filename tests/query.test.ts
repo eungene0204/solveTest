@@ -30,7 +30,7 @@ describe('parseQuery', () => {
   });
 
   it('범위를 벗어난 번호는 무시', () => {
-    expect(parseQuery('2027 수능 45번')).toEqual({ year: 2027, kind: 'suneung' });
+    expect(parseQuery('2027 수능 46번')).toEqual({ year: 2027, kind: 'suneung' });
   });
 });
 

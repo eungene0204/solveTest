@@ -46,7 +46,7 @@ export function parseQuery(raw: string): ParsedQuery {
   const numbered = s.match(/(?<!\d)(\d{1,2})\s*번/);
   const bare = [...s.matchAll(/(?<!\d)(\d{1,2})(?!\d)/g)].pop();
   const n = Number((numbered ?? bare)?.[1]);
-  if (n >= 1 && n <= 30) out.number = n;
+  if (n >= 1 && n <= 45) out.number = n;
 
   return out;
 }

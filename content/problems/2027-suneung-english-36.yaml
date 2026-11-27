@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: english, part: common }
+number: 36
+paperType: odd
+paperPage: 6
+paperCrop: [0.512, 0.455, 0.905, 0.905]
+problem:
+  body: |
+    주어진 글 다음에 이어질 글의 순서로 가장 적절한 것을 고르시오.
+  passage: 2027-suneung-english-36
+  choices: ["(A) - (C) - (B)", "(B) - (A) - (C)", "(B) - (C) - (A)", "(C) - (A) - (B)", "(C) - (B) - (A)"]
+format: choice
+answer:
+  value: "(B) - (A) - (C)"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: 글의 순서 배열, course2015: 영어 }
+translation: |
+  주어진 글: 곤충이 먹이 사슬에서 사라지는 것은 야생 동물에게 재앙일 뿐만이 아닐 것이다.
+
+  (A) 그러나 세계적으로는 곤충을 먹는 것이 보통이며, 일부 나라에서는 곤충이 식단의 상당 부분을 차지한다. 세계 인구의 약 80퍼센트가 정기적으로 곤충을 먹으며, 이 관행은 남미, 아프리카, 아시아와 오세아니아 원주민들 사이에서 매우 흔하다.
+
+  (B) 그것은 인간의 식량 공급에도 직접적인 영향을 미칠 것이다. 대부분의 유럽인과 북미인은 곤충을 먹는다는 생각에 혐오감을 느끼는데, 이는 이상한 일이다. 그들은 새우(몸이 마디로 나뉘고 외골격이 있다는 점에서 대체로 비슷하다)를 먹기 때문이다. 그들의 고대 조상들은 분명 곤충을 먹었을 것이다.
+
+  (C) 약 2,000종의 서로 다른 곤충이 사람들에게 정기적으로 소비되는데, 여기에는 애벌레, 딱정벌레 유충, 개미, 말벌, 나방 번데기, 노린재, 메뚜기, 귀뚜라미가 포함된다. 예를 들어, 남아프리카에서는 해마다 1,600톤의 모파네 벌레가 인간이 먹을 용도로 팔리며, 개인이 따로 채집해 먹는 양은 훨씬 더 많다.
+
+  * prawn: 참새우  ** segment: 분절하다  *** skeleton: 골격
+hint: |
+  주어진 글의 "not just ... for wildlife"에 이어질 "인간에게도"를 먼저 찾고, 연결어("however", "also")와 지시어를 따라가 보자.
+firstIdea: |
+  순서 문제는 주어진 글의 마지막 내용과 이어지는 첫 문단을 정하고, 연결어와 지시어(also, however, approximately 2,000 species 같은 구체화)로 나머지를 배열한다.
+steps:
+  - title: 첫 문단을 정한다
+    body: |
+      주어진 글은 곤충이 사라지면 "야생 동물에게만 재앙이 아니다"라고 한다. (B) 는 "It would also have direct consequences for the human food supply" 로 "also" 로 이어 받아 인간 식량 공급 이야기를 시작하므로 첫 번째다.
+    why: |
+      (B) 의 "It" 이 주어진 글의 "the loss of insect life" 를 받는다.
+  - title: 나머지를 배열한다
+    body: |
+      (B) 는 유럽·북미인이 곤충을 혐오한다고 했고, (A) 는 "Globally, however, eating insects is the norm" 으로 반전해 세계적으로는 흔하다고 한다. (C) 는 곤충 약 2,000종과 남아프리카 예처럼 (A) 의 "흔한 곤충 섭취"를 구체화한다. 따라서 (B) - (A) - (C), 정답은 ②.
+    why: |
+      "however" 는 앞(B)과 대조, (C) 의 수치와 예는 (A) 의 일반론 뒤에 온다.
+pitfalls:
+  - |
+    (A)의 "Globally, however" 만 보고 (A)를 맨 앞에 두면 "however" 가 대조할 앞 내용이 없다. (B)에서 먼저 혐오를 말해야 한다.
+  - |
+    (C)를 (B) 바로 뒤에 두기 쉽다. 하지만 (C)는 곤충을 먹는 구체 사례라 (A)의 "흔하다"를 받는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 쪽 이미지와 선택지 문구를 한 줄씩 대조 일치. 해석은 문장 단위로 원문과 대조하고, 선택지별 정오 판단을 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

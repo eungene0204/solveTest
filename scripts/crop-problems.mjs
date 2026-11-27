@@ -5,7 +5,7 @@
 // 사용법: npm run crop            # 이미지가 없는 문항만
 //         npm run crop -- --all   # 전부 다시
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -17,8 +17,8 @@ mkdirSync(cacheDir, { recursive: true });
 
 // exams.ts에서 회차별 paperUrl을 읽는다 (단순 파싱).
 const examsSrc = readFileSync(`${root}src/lib/exams.ts`, 'utf8');
-const paperUrl = (year, kind) => {
-  const block = examsSrc.split(/\n  \{\n/).find((b) => b.includes(`year: ${year},`) && b.includes(`kind: '${kind}'`));
+const paperUrl = (year, kind, subject) => {
+  const block = examsSrc.split(/\n  \{\n/).find((b) => b.includes(`year: ${year},`) && b.includes(`kind: '${kind}'`) && b.includes(`subject: '${subject}'`));
   return block?.match(/paperUrl: '([^']+)'/)?.[1];
 };
 
@@ -36,7 +36,8 @@ const dir = `${root}content/problems`;
 for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.startsWith('_'))) {
   const id = name.replace(/\.yaml$/, '');
   const out = `${outDir}/${id}.png`;
-  if (!all && existsSync(out)) continue;
+  const passageName = readFileSync(`${dir}/${name}`, 'utf8').match(/^  passage:\s*([\w-]+)/m)?.[1];
+  if (!all && existsSync(out) && (!passageName || existsSync(`${root}public/passages/${passageName}.png`))) continue;
   const src = readFileSync(`${dir}/${name}`, 'utf8');
   const page = src.match(/^paperPage:\s*(\d+)/m)?.[1];
   const crop = src.match(/^paperCrop:\s*\[([^\]]+)\]/m)?.[1]?.split(',').map((s) => s.trim());
@@ -44,13 +45,29 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     console.log(`건너뜀 ${id}: paperPage 또는 paperCrop 없음`);
     continue;
   }
-  const [, year, kind] = id.match(/^(\d{4})-(\w+?)-/);
-  const url = paperUrl(year, kind);
+  const [, year, kind, subject] = id.match(/^(\d{4})-(\w+?)-([a-z]+(?:-[a-z]+)?)-\d+$/);
+  const url = paperUrl(year, kind, subject);
   if (!url) {
     console.log(`건너뜀 ${id}: exams.ts에 paperUrl 없음`);
     continue;
   }
   const pdf = await paperFile(url);
-  execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, '2.4', out], { stdio: 'inherit' });
+  const crop2 = src.match(/^paperCrop2:\s*\[([^\]]+)\]/m)?.[1]?.split(',').map((s) => s.trim());
+  if (crop2) {
+    // 2단에 걸친 지문: 두 영역을 잘라 위아래로 이어 붙인다.
+    const part1 = `${outDir}/${id}.part1.png`;
+    const part2 = `${outDir}/${id}.part2.png`;
+    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, '2.4', part1], { stdio: 'inherit' });
+    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop2, '2.4', part2], { stdio: 'inherit' });
+    execFileSync('swift', [`${root}scripts/stack-images.swift`, out, part1, part2], { stdio: 'inherit' });
+  } else {
+    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, '2.4', out], { stdio: 'inherit' });
+  }
   console.log(`생성 ${out}`);
+  // 팝업으로 보여줄 지문은 배포 폴더에도 둔다 (ADR 0007).
+  const passage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
+  if (passage) {
+    mkdirSync(`${root}public/passages`, { recursive: true });
+    copyFileSync(out, `${root}public/passages/${passage}.png`);
+  }
 }

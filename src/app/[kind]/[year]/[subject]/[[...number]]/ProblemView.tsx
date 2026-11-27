@@ -1,8 +1,9 @@
 import { notFound } from 'next/navigation';
 import AdSlot from '../../../../../components/AdSlot';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
+import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
-import { examPath, examTitle, findExam, KIND_LABEL, PART_LABEL } from '../../../../../lib/exams';
+import { examPath, examYearPath, examYearTitle, AREA_LABEL, findExam, KIND_LABEL, SUBJECT_LABEL } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, figureSvg, hasPage, inExam, isListed, PREVIEW, titleOf, urlOf, type Problem } from '../../../../../lib/problems';
@@ -139,23 +140,30 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
       <article data-problem-id={problem.id}>
         <nav className="crumbs" aria-label="위치">
-          <a href="/">시험 목록</a> › <a href={examPath(exam)}>{examTitle(exam)}</a>
+          <a href="/">시험 목록</a> › <a href={examYearPath(exam)}>{examYearTitle(exam)}</a> ›{' '}
+          <a href={examPath(exam)}>{AREA_LABEL[exam.subject]}</a>
         </nav>
         <h1>{title}</h1>
         <p className="muted small" style={{ margin: 0 }}>
-          {d.exam.year}학년도 · {KIND_LABEL[d.exam.kind]} · 수학 {PART_LABEL[d.exam.part]} · {d.number}번 · {formatLabel}
+          {d.exam.year}학년도 · {KIND_LABEL[d.exam.kind]} · {AREA_LABEL[d.exam.subject]} · {d.number}번 · {formatLabel}
+          {d.answerOnly && <span className="badge-listening">듣기</span>}
         </p>
 
         {pr && (
           <section className="problem" aria-label="문제">
             <div className="problem-text" {...html(withNumber(d.number, renderMarkdown(pr.body)))} />
+            {pr.passage && (
+              <p>
+                <PassageDialog src={`/passages/${pr.passage}.png`} label={title} />
+              </p>
+            )}
             {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
             {pr.conditions && <ConditionBox items={pr.conditions} title={pr.boxTitle} />}
             {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
             {pr.conditions2 && <ConditionBox items={pr.conditions2} />}
             {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
             {pr.choices && (
-              <ol className={pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
+              <ol className={pr.choices.some((c) => c.length > 10) ? 'choices choices-text' : pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
                 {pr.choices.map((c, i) => (
                   <li key={i}>
                     <span className="choice-no">{CIRCLED[i]}</span> <span {...html(renderInline(c))} />
@@ -164,7 +172,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </ol>
             )}
             <p className="problem-source">
-              출처: 한국교육과정평가원 {d.exam.year}학년도 대학수학능력시험 수학 영역 {paperTypeLabel}
+              출처: 한국교육과정평가원 {d.exam.year}학년도 대학수학능력시험 {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}{pr.passage && ' · 지문은 공식 문제지 일부'}
             </p>
           </section>
         )}
@@ -198,11 +206,21 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               ))}
             </ul>
 
-            <details className="fold" data-track="hint_open">
-              <summary>힌트 보기</summary>
-              <div className="body" {...html(renderMarkdown(d.hint))} />
-            </details>
+            {d.hint && (
+              <details className="fold" data-track="hint_open">
+                <summary>힌트 보기</summary>
+                <div className="body" {...html(renderMarkdown(d.hint))} />
+              </details>
+            )}
 
+            {d.translation && (
+              <details className="fold" data-track="translation_open">
+                <summary>해석 보기</summary>
+                <div className="body" {...html(renderMarkdown(d.translation))} />
+              </details>
+            )}
+
+            {d.firstIdea && d.steps && (
             <details className="fold" id="solution" data-track="solution_open">
               <summary>풀이 보기</summary>
               <div className="body">
@@ -231,6 +249,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 </ol>
               </div>
             </details>
+            )}
 
             <details className="fold" data-track="answer_open">
               <summary>정답 보기</summary>
@@ -252,14 +271,21 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </div>
             </details>
 
-            <h2>자주 틀리는 지점</h2>
-            <div className="pitfalls">
-              <ul>
-                {d.pitfalls.map((p, i) => (
-                  <li key={i} {...html(renderInline(p))} />
-                ))}
-              </ul>
-            </div>
+            {d.answerOnly && (
+              <p className="small muted">듣기 문항은 평가원이 대본을 공개하지 않아 풀이를 싣지 않았습니다. 문제지와 공식 정답만 정리했습니다.</p>
+            )}
+            {d.pitfalls && (
+              <>
+                <h2>자주 틀리는 지점</h2>
+                <div className="pitfalls">
+                  <ul>
+                    {d.pitfalls.map((p, i) => (
+                      <li key={i} {...html(renderInline(p))} />
+                    ))}
+                  </ul>
+                </div>
+              </>
+            )}
 
             {showAd && <AdSlot client={adClient} slot={adSlot} />}
 

@@ -39,7 +39,8 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | `src/lib/track.ts` | 측정 이벤트(dataLayer). 두 번째 문항 열람 판정 |
 | `src/figures/<id>.svg` | 문제 그림. 문항 페이지에 인라인으로 삽입 |
 | `src/app/layout.tsx` | 공통 머리글·바닥글, KaTeX·전역 CSS, 측정 시작 |
-| `src/app/[kind]/[year]/[subject]/[[...number]]/` | `page.tsx`가 주소를 보고 `ExamView`(회차 문항 목록) 또는 `ProblemView`(문항 페이지)로 나눈다 |
+| `src/app/[kind]/[year]/page.tsx` | 학년도별 시험 페이지에서 등록된 영역 목록을 보여준다. 예를 들어 `/suneung/2027/`에서 수학 공통으로 이동한다. |
+| `src/app/[kind]/[year]/[subject]/[[...number]]/` | `page.tsx`가 주소를 보고 `ExamView`(영역별 문항 목록) 또는 `ProblemView`(문항 페이지)로 나눈다. |
 | `src/app/search/` | 검색. 색인은 빌드 시 페이지에 넣고 `SearchResults`(클라이언트)가 `?q=`를 해석 |
 | `src/app/sitemap.ts`, `robots.ts`, `not-found.tsx` | 공개 문항 기준 사이트맵, 모드별 robots, 404 |
 | `src/components/` | `ReportForm`·`AdSlot`·`Tracking`·`OpenSolutionOnHash`(클라이언트), `SearchForm`(헤더에만 하나, `?q=`를 읽어 채움) |

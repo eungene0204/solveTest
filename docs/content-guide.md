@@ -1,6 +1,8 @@
 # 해설 작성·검수 가이드
 
-문항 하나 = `content/problems/<학년도>-<시험>-math-<번호>.yaml` 파일 하나. 새 초안은 `npm run new -- 2027 22`.
+문항 하나 = `content/problems/<학년도>-<시험>-math-<번호>.yaml` 파일 하나. 새 초안은 `npm run new -- 2027 22`. 영어는 `npm run new -- 2027 18 suneung english`처럼 영역 키를 끝에 붙이고, 파일명은 `2027-suneung-english-18.yaml`이 된다.
+
+듣기처럼 대본이 공개되지 않아 풀이를 쓸 수 없는 문항은 `answerOnly: true`로 두면 힌트·첫 발상·풀이·함정 없이 `answer-check`와 `mobile-preview`만으로 공개할 수 있다(영어 듣기 1~17번). 대본이 공개되면 풀이를 채우고 플래그를 뺀다. 그림·표가 필요한 문항은 `passage`로 해당 영역을 팝업에 둔다.
 
 ## 필드별 원칙
 

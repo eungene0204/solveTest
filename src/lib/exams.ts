@@ -7,10 +7,11 @@
 export const EXAM_KINDS = ['suneung', 'june', 'sept'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
-export const SUBJECTS = ['math'] as const;
+/** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓴다. */
+export const SUBJECTS = ['math', 'english'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
-export const PARTS = ['common'] as const;
+export const PARTS = ['common', 'elective'] as const;
 export type Part = (typeof PARTS)[number];
 
 export const KIND_LABEL: Record<ExamKind, string> = {
@@ -19,8 +20,16 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   sept: '9월 모의평가',
 };
 
-export const SUBJECT_LABEL: Record<Subject, string> = { math: '수학' };
-export const PART_LABEL: Record<Part, string> = { common: '공통' };
+export const SUBJECT_LABEL: Record<Subject, string> = {
+  math: '수학',
+  english: '영어',
+};
+export const PART_LABEL: Record<Part, string> = { common: '공통', elective: '선택' };
+/** 목록·경로 표시에 쓰는 영역 이름 */
+export const AREA_LABEL: Record<Subject, string> = {
+  math: '수학 공통',
+  english: '영어',
+};
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -41,8 +50,10 @@ export interface Exam {
   kind: ExamKind;
   subject: Subject;
   part: Part;
-  /** 공통 문항 수 */
+  /** 영역의 문항 수 */
   count: number;
+  /** 첫 문항 번호. 생략하면 1 */
+  first?: number;
   /** 문항이 출제된 교육과정 (2028학년도부터 2022 개정 교육과정) */
   curriculum: '2015' | '2022';
   /** 공식 문제지 PDF. 비어 있으면 해당 회차 문항은 공개할 수 없다. */
@@ -60,6 +71,18 @@ const UNCHECKED: RightsRecord = {
 };
 
 export const EXAMS: Exam[] = [
+  {
+    year: 2027,
+    kind: 'suneung',
+    subject: 'english',
+    part: 'common',
+    count: 45,
+    curriculum: '2015',
+    // 듣기(1~17번)는 평가원이 대본을 공개하지 않아 풀이 없이 문제와 공식 정답만 싣는다(answerOnly).
+    paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_3.pdf',
+    answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_3a.pdf',
+    rights: { ...UNCHECKED },
+  },
   {
     year: 2027,
     kind: 'suneung',
@@ -122,14 +145,38 @@ export const EXAMS: Exam[] = [
   },
 ];
 
-type ExamKey = { year: number; kind: ExamKind; subject: Subject };
+export const firstNumber = (e: { first?: number }) => e.first ?? 1;
+export const lastNumber = (e: { first?: number; count: number }) => firstNumber(e) + e.count - 1;
+
+type ExamYearKey = { year: number; kind: ExamKind };
+type ExamKey = ExamYearKey & { subject: Subject };
+
+interface ExamYear extends ExamYearKey {
+  exams: Exam[];
+}
 
 export function findExam(key: ExamKey): Exam | undefined {
   return EXAMS.find((e) => e.year === key.year && e.kind === key.kind && e.subject === key.subject);
 }
 
 export const problemId = (e: ExamKey, n: number) => `${e.year}-${e.kind}-${e.subject}-${n}`;
-export const examPath = (e: ExamKey) => `/${e.kind}/${e.year}/${e.subject}/`;
+export const examYearPath = (e: ExamYearKey) => `/${e.kind}/${e.year}/`;
+export const examPath = (e: ExamKey) => `${examYearPath(e)}${e.subject}/`;
 export const problemPath = (e: ExamKey, n: number) => `${examPath(e)}${n}/`;
-export const examTitle = (e: ExamKey) => `${e.year}학년도 ${KIND_LABEL[e.kind]} ${SUBJECT_LABEL[e.subject]}`;
+export const examYearTitle = (e: ExamYearKey) => `${e.year}학년도 ${KIND_LABEL[e.kind]}`;
+export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;
 export const problemTitle = (e: ExamKey, n: number) => `${examTitle(e)} ${n}번`;
+
+export function examYears(): ExamYear[] {
+  const groups = new Map<string, ExamYear>();
+  for (const exam of EXAMS) {
+    const path = examYearPath(exam);
+    const group = groups.get(path);
+    if (group) {
+      group.exams.push(exam);
+    } else {
+      groups.set(path, { year: exam.year, kind: exam.kind, exams: [exam] });
+    }
+  }
+  return [...groups.values()].sort((a, b) => b.year - a.year);
+}

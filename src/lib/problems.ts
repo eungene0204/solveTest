@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
 import { problemId, problemPath, problemTitle, type Exam } from './exams';
@@ -31,6 +31,9 @@ function loadProblems(): Problem[] {
     }
     const expected = problemId(result.data.exam, result.data.number);
     if (id !== expected) throw new Error(`파일명 ${id}.yaml 이 내용(${expected})과 맞지 않습니다.`);
+    const passage = result.data.problem?.passage;
+    if (passage && !existsSync(path.join(process.cwd(), 'public/passages', `${passage}.png`)))
+      throw new Error(`public/passages/${passage}.png 없음 (npm run crop)`);
     return { id, data: result.data };
   });
   return list.sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }));
