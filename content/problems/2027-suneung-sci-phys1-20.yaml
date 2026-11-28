@@ -1,0 +1,58 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.54, 0.58, 0.89, 0.675]
+problem:
+  body: |
+    q와 r의 높이차는? (단, 물체는 동일 연직면상의 궤도를 따라 운동하고, 물체의 크기, 공기 저항, 모든 마찰은 무시한다.) (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림은 질량이 $4m$인 물체 A가 빗면 위의 점 p, q를 지나 수평면 위에 정지해 있는 질량이 $5m$인 물체 B와 충돌한 후 정지하고, A와 충돌한 B가 빗면 위의 점 r, s를 지나 동일 빗면 위의 점 t에서 정지한 순간의 모습을 나타낸 것이다. p, q 사이와 r, s 사이의 거리는 각각 $2l$과 $l$이고, 높이차는 $h$로 같다. A가 p에서 q까지 운동하는 데 걸리는 시간은 B가 s에서 t까지 운동하는 데 걸리는 시간과 같고, B가 r에서 s까지 운동하는 데 걸리는 시간의 2배이다. 충돌 직후 B의 운동 에너지는 s에서의 4배이다.
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys1-20
+  choices: ["$\\dfrac95h$", "$\\dfrac74h$", "$\\dfrac{13}8h$", "$\\dfrac85h$", "$\\dfrac32h$"]
+format: choice
+answer:
+  value: "$\\dfrac95h$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "충돌과 역학적 에너지 보존", course2015: "물리학Ⅰ" }
+hint: |
+  빗면에서 가속도는 $g\sin\theta$이다. 시간 조건으로 $T$를 정하고, 충돌 직후 속력과 역학적 에너지 보존으로 높이를 구하자.
+firstIdea: |
+  충돌 전 A의 속력을 $v$로 두고 운동량 보존, 시간 조건, 에너지 보존을 차례로 적용한다.
+steps:
+  - title: "시간 조건을 쓴다"
+    body: |
+      s→t 시간을 $T$, r→s 시간을 $T/2$, p→q 시간을 $T$라 하자. r, s 구간의 빗면 가속도 크기 $a_B=\dfrac{gh}{l}$이다. B는 t에서 정지하므로 $v_s=a_BT$이고 r→s에서 $l=v_s\dfrac T2+\dfrac12a_B\left(\dfrac T2\right)^2$이므로 $a_BT^2=\dfrac{8l}5$, $T^2=\dfrac{8l^2}{5gh}$이다.
+    why: |
+      $T^2=\dfrac{8l^2}{5gh}$
+  - title: "높이를 구한다"
+    body: |
+      $v_s=a_BT$에서 B의 s에서의 운동 에너지 $\dfrac12(5m)v_s^2=4mgh$이다. 충돌 직후 B의 운동 에너지는 이의 4배인 $16mgh$이다. 충돌 전 A의 속력을 $v$라 하면 운동량 보존으로 $4mv=5mV$, $\dfrac12(5m)V^2=16mgh$이므로 $v^2=10gh$이다. s의 높이는 $16mgh=4mgh+5mgh_s$에서 $h_s=\dfrac{12}5h$이므로 $h_r=h_s-h=\dfrac75h$ (수평면 기준 $1.4h$)이다. A는 p→q에서 가속도 $\dfrac{gh}{2l}$로 $2l$를 $T$ 동안 이동하므로 p에서 속력 $v_p^2=\dfrac85gh$이고 q에서 $v_q^2=\dfrac{18}5gh$이다. 에너지 보존 $v^2=v_q^2+2gh_q$에서 $h_q=\dfrac{16}5h$이다. 높이차는 $\dfrac{16}5h-\dfrac75h=\dfrac95h$이다. 정답은 ①.
+    why: |
+      $h_q-h_r=\dfrac95h$
+pitfalls:
+  - |
+    A와 B의 충돌에서 A가 정지하므로 B의 속력은 $V=\dfrac45v$이다. 충돌 직후 B의 운동 에너지는 $\dfrac12\cdot5m\cdot\dfrac{16}{25}v^2=\dfrac85mv^2$이다.
+  - |
+    두 빗면 구간의 기울기가 다르다. p, q는 $h/2l$, r, s는 $h/l$이다. 각 구간의 가속도를 따로 구한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (빗면 위 점의 높이 관계는 서술에 따라 계산했고, 결과가 정답표 ①과 일치한다. 두 빗면 구간이 이어진 같은 빗면이라는 가정을 썼다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

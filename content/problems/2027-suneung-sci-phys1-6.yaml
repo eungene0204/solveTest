@@ -1,0 +1,58 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.365, 0.13, 0.485, 0.205]
+problem:
+  body: |
+    이 열기관의 열효율은? (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림은 열기관에서 일정량의 이상 기체가 상태 A→B→C→D→A를 따라 순환하는 동안 기체의 압력과 부피를 나타낸 것이다. A→B 과정과 C→D 과정은 부피가 일정한 과정이고, B→C 과정과 D→A 과정은 등온 과정이다. 기체가 흡수한 열량은 A→B 과정과 B→C 과정에서 같고, 기체가 외부에 한 일 또는 외부로부터 받은 일은 D→A 과정에서가 B→C 과정에서의 $\dfrac35$ 배이다.
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys1-6
+  choices: ["$\\dfrac18$", "$\\dfrac15$", "$\\dfrac29$", "$\\dfrac14$", "$\\dfrac25$"]
+format: choice
+answer:
+  value: "$\\dfrac15$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "열기관의 열효율", course2015: "물리학Ⅰ" }
+hint: |
+  등온 과정에서는 흡수(방출)한 열량이 한 일과 같고, 부피가 일정한 과정에서 열은 온도 변화에 비례한다.
+firstIdea: |
+  등온 과정의 일(= 열)과 부피 일정 과정의 열을 $W$로 나타내 흡수열과 방출열을 구한다.
+steps:
+  - title: "열량을 정리한다"
+    body: |
+      B→C(등온 팽창)에서 흡수한 열량은 한 일 $W$와 같다. A→B에서 흡수한 열량도 $W$이다. D→A(등온 압축)에서 방출하는 열량은 받은 일과 같은 $\dfrac35W$이다. C→D(부피 일정)에서 방출하는 열량은 A→B에서 흡수한 열량과 같이 $W$이다(두 과정의 온도 변화 크기가 같다).
+    why: |
+      흡수 $2W$, 방출 $W+\dfrac35W$
+  - title: "열효율을 구한다"
+    body: |
+      열효율 $e=1-\dfrac{Q_\text{방출}}{Q_\text{흡수}}=1-\dfrac{\frac85W}{2W}=1-\dfrac45=\dfrac15$이다. 정답은 ②.
+    why: |
+      $e = 1/5$
+pitfalls:
+  - |
+    C→D에서 방출하는 열량은 A→B에서 흡수한 열량과 같다. 두 과정의 온도 변화 크기가 같기 때문이다.
+  - |
+    등온 과정에서 열량 = 일이다. 내부 에너지 변화가 0이기 때문이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림의 A~D 위치는 문제 서술과 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

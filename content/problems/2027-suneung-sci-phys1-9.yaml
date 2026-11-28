@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.71, 0.13, 0.9, 0.185]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그래프는 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림은 시간 $t=0$일 때, $x$축과 나란하게 매질 Ⅰ에서 매질 Ⅱ로 진행하는 진동수가 일정한 파동의 변위를 위치 $x$에 따라 나타낸 것이다. 점 P, Q, R는 $x$축상의 지점이고, P와 Q 사이의 거리는 4 m이다. Ⅰ에서 파동의 진행 속력은 1.5 m/s이고, R에서 파동의 변위는 $t=0$ 이후 $t=1.5$초일 때 처음으로 $-1$ m가 된다.
+    - |
+      ㄱ. Ⅰ에서 파동의 파장은 3 m이다.
+
+      ㄴ. R의 위치는 $x=9$ m이다.
+
+      ㄷ. Ⅱ에서 파동의 진행 속력은 2.5 m/s이다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys1-9
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "파동의 굴절과 속력", course2015: "물리학Ⅰ" }
+hint: |
+  진동수는 매질이 바뀌어도 일정하고 $v=f\lambda$이다. R의 변위가 $t=1.5$초에 처음 $-1$ m가 되는 데 걸린 시간으로 주기를 구하자.
+firstIdea: |
+  R의 변위 변화로 주기를 구하고, Ⅰ에서 파장, Ⅱ에서 속력을 순서대로 구한다.
+steps:
+  - title: "주기와 파장을 구한다"
+    body: |
+      R는 $t=0$에서 변위가 0이고 위쪽으로 움직이기 시작하므로 처음 $-1$ m에 도달하기까지 $\dfrac34T=1.5$초이다. $T=2$초이고 $f=0.5$ Hz이다. Ⅰ에서 $\lambda_\text{Ⅰ}=\dfrac vf=\dfrac{1.5}{0.5}=3$ m이다.
+    why: |
+      $T=2$초, $\lambda_\text{Ⅰ}=3$ m
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 옳다. P와 Q 사이 4 m에서 Ⅰ에서 반 파장(1.5 m)을 지나 Ⅱ에서 2.5 m가 반 파장이어야 하므로 $\lambda_\text{Ⅱ}=5$ m이고 $v_\text{Ⅱ}=f\lambda_\text{Ⅱ}=0.5\times5=2.5$ m/s이다(ㄷ 옳음). ㄴ R는 Q보다 반 파장($2.5$ m) 더 떨어진 곳이므로 P에서 $6.5$ m 떨어져 있어 $x=9$ m가 되지 않는다. ㄱ, ㄷ이 옳다. 정답은 ③.
+    why: |
+      $v_\text{Ⅱ} = 2.5$ m/s
+pitfalls:
+  - |
+    진동수는 매질이 바뀌어도 변하지 않는다. 속력과 파장만 변한다.
+  - |
+    P, Q 사이에서 Ⅰ과 Ⅱ에 걸친 구간의 위상 변화를 반 파장 단위로 나눠 센다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (ㄴ의 판정은 그림의 P 위치(x≈1.5 m 부근)를 판독해 R의 위치가 9 m가 아님을 확인한 것이다. 그림 판독이 필요하다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

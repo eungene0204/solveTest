@@ -1,0 +1,60 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.12, 0.71, 0.485, 0.82]
+problem:
+  body: |
+    $\dfrac{F_B}{F_C}$는? (단, 물체는 동일 직선상에서 운동하고, 마찰 구간 외 모든 마찰은 무시한다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)는 시간 $t=0$일 때, 수평면에서 물체 A가 정지해 있는 물체 B, C를 향해 각각 등속도 운동하는 모습 Ⅰ, Ⅱ를 나타낸 것이고, (나)는 (가)에서 A의 속도를 시간에 따라 나타낸 것이다. A는 B, C와 충돌하는 과정에서 각각 $t_0$, $2t_0$ 동안 힘을 받고, Ⅱ의 마찰 구간에서 $2t_0$ 동안 힘을 받는다. 충돌하는 동안 B, C가 A로부터 받은 평균 힘의 크기는 각각 $F_B$, $F_C$이다. $F_C$는 A가 마찰 구간에서 받은 평균 힘의 크기의 9배이다.
+
+      (그래프: Ⅰ에서 A의 속도는 $5v_0$이다가 $t_0$ 동안 $2v_0$로 감소한다. Ⅱ에서 A의 속도는 $5v_0$이다가 마찰 구간에서 $2t_0$ 동안 감소한 뒤, 충돌하는 $2t_0$ 동안 $v_0$로 감소한다.)
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys1-8
+  choices: ["$\\dfrac53$", "$\\dfrac{12}7$", "$\\dfrac{15}8$", "$2$", "$\\dfrac{12}5$"]
+format: choice
+answer:
+  value: "$\\dfrac53$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "충격량과 운동량의 관계", course2015: "물리학Ⅰ" }
+hint: |
+  평균 힘 $\times$ 시간 = 운동량 변화이다. A의 질량을 $m$으로 놓고 각 구간에서 속도 변화로 힘을 구하자.
+firstIdea: |
+  마찰 구간 이후 A의 속도를 $v_1$로 놓고, $F_C=9f$ 조건으로 $v_1$을 구한 뒤 $F_B$와 $F_C$를 비교한다.
+steps:
+  - title: "마찰 구간 이후 속도를 구한다"
+    body: |
+      마찰 구간에서 A가 받는 평균 힘 $f=\dfrac{m(5v_0-v_1)}{2t_0}$이고, C와 충돌할 때 $F_C=\dfrac{m(v_1-v_0)}{2t_0}$이다. $F_C=9f$이므로 $v_1-v_0=9(5v_0-v_1)$에서 $v_1=4.6v_0$이다.
+    why: |
+      $v_1 = 4.6v_0$
+  - title: "힘의 비를 구한다"
+    body: |
+      $F_C=\dfrac{m(3.6v_0)}{2t_0}=1.8\dfrac{mv_0}{t_0}$, $F_B=\dfrac{m(3v_0)}{t_0}=3\dfrac{mv_0}{t_0}$이므로 $\dfrac{F_B}{F_C}=\dfrac{3}{1.8}=\dfrac53$이다. 정답은 ①.
+    why: |
+      $F_B/F_C = 5/3$
+pitfalls:
+  - |
+    A가 받은 힘과 B, C가 받은 힘은 작용 반작용으로 크기가 같다. A의 운동량 변화로 계산한다.
+  - |
+    충돌 시간이 B는 $t_0$, C는 $2t_0$로 다르다. 시간으로 나누는 것을 빠뜨리지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (속도 그래프의 값 $5v_0$, $2v_0$, $v_0$와 시간 간격($t_0$, $2t_0$)은 그림 판독이다. 결과가 정답표와 일치한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

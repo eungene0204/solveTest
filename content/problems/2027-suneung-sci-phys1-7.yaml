@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.34, 0.375, 0.485, 0.455]
+problem:
+  body: |
+    그림은 입자 A, B, C의 운동 에너지와 물질파 파장을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] (그래프는 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림은 입자 A, B, C의 운동 에너지와 물질파 파장을 나타낸 것이다. (그래프: A는 파장 $\lambda_0$에서 운동 에너지 $3E_0$, B는 파장 $\lambda_0$에서 운동 에너지 $E_0$, C는 파장 $2\lambda_0$에서 운동 에너지 $E_0$이다.)
+    - |
+      ㄱ. 질량은 A와 B가 같다.
+
+      ㄴ. 운동량의 크기는 A가 C보다 크다.
+
+      ㄷ. 속력은 B가 C보다 작다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys1-7
+  choices: ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄷ", "ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "물질파 파장과 운동 에너지", course2015: "물리학Ⅰ" }
+hint: |
+  물질파 파장 $\lambda=\dfrac hp$이므로 파장이 같으면 운동량이 같다. 운동 에너지는 $E_k=\dfrac{p^2}{2m}=\dfrac12pv$이다.
+firstIdea: |
+  파장으로 운동량을 비교하고, $E_k=\dfrac{p^2}{2m}$과 $v=\dfrac{2E_k}{p}$로 질량과 속력을 비교한다.
+steps:
+  - title: "운동량을 비교한다"
+    body: |
+      $p=\dfrac h\lambda$이므로 $p_A=p_B=\dfrac h{\lambda_0}$, $p_C=\dfrac h{2\lambda_0}$이다. 운동량의 크기는 A = B > C이다.
+    why: |
+      $p_A = p_B = 2p_C$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ $m=\dfrac{p^2}{2E_k}$이고 $p$는 같으나 $E_k$가 A는 $3E_0$, B는 $E_0$이므로 질량은 A가 B의 $\dfrac13$배로 다르다. ㄴ $p_A>p_C$이다. ㄷ $v=\dfrac{2E_k}{p}$에서 $v_B=\dfrac{2E_0}{p_B}$, $v_C=\dfrac{2E_0}{p_C}=2v_B$이므로 속력은 B가 C보다 작다. ㄴ, ㄷ이 옳다. 정답은 ⑤.
+    why: |
+      $v = 2E_k/p$
+pitfalls:
+  - |
+    ㄱ 파장이 같다고 질량이 같은 것이 아니다. 질량은 $p^2/(2E_k)$로 구한다.
+  - |
+    속력은 $v=p/m$ 또는 $2E_k/p$로 구한다. 두 식 모두 같은 결과를 준다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그래프의 세 점은 그림 판독이다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

@@ -1,0 +1,60 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 14
+paperType: odd
+paperPage: 3
+paperCrop: [0.12, 0.765, 0.485, 0.85]
+problem:
+  body: |
+    $t=9t_0$일 때, A와 C 사이의 거리는? (단, 물체는 동일 직선상에서 운동하고, 물체의 크기, 공기 저항, 모든 마찰은 무시한다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)와 같이 시간 $t=0$일 때, 수평면 위에서 운동량의 크기가 $6p$로 같은 물체 A, C가 각각 $x$축을 따라 등속도 운동을 하고, 물체 B는 정지해 있다. 그림 (나)는 B의 운동량을 $t$에 따라 나타낸 것이다. A와 B가 충돌한 후, B와 C가 충돌한다. 질량은 A가 B의 2배이다.
+
+      (그림: (가)에서 A는 $x=0$, B는 $x=3d$, C는 $x=6d$에 있다. (나)에서 B의 운동량은 $t_0$에서 $6t_0$까지 $3p$, 그 이후 $2p$이고, 눈금은 $t_0$, $6t_0$, $9t_0$이다.)
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys1-14
+  choices: ["$7d$", "$8d$", "$9d$", "$10d$", "$11d$"]
+format: choice
+answer:
+  value: "$10d$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "충돌과 운동량 보존", course2015: "물리학Ⅰ" }
+hint: |
+  충돌 전후 운동량의 합이 보존된다. 물체의 위치와 시간의 관계로 속도를 구하자.
+firstIdea: |
+  A가 B에 도달하는 데 걸린 시간 $t_0$로 속도 단위를 정하고, 운동량 보존으로 충돌 후 속도와 C의 질량을 구한다.
+steps:
+  - title: "속도를 구한다"
+    body: |
+      B의 질량을 $m$, $p$를 $m\dfrac d{t_0}$로 두면 A의 질량은 $2m$이고 A의 속도는 $\dfrac{6p}{2m}=\dfrac{3d}{t_0}$로 $t_0$에 $3d$를 이동해 B와 충돌한다. 충돌 후 B의 운동량 $3p$에서 A의 운동량은 $3p$이고 속도는 $\dfrac{3p}{2m}=\dfrac{1.5d}{t_0}$이다. B의 속도는 $\dfrac{3d}{t_0}$이다.
+    why: |
+      $v_A'=1.5d/t_0$, $v_B=3d/t_0$
+  - title: "C와 충돌을 해석한다"
+    body: |
+      B는 $t_0$에 $x=3d$에서 출발해 $6t_0$에 $x=3d+15d=18d$에서 C와 충돌한다. C는 $6d$에서 $6t_0$ 동안 $12d$를 이동했으므로 속도는 $\dfrac{2d}{t_0}$이고 질량은 $\dfrac{6p}{2d/t_0}=3m$이다. 충돌 후 B의 운동량은 $2p$이므로 C는 $+p$를 얻어 $7p$가 되고 속도는 $\dfrac{7p}{3m}=\dfrac{7d}{3t_0}$이다. $9t_0$에서 A의 위치는 $3d+1.5d\times8=15d$, C의 위치는 $18d+\dfrac{7d}{3t_0}\times3t_0=25d$이다. 거리는 $10d$이다. 정답은 ④.
+    why: |
+      A $15d$, C $25d$ → $10d$
+pitfalls:
+  - |
+    충돌 시각과 위치는 각 물체의 위치-시간 식으로 맞춘다. B와 C의 충돌 위치가 $18d$임을 확인한다.
+  - |
+    운동량의 크기 $p=mv$와 질량 관계로 속도를 구할 때, 같은 기준으로 단위를 통일한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (물체의 처음 위치 0, 3d, 6d와 C의 이동 방향은 그림 판독이며, 풀이 결과가 정답표와 일치한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

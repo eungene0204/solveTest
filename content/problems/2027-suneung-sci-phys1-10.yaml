@@ -1,0 +1,66 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.8, 0.4, 0.9, 0.48]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g$이고, 실의 질량은 무시한다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림은 직육면체 모양의 자석 A, B가 연직선상에서 실로 연결되어 정지해 있는 모습을 나타낸 것이다. B가 A에 작용하는 자기력의 크기는 A에 작용하는 중력의 크기의 2배이고, B가 수평면을 누르는 힘의 크기는 B에 작용하는 중력의 크기의 4배이다. B의 질량은 $m$이다.
+
+      (그림: A가 위, B가 아래이고 수평면 위에 B가 놓여 있으며 A와 B는 실로 연결되어 있다.)
+    - |
+      ㄱ. A의 질량은 $2m$이다.
+
+      ㄴ. 실이 B를 당기는 힘의 크기는 $3mg$이다.
+
+      ㄷ. A가 B에 작용하는 자기력의 크기는 수평면이 B를 떠받치는 힘의 크기보다 작다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys1-10
+  choices: ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄷ", "ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "힘의 평형과 작용 반작용", course2015: "물리학Ⅰ" }
+hint: |
+  A에 작용하는 자기력이 위쪽(척력)이면 실이 A를 아래로 당긴다. A, B 각각에 대해 힘의 평형 식을 세우자.
+firstIdea: |
+  A의 질량을 $M$이라 하고 A, B에 대한 힘의 평형 식으로 $M$과 실의 장력을 구한다.
+steps:
+  - title: "질량을 구한다"
+    body: |
+      A의 질량을 $M$이라 하면 B가 A에 작용하는 자기력 $2Mg$는 위쪽 척력이고, 실의 장력 $T=2Mg-Mg=Mg$가 A를 아래로 당긴다. B에서는 위쪽으로 장력 $T$와 수평면이 떠받치는 힘 $4mg$, 아래쪽으로 중력 $mg$와 자기력 $2Mg$가 작용하므로 $T+4mg=mg+2Mg$이다. $Mg+4mg=mg+2Mg$에서 $M=3m$이다.
+    why: |
+      $M=3m$, $T=3mg$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ A의 질량은 $3m$이다. ㄴ 실이 B를 당기는 힘 $T=3mg$이다. ㄷ A가 B에 작용하는 자기력 $2Mg=6mg$이고 수평면이 B를 떠받치는 힘은 $4mg$이므로 자기력이 더 크다. ㄴ만 옳다. 정답은 ②.
+    why: |
+      ㄴ
+pitfalls:
+  - |
+    A, B를 한 묶음으로 보면 수평면이 떠받치는 힘은 $(M+m)g=4mg$이어야 한다. 이를 이용해 $M=3m$을 검산할 수 있다.
+  - |
+    자기력은 작용 반작용이다. A와 B가 서로에게 작용하는 크기는 같다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (A가 B에 작용하는 자기력을 척력으로 해석했다. 전체 평형 $4mg=(M+m)g$로 검산하면 $M=3m$으로 일치한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

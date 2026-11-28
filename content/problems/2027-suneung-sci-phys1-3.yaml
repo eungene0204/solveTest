@@ -1,0 +1,65 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [0.105, 0.725, 0.49, 0.875]
+problem:
+  body: |
+    다음은 두 가지 핵반응이다. X는 원자핵이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  conditions:
+    - |
+      (가) ⁶₃Li + ¹₀n → X + ³₁H + 4.8 MeV
+
+      (나) ²₁H + ³₁H → X + ¹₀n + 17.6 MeV
+    - |
+      ㄱ. 중성자수는 X와 ³₁H가 같다.
+
+      ㄴ. (나)는 핵분열 반응이다.
+
+      ㄷ. 질량 결손은 (가)에서가 (나)에서보다 작다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "핵반응식과 질량 결손", course2015: "물리학Ⅰ" }
+hint: |
+  핵반응에서 질량수와 전하량(원자 번호)은 보존된다. 방출 에너지는 질량 결손에 비례한다.
+firstIdea: |
+  질량수와 원자 번호 보존으로 X를 정하고, 반응 종류와 방출 에너지를 비교한다.
+steps:
+  - title: "X를 정한다"
+    body: |
+      (가)에서 질량수 6+1=X+3이므로 X의 질량수는 4, 원자 번호는 3+0=Z+1에서 2이다. X는 ⁴₂He이다. (나)에서도 2+3=4+1, 1+1=2+0으로 일치한다.
+    why: |
+      X = ⁴₂He
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 중성자수는 ⁴₂He가 2, ³₁H가 2로 같다. ㄴ (나)는 가벼운 핵이 합쳐지는 핵융합 반응이다. ㄷ 방출 에너지는 (가) 4.8 MeV, (나) 17.6 MeV이므로 질량 결손은 (가)가 (나)보다 작다. ㄱ, ㄷ이 옳다. 정답은 ③.
+    why: |
+      E = Δm c² → 방출 에너지가 클수록 질량 결손이 크다
+pitfalls:
+  - |
+    ㄴ 중수소와 삼중수소가 합쳐져 헬륨이 되는 반응은 핵융합이다.
+  - |
+    방출 에너지와 질량 결손은 비례한다. 반응식 속 에너지 수치를 비교하면 된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

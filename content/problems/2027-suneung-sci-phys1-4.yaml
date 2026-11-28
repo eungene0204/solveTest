@@ -1,0 +1,68 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 4
+paperType: odd
+paperPage: 1
+paperCrop: [0.53, 0.28, 0.9, 0.385]
+problem:
+  body: |
+    그림은 보어의 수소 원자 모형에서 양자수 $n$에 따른 에너지 준위의 일부와 전자의 전이 a, b, c를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림은 보어의 수소 원자 모형에서 양자수 $n$에 따른 에너지 준위의 일부와 전자의 전이 a, b, c를 나타낸 것이다. 에너지 준위는 $E_n=-\dfrac{E_0}{n^2}$ 이고, a는 $n=4$에서 $n=1$로, b는 $n=3$에서 $n=2$로, c는 $n=4$에서 $n=3$으로의 전이이다. a, b, c에서 방출되는 빛의 진동수는 각각 $f_a$, $f_b$, $f_c$이다. 표는 전자가 전이할 때 방출되는 빛의 진동수를 나타낸 것이다.
+
+      전자의 전이 $n=4\to$ ㉠ 일 때 방출되는 빛의 진동수: $f_b+f_c$
+
+      전자의 전이 ㉠ $\to n=1$ 일 때 방출되는 빛의 진동수: ㉡
+    - |
+      ㄱ. ㉠은 $n=2$이다.
+
+      ㄴ. ‘$f_a-f_b-f_c$’는 ㉡에 해당한다.
+
+      ㄷ. 방출되는 광자 1개의 에너지는 b에서가 c에서의 $\dfrac{20}{7}$ 배이다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys1-4
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "보어의 수소 원자 모형", course2015: "물리학Ⅰ" }
+hint: |
+  광자 에너지는 두 준위의 에너지 차이다. 에너지 준위는 $-E_0/n^2$이므로 각 전이의 에너지를 $E_0$로 나타내 비교하자.
+firstIdea: |
+  전이의 에너지 차를 $E_0$로 계산하고, 에너지 보존으로 ㉠·㉡을 정한 뒤 b와 c의 비를 구한다.
+steps:
+  - title: "㉠, ㉡을 구한다"
+    body: |
+      $f_b+f_c$는 3→2와 4→3을 합친 4→2 전이에 해당하므로 ㉠은 $n=2$이다. ㉠→1은 2→1 전이이고 그 진동수는 $f_a-(f_b+f_c)$로 4→1에서 4→2를 뺀 것과 같다.
+    why: |
+      ㉠ = $n=2$, ㉡ = $f_a-f_b-f_c$
+  - title: "b와 c의 비를 구한다"
+    body: |
+      b: $E_0(\dfrac14-\dfrac19)=\dfrac{5}{36}E_0$, c: $E_0(\dfrac19-\dfrac1{16})=\dfrac{7}{144}E_0$. 비는 $\dfrac{5/36}{7/144}=\dfrac{20}{7}$이다. ㄱ, ㄴ, ㄷ 모두 옳다. 정답은 ⑤.
+    why: |
+      광자 에너지 비 b : c = 20 : 7
+pitfalls:
+  - |
+    전이의 에너지를 ‘각 준위의 에너지 차’로 구해야 한다. 양자수의 차로 구하지 않는다.
+  - |
+    $f_a-f_b-f_c$의 의미는 에너지 보존으로 확인한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림에서 a를 n=4→1, b를 n=3→2, c를 n=4→3 전이로 판독했다. 표의 정보와 일치한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

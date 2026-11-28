@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 13
+paperType: odd
+paperPage: 3
+paperCrop: [0.15, 0.48, 0.45, 0.56]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)는 단색광 P가 매질 A에서 매질 B에 입사각 $\theta_1$로 입사하여 B와 매질 C를 한 번씩 거쳐 C와 매질 D의 경계면에서 굴절각 $\theta_2$로 굴절하여 진행하는 모습의 일부를 나타낸 것이다. 그림 (나)는 (가)에서 P가 A에서 B에 입사각 $\theta_3$으로 입사하여 진행한 후 B와 C 또는 C와 D의 경계면에서 전반사하고 B와 A의 경계면에서 굴절각 $\theta_3$으로 굴절하여 진행하는 모습의 일부를 나타낸 것이다. 매질의 경계면 사이의 거리는 $d$로 같고, $\theta_3>\theta_1>\theta_2$이다. (그림에서 (가)의 P는 B와 C를 지나는 동안 수평 방향으로 $d$만큼, (나)의 P는 입사 지점과 나가는 지점 사이 수평 거리가 $2d$이다.)
+    - |
+      ㄱ. (나)에서 P는 B와 C의 경계면에서 전반사한다.
+
+      ㄴ. 굴절률은 A가 C보다 크다.
+
+      ㄷ. P의 속력은 C에서가 D에서보다 크다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys1-13
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "빛의 굴절과 전반사", course2015: "물리학Ⅰ" }
+hint: |
+  굴절 법칙 $n\sin\theta=$일정이다. 각 매질에서의 진행 각도가 클수록 더 크게 기울어져 수평 이동 거리가 늘어난다.
+firstIdea: |
+  수평 이동 거리로 (나)의 반사 경계면을 정하고, 굴절 법칙과 전반사 조건으로 굴절률을 비교한다.
+steps:
+  - title: "반사 경계면을 정한다"
+    body: |
+      (가)에서 B와 C를 지나는 수평 이동 거리가 $d$이므로 $d(\tan\theta_B+\tan\theta_C)=d$이다. (나)에서는 입사각이 $\theta_3>\theta_1$로 더 크므로 각 매질에서의 진행 각이 모두 더 크다. B와 C를 지나 반사한다면 한쪽 방향 수평 거리가 $d$보다 커져야 하는데 (나)의 한쪽 방향 수평 거리는 $d$이므로 B와 C의 경계면에서 전반사해야 하고 B에서의 진행 각은 $45^\circ$이다.
+    why: |
+      (나): B와 C의 경계면에서 전반사
+  - title: "굴절률을 비교한다"
+    body: |
+      B와 C의 경계면에서 전반사하므로 $n_B>n_C$이고 $n_A\sin\theta_3=n_B\sin45^\circ\ge n_C$이다. $\sin\theta_3<1$이므로 $n_A>n_C$이다(ㄴ). (가)에서 $n_A\sin\theta_1=n_D\sin\theta_2$이고 $\theta_1>\theta_2$이므로 $n_D>n_A>n_C$이고 속력 $v=c/n$은 C에서가 D에서보다 크다(ㄷ). ㄱ, ㄴ, ㄷ 모두 옳다. 정답은 ⑤.
+    why: |
+      $n_D>n_A>n_C$
+pitfalls:
+  - |
+    굴절 법칙 $n\sin\theta$가 일정하다. 입사각이 커지면 각 매질에서의 진행 각도 모두 커진다.
+  - |
+    전반사는 굴절률이 큰 매질에서 작은 매질로 진행할 때 임계각 이상에서 일어난다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림의 수평 거리 d, 2d 표시는 판독이며, 이를 근거로 전반사 경계면을 정했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
