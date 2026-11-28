@@ -1,0 +1,52 @@
+exam: { year: 2027, kind: suneung, subject: l2-vi, part: elective }
+number: 23
+paperType: odd
+paperPage: 3
+paperCrop: [0.53, 0.3, 0.9, 0.53]
+problem:
+  body: |
+    생성형 인공 지능(AI)과의 대화로 보아 Mũi Né의 내일 날씨는? (날씨 그림: ① 바람 ② 비 ③ 구름 ④ 해 ⑤ 눈)
+  conditions:
+    - |
+      Ngày mai, thời tiết Mũi Né thế nào?
+    - |
+      Ngày mai, Mũi Né trời nắng đẹp ạ.
+  passage: 2027-suneung-l2-vi-23
+  choices: ["바람", "비", "구름", "해", "눈"]
+format: choice
+answer:
+  value: "해"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "날씨", course2015: "베트남어Ⅰ" }
+hint: |
+  trời nắng đẹp은 ‘화창하다’이다.
+firstIdea: |
+  AI의 대답을 해석한다.
+steps:
+  - title: "풀이"
+    body: |
+      내일 무이네는 화창하다(nắng)고 했으므로 해 그림 ④이다.
+    why: |
+      해
+pitfalls:
+  - |
+    nắng은 ‘햇볕’, mưa는 ‘비’이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
