@@ -1,0 +1,51 @@
+exam: { year: 2027, kind: suneung, subject: l2-de, part: elective }
+number: 27
+paperType: odd
+paperPage: 4
+paperCrop: [0.53, 0.13, 0.9, 0.255]
+problem:
+  body: |
+    빈칸 (a), (b)에 들어갈 말로 알맞은 것은?
+  conditions:
+    - |
+      A: Putz ＿(a)＿ die Zähne nach dem Aufstehen!
+    - |
+      B: Ja, das mache ich. Danach wasche ich ＿(b)＿.
+  choices: ["dir / mir", "dir / mich", "dich / mir", "dich / mich", "sich / sich"]
+format: choice
+answer:
+  value: "dir / mich"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "재귀대명사", course2015: "독일어Ⅰ" }
+hint: |
+  목적어(die Zähne)가 따로 있으면 3격, 없으면 4격 재귀대명사를 쓴다.
+firstIdea: |
+  (a)와 (b) 뒤에 다른 목적어가 있는지 본다.
+steps:
+  - title: "풀이"
+    body: |
+      Putz dir die Zähne!는 die Zähne가 4격 목적어라 재귀대명사는 3격 dir, Danach wasche ich mich.는 다른 목적어가 없어 4격 mich이다. 정답은 ②.
+    why: |
+      dir / mich
+pitfalls:
+  - |
+    sich waschen(씻다)과 sich die Hände waschen(손을 씻다)의 격이 다르다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
