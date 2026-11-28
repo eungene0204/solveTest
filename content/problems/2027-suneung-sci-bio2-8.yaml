@@ -1,0 +1,67 @@
+exam: { year: 2027, kind: suneung, subject: sci-bio2, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.105, 0.37, 0.49, 0.62]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+    - |
+      그림은 세포 호흡과 발효에서 일어나는 과정 Ⅰ~Ⅳ를, 표는 Ⅰ~Ⅳ에서 생성되는 물질 ㉠~㉣의 분자 수를 나타낸 것이다. A~E는 과당 2인산, 에탄올, 젖산, 포도당, 피루브산을 순서 없이 나타낸 것이고, ㉠~㉣은 ADP, ATP, $\mathrm{CO_2}$, $\mathrm{NAD^+}$를 순서 없이 나타낸 것이다.
+
+      과정 / A → 2B: Ⅰ, B → C: Ⅱ, D → A: Ⅲ, B → E: Ⅳ
+
+      분자 수(㉠ / ㉡ / ㉢ / ㉣): Ⅰ ? / ? / 0 / 0, Ⅱ ? / 1 / 1 / 0, Ⅲ ⓐ / 0 / 0 / ?, Ⅳ 0 / 1 / 0 / ⓑ
+    - |
+      ㄱ. ㉡은 ATP이다.
+
+      ㄴ. ⓐ+ⓑ=1이다.
+
+      ㄷ. Ⅱ에서 아세트알데히드가 환원된다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄷ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "세포 호흡과 발효", course2015: "생명과학Ⅱ" }
+hint: |
+  해당 과정에서 포도당이 과당 2인산을 거쳐 피루브산이 되고 ATP가 생성되며 $\mathrm{NAD^+}$가 $\mathrm{NADH}$로 환원된다. 알코올 발효에서는 피루브산이 $\mathrm{CO_2}$를 내놓고 아세트알데히드가 되었다가 에탄올로 환원되며 $\mathrm{NAD^+}$가 재생된다.
+firstIdea: |
+  과정의 반응물과 생성물로 A~E를 정하고 표의 0, 1 패턴으로 ㉠~㉣을 정한다.
+steps:
+  - title: "물질을 정한다"
+    body: |
+      Ⅲ(D → A)은 포도당 → 과당 2인산으로 ATP 2분자를 사용해 ADP를 생성하므로 D는 포도당, A는 과당 2인산이다. Ⅰ(A → 2B)은 해당 과정의 나머지 단계로 B는 피루브산이다. Ⅱ(B → C)는 피루브산 → 에탄올로 $\mathrm{CO_2}$가 발생하고 $\mathrm{NAD^+}$가 생성되므로 C는 에탄올, ㉢은 $\mathrm{CO_2}$이다. Ⅳ(B → E)는 젖산 발효로 E는 젖산이며 $\mathrm{NAD^+}$만 생성된다. 따라서 ㉡은 $\mathrm{NAD^+}$이다. Ⅰ, Ⅱ에서 0인 ㉣은 ADP, 남은 ㉠은 ATP이다.
+    why: |
+      ㉠ ATP, ㉡ $\mathrm{NAD^+}$, ㉢ $\mathrm{CO_2}$, ㉣ ADP
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ ㉡은 $\mathrm{NAD^+}$이다. ㄴ Ⅲ에서 ATP는 생성되지 않으므로 ⓐ = 0, Ⅳ에서 ADP는 생성되지 않으므로 ⓑ = 0이다. ⓐ+ⓑ=0이다. ㄷ Ⅱ(알코올 발효)에서 아세트알데히드가 $\mathrm{NADH}$에 의해 에탄올로 환원된다. ㄷ만 옳다. 정답은 ②.
+    why: |
+      ㄷ
+pitfalls:
+  - |
+    젖산 발효에서는 $\mathrm{CO_2}$가 생성되지 않는다. 알코올 발효에서만 $\mathrm{CO_2}$가 생성된다.
+  - |
+    포도당 → 과당 2인산 단계는 ATP를 소비하는 단계이다. ATP가 아니라 ADP가 생성된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림과 표의 구성은 본문에서 문장으로 옮겼다. 계산으로 정답표 ②와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
