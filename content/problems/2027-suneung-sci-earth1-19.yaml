@@ -1,0 +1,76 @@
+exam: { year: 2027, kind: suneung, subject: sci-earth1, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.52, 0.18, 0.9, 0.36]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+    - |
+      표는 별 A, B, C의 물리량을 나타낸 것이다. A, B, C는 거성, 백색 왜성, 주계열성을 순서 없이 나타낸 것이고, 태양의 절대 등급은 +4.8이다.
+
+      별 / 표면 온도(태양 = 1) / 반지름(태양 = 1) / 겉보기 등급 / 지구로부터의 거리(상댓값)
+
+      A / 5 / 0.01 / +9.8 / 4
+
+      B / 2 / ( ) / −0.2 / 1.6
+
+      C / 1 / ( ) / −0.2 / 1
+    - |
+      ㄱ. (지구와 A 사이의 거리 − 지구와 B 사이의 거리) 값은 20 pc보다 작다.
+
+      ㄴ. $\dfrac{\text{A의 절대 등급} - \text{C의 절대 등급}}{\text{태양의 절대 등급} - \text{B의 절대 등급}}$은 1.6보다 크다.
+
+      ㄷ. C는 주계열성이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄴ", "ㄱ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "별의 물리량과 거리", course2015: "지구과학Ⅰ" }
+hint: |
+  광도는 $L\propto R^2T^4$이고 절대 등급은 광도가 클수록 작다. 거리 지수는 $m-M=5\log\dfrac d{10}$이다.
+firstIdea: |
+  A의 광도로 절대 등급과 거리 단위를 구한 뒤 B, C의 광도와 절대 등급을 구한다.
+steps:
+  - title: "거리 단위를 구한다"
+    body: |
+      A의 광도는 $L_A=0.01^2\times5^4=0.0625L_\odot$이므로 절대 등급은 $M_A=4.8-2.5\log0.0625\approx7.8$이다. $m-M=9.8-7.8=2.0$이므로 거리는 $d=10\times10^{0.4}\approx25$ pc이고 상댓값 4에 해당하므로 상댓값 1은 약 6.25 pc이다.
+    why: |
+      상댓값 1 ≈ 6.25 pc, $M_A\approx7.8$
+  - title: "B, C를 구한다"
+    body: |
+      B는 거리가 $1.6\times6.25=10$ pc이므로 $M_B=m=-0.2$이다. C는 거리가 6.25 pc이므로 $M_C=-0.2-5\log0.625\approx0.8$이다. 광도는 $L_C=10^{0.4(4.8-0.8)}\approx40L_\odot$이므로 표면 온도가 태양과 같은 C의 반지름은 약 $6R_\odot$로 거성이다. B는 $L_B\approx100L_\odot$, 온도 2로 반지름이 약 $2.5R_\odot$인 주계열성이다.
+    why: |
+      B 주계열성, C 거성, A 백색 왜성
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ $(4-1.6)\times6.25=15$ pc로 20 pc보다 작다. ㄴ $\dfrac{7.8-0.8}{4.8-(-0.2)}=\dfrac75=1.4$로 1.6보다 작다. ㄷ C는 거성이다. ㄱ만 옳다. 정답은 ①.
+    why: |
+      ㄱ
+pitfalls:
+  - |
+    거리의 상댓값은 pc 단위가 아니다. A의 거리 지수로 단위를 환산한 뒤 차를 구한다.
+  - |
+    같은 표면 온도에서 광도가 큰 별은 반지름이 크다. 반지름이 큰 쪽이 거성이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다. 표면 온도, 반지름 값은 태양 대비 상댓값이다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

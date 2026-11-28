@@ -1,0 +1,69 @@
+exam: { year: 2027, kind: suneung, subject: sci-earth1, part: elective }
+number: 14
+paperType: odd
+paperPage: 3
+paperCrop: [0.105, 0.645, 0.49, 0.88]
+problem:
+  body: |
+    이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 빛의 속도는 $3\times10^5$ km/s이다.)
+  conditions:
+    - |
+      표는 팽창하는 우주에 있는 은하 A, B, C에서 서로 관측한 결과이다. 은하는 A－B－C 순으로 일직선상에 위치하며, A와 B 사이의 거리는 150 Mpc이다. A와 B는 허블 법칙을 만족하며, 파장 편차는 (관측된 파장 − 허블 법칙으로 예상된 파장)이다.
+
+      관측 위치 / 관측 대상 / 후퇴 속도(km/s) / 기준 파장(nm) / 관측된 파장(nm) / 파장 편차(nm)
+
+      A / B / ( ㉠ ) / 600 / 621 / 0
+
+      B / C / 7500 / 600 / ( ) / +1
+    - |
+      ㄱ. ㉠은 10000보다 작다.
+
+      ㄴ. B와 C 사이의 거리는 105 Mpc보다 가깝다.
+
+      ㄷ. C에서 A를 관측하면, 기준 파장이 600 nm인 흡수선은 635 nm로 관측된다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄷ", "ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "허블 법칙과 우주 팽창", course2015: "지구과학Ⅰ" }
+hint: |
+  후퇴 속도는 $v=c\dfrac{\Delta\lambda}{\lambda_0}$이고, 허블 법칙은 $v=Hd$이다. 허블 법칙으로 예상된 파장보다 더 길게 관측되면 허블 흐름 외의 특이 속도가 있다.
+firstIdea: |
+  A−B 자료로 허블 상수를 구하고, B−C의 허블 법칙 예상 파장과 관측된 파장의 차를 이용해 B−C 거리를 구한다.
+steps:
+  - title: "허블 상수를 구한다"
+    body: |
+      A에서 B를 관측한 파장 편차가 0이므로 관측된 파장 621 nm가 허블 법칙의 예상값이다. 후퇴 속도는 ㉠ $=3\times10^5\times\dfrac{21}{600}=10500$ km/s이고 허블 상수는 $H=\dfrac{10500}{150}=70$ km/s/Mpc이다.
+    why: |
+      ㉠ = 10500, $H=70$ km/s/Mpc
+  - title: "B−C 거리와 <보기>를 판정한다"
+    body: |
+      B에서 C를 본 후퇴 속도 7500 km/s에서 관측된 파장은 $600\times\left(1+\dfrac{7500}{3\times10^5}\right)=615$ nm이다. 파장 편차가 +1이므로 허블 법칙으로 예상된 파장은 614 nm이고 허블 법칙 후퇴 속도는 $3\times10^5\times\dfrac{14}{600}=7000$ km/s이다. 따라서 B와 C 사이의 거리는 $\dfrac{7000}{70}=100$ Mpc이다. ㄱ ㉠ = 10500으로 10000보다 크다. ㄴ 100 Mpc는 105 Mpc보다 가깝다. ㄷ C에서 A를 보면 허블 법칙만으로는 거리 250 Mpc에서 $17500$ km/s로 635 nm가 되지만 C에는 B에 대한 특이 속도가 더해져 635 nm로 관측되지 않는다. ㄴ만 옳다. 정답은 ②.
+    why: |
+      B−C 거리 100 Mpc
+pitfalls:
+  - |
+    파장 편차는 관측된 파장과 허블 법칙 예상 파장의 차이다. 거리는 허블 법칙 예상 파장으로 구해야 한다.
+  - |
+    ㄷ 허블 법칙만으로 계산한 값(635 nm)과 실제 관측값은 특이 속도 때문에 다를 수 있다. 표의 +1 nm가 그 증거다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다. ㄷ은 특이 속도의 방향에 대한 추가 정보 없이 정답표 ②와의 정합으로 판정했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
