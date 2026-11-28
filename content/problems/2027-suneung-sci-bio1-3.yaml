@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-bio1, part: elective }
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [0.34, 0.71, 0.48, 0.775]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)는 동물 P($2n$)의 체세포 세포 주기를, (나)는 P의 체세포 분열 과정에서 관찰되는 세포 Ⅰ을 나타낸 것이다. ㉠~㉣은 $\mathrm{G_1}$기, $\mathrm{G_2}$기, M기(분열기), S기를 순서 없이 나타낸 것이고, Ⅰ은 ㉣ 시기의 중기 세포이다.
+    - |
+      ㄱ. ㉠은 $\mathrm{G_1}$기이다.
+
+      ㄴ. ㉡ 시기에 DNA 복제가 일어난다.
+
+      ㄷ. Ⅰ에서 상동 염색체의 접합이 일어났다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-bio1-3
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "세포 주기와 체세포 분열", course2015: "생명과학Ⅰ" }
+hint: |
+  세포 주기는 G1기 → S기 → G2기 → M기 순서다. 체세포 분열에서는 상동 염색체가 접합하지 않는다.
+firstIdea: |
+  Ⅰ이 M기의 중기 세포임을 이용해 ㉣을 M기로 정하고 그림의 방향으로 ㉠~㉢을 정한다.
+steps:
+  - title: "시기를 정한다"
+    body: |
+      Ⅰ은 분열 중기 세포이므로 ㉣은 M기다. 세포 주기 방향에 따라 M기 다음이 G1기(㉠), 그 다음이 S기(㉡), 그다음이 G2기(㉢)다.
+    why: |
+      ㉠ $\mathrm{G_1}$, ㉡ S, ㉢ $\mathrm{G_2}$, ㉣ M
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ ㉠은 $\mathrm{G_1}$기다. ㄴ ㉡은 S기이며 DNA 복제가 일어난다. ㄷ 체세포 분열에서는 상동 염색체의 접합(2가 염색체 형성)이 일어나지 않는다. ㄱ, ㄴ이 옳다. 정답은 ③.
+    why: |
+      ㄱ, ㄴ
+pitfalls:
+  - |
+    ㄷ 상동 염색체의 접합은 감수 1분열 전기에 일어나며 체세포 분열에서는 일어나지 않는다.
+  - |
+    세포 주기 그림의 화살표 방향을 따라 간기(G1, S, G2) 다음에 M기가 온다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림의 ㉠~㉣ 위치는 판독이며 정답표와 정합한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
