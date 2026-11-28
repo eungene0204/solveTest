@@ -1,0 +1,57 @@
+exam: { year: 2027, kind: suneung, subject: l2-ja, part: elective }
+number: 30
+paperType: odd
+paperPage: 4
+paperCrop: [0.53, 0.615, 0.9, 0.81]
+problem:
+  body: |
+    밑줄 친 부분의 표현이 옳지 않은 것은?
+  conditions:
+    - |
+      子: お母さん、ポストに この 紙が 入ってたよ。(a 入ってた)
+    - |
+      母: あ、郵便局からね。留守の 間に、郵便局の 人が 来たのね。(b 留守の 間に)
+    - |
+      子: おじさんが、りんごを 送って あげたみたいだよ。(c 送って あげたみたいだ)
+    - |
+      母: 郵便局に 連絡して くださいって 書いて あるね。(d 書いて ある) すぐ 電話して、明日にでも 持って きて もらおう。(e 持って きて もらおう)
+    - |
+      子: うん、りんご 楽しみだね。（＊ポスト: 우편함）
+  choices: ["(a)", "(b)", "(c)", "(d)", "(e)"]
+format: choice
+answer:
+  value: "(c)"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "수수 표현", course2015: "일본어Ⅰ" }
+hint: |
+  남이 나(우리)에게 해 줄 때는 ～て くれる, 내가 남에게 해 줄 때는 ～て あげる를 쓴다.
+firstIdea: |
+  (c)에서 누가 누구에게 보냈는지 본다.
+steps:
+  - title: "풀이"
+    body: |
+      삼촌이 우리 집에 사과를 보내 준 것이므로 送って くれたみたいだ가 맞다. (c)의 あげた가 옳지 않다. 정답은 ③.
+    why: |
+      (c)
+pitfalls:
+  - |
+    あげる는 주는 쪽이 나(우리 쪽)일 때 쓴다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
