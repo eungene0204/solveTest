@@ -1,0 +1,69 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 14
+paperType: odd
+paperPage: 3
+paperCrop: [0.105, 0.695, 0.49, 0.9]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 혼합 용액의 부피는 혼합 전 물 또는 수용액의 부피의 합과 같다.)
+  conditions:
+    - |
+      표는 $t$℃에서 $x$ M A($aq$) $V_1$ mL와 $y$ M A($aq$) $V_2$ mL에 각각 물을 추가한 용액 (가)와 (나)에 대한 자료이다. 용액 (다)는 (가)와 (나)를 혼합한 용액이다.
+
+      용액 / 용질의 질량(g) / 추가한 물의 부피(mL) / 몰 농도(M)
+
+      (가) / $w$ / $\dfrac52V_1$ / $2a$
+
+      (나) / $6w$ / $2V_2$ / $a$
+    - |
+      ㄱ. $x>y$이다.
+
+      ㄴ. $V_2=7V_1$이다.
+
+      ㄷ. 몰 농도(M)는 (다)가 (가)의 $\dfrac7{13}$ 배이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "몰 농도와 용액의 묽힘·혼합", course2015: "화학Ⅰ" }
+hint: |
+  묽힌 용액의 몰 농도는 용질의 몰수를 용액의 전체 부피로 나눈 값이다. 용질의 질량비는 몰수의 비와 같다.
+firstIdea: |
+  (가)의 몰수를 $n$으로 놓고 두 용액의 몰 농도 식에서 $x$, $y$, $V_2$를 구한 뒤 (다)의 몰 농도를 구한다.
+steps:
+  - title: "$x$, $y$, $V_2$를 구한다"
+    body: |
+      (가)의 용질 몰수를 $n$($=xV_1$)이라 하면 (나)의 몰수는 $6n$이다. (가): $\dfrac{xV_1}{V_1+\frac52V_1}=2a$에서 $x=7a$이다. (나): $\dfrac{yV_2}{V_2+2V_2}=a$에서 $y=3a$이다. 몰수 조건 $yV_2=6xV_1$에서 $3aV_2=42aV_1$이므로 $V_2=14V_1$이다.
+    why: |
+      $x=7a$, $y=3a$, $V_2=14V_1$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ $x=7a>y=3a$이다. ㄴ $V_2=14V_1$이다. ㄷ (다)의 몰수는 $7n$, 부피는 $3.5V_1+3V_2=45.5V_1$이므로 몰 농도는 $\dfrac{7\cdot7aV_1}{45.5V_1}=\dfrac{98}{91}a=\dfrac{14}{13}a$이다. (가)의 $2a$와 비교하면 $\dfrac7{13}$배이다. ㄱ, ㄷ이 옳다. 정답은 ③.
+    why: |
+      (다)/(가) = 7/13
+pitfalls:
+  - |
+    묽힌 뒤의 부피는 원래 용액의 부피에 추가한 물의 부피를 더한 값이다. 원래 용액의 부피를 빠뜨리지 않는다.
+  - |
+    (다)의 부피는 (가)의 부피($\dfrac72V_1$)와 (나)의 부피($3V_2$)의 합이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

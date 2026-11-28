@@ -1,0 +1,65 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.52, 0.215, 0.9, 0.43]
+problem:
+  body: |
+    $x\times\dfrac{\text{Y의 원자량}}{\text{X의 원자량}}$은? (단, X와 Y는 임의의 원소 기호이다.)
+  conditions:
+    - |
+      표는 $t$℃, 1기압에서 실린더 (가)~(다)에 들어 있는 기체에 대한 자료이다. A와 B는 각각 $\mathrm{X}_a\mathrm{Y}_{3a}$와 $\mathrm{Y}_b$ 중 하나이고, 분자량은 $\mathrm{X}_a\mathrm{Y}_{3a}>\mathrm{Y}_b$이다. 실린더 속 기체 1 g에 들어 있는 Y 원자 수 비는 (나) : (다) = 6 : 5이다.
+
+      실린더 / (가) / (나) / (다)
+
+      기체의 질량(g) A($g$) / $w$ / $w$ / $w$
+
+      기체의 질량(g) B($g$) / 0 / $w$ / $5w$
+
+      전체 기체의 밀도(g/L) / $d$ / $xd$ / $2d$
+  boxTitle: "자료"
+  choices: ["$\\dfrac2{21}$", "$\\dfrac3{28}$", "$\\dfrac3{14}$", "$\\dfrac57$", "$\\dfrac67$"]
+format: choice
+answer:
+  value: "$\\dfrac57$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "기체의 밀도와 분자량", course2015: "화학Ⅰ" }
+hint: |
+  같은 온도, 같은 압력에서 기체의 밀도는 평균 분자량에 비례한다. (가)로 A의 분자량, (다)로 B의 분자량을 구하자.
+firstIdea: |
+  밀도 비로 분자량의 비를 구해 A, B를 정하고, Y 원자 수 비 조건으로 $b$와 $a$의 관계를 구한다.
+steps:
+  - title: "분자량과 $x$를 구한다"
+    body: |
+      (가)는 A만 있으므로 $M_A\propto d$로 둔다. (다): $\dfrac{6w}{w/M_A+5w/M_B}\propto2d$에서 $M_A=1$로 두면 $\dfrac6{1+5/M_B}=2$이므로 $M_B=2.5$이다. 분자량이 $\mathrm{X}_a\mathrm{Y}_{3a}>\mathrm{Y}_b$이므로 B가 $\mathrm{X}_a\mathrm{Y}_{3a}$, A가 $\mathrm{Y}_b$이다. (나): $x=\dfrac2{1+1/2.5}=\dfrac{10}7$이다.
+    why: |
+      B = $\mathrm{X}_a\mathrm{Y}_{3a}$, A = $\mathrm{Y}_b$, $x=10/7$
+  - title: "원자량 비를 구한다"
+    body: |
+      1 g당 Y 원자 수는 A가 $\dfrac b{M_A}$, B가 $\dfrac{3a}{M_B}$이다. (나)는 두 기체가 같은 질량이므로 $\dfrac12\left(\dfrac b{M_A}+\dfrac{3a}{M_B}\right)$, (다)는 $\dfrac16\dfrac b{M_A}+\dfrac56\dfrac{3a}{M_B}$이다. 비가 6 : 5이고 $M_B=2.5M_A$이므로 $b=2a$를 얻는다. $M_B=a\mathrm{X}+3a\mathrm{Y}=2.5M_A=2.5\times2a\mathrm{Y}=5a\mathrm{Y}$이므로 $\mathrm{X}=2\mathrm{Y}$이다. 따라서 $x\times\dfrac{\mathrm{Y}}{\mathrm{X}}=\dfrac{10}7\times\dfrac12=\dfrac57$이다. 정답은 ④.
+    why: |
+      $b=2a$, X = 2Y
+pitfalls:
+  - |
+    ‘밀도’는 같은 조건에서 분자량에 비례한다. 부피가 같으니 ‘전체 기체의 밀도’는 총 질량/총 몰수의 비로 구한다.
+  - |
+    Y 원자 수는 분자의 Y 원자 수를 곱해야 한다. A는 $b$개, B는 $3a$개이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼고, 밀도를 평균 분자량에 비례하는 값으로 해석했다. 정답표 ④와 일치한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

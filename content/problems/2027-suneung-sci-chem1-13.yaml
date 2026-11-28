@@ -1,0 +1,68 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 13
+paperType: odd
+paperPage: 3
+paperCrop: [0.15, 0.435, 0.45, 0.51]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그래프는 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림은 원자 W~Z의 제$n$ 이온화 에너지($E_n$) 비를 나타낸 것이다. W~Z는 O, F, Na, Mg을 순서 없이 나타낸 것이고, $E_a$, $E_b$, $E_c$는 $E_1$, $E_2$, $E_3$를 순서 없이 나타낸 것이다.
+
+      (그래프) 왼쪽: $E_a/E_b$를 W, X, Y, Z에 대해 나타낸 막대 그래프. 세로축에 1과 10이 표시되어 있고 W는 약 3.6, X는 약 4, Y는 약 10.5, Z는 약 14이다.
+
+      오른쪽: $E_b/E_c$를 W, X, Y, Z에 대해 나타낸 막대 그래프. 세로축은 0과 1이 표시되어 있고 W는 약 0.5, X는 약 0.4, Y는 약 0.5, Z는 약 0.1이다.
+    - |
+      ㄱ. $c>a$이다.
+
+      ㄴ. W는 F이다.
+
+      ㄷ. W~Z 중 $E_2$는 Y가 가장 크다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-chem1-13
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "순차 이온화 에너지", course2015: "화학Ⅰ" }
+hint: |
+  같은 원자에서 순차 이온화 에너지는 $E_1<E_2<E_3$이고 가전자를 모두 떼어 낸 뒤에는 급격히 커진다.
+firstIdea: |
+  $E_a/E_b$가 크게 나오는 원소(Na, Mg)로 $a$, $b$를 추정하고, 두 그래프의 값을 계산한 값과 대조한다.
+steps:
+  - title: "값을 계산한다"
+    body: |
+      $E_1:E_2:E_3$를 O(1314, 3388, 5300), F(1681, 3374, 6050), Na(496, 4562, 6910), Mg(738, 1451, 7733)로 두면 $E_a/E_b=E_3/E_1$이 O 4.0, F 3.6, Na 13.9, Mg 10.5이고, $E_b/E_c=E_1/E_2$가 O 0.39, F 0.50, Na 0.11, Mg 0.51이다. 그래프의 값과 맞추면 $a=3$, $b=1$, $c=2$이고 W = F, X = O, Y = Mg, Z = Na이다.
+    why: |
+      $a=3$, $b=1$, $c=2$ / W F, X O, Y Mg, Z Na
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ $c=2<a=3$이다. ㄴ W는 F이다. ㄷ $E_2$는 Na(Z)가 4562로 가장 크고 Y(Mg)는 1451로 가장 작다. ㄴ만 옳다. 정답은 ②.
+    why: |
+      ㄴ
+pitfalls:
+  - |
+    ㄷ 알칼리 금속은 $E_2$가 매우 크다. 가전자 하나를 떼고 나면 안쪽 껍질 전자를 떼야 하기 때문이다.
+  - |
+    그래프 값은 근삿값이다. 두 그래프를 동시에 만족하는 대응을 찾아야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그래프 막대의 높이는 그림 판독이다. 이온화 에너지 값은 교과서 수치를 사용했고 정답표 ②와 일치한다. 판독의 정밀도에 한계가 있다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

@@ -1,0 +1,69 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.52, 0.82, 0.9, 0.9]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 25℃로 일정하고, 25℃에서 물의 이온화 상수($K_w$)는 $1\times10^{-14}$이다.) [3점]
+  conditions:
+    - |
+      다음은 25℃에서 수용액 (가)~(다)에 대한 자료이다. (가)~(다)는 각각 $\mathrm{HCl}(aq)$과 $\mathrm{NaOH}(aq)$ 중 하나이다.
+
+      ○ (가)~(다)의 $|\mathrm{pH}-\mathrm{pOH}|$: (가) $a-2$, (나) $a$, (다) $a$ (막대 그래프)
+
+      ○ (가)에 물을 추가하면 pH는 작아지고, $\dfrac{(\text{다})\text{의 pH}}{(\text{나})\text{의 pH}}=3$이다.
+
+      ○ $\dfrac{(\text{가})\text{에서 }\mathrm{H_3O^+}\text{의 양(mol)}}{(\text{다})\text{에서 }\mathrm{OH^-}\text{의 양(mol)}}=1\times10^{-5}$이다.
+    - |
+      ㄱ. $a=7$이다.
+
+      ㄴ. (나)는 $\mathrm{HCl}(aq)$이다.
+
+      ㄷ. 수용액의 부피는 (다)가 (가)의 10배이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "수용액의 pH와 이온화", course2015: "화학Ⅰ" }
+hint: |
+  $\mathrm{pH}+\mathrm{pOH}=14$이므로 $|\mathrm{pH}-\mathrm{pOH}|=|2\mathrm{pH}-14|$이다. 물을 넣어 pH가 작아지는 용액은 염기성이다.
+firstIdea: |
+  (가)가 염기이고 (나), (다)는 $|\mathrm{pH}-\mathrm{pOH}|$가 같아 pH가 7에 대칭임을 이용해 $a$와 각 용액을 정한다.
+steps:
+  - title: "$a$와 용액을 정한다"
+    body: |
+      물을 추가하면 pH가 작아지는 (가)는 NaOH이다. (나), (다)의 $|\mathrm{pH}-\mathrm{pOH}|$가 같으므로 pH가 $7\pm\dfrac a2$이다. 비가 3이므로 (다) $7+\dfrac a2$, (나) $7-\dfrac a2$이고 $7+\dfrac a2=3\left(7-\dfrac a2\right)$에서 $a=7$이다. 따라서 (다) NaOH(pH 10.5), (나) HCl(pH 3.5), (가) NaOH이다. (가)의 $|2\mathrm{pH}-14|=5$에서 pH는 9.5이다.
+    why: |
+      $a=7$, (가) NaOH 9.5, (나) HCl 3.5, (다) NaOH 10.5
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ $a=7$이다. ㄴ (나)는 HCl이다. ㄷ (가)의 $[\mathrm{H_3O^+}]=10^{-9.5}$, (다)의 $[\mathrm{OH^-}]=10^{-3.5}$이므로 $\dfrac{10^{-9.5}V_가}{10^{-3.5}V_다}=10^{-5}$에서 $\dfrac{V_가}{V_다}=10$이다. 부피는 (가)가 (다)의 10배이다. ㄱ, ㄴ이 옳다. 정답은 ③.
+    why: |
+      $V_가=10V_다$
+pitfalls:
+  - |
+    ㄷ 부피비의 방향을 주의한다. 식의 분자는 (가), 분모는 (다)이다.
+  - |
+    $|\mathrm{pH}-\mathrm{pOH}|$가 같은 두 용액은 pH가 7을 기준으로 대칭(산성/염기성)이거나 같은 용액이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (막대 그래프는 (가) a−2, (나) a, (다) a의 관계로 읽었다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

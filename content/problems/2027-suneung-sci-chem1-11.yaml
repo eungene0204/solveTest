@@ -1,0 +1,73 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 11
+paperType: odd
+paperPage: 2
+paperCrop: [0.52, 0.65, 0.9, 0.77]
+problem:
+  body: |
+    다음은 자연계에 존재하는 원소 X와 염소(Cl)에 대한 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X는 임의의 원소 기호이다.) [3점]
+  conditions:
+    - |
+      다음은 자연계에 존재하는 원소 X와 염소(Cl)에 대한 자료이다.
+
+      ○ X와 Cl의 동위 원소에 대한 자료
+
+      원소 $^{4a-2b}\mathrm{X}$의 동위 원소 / 원자량 / 존재 비율(%): $^{6a}\mathrm{X}$ / $6a$ / $b$ ; $^{4a+3b}\mathrm{X}$ / $4a+3b$ / $a$ ; $^{5a+b}\mathrm{X}$ / $5a+b$ / $100-a-b$
+
+      원소 $_{17}\mathrm{Cl}$의 동위 원소 / 원자량 / 존재 비율(%): $^{35}\mathrm{Cl}$ / 35 / 75 ; $^{37}\mathrm{Cl}$ / 37 / 25
+
+      ○ $\mathrm{XCl_4}$ 1 mol에 들어 있는 양성자 양은 $(8a+14b)$ mol이다.
+
+      ○ $^{4a+3b}\mathrm{X}^{35}\mathrm{Cl_4}$의 분자량은 169이다.
+    - |
+      ㄱ. $^{6a}\mathrm{X}$ 1 mol에 들어 있는 중성자 양은 16 mol이다.
+
+      ㄴ. X의 평균 원자량은 $4a+3b$보다 크다.
+
+      ㄷ. 자연계에서 존재 비율(%)은 $^{4a+3b}\mathrm{X}^{35}\mathrm{Cl_4}$ > $^{6a}\mathrm{X}^{37}\mathrm{Cl_4}$이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "동위 원소와 평균 원자량", course2015: "화학Ⅰ" }
+hint: |
+  원자 번호는 양성자 수이다. $\mathrm{XCl_4}$의 양성자 수와 분자량 조건으로 $a$, $b$를 구하자.
+firstIdea: |
+  두 조건식에서 $a$, $b$를 구하고 원자 번호와 동위 원소의 존재 비율을 정한다.
+steps:
+  - title: "$a$, $b$를 구한다"
+    body: |
+      $\mathrm{XCl_4}$ 1 mol의 양성자 수는 $(4a-2b)+4\times17=8a+14b$이므로 $a+4b=17$이다. 분자량 조건에서 $(4a+3b)+4\times35=169$이므로 $4a+3b=29$이다. 두 식을 풀면 $a=5$, $b=3$이다.
+    why: |
+      $a=5$, $b=3$
+  - title: "<보기>를 판정한다"
+    body: |
+      X의 원자 번호는 $4a-2b=14$이고 동위 원소는 $^{30}\mathrm{X}$(3%), $^{29}\mathrm{X}$(5%), $^{28}\mathrm{X}$(92%)이다. ㄱ $^{30}\mathrm{X}$의 중성자 수는 $30-14=16$이다. ㄴ 평균 원자량은 $0.03\times30+0.05\times29+0.92\times28\approx28.1<29$이다. ㄷ $^{29}\mathrm{X}^{35}\mathrm{Cl_4}$의 비율은 $5\times0.75^4\approx1.58$%, $^{30}\mathrm{X}^{37}\mathrm{Cl_4}$는 $3\times0.25^4\approx0.012$%이다. ㄱ, ㄷ이 옳다. 정답은 ③.
+    why: |
+      원자 번호 14, 평균 원자량 ≈ 28.1
+pitfalls:
+  - |
+    양성자 수는 원자 번호이고 동위 원소에 따라 변하지 않는다. 중성자 수 = 질량수 − 원자 번호이다.
+  - |
+    분자의 존재 비율은 각 원자의 존재 비율의 곱이다. $\mathrm{Cl_4}$는 네 번 곱한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

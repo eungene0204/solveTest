@@ -1,0 +1,73 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 17
+paperType: odd
+paperPage: 4
+paperCrop: [0.105, 0.225, 0.49, 0.54]
+problem:
+  body: |
+    $\dfrac cb\times\dfrac xy$는? (단, A~C는 임의의 원소 기호이고 물과 반응하지 않으며, 음이온은 반응에 참여하지 않는다. $a\sim c$는 3 이하의 자연수이다.)
+  conditions:
+    - |
+      [실험 과정]
+
+      (가) 비커 Ⅰ에 $\mathrm{A}^{a+}$ $x$ mol이 들어 있는 수용액을 넣고, B($s$) $N$ mol을 넣어 반응을 완결시킨다.
+
+      (나) 비커 Ⅱ에 $\mathrm{C}^{c+}$ $x$ mol이 들어 있는 수용액을 넣고, A($s$) $N$ mol을 넣어 반응을 완결시킨다.
+
+      [실험 결과]
+
+      ○ 반응이 완결된 후, Ⅰ과 Ⅱ에서 석출된 금속의 양과 수용액에 들어 있는 금속 양이온의 종류와 양
+
+      비커 / Ⅰ / Ⅱ
+
+      석출된 금속의 양(mol) / $3y$ / $4y$
+
+      양이온의 종류 / $\mathrm{A}^{a+}$, $\mathrm{B}^{b+}$ / $\mathrm{A}^{a+}$, $\mathrm{C}^{c+}$
+
+      전체 양이온의 양(mol) / $5.5N$ / $5N$
+  boxTitle: "실험"
+  choices: ["4", "5", "6", "7", "8"]
+format: choice
+answer:
+  value: "4"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "금속의 반응성과 산화 환원의 양적 관계", course2015: "화학Ⅰ" }
+hint: |
+  금속 B가 $\mathrm{A}^{a+}$을 환원하고 A가 $\mathrm{C}^{c+}$을 환원한다. 비커별로 전자 수 보존과 전체 양이온의 양을 식으로 쓰자.
+firstIdea: |
+  각 비커에서 석출량, 남은 양이온의 양, 전체 양이온의 양에서 $x$, $y$를 $N$으로 나타내고 전자 수 보존으로 $a$, $b$, $c$를 구한다.
+steps:
+  - title: "$x$, $y$를 구한다"
+    body: |
+      Ⅰ에서 B가 모두 $\mathrm{B}^{b+}$이 되어 $N$ mol이 존재하고 $\mathrm{A}^{a+}$은 $3y$ mol이 환원되어 $x-3y$ mol이 남는다. 전체 양이온은 $N+x-3y=5.5N$이다. Ⅱ에서 A가 모두 $\mathrm{A}^{a+}$ $N$ mol이 되고 $\mathrm{C}^{c+}$은 $4y$ mol이 환원되어 $x-4y$ mol이 남으므로 $N+x-4y=5N$이다. 두 식을 풀면 $y=0.5N$, $x=6N$이다.
+    why: |
+      $x=6N$, $y=0.5N$
+  - title: "$a$, $b$, $c$를 구한다"
+    body: |
+      전자 수 보존에서 Ⅰ: $bN=a\times3y=1.5aN$이므로 $b=1.5a$이다. Ⅱ: $aN=c\times4y=2cN$이므로 $a=2c$이다. 3 이하의 자연수이므로 $c=1$, $a=2$, $b=3$이다. $\dfrac cb\times\dfrac xy=\dfrac13\times12=4$이다. 정답은 ①.
+    why: |
+      $c=1$, $a=2$, $b=3$
+pitfalls:
+  - |
+    전체 ‘양이온의 양’은 전하량이 아니라 입자의 몰수이다. 전하수를 곱하지 않는다.
+  - |
+    반응성은 B > A > C이다. 비커 Ⅰ에서 B는 모두 반응한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

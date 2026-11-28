@@ -1,0 +1,65 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.105, 0.645, 0.49, 0.9]
+problem:
+  body: |
+    $\dfrac xy\times\dfrac{\text{B의 분자량}}{\text{C의 분자량}}$은? (단, 실린더 속 기체의 온도와 압력은 일정하다.) [3점]
+  conditions:
+    - |
+      다음은 A($g$)와 B($g$)가 반응하여 C($g$)를 생성하는 반응의 화학 반응식이다.
+
+      $a\mathrm{A}(g)+\mathrm{B}(g)\rightarrow2\mathrm{C}(g)$ ($a$는 반응 계수)
+
+      표는 A($g$) $7w$ g이 들어 있는 실린더에 B($g$)의 질량을 달리하여 넣고 반응을 완결시킨 실험 Ⅰ과 Ⅱ에 대한 자료이다.
+
+      실험 Ⅰ: 반응 전 B($g$)의 질량 $2w$ g, 전체 기체의 밀도 $\dfrac35d$ g/L / 반응 후 $\dfrac{\text{남은 반응물의 양(mol)}}{\text{전체 기체의 부피(L)}}=x$, 전체 기체의 밀도 $\dfrac34d$ g/L
+
+      실험 Ⅱ: 반응 전 B($g$)의 질량 $8w$ g, 전체 기체의 밀도 $\dfrac58d$ g/L / 반응 후 $\dfrac{\text{남은 반응물의 양(mol)}}{\text{전체 기체의 부피(L)}}=y$
+  boxTitle: "자료"
+  choices: ["$\\dfrac{16}{45}$", "$\\dfrac{16}{33}$", "$\\dfrac6{11}$", "$\\dfrac45$", "$\\dfrac{12}{11}$"]
+format: choice
+answer:
+  value: "$\\dfrac{12}{11}$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "기체의 부피와 화학 반응의 양적 관계", course2015: "화학Ⅰ" }
+hint: |
+  온도와 압력이 일정하면 기체의 부피는 몰수에 비례한다. 전체 질량은 보존되므로 반응 전후 부피는 밀도로 구할 수 있다.
+firstIdea: |
+  반응 전후 부피를 $w/d$ 단위로 구하고 몰수로 환산해 $a$를 정한 뒤 $x$, $y$와 분자량을 구한다.
+steps:
+  - title: "부피와 몰수를 구한다"
+    body: |
+      1 mol의 부피를 $k$ L, $u=\dfrac w{dk}$로 두자. 반응 전 부피는 Ⅰ이 $\dfrac{9w}{(3/5)d}=\dfrac{15w}d$, 반응 후는 $\dfrac{9w}{(3/4)d}=\dfrac{12w}d$이고 Ⅱ의 반응 전은 $\dfrac{15w}{(5/8)d}=\dfrac{24w}d$이다. 몰수로는 Ⅰ이 $15u\to12u$, Ⅱ가 $24u$이다. A의 몰수를 $n_A$, B의 $2w$ g을 $2q$ 몰이라 하면 $n_A+2q=15u$, $n_A+8q=24u$에서 $q=1.5u$, $n_A=12u$이다.
+    why: |
+      A $12u$, B(Ⅰ) $3u$, B(Ⅱ) $12u$
+  - title: "$a$와 $x$, $y$를 구한다"
+    body: |
+      Ⅰ에서 B가 한계 반응물이면 몰수 감소가 $(a-1)\times3u=3u$이므로 $a=2$이다. 반응 후 Ⅰ은 A $6u$, C $6u$로 전체 $12u$이고 남은 반응물은 $6u$이다. $x=\dfrac{6u}{12w/d}=\dfrac1{2k}$이다. Ⅱ는 A $12u$ 중 B $6u$와 반응하므로 반응 후 B $6u$, C $12u$로 전체 $18u$이다. $y=\dfrac{6u}{18w/d}=\dfrac1{3k}$이다. $\dfrac xy=\dfrac32$이다. 분자량은 A : B = $p$ : $q$의 역수에서 $\dfrac{M_A}{M_B}=\dfrac q{n_A/7}=\dfrac78$이고 질량 보존으로 $2M_C=2M_A+M_B=\dfrac{11}4M_B$이므로 $\dfrac{M_B}{M_C}=\dfrac8{11}$이다. 따라서 $\dfrac32\times\dfrac8{11}=\dfrac{12}{11}$이다. 정답은 ⑤.
+    why: |
+      $a=2$, $x/y=3/2$, $M_B/M_C=8/11$
+pitfalls:
+  - |
+    ‘남은 반응물의 양/전체 기체의 부피’는 몰수를 부피로 나눈 값이므로 밀도의 일종이다. 몰수와 부피를 따로 구한다.
+  - |
+    온도와 압력이 일정하면 몰수비 = 부피비다. 밀도는 질량/부피로 환산한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다. 계산으로 정답표 ⑤와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

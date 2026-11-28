@@ -1,0 +1,71 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.52, 0.131, 0.9, 0.375]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  conditions:
+    - |
+      표는 원소 W~Z로 구성된 분자 (가)~(다)에 대한 자료이다. W~Z는 C, N, O, F을 순서 없이 나타낸 것이고, (가)~(다)의 분자당 구성 원자 수는 각각 3이며, 분자에서 모든 원자는 옥텟 규칙을 만족한다. ㉠은 X와 Y 중 하나이다.
+
+      분자 / (가) / (나) / (다)
+
+      원자 2개와 결합한 원소 / W / Y / Z
+
+      원자 1개와 결합한 원소 / X / W / W, ㉠
+
+      부분적인 양전하($\delta^+$)를 띠는 원소 / W / (공란) / (공란)
+    - |
+      ㄱ. ㉠은 X이다.
+
+      ㄴ. (다)의 분자 모양은 굽은형이다.
+
+      ㄷ. 분자의 쌍극자 모멘트는 (가) > (나)이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "분자의 구조와 쌍극자 모멘트", course2015: "화학Ⅰ" }
+hint: |
+  3원자 분자에서 ‘원자 2개와 결합한 원소’가 중심 원자이다. 부분적 양전하를 띠는 원소는 전기 음성도가 작은 쪽이다.
+firstIdea: |
+  각 분자의 중심 원자와 말단 원자를 정하고 옥텟 규칙으로 W~Z를 대응한다.
+steps:
+  - title: "원소를 정한다"
+    body: |
+      (가)는 W가 중심 원자이고 부분적 양전하를 띠므로 말단 X보다 전기 음성도가 작다. W = O, X = F인 $\mathrm{OF_2}$이다. (나)는 중심 Y에 말단 W(O)가 두 개이므로 Y = C인 $\mathrm{CO_2}$이다. (다)는 중심 Z에 말단 W(O)와 ㉠이 붙으므로 Z = N이고 ㉠ = F($\mathrm{FNO}$)이며 이때 N은 옥텟을 만족한다.
+    why: |
+      W O, X F, Y C, Z N
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ ㉠은 X(F)이다. ㄴ (다) FNO에서 중심 N은 비공유 전자쌍이 1개이므로 굽은형이다. ㄷ (가) $\mathrm{OF_2}$는 굽은형이라 극성 분자이고 (나) $\mathrm{CO_2}$는 직선형 무극성 분자이므로 쌍극자 모멘트는 (가) > (나)이다. 모두 옳다. 정답은 ⑤.
+    why: |
+      ㄱ, ㄴ, ㄷ
+pitfalls:
+  - |
+    ‘원자 2개와 결합한 원소’는 중심 원자다. 말단 원자와 혼동하지 않는다.
+  - |
+    $\mathrm{CO_2}$는 극성 결합이 두 개 있지만 대칭이므로 쌍극자 모멘트가 0이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 공란은 본문에서 ‘(공란)’으로 표시했다. 원소의 대응은 정답표와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

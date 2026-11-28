@@ -1,0 +1,65 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 5
+paperType: odd
+paperPage: 1
+paperCrop: [0.52, 0.585, 0.9, 0.9]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 두 용기의 온도는 각각 일정하다.)
+  conditions:
+    - |
+      표는 온도가 다른 두 밀폐된 진공 용기 (가)와 (나)에 각각 $\mathrm{H_2O}(l)$을 넣은 후, 시간에 따른 ㉠에 대한 자료이다. ㉠은 $\dfrac{\mathrm{H_2O}(l)\text{의 증발 속도}}{\mathrm{H_2O}(g)\text{의 응축 속도}}$와 $\dfrac{\mathrm{H_2O}(l)\text{의 질량(g)}}{\mathrm{H_2O}(g)\text{의 질량(g)}}$ 중 하나이다. (가)에서는 $t_2$일 때, (나)에서는 $t_3$일 때 $\mathrm{H_2O}(l)$과 $\mathrm{H_2O}(g)$는 동적 평형 상태에 도달하였다. $0<t_1<t_2<t_3$이다.
+
+      ㉠: (가) $t_2$에서 $x$, $t_3$에서 $\dfrac9{10}$ / (나) $t_1$에서 $y$, $t_3$에서 1
+    - |
+      ㄱ. ㉠은 $\dfrac{\mathrm{H_2O}(l)\text{의 질량(g)}}{\mathrm{H_2O}(g)\text{의 질량(g)}}$이다.
+
+      ㄴ. $y>x$이다.
+
+      ㄷ. $t_3$일 때 (나)에서 $\mathrm{H_2O}(l)$은 증발하지 않는다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄴ", "ㄱ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "동적 평형", course2015: "화학Ⅰ" }
+hint: |
+  동적 평형에서는 증발 속도와 응축 속도가 같지만 질량비는 일정하게 유지될 뿐 1일 필요는 없다.
+firstIdea: |
+  평형 시점 이후 ㉠이 일정함을 이용해 ㉠이 어느 값인지 정하고, $x$, $y$의 크기를 비교한다.
+steps:
+  - title: "㉠을 정한다"
+    body: |
+      (가)는 $t_2$에서 평형에 도달했으므로 $t_3$에서도 같은 값이며 $x=\dfrac9{10}$이다. ㉠이 증발 속도/응축 속도라면 평형에서 항상 1이어야 하는데 (가)에서 $\dfrac9{10}$이므로 ㉠은 질량의 비 $\dfrac{\mathrm{H_2O}(l)}{\mathrm{H_2O}(g)}$이다(ㄱ).
+    why: |
+      ㉠ = 액체 질량 / 기체 질량
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄴ (나)는 평형 이전의 $t_1$에서 액체가 더 많이 남아 있고 시간이 지나면서 질량비가 평형값 1로 감소하므로 $y>1>x=\dfrac9{10}$이다. ㄷ 동적 평형에서도 증발은 계속된다. ㄱ, ㄴ이 옳다. 정답은 ④.
+    why: |
+      $y>1>x$
+pitfalls:
+  - |
+    ㄷ 동적 평형은 증발과 응축이 같은 속도로 계속되는 상태다. 증발이 멈추는 것이 아니다.
+  - |
+    평형 이후 ㉠은 일정하다. (가)의 $t_3$ 값이 $x$이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

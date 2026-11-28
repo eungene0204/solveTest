@@ -1,0 +1,63 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.52, 0.54, 0.9, 0.72]
+problem:
+  body: |
+    $n\times\dfrac bd$는? (단, X와 Y는 임의의 원소 기호이다.)
+  conditions:
+    - |
+      다음은 금속 X, Y와 관련된 산화 환원 반응에 대한 자료이다. $\mathrm{HXO_{2n}^-}$에서 수소(H)와 산소(O)의 산화수는 각각 +1, −2이고, ㉠과 ㉡은 X와 Y를 순서 없이 나타낸 것이다.
+
+      ○ 화학 반응식:
+
+      $a\,\mathrm{HXO_{2n}^-}+b\,\mathrm{Y}^{n+}+c\,\mathrm{H^+}$ $\rightarrow$ $a\,\mathrm{X}^{(2n-1)+}+b\,\mathrm{Y}^{2n+}+d\,\mathrm{H_2O}$ ($a\sim d$는 반응 계수)
+
+      ○ (환원제에서 ㉠의 반응 전과 후 산화수 차) ÷ (산화제에서 ㉡의 반응 전과 후 산화수 차) $=\dfrac23$이다.
+  boxTitle: "자료"
+  choices: ["$\\dfrac38$", "$\\dfrac37$", "$\\dfrac23$", "$\\dfrac34$", "$\\dfrac45$"]
+format: choice
+answer:
+  value: "$\\dfrac34$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "산화 환원 반응의 양적 관계", course2015: "화학Ⅰ" }
+hint: |
+  산화제는 전자를 얻어 산화수가 감소하고, 환원제는 전자를 잃어 산화수가 증가한다. X의 산화수는 $\mathrm{HXO_{2n}^-}$에서 구하자.
+firstIdea: |
+  X, Y의 산화수 변화를 $n$으로 나타내 조건식에서 $n$을 구하고 반응 계수를 맞춘다.
+steps:
+  - title: "산화수 변화를 구한다"
+    body: |
+      $\mathrm{HXO_{2n}^-}$에서 X의 산화수를 $x$라 하면 $+1+x-4n=-1$이므로 $x=4n-2$이다. X는 $4n-2$에서 $2n-1$로 감소하므로 산화제이고 변화량은 $2n-1$이다. Y는 $n$에서 $2n$으로 증가하므로 환원제이고 변화량은 $n$이다.
+    why: |
+      X 변화량 $2n-1$ (산화제), Y 변화량 $n$ (환원제)
+  - title: "$n$과 계수를 구한다"
+    body: |
+      $\dfrac{n}{2n-1}=\dfrac23$에서 $n=2$이다. X: +6 → +3(변화량 3), Y: +2 → +4(변화량 2). 전자수 보존으로 $3a=2b$이므로 $a=2$, $b=3$이다. 반응식은 $2\mathrm{HXO_4^-}+3\mathrm{Y^{2+}}+c\mathrm{H^+}$ $\rightarrow$ $2\mathrm{X^{3+}}+3\mathrm{Y^{4+}}+d\mathrm{H_2O}$이고 O의 수에서 $d=8$, H의 수에서 $2+c=16$, $c=14$이다. $n\times\dfrac bd=2\times\dfrac38=\dfrac34$이다. 정답은 ④.
+    why: |
+      $n=2$, $b/d=3/8$
+pitfalls:
+  - |
+    ㉠, ㉡은 환원제의 ㉠(= Y)과 산화제의 ㉡(= X)이다. 환원제와 산화제를 반대로 대응하면 $n$이 달라진다.
+  - |
+    산화수 차는 원자 1개당 값이고, 반응 계수는 전자수 보존으로 맞춘다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (원소의 대응은 반응 전후 산화수 변화로 확인했고, 결과가 정답표와 일치한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

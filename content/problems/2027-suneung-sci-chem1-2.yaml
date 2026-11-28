@@ -1,0 +1,56 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 2
+paperType: odd
+paperPage: 1
+paperCrop: [0.105, 0.52, 0.49, 0.69]
+problem:
+  body: |
+    다음은 화학 결합과 관련된 학생들의 대화이다. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?
+  conditions:
+    - |
+      학생 A: $\mathrm{MgCl_2}$은 이온 결합 물질이야.
+
+      학생 B: Na과 Cl이 1 : 2로 결합하여 안정한 화합물을 형성해.
+
+      학생 C: Li(s)은 전기 전도성이 있어.
+  boxTitle: "대화"
+  choices: ["A", "B", "A, C", "B, C", "A, B, C"]
+format: choice
+answer:
+  value: "A, C"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "화학 결합과 물질의 성질", course2015: "화학Ⅰ" }
+hint: |
+  금속과 비금속의 결합은 이온 결합, 금속은 전기 전도성이 있다. 이온의 전하를 맞춰 결합 비를 구하자.
+firstIdea: |
+  각 학생의 진술을 이온 결합, 이온의 결합 비, 금속의 성질로 판정한다.
+steps:
+  - title: "진술을 판정한다"
+    body: |
+      A $\mathrm{MgCl_2}$은 금속 원소와 비금속 원소의 결합이므로 이온 결합 물질이다. B Na은 +1가, Cl은 −1가 이온이 되므로 1 : 1로 결합한다(1 : 2 아님). C Li(s)은 금속으로 전기 전도성이 있다. A, C가 옳다. 정답은 ③.
+    why: |
+      A, C
+pitfalls:
+  - |
+    B에서 Na은 전자 1개를 잃어 $\mathrm{Na^+}$이 되고 Cl은 전자 1개를 얻어 $\mathrm{Cl^-}$이 되므로 1 : 1로 결합한다.
+  - |
+    $\mathrm{MgCl_2}$에서 Mg이 +2가라서 Cl이 2개 필요하다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (대화 그림은 생략하고 말풍선을 옮겼다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

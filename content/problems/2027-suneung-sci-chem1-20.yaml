@@ -1,0 +1,75 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.52, 0.67, 0.9, 0.865]
+problem:
+  body: |
+    $b\times\dfrac{V_2}{V_4}$는? (단, 혼합 용액의 부피는 혼합 전 각 수용액의 부피의 합과 같으며, 물의 자동 이온화는 무시한다.) [3점]
+  conditions:
+    - |
+      다음은 $t$℃에서 $a$ M $\mathrm{H_2X}(aq)$과 $2a$ M $\mathrm{NaOH}(aq)$을 혼합한 용액에 대한 자료이다.
+
+      ○ 수용액에서 $\mathrm{H_2X}$는 $\mathrm{H^+}$과 $\mathrm{X^{2-}}$으로 모두 이온화된다.
+
+      혼합 용액 / (가) / (나) / (다) / (라)
+
+      혼합 전 수용액의 부피(mL) $a$ M $\mathrm{H_2X}(aq)$ / 100 / 100 / 100 / 100
+
+      혼합 전 수용액의 부피(mL) $2a$ M $\mathrm{NaOH}(aq)$ / $V_1$ / $V_2$ / $V_3$ / $V_4$
+
+      혼합 용액에 존재하는 이온 중 이온 수가 가장 큰 이온과 가장 작은 이온의 양(mol)의 차 / $x$ / $x$ / $\dfrac32x$ / (공란)
+
+      $\mathrm{Na^+}$과 $\mathrm{X^{2-}}$의 양(mol)의 차 / (공란) / $y$ / (공란) / $\dfrac52y$
+
+      ○ $V_1<V_2<V_3<V_4$이다.
+
+      ○ (나)와 (다)를 혼합한 용액의 액성은 중성이다.
+
+      ○ (가)와 (다)를 혼합한 용액에서 $\mathrm{H^+}$의 몰 농도는 $b$ M이다.
+  boxTitle: "자료"
+  choices: ["$\\dfrac3{16}a$", "$\\dfrac14a$", "$\\dfrac5{16}a$", "$\\dfrac38a$", "$\\dfrac58a$"]
+format: choice
+answer:
+  value: "$\\dfrac14a$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "산 염기 중화 반응의 양적 관계", course2015: "화학Ⅰ" }
+hint: |
+  $\mathrm{H_2X}$ 100 mL의 $\mathrm{H^+}$은 $200a$(mL·M), $\mathrm{X^{2-}}$은 $100a$이고 NaOH $V$ mL의 $\mathrm{Na^+}$은 $2aV$이다. $V$에 따라 이온 수의 순서를 구분해 보자.
+firstIdea: |
+  $V<50$, $50<V<100$, $V>100$ 구간으로 나누어 이온 수의 대소와 ‘가장 큰 이온과 가장 작은 이온의 양의 차’를 구한 뒤 조건을 대입한다.
+steps:
+  - title: "$V_2$를 구한다"
+    body: |
+      (나)+(다)가 중성이므로 $2a(V_2+V_3)=400a$에서 $V_2+V_3=200$이다. (가)와 (나)는 $x$가 같고 $V_1<V_2$이므로 $V_1<50<V_2<100$이고 $200a-4aV_1=4aV_2-200a$에서 $V_1+V_2=100$이다. (다)는 $V_3=200-V_2>100$이고 $V_3<150$에서 차는 $\mathrm{Na^+}-\mathrm{OH^-}=200a$이다. $\dfrac32x=\dfrac32(4aV_2-200a)=200a$에서 $V_2=\dfrac{250}3$이다. $V_1=\dfrac{50}3$, $V_3=\dfrac{350}3$이다.
+    why: |
+      $V_2=250/3$, $V_1=50/3$, $V_3=350/3$
+  - title: "$V_4$와 $b$를 구한다"
+    body: |
+      (나)에서 $y=2aV_2-100a$이고 (라)에서 $2aV_4-100a=\dfrac52y$이므로 $V_4=2.5V_2-75=\dfrac{400}3$이다. (가)+(다): $\mathrm{H^+}$은 $400a-2a(V_1+V_3)=400a-\dfrac{800}3a=\dfrac{400}3a$, 부피는 $200+\dfrac{400}3=\dfrac{1000}3$ mL이므로 $b=\dfrac{400/3}{1000/3}a=\dfrac25a$이다. $b\times\dfrac{V_2}{V_4}=\dfrac25a\times\dfrac{250}{400}=\dfrac14a$이다. 정답은 ②.
+    why: |
+      $b=\dfrac25a$, $V_2/V_4=\dfrac58$
+pitfalls:
+  - |
+    ‘이온 수가 가장 큰 이온과 가장 작은 이온’은 $V$에 따라 어느 이온인지 바뀐다. 구간을 나누어 확인한다.
+  - |
+    혼합 용액의 몰 수는 mL·M 단위로 계산하면 부피 단위 변환을 줄일 수 있다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다. 구간별 이온 수 분석과 정답표 ②와의 일치를 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

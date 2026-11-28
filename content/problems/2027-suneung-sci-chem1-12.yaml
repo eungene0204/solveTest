@@ -1,0 +1,69 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.105, 0.195, 0.49, 0.485]
+problem:
+  body: |
+    X~Z에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X~Z는 임의의 원소 기호이다.) [3점]
+  conditions:
+    - |
+      표는 18족을 제외한 2, 3주기 바닥상태 원자 X~Z에 대한 자료이다. $l$은 방위(부) 양자수이고, ㉠과 ㉡은 $l=0$인 오비탈과 $l=1$인 오비탈을 순서 없이 나타낸 것이다.
+
+      원자 / X / Y / Z
+
+      전자가 들어 있는 오비탈 수와 홀전자 수의 차 / $x$ / $3x$ / $3x$
+
+      $\dfrac{㉠\text{에 들어 있는 전자 수}}{㉡\text{에 들어 있는 전자 수}}$ / $y$ / $2y$ / $3y$
+    - |
+      ㄱ. 2주기 원소는 1가지이다.
+
+      ㄴ. 홀전자 수는 Z > X이다.
+
+      ㄷ. $l=1$인 오비탈에 들어 있는 전자 수는 Y가 X의 3배이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "바닥상태 전자 배치", course2015: "화학Ⅰ" }
+hint: |
+  2, 3주기 원소의 ‘전자가 들어 있는 오비탈 수와 홀전자 수의 차’를 모두 구해 $x$, $3x$의 조건을 만족하는 원소를 찾자.
+firstIdea: |
+  원소별로 오비탈 수와 홀전자 수의 차를 표로 만들고, $l=0$, $l=1$ 전자수의 비로 X~Z를 정한다.
+steps:
+  - title: "원소를 정한다"
+    body: |
+      오비탈 수와 홀전자 수의 차는 Be·B·C·N이 2, O가 3, F가 4, Na가 5, Mg·Al·Si·P가 6이다. $x$, $3x$, $3x$를 만족하려면 $x=2$로 X는 2주기(Be~N), Y, Z는 Mg, Al, Si, P 중 하나이다. $l=1$ 전자수 / $l=0$ 전자수 비는 B $\dfrac14$, C $\dfrac12$, N $\dfrac34$, Mg 1, Al $\dfrac76$, Si $\dfrac43$, P $\dfrac32$이다. $y$, $2y$, $3y$가 되는 조합은 $\dfrac12$, 1, $\dfrac32$로 X = C, Y = Mg, Z = P이다(㉠ = $l=1$).
+    why: |
+      X C, Y Mg, Z P
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 2주기 원소는 C 하나이다. ㄴ 홀전자 수는 P가 3, C가 2로 Z > X이다. ㄷ $l=1$인 오비탈의 전자 수는 Mg이 6, C가 2로 Y가 X의 3배이다. 모두 옳다. 정답은 ⑤.
+    why: |
+      ㄱ, ㄴ, ㄷ
+pitfalls:
+  - |
+    오비탈 수는 전자가 들어 있는 모든 오비탈의 수다. 3주기 원소는 1s, 2s, 2p(3개)를 포함해 6개 이상이다.
+  - |
+    ㉠, ㉡의 대응(어느 쪽이 $l=1$인지)을 바꾸어도 해가 하나인지 확인한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

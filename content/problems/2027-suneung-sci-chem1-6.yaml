@@ -1,0 +1,65 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.105, 0.19, 0.49, 0.485]
+problem:
+  body: |
+    그림은 수소(H)와 원소 X~Z로 구성된 분자 (가)~(다)에서 구성 원소의 전기 음성도 차를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+    - |
+      그림은 수소(H)와 원소 X~Z로 구성된 분자 (가)~(다)에서 구성 원소의 전기 음성도 차를 나타낸 것이다. X~Z는 C, N, O를 순서 없이 나타낸 것이고, (가)~(다)는 $\mathrm{XH}_a$, $\mathrm{YH}_{2a}$, $\mathrm{ZH}_b$를 순서 없이 나타낸 것이다. 분자에서 X~Z는 옥텟 규칙을 만족한다. 전기 음성도는 C > H이다.
+
+      (그림: 전기 음성도 차의 크기는 (가) < (나) < (다) 순서이다.)
+    - |
+      ㄱ. (다)에는 극성 공유 결합이 있다.
+
+      ㄴ. 결합각은 (나) > (가)이다.
+
+      ㄷ. $\mathrm{Y_2H_2}$에는 3중 결합이 있다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "분자의 구조와 극성", course2015: "화학Ⅰ" }
+hint: |
+  옥텟 규칙에서 C는 H 4개, N은 3개, O는 2개와 결합한다. $\mathrm{YH}_{2a}$와 $\mathrm{XH}_a$의 H 수 관계로 X~Z를 정하자.
+firstIdea: |
+  H 수 조건으로 X, Y, Z를 정하고 전기 음성도 차로 (가)~(다)를 대응시킨다.
+steps:
+  - title: "원소와 분자를 정한다"
+    body: |
+      $\mathrm{XH}_a$와 $\mathrm{YH}_{2a}$에서 H 수가 2배 관계인 조합은 X = O($\mathrm{H_2O}$, $a=2$), Y = C($\mathrm{CH_4}$)이고 Z = N($\mathrm{NH_3}$, $b=3$)이다. 전기 음성도 차는 O−H > N−H > C−H이므로 (가) $\mathrm{CH_4}$, (나) $\mathrm{NH_3}$, (다) $\mathrm{H_2O}$이다.
+    why: |
+      (가) $\mathrm{CH_4}$, (나) $\mathrm{NH_3}$, (다) $\mathrm{H_2O}$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ (다) $\mathrm{H_2O}$에는 O−H 극성 공유 결합이 있다. ㄴ 결합각은 (가) $\mathrm{CH_4}$($109.5^\circ$)가 (나) $\mathrm{NH_3}$($107^\circ$)보다 크다. ㄷ Y = C이므로 $\mathrm{C_2H_2}$에는 3중 결합이 있다. ㄱ, ㄷ이 옳다. 정답은 ③.
+    why: |
+      ㄱ, ㄷ
+pitfalls:
+  - |
+    ㄴ 결합각은 $\mathrm{CH_4}$ > $\mathrm{NH_3}$ > $\mathrm{H_2O}$ 순이다.
+  - |
+    H 수의 2배 관계로 X와 Y를 정해야 한다. 다른 조합은 옥텟 규칙을 만족하지 못한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (전기 음성도 차 그래프는 (가)<(나)<(다)로 읽었다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

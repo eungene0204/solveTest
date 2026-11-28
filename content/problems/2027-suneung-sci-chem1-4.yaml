@@ -1,0 +1,75 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 4
+paperType: odd
+paperPage: 1
+paperCrop: [0.52, 0.34, 0.9, 0.5]
+problem:
+  body: |
+    다음은 학생 A가 수행한 탐구 활동이다. 학생 A의 탐구 과정 및 결과와 결론이 타당할 때, 다음 중 ㉠과 ㉡으로 가장 적절한 것은? [3점]
+  conditions:
+    - |
+      [가설] ○ 중심 원자가 1개인 분자에서 중심 원자의 원자가 전자 수는 공유 전자쌍 수와 같다.
+
+      [탐구 과정 및 결과]
+
+      (가) 중심 원자가 1개인 분자를 찾고, 각 분자에서 중심 원자의 원자가 전자 수와 공유 전자쌍 수를 조사하였다.
+
+      (나) (가)에서 조사한 내용과 가설 일치 여부를 표로 정리하였다.
+
+      분자 / 중심 원자의 원자가 전자 수 / 공유 전자쌍 수 / 가설 일치 여부
+
+      $\mathrm{BeF_2}$ / 2 / 2 / 일치함
+
+      $\mathrm{H_2O}$ / 6 / 2 / 어긋남
+
+      $\mathrm{CH_2O}$ / (공란) / (공란) / ㉠
+
+      ㉡ / (공란) / (공란) / 어긋남
+
+      [결론] ○ 가설에 어긋나는 분자가 있으므로 가설은 옳지 않다.
+  boxTitle: "탐구 활동"
+  choices: ["일치함, $\\mathrm{CCl_4}$", "일치함, $\\mathrm{NH_3}$", "일치함, $\\mathrm{HCN}$", "어긋남, $\\mathrm{CCl_4}$", "어긋남, $\\mathrm{NH_3}$"]
+format: choice
+answer:
+  value: "일치함, $\\mathrm{NH_3}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "루이스 구조와 공유 전자쌍", course2015: "화학Ⅰ" }
+hint: |
+  중심 원자의 원자가 전자 수와 공유 전자쌍 수를 비교해 일치 여부를 판정한다. 공유 전자쌍은 2중·3중 결합도 결합 수만큼 센다.
+firstIdea: |
+  $\mathrm{CH_2O}$와 선지 분자의 중심 원자의 원자가 전자 수와 공유 전자쌍 수를 구해 일치 여부를 판정한다.
+steps:
+  - title: "㉠을 구한다"
+    body: |
+      $\mathrm{CH_2O}$의 중심 원자 C는 원자가 전자가 4개이고 공유 전자쌍은 C=O 2개와 C−H 2개로 4개다. 일치함이다.
+    why: |
+      ㉠ = 일치함
+  - title: "㉡을 구한다"
+    body: |
+      ㉡은 어긋나는 분자여야 한다. $\mathrm{CCl_4}$는 C 4, 공유 전자쌍 4로 일치, $\mathrm{HCN}$은 C 4, 공유 전자쌍 4로 일치, $\mathrm{NH_3}$는 N 5, 공유 전자쌍 3으로 어긋남이다. ㉡ = $\mathrm{NH_3}$. 정답은 ②.
+    why: |
+      ㉡ = $\mathrm{NH_3}$
+pitfalls:
+  - |
+    공유 전자쌍은 다중 결합에서 결합 수를 세어야 한다. C=O는 공유 전자쌍 2개다.
+  - |
+    $\mathrm{HCN}$의 중심 원자는 C이고 H−C와 C≡N의 공유 전자쌍은 4개다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 공란은 본문에서 ‘(공란)’으로 표시했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

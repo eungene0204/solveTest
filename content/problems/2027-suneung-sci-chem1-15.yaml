@@ -1,0 +1,85 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem1, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.52, 0.215, 0.9, 0.775]
+problem:
+  body: |
+    $x+y$는? (단, 온도는 25℃로 일정하고, 중화 적정 과정에서 식초 A에 포함된 물질 중 $\mathrm{CH_3COOH}$만 NaOH과 반응한다.) [3점]
+  conditions:
+    - |
+      다음은 중화 적정 실험이다.
+
+      [자료]
+
+      ○ $\mathrm{CH_3COOH}$의 분자량: 60
+
+      ○ 25℃에서 식초 A의 밀도: $d$ g/mL
+
+      [실험 과정]
+
+      (가) 식초 A, $x$ M $\mathrm{NaOH}(aq)$, $y$ M $\mathrm{NaOH}(aq)$을 준비한다.
+
+      (나) 삼각 플라스크 Ⅰ에 식초 A 5 mL를, 삼각 플라스크 Ⅱ에 식초 A 10 mL를 넣고, Ⅰ과 Ⅱ에 각각 물을 넣어 20 mL와 25 mL 수용액을 만든다.
+
+      (다) Ⅰ에 페놀프탈레인 용액을 2~3방울 넣고 $x$ M $\mathrm{NaOH}(aq)$ 10 mL를 넣어 수용액의 색 변화를 관찰한다.
+
+      (라) 수용액 전체가 붉게 변하지 않을 경우, Ⅰ에 들어 있는 수용액을 $y$ M $\mathrm{NaOH}(aq)$으로 적정하여 수용액 전체가 붉게 변하는 순간까지 넣어 준 $y$ M $\mathrm{NaOH}(aq)$의 부피($V$)를 측정한다.
+
+      (마) Ⅰ 대신 Ⅱ를 이용하여 (다)와 (라)를 반복한다.
+
+      [실험 결과]
+
+      ○ Ⅰ과 Ⅱ에 $x$ M $\mathrm{NaOH}(aq)$ 10 mL를 넣었을 때, Ⅰ과 Ⅱ 모두 수용액 전체가 붉게 변하지 않았다.
+
+      ○ (라)에서 $V$: 5 mL
+
+      ○ (마)에서 $V$: 25 mL
+
+      ○ 식초 A 100 g에 들어 있는 $\mathrm{CH_3COOH}$의 질량: 4 g
+  boxTitle: "실험"
+  choices: ["$\\dfrac{5d}{12}$", "$\\dfrac5{12d}$", "$\\dfrac{5d}8$", "$\\dfrac5{8d}$", "$\\dfrac{14d}{15}$"]
+format: choice
+answer:
+  value: "$\\dfrac{5d}{12}$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "중화 적정", course2015: "화학Ⅰ" }
+hint: |
+  중화점에서 산이 내놓는 $\mathrm{H^+}$의 몰수 = 넣어 준 염기의 $\mathrm{OH^-}$ 몰수이다. 식초의 아세트산 양을 먼저 구하자.
+firstIdea: |
+  식초 5 mL, 10 mL의 아세트산 몰수를 구하고 (다), (라)에서 넣어 준 NaOH의 몰수를 합해 중화점 식을 세운다.
+steps:
+  - title: "아세트산의 양을 구한다"
+    body: |
+      식초 5 mL의 질량은 $5d$ g이고 아세트산은 4%이므로 $0.2d$ g, 즉 $\dfrac{0.2d}{60}=\dfrac d{300}$ mol이다. 식초 10 mL에는 $\dfrac d{150}$ mol이 들어 있다.
+    why: |
+      5 mL: $d/300$ mol, 10 mL: $d/150$ mol
+  - title: "$x$, $y$를 구한다"
+    body: |
+      Ⅰ: $x\times10+y\times5=\dfrac{10d}3$ (mL·M = mmol), Ⅱ: $x\times10+y\times25=\dfrac{20d}3$. 두 식을 빼면 $20y=\dfrac{10d}3$이므로 $y=\dfrac d6$이다. 첫 식에서 $10x=\dfrac{10d}3-\dfrac{5d}6=\dfrac{5d}2$이므로 $x=\dfrac d4$이다. $x+y=\dfrac d4+\dfrac d6=\dfrac{5d}{12}$이다. 정답은 ①.
+    why: |
+      $x=d/4$, $y=d/6$
+pitfalls:
+  - |
+    식초의 질량은 부피에 밀도를 곱해 구하고, 4%는 질량 퍼센트이다.
+  - |
+    (다)에서 넣은 $x$ M NaOH 10 mL도 중화에 쓰였다. 적정에 쓴 $y$ M NaOH만 세면 안 된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
