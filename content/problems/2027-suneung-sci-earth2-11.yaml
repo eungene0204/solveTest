@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-earth2, part: elective }
+number: 11
+paperType: odd
+paperPage: 2
+paperCrop: [0.545, 0.695, 0.89, 0.785]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그래프는 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)는 서로 다른 B에 대해 A에 따른 해파의 속력을, (나)는 서로 다른 A에 대해 B에 따른 해파의 속력을 나타낸 것이다. A와 B는 각각 수심과 파장 중 하나이고, X와 Y는 서로 다른 해파이다. (그림: (가)는 B = 2 m인 곡선 위의 점 X가 A = 약 20 m 부근에서 속력 약 4 m/s이고 B = ㉠ m인 곡선은 더 낮은 값(약 3 m/s 이하)에서 포화한다. (나)는 A = 10 m인 곡선 위의 점 Y가 B = 20 m에서 속력 약 4 m/s이고 A = ㉡ m인 곡선은 더 높은 값(약 9 m/s)에서 포화한다.)
+    - |
+      ㄱ. X의 주기는 2초보다 길다.
+
+      ㄴ. Y의 물 입자 운동은 해저면의 마찰의 영향을 받는다.
+
+      ㄷ. (㉡ − ㉠)은 8보다 크다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-earth2-11
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "해파의 속력", course2015: "지구과학Ⅱ" }
+hint: |
+  심해파의 속력은 파장에 비례하는 제곱근 $v\approx\sqrt{\dfrac{g\lambda}{2\pi}}$로 수심과 무관하고, 천해파의 속력은 $v=\sqrt{gh}$로 파장과 무관하다.
+firstIdea: |
+  속력이 한 변수에 대해 포화하는 곡선의 의미(파장 또는 수심에 무관)로 A와 B를 정한다.
+steps:
+  - title: "A와 B를 정한다"
+    body: |
+      (가)에서 속력이 A가 커져도 일정해지고 B가 클수록 속력이 크다. $B=2$ m에서 $\sqrt{gh}=\sqrt{9.8\times2}\approx4.4$ m/s이므로 B는 수심이고 A는 파장이다(천해파는 파장과 무관). (나)에서 $A=10$ m일 때 심해파 $v=\sqrt{\dfrac{9.8\times10}{2\pi}}\approx3.9$ m/s로 Y의 속력과 같으므로 A는 파장이다.
+    why: |
+      A 파장, B 수심
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ X는 파장 약 20 m, 속력 4 m/s이므로 주기는 $\dfrac{20}4=5$초로 2초보다 길다. ㄴ Y는 파장 10 m이고 수심 20 m로 수심이 파장의 $\dfrac12$보다 커 심해파이므로 해저면의 마찰의 영향을 받지 않는다. ㄷ (가)에서 $B=㉠$ m인 곡선의 포화 속력이 약 3 m/s이므로 천해파 식에서 ㉠은 1 m 정도이고, (나)에서 $A=㉡$ m인 곡선의 포화 속력이 약 9 m/s이므로 심해파 식에서 ㉡은 50 m 이상이다. ㉡ − ㉠은 8보다 크다. ㄱ, ㄷ이 옳다. 정답은 ③.
+    why: |
+      ㉠ ≈ 1 m, ㉡ ≈ 50 m
+pitfalls:
+  - |
+    수심이 파장의 $\dfrac12$보다 크면 심해파, $\dfrac1{20}$보다 작으면 천해파이다. 심해파는 해저면의 영향을 받지 않는다.
+  - |
+    주기는 파장 ÷ 속력으로 구한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그래프의 수치는 그림 판독 값이며 근삿값이다. 정답표 ③과 정합한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
