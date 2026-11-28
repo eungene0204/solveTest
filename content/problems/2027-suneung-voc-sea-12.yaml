@@ -1,0 +1,60 @@
+exam: { year: 2027, kind: suneung, subject: voc-sea, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.12, 0.47, 0.48, 0.605]
+problem:
+  body: |
+    다음 설문지의 응답 결과에 따라 A 학생에게 추천할 수 있는 해양 레저 활동으로 가장 적절한 것은? [3점]
+  conditions:
+    - |
+      해양 레저 활동 사전 설문지 (응답자: A 학생)
+
+      1) 레저 활동을 하는 데에 건강 상태는 이상 없습니까? 예
+
+      2) 무동력 수상 레저 활동을 원합니까? 아니요
+
+      3) 빠른 속도를 즐길 수 있는 레저 활동을 좋아합니까? 예
+
+      4) 동력 수상 레저 기구 일반 조종 면허를 가지고 있습니까? 예
+
+      5) 주로 수중에서 이루어지는 레저 활동을 희망합니까? 아니요
+  boxTitle: "자료"
+  choices: ["노보트", "윈드 서핑", "수중 스쿠터", "웨이크 보드", "수상 오토바이"]
+format: choice
+answer:
+  value: "수상 오토바이"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "해양 레저 활동", course2015: "수산·해운 산업 기초" }
+hint: |
+  A 학생은 동력 수상 레저를 원하고, 빠른 속도를 좋아하며, 동력 수상 레저 기구 조종 면허가 있고, 수중이 아닌 수면 활동을 원한다.
+firstIdea: |
+  응답의 ‘예’, ‘아니요’를 조건으로 바꾸어 모두 만족하는 활동을 찾는다.
+steps:
+  - title: "활동을 정한다"
+    body: |
+      무동력(노보트, 윈드 서핑)은 제외하고, 수중 활동(수중 스쿠터)도 제외한다. 직접 조종 면허를 활용해 빠른 속도로 수면을 달리는 활동은 수상 오토바이이다. 정답은 ⑤. 웨이크 보드는 보트에 끌려가는 활동으로 A 학생이 기구를 조종하지 않는다.
+    why: |
+      ⑤
+pitfalls:
+  - |
+    윈드 서핑과 노보트는 바람·사람 힘을 쓰는 무동력 레저이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
