@@ -1,0 +1,54 @@
+exam: { year: 2027, kind: suneung, subject: l2-zh, part: elective }
+number: 16
+paperType: odd
+paperPage: 2
+paperCrop: [0.53, 0.72, 0.9, 0.9]
+problem:
+  body: |
+    대화에서 대답을 찾을 수 없는 질문은? [1점] (메신저 화면은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      (친구) 星期六我们去这家餐厅吃烤鸭吧。
+    - |
+      (친구) [△△烤鸭店 지도]
+    - |
+      (나) 好，下午五点在餐厅见！
+  passage: 2027-suneung-l2-zh-16
+  choices: ["吃什么？", "几点见？", "星期几见？", "在哪儿见？", "坐什么去？"]
+format: choice
+answer:
+  value: "坐什么去？"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "대화 이해", course2015: "중국어Ⅰ" }
+hint: |
+  토요일, 오리구이, 식당 위치(지도), 오후 5시가 나온다.
+firstIdea: |
+  대화에 나온 정보(무엇, 언제, 어디)를 정리한다.
+steps:
+  - title: "풀이"
+    body: |
+      星期六(무슨 요일), 吃烤鸭(무엇을 먹나), 지도와 在餐厅(어디서), 下午五点(몇 시)은 나온다. 교통수단은 나오지 않으므로 ⑤가 답이다.
+    why: |
+      坐什么去？
+pitfalls:
+  - |
+    지도 사진도 ‘어디서’에 대한 답이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

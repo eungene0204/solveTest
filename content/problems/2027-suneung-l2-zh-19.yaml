@@ -1,0 +1,57 @@
+exam: { year: 2027, kind: suneung, subject: l2-zh, part: elective }
+number: 19
+paperType: odd
+paperPage: 3
+paperCrop: [0.105, 0.62, 0.49, 0.9]
+problem:
+  body: |
+    고등학생 대상의 운동에 관한 설문 조사이다. 학생 A의 설문 응답을 이해한 내용으로 알맞은 것은?
+  conditions:
+    - |
+      ○ 你喜欢做什么运动？ □踢球 ☑游泳 □跑步 □其他
+    - |
+      ○ 你一般什么时候去运动？ ☑早上 □上午 □下午 □晚上
+    - |
+      ○ 你每星期运动几次？ □1-2次 ☑3-4次 □5-6次 □每天
+    - |
+      ○ 你每次运动多长时间？ □半小时 ☑1小时 □2小时 □3小时
+    - |
+      ○ 你一般在什么地方运动？ □操场 □公园 □家里 ☑其他
+  choices: ["A喜欢做的运动是踢球。", "A一般早上去运动。", "A每星期运动一两次。", "A每次运动两个小时。", "A一般在操场运动。"]
+format: choice
+answer:
+  value: "A一般早上去运动。"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "설문 이해", course2015: "중국어Ⅰ" }
+hint: |
+  체크한 항목: 游泳, 早上, 3-4次, 1小时, 其他.
+firstIdea: |
+  질문마다 체크된 칸을 선택지와 대조한다.
+steps:
+  - title: "풀이"
+    body: |
+      A는 보통 아침(早上)에 운동하므로 ②가 알맞다. 좋아하는 운동은 수영, 주 3~4회, 1회 1시간, 장소는 기타이다.
+    why: |
+      A一般早上去运动。
+pitfalls:
+  - |
+    踢球는 축구, 游泳은 수영이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

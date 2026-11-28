@@ -1,0 +1,55 @@
+exam: { year: 2027, kind: suneung, subject: l2-zh, part: elective }
+number: 12
+paperType: odd
+paperPage: 2
+paperCrop: [0.105, 0.73, 0.49, 0.9]
+problem:
+  body: |
+    대화를 이해한 내용으로 알맞은 것은?
+  conditions:
+    - |
+      A: 喂！张明，你明天坐的飞机几点到？
+    - |
+      B: 下午两点到。
+    - |
+      A: 那明天我去机场接你吧。
+    - |
+      B: 谢谢你，明天见！
+  choices: ["B는 한 달 만에 귀국한다.", "A와 B는 고등학교 동창이다.", "B는 해외 출장을 자주 다닌다.", "A는 일이 있어 공항에 마중 나가지 못한다.", "B가 타는 비행기는 내일 오후 2시에 도착한다."]
+format: choice
+answer:
+  value: "B가 타는 비행기는 내일 오후 2시에 도착한다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "대화 이해", course2015: "중국어Ⅰ" }
+hint: |
+  明天坐的飞机几点到?에 下午两点到라고 답했다.
+firstIdea: |
+  시간 정보와 A의 제안(去机场接你)을 확인한다.
+steps:
+  - title: "풀이"
+    body: |
+      B가 내일 타는 비행기는 오후 2시에 도착하므로 ⑤가 알맞다. A는 공항에 마중 나가겠다고 했고(④), 나머지는 대화에 나오지 않는다.
+    why: |
+      B가 타는 비행기는 내일 오후 2시에 도착한다.
+pitfalls:
+  - |
+    接는 ‘마중하다’이다. 送(배웅하다)과 구별한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
