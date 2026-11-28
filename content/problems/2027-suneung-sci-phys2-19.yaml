@@ -1,0 +1,58 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.585, 0.25, 0.845, 0.35]
+problem:
+  body: |
+    $\dfrac{T_\mathrm q}{T_\mathrm p}$는? (단, 막대의 밀도는 각각 균일하고, 막대의 두께와 폭, 물체의 크기, 실의 질량은 무시한다.) (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림과 같이 길이가 각각 $6L$, $10L$이고 질량이 $m$으로 같은 두 막대 A, B가 실에 연결되어 수평을 이루며 정지해 있다. B의 오른쪽 끝으로부터 $x$만큼 떨어진 위치에 질량이 $M$인 물체가 놓여 있고, B에 연결된 실에 질량이 $m$인 추가 매달려 정지해 있다. A, B가 수평을 유지하기 위한 $x$의 최댓값과 최솟값은 각각 $x_{\text{최대}}$, $x_{\text{최소}}$이고, $\dfrac{x_{\text{최대}}}{x_{\text{최소}}}=\dfrac{11}3$이다. $x=x_{\text{최소}}$일 때, 실 p, q가 A를 당기는 힘의 크기는 각각 $T_\mathrm p$, $T_\mathrm q$이다.
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys2-19
+  choices: ["$\\dfrac{37}{25}$", "$\\dfrac{39}{25}$", "$\\dfrac{41}{25}$", "$\\dfrac{43}{25}$", "$\\dfrac95$"]
+format: choice
+answer:
+  value: "$\\dfrac{41}{25}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "강체의 평형", course2015: "물리학Ⅱ" }
+hint: |
+  정지한 강체는 힘의 합이 0이고 임의의 점에 대한 돌림힘의 합이 0이다. 막대가 수평을 유지하려면 실의 장력이 0 이상이어야 한다.
+firstIdea: |
+  B에서 두 실의 장력을 $x$에 대한 식으로 쓰고, 장력이 0 이상이어야 한다는 조건에서 $x$의 범위를 구해 $M$과 $m$의 관계를 정한다.
+steps:
+  - title: "$M$과 $m$의 관계를 구한다"
+    body: |
+      $L$을 길이 단위, 왼쪽 끝을 기준으로 하자. A와 B를 잇는 두 실은 막대의 왼쪽 끝에서 $3L$, $4L$ 위치에 연결되어 있고 장력을 각각 $T_1$, $T_2$라 하자. B에서 힘의 합 $T_1+T_2=2m+M$, 돌림힘 $3T_1+4T_2=5m+M(10-x)$이므로 $T_2=-m+M(7-x)$, $T_1=3m+M(x-6)$이다. $T_2\ge0$에서 $x\le7-\dfrac mM$, $T_1\ge0$에서 $x\ge6-\dfrac{3m}M$이다. $\dfrac{7-r}{6-3r}=\dfrac{11}3$ ($r=\dfrac mM$)에서 $r=\dfrac32$, 즉 $M=\dfrac23m$이다.
+    why: |
+      $M=\dfrac23m$, $x_{\text{최소}}=1.5L$
+  - title: "$T_\\mathrm q/T_\\mathrm p$를 구한다"
+    body: |
+      $x=x_{\text{최소}}$에서는 $T_1=0$이고 $T_2=-m+\dfrac23m\times5.5=\dfrac83m$이다. A에서 힘의 합 $T_\mathrm p+T_\mathrm q=m+T_2=\dfrac{11}3m$이고 왼쪽 끝 기준 돌림힘 $6T_\mathrm q=3m+4T_2=\dfrac{41}3m$이므로 $T_\mathrm q=\dfrac{41}{18}m$, $T_\mathrm p=\dfrac{25}{18}m$이다. $\dfrac{T_\mathrm q}{T_\mathrm p}=\dfrac{41}{25}$이다. 정답은 ③.
+    why: |
+      $T_\mathrm q/T_\mathrm p=41/25$
+pitfalls:
+  - |
+    ‘수평을 유지하는 $x$의 최댓값·최솟값’은 어느 실의 장력이 0이 되는 순간이다. 장력이 음수가 되면 실이 막대를 밀 수 없어 수평이 깨진다.
+  - |
+    막대의 무게는 중점에 작용한다. A의 무게는 $3L$, B의 무게는 $5L$ 위치에 둔다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (두 실의 연결 위치 $3L$, $4L$는 그림 판독이다. $x$ 범위의 비가 문제의 조건 $\dfrac{11}3$과 일치하고 정답표 ③과 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

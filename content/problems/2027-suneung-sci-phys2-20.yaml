@@ -1,0 +1,63 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.6, 0.605, 0.85, 0.7]
+problem:
+  body: |
+    O와 p 사이의 거리는? (단, 물체의 크기는 무시한다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림과 같이 $xy$평면에서 물체 A, B가 각각 $x$축상의 점 p와 원점 O에서 $x$축과 $45^\circ$의 각을 이루며 각각 속력 $\dfrac54v$, $v$로 발사되었다. A는 $y$축상의 $y=\dfrac98L$인 점 q를 $+x$방향으로 지나 점 r를 통과하고, B는 r를 $+x$방향으로 지나 $x$축상의 $x=L$인 점 s에 도달한다. A는 영역 Ⅰ, Ⅱ에서 각각 서로 다른 가속도로 등가속도 운동을 하고, A, B는 Ⅱ에서 같은 가속도로 운동을 한다. Ⅱ에서 가속도의 $x$성분은 $+a$이고 $y$성분은 $-9a$이다. (영역 Ⅰ은 $x<0$, 영역 Ⅱ는 $x>0$이다.)
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys2-20
+  choices: ["$\\dfrac32L$", "$\\dfrac{25}{16}L$", "$\\dfrac{13}8L$", "$\\dfrac{27}{16}L$", "$\\dfrac74L$"]
+format: choice
+answer:
+  value: "$\\dfrac32L$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "등가속도 운동", course2015: "물리학Ⅱ" }
+hint: |
+  각 영역에서 가속도가 일정하므로 $x$, $y$ 성분을 따로 등가속도 운동으로 계산한다. $+x$방향으로 지난다는 것은 그 순간 $v_y=0$이라는 뜻이다.
+firstIdea: |
+  B의 운동으로 영역 Ⅱ의 $v^2$과 $a$의 관계를 구하고, A가 q에서 r까지 가는 운동으로 q에서의 속력을 구한 뒤 영역 Ⅰ에서의 운동으로 OP를 구한다.
+steps:
+  - title: "B의 운동에서 $v$와 $a$의 관계를 구한다"
+    body: |
+      $w=\dfrac v{\sqrt2}$라 하자. B는 O에서 $(w,w)$로 출발해 r에서 $v_y=0$이므로 $t=\dfrac w{9a}$이고 $x_r=wt+\dfrac12at^2=\dfrac{19w^2}{162a}$, $y_r=wt-\dfrac92at^2=\dfrac{w^2}{18a}$이다. r에서 s까지는 $v_x=\dfrac{10w}9$로 같은 시간 $\dfrac w{9a}$ 동안 $y_r$만큼 내려가며 $x$ 방향으로 $\dfrac{21w^2}{162a}$ 이동한다. $L=x_r+\dfrac{21w^2}{162a}=\dfrac{20w^2}{81a}$이므로 $w^2=\dfrac{81aL}{20}$이다.
+    why: |
+      $w^2=\dfrac{81}{20}aL$, $y_r=\dfrac9{40}L$, $x_r=\dfrac{19}{40}L$
+  - title: "A의 q에서의 속력을 구한다"
+    body: |
+      A는 q에서 $v_y=0$, $v_x=u$로 영역 Ⅱ에서 r까지 $y$ 방향으로 $\dfrac98L-\dfrac9{40}L=\dfrac9{10}L$ 내려간다. $\dfrac9{10}L=\dfrac92at'^2$에서 $t'^2=\dfrac L{5a}$이다. $x_r=ut'+\dfrac12at'^2$에서 $\dfrac{19}{40}L=ut'+\dfrac L{10}$이므로 $ut'=\dfrac38L$이고 $u^2=\dfrac{9L^2}{64t'^2}=\dfrac{45}{64}aL$이다.
+    why: |
+      $u^2=\dfrac{45}{64}aL$
+  - title: "OP를 구한다"
+    body: |
+      영역 Ⅰ에서 A는 p에서 $\left(\dfrac54w,\dfrac54w\right)$로 출발해 q에서 $v_y=0$이다. $y$ 방향은 $v_y=0$까지 가속도가 일정하므로 $\dfrac98L=\dfrac12\cdot\dfrac54w\cdot t$에서 $t=\dfrac{9L}{5w}$이다. $x$ 방향 평균 속도는 $\dfrac{\frac54w+u}2$이므로 $\overline{\mathrm{OP}}=\dfrac{\frac54w+u}2\,t$이다. $s_0=\sqrt{aL}$로 두면 $w=\dfrac9{2\sqrt5}s_0$, $u=\dfrac{3\sqrt5}8s_0$, $\dfrac54w=\dfrac{9\sqrt5}8s_0$이고 $t=\dfrac{2L}{\sqrt5s_0}$이므로 $\overline{\mathrm{OP}}=\dfrac12\cdot\dfrac{3\sqrt5}2s_0\cdot\dfrac{2L}{\sqrt5s_0}=\dfrac32L$이다. 정답은 ①.
+    why: |
+      $\overline{\mathrm{OP}}=\dfrac32L$
+pitfalls:
+  - |
+    ‘$+x$방향으로 지난다’는 그 순간 $v_y=0$이라는 뜻이다. 이 조건이 식을 닫는다.
+  - |
+    영역 Ⅰ과 Ⅱ에서 A의 가속도가 다르다. 경계(q)의 속도를 이어서 영역별로 따로 계산한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림의 영역 구분과 점의 위치는 그림 판독이다. 계산으로 정답표 ①과 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

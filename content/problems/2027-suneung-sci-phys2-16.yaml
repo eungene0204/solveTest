@@ -1,0 +1,58 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.565, 0.73, 0.865, 0.835]
+problem:
+  body: |
+    $\dfrac{E_2}{E_1}$는? [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)와 같이 $xy$평면에서 점전하 A, B, C가 각각 $(-d,0)$, $(d,-d)$, $(d,d)$에 고정되어 있을 때, $(-d,-d)$인 점에서 전기장의 크기는 $E_1$이고 방향은 $y$축과 $45^\circ$의 각을 이룬다. 그림 (나)와 같이 (가)에서 C를 $(0,d)$로 옮겨 고정하였을 때, $(d,0)$인 점에서 전기장의 크기는 $E_2$이고 방향은 $+x$방향이다.
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys2-16
+  choices: ["$\\dfrac{13\\sqrt2}{16}$", "$\\dfrac{15\\sqrt2}{16}$", "$\\dfrac{17\\sqrt2}{16}$", "$\\dfrac{19\\sqrt2}{16}$", "$\\dfrac{21\\sqrt2}{16}$"]
+format: choice
+answer:
+  value: "$\\dfrac{17\\sqrt2}{16}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "전기장의 중첩", course2015: "물리학Ⅱ" }
+hint: |
+  점전하에 의한 전기장의 크기는 $\dfrac{kq}{r^2}$이고 방향은 전하에서 관측점을 향하거나(양전하) 그 반대(음전하)이다. 여러 전하의 전기장은 벡터로 합한다.
+firstIdea: |
+  $k=d=1$로 두고 방향 조건에서 세 전하량 사이의 관계를 구한 뒤 두 점의 전기장을 계산한다.
+steps:
+  - title: "전하량의 관계를 구한다"
+    body: |
+      $(-d,-d)$에서 전기장이 $y$축과 $45^\circ$이므로 $x$, $y$ 성분의 크기가 같다. A는 $(0,-1)q_A$, B는 $(-\tfrac14,0)q_B$, C는 $\dfrac{q_C}{8\sqrt2}(-1,-1)$이므로 $\dfrac{q_B}4=q_A$이다. $(d,0)$에서 전기장이 $+x$방향이므로 $y$성분이 0이다. B는 $(0,1)q_B$, C는 $\dfrac{q_C}{2\sqrt2}(1,-1)$이므로 $q_B=\dfrac{q_C}{2\sqrt2}$이다. $q_A=1$이라 하면 $q_B=4$, $q_C=8\sqrt2$이다.
+    why: |
+      $q_A:q_B:q_C=1:4:8\sqrt2$
+  - title: "전기장의 크기를 구한다"
+    body: |
+      $(-d,-d)$에서 $x$성분은 $-\dfrac{q_B}4-\dfrac{q_C}{8\sqrt2}=-2$, $y$성분은 $-q_A-\dfrac{q_C}{8\sqrt2}=-2$이므로 $E_1=2\sqrt2$이다. $(d,0)$에서 $x$성분은 $\dfrac{q_A}4+\dfrac{q_C}{2\sqrt2}=\dfrac14+4=\dfrac{17}4$이므로 $E_2=\dfrac{17}4$이다. $\dfrac{E_2}{E_1}=\dfrac{17}{8\sqrt2}=\dfrac{17\sqrt2}{16}$이다. 정답은 ③.
+    why: |
+      $E_1=2\sqrt2$, $E_2=\dfrac{17}4$
+pitfalls:
+  - |
+    전기장은 벡터다. 크기만 더하지 말고 $x$, $y$ 성분을 따로 합한다.
+  - |
+    $45^\circ$ 조건은 두 성분의 크기가 같다는 뜻이고, $+x$방향 조건은 $y$성분이 0이라는 뜻이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (전하의 부호는 양전하로 풀렸고 정답표 ③과 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

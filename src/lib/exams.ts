@@ -307,12 +307,13 @@ const AREA_SOURCES: Record<string, { count: number; paper: string; key: string }
   'sci-phys1': { count: 20, paper: '0401b477c129883d35071f8671f8638c', key: 'ad273bfc3f5b55247f82334908a3418c' },
   'sci-chem1': { count: 20, paper: '0401b477c129883d35071f8671f8638c', key: 'ad273bfc3f5b55247f82334908a3418c' },
   'sci-earth1': { count: 20, paper: '0401b477c129883d35071f8671f8638c', key: 'ad273bfc3f5b55247f82334908a3418c' },
+  'sci-phys2': { count: 20, paper: '0401b477c129883d35071f8671f8638c', key: 'ad273bfc3f5b55247f82334908a3418c' },
   'sci-bio1': { count: 20, paper: '0401b477c129883d35071f8671f8638c', key: 'ad273bfc3f5b55247f82334908a3418c' },
   history: { count: 20, paper: 'cca2b1a435cf9d58b7406a2df23b7b3e', key: '3c64c17b329b8051a6eb78703385ec70' },
   'soc-culture': { count: 20, paper: '3124d166cad3817b213a7e2a89b65653', key: '2602da08d5c9b87a8eee86e1b38e29ea' },
   'soc-ethics': { count: 20, paper: '3124d166cad3817b213a7e2a89b65653', key: '2602da08d5c9b87a8eee86e1b38e29ea' },
 };
-export const ACTIVE_AREAS: string[] = ['history', 'soc-ethics', 'soc-culture', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1'];
+export const ACTIVE_AREAS: string[] = ['history', 'soc-ethics', 'soc-culture', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2'];
 for (const k of ACTIVE_AREAS) {
   const src = AREA_SOURCES[k];
   EXAMS.push({

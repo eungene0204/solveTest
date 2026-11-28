@@ -1,0 +1,54 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [0.105, 0.7, 0.48, 0.82]
+problem:
+  body: |
+    그림은 단색광을 슬릿에 비추었을 때 슬릿으로부터 충분히 멀리 떨어진 스크린에 생긴 간섭무늬를 측정하는 실험을 나타낸 것으로, $\Delta x$는 스크린에 생긴 이웃한 밝은 무늬의 간격이다. 표는 실험에서 단색광만 바꾸었을 때 단색광의 파장에 따라 측정되는 $\Delta x$를 나타낸 것이다. $\dfrac{\lambda_1}{\lambda_2}$은?
+  conditions:
+    - |
+      단색광의 파장 $\lambda_1$일 때 $\Delta x=x_0$
+
+      단색광의 파장 $\lambda_2$일 때 $\Delta x=2x_0$
+  boxTitle: "표"
+  choices: ["$\\dfrac14$", "$\\dfrac{\\sqrt2}4$", "$\\dfrac12$", "$\\dfrac{\\sqrt2}2$", "$\\sqrt2$"]
+format: choice
+answer:
+  value: "$\\dfrac12$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "이중 슬릿 간섭", course2015: "물리학Ⅱ" }
+hint: |
+  이중 슬릿에서 이웃한 밝은 무늬의 간격은 $\Delta x=\dfrac{L\lambda}d$로 파장에 비례한다.
+firstIdea: |
+  슬릿 간격 $d$와 스크린까지의 거리 $L$이 같으므로 $\Delta x$의 비가 곧 파장의 비이다.
+steps:
+  - title: "파장의 비를 구한다"
+    body: |
+      $d$와 $L$이 같으므로 $\Delta x\propto\lambda$이다. $\lambda_1$일 때 $\Delta x=x_0$, $\lambda_2$일 때 $2x_0$이므로 $\dfrac{\lambda_1}{\lambda_2}=\dfrac{x_0}{2x_0}=\dfrac12$이다. 정답은 ③.
+    why: |
+      $\lambda_1/\lambda_2=1/2$
+pitfalls:
+  - |
+    $\Delta x$는 파장에 비례한다. 제곱근이나 역수 관계가 아니다.
+  - |
+    비를 구할 때 분자와 분모의 순서를 바꾸지 않는다. $\lambda_1$이 분자다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (실험 장치 그림과 표는 본문에서 문장으로 옮겼다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

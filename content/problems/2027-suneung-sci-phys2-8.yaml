@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.105, 0.7, 0.48, 0.78]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체의 크기와 실의 질량은 무시한다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림과 같이 물체 A, B가 천장에 실로 연결되어 점 p, q를 중심으로 반지름이 각각 $2r$, $r$인 등속 원운동을 한다. 천장과 p, q 사이의 거리는 $2r$로 같고, A, B의 질량은 각각 $2m$, $m$이다. (그림: 원뿔 진자 모양으로 A는 반지름 $2r$, B는 반지름 $r$의 수평 원을 돈다.)
+    - |
+      ㄱ. 구심력의 크기는 A가 B의 4배이다.
+
+      ㄴ. 각속도의 크기는 A가 B의 2배이다.
+
+      ㄷ. 실이 물체에 작용하는 힘의 크기는 A가 B보다 작다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys2-8
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "원뿔 진자의 등속 원운동", course2015: "물리학Ⅱ" }
+hint: |
+  실이 수직과 이루는 각을 $\theta$라 하면 구심력은 $mg\tan\theta$, 실의 장력은 $\dfrac{mg}{\cos\theta}$이다. 또 $mg\tan\theta=mR\omega^2$이다.
+firstIdea: |
+  각 물체의 $\tan\theta$를 높이와 반지름으로 구하고 구심력, 각속도, 장력을 비교한다.
+steps:
+  - title: "각을 구한다"
+    body: |
+      높이가 $2r$로 같다. A는 반지름 $2r$이므로 $\tan\theta_A=1$이고, B는 반지름 $r$이므로 $\tan\theta_B=\dfrac12$이다.
+    why: |
+      $\tan\theta_A=1$, $\tan\theta_B=\dfrac12$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 구심력은 $F=mg\tan\theta$이므로 $F_A=2mg$, $F_B=\dfrac12mg$로 A가 B의 4배이다. ㄴ $\omega^2=\dfrac{g\tan\theta}{R}$이므로 $\omega_A^2=\dfrac g{2r}$, $\omega_B^2=\dfrac g{2r}$로 각속도는 같다. ㄷ 장력은 $\dfrac{mg}{\cos\theta}$이므로 $T_A=2\sqrt2mg$, $T_B=\dfrac{\sqrt5}2mg$로 A가 B보다 크다. ㄱ만 옳다. 정답은 ①.
+    why: |
+      ㄱ
+pitfalls:
+  - |
+    원뿔 진자에서 구심력은 장력이 아니라 장력의 수평 성분(= $mg\tan\theta$)이다.
+  - |
+    각속도는 $\omega=\sqrt{g\tan\theta/R}$이다. 이 문항에서는 $\dfrac{\tan\theta}R$가 A, B에서 같아 각속도가 같다. 반지름이 달라도 각속도가 같을 수 있다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (천장과 p, q 사이의 거리가 같다는 조건은 문제 본문에 있다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

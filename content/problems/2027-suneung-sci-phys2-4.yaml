@@ -1,0 +1,72 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 4
+paperType: odd
+paperPage: 1
+paperCrop: [0.74, 0.25, 0.9, 0.315]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] (실험 장치는 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      [실험 과정]
+
+      (가) 그림과 같이 광학대 위에 광원, 크기가 1 cm인 화살표 모양의 구멍이 뚫린 물체, 초점 거리가 $f$인 볼록 렌즈, 스크린을 설치한다.
+
+      (나) 물체와 볼록 렌즈 사이의 거리 $d$를 각각 20 cm, 30 cm로 하고, 스크린의 위치를 이동시키면서 스크린에 가장 선명한 화살표 모양의 상이 생겼을 때, 상의 크기를 측정하여 기록한다.
+
+      [실험 결과]
+
+      $d$ = 20 cm일 때 상의 크기 1 cm, $d$ = 30 cm일 때 상의 크기 ㉠
+    - |
+      ㄱ. $d=20$ cm일 때 스크린에 생긴 상은 도립 실상이다.
+
+      ㄴ. $f$는 5 cm이다.
+
+      ㄷ. ㉠은 1 cm보다 크다.
+  boxTitle: "실험과 <보기>"
+  passage: 2027-suneung-sci-phys2-4
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "볼록 렌즈에 의한 상", course2015: "물리학Ⅱ" }
+hint: |
+  렌즈 공식은 $\dfrac1a+\dfrac1b=\dfrac1f$이고 배율은 $m=\dfrac ba$이다. 스크린에 맺히는 상은 도립 실상이다.
+firstIdea: |
+  $d=20$ cm에서 상의 크기가 물체와 같다는 조건으로 $f$를 구하고, $d=30$ cm에서 상의 크기를 구한다.
+steps:
+  - title: "$f$와 ㉠을 구한다"
+    body: |
+      $d=20$ cm에서 상의 크기가 1 cm로 물체와 같으므로 배율이 1이고 $b=a=20$ cm이다. $\dfrac1{20}+\dfrac1{20}=\dfrac1f$에서 $f=10$ cm이다. $d=30$ cm에서는 $\dfrac1{30}+\dfrac1b=\dfrac1{10}$이므로 $b=15$ cm이고 배율은 $\dfrac{15}{30}=\dfrac12$이므로 ㉠은 0.5 cm이다.
+    why: |
+      $f=10$ cm, ㉠ = 0.5 cm
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 스크린에 맺힌 상은 도립 실상이다. ㄴ $f=10$ cm이다. ㄷ ㉠ = 0.5 cm로 1 cm보다 작다. ㄱ만 옳다. 정답은 ①.
+    why: |
+      ㄱ
+pitfalls:
+  - |
+    물체와 상의 크기가 같으면 $a=b=2f$이다. 이 조건에서 $f$를 먼저 구한다.
+  - |
+    스크린에 맺히는 상은 실상이고 항상 도립이다. 허상은 스크린에 맺히지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

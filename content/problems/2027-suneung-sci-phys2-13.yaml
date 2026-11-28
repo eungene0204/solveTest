@@ -1,0 +1,58 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 13
+paperType: odd
+paperPage: 3
+paperCrop: [0.33, 0.715, 0.49, 0.805]
+problem:
+  body: |
+    B가 q에서 r까지 운동하는 동안 수평면으로부터 B의 최고점 높이는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기는 무시한다.) (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림과 같이 왼쪽 빗면의 높이 $H$인 점 p에서 물체 A를 수평 방향으로 던진 순간, 양쪽 빗면이 만나는 수평면상의 점 q에서 물체 B를 비스듬하게 던졌더니 A, B가 각각 포물선 운동을 하여 오른쪽 빗면의 점 r에 동시에 도달한다. 양쪽 빗면의 경사각은 $45^\circ$로 같다. r에 도달하는 순간 A, B의 운동 방향은 오른쪽 빗면에 수직이다.
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys2-13
+  choices: ["$\\dfrac{\\sqrt2}4H$", "$\\dfrac38H$", "$\\dfrac{\\sqrt{10}}8H$", "$\\dfrac{\\sqrt{11}}8H$", "$\\dfrac{\\sqrt3}4H$"]
+format: choice
+answer:
+  value: "$\\dfrac38H$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "포물선 운동", course2015: "물리학Ⅱ" }
+hint: |
+  수평 방향은 등속, 연직 방향은 중력 가속도 $g$의 등가속도 운동이다. 빗면에 수직인 속도 조건은 속도의 수평·연직 성분의 관계로 바꿀 수 있다.
+firstIdea: |
+  q를 원점으로 r의 높이 $h$와 도달 시간 $t$를 두고, A의 수평·연직 이동과 두 물체의 속도 조건으로 $h$와 $gt^2$을 $H$로 나타낸다.
+steps:
+  - title: "$h$와 $t$를 구한다"
+    body: |
+      q를 원점으로 하면 p는 $(-H,H)$, 오른쪽 빗면 위의 r는 $(h,h)$이다. A는 수평 방향으로 $H+h=v_At$ 이동하고 연직 방향으로 $H-h=\dfrac12gt^2$ 내려간다. r에서 A의 속도 $(v_A,-gt)$가 빗면 방향 $(1,1)$과 수직이므로 $v_A=gt$이고 $gt^2=H+h$이다. 따라서 $H-h=\dfrac{H+h}2$에서 $h=\dfrac H3$, $gt^2=\dfrac43H$이다.
+    why: |
+      $h=H/3$, $gt^2=4H/3$
+  - title: "B의 최고점을 구한다"
+    body: |
+      B의 초속도의 성분은 $v_x=\dfrac ht=\dfrac H{3t}$, $v_y=\dfrac{h+\frac12gt^2}{t}=\dfrac{H/3+2H/3}t=\dfrac Ht$이다(r에서 B의 속도 $(v_x,v_y-gt)$가 $(1,1)$과 수직인 조건 $v_x+v_y=gt$도 만족한다). 최고점 높이는 $\dfrac{v_y^2}{2g}=\dfrac{H^2}{2gt^2}=\dfrac{H^2}{2\cdot\frac43H}=\dfrac38H$이다. 정답은 ②.
+    why: |
+      $\dfrac38H$
+pitfalls:
+  - |
+    ‘빗면에 수직인 속도’는 속도 벡터와 빗면 방향 벡터의 내적이 0이라는 뜻이다. 성분으로 식을 세운다.
+  - |
+    A와 B가 같은 시간 $t$ 동안 운동한다. 이 공통 조건으로 두 물체의 식을 연결한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림은 팝업으로 제공한다. 계산으로 정답표 ②와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

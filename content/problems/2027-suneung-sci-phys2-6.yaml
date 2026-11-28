@@ -1,0 +1,54 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.13, 0.195, 0.48, 0.265]
+problem:
+  body: |
+    그림 (가)는 $x$축상에 정지해 있는 음파 측정기 A와 $x$축에서 운동을 하는 음원 S를, (나)는 시간 $t$에 따른 S의 위치 $x$를 나타낸 것이다. S는 진동수가 일정한 음파를 발생시킨다. $t=t_1,t_2,t_3$일 때 S가 발생시킨 음파를 A가 측정한 진동수는 각각 $f_1,f_2,f_3$이다. $f_1,f_2,f_3$의 크기를 비교한 것으로 옳은 것은? (단, 음속은 일정하고, S의 속력은 음속보다 작다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  passage: 2027-suneung-sci-phys2-6
+  choices: ["$f_1<f_2<f_3$", "$f_1<f_3<f_2$", "$f_2<f_1<f_3$", "$f_3<f_1<f_2$", "$f_3<f_2<f_1$"]
+format: choice
+answer:
+  value: "$f_1<f_2<f_3$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "도플러 효과", course2015: "물리학Ⅱ" }
+hint: |
+  음원이 관측자에서 멀어지면 측정 진동수가 작아지고, 가까워지면 커지며, 상대 속도가 0이면 원래 진동수이다.
+firstIdea: |
+  (나)의 그래프에서 각 시각의 S의 운동 방향(A에서 멀어지는지 가까워지는지)을 읽는다.
+steps:
+  - title: "운동을 읽는다"
+    body: |
+      A는 S의 원점보다 왼쪽에 있다. $t_1$에서 S는 $+x$ 방향으로 움직여 A에서 멀어지고, $t_2$에서는 정지해 있으며, $t_3$에서는 $-x$ 방향으로 움직여 A에 가까워진다.
+    why: |
+      $t_1$ 멀어짐, $t_2$ 정지, $t_3$ 가까워짐
+  - title: "진동수를 비교한다"
+    body: |
+      멀어질 때는 $f_1$이 원래 진동수보다 작고, 정지일 때 $f_2$는 원래 진동수와 같으며, 가까워질 때 $f_3$은 원래 진동수보다 크다. 따라서 $f_1<f_2<f_3$이다. 정답은 ①.
+    why: |
+      $f_1<f_2<f_3$
+pitfalls:
+  - |
+    A의 위치를 확인한다. 그림에서 A는 $x=0$의 왼쪽에 있어 S가 $+x$로 갈 때 멀어진다.
+  - |
+    (나)의 기울기 부호가 속도의 방향이다. 기울기가 0인 구간은 정지 상태다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (A가 S의 원점 왼쪽에 있다는 것은 그림 판독이며 정답표와 정합한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

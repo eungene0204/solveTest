@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.775, 0.135, 0.915, 0.22]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 위성에는 행성에 의한 중력만 작용한다.) (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림과 같이 한 평면에서 위성 A, B는 각각 행성을 중심으로 하는 원 궤도를, 위성 C는 행성을 한 초점으로 하는 타원 궤도를 따라 운동하고 있다. 점 p는 C가 행성으로부터 가장 가까운 지점이고, 점 q는 C가 행성으로부터 가장 먼 지점이며, A, B는 각각 p, q를 지난다. 위성에 작용하는 중력의 크기는 B가 A의 2배이고, 공전 주기는 B가 A의 $5\sqrt5$배이다.
+    - |
+      ㄱ. C의 속력은 p에서가 q에서보다 크다.
+
+      ㄴ. 질량은 B가 A의 50배이다.
+
+      ㄷ. 공전 주기는 C가 B의 $\dfrac{3\sqrt{15}}{25}$배이다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys2-9
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "케플러 법칙과 만유인력", course2015: "물리학Ⅱ" }
+hint: |
+  케플러 제3법칙에서 공전 주기의 제곱은 (긴반지름)의 세제곱에 비례한다. 중력의 크기는 $\dfrac{GMm}{r^2}$이다.
+firstIdea: |
+  A, B의 궤도 반지름 비를 주기로 구하고 중력의 비로 질량비를 구한 뒤 C의 긴반지름과 주기를 구한다.
+steps:
+  - title: "궤도 반지름을 구한다"
+    body: |
+      A는 p, B는 q를 지나는 원 궤도이므로 반지름은 각각 $r_p$, $r_q$이다. $\left(\dfrac{r_q}{r_p}\right)^{3/2}=\dfrac{T_B}{T_A}=5\sqrt5=5^{3/2}$에서 $r_q=5r_p$이다.
+    why: |
+      $r_q=5r_p$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 타원 궤도에서 행성에 가까운 p에서 속력이 더 크다. ㄴ 중력 $\dfrac{GMm}{r^2}$의 비 $\dfrac{m_B}{m_A}\cdot\dfrac1{25}=2$에서 $m_B=50m_A$이다. ㄷ C의 긴반지름은 $\dfrac{r_p+r_q}2=3r_p$이므로 $\dfrac{T_C}{T_B}=\left(\dfrac{3r_p}{5r_p}\right)^{3/2}=\dfrac{3\sqrt3}{5\sqrt5}=\dfrac{3\sqrt{15}}{25}$이다. 모두 옳다. 정답은 ⑤.
+    why: |
+      ㄱ, ㄴ, ㄷ
+pitfalls:
+  - |
+    타원 궤도의 공전 주기는 반지름이 아니라 긴반지름으로 계산한다. 긴반지름은 $\dfrac{r_p+r_q}2$이다.
+  - |
+    중력의 크기는 거리의 제곱에 반비례한다. 거리가 5배이면 중력은 $\dfrac1{25}$배이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (궤도 그림은 팝업으로 제공한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

@@ -1,0 +1,59 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 5
+paperType: odd
+paperPage: 1
+paperCrop: [0.54, 0.685, 0.9, 0.785]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (회로와 그래프는 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)와 같이 트랜지스터가 연결된 회로에서 트랜지스터가 전류를 증폭하고 있다. B, C, E는 각각 트랜지스터의 베이스, 컬렉터, 이미터에 연결된 단자이다. 그림 (나)는 (가)에서 B에 흐르는 전류 $I_\mathrm B$를 시간에 따라 나타낸 것이다. 시간 $0\sim t_0$ 동안 $I_\mathrm B$의 최솟값과 최댓값은 각각 $I_1$, $I_2$이고, $0\sim t_0$ 동안 C에 흐르는 전류 $I_\mathrm C$의 최댓값과 최솟값의 차는 $\Delta I_\mathrm C$이다. $\dfrac{I_\mathrm C}{I_\mathrm B}$는 일정하다.
+    - |
+      ㄱ. 트랜지스터는 p-n-p형이다.
+
+      ㄴ. E에 흐르는 전류의 방향은 ㉡이다.
+
+      ㄷ. $\Delta I_\mathrm C$는 $I_2-I_1$보다 크다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-phys2-5
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "트랜지스터의 증폭 작용", course2015: "물리학Ⅱ" }
+hint: |
+  npn형 트랜지스터에서 베이스 전류와 컬렉터 전류는 트랜지스터로 들어가고 이미터 전류는 나온다. $I_\mathrm E=I_\mathrm B+I_\mathrm C$이고 전류 증폭률 $\dfrac{I_\mathrm C}{I_\mathrm B}$는 1보다 크다.
+firstIdea: |
+  전류의 방향으로 트랜지스터의 종류와 이미터 전류의 방향을 정하고, 증폭률이 일정함을 이용해 $\Delta I_\mathrm C$를 구한다.
+steps:
+  - title: "<보기>를 판정한다"
+    body: |
+      그림에서 B로 전류가 들어가고 C로도 전류가 들어가므로 npn형이다. 이때 이미터 E의 전류는 트랜지스터에서 나오는 방향인 ㉡이다. $\dfrac{I_\mathrm C}{I_\mathrm B}=\beta$가 일정하면 $\Delta I_\mathrm C=\beta(I_2-I_1)$이고 증폭 중에는 $\beta>1$이므로 $\Delta I_\mathrm C>I_2-I_1$이다. ㄱ npn형이다. ㄴ 옳다. ㄷ 옳다. ㄴ, ㄷ이 옳다. 정답은 ④.
+    why: |
+      npn형, E 전류 ㉡, $\Delta I_\mathrm C=\beta(I_2-I_1)$
+pitfalls:
+  - |
+    ㄱ npn형은 이미터에서 전류가 나가고, pnp형은 이미터로 전류가 들어간다. 그림의 화살표로 구분한다.
+  - |
+    전류 증폭률은 $\dfrac{I_\mathrm C}{I_\mathrm B}$이며 증폭 작용을 하므로 1보다 크다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (㉠, ㉡ 전류 화살표의 방향은 그림 판독이며 정답표와 정합한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

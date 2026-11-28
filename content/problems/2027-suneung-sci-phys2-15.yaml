@@ -1,0 +1,58 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.69, 0.365, 0.9, 0.45]
+problem:
+  body: |
+    $\dfrac{E_\mathrm B}{E_\mathrm A}$는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기와 실의 질량은 무시한다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림과 같이 실에 연결하여 점 p에서 가만히 놓은 물체 A가 최저점 q를 지나는 순간 실이 끊어지고, 이때 경사각이 $\theta$인 빗면상의 점 r에서 물체 B가 발사된다. A, B는 각각 포물선 운동을 하여 빗면상의 점 s에 동시에 도달하고, 도달하는 순간 A, B의 운동 에너지는 각각 $E_\mathrm A$, $E_\mathrm B$이다. A가 p에 있을 때 실이 연직선과 이루는 각은 $60^\circ$이고, 실의 길이는 $L$이다. q에서 A의 속력은 r에서 B가 발사될 때 B의 속도의 수평 성분 크기와 같고, r와 s 사이의 거리는 $\dfrac54L$이다. A, B의 질량은 같고, $\tan\theta=\dfrac34$이다.
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys2-15
+  choices: ["$\\dfrac{35}{32}$", "$\\dfrac{37}{32}$", "$\\dfrac{39}{32}$", "$\\dfrac{41}{32}$", "$\\dfrac{43}{32}$"]
+format: choice
+answer:
+  value: "$\\dfrac{41}{32}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "역학적 에너지 보존과 포물선 운동", course2015: "물리학Ⅱ" }
+hint: |
+  실에서 놓은 물체는 역학적 에너지가 보존되어 최저점 속력을 구할 수 있고, 포물선 운동은 수평 등속·연직 등가속도 운동으로 나누어 계산한다.
+firstIdea: |
+  q에서 A의 속력을 구해 공통 수평 속력 $v$를 정하고, r에서 s까지 B의 수평 이동 거리로 시간 $t$를 구한 뒤 두 물체의 속도 성분을 구한다.
+steps:
+  - title: "속력과 시간을 구한다"
+    body: |
+      A는 $\dfrac12mv^2=mgL(1-\cos60^\circ)$에서 q에서 $v=\sqrt{gL}$이다. r에서 s까지의 거리 $\dfrac54L$의 수평 성분은 $\dfrac54L\cos\theta=L$이고, B의 수평 속력은 $v$이므로 $t=\dfrac Lv=\sqrt{L/g}$이다. 즉 $gt^2=L$이다.
+    why: |
+      $v=\sqrt{gL}$, $gt^2=L$
+  - title: "운동 에너지를 구한다"
+    body: |
+      A는 수평 속력 $v$, 연직 속력 $gt$이므로 $E_\mathrm A=\dfrac12m(gL+gL)=mgL$이다. B는 r가 s보다 $\dfrac54L\sin\theta=\dfrac34L$ 높으므로 $-\dfrac34L=v_yt-\dfrac12gt^2$에서 $v_yt=-\dfrac L4$이다. s에서 연직 속도는 $v_y-gt=-\dfrac{L}{4t}-gt=-\dfrac{5L}{4t}$이고 제곱은 $\dfrac{25gL}{16}$이다. $E_\mathrm B=\dfrac12m\left(gL+\dfrac{25}{16}gL\right)=\dfrac{41}{32}mgL$이다. $\dfrac{E_\mathrm B}{E_\mathrm A}=\dfrac{41}{32}$이다. 정답은 ④.
+    why: |
+      $E_\mathrm A=mgL$, $E_\mathrm B=\dfrac{41}{32}mgL$
+pitfalls:
+  - |
+    빗면을 따라 잰 거리는 수평 성분 $\cos\theta$와 연직 성분 $\sin\theta$로 나누어 쓴다.
+  - |
+    B의 연직 방향 변위의 부호에 주의한다. r가 s보다 위에 있어 B는 $\dfrac34L$만큼 내려간다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림은 팝업으로 제공한다. 계산으로 정답표 ④와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
