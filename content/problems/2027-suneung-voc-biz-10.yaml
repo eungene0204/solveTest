@@ -1,0 +1,60 @@
+exam: { year: 2027, kind: suneung, subject: voc-biz, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.53, 0.517, 0.9, 0.79]
+problem:
+  body: |
+    다음은 보험 사고로 인한 손해사정서의 일부이다. 이를 분석한 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] (손해사정서는 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      ㄱ. (가)에 들어갈 금액은 5억 원이다.
+
+      ㄴ. 보험목적물이 기계장치인 보험은 전부 보험에 해당한다.
+
+      ㄷ. 건물과 기계장치가 모두 전손되었을 때 ○○보험이 지급할 보험금의 최고 한도액은 7억 원이다.
+  boxTitle: "보 기"
+  passage: 2027-suneung-voc-biz-10
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "손해 보험", course2015: "상업 경제" }
+hint: |
+  일부 보험은 보험금액 ÷ 보험가액의 비율로 비례 보상한다. 전부 보험은 손해액 전액을 보상한다.
+firstIdea: |
+  기계장치의 지급 보험금을 비례 보상으로 구하고, 총 지급액에서 빼 건물 보험금을 구한다.
+steps:
+  - title: "보험금을 나눈다"
+    body: |
+      기계장치는 보험가액 2억 원에 보험금액 1억 원인 일부 보험이므로 $1\text{억}\times\dfrac{1}{2}=0.5$억 원을 받는다. 총 3억 원 중 건물은 2억 5천만 원으로 손해액 전액이다. 건물은 전부 보험이고 (가)는 보험가액과 같은 5억 원이다.
+    why: |
+      건물 2.5억, 기계 0.5억
+  - title: "보기를 판정한다"
+    body: |
+      ㄱ (가)는 5억 원이다. ㄴ 기계장치 보험은 일부 보험이다. 틀리다. ㄷ 전손되면 건물 5억 원, 기계장치 1억 원을 받아 최고 한도는 6억 원이다. 틀리다. ㄱ만 옳다. 정답은 ①.
+    why: |
+      ㄱ
+pitfalls:
+  - |
+    보험금은 보험금액을 넘지 않는다. 일부 보험이 전손되어도 보험금액까지만 지급한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (계산으로 정답표 ①과 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

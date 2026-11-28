@@ -1,0 +1,68 @@
+exam: { year: 2027, kind: suneung, subject: voc-biz, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.105, 0.665, 0.49, 0.9]
+problem:
+  body: |
+    다음 A, B국의 2025년 경제 지표 관련 자료를 분석한 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 자료 외에는 고려하지 않는다.) [3점]
+  conditions:
+    - |
+      A, B국의 2025년 경제 지표 관련 자료 (단위: US 억 달러)
+
+      명목 GDP: A국 125, B국 ×××
+
+      명목 GNP: A국 115, B국 220
+
+      자국민이 해외에서 벌어들인 소득(생산액): A국 15, B국 20
+
+      외국인이 국내에서 벌어들인 소득(생산액): A국 (가), B국 40
+    - |
+      ㄱ. (가)에 들어갈 숫자는 25이다.
+
+      ㄴ. A국의 자국민이 국내에서 벌어들인 소득(생산액)은 US 100억 달러이다.
+
+      ㄷ. B국의 명목 GDP는 A국의 명목 GDP보다 US 75억 달러 크다.
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "GDP와 GNP", course2015: "상업 경제" }
+hint: |
+  GNP = GDP + 자국민이 해외에서 번 소득 − 외국인이 국내에서 번 소득이다.
+firstIdea: |
+  A국의 GDP와 GNP 관계식에서 (가)를 구하고, B국의 GDP를 계산한다.
+steps:
+  - title: "관계식을 세운다"
+    body: |
+      A국: $115=125+15-(가)$이므로 (가) = 25이다. A국 자국민이 국내에서 번 소득은 GDP에서 외국인 몫을 뺀 $125-25=100$이다. B국: $220=\text{GDP}+20-40$이므로 GDP = 240이다.
+    why: |
+      (가) 25, B국 GDP 240
+  - title: "보기를 판정한다"
+    body: |
+      ㄱ (가)는 25이다. ㄴ A국 자국민의 국내 소득은 US 100억 달러이다. ㄷ B국 GDP(240)는 A국(125)보다 115억 달러 크다. 75억 달러가 아니다. ㄱ, ㄴ이 옳다. 정답은 ③.
+    why: |
+      ㄱ, ㄴ
+pitfalls:
+  - |
+    GDP는 국내에서(누가 벌었든), GNP는 자국민이(어디서 벌었든) 생산한 가치이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (계산으로 정답표 ③과 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
