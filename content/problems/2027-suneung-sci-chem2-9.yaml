@@ -1,0 +1,53 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.52, 0.8, 0.9, 0.9]
+problem:
+  body: |
+    $9x$ % $\mathrm A(aq)$ 960 g에서 물 160 g이 증발하여 $x$ m $\mathrm A(aq)$이 되었다. 물의 증발 전과 후 수용액에 녹아 있는 A의 질량은 80 g으로 같다. A의 화학식량은? (단, A는 비전해질이다.)
+  choices: ["60", "90", "120", "150", "180"]
+format: choice
+answer:
+  value: "120"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: "퍼센트 농도와 몰랄 농도", course2015: "화학Ⅱ" }
+hint: |
+  퍼센트 농도는 용액 100 g당 용질의 g 수이고, 몰랄 농도는 용매 1 kg당 용질의 몰수이다.
+firstIdea: |
+  처음 용액에서 퍼센트 농도로 $x$를 구하고 증발 후 용액에서 몰랄 농도로 화학식량을 구한다.
+steps:
+  - title: "$x$를 구한다"
+    body: |
+      처음 용액 960 g 중 A가 80 g이므로 퍼센트 농도는 $\dfrac{80}{960}\times100=\dfrac{25}3$ %이고 이것이 $9x$이므로 $x=\dfrac{25}{27}$이다.
+    why: |
+      $x=25/27$
+  - title: "화학식량을 구한다"
+    body: |
+      증발 후 용액은 $960-160=800$ g이고 용매(물)는 $800-80=720$ g이다. A의 몰수를 $\dfrac{80}M$이라 하면 몰랄 농도는 $\dfrac{80/M}{0.72}=x=\dfrac{25}{27}$이다. 따라서 $M=\dfrac{80\times27}{0.72\times25}=120$이다. 정답은 ③.
+    why: |
+      화학식량 120
+pitfalls:
+  - |
+    몰랄 농도의 분모는 용액이 아니라 용매의 질량(kg)이다. 800 g이 아니라 720 g을 쓴다.
+  - |
+    증발해도 용질의 질량은 변하지 않는다. 변하는 것은 용매의 질량이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

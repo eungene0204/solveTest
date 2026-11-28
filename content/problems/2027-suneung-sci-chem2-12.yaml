@@ -1,0 +1,63 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 12
+paperType: odd
+paperPage: 2
+paperCrop: [0.735, 0.495, 0.91, 0.9]
+problem:
+  body: |
+    $x\times y$는? (단, 수용액의 온도는 25℃이고, 25℃에서 물의 이온화 상수($K_\mathrm w$)는 $1\times10^{-14}$이다.)
+  conditions:
+    - |
+      표는 25℃에서 약산 HA 수용액 (가)와 약염기 B 수용액 (나)에 대한 자료이다. (가)에서 $\dfrac{[\mathrm{HA}]}{[\mathrm{A^-}]}=500$이고, 25℃에서 $\dfrac{\mathrm{HA}\text{의 이온화 상수}(K_\mathrm a)}{\mathrm{BH^+}\text{의 이온화 상수}(K_\mathrm a)}=100$이다.
+
+      수용액 / 농도(M) / pH
+
+      (가) / $x$ / 3.0
+
+      (나) / $4x$ / $y$
+  boxTitle: "자료"
+  choices: ["5", "$\\dfrac{11}2$", "6", "$\\dfrac{13}2$", "7"]
+format: choice
+answer:
+  value: "$\\dfrac{11}2$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "약산·약염기의 이온화 상수", course2015: "화학Ⅱ" }
+hint: |
+  약산 HA의 이온화 상수는 $K_\mathrm a=\dfrac{[\mathrm H^+][\mathrm A^-]}{[\mathrm{HA}]}$이고, 약염기 B의 이온화 상수는 짝산 $\mathrm{BH^+}$의 $K_\mathrm a$와 $K_\mathrm b=\dfrac{K_\mathrm w}{K_\mathrm a}$ 관계이다.
+firstIdea: |
+  (가)에서 $x$와 HA의 $K_\mathrm a$를 구하고, 비 조건으로 $\mathrm{BH^+}$의 $K_\mathrm a$와 B의 $K_\mathrm b$를 구해 (나)의 pH를 구한다.
+steps:
+  - title: "$x$와 $K_\\mathrm a$를 구한다"
+    body: |
+      (가)의 pH 3.0이므로 $[\mathrm H^+]=[\mathrm A^-]=1\times10^{-3}$ M이다. $\dfrac{[\mathrm{HA}]}{[\mathrm{A^-}]}=500$에서 $[\mathrm{HA}]=0.5$ M이다. 이온화한 양은 매우 작아 $x\approx0.5$이다. $K_\mathrm a(\mathrm{HA})=\dfrac{(10^{-3})^2}{0.5}=2\times10^{-6}$이다.
+    why: |
+      $x=0.5$, $K_\mathrm a(\mathrm{HA})=2\times10^{-6}$
+  - title: "$y$를 구한다"
+    body: |
+      $K_\mathrm a(\mathrm{BH^+})=\dfrac{2\times10^{-6}}{100}=2\times10^{-8}$이므로 $K_\mathrm b(\mathrm B)=\dfrac{10^{-14}}{2\times10^{-8}}=5\times10^{-7}$이다. (나)의 농도 $4x=2$ M에서 $[\mathrm{OH^-}]=\sqrt{5\times10^{-7}\times2}=1\times10^{-3}$ M이므로 pOH = 3이고 $y=11$이다. $x\times y=0.5\times11=\dfrac{11}2$이다. 정답은 ②.
+    why: |
+      $y=11$, $xy=11/2$
+pitfalls:
+  - |
+    약염기의 pH는 $[\mathrm{OH^-}]$로 구한다. 먼저 pOH를 구하고 $14$에서 뺀다.
+  - |
+    $\mathrm{BH^+}$의 $K_\mathrm a$와 B의 $K_\mathrm b$의 곱은 $K_\mathrm w$이다. 비 조건은 $K_\mathrm a(\mathrm{HA})$와 $K_\mathrm a(\mathrm{BH^+})$의 비다. $K_\mathrm b$의 비가 아니다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다. 계산으로 정답표 ②와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

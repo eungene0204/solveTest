@@ -1,0 +1,75 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.105, 0.445, 0.49, 0.76]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 모든 수용액의 온도는 25℃로 일정하고, 25℃에서 물의 이온화 상수($K_\mathrm w$)는 $1\times10^{-14}$이며, 혼합 수용액의 부피는 혼합 전 각 수용액의 부피의 합과 같다.)
+  conditions:
+    - |
+      다음은 약산 HA의 이온화 반응식과 25℃에서의 이온화 상수($K_\mathrm a$)이다.
+
+      $\mathrm{HA}(aq)+\mathrm{H_2O}(l)\rightleftharpoons\mathrm{A^-}(aq)+\mathrm{H_3O^+}(aq)$ $K_\mathrm a=4\times10^{-5}$
+
+      표는 혼합 수용액 (가)~(다)에 대한 자료이다.
+
+      혼합 수용액 / 혼합 조건 / pH
+
+      (가) / 0.2 M HA($aq$) 100 mL + 0.2 M NaOH($aq$) 100 mL / $a$
+
+      (나) / 0.2 M HA($aq$) 100 mL + 0.2 M NaCl($aq$) 100 mL / $b$
+
+      (다) / 0.2 M HA($aq$) 200 mL + 0.2 M NaA($aq$) 100 mL / (공란)
+    - |
+      ㄱ. $a<7.0$이다.
+
+      ㄴ. (가)에 0.1 M HCl($aq$) 200 mL를 첨가하면 pH $>b$이다.
+
+      ㄷ. (다)에 1 M NaOH($aq$) 1 mL를 첨가하면 $\dfrac{[\mathrm{A^-}]}{[\mathrm{HA}]}<\dfrac12$이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄷ", "ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "약산의 이온화와 완충 용액", course2015: "화학Ⅱ" }
+hint: |
+  약산과 강염기를 중화시키면 약산의 짝염기가 남아 염기성이다. 약산과 짝염기가 함께 있는 용액에서는 $\dfrac{[\mathrm A^-]}{[\mathrm{HA}]}$ 비가 변한다.
+firstIdea: |
+  각 혼합 용액의 물질의 양을 구하고, (가)는 짝염기 용액, (나)는 묽힌 약산 용액, (다)는 완충 용액으로 본다.
+steps:
+  - title: "(가), (나)를 구한다"
+    body: |
+      (가)는 HA 0.02 mol과 NaOH 0.02 mol이 완전히 중화되어 $\mathrm A^-$ 0.02 mol이 200 mL에 있다. 짝염기의 가수 분해로 염기성이므로 $a>7$이다. (나)는 0.2 M HA를 200 mL로 묽힌 것으로 $[\mathrm{HA}]=0.1$ M이고 $[\mathrm H^+]=\sqrt{4\times10^{-5}\times0.1}=2\times10^{-3}$ M이므로 $b\approx2.7$이다.
+    why: |
+      $a>7$, $b\approx2.7$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ $a>7$이므로 틀리다. ㄴ (가)에 HCl 0.02 mol을 넣으면 $\mathrm A^-$ 0.02 mol이 모두 HA가 되어 HA 0.02 mol이 400 mL에 있으므로 $[\mathrm{HA}]=0.05$ M이고 $[\mathrm H^+]=\sqrt{4\times10^{-5}\times0.05}\approx1.4\times10^{-3}$ M이므로 pH $\approx2.85>b$이다. ㄷ (다)에는 HA 0.04 mol, $\mathrm A^-$ 0.02 mol이 있어 $\dfrac{[\mathrm A^-]}{[\mathrm{HA}]}=\dfrac12$이고 NaOH 0.001 mol을 넣으면 $\mathrm A^-$ 0.021 mol, HA 0.039 mol이 되어 비가 $\dfrac{21}{39}>\dfrac12$이다. ㄴ만 옳다. 정답은 ②.
+    why: |
+      ㄴ
+pitfalls:
+  - |
+    강염기를 넣으면 약산이 짝염기로 바뀌어 $\dfrac{[\mathrm A^-]}{[\mathrm{HA}]}$ 값이 커진다. 작아지지 않는다.
+  - |
+    (가)에서 중화가 끝난 용액은 중성이 아니라 염기성이다. 짝염기 $\mathrm A^-$가 물과 반응해 $\mathrm{OH^-}$를 만든다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

@@ -1,0 +1,62 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 11
+paperType: odd
+paperPage: 2
+paperCrop: [0.52, 0.435, 0.9, 0.56]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, $\mathrm{H_2O}$의 분자량은 18이고, 기체 상수는 0.08 atm·L/(mol·K)이며, 모든 기체는 반응하지 않는다.) [3점]
+  conditions:
+    - |
+      그림 (가)는 300 K에서 $\mathrm{N_2}(g)$, $\mathrm{O_2}(g)$, $\mathrm{H_2O}(g)$가 밀폐된 공간에 들어 있는 상태를, (나)는 (가)에서 $\mathrm{H_2O}(g)$의 일부를 제거한 상태를 나타낸 것이다. (가)에서 전체 압력은 1 atm이다.
+
+      (가): $\mathrm{O_2}(g)$ $a$ atm, $\mathrm{H_2O}(g)$ 0.03 atm, $4\times10^4$ L, 300 K, 1 atm
+
+      (나): $\mathrm{H_2O}(g)$ 0.01 atm, $4\times10^4$ L, 300 K
+    - |
+      ㄱ. 제거된 $\mathrm{H_2O}(g)$의 질량은 600 g이다.
+
+      ㄴ. $\mathrm{N_2}(g)$의 부분 압력은 (가)에서와 (나)에서가 같다.
+
+      ㄷ. (나)에서 온도를 변화시켜 전체 압력이 1 atm이 되었을 때, $\mathrm{O_2}(g)$의 부분 압력은 $a$ atm보다 크다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "기체의 부분 압력", course2015: "화학Ⅱ" }
+hint: |
+  같은 부피, 같은 온도에서 기체의 부분 압력은 몰수에 비례한다. $PV=nRT$이다.
+firstIdea: |
+  제거된 $\mathrm{H_2O}$의 압력 차로 몰수와 질량을 구하고 부분 압력의 변화를 비교한다.
+steps:
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 제거된 $\mathrm{H_2O}$의 압력은 $0.03-0.01=0.02$ atm이므로 $n=\dfrac{0.02\times4\times10^4}{0.08\times300}=\dfrac{100}3$ mol이고 질량은 $\dfrac{100}3\times18=600$ g이다. ㄴ 부피와 온도가 같고 $\mathrm N_2$의 양이 변하지 않으므로 부분 압력이 같다. ㄷ (나)의 전체 압력은 $1-0.02=0.98$ atm이다. 부피가 일정할 때 온도를 높여 1 atm으로 하면 모든 기체의 부분 압력이 $\dfrac1{0.98}$배가 되어 $\mathrm{O_2}$의 부분 압력은 $\dfrac a{0.98}>a$ atm이다. 모두 옳다. 정답은 ⑤.
+    why: |
+      ㄱ, ㄴ, ㄷ
+pitfalls:
+  - |
+    부분 압력은 같은 온도와 부피에서 몰수에 비례한다. 다른 기체를 제거해도 남은 기체의 부분 압력은 변하지 않는다.
+  - |
+    (나)에서 전체 압력이 0.98 atm이므로 1 atm으로 만들려면 온도를 높여야 하고, 이때 모든 부분 압력이 같은 비율로 커진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림은 본문에서 문장으로 옮겼다. $\mathrm{N_2}$의 압력은 표시되지 않았다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

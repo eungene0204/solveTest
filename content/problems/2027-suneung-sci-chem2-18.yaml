@@ -1,0 +1,61 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.105, 0.135, 0.49, 0.43]
+problem:
+  body: |
+    $x$는? (단, 온도와 외부 압력은 각각 $T$와 8 atm으로 일정하고, 연결관의 부피와 피스톤의 마찰은 무시한다.)
+  conditions:
+    - |
+      다음은 $\mathrm A(g)$로부터 $\mathrm B(g)$가 생성되는 반응의 화학 반응식과 온도 $T$에서 농도로 정의되는 평형 상수($K$)이다.
+
+      $\mathrm A(g)\rightleftharpoons2\mathrm B(g)$ $K$
+
+      그림은 $T$에서 꼭지로 분리된 강철 용기와 실린더에 각각 $\mathrm A(g)$와 $\mathrm{He}(g)$를 넣은 초기 상태를 나타낸 것이다. 강철 용기에는 $\mathrm A(g)$ $x$ atm, 30 L가 들어 있고, 실린더에는 $\mathrm{He}(g)$ 6 mol이 들어 있으며 피스톤은 고정 장치로 고정되어 있고 외부 압력은 8 atm이다. 강철 용기에서 반응이 진행되어 평형에 도달한 후, 강철 용기 속 혼합 기체의 전체 압력은 $\dfrac32x$ atm이다. 고정 장치를 풀고 꼭지를 열어 새로운 평형에 도달하였을 때, $\mathrm B(g)$의 몰 분율은 $\dfrac23$이고 $\dfrac{\mathrm B(g)\text{의 질량(g)}}{\mathrm A(g)\text{의 질량(g)}}=3$이다.
+  boxTitle: "자료"
+  choices: ["8", "10", "12", "14", "16"]
+format: choice
+answer:
+  value: "16"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "화학 평형과 평형 상수", course2015: "화학Ⅱ" }
+hint: |
+  온도와 부피가 일정하면 기체의 압력은 몰수에 비례한다. 평형 상수는 온도가 같으면 같다. 압력으로 나타낸 평형 상수 $K_p$도 같은 온도에서 일정하다.
+firstIdea: |
+  강철 용기의 첫 평형에서 $K_p$를 $x$로 나타내고, 새 평형의 몰 분율과 질량비로 부분 압력을 구해 $K_p$를 계산한다.
+steps:
+  - title: "첫 평형에서 $K_p$를 구한다"
+    body: |
+      $\mathrm A$ $n$ mol이 $\alpha$만큼 반응하면 전체 몰수는 $n(1+\alpha)$이다. 부피가 일정하므로 압력비 $1.5$에서 $\alpha=0.5$이고 $p_\mathrm A=0.5x$, $p_\mathrm B=x$ atm이다. $K_p=\dfrac{p_\mathrm B^2}{p_\mathrm A}=\dfrac{x^2}{0.5x}=2x$이다.
+    why: |
+      $K_p=2x$
+  - title: "새 평형에서 $K_p$를 구한다"
+    body: |
+      $\mathrm A$의 화학식량을 $M$이라 하면 $\mathrm B$는 $\dfrac M2$이다. 질량비 $\dfrac{n_\mathrm B(M/2)}{n_\mathrm AM}=3$에서 $n_\mathrm B=6n_\mathrm A$이다. $\chi_\mathrm B=\dfrac23$이므로 $\chi_\mathrm A=\dfrac19$, $\chi_{\mathrm{He}}=\dfrac29$이고 He 6 mol이 $\dfrac29$이므로 전체 27 mol, $\mathrm A$ 3 mol, $\mathrm B$ 18 mol이다. 전체 압력이 8 atm이므로 $p_\mathrm B=\dfrac{16}3$, $p_\mathrm A=\dfrac89$이고 $K_p=\dfrac{(16/3)^2}{8/9}=32$이다. $2x=32$에서 $x=16$이다. 정답은 ⑤.
+    why: |
+      $K_p=32$, $x=16$
+pitfalls:
+  - |
+    반응 계수의 합이 다르므로(1 → 2) 반응이 진행되면 전체 몰수가 늘어난다. 압력비에서 반응한 양을 구한다.
+  - |
+    He은 반응하지 않지만 전체 몰수와 부분 압력에 포함된다. 몰 분율을 구할 때 빠뜨리지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림은 본문에서 문장으로 옮겼다. 계산으로 정답표 ⑤와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

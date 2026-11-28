@@ -1,0 +1,61 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.8, 0.7, 0.95, 0.78]
+problem:
+  body: |
+    $P$는? (단, 온도와 외부 압력은 각각 $T$ K와 $P$ atm으로 일정하고, 연결관의 부피와 피스톤의 질량 및 마찰은 무시한다.)
+  conditions:
+    - |
+      다음은 $\mathrm A(g)$와 $\mathrm B(g)$가 반응하여 $\mathrm C(g)$가 생성되는 반응의 화학 반응식이다.
+
+      $\mathrm A(g)+2\mathrm B(g)\rightarrow2\mathrm C(g)$
+
+      그림은 $T$ K에서 꼭지로 분리된 강철 용기와 실린더에 각각 $\mathrm A(g)$와 $\mathrm B(g)$가 들어 있는 상태를 나타낸 것이다. 강철 용기에는 $\mathrm A(g)$ 6 L, 1 atm이 들어 있고, 실린더(피스톤 위 외부 압력 $P$ atm)에는 $\mathrm B(g)$ 5 g, 12 L가 들어 있다. 꼭지를 열어 반응을 완결시키고 충분한 시간이 흐른 후, 강철 용기와 실린더 속 $\mathrm C(g)$의 전체 질량은 5 g이고 혼합 기체의 밀도는 $\dfrac34$ g/L이다.
+  boxTitle: "자료"
+  choices: ["2", "3", "4", "5", "6"]
+format: choice
+answer:
+  value: "5"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "기체의 양적 관계", course2015: "화학Ⅱ" }
+hint: |
+  같은 온도에서 기체의 몰수는 $PV$에 비례한다. 질량은 반응 전후에 보존되고 외부 압력이 일정하면 실린더의 압력은 $P$로 일정하다.
+firstIdea: |
+  반응 전 몰수를 $PV$ 단위로 구하고 한계 반응물을 가정해 반응 후 부피와 질량으로 $P$를 구한다.
+steps:
+  - title: "반응 후 부피를 구한다"
+    body: |
+      $1\ \text{atm}\cdot\text{L}$를 단위 몰수 $u$로 두면 $\mathrm A$는 $6u$, $\mathrm B$는 $12Pu$이다. A가 한계 반응물이면 A $6u$가 B $12u$와 반응해 C $12u$가 생기고, 남은 B $(12P-12)u$를 합한 전체 몰수는 $12Pu$이다. 압력이 $P$이므로 전체 부피는 $12$ L이다. 밀도가 $\dfrac34$ g/L이므로 전체 질량은 9 g이고 A의 질량은 $9-5=4$ g이다.
+    why: |
+      전체 부피 12 L, 전체 질량 9 g, A 4 g
+  - title: "$P$를 구한다"
+    body: |
+      생성된 C의 질량이 5 g이므로 반응한 A와 B의 질량의 합이 5 g이고 A 4 g이 모두 반응했으므로 반응한 B는 1 g이다. 이 B의 몰수는 $12u$이므로 $12u\leftrightarrow1$ g이다. 처음 B 5 g은 $12Pu$이므로 $12Pu\leftrightarrow5$ g이고 $P=5$이다. 정답은 ④.
+    why: |
+      $P=5$
+pitfalls:
+  - |
+    한계 반응물을 먼저 가정해야 한다. A가 한계일 때 $P\ge1$이면 모순이 없다.
+  - |
+    압력이 일정한 실린더에서는 몰수가 부피에 비례한다. 반응 후 전체 몰수가 $12Pu$이므로 부피는 12 L이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림은 본문에서 문장으로 옮겼다. 계산으로 정답표 ④와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

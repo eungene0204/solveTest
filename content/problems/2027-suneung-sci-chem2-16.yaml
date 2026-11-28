@@ -1,0 +1,73 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.52, 0.68, 0.9, 0.9]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 $T$ K로 일정하고, 역반응은 일어나지 않는다.) [3점]
+  conditions:
+    - |
+      다음은 $\mathrm A(g)$로부터 $\mathrm B(g)$와 $\mathrm C(g)$가 생성되는 반응의 화학 반응식과 반응 속도식이다.
+
+      $2\mathrm A(g)\rightarrow2\mathrm B(g)+\mathrm C(g)$ $v=k[\mathrm A]$ ($k$는 반응 속도 상수)
+
+      표는 $T$ K에서 강철 용기에 $\mathrm A(g)$와 $\mathrm B(g)$를 넣고 반응시킬 때, 반응 시간($t$)에 따른 $\mathrm A(g)$의 몰 농도와 $\mathrm B(g)$의 몰 분율($\chi_\mathrm B$)에 대한 자료이다.
+
+      $t$(min) / 0 / $a$ / $b$ / $a+b$
+
+      $[\mathrm A]$(M) / 1 / $x$ / $y$ / $\dfrac19$
+
+      $\chi_\mathrm B$ / $\dfrac17$ / $\dfrac12$ / (공란) / (공란)
+    - |
+      ㄱ. $2a>b$이다.
+
+      ㄴ. $\dfrac yx=\dfrac9{16}$이다.
+
+      ㄷ. (a min~(a+b) min 동안 A(g)의 평균 반응 속도) ÷ (0~b min 동안 A(g)의 평균 반응 속도) $=\dfrac49$이다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "1차 반응의 속도", course2015: "화학Ⅱ" }
+hint: |
+  1차 반응에서 $[\mathrm A]=[\mathrm A]_0e^{-kt}$이다. 시간 간격이 같으면 농도의 감소 비율이 같다.
+firstIdea: |
+  몰 분율 조건으로 $a$일 때의 $\mathrm A$의 농도 $x$를 구하고 1차 반응의 성질로 $y$를 구한다.
+steps:
+  - title: "$x$, $y$를 구한다"
+    body: |
+      처음 $\mathrm A$ 1 M(부피 일정이므로 몰수와 같은 단위), $\mathrm B$ $q$라 하면 $\chi_\mathrm B=\dfrac q{1+q}=\dfrac17$에서 $q=\dfrac16$이다. $a$ min에서 반응한 A를 $f$라 하면 B는 $\dfrac16+f$, C는 $\dfrac f2$이므로 $\chi_\mathrm B=\dfrac{1/6+f}{7/6+f/2}=\dfrac12$에서 $f=\dfrac59$이다. $x=1-\dfrac59=\dfrac49$이다. 1차 반응에서 $[\mathrm A]_{a+b}=x\cdot y$이므로 $\dfrac49y=\dfrac19$에서 $y=\dfrac14$이다.
+    why: |
+      $x=4/9$, $y=1/4$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ $kt=\ln\dfrac1{[\mathrm A]}$에서 $ka=\ln\dfrac94$, $kb=\ln4=2\ln2$이다. $2ka=2\ln\dfrac94=4\ln\dfrac32\approx1.62>kb\approx1.39$이므로 $2a>b$이다. ㄴ $\dfrac yx=\dfrac{1/4}{4/9}=\dfrac9{16}$이다. ㄷ 평균 반응 속도는 $[\mathrm A]$의 감소량 ÷ 시간이다. $a\sim(a+b)$ min은 $\dfrac49-\dfrac19=\dfrac13$, $0\sim b$ min은 $1-\dfrac14=\dfrac34$이고 시간이 $b$로 같으므로 비는 $\dfrac{1/3}{3/4}=\dfrac49$이다. 모두 옳다. 정답은 ⑤.
+    why: |
+      ㄱ, ㄴ, ㄷ
+pitfalls:
+  - |
+    처음에 B가 이미 들어 있다. 몰 분율의 처음 값 $\dfrac17$로 B의 양을 먼저 구한다.
+  - |
+    1차 반응에서는 시간이 같으면 농도의 비가 같다. $[\mathrm A]_{a+b}=x\times y$로 쓸 수 있다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다. $\chi_\mathrm B$ 행의 값이 $t=0$과 $t=a$에 대응한다고 읽었고 계산이 모두 정답표 ⑤와 정합한다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

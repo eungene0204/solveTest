@@ -1,0 +1,67 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 14
+paperType: odd
+paperPage: 3
+paperCrop: [0.105, 0.395, 0.49, 0.62]
+problem:
+  body: |
+    이 자료로부터 구한 $x$는? (단, 25℃, 1 atm에서 $\mathrm{H_2}(g)$, $\mathrm{N_2}(g)$, $\mathrm{O_2}(g)$의 생성 엔탈피는 0이다.) [3점]
+  conditions:
+    - |
+      다음은 25℃, 1 atm에서 2가지 반응의 열화학 반응식과 3가지 결합의 결합 에너지, $\mathrm{N_2H_4}$의 구조식이다. 25℃, 1 atm에서 $\mathrm H(g)$와 $\mathrm{H_2O}(g)$의 생성 엔탈피는 각각 218 kJ/mol과 $x$ kJ/mol이다.
+
+      ○ $\mathrm{N_2H_4}(g)+\mathrm{O_2}(g)\rightarrow\mathrm{N_2}(g)+2\mathrm{H_2O}(l)$ $\Delta H=-667$ kJ
+
+      ○ $\mathrm{H_2O}(l)\rightarrow\mathrm{H_2O}(g)$ $\Delta H=44$ kJ
+
+      결합 / N≡N / N−N / N−H
+
+      결합 에너지(kJ/mol) / 945 / $a$ / $b$
+
+      $\mathrm{N_2H_4}$의 구조식: H−N−N−H에서 각 N에 H가 2개씩 연결된다.
+  boxTitle: "자료"
+  choices: ["$401-\\dfrac a2-2b$", "$401-a-4b$", "$597-\\dfrac a2-2b$", "$597-a-4b$", "$619-\\dfrac a2-2b$"]
+format: choice
+answer:
+  value: "$619-\\dfrac a2-2b$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "헤스 법칙과 결합 에너지", course2015: "화학Ⅱ" }
+hint: |
+  반응 엔탈피는 (생성물 생성 엔탈피의 합) − (반응물 생성 엔탈피의 합)이고, 기체 반응에서는 (끊은 결합 에너지의 합) − (만든 결합 에너지의 합)으로도 구할 수 있다.
+firstIdea: |
+  $\mathrm{N_2H_4}(g)$의 생성 엔탈피를 두 가지 방법(열화학 반응식, 결합 에너지)으로 표현하고 같다고 놓는다.
+steps:
+  - title: "열화학 반응식으로 구한다"
+    body: |
+      $\mathrm{H_2O}(l)$의 생성 엔탈피는 $x-44$이다. 첫 반응에서 $2(x-44)-H_\mathrm f(\mathrm{N_2H_4})=-667$이므로 $H_\mathrm f(\mathrm{N_2H_4})=2x+579$이다.
+    why: |
+      $H_\mathrm f(\mathrm{N_2H_4})=2x+579$
+  - title: "결합 에너지로 구한다"
+    body: |
+      $\mathrm H(g)$의 생성 엔탈피가 218이므로 $\mathrm{H_2}$의 결합 에너지는 $2\times218=436$ kJ/mol이다. $\mathrm{N_2}+2\mathrm{H_2}\rightarrow\mathrm{N_2H_4}$의 반응 엔탈피는 $945+2\times436-(a+4b)=1817-a-4b$이다. 두 값이 같으므로 $2x+579=1817-a-4b$이고 $x=619-\dfrac a2-2b$이다. 정답은 ⑤.
+    why: |
+      $x=619-\dfrac a2-2b$
+pitfalls:
+  - |
+    $\mathrm{H_2}$의 결합 에너지는 H 원자의 생성 엔탈피의 2배이다. 생성 엔탈피 218은 H 원자 1 mol에 대한 값이다.
+  - |
+    $\mathrm{N_2H_4}$ 1분자에는 N−N 결합이 1개, N−H 결합이 4개 있다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표와 구조식은 본문에서 문장으로 옮겼다. 계산으로 정답표 ⑤와 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

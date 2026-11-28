@@ -1,0 +1,67 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.105, 0.265, 0.49, 0.45]
+problem:
+  body: |
+    $V\times\dfrac ba$는? (단, 연결관의 부피와 피스톤의 마찰은 무시한다.) [3점]
+  conditions:
+    - |
+      다음은 $\mathrm A(g)$로부터 $\mathrm B(g)$와 $\mathrm C(g)$가 생성되는 반응의 화학 반응식과 농도로 정의되는 평형 상수($K$)이다.
+
+      $\mathrm A(g)\rightleftharpoons\mathrm B(g)+\mathrm C(g)$ $K$
+
+      그림은 꼭지와 피스톤으로 분리된 실린더 Ⅰ과 Ⅱ에 기체가 들어 있는 초기 상태를 나타낸 것이다. 실린더 Ⅰ에는 $\mathrm A(g)$ 4 mol이, 실린더 Ⅱ에는 $\mathrm A(g)$ 3 mol과 $\mathrm B(g)$ 5 mol이 들어 있다. 표는 초기 상태에서 반응이 진행되어 $T_1$ K에서 도달한 평형 (가)와, (가)에서 꼭지를 열고 온도를 변화시켜 $T_2$ K에서 도달한 평형 (나)에 대한 자료이다. Ⅰ과 Ⅱ 속 기체 부피의 합은 50 L이다.
+
+      평형 / 온도(K) / Ⅰ 속 기체의 부피(L) / Ⅱ에서 $\mathrm B(g)$의 몰 분율 / $K$
+
+      (가) / $T_1$ / $V$ / $\dfrac23$ / $a$
+
+      (나) / $T_2$ / (공란) / $\dfrac9{16}$ / $b$
+  boxTitle: "자료"
+  choices: ["48", "52", "56", "60", "64"]
+format: choice
+answer:
+  value: "48"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "화학 평형과 평형 상수", course2015: "화학Ⅱ" }
+hint: |
+  피스톤이 자유롭게 움직이면 두 실린더의 압력이 같고, 같은 온도에서 부피는 몰수에 비례한다. 꼭지를 열면 두 실린더의 기체가 완전히 섞인다.
+firstIdea: |
+  (가)에서 Ⅱ의 평형 조성을 구하고 Ⅰ에서도 같은 평형이 성립함을 이용해 Ⅰ의 반응량과 부피를 구한 뒤 (나)의 조성을 구한다.
+steps:
+  - title: "(가)의 조성을 구한다"
+    body: |
+      Ⅱ에서 $\mathrm A$가 $y$ mol 반응하면 $\mathrm B$의 몰 분율이 $\dfrac{5+y}{8+y}=\dfrac23$이므로 $y=1$이다. Ⅱ는 $\mathrm A$ 2, $\mathrm B$ 6, $\mathrm C$ 1 mol로 전체 9 mol이다. Ⅰ에서도 같은 온도에서 평형이 성립하며 압력이 같으므로 부피는 전체 몰수에 비례한다. Ⅰ에서 $\mathrm A$가 $z$ mol 반응하면 전체 $4+z$ mol이고 $K=\dfrac{[\mathrm B][\mathrm C]}{[\mathrm A]}=\dfrac{z^2}{(4-z)V_1}$이고 Ⅱ에서 $\dfrac{6\times1}{2V_2}=\dfrac3{V_2}$이다. $V_1:V_2=(4+z):9$이므로 $\dfrac{9z^2}{(4-z)(4+z)}=3$, 즉 $4z^2=16$에서 $z=2$이다. Ⅰ은 전체 6 mol이고 Ⅱ는 9 mol이므로 $V_1=50\times\dfrac6{15}=20$ L, $V_2=30$ L이다.
+    why: |
+      $V=20$ L, $V_2=30$ L, $a=K=\dfrac3{30}=0.1$
+  - title: "(나)를 구한다"
+    body: |
+      꼭지를 열면 전체가 균일하게 섞인다. 전체 $\mathrm A$ 7 mol, $\mathrm B$ 5 mol에서 $\mathrm A$가 $w$ mol 반응하면 $\mathrm B$의 몰 분율 $\dfrac{5+w}{12+w}=\dfrac9{16}$에서 $w=4$이다. 평형 조성은 $\mathrm A$ 3, $\mathrm B$ 9, $\mathrm C$ 4 mol이고 전체 부피가 50 L이므로 $b=\dfrac{(9/50)(4/50)}{3/50}=\dfrac{12}{50}=0.24$이다. $V\times\dfrac ba=20\times\dfrac{0.24}{0.1}=48$이다. 정답은 ①.
+    why: |
+      $b=0.24$
+pitfalls:
+  - |
+    평형 상수는 농도(몰/L)로 정의된다. 부피가 다른 실린더에서는 몰수가 아니라 부피로 나눈 농도를 써야 한다.
+  - |
+    Ⅰ에서도 반응이 일어나 같은 평형 상수가 성립한다. 피스톤이 움직여 두 실린더의 압력이 같다는 조건으로 부피비를 구한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표와 그림은 본문에서 문장으로 옮겼다. 계산으로 정답표 ①과 일치함을 확인했다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }

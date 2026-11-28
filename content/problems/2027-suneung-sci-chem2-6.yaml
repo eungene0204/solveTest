@@ -1,0 +1,71 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 6
+paperType: odd
+paperPage: 1
+paperCrop: [0.52, 0.68, 0.9, 0.88]
+problem:
+  body: |
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, $\mathrm{CH_4}$, $\mathrm{SiH_4}$, $\mathrm{CH_3OH}$의 분자량은 각각 16, 32, 32이다.)
+  conditions:
+    - |
+      표는 1 atm에서 온도에 따른 물질 X~Z의 안정한 상에 대한 자료이다. X~Z는 $\mathrm{CH_4}$, $\mathrm{SiH_4}$, $\mathrm{CH_3OH}$을 순서 없이 나타낸 것이고, $T_1<T_2<T_3$이다.
+
+      물질 / $T_1$ K / $T_2$ K / $T_3$ K
+
+      X / 액체 / 액체 / 기체
+
+      Y / 액체 / 기체 / 기체
+
+      Z / 고체 / 고체 / 액체
+    - |
+      ㄱ. X는 $\mathrm{SiH_4}$이다.
+
+      ㄴ. Y($l$)에서 분자 사이에는 쌍극자·쌍극자 힘이 존재한다.
+
+      ㄷ. Z($l$)에서 분자 사이에는 수소 결합이 존재한다.
+  boxTitle: "자료와 <보기>"
+  choices: ["ㄱ", "ㄴ", "ㄷ", "ㄱ, ㄷ", "ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: "분자 사이의 힘과 끓는점", course2015: "화학Ⅱ" }
+hint: |
+  분자량이 비슷하면 수소 결합이 있는 물질의 끓는점이 높다. 무극성 분자는 분산력만 작용하고 분자량이 클수록 분산력이 크다.
+firstIdea: |
+  녹는점과 끓는점이 가장 높은 Z를 정하고, 나머지 둘은 분자량으로 비교한다.
+steps:
+  - title: "X~Z를 정한다"
+    body: |
+      Z는 $T_1$, $T_2$에서 고체이고 $T_3$에서 액체로 녹는점·끓는점이 가장 높으므로 수소 결합이 있는 $\mathrm{CH_3OH}$이다. 나머지 둘은 무극성이며 분산력이 작용하는데 끓는점이 낮은 Y가 분자량이 작은 $\mathrm{CH_4}$이고 X는 $\mathrm{SiH_4}$이다.
+    why: |
+      X $\mathrm{SiH_4}$, Y $\mathrm{CH_4}$, Z $\mathrm{CH_3OH}$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ X는 $\mathrm{SiH_4}$이다. ㄴ Y($\mathrm{CH_4}$)는 무극성 분자라 분자 사이에 분산력만 존재한다. 쌍극자·쌍극자 힘은 없다. ㄷ Z($\mathrm{CH_3OH}$)($l$)에서는 분자 사이에 수소 결합이 존재한다. ㄱ, ㄷ이 옳다. 정답은 ④.
+    why: |
+      ㄱ, ㄷ
+pitfalls:
+  - |
+    $\mathrm{CH_4}$와 $\mathrm{SiH_4}$는 정사면체형의 무극성 분자이다. 극성 분자가 아니므로 쌍극자·쌍극자 힘이 없다.
+  - |
+    분자량이 같은 $\mathrm{SiH_4}$와 $\mathrm{CH_3OH}$를 비교하면 수소 결합이 있는 $\mathrm{CH_3OH}$가 끓는점이 훨씬 높다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-27
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (표의 구성은 본문에서 문장으로 옮겼다.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-27
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-27
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-27, note: 최초 공개 }
