@@ -1,0 +1,104 @@
+exam: { year: 2027, kind: suneung, subject: math-geom, part: elective }
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [0.5, 0.13, 0.9, 0.33]
+problem:
+  body: |
+    좌표평면에 $\overline{\mathrm{OA}}=2\sqrt2$, $\overline{\mathrm{OB}}=\overline{\mathrm{AB}}=2$ 인 직각삼각형 $\mathrm{OAB}$ 가 있다. 선분 $\mathrm{OA}$ 위를 움직이는 점 $\mathrm{P}$ 와 선분 $\mathrm{OB}$ 위를 움직이는 점 $\mathrm{Q}$ 에 대하여 점 $\mathrm{R}$ 이 다음 조건을 만족시킨다.
+  conditions:
+    - |
+      (가) $2\overrightarrow{\mathrm{OP}}=\overrightarrow{\mathrm{OQ}}+\overrightarrow{\mathrm{OR}}$
+    - |
+      (나) $2\overrightarrow{\mathrm{OA}}\cdot\overrightarrow{\mathrm{BR}}-\overrightarrow{\mathrm{OB}}\cdot\overrightarrow{\mathrm{AR}}\ge16$
+  after: |
+    $\overrightarrow{\mathrm{OR}}\cdot\overrightarrow{\mathrm{BR}}$ 의 최댓값과 최솟값을 각각 $M$, $m$ 이라 할 때, $M+m$ 의 값은? [4점]
+  choices: ["$\\dfrac{193}{5}$", "$\\dfrac{194}{5}$", "39", "$\\dfrac{196}{5}$", "$\\dfrac{197}{5}$"]
+format: choice
+answer:
+  value: "$\\dfrac{196}{5}$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: 벡터의 내적, course2015: 기하, course2022: 기하 }
+  - { label: 점과 직선 사이의 거리, course2015: 수학(상) }
+hint: |
+  $\overline{\mathrm{OB}}=\overline{\mathrm{AB}}=2$, $\overline{\mathrm{OA}}=2\sqrt2$ 이면 직각은 B에 있다. 좌표를 잡아 R이 움직이는 영역을 그려 보자.
+firstIdea: |
+  $\mathrm{O}(0,0)$, $\mathrm{B}(2,0)$, $\mathrm{A}(2,2)$ 로 두면 (가)에서 $\mathrm{R}=2\mathrm{P}-\mathrm{Q}$ 이다. R의 영역을 삼각형으로 구하고, $\overrightarrow{\mathrm{OR}}\cdot\overrightarrow{\mathrm{BR}}=|\mathrm{R}-(1,0)|^2-1$ 로 바꿔 점 $(1,0)$ 에서의 거리로 최대·최소를 구한다.
+steps:
+  - title: 좌표로 R을 나타낸다
+    body: |
+      $\mathrm{P}(2t,\,2t)\ (0\le t\le1)$, $\mathrm{Q}(2u,\,0)\ (0\le u\le1)$ 로 두면 $\mathrm{R}=(4t-2u,\,4t)$ 이다.
+    why: |
+      직각이 B에 있도록 B를 $x$ 축 위, A를 B 바로 위에 둔다.
+  - title: (나)를 정리한다
+    body: |
+      $\overrightarrow{\mathrm{BR}}=(4t-2u-2,\,4t)$, $\overrightarrow{\mathrm{AR}}=(4t-2u-2,\,4t-2)$ 이므로
+      $$
+      \begin{aligned}
+      &2(2,2)\cdot\overrightarrow{\mathrm{BR}}-(2,0)\cdot\overrightarrow{\mathrm{AR}}\\
+      &=(32t-8u-8)-(8t-4u-4)\\
+      &=24t-4u-4\ge16
+      \end{aligned}
+      $$
+      곧 $6t-u\ge5$.
+    why: |
+      내적을 성분으로 계산하면 $t$, $u$ 의 일차부등식이 된다.
+  - title: R의 영역을 구한다
+    body: |
+      $\mathrm{R}=(x,\,y)$ 로 두면 $y=4t$, $u=\dfrac{y-x}{2}$ 이다. 조건 $t\le1$, $0\le u\le1$, $6t-u\ge5$ 는
+      $$
+      \begin{aligned}
+      &y\le4,\quad y-2\le x\le y,\\
+      &x+2y\ge10
+      \end{aligned}
+      $$
+      이 되고, 이는 세 꼭짓점이 $(2,\,4)$, $(4,\,4)$, $\left(\dfrac{10}{3},\,\dfrac{10}{3}\right)$ 인 삼각형(내부 포함)이다.
+    why: |
+      $6t-u\ge5$ 에 $t=\dfrac y4$, $u=\dfrac{y-x}2$ 를 넣으면 $\dfrac{3y}{2}-\dfrac{y-x}{2}\ge5$.
+  - title: 내적을 거리로 바꾼다
+    body: |
+      $$
+      \begin{aligned}
+      \overrightarrow{\mathrm{OR}}\cdot\overrightarrow{\mathrm{BR}}&=x(x-2)+y^2\\
+      &=(x-1)^2+y^2-1
+      \end{aligned}
+      $$
+      이므로 점 $\mathrm{K}(1,0)$ 에서 R까지 거리의 제곱에서 1을 뺀 값이다.
+    why: |
+      K는 선분 OB의 중점이다. $\overrightarrow{\mathrm{OR}}\cdot\overrightarrow{\mathrm{BR}}=|\overrightarrow{\mathrm{KR}}|^2-|\overrightarrow{\mathrm{KO}}|^2$ 로 볼 수도 있다.
+  - title: 최댓값과 최솟값을 구한다
+    body: |
+      - 최댓값: K에서 가장 먼 꼭짓점 $(4,4)$ 에서 $9+16-1=24$.
+      - 최솟값: K에서 직선 $x+2y=10$ 에 내린 수선의 발 $\left(\dfrac{14}{5},\,\dfrac{18}{5}\right)$ 이 변 위에 있으므로, 거리의 제곱 $\dfrac{(1-10)^2}{5}=\dfrac{81}{5}$ 에서 $\dfrac{76}{5}$.
+
+      $M+m=24+\dfrac{76}{5}=\dfrac{196}{5}$. 정답은 ④.
+    why: |
+      수선의 발의 $x$ 좌표 $\dfrac{14}{5}$ 가 변의 양 끝 $2$ 와 $\dfrac{10}{3}$ 사이에 있는지 확인해야 최솟값으로 쓸 수 있다.
+pitfalls:
+  - |
+    직각을 O에 두고 좌표를 잡는 실수. 빗변이 $\overline{\mathrm{OA}}=2\sqrt2$ 이므로 직각은 B다.
+  - |
+    최솟값을 꼭짓점에서만 찾아 $(2,4)$ 의 값 $16$ 이나 $\left(\tfrac{10}{3},\tfrac{10}{3}\right)$ 의 값 $\tfrac{149}{9}$ 를 쓰는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 기하)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-29
+    note: "해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이(다른 좌표계 사용), 답 ④ 일치. M=24, m=76/5 도출"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

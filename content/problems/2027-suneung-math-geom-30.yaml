@@ -1,0 +1,83 @@
+exam: { year: 2027, kind: suneung, subject: math-geom, part: elective }
+number: 30
+paperType: odd
+paperPage: 20
+paperCrop: [0.5, 0.13, 0.9, 0.49]
+problem:
+  body: |
+    좌표공간에 중심이 $\mathrm{O}$ 이고 반지름의 길이가 $3\sqrt5$ 인 구 $S_1$ 이 있다. $\overline{\mathrm{OH}}=2\sqrt5$ 인 점 $\mathrm{H}$ 를 지나고 직선 $\mathrm{OH}$ 에 수직인 평면 $\alpha$ 가 구 $S_1$ 과 만나서 생기는 원을 $C_1$ 이라 하자. 원 $C_1$ 위에 서로 다른 세 점 $\mathrm{A}$, $\mathrm{B}$, $\mathrm{C}$ 를 $\overline{\mathrm{AB}}=10$, $\overline{\mathrm{BC}}=2\sqrt{10}$ 이 되도록 잡는다.
+
+    점 $\mathrm{C}$ 를 지나고 평면 $\alpha$ 에 수직인 직선이 구 $S_1$ 과 만나는 점 중 $\mathrm{C}$ 가 아닌 점을 $\mathrm{D}$ 라 하자. 중심이 $\mathrm{D}$ 이고 평면 $\mathrm{OAB}$ 에 접하는 구를 $S_2$ 라 하고, 두 구 $S_1$ 과 $S_2$ 가 만나서 생기는 원을 $C_2$ 라 하자. 원 $C_2$ 의 평면 $\alpha$ 위로의 정사영의 넓이가 $\dfrac qp\pi$ 일 때, $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.) [4점]
+  figure: 2027-suneung-math-geom-30
+format: short
+answer:
+  value: "223"
+status: published
+difficulty: hard
+concepts:
+  - { label: 구의 방정식과 구의 단면, course2015: 기하, course2022: 기하 }
+  - { label: 정사영의 넓이, course2015: 기하, course2022: 기하 }
+hint: |
+  $C_1$ 의 반지름을 먼저 구해 보자. $\overline{\mathrm{AB}}=10$ 이 무엇을 뜻할까?
+firstIdea: |
+  $C_1$ 의 반지름은 5라서 AB는 지름이고 $\angle\mathrm{ACB}=90^\circ$ 이다. 평면 OAB는 $\alpha$ 에 수직이므로 $S_2$ 의 반지름은 C에서 직선 AB까지의 거리다. 두 구의 교원 $C_2$ 의 반지름과 그 평면이 $\alpha$ 와 이루는 각을 구해 정사영 넓이 $=$ (원의 넓이)$\times\cos\theta$ 로 계산한다.
+steps:
+  - title: $C_1$ 과 점 C를 정한다
+    body: |
+      $C_1$ 의 반지름은 $\sqrt{45-20}=5$ 이므로 $\overline{\mathrm{AB}}=10$ 은 지름이고 H는 AB의 중점, $\angle\mathrm{ACB}=90^\circ$ 이다. 따라서 $\overline{\mathrm{AC}}=\sqrt{100-40}=2\sqrt{15}$.
+    why: |
+      지름에 대한 원주각은 직각이다.
+  - title: D와 $S_2$ 의 반지름을 구한다
+    body: |
+      $\alpha$ 를 바닥, O를 H 바로 위 $2\sqrt5$ 높이에 두면, C를 지나는 수직선 위의 점 중 구 위에 있는 다른 점 D는 C보다 $2\times2\sqrt5=4\sqrt5$ 위에 있다. 평면 OAB는 직선 AB를 품고 $\alpha$ 에 수직이므로, D에서 평면 OAB까지의 거리는 C에서 직선 AB까지의 거리와 같다.
+      $$
+      \begin{aligned}
+      r_2&=\frac{\overline{\mathrm{AC}}\times\overline{\mathrm{BC}}}{\overline{\mathrm{AB}}}\\
+      &=\frac{2\sqrt{15}\cdot2\sqrt{10}}{10}=2\sqrt6
+      \end{aligned}
+      $$
+    why: |
+      수직선 위의 점 C, D는 구의 중심 높이 $2\sqrt5$ 에 대해 대칭이다. 직각삼각형 ABC에서 빗변에 내린 높이는 두 직각변의 곱을 빗변으로 나눈 것이다.
+  - title: 교원 $C_2$ 의 반지름을 구한다
+    body: |
+      D는 $S_1$ 위의 점이므로 $\overline{\mathrm{OD}}=3\sqrt5$. 반지름 $3\sqrt5$ 인 $S_1$ 과 반지름 $2\sqrt6$ 인 $S_2$ 의 중심 거리가 $3\sqrt5$ 이므로, O에서 $C_2$ 의 평면까지 거리는
+      $$
+      \frac{45+45-24}{2\cdot3\sqrt5}=\frac{11}{\sqrt5}
+      $$
+      이고 $C_2$ 의 반지름의 제곱은 $45-\dfrac{121}{5}=\dfrac{104}{5}$.
+    why: |
+      두 구의 교원 평면까지의 거리 $x$ 는 $R^2-x^2=r^2-(d-x)^2$ 에서 $x=\dfrac{d^2+R^2-r^2}{2d}$ 이다.
+  - title: 정사영의 넓이를 구한다
+    body: |
+      $C_2$ 의 평면은 직선 OD에 수직이고, $\alpha$ 는 직선 OH에 수직이다. 두 평면이 이루는 각 $\theta$ 는 OD와 $\alpha$ 의 법선이 이루는 각이고, D의 높이 $4\sqrt5$ 와 O의 높이 $2\sqrt5$ 의 차가 $2\sqrt5$ 이므로
+      $$
+      \cos\theta=\frac{2\sqrt5}{3\sqrt5}=\frac23
+      $$
+      정사영의 넓이는 $\dfrac{104}{5}\pi\times\dfrac23=\dfrac{208}{15}\pi$ 이므로 $p+q=15+208=223$.
+    why: |
+      평면 도형의 정사영 넓이는 원래 넓이에 두 평면이 이루는 각의 코사인을 곱한 것이다.
+pitfalls:
+  - |
+    $S_2$ 의 반지름을 D에서 평면 $\alpha$ 까지의 거리 $4\sqrt5$ 로 잡는 실수. $S_2$ 가 접하는 것은 평면 OAB다.
+  - |
+    $\cos\theta$ 를 OD와 $\alpha$ 가 이루는 각의 코사인으로 잡아 $\dfrac{\sqrt5}{3}$ 를 쓰는 실수. 원의 평면과 $\alpha$ 의 각은 두 법선의 각이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 기하)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-29
+    note: "해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 223 일치. C1 반지름 5, S2 반지름 2√6, C2 반지름² 104/5, cosθ=2/3 도출"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

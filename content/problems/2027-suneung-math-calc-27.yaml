@@ -1,0 +1,68 @@
+exam: { year: 2027, kind: suneung, subject: math-calc, part: elective }
+number: 27
+paperType: odd
+paperPage: 15
+paperCrop: [0.1, 0.13, 0.5, 0.25]
+problem:
+  body: |
+    양수 $a$ 에 대하여 곡선 $C:\,a^2x^2+axy+e^{y^2-1}=7$ 과 직선 $y=1$ 이 만나는 서로 다른 두 점을 $\mathrm{P}$, $\mathrm{Q}$ 라 하자. 곡선 $C$ 위의 점 $\mathrm{P}$ 에서의 접선과 곡선 $C$ 위의 점 $\mathrm{Q}$ 에서의 접선이 만나는 점을 $\mathrm{R}$ 이라 할 때, 삼각형 $\mathrm{PQR}$ 의 넓이는 5이다. $a$ 의 값은? [3점]
+  choices: ["$\\dfrac52$", "$\\dfrac{25}{8}$", "$\\dfrac{25}{6}$", "$\\dfrac{25}{4}$", "$\\dfrac{25}{2}$"]
+format: choice
+answer:
+  value: "$\\dfrac{25}{6}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: 음함수의 미분법, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $y=1$ 을 대입하면 $e^{y^2-1}=1$ 이 되어 $x$ 에 대한 이차방정식이 나온다.
+firstIdea: |
+  두 점 P, Q의 좌표를 $a$ 로 구하고, 음함수 미분으로 두 접선의 기울기를 구해 교점 R의 높이를 계산한다.
+steps:
+  - title: P, Q를 구한다
+    body: |
+      $y=1$ 을 대입하면 $a^2x^2+ax+1=7$, $(ax+3)(ax-2)=0$ 이므로 $x=\dfrac2a$, $-\dfrac3a$. 두 점을 $\mathrm{P}\left(\dfrac2a,1\right)$, $\mathrm{Q}\left(-\dfrac3a,1\right)$ 로 두면 $\overline{\mathrm{PQ}}=\dfrac5a$ 이다.
+    why: |
+      $y=1$ 이면 $e^{y^2-1}=e^0=1$ 이다.
+  - title: 접선의 기울기를 구한다
+    body: |
+      양변을 $x$ 로 미분하면 $2a^2x+ay+axy'+2ye^{y^2-1}y'=0$ 이다. $y=1$ 에서
+      $$
+      y'=-\frac{2a^2x+a}{ax+2}
+      $$
+      P에서 $y'=-\dfrac{5a}{4}$, Q에서 $y'=-\dfrac{-5a}{-1}=-5a$ 이다.
+    why: |
+      음함수 미분에서 $y$ 가 들어간 항은 $y'$ 을 곱해 준다.
+  - title: R의 높이를 구한다
+    body: |
+      두 접선 $y-1=-\dfrac{5a}{4}\left(x-\dfrac2a\right)$, $y-1=-5a\left(x+\dfrac3a\right)$ 를 연립하면 $x=-\dfrac{14}{3a}$, $y-1=\dfrac{25}{3}$ 이다. 따라서 R은 직선 PQ에서 $\dfrac{25}{3}$ 만큼 위에 있다.
+    why: |
+      첫 식에서 $x-\dfrac2a=4\left(x+\dfrac3a\right)$ 이므로 $-3x=\dfrac{14}{a}$.
+  - title: 넓이로 $a$ 를 구한다
+    body: |
+      $$
+      \frac12\times\frac5a\times\frac{25}{3}=\frac{125}{6a}=5
+      $$
+      이므로 $a=\dfrac{25}{6}$. 정답은 ③.
+    why: |
+      밑변 PQ는 직선 $y=1$ 위에 있으므로 높이는 R의 $y$ 좌표와 1의 차이다.
+pitfalls:
+  - |
+    $e^{y^2-1}$ 을 미분할 때 $2y\,y'$ 을 곱하지 않는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 미적분)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

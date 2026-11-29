@@ -1,0 +1,56 @@
+exam: { year: 2027, kind: suneung, subject: math-geom, part: elective }
+number: 26
+paperType: odd
+paperPage: 18
+paperCrop: [0.5, 0.13, 0.9, 0.24]
+problem:
+  body: |
+    두 초점이 $\mathrm{F}$, $\mathrm{F}'$ 인 타원 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\ (a>b>0)$ 이 있다. 점 $\mathrm{F}$ 를 지나고 $x$ 축에 수직인 직선이 이 타원과 만나는 두 점을 $\mathrm{P}$, $\mathrm{Q}$ 라 하자. $\overline{\mathrm{PQ}}=6$, $\overline{\mathrm{PF'}}=7$ 일 때, $a^2+b^2$ 의 값은? [3점]
+  choices: ["32", "34", "36", "38", "40"]
+format: choice
+answer:
+  value: "40"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: 타원의 정의, course2015: 기하, course2022: 기하 }
+hint: |
+  $\overline{\mathrm{PF}}$ 는 $\overline{\mathrm{PQ}}$ 의 절반이다. 타원의 정의 $\overline{\mathrm{PF}}+\overline{\mathrm{PF'}}=2a$ 를 쓰자.
+firstIdea: |
+  $\overline{\mathrm{PF}}=3$ 이므로 $2a=3+7$ 이고, 초점을 지나는 수직 현의 길이 $\dfrac{2b^2}{a}=6$ 에서 $b^2$ 을 구한다.
+steps:
+  - title: $a$ 를 구한다
+    body: |
+      P, Q는 $x$ 축에 대해 대칭이므로 $\overline{\mathrm{PF}}=3$. 타원의 정의에서 $2a=3+7=10$, $a=5$.
+    why: |
+      타원 위의 점에서 두 초점까지 거리의 합은 $2a$ 이다.
+  - title: $b^2$ 을 구한다
+    body: |
+      $x=c$ 를 대입하면 $y^2=b^2\left(1-\dfrac{c^2}{a^2}\right)=\dfrac{b^4}{a^2}$ 이므로 $\overline{\mathrm{PF}}=\dfrac{b^2}{a}=3$, $b^2=15$.
+    why: |
+      $a^2-c^2=b^2$ 을 쓰면 $1-\dfrac{c^2}{a^2}=\dfrac{b^2}{a^2}$ 이다.
+  - title: 더한다
+    body: |
+      $a^2+b^2=25+15=40$. 정답은 ⑤.
+    why: |
+      검산: $c^2=25-15=10$, $\overline{\mathrm{FF'}}=2\sqrt{10}$ 이고 $3^2+(2\sqrt{10})^2=49=7^2$ 으로 직각삼각형 $\mathrm{PFF'}$ 이 맞다.
+pitfalls:
+  - |
+    $\overline{\mathrm{PF}}$ 를 $\overline{\mathrm{PQ}}=6$ 으로 그대로 써서 $2a=13$ 으로 구하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 기하)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

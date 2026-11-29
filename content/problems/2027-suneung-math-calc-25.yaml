@@ -1,0 +1,59 @@
+exam: { year: 2027, kind: suneung, subject: math-calc, part: elective }
+number: 25
+paperType: odd
+paperPage: 14
+paperCrop: [0.1, 0.13, 0.5, 0.22]
+problem:
+  body: |
+    등비수열 $\{a_n\}$ 에 대하여 $\displaystyle\lim_{n\to\infty}\frac{a_{2n}+a_n}{3\times4^{n-1}}=1$ 일 때, $a_4$ 의 값은? [3점]
+  choices: ["12", "14", "16", "18", "20"]
+format: choice
+answer:
+  value: "12"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 등비수열의 극한, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $a_{2n}$ 은 공비의 제곱 $r^2$ 의 거듭제곱으로 자란다. 극한이 0도 무한대도 아닌 1이 되려면 $r^2$ 이 얼마여야 할까?
+firstIdea: |
+  첫째항을 $a$, 공비를 $r$ 라 하면 $a_{2n}=ar\cdot(r^2)^{n-1}$ 이다. 분모가 $4^{n-1}$ 이므로 $r^2=4$ 여야 0이 아닌 값으로 수렴한다.
+steps:
+  - title: 공비를 정한다
+    body: |
+      $a_{2n}=ar^{2n-1}=ar\,(r^2)^{n-1}$. $r^2>4$ 이면 발산하고, $r^2<4$ 이면 $a_{2n}$, $a_n$ 모두 $4^{n-1}$ 보다 느리게 자라 극한이 0이다. 따라서 $r^2=4$.
+    why: |
+      $r^2=4$ 이면 $|r|=2<4$ 라 $\dfrac{a_n}{4^{n-1}}\to0$ 이 되고, $a_{2n}$ 쪽만 남는다.
+  - title: $ar$ 를 구한다
+    body: |
+      $$
+      \lim_{n\to\infty}\frac{ar\cdot4^{n-1}+a_n}{3\cdot4^{n-1}}=\frac{ar}{3}=1
+      $$
+      이므로 $ar=3$.
+    why: |
+      분자·분모를 $4^{n-1}$ 로 나누면 $a_n$ 항은 0으로 간다.
+  - title: $a_4$ 를 구한다
+    body: |
+      $a_4=ar^3=ar\cdot r^2=3\times4=12$. 정답은 ①.
+    why: |
+      $r=2$ 인지 $-2$ 인지 몰라도 $ar$ 와 $r^2$ 만으로 $a_4$ 가 정해진다.
+pitfalls:
+  - |
+    $a_{2n}$ 을 $a_n^2$ 처럼 보고 $r=4$ 로 놓는 실수. $a_{2n}$ 은 $2n$ 번째 항이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 미적분)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

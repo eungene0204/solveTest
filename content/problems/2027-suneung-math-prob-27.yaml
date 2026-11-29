@@ -1,0 +1,56 @@
+exam: { year: 2027, kind: suneung, subject: math-prob, part: elective }
+number: 27
+paperType: odd
+paperPage: 11
+paperCrop: [0.1, 0.13, 0.5, 0.29]
+problem:
+  body: |
+    어느 농장에서 생산하는 참외 1개의 무게는 평균이 $m$ 이고 표준편차가 $\sigma$ 인 정규분포를 따른다고 한다. 이 농장에서 생산하는 참외 중에서 64개를 임의추출하여 얻은 표본평균의 값이 $\overline{x}$ 일 때, 이를 이용하여 구한 모평균 $m$ 에 대한 신뢰도 95 %의 신뢰구간이 $252.16\le m\le 267.84$ 이다. $\overline{x}+\sigma$ 의 값은? (단, 무게의 단위는 g이고, $Z$ 가 표준정규분포를 따르는 확률변수일 때, $\mathrm{P}(|Z|\le1.96)=0.95$ 로 계산한다.) [3점]
+  choices: ["292", "296", "300", "304", "308"]
+format: choice
+answer:
+  value: "292"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 모평균의 신뢰구간, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  신뢰구간의 가운데가 $\overline{x}$, 길이의 절반이 $1.96\times\dfrac{\sigma}{\sqrt{64}}$ 이다.
+firstIdea: |
+  신뢰구간 $\overline{x}-1.96\dfrac{\sigma}{8}\le m\le \overline{x}+1.96\dfrac{\sigma}{8}$ 의 양 끝과 비교한다.
+steps:
+  - title: $\overline{x}$ 를 구한다
+    body: |
+      구간의 중점이므로 $\overline{x}=\dfrac{252.16+267.84}{2}=260$.
+    why: |
+      신뢰구간은 표본평균을 중심으로 좌우 대칭이다.
+  - title: $\sigma$ 를 구한다
+    body: |
+      구간 길이의 절반은 $267.84-260=7.84$ 이므로 $1.96\times\dfrac{\sigma}{8}=7.84$, $\sigma=32$.
+    why: |
+      표본 크기가 64이므로 표본평균의 표준편차는 $\dfrac{\sigma}{8}$ 이다.
+  - title: 더한다
+    body: |
+      $\overline{x}+\sigma=260+32=292$. 정답은 ①.
+    why: |
+      $7.84=1.96\times4$ 라서 $\dfrac{\sigma}{8}=4$ 로 깔끔하게 나온다.
+pitfalls:
+  - |
+    $\dfrac{\sigma}{\sqrt{n}}$ 대신 $\dfrac{\sigma}{n}$ 을 써서 $\sigma=256$ 으로 구하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 확률과 통계)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

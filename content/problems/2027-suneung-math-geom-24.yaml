@@ -1,0 +1,51 @@
+exam: { year: 2027, kind: suneung, subject: math-geom, part: elective }
+number: 24
+paperType: odd
+paperPage: 17
+paperCrop: [0.5, 0.18, 0.9, 0.26]
+problem:
+  body: |
+    초점의 좌표가 $(3,\,0)$, 꼭짓점의 좌표가 $(-1,\,0)$ 인 포물선이 점 $(0,\,a)$ 를 지날 때, 양수 $a$ 의 값은? [3점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "4"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - { label: 포물선의 방정식, course2015: 기하, course2022: 기하 }
+hint: |
+  꼭짓점에서 초점까지의 거리가 $p$ 이다.
+firstIdea: |
+  꼭짓점 $(-1,0)$, $p=4$ 인 포물선 $y^2=16(x+1)$ 에 $(0,a)$ 를 대입한다.
+steps:
+  - title: 포물선의 방정식을 세운다
+    body: |
+      꼭짓점 $(-1,0)$ 에서 초점 $(3,0)$ 까지 거리가 4이므로 $y^2=4\cdot4(x+1)=16(x+1)$.
+    why: |
+      $y^2=4px$ 를 $x$ 축 방향으로 $-1$ 만큼 평행이동한 꼴이다.
+  - title: 대입한다
+    body: |
+      $a^2=16$, $a>0$ 이므로 $a=4$. 정답은 ④.
+    why: |
+      양수 조건으로 $-4$ 를 버린다.
+pitfalls:
+  - |
+    초점의 $x$ 좌표 3을 그대로 $p$ 로 써서 $y^2=12(x+1)$ 로 세우는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 기하)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

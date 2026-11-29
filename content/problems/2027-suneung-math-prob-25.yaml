@@ -1,0 +1,51 @@
+exam: { year: 2027, kind: suneung, subject: math-prob, part: elective }
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.1, 0.13, 0.5, 0.21]
+problem:
+  body: |
+    확률변수 $X$ 가 이항분포 $\mathrm{B}\left(n,\,\dfrac23\right)$ 를 따르고 $\sigma(X)=4$ 일 때, $n+\mathrm{E}(X)$ 의 값은? [3점]
+  choices: ["100", "105", "110", "115", "120"]
+format: choice
+answer:
+  value: "120"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: 이항분포의 평균과 표준편차, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  이항분포 $\mathrm{B}(n,p)$ 의 분산은 $np(1-p)$ 이다.
+firstIdea: |
+  표준편차를 제곱해 분산 16을 만들고 $np(1-p)=16$ 에서 $n$ 을 구한다.
+steps:
+  - title: $n$ 을 구한다
+    body: |
+      $\mathrm{V}(X)=n\cdot\dfrac23\cdot\dfrac13=\dfrac{2n}{9}=4^2=16$ 이므로 $n=72$.
+    why: |
+      표준편차가 4이므로 분산은 16이다.
+  - title: 평균을 더한다
+    body: |
+      $\mathrm{E}(X)=72\cdot\dfrac23=48$ 이므로 $n+\mathrm{E}(X)=72+48=120$. 정답은 ⑤.
+    why: |
+      이항분포의 평균은 $np$ 이다.
+pitfalls:
+  - |
+    $\sigma(X)=4$ 를 분산으로 보고 $\tfrac{2n}{9}=4$, $n=18$ 로 푸는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 확률과 통계)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

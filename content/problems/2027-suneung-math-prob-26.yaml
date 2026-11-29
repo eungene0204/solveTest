@@ -1,0 +1,59 @@
+exam: { year: 2027, kind: suneung, subject: math-prob, part: elective }
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop: [0.5, 0.13, 0.9, 0.21]
+problem:
+  body: |
+    한 개의 주사위를 두 번 던져 나오는 눈의 수를 차례로 $a$, $b$ 라 하자. $5\le a\times b\le 28$ 일 확률은? [3점]
+  choices: ["$\\dfrac14$", "$\\dfrac{13}{36}$", "$\\dfrac{17}{36}$", "$\\dfrac{7}{12}$", "$\\dfrac{25}{36}$"]
+format: choice
+answer:
+  value: "$\\dfrac{25}{36}$"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: 여사건의 확률, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  조건을 만족하지 않는 경우($ab\le4$ 또는 $ab\ge29$)가 훨씬 적다.
+firstIdea: |
+  전체 36가지에서 $ab\le 4$ 인 경우와 $ab\ge 29$ 인 경우를 빼는 여사건으로 센다.
+steps:
+  - title: $ab\le4$ 인 경우를 센다
+    body: |
+      $(1,1)$, $(1,2)$, $(1,3)$, $(1,4)$, $(2,1)$, $(2,2)$, $(3,1)$, $(4,1)$ 의 8가지.
+    why: |
+      곱이 작으려면 적어도 한 눈이 1이거나 둘 다 2여야 한다.
+  - title: $ab\ge29$ 인 경우를 센다
+    body: |
+      곱이 29 이상인 경우는 $30$ 인 $(5,6),(6,5)$ 와 $36$ 인 $(6,6)$ 의 3가지.
+    why: |
+      주사위 두 눈의 곱으로 나올 수 있는 29 이상의 수는 30, 36뿐이다.
+  - title: 여사건으로 확률을 구한다
+    body: |
+      $$
+      1-\frac{8+3}{36}=\frac{25}{36}
+      $$
+      정답은 ⑤.
+    why: |
+      양 끝을 빼면 남은 것이 $5\le ab\le28$ 이다.
+pitfalls:
+  - |
+    $ab\le4$ 에서 $(2,2)$ 를 빠뜨려 7가지로 세는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 확률과 통계)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

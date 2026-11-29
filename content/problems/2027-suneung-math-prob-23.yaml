@@ -1,0 +1,46 @@
+exam: { year: 2027, kind: suneung, subject: math-prob, part: elective }
+number: 23
+paperType: odd
+paperPage: 9
+paperCrop: [0.1, 0.22, 0.5, 0.29]
+problem:
+  body: |
+    2개의 문자 $a$, $b$ 중에서 중복을 허용하여 7개를 택해 일렬로 나열하는 경우의 수는? [2점]
+  choices: ["120", "124", "128", "132", "136"]
+format: choice
+answer:
+  value: "128"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - { label: 중복순열, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  7개의 자리마다 $a$, $b$ 중 하나를 고른다.
+firstIdea: |
+  서로 다른 2개에서 중복을 허용해 7개를 택해 나열하는 중복순열 ${}_2\mathrm{\Pi}_7$ 이다.
+steps:
+  - title: 중복순열의 수를 센다
+    body: |
+      각 자리에 올 수 있는 문자가 2가지씩이므로 ${}_2\mathrm{\Pi}_7=2^7=128$. 정답은 ③.
+    why: |
+      자리마다 선택이 독립이므로 곱의 법칙을 쓴다.
+pitfalls:
+  - |
+    $7^2=49$ 로 밑과 지수를 바꾸는 실수. "서로 다른 $n$개에서 $r$개"는 $n^r$ 이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 확률과 통계)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

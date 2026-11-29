@@ -1,0 +1,103 @@
+exam: { year: 2027, kind: suneung, subject: math-calc, part: elective }
+number: 28
+paperType: odd
+paperPage: 15
+paperCrop: [0.5, 0.13, 0.9, 0.4]
+problem:
+  body: |
+    역함수를 갖는 함수 $f(x)=axe^{-bx}+x\ (0<a<e^2,\ b>0)$ 과 실수 전체의 집합에서 미분가능한 함수 $g(x)$ 에 대하여 다음 조건이 성립한다.
+  conditions:
+    - |
+      (가) 모든 실수 $x$ 에 대하여 $f\big(x-g(x)\big)=x$ 이다.
+    - |
+      (나) $g(x)=\dfrac1b$ 인 양수 $x$ 의 개수는 1이다.
+  after: |
+    $g(k)=\dfrac1b$ 인 양수 $k$ 에 대하여 $f(k)=k+1$ 일 때, $g(k)+g'(k+1)$ 의 값은? (단, $\displaystyle\lim_{x\to\infty}xe^{-x}=0$ 이고, $a$ 와 $b$ 는 상수이다.) [4점]
+  choices: ["$\\dfrac{e^2-e-1}{2(e+1)}$", "$\\dfrac{e(e-1)}{2(e+1)}$", "$\\dfrac{e^2-5}{2(e-1)}$", "$\\dfrac{(e+1)(e-2)}{2(e-1)}$", "$\\dfrac{e^2-3}{2(e-1)}$"]
+format: choice
+answer:
+  value: "$\\dfrac{(e+1)(e-2)}{2(e-1)}$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: 역함수의 미분법, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 함수의 최대·최소, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  (가)는 $x-g(x)=f^{-1}(x)$ 라는 뜻이다. $t=f^{-1}(x)$ 로 놓으면 $g(x)$ 가 $t$ 에 대한 간단한 식이 된다.
+firstIdea: |
+  $x=f(t)$ 로 두면 $g(f(t))=f(t)-t=ate^{-bt}$ 이다. (나)는 $ate^{-bt}=\dfrac1b$ 인 양수 $t$ 가 하나뿐이라는 조건이므로, $ate^{-bt}$ 의 최댓값이 정확히 $\dfrac1b$ 이어야 한다.
+steps:
+  - title: $g$ 를 $t$ 로 나타낸다
+    body: |
+      (가)에서 $x-g(x)=f^{-1}(x)$ 이다. $t=f^{-1}(x)$, 곧 $x=f(t)$ 로 두면
+      $$
+      g(x)=f(t)-t=ate^{-bt}
+      $$
+      $f(0)=0$ 이고 $f$ 는 증가함수이므로 $x>0$ 과 $t>0$ 은 서로 대응한다.
+    why: |
+      역함수를 가지려면 $f$ 는 일대일이고, $f(x)\to\pm\infty$ 인 연속함수라 증가함수다.
+  - title: (나)로 $a$ 를 정한다
+    body: |
+      $h(t)=ate^{-bt}\ (t>0)$ 은 $h'(t)=ae^{-bt}(1-bt)$ 이므로 $t=\dfrac1b$ 에서 최댓값 $\dfrac{a}{be}$ 를 갖는다. $h(t)=\dfrac1b$ 인 양수 $t$ 가 하나뿐이려면 최댓값이 $\dfrac1b$ 이어야 하므로 $\dfrac{a}{be}=\dfrac1b$, 곧 $a=e$. 그때 $t=\dfrac1b$ 이므로
+      $$
+      \begin{aligned}
+      k&=f\left(\frac1b\right)=\frac eb\cdot e^{-1}+\frac1b=\frac2b,\\
+      g(k)&=\frac1b
+      \end{aligned}
+      $$
+    why: |
+      최댓값이 $\dfrac1b$ 보다 크면 해가 2개, 작으면 0개다.
+  - title: $f(k)=k+1$ 로 $b$ 를 정한다
+    body: |
+      $f\left(\dfrac2b\right)=e\cdot\dfrac2b\cdot e^{-2}+\dfrac2b=\dfrac2b+1$ 에서 $\dfrac{2}{be}=1$, 곧 $b=\dfrac2e$. 따라서 $k=e$, $g(k)=\dfrac e2$.
+    why: |
+      $f(k)-k=ake^{-bk}$ 가 1이라는 조건이다.
+  - title: $g'(k+1)$ 을 구한다
+    body: |
+      $g(x)=x-f^{-1}(x)$ 이므로 $g'(x)=1-\dfrac{1}{f'(f^{-1}(x))}$. $f(e)=e+1$ 이므로 $f^{-1}(k+1)=e$ 이고, $be=2$ 이므로
+      $$
+      \begin{aligned}
+      f'(e)&=e\cdot e^{-2}(1-2)+1\\
+      &=1-\frac1e=\frac{e-1}{e}
+      \end{aligned}
+      $$
+      따라서 $g'(k+1)=1-\dfrac{e}{e-1}=-\dfrac{1}{e-1}$.
+    why: |
+      역함수의 미분: $(f^{-1})'(x)=\dfrac{1}{f'(f^{-1}(x))}$.
+  - title: 더한다
+    body: |
+      $$
+      \begin{aligned}
+      \frac e2-\frac1{e-1}&=\frac{e^2-e-2}{2(e-1)}\\
+      &=\frac{(e+1)(e-2)}{2(e-1)}
+      \end{aligned}
+      $$
+      정답은 ④.
+    why: |
+      $e^2-e-2=(e-2)(e+1)$ 로 인수분해된다.
+pitfalls:
+  - |
+    $g'(k+1)$ 을 구할 때 $f^{-1}(k+1)$ 대신 $k+1$ 을 그대로 $f'$ 에 넣는 실수. $f(k)=k+1$ 이므로 $f^{-1}(k+1)=k=e$ 이다.
+  - |
+    (나)에서 해가 하나라는 조건을 최댓값이 아니라 $h(t)=\dfrac1b$ 가 항상 성립하는 것으로 오해하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 미적분)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-29
+    note: "해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 ④ 일치. a=e, b=2/e, k=e, g(k)=e/2, g′(k+1)=−1/(e−1) 도출"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

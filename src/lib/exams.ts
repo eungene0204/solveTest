@@ -7,8 +7,8 @@
 export const EXAM_KINDS = ['suneung', 'june', 'sept'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
-/** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓴다. */
-export const SUBJECTS = ['math', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han'] as const;
+/** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
+export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
 export const PARTS = ['common', 'elective'] as const;
@@ -22,6 +22,9 @@ export const KIND_LABEL: Record<ExamKind, string> = {
 
 export const SUBJECT_LABEL: Record<Subject, string> = {
   math: '수학',
+  'math-prob': '수학(확률과 통계)',
+  'math-calc': '수학(미적분)',
+  'math-geom': '수학(기하)',
   english: '영어',
   korean: '국어',
   'korean-speech': '국어(화법과 작문)',
@@ -64,6 +67,9 @@ export const PART_LABEL: Record<Part, string> = { common: '공통', elective: '�
 /** 목록·경로 표시에 쓰는 영역 이름 */
 export const AREA_LABEL: Record<Subject, string> = {
   math: '수학 공통',
+  'math-prob': '수학 확률과 통계',
+  'math-calc': '수학 미적분',
+  'math-geom': '수학 기하',
   english: '영어',
   korean: '국어 공통',
   'korean-speech': '국어 화법과 작문',
@@ -202,6 +208,45 @@ export const EXAMS: Exam[] = [
     curriculum: '2015',
     paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2.pdf',
     // 가채점 정답(2026-11-19 공개). 이의신청 심사 후 2026-12-01 확정 발표 → 확정본과 다시 대조한다.
+    answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2a.pdf',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2027,
+    kind: 'suneung',
+    subject: 'math-prob',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    // 선택과목 23~30번. 문제지 9~20쪽(확률과 통계 9~12, 미적분 13~16, 기하 17~20), 정답표는 공통과 같은 파일.
+    paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2.pdf',
+    answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2a.pdf',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2027,
+    kind: 'suneung',
+    subject: 'math-calc',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    // 선택과목 23~30번. 문제지 9~20쪽(확률과 통계 9~12, 미적분 13~16, 기하 17~20), 정답표는 공통과 같은 파일.
+    paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2.pdf',
+    answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2a.pdf',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2027,
+    kind: 'suneung',
+    subject: 'math-geom',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    // 선택과목 23~30번. 문제지 9~20쪽(확률과 통계 9~12, 미적분 13~16, 기하 17~20), 정답표는 공통과 같은 파일.
+    paperUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2.pdf',
     answerKeyUrl: 'https://cdn2.kice.re.kr/27dae-suneung/27DaeSuneung_2a.pdf',
     rights: { ...UNCHECKED },
   },

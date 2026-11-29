@@ -1,0 +1,61 @@
+exam: { year: 2027, kind: suneung, subject: math-prob, part: elective }
+number: 24
+paperType: odd
+paperPage: 9
+paperCrop: [0.5, 0.18, 0.9, 0.31]
+problem:
+  body: |
+    두 사건 $A$, $B$ 에 대하여
+
+    $$
+    \begin{aligned}
+    &\mathrm{P}(A\cup B)=\frac34,\\
+    &\mathrm{P}(A)=\frac12,\quad \mathrm{P}(B)=\frac{5}{12}
+    \end{aligned}
+    $$
+
+    일 때, $\mathrm{P}(A\cap B)$ 의 값은? [3점]
+  choices: ["$\\dfrac{1}{12}$", "$\\dfrac16$", "$\\dfrac14$", "$\\dfrac13$", "$\\dfrac{5}{12}$"]
+format: choice
+answer:
+  value: "$\\dfrac16$"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - { label: 확률의 덧셈정리, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  $\mathrm{P}(A\cup B)=\mathrm{P}(A)+\mathrm{P}(B)-\mathrm{P}(A\cap B)$
+firstIdea: |
+  확률의 덧셈정리에 주어진 세 값을 넣는다.
+steps:
+  - title: 덧셈정리에 대입한다
+    body: |
+      $$
+      \begin{aligned}
+      \mathrm{P}(A\cap B)&=\frac12+\frac5{12}-\frac34\\
+      &=\frac{6+5-9}{12}=\frac16
+      \end{aligned}
+      $$
+      정답은 ②.
+    why: |
+      $A\cup B$ 의 확률은 두 사건의 확률을 더한 뒤 두 번 센 $A\cap B$ 를 한 번 뺀 것이다.
+pitfalls:
+  - |
+    분모를 12로 통분할 때 $\tfrac34=\tfrac{9}{12}$ 를 $\tfrac{8}{12}$ 로 잘못 바꾸는 계산 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 확률과 통계)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

@@ -1,0 +1,112 @@
+exam: { year: 2027, kind: suneung, subject: math-calc, part: elective }
+number: 30
+paperType: odd
+paperPage: 16
+paperCrop: [0.5, 0.13, 0.9, 0.34]
+problem:
+  body: |
+    실수 전체의 집합에서 미분가능한 함수 $f(x)$ 에 대하여 다음 조건이 성립한다.
+  conditions:
+    - |
+      (가) 모든 실수 $x$ 에 대하여 $|f(x)|=|\sin x|\left(\sqrt{1+3\cos^2x}-1\right)$ 이다.
+    - |
+      (나) $\displaystyle\int_0^{2\pi}f(x)\,dx>0$, $\displaystyle\int_{\frac{\pi}{2}}^{\frac{3\pi}{2}}xf(x)\,dx>0$
+  after: |
+    $$
+    \begin{aligned}
+    &\int_0^{2\pi}f(x)\cos x\,dx\\
+    &\quad+\int_{\frac{\pi}{2}}^{\pi}f(x)\cos x\,dx=\alpha
+    \end{aligned}
+    $$
+
+    라 할 때, $90\times\alpha$ 의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "75"
+status: published
+difficulty: hard
+concepts:
+  - { label: 미분가능성, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 치환적분법, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $h(x)=\sin x\left(\sqrt{1+3\cos^2x}-1\right)$ 이라 하면 $f=\pm h$ 이다. 부호를 바꿀 수 있는 곳은 $h$ 의 근 중 어디일까? 단순근과 중근을 구별해 보자.
+firstIdea: |
+  $x=n\pi$ 는 $h$ 의 단순근이라 부호를 바꾸면 미분 불가능하고, $x=\dfrac{\pi}{2}+n\pi$ 는 $h$ 가 제곱 꼴로 0이 되어 부호를 바꿔도 된다. 따라서 $f$ 는 구간 $\left[0,\tfrac\pi2\right]$, $\left[\tfrac\pi2,\tfrac{3\pi}2\right]$, $\left[\tfrac{3\pi}2,2\pi\right]$ 마다 $h$ 또는 $-h$ 이고, (나)로 부호를 정한다.
+steps:
+  - title: 부호를 바꿀 수 있는 곳을 찾는다
+    body: |
+      $\sqrt{1+3\cos^2x}-1\ge0$ 이고 $\cos x=0$ 에서만 0이다.
+      - $x=n\pi$ 근처: $\sqrt{1+3\cos^2x}-1\approx1$ 이라 $|f|\approx|x-n\pi|$. $f$ 가 미분가능하려면 양쪽에서 같은 부호의 $h$ 여야 한다.
+      - $x=\dfrac\pi2+n\pi$ 근처: $\sqrt{1+3\cos^2x}-1\approx\dfrac32\cos^2x$ 라 $|f|$ 가 $(x-x_0)^2$ 꼴로 0이 되어 부호를 바꿔도 미분가능하다.
+
+      따라서 $[0,2\pi]$ 에서 $f=s_0h,\ s_1h,\ s_2h$ (각 구간 $\left[0,\tfrac\pi2\right]$, $\left[\tfrac\pi2,\tfrac{3\pi}2\right]$, $\left[\tfrac{3\pi}2,2\pi\right]$, $s_i=\pm1$) 이다.
+    why: |
+      $|x|$ 처럼 꺾이는 점은 부호를 바꿔 $x$ 로 만들어야 매끄럽고, $x^2$ 처럼 0에 닿는 점은 $\pm x^2$ 모두 매끄럽다.
+  - title: (나)로 부호를 정한다
+    body: |
+      $A=\displaystyle\int_0^{\frac\pi2}h\,dx>0$ 이라 하자. $h$ 는 $x=\pi$ 에 대해 점대칭($h(\pi+t)=-h(\pi-t)$)이므로 $\displaystyle\int_{\frac\pi2}^{\frac{3\pi}2}h\,dx=0$, $\displaystyle\int_{\frac{3\pi}2}^{2\pi}h\,dx=-A$ 이다.
+      - $\displaystyle\int_0^{2\pi}f\,dx=(s_0-s_2)A>0$ 이므로 $s_0=1$, $s_2=-1$.
+      - $x=\pi+t$ 로 두면 $h(\pi+t)=-\sin t\left(\sqrt{1+3\cos^2t}-1\right)$ 이라
+        $$
+        \begin{aligned}
+        &\int_{\frac\pi2}^{\frac{3\pi}2}xh\,dx\\
+        &=-\int_{-\frac\pi2}^{\frac\pi2}t\sin t\\
+        &\qquad\times\left(\sqrt{1+3\cos^2t}-1\right)dt\\
+        &<0
+        \end{aligned}
+        $$
+        따라서 $s_1=-1$.
+    why: |
+      $\pi\int h$ 부분은 0이고, $t\sin t\ge0$ 이라 남은 적분은 양수다.
+  - title: 기본 적분을 구한다
+    body: |
+      $u=\cos x$ 로 치환하면
+      $$
+      \begin{aligned}
+      J&=\int_0^{\frac\pi2}h\cos x\,dx\\
+      &=\int_0^1u\left(\sqrt{1+3u^2}-1\right)du\\
+      &=\Big[\tfrac19(1+3u^2)^{\frac32}\Big]_0^1-\frac12\\
+      &=\frac79-\frac12=\frac{5}{18}
+      \end{aligned}
+      $$
+      $h\cos x=\sin x\cos x\left(\sqrt{1+3\cos^2x}-1\right)$ 는 주기가 $\pi$ 이고 $x=\dfrac\pi2$ 에 대해 점대칭이므로, 네 구간 $\left[0,\tfrac\pi2\right]$, $\left[\tfrac\pi2,\pi\right]$, $\left[\pi,\tfrac{3\pi}2\right]$, $\left[\tfrac{3\pi}2,2\pi\right]$ 에서 적분값은 차례로 $J$, $-J$, $J$, $-J$ 이다.
+    why: |
+      $\sin x\cos x=\tfrac12\sin2x$ 라서 반주기마다 부호가 바뀐다.
+  - title: $\alpha$ 를 구한다
+    body: |
+      $$
+      \begin{aligned}
+      &\int_0^{2\pi}f\cos x\,dx\\
+      &=J+(-1)(-J+J)+(-1)(-J)\\
+      &=2J,\\
+      &\int_{\frac\pi2}^{\pi}f\cos x\,dx=(-1)(-J)=J
+      \end{aligned}
+      $$
+      이므로 $\alpha=3J=\dfrac56$, $90\alpha=75$.
+    why: |
+      각 구간에서 $f=s_ih$ 이므로 그 구간의 $h\cos x$ 적분에 $s_i$ 를 곱한다.
+pitfalls:
+  - |
+    $x=n\pi$ 에서도 부호를 바꿀 수 있다고 보는 실수. 그러면 $|x|$ 처럼 꺾여 미분 불가능하다.
+  - |
+    두 번째 적분 구간 $\left[\tfrac\pi2,\pi\right]$ 에서 $f=-h$ 임을 잊고 $-J$ 로 더하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 미적분)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-29
+    note: "해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 75 일치. 구간별 부호 +, −, −와 J=5/18, α=5/6을 도출하고 수치 적분으로 확인"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

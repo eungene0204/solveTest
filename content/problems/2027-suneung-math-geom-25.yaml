@@ -1,0 +1,56 @@
+exam: { year: 2027, kind: suneung, subject: math-geom, part: elective }
+number: 25
+paperType: odd
+paperPage: 18
+paperCrop: [0.1, 0.13, 0.5, 0.23]
+problem:
+  body: |
+    좌표공간의 서로 다른 두 점 $\mathrm{A}(a,\,-3,\,6)$, $\mathrm{B}(-3,\,b,\,c)$ 에 대하여 선분 $\mathrm{AB}$ 를 $2:1$ 로 내분하는 점이 $yz$ 평면 위에 있고, 선분 $\mathrm{AB}$ 를 $3:2$ 로 외분하는 점이 $x$ 축 위에 있을 때, $a+b+c$ 의 값은? [3점]
+  choices: ["6", "7", "8", "9", "10"]
+format: choice
+answer:
+  value: "8"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - { label: 좌표공간에서 선분의 내분점과 외분점, course2015: 기하, course2022: 기하 }
+hint: |
+  $yz$ 평면 위의 점은 $x$ 좌표가 0이고, $x$ 축 위의 점은 $y$, $z$ 좌표가 0이다.
+firstIdea: |
+  내분점의 $x$ 좌표 $=0$ 에서 $a$ 를, 외분점의 $y$, $z$ 좌표 $=0$ 에서 $b$, $c$ 를 구한다.
+steps:
+  - title: 내분점으로 $a$ 를 구한다
+    body: |
+      내분점의 $x$ 좌표는 $\dfrac{2\cdot(-3)+1\cdot a}{3}=0$ 이므로 $a=6$.
+    why: |
+      $m:n$ 내분점은 $\dfrac{m\mathrm{B}+n\mathrm{A}}{m+n}$ 이다.
+  - title: 외분점으로 $b$, $c$ 를 구한다
+    body: |
+      $3:2$ 외분점은 $\dfrac{3\mathrm{B}-2\mathrm{A}}{3-2}=3\mathrm{B}-2\mathrm{A}$ 이다. $y$ 좌표 $3b+6=0$ 에서 $b=-2$, $z$ 좌표 $3c-12=0$ 에서 $c=4$.
+    why: |
+      $x$ 축 위의 점이므로 $y$, $z$ 좌표가 0이다.
+  - title: 더한다
+    body: |
+      $a+b+c=6-2+4=8$. 정답은 ③.
+    why: |
+      외분점의 $x$ 좌표는 $-9-12=-21$ 로 아무 값이어도 된다.
+pitfalls:
+  - |
+    내분점 공식에서 A와 B에 곱하는 비를 바꿔 $\dfrac{2a-3}{3}=0$ 으로 푸는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 기하)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

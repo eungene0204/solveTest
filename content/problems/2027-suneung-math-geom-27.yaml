@@ -1,0 +1,78 @@
+exam: { year: 2027, kind: suneung, subject: math-geom, part: elective }
+number: 27
+paperType: odd
+paperPage: 19
+paperCrop: [0.1, 0.13, 0.5, 0.44]
+problem:
+  body: |
+    그림과 같이 한 변의 길이가 4인 정육각형을 밑면으로 하고 높이가 $2\sqrt6$ 인 육각기둥 $\mathrm{ABCDEF}-\mathrm{GHIJKL}$ 이 있다. 선분 $\mathrm{EF}$ 의 중점 $\mathrm{M}$ 에 대하여 삼각형 $\mathrm{MGI}$ 의 넓이는? [3점]
+  figure: 2027-suneung-math-geom-27
+  choices: ["$14\\sqrt3$", "$\\dfrac{29\\sqrt3}{2}$", "$15\\sqrt3$", "$\\dfrac{31\\sqrt3}{2}$", "$16\\sqrt3$"]
+format: choice
+answer:
+  value: "$14\\sqrt3$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 삼수선의 정리, course2015: 기하, course2022: 기하 }
+hint: |
+  밑변을 GI로 잡고, M에서 직선 GI까지의 거리를 구하자. M을 밑면에 내린 수선의 발에서 GI까지의 거리를 먼저 본다.
+firstIdea: |
+  M을 밑면 GHIJKL에 내린 수선의 발 M'(선분 KL의 중점)에서 직선 GI에 수선을 내리면, 삼수선의 정리로 M에서 GI까지의 거리는 $\sqrt{(\text{높이})^2+\overline{\mathrm{M'N}}^2}$ 이다.
+steps:
+  - title: 밑변 GI를 구한다
+    body: |
+      정육각형에서 한 꼭짓점을 건너뛴 대각선 GI의 길이는 $4\sqrt3$ 이다.
+    why: |
+      $\angle\mathrm{GHI}=120^\circ$ 이므로 코사인법칙으로 $\overline{\mathrm{GI}}^2=16+16+16=48$.
+  - title: M′에서 직선 GI까지의 거리를 구한다
+    body: |
+      M을 밑면에 내린 수선의 발 M′은 변 KL의 중점이다. 밑면의 중심을 원점, 꼭짓점 K를 $(4,0)$ 에 두고 시계 반대 방향으로 L, G, H, I, J를 잡으면
+      $$
+      \begin{aligned}
+      &\mathrm{L}(2,\,2\sqrt3),\ \mathrm{G}(-2,\,2\sqrt3),\\
+      &\mathrm{I}(-2,\,-2\sqrt3),\ \mathrm{M'}(3,\,\sqrt3)
+      \end{aligned}
+      $$
+      이다. 직선 GI는 $x=-2$ 이므로 M′에서 GI까지의 거리는 $3-(-2)=5$ 이다. 이 수선의 발을 N이라 하자.
+    why: |
+      정육각형의 꼭짓점은 중심에서 $60^\circ$ 간격, 거리 4에 있다. G와 I는 $x$ 좌표가 같아 직선 GI가 $y$ 축에 평행하다.
+  - title: 삼수선의 정리로 높이를 구한다
+    body: |
+      $\mathrm{MM'}\perp$(밑면), $\mathrm{M'N}\perp\mathrm{GI}$ 이므로 $\mathrm{MN}\perp\mathrm{GI}$ 이고
+      $$
+      \begin{aligned}
+      \overline{\mathrm{MN}}&=\sqrt{(2\sqrt6)^2+5^2}\\
+      &=\sqrt{24+25}=7
+      \end{aligned}
+      $$
+    why: |
+      삼수선의 정리: 평면 밖의 점 M에서 평면에 내린 수선의 발 M′에서 평면 위의 직선에 수선 M′N을 내리면, MN도 그 직선에 수직이다.
+  - title: 넓이를 구한다
+    body: |
+      $$
+      \frac12\times4\sqrt3\times7=14\sqrt3
+      $$
+      정답은 ①.
+    why: |
+      MN이 밑변 GI에 대한 높이다.
+pitfalls:
+  - |
+    M에서 GI까지의 거리를 기둥의 높이 $2\sqrt6$ 으로 보는 실수. M은 GI 바로 위가 아니므로 밑면 위의 거리 5와 함께 피타고라스 정리를 써야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 기하)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

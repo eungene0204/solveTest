@@ -1,0 +1,55 @@
+exam: { year: 2027, kind: suneung, subject: math-calc, part: elective }
+number: 24
+paperType: odd
+paperPage: 13
+paperCrop: [0.5, 0.18, 0.9, 0.28]
+problem:
+  body: |
+    $\displaystyle\int_0^{\pi}x\sin4x\,dx$ 의 값은? [3점]
+  choices: ["$-\\pi$", "$-\\dfrac{3\\pi}{4}$", "$-\\dfrac{\\pi}{2}$", "$-\\dfrac{\\pi}{4}$", "0"]
+format: choice
+answer:
+  value: "$-\\dfrac{\\pi}{4}$"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - { label: 부분적분법, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $x$ 를 미분하고 $\sin4x$ 를 적분하는 부분적분을 쓴다.
+firstIdea: |
+  $u=x$, $v'=\sin4x$ 로 부분적분하면 $v=-\dfrac{\cos4x}{4}$ 이다.
+steps:
+  - title: 부분적분한다
+    body: |
+      $$
+      \begin{aligned}
+      &\int_0^{\pi}x\sin4x\,dx\\
+      &=\Big[-\frac{x\cos4x}{4}\Big]_0^{\pi}\\
+      &\quad+\frac14\int_0^{\pi}\cos4x\,dx\\
+      &=-\frac{\pi}{4}+\frac14\Big[\frac{\sin4x}{4}\Big]_0^{\pi}\\
+      &=-\frac{\pi}{4}
+      \end{aligned}
+      $$
+      정답은 ④.
+    why: |
+      $\cos4\pi=1$, $\sin4\pi=\sin0=0$ 이다.
+pitfalls:
+  - |
+    $\cos4\pi$ 를 $-1$ 로 보고 $\dfrac{\pi}{4}$ 를 얻는 실수. $4\pi$ 는 $2\pi$ 의 정수배다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 미적분)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

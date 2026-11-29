@@ -1,0 +1,87 @@
+exam: { year: 2027, kind: suneung, subject: math-prob, part: elective }
+number: 29
+paperType: odd
+paperPage: 12
+paperCrop: [0.1, 0.16, 0.5, 0.33]
+problem:
+  body: |
+    양수 $k$ 에 대하여 이산확률변수 $X$ 의 확률분포를 표로 나타내면 다음과 같다.
+
+    $$
+    \begin{array}{|c|c|}\hline
+    X & \mathrm{P}(X=x)\\\hline
+    -3k & a^2\\\hline
+    -2k & b\\\hline
+    -k & a\\\hline
+    k & a\\\hline
+    2k & b\\\hline
+    3k & a^2\\\hline
+    \text{합계} & 1\\\hline
+    \end{array}
+    $$
+
+    $1\le\mathrm{V}(X)\le\sigma(X)$ 가 성립할 때, $k^2$ 의 최댓값은 $\dfrac{q}{p}$ 이다. $p+q$ 의 값을 구하시오. (단, $p$ 와 $q$ 는 서로소인 자연수이다.) [4점]
+format: short
+answer:
+  value: "41"
+status: published
+difficulty: hard
+concepts:
+  - { label: 이산확률변수의 분산, course2015: 확률과 통계, course2022: 확률과 통계 }
+  - { label: 이차함수의 최솟값, course2015: 수학(상) }
+hint: |
+  $\mathrm{V}(X)\le\sigma(X)=\sqrt{\mathrm{V}(X)}$ 는 $\mathrm{V}(X)$ 가 1 이하라는 뜻이다. 그럼 $1\le\mathrm{V}(X)$ 와 합치면?
+firstIdea: |
+  조건에서 $\mathrm{V}(X)=1$ 이 나온다. 분포가 0에 대해 대칭이라 $\mathrm{E}(X)=0$ 이므로 $\mathrm{V}(X)=\mathrm{E}(X^2)$ 를 $a$ 의 이차식과 $k^2$ 으로 나타내고, 그 이차식의 최솟값을 구한다.
+steps:
+  - title: 조건을 $\mathrm{V}(X)=1$ 로 바꾼다
+    body: |
+      $V=\mathrm{V}(X)\ge1$ 이고 $V\le\sqrt V$ 이면 $\sqrt V\le1$, 곧 $V\le1$ 이다. 따라서 $V=1$.
+    why: |
+      양수 $V$ 에서 $V\le\sqrt V$ 는 $V\le1$ 과 같다.
+  - title: 분산을 $a$ 로 나타낸다
+    body: |
+      확률의 합에서 $2a^2+2b+2a=1$, 곧 $2b=1-2a-2a^2$ 이다. 분포가 대칭이므로 $\mathrm{E}(X)=0$ 이고
+      $$
+      \begin{aligned}
+      \mathrm{V}(X)&=k^2(9\cdot2a^2+4\cdot2b\\
+      &\qquad+2a)\\
+      &=k^2(18a^2+4-8a\\
+      &\qquad-8a^2+2a)\\
+      &=k^2(10a^2-6a+4)
+      \end{aligned}
+      $$
+    why: |
+      평균이 0이면 분산은 $\mathrm{E}(X^2)$ 이다.
+  - title: $k^2$ 의 최댓값을 구한다
+    body: |
+      $k^2=\dfrac{1}{10a^2-6a+4}$ 이므로 분모가 가장 작을 때 최대다. $10a^2-6a+4=10\left(a-\tfrac{3}{10}\right)^2+\tfrac{31}{10}$ 은 $a=\tfrac{3}{10}$ 에서 최솟값 $\tfrac{31}{10}$ 을 갖는다. 이때 $b=\dfrac{1-0.6-0.18}{2}=0.11>0$ 이라 확률분포가 된다.
+
+      따라서 $k^2$ 의 최댓값은 $\dfrac{10}{31}$, $p+q=31+10=41$.
+    why: |
+      $a$, $b$ 는 확률이므로 0 이상이어야 한다. 최솟값을 주는 $a$ 에서 $b$ 가 음수가 아닌지 꼭 확인한다.
+pitfalls:
+  - |
+    $\mathrm{V}(X)\le\sigma(X)$ 를 그냥 성립하는 부등식으로 보고 $1\le\mathrm{V}(X)$ 만 써서 범위 문제로 푸는 실수.
+  - |
+    $\mathrm{E}(X^2)$ 에서 $-3k$ 와 $3k$ 를 각각 세지 않아 $9a^2$ 만 넣는 실수. 양쪽이 있으므로 $18a^2$ 이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 확률과 통계)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-29
+    note: "해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 41 일치. V(X)=1, a=3/10에서 k²의 최댓값 10/31 도출"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

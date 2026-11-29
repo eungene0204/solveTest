@@ -1,0 +1,80 @@
+exam: { year: 2027, kind: suneung, subject: math-calc, part: elective }
+number: 29
+paperType: odd
+paperPage: 16
+paperCrop: [0.1, 0.16, 0.5, 0.37]
+problem:
+  body: |
+    자연수 $k$ 에 대하여 수열 $\{a_n\}$ 의 일반항은
+
+    $$
+    a_n=\frac{6\times(8k)^n}{(k^2+15)^n+10}+2k-15
+    $$
+
+    이고, 수열 $\{b_n\}$ 은 모든 자연수 $n$ 에 대하여
+
+    $$
+    b_n=\begin{cases}1 & \begin{aligned}&\big((a_n-1)\times(a_{n+1}+1)\\&\quad<0\text{ 인 경우}\big)\end{aligned}\\ 0 & (\text{그 외의 경우})\end{cases}
+    $$
+
+    이다. 급수 $\displaystyle\sum_{n=1}^{\infty}b_n$ 이 발산하도록 하는 모든 자연수 $k$ 의 값의 합을 구하시오. [4점]
+format: short
+answer:
+  value: "12"
+status: published
+difficulty: hard
+concepts:
+  - { label: 수열의 극한, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 급수의 수렴과 발산, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $b_n$ 은 0 아니면 1이다. 급수가 발산하려면 $b_n=1$ 이 무한히 많아야 한다. $a_n$ 의 극한값이 얼마일 때 그럴 수 있을까?
+firstIdea: |
+  $r=\dfrac{8k}{k^2+15}$ 와 1의 대소로 $a_n$ 의 극한을 나누고, 극한값 $L$ 이 $\pm1$ 일 때만 $(a_n-1)(a_{n+1}+1)$ 의 부호를 자세히 본다.
+steps:
+  - title: $a_n$ 의 극한을 나눈다
+    body: |
+      분수 부분은 항상 양수다. $k^2+15-8k=(k-3)(k-5)$ 이므로
+      - $k=4$: $8k>k^2+15$ 라서 $a_n\to\infty$.
+      - $k=3,5$: $8k=k^2+15$ 라서 분수 부분 $\to6$, $a_n\to2k-9$ (곧 $-3$, $1$).
+      - 그 외: 분수 부분 $\to0$, $a_n\to2k-15$.
+    why: |
+      분자·분모를 $(k^2+15)^n$ 으로 나누면 분수 부분은 $\dfrac{6r^n}{1+10/(k^2+15)^n}$ 이다.
+  - title: 발산할 수 있는 경우를 고른다
+    body: |
+      $a_n\to L$ 이면 $(a_n-1)(a_{n+1}+1)\to(L-1)(L+1)$ 이다. $|L|>1$ 이면 이 값이 양수라서 결국 $b_n=0$ 이고, $a_n\to\infty$ 도 마찬가지다. 따라서 $L=\pm1$ 인 경우만 남는다: $k=5$ ($L=1$), $k=7$ ($L=-1$), $k=8$ ($L=1$).
+    why: |
+      극한이 양수이면 충분히 큰 $n$ 부터 곱이 양수라 $b_n=1$ 은 유한 개뿐이다.
+  - title: 남은 세 경우의 부호를 본다
+    body: |
+      - $k=5$: $a_n=\dfrac{6\cdot40^n}{40^n+10}-5=1-\dfrac{60}{40^n+10}<1$ 이므로 $a_n-1<0$, $a_{n+1}+1>0$. 모든 $n$ 에서 $b_n=1$, 발산.
+      - $k=7$: $a_n=-1+(\text{양수})$ 이므로 $a_n-1<0$, $a_{n+1}+1>0$. 모든 $n$ 에서 $b_n=1$, 발산.
+      - $k=8$: $a_n=1+(\text{양수})$ 이므로 $a_n-1>0$, $a_{n+1}+1>0$. $b_n=0$, 수렴.
+
+      따라서 $k=5,7$ 이고 합은 $12$.
+    why: |
+      극한이 $\pm1$ 이면 곱의 극한이 0이라, 어느 쪽에서 다가가는지가 부호를 정한다.
+pitfalls:
+  - |
+    $k=3,5$ 에서 분수 부분이 0으로 간다고 보는 실수. $r=1$ 이면 분수 부분은 6으로 간다.
+  - |
+    $k=8$ 도 극한이 1이라 포함하는 실수. 위에서 다가가면 곱이 양수다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 미적분)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-29
+    note: "해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 12 일치. 발산하는 k는 5와 7, k=8은 제외됨을 도출하고 수치로 확인"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

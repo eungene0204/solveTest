@@ -1,0 +1,90 @@
+exam: { year: 2027, kind: suneung, subject: math-geom, part: elective }
+number: 29
+paperType: odd
+paperPage: 20
+paperCrop: [0.1, 0.16, 0.5, 0.51]
+problem:
+  body: |
+    초점이 $\mathrm{F}$ 인 포물선 $y^2=4px\ (p>0)$ 위에 있는 제1사분면 위의 한 점 $\mathrm{A}$ 에서 이 포물선의 준선에 내린 수선의 발을 $\mathrm{B}$ 라 하자. 두 초점이 $\mathrm{A}$, $\mathrm{B}$ 이고 점 $\mathrm{F}$ 를 지나는 쌍곡선의 두 꼭짓점 중 점 $\mathrm{B}$ 에 가까운 점을 $\mathrm{C}$ 라 하고, 이 쌍곡선의 점근선 중 기울기가 양수인 직선을 $l$ 이라 하자.
+
+    $8\overline{\mathrm{BC}}=\overline{\mathrm{BF}}$ 이고 점 $\mathrm{F}$ 와 직선 $l$ 사이의 거리가 15일 때, 삼각형 $\mathrm{ABF}$ 의 둘레의 길이를 구하시오. (단, $\overline{\mathrm{AF}}<2p$) [4점]
+  figure: 2027-suneung-math-geom-29
+format: short
+answer:
+  value: "45"
+status: published
+difficulty: hard
+concepts:
+  - { label: 포물선의 정의, course2015: 기하, course2022: 기하 }
+  - { label: 쌍곡선의 정의와 점근선, course2015: 기하, course2022: 기하 }
+hint: |
+  포물선의 정의로 $\overline{\mathrm{AB}}=\overline{\mathrm{AF}}$ 이다. 쌍곡선의 초점 사이 거리 $2c$ 와 주축의 길이 $2a$ 를 $\overline{\mathrm{AF}}$, $\overline{\mathrm{BF}}$ 로 나타내 보자.
+firstIdea: |
+  $\overline{\mathrm{AF}}=d$ 로 두면 $2c=d$, $2a=\overline{\mathrm{BF}}-d$, $\overline{\mathrm{BC}}=c-a$ 이다. $8\overline{\mathrm{BC}}=\overline{\mathrm{BF}}$ 에서 $\overline{\mathrm{BF}}=\dfrac85d$ 가 나오고, 그러면 점근선의 기울기가 $\dfrac43$ 로 정해진다.
+steps:
+  - title: 쌍곡선의 값을 $d$ 로 나타낸다
+    body: |
+      $d=\overline{\mathrm{AF}}=\overline{\mathrm{AB}}$ (포물선의 정의). 쌍곡선의 중심은 선분 AB의 중점이고 $2c=d$. 점 B와 F의 거리는 $2p$ 보다 크고 $d<2p$ 이므로 $\overline{\mathrm{BF}}>d$, 곧 $2a=\overline{\mathrm{BF}}-d$ 이다. 그러면
+      $$
+      \overline{\mathrm{BC}}=c-a=d-\frac{\overline{\mathrm{BF}}}{2}
+      $$
+      이고 $8\overline{\mathrm{BC}}=\overline{\mathrm{BF}}$ 에서 $8d=5\overline{\mathrm{BF}}$, $\overline{\mathrm{BF}}=\dfrac85d$.
+    why: |
+      B는 준선 위에 있어 F와의 수평 거리만 해도 $2p$ 이다. 그래서 F는 A 쪽 가지 위에 있다.
+  - title: 점근선의 기울기를 구한다
+    body: |
+      $a=\dfrac{\overline{\mathrm{BF}}-d}{2}=\dfrac{3d}{10}$, $c=\dfrac d2$ 이므로 $b=\sqrt{c^2-a^2}=\dfrac{2d}{5}$. 주축이 $x$ 축과 평행하므로 $l$ 의 기울기는 $\dfrac ba=\dfrac43$.
+    why: |
+      두 초점 A, B는 같은 $y$ 좌표를 가지므로 주축이 가로 방향이다.
+  - title: A의 좌표를 $d$ 로 나타낸다
+    body: |
+      $\mathrm{A}(x_1,\,y_1)$ 이면 $d=x_1+p$, $\overline{\mathrm{BF}}^2=(2p)^2+y_1^{\,2}=4p^2+4px_1=4pd$ 이다. $4pd=\dfrac{64}{25}d^2$ 에서
+      $$
+      p=\frac{16}{25}d,\quad x_1=\frac{9}{25}d,\quad y_1=\frac{24}{25}d
+      $$
+    why: |
+      $y_1^{\,2}=4px_1$ 이므로 $4p^2+4px_1=4p(p+x_1)=4pd$.
+  - title: F와 $l$ 사이의 거리로 $d$ 를 구한다
+    body: |
+      쌍곡선의 중심은 $\left(\dfrac{x_1-p}{2},\,y_1\right)=\left(-\dfrac{7}{50}d,\,\dfrac{24}{25}d\right)$ 이고 $l:\,4x-3y-4\cdot\left(-\dfrac{7}{50}d\right)+3\cdot\dfrac{24}{25}d=0$ 이다. $\mathrm{F}(p,0)$ 를 넣으면
+      $$
+      \frac{\left|\tfrac{64}{25}d+\tfrac{14}{25}d+\tfrac{72}{25}d\right|}{5}=\frac{6d}{5}=15
+      $$
+      이므로 $d=\dfrac{25}{2}$.
+    why: |
+      기울기 $\dfrac43$ 인 직선 $y-y_0=\dfrac43(x-x_0)$ 은 $4x-3y-4x_0+3y_0=0$ 이다.
+  - title: 둘레를 구한다
+    body: |
+      $$
+      \begin{aligned}
+      &\overline{\mathrm{AB}}+\overline{\mathrm{BF}}+\overline{\mathrm{AF}}\\
+      &=d+\frac85d+d=\frac{18}{5}d=45
+      \end{aligned}
+      $$
+    why: |
+      $d=\dfrac{25}{2}$ 이면 $p=8$, $\mathrm{A}\left(\dfrac92,\,12\right)$ 이다. 그림도 이 값으로 그렸다.
+pitfalls:
+  - |
+    $2a=\overline{\mathrm{AF}}-\overline{\mathrm{BF}}$ 로 부호를 거꾸로 잡는 실수. 조건 $\overline{\mathrm{AF}}<2p$ 가 $\overline{\mathrm{BF}}>\overline{\mathrm{AF}}$ 를 알려 준다.
+  - |
+    $\overline{\mathrm{BC}}=c+a$ 로 먼 꼭짓점을 잡는 실수. C는 B에 가까운 꼭짓점이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 기하)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-29
+    note: "해설 미참조 별도 에이전트가 원문 이미지만 보고 재풀이, 답 45 일치. 점근선 기울기 4/3, p=8, 둘레 45p/8 도출"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

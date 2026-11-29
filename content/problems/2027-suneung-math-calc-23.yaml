@@ -1,0 +1,52 @@
+exam: { year: 2027, kind: suneung, subject: math-calc, part: elective }
+number: 23
+paperType: odd
+paperPage: 13
+paperCrop: [0.1, 0.22, 0.5, 0.29]
+problem:
+  body: |
+    $\displaystyle\lim_{x\to0}\frac{\ln(1-3x)}{x}$ 의 값은? [2점]
+  choices: ["$-3$", "$-1$", "0", "1", "3"]
+format: choice
+answer:
+  value: "$-3$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: 로그함수의 극한, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $\displaystyle\lim_{t\to0}\frac{\ln(1+t)}{t}=1$ 의 꼴로 맞춰 보자.
+firstIdea: |
+  $t=-3x$ 로 두면 $\dfrac{\ln(1-3x)}{x}=\dfrac{\ln(1+t)}{t}\times(-3)$ 이다.
+steps:
+  - title: 기본 극한의 꼴로 바꾼다
+    body: |
+      $$
+      \begin{aligned}
+      &\lim_{x\to0}\frac{\ln(1-3x)}{-3x}\times(-3)\\
+      &=1\times(-3)=-3
+      \end{aligned}
+      $$
+      정답은 ①.
+    why: |
+      $x\to0$ 이면 $-3x\to0$ 이므로 $\dfrac{\ln(1+t)}{t}\to1$ 을 쓸 수 있다.
+pitfalls:
+  - |
+    분모를 $-3x$ 로 맞추면서 곱해 준 $-3$ 의 부호를 빠뜨려 3을 고르는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(2026-11-19 공개 가채점본, 홀수형 미적분)와 대조 일치. 12/1 확정본 재확인 필요.
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 원문 대조 이미지·PDF 텍스트 층과 문제 본문·선택지를 한 줄씩 대조하고, 풀이의 계산을 다시 해 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }
