@@ -1,0 +1,65 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys2, part: elective }
+number: 17
+paperType: odd
+paperPage: 4
+paperCrop: [0.33, 0.133, 0.485, 0.206]
+problem:
+  body: |
+    R의 저항값은? [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림과 같이 저항값이 $1\,\Omega$인 저항 3개, 저항 R, 스위치, 전류계를 전압이 일정한 전원에 연결하여 회로를 구성하였다. 스위치를 열었을 때와 닫았을 때 전류계에 흐르는 전류의 세기는 각각 $I_1$, $I_2$이고, $\dfrac{I_2}{I_1}=\dfrac95$이다.
+
+      (그림: 전원의 왼쪽 단자 L에서 $1\,\Omega$을 거쳐 접점 M에 이르고, M에서 R와 전류계를 거쳐 전원의 오른쪽 단자에 이른다. M에서 아래로 $1\,\Omega$을 거쳐 접점 N에 이르고, N에서 $1\,\Omega$을 거쳐 오른쪽 단자에 이른다. 스위치는 L과 N 사이에 있다.)
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys2-17
+  choices: ["$\\dfrac13\\,\\Omega$", "$\\dfrac12\\,\\Omega$", "$\\dfrac23\\,\\Omega$", "$\\dfrac32\\,\\Omega$", "$2\\,\\Omega$"]
+format: choice
+answer:
+  value: "$\\dfrac13\\,\\Omega$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "저항의 연결과 전류", course2015: "물리학Ⅱ" }
+hint: |
+  스위치를 닫으면 N이 전원의 왼쪽 단자와 같은 전위가 된다. 그러면 왼쪽 위 $1\,\Omega$과 가운데 $1\,\Omega$이 나란히 연결된다.
+firstIdea: |
+  전원 전압을 1로 두고 두 경우 전류계 전류를 $R$의 식으로 쓴 뒤 비를 맞춘다.
+steps:
+  - title: "스위치를 열었을 때"
+    body: |
+      M에서 오른쪽 단자까지는 R와 ‘$1\,\Omega+1\,\Omega$’이 병렬이다. 전체 저항은 $1+\dfrac{2R}{R+2}=\dfrac{3R+2}{R+2}$이고, 전류계에는 전체 전류의 $\dfrac{2}{R+2}$가 흐르므로 $I_1=\dfrac{2}{3R+2}$이다.
+    why: |
+      $I_1=\dfrac{2}{3R+2}$
+  - title: "스위치를 닫았을 때"
+    body: |
+      L과 N이 연결되어 L에서 M까지는 $1\,\Omega$ 두 개가 병렬($0.5\,\Omega$)이고, 그 뒤에 R가 직렬이다. 오른쪽 아래 $1\,\Omega$은 전원에 바로 연결되어 전류계와 무관하다. $I_2=\dfrac{1}{R+0.5}=\dfrac{2}{2R+1}$이다.
+    why: |
+      $I_2=\dfrac{2}{2R+1}$
+  - title: "R를 구한다"
+    body: |
+      $\dfrac{I_2}{I_1}=\dfrac{3R+2}{2R+1}=\dfrac95$에서 $15R+10=18R+9$, $R=\dfrac13\,\Omega$이다. 정답은 ①.
+    why: |
+      $R=\tfrac13\,\Omega$
+pitfalls:
+  - |
+    스위치를 닫은 뒤 가운데 $1\,\Omega$은 왼쪽 위 $1\,\Omega$과 병렬이 된다. 단락으로 착각하지 않는다.
+  - |
+    전류계는 R와 직렬이므로 R에 흐르는 전류만 잰다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (회로를 확대해 스위치와 가운데 저항의 연결을 판독했다. 풀이 결과가 정답표 ①과 일치한다. 2026-11-29 재판독 후 공개.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

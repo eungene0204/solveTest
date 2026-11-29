@@ -1,0 +1,74 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.1, 0.697, 0.5, 0.815]
+problem:
+  body: |
+    $t$일 때, $\dfrac{\text{Ⅱ에서 B}(g)\text{의 부분 압력}}{\text{Ⅰ에서 B}(g)\text{의 부분 압력}}$은? (단, Ⅰ과 Ⅱ의 온도는 각각 $T_1$ K와 $T_2$ K로 일정하고, 역반응은 일어나지 않는다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      다음은 $\mathrm A(g)$로부터 $\mathrm B(g)$와 $\mathrm C(g)$가 생성되는 반응의 화학 반응식과 반응 속도식이다.
+
+      $\mathrm A(g)\to\mathrm B(g)+\mathrm C(g)$　$v=k[\mathrm A]$ ($k$는 반응 속도 상수)
+
+      그림 (가)는 강철 용기 Ⅰ과 Ⅱ의 초기 상태를 나타낸 것이다. 그림 (나)는 Ⅰ과 Ⅱ에서 반응이 진행될 때, 반응 시간에 따른 $[\mathrm B]+[\mathrm C]$를 나타낸 것이다. $2t$일 때, $\dfrac{\text{Ⅱ에서 C}(g)\text{의 양(mol)}}{\text{Ⅱ에서 A}(g)\text{의 양(mol)}}=3$이고 $\dfrac{\text{Ⅱ에서 A}(g)\text{의 부분 압력}}{\text{Ⅰ에서 B}(g)\text{의 부분 압력}}=\dfrac{27}{50}$이다.
+
+      (그림: (가)에서 Ⅰ에는 $\mathrm A(g)$ $n$ mol이 $T_1$ K, $V_1$ L로, Ⅱ에는 $\mathrm A(g)$와 $\mathrm B(g)$ 모두 $2n$ mol이 $T_2$ K, $V_2$ L로 들어 있다. (나)에서 $[\mathrm B]+[\mathrm C]$는 Ⅰ이 $t$일 때 $4a$, $2t$일 때 $5a$ M이고, Ⅱ가 $t$일 때 $8a$, $2t$일 때 $11a$ M이다.)
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-chem2-19
+  choices: ["$\\dfrac32$", "$\\dfrac74$", "$2$", "$\\dfrac94$", "$\\dfrac52$"]
+format: choice
+answer:
+  value: "$\\dfrac94$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: "1차 반응과 반감기", course2015: "화학Ⅱ" }
+hint: |
+  1차 반응이므로 같은 시간 간격마다 A가 같은 비율로 줄어든다. 두 용기의 온도가 다르니 반응 속도 상수도 다를 수 있다.
+firstIdea: |
+  용기마다 시간 $t$ 동안 A가 남는 비율을 미지수로 두고, (나)의 두 값과 $2t$의 몰비 조건으로 초기 농도를 구한다.
+steps:
+  - title: "Ⅰ을 해석한다"
+    body: |
+      Ⅰ에는 처음에 A만 있으므로 $[\mathrm B]=[\mathrm C]$이고 $[\mathrm B]$는 $t$에 $2a$, $2t$에 $2.5a$이다. 시간 $t$ 동안 A가 남는 비율을 $x$, 초기 농도를 $c_1$이라 하면 $c_1(1-x)=2a$, $c_1(1-x^2)=2.5a$이므로 $1+x=\dfrac54$, $x=\dfrac14$이다.
+    why: |
+      Ⅰ: $[\mathrm B]_t=2a$, $[\mathrm B]_{2t}=2.5a$
+  - title: "Ⅱ를 해석한다"
+    body: |
+      Ⅱ의 초기 $[\mathrm A]=p$, $[\mathrm B]=q$, 시간 $t$ 동안 A가 남는 비율을 $y$라 하자. $2t$에서 $\dfrac{\mathrm C}{\mathrm A}=\dfrac{1-y^2}{y^2}=3$이므로 $y=\dfrac12$이다. $[\mathrm B]+[\mathrm C]=q+2p(1-y^n)$에서 $q+p=8a$, $q+\dfrac32p=11a$이므로 $p=6a$, $q=2a$이다.
+    why: |
+      $p=6a$, $q=2a$, $y=\tfrac12$
+  - title: "온도 비를 구한다"
+    body: |
+      부분 압력은 (농도)×$RT$에 비례한다. $2t$에서 Ⅱ의 $[\mathrm A]=\dfrac{6a}4=1.5a$, Ⅰ의 $[\mathrm B]=2.5a$이므로 $\dfrac{1.5aT_2}{2.5aT_1}=\dfrac{27}{50}$, 곧 $\dfrac{T_2}{T_1}=\dfrac9{10}$이다.
+    why: |
+      $T_2:T_1=9:10$
+  - title: "답을 구한다"
+    body: |
+      $t$에서 Ⅱ의 $[\mathrm B]=2a+3a=5a$, Ⅰ의 $[\mathrm B]=2a$이다. 부분 압력 비는 $\dfrac{5a\times9}{2a\times10}=\dfrac94$이다. 정답은 ④.
+    why: |
+      $\dfrac94$
+pitfalls:
+  - |
+    Ⅱ에는 처음부터 B가 있으므로 $[\mathrm B]$와 $[\mathrm C]$가 같지 않다.
+  - |
+    부분 압력을 비교할 때 두 용기의 온도 차이를 반영한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그래프를 확대해 t, 2t에서의 값을 판독했다. 풀이 결과가 정답표 ④와 일치한다. 2026-11-29 재판독 후 공개.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

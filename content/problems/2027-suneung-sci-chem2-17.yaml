@@ -1,0 +1,76 @@
+exam: { year: 2027, kind: suneung, subject: sci-chem2, part: elective }
+number: 17
+paperType: odd
+paperPage: 3
+paperCrop: [0.53, 0.64, 0.91, 0.766]
+problem:
+  body: |
+    그림 (가)는 A(l)와 B(l)의 증기 압력 곡선을, (나)는 피스톤으로 분리된 실린더에 A(g)와 B(g)를 각각 넣어 120 K에서 도달한 평형 Ⅰ을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 액체의 부피와 피스톤의 마찰은 무시한다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)는 $\mathrm A(l)$와 $\mathrm B(l)$의 증기 압력 곡선을, (나)는 피스톤으로 분리된 실린더에 $\mathrm A(g)$와 $\mathrm B(g)$를 각각 넣어 120 K에서 도달한 평형 Ⅰ을 나타낸 것이다. Ⅰ에서 온도를 변화시켜 100 K에서 평형 Ⅱ에 도달하였을 때, $\mathrm A(g)$의 부피는 $aV$ L이고 $\mathrm B(l)$의 양은 $b$ mol이다.
+
+      (그림: (가)에는 이름이 표시되지 않은 증기 압력 곡선 2개가 있다. 위 곡선은 100 K에서 $3P$, 120 K에서 $10P$ atm이고, 아래 곡선은 100 K에서 $P$, 120 K에서 $4P$ atm이다. (나)의 왼쪽 칸에는 $\mathrm A(g)$ 1 mol이 $V$ L, 오른쪽 칸에는 $\mathrm B(g)$ $15w$ g과 $\mathrm B(l)$ $w$ g이 $3V$ L에 들어 있다.)
+    - |
+      ㄱ. 120 K에서 $\mathrm A(l)$의 증기 압력은 $10P$ atm이다.
+
+      ㄴ. Ⅱ에서 $\mathrm A(g)$의 압력은 $3P$ atm이다.
+
+      ㄷ. $\dfrac ba=\dfrac45$이다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-chem2-17
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - { label: "증기 압력과 기체 법칙", course2015: "화학Ⅱ" }
+hint: |
+  B는 액체와 함께 있으므로 B(g)의 압력은 B의 증기 압력이다. 피스톤 양쪽 압력은 같고, A는 기체로만 있으므로 A의 증기 압력보다 클 수 없다.
+firstIdea: |
+  120 K에서 어느 곡선이 B인지 정하고, $RT/V$ 단위를 구해 B의 몰수와 100 K에서의 부피를 계산한다.
+steps:
+  - title: "곡선을 정한다"
+    body: |
+      Ⅰ에서 피스톤 양쪽 압력은 120 K에서 B의 증기 압력과 같다. B가 위 곡선이면 A(g)의 압력이 $10P$로 A의 증기 압력 $4P$보다 커서 A가 응축해야 하므로 모순이다. 따라서 B는 아래 곡선, A는 위 곡선이고 Ⅰ의 압력은 $4P$이다. A의 120 K 증기 압력은 $10P$이다.
+    why: |
+      A: 위 곡선, B: 아래 곡선
+  - title: "B의 양을 구한다"
+    body: |
+      A에서 $4P=\dfrac{1\cdot R\cdot120}{V}$이다. B(g)는 $\dfrac{4P\cdot3V}{R\cdot120}=3$ mol이고 이것이 $15w$ g이므로 $w$ g은 0.2 mol이다. B는 모두 3.2 mol이다.
+    why: |
+      B(g) 3 mol, B 전체 3.2 mol
+  - title: "Ⅱ를 구한다"
+    body: |
+      100 K에서 B의 증기 압력은 $P$이므로 B(l)가 남으면 압력은 $P$이다. A는 1 mol이 $P$에서 $\dfrac{R\cdot100}{P}=\dfrac{10}{3}V$를 차지하고, $P<3P$이므로 응축하지 않는다. B(g)는 $4V-\dfrac{10}3V=\dfrac23V$에서 $\dfrac{P\cdot\frac23V}{R\cdot100}=0.2$ mol이고 B(l)는 3 mol이다. $a=\dfrac{10}3$, $b=3$이다.
+    why: |
+      $a=\tfrac{10}3$, $b=3$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 옳다. ㄴ Ⅱ에서 A(g)의 압력은 $P$ atm이다. ㄷ $\dfrac ba=\dfrac9{10}$이다. ㄱ만 옳다. 정답은 ①.
+    why: |
+      ㄱ
+pitfalls:
+  - |
+    증기 압력 곡선에 이름이 없다. 기체로만 있는 A의 압력이 증기 압력을 넘을 수 없다는 조건으로 곡선을 고른다.
+  - |
+    Ⅱ에서 A(g)는 증기 압력($3P$)보다 낮은 $P$에 있으므로 액체가 생기지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그래프를 확대해 두 곡선의 값을 판독했다. 곡선에는 이름이 없으며 조건으로 A, B를 정했다. 풀이 결과가 정답표 ①과 일치한다. 2026-11-29 재판독 후 공개.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

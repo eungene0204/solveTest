@@ -1,0 +1,69 @@
+exam: { year: 2027, kind: suneung, subject: sci-phys1, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.1, 0.754, 0.5, 0.858]
+problem:
+  body: |
+    C에 흐르는 전류의 세기는? (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      그림 (가)와 같이 세기와 방향이 일정한 전류가 흐르는 가늘고 무한히 긴 직선 도선 A, B, C가 $xy$평면에 고정되어 있고, A에는 세기가 $I_0$인 전류가 흐른다. 그림 (나)의 Ⅰ, Ⅱ는 (가)의 $y=0$, $y=d$인 직선상의 $x\ge0$인 구간에서 A, B, C의 전류에 의한 자기장을 순서 없이 나타낸 것이다. 자기장의 방향은 $xy$평면에서 수직으로 나오는 방향이 양(+)이다.
+
+      (그림: (가)에서 A는 $y=2d$, B는 $y=-d$인 $x$축과 나란한 직선이고, C는 점 $\left(-\dfrac43d,\ 0\right)$과 $(0,\ d)$를 지나는 직선이다. (나)에서 Ⅰ은 $x=0$일 때 $-5B_0$, $x=2d$일 때 $4B_0$이고 $x$가 커질수록 증가한다. Ⅱ는 $x\to0$일 때 $-\infty$로 내려가고 $x=5d$일 때 0이며 $x$가 커질수록 증가한다.)
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-phys1-18
+  choices: ["$8I_0$", "$9I_0$", "$10I_0$", "$11I_0$", "$12I_0$"]
+format: choice
+answer:
+  value: "$9I_0$"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - { label: "직선 전류에 의한 자기장의 중첩", course2015: "물리학Ⅰ" }
+hint: |
+  C는 점 $(0,\ d)$를 지나므로 $y=d$ 위에서는 $x\to0$일 때 C의 자기장이 한없이 커진다. Ⅰ, Ⅱ 중 어느 것이 $y=d$인지부터 정하자.
+firstIdea: |
+  A, B의 자기장은 각 직선 위에서 일정하고, C의 자기장만 $x$에 따라 변한다. C까지의 거리를 $x$로 나타내 세 조건을 식으로 쓴다.
+steps:
+  - title: "그래프를 짝짓는다"
+    body: |
+      C의 식은 $y=\dfrac34x+d$이고, 점 $(x,\ y)$에서 C까지의 거리는 $\dfrac{|3x-4y+4d|}{5}$이다. $y=d$ 위에서는 $\dfrac{3x}{5}$로 $x\to0$일 때 0이 되므로 자기장이 발산하는 Ⅱ가 $y=d$, Ⅰ이 $y=0$이다. Ⅱ가 $-\infty$로 가므로 C에 의한 자기장은 (−)이다.
+    why: |
+      Ⅰ: $y=0$, Ⅱ: $y=d$
+  - title: "식을 세운다"
+    body: |
+      $k=\dfrac{\mu_0}{2\pi}$로 두고 $y=0$에서 A, B의 자기장을 $a$, $b$라 하자. $y=d$에서는 A와의 거리가 절반, B와의 거리가 두 배이므로 $2a$, $\dfrac b2$이다. C에 의한 자기장을 $-\dfrac{kI_\mathrm C}{r}$라 하면
+
+      Ⅰ: $a+b-\dfrac{5kI_\mathrm C}{3x+4d}$, Ⅱ: $2a+\dfrac b2-\dfrac{5kI_\mathrm C}{3x}$
+
+      $x=0$에서 $-5B_0$, $x=2d$에서 $4B_0$을 대입해 빼면 $\dfrac{5kI_\mathrm C}{d}\left(\dfrac14-\dfrac1{10}\right)=9B_0$이므로 $kI_\mathrm C=12dB_0$, $a+b=10B_0$이다.
+    why: |
+      $kI_\mathrm C=12dB_0$
+  - title: "$I_0$와 비교한다"
+    body: |
+      Ⅱ가 $x=5d$에서 0이므로 $2a+\dfrac b2-\dfrac{5\cdot12dB_0}{15d}=0$, 곧 $2a+\dfrac b2=4B_0$이다. $a+b=10B_0$과 연립하면 $a=-\dfrac23B_0$이다. $|a|=\dfrac{kI_0}{2d}$이므로 $kI_0=\dfrac43dB_0$이다. $\dfrac{I_\mathrm C}{I_0}=\dfrac{12}{4/3}=9$이다. 정답은 ②.
+    why: |
+      $I_\mathrm C=9I_0$
+pitfalls:
+  - |
+    C까지의 거리는 수평 거리가 아니라 직선까지의 수직 거리다. 기울기 $\tfrac34$이면 $3:4:5$ 비가 나온다.
+  - |
+    같은 직선 위의 두 점은 C의 같은 쪽에 있으므로 C에 의한 자기장의 부호가 같다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림을 확대해 C가 지나는 두 점과 그래프 값을 판독했다. 풀이 결과가 정답표 ②와 일치한다. 2026-11-29 재판독 후 공개.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }
