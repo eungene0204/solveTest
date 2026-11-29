@@ -94,6 +94,11 @@ h2 { font-size: 1.15rem; margin: 2em 0 0.6em; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
 .card-link { display: block; text-decoration: none; }
 .stack > * + * { margin-top: 12px; }
+/* 카드 목록 격자: 넓은 화면 3열, 휴대전화 2열 */
+.grid-3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; padding: 0; }
+.grid-3 > li { display: flex; }
+.grid-3 .card-link { flex: 1; }
+@media (min-width: 560px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0 0; list-style: none; }
 .tags li { font-size: 0.8rem; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }

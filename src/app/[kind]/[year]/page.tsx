@@ -41,7 +41,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
         <a href="/">시험 목록</a>
       </nav>
       <h1>{title}</h1>
-      <ul className="stack" style={{ listStyle: 'none', padding: 0 }}>
+      <ul className="grid-3">
         {areas.map(({ exam, publishedCount }) => (
           <li key={examPath(exam)}>
             <a className="card card-link" href={examPath(exam)}>
