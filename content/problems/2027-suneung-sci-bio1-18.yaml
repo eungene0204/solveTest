@@ -1,0 +1,73 @@
+exam: { year: 2027, kind: suneung, subject: sci-bio1, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.4, 0.714, 0.49, 0.771]
+problem:
+  body: |
+    ⓐ의 (가)와 (나)의 표현형 중 (가)만 Q와 같을 확률은? (단, 돌연변이와 교차는 고려하지 않는다.) [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      ○ (가)는 3쌍의 대립유전자 A와 a, B와 b, D와 d에 의해 결정된다. (가)의 표현형은 유전자형에서 대문자로 표시되는 대립유전자의 수에 의해서만 결정되며, 이 대립유전자의 수가 다르면 표현형이 다르다.
+
+      ○ (나)는 대립유전자 E와 e에 의해 결정되며, 유전자형이 다르면 표현형이 다르다.
+
+      ○ 그림은 남자 P의 체세포에 들어 있는 일부 염색체와 유전자를 나타낸 것이다. (그림: 한 쌍의 상동 염색체 중 하나에 A와 B, 다른 하나에 A와 b가 있다. 다른 한 쌍의 상동 염색체 중 하나에 D와 E, 다른 하나에 d와 e가 있다.)
+
+      ○ P와 여자 Q는 (나)의 표현형이 서로 다르다.
+
+      ○ P와 Q 사이에서 ⓐ가 태어날 때, ⓐ에게서 나타날 수 있는 (가)와 (나)의 표현형은 최대 8가지이다.
+
+      ○ ⓐ가 유전자형이 AABbddEE인 사람과 (가)와 (나)의 표현형이 모두 같을 확률은 $\dfrac3{16}$이다.
+  boxTitle: "자료"
+  passage: 2027-suneung-sci-bio1-18
+  choices: ["$\\dfrac3{16}$", "$\\dfrac14$", "$\\dfrac5{16}$", "$\\dfrac38$", "$\\dfrac7{16}$"]
+format: choice
+answer:
+  value: "$\\dfrac3{16}$"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - { label: "다인자 유전과 연관", course2015: "생명과학Ⅰ" }
+hint: |
+  P의 생식세포는 (AB 또는 Ab)와 (DE 또는 de)의 조합 4가지다. (나)는 중간 유전이므로 P(Ee)와 다른 Q는 EE나 ee다.
+firstIdea: |
+  Q의 염색체 구성을 가정해 ⓐ의 표현형 수가 8, AABbddEE와 같을 확률이 $\tfrac3{16}$이 되는 경우를 찾는다.
+steps:
+  - title: "Q를 정한다"
+    body: |
+      AABbddEE는 대문자 3개, EE다. ⓐ가 EE이려면 Q가 E를 가져야 하므로 Q는 EE다. Q의 D, E 염색체는 DE/dE 꼴이어야 ⓐ의 대문자 수와 (나)가 함께 다양해져 표현형이 8가지가 된다. Q의 A, B 염색체는 Ab/ab 또는 aB/ab이다. 이때 Q의 (가) 대문자 수는 2(A 또는 B 1개 + D 1개), (나)는 EE이다.
+    why: |
+      Q: (Ab/ab 또는 aB/ab), DE/dE
+  - title: "조건을 확인한다"
+    body: |
+      Q를 Ab/ab, DE/dE로 두면 P의 생식세포 4가지와 Q의 생식세포 4가지를 조합한 16가지에서 ⓐ의 표현형은 8가지이고, 대문자 3개이면서 EE인 경우는 3가지($\tfrac3{16}$)로 조건을 만족한다.
+    why: |
+      표현형 8가지, $\tfrac3{16}$ 확인
+  - title: "답을 구한다"
+    body: |
+      같은 16가지 조합에서 (가)의 대문자 수가 Q와 같은 2개이면서 (나)가 EE가 아닌(Ee) 경우는 3가지다. 확률은 $\dfrac3{16}$이다. Q가 aB/ab이어도 같다. 정답은 ①.
+    why: |
+      $\tfrac3{16}$
+pitfalls:
+  - |
+    같은 염색체에 있는 유전자는 함께 이동한다. P는 A·B 염색체에서 AB 또는 Ab만 만든다.
+  - |
+    (나)는 유전자형이 다르면 표현형이 다르므로 EE, Ee, ee가 모두 구분된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림을 확대해 P의 염색체 구성을 판독했다. Q의 가능한 유전자 구성을 프로그램으로 모두 확인했고 조건을 만족하는 두 경우 모두 답이 3/16이다. 정답표 ①과 일치한다. 2026-11-29 재판독 후 공개.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }
