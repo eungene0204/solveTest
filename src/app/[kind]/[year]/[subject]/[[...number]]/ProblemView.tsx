@@ -14,7 +14,8 @@ export type ProblemParams = { kind: string; year: string; subject: string; numbe
 const CIRCLED = ['①', '②', '③', '④', '⑤'];
 /** "(가) 내용", "ㄱ. 내용", "• 내용" → 라벨과 내용으로 나눈다. */
 const splitCondition = (src: string) => {
-  const m = src.match(/^\s*(\([^)]+\)|[ㄱ-ㅎ]\.|•)\s*([\s\S]*)$/);
+  // 라벨은 (가)·(1)·(Manon)처럼 짧다. "(그림: …)" 같은 긴 괄호 설명을 줄바꿈 없는 라벨로 잡지 않도록 제한한다.
+  const m = src.match(/^\s*(\([^)]{1,4}\)|\([A-Za-z]{1,12}\)|[ㄱ-ㅎ]\.|•)\s*([\s\S]*)$/);
   return m ? { label: m[1], body: m[2] } : { label: '', body: src };
 };
 
