@@ -1,0 +1,75 @@
+exam: { year: 2027, kind: suneung, subject: sci-earth2, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.322, 0.5, 0.424]
+problem:
+  body: |
+    다음은 태양을 공전하는 가상의 내행성 P의 공전 궤도를 그리는 탐구이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      ［탐구 자료］
+
+      ○ 지구와 P는 동일 평면상의 원 궤도를 따라 같은 방향으로 공전한다.
+
+      ○ P는 동방 최대 이각에 위치하며, 이때 태양과의 이각은 30°이다.
+
+      ［탐구 과정］
+
+      (가) 그림 Ⅰ과 같이 1 AU를 5 cm로 하여 태양(S), 지구(E), 선분 SE, 지구의 공전 궤도를 그리고, 공전 방향을 표시한다.
+
+      (나) 그림 Ⅱ와 같이 선분 SE와 동쪽으로 30°를 이루는 직선 EM을 그린다.
+
+      (다) 직선 EM 위에 ∠SPE가 ( ㉠ )가 되는 점에 P의 위치를 표시한다.
+
+      (라) S를 중심으로 ㉡ 선분 SP의 길이를 반지름으로 하는 P의 공전 궤도를 그린다.
+
+      (그림 Ⅰ: 원의 중심에 S, 원 위 아래쪽에 E가 있고 SE가 이어져 있다. 공전 방향은 시계 반대 방향이다. 그림 Ⅱ: E에서 SE와 30°를 이루며 왼쪽 위로 뻗는 직선 EM이 그려져 있다.)
+    - |
+      ㄱ. ㉠은 90°이다.
+
+      ㄴ. ㉡은 2.5 cm이다.
+
+      ㄷ. P의 공전 주기는 0.5년보다 짧다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-earth2-12
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "내행성의 최대 이각", course2015: "지구과학Ⅱ" }
+hint: |
+  최대 이각일 때 지구에서 본 시선은 내행성 궤도에 접한다. 접선과 반지름은 직각을 이룬다.
+firstIdea: |
+  최대 이각의 기하로 ∠SPE와 SP를 구하고, 케플러 제3법칙으로 주기를 구한다.
+steps:
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ 최대 이각에서 지구–P 시선은 P의 궤도에 접하므로 ∠SPE $=90°$이다. ㄴ SP $=$ SE $\times\sin30°=0.5$ AU이고, 1 AU가 5 cm이므로 2.5 cm이다. ㄷ 공전 주기는 $0.5^{3/2}\approx0.35$년으로 0.5년보다 짧다. 모두 옳다. 정답은 ⑤.
+    why: |
+      ㄱ, ㄴ, ㄷ
+pitfalls:
+  - |
+    $P^2=a^3$에서 $a=0.5$이면 $P=\sqrt{0.125}\approx0.35$년이다.
+  - |
+    최대 이각 $\theta$일 때 내행성의 궤도 반지름은 $\sin\theta$ AU다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림을 확대해 판독했다. 정답표 ⑤와 일치한다. 2026-11-29 재판독 후 공개.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }

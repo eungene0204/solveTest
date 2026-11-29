@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: suneung, subject: sci-earth2, part: elective }
+number: 17
+paperType: odd
+paperPage: 4
+paperCrop: [0.318, 0.424, 0.49, 0.502]
+problem:
+  body: |
+    그림은 가상의 소행성 A와 B가 태양을 공전하는 타원 궤도를 나타낸 것이다. A의 타원 궤도 이심률은 B의 타원 궤도 이심률의 2배이다. A의 원일점 거리는 9 AU이고, B의 근일점 거리와 원일점 거리는 각각 3 AU와 7 AU이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그림은 팝업 이미지에서 확인한다.)
+  conditions:
+    - |
+      (그림: 태양을 한 초점으로 하는 A와 B의 타원 궤도이다. A의 원일점과 B의 원일점이 태양을 사이에 두고 한 직선 위에 있다. A의 원일점에서 B의 근일점까지 6 AU, B의 근일점에서 태양까지 3 AU, 태양에서 B의 원일점까지 7 AU이다.)
+    - |
+      ㄱ. A의 타원 궤도 이심률은 0.4이다.
+
+      ㄴ. B의 공전 궤도 짧은반지름은 A의 근일점 거리의 4배보다 크다.
+
+      ㄷ. 태양과 소행성을 잇는 선분이 같은 시간 동안 쓸고 지나간 면적은 B가 A보다 크다.
+  boxTitle: "자료와 <보기>"
+  passage: 2027-suneung-sci-earth2-17
+  choices: ["ㄱ", "ㄴ", "ㄱ, ㄷ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: "케플러 법칙과 타원 궤도", course2015: "지구과학Ⅱ" }
+hint: |
+  B의 근일점·원일점 거리로 긴반지름과 이심률을 구하자.
+firstIdea: |
+  B의 $a$, $e$를 구하고 A의 $e$와 원일점 거리로 A의 $a$와 근일점 거리를 구한다. 면적 속도는 $\sqrt{a(1-e^2)}$에 비례한다.
+steps:
+  - title: "궤도 요소를 구한다"
+    body: |
+      B는 $a=5$ AU, $e=\dfrac{7-3}{7+3}=0.4$이다. A는 $e=0.8$이고 $a(1+0.8)=9$이므로 $a=5$ AU, 근일점 거리 1 AU이다.
+    why: |
+      A: $a=5$, $e=0.8$ / B: $a=5$, $e=0.4$
+  - title: "<보기>를 판정한다"
+    body: |
+      ㄱ A의 이심률은 0.8이다. ㄴ B의 짧은반지름은 $5\sqrt{1-0.16}\approx4.58$ AU로 4 AU보다 크다. ㄷ 면적 속도는 $\sqrt{a(1-e^2)}$에 비례하므로 B($\sqrt{4.2}$)가 A($\sqrt{1.8}$)보다 크다. ㄴ, ㄷ이 옳다. 정답은 ④.
+    why: |
+      ㄴ, ㄷ
+pitfalls:
+  - |
+    긴반지름이 같아도 이심률이 크면 면적 속도가 작다.
+  - |
+    짧은반지름은 $b=a\sqrt{1-e^2}$이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-29
+    note: 평가원 정답표(공개 가채점본, 홀수형)와 선택지 번호 대조 일치. 12/1 확정본 재확인 필요. (그림의 거리 표시를 확대해 판독했다. 정답표 ④와 일치한다. 2026-11-29 재판독 후 공개.)
+  - step: solution-review
+    by: Claude
+    date: 2026-11-29
+    note: 시험지 이미지와 문제 본문·선택지를 한 줄씩 대조하고, 선택지별 정오 판단을 지문 근거로 다시 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-29
+    note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+changelog:
+  - { date: 2026-11-29, note: 최초 공개 }
