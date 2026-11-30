@@ -1,0 +1,44 @@
+exam: { year: 2026, kind: suneung, subject: math-calc, part: elective }
+number: 23
+paperType: odd
+paperPage: 13
+paperCrop: [0.099, 0.22, 0.492, 0.30]
+problem:
+  body: |
+    $\displaystyle\lim_{x\to0}\frac{\tan6x}{2x}$ 의 값은? [2점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "3"
+  choice: 3
+status: draft
+difficulty: basic
+concepts:
+  - { label: 삼각함수의 극한, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $\displaystyle\lim_{\theta\to0}\frac{\tan\theta}{\theta}=1$ 을 쓸 수 있도록 분자와 분모에 같은 꼴이 나오게 만들어 보자.
+firstIdea: |
+  분자가 $\tan6x$ 이므로 분모도 $6x$ 가 되어야 $\dfrac{\tan\theta}{\theta}$ 꼴이 된다. 분모 $2x$ 를 $6x$ 로 바꾸려면 상수 배만큼 보정하면 된다.
+steps:
+  - title: $\dfrac{\tan\theta}{\theta}$ 꼴로 바꾼다
+    body: |
+      $$
+      \frac{\tan6x}{2x}=\frac{\tan6x}{6x}\times3
+      $$
+    why: |
+      $6x$ 를 분모에 만들면 $2x=\dfrac{6x}{3}$ 이므로 곱해지는 상수가 $3$ 이다.
+  - title: 극한값을 구한다
+    body: |
+      $x\to0$ 일 때 $6x\to0$ 이므로 $\displaystyle\lim_{x\to0}\dfrac{\tan6x}{6x}=1$ 이다. 따라서
+      $$
+      \lim_{x\to0}\frac{\tan6x}{2x}=1\times3=3
+      $$
+      정답은 ③.
+    why: |
+      $\displaystyle\lim_{\theta\to0}\dfrac{\tan\theta}{\theta}=1$ 에서 $\theta$ 자리에 $6x$ 가 들어가도 $\theta\to0$ 이면 같다.
+pitfalls:
+  - |
+    $\dfrac{\tan6x}{2x}$ 에서 $\dfrac{\tan x}{x}\to1$ 만 떠올려 $6x$ 를 그대로 두고 답을 $1$ 이나 $6$ 으로 쓰는 실수. 각 $6x$ 와 분모의 $2x$ 가 다르므로 $\dfrac{6}{2}=3$ 의 보정이 필요하다.
+related: []
+reviews: []
+changelog: []

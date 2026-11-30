@@ -1,0 +1,59 @@
+exam: { year: 2026, kind: suneung, subject: math-calc, part: elective }
+number: 25
+paperType: odd
+paperPage: 14
+paperCrop: [0.099, 0.125, 0.492, 0.26]
+problem:
+  body: |
+    수열 $\{a_n\}$ 이 모든 자연수 $n$ 에 대하여
+    $$
+    \sqrt{9n^2-5}+2n<a_n<5n+1
+    $$
+    을 만족시킬 때, $\displaystyle\lim_{n\to\infty}\frac{(a_n+2)^2}{na_n+5n^2-2}$ 의 값은? [3점]
+  choices: ["$\\dfrac{1}{2}$", "$\\dfrac{3}{2}$", "$\\dfrac{5}{2}$", "$\\dfrac{7}{2}$", "$\\dfrac{9}{2}$"]
+format: choice
+answer:
+  value: "$\\dfrac{5}{2}$"
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - { label: 수열의 극한의 대소 관계, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 수열의 극한에 대한 기본 성질, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $a_n$ 의 값은 모르지만 양쪽 식의 크기는 알고 있다. 극한을 구하려는 식에서 $a_n$ 이 어떤 꼴로 들어 있는지 보고, 그 꼴이 수렴하도록 양변을 나눌 수를 정해 보자.
+firstIdea: |
+  구하려는 식의 분자와 분모를 $n^2$ 으로 나누면 $a_n$ 은 $\dfrac{a_n}{n}$ 꼴로만 나타난다. 따라서 주어진 부등식을 $n$ 으로 나눠 $\dfrac{a_n}{n}$ 의 극한부터 구한다.
+steps:
+  - title: $\dfrac{a_n}{n}$ 의 극한을 구한다
+    body: |
+      부등식의 각 변을 $n$ 으로 나누면
+      $$
+      \frac{\sqrt{9n^2-5}}{n}+2<\frac{a_n}{n}<5+\frac1n
+      $$
+      왼쪽 변은 $\sqrt{9-\dfrac{5}{n^2}}+2\to3+2=5$, 오른쪽 변은 $5+\dfrac1n\to5$ 이다. 수열의 극한의 대소 관계(샌드위치)에 의해
+      $$
+      \lim_{n\to\infty}\frac{a_n}{n}=5
+      $$
+    why: |
+      $a_n$ 자체의 극한은 알 수 없지만 양쪽에서 같은 값 $5$ 로 조이면 $\dfrac{a_n}{n}$ 의 극한이 정해진다. $n>0$ 이라 나눠도 부등호 방향이 바뀌지 않는다.
+  - title: 분자·분모를 $n^2$ 으로 나눈다
+    body: |
+      $$
+      \frac{(a_n+2)^2}{na_n+5n^2-2}=\frac{\left(\dfrac{a_n}{n}+\dfrac2n\right)^2}{\dfrac{a_n}{n}+5-\dfrac{2}{n^2}}
+      $$
+      $\dfrac{a_n}{n}\to5$ 이므로 분자는 $5^2=25$, 분모는 $5+5=10$ 으로 수렴한다.
+      $$
+      \lim_{n\to\infty}\frac{(a_n+2)^2}{na_n+5n^2-2}=\frac{25}{10}=\frac52
+      $$
+      정답은 ③.
+    why: |
+      분자는 $n$ 에 관한 2차식, 분모도 최고차가 $n^2$ 이므로 $n^2$ 으로 나누면 각 항이 $\dfrac{a_n}{n}$ 과 $\dfrac1n$ 꼴이 되어 극한의 성질을 쓸 수 있다.
+pitfalls:
+  - |
+    분자를 $n$ 으로, 분모를 $n^2$ 으로 다르게 나누는 실수. 분자와 분모는 같은 수로 나눠야 한다.
+  - |
+    $a_n$ 이 어떤 수에 수렴한다고 가정하는 실수. $a_n$ 은 $5n$ 에 가깝게 발산하므로 $\dfrac{a_n}{n}$ 으로 바꿔 봐야 한다.
+related: []
+reviews: []
+changelog: []

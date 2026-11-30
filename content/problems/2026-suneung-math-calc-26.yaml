@@ -1,0 +1,74 @@
+exam: { year: 2026, kind: suneung, subject: math-calc, part: elective }
+number: 26
+paperType: odd
+paperPage: 14
+paperCrop: [0.513, 0.125, 0.902, 0.43]
+problem:
+  body: |
+    그림과 같이 곡선 $y=\sqrt{x+x\ln x}$ 와 $x$ 축 및 두 직선 $x=1$, $x=2$ 로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$ 축에 수직인 평면으로 자른 단면이 모두 정삼각형일 때, 이 입체도형의 부피는? [3점]
+  figure: 2026-suneung-math-calc-26
+  choices: ["$\\dfrac{\\sqrt3(3+8\\ln2)}{16}$", "$\\dfrac{\\sqrt3(5+12\\ln2)}{24}$", "$\\dfrac{\\sqrt3(1+12\\ln2)}{16}$", "$\\dfrac{\\sqrt3(1+2\\ln2)}{4}$", "$\\dfrac{\\sqrt3(1+9\\ln2)}{12}$"]
+format: choice
+answer:
+  value: "$\\dfrac{\\sqrt3(3+8\\ln2)}{16}$"
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - { label: 입체도형의 부피, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 부분적분법, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  한 변의 길이가 $s$ 인 정삼각형의 넓이는 $\dfrac{\sqrt3}{4}s^2$ 이다. 단면의 한 변이 그림의 어느 선분인지 찾아 보자.
+firstIdea: |
+  $x$ 축에 수직인 단면은 밑면의 선분(길이 $y=\sqrt{x+x\ln x}$)을 한 변으로 하는 정삼각형이다. 넓이에서 $y$ 가 제곱이 되어 근호가 사라지므로 단면의 넓이 $S(x)$ 를 $1$ 부터 $2$ 까지 적분하면 된다.
+steps:
+  - title: 단면의 넓이를 쓴다
+    body: |
+      $x$ 에서의 단면은 한 변의 길이가 $\sqrt{x+x\ln x}$ 인 정삼각형이므로
+      $$
+      \begin{aligned}
+      S(x)&=\frac{\sqrt3}{4}\left(\sqrt{x+x\ln x}\right)^2\\
+      &=\frac{\sqrt3}{4}\,(x+x\ln x)
+      \end{aligned}
+      $$
+    why: |
+      정삼각형의 넓이는 한 변의 제곱에 $\dfrac{\sqrt3}{4}$ 을 곱한 값이다. 근호가 제곱과 만나 사라지므로 적분이 쉬워진다.
+  - title: 부피를 정적분으로 나타낸다
+    body: |
+      $$
+      \begin{aligned}
+      V&=\int_1^2S(x)\,dx\\
+      &=\frac{\sqrt3}{4}\left(\int_1^2x\,dx+\int_1^2x\ln x\,dx\right)
+      \end{aligned}
+      $$
+      $\displaystyle\int_1^2x\,dx=\frac32$.
+    why: |
+      단면의 넓이를 $x$ 축 방향으로 쌓은 것이 부피이므로 구간 $[1,\ 2]$ 에서 적분한다.
+  - title: 부분적분으로 $\displaystyle\int_1^2x\ln x\,dx$ 를 구한다
+    body: |
+      $u=\ln x$, $v'=x$ 로 놓으면
+      $$
+      \begin{aligned}
+      \int_1^2x\ln x\,dx&=\Big[\frac{x^2}{2}\ln x\Big]_1^2-\int_1^2\frac{x}{2}\,dx\\
+      &=2\ln2-\frac34
+      \end{aligned}
+      $$
+      따라서
+      $$
+      \begin{aligned}
+      V&=\frac{\sqrt3}{4}\left(\frac32+2\ln2-\frac34\right)\\
+      &=\frac{\sqrt3}{4}\left(\frac34+2\ln2\right)\\
+      &=\frac{\sqrt3(3+8\ln2)}{16}
+      \end{aligned}
+      $$
+      정답은 ①.
+    why: |
+      $\ln x$ 는 미분하면 간단해지고 $x$ 는 적분하기 쉬워서 이렇게 나눈다. $\displaystyle\int_1^2\frac{x}{2}\,dx=\frac12\cdot\frac{4-1}{2}=\frac34$ 이다.
+pitfalls:
+  - |
+    정삼각형의 한 변을 $y$ 대신 $y^2$ 로 놓거나, 넓이 공식에서 $y$ 를 제곱하지 않고 $\dfrac{\sqrt3}{4}y$ 로 적분하는 실수. 근호가 사라지는 것이 이 문제의 핵심이다.
+  - |
+    $\displaystyle\int x\ln x\,dx=\dfrac{x^2}{2}\ln x-\dfrac{x^2}{4}$ 에서 뒤 항 $-\dfrac{x^2}{4}$ 을 빠뜨리는 실수. 아래끝 $x=1$ 에서 $\ln1=0$ 이라 첫 항은 사라지지만 $-\dfrac14$ 은 남아, 정적분 값에 $-\dfrac{4-1}{4}=-\dfrac34$ 이 들어간다.
+related: []
+reviews: []
+changelog: []

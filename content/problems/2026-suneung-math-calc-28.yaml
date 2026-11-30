@@ -1,0 +1,79 @@
+exam: { year: 2026, kind: suneung, subject: math-calc, part: elective }
+number: 28
+paperType: odd
+paperPage: 15
+paperCrop: [0.513, 0.125, 0.902, 0.33]
+problem:
+  body: |
+    함수
+    $$
+    f(x)=\frac12x^2-x+\ln(1+x)
+    $$
+    와 양수 $t$ 에 대하여 점 $(s,\ f(s))\ (s>0)$ 에서 $y$ 축에 내린 수선의 발과 곡선 $y=f(x)$ 위의 점 $(s,\ f(s))$ 에서의 접선이 $y$ 축과 만나는 점 사이의 거리가 $t$ 가 되도록 하는 $s$ 의 값을 $g(t)$ 라 하자. $\displaystyle\int_{\frac12}^{\frac{27}{4}}g(t)\,dt$ 의 값은? [4점]
+  choices: ["$\\dfrac{161}{12}+\\ln3$", "$\\dfrac{40}{3}+\\ln3$", "$\\dfrac{53}{4}+\\ln2$", "$\\dfrac{79}{6}+\\ln2$", "$\\dfrac{157}{12}+\\ln2$"]
+format: choice
+answer:
+  value: "$\\dfrac{157}{12}+\\ln2$"
+  choice: 5
+status: draft
+difficulty: hard
+concepts:
+  - { label: 접선의 방정식, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 역함수의 정적분(치환적분법), course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  접선의 $y$ 절편을 구해 문제의 거리 $t$ 를 $s$ 에 관한 식으로 나타내 보자. $g$ 는 그 식의 역함수 관계에 있다. $g$ 를 직접 구하기 어려우면 적분 변수를 바꾸는 방법을 생각해 보자.
+firstIdea: |
+  거리 $t$ 는 접선의 $y$ 절편과 $f(s)$ 의 차이이므로 $t=s\,f'(s)$ 로 $s$ 의 식이 된다. $s=g(t)$ 를 $t$ 에 관해 풀기는 어렵지만 $t$ 를 $s$ 로 나타낸 식은 간단하다. 그래서 $\displaystyle\int g(t)\,dt$ 를 $s$ 에 관한 적분으로 바꾼다.
+steps:
+  - title: $t$ 를 $s$ 에 관한 식으로 나타낸다
+    body: |
+      $f'(x)=x-1+\dfrac{1}{1+x}=\dfrac{x^2}{1+x}$ 이다. 접선은
+      $$
+      y-f(s)=f'(s)(x-s)
+      $$
+      이고 $y$ 절편은 $f(s)-s\,f'(s)$ 이다. 점 $(0,\ f(s))$ 와의 거리는 $s\,f'(s)$ 이므로
+      $$
+      t=s\,f'(s)=\frac{s^3}{1+s}\qquad(s>0)
+      $$
+    why: |
+      $y$ 축에 내린 수선의 발은 $(0,\ f(s))$ 이고 접선과 $y$ 축의 교점은 $(0,\ f(s)-sf'(s))$ 이다. 두 점의 $y$ 좌표 차이가 거리다. $s>0$, $f'(s)>0$ 이므로 절댓값 없이 $sf'(s)$ 이다.
+  - title: 적분 구간을 $s$ 로 바꾼다
+    body: |
+      $\dfrac{dt}{ds}=\dfrac{3s^2(1+s)-s^3}{(1+s)^2}=\dfrac{s^2(2s+3)}{(1+s)^2}>0$ 이므로 $s>0$ 에서 $t$ 는 $s$ 에 대해 증가하고, $s=g(t)$ 는 하나로 정해진다.
+      $s=1$ 이면 $t=\dfrac{1}{1+1}=\dfrac12$, $s=3$ 이면 $t=\dfrac{27}{1+3}=\dfrac{27}{4}$ 이므로 $t:\dfrac12\to\dfrac{27}{4}$ 일 때 $s:1\to3$ 이다.
+    why: |
+      $g$ 가 함수가 되려면 $t$ 와 $s$ 가 일대일 대응이어야 하므로 증가함을 확인한다. 적분 구간의 $t$ 값에 해당하는 $s$ 를 찾으면 $g(t)$ 를 직접 구하지 않아도 된다.
+  - title: 부분적분으로 $\displaystyle\int_{1/2}^{27/4}g(t)\,dt$ 를 계산한다
+    body: |
+      $t=\dfrac{s^3}{1+s}$, $g(t)=s$ 이므로 $\displaystyle\int g(t)\,dt=\int s\,\frac{dt}{ds}\,ds$ 이고, 부분적분하면
+      $$
+      \begin{aligned}
+      \int_{1/2}^{27/4}g(t)\,dt&=\Big[s\cdot\frac{s^3}{1+s}\Big]_1^3\\
+      &\qquad-\int_1^3\frac{s^3}{1+s}\,ds\\
+      &=\frac{81}{4}-\frac12-\int_1^3\frac{s^3}{1+s}\,ds
+      \end{aligned}
+      $$
+      $\dfrac{s^3}{1+s}=s^2-s+1-\dfrac{1}{1+s}$ 이므로
+      $$
+      \begin{aligned}
+      \int_1^3\frac{s^3}{1+s}\,ds&=\Big[\frac{s^3}{3}-\frac{s^2}{2}+s-\ln(1+s)\Big]_1^3\\
+      &=\frac{20}{3}-\ln2
+      \end{aligned}
+      $$
+      따라서
+      $$
+      \frac{79}{4}-\frac{20}{3}+\ln2=\frac{157}{12}+\ln2
+      $$
+      정답은 ⑤.
+    why: |
+      $\displaystyle\int_1^3\frac{s^3}{1+s}\,ds$ 는 다항식으로 나누어 계산한다: $(9-\dfrac92+3-\ln4)-(\dfrac13-\dfrac12+1-\ln2)=\dfrac{20}{3}-\ln2$. 부분적분은 그림으로는 직사각형 넓이에서 $t$ 축 쪽 넓이를 빼는 것이다.
+pitfalls:
+  - |
+    $t=\dfrac{s^3}{1+s}$ 을 $s$ 에 관해 풀려고 해서 막히는 것. $g(t)$ 를 구하지 말고 $t$ 와 $s$ 의 관계식을 그대로 두고 적분 변수를 바꾼다.
+  - |
+    적분 구간을 $t$ 의 값 $\dfrac12,\ \dfrac{27}{4}$ 그대로 두거나, 부분적분의 경계항 $[st]$ 에 $t$ 대신 $s$ 값만 넣는 실수. 위끝은 $s\cdot t=3\cdot\dfrac{27}{4}$, 아래끝은 $1\cdot\dfrac12$ 이다.
+  - |
+    $y$ 축에 내린 수선의 발과 접선의 $y$ 절편 사이 거리를 $f(s)$ 자체나 $f'(s)$ 로 오해하는 것. 거리는 $s\,f'(s)$ 다.
+related: []
+reviews: []
+changelog: []

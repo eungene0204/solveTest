@@ -1,0 +1,57 @@
+exam: { year: 2026, kind: suneung, subject: math-calc, part: elective }
+number: 24
+paperType: odd
+paperPage: 13
+paperCrop: [0.513, 0.19, 0.902, 0.27]
+problem:
+  body: |
+    $\displaystyle\int_0^{\frac{\pi}{2}}\sqrt{\sin x-\sin^3x}\,dx$ 의 값은? [3점]
+  choices: ["$\\dfrac{1}{6}$", "$\\dfrac{1}{3}$", "$\\dfrac{1}{2}$", "$\\dfrac{2}{3}$", "$\\dfrac{5}{6}$"]
+format: choice
+answer:
+  value: "$\\dfrac{2}{3}$"
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - { label: 치환적분법, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 삼각함수 사이의 관계, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  근호 안을 인수분해해 보자. 같은 삼각함수끼리 묶으면 제곱 꼴이 보이는지 확인한다.
+firstIdea: |
+  $\sin x-\sin^3x=\sin x(1-\sin^2x)$ 이고 $1-\sin^2x=\cos^2x$ 이므로 $\cos x$ 가 근호 밖으로 나온다. 남은 $\cos x\sqrt{\sin x}$ 에서 $\sin x$ 와 그 도함수 $\cos x$ 가 함께 있으므로 $t=\sin x$ 로 치환한다.
+steps:
+  - title: 근호 안을 정리한다
+    body: |
+      $$
+      \begin{aligned}
+      \sin x-\sin^3x&=\sin x\,(1-\sin^2x)\\
+      &=\sin x\cos^2x
+      \end{aligned}
+      $$
+      구간 $0\le x\le\dfrac{\pi}{2}$ 에서 $\cos x\ge0$ 이므로
+      $$
+      \sqrt{\sin x\cos^2x}=\cos x\sqrt{\sin x}
+      $$
+    why: |
+      $\sqrt{\cos^2x}=|\cos x|$ 이므로 부호를 확인해야 한다. 이 구간에서는 $\cos x\ge0$ 이라 절댓값이 그대로 벗겨진다.
+  - title: $t=\sin x$ 로 치환한다
+    body: |
+      $t=\sin x$ 로 놓으면 $dt=\cos x\,dx$ 이고, $x:0\to\dfrac{\pi}{2}$ 일 때 $t:0\to1$ 이다.
+      $$
+      \begin{aligned}
+      \int_0^{\frac{\pi}{2}}\cos x\sqrt{\sin x}\,dx&=\int_0^1\sqrt t\,dt\\
+      &=\Big[\frac23t^{\frac32}\Big]_0^1=\frac23
+      \end{aligned}
+      $$
+      정답은 ④.
+    why: |
+      피적분함수가 $\sqrt{\sin x}\times(\sin x)'$ 꼴이라 치환하면 $\sqrt t$ 만 남는다. 적분 구간도 $t$ 로 바꿔야 한다.
+pitfalls:
+  - |
+    $\sqrt{\cos^2x}$ 의 부호를 따지지 않고 $\cos x$ 로 쓰는 습관. 이 문항은 구간이 $0\le x\le\dfrac{\pi}{2}$ 라 결과가 같지만, 구간이 $\dfrac{\pi}{2}$ 를 넘으면 $-\cos x$ 가 된다.
+  - |
+    치환한 뒤 적분 구간을 $x$ 의 값 $0,\ \dfrac{\pi}{2}$ 그대로 두는 실수. $t=\sin x$ 이므로 $0$ 에서 $1$ 까지다.
+related: []
+reviews: []
+changelog: []
