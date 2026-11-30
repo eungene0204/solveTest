@@ -54,7 +54,7 @@ for (const q of mod.default) {
     related: [],
     reviews: [
       { step: 'answer-check', by: 'Claude', date: DATE, note: `국사편찬위원회 제${SESSION}회 정답표 PDF와 50문항 번호별로 기계 대조해 일치함.` },
-      { step: 'solution-review', by: 'Claude', date: DATE, note: '문제 본문과 선택지를 PDF 텍스트 레이어와 6글자 단위로 기계 대조해 옮겨 쓰기 오류를 고치고, 풀이의 연대·인물·사건 관계를 문항별로 재확인함. 작성자와 같은 Claude의 검수이며 독립 재풀이는 아님.' },
+      { step: 'solution-review', by: 'Claude', date: DATE, note: process.env.REVIEW_NOTE ?? '초안은 Claude Haiku가 썼다. 본문·선택지는 PDF 텍스트 레이어와 6글자 단위로 기계 대조했고(남은 불일치는 줄바꿈·표 배치·대화 형식 때문), 풀이의 연대·인물·사건·제도는 Claude Sonnet이 문항별로 사실 검수했다. 지적된 오류는 Claude가 고쳤다. 이미지 자료 문항은 Claude Sonnet이 팝업 이미지의 크롭을 확인함. 독립 재풀이는 아님.' },
       { step: 'mobile-preview', by: 'Claude', date: DATE, note: '375px 헤드리스 Chrome에서 힌트·풀이·정답 펼침과 가로 넘침 없음을 확인하고, 지문 이미지가 있는 문항은 팝업이 첫 클릭에 열리는지 확인함.' },
     ],
     changelog: [{ date: DATE, note: '최초 공개' }],

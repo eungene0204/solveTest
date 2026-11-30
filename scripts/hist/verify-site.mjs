@@ -1,0 +1,75 @@
+// 완료 기준 검사 묶음: npm test, npm run check, 미리보기·배포 빌드 각각 뒤에 375px 검사.
+// 사용법: node scripts/hist/verify-site.mjs <회차> [연도=2026] [--quick]
+//   --quick: 테스트·타입 검사·빌드를 건너뛰고 현재 out/ 만 검사한다.
+// 375px 검사: 1~50번 가로 넘침, 이미지 팝업이 열리고 이미지가 로드되는지, 페이지 오류(favicon 404 제외).
+import { execSync } from 'node:child_process';
+import { readFileSync, existsSync, statSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { createRequire } from 'node:module';
+import { extname, join } from 'node:path';
+
+const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const quick = process.argv.includes('--quick');
+const [session, year = '2026'] = args;
+if (!session) { console.error('사용법: verify-site.mjs <회차> [연도] [--quick]'); process.exit(1); }
+const ROOT = process.cwd();
+const OUT = join(ROOT, 'out');
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.txt': 'text/plain; charset=utf-8', '.woff2': 'font/woff2', '.ico': 'image/x-icon' };
+
+const server = createServer((req, res) => {
+  let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  let f = join(OUT, p);
+  if (existsSync(f) && statSync(f).isDirectory()) f = join(f, 'index.html');
+  else if (!existsSync(f) && existsSync(f + '.html')) f += '.html';
+  if (!f.startsWith(OUT) || !existsSync(f)) { res.writeHead(404); res.end('not found'); return; }
+  res.writeHead(200, { 'content-type': TYPES[extname(f)] ?? 'application/octet-stream' });
+  res.end(readFileSync(f));
+});
+await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const base = `http://127.0.0.1:${server.address().port}`;
+
+const require = createRequire('/Users/eugene/nullstock-cf/pw/node_modules/');
+const { chromium } = require('playwright-core');
+
+async function check375(label) {
+  const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' });
+  const p = await b.newPage({ viewport: { width: 375, height: 800 } });
+  const problems = [];
+  let popups = 0;
+  p.on('pageerror', (e) => problems.push(`페이지 오류 ${p.url()}: ${e}`));
+  p.on('response', (r) => { if (r.status() >= 400 && !r.url().endsWith('/favicon.ico')) problems.push(`${r.status()} ${r.url()}`); });
+  for (let n = 1; n <= 50; n++) {
+    await p.goto(`${base}/hist${session}/${year}/history/${n}/`, { waitUntil: 'networkidle' });
+    for (const s of await p.$$('summary')) await s.click().catch(() => {});
+    const o = await p.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: innerWidth }));
+    if (o.sw > o.iw) problems.push(`${n}번 가로 넘침 ${o.sw}>${o.iw}`);
+    const pop = await p.$('.passage-control button');
+    if (pop) {
+      popups++;
+      await pop.click().catch(() => {});
+      await p.waitForTimeout(600);
+      const w = await p.evaluate(() => document.querySelector('dialog img')?.naturalWidth ?? -1);
+      if (w <= 0) problems.push(`${n}번 팝업 이미지 로드 실패(너비 ${w})`);
+    }
+  }
+  await b.close();
+  console.log(`[${label}] 50문항 검사, 팝업 ${popups}개, 문제 ${problems.length}건`);
+  for (const x of problems) console.log('  -', x);
+  return problems.length;
+}
+
+const sh = (cmd) => execSync(cmd, { cwd: ROOT, stdio: 'pipe', timeout: 600000 }).toString();
+let fail = 0;
+try {
+  if (!quick) {
+    for (const [name, cmd] of [['npm test', 'npm test'], ['npm run check', 'npm run check']]) {
+      try { sh(cmd); console.log(`[${name}] 통과`); } catch (e) { fail++; console.log(`[${name}] 실패\n${String(e.stdout).slice(-600)}`); }
+    }
+    for (const [name, cmd] of [['미리보기 빌드', 'npm run build:preview'], ['배포 빌드', 'npm run build']]) {
+      try { sh(cmd); console.log(`[${name}] 통과`); } catch (e) { fail++; console.log(`[${name}] 실패\n${String(e.stdout).slice(-600)}`); continue; }
+      fail += await check375(`${name} 375px`);
+    }
+  } else fail += await check375('현재 out/ 375px');
+} finally { server.close(); }
+console.log(fail ? `\n실패 ${fail}건` : '\n모두 통과');
+process.exit(fail ? 1 : 0);

@@ -71,6 +71,8 @@
 
 - 2026-11-30 | 실패 원인: 한능검 초안 에이전트가 쪽 이미지를 눈으로 보고 잡은 크롭 좌표가 43개 중 22개(약 51%) 틀려 판정·재측정·재판정에 약 26만 토큰이 추가됨 → 재발 방지: 이미지 좌표는 눈대중으로 잡지 말고 쪽 렌더링에서 줄·열 경계를 화소로 측정하게 하며, 크롭 판정과 재측정 비용을 회차 예산에 넣는다. 제76회 총 약 60만 토큰(초안 24만+사실 검수 10만+크롭 교정 26만).
 
+- 2026-11-30 | 실패 원인: 한능검 반복 검사(빌드 후 375px 넘침·팝업, 본문 대조, 검수 입력 만들기)를 매번 손으로 이어 붙이고, 크롭 가장자리 픽셀로 잘림을 가려내려 했으나 불량 22/22를 잡는 대신 정상 21개 중 19개를 오탐함 → 재발 방지: 완료 검사는 `node scripts/hist/verify-site.mjs <회차> <연도>`(테스트·타입·두 빌드·375px 50문항·팝업, `--quick`은 현재 `out/`만), 본문 대조는 `verify.mjs`(라벨 걷어냄, 남는 불일치는 이미지형 자료 위주), 검수 입력은 `review-input.mjs`로 만든다. 크롭 품질은 픽셀 필터로 판정하지 말고 모델이 보게 한다.
+
 ## This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.

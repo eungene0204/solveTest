@@ -2,7 +2,9 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { parse } from '/Users/eugene/nullSpace/solveTest/node_modules/yaml/dist/index.js';
 const [, , SESSION, TXT] = process.argv;
-const norm = (s) => s.normalize('NFKC').replace(/[\s·ㆍ‘’“”'"\[\]\(\)（）,.…~\-]/g, '').replace(/[①-⑤]/g, '');
+// 자료 라벨((가)~(마), ㄱ~ㅁ)은 PDF 텍스트에서 위치가 달라지므로 양쪽에서 걷어낸다.
+const LABEL = /(?<![가-힣ㄱ-ㅎ])[가나다라마ㄱㄴㄷㄹㅁ](?![가-힣ㄱ-ㅎ])/g;
+const norm = (s) => s.normalize('NFKC').replace(LABEL, '').replace(/[\s·ㆍ‘’“”'"\[\]\(\)（）,.…~\-/—:<>]/g, '').replace(/[①-⑤]/g, '');
 const pdf = norm(readFileSync(TXT, 'utf8'));
 let bad = 0, total = 0;
 for (const f of readdirSync('content/problems').filter((x) => x.includes(`hist${SESSION}-`))) {
