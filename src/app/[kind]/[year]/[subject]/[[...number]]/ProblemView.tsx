@@ -106,7 +106,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
   const formatLabel = d.format === 'choice' ? '5지선다형' : '단답형';
   const lastReviewed = d.reviews.map((r) => r.date).sort((a, b) => +b - +a)[0];
-  const paperHref = exam.paperUrl && d.paperPage ? `${exam.paperUrl}#page=${d.paperPage}` : exam.paperUrl;
   const pr = d.problem;
 
   const adClient = process.env.PUBLIC_ADSENSE_CLIENT;
@@ -177,20 +176,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
             </p>
           </section>
         )}
-
-        <div className="source">
-          {paperHref && (
-            <a className={pr ? 'btn' : 'btn primary'} href={paperHref} target="_blank" rel="noopener">
-              공식 문제지 열기{d.paperPage ? ` (${d.paperPage}쪽)` : ''} ↗
-            </a>
-          )}
-          {exam.answerKeyUrl && (
-            <a className="btn" href={exam.answerKeyUrl} target="_blank" rel="noopener">
-              공식 정답표 ↗
-            </a>
-          )}
-        </div>
-        {!pr && <p className="small muted">문제지는 새 탭에서 열립니다. 이 화면의 읽던 위치는 그대로 유지됩니다.</p>}
 
         {withdrawn ? (
           <div className="card">
