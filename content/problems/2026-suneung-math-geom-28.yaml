@@ -1,0 +1,92 @@
+exam: { year: 2026, kind: suneung, subject: math-geom, part: elective }
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [0.513, 0.13, 0.902, 0.5]
+problem:
+  body: |
+    그림과 같이 $\overline{\mathrm{AB}}=\overline{\mathrm{CD}}=4$, $\overline{\mathrm{BC}}=\overline{\mathrm{BD}}=2\sqrt5$ 인 사면체 ABCD가 있고, 점 A에서 직선 CD에 내린 수선의 발 H에 대하여 두 평면 ABH와 BCD는 서로 수직이고 $\overline{\mathrm{AH}}=4$ 이다. 삼각형 ABH의 무게중심을 G라 하고, 점 G를 중심으로 하고 평면 ACD에 접하는 구를 $S$ 라 하자. $\angle\mathrm{APG}=\dfrac{\pi}{2}$ 인 구 $S$ 위의 모든 점 P가 나타내는 도형을 $T$ 라 할 때, 도형 $T$ 의 평면 ABC 위로의 정사영의 넓이는? [4점]
+  figure: 2026-suneung-math-geom-28
+  choices: ["$\\dfrac{\\pi}{7}$", "$\\dfrac{\\pi}{6}$", "$\\dfrac{\\pi}{5}$", "$\\dfrac{\\pi}{4}$", "$\\dfrac{\\pi}{3}$"]
+format: choice
+answer:
+  value: "$\\dfrac{\\pi}{4}$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: 구의 방정식과 접평면, course2015: 기하, course2022: 기하 }
+  - { label: 정사영의 넓이, course2015: 기하, course2022: 기하 }
+  - { label: 두 평면의 수직과 이면각, course2015: 기하, course2022: 기하 }
+hint: |
+  먼저 사면체의 점들의 좌표를 정하자. 선분 CD를 $x$ 축에, 평면 BCD를 $xy$ 평면에 두면 점 H의 위치부터 정해진다. 그다음 $\angle\mathrm{APG}=\dfrac\pi2$ 인 점 P들이 구 위에서 어떤 모양을 이루는지 생각하자.
+firstIdea: |
+  $\angle\mathrm{APG}=\dfrac\pi2$ 는 AP가 구 $S$ 의 접선이라는 뜻이다. 구 밖의 점 A에서 그은 접선의 접점들은 구 위의 한 원을 이루고, 그 원이 놓인 평면은 직선 AG에 수직이다. 따라서 원의 반지름과 평면 ABC가 이 원의 평면과 이루는 각만 구하면 된다.
+steps:
+  - title: 좌표를 잡는다
+    body: |
+      $\overline{\mathrm{BC}}=\overline{\mathrm{BD}}$ 이므로 CD의 중점 M에 대하여 $\mathrm{BM}\perp\mathrm{CD}$, $\overline{\mathrm{BM}}=\sqrt{20-4}=4$. 평면 BCD를 $xy$ 평면, M을 원점으로 하고 $\mathrm{C}(-2,0,0)$, $\mathrm{D}(2,0,0)$, $\mathrm{B}(0,4,0)$ 으로 둔다.
+      $\mathrm{H}(h,0,0)$ 이라 하면 $\mathrm{AH}\perp\mathrm{CD}$ 에서 A의 $x$ 좌표는 $h$ 이다. 평면 ABH가 평면 BCD에 수직이므로 A에서 $xy$ 평면에 내린 수선의 발은 직선 BH 위에 있다. $h\ne0$ 이면 직선 BH 위에서 $x$ 좌표가 $h$ 인 점은 H뿐이라 $\mathrm{A}(h,0,4)$ 이고 $\overline{\mathrm{AB}}^2=h^2+32>16$ 으로 모순이다. 따라서 $h=0$, H는 M과 같다.
+      $\mathrm{A}(0,y,z)$ 로 두면
+      $$
+      \begin{aligned}
+      y^2+z^2&=16,\\
+      (y-4)^2+z^2&=16
+      \end{aligned}
+      $$
+      에서 $y=2$, $z=2\sqrt3$. 곧 $\mathrm{A}(0,\,2,\,2\sqrt3)$.
+    why: |
+      직각 조건 두 개(AH⊥CD, 두 평면의 수직)를 좌표로 옮기면 H와 A의 위치가 정해진다. 길이 조건 $\overline{\mathrm{AH}}=4$, $\overline{\mathrm{AB}}=4$ 가 마지막 값을 정한다.
+  - title: 구의 반지름을 구한다
+    body: |
+      $\mathrm{G}=\dfrac{\mathrm{A}+\mathrm{B}+\mathrm{H}}{3}=\left(0,\,2,\,\dfrac{2\sqrt3}{3}\right)$. 평면 ACD는 $x$ 축과 $\mathrm{A}$ 를 지나므로 방정식이 $\sqrt3y-z=0$ 이다. 구의 반지름은 G에서 이 평면까지의 거리
+      $$
+      r=\frac{\left|2\sqrt3-\frac{2\sqrt3}{3}\right|}{\sqrt{3+1}}=\frac{2\sqrt3}{3}
+      $$
+    why: |
+      구가 평면 ACD에 접하므로 반지름은 중심에서 평면까지의 거리와 같다.
+  - title: 도형 T의 반지름과 놓인 평면을 구한다
+    body: |
+      $\overrightarrow{\mathrm{AG}}=\left(0,0,-\dfrac{4\sqrt3}{3}\right)$ 이므로 $\overline{\mathrm{AG}}=\dfrac{4\sqrt3}{3}>r$, 곧 A는 구 밖에 있다. A에서 구에 그은 접선의 길이는 $\sqrt{\overline{\mathrm{AG}}^2-r^2}=\sqrt{\dfrac{16}{3}-\dfrac43}=2$. 접점들이 이루는 원 $T$ 의 반지름 $\rho$ 는 직각삼각형 APG의 P에서 AG에 내린 수선의 길이이므로
+      $$
+      \rho=\frac{\overline{\mathrm{AP}}\cdot\overline{\mathrm{PG}}}{\overline{\mathrm{AG}}}=\frac{2\times\frac{2\sqrt3}{3}}{\frac{4\sqrt3}{3}}=1
+      $$
+      원 $T$ 는 직선 AG ($z$ 축에 평행)에 수직인 평면, 곧 $xy$ 평면에 평행한 평면 위에 있다.
+    why: |
+      $\angle\mathrm{APG}=90^\circ$ 이면 AP는 접선이다. 직각삼각형에서 (빗변)×(높이) = (두 변의 곱) 이다.
+  - title: 정사영의 넓이를 구한다
+    body: |
+      평면 ABC의 법선벡터는 $\overrightarrow{\mathrm{AB}}\times\overrightarrow{\mathrm{AC}}\parallel(-2\sqrt3,\,\sqrt3,\,1)$ 이고 크기는 4이다. 이 평면과 $xy$ 평면의 이면각 $\theta$ 에 대하여 $\cos\theta=\dfrac14$. $T$ 의 넓이가 $\pi\times1^2=\pi$ 이므로 정사영의 넓이는
+      $$
+      \pi\cos\theta=\frac{\pi}{4}
+      $$
+      정답은 ④.
+    why: |
+      평면 $\alpha$ 위 도형의 넓이가 $S$ 이고 $\alpha$ 와 평면 $\beta$ 가 이루는 각이 $\theta$ 이면 $\beta$ 위로의 정사영의 넓이는 $S\cos\theta$ 이다.
+pitfalls:
+  - |
+    도형 $T$ 를 반지름이 $r=\dfrac{2\sqrt3}{3}$ 인 큰 원으로 착각하는 실수. $T$ 는 접점들이 이루는 작은 원이며 반지름은 1이다. $r$ 을 쓰면 $\dfrac\pi3$ 이 나와 ⑤를 고르게 된다.
+  - |
+    T가 놓인 평면을 평면 ACD나 ABC와 평행하다고 가정하는 실수. T의 평면은 직선 AG에 수직이다.
+  - |
+    구 $S$ 위의 점 P 전체가 아니라 $\angle\mathrm{APG}=\dfrac\pi2$ 인 점만 모은 도형이라는 조건을 놓치는 실수. 구 전체의 정사영과 혼동하면 넓이가 완전히 달라진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-30
+    note: "평가원 홀수형·짝수형 공식 정답표와 두 문제지를 대조해 일치 확인."
+  - step: solution-review
+    by: Claude
+    date: 2026-11-30
+    note: "공식 문제지의 지문·선지·배점·도형을 대조하고 좌표·내적·거리 계산을 재검산. 좌표, 접점의 원과 정사영 넓이를 재검산하고 힌트 표현을 보완."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-30
+    note: "해설 미참조 새 맥락에서 좌표와 평면의 법선벡터로 접점의 원 반지름 1과 정사영 비율 1/4를 얻어 ④ 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-30
+    note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인. 원문의 H 직각 표시를 복원하고 화면에서 확인."
+changelog:
+  - { date: 2026-11-30, note: 최초 공개 }

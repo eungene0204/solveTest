@@ -1,0 +1,116 @@
+exam: { year: 2026, kind: suneung, subject: math-prob, part: elective }
+number: 29
+paperType: odd
+paperPage: 12
+paperCrop: [0.099, 0.128, 0.492, 0.445]
+problem:
+  body: |
+    6 이하의 자연수 $a$ 에 대하여 한 개의 주사위와 한 개의 동전을 사용하여 다음 시행을 한다.
+  conditions:
+    - |
+      주사위를 한 번 던져\
+      나온 눈의 수가 $a$ 보다 작거나 같으면\
+      동전을 5번 던져 앞면이 나온 횟수를 기록하고,\
+      나온 눈의 수가 $a$ 보다 크면\
+      동전을 3번 던져 앞면이 나온 횟수를 기록한다.
+  after: |
+    이 시행을 19200번 반복하여 기록한 수가 3인 횟수를 확률변수 $X$ 라 하자. $\mathrm{E}(X)=4800$ 일 때, $\mathrm{P}(X\le4800+30a)$ 의 값을 오른쪽 표준정규분포표를 이용하여 구한 값이 $k$ 이다. $1000\times k$ 의 값을 구하시오. [4점]
+
+    $$
+    \begin{array}{|c|c|}\hline
+    z & \mathrm{P}(0\le Z\le z)\\\hline
+    0.5 & 0.191\\\hline
+    1.0 & 0.341\\\hline
+    1.5 & 0.433\\\hline
+    2.0 & 0.477\\\hline
+    2.5 & 0.494\\\hline
+    3.0 & 0.499\\\hline
+    \end{array}
+    $$
+format: short
+answer:
+  value: "977"
+status: published
+difficulty: hard
+concepts:
+  - { label: 이항분포, course2015: 확률과 통계, course2022: 확률과 통계 }
+  - { label: 정규분포와 이항분포의 관계, course2015: 확률과 통계, course2022: 확률과 통계 }
+  - { label: 조건부확률, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  한 번의 시행에서 "기록한 수가 3"일 확률을 먼저 $a$ 에 대한 식으로 나타내 보자. 주사위의 눈이 $a$ 이하인지에 따라 동전을 던지는 횟수가 달라진다. 시행을 19200번 독립적으로 반복하므로 $X$ 가 따르는 분포의 이름을 먼저 정해야 한다.
+firstIdea: |
+  각 시행에서 기록한 수가 3일 확률을 $p$ 라 하면 $X$ 는 이항분포 $\mathrm{B}(19200,\,p)$ 를 따르고 $\mathrm{E}(X)=19200p$ 이다. $\mathrm{E}(X)=4800$ 으로 $p$ 를, 그 $p$ 로 $a$ 를 구한 뒤 시행 횟수가 크므로 정규분포로 근사해 표에서 값을 읽는다.
+steps:
+  - title: 한 번의 시행에서 3이 기록될 확률 $p$ 를 $a$ 로 나타낸다
+    body: |
+      눈이 $a$ 이하일 확률은 $\dfrac a6$, 이때 동전 5번 중 앞면 3번의 확률은 ${}_5\mathrm{C}_3\left(\dfrac12\right)^5=\dfrac5{16}$.
+      눈이 $a$ 초과일 확률은 $1-\dfrac a6$, 이때 동전 3번 모두 앞면일 확률은 $\left(\dfrac12\right)^3=\dfrac18$.
+      $$
+      \begin{aligned}
+      p&=\frac a6\times\frac5{16}+\left(1-\frac a6\right)\times\frac18\\
+      &=\frac18+\frac a{32}
+      \end{aligned}
+      $$
+    why: |
+      주사위의 결과에 따라 이어지는 동전 던지기가 달라지므로, 두 경우로 나눠 각각의 확률을 곱한 뒤 더한다.
+  - title: $a$ 를 구한다
+    body: |
+      $\mathrm{E}(X)=19200p=4800$ 이므로 $p=\dfrac14$. 따라서
+      $$
+      \frac18+\frac a{32}=\frac14\ \Rightarrow\ a=4
+      $$
+    why: |
+      매 시행이 독립이므로 $X$ 는 이항분포 $\mathrm{B}(19200,\,p)$ 를 따르고, 이항분포의 평균은 $np$ 이다.
+  - title: 분포를 정규분포로 근사한다
+    body: |
+      $X$ 는 $\mathrm{B}\left(19200,\,\dfrac14\right)$ 를 따르므로
+      $$
+      \begin{aligned}
+      \mathrm{E}(X)&=4800,\\
+      \mathrm{V}(X)&=19200\times\frac14\times\frac34=3600,\\
+      \sigma(X)&=60
+      \end{aligned}
+      $$
+      시행 횟수가 매우 크므로 $X$ 는 근사적으로 정규분포 $\mathrm{N}(4800,\,60^2)$ 을 따른다.
+    why: |
+      $n$ 이 충분히 크면 이항분포 $\mathrm{B}(n,\,p)$ 는 정규분포 $\mathrm{N}\bigl(np,\,np(1-p)\bigr)$ 로 근사할 수 있다. 분산에서 제곱근을 취해 표준편차 $60$ 을 얻는다.
+  - title: 표준정규분포표에서 값을 읽는다
+    body: |
+      $4800+30a=4920$ 이므로 $Z=\dfrac{X-4800}{60}$ 으로 표준화하면
+      $$
+      \begin{aligned}
+      k&=\mathrm{P}(X\le4920)=\mathrm{P}(Z\le2)\\
+      &=0.5+\mathrm{P}(0\le Z\le2)\\
+      &=0.5+0.477=0.977
+      \end{aligned}
+      $$
+      따라서 $1000\times k=977$.
+    why: |
+      표는 $0$ 부터 $z$ 까지의 확률이므로, $\mathrm{P}(Z\le2)$ 는 $\mathrm{P}(Z\le0)=0.5$ 를 더해야 한다.
+pitfalls:
+  - |
+    눈이 $a$ 보다 클 때 동전을 3번 던져 "3번 모두 앞면"이어야 기록이 3이 된다는 점을 놓쳐 이 경우를 0으로 두는 실수. 이 경우도 확률 $\dfrac18$ 로 기여한다.
+  - |
+    $\mathrm{P}(Z\le2)$ 를 표의 값 $0.477$ 로 그대로 답하는 실수. 표는 $\mathrm{P}(0\le Z\le z)$ 이므로 $0.5$ 를 더해야 한다.
+  - |
+    분산 $3600$ 을 표준편차로 쓰는 실수. 표준화할 때 나누는 것은 $\sigma=60$ 이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-30
+    note: "평가원 홀수형·짝수형 정답표와 두 문제지의 선지 순서를 대조해 일치 확인."
+  - step: solution-review
+    by: Claude
+    date: 2026-11-30
+    note: "공식 문제지의 지문·선지·배점과 크롭을 대조하고 식과 값을 재계산해 확인."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-30
+    note: "해설 미참조 새 맥락에서 이항분포의 기댓값과 분산으로 a=4, 표준편차 60을 얻어 977 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-30
+    note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인."
+changelog:
+  - { date: 2026-11-30, note: 최초 공개 }

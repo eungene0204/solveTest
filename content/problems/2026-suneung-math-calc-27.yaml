@@ -18,7 +18,7 @@ format: choice
 answer:
   value: "$\\dfrac{3\\pi-2}{\\pi+6}$"
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - { label: 매개변수로 나타낸 함수의 미분법, course2015: 미적분, course2022: 미적분Ⅱ }
@@ -33,9 +33,9 @@ steps:
       점 P에서는 $y-3x=-5e$ 이다. $x$, $y$ 의 식을 넣어 정리하면
       $$
       \begin{aligned}
-      y-3x&=e^{4t}\left\{-2
-      -3(\cos^2\pi t+\sin^2\pi t)\right\}\\
-      &=-5e^{4t}
+      &\frac{y-3x}{e^{4t}}\\
+      &=-2-3(\cos^2\pi t+\sin^2\pi t)\\
+      &=-5
       \end{aligned}
       $$
       따라서 $-5e^{4t}=-5e$, 즉 $e^{4t}=e$ 에서 $t=\dfrac14$.
@@ -81,5 +81,18 @@ pitfalls:
   - |
     $e^{4t}$ 의 도함수 $4e^{4t}$ 에서 계수 $4$ 를 $2$ 로 잘못 쓰거나 빠뜨려 $\dfrac{3\pi-1}{\pi+3}$ 같은 값이 나오는 실수. 곱의 미분에서 $e^{4t}$ 를 미분한 항을 $4\,e^{4t}(\cdots)$ 로 정확히 포함한다.
 related: []
-reviews: []
-changelog: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-30
+    note: "평가원 홀수형·짝수형 공식 정답표와 대조해 일치 확인."
+  - step: solution-review
+    by: Claude
+    date: 2026-11-30
+    note: "공식 문제지의 지문·선지·배점과 크롭을 대조하고 미분·적분·수열 계산을 다시 확인. 계수를 빠뜨린 경우의 예를 바로잡고, 교점 식과 접선 기울기 계산을 재검산."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-30
+    note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인."
+changelog:
+  - { date: 2026-11-30, note: 최초 공개 }

@@ -20,10 +20,11 @@ const splitCondition = (src: string) => {
 };
 
 /** 문제 본문의 테두리 상자 (조건, <보기>, 증명 과정 등) */
-function ConditionBox({ items, title }: { items: string[]; title?: string }) {
+function ConditionBox({ items, title, figure }: { items: string[]; title?: string; figure?: string }) {
   return (
     <div className={title ? 'problem-conditions titled' : 'problem-conditions'}>
       {title && <div className="box-title">&lt;{title}&gt;</div>}
+      {figure && <div className="problem-figure" {...html(figureSvg(figure))} />}
       {items.map((c, i) => {
         const { label, body } = splitCondition(c);
         return (
@@ -153,12 +154,14 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           <section className="problem" aria-label="문제">
             <div className="problem-text" {...html(withNumber(d.number, renderMarkdown(pr.body)))} />
             {pr.passage && (
-              <p>
+              <div className="passage-control">
                 <PassageDialog src={`/passages/${pr.passage}.png`} label={title} />
-              </p>
+              </div>
             )}
             {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
-            {pr.conditions && <ConditionBox items={pr.conditions} title={pr.boxTitle} />}
+            {(pr.conditions || pr.boxFigure) && (
+              <ConditionBox items={pr.conditions ?? []} title={pr.boxTitle} figure={pr.boxFigure} />
+            )}
             {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
             {pr.conditions2 && <ConditionBox items={pr.conditions2} />}
             {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
@@ -166,7 +169,8 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               <ol className={pr.choices.some((c) => c.length > 10) ? 'choices choices-text' : pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
                 {pr.choices.map((c, i) => (
                   <li key={i}>
-                    <span className="choice-no">{CIRCLED[i]}</span> <span {...html(renderInline(c))} />
+                    <span className="choice-no">{CIRCLED[i]}</span>
+                    {c !== CIRCLED[i] && <> <span {...html(renderInline(c))} /></>}
                   </li>
                 ))}
               </ol>
@@ -243,7 +247,8 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 <p className="answer">
                   {d.format === 'choice' && d.answer.choice != null ? (
                     <>
-                      {paperTypeLabel} {CIRCLED[d.answer.choice - 1]} <span {...html(renderInline(d.answer.value))} />
+                      {paperTypeLabel} {CIRCLED[d.answer.choice - 1]}
+                      {d.answer.value !== CIRCLED[d.answer.choice - 1] && <> <span {...html(renderInline(d.answer.value))} /></>}
                     </>
                   ) : (
                     <span {...html(renderInline(d.answer.value))} />

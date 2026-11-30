@@ -1,9 +1,20 @@
 import { notFound } from 'next/navigation';
-import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, AREA_LABEL } from '../../../lib/exams';
+import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, AREA_LABEL, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
 type Params = { kind: string; year: string };
+
+const SUBJECT_SECTIONS = [
+  { key: 'korean', label: '국어' },
+  { key: 'math', label: '수학' },
+  { key: 'english', label: '영어' },
+  { key: 'history', label: '한국사' },
+  { key: 'soc', label: '사회탐구' },
+  { key: 'sci', label: '과학탐구' },
+  { key: 'voc', label: '직업탐구' },
+  { key: 'l2', label: '제2외국어·한문' },
+];
 
 export const dynamicParams = false;
 
@@ -35,22 +46,37 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { title, areas } = load(await params);
+  areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
+
   return (
     <>
       <nav className="crumbs" aria-label="위치">
         <a href="/">시험 목록</a>
       </nav>
       <h1>{title}</h1>
-      <ul className="grid-3">
-        {areas.map(({ exam, publishedCount }) => (
-          <li key={examPath(exam)}>
-            <a className="card card-link" href={examPath(exam)}>
-              <strong>{AREA_LABEL[exam.subject]} 문항</strong>
-              <div className="small muted">{firstNumber(exam)}~{lastNumber(exam)}번 · 풀이 공개 {publishedCount}/{exam.count}문항</div>
-            </a>
-          </li>
-        ))}
-      </ul>
+      <div className="exam-subjects">
+        {SUBJECT_SECTIONS.map(({ key, label }) => {
+          const sectionAreas = areas.filter(({ exam }) => exam.subject === key || exam.subject.startsWith(`${key}-`));
+          if (sectionAreas.length === 0) return null;
+
+          const headingId = `subject-${key}`;
+          return (
+            <section key={key} className="exam-subject-section" aria-labelledby={headingId}>
+              <h2 id={headingId}>{label}</h2>
+              <ul className="exam-subject-cards">
+                {sectionAreas.map(({ exam, publishedCount }) => (
+                  <li key={examPath(exam)}>
+                    <a className="card card-link" href={examPath(exam)}>
+                      <strong>{key === 'korean' || key === 'math' ? AREA_LABEL[exam.subject] : SUBJECT_LABEL[exam.subject]} 문항</strong>
+                      <div className="small muted">{firstNumber(exam)}~{lastNumber(exam)}번 · 풀이 공개 {publishedCount}/{exam.count}문항</div>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          );
+        })}
+      </div>
     </>
   );
 }

@@ -1,12 +1,12 @@
-import type { ExamKind } from './exams';
+import { AREA_LABEL, SUBJECT_LABEL, SUBJECTS, type ExamKind, type Subject } from './exams';
 
 /**
- * 검색어를 학년도·시험·문항 번호로 해석한다.
- * '2027 수능 22번', '2027학년도 수능 수학 22번', '27수능 22', '2027 6모 15' 를 모두 같은 방식으로 읽는다.
+ * 검색어를 학년도·시험·과목·문항 번호로 해석한다.
  */
 export interface ParsedQuery {
   year?: number;
   kind?: ExamKind;
+  subject?: Subject;
   number?: number;
 }
 
@@ -16,6 +16,15 @@ const KIND_WORDS: [RegExp, ExamKind][] = [
   [/대학수학능력시험|수학능력시험|대수능|수능/, 'suneung'],
 ];
 const KIND_LOOKAHEAD = '(?=\\s*(?:대수능|수능|6\\s*[월모평]|9\\s*[월모평]))';
+const normalizeSubject = (s: string) => s.normalize('NFKC').toLowerCase().replace(/영역|[\s()[\]·.]/g, '');
+const SUBJECT_WORDS = new Map(
+  SUBJECTS.flatMap((subject) => {
+    const label = SUBJECT_LABEL[subject];
+    const elective = label.match(/\(([^)]+)\)$/)?.[1];
+    const names = elective ? [label, AREA_LABEL[subject], elective] : [label, AREA_LABEL[subject]];
+    return names.map((name) => [normalizeSubject(name), subject] as const);
+  }),
+);
 
 export function parseQuery(raw: string): ParsedQuery {
   let s = ` ${raw.normalize('NFKC').toLowerCase()} `.replace(/학년도|년도|년/g, ' ');
@@ -45,8 +54,12 @@ export function parseQuery(raw: string): ParsedQuery {
 
   const numbered = s.match(/(?<!\d)(\d{1,2})\s*번/);
   const bare = [...s.matchAll(/(?<!\d)(\d{1,2})(?!\d)/g)].pop();
-  const n = Number((numbered ?? bare)?.[1]);
+  const numberMatch = numbered ?? bare;
+  const n = Number(numberMatch?.[1]);
   if (n >= 1 && n <= 45) out.number = n;
+
+  const subject = SUBJECT_WORDS.get(normalizeSubject(numberMatch ? s.replace(numberMatch[0], ' ') : s));
+  if (subject) out.subject = subject;
 
   return out;
 }
@@ -55,6 +68,7 @@ export interface IndexEntry {
   id: string;
   year: number;
   kind: ExamKind;
+  subject: Subject;
   number: number;
   url: string;
   title: string;
@@ -71,11 +85,12 @@ export interface SearchResult {
 export function search(query: string, entries: IndexEntry[]): SearchResult {
   const parsed = parseQuery(query);
   const specific = parsed.year != null && parsed.number != null;
-  if (parsed.year != null || parsed.number != null || parsed.kind != null) {
+  if (parsed.year != null || parsed.number != null || parsed.kind != null || parsed.subject != null) {
     const results = entries.filter(
       (e) =>
         (parsed.year == null || e.year === parsed.year) &&
         (parsed.kind == null || e.kind === parsed.kind) &&
+        (parsed.subject == null || e.subject === parsed.subject) &&
         (parsed.number == null || e.number === parsed.number),
     );
     return { parsed, specific, results };

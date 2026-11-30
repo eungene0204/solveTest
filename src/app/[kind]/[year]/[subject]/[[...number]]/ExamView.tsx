@@ -46,31 +46,41 @@ export default function ExamView({ params }: { params: ExamParams }) {
             </a>
           </>
         )}
+        {exam.answerKeyUrl && (
+          <>
+            {' · '}
+            <a href={exam.answerKeyUrl} target="_blank" rel="noopener">
+              공식 정답표 ↗
+            </a>
+          </>
+        )}
       </p>
       <ul className="grid">
         {Array.from({ length: exam.count }, (_, i) => firstNumber(exam) + i).map((n) => {
           const p = byNumber.get(n);
+          const isDraft = p?.data.status === 'draft';
           return (
             <li key={n}>
               {p ? (
                 <a
                   href={urlOf(p)}
-                  className={p.data.status === 'draft' ? 'draft' : p.data.answerOnly ? 'listening' : undefined}
+                  className={isDraft ? 'draft' : p.data.answerOnly ? 'listening' : undefined}
                   title={p.data.concepts.map((c) => c.label).join(', ')}
                 >
                   {n}
+                  {p.data.answerOnly && <span className="number-status">듣기</span>}
+                  {isDraft && <span className="number-status">초안</span>}
                 </a>
               ) : (
-                <span title="준비 중">{n}</span>
+                <span>{n}<span className="number-status">준비 중</span></span>
               )}
             </li>
           );
         })}
       </ul>
-      <p className="small muted">
-        점선 번호는 풀이를 준비하고 있는 문항입니다.
-        {[...byNumber.values()].some((p) => p.data.answerOnly) && ' 보라색 번호는 듣기 문항으로, 대본이 공개되지 않아 문제와 정답만 있습니다.'}
-      </p>
+      {listed.some((p) => p.data.answerOnly) && (
+        <p className="small muted">듣기 문항은 대본이 공개되지 않아 문제와 정답만 제공합니다.</p>
+      )}
     </>
   );
 }

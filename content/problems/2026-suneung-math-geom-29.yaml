@@ -1,0 +1,95 @@
+exam: { year: 2026, kind: suneung, subject: math-geom, part: elective }
+number: 29
+paperType: odd
+paperPage: 20
+paperCrop: [0.099, 0.165, 0.492, 0.475]
+problem:
+  body: |
+    그림과 같이 초점이 $\mathrm{F}(p,\,0)\ (p>0)$ 이고 준선이 $x=-p$ 인 포물선 위의 점 중 제1사분면에 있는 점 A에서 포물선의 준선에 내린 수선의 발을 H라 하고, 두 초점이 $x$ 축 위에 있고 세 점 F, A, H를 지나는 타원의 $x$ 좌표가 양수인 초점을 B라 하자. 삼각형 AHB의 둘레의 길이가 $p+27$, 넓이가 $2p+12$ 일 때, 선분 HF의 길이를 $k$ 라 하자. $k^2$ 의 값을 구하시오. [4점]
+  figure: 2026-suneung-math-geom-29
+format: short
+answer:
+  value: "360"
+status: published
+difficulty: hard
+concepts:
+  - { label: 포물선의 정의, course2015: 기하, course2022: 기하 }
+  - { label: 타원의 정의와 대칭성, course2015: 기하, course2022: 기하 }
+hint: |
+  포물선의 정의로 선분 AH의 길이를 $p$ 와 점 A의 $x$ 좌표로 나타내자. 타원은 대칭이므로 같은 높이의 두 점 A, H가 타원의 중심을 지나는 수직선에 대해 어떤 위치에 있는지 보면 둘레 조건이 $p$ 만의 식이 된다.
+firstIdea: |
+  A의 좌표를 $(a,\,b)$ 라 하면 $\overline{\mathrm{AH}}=\overline{\mathrm{AF}}=a+p$ 이다. 삼각형 AHB의 둘레에는 타원의 두 초점 거리의 합 $\overline{\mathrm{AB}}+\overline{\mathrm{HB}}$ 가 들어 있다. 타원이 $x$ 축 위의 한 점 F를 지나므로 F가 꼭짓점이고, A와 H는 높이가 같아 타원의 중심을 지나는 수직선에 대해 대칭이다. 이 두 사실로 $\overline{\mathrm{AB}}+\overline{\mathrm{HB}}=2s$ 를 $p$, $a$ 로 쓴다.
+steps:
+  - title: 타원의 중심과 장축 길이를 잡는다
+    body: |
+      타원의 다른 초점을 B′, 중심을 $(m,\,0)$, 장반축의 길이를 $s$ 라 하자. F는 $x$ 축 위의 타원 위의 점이므로 꼭짓점이다. H의 $x$ 좌표가 $-p<p$ 이므로 F는 오른쪽 꼭짓점이고 $m+s=p$.
+      $\mathrm{A}(a,\,b)$, $\mathrm{H}(-p,\,b)$ 는 $y$ 좌표가 같은 타원 위의 두 점이므로 $x=m$ 에 대해 대칭이다. 곧 $m=\dfrac{a-p}{2}$ 이다.
+    why: |
+      타원은 중심을 지나는 수직선(단축)에 대해 대칭이다. 같은 높이의 두 점이 타원 위에 있으면 그 중점의 $x$ 좌표가 중심의 $x$ 좌표이다.
+  - title: 둘레 조건으로 $p$ 를 구한다
+    body: |
+      대칭에서 $\overline{\mathrm{HB}}=\overline{\mathrm{AB}'}$ 이므로 $\overline{\mathrm{AB}}+\overline{\mathrm{HB}}=\overline{\mathrm{AB}}+\overline{\mathrm{AB}'}=2s$. 포물선의 정의로 $\overline{\mathrm{AH}}=\overline{\mathrm{AF}}=a+p$ 이다. 둘레 조건은
+      $$
+      \begin{aligned}
+      (a+p)+2s&=p+27\\
+      \Longrightarrow\ a+2s&=27
+      \end{aligned}
+      $$
+      $2s=2(p-m)=2p-(a-p)=3p-a$ 이므로
+      $$
+      a+(3p-a)=27\ \Longrightarrow\ p=9
+      $$
+    why: |
+      타원의 정의(두 초점까지 거리의 합이 일정)를 쓰려면 B′ 를 도입해야 한다. 대칭이 H에서 B까지의 거리를 B′ 로 옮겨 준다.
+  - title: 넓이 조건으로 점 A를 구한다
+    body: |
+      B는 $x$ 축 위에 있으므로 AH에 대한 높이는 $b$ 이다. 넓이 조건은
+      $$
+      \frac12(a+9)\,b=2\times9+12=30
+      $$
+      포물선 $y^2=36x$ 에서 $a=\dfrac{b^2}{36}$ 이므로 $\left(\dfrac{b^2}{36}+9\right)b=60$, 곧
+      $$
+      \begin{aligned}
+      b^3+324b-2160&=0\\
+      \Longrightarrow\ (b-6)(b^2+6b+360)&=0
+      \end{aligned}
+      $$
+      $b^2+6b+360>0$ 이므로 $b=6$, $a=1$. 곧 $\mathrm{A}(1,\,6)$, $\mathrm{H}(-9,\,6)$.
+    why: |
+      삼각형 AHB의 밑변은 AH이고 B가 $x$ 축 위에 있으므로 높이는 A의 $y$ 좌표이다.
+  - title: $k^2$ 을 구한다
+    body: |
+      $\mathrm{H}(-9,\,6)$, $\mathrm{F}(9,\,0)$ 이므로
+      $$
+      k^2=18^2+6^2=360
+      $$
+      검산: 중심 $(-4,\,0)$, 장반축 13, 단반축 $\dfrac{13}{2}$ 인 타원은 F, A, H를 모두 지난다 ($\dfrac{25}{169}+\dfrac{36}{169/4}=1$). 초점의 $x$ 좌표는 $-4\pm\dfrac{13\sqrt3}{2}$ 이므로 양수인 쪽이 B로 존재한다.
+    why: |
+      풀이 중간에 쓴 타원의 존재 여부를 확인해 두는 것이다.
+pitfalls:
+  - |
+    타원의 중심을 원점이라고 가정하는 실수. 중심 $x$ 좌표가 $\dfrac{a-p}{2}$ 로 원점이 아니다.
+  - |
+    $\overline{\mathrm{AH}}$ 를 $a$ 로만 쓰는 실수. 준선이 $x=-p$ 이므로 $\overline{\mathrm{AH}}=a+p$ 이다.
+  - |
+    삼각형 AHB의 높이를 B와 직선 AH 사이의 거리가 아닌 다른 값으로 잡는 실수. B가 $x$ 축 위에 있고 AH는 $y=b$ 이므로 높이가 곧 $b$ 이다.
+related: [2027-suneung-math-geom-29]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-30
+    note: "평가원 홀수형·짝수형 공식 정답표와 두 문제지를 대조해 일치 확인."
+  - step: solution-review
+    by: Claude
+    date: 2026-11-30
+    note: "공식 문제지의 지문·선지·배점·도형을 대조하고 좌표·내적·거리 계산을 재검산. 타원의 배치를 검산하고 힌트 표현을 보완."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-11-30
+    note: "해설 미참조 새 맥락에서 둘레와 넓이로 H와 F의 좌표를 얻어 360 확인. 타원의 나머지 배치도 배제."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-30
+    note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인. 포물선·타원·준선과 라벨을 캡처로 확인."
+changelog:
+  - { date: 2026-11-30, note: 최초 공개 }

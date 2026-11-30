@@ -12,7 +12,7 @@ format: choice
 answer:
   value: "$\\dfrac{\\sqrt3(3+8\\ln2)}{16}$"
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
   - { label: 입체도형의 부피, course2015: 미적분, course2022: 미적분Ⅱ }
@@ -38,10 +38,10 @@ steps:
       $$
       \begin{aligned}
       V&=\int_1^2S(x)\,dx\\
-      &=\frac{\sqrt3}{4}\left(\int_1^2x\,dx+\int_1^2x\ln x\,dx\right)
+      &=\frac{\sqrt3}{4}\int_1^2(x+x\ln x)\,dx
       \end{aligned}
       $$
-      $\displaystyle\int_1^2x\,dx=\frac32$.
+      적분을 $\displaystyle\int_1^2x\,dx$ 와 $\displaystyle\int_1^2x\ln x\,dx$ 의 합으로 나눈다. 첫 번째 적분은 $\displaystyle\int_1^2x\,dx=\frac32$ 이고, 두 번째 적분에는 부분적분을 적용한다.
     why: |
       단면의 넓이를 $x$ 축 방향으로 쌓은 것이 부피이므로 구간 $[1,\ 2]$ 에서 적분한다.
   - title: 부분적분으로 $\displaystyle\int_1^2x\ln x\,dx$ 를 구한다
@@ -49,7 +49,8 @@ steps:
       $u=\ln x$, $v'=x$ 로 놓으면
       $$
       \begin{aligned}
-      \int_1^2x\ln x\,dx&=\Big[\frac{x^2}{2}\ln x\Big]_1^2-\int_1^2\frac{x}{2}\,dx\\
+      &\int_1^2x\ln x\,dx\\
+      &=\Big[\frac{x^2}{2}\ln x\Big]_1^2-\int_1^2\frac{x}{2}\,dx\\
       &=2\ln2-\frac34
       \end{aligned}
       $$
@@ -70,5 +71,18 @@ pitfalls:
   - |
     $\displaystyle\int x\ln x\,dx=\dfrac{x^2}{2}\ln x-\dfrac{x^2}{4}$ 에서 뒤 항 $-\dfrac{x^2}{4}$ 을 빠뜨리는 실수. 아래끝 $x=1$ 에서 $\ln1=0$ 이라 첫 항은 사라지지만 $-\dfrac14$ 은 남아, 정적분 값에 $-\dfrac{4-1}{4}=-\dfrac34$ 이 들어간다.
 related: []
-reviews: []
-changelog: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-30
+    note: "평가원 홀수형·짝수형 공식 정답표와 대조해 일치 확인."
+  - step: solution-review
+    by: Claude
+    date: 2026-11-30
+    note: "공식 문제지의 지문·선지·배점과 크롭을 대조하고 미분·적분·수열 계산을 다시 확인. 부분적분에서 아래끝의 항이 남는 이유를 보완."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-30
+    note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인. 밑면과 정삼각형 단면, 축 라벨을 캡처로 확인."
+changelog:
+  - { date: 2026-11-30, note: 최초 공개 }

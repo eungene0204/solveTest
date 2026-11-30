@@ -1,54 +1,24 @@
+/* 옛한글 음절의 결합에 필요한 자모만 내려받는다. */
+@font-face {
+  font-family: 'Dapureo Hangul Jamo';
+  src: url('/fonts/hangul-jamo.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+110F, U+1169, U+11F0;
+}
+
 :root {
-  --bg: #fbfaf8;
-  --surface: #ffffff;
-  --text: #1c1b19;
-  --muted: #6b6760;
-  --line: #e6e2db;
-  --accent: #2f5bd3;
-  --accent-soft: #eaf0ff;
-  --warn: #9a5b00;
-  --warn-soft: #fff4e0;
-  --danger: #b42318;
-  --ok: #1f7a4d;
-  --listen: #7a3fc2;
-  --listen-soft: #f1e9fb;
+  --bg: #fff;
+  --surface: #fff;
+  --text: #171717;
+  --muted: #595959;
+  --line: #dedede;
+  --control-line: #838383;
+  --accent: #000;
+  --accent-soft: #ededed;
   --radius: 12px;
   --gutter: 16px;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --bg: #141412;
-    --surface: #1d1c1a;
-    --text: #ecebe7;
-    --muted: #a19d95;
-    --line: #34322e;
-    --accent: #8fb0ff;
-    --accent-soft: #1e2840;
-    --warn: #f0b860;
-    --warn-soft: #33270f;
-    --danger: #ff8a80;
-    --ok: #6fd3a0;
-    --listen: #c3a0f0;
-    --listen-soft: #2a2040;
-    color-scheme: dark;
-  }
-}
-:root[data-theme='dark'] {
-  --bg: #141412;
-  --surface: #1d1c1a;
-  --text: #ecebe7;
-  --muted: #a19d95;
-  --line: #34322e;
-  --accent: #8fb0ff;
-  --accent-soft: #1e2840;
-  --warn: #f0b860;
-  --warn-soft: #33270f;
-  --danger: #ff8a80;
-  --ok: #6fd3a0;
-  --listen: #c3a0f0;
-  --listen-soft: #2a2040;
-  color-scheme: dark;
+  color-scheme: only light;
 }
 
 * { box-sizing: border-box; }
@@ -61,11 +31,12 @@ body {
   flex-direction: column;
   background: var(--bg);
   color: var(--text);
-  font: 17px/1.7 -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  font: 17px/1.7 'Dapureo Hangul Jamo', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
-a { color: var(--accent); }
+a { color: var(--accent); text-underline-offset: 0.18em; }
+:where(a, button, input, select, textarea, summary):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 var(--gutter); }
 
 .site-header { border-bottom: 1px solid var(--line); background: var(--surface); }
@@ -74,10 +45,11 @@ a { color: var(--accent); }
 .search { display: flex; flex: 1 1 220px; gap: 6px; }
 .search input {
   flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 8px 12px;
-  border: 1px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--text);
+  border: 1px solid var(--control-line); border-radius: 999px; background: var(--bg); color: var(--text);
 }
+.search input::placeholder { color: var(--muted); opacity: 1; }
 button, .btn {
-  font: inherit; font-size: 15px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+  font: inherit; font-size: 15px; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--control-line);
   background: var(--surface); color: var(--text); cursor: pointer; text-decoration: none; display: inline-block;
 }
 button.primary, .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
@@ -93,12 +65,29 @@ h2 { font-size: 1.15rem; margin: 2em 0 0.6em; }
 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
 .card-link { display: block; text-decoration: none; }
+.card-link:hover, .pager a:hover, .grid a:hover { border-color: var(--control-line); }
 .stack > * + * { margin-top: 12px; }
-/* 카드 목록 격자: 넓은 화면 3열, 휴대전화 2열 */
-.grid-3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; padding: 0; }
-.grid-3 > li { display: flex; }
-.grid-3 .card-link { flex: 1; }
-@media (min-width: 560px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.exam-subjects { display: grid; gap: 24px 16px; margin-top: 24px; }
+.exam-subject-section { min-width: 0; border-top: 1px solid var(--line); padding-top: 12px; }
+.exam-subject-section h2 { margin: 0 0 8px; }
+.exam-subject-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.exam-subject-cards > li { display: flex; }
+.exam-subject-cards .card-link { flex: 1; }
+@media (min-width: 560px) {
+  .exam-subjects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exam-subject-cards { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 720px) {
+  .exam-subjects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0 0; list-style: none; }
 .tags li { font-size: 0.8rem; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
@@ -114,7 +103,7 @@ details.fold > .body { padding: 0 16px 14px; }
 
 .first-idea { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; }
 .first-idea .label, .pitfalls .label { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.02em; }
-.pitfalls { border-left: 4px solid var(--warn); background: var(--warn-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; }
+.pitfalls { border-left: 4px dashed var(--control-line); background: var(--accent-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; }
 .pitfalls ul { margin: 4px 0 0; padding-left: 1.2em; }
 
 .steps { list-style: none; padding: 0; margin: 12px 0 0; counter-reset: step; }
@@ -134,23 +123,25 @@ details.fold > .body { padding: 0 16px 14px; }
 .pager .next { text-align: right; }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 8px; padding: 0; list-style: none; }
-.grid a, .grid span {
-  display: block; text-align: center; padding: 10px 0; border-radius: 10px; border: 1px solid var(--line); text-decoration: none; font-weight: 600;
+.grid a, .grid li > span {
+  display: flex; flex-direction: column; justify-content: center; height: 100%; text-align: center; padding: 10px 0;
+  border-radius: 10px; border: 1px solid var(--line); text-decoration: none; font-weight: 600;
 }
 .grid a { background: var(--surface); }
-.grid span { color: var(--muted); border-style: dashed; font-weight: 400; }
-.grid .listening { background: var(--listen-soft); border-color: var(--listen); color: var(--listen); }
-.badge-listening { margin-left: 8px; font-size: 0.75rem; padding: 1px 8px; border-radius: 999px; background: var(--listen-soft); color: var(--listen); border: 1px solid var(--listen); }
-.grid .draft { border-color: var(--warn); color: var(--warn); }
+.grid li > span { color: var(--muted); border-style: dashed; font-weight: 400; }
+.grid .listening, .grid .draft { background: var(--accent-soft); border-color: var(--control-line); }
+.grid .draft { border-style: dashed; }
+.grid .number-status { color: var(--muted); font-size: 0.7rem; line-height: 1.2; }
+.badge-listening { margin-left: 8px; font-size: 0.75rem; padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--text); border: 1px solid var(--control-line); }
 
-.banner { padding: 10px 14px; border-radius: var(--radius); background: var(--warn-soft); color: var(--warn); font-size: 0.9rem; margin-bottom: 16px; }
+.banner { padding: 10px 14px; border: 1px dashed var(--control-line); border-radius: var(--radius); background: var(--accent-soft); color: var(--text); font-size: 0.9rem; margin-bottom: 16px; }
 .banner ul { margin: 4px 0 0; padding-left: 1.2em; }
 .banner summary { cursor: pointer; }
 details.banner { padding: 6px 14px; margin-bottom: 10px; }
 
 .report label { display: block; font-size: 0.9rem; margin-top: 8px; }
 .report select, .report textarea {
-  width: 100%; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text);
+  width: 100%; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--control-line); border-radius: 8px; background: var(--bg); color: var(--text);
 }
 .report .hp { position: absolute; left: -9999px; }
 .ad-slot { margin-top: 24px; min-height: 100px; }
@@ -182,6 +173,7 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .choice-no { margin-right: 2px; }
 .problem-source { font-size: 0.75rem; color: var(--muted); margin: 14px 0 0; }
 
+.passage-control { margin: 1em 0; }
 .passage-dialog { width: min(96vw, 720px); max-height: 92vh; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); }
 .passage-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
 .passage-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; position: sticky; top: 0; background: var(--surface); border-bottom: 1px solid var(--line); }

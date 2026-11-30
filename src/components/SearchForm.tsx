@@ -22,7 +22,7 @@ function Form({ defaultValue }: { defaultValue?: string }) {
   return (
     <form className="search" action="/search/" method="get" role="search">
       <input name="q" type="search" placeholder="예: 2027 수능 22번" aria-label="문항 검색" defaultValue={defaultValue} />
-      <button type="submit">검색</button>
+      <button className="primary" type="submit">검색</button>
     </form>
   );
 }

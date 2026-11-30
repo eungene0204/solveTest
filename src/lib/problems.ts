@@ -67,6 +67,7 @@ export function toIndexEntry(p: Problem): IndexEntry {
     id: p.id,
     year: p.data.exam.year,
     kind: p.data.exam.kind,
+    subject: p.data.exam.subject,
     number: p.data.number,
     url: urlOf(p),
     title: titleOf(p),

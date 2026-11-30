@@ -2,11 +2,19 @@
 
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useMemo } from 'react';
-import { KIND_LABEL, type ExamKind } from '../../lib/exams';
+import { KIND_LABEL, SUBJECT_LABEL, type ExamKind, type Subject } from '../../lib/exams';
 import { search, type IndexEntry } from '../../lib/query';
 import { track } from '../../lib/track';
 
-export type ExamInfo = { year: number; kind: ExamKind; count: number; paperUrl: string | null };
+export type ExamInfo = {
+  year: number;
+  kind: ExamKind;
+  subject: Subject;
+  first: number;
+  last: number;
+  url: string;
+  paperUrl: string | null;
+};
 
 export default function SearchResults({ index, exams }: { index: IndexEntry[]; exams: ExamInfo[] }) {
   const q = useSearchParams().get('q') ?? '';
@@ -45,20 +53,25 @@ function Results({ r, exams }: { r: ReturnType<typeof search>; exams: ExamInfo[]
       </>
     );
   }
-  if (r.specific) {
-    // 아직 풀이가 없는 문항: 준비 중 안내와 공식 문제지 링크
-    const exam = exams.find((e) => e.year === r.parsed.year && (!r.parsed.kind || e.kind === r.parsed.kind));
-    const label = `${r.parsed.year}학년도 ${KIND_LABEL[r.parsed.kind ?? 'suneung']} 수학 ${r.parsed.number}번`;
+  const { year, kind = 'suneung', subject, number } = r.parsed;
+  if (year != null && (number != null || subject != null)) {
+    const exam = exams.find((e) => e.year === year && e.kind === kind && e.subject === (subject ?? 'math'));
+    const label = `${year}학년도 ${KIND_LABEL[kind]} ${SUBJECT_LABEL[subject ?? 'math']}${number == null ? '' : ` ${number}번`}`;
     if (!exam) return <p>{label}는 아직 지원하지 않는 시험입니다.</p>;
+    if (number != null && (number < exam.first || number > exam.last)) {
+      return <p><a href={exam.url}>{SUBJECT_LABEL[exam.subject]} 문항 목록</a>에는 {exam.first}~{exam.last}번이 있습니다.</p>;
+    }
     return (
       <div className="card">
         <p>
           <strong>{label}</strong> 풀이는 준비 중입니다.
         </p>
+        <a href={exam.url}>과목 문항 목록</a>
         {exam.paperUrl && (
-          <a className="btn" href={exam.paperUrl} target="_blank" rel="noopener">
-            공식 문제지 ↗
-          </a>
+          <>
+            {' · '}
+            <a href={exam.paperUrl} target="_blank" rel="noopener">공식 문제지 ↗</a>
+          </>
         )}
       </div>
     );

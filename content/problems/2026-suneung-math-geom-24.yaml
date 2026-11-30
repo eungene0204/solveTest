@@ -1,0 +1,54 @@
+exam: { year: 2026, kind: suneung, subject: math-geom, part: elective }
+number: 24
+paperType: odd
+paperPage: 17
+paperCrop: [0.513, 0.185, 0.902, 0.245]
+problem:
+  body: |
+    포물선 $y^2=12(x-2)$ 의 초점과 준선 사이의 거리는? [3점]
+  choices: ["6", "7", "8", "9", "10"]
+format: choice
+answer:
+  value: "6"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: 포물선의 방정식과 초점·준선, course2015: 기하, course2022: 기하 }
+  - { label: 포물선의 평행이동, course2015: 기하, course2022: 기하 }
+hint: |
+  $y^2=4px$ 꼴과 비교해 $p$ 를 찾자. 평행이동해도 초점과 준선 사이의 거리는 변하지 않는다.
+firstIdea: |
+  $y^2=12(x-2)$ 는 $y^2=12x$ 를 $x$ 축 방향으로 2만큼 평행이동한 포물선이다. 평행이동은 거리를 바꾸지 않으므로 $y^2=12x$ 에서 초점과 준선 사이의 거리를 구하면 된다.
+steps:
+  - title: $p$ 의 값을 구한다
+    body: |
+      $y^2=12x=4px$ 에서 $p=3$. 초점은 $(3,\,0)$, 준선은 $x=-3$ 이다.
+    why: |
+      $y^2=4px$ 의 초점은 $(p,\,0)$, 준선은 $x=-p$ 이다.
+  - title: 거리를 구한다
+    body: |
+      초점 $(3,\,0)$ 과 준선 $x=-3$ 사이의 거리는 $3-(-3)=6$ 이다. 평행이동한 포물선에서도 같으므로 정답은 ①.
+    why: |
+      평행이동은 두 도형 사이의 거리를 보존한다. 직접 구하면 초점 $(5,\,0)$, 준선 $x=-1$ 로 거리는 같은 6이다.
+pitfalls:
+  - |
+    $4p=12$ 를 $p=12$ 로 읽거나, 거리를 $p=3$ 으로 답하는 실수. 초점과 준선 사이의 거리는 $2p$ 이다.
+  - |
+    $x-2$ 때문에 거리가 달라진다고 생각하는 실수. 평행이동은 초점과 준선을 함께 옮기므로 거리가 변하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-30
+    note: "평가원 홀수형·짝수형 공식 정답표와 두 문제지를 대조해 일치 확인."
+  - step: solution-review
+    by: Claude
+    date: 2026-11-30
+    note: "공식 문제지의 지문·선지·배점·도형을 대조하고 좌표·내적·거리 계산을 재검산."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-30
+    note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인."
+changelog:
+  - { date: 2026-11-30, note: 최초 공개 }

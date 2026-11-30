@@ -148,6 +148,44 @@ const UNCHECKED: RightsRecord = {
   checkedAt: null,
 };
 
+// EBSi 2026학년도 수능 풀서비스에 게시된 평가원 문제지와 영역별 정답표.
+const EBSI_2026 = 'https://wdown.ebsi.co.kr/W61001/01exam/20251113/go3/';
+const EBSI_2026_SOURCES = {
+  korean: ['kor_main_mun_GU2P1Q35.zip', 'kor_main_ans_ZBB99192_1.png'],
+  math: ['math_main_mun_9347P655.zip', 'math_main_ans_G7U8OQ9X.png'],
+  english: ['eng_mun_E196D27P_1.zip', 'eng_main_ans_P6H7FA8F.png'],
+  history: ['his_main_mun_1LB95JR3.zip', 'his_main_ans_665A3ZL5.png'],
+  social: ['sat_mun_V22J4CZ7.zip', 'sat_main_ans_6ILNP157_1.png'],
+  science: ['gat_mun_355W9GIP.zip', 'gat_main_ans_K7ZR57HI.png'],
+  vocational: ['job_mun_RFV814QM.zip', 'job_main_ans_J424A428.png'],
+  language: ['2nd_mun_K889AG8P.zip', '2nd_main_ans_434A3Q5A_1.png'],
+} as const;
+
+function areas2026(
+  subjects: readonly Subject[],
+  part: Part,
+  count: number,
+  source: keyof typeof EBSI_2026_SOURCES,
+  first?: number,
+): Exam[] {
+  const [paper, key] = EBSI_2026_SOURCES[source];
+  return subjects.map((subject) => ({
+    year: 2026,
+    kind: 'suneung',
+    subject,
+    part,
+    count,
+    first,
+    curriculum: '2015',
+    paperUrl: EBSI_2026 + paper,
+    answerKeyUrl: EBSI_2026 + key,
+    rights: {
+      ...UNCHECKED,
+      thirdPartyMaterial: source === 'korean' || source === 'english' ? true : null,
+    },
+  }));
+}
+
 export const EXAMS: Exam[] = [
   {
     year: 2027,
@@ -262,6 +300,23 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=970fb683af8df94b36d29efe00741532',
     rights: { ...UNCHECKED },
   },
+  ...areas2026(['math-prob', 'math-calc', 'math-geom'], 'elective', 8, 'math', 23),
+  ...areas2026(['korean'], 'common', 34, 'korean'),
+  ...areas2026(['korean-speech', 'korean-lang'], 'elective', 11, 'korean', 35),
+  ...areas2026(['english'], 'common', 45, 'english'),
+  ...areas2026(['history'], 'common', 20, 'history'),
+  ...areas2026([
+    'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture',
+  ], 'elective', 20, 'social'),
+  ...areas2026([
+    'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2',
+  ], 'elective', 20, 'science'),
+  ...areas2026([
+    'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human',
+  ], 'elective', 20, 'vocational'),
+  ...areas2026([
+    'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han',
+  ], 'elective', 30, 'language'),
   {
     year: 2025,
     kind: 'suneung',

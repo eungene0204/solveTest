@@ -5,8 +5,6 @@ describe('parseQuery', () => {
   const same = { year: 2027, kind: 'suneung', number: 22 };
   it.each([
     '2027 수능 22번',
-    '2027학년도 수능 수학 22번',
-    '2027학년도 대학수학능력시험 수학 22번',
     '27수능 22번',
     "'27 수능 22",
     '27학년도 수능 22',
@@ -15,6 +13,12 @@ describe('parseQuery', () => {
     '２０２７ 수능 ２２번',
   ])('%s → 2027 수능 22번', (q) => {
     expect(parseQuery(q)).toEqual(same);
+  });
+
+  it('시험명과 과목명을 함께 읽는다', () => {
+    expect(parseQuery('2027학년도 대학수학능력시험 수학 22번')).toEqual({ ...same, subject: 'math' });
+    expect(parseQuery('2026 수능 화학Ⅰ 20번')).toEqual({ year: 2026, kind: 'suneung', subject: 'sci-chem1', number: 20 });
+    expect(parseQuery('2026 수능 화법과 작문 35번')).toEqual({ year: 2026, kind: 'suneung', subject: 'korean-speech', number: 35 });
   });
 
   it('모의평가 표기', () => {
@@ -36,7 +40,7 @@ describe('parseQuery', () => {
 
 describe('search', () => {
   const e = (year: number, number: number, concepts: string[] = []): IndexEntry => ({
-    id: `${year}-suneung-math-${number}`, year, kind: 'suneung', number,
+    id: `${year}-suneung-math-${number}`, year, kind: 'suneung', subject: 'math', number,
     url: `/suneung/${year}/math/${number}/`, title: `${year}학년도 수능 수학 ${number}번`, concepts,
   });
   const index = [e(2027, 22, ['정적분']), e(2027, 21), e(2026, 22)];
@@ -48,6 +52,14 @@ describe('search', () => {
   });
   it('번호만 주면 여러 학년도', () => {
     expect(search('22번', index).results).toHaveLength(2);
+  });
+  it('같은 학년도와 번호라도 과목으로 구분한다', () => {
+    const english: IndexEntry = {
+      ...e(2026, 22), subject: 'english', id: '2026-suneung-english-22',
+      url: '/suneung/2026/english/22/', title: '2026학년도 수능 영어 22번',
+    };
+    expect(search('2026 수능 영어 22번', [...index, english]).results).toEqual([english]);
+    expect(search('2026 수능 22번', [...index, english]).results).toHaveLength(2);
   });
   it('개념어 검색', () => {
     expect(search('정적분', index).results.map((x) => x.number)).toEqual([22]);

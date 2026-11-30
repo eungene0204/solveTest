@@ -1,0 +1,78 @@
+exam: { year: 2026, kind: suneung, subject: math-geom, part: elective }
+number: 27
+paperType: odd
+paperPage: 19
+paperCrop: [0.099, 0.13, 0.492, 0.46]
+problem:
+  body: |
+    그림과 같이 지름의 길이가 5인 두 원 $C_1$, $C_2$ 를 두 밑면으로 하는 원기둥이 있고, 원 $C_1$ 위의 $\overline{\mathrm{AB}}=5$ 인 두 점 A, B와 원 $C_2$ 위의 $\overline{\mathrm{CD}}=3$ 인 두 점 C, D에 대하여 $\overline{\mathrm{AD}}=\overline{\mathrm{BC}}$ 이다. 점 D에서 원 $C_1$ 을 포함하는 평면에 내린 수선의 발을 H라 하자. 사각형 ABCD의 넓이가 삼각형 ABH의 넓이의 4배일 때, 이 원기둥의 높이는? [3점]
+  figure: 2026-suneung-math-geom-27
+  choices: ["$3\\sqrt{2}$", "$\\sqrt{19}$", "$2\\sqrt{5}$", "$\\sqrt{21}$", "$\\sqrt{22}$"]
+format: choice
+answer:
+  value: "$\\sqrt{21}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - { label: 삼수선의 정리, course2015: 기하, course2022: 기하 }
+  - { label: 좌표공간의 두 점 사이의 거리, course2015: 기하, course2022: 기하 }
+hint: |
+  $\overline{\mathrm{AD}}=\overline{\mathrm{BC}}$ 와 $\overline{\mathrm{CD}}=3$ 이 선분 CD의 위치에 어떤 제약을 주는지 보자. 사각형 ABCD가 어떤 사각형인지 알면 넓이를 높이 $h$ 로 나타낼 수 있다.
+firstIdea: |
+  원기둥의 밑면 $C_1$ 의 중심을 원점, 높이를 $h$ 로 놓고 좌표를 잡는다. AB가 지름이므로 $\mathrm{A}\left(-\dfrac52,0,0\right)$, $\mathrm{B}\left(\dfrac52,0,0\right)$ 이다. $\overline{\mathrm{AD}}=\overline{\mathrm{BC}}$ 를 좌표로 쓰면 C, D의 $x$ 좌표가 서로 부호만 다르다는 것이 나오고, 이로부터 CD와 AB가 평행함을 알 수 있다.
+steps:
+  - title: 좌표를 잡고 CD // AB 를 보인다
+    body: |
+      $\mathrm{D}(d_1,\,d_2,\,h)$, $\mathrm{C}(c_1,\,c_2,\,h)$ 라 하자. 두 점의 밑면 위 정사영은 반지름이 $\dfrac52$ 인 원 위에 있으므로 $d_1^2+d_2^2=c_1^2+c_2^2=\dfrac{25}{4}$.
+      $$
+      \begin{aligned}
+      \overline{\mathrm{AD}}^2&=\dfrac{25}{2}+5d_1+h^2,\\
+      \overline{\mathrm{BC}}^2&=\dfrac{25}{2}-5c_1+h^2
+      \end{aligned}
+      $$
+      이므로 $\overline{\mathrm{AD}}=\overline{\mathrm{BC}}$ 에서 $d_1=-c_1$. 그러면 $d_2=\pm c_2$ 인데(그림에서 C는 B 쪽, D는 A 쪽이므로 $c_1>0>d_1$), $d_2=-c_2$ 이면 CD가 원의 지름이 되어 길이가 5이다. $\overline{\mathrm{CD}}=3$ 이므로 $d_2=c_2$, 곧 $\overline{\mathrm{CD}}\parallel\overline{\mathrm{AB}}$ 이고 $2|c_1|=3$.
+    why: |
+      $\overline{\mathrm{AD}}^2$ 을 전개하면 $x$ 좌표 항만 남는다. 지름 AB는 $x$ 축 위에 있으므로 CD의 방향을 알아내는 데는 $x$ 좌표의 부호 관계가 핵심이다.
+  - title: H의 위치를 구한다
+    body: |
+      $|c_1|=\dfrac32$ 이므로 $|d_2|=\sqrt{\dfrac{25}{4}-\dfrac94}=2$. D의 밑면 위 정사영 H는 AB에서 거리가 2인 원 위의 점이다. 따라서 삼각형 ABH의 넓이는
+      $$
+      \frac12\times5\times2=5
+      $$
+    why: |
+      H는 D를 밑면에 내린 수선의 발이므로 D와 같은 $x$, $y$ 좌표를 갖는다. 밑변 AB에 대한 높이는 H의 $y$ 좌표의 절댓값이다.
+  - title: 사각형 ABCD의 넓이를 높이로 나타낸다
+    body: |
+      ABCD는 $\overline{\mathrm{AB}}\parallel\overline{\mathrm{CD}}$, $\overline{\mathrm{AD}}=\overline{\mathrm{BC}}$ 인 등변사다리꼴이다. 두 평행선 AB, CD 사이의 거리는 삼수선의 정리로 $\sqrt{2^2+h^2}$ 이다. 넓이는
+      $$
+      \frac{5+3}{2}\times\sqrt{4+h^2}=4\sqrt{4+h^2}
+      $$
+    why: |
+      D에서 직선 AB에 내린 수선의 발은 H에서 AB에 내린 수선의 발과 같은 점이다. $\mathrm{DH}\perp$ (밑면) 이므로 D에서 AB까지의 거리는 $\sqrt{\mathrm{DH}^2+(\text{H에서 AB까지의 거리})^2}$ 이다.
+  - title: 조건으로 높이를 구한다
+    body: |
+      $4\sqrt{4+h^2}=4\times5=20$ 에서 $\sqrt{4+h^2}=5$, $h^2=21$, $h=\sqrt{21}$. 정답은 ④.
+    why: |
+      문제의 조건 "넓이가 삼각형 ABH의 넓이의 4배"는 $4\sqrt{4+h^2}=4\times5$ 라는 방정식이다.
+pitfalls:
+  - |
+    사다리꼴의 높이를 원기둥의 높이 $h$ 로 쓰는 실수. 사다리꼴 ABCD는 밑면과 기울어져 있어서, 평행선 사이의 거리는 $\sqrt{4+h^2}$ 이다.
+  - |
+    $\overline{\mathrm{AD}}=\overline{\mathrm{BC}}$ 만 보고 CD가 AB와 평행한지 확인하지 않는 실수. CD가 지름 길이 5가 아닌 3이라는 조건이 두 번째 가능성을 지운다.
+related: [2027-suneung-math-geom-27]
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-11-30
+    note: "평가원 홀수형·짝수형 공식 정답표와 두 문제지를 대조해 일치 확인."
+  - step: solution-review
+    by: Claude
+    date: 2026-11-30
+    note: "공식 문제지의 지문·선지·배점·도형을 대조하고 좌표·내적·거리 계산을 재검산. 사다리꼴에서 점의 배치를 정하는 근거를 보강."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-11-30
+    note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인. 원기둥과 사다리꼴 라벨을 캡처로 확인."
+changelog:
+  - { date: 2026-11-30, note: 최초 공개 }
