@@ -32,8 +32,8 @@ export default function Home() {
           <h2>한국사능력검정시험</h2>
           <ul className="stack" style={{ listStyle: 'none', padding: 0 }}>
             <li>
-              <a className="card card-link" href="/history-exam/2026/" aria-label="2026년도 한국사능력검정시험" title="2026년도 한국사능력검정시험">
-                <strong>2026년도 한능검</strong>
+              <a className="card card-link" href="/history-exam/2026/" aria-label="한국사능력검정시험" title="한국사능력검정시험">
+                <strong>한국사능력검정시험</strong>
               </a>
             </li>
           </ul>

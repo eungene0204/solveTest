@@ -1,4 +1,4 @@
-import { AREA_LABEL, SUBJECT_LABEL, SUBJECTS, type ExamKind, type Subject } from './exams';
+import { AREA_LABEL, EXAM_KINDS, HIST_SESSIONS, HIST_SESSION_YEAR, SUBJECT_LABEL, SUBJECTS, isHistExam, type ExamKind, type Subject } from './exams';
 
 /**
  * 검색어를 학년도·시험·과목·문항 번호로 해석한다.
@@ -8,8 +8,11 @@ export interface ParsedQuery {
   kind?: ExamKind;
   subject?: Subject;
   number?: number;
+  /** 한능검 검색어인데 회차를 말하지 않은 경우(모든 회차가 대상) */
+  histAny?: true;
 }
 
+const HIST_WORDS = /한국사\s*능력\s*검정\s*시험|한능검|한국사\s*능력/;
 const KIND_WORDS: [RegExp, ExamKind][] = [
   [/(?:국가직|국가공무원)?\s*9\s*급(?:\s*(?:공채|공개경쟁채용))?(?:\s*필기(?:시험)?)?|국가직/, 'grade9'],
   [/6\s*월\s*(모의평가|모평|모의고사)?|6\s*모|6\s*평/, 'june'],
@@ -44,7 +47,21 @@ export function parseQuery(raw: string): ParsedQuery {
     }
   }
 
-  for (const [re, kind] of KIND_WORDS) {
+  const hist = s.match(HIST_WORDS);
+  if (hist) {
+    s = s.replace(hist[0], ' ');
+    const session = s.match(/(?:제\s*)?(?<!\d)(\d{2})\s*회/);
+    const kind = session && (`hist${session[1]}` as ExamKind);
+    if (session && kind && EXAM_KINDS.includes(kind)) {
+      out.kind = kind;
+      out.year ??= HIST_SESSION_YEAR[Number(session[1]) as (typeof HIST_SESSIONS)[number]];
+      s = s.replace(session[0], ' ');
+    } else {
+      out.histAny = true;
+    }
+  }
+
+  for (const [re, kind] of out.kind || out.histAny ? [] : KIND_WORDS) {
     const m = s.match(re);
     if (m) {
       out.kind = kind;
@@ -57,7 +74,8 @@ export function parseQuery(raw: string): ParsedQuery {
   const bare = [...s.matchAll(/(?<!\d)(\d{1,2})(?!\d)/g)].pop();
   const numberMatch = numbered ?? bare;
   const n = Number(numberMatch?.[1]);
-  if (n >= 1 && n <= 45) out.number = n;
+  const maxNumber = out.histAny || (out.kind && isHistExam(out.kind)) ? 50 : 45;
+  if (n >= 1 && n <= maxNumber) out.number = n;
 
   const subject = SUBJECT_WORDS.get(normalizeSubject(numberMatch ? s.replace(numberMatch[0], ' ') : s));
   if (subject) out.subject = subject;
@@ -91,6 +109,7 @@ export function search(query: string, entries: IndexEntry[]): SearchResult {
       (e) =>
         (parsed.year == null || e.year === parsed.year) &&
         (parsed.kind == null || e.kind === parsed.kind) &&
+        (!parsed.histAny || isHistExam(e.kind)) &&
         (parsed.subject == null || e.subject === parsed.subject) &&
         (parsed.number == null || e.number === parsed.number),
     );

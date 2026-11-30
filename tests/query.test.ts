@@ -65,3 +65,21 @@ describe('search', () => {
     expect(search('정적분', index).results.map((x) => x.number)).toEqual([22]);
   });
 });
+
+describe('한국사능력검정시험 검색', () => {
+  it.each([
+    ['제81회 한능검 12번', { year: 2026, kind: 'hist81', number: 12 }],
+    ['한국사능력검정시험 80회 50번', { year: 2026, kind: 'hist80', number: 50 }],
+    ['한능검 81회', { year: 2026, kind: 'hist81' }],
+    ['한능검 7번', { histAny: true, number: 7 }],
+    ['제76회 한능검 3번', { year: 2025, kind: 'hist76', number: 3 }],
+  ])('%s', (q, expected) => {
+    expect(parseQuery(q)).toEqual(expected);
+  });
+  it('없는 회차는 전체 한능검으로 본다', () => {
+    expect(parseQuery('한능검 99회')).toEqual({ histAny: true });
+  });
+  it('수능 번호 상한은 그대로 45다', () => {
+    expect(parseQuery('2027 수능 50번').number).toBeUndefined();
+  });
+});

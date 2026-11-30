@@ -3,7 +3,7 @@ import AdSlot from '../../../../../components/AdSlot';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
 import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
-import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam } from '../../../../../lib/exams';
+import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, figureSvg, hasPage, inExam, isListed, PREVIEW, titleOf, urlOf, type Problem } from '../../../../../lib/problems';
@@ -198,7 +198,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </ol>
             )}
             <p className="problem-source">
-              {d.exam.kind === 'hist81'
+              {isHistExam(d.exam.kind)
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>

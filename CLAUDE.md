@@ -63,6 +63,14 @@
 
 <!-- BEGIN:nextjs-agent-rules -->
 
+- 2026-11-30 | 실패 원인: 한능검 제78·79회 문제지가 텍스트 레이어 없는 스캔본이라 6글자 조각 대조가 오인식 노이즈로 79·72건이나 걸려 기계 검증이 무의미했음 → 재발 방지: 한능검 PDF는 먼저 `swift scripts/hist/pdftext.swift`로 글자 수를 확인하고, 비어 있으면 `scripts/hist/ocr.swift`로 OCR한 뒤 본문은 쪽 이미지와 글자 단위로 교정 대조한다. 제78·79회 100문항을 Sonnet 교정 대조로 검수함.
+
+- 2026-11-30 | 실패 원인: 한능검 문제지의 글자 좌표(PDFKit `characterBounds`)로 단·줄을 복원해 본문을 추출하거나 사진 영역을 자동으로 찾으려 했으나, 자료 상자와 질문이 같은 높이에 섞이고 글자 영역을 지우면 그림도 함께 지워져 질문 줄 50개 중 2개, 그림 박스 42개 중 0개만 복원됨 → 재발 방지: 한능검 본문 추출·그림 크롭은 좌표 기반 자동화를 다시 시도하지 말고, 작은 모델에 도구 호출 10회 이내·쪽당 한 번 렌더링 제한을 건 프롬프트로 초안을 만든 뒤 쪽 이미지와 대조한다(제80회 1~3쪽 시험에서 토큰 약 34% 절감, 이미지 크롭·조건문은 확인 필요).
+
+- 2026-11-30 | 실패 원인: 한능검 문항 작성에 회차당 초안 에이전트 4개·검수 에이전트 2개를 써 에이전트마다 드는 고정 비용(약 35~40K 토큰 추정)이 겹쳐 회차당 약 65만 토큰이 듦 → 재발 방지: 회차당 초안 에이전트 2개(25문항씩, 도구 호출 16회 이내, 쪽당 한 번만 렌더링)와 검수 에이전트 1개(검수 입력을 스크립트로 한 파일에 모아 한 번 읽고 도구 호출 없이 지적만 반환)로 처리한다. 제76회에서 약 34만 토큰(문항당 약 0.68만)으로 측정됨. 시행 연도가 2026이 아닌 회차는 `HIST_SESSION_YEAR`와 `YEAR=2025 node scripts/hist/gen.mjs …`로 등록한다.
+
+- 2026-11-30 | 실패 원인: 한능검 초안 에이전트가 쪽 이미지를 눈으로 보고 잡은 크롭 좌표가 43개 중 22개(약 51%) 틀려 판정·재측정·재판정에 약 26만 토큰이 추가됨 → 재발 방지: 이미지 좌표는 눈대중으로 잡지 말고 쪽 렌더링에서 줄·열 경계를 화소로 측정하게 하며, 크롭 판정과 재측정 비용을 회차 예산에 넣는다. 제76회 총 약 60만 토큰(초안 24만+사실 검수 10만+크롭 교정 26만).
+
 ## This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.

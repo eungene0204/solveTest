@@ -4,7 +4,11 @@
  * 이 파일은 파일 시스템(node:fs)에 의존하지 않으므로 클라이언트 스크립트와 테스트에서도 import할 수 있다.
  */
 
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade9', 'hist81'] as const;
+/** 한국사능력검정시험 회차(심화). 회차를 추가할 때는 여기와 EXAM_KINDS에 같은 회차를 더한다. */
+export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76] as const;
+/** 회차별 시행 연도(제76회는 2025년도, 제77회부터 2026년도) */
+export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025 };
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -17,6 +21,11 @@ export type Part = (typeof PARTS)[number];
 export const KIND_LABEL: Record<ExamKind, string> = {
   grade9: '국가직 9급 공채 필기시험',
   hist81: '제81회 한국사능력검정시험 심화',
+  hist80: '제80회 한국사능력검정시험 심화',
+  hist79: '제79회 한국사능력검정시험 심화',
+  hist78: '제78회 한국사능력검정시험 심화',
+  hist77: '제77회 한국사능력검정시험 심화',
+  hist76: '제76회 한국사능력검정시험 심화',
   suneung: '수능',
   june: '6월 모의평가',
   sept: '9월 모의평가',
@@ -287,18 +296,18 @@ function areas2026(
 }
 
 export const EXAMS: Exam[] = [
-  {
-    year: 2026,
-    kind: 'hist81',
+  // 국사편찬위원회 한국사능력검정시험 시험자료실의 회차별 심화 문제지·정답표
+  ...HIST_SESSIONS.map((n): Exam => ({
+    year: HIST_SESSION_YEAR[n],
+    kind: `hist${n}` as ExamKind,
     subject: 'history',
     part: 'common',
     count: 50,
     curriculum: 'history-exam',
-    // 국사편찬위원회 한국사능력검정시험 시험자료실(제81회 심화 문제지·정답표, 2026-11-28 게시)
     paperUrl: 'https://www.historyexam.go.kr/pst/list.do?bbs=dat',
     answerKeyUrl: 'https://www.historyexam.go.kr/pst/list.do?bbs=dat',
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
-  },
+  })),
   ...(['korean', 'english', 'history'] as const).map((subject): Exam => ({
     year: 2026,
     kind: 'grade9',
@@ -509,7 +518,8 @@ export const examYearPath = (e: ExamYearKey) => `/${e.kind}/${e.year}/`;
 export const examPath = (e: ExamKey) => `${examYearPath(e)}${e.subject}/`;
 export const problemPath = (e: ExamKey, n: number) => `${examPath(e)}${n}/`;
 /** 학년도가 아니라 연도로 부르는 시험(공무원, 한국사능력검정시험) */
-export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || kind === 'hist81';
+export const isHistExam = (kind: ExamKind) => kind.startsWith('hist');
+export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || isHistExam(kind);
 export const yearLabel = (e: ExamYearKey) => `${e.year}${isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
 export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e.kind]}`;
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;
