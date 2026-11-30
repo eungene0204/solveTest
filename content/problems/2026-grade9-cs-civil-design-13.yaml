@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음과 같은 복철근 콘크리트 보에서 압축을 받는 상연 콘크리트가 극한변형률 $\epsilon_{cu}=0.003$에 도달했을 때, 압축철근에 발생하는 응력[MPa]은? (단, 중립축 깊이 $c=150$ mm, 철근 탄성계수 $E_s=2\times10^5$ MPa, 철근의 설계기준항복강도 $f_y=400$ MPa이다)
+  figure: 2026-grade9-cs-civil-design-13
+  choices:
+    - "340"
+    - "360"
+    - "380"
+    - "400"
+format: choice
+answer:
+  value: "360"
+  choice: 2
+status: draft
+difficulty: hard
+concepts:
+  - label: 압축철근 응력
+    course2015: 토목설계
+hint: 중립축과 압축철근 위치 사이의 거리를 구해 보자.
+firstIdea: 평면유지 가정의 변형률 삼각형에서 철근 변형률을 읽는다.
+steps:
+  - title: 압축철근 응력 적용
+    body: $\epsilon_s'=0.003(150-60)/150=0.0018$, $f_s'=200000\times0.0018=360$ MPa로 ②이다. 400 MPa보다 작아 미항복이다.
+    why: 콘크리트 상연에서 중립축까지 선형으로 변형률이 감소한다.
+pitfalls:
+  - 압축 콘크리트가 극한이라고 모든 철근이 항복했다고 가정하지 않는다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,37 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+problem:
+  body: 이산확률변수 $X$의 확률분포는 다음과 같다. $E(X^2)=\frac32$일 때, $Var(X)$는?
+  choices:
+    - $\frac14$
+    - $\frac12$
+    - $\frac34$
+    - "1"
+  figure: 2026-grade9-cs-statistics-10-table
+format: choice
+answer:
+  choice: 2
+  value: $\frac12$
+status: draft
+difficulty: standard
+concepts:
+  - label: 기댓값과 분산
+    course2015: 통계학개론
+hint: 확률의 합과 이차 모멘트로 빈칸을 구하자.
+firstIdea: 미지확률 두 개에 대해 서로 다른 두 조건이 주어졌다.
+steps:
+  - title: 기댓값과 분산 적용
+    body: p₁+p₂=3/4,p₁+4p₂=3/2이므로 p₂=1/4,p₁=1/2. E(X)=1/2+2/4=1, Var(X)=3/2−1²=1/2다.
+    why: 분산은 E(X²)−E(X)²다.
+pitfalls:
+  - E(X²)=E(X)²로 두지 않는다.
+related:
+  - 2026-grade9-cs-statistics-8
+reviews: []
+changelog: []

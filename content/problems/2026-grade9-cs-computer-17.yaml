@@ -1,0 +1,44 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+problem:
+  body: |-
+    교착상태(deadlock)에 대한 설명으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 교착상태 발생의 필요조건은 상호 배제, 선점, 점유와 대기,  선형 대기이다.
+
+    ㄴ. 프로세스를 강제로 종료해서 교착상태 문제를 처리하는 것은  교착상태 회복 기법에 해당한다.
+
+    ㄷ. 어떤 제약을 가하지 않고 자원 할당 그래프를 지속적으로  모니터링하면서 교착상태 발생 여부를 살펴보는 것은 교착상태  예방 기법에 해당한다.
+
+    ㄹ. 은행원 알고리즘(banker’s algorithm) 등을 이용하여  안전(safe) 상태를 유지할 수 있는 범위 내에서 자원을  할당하는 것은 교착상태 회피 기법에 해당한다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 3
+  value: ㄴ, ㄹ
+status: draft
+difficulty: basic
+concepts:
+  - label: 교착상태 처리
+    course2015: 컴퓨터일반
+hint: 발생 전 제한·안전성 검사와 발생 후 탐지·회복을 구분하자.
+firstIdea: 각 지문에서 알고리즘이 어느 시점에 무엇을 하는지 본다.
+steps:
+  - title: 교착상태 처리 적용
+    body: ㄱ 필요조건은 상호 배제·비선점·점유 대기·순환 대기이므로 거짓. ㄴ 강제 종료는 회복이므로 참. ㄷ 그래프 감시는 탐지이므로 거짓. ㄹ 안전 상태 범위의 은행원 알고리즘은 회피이므로 참. ㄴ·ㄹ이다.
+    why: 예방은 필요조건을 깨고, 회피는 자원 할당 전 안전성을 검사한다.
+pitfalls:
+  - 선점과 비선점, 선형 대기와 순환 대기의 단어를 바꿔 읽지 않는다.
+related: []
+reviews: []
+changelog: []

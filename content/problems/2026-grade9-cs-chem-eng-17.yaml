@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 17
+paperType: ga
+paperPage: 2
+problem:
+  body: 정상상태로 운전되고 있는 등온 플러그흐름반응기(PFR)에서 밀도 변화가 없는 액상 연속반응 ($\mathrm{A\xrightarrow{k_1}B\xrightarrow{k_2}C}$)이 진행된다. 각 단계는 비가역 1차 반응이며, A만 부피유속 10 L min⁻¹으로 반응기 안으로 유입된다. B의 농도가 반응기 출구에서 최대일 때, PFR의 부피[L]는? (단, $k_1=0.54$ min⁻¹, $k_2=0.20$ min⁻¹이며 $e$(자연상수)는 2.7이고, 결괏값은 소수점 둘째 자리에서 반올림한다)
+  choices:
+    - "15.5"
+    - "25.2"
+    - "29.4"
+    - "50.5"
+format: choice
+answer:
+  value: "29.4"
+  choice: 3
+status: draft
+difficulty: hard
+concepts:
+  - label: 연속반응 최적 체류시간
+    course2015: 화학공학일반
+hint: 중간생성물 B의 생성속도와 소멸속도가 같아지는 시점을 찾아보자.
+firstIdea: B가 최대인 출구에서는 체류시간에 대한 농도 미분이 0이다.
+steps:
+  - title: 조건과 원리 대응
+    body: $C_B=C_{A0}k_1(e^{-k_1\tau}-e^{-k_2\tau})/(k_2-k_1)$를 미분하면 $\tau=\ln(k_1/k_2)/(k_1-k_2)$이다.
+    why: B는 A에서 생성되고 동시에 C로 소모된다.
+  - title: 선택지 판정
+    body: $k_1/k_2=2.7=e$, $\tau=1/0.34$ min, $V=10/0.34=29.4$ L이므로 ③이다.
+    why: 문제에서 정한 자연상수 근삿값을 사용한다.
+pitfalls:
+  - B의 최대점을 A의 완전 소모 조건으로 잡지 않는다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+problem:
+  body: SSH 프로토콜(RFC 4251)의 구성요소에 해당하지 않는 것은?
+  choices:
+    - 핸드셰이크(Handshake) 프로토콜
+    - 사용자 인증(User Authentication) 프로토콜
+    - 전송 계층(Transport Layer) 프로토콜
+    - 연결(Connection) 프로토콜
+format: choice
+answer:
+  value: 핸드셰이크(Handshake) 프로토콜
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+  - label: SSH 구조
+    course2015: 정보보호론
+hint: SSH와 SSL/TLS의 구성 프로토콜은 이름이 서로 다르다. SSH 쪽 세 계층을 떠올리자.
+firstIdea: SSH-2는 전송 계층, 사용자 인증, 연결의 3계층으로 구성된다.
+steps:
+  - title: 구성요소를 확인한다
+    body: RFC 4251 구조는 전송 계층 프로토콜(서버 인증·암호화·무결성), 사용자 인증 프로토콜(클라이언트 인증), 연결 프로토콜(채널 다중화)이다.
+    why: 세 프로토콜이 아래부터 차례로 쌓인다.
+  - title: 판정한다
+    body: 핸드셰이크 프로토콜은 SSL/TLS의 구성요소이므로 SSH 구성요소가 아니다. 정답은 ①.
+    why: SSH에서 키 교환은 전송 계층 프로토콜 안에서 이뤄진다.
+pitfalls:
+  - SSL/TLS의 Handshake와 SSH를 혼동하는 실수.
+related: []
+reviews: []
+changelog: []

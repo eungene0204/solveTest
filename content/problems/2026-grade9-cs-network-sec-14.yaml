@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+problem:
+  body: ICMP 리다이렉트 공격이 성공했을 경우의 상황으로 옳은 것은?
+  choices:
+    - 호스트의 ARP 캐시가 업데이트된다.
+    - 특정 호스트의 MAC 주소가 도용된다.
+    - 스위치의 주소 테이블이 가득 차게 된다.
+    - 호스트의 라우팅 테이블 정보가 업데이트된다.
+format: choice
+answer:
+  value: 호스트의 라우팅 테이블 정보가 업데이트된다.
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: ICMP 리다이렉트 공격
+    course2015: 네트워크 보안
+hint: ICMP 리다이렉트 메시지가 원래 호스트에게 알려 주는 정보가 무엇인지 생각해 보자.
+firstIdea: 리다이렉트는 “더 좋은 경로(게이트웨이)가 있다”는 알림이므로, 그 정보가 저장되는 곳을 찾는다.
+steps:
+  - title: 정상 기능을 확인한다
+    body: 라우터가 더 나은 다음 홉이 있음을 호스트에 알리는 ICMP 메시지가 리다이렉트이며, 호스트는 이를 받아 라우팅 정보를 갱신한다.
+    why: 공격자는 이 메시지를 위조해 경로를 바꾼다.
+  - title: 선택지를 대응시킨다
+    body: 성공하면 호스트의 라우팅 테이블이 갱신되므로 ④. ①·②는 ARP 스푸핑, ③은 스위치 재밍(MAC 플러딩)의 결과다.
+    why: ①~③은 다른 공격의 결과다.
+pitfalls:
+  - 경로를 속인다는 점에서 ARP 스푸핑과 혼동해 ①을 고르는 실수.
+related: []
+reviews: []
+changelog: []

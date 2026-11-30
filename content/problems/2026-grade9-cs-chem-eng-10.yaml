@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+problem:
+  body: 표준연소열이 다음과 같을 때, 25 °C에서 $\mathrm{C_3H_8(g)}$의 표준생성열 [kJ mol⁻¹]은?
+  conditions:
+    - |-
+      $\mathrm{C(s)+O_2(g)\to CO_2(g)}$  
+      $\Delta H^\circ_{298}=-394$ kJ
+    - |-
+      $\mathrm{H_2(g)+\frac12O_2(g)\to H_2O(l)}$  
+      $\Delta H^\circ_{298}=-286$ kJ
+    - |-
+      $\mathrm{C_3H_8(g)+5O_2(g)\to3CO_2(g)+4H_2O(l)}$  
+      $\Delta H^\circ_{298}=-2219$ kJ
+  choices:
+    - －1,539
+    - －107
+    - "107"
+    - 1,539
+format: choice
+answer:
+  value: －107
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: Hess 법칙
+    course2015: 화학공학일반
+hint: 연소반응의 생성물 생성열과 반응물 생성열의 차이를 써 보자.
+firstIdea: 연소열과 생성열은 같은 기준 상태를 쓰므로 Hess 법칙으로 연결한다.
+steps:
+  - title: 조건과 원리 대응
+    body: $-2219=3(-394)+4(-286)-\Delta H_f^\circ$이다.
+    why: 반응열은 생성물 생성열 합에서 반응물 생성열 합을 뺀 값이다.
+  - title: 선택지 판정
+    body: $\Delta H_f^\circ=-107$ kJ mol⁻¹이므로 ②이다.
+    why: 산소 단체의 표준생성열은 0이다.
+pitfalls:
+  - 프로페인의 생성열 앞에 붙은 빼기 부호를 놓치지 않는다.
+related: []
+reviews: []
+changelog: []

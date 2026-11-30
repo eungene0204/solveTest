@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: TCP/IP 프로토콜에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - SMTP는 네트워크의 두 메일 서버 간에 이메일을 송수신할 때 사용되는 프로토콜이다.
+    - DHCP는 네트워크의 각 노드에 IP 주소를 자동으로 할당하고 관리한다.
+    - ARP를 이용하여 LAN에 연결되어 있는 다른 노드의 포트 번호를 획득할 수 있다.
+    - ICMP의 송신지 억제(Source Quench) 메시지는 송신 노드에 혼잡 가능성을 알리고 전송 속도를 늦출 것을 요구한다.
+format: choice
+answer:
+  value: ARP를 이용하여 LAN에 연결되어 있는 다른 노드의 포트 번호를 획득할 수 있다.
+  choice: 3
+status: draft
+difficulty: basic
+concepts:
+  - label: TCP/IP 프로토콜 기능
+    course2015: 네트워크 보안
+hint: 각 프로토콜이 변환하거나 전달하는 값(주소 종류)이 무엇인지부터 점검하자.
+firstIdea: 선택지마다 프로토콜의 기본 기능을 하나씩 확인한다.
+steps:
+  - title: 선택지를 확인한다
+    body: SMTP는 메일 서버 간 전송, DHCP는 IP 주소 자동 할당, ICMP Source Quench는 혼잡 알림과 전송 속도 감소 요구다.
+    why: ①·②·④는 각 프로토콜의 표준 기능이다.
+  - title: 틀린 것을 찾는다
+    body: ARP는 IP 주소로 같은 LAN 노드의 MAC 주소를 알아내는 프로토콜이며 포트 번호와는 무관하다. 정답은 ③.
+    why: 포트 번호는 전송 계층(TCP/UDP)의 식별자이고 ARP는 IP→MAC 변환이다.
+pitfalls:
+  - Source Quench를 현재 사용되지 않는다는 이유로 틀린 것으로 보는 실수. 문항은 메시지의 의미를 묻는다.
+related: []
+reviews: []
+changelog: []

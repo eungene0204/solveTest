@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+problem:
+  body: '서로 독립인 두 확률변수 $X$, $Y$가 표준정규분포를 따른다고 할 때, 옳은 것만을 모두 고르면? (단, 확률변수 $Z$가 표준정규분포를 따를 때 $P(Z\ge0.6)=0.2743$, $P(Z\le1)=0.8413$이다)
+
+
+    ㄱ. $E(X^2Y^2)=1$
+
+
+    ㄴ. $Cov(X,Y)=0$
+
+
+    ㄷ. $P(-3\le3X-4Y\le5)=0.5670$'
+  choices:
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄴ, ㄷ
+status: draft
+difficulty: hard
+concepts:
+- label: 독립 정규변수 선형결합
+  course2015: 통계학개론
+hint: 독립성으로 곱의 기댓값과 합의 분산을 정리하자.
+firstIdea: 독립 정규변수의 선형결합도 정규분포다.
+steps:
+- title: 독립 정규변수 선형결합 적용
+  body: ㄱ E(X²Y²)=E(X²)E(Y²)=1. ㄴ 독립이므로 공분산0. ㄷ 3X−4Y~N(0,25), 표준화하면 P(−0.6≤Z≤1)=0.8413−0.2743=0.5670. 셋 다 참이다.
+  why: 분산은 3²+(-4)²=25이며 표준편차5로 나눈다.
+pitfalls:
+- 계수3과−4를 제곱하지 않고 분산을 더하지 않는다.
+related:
+- 2026-grade9-cs-statistics-4
+reviews: []
+changelog: []

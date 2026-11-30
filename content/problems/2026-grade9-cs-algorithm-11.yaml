@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: |-
+    다음 배열에서 버블 정렬 알고리즘을 사용하여 오름차순 정렬했을 때, 자리바꿈의 총횟수는?
+
+    배열: 65, 40, 80, 15 (오름차순 방향 →)
+  choices:
+    - "3"
+    - "4"
+    - "5"
+    - "6"
+format: choice
+answer:
+  choice: 2
+  value: "4"
+status: draft
+difficulty: standard
+concepts:
+  - label: 버블 정렬 교환횟수
+    course2015: 알고리즘
+hint: 인접 역순쌍이 한 번 교환될 때 역전 수가 하나 줄어든다.
+firstIdea: 자리바꿈 총횟수는 초기 배열의 역전 수와 같다.
+steps:
+  - title: 버블 정렬 교환횟수 적용
+    body: 65>40,65>15,40>15,80>15의4쌍이다. 실제 첫 순회는 [40,65,15,80], 다음은[40,15,65,80], 다음은[15,40,65,80]으로 총4회 교환한다.
+    why: 버블 정렬은 인접한 역순쌍만 교환해 역전을 하나씩 없앤다.
+pitfalls:
+  - 비교횟수와 실제 자리바꿈 횟수를 혼동하지 않는다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 13
+paperType: ga
+paperPage: 3
+problem:
+  body: 다음 ‘제품’, ‘주문’, ‘고객’ 릴레이션에서 아래 SQL문을 실행한 결과는?
+  conditions: []
+  boxFigure: 2026-grade9-cs-database-13
+  boxTitle: 릴레이션
+  conditions2:
+    - |-
+      `SELECT p.제품번호, p.제품명, o.주문번호, c.고객명`\
+      `FROM 제품 p`\
+          `LEFT JOIN 주문 o ON p.제품번호 = o.제품번호`\
+          `LEFT JOIN 고객 c ON o.고객번호 = c.고객번호`\
+      `ORDER BY p.제품번호, o.주문번호;`
+  boxTitle2: SQL문
+  choices:
+    - (1, 노트북, 101, 이홍위), (2, 태블릿, 102, 한명회), (2, 태블릿, 103, 이홍위), (3, 휴대전화, NULL, NULL)
+    - (NULL, NULL, NULL, 엄흥도), (1, 노트북, 101, 이홍위), (2, 태블릿, 102, 한명회), (2, 태블릿, 103, 이홍위)
+    - (1, 노트북, 101, 이홍위), (2, 태블릿, 102, 한명회), (2, 태블릿, 103, 이홍위), (3, NULL, NULL, 엄흥도)
+    - (NULL, 휴대전화, NULL, NULL), (1, 노트북, 101, 이홍위), (2, 태블릿, 102, 한명회), (2, 태블릿, 103, 이홍위)
+format: choice
+answer:
+  value: (1, 노트북, 101, 이홍위), (2, 태블릿, 102, 한명회), (2, 태블릿, 103, 이홍위), (3, 휴대전화, NULL, NULL)
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: "SQL 조인: LEFT JOIN과 NULL 처리"
+    course2015: 데이터베이스론
+hint: LEFT JOIN은 왼쪽 릴레이션의 모든 행을 남긴다. 첫 번째 조인의 결과를 먼저 만들고, 그 결과를 왼쪽으로 두고 두 번째 조인을 하자. (각 선택지는 결과 표의 행을 (제품번호, 제품명, 주문번호, 고객명) 순서로 나열한 것이다.)
+firstIdea: 제품 LEFT JOIN 주문을 먼저 계산해 제품 3이 NULL로 남는 것을 확인하고, 이어서 고객 LEFT JOIN을 적용한 뒤 정렬한다.
+steps:
+  - title: 제품과 주문을 조인한다
+    body: 제품 1은 주문 101, 제품 2는 주문 102와 103에 대응한다. 제품 3은 주문에 없으므로 주문번호와 고객번호가 NULL인 행으로 남는다.
+    why: LEFT JOIN은 일치하는 행이 없어도 왼쪽(제품) 행을 NULL로 채워 유지한다.
+  - title: 고객과 조인하고 정렬한다
+    body: 주문 101의 고객번호 1은 이홍위, 102의 2는 한명회, 103의 1은 이홍위이다. 제품 3의 고객번호는 NULL이므로 어떤 고객과도 일치하지 않아 고객명도 NULL이다. 고객 3 엄흥도는 어떤 주문에도 쓰이지 않아 결과에 나타나지 않는다. 제품번호, 주문번호 순으로 정렬하면 정답은 ①.
+    why: 왼쪽에 없는 고객 행은 LEFT JOIN 결과에 포함되지 않는다. 오른쪽만 보존하려면 RIGHT JOIN이 필요하다.
+pitfalls:
+  - 엄흥도(고객 3)가 결과에 나온다고 보는 실수(②③). 고객이 오른쪽이므로 주문과 연결되지 않으면 나타나지 않는다.
+  - 제품번호가 NULL인 행이 생긴다고 보는 실수(②④). 제품이 기준이므로 제품번호는 NULL이 되지 않는다.
+related: []
+reviews: []
+changelog: []

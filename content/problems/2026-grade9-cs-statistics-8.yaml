@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 8
+paperType: ga
+paperPage: 2
+problem:
+  body: |-
+    이산확률변수 $N$의 확률질량함수가 다음과 같을 때, $E(N)+Var(N)$은? (단, $c$는 상수이다)
+
+    $$P(N=k)=\begin{cases}\dfrac{c}{k!(10-k)!}\left(\dfrac12\right)^{10},&k=0,1,\cdots,10\\0,&\text{그 외}\end{cases}$$
+  choices:
+    - $\frac{13}2$
+    - $\frac{15}2$
+    - $\frac{17}2$
+    - $\frac{19}2$
+format: choice
+answer:
+  choice: 2
+  value: $\frac{15}2$
+status: draft
+difficulty: standard
+concepts:
+  - label: 이항분포
+    course2015: 통계학개론
+hint: 확률 합이1이 되는 정규화 상수를 먼저 확인하자.
+firstIdea: 분모 k!(10−k)!는 이항계수의 형태다.
+steps:
+  - title: 이항분포 적용
+    body: c=10!이면 P(N=k)=조합(10,k)(1/2)¹⁰으로 N~Bin(10,1/2)이다. E(N)=5, Var(N)=2.5이므로 합은7.5=15/2다.
+    why: 이항분포의 평균은 np, 분산은 np(1−p)다.
+pitfalls:
+  - c를 확률 자체라고 생각해1로 두지 않는다.
+related:
+  - 2026-grade9-cs-statistics-10
+reviews: []
+changelog: []

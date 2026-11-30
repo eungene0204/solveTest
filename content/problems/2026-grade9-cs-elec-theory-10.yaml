@@ -1,0 +1,51 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림과 같이 주기적으로 변하는 전류 $i(t)$의 실횻값[A]은?
+  figure: 2026-grade9-cs-elec-theory-10
+  choices:
+    - $1$
+    - $\sqrt2$
+    - $\sqrt3$
+    - $2$
+format: choice
+answer:
+  value: $\sqrt2$
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 주기 파형의 실횻값
+    course2015: 전기이론
+hint: 실횻값은 한 주기 동안 제곱의 평균을 낸 뒤 제곱근을 취한 값이다. 먼저 한 주기의 길이와 구간별 식을 정하자.
+firstIdea: 주기 $T=2$ s이다. 구간별로 $i(t)$ 식을 쓰고 제곱을 적분해 $T$로 나눈다.
+steps:
+  - title: 구간별 식
+    body: $0\le t<1$에서 $i=3t$, $1\le t<2$에서 $i=-1$. 주기는 2 s.
+    why: 그림에서 한 번 반복되는 길이가 0~2 s이다.
+  - title: 실횻값 계산
+    body: $I^2=\dfrac12\left[\int_0^19t^2dt+\int_1^2(-1)^2dt\right]=\dfrac12(3+1)=2$.
+      $I=\sqrt2$ [A]. 정답 ②.
+    why: $\int_0^19t^2dt=3$이고 $-1$ 구간은 높이 1, 폭 1이다.
+pitfalls:
+  - 주기를 1 s로 잡아 $\sqrt{3+1}=2$로 계산하는 실수. 0 A 구간이 아니라 $-1$ A 구간까지 합쳐 주기 2 s이다.
+  - 평균값(0.25)과 실횻값을 혼동하는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-16
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

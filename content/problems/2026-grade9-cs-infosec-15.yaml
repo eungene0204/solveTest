@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+problem:
+  body: RSA 암호 알고리즘은 키를 생성하는 과정에서 법(modulus) 연산의 곱셈에 대한 역원(multiplicative inverse)을 찾아야 한다. 법 26에 관한 완전잉여계 집합 $Z_{26}$ = {0, 1, …, 25}에 속한 원소 중에서 곱셈에 대한 역원이 존재하지 않는 것은?
+  choices:
+    - "7"
+    - "11"
+    - "13"
+    - "23"
+format: choice
+answer:
+  value: "13"
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 모듈러 곱셈 역원
+    course2015: 정보보호론
+hint: $a$의 법 $n$ 곱셈 역원이 존재할 조건은 $a$와 $n$ 사이의 관계(공약수)에 있다.
+firstIdea: 역원 존재 조건 $\gcd(a,n)=1$을 네 수에 적용한다.
+steps:
+  - title: 존재 조건을 세운다
+    body: 법 26에서 $a$의 곱셈 역원이 있으려면 $\gcd(a,26)=1$이어야 한다. $26=2\times13$.
+    why: $a$가 26과 공약수를 가지면 $ax\equiv1$을 만족하는 $x$가 없다.
+  - title: 각 수를 검사한다
+    body: $\gcd(7,26)=1$, $\gcd(11,26)=1$, $\gcd(23,26)=1$이고 $\gcd(13,26)=13$이다. 따라서 역원이 없는 것은 13이며 ③.
+    why: 13은 26의 약수라 $13x$는 0 또는 13만 되어 1이 될 수 없다.
+pitfalls:
+  - 법이 소수가 아니어서 모든 원소에 역원이 있다고 보는 실수. 합성수에서는 약수를 공유하는 원소는 역원이 없다.
+related: []
+reviews: []
+changelog: []

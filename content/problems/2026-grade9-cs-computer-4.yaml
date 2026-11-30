@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+problem:
+  body: 10진수 연산 (－25 ＋4)를 2의 보수를 이용하여 계산한 결과를  2진수로 표현한 것은? (단, 저장 공간은 8비트로 한다)
+  choices:
+    - "00010101"
+    - "10010101"
+    - "11101010"
+    - "11101011"
+format: choice
+answer:
+  choice: 4
+  value: "11101011"
+status: draft
+difficulty: basic
+concepts:
+  - label: 2의 보수
+    course2015: 컴퓨터일반
+hint: 먼저 연산 결과의 부호와 크기를 정하고 8비트로 표현하자.
+firstIdea: 결과는 음수이므로 양수 크기의 비트를 반전하고 1을 더한다.
+steps:
+  - title: 2의 보수 적용
+    body: −25+4=−21. 21은 00010101, 비트 반전은 11101010이고 1을 더하면 11101011이다.
+    why: 8비트 2의 보수는 정수에 256을 더한 나머지 표현과 같다.
+pitfalls:
+  - 비트 반전만 하면 1의 보수 11101010이 된다.
+related: []
+reviews: []
+changelog: []

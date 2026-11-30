@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림과 같은 보 단면에 전단력 160 kN이 작용할 때, A 위치에서의 전단응력[MPa]은?
+  figure: 2026-grade9-cs-arch-struct-15
+  choices:
+    - "1.0"
+    - "1.5"
+    - "2.0"
+    - "2.5"
+format: choice
+answer:
+  value: "1.5"
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 직사각 단면 전단응력
+    course2015: 건축구조
+hint: A점이 중립축에서 얼마나 떨어져 있는지 구해 보자.
+firstIdea: 높이 400의 중립축은 위에서 200이고 A는 위에서 100이다.
+steps:
+  - title: 직사각 단면 전단응력 적용
+    body: $\tau=\frac{3V}{2bh}[1-(2y/h)^2]=\frac{3\times160000}{2\times300\times400}(1-0.5^2)=1.5$ MPa로 ②이다.
+    why: 직사각형 전단응력은 중립축 최대의 포물선 분포이다.
+pitfalls:
+  - A점을 중립축으로 읽어 최대값 2.0 MPa를 고르지 않는다.
+related: []
+reviews: []
+changelog: []

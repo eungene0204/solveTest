@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+problem:
+  body: 동일한 재료를 사용한 동일 길이의 중실축과 중공축이 있다. 중실축의 지름은 $d$, 중공축의 안지름은 $d_1$, 바깥지름은
+    $d_2$이다. 이때 중량비(중공축의 무게/중실축의 무게)가 0.8이고, $d_1/d_2=0.6$이라면 $(d/d_2)^2$은?
+  choices:
+    - "0.64"
+    - "0.80"
+    - "0.81"
+    - "0.90"
+format: choice
+answer:
+  value: "0.80"
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 축 중량비
+    course2015: 기계설계
+hint: 재료와 길이가 같으므로 중량비를 어떤 기하량의 비로 바꿀 수 있는지 생각해 보자.
+firstIdea: 밀도와 길이를 소거하면 단면적 비가 남는다.
+steps:
+  - title: 축 중량비 적용
+    body: $0.8=(d_2^2-d_1^2)/d^2$에서 $(d/d_2)^2=(1-0.6^2)/0.8=0.8$이므로 ②이다.
+    why: 원형 단면적의 공통 계수도 약분된다.
+pitfalls:
+  - 안지름 비 0.6을 제곱하지 않고 빼지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

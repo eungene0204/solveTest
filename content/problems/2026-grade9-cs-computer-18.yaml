@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+problem:
+  body: "다음 파이썬 코드로 작성된 partition() 함수를 이용하여, 주어진 배열을 퀵 정렬(quick sort)로 오름차순 정렬하고자 한다. 정렬 과정에서 단계별 정렬 순서로 나타날 수 없는 것은? (단, 피벗(pivot)은 정렬하고자 하는 대상의 마지막 원소로 선택한다)\n\n~~~python\n# 정렬하고자 하는 대상인 A[first]…A[last]를\n# 피벗(A[last]) 기준으로 분할하는 함수\ndef partition(A, first, last):\n    p = A[last]\n    low = first\n    high = last\n    while low < high:\n        while p > A[low] and low < high:\n            low += 1\n        while p <= A[high] and low < high:\n            high -= 1\n        if low < high:\n            A[low], A[high] = A[high], A[low]\n    A[low], A[last] = A[last], A[low]\n    return low\n~~~\n\n배열: 7, 3, 2, 19, 13, 5, 11, 17"
+  choices:
+  - 2, 3, 5, 7, 13, 11, 17, 19
+  - 2, 3, 5, 11, 7, 13, 17, 19
+  - 2, 3, 5, 11, 13, 7, 17, 19
+  - 7, 3, 2, 11, 13, 5, 17, 19
+format: choice
+answer:
+  choice: 2
+  value: 2, 3, 5, 11, 7, 13, 17, 19
+status: draft
+difficulty: hard
+concepts:
+- label: 퀵 정렬 분할
+  course2015: 컴퓨터일반
+hint: 주어진 partition을 그대로 적용한 배열 상태를 추적하자.
+firstIdea: 다른 분할 구현으로 대체하면 중간 배열이 달라지므로 원문 코드를 따른다.
+steps:
+- title: 퀵 정렬 분할 적용
+  body: 첫 분할은 17을 피벗으로 [7,3,2,11,13,5,17,19](④)가 된다. 왼쪽 분할은 5를 피벗으로 [2,3,5,11,13,7,17,19](③), 다음은 7을 피벗으로 [2,3,5,7,13,11,17,19](①)가 된다. ②는 나타나지 않는다.
+  why: 분할 때마다 피벗이 자기 자리에 고정되며 남은 구간만 재귀 처리한다.
+pitfalls:
+- 최종 정렬 가능성만으로 중간 상태를 판단하지 않는다.
+related:
+- 2026-grade9-cs-algorithm-3
+reviews: []
+changelog: []

@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+problem:
+  body: 푸리에 변환에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - sinc 함수의 푸리에 변환은 사각파 함수 모양을 갖는다.
+    - 임펄스 함수 $\delta(t)$의 푸리에 변환은 1이다.
+    - 코사인 함수의 푸리에 변환은 사인 함수 모양을 갖는다.
+    - 주기 임펄스 함수의 푸리에 변환은 주기 임펄스 함수 모양을 갖는다.
+format: choice
+answer:
+  value: 코사인 함수의 푸리에 변환은 사인 함수 모양을 갖는다.
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 푸리에 변환쌍
+    course2015: 무선공학개론
+hint: 정현파가 주파수 영역에서 얼마나 많은 주파수로 표현되는지 생각해 보자.
+firstIdea: 코사인은 두 복소지수의 합으로 분해한다.
+steps:
+  - title: 푸리에 변환쌍 적용
+    body: $\cos(2\pi f_0t)$의 변환은 $[\delta(f-f_0)+\delta(f+f_0)]/2$이다. 사인 모양이라는 ③이 틀리다.
+    why: 순수 정현파는 양·음의 두 주파수에만 성분을 가진다.
+pitfalls:
+  - 시간 영역 함수 모양이 주파수 영역에서도 같은 정현파라고 보지 않는다.
+related: []
+reviews: []
+changelog: []

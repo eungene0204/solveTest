@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 12
+paperType: ga
+paperPage: 1
+problem:
+  body: 38 °C, 1 atm의 환경에서 공기의 절대습도는 0.008 [kg-H2O/ kg-건조공기]이고, 동일 온도에서 포화 수증기압이 50 mmHg일 때, 공기의 상대습도[%]는? (단, 건조공기와 수증기의 분자량은 각각 30, 18이며, 1 atm은 760 mmHg이다)
+  choices:
+    - "15"
+    - "20"
+    - "30"
+    - "50"
+format: choice
+answer:
+  value: "20"
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 습도 변환
+    course2015: 화학공학일반
+hint: 질량비를 몰수비로 바꾼 뒤 분압을 구해 보자.
+firstIdea: 절대습도는 질량비이고 상대습도는 수증기압의 비이므로 중간 변환이 필요하다.
+steps:
+  - title: 조건과 원리 대응
+    body: $H=(18/30)p_w/(760-p_w)=0.008$에서 $p_w=10$ mmHg이다.
+    why: 이상기체의 몰수비는 분압비와 같다.
+  - title: 선택지 판정
+    body: 상대습도는 $10/50\times100=20$ %이므로 ②이다.
+    why: 실제 수증기압을 같은 온도의 포화 수증기압으로 나눈다.
+pitfalls:
+  - 절대습도 0.008에 바로 100을 곱해 상대습도를 구하지 않는다.
+related: []
+reviews: []
+changelog: []

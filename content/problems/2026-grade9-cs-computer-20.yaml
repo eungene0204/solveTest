@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+problem:
+  body: |-
+    다음 C 프로그램의 출력 결과는?
+
+    ~~~c
+    #include <stdio.h>
+    void rotate(int *a, int n, int k) {
+        k %= n;
+        while (k--) {
+            int first = a[0];
+            int i;
+            for (i = 0; i < n - 1; i++) {
+                a[i] = a[i + 1];
+            }
+            a[n - 1] = first;
+        }
+    }
+    int main(void) {
+        int arr[] = {1, 2, 3, 4, 5};
+        rotate(arr, 5, 7);
+        int i;
+        for (i = 0; i < 5; i++) {
+            printf("%d ", arr[i]);
+        }
+        return 0;
+    }
+    ~~~
+  choices:
+    - 1 2 3 4 5
+    - 3 4 5 1 2
+    - 4 5 1 2 3
+    - 5 1 2 3 4
+format: choice
+answer:
+  choice: 2
+  value: 3 4 5 1 2
+status: draft
+difficulty: basic
+concepts:
+  - label: 배열 회전
+    course2015: 컴퓨터일반
+hint: k를 배열 길이로 줄인 뒤 이동 방향을 보자.
+firstIdea: 첫 원소를 끝으로 옮기므로 한 반복은 왼쪽 회전이다.
+steps:
+  - title: 배열 회전 적용
+    body: 7 mod 5=2이므로 두 번 회전한다. [1,2,3,4,5]→[2,3,4,5,1]→[3,4,5,1,2]. 출력은 3 4 5 1 2다.
+    why: 길이만큼 회전하면 원래 배열이므로 나머지만 처리한다.
+pitfalls:
+  - 오른쪽 회전으로 해석하거나 k=7을 배열 밖 인덱스로 쓰지 않는다.
+related: []
+reviews: []
+changelog: []

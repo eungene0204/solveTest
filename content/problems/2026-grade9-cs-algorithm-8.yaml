@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 8
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음 그래프의 A 정점부터 너비 우선 탐색(BFS, breadth first  search)을 할 때, 가능한 정점의 방문 순서가 아닌 것은?
+  choices:
+    - A ⟶B ⟶C ⟶D ⟶F ⟶G ⟶E ⟶H
+    - A ⟶B ⟶D ⟶C ⟶E ⟶F ⟶G ⟶H
+    - A ⟶C ⟶B ⟶D ⟶F ⟶G ⟶E ⟶H
+    - A ⟶C ⟶D ⟶E ⟶B ⟶F ⟶H ⟶G
+  figure: 2026-grade9-cs-algorithm-8
+format: choice
+answer:
+  choice: 4
+  value: A ⟶C ⟶D ⟶E ⟶B ⟶F ⟶H ⟶G
+status: draft
+difficulty: standard
+concepts:
+  - label: 너비 우선 탐색
+    course2015: 알고리즘
+hint: 출발점과의 거리1인 정점들을 먼저 모두 방문해야 한다.
+firstIdea: BFS는 큐를 사용해 가까운 거리 계층부터 탐색한다.
+steps:
+  - title: 너비 우선 탐색 적용
+    body: A의 이웃은 B,C,D다. 따라서 이 세 정점은 거리2인 E,F,G보다 먼저 방문해야 한다. ④는 B보다 E가 먼저 나와 불가능하다. 다른 순서는 같은 계층 안 인접 정점 순서를 조절하면 가능하다.
+    why: 큐에는 A 처리 중 B,C,D가 모두 들어가므로 그 전에 E를 꺼낼 수 없다.
+pitfalls:
+  - 같은 계층 안 순서의 자유를 계층을 건너뛸 자유로 확대하지 않는다.
+related: []
+reviews: []
+changelog: []

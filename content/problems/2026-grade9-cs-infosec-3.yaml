@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+problem:
+  body: DBMS에서 데이터베이스 객체에 대한 권한 부여를 위해 사용하는 SQL 명령어는?
+  choices:
+    - ALTER
+    - GRANT
+    - INSERT
+    - COMMIT
+format: choice
+answer:
+  value: GRANT
+  choice: 2
+status: draft
+difficulty: basic
+concepts:
+  - label: SQL DCL
+    course2015: 정보보호론
+hint: SQL 명령어는 정의(DDL)·조작(DML)·제어(DCL)로 나뉜다. 권한 부여는 어느 계열일까?
+firstIdea: 네 명령어의 소속 분류를 확인한다.
+steps:
+  - title: 분류한다
+    body: ALTER는 객체 구조를 바꾸는 DDL, INSERT는 데이터를 넣는 DML, COMMIT은 트랜잭션을 확정하는 TCL(DCL로 묶기도 함), GRANT는 사용자에게 권한을 부여하는 DCL이다.
+    why: 권한을 주고 회수하는 명령은 GRANT와 REVOKE다.
+  - title: 판정한다
+    body: 정답은 ② GRANT.
+    why: COMMIT은 트랜잭션 제어이고 권한 관리가 아니다.
+pitfalls:
+  - COMMIT을 DCL로 분류된다는 이유로 고르는 실수. 권한 부여가 아니라 트랜잭션 확정이다.
+related:
+  - 2026-grade9-cs-system-sec-17
+reviews: []
+changelog: []

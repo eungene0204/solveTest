@@ -3,7 +3,7 @@ import AdSlot from '../../../../../components/AdSlot';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
 import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
-import { examPath, examYearPath, examYearTitle, AREA_LABEL, findExam, KIND_LABEL, SUBJECT_LABEL } from '../../../../../lib/exams';
+import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, figureSvg, hasPage, inExam, isListed, PREVIEW, titleOf, urlOf, type Problem } from '../../../../../lib/problems';
@@ -103,9 +103,10 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const related = d.related.map((id) => list.find((p) => p.id === id)).filter((p): p is Problem => !!p);
 
   const blockers = PREVIEW && !published ? publishBlockers(d) : [];
-  const paperTypeLabel = d.paperType === 'odd' ? '홀수형' : '짝수형';
+  const noPaperType = isCalendarYearExam(d.exam.kind);
+  const paperTypeLabel = d.paperType === 'ga' ? '가책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
-  const formatLabel = d.format === 'choice' ? '5지선다형' : '단답형';
+  const formatLabel = d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
   const lastReviewed = d.reviews.map((r) => r.date).sort((a, b) => +b - +a)[0];
   const pr = d.problem;
 
@@ -118,7 +119,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     '@type': 'LearningResource',
     name: `${title} 풀이`,
     inLanguage: 'ko',
-    educationalLevel: '고등학교 3학년',
+    educationalLevel: d.exam.kind === 'grade9' ? '공무원 시험 준비' : '고등학교 3학년',
     learningResourceType: '해설',
     about: d.concepts.map((c) => c.label),
     dateModified: lastReviewed ? fmt(lastReviewed) : undefined,
@@ -130,7 +131,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         <strong>정답</strong>{' '}
         {d.format === 'choice' && d.answer.choice != null ? (
           <>
-            {paperTypeLabel} {CIRCLED[d.answer.choice - 1]}
+            {paperTypeLabel && `${paperTypeLabel} `}{CIRCLED[d.answer.choice - 1]}
             {d.answer.value !== CIRCLED[d.answer.choice - 1] && <> <span {...html(renderInline(d.answer.value))} /></>}
           </>
         ) : (
@@ -163,11 +164,11 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
       <article data-problem-id={problem.id}>
         <nav className="crumbs" aria-label="위치">
           <a href="/">시험 목록</a> › <a href={examYearPath(exam)}>{examYearTitle(exam)}</a> ›{' '}
-          <a href={examPath(exam)}>{AREA_LABEL[exam.subject]}</a>
+          <a href={examPath(exam)}>{areaLabel(exam)}</a>
         </nav>
         <h1>{title}</h1>
         <p className="muted small" style={{ margin: 0 }}>
-          {d.exam.year}학년도 · {KIND_LABEL[d.exam.kind]} · {AREA_LABEL[d.exam.subject]} · {d.number}번 · {formatLabel}
+          {yearLabel(d.exam)} · {KIND_LABEL[d.exam.kind]} · {areaLabel(d.exam)} · {d.number}번 · {formatLabel}
           {d.answerOnly && <span className="badge-listening">듣기</span>}
         </p>
 
@@ -184,7 +185,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               <ConditionBox items={pr.conditions ?? []} title={pr.boxTitle} figure={pr.boxFigure} />
             )}
             {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
-            {pr.conditions2 && <ConditionBox items={pr.conditions2} />}
+            {pr.conditions2 && <ConditionBox items={pr.conditions2} title={pr.boxTitle2} />}
             {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
             {pr.choices && (
               <ol className={pr.choices.some((c) => c.length > 10) ? 'choices choices-text' : pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
@@ -197,7 +198,11 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </ol>
             )}
             <p className="problem-source">
-              출처: 한국교육과정평가원 {d.exam.year}학년도 대학수학능력시험 {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}{pr.passage && ' · 지문은 공식 문제지 일부'}
+              {d.exam.kind === 'hist81'
+                ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
+                : d.exam.kind === 'grade9'
+                  ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
+                  : <>출처: 한국교육과정평가원 {d.exam.year}학년도 대학수학능력시험 {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
             </p>
           </section>
         )}

@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림과 같은 트러스의 C점에 수직하중 2P, D점에 수평하중 P가 작용할 때, 부재 FG의 부재력의 크기는? (단, 부재의 자중은 무시한다)
+  figure: 2026-grade9-cs-applied-mech-11
+  choices:
+    - $P/4$
+    - $3P/4$
+    - $5P/4$
+    - $7P/4$
+format: choice
+answer:
+  value: $3P/4$
+  choice: 2
+status: draft
+difficulty: hard
+concepts:
+  - label: 트러스 절단법
+    course2015: 응용역학개론
+hint: 절단한 부재들의 교점을 모멘트 중심으로 선택해 보자.
+firstIdea: 먼저 수평 P의 높이 효과까지 포함해 지점반력을 구한다.
+steps:
+  - title: 트러스 절단법 적용
+    body: $R_{Ey}=5P/6$, $R_{Ay}=7P/6$, $R_{Ax}=P$이다. C점에 대한 왼쪽 절단부 모멘트에서 $2LF_{FG}=3L(7P/6)-2LP$이므로 $F_{FG}=3P/4$, ②이다.
+    why: C를 지나는 두 사재의 미지 부재력은 C 주위 모멘트에서 소거된다.
+pitfalls:
+  - 수평하중의 높이 L을 무시해 양쪽 수직반력을 같게 두지 않는다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+problem:
+  body: 신호 $\cos(16000\pi t)+\sin(4000\pi t+\pi)$를 Nyquist 표본화율로 $t=0$ [s]에서 시작하여 표본화한다. 초당 16,000 [byte]로 신호를 PCM(pulse coded modulation) 전송할 때, 표본당 비트(bit) 수는?
+  choices:
+    - "1"
+    - "2"
+    - "8"
+    - "16"
+format: choice
+answer:
+  value: "8"
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: PCM 비트율
+    course2015: 무선공학개론
+hint: 각도주파수를 Hz로 바꾸고 byte도 bit로 바꾸어 보자.
+firstIdea: 최대 주파수의 두 배가 표본화율이며 전송률을 그 값으로 나눈다.
+steps:
+  - title: PCM 비트율 적용
+    body: 최고 주파수는 8 kHz, 표본화율 16 ksample/s, 전송률 128 kbit/s이다. 표본당 8 bit로 ③이다.
+    why: $\omega=2\pi f$이며 1 byte는 8 bit이다.
+pitfalls:
+  - 16000π를 16000 Hz로 읽거나 byte를 bit로 그대로 쓰지 않는다.
+related: []
+reviews: []
+changelog: []

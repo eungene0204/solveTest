@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+problem:
+  body: RSA 암호 알고리즘에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 공개키 기반 암호 방식이다.
+    - 개인키는 공개하지 않고 비밀로 유지한다.
+    - 큰 수의 소인수분해가 어렵다는 특성을 이용한다.
+    - 공개키로 암호화한 메시지는 전자서명 기능을 제공한다.
+format: choice
+answer:
+  value: 공개키로 암호화한 메시지는 전자서명 기능을 제공한다.
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: RSA 암호와 전자서명
+    course2015: 정보보호론
+hint: 공개키로 암호화할 수 있는 사람은 누구인지, 그것이 “누가 보냈는지”를 증명할 수 있는지 따져 보자.
+firstIdea: 기밀성(공개키 암호화)과 서명(개인키 서명)이 어느 키를 쓰는지 구별한다.
+steps:
+  - title: 기본 성질을 확인한다
+    body: RSA는 공개키 방식이고 개인키는 비밀이며 안전성은 큰 합성수의 소인수분해 난이도에 기반한다.
+    why: ①~③은 RSA의 기본 설명이다.
+  - title: 서명 기능을 따진다
+    body: 공개키는 누구나 알 수 있어 공개키로 암호화한 메시지는 아무나 만들 수 있다. 이는 기밀성(수신자만 복호화)을 줄 뿐 발신자 인증이나 부인 방지를 주지 못한다. 전자서명은 개인키로 서명하고 공개키로 검증한다. 따라서 ④가 옳지 않다.
+    why: 서명은 서명자만 가진 개인키로 만들어야 서명자를 증명할 수 있다.
+pitfalls:
+  - 암호화 방향만 뒤집으면 서명이 된다고 단순화해 ④를 맞다고 보는 실수. 문장은 “공개키로 암호화”라고 말한다.
+related: []
+reviews: []
+changelog: []

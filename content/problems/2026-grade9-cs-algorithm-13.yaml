@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 13
+paperType: ga
+paperPage: 3
+problem:
+  body: "다음 C 프로그램의 실행 결과에 포함되지 않는 것은?\n\n\n~~~c\n#include <stdio.h>\nint count = 0;\nvoid f(int n, char from, char tmp, char to){\n    count++;\n    if (n == 1)\n        printf(\"%d: 원판 %d를(을) %c에서 %c로 이동\\n\", count, n, from, to);\n    else {\n        f(n - 1, from, to, tmp);\n        printf(\"%d: 원판 %d를(을) %c에서 %c로 이동\\n\", count, n, from, to);\n        f(n - 1, tmp, from, to);\n    }\n}\nint main() {\n    f(3, 'a', 'b', 'c');\n    return 0;\n}\n~~~"
+  choices:
+  - '4: 원판 1를(을) c에서 b로 이동'
+  - '4: 원판 3를(을) a에서 c로 이동'
+  - '5: 원판 1를(을) b에서 a로 이동'
+  - '7: 원판 1를(을) a에서 c로 이동'
+format: choice
+answer:
+  choice: 3
+  value: '5: 원판 1를(을) b에서 a로 이동'
+status: draft
+difficulty: hard
+concepts:
+- label: 재귀 호출 계수
+  course2015: 알고리즘
+hint: 출력 시점이 아니라 함수 진입 시점마다 count가 증가한다.
+firstIdea: count는 전체 호출 수이며 각 이동을 출력할 때만 증가하는 변수가 아니다.
+steps:
+- title: 재귀 호출 계수 적용
+  body: 출력은 순서대로 3:1 a→c, 3:2 a→b, 4:1 c→b, 4:3 a→c, 6:1 b→a, 6:2 b→c, 7:1 a→c다. ③의5:1 b→a는 없고 실제는6이다.
+  why: 재귀에서 돌아오면 count가 복원되지 않고 전역값을 유지한다.
+pitfalls:
+- 일반 하노이 이동번호1~7과 이 코드의 호출계수를 같다고 읽지 않는다.
+related: []
+reviews: []
+changelog: []

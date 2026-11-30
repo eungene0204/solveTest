@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+problem:
+  body: 그림과 같이 자유공간에서 한 변의 길이가 1 [m]인 정삼각형의 꼭짓점에 3개의 점전하가 놓여 있을 때, 점전하 $-3$ [μC]에
+    작용하는 힘의 크기[N]는? (단, $\varepsilon_0$는 자유공간의 유전율이다)
+  figure: 2026-grade9-cs-elec-theory-8
+  choices:
+    - $\dfrac{6\times10^{-12}}{4\pi\varepsilon_0}$
+    - $\dfrac{6\sqrt3\times10^{-12}}{4\pi\varepsilon_0}$
+    - $\dfrac{2\times10^{-6}}{4\pi\varepsilon_0}$
+    - $\dfrac{2\sqrt3\times10^{-6}}{4\pi\varepsilon_0}$
+format: choice
+answer:
+  value: $\dfrac{6\times10^{-12}}{4\pi\varepsilon_0}$
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 쿨롱의 법칙과 힘의 합성
+    course2015: 전기이론
+hint: $-3$ μC에 작용하는 힘은 다른 두 전하가 각각 주는 힘의 벡터 합이다. 각 힘의 크기와 방향(끌어당김·밀어냄), 두 힘 사이의
+  각을 정하자.
+firstIdea: 두 힘의 크기가 같으므로(전하 곱이 $3\times2$) 합성한 힘은 두 힘 사이 각으로 결정된다. 척력과 인력의 방향을 변
+  위에 그려 각을 구한다.
+steps:
+  - title: 각 힘의 크기와 방향
+    body: 두 힘 모두
+      $F=\dfrac{3\times10^{-6}\cdot2\times10^{-6}}{4\pi\varepsilon_0\cdot1^2}=\dfrac{6\times10^{-12}}{4\pi\varepsilon_0}$.
+      $-2$ μC와는 같은 부호라 반발해 꼭대기 반대 방향(아래 왼쪽)으로, $+2$ μC와는 반대 부호라 끌려서 오른쪽(밑변 방향)으로
+      작용한다.
+    why: 같은 부호는 척력, 다른 부호는 인력이다.
+  - title: 합성
+    body: 두 힘 방향 사이의 각은 120°이다. 크기가 같은 두 벡터가 120°를 이루면 합의 크기는 한 힘과 같다.
+      $F_{net}=\dfrac{6\times10^{-12}}{4\pi\varepsilon_0}$. 정답 ①.
+    why: $|\vec a+\vec b|^2=a^2+b^2+2ab\cos120^\circ=a^2$.
+pitfalls:
+  - 두 힘 사이 각을 60°로 잡아 $\sqrt3$배(②)를 고르는 실수. 반발력은 꼭짓점에서 멀어지는 방향이다.
+  - μ(마이크로)를 빼먹어 $10^{-6}$ 배율로 계산하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

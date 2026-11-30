@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+problem:
+  body: 보안 운영체제(Secure OS)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 보안 커널은 접근 제어 및 감사 추적을 위한 메커니즘을 포함하고 있다.
+    - 패스워드의 설정 및 접근 허용의 변경 등과 같은 보안 관련 작업의 안전한 수행을 위해 안전한 경로(trusted path)를 제공한다.
+    - TCB(Trusted Computing Base) 분할은 TCB를 계층화 구조로 구현하고, 각 계층은 고유의 보안 정책을 정의하기 때문에 기존의 TCB를 재사용할 수 없다.
+    - 운영체제에 내재된 결함 때문에 발생할 수 있는 각종 해킹으로부터 시스템을 보호하기 위해 보안 기능이 통합된 보안 커널을 추가로 이식한 운영체제이다.
+format: choice
+answer:
+  value: TCB(Trusted Computing Base) 분할은 TCB를 계층화 구조로 구현하고, 각 계층은 고유의 보안 정책을 정의하기 때문에 기존의 TCB를 재사용할 수 없다.
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 보안 운영체제
+    course2015: 정보시스템 보안
+hint: TCB 분할의 목적이 재사용을 막는 것인지, 모듈화·재사용을 돕는 것인지 생각해 보자.
+firstIdea: 보안 커널·신뢰 경로·TCB 분할의 정의를 각각 떠올리고 이유가 논리적으로 이어지는지 본다.
+steps:
+  - title: ①②④를 확인한다
+    body: 보안 커널은 접근 제어와 감사 추적을 포함하고, 신뢰 경로(trusted path)는 패스워드 설정 같은 민감한 작업을 안전하게 수행하게 하며, 보안 OS는 기존 OS에 보안 커널을 이식해 구현한다.
+    why: 세 서술은 보안 OS의 표준 설명이다.
+  - title: ③을 판정한다
+    body: TCB 분할은 TCB를 계층·모듈로 나누어 보안 정책을 모듈별로 두고 새 시스템에도 기존 TCB를 재사용할 수 있게 하는 것이 목적이다. “재사용할 수 없다”는 반대 서술이므로 정답은 ③.
+    why: 계층화·모듈화의 이점은 변경 영향의 국소화와 재사용이다.
+pitfalls:
+  - “고유의 보안 정책”이라는 말에서 재사용 불가를 연결해 맞다고 보는 실수.
+related: []
+reviews: []
+changelog: []

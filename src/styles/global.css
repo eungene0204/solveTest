@@ -153,6 +153,13 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .problem { margin: 16px 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; font-size: 1.02rem; line-height: 1.75; }
 .problem-text p { margin: 0 0 8px; }
 .problem-text > p:last-child { margin-bottom: 0; }
+.problem pre, .step pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
 .problem-no { font-weight: 700; }
 .problem-figure { --fig-bg: var(--surface); color: var(--text); margin: 14px 0; text-align: center; }
 .problem-figure svg { max-width: 100%; height: auto; }
@@ -168,6 +175,7 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .choices { list-style: none; padding: 0; margin: 14px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(4.6em, 1fr)); gap: 6px 10px; align-items: center; }
 .choices li { white-space: nowrap; }
 .choices-wide { grid-template-columns: repeat(auto-fill, minmax(7.5em, 1fr)); }
+.choices-wide li { white-space: normal; min-width: 0; }
 .choices-text { grid-template-columns: 1fr; }
 .choices-text li { white-space: normal; }
 .choice-no { margin-right: 2px; }
@@ -178,3 +186,14 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .passage-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
 .passage-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; position: sticky; top: 0; background: var(--surface); border-bottom: 1px solid var(--line); }
 .passage-dialog img { display: block; width: 100%; height: auto; background: #fff; }
+
+/* 홈 시험 목록: 넓은 화면은 시험별 3열, 휴대전화는 1열. */
+.exam-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.exam-columns > section { min-width: 0; }
+.exam-columns .card-link { display: flex; align-items: center; height: 60px; }
+.exam-columns .card-link strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.exam-columns h2 { min-height: 3.4em; line-height: 1.7; }
+@media (max-width: 600px) {
+  .exam-columns { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .exam-columns h2 { min-height: 0; }
+}

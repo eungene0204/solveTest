@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+problem:
+  body: 다음 그래프에서 크루스칼(Kruskal) 알고리즘을 사용하여 만든  최소 비용 신장 트리(minimum cost spanning tree)는?
+  choices:
+    - 그림 ①
+    - 그림 ②
+    - 그림 ③
+    - 그림 ④
+  figure: 2026-grade9-cs-algorithm-5
+format: choice
+answer:
+  choice: 1
+  value: 그림 ①
+status: draft
+difficulty: standard
+concepts:
+  - label: 크루스칼 최소신장트리
+    course2015: 알고리즘
+hint: 간선을 가중치 순으로 보고 순환을 만드는 것만 제외하자.
+firstIdea: 최소 간선부터 추가하되 모든 정점을 하나로 잇는다.
+steps:
+  - title: 크루스칼 최소신장트리 적용
+    body: EG(2),AB(3),EF(4),BD(5)를 채택한다. AD(6)는 A-B-D 순환을 만들어 제외한다. CF(8),DE(9)를 채택하면7정점6간선이 된다. 총비용31이며①과 같다.
+    why: 크루스칼은 서로 다른 연결요소를 잇는 최소 간선을 선택한다.
+pitfalls:
+  - 가중치6의 AD를 무조건 포함하면 순환이 생긴다.
+related: []
+reviews: []
+changelog: []

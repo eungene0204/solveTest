@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, AREA_LABEL, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
+import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, areaLabel, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
@@ -14,6 +14,7 @@ const SUBJECT_SECTIONS = [
   { key: 'sci', label: '과학탐구' },
   { key: 'voc', label: '직업탐구' },
   { key: 'l2', label: '제2외국어·한문' },
+  { key: 'cs', label: '전문과목' },
 ];
 
 export const dynamicParams = false;
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 }
 
 export default async function Page({ params }: { params: Promise<Params> }) {
-  const { title, areas } = load(await params);
+  const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
 
   return (
@@ -54,6 +55,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
         <a href="/">시험 목록</a>
       </nav>
       <h1>{title}</h1>
+      {examYear.kind === 'grade9' && <p className="muted">공통과목 국어·영어·한국사와 직렬별 전문과목 48과목의 문항별 힌트와 풀이입니다.</p>}
       <div className="exam-subjects">
         {SUBJECT_SECTIONS.map(({ key, label }) => {
           const sectionAreas = areas.filter(({ exam }) => exam.subject === key || exam.subject.startsWith(`${key}-`));
@@ -67,7 +69,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                 {sectionAreas.map(({ exam, publishedCount }) => (
                   <li key={examPath(exam)}>
                     <a className="card card-link" href={examPath(exam)}>
-                      <strong>{key === 'korean' || key === 'math' ? AREA_LABEL[exam.subject] : SUBJECT_LABEL[exam.subject]} 문항</strong>
+                      <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
                       <div className="small muted">{firstNumber(exam)}~{lastNumber(exam)}번 · 풀이 공개 {publishedCount}/{exam.count}문항</div>
                     </a>
                   </li>

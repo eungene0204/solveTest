@@ -1,0 +1,43 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+problem:
+  body: 소나무 임분의 흉고직경 40 cm인 임목이 10본, 각 임목의 수피 하 1 cm 내 연륜수가 5개, 임분재적생장량이 0.258 m3일 때, 슈나이더(Schneider)식에 의한 임분의 생장률[%]은?
+  choices:
+  - '2.25'
+  - '2.50'
+  - '2.75'
+  - '3.00'
+format: choice
+answer:
+  value: '2.50'
+  choice: 2
+status: draft
+difficulty: hard
+concepts:
+- label: 슈나이더식에 의한 생장률 계산
+  course2015: 임업경영
+hint: 슈나이더식은 흉고직경과 최근 1 cm 안의 연륜수만으로 생장률을 구한다. 문제의 수치 중 식에 쓰이는 것과 쓰이지 않는 것을 구분하자.
+firstIdea: 슈나이더식 $P=\dfrac{K}{n\,d}$ 에서 $n$은 최근 1 cm 안의 연륜수, $d$는 흉고직경이다. 주어진 $n=5$, $d=40$을 대입한다.
+steps:
+- title: 주어진 값으로 식을 정리한다
+  body: 슈나이더식은 $P=K/(nd)$로 나타낼 수 있다. $n=5$, $d=40$이므로 $P=K/200$이다. 따라서 수치 답을 확정하려면 이 조건에 적용할 상수 $K$의 근거가 필요하다. 현재
+    초안에서는 소나무에 $K=500$을 적용하는 근거를 확인하지 못했으므로 풀이 검수 통과를 보류한다. 공식 정답표의 ②(2.50)는 정답 대조 기록이며, 이를 근거로 상수를 역산하여 풀이를 정당화하지
+    않는다.
+  why: 수종과 생장 조건에 따라 적용되는 상수를 먼저 정당화해야 계산 결과에 근거가 생긴다.
+pitfalls:
+- 본수 10본과 재적생장량을 식에 넣어 복잡하게 계산하는 실수.
+- K 값을 잘못 적용해 3.00(K=600)을 고르는 실수.
+related: []
+reviews:
+- step: answer-check
+  by: Codex
+  date: '2026-11-30'
+  note: 공식 최종정답 PDF를 PDFKit으로 직접 추출하여 임업경영 가책형 7번 2번과 대조. 원문 1쪽 PNG의 본문·조건·선택지 순서를 전사문과 대조. 전체 과목의 표지에서 2026년도·과목명·가책형
+    확인.
+changelog: []

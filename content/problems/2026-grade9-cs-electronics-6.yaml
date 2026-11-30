@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+problem:
+  body: 다음 진리표를 갖는 출력 $F$의 논리식은? (단, ×는 무관항이다)
+  conditions:
+    - A B C D → F
+    - 0 0 0 0 → ×; 0 0 0 1 → 1; 0 0 1 0 → ×; 0 0 1 1 → 1
+    - 0 1 0 0 → ×; 0 1 0 1 → 1; 0 1 1 0 → 1; 0 1 1 1 → ×
+    - 1 0 0 0 → 0; 1 0 0 1 → 0; 1 0 1 0 → 0; 1 0 1 1 → 0
+    - 1 1 0 0 → 1; 1 1 0 1 → 0; 1 1 1 0 → 0; 1 1 1 1 → 1
+  choices:
+    - $\overline A+B\cdot\overline C\cdot\overline D+B\cdot C\cdot D$
+    - $\overline A+\overline B\cdot C\cdot\overline D+\overline B\cdot\overline
+      C\cdot D$
+    - $A+B\cdot\overline C\cdot D+B\cdot C\cdot\overline D$
+    - $A+\overline B\cdot C\cdot\overline D+\overline B\cdot\overline C\cdot D$
+format: choice
+answer:
+  value: $\overline A+B\cdot\overline C\cdot\overline D+B\cdot C\cdot D$
+  choice: 1
+status: draft
+difficulty: hard
+concepts:
+  - label: 논리 최소화
+    course2015: 전자공학개론
+hint: A=0인 행들과 A=1인 행들을 따로 묶어 보자.
+firstIdea: 무관항은 묶음을 크게 하는 데 쓸 수 있지만 지정된 0은 바꿀 수 없다.
+steps:
+  - title: 논리 최소화 적용
+    body: A=0은 무관항을 활용해 모두 1로 묶고 A=1의 1100·1111은 각각 $B\bar C\bar D$, BCD로 묶는다. 따라서
+      ①이다.
+    why: 각 곱항은 지정된 1을 덮으며 0을 덮지 않아야 한다.
+pitfalls:
+  - 무관항을 반드시 0으로 고정하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
+      14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
+changelog: []

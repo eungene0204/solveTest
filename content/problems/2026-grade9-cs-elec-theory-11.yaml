@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림의 회로에서 단자 a-b의 등가 인덕턴스 $L_{eq}$[H]는?
+  figure: 2026-grade9-cs-elec-theory-11
+  choices:
+    - $\dfrac{L_1L_2-M^2}{L_1+L_2-2M}$
+    - $\dfrac{L_1L_2-M^2}{L_1+L_2+2M}$
+    - $\dfrac{L_1L_2+M^2}{L_1+L_2-2M}$
+    - $\dfrac{L_1L_2+M^2}{L_1+L_2+2M}$
+format: choice
+answer:
+  value: $\dfrac{L_1L_2-M^2}{L_1+L_2-2M}$
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 결합 인덕터의 병렬 합성
+    course2015: 전기이론
+hint: 두 코일에 걸리는 전압이 같다는 조건과 점(도트)의 위치로 상호 유도 전압의 부호를 정하고, 전류 두 개를 연립해 풀자.
+firstIdea: 병렬이므로 두 코일 전압이 같고 전체 전류는 $i=i_1+i_2$이다. 도트가 같은 쪽에 있으면 두 전류가 같은 방향으로
+  도트로 들어가므로 상호 유도가 서로를 돕는다(가동 결합).
+steps:
+  - title: 회로 방정식
+    body: $v=L_1\dfrac{di_1}{dt}+M\dfrac{di_2}{dt}=L_2\dfrac{di_2}{dt}+M\dfrac{di_1}{dt}$.
+      두 식에서 $\dot i_1=\dfrac{L_2-M}{L_1L_2-M^2}v$, $\dot
+      i_2=\dfrac{L_1-M}{L_1L_2-M^2}v$.
+    why: 도트 쪽이 같으므로 상호항의 부호가 +이고, 연립하면 각 전류의 변화율이 정해진다.
+  - title: 합성
+    body: $\dot i=\dot i_1+\dot i_2=\dfrac{L_1+L_2-2M}{L_1L_2-M^2}v$이므로
+      $L_{eq}=\dfrac{v}{\dot i}=\dfrac{L_1L_2-M^2}{L_1+L_2-2M}$. 정답 ①.
+    why: $L_{eq}$는 전압을 전체 전류의 변화율로 나눈 값이다.
+pitfalls:
+  - 직렬 결합 공식 $L_1+L_2\pm2M$의 부호를 그대로 병렬 분모에 쓰는 실수. 병렬 가동 결합은 분모가 $L_1+L_2-2M$이다.
+  - 분자를 $L_1L_2+M^2$로 쓰는 실수. 부호는 $-M^2$이다.
+related:
+  - 2026-grade9-cs-elec-theory-9
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

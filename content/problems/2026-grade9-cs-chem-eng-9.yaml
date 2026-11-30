@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+problem:
+  body: 300 K로 유지되는 닫힌계에서 1 mol의 이상기체가 10 atm에서 1 atm으로 가역 등온 팽창할 때, 계가 한 일의 크기[kJ]는? (단, 기체상수(R) ＝8.314 J mol-1 K-1, ln10 ＝2.3이고, 결괏값은 소수점 둘째 자리에서 반올림한다)
+  choices:
+    - "5.7"
+    - "6.9"
+    - "8.3"
+    - "11.4"
+format: choice
+answer:
+  value: "5.7"
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 등온 팽창 일
+    course2015: 화학공학일반
+hint: 가역 등온 과정에서 압력은 일정한지부터 확인해 보자.
+firstIdea: 압력이 변하므로 일을 적분하고 이상기체 상태식을 대입한다.
+steps:
+  - title: 조건과 원리 대응
+    body: $W=nRT\ln(P_1/P_2)$이다.
+    why: 등온 이상기체에서 $P=nRT/V$이며 팽창 중 압력이 감소한다.
+  - title: 선택지 판정
+    body: $W=1\times8.314\times300\times2.3/1000=5.73666$ kJ이므로 ① 5.7이다.
+    why: 기체가 한 일의 크기를 묻고 J를 kJ로 변환한다.
+pitfalls:
+  - 초기 압력을 상수로 놓고 $P\Delta V$로 계산하지 않는다.
+related: []
+reviews: []
+changelog: []

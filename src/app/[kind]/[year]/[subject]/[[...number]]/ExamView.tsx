@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { AREA_LABEL, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, lastNumber } from '../../../../../lib/exams';
+import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, lastNumber } from '../../../../../lib/exams';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, inExam, isListed, urlOf } from '../../../../../lib/problems';
 
@@ -20,8 +20,8 @@ function load(params: ExamParams) {
 export function examMetadata(params: ExamParams) {
   const { exam, publishedCount } = load(params);
   return pageMeta({
-    title: `${examYearTitle(exam)} ${AREA_LABEL[exam.subject]} 풀이`,
-    description: `${examYearTitle(exam)} ${AREA_LABEL[exam.subject]} ${firstNumber(exam)}~${lastNumber(exam)}번 힌트와 단계별 풀이`,
+    title: `${examYearTitle(exam)} ${areaLabel(exam)} 풀이`,
+    description: `${examYearTitle(exam)} ${areaLabel(exam)} ${firstNumber(exam)}~${lastNumber(exam)}번 힌트와 단계별 풀이`,
     path: examPath(exam),
     noindex: publishedCount === 0,
   });
@@ -35,7 +35,7 @@ export default function ExamView({ params }: { params: ExamParams }) {
       <nav className="crumbs" aria-label="위치">
         <a href="/">시험 목록</a> › <a href={examYearPath(exam)}>{examYearTitle(exam)}</a>
       </nav>
-      <h1>{examYearTitle(exam)} {AREA_LABEL[exam.subject]}</h1>
+      <h1>{examYearTitle(exam)} {areaLabel(exam)}</h1>
       <p className="muted small">
         풀이 공개 {publishedCount}/{exam.count}문항
         {exam.paperUrl && (

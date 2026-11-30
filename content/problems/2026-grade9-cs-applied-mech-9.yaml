@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림과 같이 등분포하중이 작용하는 캔틸레버보에서 C점의 처짐은? (단, 보의 휨강성 EI는 일정하고, 자중은 무시한다)
+  figure: 2026-grade9-cs-applied-mech-9
+  choices:
+    - $\frac{5wL^4}{384EI}$
+    - $\frac{7wL^4}{384EI}$
+    - $\frac{5wL^4}{24EI}$
+    - $\frac{7wL^4}{24EI}$
+format: choice
+answer:
+  value: $\frac{5wL^4}{384EI}$
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 부분 등분포 캔틸레버
+    course2015: 응용역학개론
+hint: 하중이 끝난 B의 처짐과 회전각을 구해 보자.
+firstIdea: BC에는 하중이 없어 B 이후 처짐선은 접선으로 연장된다.
+steps:
+  - title: 부분 등분포 캔틸레버 적용
+    body: $a=L/2$, $\delta_B=wa^4/(8EI)$, $\theta_B=wa^3/(6EI)$이다. $\delta_C=\delta_B+\theta_B(L/4)=5wL^4/(384EI)$로 ①이다.
+    why: 무하중 구간은 휨모멘트가 0이어서 곡률이 0이다.
+pitfalls:
+  - 하중이 없는 BC의 추가 처짐을 0으로 놓지 않는다.
+related: []
+reviews: []
+changelog: []

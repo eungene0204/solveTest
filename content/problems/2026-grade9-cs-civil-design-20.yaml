@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+problem:
+  body: 위험단면에 계수전단력 $V_u=1500$ kN이 작용하고 있는 철근콘크리트 보의 전단설계를 하고자 한다. 콘크리트에 의한 공칭전단강도 $V_c=1000$ kN일 때, 전단철근이 부담해야 할 최소 공칭전단강도 $V_s$[kN]는?
+  choices:
+    - "800"
+    - 1,000
+    - 1,200
+    - 1,400
+format: choice
+answer:
+  value: 1,000
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 전단강도 설계
+    course2015: 토목설계
+hint: 계수전단력과 공칭전단강도를 같은 수준으로 바꾸어 보자.
+firstIdea: $\phi(V_c+V_s)\ge V_u$를 $V_s$에 대해 푼다.
+steps:
+  - title: 전단강도 설계 적용
+    body: $V_s\ge1500/0.75-1000=1000$ kN이므로 ②이다.
+    why: 전체 공칭전단강도에 강도감소계수를 적용해야 한다.
+pitfalls:
+  - 1500에서 1000을 바로 빼면 강도감소계수가 누락된다.
+related: []
+reviews: []
+changelog: []

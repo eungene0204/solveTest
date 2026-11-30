@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 17
+paperType: ga
+paperPage: 2
+problem:
+  body: 벨트전동장치에서 구동풀리의 지름이 300 mm, 종동풀리의 지름이 600 mm이고, 축간 중심거리가 2 m일 때, 바로(평행)걸기
+    벨트 길이와 엇(십자)걸기 벨트 길이의 차이[mm]는? (단, 벨트와 풀리 사이에 미끄럼이 없고, 벨트의 두께는 무시한다)
+  choices:
+    - "60"
+    - "70"
+    - "80"
+    - "90"
+format: choice
+answer:
+  value: "90"
+  choice: 4
+status: draft
+difficulty: hard
+concepts:
+  - label: 벨트 길이 차
+    course2015: 기계설계
+hint: 두 걸기의 공통 길이 항을 먼저 소거해 보자.
+firstIdea: 표준 근사 길이식에서 평행·십자 걸기의 차이는 지름 관련 보정항이다.
+steps:
+  - title: 벨트 길이 차 적용
+    body: $L_c-L_o=[(D+d)^2-(D-d)^2]/(4C)=Dd/C=600\times300/2000=90$ mm로 ④이다.
+    why: 직선부·원호부의 공통 항을 빼면 교차에 따른 추가 길이만 남는다.
+pitfalls:
+  - 축간 거리 2 m를 2 mm로 대입하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

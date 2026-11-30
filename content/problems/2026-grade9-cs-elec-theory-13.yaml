@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: RC 병렬회로에 직류전압 10 [V]를 인가 시 정상상태에서 회로의 전체 직류전류는 5 [A]이고, 교류전압 10 [V]를 인가 시
+    정상상태에서 회로의 전체 교류전류는 15 [A]이다. 이때 저항 $R$[Ω]과 용량성 리액턴스 $X_C$[Ω]는? (단, 교류전압과
+    교류전류는 실횻값이다)
+  choices:
+    - $R=\sqrt2$, $X_C=\dfrac12$
+    - $R=\sqrt2$, $X_C=\dfrac{1}{\sqrt2}$
+    - $R=2$, $X_C=\dfrac12$
+    - $R=2$, $X_C=\dfrac{1}{\sqrt2}$
+format: choice
+answer:
+  value: $R=2$, $X_C=\dfrac{1}{\sqrt2}$
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: RC 병렬회로의 직류·교류 응답
+    course2015: 전기이론
+hint: 직류 정상상태에서 커패시터는 어떻게 작용하는지부터 보면 한 소자의 값이 바로 나온다. 교류에서는 두 병렬 전류가 서로 수직이다.
+firstIdea: 직류에서는 커패시터가 개방이므로 $R=V/I_{dc}$. 교류에서는 $I_R$과 $I_C$가 90° 위상차이므로 전류의
+  크기는 제곱합의 제곱근이다.
+steps:
+  - title: 저항 구하기
+    body: 직류 정상상태에서 커패시터는 개방이므로 $R=\dfrac{10}{5}=2$ [Ω].
+    why: 직류에서는 $X_C=\infty$이다.
+  - title: 리액턴스 구하기
+    body: 교류에서 $I_R=\dfrac{10}{2}=5$ A, $|I|=15$이므로
+      $I_C=\sqrt{15^2-5^2}=\sqrt{200}=10\sqrt2$ A.
+      $X_C=\dfrac{10}{10\sqrt2}=\dfrac{1}{\sqrt2}$ [Ω]. 정답 ④.
+    why: 병렬이면 전류의 크기는 $\sqrt{I_R^2+I_C^2}$이다.
+pitfalls:
+  - 교류 전류를 산술 합($15=5+I_C$)으로 계산해 $X_C=1$을 얻는 실수. $R$ 전류와 $C$ 전류는 90° 위상차다.
+  - 직류전류 5 A로 $X_C$까지 구하려는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-15
+  - 2026-grade9-cs-elec-theory-16
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

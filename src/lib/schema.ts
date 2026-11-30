@@ -34,9 +34,9 @@ export const problemFields = z.object({
     subject: z.enum(SUBJECTS),
     part: z.enum(PARTS),
   }),
-  number: z.number().int().min(1).max(45),
+  number: z.number().int().min(1).max(50),
   /** 정답 선택지 번호의 기준 시험지 유형 */
-  paperType: z.enum(['odd', 'even']).default('odd'),
+  paperType: z.enum(['odd', 'even', 'ga']).default('odd'),
   /** 공식 PDF에서 이 문항이 있는 쪽 */
   paperPage: z.number().int().min(1).optional(),
   /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 화면에는 쓰지 않는다. */
@@ -66,10 +66,12 @@ export const problemFields = z.object({
       middle: md.optional(),
       /** 두 번째 테두리 상자 (예: 빈칸이 있는 증명 과정). 항목 규칙은 conditions와 같다. */
       conditions2: z.array(md).optional(),
+      /** 두 번째 상자 위쪽 가운데 제목 (예: 공문서, 개요) */
+      boxTitle2: z.string().trim().min(1).optional(),
       /** 그림·조건 상자 뒤에 오는 문장 (보통 묻는 말) */
       after: md.optional(),
       /** 5지선다 선택지 ①~⑤ */
-      choices: z.array(z.string().trim().min(1)).length(5).optional(),
+      choices: z.array(z.string().trim().min(1)).min(4).max(5).optional(),
     })
     .optional(),
   format: z.enum(['choice', 'short']),
@@ -122,6 +124,11 @@ export function publishBlockers(p: ProblemData): string[] {
   const exam = findExam(p.exam);
   if (!exam) out.push('exams.ts에 등록되지 않은 회차');
   else {
+    if (p.format === 'choice' && p.problem?.choices && p.problem.choices.length !== (p.exam.kind === 'grade9' ? 4 : 5))
+      out.push(p.exam.kind === 'grade9' ? '9급 선택형은 선택지 4개 필요' : '수능·한능검 선택형은 선택지 5개 필요');
+    if (p.exam.kind === 'grade9' && p.paperType !== 'ga') out.push('9급 문항의 기준 책형은 가책형이어야 함');
+    if (p.exam.kind !== 'grade9' && p.paperType === 'ga') out.push('가책형은 9급 문항에만 사용 가능');
+    if (p.exam.kind === 'grade9' && p.answer.choiceOtherPaper != null) out.push('9급 문항에 수능 홀짝형 정답을 기록할 수 없음');
     if (!exam.paperUrl) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
     if (p.number < firstNumber(exam) || p.number > lastNumber(exam))
       out.push(`문항 번호가 영역 범위(${firstNumber(exam)}~${lastNumber(exam)}번)를 벗어남`);
@@ -133,6 +140,8 @@ export function publishBlockers(p: ProblemData): string[] {
   if (!p.problem) out.push('문제 본문(problem) 없음');
   else {
     if (p.format === 'choice' && !p.problem.choices) out.push('선택형인데 선택지(problem.choices) 없음');
+    if (p.answer.choice != null && p.problem.choices && p.answer.choice > p.problem.choices.length)
+      out.push('정답 선택지 번호가 선택지 개수를 벗어남');
     if (p.format === 'short' && p.problem.choices) out.push('단답형인데 선택지가 있음');
     const picked = p.answer.choice != null ? p.problem.choices?.[p.answer.choice - 1] : undefined;
     if (picked != null && bare(picked) !== bare(p.answer.value))

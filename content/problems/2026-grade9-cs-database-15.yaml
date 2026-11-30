@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 15
+paperType: ga
+paperPage: 3
+problem:
+  body: 다음 트랜잭션 실행에 따라 발생하는 문제를 해결하기 위해 SQL을 이용하여 설정할 수 있는 고립도 중 가장 낮은 등급은?
+  figure: 2026-grade9-cs-database-15
+  choices:
+    - SERIALIZABLE
+    - READ COMMITTED
+    - REPEATABLE READ
+    - READ UNCOMMITTED
+format: choice
+answer:
+  value: REPEATABLE READ
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 트랜잭션 고립도와 동시성 문제
+    course2015: 데이터베이스론
+hint: 같은 트랜잭션이 같은 데이터를 두 번 읽었는데 그 사이에 다른 트랜잭션이 값을 바꾸었는지 표에서 확인하고, 그 문제가 어느 고립도부터 방지되는지 생각하자.
+firstIdea: T1이 x를 읽은 뒤 T2·T3가 x를 바꾸는 흐름을 따라가 어떤 이상 현상인지 규정하고, 그 현상을 막는 가장 낮은 고립도를 고른다.
+steps:
+  - title: 이상 현상을 규정한다
+    body: T1은 처음에 x를 읽고, 이후 T2와 T3가 x를 쓴 뒤 마지막에 다시 x를 읽는다. 한 트랜잭션 안에서 같은 항목을 두 번 읽었는데 값이 달라질 수 있는 비반복 읽기(non-repeatable read) 문제가 발생한다.
+    why: T1의 두 번의 읽기 사이에 다른 트랜잭션의 쓰기가 끼어 있다.
+  - title: 고립도별로 방지 여부를 비교한다
+    body: READ UNCOMMITTED는 더티 리드를 막지 못하고, READ COMMITTED는 더티 리드는 막지만 비반복 읽기는 허용한다. REPEATABLE READ부터 비반복 읽기를 방지하고, SERIALIZABLE은 모든 이상 현상을 막는다. 문제를 해결하는 가장 낮은 등급은 REPEATABLE READ이므로 정답은 ③.
+    why: 고립도가 높을수록 방지하는 이상 현상이 늘며, 비반복 읽기를 처음으로 막는 단계가 REPEATABLE READ이다.
+pitfalls:
+  - READ COMMITTED가 커밋된 값만 읽으므로 충분하다고 보는 실수. 커밋된 다른 값으로 바뀌는 비반복 읽기는 막지 못한다.
+  - 가장 높은 SERIALIZABLE을 고르는 실수. ‘가장 낮은 등급’을 묻는다.
+related: []
+reviews: []
+changelog: []

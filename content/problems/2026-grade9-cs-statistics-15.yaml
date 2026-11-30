@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 15
+paperType: ga
+paperPage: 3
+problem:
+  body: 다음과 같은 일원배치 분산분석표에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 처리의 수가 3일 경우 (가)의 값은 2이다.
+    - 전체 자료의 수가 25이고 처리의 수가 3일 때, (나)의 값은 22이다.
+    - (다)는 $\dfrac{SSA\times\text{(나)}}{SSE\times\text{(가)}}$이다.
+    - 확률변수 $X$가 분자와 분모의 자유도가 각각 (가), (나)인 $F$분포를 따를 때, (라)는 $P(X<\text{(다)})$이다.
+  figure: 2026-grade9-cs-statistics-15-table
+format: choice
+answer:
+  choice: 4
+  value: 확률변수 $X$가 분자와 분모의 자유도가 각각 (가), (나)인 $F$분포를 따를 때, (라)는 $P(X<\text{(다)})$이다.
+status: draft
+difficulty: standard
+concepts:
+  - label: 분산분석 F검정
+    course2015: 통계학개론
+hint: F검정의 기각역이 어느 꼬리인지 확인하자.
+firstIdea: 처리 차이가 크면 처리 평균제곱/오차 평균제곱이 커진다.
+steps:
+  - title: 분산분석 F검정 적용
+    body: 자유도는 k−1,N−k이고 F=(SSA/(가))/(SSE/(나))다. 따라서①~③은 맞다. 유의확률은 P(X≥(다))인 우측 꼬리이므로④가 틀리다.
+    why: 큰 F가 귀무가설에 반하는 근거이므로 오른쪽 꼬리를 사용한다.
+pitfalls:
+  - 누적확률 P(X<F)를 p값으로 쓰지 않는다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+problem:
+  body: 다음 균형 반응식에서 반응 계수의 합 $a+b+c$는?
+  conditions:
+    - $a\mathrm{Fe}(s)+\mathrm{O_2}(g)+b\mathrm{H_2O}(l)\rightarrow c\mathrm{Fe(OH)_2}(s)$
+  choices:
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+format: choice
+answer:
+  value: "6"
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+  - label: 화학 반응식의 균형 맞추기
+    course2015: 화학
+hint: 반응 전후에서 Fe, O, H 원자 수가 각각 같아지도록 계수를 정하자. Fe부터 시작하면 편하다.
+firstIdea: 원자 수 보존으로 계수를 정한다. 원소가 한 곳에만 나오는 Fe, H를 먼저 맞추고 O로 검산한다.
+steps:
+  - title: 계수를 정한다
+    body: "Fe: $a=c$. H: $2b=2c$이므로 $b=c$. O: $2+b=2c$에 $b=c$를 넣으면 $c=2$이다. 따라서 $a=b=c=2$."
+    why: Fe와 H의 보존식이 $a=b=c$를 주고, O의 보존식이 값을 하나로 정한다.
+  - title: 합을 구한다
+    body: $a+b+c=2+2+2=6$이므로 정답은 ①. 검산하면 반응물 O는 $2+2=4$개, 생성물 O는 $2\times2=4$개로 같다.
+    why: 양변의 모든 원자 수가 같아야 균형이 맞는다.
+pitfalls:
+  - 반응식을 $\mathrm{O_2}$ 계수 1로 고정한 채 $\mathrm{H_2O}$와 $\mathrm{Fe(OH)_2}$의 O를 따로 세어 계수를 틀리게 두는 실수.
+  - $a+b+c$ 대신 모든 계수(O₂의 1 포함)를 더해 7을 고르는 실수. 묻는 것은 $a$, $b$, $c$의 합이다.
+related: []
+reviews: []
+changelog: []

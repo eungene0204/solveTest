@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림과 같이 정사각형 단면의 기둥부재에서 A점에 수직하중이 작용할 때, 최대응력[kN/m2]의 절댓값은? (단, 부재 하단은 고정지지되어 있고, 자중과 좌굴은 무시한다)
+  figure: 2026-grade9-cs-arch-struct-19
+  choices:
+    - "20"
+    - "40"
+    - "60"
+    - "80"
+format: choice
+answer:
+  value: "80"
+  choice: 4
+status: draft
+difficulty: hard
+concepts:
+  - label: 편심압축
+    course2015: 건축구조
+hint: 하중위치가 두 단면축에서 각각 얼마나 떨어졌는지 확인해 보자.
+firstIdea: 직접압축과 휨을 중첩한다.
+steps:
+  - title: 편심압축 적용
+    body: 한쪽 편심은 0.5 m, 다른 쪽은 0이다. $A=1$ m², $I=1/12$ m⁴, $\sigma_{max}=20+20\times0.5\times0.5/(1/12)=80$ kN/m²로 ④이다.
+    why: A는 정사각형 한 변의 중점이라 한 방향 편심만 있다.
+pitfalls:
+  - 입체도에서 A를 모서리로 읽어 두 방향 편심을 더하지 않는다.
+related: []
+reviews: []
+changelog: []

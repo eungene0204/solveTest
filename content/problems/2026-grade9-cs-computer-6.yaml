@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+problem:
+  body: 레지스터에 저장된 10진수 정수 29를 2비트만큼 논리적 우측  시프트(logical right shift)한 결과에 해당하는 10진수의 값은?
+  choices:
+    - "4"
+    - "7"
+    - "8"
+    - "15"
+format: choice
+answer:
+  choice: 2
+  value: "7"
+status: draft
+difficulty: basic
+concepts:
+  - label: 논리 우측 시프트
+    course2015: 컴퓨터일반
+hint: 오른쪽으로 밀려 나가는 두 비트를 제외하자.
+firstIdea: 논리적 우측 시프트는 왼쪽 빈자리에 0을 채운다.
+steps:
+  - title: 논리 우측 시프트 적용
+    body: 29의 이진 표현 00011101을 두 칸 우측 이동하면 00000111, 즉 7이다.
+    why: 음이 아닌 정수의 우측 두 비트 시프트는 4로 나눈 몫이다.
+pitfalls:
+  - 29/4를 반올림해서 8로 만들지 않는다.
+related: []
+reviews: []
+changelog: []

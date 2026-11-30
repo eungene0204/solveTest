@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음 회로에서 $R_4$에 흐르는 전류 $I$[A]는?
+  figure: 2026-grade9-cs-electronics-11
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+format: choice
+answer:
+  value: "4"
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: 저항망 절점해석
+    course2015: 전자공학개론
+hint: 저항 양 끝 사이에 저항 없는 도선이 놓인 곳이 있는지 먼저 확인해 보자.
+firstIdea: R₁과 R₂의 양 끝은 가운데 도선으로 직접 연결되어 있다. 두 저항의 전압과 전류를 먼저 판정한 뒤, R₄ 위 절점에 전류 법칙을 적용한다.
+steps:
+  - title: 두 저항의 단락 확인
+    body: R₁과 R₂ 양 끝은 저항 없는 도선으로 이어지므로 같은 전위이다. 두 저항에는 전류가 흐르지 않으며, 84 V 전원에서 중앙
+      절점까지의 저항은 R₃=12 Ω만 남는다.
+    why: 단락된 두 점 사이의 전압은 0이다. 6 Ω과 3 Ω을 병렬 합성해 2 Ω을 더하는 방법은 이 도선을 빠뜨린 것이다.
+  - title: 절점 전압과 전류 계산
+    body: R₄ 위 절점 전압을 $v$라 하면 $\dfrac{v-84}{12}+\dfrac{v-21}{3}+\dfrac v6=0$이다. 12를
+      곱해 $v-84+4v-84+2v=0$, 즉 $7v=168$이므로 $v=24$ V이다. 아래 방향 전류는 $I=v/6=4$ A,
+      ④이다.
+    why: 절점에서 나가는 전류 세 개의 합을 0으로 둔다. 양쪽 전압원의 위쪽이 모두 양극이므로 기준 전위는 각각 84 V와 21 V이다.
+pitfalls:
+  - R₁·R₂를 병렬 합성하기 전에 가운데 도선에 의한 단락을 확인한다.
+  - 오른쪽 전원은 위쪽이 +21 V이므로 전압원 극성을 반대로 넣지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
+      14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
+changelog: []

@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+problem:
+  body: IP에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - IPv4에서 192.168.0.0은 사설 주소 영역에 해당된다.
+    - IPv4에서 IP 데이터그램의 최대 길이는 65,535바이트이다.
+    - IPv6에서 주소 FCBB:0000:0000:0000:0000:0000:1ABC:BBCB는 FCBB:0:0:0:0:0:1ABC:BBCB으로 축약할 수 있다.
+    - IPv6에서 홉 제한은 패킷이 라우터에 의해 중개될 때마다 1씩 증가하여 128을 넘는 순간 패킷을 폐기한다.
+format: choice
+answer:
+  value: IPv6에서 홉 제한은 패킷이 라우터에 의해 중개될 때마다 1씩 증가하여 128을 넘는 순간 패킷을 폐기한다.
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: IPv4·IPv6 주소와 헤더
+    course2015: 네트워크 보안
+hint: 홉 제한(Hop Limit)이 IPv4의 어느 필드와 같은 역할인지, 그 값이 늘어나는지 줄어드는지 떠올리자.
+firstIdea: 각 선택지의 수치와 규칙을 확인하고, 방향이 반대인 서술을 찾는다.
+steps:
+  - title: ①~③을 확인한다
+    body: 192.168.0.0/16은 사설 주소 대역이다. IPv4 전체 길이 필드는 16비트라 최대 65,535바이트다. IPv6에서 각 그룹의 앞쪽 0은 생략할 수 있어 0000은 0으로 쓸 수 있다.
+    why: 세 선택지 모두 표준 규칙과 일치한다.
+  - title: ④를 확인한다
+    body: 홉 제한은 라우터를 지날 때마다 1씩 감소하고 0이 되면 패킷이 폐기된다. 증가한다거나 128 초과로 폐기한다는 서술은 틀리므로 정답은 ④.
+    why: IPv4 TTL처럼 감소해야 무한 순환을 막을 수 있다.
+pitfalls:
+  - ③의 축약을 틀린 것으로 보는 실수. 0 그룹을 0으로 줄이는 것은 허용된다(::로 더 줄이는 것도 가능).
+related: []
+reviews: []
+changelog: []

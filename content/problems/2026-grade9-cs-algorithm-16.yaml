@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 16
+paperType: ga
+paperPage: 4
+problem:
+  body: |-
+    다음과 같이 전체 버킷 개수가 13개이고 버킷당 1개의 슬롯을 가지는 비어있는 해시 테이블에 값 ⟨7, 20, 28, 46, 81, 67, 4⟩를 순서대로 해시 함수를 사용하여 저장하였을 때, 버킷 번호 4에 저장되는 값은? (단, 해시 함수로 $h(x)=x\bmod13$을 사용하며, 충돌 해결은 개방 주소 방법의 선형 조사법(linear probing)을 적용한다)
+
+    버킷 번호: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 (각 슬롯은 비어 있음)
+  choices:
+    - "4"
+    - "46"
+    - "67"
+    - "81"
+format: choice
+answer:
+  choice: 3
+  value: "67"
+status: draft
+difficulty: standard
+concepts:
+  - label: 선형 조사 해싱
+    course2015: 알고리즘
+hint: 각 값을 순서대로 넣고 충돌 시 다음 빈 칸으로 가자.
+firstIdea: 충돌은 기존 삽입 상태에 의존하므로 입력 순서를 유지한다.
+steps:
+  - title: 선형 조사 해싱 적용
+    body: 7→7,20→8(7충돌),28→2,46→9(7,8충돌),81→3,67→4(2,3충돌),4→5(4충돌)다. 버킷4에는67이다.
+    why: 선형 조사는 h(x),h(x)+1,…을 순환하며 빈 버킷을 찾는다.
+pitfalls:
+  - 나중 값4가 자신의 원래 해시 위치4의67을 덮어쓰지 않는다.
+related: []
+reviews: []
+changelog: []

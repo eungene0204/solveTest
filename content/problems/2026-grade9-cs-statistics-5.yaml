@@ -1,0 +1,37 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+problem:
+  body: 자료 $(x_i,y_i)\ (i=1,2,\cdots,32)$에 단순선형회귀모형 $y_i=\beta_0+\beta_1x_i+\epsilon_i$를 최소제곱법으로 적합하여 얻은 분산분석표의 일부가 다음과 같을 때, 추정된 회귀직선의 결정계수는? (단, $\epsilon_i$는 정규분포 $N(0,\sigma^2)$을 따르고 서로 독립이다)
+  choices:
+    - $\frac14$
+    - $\frac13$
+    - $\frac12$
+    - $\frac23$
+  figure: 2026-grade9-cs-statistics-5-table
+format: choice
+answer:
+  choice: 1
+  value: $\frac14$
+status: draft
+difficulty: standard
+concepts:
+  - label: 회귀 결정계수
+    course2015: 통계학개론
+hint: F값에서 잔차 평균제곱을 역산하자.
+firstIdea: F=MSR/MSE이고 결정계수는 SSR/SST다.
+steps:
+  - title: 회귀 결정계수 적용
+    body: MSR=20,F=10이므로 MSE=2. SSE=2×30=60, SSR=20×1=20. R²=20/(20+60)=1/4다.
+    why: 제곱합은 평균제곱에 해당 자유도를 곱해 구한다.
+pitfalls:
+  - 평균제곱 비율을 곧바로 결정계수로 쓰지 않는다.
+related:
+  - 2026-grade9-cs-statistics-17
+reviews: []
+changelog: []

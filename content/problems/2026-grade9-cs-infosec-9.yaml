@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+problem:
+  body: 다음 설명에 해당하는 보안 솔루션은?
+  conditions:
+    - IP 관리 시스템에서 발전한 것으로, MAC 주소를 기반으로 접근 제어 및 인증을 수행하여, 보안 정책에 부합되는 단말기에만 네트워크 자원의 이용을 허용한다.
+  choices:
+    - NAC
+    - DLP
+    - VPN
+    - PIMS
+format: choice
+answer:
+  value: NAC
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+  - label: 보안 솔루션
+    course2015: 정보보호론
+hint: 핵심 단서는 “단말기”와 “보안 정책에 부합할 때만 네트워크 이용”이다.
+firstIdea: 각 솔루션의 보호 대상(단말 접속, 정보 유출, 통신 구간, 개인정보 관리)을 비교한다.
+steps:
+  - title: 솔루션을 정리한다
+    body: NAC는 단말의 보안 정책 준수 여부를 검사해 접속을 허용·차단한다. DLP는 중요 정보의 외부 유출을 방지하고, VPN은 공중망에 암호화된 가상 사설 통신로를 만들며, PIMS는 개인정보 관리체계다.
+    why: 접근 제어와 단말 인증 단서는 NAC의 정의에 해당한다.
+  - title: 판정한다
+    body: 정답은 ① NAC.
+    why: DLP·VPN·PIMS는 단말의 네트워크 접속 허용 여부를 판정하는 장치가 아니다.
+pitfalls:
+  - MAC 주소 기반 인증이라는 말에서 VPN을 떠올리는 실수.
+related: []
+reviews: []
+changelog: []

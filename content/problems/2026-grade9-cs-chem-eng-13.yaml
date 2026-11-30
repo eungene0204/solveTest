@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: 마이켈리스－멘텐(Michaelis-Menten)식을 따르는 효소반응이 있다. 기질(S) 농도와 반응속도($-r_S$) 데이터를 이용한 라인위버－버크 플롯(Lineweaver-Burk plot)에서 직선의 세로축($\frac{1}{-r_S}$) 절편과 기울기를 각각 $a$와 $b$로 표기했을 때, 마이켈리스－멘텐 상수($K_M$)에 해당하는 것은?
+  choices:
+    - $\frac ab$
+    - $\frac ba$
+    - $\frac a{b^2}$
+    - $\frac b{a^2}$
+format: choice
+answer:
+  value: $\frac ba$
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 효소반응 선형화
+    course2015: 화학공학일반
+hint: 반응속도식의 역수를 취해 직선 기울기와 절편을 비교해 보자.
+firstIdea: 절편과 기울기가 주어졌으므로 역수형 식의 계수를 읽는다.
+steps:
+  - title: 조건과 원리 대응
+    body: $1/(-r_S)=(K_M/V_{max})(1/C_S)+1/V_{max}$이다.
+    why: Michaelis-Menten식 $-r_S=V_{max}C_S/(K_M+C_S)$의 역수이다.
+  - title: 선택지 판정
+    body: $a=1/V_{max}$, $b=K_M/V_{max}$이므로 $K_M=b/a$, ②이다.
+    why: 기울기를 절편으로 나누면 최대반응속도가 소거된다.
+pitfalls:
+  - 기울기 자체를 $K_M$로 착각하지 않는다.
+related: []
+reviews: []
+changelog: []

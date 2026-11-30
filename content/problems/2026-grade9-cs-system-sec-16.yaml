@@ -1,0 +1,43 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+problem:
+  body: 구글 검색 명령어(Google search operator)에 대한 설명으로 옳은 것만을 모두 고르면?
+  conditions:
+    - ㄱ. “site:”는 특정 사이트를 선택하여 검색한다.
+    - ㄴ. “url:”은 페이지의 URL에 검색하려는 문자가 포함된 사이트를 검색한다.
+    - ㄷ. “title:”은 페이지의 제목에 검색하려는 문자가 포함된 사이트를 검색한다.
+    - ㄹ. “filetype:”은 특정 파일타입만 검색한다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄹ
+    - ㄴ, ㄷ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄱ, ㄹ
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 구글 검색 연산자
+    course2015: 정보시스템 보안
+hint: 연산자 이름이 실제 검색 구문과 정확히 같은지, 대상이 사이트·URL·제목·파일 형식 중 무엇인지 나누어 보자.
+firstIdea: 각 항목의 연산자 이름이 실제와 같은지 확인한다.
+steps:
+  - title: 연산자를 확인한다
+    body: site:는 특정 사이트 한정, filetype:은 특정 파일 형식 한정이다. URL에 문자열이 포함된 페이지는 inurl:, 제목에 포함된 페이지는 intitle:이다.
+    why: ㄴ의 “url:”, ㄷ의 “title:”은 실제 연산자 이름이 아니다.
+  - title: 판정한다
+    body: ㄱ과 ㄹ만 옳으므로 ②.
+    why: ㄴ·ㄷ은 설명 내용은 inurl·intitle의 기능과 같지만 이름이 틀렸다.
+pitfalls:
+  - 설명 내용만 보고 연산자 철자를 무시해 ㄴ·ㄷ을 맞다고 보는 실수.
+related: []
+reviews: []
+changelog: []

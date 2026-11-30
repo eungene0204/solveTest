@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+problem:
+  body: 서로 맞물려 회전하는 한 쌍의 평기어에 대해 피니언의 잇수가 30개, 기어의 잇수가 60개, 모듈이 2 mm이고 피니언의 회전속도가
+    600 rpm일 때, 두 기어의 축간 거리[mm]와 기어의 회전속도[rpm]를 바르게 연결한 것은?
+  choices:
+    - 45 / 300
+    - 45 / 600
+    - 90 / 300
+    - 90 / 600
+format: choice
+answer:
+  value: 90 / 300
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 평기어 치수와 속도
+    course2015: 기계설계
+hint: 모듈과 잇수로 각 피치원 지름을 구해 보자.
+firstIdea: 축간 거리는 두 피치반지름 합이고 속도는 잇수에 반비례한다.
+steps:
+  - title: 평기어 치수와 속도 적용
+    body: $a=2(30+60)/2=90$ mm, $n_2=600\times30/60=300$ rpm으로 ③이다.
+    why: 맞물림 접촉점의 원주속도가 같다.
+pitfalls:
+  - 지름 합을 그대로 축간 거리로 쓰지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

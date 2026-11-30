@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+problem:
+  body: |-
+    다음 C 프로그램의 출력 결과는?
+
+    ~~~c
+    #include <stdio.h>
+    void func(int *p, int *q) {
+        if (p > q) return;
+        printf("%d ", *p + *q);
+        func(p + 1, q - 1);
+    }
+    int main(void) {
+        int a[] = { 3, 1, 4, 1, 5 };
+        func(a, a + 4);
+        return 0;
+    }
+    ~~~
+  choices:
+    - 6 2 8
+    - 8 2 6
+    - 8 2 8
+    - 8 8 2
+format: choice
+answer:
+  choice: 3
+  value: 8 2 8
+status: draft
+difficulty: basic
+concepts:
+  - label: 포인터 재귀
+    course2015: 컴퓨터일반
+hint: 두 포인터가 가리키는 배열 원소를 호출마다 적자.
+firstIdea: 포인터가 교차할 때만 종료하므로 가운데 원소도 처리한다.
+steps:
+  - title: 포인터 재귀 적용
+    body: (a[0],a[4])에서 3+5=8, (a[1],a[3])에서 1+1=2, (a[2],a[2])에서 4+4=8을 출력한다. 다음 호출은 p>q라 종료한다. 출력은 8 2 8이다.
+    why: p==q일 때도 조건 p>q는 거짓이다.
+pitfalls:
+  - 가운데 4를 한 번만 더하거나 생략하지 않는다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음 법정림의 법정영급면적[ha]과 영급수[개]를 바르게 연결한 것은?
+  conditions:
+  - '○산림면적(ha): 100'
+  - '○윤벌기(년): 40'
+  - '○1개 영급의 영계수(개): 10'
+  after: 선택지는 (법정영급면적[ha], 영급수[개]) 순서이다.
+  choices:
+  - 25, 2
+  - 25, 4
+  - 40, 2
+  - 40, 4
+format: choice
+answer:
+  value: 25, 4
+  choice: 2
+status: draft
+difficulty: basic
+concepts:
+- label: '법정림: 영급수와 법정영급면적'
+  course2015: 임업경영
+hint: 윤벌기와 한 영급이 묶는 기간을 먼저 대응시키자. 산림 전체가 여러 영급으로 고르게 나뉘는 구조를 생각한다.
+firstIdea: 영급수 = 윤벌기 ÷ 영계수, 법정영급면적 = 산림면적 ÷ 영급수.
+steps:
+- title: 영급수를 구한다
+  body: 영급수 $=\dfrac{40}{10}=4$개이다.
+  why: 한 영급이 10년(영계수 10)을 묶으므로 윤벌기 40년 안에는 영급이 4개 있다.
+- title: 법정영급면적을 구한다
+  body: 법정림에서는 영급별 면적이 같으므로 법정영급면적 $=\dfrac{100}{4}=25$ ha이다. 따라서 ②이다.
+  why: 법정림의 조건은 각 영급이 동일한 면적을 차지하는 것이므로 전체 면적을 영급수로 나눈다.
+pitfalls:
+- 영급수를 윤벌기 ÷ 영계수가 아니라 영계수 ÷ 윤벌기로 계산하는 실수.
+- 법정영급면적을 연벌면적(100/40=2.5)과 혼동하는 실수.
+related: []
+reviews:
+- step: answer-check
+  by: Codex
+  date: '2026-11-30'
+  note: 공식 최종정답 PDF를 PDFKit으로 직접 추출하여 임업경영 가책형 19번 2번과 대조. 원문 2쪽 PNG의 본문·조건·선택지 순서를 전사문과 대조. 전체 과목의 표지에서 2026년도·과목명·가책형
+    확인.
+- step: solution-review
+  by: Codex
+  date: '2026-11-30'
+  note: 작성 후 별도 대조 절차로 원문 전체 쪽 PNG와 본문·보기·선택지, 힌트 노출 범위, 첫 발상·단계 이유, 오답 구분·함정·개념·관련 문항을 재검토. 모바일과 독립 재풀이는 수행하지 않음.
+    Python 코드로 계산·점수차 또는 단순 멘델 교배를 교차검증.
+changelog: []

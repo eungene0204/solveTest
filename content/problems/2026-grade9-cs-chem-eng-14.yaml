@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+problem:
+  body: 동일한 부피의 등온 연속교반탱크반응기(CSTR) 2개가 직렬로 연결되어 정상상태에서 운전되고 있다. 밀도 변화가 없는 액상 반응 A → B가 비가역 1차 반응으로 진행되고 첫 번째 반응기로 A만 유입되며 그때 농도와 부피유속은 각각 2 mol L⁻¹, 10 L min⁻¹일 때, 두 번째 반응기 출구에서 A의 최종 전환율이 0.9가 되기 위한 각 반응기의 부피[L]는? (단, 반응속도상수는 0.2 min⁻¹이고, $\sqrt{10}$은 3.16이다)
+  choices:
+    - "27"
+    - "54"
+    - "108"
+    - "216"
+format: choice
+answer:
+  value: "108"
+  choice: 3
+status: draft
+difficulty: hard
+concepts:
+  - label: 직렬 CSTR
+    course2015: 화학공학일반
+hint: 각 탱크를 지나며 남아 있는 A의 농도 비를 구해 보자.
+firstIdea: 동일한 탱크의 1차 반응이므로 각 단의 농도 감소 비가 같다.
+steps:
+  - title: 조건과 원리 대응
+    body: 정상 수지에서 $C_{out}/C_{in}=1/(1+kV/q)$, 두 단에서 $(1+kV/q)^{-2}=0.1$이다.
+    why: 완전혼합 반응기의 반응속도는 출구 농도로 평가한다.
+  - title: 선택지 판정
+    body: $V=(q/k)(\sqrt{10}-1)=50(3.16-1)=108$ L이므로 ③이다.
+    why: 최종 전환율 0.9는 남은 농도 비가 0.1임을 뜻한다.
+pitfalls:
+  - 두 탱크의 전환율을 단순히 각각 0.45로 놓지 않는다.
+related: []
+reviews: []
+changelog: []

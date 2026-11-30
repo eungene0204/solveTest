@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음은 HTTP 버전 1.1에서 정의된 요청 메서드에 대한 설명이다. (가) ～(라)에 들어갈 내용을 바르게 연결한 것은?
+  conditions:
+    - ○ 게시판 등에서 파일 업로드는 【(가)】 방식으로 할 수 있다. 이는 【(나)】 방식과 달리 보내려는 데이터가 URL을 통해 노출되지 않기 때문에 최소한의 보안성은 갖추고 있다.
+    - ○ 일반적으로 게시판의 목록이나 글 보기 화면은 접근 자유도를 부여하기 위해 【(다)】 방식을 사용하고, 게시글을 저장ㆍ수정ㆍ삭제하거나 대용량 데이터를 전송할 때는 【(라)】 방식을 사용한다.
+  choices:
+    - (가) POST, (나) GET, (다) GET, (라) POST
+    - (가) POST, (나) GET, (다) POST, (라) GET
+    - (가) GET, (나) POST, (다) GET, (라) POST
+    - (가) GET, (나) POST, (다) POST, (라) GET
+format: choice
+answer:
+  value: (가) POST, (나) GET, (다) GET, (라) POST
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+  - label: HTTP GET과 POST
+    course2015: 정보시스템 보안
+hint: 데이터가 URL에 노출되는 방식과 본문에 담기는 방식을 구분하고, 조회와 저장·수정의 성격을 나눠 보자.
+firstIdea: GET은 URL(쿼리스트링)로 데이터를 전달하고 조회용, POST는 본문으로 전달하며 저장·변경·대용량용이다.
+steps:
+  - title: 첫 번째 항목을 푼다
+    body: 파일 업로드 데이터를 요청 본문에 담는 일반적인 방식은 POST이고 URL 쿼리에 담아 보내는 비교 대상은 GET이다. 따라서 (가)POST,(나)GET이다. POST 자체가 암호화를 제공하는 것은 아니며 통신 기밀성에는 HTTPS가 필요하다.
+    why: 문제의 노출 차이는 URL 표시 위치에 관한 것이며 암호화 여부와 별개다.
+  - title: 두 번째 항목을 푼다
+    body: 목록·글 보기 화면은 GET이고 저장·수정·삭제·대용량 전송은 POST다. (다) GET, (라) POST이므로 정답은 ①.
+    why: 조회는 안전·멱등한 GET, 상태 변경은 POST가 일반적이다.
+pitfalls:
+  - POST는 보이지 않으니 안전하다고 오해하는 실수. 문항은 “최소한의 보안성”이라 말한다.
+related: []
+reviews: []
+changelog: []

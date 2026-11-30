@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+problem:
+  body: 단철근 콘크리트 보의 균형철근비($\rho_b$)를 $\frac{\eta(0.85f_{ck})\beta_1}{f_y}\times C$로 나타낼 때, $C$는? (단, $\eta,\beta_1$는 콘크리트 등가 직사각형 압축응력블록의 각각 크기와 깊이를 나타내는 계수, $f_{ck}$는 콘크리트의 설계기준압축강도, $f_y$는 철근의 설계기준항복강도, $\epsilon_{cu}$는 콘크리트의 극한변형률, $\epsilon_y$는 철근의 항복변형률이다)
+  choices:
+    - $\frac{\epsilon_{cu}}{\epsilon_{cu}+\epsilon_y}$
+    - $\frac{\epsilon_{cu}}{\epsilon_{cu}+2\epsilon_y}$
+    - $\frac{\epsilon_{cu}}{\epsilon_{cu}+2.5\epsilon_y}$
+    - $\frac{660}{660+f_{ck}}$
+format: choice
+answer:
+  value: $\frac{\epsilon_{cu}}{\epsilon_{cu}+\epsilon_y}$
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 균형철근비
+    course2015: 토목설계
+hint: 단면의 선형 변형률 삼각형에서 중립축 비를 구해 보자.
+firstIdea: 철근 항복과 콘크리트 극한변형의 동시 조건을 쓴다.
+steps:
+  - title: 균형철근비 적용
+    body: $c_b/d=\epsilon_{cu}/(\epsilon_{cu}+\epsilon_y)$이므로 C는 ①이다.
+    why: 압축·인장 삼각형의 기울기가 같아 변형률 적합조건이 성립한다.
+pitfalls:
+  - 철근 항복변형률에 임의로 2나 2.5를 곱하지 않는다.
+related: []
+reviews: []
+changelog: []

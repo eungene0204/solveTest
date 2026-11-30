@@ -1,0 +1,43 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+problem:
+  body: 트랜잭션 $T_1$, $T_2$, $T_3$에서 데이터 x, y에 대한 읽기(read)와 쓰기(write) 작업이 다음 순서로 스케줄링 될 경우, 스케줄 S의 선행 그래프로 옳은 것은?
+  figure: 2026-grade9-cs-database-16
+  choices:
+    - $T_1 \to T_2$(x), $T_2 \to T_1$(y), $T_1 \to T_3$(y), $T_2 \to T_3$(y)
+    - $T_1 \to T_2$(x), $T_2 \to T_1$(y), $T_1 \to T_3$(y)
+    - $T_1 \to T_2$(x), $T_1 \to T_3$(y), $T_2 \to T_3$(y)
+    - $T_1 \to T_2$(x), $T_2 \to T_1$(y), $T_2 \to T_3$(y)
+format: choice
+answer:
+  value: $T_1 \to T_2$(x), $T_2 \to T_1$(y), $T_1 \to T_3$(y), $T_2 \to T_3$(y)
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 선행 그래프와 충돌 직렬가능성
+    course2015: 데이터베이스론
+hint: 서로 다른 트랜잭션이 같은 데이터를 접근하고 둘 중 하나 이상이 쓰기일 때만 간선이 생긴다. 실행 순서가 앞선 쪽에서 뒤쪽으로 방향을 정하며, 데이터 x와 y를 따로 정리하자.
+firstIdea: 데이터 x, y별로 연산을 시간순으로 나열하고, 서로 다른 트랜잭션의 연산 쌍 중 쓰기를 포함한 것에 앞 → 뒤 간선을 긋는다.
+steps:
+  - title: 데이터 x의 충돌을 찾는다
+    body: x에 대한 연산은 $T_1$의 read(x), write(x), 그다음 $T_2$의 read(x) 순이다. $T_1$의 write(x)가 $T_2$의 read(x)보다 앞서므로 $T_1 \to T_2$ 간선이 생긴다.
+    why: 쓰기 뒤에 다른 트랜잭션의 읽기가 오면 충돌이며 방향은 먼저 한 쪽에서 나중 쪽이다.
+  - title: 데이터 y의 충돌을 찾는다
+    body: y에 대한 연산은 $T_2$ read(y), $T_2$ write(y), $T_3$ read(y), $T_1$ read(y), $T_3$ write(y) 순이다. $T_2$의 write(y) 뒤에 $T_3$의 read(y)와 $T_1$의 read(y)가 있어 $T_2 \to T_3$, $T_2 \to T_1$이 생기고, $T_1$의 read(y)가 $T_3$의 write(y)보다 앞서 $T_1 \to T_3$이 생긴다. 읽기끼리는 충돌하지 않는다.
+    why: y에서는 쓰기 연산이 $T_2$와 $T_3$에 있어 이 둘과 다른 트랜잭션의 읽기가 모두 충돌 후보이다.
+  - title: 그래프를 고른다
+    body: 간선은 $T_1 \to T_2$(x), $T_2 \to T_1$(y), $T_2 \to T_3$(y), $T_1 \to T_3$(y) 네 개다. 이를 모두 가진 ①이 정답이다.
+    why: 네 간선이 모두 있는 그래프는 ①뿐이다.
+pitfalls:
+  - $T_3$의 read(y)와 $T_1$의 read(y) 같은 읽기끼리를 충돌로 보아 간선을 잘못 긋는 실수.
+  - $T_1 \to T_3$ 간선(read(y) → write(y))을 빠뜨려 ④를 고르는 실수.
+related: []
+reviews: []
+changelog: []

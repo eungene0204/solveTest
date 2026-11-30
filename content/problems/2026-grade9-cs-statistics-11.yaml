@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: |-
+    (가), (나)에 들어갈 내용을 바르게 연결한 것은?
+
+    학생 100명 중 무작위로 선택된 50명에게는 교수법 Ⅰ을, 나머지 50명에게는 교수법 Ⅱ를 적용한 후, 평가 결과를 4개 등급으로 나눈 표가 다음과 같다.
+  choices:
+    - (가) 7.81, (나) 없다
+    - (가) 7.81, (나) 있다
+    - (가) 14.07, (나) 없다
+    - (가) 14.07, (나) 있다
+  figure: 2026-grade9-cs-statistics-11-table
+  after: “두 교수법의 효과가 동일하다.”라는 귀무가설을 검정하기 위해 계산된 카이제곱 검정통계량의 값은 2.25이다. 유의수준 $\alpha=0.05$에서 검정할 때, 검정통계량의 값이 (가) 보다 작으므로 두 교수법의 효과에 차이가 (나). (단, $\chi_\alpha^2(k)$는 자유도가 $k$인 카이제곱분포의 제$100\times(1-\alpha)$ 백분위수를 나타내고, $\chi_{0.05}^2(3)=7.81$, $\chi_{0.05}^2(7)=14.07$이다)
+format: choice
+answer:
+  choice: 1
+  value: (가) 7.81, (나) 없다
+status: draft
+difficulty: standard
+concepts:
+  - label: 카이제곱 동질성 검정
+    course2015: 통계학개론
+hint: 행과 열의 수로 자유도를 계산하자.
+firstIdea: 두 교수법과 네 등급의 2×4 분할표다.
+steps:
+  - title: 카이제곱 동질성 검정 적용
+    body: 자유도=(2−1)(4−1)=3. 2.25<7.81이므로 귀무가설을 기각하지 못한다. 선택지 표현에서는 (가)7.81,(나)없다다. 정확히는 차이가 있다는 통계적 근거가 부족하다는 뜻이다.
+    why: 비기각은 두 효과가 완전히 같다는 증명이 아니다.
+pitfalls:
+  - 자유도를 전체 셀 수−1인7로 계산하지 않는다.
+related:
+  - 2026-grade9-cs-statistics-6
+reviews: []
+changelog: []

@@ -1,0 +1,46 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+problem:
+  body: 무한 직선 도선에 4 [A]의 전류가 흐를 때, 이 도선으로부터 2 [m] 떨어진 점에서 자계의 크기[A/m]는?
+  choices:
+    - $\dfrac{1}{2\pi}$
+    - $\dfrac{1}{\pi}$
+    - $\pi$
+    - $2\pi$
+format: choice
+answer:
+  value: $\dfrac{1}{\pi}$
+  choice: 2
+status: draft
+difficulty: basic
+concepts:
+  - label: 무한 직선 전류의 자계(앙페르 법칙)
+    course2015: 전기이론
+hint: 앙페르의 주회 법칙을 도선을 중심으로 한 원에 적용하면 자계가 나온다.
+firstIdea: $H\cdot2\pi r=I$에서 $H=\dfrac{I}{2\pi r}$.
+steps:
+  - title: 공식 적용
+    body: $H=\dfrac{I}{2\pi r}=\dfrac{4}{2\pi\times2}=\dfrac{1}{\pi}$ [A/m]. 정답 ②.
+    why: 반지름 $r$인 원 둘레 길이가 $2\pi r$이다.
+pitfalls:
+  - $\mu_0$를 곱해 자속밀도를 구하는 실수. 문제는 자계의 크기다.
+  - 원형 루프의 식 $\dfrac{I}{2a}$를 쓰는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-4
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

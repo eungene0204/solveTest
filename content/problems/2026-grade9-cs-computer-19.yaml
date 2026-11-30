@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+problem:
+  body: |-
+    디스크 스케줄링 기법 중 SSTF를 사용하여 다음과 같은 작업 대기 큐 (디스크 큐)의 작업을 처리하고자 하는 경우, 처리되는 트랙의 순서를  바르게 나열한 것은? (단, 추가 I/O 요청은 없다고 가정한다)
+
+    ○작업 대기 큐: 15, 4, 8, 120, 65, 70, 105
+
+    ○헤드 시작 위치: 50
+  choices:
+    - 65 →70 →105 →120 →15 →8 →4
+    - 65 →70 →120 →105 →15 →8 →4
+    - 70 →65 →105 →120 →15 →8 →4
+    - 70 →65 →120 →15 →8 →4 →105
+format: choice
+answer:
+  choice: 1
+  value: 65 →70 →105 →120 →15 →8 →4
+status: draft
+difficulty: standard
+concepts:
+  - label: SSTF 디스크 스케줄링
+    course2015: 컴퓨터일반
+hint: 현재 헤드 위치에서 남은 요청까지 거리를 매번 다시 비교하자.
+firstIdea: SSTF는 현재 위치와 가장 가까운 요청을 다음으로 선택한다.
+steps:
+  - title: SSTF 디스크 스케줄링 적용
+    body: 50에서 65(거리15), 65에서 70(5), 70에서 105(35), 105에서 120(15), 120에서 15(105), 이어 8,4다. 65→70→105→120→15→8→4다.
+    why: 한 번 정한 방향을 유지하는 SCAN과 달리 현재 최단 거리만 본다.
+pitfalls:
+  - 처음 위치 50과의 거리로 전체 요청을 한 번에 정렬하지 않는다.
+related: []
+reviews: []
+changelog: []

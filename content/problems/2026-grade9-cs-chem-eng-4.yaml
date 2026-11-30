@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+problem:
+  body: 다단제어(cascade control)에 대한 설명으로 옳은 것은?
+  choices:
+    - 외란 변화에 의한 영향을 예상하여 외란이 공정에 영향을 주기 전에 보정 작용을 한다.
+    - 주 루프(primary loop)의 속도가 종속 루프(secondary loop)의 속도보다 빨라야 효율적이다.
+    - 종속 루프의 설정점은 주 루프와 독립적으로 결정된다.
+    - 여러 개의 제어 루프를 계층적으로 구성하여 외란의 영향을 효과적으로 줄여준다.
+format: choice
+answer:
+  value: 여러 개의 제어 루프를 계층적으로 구성하여 외란의 영향을 효과적으로 줄여준다.
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: 다단제어
+    course2015: 화학공학일반
+hint: 주 제어기가 무엇을 출력하고 종속 제어기가 무엇을 받는지 연결해 보자.
+firstIdea: 두 제어 루프가 계층적으로 연결되는 구조를 판별한다.
+steps:
+  - title: 조건과 원리 대응
+    body: 주 제어기 출력은 종속 제어기의 설정점이 되고 종속 루프는 더 빠르게 응답하도록 한다.
+    why: 내부 외란을 종속 루프에서 먼저 억제해야 주 제어량의 흔들림이 줄어든다.
+  - title: 선택지 판정
+    body: ④가 옳다. ①은 앞먹임제어이며 ②는 속도 관계가 반대, ③은 설정점 관계가 틀렸다.
+    why: 루프의 계층성과 응답 속도가 다단제어의 핵심이다.
+pitfalls:
+  - 종속 루프의 설정점을 독립적인 상수로 취급하지 않는다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+problem:
+  body: 모듈의 응집도(cohesion) 및 결합도(coupling)에 대한 설명으로 옳지  않은 것은?
+  choices:
+  - 한 모듈이 다른 모듈 내부를 직접 참조하는 경우는 내용(content) 결합도에 해당한다.
+  - 응집도는 하나의 모듈 내에서 구성 요소들이 얼마나 밀접하게 관련되어 있는지를 나타낸다.
+  - 모듈을 구성하는 한 요소의 출력이 다음 요소의 입력으로 사용되는 경우는 순차적(sequential) 응집도에 해당한다.
+  - 레코드, 구조체 또는 객체와 같은 복잡한 데이터 구조를 모듈 인터페이스를 통해 주고받는 경우는 데이터(data) 결합도에 해당한다.
+format: choice
+answer:
+  choice: 4
+  value: 레코드, 구조체 또는 객체와 같은 복잡한 데이터 구조를 모듈 인터페이스를 통해 주고받는 경우는 데이터(data) 결합도에 해당한다.
+status: draft
+difficulty: basic
+concepts:
+- label: 응집도와 결합도
+  course2015: 컴퓨터일반
+hint: 인터페이스로 단순 값이 전달되는지 구조 전체가 전달되는지 보자.
+firstIdea: 선택지마다 모듈 내부의 관련성인지 모듈 사이의 전달·참조 방식인지를 먼저 구분한다.
+steps:
+- title: 응집도와 결합도 적용
+  body: ① 내부 직접 참조는 내용 결합, ② 응집도는 모듈 내부 관련성, ③ 출력이 다음 입력이면 순차 응집이다. ④ 구조체 등 복합 구조를 전달하는 것은 스탬프 결합이다.
+  why: 데이터 결합은 필요한 단순 데이터 값을 인수로 전달하는 경우다.
+pitfalls:
+- 구조체의 일부만 써도 전체 구조를 넘기면 스탬프 결합으로 분류한다.
+related: []
+reviews: []
+changelog: []

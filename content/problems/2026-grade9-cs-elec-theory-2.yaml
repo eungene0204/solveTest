@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+problem:
+  body: RLC 직렬회로에 전압 $v(t)=\sin\omega t$ [V]를 인가할 때, 유도성 리액턴스 $X_L$[Ω]은 용량성 리액턴스
+    $X_C$[Ω]의 2배이다. 동일한 회로의 전압을 $v(t)=\sin3\omega t$ [V]로 변경하면, 유도성 리액턴스와 용량성
+    리액턴스는 각각 $X_{L1}$[Ω]과 $X_{C1}$[Ω]이 된다. 이때 리액턴스의 비 $\dfrac{X_{L1}}{X_{C1}}$는?
+  choices:
+    - $3$
+    - $6$
+    - $9$
+    - $18$
+format: choice
+answer:
+  value: $18$
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: 리액턴스의 주파수 의존성
+    course2015: 전기이론
+hint: 각주파수가 바뀔 때 유도성 리액턴스와 용량성 리액턴스가 각각 어느 쪽으로 몇 배 변하는지 따로 정리하자.
+firstIdea: $X_L=\omega L$은 $\omega$에 비례, $X_C=\dfrac{1}{\omega C}$는 반비례한다. 주파수가
+  3배가 되면 두 값이 반대 방향으로 변하므로 비는 곱으로 변한다.
+steps:
+  - title: 각각의 변화
+    body: $\omega\to3\omega$이면 $X_{L1}=3X_L$, $X_{C1}=\dfrac{X_C}{3}$.
+    why: $L$, $C$는 변하지 않고 $\omega$만 변하기 때문이다.
+  - title: 비 계산
+    body: $\dfrac{X_{L1}}{X_{C1}}=\dfrac{3X_L}{X_C/3}=9\cdot\dfrac{X_L}{X_C}=9\times2=18$.
+      정답 ④.
+    why: 처음 비 2에 변화율 $3\times3=9$가 곱해진다.
+pitfalls:
+  - $X_C$도 3배가 된다고 보아 $2\times$(비가 변하지 않음)으로 6을 고르는 실수.
+  - 처음 비 2를 곱하지 않고 9에서 멈추는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-15
+  - 2026-grade9-cs-elec-theory-16
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

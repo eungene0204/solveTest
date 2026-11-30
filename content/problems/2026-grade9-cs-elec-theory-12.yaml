@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림의 회로에서 단자 a-b의 등가저항[Ω]은?
+  figure: 2026-grade9-cs-elec-theory-12
+  choices:
+    - $1$
+    - $2$
+    - $5$
+    - $10$
+format: choice
+answer:
+  value: $5$
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 저항의 직병렬 합성
+    course2015: 전기이론
+hint: a에서 b로 이어지는 두 경로에서 저항이 같은 비율로 배치되어 있는지 살펴보자. 두 중간 마디의 전압을 비교하면 연결 저항의 전류를
+  판단할 수 있다.
+firstIdea: 두 경로는 모두 a 쪽 8 Ω과 b 쪽 2 Ω으로 구성되어 있어 대칭이다. 따라서 두 중간 마디의 전압이 같고 그 사이 4
+  Ω에는 전류가 흐르지 않는다.
+steps:
+  - title: 중간 두 마디의 전압 비교
+    body: a에 시험전압 $V$를 걸고 b를 0 V로 두자. 4 Ω 양쪽의 마디를 A, B라 하면 두 경로의 저항 배치가 같으므로
+      $V_A=V_B$이다. 각 마디 전압은 $V_A=V_B=\dfrac{2}{8+2}V=\dfrac V5$이고, 4 Ω 전류는
+      $\dfrac{V_A-V_B}{4}=0$이다.
+    why: 두 경로를 서로 바꾸어도 회로가 같으므로 대응하는 마디 전압은 같다. 이는 평형 브리지 조건이다.
+  - title: 두 경로의 병렬 합성
+    body: 전류가 0인 4 Ω 가지를 제거해도 단자 전류는 변하지 않는다. 남은 각 경로의 저항은 $8+2=10$ Ω이므로
+      $R_{ab}=10\parallel10=\dfrac{10\times10}{10+10}=5$ Ω, 정답은 ③이다.
+    why: 4 Ω 가지의 전류가 0임을 확인한 뒤에야 각 8 Ω과 2 Ω을 직렬로 묶을 수 있다.
+pitfalls:
+  - 평형 여부를 확인하지 않고 4 Ω 가지를 무조건 제거하는 실수. 여기서는 두 경로의 8 Ω과 2 Ω 비가 같아 제거할 수 있다.
+  - 위쪽 8 Ω과 B-C 8 Ω을 단순 병렬로 묶는 실수. 두 8 Ω은 서로 병렬이 아니다.
+related:
+  - 2026-grade9-cs-elec-theory-3
+  - 2026-grade9-cs-elec-theory-14
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

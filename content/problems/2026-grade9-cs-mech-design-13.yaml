@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: 100 Nㆍm의 토크를 전달하는 지름 50 mm의 전동축에 폭 10 mm, 길이 50 mm인 평행키가 연결되어 있을 때, 키에
+    발생하는 전단응력 [MPa]은?
+  choices:
+    - "8"
+    - "12"
+    - "16"
+    - "20"
+format: choice
+answer:
+  value: "8"
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 평행키 전단
+    course2015: 기계설계
+hint: 토크에서 축 표면의 접선력을 먼저 구해 보자.
+firstIdea: 키의 전단면적은 폭과 길이의 곱이다.
+steps:
+  - title: 평행키 전단 적용
+    body: $F=2T/d=2\times100000/50=4000$ N, $\tau=4000/(10\times50)=8$ MPa이므로 ①이다.
+    why: 토크 작용팔은 축의 반지름이다.
+pitfalls:
+  - 키 전단면적에 높이의 절반을 사용하는 면압 공식을 섞지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

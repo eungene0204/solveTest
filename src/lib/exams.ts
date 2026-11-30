@@ -4,17 +4,19 @@
  * 이 파일은 파일 시스템(node:fs)에 의존하지 않으므로 클라이언트 스크립트와 테스트에서도 import할 수 있다.
  */
 
-export const EXAM_KINDS = ['suneung', 'june', 'sept'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade9', 'hist81'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
-export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han'] as const;
+export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han', 'cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
 export const PARTS = ['common', 'elective'] as const;
 export type Part = (typeof PARTS)[number];
 
 export const KIND_LABEL: Record<ExamKind, string> = {
+  grade9: '국가직 9급 공채 필기시험',
+  hist81: '제81회 한국사능력검정시험 심화',
   suneung: '수능',
   june: '6월 모의평가',
   sept: '9월 모의평가',
@@ -62,6 +64,54 @@ export const SUBJECT_LABEL: Record<Subject, string> = {
   'l2-ar': '아랍어Ⅰ',
   'l2-vi': '베트남어Ⅰ',
   'l2-han': '한문Ⅰ',
+  'cs-arch-plan': '건축계획',
+  'cs-arch-struct': '건축구조',
+  'cs-econ-intro': '경제학개론',
+  'cs-ind-chem': '공업화학',
+  'cs-election-law': '공직선거법',
+  'cs-customs-law': '관세법개론',
+  'cs-education': '교육학개론',
+  'cs-corrections': '교정학개론',
+  'cs-intl-law': '국제법개론',
+  'cs-mech-design': '기계설계',
+  'cs-mech-general': '기계일반',
+  'cs-network-sec': '네트워크 보안',
+  'cs-labor-law': '노동법개론',
+  'cs-database': '데이터베이스론',
+  'cs-wireless': '무선공학개론',
+  'cs-social-welfare': '사회복지학개론',
+  'cs-tax-law': '세법개론',
+  'cs-food-crops': '식용작물',
+  'cs-safety-mgmt': '안전관리론',
+  'cs-algorithm': '알고리즘',
+  'cs-applied-mech': '응용역학개론',
+  'cs-forest-mgmt': '임업경영',
+  'cs-disaster-mgmt': '재난관리론',
+  'cs-cultivation': '재배학개론',
+  'cs-elec-machines': '전기기기',
+  'cs-elec-theory': '전기이론',
+  'cs-electronics': '전자공학개론',
+  'cs-infosec': '정보보호론',
+  'cs-system-sec': '정보시스템 보안',
+  'cs-landscape-design': '조경계획 및 설계',
+  'cs-landscape': '조경학',
+  'cs-silviculture': '조림',
+  'cs-career-psych': '직업상담·심리학개론',
+  'cs-computer': '컴퓨터일반',
+  'cs-civil-design': '토목설계',
+  'cs-statistics': '통계학개론',
+  'cs-admin-law': '행정법총론',
+  'cs-public-admin': '행정학개론',
+  'cs-criminal-law': '형법',
+  'cs-criminal-general': '형법총론',
+  'cs-crim-procedure': '형사소송법',
+  'cs-crim-procedure-intro': '형사소송법개론',
+  'cs-criminology': '형사정책개론',
+  'cs-chemistry': '화학',
+  'cs-chem-eng': '화학공학일반',
+  'cs-env-eng': '환경공학개론',
+  'cs-accounting-principles': '회계원리',
+  'cs-accounting': '회계학',
 };
 export const PART_LABEL: Record<Part, string> = { common: '공통', elective: '선택' };
 /** 목록·경로 표시에 쓰는 영역 이름 */
@@ -107,7 +157,57 @@ export const AREA_LABEL: Record<Subject, string> = {
   'l2-ar': '제2외국어 아랍어Ⅰ',
   'l2-vi': '제2외국어 베트남어Ⅰ',
   'l2-han': '제2외국어 한문Ⅰ',
+  'cs-arch-plan': '국가직 9급 전문과목 건축계획',
+  'cs-arch-struct': '국가직 9급 전문과목 건축구조',
+  'cs-econ-intro': '국가직 9급 전문과목 경제학개론',
+  'cs-ind-chem': '국가직 9급 전문과목 공업화학',
+  'cs-election-law': '국가직 9급 전문과목 공직선거법',
+  'cs-customs-law': '국가직 9급 전문과목 관세법개론',
+  'cs-education': '국가직 9급 전문과목 교육학개론',
+  'cs-corrections': '국가직 9급 전문과목 교정학개론',
+  'cs-intl-law': '국가직 9급 전문과목 국제법개론',
+  'cs-mech-design': '국가직 9급 전문과목 기계설계',
+  'cs-mech-general': '국가직 9급 전문과목 기계일반',
+  'cs-network-sec': '국가직 9급 전문과목 네트워크 보안',
+  'cs-labor-law': '국가직 9급 전문과목 노동법개론',
+  'cs-database': '국가직 9급 전문과목 데이터베이스론',
+  'cs-wireless': '국가직 9급 전문과목 무선공학개론',
+  'cs-social-welfare': '국가직 9급 전문과목 사회복지학개론',
+  'cs-tax-law': '국가직 9급 전문과목 세법개론',
+  'cs-food-crops': '국가직 9급 전문과목 식용작물',
+  'cs-safety-mgmt': '국가직 9급 전문과목 안전관리론',
+  'cs-algorithm': '국가직 9급 전문과목 알고리즘',
+  'cs-applied-mech': '국가직 9급 전문과목 응용역학개론',
+  'cs-forest-mgmt': '국가직 9급 전문과목 임업경영',
+  'cs-disaster-mgmt': '국가직 9급 전문과목 재난관리론',
+  'cs-cultivation': '국가직 9급 전문과목 재배학개론',
+  'cs-elec-machines': '국가직 9급 전문과목 전기기기',
+  'cs-elec-theory': '국가직 9급 전문과목 전기이론',
+  'cs-electronics': '국가직 9급 전문과목 전자공학개론',
+  'cs-infosec': '국가직 9급 전문과목 정보보호론',
+  'cs-system-sec': '국가직 9급 전문과목 정보시스템 보안',
+  'cs-landscape-design': '국가직 9급 전문과목 조경계획 및 설계',
+  'cs-landscape': '국가직 9급 전문과목 조경학',
+  'cs-silviculture': '국가직 9급 전문과목 조림',
+  'cs-career-psych': '국가직 9급 전문과목 직업상담·심리학개론',
+  'cs-computer': '국가직 9급 전문과목 컴퓨터일반',
+  'cs-civil-design': '국가직 9급 전문과목 토목설계',
+  'cs-statistics': '국가직 9급 전문과목 통계학개론',
+  'cs-admin-law': '국가직 9급 전문과목 행정법총론',
+  'cs-public-admin': '국가직 9급 전문과목 행정학개론',
+  'cs-criminal-law': '국가직 9급 전문과목 형법',
+  'cs-criminal-general': '국가직 9급 전문과목 형법총론',
+  'cs-crim-procedure': '국가직 9급 전문과목 형사소송법',
+  'cs-crim-procedure-intro': '국가직 9급 전문과목 형사소송법개론',
+  'cs-criminology': '국가직 9급 전문과목 형사정책개론',
+  'cs-chemistry': '국가직 9급 전문과목 화학',
+  'cs-chem-eng': '국가직 9급 전문과목 화학공학일반',
+  'cs-env-eng': '국가직 9급 전문과목 환경공학개론',
+  'cs-accounting-principles': '국가직 9급 전문과목 회계원리',
+  'cs-accounting': '국가직 9급 전문과목 회계학',
 };
+/** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => (e.kind === 'grade9' ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -133,7 +233,7 @@ export interface Exam {
   /** 첫 문항 번호. 생략하면 1 */
   first?: number;
   /** 문항이 출제된 교육과정 (2028학년도부터 2022 개정 교육과정) */
-  curriculum: '2015' | '2022';
+  curriculum: '2015' | '2022' | 'civil-service' | 'history-exam';
   /** 공식 문제지 PDF. 비어 있으면 해당 회차 문항은 공개할 수 없다. */
   paperUrl?: string;
   /** 공식 정답표 위치 */
@@ -187,6 +287,41 @@ function areas2026(
 }
 
 export const EXAMS: Exam[] = [
+  {
+    year: 2026,
+    kind: 'hist81',
+    subject: 'history',
+    part: 'common',
+    count: 50,
+    curriculum: 'history-exam',
+    // 국사편찬위원회 한국사능력검정시험 시험자료실(제81회 심화 문제지·정답표, 2026-11-28 게시)
+    paperUrl: 'https://www.historyexam.go.kr/pst/list.do?bbs=dat',
+    answerKeyUrl: 'https://www.historyexam.go.kr/pst/list.do?bbs=dat',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  ...(['korean', 'english', 'history'] as const).map((subject): Exam => ({
+    year: 2026,
+    kind: 'grade9',
+    subject,
+    part: 'common',
+    count: 20,
+    curriculum: 'civil-service',
+    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5986',
+    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5993',
+    rights: { ...UNCHECKED },
+  })),
+  ...(['cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const).map((subject): Exam => ({
+    year: 2026,
+    kind: 'grade9',
+    subject,
+    part: 'elective',
+    count: 20,
+    curriculum: 'civil-service',
+    // 전문과목 48과목. 과목별 원문은 공식 공고 첨부(내려받기 차단)를 대신해 동일 문서 사본으로 확보했다(docs/roadmap.md).
+    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5986',
+    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5993',
+    rights: { ...UNCHECKED },
+  })),
   {
     year: 2027,
     kind: 'suneung',
@@ -373,7 +508,10 @@ export const problemId = (e: ExamKey, n: number) => `${e.year}-${e.kind}-${e.sub
 export const examYearPath = (e: ExamYearKey) => `/${e.kind}/${e.year}/`;
 export const examPath = (e: ExamKey) => `${examYearPath(e)}${e.subject}/`;
 export const problemPath = (e: ExamKey, n: number) => `${examPath(e)}${n}/`;
-export const examYearTitle = (e: ExamYearKey) => `${e.year}학년도 ${KIND_LABEL[e.kind]}`;
+/** 학년도가 아니라 연도로 부르는 시험(공무원, 한국사능력검정시험) */
+export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || kind === 'hist81';
+export const yearLabel = (e: ExamYearKey) => `${e.year}${isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
+export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e.kind]}`;
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;
 export const problemTitle = (e: ExamKey, n: number) => `${examTitle(e)} ${n}번`;
 

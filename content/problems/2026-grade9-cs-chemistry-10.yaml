@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+problem:
+  body: 다음은 $\mathrm{A}(aq)+\mathrm{B}(aq)\rightarrow\mathrm{C}(aq)+\mathrm{D}(aq)$ 반응의 실험 결과이다. 반응의 속도 상수는? (단, 온도는 일정하다)
+  conditions: []
+  choices:
+    - $0.2\ \mathrm{M\,s^{-1}}$
+    - $0.2\ \mathrm{M^{-2}\,s^{-1}}$
+    - $2\ \mathrm{M\,s^{-1}}$
+    - $2\ \mathrm{M^{-2}\,s^{-1}}$
+  boxFigure: 2026-grade9-cs-chemistry-10-table
+format: choice
+answer:
+  value: $0.2\ \mathrm{M^{-2}\,s^{-1}}$
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 반응 속도 법칙과 속도 상수
+    course2015: 화학
+hint: 농도 하나만 바뀐 두 실험을 비교해 각 반응물에 대한 차수를 먼저 구한 뒤, 속도 상수의 단위를 차수 합에서 정하자.
+firstIdea: 속도식 $v=k[\mathrm{A}]^x[\mathrm{B}]^y$에서 차수 $x, y$를 실험 비교로 구하고, 한 실험 값을 대입해 $k$를 구한다.
+steps:
+  - title: 차수를 구한다
+    body: "[A]를 0.1에서 0.2로 2배 하면 속도가 $2\\times10^{-5}$에서 $8\\times10^{-5}$로 4배이므로 A에 대해 2차. [B]를 2배 하면 속도가 2배이므로 B에 대해 1차이다. $v=k[\\mathrm{A}]^2[\\mathrm{B}]$."
+    why: 다른 농도를 고정하고 한 농도만 바꾼 실험끼리 비교해야 한다.
+  - title: 속도 상수
+    body: 첫 실험에서 $k=\dfrac{2\times10^{-5}}{(0.1)^2(0.01)}=0.2$. 전체 차수가 3이므로 단위는 $\mathrm{M^{-2}\,s^{-1}}$이다. 정답 ②.
+    why: 속도 단위 $\mathrm{M\,s^{-1}}$를 $\mathrm{M^3}$으로 나누면 $\mathrm{M^{-2}\,s^{-1}}$이다.
+pitfalls:
+  - A가 1차라고 보고 $k=\dfrac{2\times10^{-5}}{0.1\times0.01}=0.02$로 계산해 값을 틀리는 실수.
+  - 속도 상수의 단위를 차수와 무관하게 $\mathrm{M\,s^{-1}}$로 쓰는 실수. 단위는 전체 반응 차수에 따라 결정된다.
+related: []
+reviews: []
+changelog: []

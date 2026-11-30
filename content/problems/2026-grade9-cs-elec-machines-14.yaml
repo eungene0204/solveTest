@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+problem:
+  body: 정격전압 150 [V]의 직류분권전동기가 정격운전할 때 역기전력 145 [V], 기계적 출력 7.25 [kW]가 발생되었다. 이때 전기자저항[Ω]은? (단, 철손, 브러시손 및 기계손은 무시한다)
+  choices:
+  - $0.1$
+  - $0.15$
+  - $0.2$
+  - $0.25$
+format: choice
+answer:
+  value: $0.1$
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+- label: 직류분권전동기의 전기자 회로
+  course2015: 전기기기
+hint: 철손·기계손이 없으므로 기계적 출력은 곧 역기전력과 전기자전류의 곱이다. 전류를 먼저 구하고, 단자전압과 역기전력의 차가 어디에 쓰이는지 생각하자.
+firstIdea: 출력 $P=E_bI_a$에서 전기자전류를 구하고, 전압방정식 $V=E_b+I_aR_a$로 전기자저항을 얻는다.
+steps:
+- title: 전기자전류
+  body: $I_a=\dfrac{P}{E_b}=\dfrac{7250}{145}=50$ [A].
+  why: 손실이 없으므로 기계적 출력은 $E_bI_a$와 같다.
+- title: 전기자저항
+  body: $R_a=\dfrac{V-E_b}{I_a}=\dfrac{150-145}{50}=0.1$ [Ω]. 정답 ①.
+  why: 단자전압과 역기전력의 차 5 V가 전기자저항에서의 전압강하다.
+pitfalls:
+- 출력 7.25 kW를 단자전압 150 V로 나눠 전류를 48.3 A로 구하는 실수. 기계적 출력은 역기전력과 곱해진다.
+- 전압강하를 150 V 전체로 보는 실수.
+related:
+- 2026-grade9-cs-elec-machines-5
+reviews: []
+changelog: []

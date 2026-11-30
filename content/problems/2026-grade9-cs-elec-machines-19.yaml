@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+problem:
+  body: 역률 1의 상태로 부하 운전 중인 동기전동기가 있다. 이 동기전동기의 부하가 증가하면 발생하는 현상으로 옳지 않은 것은? (단, 단자전압과 계자전류는 일정하며, 고정자저항은 무시한다)
+  choices:
+  - 지상전류가 흐른다.
+  - 유효전류가 증가한다.
+  - 상전압이 유도전압보다 크다.
+  - 상전압의 위상이 유도전압보다 앞선다.
+format: choice
+answer:
+  value: 상전압이 유도전압보다 크다.
+  choice: 3
+status: draft
+difficulty: hard
+concepts:
+- label: 동기전동기의 부하 변동과 위상각
+  course2015: 전기기기
+hint: 동기전동기의 등가회로에서 단자전압, 유도전압, 동기리액턴스 전압이 이루는 관계식을 쓰고, 역률 1일 때 세 벡터의 위치 관계를 그려 보자.
+firstIdea: $\dot V=\dot E+jX_s\dot I$. 부하가 늘어도 $V$, $E$의 크기는 일정하고 위상각 $\delta$만 커진다. 역률 1에서는 $\dot I$가 $\dot V$와 같은 방향이라 직각삼각형이 된다.
+steps:
+- title: 역률 1일 때의 관계
+  body: $\dot I$가 $\dot V$와 같은 위상이면 $jX_s\dot I$는 $\dot V$에 수직이므로 $E=\sqrt{V^2+(X_sI)^2}$. 따라서 $E>V$, 곧 상전압이 유도전압보다 작다. ③은 옳지 않다.
+  why: 직각삼각형의 빗변이 $E$이므로 $E$가 $V$보다 크다.
+- title: 부하 증가 후
+  body: $E$는 일정하고 $\delta$가 커지면 유효전류 $I\cos\phi=\dfrac{E\sin\delta}{X_s}$가 증가한다(②). $V-E\cos\delta>0$이 되어 전류가 지상으로 바뀌고(①), 전동기에서는 $V$가 $E$보다 위상이 앞선다(④). 따라서 옳지 않은 것은 ③.
+  why: 전류의 무효분은 $(V-E\cos\delta)/X_s$이므로 부호가 지상 쪽이 된다.
+pitfalls:
+- 발전기와 전동기의 관계를 반대로 적용해 상전압이 더 크다고 보는 실수. 전동기에서는 $E=V-jXI$이다.
+- 부하가 늘면 역률이 1에서 변하지 않는다고 보는 실수. 계자전류가 일정하면 역률이 지상 쪽으로 바뀐다.
+related:
+- 2026-grade9-cs-elec-machines-10
+- 2026-grade9-cs-elec-machines-17
+reviews: []
+changelog: []

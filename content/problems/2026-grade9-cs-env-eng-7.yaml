@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+problem:
+  body: 굴뚝 배기가스의 일산화탄소 농도가 100 ppm(부피/부피)일 때, 일산화탄소의 농도[mg/m$^3$]는? (단, 0 °C, 1기압인 표준상태이며, 모든 기체는 이상기체 상태이다)
+  choices:
+    - "125"
+    - "150"
+    - "175"
+    - "200"
+format: choice
+answer:
+  value: "125"
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+  - label: 기체 농도 단위 환산(ppm → mg/m³)
+    course2015: 환경공학개론
+hint: ppm은 부피 분율이다. 표준상태 1 mol의 부피와 일산화탄소의 분자량으로 $1\ \mathrm{m^3}$ 속 질량으로 바꾸자.
+firstIdea: $\mathrm{mg/m^3}=\mathrm{ppm}\times\dfrac{M}{22.4}$ 공식(표준상태)을 쓴다.
+steps:
+  - title: 몰 환산
+    body: CO의 분자량은 28이고 표준상태에서 1 mol의 부피는 22.4 L이다. 100 ppm은 공기 $1\ \mathrm{m^3}$ 중 CO 100 mL이므로 $0.1$ L이다.
+    why: ppm(부피)은 $1\ \mathrm{m^3}$당 mL에 해당한다.
+  - title: 질량 환산
+    body: $\dfrac{0.1\ \text{L}}{22.4\ \text{L/mol}}\times28\ \text{g/mol}=0.125$ g $=125$ mg이므로 $125\ \mathrm{mg/m^3}$, 정답 ①.
+    why: 몰수에 분자량을 곱해 질량이 된다.
+pitfalls:
+  - 분자량을 CO가 아니라 $\mathrm{CO_2}$의 44로 계산해 196~200 근처를 고르는 실수.
+  - 22.4 대신 24.5(25 °C 기준)를 써서 114로 계산하는 실수. 이 문제는 표준상태(0 °C)다.
+related: []
+reviews: []
+changelog: []

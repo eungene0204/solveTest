@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: 변압기의 여자전류에 대한 설명으로 옳은 것은?
+  choices:
+  - 여자전류는 진상전류이다.
+  - 주파수가 증가하면 여자전류는 증가한다.
+  - 1차측 권수가 증가하면 여자전류는 감소한다.
+  - 철심의 투자율이 증가하면 여자전류는 증가한다.
+format: choice
+answer:
+  value: 1차측 권수가 증가하면 여자전류는 감소한다.
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+- label: 변압기의 여자전류
+  course2015: 전기기기
+hint: 여자전류는 철심에 자속을 만드는 전류다. 인가 전압이 같을 때 자속의 크기를 정하는 식과, 그 자속을 만드는 데 필요한 기자력을 연결하자.
+firstIdea: $\Phi_m=\dfrac{V_1}{4.44fN_1}$로 자속이 정해지고, 기자력 $N_1I_0=\Phi_m\mathcal R$로 여자전류가 정해진다. 두 식에서 $f$, $N_1$, 철심 특성의 영향을 따진다.
+steps:
+- title: 여자전류의 크기
+  body: $I_0=\dfrac{\Phi_m\mathcal R}{N_1}=\dfrac{V_1\mathcal R}{4.44fN_1^2}$. 자화에 쓰이는 성분이 커서 여자전류는 전압보다 뒤진 지상전류다.
+  why: 자속은 전압에서 정해지고, 철심의 자기저항과 권수가 이를 만드는 전류의 크기를 결정한다.
+- title: 선택지 판정
+  body: $f$가 증가하면 $\Phi_m$이 줄어 여자전류가 감소한다(②는 틀림). $N_1$이 증가하면 $N_1^2$에 반비례해 감소한다(③ 옳음). 투자율이 커지면 자기저항 $\mathcal R$이 작아져 여자전류가 감소한다(④ 틀림). 여자전류는 지상이므로 ①도 틀리다.
+  why: 식에서 $f$, $N_1$이 분모, 투자율은 $\mathcal R$을 통해 분자에서 줄어든다.
+pitfalls:
+- 주파수가 높으면 전류가 많이 흐른다고 직관적으로 생각하는 실수. 철심 자속이 줄어 여자전류는 감소한다.
+- 투자율이 높을수록 전류가 더 필요하다고 보는 실수. 투자율이 높으면 적은 전류로 자속이 생긴다.
+related:
+- 2026-grade9-cs-elec-machines-3
+- 2026-grade9-cs-elec-machines-12
+reviews: []
+changelog: []

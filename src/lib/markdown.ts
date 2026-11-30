@@ -13,8 +13,11 @@ const processor = unified()
   .use(rehypeKatex)
   .use(rehypeStringify);
 
+/** 원문의 밑줄은 ⟪…⟫ 로 감싸 적는다. 마크다운이 이스케이프한 뒤에 <u>로 바꾸므로 임의 HTML은 여전히 들어올 수 없다. */
+const underline = (html: string) => html.replace(/⟪/g, '<u>').replace(/⟫/g, '</u>');
+
 export function renderMarkdown(src: string): string {
-  const html = String(processor.processSync(src));
+  const html = underline(String(processor.processSync(src)));
   if (html.includes('katex-error')) {
     throw new Error(`수식 렌더링 실패:\n${src}`);
   }

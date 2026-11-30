@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+problem:
+  body: $0\,^\circ\mathrm{C}$, 1 atm에서 11.2 L의 프로페인($\mathrm{C_3H_8}$) 기체가 완전 연소될 때, 생성되는 $\mathrm{CO_2}$의 질량[g]은? (단, H, C, O의 원자량은 각각 1, 12, 16이고, 기체는 이상기체이다)
+  choices:
+    - "11"
+    - "22"
+    - "44"
+    - "66"
+format: choice
+answer:
+  value: "66"
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: 기체의 몰수와 화학 반응의 양적 관계
+    course2015: 화학
+hint: 0 °C, 1 atm에서 이상기체 1몰의 부피를 이용해 프로페인의 몰수를 먼저 구하고, 완전 연소 반응식의 계수비를 따르자.
+firstIdea: 표준 상태 기체 부피 → 몰수 → 반응식 계수비 → 생성물 몰수 → 질량 순서로 환산한다.
+steps:
+  - title: 프로페인의 몰수
+    body: 0 °C, 1 atm에서 기체 1 mol의 부피는 22.4 L이므로 $11.2/22.4=0.5$ mol이다.
+    why: 표준 상태에서 이상기체 1 mol은 22.4 L이다.
+  - title: 생성 $\mathrm{CO_2}$의 질량
+    body: $\mathrm{C_3H_8}+5\mathrm{O_2}\rightarrow3\mathrm{CO_2}+4\mathrm{H_2O}$에서 프로페인 1 mol당 $\mathrm{CO_2}$ 3 mol이 생기므로 $0.5\times3=1.5$ mol이다. $\mathrm{CO_2}$ 몰 질량 44 g/mol을 곱하면 66 g, 정답 ④.
+    why: 반응식 계수비가 몰수 비이므로 몰 질량을 곱해 질량으로 바꾼다.
+pitfalls:
+  - 프로페인 1몰이 아니라 0.5몰임을 놓치고 $3\times44=132$ g에 가깝게 생각하는 실수.
+  - 탄소 수 3을 곱하지 않고 $0.5\times44=22$ g(②)을 고르는 실수.
+related: []
+reviews: []
+changelog: []

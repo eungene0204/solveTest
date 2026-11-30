@@ -1,0 +1,44 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+problem:
+  body: 다음 IPSec ESP(Encapsulating Security Payload)에서 터널모드의 암호화 및 인증 범위를 바르게 연결한 것은?
+  figure: 2026-grade9-cs-network-sec-4
+  choices:
+    - "암호화 범위: (가), 인증 범위: (나)"
+    - "암호화 범위: (가), 인증 범위: (다)"
+    - "암호화 범위: (다), 인증 범위: (가)"
+    - "암호화 범위: (다), 인증 범위: (나)"
+format: choice
+answer:
+  value: "암호화 범위: (다), 인증 범위: (나)"
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: IPSec ESP 터널 모드
+    course2015: 네트워크 보안
+hint: 암호화는 “숨길 부분”, 인증은 “변조를 검사할 부분”이다. ESP ICV 자체는 인증값이라는 점과, 터널 모드에서 보호되는 원래 패킷이 어디서 시작하는지를 보자.
+firstIdea: 그림의 세 화살표가 각각 어느 필드에서 시작하고 끝나는지를 읽고, ESP의 암호화·인증 정의와 맞춘다.
+steps:
+  - title: 그림의 범위를 읽는다
+    body: (가)는 ESP 헤더부터 ESP ICV까지, (나)는 ESP 헤더부터 ESP 트레일러까지, (다)는 원래 IP 헤더부터 ESP 트레일러까지다.
+    why: 범위의 양 끝 필드를 먼저 확정해야 선택지와 대응시킬 수 있다.
+  - title: 암호화 범위를 정한다
+    body: 터널 모드에서는 원래 IP 패킷 전체(원래 IP 헤더, TCP, 데이터)와 ESP 트레일러를 암호화한다. 이는 (다)다.
+    why: 터널 모드는 원 패킷을 통째로 캡슐화해 원래 헤더까지 숨긴다. 새 IP 헤더와 ESP 헤더는 라우팅과 복호에 필요해 평문이다.
+  - title: 인증 범위를 정한다
+    body: ESP 인증은 ESP 헤더부터 ESP 트레일러까지를 대상으로 하고 그 결과가 ESP ICV에 들어간다. 이는 (나)이므로 ④.
+    why: ICV는 인증 결과값이어서 인증 대상에 포함되지 않고, 새 IP 헤더도 ESP 인증 대상이 아니다.
+pitfalls:
+  - ICV를 인증 범위에 포함해 (가)를 고르는 실수. ICV는 계산 결과가 저장되는 자리다.
+  - 터널 모드의 새 IP 헤더까지 암호화한다고 생각하는 실수. 새 IP 헤더는 전달에 필요해 암호화되지 않는다.
+related:
+  - 2026-grade9-cs-infosec-17
+reviews: []
+changelog: []

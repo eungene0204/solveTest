@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: 주파수가 10 [kHz]인 정현파 신호 $m(t)$를 아날로그 FM 변조할 때, 순시주파수 $f_i(t)=10^8+10^5m(t)$라면 변조된 신호의 대역폭[kHz]은? (단, $|m(t)|$의 최댓값은 1이고, Carson의 법칙에 의한 근사 대역폭을 가정한다)
+  choices:
+    - "200"
+    - "220"
+    - "240"
+    - "260"
+format: choice
+answer:
+  value: "220"
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: Carson 대역폭
+    course2015: 무선공학개론
+hint: 순시주파수에서 중심값과 최대 편이를 분리해 보자.
+firstIdea: 정보 진폭이 최대 1이므로 계수에서 최대 주파수 편이를 읽는다.
+steps:
+  - title: Carson 대역폭 적용
+    body: $\Delta f=100$ kHz, $f_m=10$ kHz이다. $B=2(100+10)=220$ kHz로 ②이다.
+    why: Carson 근사는 편이와 최고 정보 주파수의 합에 두 배를 취한다.
+pitfalls:
+  - 중심 반송주파수 100 MHz를 대역폭 식에 더하지 않는다.
+related: []
+reviews: []
+changelog: []

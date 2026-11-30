@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-arch-plan
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+problem:
+  body: 음압이 $2\ \text{dyn/cm}^2$인 음의 음압레벨은? (단, 기준음압은 $0.0002\ \text{dyn/cm}^2$이다)
+  choices:
+  - 50 dB
+  - 80 dB
+  - 100 dB
+  - 150 dB
+format: choice
+answer:
+  value: 80 dB
+  choice: 2
+status: draft
+difficulty: basic
+concepts:
+- label: 음압레벨 계산
+  course2015: 건축계획
+hint: 음압레벨은 기준음압에 대한 비의 상용로그에 계수를 곱해 구한다. 비가 10의 거듭제곱인지 확인하자.
+firstIdea: 음압레벨 공식에 주어진 값을 넣는다. 실제 비율이 10의 거듭제곱이어서 암산이 된다.
+steps:
+- title: 공식을 세운다
+  body: 음압레벨 $SPL = 20\log_{10}\dfrac{p}{p_0}$ (dB).
+  why: 음향 에너지는 음압의 제곱에 비례하므로 10log가 아니라 20log를 쓴다.
+- title: 값을 넣는다
+  body: $\dfrac{p}{p_0}=\dfrac{2}{0.0002}=10^4$이므로 $SPL=20\times4=80$ dB. 따라서 ②.
+  why: 비가 $10^4$이면 로그 값이 4이고 계수 20을 곱한다.
+pitfalls:
+- 20log 대신 10log를 써서 40 dB로 계산하는 실수. 음압은 음의 세기가 아니다.
+- 비를 $10^3$으로 잘못 세어 60 dB로 계산하는 실수. 0.0002에서 2까지는 자릿수가 네 번 바뀐다.
+related: []
+reviews: []
+changelog: []

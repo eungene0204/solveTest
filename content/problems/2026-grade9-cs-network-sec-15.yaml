@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+problem:
+  body: 프로토콜별 통계 현황을 출력하는 netstat 명령어 옵션은?
+  choices:
+    - -i
+    - -p
+    - -r
+    - -s
+format: choice
+answer:
+  value: -s
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: netstat 옵션
+    course2015: 네트워크 보안
+hint: 각 옵션이 인터페이스·프로토콜·라우팅·통계 중 무엇을 보여 주는지 구분하자.
+firstIdea: 옵션 글자를 영어 단어의 첫 글자와 연결해 기억하면 된다.
+steps:
+  - title: 옵션별 기능을 확인한다
+    body: -i는 인터페이스 정보, -r은 라우팅 테이블, -s는 프로토콜별 통계(statistics), -p는 특정 프로토콜(Windows) 또는 프로세스(Linux)의 연결 정보를 보여 준다.
+    why: 질문은 “통계 현황”이므로 statistics의 s다.
+  - title: 판정한다
+    body: 정답은 ④ -s.
+    why: -p는 통계가 아니라 연결 목록을 지정한 프로토콜 기준으로 출력한다.
+pitfalls:
+  - “protocol”의 p를 보고 ②를 고르는 실수. -p는 프로토콜별 통계가 아니라 특정 프로토콜 연결 정보를 보여 준다.
+related: []
+reviews: []
+changelog: []

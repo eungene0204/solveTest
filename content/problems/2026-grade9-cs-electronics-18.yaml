@@ -1,0 +1,47 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 18
+paperType: ga
+paperPage: 4
+problem:
+  body: 다음 차동증폭기 회로에 대한 설명으로 옳은 것은? (단, $I_B$는 이상적인 정전류원이고, 트랜지스터 $Q_1$과 $Q_2$는
+    활성영역에서 동작하고, 공통모드이득은 매우 작은 값으로 일정하다고 가정한다)
+  figure: 2026-grade9-cs-electronics-18
+  choices:
+    - $I_B$가 증가할 때 차동모드이득의 절댓값이 감소한다.
+    - $I_B$가 증가할 때 공통모드제거비(CMRR)가 감소한다.
+    - $R_C$가 증가할 때 차동모드이득의 절댓값이 증가한다.
+    - $R_C$가 증가할 때 직류 출력전압 $V_{o1}$과 $V_{o2}$가 증가한다.
+format: choice
+answer:
+  value: $R_C$가 증가할 때 차동모드이득의 절댓값이 증가한다.
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 차동증폭기 이득
+    course2015: 전자공학개론
+hint: 부하저항이 전류 변화를 전압으로 바꾸는 역할을 보자.
+firstIdea: 차동 이득 크기는 전달컨덕턴스와 컬렉터저항에 비례한다.
+steps:
+  - title: 차동증폭기 이득 적용
+    body: $\lvert A_d\rvert\propto g_mR_C$이므로 ③이다. $I_B$ 증가도 이득을 높이고 CMRR은 증가한다. R_C
+      증가 시 직류 출력은 낮아진다.
+    why: 동작점의 컬렉터전류가 흐르는 저항 전압강하가 커지면 출력 직류전위는 감소한다.
+pitfalls:
+  - 교류 이득 증가와 직류 출력전압 증가를 동일시하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
+      14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
+changelog: []

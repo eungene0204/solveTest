@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+problem:
+  body: OSI(open system interconnection) 계층 중 송신 프로세스와 수신 프로세스를 서로 연결하는 기능을 수행하는
+    것으로서, 프로세스를 구분하기 위해 포트 번호를 부여하는 계층은?
+  choices:
+    - 세션(session) 계층
+    - 전송(transport) 계층
+    - 네트워크(network) 계층
+    - 데이터링크(data link) 계층
+format: choice
+answer:
+  value: 전송(transport) 계층
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 전송계층
+    course2015: 전자공학개론
+hint: 컴퓨터 간 전달과 프로세스 간 전달을 구별해 보자.
+firstIdea: 포트 번호가 프로세스를 식별하는 계층의 단서이다.
+steps:
+  - title: 전송계층 적용
+    body: 전송계층인 ②이다. 네트워크계층은 IP 주소 기반 호스트 간 전달을 담당한다.
+    why: 전송계층의 다중화·역다중화가 프로세스별 통신을 구분한다.
+pitfalls:
+  - 주소라는 이유로 포트도 네트워크계층이라고 판단하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
+      14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
+changelog: []

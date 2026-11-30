@@ -1,0 +1,44 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+problem:
+  body: 인장시험에서 시험편의 변형 전 표점거리가 60 mm, 파단된 후의 표점거리가 66 mm일 때 연신율[%]은?
+  choices:
+    - "5"
+    - "10"
+    - "15"
+    - "20"
+format: choice
+answer:
+  value: "10"
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 연신율
+    course2015: 기계일반
+hint: 늘어난 길이를 원래 길이와 비교해 보자.
+firstIdea: 연신율의 분모는 변형 전 표점거리이다.
+steps:
+  - title: 연신율 적용
+    body: $(66-60)/60\times100=10$ %이므로 ②이다.
+    why: 변형량을 원래 길이로 정규화한 값이 공칭 변형률이다.
+pitfalls:
+  - 파단 후 길이 66을 분모로 쓰지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

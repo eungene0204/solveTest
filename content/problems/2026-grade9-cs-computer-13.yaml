@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음 릴레이션에서 속성 A ～D의 함수 종속을 화살표(→)로 표현할 때 옳은 것은? (단, 아래 투플을 기준으로 판단하며, 새로운 투플은 추가되지 않는다고 가정한다)
+  choices:
+    - A →B
+    - B →C
+    - "{A, D} →B"
+    - "{C, D} →A"
+  figure: 2026-grade9-cs-computer-13-table
+format: choice
+answer:
+  choice: 4
+  value: "{C, D} →A"
+status: draft
+difficulty: standard
+concepts:
+  - label: 함수 종속
+    course2015: 컴퓨터일반
+hint: 왼쪽 속성값이 같은 행끼리 오른쪽 값이 같은지 보자.
+firstIdea: 새 투플을 추가하지 않는 조건이므로 주어진 네 행에서 반례를 찾는다.
+steps:
+  - title: 함수 종속 적용
+    body: A=2인 두 행의 B는 8과 6이어서 A→B와 {A,D}→B가 거짓이다. B=8에서 C는 5와 7이므로 B→C도 거짓이다. (C,D)가 같은 (5,6)의 두 행은 A=2로 같고 나머지는 유일하므로 {C,D}→A가 참이다.
+    why: 결정자 값이 같은 모든 행에서 종속 속성값이 같아야 한다.
+pitfalls:
+  - 결정자에 D를 추가해도 A=2,D=6인 두 행은 구별되지 않는다.
+related: []
+reviews: []
+changelog: []

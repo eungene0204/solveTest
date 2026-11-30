@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+problem:
+  body: 두 사건 $A$, $B$가 서로 독립이고 $P(A)=\frac12$, $P(B)=\frac13$일 때, $P(A\cup B^C)$은?
+  choices:
+    - $\frac{13}{18}$
+    - $\frac79$
+    - $\frac56$
+    - $\frac89$
+format: choice
+answer:
+  choice: 3
+  value: $\frac56$
+status: draft
+difficulty: standard
+concepts:
+  - label: 독립사건과 여사건
+    course2015: 통계학개론
+hint: 합집합의 여집합을 사용하면 겹침 계산을 줄일 수 있다.
+firstIdea: A∪Bᶜ의 여집합은 Aᶜ∩B이고 독립성은 여사건에도 유지된다.
+steps:
+  - title: 독립사건과 여사건 적용
+    body: P(A∪Bᶜ)=1−P(Aᶜ∩B)=1−(1/2)(1/3)=5/6이다.
+    why: 독립일 때 교집합 확률은 두 확률의 곱이다.
+pitfalls:
+  - 독립을 배반으로 오해해 교집합을 0으로 놓지 않는다.
+related: []
+reviews: []
+changelog: []

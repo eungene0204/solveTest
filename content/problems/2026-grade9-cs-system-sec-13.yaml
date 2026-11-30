@@ -1,0 +1,42 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: 리눅스의 로그에 대한 설명으로 옳은 것만을 모두 고르면?
+  conditions:
+    - ㄱ. lastlog는 가장 최근 로그인 정보의 기록으로 lastlog 명령어로 확인한다.
+    - ㄴ. btmp는 실패한 로그인 정보를 기록한 바이너리 파일로 lastb 명령어로 확인한다.
+    - ㄷ. boot.log는 부팅 시 동작하는 데몬 관련 정보를 기록한다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: 리눅스 로그 파일
+    course2015: 정보시스템 보안
+hint: 각 로그 파일 이름과 그것을 읽는 명령어의 짝이 맞는지 확인하자.
+firstIdea: lastlog, btmp, boot.log 각각의 기록 내용을 기억에서 확인한다.
+steps:
+  - title: 로그별 내용을 확인한다
+    body: lastlog는 사용자별 최근 로그인 기록을 lastlog 명령으로, btmp는 실패한 로그인 시도를 기록한 바이너리 파일을 lastb 명령으로 확인한다. boot.log는 부팅 시 시스템 서비스(데몬)의 시작 관련 정보를 기록한다.
+    why: 세 서술은 모두 로그의 정의와 명령 짝이 맞다.
+  - title: 판정한다
+    body: ㄱ, ㄴ, ㄷ이 모두 옳으므로 ④.
+    why: wtmp(last)와 btmp(lastb)의 짝을 헷갈리지 않으면 된다.
+pitfalls:
+  - btmp를 성공 로그인 기록(wtmp)으로 헷갈리는 실수.
+related: []
+reviews: []
+changelog: []

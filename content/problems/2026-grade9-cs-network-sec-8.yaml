@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+problem:
+  body: TCP 세션 하이재킹 공격에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 공격자는 적절한 시퀀스 넘버를 얻기 위해 스니핑을 한다.
+    - TCP 세션 하이재킹은 공격자가 동기화 상태를 무너뜨리는 것에서 시작한다.
+    - 공격자는 네트워크에서 직접 클라이언트의 세션 ID를 수정하여 새로운 세션을 생성한다.
+    - 서버와 클라이언트의 통신 시에 시퀀스 넘버의 제어에 문제점이 있음을 파악하고 악용한다.
+format: choice
+answer:
+  value: 공격자는 네트워크에서 직접 클라이언트의 세션 ID를 수정하여 새로운 세션을 생성한다.
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: TCP 세션 하이재킹
+    course2015: 네트워크 보안
+hint: 이 공격이 무엇을 위조·탈취하는지(세션 ID인가, 시퀀스 번호인가)를 기준으로 각 선택지를 점검하자.
+firstIdea: TCP 세션 하이재킹은 TCP 연결의 시퀀스 번호 동기화를 이용한다. 이 원리에 어긋나는 서술을 찾는다.
+steps:
+  - title: 공격 원리를 정리한다
+    body: 공격자는 패킷을 스니핑해 시퀀스·확인응답 번호를 알아내고, 서버와 클라이언트의 동기화를 깨뜨린 뒤 정상 사용자처럼 패킷을 끼워 넣어 기존 연결을 가로챈다.
+    why: 기존 연결을 탈취하는 것이 핵심이므로 새 세션을 만드는 것이 아니다.
+  - title: 선택지를 판정한다
+    body: ①·②·④는 이 원리와 일치한다. ③은 세션 ID 수정과 새 세션 생성이라 하는데, 세션 ID는 웹 응용 계층의 개념이고 TCP 세션 하이재킹은 기존 TCP 연결을 가로채는 것이다. 정답은 ③.
+    why: ③은 계층(응용 계층 세션 ID)과 동작(새 세션 생성)이 모두 맞지 않는다.
+pitfalls:
+  - 웹의 세션 ID 탈취(쿠키 하이재킹)와 TCP 세션 하이재킹을 같은 것으로 보는 실수.
+related: []
+reviews: []
+changelog: []

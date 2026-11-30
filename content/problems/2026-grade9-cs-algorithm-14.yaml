@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 14
+paperType: ga
+paperPage: 3
+problem:
+  body: 비어있는 이진 탐색 트리(binary search tree)에 다음 키값이 순서대로  입력되면, 15를 찾기 위해 방문해야 하는 노드의 개수는? 50, 40, 30, 35, 20, 15, 25, 10
+  choices:
+    - "3"
+    - "4"
+    - "5"
+    - "6"
+format: choice
+answer:
+  choice: 3
+  value: "5"
+status: draft
+difficulty: standard
+concepts:
+  - label: 이진 탐색 트리
+    course2015: 알고리즘
+hint: 삽입 경로와 검색 경로를 키 비교로 따라가자.
+firstIdea: 작으면 왼쪽, 크면 오른쪽 자식으로 이동한다.
+steps:
+  - title: 이진 탐색 트리 적용
+    body: 15 검색은50→40→30→20→15로5개 노드를 방문한다.35는30의 오른쪽,25는20의 오른쪽이므로 이 경로에 없다.
+    why: 검색값15가 매 단계 현재 키보다 작다.
+pitfalls:
+  - 이동 간선 수4를 방문 노드 수로 답하지 않는다.
+related: []
+reviews: []
+changelog: []

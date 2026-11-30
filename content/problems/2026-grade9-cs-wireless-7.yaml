@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+problem:
+  body: 정보신호 $m(t)$를 반송파 신호 $\cos(2\pi f_ct)$를 이용하여 DSB-SC 변조한 신호의 푸리에 변환을 바르게 나타낸 것은? (단, $m(t)$의 푸리에 변환이 $M(f)$이다)
+  choices:
+    - $\frac12[M(f-f_c)+M(f+f_c)]$
+    - $\frac12M(f)$
+    - $M(f)$
+    - $\frac12[M(f-f_c)+M(f+f_c)]+\frac12M(f)$
+format: choice
+answer:
+  value: $\frac12[M(f-f_c)+M(f+f_c)]$
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: DSB-SC 스펙트럼
+    course2015: 무선공학개론
+hint: 코사인 곱셈을 두 지수함수 곱셈으로 나누어 보자.
+firstIdea: 곱셈에 의한 주파수 이동 성질을 적용한다.
+steps:
+  - title: DSB-SC 스펙트럼 적용
+    body: 변환은 $[M(f-f_c)+M(f+f_c)]/2$이므로 ①이다.
+    why: 코사인의 각 복소지수 계수가 1/2이고 주파수 이동 방향이 반대이다.
+pitfalls:
+  - 반송파 곱셈 후에도 원래 기저대역 항이 별도로 남는다고 생각하지 않는다.
+related: []
+reviews: []
+changelog: []

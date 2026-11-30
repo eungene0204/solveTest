@@ -1,0 +1,51 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+problem:
+  body: 이상적인 전압원과 전류원에 대한 설명으로 옳은 것은?
+  choices:
+    - 이상적인 전압원과 전류원의 내부저항은 모두 0이다.
+    - 이상적인 전압원과 전류원의 내부저항은 모두 ∞이다.
+    - 이상적인 전압원의 내부저항은 0이고, 이상적인 전류원의 내부저항은 ∞이다.
+    - 이상적인 전압원의 내부저항은 ∞이고, 이상적인 전류원의 내부저항은 0이다.
+format: choice
+answer:
+  value: 이상적인 전압원의 내부저항은 0이고, 이상적인 전류원의 내부저항은 ∞이다.
+  choice: 3
+status: draft
+difficulty: basic
+concepts:
+  - label: 전원의 내부저항
+    course2015: 전기이론
+hint: 전압원은 부하와 상관없이 전압이 일정해야 하고, 전류원은 부하와 상관없이 전류가 일정해야 한다. 내부저항이 직렬인지 병렬인지부터 정하자.
+firstIdea: 실제 전압원은 이상 전압원에 저항이 직렬로, 실제 전류원은 이상 전류원에 저항이 병렬로 붙은 모델이다. 이상에 가까워지는
+  방향으로 저항의 극한을 생각한다.
+steps:
+  - title: 전압원
+    body: 실제 전압원의 단자전압은 $V=E-IR_s$이다. 부하 전류가 변해도 $V$가 일정하려면 $R_s=0$이어야 한다.
+    why: 직렬 내부저항이 전압강하를 만들기 때문이다.
+  - title: 전류원
+    body: 실제 전류원은 내부 저항 $R_p$가 병렬로 있어 $I=I_s-V/R_p$이다. 부하 전압이 변해도 $I$가 일정하려면
+      $R_p=\infty$(개방)이어야 한다. 정답 ③.
+    why: 병렬 내부저항으로 새는 전류가 없어야 한다.
+pitfalls:
+  - 전류원의 내부저항도 0이라고 보는 실수. 전류원은 개방에 가까울수록 이상적이다.
+  - 두 전원의 내부저항을 같은 방향으로 외우는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-6
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

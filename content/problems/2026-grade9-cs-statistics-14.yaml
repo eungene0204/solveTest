@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+problem:
+  body: 단순선형회귀모형에서 기울기에 대한 $100(1-\alpha)\%$ 신뢰구간을 설명한 것으로 옳은 것은?
+  choices:
+    - 기울기의 추정값이 커지면 신뢰구간의 폭이 넓어진다.
+    - $\alpha\ (0<\alpha<1)$의 값이 커지면 신뢰구간의 폭이 넓어진다.
+    - 평균제곱오차($MSE$)의 값이 커지면 신뢰구간의 폭이 넓어진다.
+    - 독립변수의 편차의 제곱합이 커지면 신뢰구간의 폭이 넓어진다.
+format: choice
+answer:
+  choice: 3
+  value: 평균제곱오차($MSE$)의 값이 커지면 신뢰구간의 폭이 넓어진다.
+status: draft
+difficulty: standard
+concepts:
+  - label: 회귀기울기 신뢰구간
+    course2015: 통계학개론
+hint: 구간의 중심과 폭에 영향을 주는 요소를 구분하자.
+firstIdea: 반폭은 t 임계값×√(MSE/Sxx)다.
+steps:
+  - title: 회귀기울기 신뢰구간 적용
+    body: MSE가 커지면 표준오차가 커져 폭이 넓어진다. 추정값은 중심을 옮기고, α 증가로 임계값은 작아지며, Sxx 증가로 표준오차는 줄어든다. ③이다.
+    why: 나머지 조건을 고정하고 구간 폭 공식을 비교한다.
+pitfalls:
+  - 기울기 추정값의 크기를 표준오차 크기와 혼동하지 않는다.
+related: []
+reviews: []
+changelog: []

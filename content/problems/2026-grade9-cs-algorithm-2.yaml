@@ -1,0 +1,42 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+problem:
+  body: |-
+    다음 설명에 해당하는 알고리즘은?
+
+    ○문자열 매칭 알고리즘이다.
+
+    ○주어진 패턴과 텍스트에서 사용된 알파벳을 이용해 불일치  문자(bad character) 이동표를 만든다.
+
+    ○패턴을 이용해서 일치 접미부(good suffix) 이동표를 만든다.
+  choices:
+    - 다익스트라(Dijkstra) 알고리즘
+    - 라빈－카프(Rabin-Karp) 알고리즘
+    - 보이어-무어(Boyer-Moore) 알고리즘
+    - 플로이드－워셜(Floyd-Warshall) 알고리즘
+format: choice
+answer:
+  choice: 3
+  value: 보이어-무어(Boyer-Moore) 알고리즘
+status: draft
+difficulty: basic
+concepts:
+  - label: 보이어-무어
+    course2015: 알고리즘
+hint: 두 이동표의 이름을 알고리즘과 대응시키자.
+firstIdea: 불일치 문자와 일치 접미부 규칙을 함께 쓰는 문자열 탐색이다.
+steps:
+  - title: 보이어-무어 적용
+    body: 보이어-무어 알고리즘은 bad character와 good suffix 이동표를 이용해 패턴을 건너뛴다. 라빈-카프는 해시값을 이용하며 다익스트라·플로이드-워셜은 최단 경로 알고리즘이다.
+    why: 문자열 비교 실패 시 두 규칙으로 안전한 이동량을 계산한다.
+pitfalls:
+  - 문자열 알고리즘이라는 이유만으로 라빈-카프를 고르지 않는다.
+related: []
+reviews: []
+changelog: []

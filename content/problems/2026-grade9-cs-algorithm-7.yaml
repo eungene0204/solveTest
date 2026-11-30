@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 7
+paperType: ga
+paperPage: 2
+problem:
+  body: |-
+    다음 의사코드에 해당하는 알고리즘 설계기법은?
+
+
+    ~~~text
+    f[ ]: 모든 값이 0으로 초기화된 정수 배열
+    fib(n)
+    {
+        if (f[n] == 0) {
+            if (n == 1 or n == 2) f[n] = 1;
+            else f[n] = fib(n - 1) + fib(n - 2);
+        }
+        return f[n];
+    }
+    ~~~
+  choices:
+    - 그리디(greedy) 알고리즘
+    - 유전자(genetic) 알고리즘
+    - 분기 한정(branch and bound) 기법
+    - 동적 프로그래밍(dynamic programming)
+format: choice
+answer:
+  choice: 4
+  value: 동적 프로그래밍(dynamic programming)
+status: draft
+difficulty: standard
+concepts:
+  - label: 메모이제이션
+    course2015: 알고리즘
+hint: 이미 계산한 값이 배열에 저장되는지 보자.
+firstIdea: f[n]이0일 때만 계산하고 이후 저장값을 재사용한다.
+steps:
+  - title: 메모이제이션 적용
+    body: 겹치는 피보나치 부분 문제를 한 번씩 계산해 저장하므로 메모이제이션을 쓰는 동적 프로그래밍이다.
+    why: 같은 부분 문제의 반복 계산을 제거하는 것이 동적 계획법의 핵심이다.
+pitfalls:
+  - 재귀로 작성되었다는 이유만으로 동적 계획법이 아니라고 보지 않는다.
+related: []
+reviews: []
+changelog: []

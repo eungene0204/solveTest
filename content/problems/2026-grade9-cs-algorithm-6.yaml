@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 6
+paperType: ga
+paperPage: 2
+problem:
+  body: 충분히 큰 n에 대해서 수행 시간이 가장 많이 걸리는 시간 복잡도는?
+  choices:
+    - $\Theta(2^n)$
+    - $\Theta(n^3)$
+    - $\Theta(n!)$
+    - $\Theta(n\log n)$
+format: choice
+answer:
+  choice: 3
+  value: $\Theta(n!)$
+status: draft
+difficulty: standard
+concepts:
+  - label: 점근적 증가율
+    course2015: 알고리즘
+hint: 지수와 팩토리얼의 큰 n에서의 성장률을 비교하자.
+firstIdea: 충분히 큰 n이라는 조건이므로 작은 수의 실제 시간은 비교 기준이 아니다.
+steps:
+  - title: 점근적 증가율 적용
+    body: n log n<n³<2ⁿ<n! 순으로 증가하므로 Θ(n!)이 가장 크다.
+    why: 팩토리얼에는 충분히 큰 이후2보다 큰 인수가 계속 곱해진다.
+pitfalls:
+  - 작은 n에서2ⁿ이 더 크다는 사례를 점근 비교에 적용하지 않는다.
+related: []
+reviews: []
+changelog: []

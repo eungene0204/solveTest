@@ -1,0 +1,46 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+problem:
+  body: 다음 MOSFET 증폭기 회로의 전압이득 $|V_{out}/V_{in}|$은? (단, MOSFET의 전달컨덕턴스 $g_m=1$
+    [mA/V], $C=\infty$, 교류 출력저항 $r_o=\infty$이다)
+  figure: 2026-grade9-cs-electronics-17
+  choices:
+    - "1"
+    - "2.5"
+    - "5"
+    - "7.5"
+format: choice
+answer:
+  value: "5"
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: MOS 공통소스 이득
+    course2015: 전자공학개론
+hint: 교류에서 전원과 소스가 어떤 기준점이 되는지 생각해 보자.
+firstIdea: 소스가 접지이고 출력저항이 무한대라 $-g_mR_D$를 적용한다.
+steps:
+  - title: MOS 공통소스 이득 적용
+    body: $\lvert A_v\rvert=0.001\times5000=5$로 ③이다.
+    why: 게이트 입력은 거의 전류를 소모하지 않아 바이어스 저항이 별도 이득 감쇠를 만들지 않는다.
+pitfalls:
+  - 두 바이어스 저항의 1/2 분압을 입력 신호에 다시 곱하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
+      14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
+changelog: []

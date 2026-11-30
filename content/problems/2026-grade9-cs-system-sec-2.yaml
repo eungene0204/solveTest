@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+problem:
+  body: 다음에서 설명하는 접근통제 모델은?
+  conditions:
+    - ○ 정보 소유자가 정보의 보안 수준을 결정하고 그에 대한 접근 통제까지 설정하는 모델이다.
+    - ○ 중앙 집중화된 정보 관리가 어려워서 정보에 대한 엄격한 접근 통제는 거의 불가능하다.
+  choices:
+    - 비바(Biba)
+    - 임의적 접근통제(DAC)
+    - 역할기반 접근통제(RBAC)
+    - 벨 라파둘라(Bell-LaPadula)
+format: choice
+answer:
+  value: 임의적 접근통제(DAC)
+  choice: 2
+status: draft
+difficulty: basic
+concepts:
+  - label: 접근통제 모델
+    course2015: 정보시스템 보안
+hint: “정보 소유자가 직접 접근 권한을 정한다”는 서술의 모델을 접근통제 3대 분류(DAC, MAC, RBAC)에서 찾자.
+firstIdea: 누가 접근 권한을 결정하는지(소유자, 중앙 정책, 역할)를 기준으로 구분한다.
+steps:
+  - title: 조건을 읽는다
+    body: 소유자가 보안 수준과 접근 통제를 설정하고, 중앙 집중 관리가 어려워 엄격한 통제가 불가능하다는 두 단서가 있다.
+    why: 권한 결정권이 소유자에게 분산되어 있다는 점이 핵심이다.
+  - title: 모델을 대응시킨다
+    body: 소유자가 결정하는 모델은 DAC(임의적 접근통제)이므로 ②. 비바(무결성)와 벨 라파둘라(기밀성)는 시스템이 보안 등급을 강제하는 MAC 모델이고, RBAC는 역할에 권한을 부여한다.
+    why: ①·④는 소유자 재량이 아니라 중앙 정책 강제 모델이다.
+pitfalls:
+  - “보안 수준”이라는 말에서 벨 라파둘라를 고르는 실수. 수준을 정하는 주체가 소유자인지 시스템인지를 봐야 한다.
+related: []
+reviews: []
+changelog: []

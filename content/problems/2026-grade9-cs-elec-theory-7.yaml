@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+problem:
+  body: 평형 3상회로에서 유효전력에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 유효전력은 저항에서 소비되는 전력이다.
+    - 선간전압이 증가하면 유효전력은 증가한다.
+    - 3상회로 유효전력은 등가 단상회로 유효전력의 3배이다.
+    - 부하의 저항은 일정하고 리액턴스의 크기가 증가하면 유효전력은 증가한다.
+format: choice
+answer:
+  value: 부하의 저항은 일정하고 리액턴스의 크기가 증가하면 유효전력은 증가한다.
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: 3상 유효전력
+    course2015: 전기이론
+hint: 유효전력이 부하 임피던스의 어느 성분에서 소비되는지, 그리고 리액턴스가 커지면 전류가 어떻게 되는지 생각하자.
+firstIdea: 유효전력은 $P=3I^2R$이다. $R$이 일정할 때 $X$가 커지면 임피던스 크기 $|Z|$가 커져 전류가 줄어드는 효과를 따진다.
+steps:
+  - title: 유효전력의 성질
+    body: 유효전력은 저항에서 소비되는 전력이다(①). 선간전압이 커지면 전류가 커져 유효전력이 증가한다(②). 평형 3상의 총 유효전력은 한
+      상 전력의 3배이다(③).
+    why: $P=3I_p^2R$, $I_p=V_p/|Z|$.
+  - title: 리액턴스 변화
+    body: $R$이 일정할 때 $X$가 커지면 $|Z|=\sqrt{R^2+X^2}$가 커지고 전류 $I$가 작아져 $P=3I^2R$은 감소한다.
+      따라서 ④가 옳지 않다.
+    why: 리액턴스는 전력을 소비하지 않지만 전류를 줄여 간접적으로 유효전력을 감소시킨다.
+pitfalls:
+  - 리액턴스는 전력을 소비하지 않으므로 유효전력과 무관하다고 보는 실수. 전류 크기가 변한다.
+  - ③에서 "등가 단상의 3배"를 선간전압 기준 값과 혼동하는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-17
+  - 2026-grade9-cs-elec-theory-18
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

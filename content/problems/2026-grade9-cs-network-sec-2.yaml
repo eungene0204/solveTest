@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+problem:
+  body: OSI 7계층 중 네트워크 계층에 포함되지 않는 프로토콜은?
+  choices:
+    - ARP
+    - UDP
+    - OSPF
+    - RARP
+format: choice
+answer:
+  value: UDP
+  choice: 2
+status: draft
+difficulty: basic
+concepts:
+  - label: OSI 계층별 프로토콜
+    course2015: 네트워크 보안
+hint: 각 프로토콜이 주소를 다루는지, 포트로 프로세스를 구분하는지 따져 소속 계층을 정하자.
+firstIdea: 네트워크 계층은 IP 주소 기반 전달·경로 설정을 담당하므로 이 계층의 프로토콜 성격과 맞지 않는 하나를 찾는다.
+steps:
+  - title: 계층을 나눈다
+    body: OSPF는 라우팅 프로토콜로 네트워크 계층이다. ARP(IP→MAC)와 RARP(MAC→IP)는 전통적으로 네트워크 계층(또는 2~3계층 사이)으로 분류한다. UDP는 포트 번호로 프로세스를 구분하는 전송 계층 프로토콜이다.
+    why: 포트 번호 기반 종단 간 전달은 전송 계층의 기능이다.
+  - title: 판정한다
+    body: 네트워크 계층이 아닌 것은 ② UDP.
+    why: 나머지 셋은 주소 변환·경로 설정으로 네트워크 계층 쪽에 묶인다.
+pitfalls:
+  - ARP·RARP를 데이터 링크 계층으로만 알고 제외하는 실수. 이 문항에서 네 개 중 전송 계층은 UDP 하나뿐이다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+problem:
+  body: SNMP(Simple Network Management Protocol) version 1에서 매니저와 에이전트 간의 통신에 사용되는 메시지에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - trap 메시지를 이용하여 매니저가 에이전트에게 특정 상황 발생을 알린다.
+    - setRequest 메시지를 이용하여 매니저가 특정 변숫값의 변경을 요청한다.
+    - getResponse 메시지를 이용하여 에이전트가 매니저의 요청에 해당하는 변숫값을 전송한다.
+    - getRequest 메시지를 이용하여 매니저가 변숫값을 읽어올 수 있다.
+format: choice
+answer:
+  value: trap 메시지를 이용하여 매니저가 에이전트에게 특정 상황 발생을 알린다.
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+  - label: SNMPv1 메시지
+    course2015: 네트워크 보안
+hint: 각 메시지의 방향(누가 누구에게 보내는지)을 확인하자.
+firstIdea: SNMPv1 메시지는 get/set 요청은 매니저→에이전트, 응답과 트랩은 에이전트→매니저로 나뉜다.
+steps:
+  - title: 메시지 방향을 정리한다
+    body: getRequest·getNextRequest·setRequest는 매니저가 에이전트에 보내고, getResponse와 trap은 에이전트가 매니저에 보낸다.
+    why: 트랩은 에이전트가 이상 상황을 먼저 알리는 비동기 알림이다.
+  - title: 판정한다
+    body: ①은 방향이 반대다. 트랩은 에이전트가 매니저에게 알리는 것이므로 ①이 옳지 않다.
+    why: ②~④의 방향은 표준 정의와 같다.
+pitfalls:
+  - getResponse를 요청 메시지로 착각하는 실수. 응답은 에이전트가 보낸다.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+problem:
+  body: 내부 임피던스 $Z_g=0.5+j1.5$ [Ω]인 전원과 임피던스 $Z_l=1.5+j0.5$ [Ω]인 선로에 부하를 직렬로
+    연결하였다. 최대 평균전력을 공급하기 위한 부하 임피던스[Ω]는?
+  choices:
+    - $2-j0.5$
+    - $2-j2$
+    - $2+j0.5$
+    - $2+j2$
+format: choice
+answer:
+  value: $2-j2$
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 최대 전력 전달 조건
+    course2015: 전기이론
+hint: 부하 쪽에서 본 전원의 내부 임피던스는 전원과 선로 임피던스를 모두 합친 값이다. 최대전력 조건은 이 값과 부하의 관계로 정해진다.
+firstIdea: 교류 회로의 최대 평균전력 전달 조건은 $Z_L=Z_{th}^*$(켤레 복소수)이다. $Z_{th}$는 부하 단자에서 본 직렬 합이다.
+steps:
+  - title: 등가 임피던스
+    body: 부하에서 본 전원 쪽 임피던스는 $Z_{th}=Z_g+Z_l=(0.5+1.5)+j(1.5+0.5)=2+j2$ [Ω].
+    why: 직렬로 연결된 임피던스는 그대로 더한다.
+  - title: 켤레 조건
+    body: $Z_L=Z_{th}^*=2-j2$ [Ω]. 정답 ②.
+    why: 리액턴스를 상쇄시켜 회로를 공진 상태로 만들고, 저항을 같게 해 최대전력이 전달된다.
+pitfalls:
+  - $Z_L=Z_{th}$로 같게 두어 $2+j2$를 고르는 실수. 허수부의 부호를 반대로 해야 한다.
+  - 선로 임피던스를 빼먹고 $0.5-j1.5$를 구하는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-7
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

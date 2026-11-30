@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 20
+paperType: ga
+paperPage: 2
+problem:
+  body: X.509 버전 3 인증서의 확장 필드에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - "Basic Constraints: 인증 주체가 CA인지를 식별한다."
+    - "Authority Key Identifier: 인증서를 서명하는 데 사용하는 공개 키를 식별한다."
+    - "Key Usage: 인증서에 있는 암호화, 서명, 인증서 서명과 같은 키의 목적을 정의한다."
+    - "Subject Alternative Name: 인증서의 발급자에 대한 다양한 대체 이름을 제공하는 역할을 한다."
+format: choice
+answer:
+  value: "Subject Alternative Name: 인증서의 발급자에 대한 다양한 대체 이름을 제공하는 역할을 한다."
+  choice: 4
+status: draft
+difficulty: standard
+concepts:
+  - label: X.509 v3 확장 필드
+    course2015: 네트워크 보안
+hint: Subject와 Issuer가 각각 누구인지, 대체 이름이 누구의 것인지에 주의하자.
+firstIdea: 확장 필드 이름에 들어 있는 Subject·Authority 등의 단어가 어느 쪽 주체를 가리키는지 읽는다.
+steps:
+  - title: 필드 의미를 정리한다
+    body: Basic Constraints는 주체가 CA인지와 경로 길이, Authority Key Identifier는 인증서 서명에 쓰인 (발급자) 키 식별, Key Usage는 키의 용도를 정의한다.
+    why: ①~③은 표준 정의와 같다.
+  - title: 판정한다
+    body: Subject Alternative Name은 인증서 주체(Subject)의 도메인, 이메일, IP 같은 대체 이름을 제공한다. 발급자의 대체 이름은 Issuer Alternative Name이므로 ④가 옳지 않다.
+    why: Subject는 인증서 소유자이고 Issuer는 발급한 CA다.
+pitfalls:
+  - Authority Key Identifier의 “Authority”를 발급자로 읽고 ②를 틀리다고 보는 실수. 이 필드는 발급자(서명) 키를 식별한다.
+related: []
+reviews: []
+changelog: []

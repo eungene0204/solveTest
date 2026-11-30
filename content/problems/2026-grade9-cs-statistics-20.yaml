@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+problem:
+  body: 두 이산확률변수 $X$와 $Y$의 결합확률분포가 다음과 같을 때, $X^2$과 $Y^2$의 공분산은?
+  choices:
+    - $-\frac18$
+    - $-\frac1{64}$
+    - $\frac1{64}$
+    - $\frac18$
+  figure: 2026-grade9-cs-statistics-20-table
+format: choice
+answer:
+  choice: 2
+  value: $-\frac1{64}$
+status: draft
+difficulty: standard
+concepts:
+  - label: 결합분포 공분산
+    course2015: 통계학개론
+hint: 값이0과1뿐이면 제곱해도 같은 변수임을 이용하자.
+firstIdea: X²=X,Y²=Y라 이차변수의 공분산이 원래 공분산과 같다.
+steps:
+  - title: 결합분포 공분산 적용
+    body: E(X)=E(Y)=1/4+3/8=5/8, E(XY)=3/8이다. Cov(X²,Y²)=3/8−(5/8)²=24/64−25/64=−1/64다.
+    why: 곱 XY는 둘 다1인 셀에서만1이다.
+pitfalls:
+  - 결합확률3/8을 두 주변확률의 곱으로 대체하면 독립을 잘못 가정한다.
+related: []
+reviews: []
+changelog: []

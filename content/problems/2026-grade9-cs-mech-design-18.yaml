@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+problem:
+  body: 길이가 길고 두께가 얇은 원통형 압력용기 안에 내압이 작용할 때, 길이방향의 인장응력($\sigma_a$)에 대한 원주방향의
+    인장응력($\sigma_b$)의 비($\sigma_b/\sigma_a$)는?
+  choices:
+    - "0.5"
+    - "1"
+    - "2"
+    - "4"
+format: choice
+answer:
+  value: "2"
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 박육 압력용기
+    course2015: 기계설계
+hint: 축방향과 원주방향에서 압력이 미는 투영면적을 각각 생각해 보자.
+firstIdea: 박육 원통의 두 막응력 공식을 비교한다.
+steps:
+  - title: 박육 압력용기 적용
+    body: $\sigma_b=pd/(2t)$, $\sigma_a=pd/(4t)$이므로 비는 2로 ③이다.
+    why: 원주방향 절단과 끝단 평형에서 하중을 지탱하는 단면이 다르다.
+pitfalls:
+  - 축방향과 원주방향 공식을 뒤바꾸지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

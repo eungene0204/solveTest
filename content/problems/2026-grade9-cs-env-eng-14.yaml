@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+problem:
+  body: 생물학적 반응조 내부에 주입된 기질 C의 분해는 1차 반응식을 따른다고 한다. 시간($t$)에 따른 $[\mathrm{C}]_t$를 표현한 식은? (단, $[\mathrm{C}]_0$ = 초기농도, $k$ = 반응속도상수이다)
+  choices:
+    - $[\mathrm{C}]_t=[\mathrm{C}]_0+e^{-kt}$
+    - $[\mathrm{C}]_t=[\mathrm{C}]_0\times(-kt)$
+    - $[\mathrm{C}]_t=[\mathrm{C}]_0-e^{-kt}$
+    - $[\mathrm{C}]_t=[\mathrm{C}]_0\times e^{-kt}$
+format: choice
+answer:
+  value: $[\mathrm{C}]_t=[\mathrm{C}]_0\times e^{-kt}$
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: 1차 반응 속도식
+    course2015: 환경공학개론
+hint: 1차 반응의 속도식 $\dfrac{d[\mathrm{C}]}{dt}=-k[\mathrm{C}]$를 적분하면 어떤 꼴이 되는지 생각하자.
+firstIdea: 속도식을 변수 분리해 적분하여 $[\mathrm{C}]_t$를 $[\mathrm{C}]_0$와 $t$로 나타낸다.
+steps:
+  - title: 적분
+    body: $\dfrac{d[\mathrm{C}]}{[\mathrm{C}]}=-k\,dt$를 $0\to t$로 적분하면 $\ln\dfrac{[\mathrm{C}]_t}{[\mathrm{C}]_0}=-kt$이다.
+    why: 1차 반응은 속도가 농도에 비례한다.
+  - title: 식으로 쓴다
+    body: $[\mathrm{C}]_t=[\mathrm{C}]_0e^{-kt}$이므로 정답 ④. 농도는 지수적으로 감소하며 $t=0$일 때 $[\mathrm{C}]_0$가 된다.
+    why: 초기 조건을 넣으면 $[\mathrm{C}]_0$가 곱해진 꼴이다.
+pitfalls:
+  - $e^{-kt}$를 더하거나 빼는 꼴(①, ③)로 쓰는 실수. 이 경우 $t=0$에서 초기농도와 일치하지 않는다.
+  - 0차 반응($[\mathrm{C}]_t=[\mathrm{C}]_0-kt$)과 혼동하는 실수.
+related: []
+reviews: []
+changelog: []

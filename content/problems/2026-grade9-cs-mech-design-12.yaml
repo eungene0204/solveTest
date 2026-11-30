@@ -1,0 +1,46 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+problem:
+  body: 양쪽 기울기($\alpha$)가 같은 코터이음에서, 코터와 로드엔드의 접촉부 마찰계수($\mu$)가 마찰각($\rho$)과
+    대응($\mu=\tan\rho$)한다. 다음 중 사용 중인 코터가 저절로 빠지지 않는 경우는? (단, $\alpha$와 $\rho$ 모두
+    극히 작다)
+  choices:
+    - $\alpha<\rho$
+    - $\alpha>\rho$
+    - $\alpha>2\rho$
+    - $\alpha>4\rho$
+format: choice
+answer:
+  value: $\alpha<\rho$
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 코터 자기잠김
+    course2015: 기계설계
+hint: 경사면의 미끄럼 구동력과 마찰 저항을 비교해 보자.
+firstIdea: 코터가 저절로 빠지지 않으려면 경사각이 마찰각보다 작아야 한다.
+steps:
+  - title: 코터 자기잠김 적용
+    body: $\alpha<\rho$인 ①이다.
+    why: 작은 각에서 $\tan\alpha<\mu=\tan\rho$이면 마찰이 이탈을 억제한다.
+pitfalls:
+  - 마찰각이 작을수록 더 잘 잠긴다고 생각하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

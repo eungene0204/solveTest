@@ -1,0 +1,47 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음 4 × 1 멀티플렉서에서 출력 $Z$의 논리식은? (단, 데이터선택 입력의 순서는 다음과 같다)
+  figure: 2026-grade9-cs-electronics-10
+  choices:
+    - $A\cdot\overline C+B\cdot\overline C$
+    - $A\cdot\overline B+\overline B\cdot C+\overline A\cdot B\cdot\overline C$
+    - $A\cdot\overline C+B\cdot\overline C+\overline A\cdot\overline B\cdot C$
+    - $\overline A\cdot\overline B\cdot C+\overline A\cdot B\cdot\overline
+      C+A\cdot\overline B\cdot\overline C$
+format: choice
+answer:
+  value: $A\cdot\overline B+\overline B\cdot C+\overline A\cdot B\cdot\overline C$
+  choice: 2
+status: draft
+difficulty: hard
+concepts:
+  - label: 멀티플렉서 논리
+    course2015: 전자공학개론
+hint: AB의 각 조합에서 선택되는 입력을 식으로 나열해 보자.
+firstIdea: AB=00,01,10,11 순서가 각각 I₀,I₁,I₂,I₃를 선택한다.
+steps:
+  - title: 멀티플렉서 논리 적용
+    body: $Z=\bar A\bar BC+\bar AB\bar C+A\bar B$이다. 항을 묶으면 $A\bar B+\bar BC+\bar
+      AB\bar C$로 ②이다.
+    why: 선택된 입력의 값 C·C̅·1·0을 각 선택 최소항에 곱한다.
+pitfalls:
+  - 선택 입력 순서 A와 B를 바꾸지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
+      14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
+changelog: []

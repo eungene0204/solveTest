@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+problem:
+  body: 다음 전력용 MOSFET에 대한 설명으로 옳지 않은 것은? (단, 소스－드레인 사이의 PN 다이오드는 제조공정에서 만들어지는 내장된
+    내부 다이오드이다)
+  figure: 2026-grade9-cs-electronics-13
+  choices:
+    - 턴오프 상태일 때는 내부 다이오드로 전류가 흐를 수 없다.
+    - 드레인(D), 소스(S), 게이트(G)의 3단자로 이루어진 반도체 스위칭 소자이다.
+    - 내부 다이오드의 역회복시간(reverse recovery time)이 상대적으로 느리기 때문에 고속 스위칭 회로에는 외부에 고속
+      다이오드를 추가한다.
+    - 게이트－소스 전압 $v_{GS}$에 문턱전압(threshold voltage)보다 큰 양의 전압을 인가하면 드레인과 소스 사이는 턴온
+      상태로 전류 $i_D$가 흐르게 된다.
+format: choice
+answer:
+  value: 턴오프 상태일 때는 내부 다이오드로 전류가 흐를 수 없다.
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 전력 MOSFET 바디다이오드
+    course2015: 전자공학개론
+hint: 게이트가 꺼져 있어도 다이오드 방향 전류가 가능한지 생각해 보자.
+firstIdea: MOS 채널과 병렬 내부 다이오드는 별도 전도 경로이다.
+steps:
+  - title: 전력 MOSFET 바디다이오드 적용
+    body: 턴오프이면 내부 다이오드도 전류가 흐를 수 없다는 ①이 틀리다. 순방향 바이어스면 게이트 상태와 무관하게 전도할 수 있다.
+    why: 채널의 게이트 제어는 PN 다이오드 전도를 차단하지 않는다.
+pitfalls:
+  - 스위칭 소자의 OFF를 모든 방향 전류의 차단으로 해석하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
+      14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
+changelog: []

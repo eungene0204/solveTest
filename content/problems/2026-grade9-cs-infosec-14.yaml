@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+problem:
+  body: 복호화 과정이 다음 그림에 해당하는 블록 암호 운영 모드는?
+  figure: 2026-grade9-cs-infosec-14
+  choices:
+    - ECB(Electronic CodeBook)
+    - CBC(Cipher Block Chaining)
+    - CFB(Cipher FeedBack)
+    - CTR(CounTeR)
+format: choice
+answer:
+  value: CBC(Cipher Block Chaining)
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 블록 암호 운영 모드 복호화 구조
+    course2015: 정보보호론
+hint: 그림에서 복호화 박스의 출력이 곧바로 평문이 되는지, 무엇과 XOR되는지, 그 XOR 상대가 어디서 오는지를 따라가 보자.
+firstIdea: 각 모드의 복호 식을 떠올린다. 복호기(D)를 쓰는 모드와 암호기(E)를 쓰는 모드를 먼저 가른다.
+steps:
+  - title: 그림에서 식을 읽는다
+    body: 각 암호 블록 $C_i$가 복호화 박스 $D_K$에 들어가고, 출력이 XOR에서 이전 암호 블록 $C_{i-1}$(첫 블록은 IV)과 합쳐져 평문 $P_i$가 된다. 즉 $P_i = D_K(C_i)\oplus C_{i-1}$.
+    why: XOR 상대가 직전 암호문이라는 것이 모드를 정한다.
+  - title: 모드를 고른다
+    body: ECB는 XOR이 없고, CFB와 CTR는 복호 때도 복호기가 아닌 암호기 $E_K$를 쓴다. 위 식은 CBC의 복호이므로 ②.
+    why: CFB·CTR의 복호는 $E_K$ 출력과 XOR하는 구조다.
+pitfalls:
+  - XOR이 있다는 이유로 CFB를 고르는 실수. CFB는 복호에도 암호기를 쓰고, 이 그림은 복호화 박스를 쓴다.
+related:
+  - 2026-grade9-cs-network-sec-10
+reviews: []
+changelog: []

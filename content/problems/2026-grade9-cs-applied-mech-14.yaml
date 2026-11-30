@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 14
+paperType: ga
+paperPage: 3
+problem:
+  body: 직교좌표계 x, y, z축 방향으로 각각 150 MPa, 200 MPa, 250 MPa의 압축응력을 받고 있는 선형 탄성체의 체적변형률의 크기는? (단, 변형은 미소변형이고 재료는 균질의 등방성이며, 탄성계수 E ＝ $2.0\times10^5$ MPa, 포아송비 $\nu=0.25$이다)
+  choices:
+    - "0.0015"
+    - "0.0020"
+    - "0.0025"
+    - "0.0030"
+format: choice
+answer:
+  value: "0.0015"
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 체적변형률
+    course2015: 응용역학개론
+hint: 세 축 변형률을 더하면 포아송 효과가 어떻게 합쳐지는지 보자.
+firstIdea: 미소변형에서는 체적변형률이 세 방향 선변형률 합이다.
+steps:
+  - title: 체적변형률 적용
+    body: 크기는 $(1-2\nu)(150+200+250)/E=0.5\times600/200000=0.0015$로 ①이다.
+    why: 한 방향 응력은 자기 방향뿐 아니라 다른 두 방향에도 포아송 변형을 만든다.
+pitfalls:
+  - 응력합을 E로만 나누어 포아송 효과를 빠뜨리지 않는다.
+related: []
+reviews: []
+changelog: []

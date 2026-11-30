@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+problem:
+  body: 변압기 철심의 낱장 두께가 $\dfrac{1}{2}$배로 변할 때 와전류손은 약 몇 배가 되는가? (단, 변압기 철심의 적층길이는 동일하고 철심 낱장의 폭은 두께에 비해 매우 크다)
+  choices:
+  - $\dfrac{1}{4}$
+  - $\dfrac{1}{2}$
+  - $2$
+  - $4$
+format: choice
+answer:
+  value: $\dfrac{1}{4}$
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+- label: '변압기의 철손: 와전류손'
+  course2015: 전기기기
+hint: 와전류손을 나타내는 식에서 철심 낱장 두께가 몇 제곱으로 들어가는지 떠올리자.
+firstIdea: 와전류손은 $P_e=k\,(f\,t\,B_m)^2$ 꼴로 두께 $t$의 제곱에 비례한다. 다른 조건이 같으므로 두께의 비만 제곱하면 된다.
+steps:
+- title: 와전류손과 두께의 관계
+  body: 와전류손 $P_e\propto t^2f^2B_m^2$이다. 주파수와 자속밀도, 적층길이가 같으면 $P_e\propto t^2$.
+  why: 얇게 쪼갤수록 와전류가 흐를 단면이 좁아져 손실이 크게 줄어든다.
+- title: 배율 계산
+  body: $t$가 $\dfrac12$배가 되면 $P_e$는 $\left(\dfrac12\right)^2=\dfrac14$배. 정답 ①.
+  why: 비례 관계가 제곱이므로 배율도 제곱해야 한다.
+pitfalls:
+- 두께에 비례한다고 보아 $\dfrac12$배(②)를 고르는 실수. 와전류손은 제곱에 비례한다.
+- 히스테리시스손(주파수에 비례, 두께와 무관)과 혼동하는 실수.
+related:
+- 2026-grade9-cs-elec-machines-11
+reviews: []
+changelog: []

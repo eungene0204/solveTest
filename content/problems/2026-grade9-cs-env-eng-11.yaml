@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: 지름이 200 mm인 도수관에 40 L/sec의 유량으로 물을 수송한다면, 유속[m/sec]은? (단, $\pi$는 3.14로 가정하고, 유속은 소수점 셋째 자리에서 반올림한다)
+  choices:
+    - "0.64"
+    - "0.95"
+    - "1.27"
+    - "1.59"
+format: choice
+answer:
+  value: "1.27"
+  choice: 3
+status: draft
+difficulty: basic
+concepts:
+  - label: 관수로 유량과 유속
+    course2015: 환경공학개론
+hint: 유량 = 단면적 × 유속이다. 단위를 m와 $\mathrm{m^3}$로 맞춘 뒤 단면적을 구하자.
+firstIdea: $Q=Av$에서 $v=Q/A$이다. 지름으로 원형 단면적을 구하고 유량을 $\mathrm{m^3/s}$로 환산한다.
+steps:
+  - title: 단위 변환
+    body: 지름 200 mm = 0.2 m이므로 단면적 $A=\pi(0.2)^2/4=3.14\times0.01=0.0314\ \mathrm{m^2}$. 유량 40 L/s = 0.04 $\mathrm{m^3/s}$이다.
+    why: L → $\mathrm{m^3}$는 $10^{-3}$배이다.
+  - title: 유속
+    body: $v=0.04/0.0314\approx1.274$ m/s이므로 소수점 셋째 자리에서 반올림하면 1.27 m/s, 정답 ③.
+    why: 유량은 단면적×평균유속이므로 단면적으로 나누어 유속을 구한다.
+pitfalls:
+  - 지름을 반지름으로 착각해 단면적을 4배로 크게 계산하는 실수(0.32).
+  - mm를 m로 바꾸지 않거나 L/s를 그대로 써서 자릿수가 틀리는 실수.
+related: []
+reviews: []
+changelog: []

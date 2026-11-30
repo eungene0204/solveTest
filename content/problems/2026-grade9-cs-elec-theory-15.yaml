@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 15
+paperType: ga
+paperPage: 3
+problem:
+  body: 그림의 RLC 병렬회로에 대한 설명으로 옳지 않은 것은?
+  figure: 2026-grade9-cs-elec-theory-15
+  choices:
+    - 대역폭은 $BW=\dfrac{R}{L}$ [rad/s]이다.
+    - $\omega L>\dfrac{1}{\omega C}$이면 용량성 회로이다.
+    - 공진주파수는 $f_0=\dfrac{1}{2\pi\sqrt{LC}}$ [Hz]이다.
+    - 병렬공진 시에 저항 $R$에 흐르는 전류 $I_R$은 전류 $I$와 같다.
+format: choice
+answer:
+  value: 대역폭은 $BW=\dfrac{R}{L}$ [rad/s]이다.
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: RLC 병렬 공진
+    course2015: 전기이론
+hint: 병렬 공진에서는 유도성 전류와 용량성 전류가 서로 상쇄된다. 대역폭 식이 직렬 회로의 식과 같은지 의심해 보자.
+firstIdea: 병렬회로의 어드미턴스 $Y=\dfrac1R+j\left(\omega C-\dfrac1{\omega L}\right)$를 쓰면
+  각 선택지를 판정할 수 있다. 직렬회로의 $BW=R/L$과 병렬의 $BW=1/(RC)$를 구별한다.
+steps:
+  - title: 어드미턴스로 판정
+    body: $Y=\dfrac1R+j\left(\omega C-\dfrac1{\omega L}\right)$. $\omega
+      L>\dfrac1{\omega C}$이면 $\omega C>\dfrac1{\omega L}$이므로 서셉턴스가 양(+)이어서
+      용량성이다(②). 허수부가 0일 때 $\omega_0=\dfrac1{\sqrt{LC}}$,
+      $f_0=\dfrac1{2\pi\sqrt{LC}}$(③). 이때 $I_L$과 $I_C$가 상쇄되어 $I=I_R$(④).
+    why: 공진에서 어드미턴스의 허수부가 0이 되어 순수 저항 회로처럼 동작한다.
+  - title: 대역폭
+    body: $Q=\omega_0RC$이므로 $BW=\dfrac{\omega_0}{Q}=\dfrac1{RC}$ [rad/s]. $\dfrac
+      RL$은 직렬 RLC의 대역폭이다. 따라서 ①이 옳지 않다.
+    why: 병렬은 $R$이 클수록 $Q$가 크고 대역폭은 좁아진다.
+pitfalls:
+  - 직렬 RLC의 $BW=R/L$을 병렬에도 쓰는 실수. 병렬은 $1/(RC)$이다.
+  - $\omega L>1/\omega C$이면 유도성이라 생각해 ②를 틀린 것으로 보는 실수. 병렬에서는 전류가 큰 쪽으로 판단한다.
+related:
+  - 2026-grade9-cs-elec-theory-2
+  - 2026-grade9-cs-elec-theory-13
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

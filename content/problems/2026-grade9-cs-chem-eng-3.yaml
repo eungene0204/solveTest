@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+problem:
+  body: $N$가지 분자들의 혼합물에 포함된 성분 $i$의 몰분율을 구하는 식은? (단, $w_i$와 $M_i$는 각각 성분 $i$의 질량분율과 분자량이다)
+  choices:
+    - $\frac{w_iM_i}{\sum_{i=1}^Nw_iM_i}$
+    - $\frac{M_i/w_i}{\sum_{i=1}^N(M_i/w_i)}$
+    - $\frac{w_i/M_i}{\sum_{i=1}^N(w_i/M_i)}$
+    - $\frac{1/(w_iM_i)}{\sum_{i=1}^N(1/(w_iM_i))}$
+format: choice
+answer:
+  value: $\frac{w_i/M_i}{\sum_{i=1}^N(w_i/M_i)}$
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: 몰분율 변환
+    course2015: 화학공학일반
+hint: 전체 혼합물 질량을 임의의 기준량으로 정해 보자.
+firstIdea: 몰분율은 몰수 비이므로 질량분율을 먼저 몰수에 비례하는 값으로 바꾼다.
+steps:
+  - title: 조건과 원리 대응
+    body: 전체 질량을 $m$이라 하면 $n_i=mw_i/M_i$이다.
+    why: 질량을 분자량으로 나누면 몰수가 된다.
+  - title: 선택지 판정
+    body: $x_i=(w_i/M_i)/\sum_j(w_j/M_j)$이므로 ③이다.
+    why: 분자와 분모의 공통 기준 질량이 약분된다.
+pitfalls:
+  - 질량분율에 분자량을 곱하면 몰수로 바뀌지 않는다.
+related: []
+reviews: []
+changelog: []

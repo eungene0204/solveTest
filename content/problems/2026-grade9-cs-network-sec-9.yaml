@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+problem:
+  body: (가), (나)에 들어갈 내용을 바르게 연결한 것은?
+  conditions:
+    - nmap 명령어의 옵션에서 【(가)】는 TCP SYN을 스캔하고, 【(나)】는 스캔 결과를 상세히 출력한다.
+  choices:
+    - (가) -sS, (나) -v
+    - (가) -sS, (나) -A
+    - (가) -sT, (나) -v
+    - (가) -sT, (나) -A
+format: choice
+answer:
+  value: (가) -sS, (나) -v
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: nmap 스캔 옵션
+    course2015: 네트워크 보안
+hint: TCP SYN 스캔과 TCP Connect 스캔의 옵션 글자를 구별하고, “상세 출력(verbose)”에 해당하는 옵션의 이름을 떠올리자.
+firstIdea: 상자는 두 옵션의 기능을 말하므로, 각 옵션의 정의를 하나씩 확정한다.
+steps:
+  - title: (가)를 정한다
+    body: -sS는 SYN 스캔(half-open), -sT는 TCP connect 스캔이다. TCP SYN을 스캔하는 옵션은 -sS.
+    why: -sS는 3-way handshake를 끝까지 맺지 않고 SYN, SYN/ACK 후 RST로 끊는다.
+  - title: (나)를 정한다
+    body: -v는 verbose로 스캔 결과를 상세히 출력한다. -A는 OS·버전·스크립트·traceroute를 한꺼번에 수행하는 공격적 스캔 옵션이다. 정답은 ①.
+    why: -A는 상세 출력이 아니라 추가 탐지 기능의 묶음이다.
+pitfalls:
+  - -A를 “all/상세”로 읽고 고르는 실수. -A는 출력 형식이 아니라 스캔 항목을 늘린다.
+related: []
+reviews: []
+changelog: []

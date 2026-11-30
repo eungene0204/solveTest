@@ -1,0 +1,40 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+problem:
+  body: '권수비 100 : 20인 변압기의 1차측 전원이 100 [V], 60 [Hz]이다. 2차측 부하가 $Z_L = 1 + j$ [Ω]이면 2차측 전류[A]는?'
+  choices:
+  - $10$
+  - $10\sqrt{2}$
+  - $20$
+  - $20\sqrt{2}$
+format: choice
+answer:
+  value: $10\sqrt{2}$
+  choice: 2
+status: draft
+difficulty: basic
+concepts:
+- label: 변압기의 전압비와 부하 전류
+  course2015: 전기기기
+hint: 2차 전압을 먼저 구하고, 복소 부하 임피던스는 크기로 바꿔 옴의 법칙을 쓰자.
+firstIdea: 전압비는 권수비와 같으므로 2차 전압이 정해지고, 부하가 복소수이므로 전류의 크기는 $|Z_L|$로 나눠 얻는다.
+steps:
+- title: 2차 전압
+  body: 권수비 $N_1:N_2=100:20$이므로 $V_2=V_1\cdot\dfrac{N_2}{N_1}=100\times\dfrac{20}{100}=20$ [V].
+  why: 이상 변압기에서 전압은 권수에 비례한다.
+- title: 2차 전류
+  body: $|Z_L|=\sqrt{1^2+1^2}=\sqrt2$ [Ω]이므로 $I_2=\dfrac{V_2}{|Z_L|}=\dfrac{20}{\sqrt2}=10\sqrt2$ [A]. 정답 ②.
+  why: 복소 임피던스에서 전류의 크기는 전압의 크기를 임피던스의 크기로 나눈 값이다.
+pitfalls:
+- 권수비를 거꾸로 적용해 2차 전압을 500 V로 계산하는 실수.
+- $|Z_L|$을 실수부 1이나 허수부와의 합 2로 보는 실수. 크기는 $\sqrt{1^2+1^2}$이다.
+related:
+- 2026-grade9-cs-elec-machines-12
+reviews: []
+changelog: []

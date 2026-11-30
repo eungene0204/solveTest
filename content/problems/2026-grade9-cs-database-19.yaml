@@ -1,0 +1,42 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 19
+paperType: ga
+paperPage: 4
+problem:
+  body: 다음 <상황>에서 교착상태 예방 방법별 동작에 대한 설명으로 옳지 않은 것은?
+  conditions:
+  - 트랜잭션 $T$에 대한 타임스탬프 TS($T$)는 트랜잭션의 시작 시각을 표현하며, TS($T_j$) < TS($T_i$)는 $T_j$가 $T_i$보다 먼저 작업을 시작했다는 의미이다. 트랜잭션 $T_j$가 항목 x에 대해 배타 로크(exclusive lock)를 획득하였으며, 트랜잭션 $T_i$가 항목 x에 대해 배타 로크를 획득하고자 한다.
+  boxTitle: 상 황
+  choices:
+  - TS($T_i$) < TS($T_j$)일 때, wound-wait 기법에서 $T_j$는 철회하고 동일 타임스탬프를 사용하여 재시작한다.
+  - TS($T_j$) < TS($T_i$)일 때, wound-wait 기법에서 $T_j$는 대기한다.
+  - TS($T_j$) < TS($T_i$)일 때, wait-die 기법에서 $T_i$는 철회하고 동일 타임스탬프를 사용하여 재시작한다.
+  - TS($T_i$) < TS($T_j$)일 때, wait-die 기법에서 $T_i$는 대기한다.
+format: choice
+answer:
+  value: TS($T_j$) < TS($T_i$)일 때, wound-wait 기법에서 $T_j$는 대기한다.
+  choice: 2
+status: draft
+difficulty: hard
+concepts:
+- label: '교착상태 예방: wait-die와 wound-wait'
+  course2015: 데이터베이스론
+hint: 두 기법 모두 요청하는 트랜잭션($T_i$)과 로크를 쥔 트랜잭션($T_j$) 중 누가 더 먼저 시작했는지로 갈린다. 각 선택지에서 ‘누가’ 대기하거나 철회하는 주체인지 주어를 꼼꼼히 확인하자.
+firstIdea: wait-die는 늙은(먼저 시작한) 트랜잭션이 기다리고 젊은 트랜잭션이 죽는다. wound-wait는 늙은 트랜잭션이 젊은 쪽을 죽이고 젊은 트랜잭션이 기다린다. 이를 요청자 $T_i$와 보유자 $T_j$에 대입한다.
+steps:
+- title: 두 기법의 규칙을 정리한다
+  body: 'wait-die: 요청자가 보유자보다 먼저 시작했으면 대기하고, 나중에 시작했으면 철회(die)한다. wound-wait: 요청자가 보유자보다 먼저 시작했으면 보유자를 철회시키고(wound), 나중에 시작했으면 대기한다. 철회된 트랜잭션은 원래 타임스탬프로 재시작한다.'
+  why: 재시작할 때 같은 타임스탬프를 쓰므로 계속 젊은 상태가 되어 굶는(starvation) 일을 막는다.
+- title: 선택지를 판정한다
+  body: ① TS($T_i$) < TS($T_j$)이면 요청자가 먼저 시작했으므로 wound-wait에서 $T_j$가 철회되어 같은 타임스탬프로 재시작한다(옳음). ② TS($T_j$) < TS($T_i$)이면 요청자 $T_i$가 나중이므로 wound-wait에서 대기하는 것은 $T_i$이며 $T_j$가 아니다(옳지 않음). ③ 같은 조건의 wait-die에서는 $T_i$가 철회한다(옳음). ④ TS($T_i$) < TS($T_j$)의 wait-die에서는 $T_i$가 대기한다(옳음). 정답은 ②.
+  why: ②는 대기하는 주체를 보유자 $T_j$로 잘못 적었다. 대기하는 쪽은 요청자 $T_i$이다.
+pitfalls:
+- ‘대기한다’의 주어가 $T_j$인지 $T_i$인지 확인하지 않고 wound-wait의 규칙만 맞다고 판단하는 실수.
+- wait-die와 wound-wait의 늙은/젊은 트랜잭션 처리를 서로 바꿔 외우는 실수.
+related: []
+reviews: []
+changelog: []

@@ -1,0 +1,36 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+problem:
+  body: 그림과 같이 단순보의 중앙에 60 kN의 집중하중이 작용할 때, 지점 A로부터 2 m 떨어진 점 C에서의 처짐[m]은? (단, 보의 휨강성 EI[kNㆍm²]는 일정하고, 자중은 무시한다)
+  figure: 2026-grade9-cs-applied-mech-12
+  choices:
+    - $440/EI$
+    - $220/EI$
+    - $110/EI$
+    - $55/EI$
+format: choice
+answer:
+  value: $440/EI$
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 단순보 집중하중 처짐
+    course2015: 응용역학개론
+hint: 중앙 대칭 조건을 이용해 왼쪽 구간의 처짐식을 써 보자.
+firstIdea: 왼쪽 반력 30 kN이고 중앙에서 기울기가 0이다.
+steps:
+  - title: 단순보 집중하중 처짐 적용
+    body: 왼쪽 $EIy''=30x$에서 $EIy=5x^3-240x$이다. x=2에서 하향 처짐 크기는 $440/EI$, ①이다.
+    why: 양끝 처짐 0과 중앙 대칭 조건으로 적분상수를 정한다.
+pitfalls:
+  - 중앙 최대 처짐 공식을 C점에 그대로 쓰지 않는다.
+related: []
+reviews: []
+changelog: []

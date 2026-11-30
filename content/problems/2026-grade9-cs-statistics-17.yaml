@@ -1,0 +1,42 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+problem:
+  body: '다음은 자료 $(x_{1i},x_{2i},y_i)\ (i=1,2,\cdots,12)$에 다중선형회귀모형 $y_i=\beta_0+\beta_1x_{1i}+\beta_2x_{2i}+\epsilon_i$를 최소제곱법으로 적합하여 얻은 결과이다. 귀무가설 $H_0:\beta_1=\beta_2=0$을 검정할 때, 유의확률이 포함되는 구간은? (단, $\epsilon_i$는 정규분포 $N(0,\sigma^2)$을 따르고 서로 독립이며, $F_\alpha(k_1,k_2)$는 분자와 분모의 자유도가 각각 $k_1$, $k_2$인 $F$분포의 제$100\times(1-\alpha)$ 백분위수를 나타내고, $F_{0.1}(2,9)=3.01$, $F_{0.05}(2,9)=4.26$, $F_{0.01}(2,9)=8.02$이다)
+
+
+    $$\sum_{i=1}^{12}(y_i-\overline y)^2=180,\quad\sum_{i=1}^{12}(y_i-\widehat y_i)^2=54$$
+
+
+    (단, $\widehat y_i$은 $y_i$의 적합값이다)'
+  choices:
+  - $(0,0.01)$
+  - $(0.01,0.05)$
+  - $(0.05,0.1)$
+  - $(0.1,1)$
+format: choice
+answer:
+  choice: 1
+  value: $(0,0.01)$
+status: draft
+difficulty: hard
+concepts:
+- label: 다중회귀 전체 F검정
+  course2015: 통계학개론
+hint: 전체 제곱합에서 잔차 제곱합을 빼 회귀 제곱합을 구하자.
+firstIdea: 설명변수 두 개를 동시에 검정하므로 분자 자유도2다.
+steps:
+- title: 다중회귀 전체 F검정 적용
+  body: SSR=180−54=126, 잔차 자유도=12−2−1=9. F=(126/2)/(54/9)=10.5. 8.02보다 크므로 p<0.01, 구간은(0,0.01)이다.
+  why: F가 상위1% 임계값을 넘으면 우측 확률은1%보다 작다.
+pitfalls:
+- 절편까지 세어 분자 자유도를3으로 두지 않는다.
+related:
+- 2026-grade9-cs-statistics-5
+reviews: []
+changelog: []

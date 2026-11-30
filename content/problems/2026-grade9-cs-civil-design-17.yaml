@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+problem:
+  body: 강구조 부재 설계기준(하중저항계수설계법)에 따른 강재로 된 인장부재의 설계인장강도 $\phi P_n$[kN]은? (단, 총단면적 $A_g=4000$ mm², 유효순단면적 $A_e=2500$ mm², 항복강도 $F_y=250$ MPa, 인장강도 $F_u=400$ MPa이다)
+  choices:
+    - "750"
+    - "800"
+    - "900"
+    - 1,000
+format: choice
+answer:
+  value: "750"
+  choice: 1
+status: draft
+difficulty: standard
+concepts:
+  - label: 인장재 설계강도
+    course2015: 토목설계
+hint: 총단면 항복과 유효순단면 파단 중 더 약한 것을 찾아보자.
+firstIdea: 두 한계상태를 각각 계산하고 작은 값을 택한다.
+steps:
+  - title: 인장재 설계강도 적용
+    body: 항복은 $0.9\times4000\times250=900$ kN, 파단은 $0.75\times2500\times400=750$ kN이다. 작은 값 750으로 ①이다.
+    why: 먼저 도달하는 한계상태가 설계강도를 지배한다.
+pitfalls:
+  - 계수 없이 두 공칭강도가 같다는 이유로 1000 kN을 답하지 않는다.
+related: []
+reviews: []
+changelog: []

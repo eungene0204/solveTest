@@ -1,0 +1,43 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+problem:
+  body: PGP와 S/MIME에 대한 설명으로 옳은 것만을 모두 고르면?
+  conditions:
+  - ㄱ. PGP에서 전자 서명을 위해 DSS 또는 RSA를 사용한다.
+  - ㄴ. PGP에서 타임스탬프, KeyID, 공개키, 암호화된 개인키, 인증서, 사용자 ID는 개인키 링에 포함되어 있다.
+  - ㄷ. S/MIME에서 봉인된 데이터(enveloped data)는 메시지의 비밀성을 제공하기 위해 사용된다.
+  - ㄹ. S/MIME에서 키 관리는 X.509와 PGP에서 사용되는 키 관리의 조합 방법을 사용한다.
+  choices:
+  - ㄱ, ㄷ
+  - ㄱ, ㄹ
+  - ㄱ, ㄷ, ㄹ
+  - ㄴ, ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄱ, ㄷ, ㄹ
+  choice: 3
+status: draft
+difficulty: hard
+concepts:
+- label: PGP와 S/MIME
+  course2015: 정보시스템 보안
+hint: PGP의 키 보관 정보와 S/MIME의 메시지 형식·키 관리 규칙을 별개 항목으로 나누어 판단하자.
+firstIdea: PGP 개인키 링 구성, S/MIME 봉인 데이터, 키 관리 방식을 각각 확인한다.
+steps:
+- title: ㄱ·ㄷ·ㄹ을 확인한다
+  body: PGP 전자서명은 DSS(또는 RSA)와 SHA를 사용한다. S/MIME의 enveloped data는 메시지 기밀성을 제공하고 signed data는 서명을 제공한다. S/MIME 키 관리는 X.509 인증 계층 구조와 PGP의 신뢰 웹을 혼합한 방식이다.
+  why: 세 항목은 표준 설명이다.
+- title: ㄴ을 확인한다
+  body: PGP의 개인키 링에는 타임스탬프, 키 ID, 공개키, 암호화된 개인키, 사용자 ID가 들어간다. 인증서는 포함되지 않으므로 ㄴ은 옳지 않다. 정답은 ㄱ, ㄷ, ㄹ인 ③.
+  why: 나열된 항목에 인증서가 끼어 있다.
+pitfalls:
+- ㄴ의 목록이 거의 맞아 보여 통과시키는 실수. 하나라도 틀린 항목이 있으면 거짓이다.
+related: []
+reviews: []
+changelog: []

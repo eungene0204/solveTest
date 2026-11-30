@@ -1,0 +1,46 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 20
+paperType: ga
+paperPage: 2
+problem:
+  body: 안지름이 서로 다른 두 관(pipe) A와 B로 각각 같은 유량의 유체를 수송한다. 안지름이 $d$인 관 A에서보다 유체의 평균
+    속도를 4배 빠르게 하기 위한 관 B의 안지름은? (단, 두 관 모두 안지름에 비하여 길이가 길고 직선이며, 관 내벽에서의 마찰 손실은
+    무시한다)
+  choices:
+    - $\frac d4$
+    - $\frac d2$
+    - $2d$
+    - $4d$
+format: choice
+answer:
+  value: $\frac d2$
+  choice: 2
+status: draft
+difficulty: standard
+concepts:
+  - label: 연속방정식
+    course2015: 기계설계
+hint: 같은 유량에서 속도와 단면적의 관계를 써 보자.
+firstIdea: 유량 일정 조건으로 속도 네 배를 단면적 비로 바꾼다.
+steps:
+  - title: 연속방정식 적용
+    body: $A_B=A_A/4$이므로 $d_B=d/2$, ②이다.
+    why: 원형 관의 단면적은 지름의 제곱에 비례한다.
+pitfalls:
+  - 속도 네 배라고 지름도 네 배 줄이지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
+      응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
+changelog: []

@@ -24,6 +24,26 @@ const base = {
 };
 
 describe('공개 조건', () => {
+  const grade9 = {
+    ...base,
+    exam: { year: 2026, kind: 'grade9', subject: 'history', part: 'common' },
+    number: 1,
+    paperType: 'ga',
+    format: 'choice',
+    answer: { value: '정답', choice: 3 },
+    problem: { body: '문제', choices: ['오답1', '오답2', '정답', '오답4'] },
+  };
+  it('9급 가책형 4지선다를 공개할 수 있다', () => {
+    expect(problemSchema.safeParse(grade9).success).toBe(true);
+  });
+  it('9급 5지선다와 잘못된 책형·정답 번호를 막는다', () => {
+    expect(problemSchema.safeParse({ ...grade9, problem: { ...grade9.problem, choices: [...grade9.problem.choices, '오답5'] } }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...grade9, paperType: 'odd' }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...grade9, answer: { value: '정답', choice: 5 } }).success).toBe(false);
+  });
+  it('수능은 계속 선택지 5개를 요구한다', () => {
+    expect(problemSchema.safeParse({ ...grade9, exam: base.exam, paperType: 'odd' }).success).toBe(false);
+  });
   it('모든 단계를 마친 문항은 공개 가능', () => {
     expect(problemSchema.safeParse(base).success).toBe(true);
   });

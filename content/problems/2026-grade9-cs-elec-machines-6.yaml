@@ -1,0 +1,41 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+problem:
+  body: 게이트 전류에 의해 턴온(turn-on)과 턴오프(turn-off)가 가능한 반도체 스위칭 소자의 기호는?
+  figure: 2026-grade9-cs-elec-machines-6
+  choices:
+  - 그림 ①
+  - 그림 ②
+  - 그림 ③
+  - 그림 ④
+format: choice
+answer:
+  value: 그림 ③
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+- label: '전력용 반도체 소자: GTO'
+  course2015: 전기기기
+hint: 게이트 신호로 켜기만 하는 소자와, 끄기까지 할 수 있는 소자를 구분하자. 끌 수 있는 소자는 게이트 단자 표시에도 특징이 있다.
+firstIdea: 그림 속 네 소자의 이름을 먼저 붙이고, 그중 게이트로 턴오프까지 하는 소자를 고른다. 게이트 선에 쌍방향 화살표가 붙어 있는 것이 단서다.
+steps:
+- title: 네 기호의 이름
+  body: ①은 IGBT(게이트·컬렉터·이미터), ②는 두 방향 모두 도통하는 TRIAC, ③은 게이트에 쌍방향 화살표가 있는 GTO, ④는 일반 SCR이다.
+  why: 기호의 모양에서 소자를 먼저 구별해야 특성을 비교할 수 있다.
+- title: 턴오프 능력
+  body: SCR(④)과 TRIAC(②)은 게이트로 켜기만 하고 끄려면 전류를 0으로 만들어야 한다. GTO(③)는 게이트에 역전류를 흘려 끌 수 있다. IGBT(①)도 게이트 전압으로 켜고 끄지만, 전류가 아니라 전압으로 구동하는 소자다. 따라서 "게이트 전류에 의한 턴온·턴오프"는 GTO이다.
+  why: 문제는 게이트 전류에 의한 구동이라고 했으므로 전압 구동인 IGBT는 제외한다.
+pitfalls:
+- IGBT도 턴오프가 되니 ①을 고르는 실수. IGBT는 게이트 전류가 아니라 게이트 전압으로 구동한다.
+- SCR(④)과 GTO(③) 기호를 혼동하는 실수. GTO는 게이트 선에 쌍방향 화살표가 있다.
+related:
+- 2026-grade9-cs-elec-machines-9
+reviews: []
+changelog: []

@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+problem:
+  body: 리눅스의 파일 및 디렉터리 권한에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - ‘-rw-r-xr-x’을 숫자로 표현하면 655이다.
+    - ‘drw-r-xr-x’에서 ‘d’는 디렉터리를 의미한다.
+    - ‘chmod u-w’ 명령은 소유자의 쓰기 권한을 제거한다.
+    - ‘chown -R’ 명령은 소유한 모든 하위 파일의 권한을 변경한다.
+format: choice
+answer:
+  value: ‘chown -R’ 명령은 소유한 모든 하위 파일의 권한을 변경한다.
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: 리눅스 권한 명령
+    course2015: 정보시스템 보안
+hint: chmod와 chown이 각각 무엇을 바꾸는지(권한인지 소유자인지)를 구분하자.
+firstIdea: 숫자 계산과 명령 옵션의 의미를 하나씩 확인한다.
+steps:
+  - title: ①~③을 확인한다
+    body: rw- = 6, r-x = 5, r-x = 5 이므로 655. 첫 글자 d는 디렉터리. chmod u-w는 소유자 쓰기 권한 제거.
+    why: 세 서술 모두 정확하다.
+  - title: ④를 판정한다
+    body: chown은 소유자·그룹을 바꾸는 명령이고 -R은 하위 파일에 재귀 적용하는 옵션이다. 권한 변경은 chmod의 역할이므로 ④가 옳지 않다.
+    why: chown은 소유권, chmod는 접근 권한을 바꾼다.
+pitfalls:
+  - rw-r-xr-x에서 그룹 r-x를 4+1 대신 6으로 읽어 655가 틀렸다고 보는 실수.
+related:
+  - 2026-grade9-cs-system-sec-10
+reviews: []
+changelog: []

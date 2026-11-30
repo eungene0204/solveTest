@@ -1,0 +1,35 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+problem:
+  body: IPv4 주소의 첫 번째 바이트와 각 바이트에 해당하는 클래스가 옳게  짝지어지지 않은 것은?
+  choices:
+    - 00010011 －Class C
+    - 01001010 －Class A
+    - 10010011 －Class B
+    - 11100110 －Class D
+format: choice
+answer:
+  choice: 1
+  value: 00010011 －Class C
+status: draft
+difficulty: basic
+concepts:
+  - label: IPv4 클래스
+    course2015: 컴퓨터일반
+hint: 첫 바이트의 선두 비트 패턴을 비교하자.
+firstIdea: 클래스는 첫 비트들로 결정되며 나머지 값은 이 판정에 필요 없다.
+steps:
+  - title: IPv4 클래스 적용
+    body: A는 0, B는 10, C는 110, D는 1110으로 시작한다. 00010011은 0으로 시작하므로 Class A다. ①의 Class C가 틀렸고 나머지는 옳다.
+    why: 클래스 기반 주소체계의 접두 패턴 정의다.
+pitfalls:
+  - 첫 바이트 전체를 외우기보다 접두 비트를 확인한다.
+related: []
+reviews: []
+changelog: []

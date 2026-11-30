@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+problem:
+  body: 공장폐수의 BOD를 측정하였을 때 초기 DO는 9.2 mg/L이고, 20 °C에서 5일간 보관 후 측정한 DO는 3.2 mg/L이었다. 이 폐수를 BOD 제거율이 90 %인 활성슬러지 시설에서 처리하였을 경우 방류수의 BOD[mg/L]는? (단, BOD의 희석배율은 50배이며, 희석배율 $=\dfrac{\text{희석수의 부피}+\text{폐수 시료의 부피}}{\text{폐수 시료의 부피}}$이다)
+  choices:
+    - "10"
+    - "20"
+    - "30"
+    - "40"
+format: choice
+answer:
+  value: "30"
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: BOD 측정과 제거율 계산
+    course2015: 환경공학개론
+hint: 5일 동안 줄어든 DO에 희석배율을 곱하면 원 폐수의 BOD가 된다. 그 뒤 제거율을 적용해 남는 양을 구하자.
+firstIdea: BOD = (초기 DO − 5일 후 DO) × 희석배율, 방류수 BOD = 원 폐수 BOD × (1 − 제거율)이다.
+steps:
+  - title: 유입 BOD
+    body: DO 감소량은 $9.2-3.2=6.0$ mg/L이고, 희석배율이 50이므로 폐수의 $\mathrm{BOD_5}=6.0\times50=300$ mg/L이다.
+    why: 희석한 시료의 DO 감소량에 희석배율을 곱해 원 폐수 값으로 환산한다.
+  - title: 방류수 BOD
+    body: 제거율 90 %이면 남는 비율은 10 %이므로 $300\times0.1=30$ mg/L, 정답 ③.
+    why: 처리 후 남는 양 = 유입 × (1 − 제거율).
+pitfalls:
+  - 희석배율 50을 곱하지 않고 $6.0\times0.1=0.6$ 근처로 생각하는 실수.
+  - 제거율 90 %를 그대로 곱해 270 mg/L를 방류수 BOD로 쓰는 실수. 남는 양은 10 %다.
+related: []
+reviews: []
+changelog: []

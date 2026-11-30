@@ -1,0 +1,39 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+problem:
+  body: |-
+    확률변수 $X$, $Y$와 $Z$, $W$ 간의 관계가 다음과 같다. $X$와 $Y$의 분산이 각각 $9$, $25$이고 $Z$와 $W$의 상관계수가 $0.4$일 때, $X$와 $Y$의 공분산은?
+
+    $Z=5X+2$, $W=6Y+5$
+  choices:
+    - "4"
+    - "6"
+    - "8"
+    - "10"
+format: choice
+answer:
+  choice: 2
+  value: "6"
+status: draft
+difficulty: standard
+concepts:
+  - label: 상관계수와 공분산
+    course2015: 통계학개론
+hint: 양의 선형변환에서 상관계수가 유지됨을 이용하자.
+firstIdea: Z,W는 X,Y에 양의 상수를 곱하고 평행 이동한 값이다.
+steps:
+  - title: 상관계수와 공분산 적용
+    body: Corr(X,Y)=0.4. 표준편차는 각각 3,5이므로 Cov(X,Y)=0.4×3×5=6이다.
+    why: 상관계수는 공분산을 두 표준편차의 곱으로 나눈 값이다.
+pitfalls:
+  - 분산 9와25를 그대로 곱하지 않는다.
+related:
+  - 2026-grade9-cs-statistics-12
+reviews: []
+changelog: []

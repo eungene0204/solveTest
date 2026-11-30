@@ -1,0 +1,42 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+problem:
+  body: 리눅스의 보안 관리에 대한 설명으로 옳은 것만을 모두 고르면?
+  conditions:
+    - ㄱ. 원격에서 root 계정으로 접속하는 것을 관리자가 제한한다.
+    - ㄴ. /etc/passwd 파일의 소유자와 권한 설정을 확인한다.
+    - ㄷ. 소유자가 없는 파일과 디렉터리를 관리자가 삭제하거나 소유자를 변경한다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: 리눅스 보안 관리
+    course2015: 정보시스템 보안
+hint: 원격 관리자 로그인, 계정 파일 권한, 소유자 없는 파일이 각각 어떤 위험을 만드는지 따져 보자.
+firstIdea: 각 항목의 보안상 효과를 하나씩 따져 보고 모두가 권장 사항인지 확인한다.
+steps:
+  - title: 항목을 확인한다
+    body: ㄱ. 원격 root 직접 접속을 제한하면 무차별 대입 위험이 준다. ㄴ. /etc/passwd는 계정 정보 파일로 소유자 root와 644 등 적절한 권한 설정을 점검해야 한다. ㄷ. 소유자가 없는 파일은 삭제된 계정의 잔여 파일로 오용될 수 있어 삭제하거나 소유자를 변경한다.
+    why: 세 항목 모두 표준 보안 점검 항목이다.
+  - title: 판정한다
+    body: ㄱ, ㄴ, ㄷ이 모두 옳으므로 ④.
+    why: 어느 항목도 보안 관점에서 틀린 서술이 아니다.
+pitfalls:
+  - “삭제”라는 표현이 과하다고 보고 ㄷ을 틀린 것으로 처리하는 실수. 삭제 또는 소유자 변경이다.
+related: []
+reviews: []
+changelog: []

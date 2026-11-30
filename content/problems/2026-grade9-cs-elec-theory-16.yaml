@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+problem:
+  body: 그림의 회로에서 전류 $i(t)$의 실횻값 $I$[A]와 저항의 평균전력 $P$[W]는? (단, 각주파수 $\omega$는 50
+    [rad/s]이다)
+  figure: 2026-grade9-cs-elec-theory-16
+  choices:
+    - $I=20$, $P=1{,}200$
+    - $I=20$, $P=2{,}400$
+    - $I=20\sqrt2$, $P=1{,}200$
+    - $I=20\sqrt2$, $P=2{,}400$
+format: choice
+answer:
+  value: $I=20$, $P=1{,}200$
+  choice: 1
+status: draft
+difficulty: basic
+concepts:
+  - label: RL 직렬회로의 전류와 전력
+    course2015: 전기이론
+hint: 전원 식의 $100\sqrt2$가 최댓값인지 실횻값인지 먼저 확인하고, 인덕터의 리액턴스를 구해 임피던스 크기를 구하자.
+firstIdea: 전압 최댓값 $100\sqrt2$는 실횻값 100 V에 해당한다. $|Z|=\sqrt{R^2+X_L^2}$로 전류의 실횻값을
+  얻고, 평균전력은 저항에서만 소비된다.
+steps:
+  - title: 임피던스와 전류
+    body: $X_L=\omega L=50\times0.08=4$ [Ω], $|Z|=\sqrt{3^2+4^2}=5$ [Ω]. 전압 실횻값은
+      $\dfrac{100\sqrt2}{\sqrt2}=100$ [V]이므로 $I=\dfrac{100}{5}=20$ [A].
+    why: 실횻값 전류는 실횻값 전압을 임피던스 크기로 나눈 것이다.
+  - title: 평균전력
+    body: $P=I^2R=20^2\times3=1{,}200$ [W]. 정답 ①.
+    why: 인덕터는 평균전력을 소비하지 않고 저항만 소비한다.
+pitfalls:
+  - $100\sqrt2$를 실횻값으로 오해해 전류를 $20\sqrt2$로 구하는 실수.
+  - $P=VI=2{,}000$처럼 피상전력을 평균전력으로 쓰는 실수.
+related:
+  - 2026-grade9-cs-elec-theory-10
+  - 2026-grade9-cs-elec-theory-13
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문 PDF 전쪽 PNG에서 본문·선지·자료를 대조하고 공식 최종정답표에서 추출한 과목별 20개 번호와 코드로 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 회로·전하·파형·과도응답과 힌트·첫발상·단계별 why·함정을 직접 검토. 12번 평형브리지 풀이와 10번 평균값 오기 교정. 수치식을
+      별도 코드로 확인.
+changelog: []

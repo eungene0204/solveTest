@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 17
+paperType: ga
+paperPage: 4
+problem:
+  body: 다음 SQL문을 통해 ‘department’와 ‘student’ 테이블을 생성하고 투플을 추가한 후 (가), (나) 문을 실행한 결과에 대한 설명으로 옳은 것은?
+  conditions:
+    - |-
+      `CREATE TABLE department (`\
+          `dcode CHAR(5) NOT NULL,`\
+          `dename VARCHAR(20),`\
+          `PRIMARY KEY(dcode));`
+    - |-
+      `CREATE TABLE student (`\
+          `sno INT NOT NULL,`\
+          `dept CHAR(5),`\
+          `PRIMARY KEY(sno),`\
+          `FOREIGN KEY(dept) REFERENCES department(dcode)`\
+              `ON DELETE CASCADE);`
+    - |-
+      `INSERT INTO department VALUES ('D1', 'Computer');`\
+      `INSERT INTO department VALUES ('D2', 'AI');`\
+      `INSERT INTO department VALUES ('D3', 'Electronics');`\
+      `INSERT INTO student VALUES (100, 'D1');`\
+      `INSERT INTO student VALUES (200, 'D1');`\
+      `INSERT INTO student VALUES (300, 'D2');`\
+      `INSERT INTO student VALUES (400, 'D3');`
+    - |-
+      `DELETE FROM student WHERE dept = 'D1'; -- (가)`\
+      `DELETE FROM department WHERE dcode = 'D3'; -- (나)`
+  choices:
+    - (가) 문장은 정상적으로 실행되나 (나) 문장은 오류가 발생하고 실행되지 않는다.
+    - (나) 문장은 정상적으로 실행되나 (가) 문장은 오류가 발생하고 실행되지 않는다.
+    - (가), (나) 문장은 실행되며 그 결과 ‘department’와 ‘student’ 테이블의 투플 수는 각각 2개, 1개이다.
+    - (가), (나) 문장은 실행되며 그 결과 ‘department’와 ‘student’ 테이블의 투플 수는 각각 2개, 2개이다.
+format: choice
+answer:
+  value: (가), (나) 문장은 실행되며 그 결과 ‘department’와 ‘student’ 테이블의 투플 수는 각각 2개, 1개이다.
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: "외래키 참조 동작: ON DELETE CASCADE"
+    course2015: 데이터베이스론
+hint: ON DELETE CASCADE는 부모 행을 삭제할 때 그것을 참조하는 자식 행도 함께 삭제한다. 자식 테이블(student)에서 행을 지우는 (가)와 부모 테이블(department)에서 지우는 (나)의 영향 방향이 다르다.
+firstIdea: (가)와 (나)를 순서대로 실행하며 각 테이블의 행 수를 추적한다. (가)는 자식 테이블 삭제이고 (나)는 부모 테이블 삭제임에 유의한다.
+steps:
+  - title: (가)를 실행한다
+    body: (가)는 student에서 dept가 D1인 두 행(100, 200)을 지운다. 자식 테이블의 행을 지우는 것이므로 참조 제약에 걸리지 않고 정상 실행된다. 이제 student는 (300, D2), (400, D3)의 2행이고 department는 3행이다.
+    why: 외래키 제약은 자식 행의 삽입·수정과 부모 행의 삭제·수정에서 문제가 된다. 자식 행의 삭제는 문제가 없다.
+  - title: (나)를 실행한다
+    body: (나)는 department에서 D3을 지운다. student의 (400, D3)이 D3을 참조하므로 ON DELETE CASCADE에 따라 이 행도 함께 삭제된다. 결과적으로 department는 2행(D1, D2), student는 1행(300, D2)이 되어 정답은 ③.
+    why: CASCADE가 있어 오류 없이 참조 행이 함께 삭제된다. CASCADE가 없다면 (나)가 오류가 된다.
+pitfalls:
+  - (나)에서 참조되는 행이 있으니 오류가 난다고 보는 실수(①). ON DELETE CASCADE가 있어 연쇄 삭제된다.
+  - CASCADE가 student의 행 삭제에도 부모에게 영향을 준다고 착각해 (가)가 department를 줄인다고 보는 실수.
+related: []
+reviews: []
+changelog: []

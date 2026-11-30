@@ -1,0 +1,43 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 17
+paperType: ga
+paperPage: 2
+problem:
+  body: 시스템 관리에 대한 설명으로 옳은 것만을 모두 고르면?
+  conditions:
+    - ㄱ. OWASP-ZAP는 웹 취약점 점검 시 사용하는 도구이다.
+    - ㄴ. 데이터베이스 REVOKE문은 허가된 권한을 취소하는 명령어이다.
+    - ㄷ. 리눅스 chage는 사용자 계정의 패스워드 에이징(aging) 정보를 변경하는 명령어이다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 4
+status: draft
+difficulty: basic
+concepts:
+  - label: 시스템 관리 도구와 명령
+    course2015: 정보시스템 보안
+hint: 세 항목은 각각 웹 점검 도구, DB 권한, 리눅스 계정 정책에 관한 사실이다. 하나씩 참인지 확인하자.
+firstIdea: 도구·명령의 용도 정의를 각각 확인한다.
+steps:
+  - title: 항목을 확인한다
+    body: OWASP ZAP은 오픈소스 웹 취약점 점검(프록시 기반) 도구다. REVOKE는 GRANT로 부여한 권한을 취소하는 SQL 명령이다. chage는 패스워드 만료일, 최소·최대 사용 기간 등 에이징 정보를 변경한다.
+    why: 세 서술 모두 사실이다.
+  - title: 판정한다
+    body: ㄱ, ㄴ, ㄷ 모두 옳으므로 ④.
+    why: 어느 서술도 용도가 틀리지 않다.
+pitfalls:
+  - REVOKE를 권한 삭제가 아닌 계정 삭제 명령으로 오해하는 실수.
+related:
+  - 2026-grade9-cs-infosec-3
+reviews: []
+changelog: []

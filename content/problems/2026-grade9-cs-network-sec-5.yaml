@@ -1,0 +1,38 @@
+exam:
+  year: 2026
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+problem:
+  body: SSLv3(Secure Sockets Layer version 3)에서 서버와 클라이언트가 서로 인증하고, 암호와 MAC 알고리즘과 암호키를 협상하는 역할을 하는 프로토콜은?
+  choices:
+    - Alert Protocol
+    - Record Protocol
+    - Handshake Protocol
+    - Change Cipher Spec Protocol
+format: choice
+answer:
+  value: Handshake Protocol
+  choice: 3
+status: draft
+difficulty: basic
+concepts:
+  - label: SSL 프로토콜 구성
+    course2015: 네트워크 보안
+hint: “협상”과 “상호 인증”은 연결을 처음 맺는 단계의 작업이다. 각 하위 프로토콜의 역할을 한 줄씩 떠올리자.
+firstIdea: SSL은 Record 프로토콜 위에 Handshake, Change Cipher Spec, Alert가 얹힌 구조이고, 알고리즘·키 합의는 그중 하나가 맡는다.
+steps:
+  - title: 역할을 정리한다
+    body: Handshake는 상호 인증과 암호·MAC 알고리즘, 키 합의를 담당한다. Record는 단편화·압축·MAC·암호화 후 전송, Change Cipher Spec은 합의한 암호 규격으로 전환한다는 신호, Alert는 오류·경고 전달이다.
+    why: 질문의 세 기능(인증, 알고리즘 협상, 키 협상)이 모두 핸드셰이크 단계에서 이뤄진다.
+  - title: 판정한다
+    body: 정답은 ③ Handshake Protocol.
+    why: Change Cipher Spec은 협상 결과를 적용하는 신호일 뿐 협상 자체를 하지 않는다.
+pitfalls:
+  - Change Cipher Spec을 키 협상 담당으로 착각하는 실수. 이 프로토콜은 1바이트 메시지로 전환 시점만 알린다.
+related: []
+reviews: []
+changelog: []
