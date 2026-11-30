@@ -124,6 +124,27 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     dateModified: lastReviewed ? fmt(lastReviewed) : undefined,
   };
 
+  const answer = (
+    <>
+      <p className="answer">
+        <strong>정답</strong>{' '}
+        {d.format === 'choice' && d.answer.choice != null ? (
+          <>
+            {paperTypeLabel} {CIRCLED[d.answer.choice - 1]}
+            {d.answer.value !== CIRCLED[d.answer.choice - 1] && <> <span {...html(renderInline(d.answer.value))} /></>}
+          </>
+        ) : (
+          <span {...html(renderInline(d.answer.value))} />
+        )}
+      </p>
+      {d.format === 'choice' && d.answer.choiceOtherPaper != null && (
+        <p className="small muted">
+          {otherPaperLabel}은 {CIRCLED[d.answer.choiceOtherPaper - 1]}번입니다. 값으로 확인하세요.
+        </p>
+      )}
+    </>
+  );
+
   return (
     <>
       {published && <script type="application/ld+json" {...html(JSON.stringify(jsonLd).replace(/</g, '\\u003c'))} />}
@@ -210,57 +231,41 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </details>
             )}
 
-            {d.firstIdea && d.steps && (
-            <details className="fold" id="solution" data-track="solution_open">
-              <summary>풀이 보기</summary>
-              <div className="body">
-                <div className="first-idea" {...html(`<div class="label">왜 이렇게 시작하나</div>${renderMarkdown(d.firstIdea)}`)} />
-                {d.steps.length > 1 && (
-                  <nav className="step-nav" aria-label="단계로 이동">
-                    {d.steps.map((_, i) => (
-                      <a key={i} href={`#step-${i + 1}`}>
-                        {i + 1}단계
-                      </a>
-                    ))}
-                  </nav>
-                )}
-                <ol className="steps">
-                  {d.steps.map((s, i) => (
-                    <li
-                      className="step"
-                      id={`step-${i + 1}`}
-                      key={i}
-                      {...html(
-                        `<h3>${renderInline(s.title)}</h3>${renderMarkdown(s.body)}` +
-                          `<div class="why"><strong>이렇게 하는 이유</strong> ${renderMarkdown(s.why)}</div>`,
-                      )}
-                    />
-                  ))}
-                </ol>
-              </div>
-            </details>
-            )}
-
-            <details className="fold" data-track="answer_open">
-              <summary>정답 보기</summary>
-              <div className="body">
-                <p className="answer">
-                  {d.format === 'choice' && d.answer.choice != null ? (
+            {d.answerOnly ? answer : (
+              <details className="fold" id="solution" data-track="solution_open">
+                <summary>풀이 보기</summary>
+                <div className="body">
+                  {d.firstIdea && d.steps && (
                     <>
-                      {paperTypeLabel} {CIRCLED[d.answer.choice - 1]}
-                      {d.answer.value !== CIRCLED[d.answer.choice - 1] && <> <span {...html(renderInline(d.answer.value))} /></>}
+                      <div className="first-idea" {...html(`<div class="label">왜 이렇게 시작하나</div>${renderMarkdown(d.firstIdea)}`)} />
+                      {d.steps.length > 1 && (
+                        <nav className="step-nav" aria-label="단계로 이동">
+                          {d.steps.map((_, i) => (
+                            <a key={i} href={`#step-${i + 1}`}>
+                              {i + 1}단계
+                            </a>
+                          ))}
+                        </nav>
+                      )}
+                      <ol className="steps">
+                        {d.steps.map((s, i) => (
+                          <li
+                            className="step"
+                            id={`step-${i + 1}`}
+                            key={i}
+                            {...html(
+                              `<h3>${renderInline(s.title)}</h3>${renderMarkdown(s.body)}` +
+                                `<div class="why"><strong>이렇게 하는 이유</strong> ${renderMarkdown(s.why)}</div>`,
+                            )}
+                          />
+                        ))}
+                      </ol>
                     </>
-                  ) : (
-                    <span {...html(renderInline(d.answer.value))} />
                   )}
-                </p>
-                {d.format === 'choice' && d.answer.choiceOtherPaper != null && (
-                  <p className="small muted">
-                    {otherPaperLabel}은 {CIRCLED[d.answer.choiceOtherPaper - 1]}번입니다. 값으로 확인하세요.
-                  </p>
-                )}
-              </div>
-            </details>
+                  {answer}
+                </div>
+              </details>
+            )}
 
             {d.answerOnly && (
               <p className="small muted">듣기 문항은 평가원이 대본을 공개하지 않아 풀이를 싣지 않았습니다. 문제지와 공식 정답만 정리했습니다.</p>

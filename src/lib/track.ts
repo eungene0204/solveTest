@@ -4,7 +4,7 @@
  * 세션 안에서 열어본 문항 id만 sessionStorage에 둔다(탭을 닫으면 사라짐).
  */
 
-type EventName = 'problem_view' | 'second_problem_view' | 'hint_open' | 'solution_open' | 'answer_open' | 'search' | 'report_sent';
+type EventName = 'problem_view' | 'second_problem_view' | 'hint_open' | 'solution_open' | 'search' | 'report_sent';
 
 declare global {
   interface Window {
