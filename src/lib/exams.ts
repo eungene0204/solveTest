@@ -5,10 +5,10 @@
  */
 
 /** 한국사능력검정시험 회차(심화). 회차를 추가할 때는 여기와 EXAM_KINDS에 같은 회차를 더한다. */
-export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76] as const;
-/** 회차별 시행 연도(제76회는 2025년도, 제77회부터 2026년도) */
-export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76'] as const;
+export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
+/** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
+export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -26,6 +26,9 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   hist78: '제78회 한국사능력검정시험 심화',
   hist77: '제77회 한국사능력검정시험 심화',
   hist76: '제76회 한국사능력검정시험 심화',
+  hist75: '제75회 한국사능력검정시험 심화',
+  hist74: '제74회 한국사능력검정시험 심화',
+  hist73: '제73회 한국사능력검정시험 심화',
   suneung: '수능',
   june: '6월 모의평가',
   sept: '9월 모의평가',

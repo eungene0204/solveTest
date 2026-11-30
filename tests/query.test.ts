@@ -73,6 +73,9 @@ describe('한국사능력검정시험 검색', () => {
     ['한능검 81회', { year: 2026, kind: 'hist81' }],
     ['한능검 7번', { histAny: true, number: 7 }],
     ['제76회 한능검 3번', { year: 2025, kind: 'hist76', number: 3 }],
+    ['제75회 한능검 3번', { year: 2025, kind: 'hist75', number: 3 }],
+    ['제74회 한능검 3번', { year: 2025, kind: 'hist74', number: 3 }],
+    ['제73회 한능검 3번', { year: 2025, kind: 'hist73', number: 3 }],
   ])('%s', (q, expected) => {
     expect(parseQuery(q)).toEqual(expected);
   });

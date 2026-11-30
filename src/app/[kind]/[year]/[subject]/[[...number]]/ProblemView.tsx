@@ -242,7 +242,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 <div className="body">
                   {d.firstIdea && d.steps && (
                     <>
-                      <div className="first-idea" {...html(`<div class="label">왜 이렇게 시작하나</div>${renderMarkdown(d.firstIdea)}`)} />
+                      <div className="first-idea" {...html(renderMarkdown(d.firstIdea))} />
                       {d.steps.length > 1 && (
                         <nav className="step-nav" aria-label="단계로 이동">
                           {d.steps.map((_, i) => (

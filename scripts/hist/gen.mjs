@@ -10,7 +10,7 @@ const [, , SESSION, KEYFILE, DATAFILE] = process.argv;
 if (!SESSION || !KEYFILE || !DATAFILE) throw new Error('사용법: gen.mjs <회차> <정답표파일> <데이터.mjs>');
 const KEY = readFileSync(KEYFILE, 'utf8').trim();
 const CIRC = '①②③④⑤';
-const DATE = '2026-11-30';
+const DATE = process.env.DATE ?? new Date().toLocaleDateString('sv'); // 검수 기록 날짜(기본: 오늘)
 const YEAR = Number(process.env.YEAR ?? 2026); // 시행 연도(제76회는 2025)
 const mod = await import(resolve(DATAFILE));
 mkdirSync(R + 'public/passages', { recursive: true });
