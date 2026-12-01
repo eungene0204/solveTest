@@ -1,0 +1,52 @@
+exam:
+  year: 2027
+  kind: june
+  subject: math
+  part: common
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [ 0.099, 0.226, 0.492, 0.3 ]
+problem:
+  body: $\sqrt[3]{9}\times 3^{-\frac53}$의 값은? [2점]
+  choices:
+    - $\frac19$
+    - $\frac13$
+    - "1"
+    - "3"
+    - "9"
+format: choice
+answer:
+  value: $\frac13$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 지수법칙
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 밑을 통일해 보자.
+firstIdea: 9를 3의 거듭제곱으로 쓰면 세제곱근과 음의 지수를 한 식에 모을 수 있다.
+steps:
+  - title: 밑 통일하기
+    body: $\sqrt[3]{9}=3^{2/3}$이므로 곱은 $3^{2/3-5/3}=3^{-1}=\frac13$이다.
+    why: 세제곱근은 지수에 $\frac13$을 곱하고, 같은 밑의 거듭제곱끼리 곱하면 지수를 더한다.
+pitfalls:
+  - 음의 지수는 수의 부호가 아니라 역수를 뜻한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 평가원 공식 수학 정답표와 선택지 번호·단답·배점 대조. 6월 16일 이의신청 결과 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 축소본과 본문·조건·선택지를 문항별로 대조하고 해설의 식과 풀이 조건을 재검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

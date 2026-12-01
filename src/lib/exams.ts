@@ -313,6 +313,17 @@ function areas2026(
 export const EXAMS: Exam[] = [
   {
     year: 2027,
+    kind: 'june',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=7004ebc34b2cae2f21bfa9a7e1f5860d',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=1e7c4b353937b93b9646b8d9ea796b80',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2027,
     kind: 'skku-mock',
     subject: 'math',
     part: 'common',
@@ -366,7 +377,6 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
-  {
     // 동국대가 2026년 9월에 배포한 온라인 모의논술. 자연계열 문제 1~3의 물음 7개만 싣는다(문제1 → 1번, 문제2 (1)~(3) → 2~4번, 문제3 (1)~(3) → 5~7번).
     year: 2027,
     kind: 'dongguk-mock',
@@ -377,6 +387,7 @@ export const EXAMS: Exam[] = [
     noOfficialPaper: true,
     rights: UNCHECKED,
   },
+  {
     year: 2026,
     kind: 'grade3-july',
     subject: 'math',

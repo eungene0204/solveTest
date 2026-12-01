@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: math
+  part: common
+number: 22
+paperType: odd
+paperPage: 8
+paperCrop: [ 0.514, 0.128, 0.902, 0.24 ]
+problem:
+  body: |-
+    수열 $\{a_n\}$은 $a_1=1$, $a_3=4$이고, 모든 자연수 $n$에 대하여
+    $$
+    \begin{aligned}a_{2n}&=a_n+1,\\a_{4n+3}&=a_{4n+1}=a_n+4\end{aligned}
+    $$
+    를 만족시킨다. $a_k=10$을 만족시키는 자연수 $k$의 개수를 구하시오. [4점]
+format: short
+answer:
+  value: "32"
+status: published
+difficulty: hard
+concepts:
+  - label: 수열의 귀납적 정의
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 항 번호를 짝수와 두 종류의 홀수로 나눠 더 작은 번호에서 출발해 보자.
+firstIdea: 항 번호가 1과 3인 두 시작점을 빼면 모든 번호에는 값이 1 또는 4 작은 선행 번호가 하나씩 있다.
+steps:
+  - title: 값별 항 개수 관계 구하기
+    body: 값이 $v$인 항의 개수를 $N_v$라 하자. 짝수 번호는 $N_{v-1}$개, 5 이상 홀수 번호는 $2N_{v-4}$개를 준다. 여기에 $v=1$ 또는 $v=4$이면 시작 항을 하나 더한다.
+    why: $n\mapsto2n$, $n\mapsto4n+1$, $n\mapsto4n+3$은 각각 일대일이고 세 번호 집합은 서로 겹치지 않는다. 번호를 거꾸로 줄이면 시작 항에 도달하므로 값은 항상 1 이상이다.
+  - title: 10까지 세기
+    body: $v=1$부터 10까지 $N_v$는 차례로 $1,1,1,2,4,6,8,12,20,32$다. 따라서 답은 32다.
+    why: 양수가 아닌 값의 항은 0개이고, 관계식은 항상 앞서 구한 작은 값의 개수만 참조한다.
+pitfalls:
+  - 값 4인 항에는 $a_3$도 있으므로 짝수 번호에서 나오는 항만 세면 이후의 개수까지 달라진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 평가원 공식 수학 정답표와 선택지 번호·단답·배점 대조. 6월 16일 이의신청 결과 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 축소본과 본문·조건·선택지를 문항별로 대조하고 해설의 식과 풀이 조건을 재검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지만 본 별도 Codex 맥락에서 번호 생성 경로를 시작항별로 직접 세어 25+7=32 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

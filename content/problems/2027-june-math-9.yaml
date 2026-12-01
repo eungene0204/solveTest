@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: math
+  part: common
+number: 9
+paperType: odd
+paperPage: 3
+paperCrop: [ 0.099, 0.288, 0.492, 0.448 ]
+problem:
+  body: |-
+    시각 $t=0$일 때 동시에 원점을 출발하여 수직선 위를 움직이는 두 점 $\mathrm{P}$, $\mathrm{Q}$가 있다. 시각이 $t$ ($t\ge0$)일 때 두 점 $\mathrm{P}$, $\mathrm{Q}$의 속도가 각각
+    $$
+    v_1(t)=t^2-t,\quad v_2(t)=t
+    $$
+    이다. 출발한 후 시각 $t=k$에서 두 점 $\mathrm{P}$, $\mathrm{Q}$의 위치가 같아질 때, 양수 $k$의 값은? [4점]
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "3"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 속도와 위치
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 위치가 같다는 조건을 출발점부터 쌓인 변위로 표현해 보자.
+firstIdea: 두 점의 출발 위치가 같으므로 속도 차를 적분하면 위치 차가 된다.
+steps:
+  - title: 위치 차가 0인 시각 찾기
+    body: $\int_0^k(t^2-2t)\,dt=k^3/3-k^2=0$이다. $k>0$이므로 $k=3$이다.
+    why: 속도는 위치의 도함수다. 출발 위치의 차가 0이므로 두 위치의 차는 속도 차의 정적분과 같다.
+pitfalls:
+  - 속도가 같아지는 시각과 위치가 같아지는 시각은 다르다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 평가원 공식 수학 정답표와 선택지 번호·단답·배점 대조. 6월 16일 이의신청 결과 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 축소본과 본문·조건·선택지를 문항별로 대조하고 해설의 식과 풀이 조건을 재검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

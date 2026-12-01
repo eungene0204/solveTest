@@ -1,0 +1,73 @@
+exam:
+  year: 2027
+  kind: june
+  subject: math
+  part: common
+number: 15
+paperType: odd
+paperPage: 6
+paperCrop: [ 0.099, 0.128, 0.492, 0.323 ]
+problem:
+  body: 상수항이 0인 삼차함수 $f(x)$가 다음 조건을 만족시킨다.
+  conditions:
+    - |-
+      (가)
+      $$
+      \begin{aligned}&\int_p^{p+3}|f(x)|\,dx\\&\ne\left|\int_p^{p+3}f(x)\,dx\right|\end{aligned}
+      $$
+      가 되도록 하는 모든 실수 $p$의 값의 범위는 $0<p<3$이다.
+    - |-
+      (나)
+      $$
+      \begin{aligned}&\int_0^3|f(x)+q|\,dx\\&\ne\left|\int_0^3(f(x)+q)\,dx\right|\end{aligned}
+      $$
+      가 되도록 하는 모든 실수 $q$의 값의 범위는 $0<q<1$이다.
+  after: $f(6)$의 값은? [4점]
+  choices:
+    - "18"
+    - "21"
+    - "24"
+    - "27"
+    - "30"
+format: choice
+answer:
+  value: "27"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 절댓값이 있는 정적분
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 절댓값을 적분 안에 둘 때와 밖에 둘 때 결과가 달라지는 조건을 찾아보자.
+firstIdea: 두 적분의 크기가 다르려면 구간 안에 양수인 부분과 음수인 부분이 모두 있어야 한다.
+steps:
+  - title: 부호가 바뀌는 근 구하기
+    body: 부호가 바뀌는 근을 $r$이라 하면 그 근을 내부에 포함하는 구간의 시작점은 $(r-3,r)$이다. (가)의 범위가 $(0,3)$이므로 $r=3$이고 다른 부호 변화 근은 없다. $f(0)=0$이므로 0은 짝수 중근이다. 따라서 $f(x)=kx^2(x-3)$이다.
+    why: 부호가 바뀌는 근 하나만으로도 적분 안에서 양수와 음수가 상쇄된다. 삼차식에서 0이 부호 변화 없이 근이 되려면 2중근이다.
+  - title: 수직 이동 조건 적용하기
+    body: $-\max f=0$이므로 $f$는 $[0,3]$에서 양수가 될 수 없다. 따라서 $k>0$이고, 이 구간에서 $f$의 최댓값은 0, 최솟값은 $f(2)=-1$이다. 따라서 $-4k=-1$이고 $f(6)=27$이다.
+    why: (나)의 범위는 $-\max f<q<-\min f$다. 도함수 $3kx(x-2)$로 내부 극값의 위치가 2임을 확인할 수 있다.
+pitfalls:
+  - 구간의 끝에서만 0이 되면 양수와 음수가 함께 나타난다고 볼 수 없다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 평가원 공식 수학 정답표와 선택지 번호·단답·배점 대조. 6월 16일 이의신청 결과 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 축소본과 본문·조건·선택지를 문항별로 대조하고 해설의 식과 풀이 조건을 재검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지만 본 별도 Codex 맥락에서 부호가 바뀌는 근과 정적분의 부호 조건으로 다시 풀어 ④ 27 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

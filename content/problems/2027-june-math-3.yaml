@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: math
+  part: common
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [ 0.514, 0.188, 0.902, 0.324 ]
+problem:
+  body: |-
+    두 수열 $\{a_n\}$, $\{b_n\}$에 대하여
+    $$
+    \begin{aligned}&\sum_{k=1}^5(2a_k+b_k)=19,\\&\sum_{k=1}^5(a_k+b_k)=10\end{aligned}
+    $$
+    일 때, $\displaystyle\sum_{k=1}^5 a_k$의 값은? [3점]
+  choices:
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+    - "10"
+format: choice
+answer:
+  value: "9"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 수열의 합
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 합에서 공통인 항을 찾아보자.
+firstIdea: 같은 범위의 두 합을 빼면 $b_k$가 모두 소거된다.
+steps:
+  - title: 두 합의 차 구하기
+    body: $\sum_{k=1}^5 a_k=19-10=9$이다.
+    why: 각 $k$에서 $(2a_k+b_k)-(a_k+b_k)=a_k$이므로 합의 차에 그대로 적용할 수 있다.
+pitfalls:
+  - 합을 빼고 나서 5로 나누면 문항에서 묻는 합 대신 평균을 구하게 된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 평가원 공식 수학 정답표와 선택지 번호·단답·배점 대조. 6월 16일 이의신청 결과 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 축소본과 본문·조건·선택지를 문항별로 대조하고 해설의 식과 풀이 조건을 재검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개
