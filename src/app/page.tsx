@@ -2,9 +2,31 @@ import SearchForm from '../components/SearchForm';
 import JsonLd from '../components/JsonLd';
 import { examYearPath, examYears, examYearTitle } from '../lib/exams';
 import { pageMeta, SITE_URL } from '../lib/meta';
+import { titleOnlyExamGroups } from '../lib/planned-exams';
 import { SITE_NAME } from '../site';
 
 export const metadata = pageMeta({ title: '수능·국가직 9급·한능검 기출문제와 해설', path: '/' });
+
+const visibleExamLimit = 4;
+const examGroupPriority = new Map([
+  ['수능', 0],
+  ['고1·고2·고3 모의고사', 1],
+]);
+
+function ExamLinks({ links }: { links: { href: string; label: string }[] }) {
+  return (
+    <ul>
+      {links.map(({ href, label }) => (
+        <li key={href}>
+          <a href={href}>
+            {label}
+            <span aria-hidden="true">›</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 const searchExamples = ['2027 수능 수학 22번', '제81회 한능검 12번'];
 
@@ -14,7 +36,13 @@ export default function Home() {
     {
       title: '수능',
       links: years
-        .filter((exam) => ['suneung', 'june', 'sept'].includes(exam.kind))
+        .filter((exam) => exam.kind === 'suneung')
+        .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
+    },
+    {
+      title: '평가원 모의평가',
+      links: years
+        .filter((exam) => exam.kind === 'june' || exam.kind === 'sept')
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
     },
     {
@@ -28,6 +56,19 @@ export default function Home() {
       links: [{ href: '/history-exam/2026/', label: '심화 회차 보기' }],
     },
   ];
+
+  for (const { title, exams } of titleOnlyExamGroups()) {
+    const links = exams.map(({ slug, title }) => ({ href: `/exams/${slug}/`, label: title }));
+    const existingGroup = examGroups.find((group) => group.title === title);
+    if (existingGroup) existingGroup.links.push(...links);
+    else examGroups.push({ title, links });
+  }
+
+  examGroups.sort((a, b) => {
+    const priorityA = examGroupPriority.get(a.title) ?? examGroupPriority.size;
+    const priorityB = examGroupPriority.get(b.title) ?? examGroupPriority.size;
+    return priorityA - priorityB || b.links.length - a.links.length;
+  });
 
   return (
     <div className="home">
@@ -48,22 +89,22 @@ export default function Home() {
         </div>
       </section>
 
-      <nav className="home-browse" aria-labelledby="home-browse-heading">
+      <nav id="exam-menu" className="home-browse" aria-labelledby="home-browse-heading">
         <h2 id="home-browse-heading">시험별 기출문제</h2>
         <div className="home-exams">
           {examGroups.map(({ title, links }) => (
             <section className="home-exam" key={title}>
               <h3>{title}</h3>
-              <ul>
-                {links.map(({ href, label }) => (
-                  <li key={href}>
-                    <a href={href}>
-                      {label}
-                      <span aria-hidden="true">›</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              <ExamLinks links={links.slice(0, visibleExamLimit)} />
+              {links.length > visibleExamLimit && (
+                <details className="home-exam-more">
+                  <summary>
+                    <span className="home-exam-expand">더 보기</span>
+                    <span className="home-exam-collapse">접기</span>
+                  </summary>
+                  <ExamLinks links={links.slice(visibleExamLimit)} />
+                </details>
+              )}
             </section>
           ))}
         </div>

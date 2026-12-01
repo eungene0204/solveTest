@@ -18,6 +18,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a className="brand" href="/">
               {SITE_NAME}
             </a>
+            <nav aria-label="주 메뉴">
+              <a className="site-menu-link" href="/#exam-menu">시험 목록</a>
+            </nav>
             <SearchForm />
           </div>
         </header>

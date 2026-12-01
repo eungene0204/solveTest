@@ -40,6 +40,7 @@ a { color: var(--accent); text-underline-offset: 0.18em; }
 .wrap { max-width: 720px; margin: 0 auto; padding: 0 var(--gutter); }
 
 .site-header { border-bottom: 1px solid var(--line); background: var(--surface); }
+.site-menu-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 .site-header .wrap { display: flex; gap: 12px; align-items: center; padding-block: 10px; flex-wrap: wrap; }
 .brand { font-size: 1.35rem; font-weight: 700;color: var(--text); text-decoration: none; }
 .search { display: flex; flex: 1 1 220px; gap: 6px; }
@@ -265,6 +266,34 @@ body:has(.home) .brand { color: #174839; font-weight: 800; }
   font-size: 0.95rem;
   text-decoration: none;
 }
+.home-exam-more[open] { display: flex; flex-direction: column; }
+.home-exam-more[open] summary { order: 1; }
+.home-exam-more summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  border-top: 1px solid var(--home-line);
+  min-height: 44px;
+  padding: 10px 4px;
+  color: var(--home-accent);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.home-exam-more summary::-webkit-details-marker { display: none; }
+.home-exam-more summary::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.home-exam-more[open] summary::before { transform: rotate(225deg); }
+.home-exam-more summary:hover { background: var(--home-tint); }
+.home-exam-collapse,
+.home-exam-more[open] .home-exam-expand { display: none; }
+.home-exam-more[open] .home-exam-collapse { display: inline; }
 .home-exam a:hover { background: var(--home-tint); }
 .home-exam a span { font-size: 1.3rem; line-height: 1; }
 @media (max-width: 440px) {
