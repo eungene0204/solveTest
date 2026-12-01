@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+problem:
+  body: |-
+    양수 $k$에 대하여 $x$에 대한 이차방정식
+
+    $$x^2-(\log_2k+10)x+5=0$$
+
+    이 서로 다른 두 실근 $\log_2\alpha,\ \log_2\beta$를 가질 때, $\log_\alpha2+\log_\beta2=3$이 되도록 하는 $k$의 값은? [4점]
+  choices:
+  - '16'
+  - $16\sqrt2$
+  - '32'
+  - $32\sqrt2$
+  - '64'
+format: choice
+answer:
+  value: '32'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: 로그와 이차방정식의 근과 계수
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: $\log_\alpha2$를 $\log_2\alpha$의 역수로 바꾸면 근과 계수의 관계를 쓸 수 있다.
+firstIdea: $\log_\alpha2=\frac1{\log_2\alpha}$이므로 주어진 식은 두 근의 역수의 합이다.
+steps:
+- title: 조건을 두 근으로 나타내기
+  body: $$\begin{aligned}\log_\alpha2+\log_\beta2 &= \frac1{\log_2\alpha}+\frac1{\log_2\beta} \\ &= \frac{\log_2\alpha+\log_2\beta}{\log_2\alpha\cdot\log_2\beta} \\ &= 3\end{aligned}$$
+  why: 밑 변환 공식으로 밑을 $2$로 통일하면 이차방정식의 두 근 $\log_2\alpha,\ \log_2\beta$가 그대로 나타난다.
+- title: 근과 계수의 관계 쓰기
+  body: 근과 계수의 관계에서 $\log_2\alpha+\log_2\beta=\log_2k+10$, $\log_2\alpha\cdot\log_2\beta=5$. 따라서 $\frac{\log_2k+10}{5}=3$, $\log_2k=5$, $k=32$.
+  why: 두 근의 합은 일차항 계수의 부호를 바꾼 값, 곱은 상수항이다.
+- title: 서로 다른 두 실근인지 확인하기
+  body: $k=32$이면 $x^2-15x+5=0$의 판별식은 $225-20>0$이라 서로 다른 두 실근을 가진다.
+  why: 문제의 전제가 만족되는지 마지막에 확인한다.
+pitfalls:
+- $\log_\alpha2$를 $\log_2\alpha$로 잘못 읽으면 $\log_2\alpha+\log_2\beta=3$이 되어 $k=2^{-7}$이 나온다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

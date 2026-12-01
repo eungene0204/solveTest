@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 4
+paperPage: 1
+problem:
+  body: $\frac{\pi}{2}\le x\le\frac{3}{2}\pi$일 때, 방정식 $2\sin x+\sqrt3=0$을 만족시키는 $x$의 값은? [3점]
+  choices:
+  - $\frac23\pi$
+  - $\frac56\pi$
+  - $\pi$
+  - $\frac76\pi$
+  - $\frac43\pi$
+format: choice
+answer:
+  value: $\frac43\pi$
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+- label: 삼각방정식
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 식을 $\sin x=\cdots$ 꼴로 정리한 뒤, 단위원이나 사인 그래프에서 주어진 구간의 해를 찾아보자.
+firstIdea: $\sin x$의 값이 음수이므로 해는 단위원에서 $y$좌표가 음수인 제3사분면 또는 제4사분면에 있다.
+steps:
+- title: 사인 값 구하기
+  body: $2\sin x+\sqrt3=0$에서 $\sin x=-\frac{\sqrt3}{2}$.
+  why: $\sin x$에 대한 일차방정식으로 보고 이항해 정리한다.
+- title: 구간 안의 해 고르기
+  body: $\sin x=-\frac{\sqrt3}{2}$인 각은 $x=\frac43\pi,\ \frac53\pi,\dots$이다. 구간 $\frac\pi2\le x\le\frac32\pi$ 안에 있는 값은 $x=\frac43\pi$뿐이다.
+  why: $\frac53\pi$는 $\frac32\pi$보다 커서 주어진 구간을 벗어난다.
+pitfalls:
+- $x=\frac76\pi$는 $\sin x=-\frac12$인 각이다. $\frac{\sqrt3}{2}$와 $\frac12$를 바꿔 읽기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

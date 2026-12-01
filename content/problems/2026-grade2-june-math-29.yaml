@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 29
+paperPage: 12
+problem:
+  body: 그림과 같이 $a>2,\ b>0$인 두 실수 $a,\ b$에 대하여 곡선 $y=a^x+b$가 $y$축과 만나는 점을 지나고 $x$축에 평행한 직선을 $l$이라 하자. 직선 $l$ 위의 점 A를 지나고 기울기가 $-1$인 직선이 두 곡선 $y=\log_ax+b$, $y=a^x+b$와 만나는 점을 각각 B, C 하고, $y$축과 만나는 점을 D라 하자. $\overline{AB}:\overline{BC}:\overline{CD}=1:3:3$이고 삼각형 OBC의 넓이가 $\frac92$일 때, $20(a^3+b)$의 값을 구하시오. (단, O는 원점이고, 점 A의 $x$좌표는 $a$보다 크다.) [4점]
+  figure: 2026-grade2-june-math-29
+format: short
+answer:
+  value: '210'
+status: published
+difficulty: hard
+concepts:
+- label: 지수함수와 로그함수의 그래프
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 기울기가 $-1$인 직선 위에서는 길이의 비가 $x$좌표 차의 비와 같다. $\overline{AB}$를 $e$로 놓고 네 점의 좌표를 $e$로 나타내 보자.
+firstIdea: 직선 $y=-x+c$ 위의 두 점 사이 거리는 $x$좌표 차의 $\sqrt2$배다. 비 $1:3:3$에서 D, C, B, A의 $x$좌표가 $0,\ 3e,\ 6e,\ 7e$이다.
+steps:
+- title: 네 점의 좌표 정하기
+  body: $\overline{AB}$에 해당하는 $x$좌표 차를 $e$라 하면 D, C, B, A의 $x$좌표는 $0,\ 3e,\ 6e,\ 7e$. $l$은 $y=b+1$이므로 직선 DA는 $y=-(x-7e)+b+1$. 따라서 C$(3e,\ 4e+b+1)$, B$(6e,\ e+b+1)$.
+  why: $l$이 $y$절편 $b+1$에서 $x$축과 평행하고 A가 $l$ 위에 있다.
+- title: 곡선 위에 있다는 조건 쓰기
+  body: C가 $y=a^x+b$ 위에 있으므로 $a^{3e}=4e+1$. B가 $y=\log_ax+b$ 위에 있으므로 $\log_a6e=e+1$, 즉 $a^{e+1}=6e$.
+  why: 점이 곡선 위에 있으면 좌표가 식을 만족한다.
+- title: 넓이 조건 쓰기
+  body: |-
+    삼각형 OBC의 넓이는
+
+    $$\begin{aligned}\triangle\text{OBC}&=\frac12\left|x_By_C-x_Cy_B\right|\\ &=\frac12\left|6e(4e+b+1)\right.\\ &\qquad\left.-3e(e+b+1)\right|\\ &=\frac12\left(21e^2+3e(b+1)\right)\\ &=\frac92\end{aligned}$$
+
+    이므로 $7e^2+e(b+1)=3$.
+  why: O가 원점이므로 $\frac12|x_By_C-x_Cy_B|$로 넓이를 구한다.
+- title: $e,\ a,\ b$ 구하기
+  body: |-
+    $a^{e+1}=6e$와 $a^{3e}=4e+1$을 함께 만족하는 $e$는 $e=\frac12$이다. 실제로 $a^{\frac32}=3$이 두 식 모두를 만족한다. $a^3=9$($a=3^{2/3}>2$). 넓이 식에서 $\frac74+\frac12(b+1)=3$이므로 $b=\frac32$. 따라서
+
+    $$\begin{aligned}20(a^3+b) &= 20\left(9+\frac32\right) \\ &= 210\end{aligned}$$
+  why: 식 $\frac{3e}{e+1}\ln6e=\ln(4e+1)$의 해가 $a>2$ 범위에서 $e=\frac12$ 하나뿐임을 확인할 수 있다.
+pitfalls:
+- $\overline{AB}$ 같은 길이의 비를 $x$좌표 차의 비로 바꾸어 쓸 때 $\sqrt2$가 약분된다는 점을 잊고 길이를 직접 쓰면 식이 복잡해진다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: independent-resolve
+  by: Claude
+  date: '2026-12-01'
+  note: 해설을 보지 않은 새 맥락의 에이전트가 재풀이해 답 210 일치. 두 지수식의 공통해가 $e=1/2$ 하나뿐임을 수치로 확인함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

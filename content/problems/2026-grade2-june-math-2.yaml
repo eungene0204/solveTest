@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 2
+paperPage: 1
+problem:
+  body: $\log_3\frac32+\log_3 6$의 값은? [2점]
+  choices:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+format: choice
+answer:
+  value: '2'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+- label: 로그의 성질
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 밑이 같은 로그의 합은 진수의 곱의 로그다.
+firstIdea: 진수를 곱하면 $9$가 되어 $3$의 거듭제곱으로 바로 읽힌다.
+steps:
+- title: 로그를 하나로 합치기
+  body: $$\begin{aligned}\log_3\frac32+\log_36 &= \log_3\left(\frac32\times6\right) \\ &= \log_39 \\ &= 2\end{aligned}$$
+  why: 밑이 같으면 $\log_aM+\log_aN=\log_a MN$이므로 두 로그를 하나로 만들 수 있다.
+pitfalls:
+- $\log_3\frac32$를 따로 계산하려고 하면 근삿값만 얻는다. 합치는 쪽이 정수로 떨어진다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

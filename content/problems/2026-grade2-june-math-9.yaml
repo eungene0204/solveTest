@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+problem:
+  body: 곡선 $y=2^x$ 위의 점 $(a,\ b)$와 곡선 $y=2^x-3$의 점근선 사이의 거리가 $7$일 때, $a+b$의 값은? [3점]
+  choices:
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+format: choice
+answer:
+  value: '6'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: 지수함수의 그래프와 점근선
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: $y=2^x-3$의 점근선이 어떤 직선인지 먼저 정해 보자.
+firstIdea: $y=2^x$을 $y$축 방향으로 $-3$만큼 옮겼으므로 점근선도 같이 옮겨진다.
+steps:
+- title: 점근선 찾기
+  body: $y=2^x$의 점근선은 $y=0$이고, 이를 $-3$만큼 평행이동한 $y=2^x-3$의 점근선은 $y=-3$.
+  why: 평행이동하면 곡선과 점근선이 함께 이동한다.
+- title: 거리 조건 쓰기
+  body: |-
+    점 $(a,b)$가 $y=2^x$ 위에 있으므로 $b=2^a>0$이다. 직선 $y=-3$까지의 거리는
+
+    $$\begin{aligned}b-(-3) &= b+3 \\ &= 7\end{aligned}$$
+
+    즉 $b=4$.
+  why: 점이 직선 위쪽에 있어 거리는 $y$좌표의 차다.
+- title: $a$ 구하기
+  body: $2^a=4$이므로 $a=2$. 따라서 $a+b=6$.
+  why: $b=2^a$를 이용해 $a$를 되찾는다.
+pitfalls:
+- 점근선을 $y=0$으로 잘못 보면 $b=7$이 되어 $a$가 정수로 떨어지지 않는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

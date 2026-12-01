@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 26
+paperPage: 10
+problem:
+  body: |-
+    실수 $a\ (a\ne0)$과 양수 $b$에 대하여 함수
+
+    $$f(x)=a\cos bx+10-a$$
+
+    의 최댓값이 $18$이고 주기가 $3\pi$일 때, $f\left(\frac\pi2\right)$의 값을 구하시오. [4점]
+format: short
+answer:
+  value: '12'
+status: published
+difficulty: standard
+concepts:
+- label: 코사인함수의 최대·최소와 주기
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 최댓값은 $a$의 부호에 따라 $a\cos bx$의 최댓값이 달라진다. 부호별로 나눠 보자.
+firstIdea: $\cos bx$의 범위는 $-1\le\cos bx\le1$이므로 $a\cos bx$의 최댓값은 $|a|$다.
+steps:
+- title: $a$ 구하기
+  body: $a\cos bx$의 최댓값이 $|a|$이므로 $f$의 최댓값은 $|a|+10-a=18$. $a>0$이면 $10=18$이 되어 모순이므로 $a<0$이고 $-2a+10=18$, $a=-4$.
+  why: $a>0$이면 $|a|-a=0$이라 최댓값이 $10$으로 고정된다.
+- title: $b$ 구하기
+  body: 주기가 $\frac{2\pi}{b}=3\pi$이므로 $b=\frac23$.
+  why: $\cos bx$의 주기는 $\frac{2\pi}{b}$다.
+- title: 함숫값 구하기
+  body: |-
+    $f(x)=-4\cos\frac{2x}{3}+14$이므로
+
+    $$\begin{aligned}f\left(\frac\pi2\right) &= -4\cos\frac\pi3+14 \\ &= -2+14 \\ &= 12\end{aligned}$$
+  why: $a=-4$이므로 $10-a=14$다.
+pitfalls:
+- $a>0$일 때도 최댓값이 $a+10-a$로 계산된다는 점을 확인하지 않고 바로 $a=8$을 얻기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

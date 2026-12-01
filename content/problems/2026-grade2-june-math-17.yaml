@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 17
+paperPage: 7
+problem:
+  body: |-
+    좌표평면에서 원 $x^2+y^2=4$ 위의 두 점 A, B에 대하여 두 동경 OA, OB가 나타내는 각의 크기를 각각 $\alpha,\ \beta$라 하면
+
+    $$0<\alpha<\beta<\pi,\qquad \overline{AB}=2\sqrt2,\qquad \cos\alpha\times\sin\beta=\frac15$$
+
+    이다. 두 점 A, B에서 $x$축에 내린 수선의 발을 각각 C, D라 할 때, 사각형 ABDC의 넓이는? (단, O는 원점이고, $x$축의 양의 방향을 시초선으로 한다.) [4점]
+  choices:
+  - $\frac{16}{5}$
+  - $\frac{33}{10}$
+  - $\frac{17}{5}$
+  - $\frac72$
+  - $\frac{18}{5}$
+format: choice
+answer:
+  value: $\frac{18}{5}$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: 삼각함수의 활용
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: $\overline{AB}=2\sqrt2$가 반지름 $2$인 원에서 중심각 $\beta-\alpha$를 몇으로 정하는지 먼저 보자.
+firstIdea: $\triangle OAB$에서 $\overline{OA}=\overline{OB}=2$이고 $\overline{AB}=2\sqrt2$이므로 $\overline{AB}^2=\overline{OA}^2+\overline{OB}^2$다.
+steps:
+- title: 중심각 구하기
+  body: |-
+    $$\begin{aligned}\overline{AB}^2 &= 8 \\ &= 2^2+2^2\end{aligned}$$
+
+    이므로
+
+    $$\begin{aligned}\angle AOB &= \beta-\alpha \\ &= \frac\pi2\end{aligned}$$
+  why: 피타고라스 정리의 역으로 직각이 정해진다.
+- title: $\sin\beta=\cos\alpha$ 이용하기
+  body: $\beta=\alpha+\frac\pi2$이므로 $\sin\beta=\cos\alpha$. 조건에서 $\cos^2\alpha=\frac15$. $0<\alpha<\beta<\pi$에서 $0<\alpha<\frac\pi2$이므로 $\cos\alpha=\frac1{\sqrt5}$, $\sin\alpha=\frac{2}{\sqrt5}$.
+  why: $\beta<\pi$이므로 $\alpha<\frac\pi2$가 되어 $\cos\alpha>0$이다.
+- title: 좌표로 넓이 구하기
+  body: |-
+    A$(2\cos\alpha,\ 2\sin\alpha)=\left(\frac{2}{\sqrt5},\frac{4}{\sqrt5}\right)$, B$(2\cos\beta$, $2\sin\beta)=(-2\sin\alpha$, $2\cos\alpha)=\left(-\frac4{\sqrt5},\frac2{\sqrt5}\right)$. 사각형 ABDC는 $\overline{AC}\parallel\overline{BD}$인 사다리꼴로 $\overline{AC}=\frac{4}{\sqrt5}$, $\overline{BD}=\frac2{\sqrt5}$, 높이
+
+    $$\begin{aligned}\overline{CD} &= \frac{2}{\sqrt5}+\frac4{\sqrt5} \\ &= \frac6{\sqrt5}\end{aligned}$$
+
+    넓이는 $\frac12\left(\frac4{\sqrt5}+\frac2{\sqrt5}\right)\frac6{\sqrt5}=\frac{18}5$.
+  why: 두 수선 AC, BD가 모두 $x$축에 수직이라 평행하고, 그 사이 거리가 $\overline{CD}$다.
+pitfalls:
+- $\cos\alpha\sin\beta=\frac15$를 $\sin\alpha\cos\alpha$와 섞지 않는다. $\sin\beta=\cos\alpha$로 바꾸는 것이 핵심이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

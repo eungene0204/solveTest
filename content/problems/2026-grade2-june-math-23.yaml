@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 23
+paperPage: 9
+problem:
+  body: 방정식 $5^{x+4}=25^{2x-4}$을 만족시키는 실수 $x$의 값을 구하시오. [3점]
+format: short
+answer:
+  value: '4'
+status: published
+difficulty: basic
+concepts:
+- label: 지수방정식
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 양변의 밑을 $5$로 통일해 보자.
+firstIdea: $25=5^2$이므로 오른쪽도 $5$의 거듭제곱이다.
+steps:
+- title: 밑을 같게 하기
+  body: |-
+    $$\begin{aligned}25^{2x-4} &= \left(5^2\right)^{2x-4} \\ &= 5^{4x-8}\end{aligned}$$
+
+    이므로 $5^{x+4}=5^{4x-8}$.
+  why: 밑이 같은 지수함수는 일대일함수라서 지수가 같아야 한다.
+- title: 지수 비교하기
+  body: $x+4=4x-8$에서 $x=4$.
+  why: 일차방정식을 풀어 구한다.
+pitfalls:
+- $25^{2x-4}$를 $5^{2x-4}$로 쓰면 지수 $2$를 빼먹는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

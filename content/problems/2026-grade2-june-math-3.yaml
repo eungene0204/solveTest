@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 3
+paperPage: 1
+problem:
+  body: 반지름의 길이가 $4$이고 중심각의 크기가 $\frac23\pi$인 부채꼴의 넓이는? [2점]
+  choices:
+  - $\frac{23}{6}\pi$
+  - $\frac{13}{3}\pi$
+  - $\frac{29}{6}\pi$
+  - $\frac{16}{3}\pi$
+  - $\frac{35}{6}\pi$
+format: choice
+answer:
+  value: $\frac{16}{3}\pi$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+- label: 부채꼴의 넓이
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 부채꼴의 넓이를 반지름과 중심각(호도법)으로 나타내는 식을 떠올려 보자.
+firstIdea: 중심각이 호도법으로 주어졌으므로 $S=\frac12r^2\theta$를 바로 쓴다.
+steps:
+- title: 공식에 대입하기
+  body: $$\begin{aligned}S &= \frac12r^2\theta \\ &= \frac12\times4^2\times\frac23\pi \\ &= \frac{16}{3}\pi\end{aligned}$$
+  why: 중심각이 $\theta$(라디안)인 부채꼴의 넓이는 원 전체 넓이 $\pi r^2$의 $\frac{\theta}{2\pi}$배라서 $\frac12r^2\theta$다.
+pitfalls:
+- $\frac12 r\theta$(호의 길이 쪽 식)와 섞지 않는다. 반지름은 제곱해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

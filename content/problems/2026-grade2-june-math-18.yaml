@@ -1,0 +1,89 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 18
+paperPage: 7
+problem:
+  body: 그림과 같이 두 원 $C_1,\ C_2$가 서로 다른 두 점 P, Q에서 만나고, 직선 $l$이 이 두 원과 동시에 접한다. 직선 $l$과 두 원 $C_1,\ C_2$의 접점을 각각 A, B라 할 때, $\angle \text{QAB}=\theta_1$, $\angle \text{QBA}=\theta_2$라 하자.
+  figure: 2026-grade2-june-math-18
+  conditions:
+  - 원의 성질에 의하여 $\angle\text{APQ}=\angle\text{QAB}$, $\angle\text{BPQ}=\angle\text{QBA}$이므로 $\angle\text{APB}=\theta_1+\theta_2$이다. $\angle\text{AQB}=\pi-(\theta_1+\theta_2)$이고 $\angle\text{APB}<\angle\text{AQB}$이므로 $\theta_1+\theta_2<\frac\pi2$이다.
+  - $\overline{AB}=2$이고 삼각형 PAB의 외접원의 반지름의 길이가 $\frac{3\sqrt3}{5}$이므로 삼각형 PAB에서 사인법칙에 의하여 $\sin(\theta_1+\theta_2)=\boxed{\text{(가)}}$이다.
+  - $\sin\theta_1:\sin\theta_2=\sqrt3:\sqrt2$이므로 삼각형 QAB에서 사인법칙에 의하여 $\overline{\text{QB}}=\boxed{\text{(나)}}\times\overline{\text{QA}}$이다.
+  - $\angle\text{AQB}=\pi-(\theta_1+\theta_2)$, $\overline{AB}=2$이므로 삼각형 QAB에서 코사인법칙에 의하여 $\overline{\text{QA}}=\boxed{\text{(다)}}$이다.
+  middle: 다음은 $\overline{AB}=2$이고 $\sin\theta_1:\sin\theta_2=\sqrt3:\sqrt2$이고, 삼각형 PAB의 외접원의 반지름의 길이가 $\frac{3\sqrt3}{5}$일 때, 선분 QA의 길이를 구하는 과정이다. (단, $\angle\text{APB}<\angle\text{AQB}$)
+  after: 위의 (가), (나), (다)에 알맞은 수를 각각 $p,\ q,\ r$이라 할 때, $p\times q\times r^2$의 값은? [4점]
+  choices:
+  - $\frac{20\sqrt2}{19}$
+  - $\frac{21\sqrt2}{19}$
+  - $\frac{22\sqrt2}{19}$
+  - $\frac{23\sqrt2}{19}$
+  - $\frac{24\sqrt2}{19}$
+format: choice
+answer:
+  value: $\frac{20\sqrt2}{19}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: 사인법칙과 코사인법칙
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 접선과 현이 이루는 각(접현각)과 원주각의 성질로 $\angle\text{APB}$를 $\theta_1,\ \theta_2$로 나타내 보자.
+firstIdea: (가)는 삼각형 PAB의 외접원, (나)와 (다)는 삼각형 QAB에 각각 사인법칙·코사인법칙을 쓴다. 각 빈칸은 바로 앞 단계의 값을 이어받는다.
+steps:
+- title: (가) 구하기
+  body: |-
+    삼각형 PAB에서 사인법칙은 $\frac{\overline{AB}}{\sin(\theta_1+\theta_2)}=2\times\frac{3\sqrt3}{5}$. $\overline{AB}=2$이므로
+
+    $$\begin{aligned}\sin(\theta_1+\theta_2) &= \frac{2\cdot5}{6\sqrt3} \\ &= \frac{5\sqrt3}{9}\end{aligned}$$
+
+    따라서 $p=\frac{5\sqrt3}{9}$.
+  why: 외접원의 반지름 $R$에 대해 $\frac{\overline{AB}}{\sin\angle\text{APB}}=2R$이고 $\angle\text{APB}=\theta_1+\theta_2$다.
+- title: (나) 구하기
+  body: |-
+    삼각형 QAB에서 $\frac{\overline{QB}}{\sin\theta_1}=\frac{\overline{QA}}{\sin\theta_2}$이므로
+
+    $$\begin{aligned}\overline{QB} &= \frac{\sin\theta_1}{\sin\theta_2}\overline{QA} \\ &= \frac{\sqrt3}{\sqrt2}\overline{QA} \\ &= \frac{\sqrt6}{2}\overline{QA}\end{aligned}$$
+
+    따라서 $q=\frac{\sqrt6}{2}$.
+  why: 사인법칙에서 각의 맞은변의 길이는 그 각의 사인 값에 비례한다.
+- title: (다) 구하기
+  body: |-
+    $\theta_1+\theta_2<\frac\pi2$이므로
+
+    $$\begin{aligned}\cos(\theta_1+\theta_2) &= \sqrt{1-\frac{75}{81}} \\ &= \frac{\sqrt6}{9}\end{aligned}$$
+
+    $\angle\text{AQB}=\pi-(\theta_1+\theta_2)$이므로 $\cos\angle\text{AQB}=-\frac{\sqrt6}9$. $\overline{QA}=x$라 하면 코사인법칙에서
+
+    $$\begin{aligned}4 &= x^2+\frac32x^2-2\cdot x\cdot\frac{\sqrt6}{2}x\cdot\left(-\frac{\sqrt6}{9}\right) \\ &= x^2\left(1+\frac32+\frac23\right) \\ &= \frac{19}{6}x^2\end{aligned}$$
+
+    따라서
+
+    $$\begin{aligned}r &= x \\ &= \sqrt{\frac{24}{19}}\end{aligned}$$
+
+    이고 $r^2=\frac{24}{19}$.
+  why: $\theta_1+\theta_2$가 예각이라서 코사인 값이 양수다. $\angle\text{AQB}$는 둔각이다.
+- title: $p\times q\times r^2$ 구하기
+  body: $$\begin{aligned}\frac{5\sqrt3}{9}\times\frac{\sqrt6}2\times\frac{24}{19} &= \frac{5\cdot3\sqrt2\cdot24}{9\cdot2\cdot19} \\ &= \frac{20\sqrt2}{19}\end{aligned}$$
+  why: 곱할 때 $\sqrt3\times\sqrt6=3\sqrt2$로 정리한다.
+pitfalls:
+- $\angle\text{AQB}=\pi-(\theta_1+\theta_2)$이므로 코사인 값의 부호가 음수다. 부호를 놓치면 $\overline{QA}^2$가 $\frac{3}{\cdots}$ 꼴로 달라진다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개
