@@ -1,0 +1,51 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.099, 0.22, 0.492, 0.31]
+problem:
+  body: |
+    $5^{\sqrt2+1}\times\left(\dfrac15\right)^{\sqrt2}$ 의 값은? [2점]
+  choices: ['$\dfrac1{25}$', '$\dfrac15$', "1", "5", "25"]
+format: choice
+answer:
+  value: "5"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - { label: 지수법칙, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  두 항의 밑이 $5$ 와 $\frac15$ 로 다르다. $\frac15$ 를 $5$ 의 거듭제곱으로 바꾸면 지수끼리 계산할 수 있다.
+firstIdea: |
+  $\dfrac15=5^{-1}$ 이므로 둘째 항을 $5^{-\sqrt2}$ 로 바꾸면 밑이 같아져 지수의 덧셈만 남는다.
+steps:
+  - title: 밑을 5로 통일하기
+    body: |
+      $\left(\dfrac15\right)^{\sqrt2}=(5^{-1})^{\sqrt2}=5^{-\sqrt2}$ 이므로
+      $$
+      5^{\sqrt2+1}\times5^{-\sqrt2}=5^{\sqrt2+1-\sqrt2}=5
+      $$
+    why: |
+      밑이 같은 거듭제곱의 곱은 지수를 더한다. 무리수 지수에도 같은 지수법칙이 성립한다.
+pitfalls:
+  - |
+    $\left(\dfrac15\right)^{\sqrt2}$ 의 부호를 놓쳐 $5^{\sqrt2}$ 로 두면 $5^{2\sqrt2+1}$ 이 되어 선택지에 없는 값이 나온다.
+  - |
+    $\sqrt2$ 가 무리수라고 계산을 포기하기 쉽다. 지수가 $\sqrt2$ 인 채로 서로 소거된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

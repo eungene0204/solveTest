@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 17
+paperPage: 7
+problem:
+  body: 숫자 $1$, $2$, $3$, $4$, $5$, $6$, $7$이 하나씩 적혀 있는 $7$장의 카드가 있다. 이 $7$장의 카드를 모두 한 번씩 사용하여 일렬로 나열할 때, 다음 조건을 만족시키는 경우의 수는? [4점]
+  choices:
+    - "972"
+    - "984"
+    - "996"
+    - "1008"
+    - "1020"
+  conditions:
+    - (가) 양 끝에 놓인 카드에 적힌 수는 모두 홀수이다.
+    - (나) 숫자 $6$이 적힌 카드의 바로 양옆에 놓인 카드에 적힌 두 수의 곱은 짝수이다.
+  figure: 2026-grade1-sept-math-17
+format: choice
+answer:
+  value: "1008"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 순열과 포함배제
+    course2015: 수학
+    course2022: 공통수학1
+hint: 양 끝을 정한 후 가운데에서 6 옆에 어떤 카드가 있어야 하는지 생각하자.
+firstIdea: 양 끝을 고르고 나면 가운데 다섯 자리에서 $2$ 또는 $4$가 $6$과 이웃하는 배열을 센다.
+steps:
+  - title: 양 끝 고정하기
+    body: 왼쪽과 오른쪽 끝의 홀수 카드를 고르는 방법은 $4\times3=12$가지이다.
+    why: 홀수는 네 장이고 순서가 있는 두 위치에 놓는다.
+  - title: 이웃 배열 세기
+    body: $2$와 $6$을 묶으면 $2\cdot4!=48$가지이고 $4$와 $6$도 같다. 둘 다 이웃하면 $2,6,4$ 또는 $4,6,2$를 한 묶음으로 보아 $2\cdot3!=12$가지이다. 따라서 $12(48+48-12)=1008$이다.
+    why: 같은 묶음 안의 순서도 세고, 두 조건을 모두 만족하는 배열은 한 번 빼 준다.
+pitfalls:
+  - 2와 4가 모두 6 옆에 놓인 배열은 중복으로 센다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

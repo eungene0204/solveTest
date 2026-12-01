@@ -57,7 +57,7 @@
 5. **모바일 미리보기**: 375px 폭에서 수식 줄바꿈, 가로 스크롤, 그림·상자, 접기·펼치기를 확인한다. → `mobile-preview`
 6. **공개**: `status: published`, `changelog`에 "최초 공개". 조건이 하나라도 빠지면 `npm run build`가 실패하고 빠진 항목을 알려준다.
 
-문항을 대량으로 올릴 때(한능검·9급 회차 등)는 `low-token-verification` 스킬(`.claude/skills/`)을 적용한다. 규칙으로 판정되는 검사는 스크립트로 일괄 처리하고 불일치만 읽되, 원문 대조·풀이 검수·375px 확인은 줄이지 않는다.
+문항을 옮기고 검수할 때는 `low-token-verification` 스킬(`.claude/skills/`)을 적용한다. 본문은 `npm run text -- <pdf> <쪽>`으로 텍스트 레이어를 먼저 쓰고, 크롭은 `npm run view -- .cache/crops/<id>.png`로 줄인 사본을 본다. 넘침은 `npm run overflow -- --changed`로 먼저 검사한다. 규칙으로 판정되는 검사는 스크립트로 일괄 처리하고 불일치만 읽되, 원문 대조·풀이 검수·그림이 있는 문항의 375px 시각 확인은 줄이지 않는다.
 
 미리보기 화면 상단의 **"공개 전 확인할 항목"** 배너에 남은 단계가 표시된다.
 

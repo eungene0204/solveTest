@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 10
+paperPage: 3
+problem:
+  body: 함수 $y=\log_5x+2$의 역함수의 그래프가 점 $(4,\ 5^k)$을 지날 때, $k$의 값은? [3점]
+  choices:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+format: choice
+answer:
+  value: '2'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: 역함수
+  course2015: 수학Ⅱ
+  course2022: 대수
+hint: 역함수의 그래프가 지나는 점은 원래 함수에서 $x$와 $y$를 바꾼 점이다.
+firstIdea: 점 $(4,5^k)$을 원래 함수의 점 $(5^k,\ 4)$로 되돌리면 원래 식만 쓰면 된다.
+steps:
+- title: 원래 함수의 점으로 바꾸기
+  body: 역함수의 그래프가 $(4,5^k)$를 지나므로 원래 함수 $y=\log_5x+2$는 $(5^k,\ 4)$를 지난다.
+  why: $y=f(x)$와 $y=f^{-1}(x)$의 그래프는 $y=x$에 대칭이라 점의 좌표가 서로 바뀐다.
+- title: $k$ 구하기
+  body: $\log_55^k+2=4$이므로 $k+2=4$, $k=2$.
+  why: $\log_55^k=k$다.
+pitfalls:
+- 역함수를 직접 구해 대입해도 되지만 식이 길어진다. 점을 되돌리는 쪽이 짧다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

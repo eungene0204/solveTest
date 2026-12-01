@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 12
+paperPage: 4
+problem:
+  body: 이차정사각행렬 $A$의 $(i,j)$ 성분 $a_{ij}$가 $$a_{ij}=\begin{cases}i-(-1)^j &(i=j)\\i &(i\ne j)\end{cases}$$ 이다. $A+A^2+A^3+A^4=kA$일 때, 상수 $k$의 값은? (단, $A^2=AA$, $A^3=A^2A$, $A^4=A^3A$) [3점]
+  choices:
+    - "31"
+    - "34"
+    - "37"
+    - "40"
+    - "43"
+format: choice
+answer:
+  value: "40"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 행렬의 거듭제곱
+    course2015: 해당 없음
+    course2022: 공통수학1
+hint: 행렬의 성분을 채운 뒤 제곱과 원래 행렬을 비교하자.
+firstIdea: 제곱이 원래 행렬의 실수배이면 세제곱과 네제곱도 같은 관계를 써서 구할 수 있다.
+steps:
+  - title: 행렬과 제곱 계산하기
+    body: $A=\begin{pmatrix}2&1\\2&1\end{pmatrix}$이며 $A^2=3A$이다.
+    why: 각 성분은 왼쪽 행과 오른쪽 열의 대응 성분을 곱해 더한다.
+  - title: 계수만 합하기
+    body: $A^3=9A$, $A^4=27A$이므로 $k=1+3+9+27=40$이다.
+    why: $A$를 곱할 때마다 $A^2=3A$를 적용할 수 있다.
+pitfalls:
+  - 행렬 제곱은 성분별 제곱이 아닌 행렬 곱이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

@@ -1,0 +1,81 @@
+exam:
+  year: 2027
+  kind: sookmyung-mock
+  subject: math
+  part: common
+number: 5
+paperPage: 3
+paperCrop: [0.06, 0.095, 0.95, 0.67]
+problem:
+  body: "**계열 문항**"
+  conditions:
+    - |-
+      **\<라>**
+
+      이차함수 $y=ax^2+bx+c$의 그래프와 직선 $y=mx+n$의 교점의 $x$좌표는 방정식 $ax^2+bx+c=mx+n$,
+
+      즉
+
+      $$
+      ax^2+(b-m)x+c-n=0
+      $$
+
+      의 실근과 같다. 따라서 이차함수 $y=ax^2+bx+c$의 그래프와 직선 $y=mx+n$의 위치 관계는 위 이차방정식의 판별식
+
+      $$
+      D=(b-m)^2-4a(c-n)
+      $$
+
+      의 값의 부호에 따라 다음과 같다.
+
+      1. $D>0$이면 두 점에서 만난다.
+      2. $D=0$이면 한 점에서 만난다.(접한다.)
+      3. $D<0$이면 만나지 않는다.
+  after: |-
+    제시문을 읽고 다음 문제에 답하시오.
+
+    **3-1.** 양수 $k$에 대하여, 직선 $y=x+4+k$가 함수
+
+    $$
+    f(x)=\begin{cases}
+    (x+2)^2 & (x<0)\\
+    (x-2)^2+k & (x\ge0)
+    \end{cases}
+    $$
+
+    의 그래프와 만나는 점의 개수를 구하고, 그 이유를 설명하시오.
+format: short
+answer:
+  value: 서로 다른 $3$점에서 만난다.
+status: published
+difficulty: standard
+concepts:
+  - label: 구간별 이차함수와 직선의 교점
+    course2015: 수학
+hint: 각 구간에서 교점 방정식을 만든 뒤 구간에 속하는 근만 세어 보세요.
+firstIdea: 제시문 <라>의 교점 방정식을 왼쪽과 오른쪽에 따로 세운다. 구간의 경계가 $0$이므로 근의 부호만 확인해도 교점 수를 셀 수 있다.
+steps:
+  - title: 왼쪽 교점을 센다
+    body: $(x+2)^2=x+4+k$를 정리하면 $x^2+3x-k=0$이다. 판별식이 $9+4k>0$이고 두 근의 곱이 $-k<0$이므로 음의 근은 하나다.
+    why: 왼쪽 식은 $x<0$에서만 함수값을 나타내므로 음의 근만 교점의 좌표가 된다.
+  - title: 오른쪽 교점을 세고 합친다
+    body: $(x-2)^2+k=x+4+k$를 정리하면 $x(x-5)=0$이다. 두 근 $0,5$는 모두 $x\ge0$에 속한다. 따라서 교점은 모두 $1+2=3$개다.
+    why: 오른쪽 구간은 0을 포함한다. 두 구간이 서로 겹치지 않으므로 교점 수를 더한다.
+pitfalls:
+  - 왼쪽 방정식의 양의 근을 교점으로 세거나 오른쪽의 $x=0$을 빼면 교점 수가 달라진다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 문항카드 7쪽과 대조하고 두 교점 방정식의 근과 구간을 검산함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 작성 후 문제지 3쪽의 제시문과 논제를 대조하고, 각 풀이 단계의 계산과 적용 조건을 따로 검토함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 제시문과 수식 폭, 목록 이동, 힌트·풀이 펼치기, 단계 링크와 답안 핵심을 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

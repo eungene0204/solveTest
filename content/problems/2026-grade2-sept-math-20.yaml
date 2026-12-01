@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 20
+paperPage: 8
+problem:
+  body: 반지름 $4\sqrt{15}/5$인 원에 내접하는 사각형 $ABCD$에서 $BC=CD$다. $C$에서 그은 접선과 직선 $AB$, $AD$의 교점을 각각 $E,F$라 한다. $\cos\angle ADC=1/4$, $AB:BC=3:2$일 때 $\triangle AEF$의 넓이를 구하라. [4점]
+  choices:
+    - $5\sqrt{15}$
+    - $\frac{21\sqrt{15}}4$
+    - $\frac{11\sqrt{15}}2$
+    - $\frac{23\sqrt{15}}4$
+    - $6\sqrt{15}$
+  figure: 2026-grade2-sept-math-20
+format: choice
+answer:
+  value: $\frac{21\sqrt{15}}4$
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 원에 내접하는 사각형
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 같은 현을 보는 두 각의 사인과 코사인에 주목하자.
+firstIdea: 먼저 사인법칙으로 대각선 $AC$를 구하고, 접선을 가로축으로 두면 삼각형의 밑변과 높이를 찾을 수 있다.
+steps:
+  - title: 원에 내접하는 사각형 적용하기
+    body: 각 $B,D$는 서로 보각이므로 사인은 모두 $\sqrt{15}/4$이고 $\cos B=-1/4$다. 따라서 $AC=6$이다. $AB=3t$, $BC=2t$를 코사인법칙에 넣으면 $36=16t^2$이다. 이로부터 $AB=9/2$, $BC=CD=3$이고, 각 $D$에서 같은 법칙을 쓰면 $AD=6$이다.
+    why: 외접원의 지름을 $\sin D$에 곱하면 현 $AC$의 길이다. $AD$의 음의 후보는 길이가 될 수 없다.
+  - title: 접선 위에 좌표 정하기
+    body: $C=(0,0)$이고 접선이 $x$축이 되게 두자. 원의 중심이 $(0,R)$이면 $BC=CD=3$에서 $B,D$의 높이는 $9/(2R)=3\sqrt{15}/8$이다. 두 점의 $x$좌표는 각각 $-21/8,21/8$이다.
+    why: 원 위의 점 $(x,y)$에는 $x^2+y^2=2Ry$가 성립하고, $B,D$에서 $x^2+y^2=9$다.
+  - title: 밑변과 높이 구하기
+    body: $AB^2-AD^2=(21/2)x_A$에서 $x_A=-3/2$이고 $AC=6$으로부터 $y_A=3\sqrt{15}/2$다. $A$의 높이는 $B,D$의 네 배라 직선의 $x$절편은 각각 $-3,4$다. 따라서 넓이는 $7\cdot 3\sqrt{15}/4=21\sqrt{15}/4$다.
+    why: 두 거리의 제곱을 빼면 높이 차 항이 사라진다. $E,F$가 $x$축 위에 있으므로 $A$의 높이를 삼각형의 높이로 사용한다.
+pitfalls:
+  - 각 $B$에서 코사인 부호는 각 $D$와 반대다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-01
+    note: 원 위의 점을 각도로 매개변수화해 기하 조건을 수치적으로 풀고 접선 위 교점과 넓이를 계산.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

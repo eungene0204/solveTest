@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 16
+paperPage: 6
+problem:
+  body: 그림과 같이 $0\le x\le8$에서 정의된 함수 $f(x)=2\sqrt3\sin\frac{\pi x}{4}$가 있다. 곡선 $y=f(x)$가 직선 $y=k$와 만나는 두 점을 $y$축에서 가까운 순서대로 A, B라 하고, 곡선 $y=f(x)$가 직선 $y=-k$와 만나는 두 점을 $y$축에서 가까운 순서대로 C, D라 하자. 직선 AC의 기울기가 $-\frac32$일 때, 사각형 ACDB의 넓이는? (단, $0<k<2\sqrt3$) [4점]
+  figure: 2026-grade2-june-math-16
+  choices:
+  - $\frac{13}{2}$
+  - '7'
+  - $\frac{15}{2}$
+  - '8'
+  - $\frac{17}{2}$
+format: choice
+answer:
+  value: '8'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: 사인함수의 그래프
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 사인함수의 주기와 대칭을 이용해 A, B, C, D의 $x$좌표를 서로 연결해 보자.
+firstIdea: $f$의 주기는 $8$이고, $f(x+4)=-f(x)$이므로 $y=-k$인 점은 $y=k$인 점을 $x$방향으로 $4$만큼 옮긴 위치에 있다.
+steps:
+- title: 네 점의 $x$좌표 관계 찾기
+  body: A의 $x$좌표를 $t$라 하면 B는 $x=2$에 대칭이라 $4-t$. 또 $f(x+4)=-f(x)$이므로 C의 $x$좌표는 $t+4$, D는 $8-t$.
+  why: $f(x)=2\sqrt3\sin\frac{\pi x}{4}$는 $x=2$에서 최대, $x=6$에서 최소이고 $f(x+4)=-f(x)$다.
+- title: $k$ 구하기
+  body: A$(t,k)$, C$(t+4,-k)$이므로 기울기는 $\frac{-2k}{4}=-\frac k2$. 이것이 $-\frac32$이므로 $k=3$.
+  why: 직선 AC의 기울기가 주어져 $k$가 곧바로 정해진다.
+- title: 사각형의 넓이 구하기
+  body: $\overrightarrow{AC}=(4,-6)$이고 $\overrightarrow{BD}=(8-t-(4-t)$, $-6)=(4,-6)$으로 같으므로 사각형 ACDB는 평행사변형이다. $\overline{AB}=4-2t$이고 $2\sqrt3\sin\frac{\pi t}{4}=3$에서 $\sin\frac{\pi t}{4}=\frac{\sqrt3}{2}$, $0<t<2$이므로 $\frac{\pi t}4=\frac\pi3$, $t=\frac43$. 따라서 $\overline{AB}=\frac43$이고 높이는 $k-(-k)=6$이므로 넓이는 $\frac43\times6=8$.
+  why: 밑변 AB가 $y=k$ 위에 있고 맞은편 변 CD가 $y=-k$ 위에 있으므로 두 변 사이의 거리가 높이가 된다.
+pitfalls:
+- $\overline{AB}$를 $4-t$로 잘못 읽기 쉽다. B의 $x$좌표가 $4-t$이므로 길이는 $(4-t)-t$다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 3
+paperPage: 1
+problem:
+  body: 등비수열 $\{a_n\}$에서 $a_1=2$, $a_2a_3=48$일 때 $a_5/a_2$를 구하라. [2점]
+  choices:
+    - "8"
+    - "10"
+    - "12"
+    - "14"
+    - "16"
+format: choice
+answer:
+  value: "12"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 등비수열
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 공비가 몇 번 곱해졌는지 세어 보자.
+firstIdea: 둘째항과 다섯째항 사이에는 공비가 세 번 곱해지므로 공비의 세제곱을 구하면 된다.
+steps:
+  - title: 등비수열 적용하기
+    body: 공비를 $r$이라 하면 $(2r)(2r^2)=48$이어서 $r^3=12$다. 그러므로 $a_5/a_2=r^3=12$다.
+    why: $a_n=2r^{n-1}$을 두 관계에 적용한다.
+pitfalls:
+  - $a_2a_3$에서 공비의 지수는 $2+3$이 아니라 $1+2$다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 7
+paperPage: 2
+problem:
+  body: 함수 $f(x)=x^3+x^2+a$에 대하여 $$\int_0^2f(x)\,dx=\frac{40}{3}+\int_0^{-2}f(x)\,dx$$ 일 때, 상수 $a$의 값은? [3점]
+  choices:
+    - $\frac{11}{6}$
+    - "2"
+    - $\frac{13}{6}$
+    - $\frac73$
+    - $\frac52$
+format: choice
+answer:
+  value: "2"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 정적분의 성질
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 오른쪽 적분의 위끝과 아래끝의 순서를 주의해서 보자.
+firstIdea: 정적분 $\int_0^{-2}$는 $-\int_{-2}^0$이므로 두 적분을 각각 $a$로 나타낸다.
+steps:
+  - title: 두 정적분 계산하기
+    body: $\displaystyle\int_0^2f(x)\,dx=\left[\frac{x^4}{4}+\frac{x^3}{3}+ax\right]_0^2=\frac{20}{3}+2a$이다. 또 $\displaystyle\int_0^{-2}f(x)\,dx=-\int_{-2}^0f(x)\,dx=-\left(-\frac43+2a\right)=\frac43-2a$이다.
+    why: $\int_{-2}^0x^3dx=-4$, $\int_{-2}^0x^2dx=\frac83$이다.
+  - title: 식에 대입하기
+    body: $\frac{20}{3}+2a=\frac{40}{3}+\frac43-2a$에서 $4a=8$이므로 $a=2$이다.
+    why: $a$에 대한 일차방정식으로 정리된다.
+pitfalls:
+  - 오른쪽 적분은 아래끝이 $0$, 위끝이 $-2$이므로 부호가 뒤집힌다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점을 옮겨 적은 뒤 풀이를 처음부터 재계산해 정답과 각 단계 값을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

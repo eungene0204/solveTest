@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 21
+paperPage: 9
+problem:
+  body: 두 실수 $a$, $b$에 대하여 두 이차함수 $f(x)=\frac14(x-a)^2+2$, $g(x)=-\frac14(x-b)^2+6$이다. 양수 $t$와 두 함수 $f(x)$, $g(x)$가 다음 조건을 만족시킨다.
+  choices:
+    - $-12$
+    - $-10$
+    - $-8$
+    - $-6$
+    - $-4$
+  conditions:
+    - $x$에 대한 방정식 $(f(x)-6)(g(x)-2)=0$의 서로 다른 실근은 $-3$, $-3+t$, $-3+2t$뿐이다.
+  after: $g(0)>0$일 때, $f(t)+g(t)$의 값은? [4점]
+format: choice
+answer:
+  value: $-4$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 이차함수의 대칭과 실근
+    course2015: 수학
+    course2022: 공통수학1
+hint: 두 인수가 각각 0이 되는 두 점의 간격을 구하자.
+firstIdea: 두 인수에 해당하는 근은 각각 꼭짓점 좌우로 같은 거리만큼 떨어져 있어, 세 근 사이에서 같은 길이의 구간을 찾을 수 있다.
+steps:
+  - title: 근의 간격 정하기
+    body: $f(x)=6$의 근은 $a-4,a+4$이고 $g(x)=2$의 근은 $b-4,b+4$이다. 세 근 중 길이 8인 서로 다른 두 쌍이 필요하므로 $t=8$이다.
+    why: 세 점에서 만들 수 있는 간격은 $t,t,2t$이며 같은 길이의 쌍은 인접한 두 쌍뿐이다.
+  - title: 중심 결정하고 대입하기
+    body: $a,b$는 $1,9$이다. $b=9$이면 $g(0)<0$이므로 $b=1$, $a=9$이다. $f(8)=9/4$, $g(8)=-25/4$이므로 합은 $-4$이다.
+    why: 두 근의 가운데가 각 함수의 대칭축이다.
+pitfalls:
+  - 공통근만 찾으면 두 함수의 중심을 어느 쪽에 배정할지 결정할 수 없다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

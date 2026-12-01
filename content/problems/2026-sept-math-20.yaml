@@ -1,0 +1,101 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 20
+paperType: odd
+paperPage: 7
+paperCrop: [0.513, 0.125, 0.902, 0.665]
+problem:
+  body: |
+    그림과 같이 사각형 ABCD가 한 원에 내접하고 $\overline{\mathrm{AB}}:\overline{\mathrm{CD}}=1:3$, $\overline{\mathrm{BC}}<\overline{\mathrm{AD}}$ 일 때, 직선 AB와 직선 CD가 만나는 점을 P라 하자.
+  figure: 2026-sept-math-20
+  middle: |
+    다음은 $\overline{\mathrm{PB}}:\overline{\mathrm{PC}}:\overline{\mathrm{BC}}=7:5:\sqrt{14}$ 이고 $\overline{\mathrm{AD}}=4\sqrt{13}$ 일 때, 삼각형 BPC의 외접원의 반지름의 길이를 구하는 과정이다.
+  conditions2:
+    - |
+      $\angle\mathrm{BPC}=\theta$ 라 할 때, $\overline{\mathrm{PB}}:\overline{\mathrm{PC}}:\overline{\mathrm{BC}}=7:5:\sqrt{14}$ 이므로 삼각형 BPC에서 코사인법칙에 의하여 $\cos\theta=\dfrac67$ 이다.
+
+      $\overline{\mathrm{PB}}:\overline{\mathrm{PC}}=7:5$ 에서 $\overline{\mathrm{PB}}=7k$, $\overline{\mathrm{PC}}=5k$,
+
+      $\overline{\mathrm{AB}}:\overline{\mathrm{CD}}=1:3$ 에서 $\overline{\mathrm{AB}}=l$, $\overline{\mathrm{CD}}=3l$ 이라 하자.
+
+      원의 성질에 의하여
+
+      삼각형 BPC와 삼각형 DPA가 서로 닮음이므로
+
+      $\overline{\mathrm{PB}}:\overline{\mathrm{PC}}=\overline{\mathrm{PD}}:\overline{\mathrm{PA}}$ 이고, $l=\boxed{\text{(가)}}\times k$ 이다.
+
+      삼각형 BPC와 삼각형 DPA의 닮음비가 $1:\boxed{\text{(나)}}$ 이므로
+
+      $\overline{\mathrm{BC}}=\dfrac{1}{\boxed{\text{(나)}}}\times\overline{\mathrm{AD}}$ 이다.
+
+      따라서 삼각형 BPC의 외접원의 반지름의 길이를 $R$ 이라 할 때,
+
+      삼각형 BPC에서 사인법칙에 의하여 $R=\boxed{\text{(다)}}$ 이다.
+  after: |
+    위의 (가), (나), (다)에 알맞은 수를 각각 $p$, $q$, $r$ 이라 할 때, $p+q+r$ 의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "12"
+status: published
+difficulty: standard
+concepts:
+  - { label: 사인법칙과 코사인법칙, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 원과 비례 관계(방멱), course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  원 밖의 점 P에서 두 직선을 그으면 $\overline{\mathrm{PB}}\cdot\overline{\mathrm{PA}}=\overline{\mathrm{PC}}\cdot\overline{\mathrm{PD}}$ 가 성립한다. 이 식으로 $l$ 과 $k$ 의 관계를 먼저 얻자.
+firstIdea: |
+  $\overline{\mathrm{PA}}=7k+l$, $\overline{\mathrm{PD}}=5k+3l$ 이라서 방멱의 식이 $k$, $l$ 의 일차식이 된다. $l$ 이 $k$ 의 몇 배인지 나오면 닮음비가 $\overline{\mathrm{PB}}:\overline{\mathrm{PD}}$ 로 정해진다.
+steps:
+  - title: (가) 구하기
+    body: |
+      $\overline{\mathrm{PA}}=7k+l$, $\overline{\mathrm{PD}}=5k+3l$ 이고 $\overline{\mathrm{PB}}\cdot\overline{\mathrm{PA}}=\overline{\mathrm{PC}}\cdot\overline{\mathrm{PD}}$ 이므로
+      $$
+      \begin{aligned}
+      7k(7k+l)&=5k(5k+3l)\\
+      24k&=8l
+      \end{aligned}
+      $$
+      따라서 $l=3k$, 곧 (가) $=3$.
+    why: |
+      한 점에서 원에 그은 두 할선의 (점에서 가까운 교점까지 거리)$\times$(먼 교점까지 거리)는 같다.
+  - title: (나) 구하기
+    body: |
+      닮음비는 $\overline{\mathrm{PB}}:\overline{\mathrm{PD}}=7k:(5k+9k)=7k:14k=1:2$. 따라서 (나) $=2$.
+    why: |
+      삼각형 BPC와 DPA에서 $\overline{\mathrm{PB}}$ 에 대응하는 변이 $\overline{\mathrm{PD}}$ 다.
+  - title: (다) 구하기
+    body: |
+      $\sin\theta=\sqrt{1-\dfrac{36}{49}}=\dfrac{\sqrt{13}}7$ 이고 $\overline{\mathrm{BC}}=\dfrac12\overline{\mathrm{AD}}=2\sqrt{13}$ 이므로 사인법칙에서
+      $$
+      R=\frac{\overline{\mathrm{BC}}}{2\sin\theta}=\frac{2\sqrt{13}}{2\cdot\frac{\sqrt{13}}7}=7
+      $$
+      (다) $=7$.
+    why: |
+      $\overline{\mathrm{BC}}$ 의 대각은 $\angle\mathrm{BPC}=\theta$ 이므로 $\overline{\mathrm{BC}}=2R\sin\theta$.
+  - title: 합
+    body: |
+      $p+q+r=3+2+7=12$.
+    why: |
+      세 빈칸의 값을 더한다.
+pitfalls:
+  - |
+    닮음비를 $\overline{\mathrm{AB}}:\overline{\mathrm{CD}}=1:3$ 으로 착각하는 실수. 닮은 삼각형은 BPC와 DPA이고 닮음비는 대응변 $\overline{\mathrm{PB}}:\overline{\mathrm{PD}}$ 로 구한다.
+  - |
+    $\overline{\mathrm{BC}}$ 의 대각을 $\theta$ 가 아닌 다른 각으로 보고 사인법칙을 적용하는 실수.
+  - |
+    $\overline{\mathrm{PA}}$ 를 $7k+l$ 이 아닌 $l$ 로 쓰는 실수. $\mathrm{B}$ 가 P와 A 사이에 있으므로 $\overline{\mathrm{PA}}=\overline{\mathrm{PB}}+\overline{\mathrm{AB}}$.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 크롭 이미지로 위첨자·분수·빈칸 위치까지 다시 확인. 그림 SVG의 점·라벨·선 구성을 원문과 대조. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

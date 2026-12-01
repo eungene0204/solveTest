@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: hanyang-mock
+  subject: math
+  part: common
+number: 5
+paperPage: 2
+problem:
+  body: |-
+    **[자연계열 문제 2 - 2]**
+
+    직선 $x=-p\ (p>0)$ 위에 $y$좌표가 $0$이 아닌 점 $\mathrm{H}_1$이 있다. 점 $\mathrm{H}_1$과 $y$좌표가 같은 포물선 $y^2=4px$ 위의 점을 $\mathrm{P}_1$이라 하자. 포물선 $y^2=4px$ 위의 점 $\mathrm{P}_1$에서의 접선이 직선 $x=-p$와 만나는 점을 $\mathrm{H}_2$, 점 $\mathrm{H}_2$와 $y$좌표가 같은 포물선 위의 점을 $\mathrm{P}_2$라 하자. 포물선 $y^2=4px$ 위의 점 $\mathrm{P}_2$에서의 접선이 직선 $x=-p$와 만나는 점을 $\mathrm{H}_3$, 점 $\mathrm{H}_3$과 $y$좌표가 같은 포물선 위의 점을 $\mathrm{P}_3$이라 하자. $\overline{\mathrm{P}_1\mathrm{H}_1}$, $\overline{\mathrm{P}_2\mathrm{H}_2}$, $\overline{\mathrm{P}_3\mathrm{H}_3}$가 이 순서대로 등비수열의 연속된 세 항일 때, 점 $\mathrm{P}_1$의 $x$좌표를 $p$에 대한 식으로 나타내시오.
+format: short
+answer:
+  value: $\dfrac p3$
+status: published
+difficulty: standard
+concepts:
+  - label: 포물선의 접선과 점화식
+    course2015: 기하
+    course2022: 기하
+hint: $\mathrm{P}_n$의 $x$좌표를 $x_n$이라 하고, $x_{n+1}$을 $x_n$으로 나타내는 식을 먼저 구해 보자. 선분 $\mathrm{P}_n\mathrm{H}_n$의 길이는 $x_n+p$다.
+firstIdea: $\mathrm{P}_n$과 $\mathrm{H}_n$은 $y$좌표가 같으므로 $\overline{\mathrm{P}_n\mathrm{H}_n}$은 수평선분이고, 길이는 $x_n-(-p)=x_n+p$다. 등비수열 조건은 $x_n$에 대한 식이 된다.
+steps:
+  - title: $x_2$를 $x_1$로 나타내기
+    body: $\mathrm{P}_1(x_1,y_1)$에서의 접선은 $y_1y=2p(x+x_1)$이다. $x=-p$를 넣으면 $\mathrm{H}_2$의 $y$좌표는 $\dfrac{2p(x_1-p)}{y_1}$이다. 이 값이 $\mathrm{P}_2$의 $y$좌표 $y_2$이고 $y_2^2=4px_2$, $y_1^2=4px_1$이므로 $x_2=\dfrac{y_2^2}{4p}=\dfrac{(x_1-p)^2}{4x_1}$이다.
+    why: 포물선 $y^2=4px$ 위의 점 $(x_1,y_1)$에서의 접선은 $y_1y=2p(x+x_1)$이다.
+  - title: $x_3$도 같은 식
+    body: 같은 방법으로 $x_3=\dfrac{(x_2-p)^2}{4x_2}$이다.
+    why: $\mathrm{P}_2$에서 $\mathrm{P}_3$을 만드는 과정은 $\mathrm{P}_1$에서 $\mathrm{P}_2$를 만드는 과정과 같다.
+  - title: 등비 조건 쓰기
+    body: $\overline{\mathrm{P}_n\mathrm{H}_n}=x_n+p$이므로 $(x_2+p)^2=(x_1+p)(x_3+p)$이다. $x_3+p=\dfrac{(x_2-p)^2+4px_2}{4x_2}=\dfrac{(x_2+p)^2}{4x_2}$이므로 $x_2+p\neq0$으로 양변을 나누면 $x_1+p=4x_2$이다.
+    why: $x_3$을 $x_2$로 쓰면 $(x_2+p)^2$이 약분되어 식이 짧아진다.
+  - title: $x_1$ 구하기
+    body: $x_2=\dfrac{(x_1-p)^2}{4x_1}$을 $x_1+p=4x_2$에 넣으면 $x_1+p=\dfrac{(x_1-p)^2}{x_1}$이다. 정리하면 $x_1^2+px_1=x_1^2-2px_1+p^2$이므로 $3px_1=p^2$, 곧 $x_1=\dfrac p3$이다.
+    why: $x_1^2$이 양쪽에서 사라져 일차방정식이 된다.
+pitfalls:
+  - $\overline{\mathrm{P}_n\mathrm{H}_n}=x_n+p$이지 $x_n$이 아니다. $\mathrm{H}_n$이 직선 $x=-p$ 위에 있으므로 $p$를 더해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 한양대학교가 배포한 2027학년도 모의논술 예시답안 PDF(레전드스터디 게시본, 자연계열)의 최종 결과와 대조해 일치. 정답표가 아니라 예시답안이며 한양대 원본 사이트가 아닌 게시본이다. $x_1=\frac p3$이면 $x_2=x_3=\frac p3$로 공비 $1$인 등비수열이 됨을 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 문제지와 예시답안의 쪽 이미지(줄인 사본)를 한 번 열어 본문·조건·수식을 옮겨 적은 내용과 대조하고, 각 단계의 식 변형과 결론을 다시 검산함. 문제지 텍스트 레이어는 수식이 깨져 이미지로 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(목록 포함 10쪽) 가로 넘침·JS 오류·실패 리소스 0건. 6번은 다시 그린 SVG를 줄인 사본으로 열어 호·작은 원·PQ·R 라벨이 잘리지 않음을 확인. 3번은 긴 수식을 aligned로 더 나눠 넘침을 해소함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

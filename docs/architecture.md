@@ -76,7 +76,7 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 
 | 변수 | 용도 | 현재 |
 | - | - | - |
-| `SITE_URL` | canonical, 사이트맵 | 미정 (example.com) |
+| `SITE_URL` | canonical, 사이트맵 | `https://www.examatlas.study` |
 | `PUBLIC_REPORT_ENDPOINT` | 오류 신고 POST(JSON) 수신처 | 미정 → 신고 폼은 “준비 중” |
 | `PUBLIC_ADSENSE_CLIENT`, `PUBLIC_ADSENSE_SLOT` | 광고 | 미설정 → 광고 없음 |
 

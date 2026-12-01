@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 14
+paperPage: 5
+problem:
+  body: 두 정수 $a,\ b$에 대하여 $\left(\frac{4^a\times6}{3^b}\right)^{\frac13}$의 값이 $10$ 이상 $20$ 이하의 자연수일 때, $a+b$의 값은? [4점]
+  choices:
+  - $-5$
+  - $-4$
+  - $-3$
+  - $-2$
+  - $-1$
+format: choice
+answer:
+  value: $-4$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: 거듭제곱근과 지수
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 식 전체를 $2$와 $3$의 거듭제곱으로 정리하면 지수가 $\frac13$의 배수여야 한다.
+firstIdea: $10$ 이상 $20$ 이하의 자연수 중 소인수가 $2,3$뿐인 수는 $12,16,18$이다.
+steps:
+- title: 소인수로 정리하기
+  body: $\frac{4^a\times6}{3^b}=2^{2a+1}\times3^{1-b}$이므로 주어진 값은 $2^{\frac{2a+1}{3}}\times3^{\frac{1-b}{3}}$.
+  why: $4=2^2$, $6=2\times3$으로 소인수분해하고 지수법칙으로 합친다.
+- title: 가능한 자연수 찾기
+  body: 이 값이 자연수가 되려면 지수 $\frac{2a+1}3,\ \frac{1-b}3$이 모두 음이 아닌 정수여야 한다. 소인수가 $2,3$뿐인 $10\sim20$의 수는 $12=2^2\cdot3$, $16=2^4$, $18=2\cdot3^2$. $\frac{2a+1}{3}$은 정수 $m$일 때 $2a+1=3m$이므로 $m$이 홀수여야 한다. $12$는 $m=2$, $16$은 $m=4$라 안 되고 $18$($m=1$)만 가능하다.
+  why: $2a+1$은 홀수라서 $3m$이 홀수인 경우만 정수 $a$가 존재한다.
+- title: $a,\ b$ 구하기
+  body: $18=2^1\times3^2$이므로 $2a+1=3$, $1-b=6$에서 $a=1$, $b=-5$. $a+b=-4$.
+  why: 지수를 하나씩 맞추면 $a,b$가 정해진다.
+pitfalls:
+- $a$가 정수여야 한다는 조건을 빼면 $12$와 $16$도 후보처럼 보인다. $b$도 정수여야 하므로 지수가 $-5$처럼 음수가 될 수 있다는 점도 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

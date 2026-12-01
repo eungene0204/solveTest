@@ -2,6 +2,14 @@ import { describe, expect, it } from 'vitest';
 import { parseQuery, search, type IndexEntry } from '../src/lib/query';
 
 describe('parseQuery', () => {
+  it.each([1, 2])('고%s 9월 학력평가를 고3 9월 모의평가와 구분한다', (grade) => {
+    expect(parseQuery(`2026년 9월 고${grade} 전국연합학력평가 수학 30번`)).toEqual({
+      year: 2026,
+      kind: `grade${grade}-sept`,
+      subject: 'math',
+      number: 30,
+    });
+  });
   const same = { year: 2027, kind: 'suneung', number: 22 };
   it.each([
     '2027 수능 22번',

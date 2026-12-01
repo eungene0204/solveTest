@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 17
+paperPage: 7
+problem:
+  body: $t>1$에서 $y=(t+2)/x$ ($x>0$)와 $y=x/(t-1)$의 교점이 $(f(t),g(t))$이다. $\lim_{t\to1+}(t-1)(f(t)+g(t))^2$을 구하라. [4점]
+  choices:
+    - "3"
+    - $\frac72$
+    - "4"
+    - $\frac92$
+    - "5"
+format: choice
+answer:
+  value: "3"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 우극한
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 교점이 두 곡선의 식을 모두 만족한다는 점을 이용하자.
+firstIdea: 근호를 구하지 않고 교점의 $x$좌표 제곱을 이용하면 식이 간단해진다.
+steps:
+  - title: 우극한 적용하기
+    body: $f(t)^2=(t+2)(t-1)$, $f(t)+g(t)=tf(t)/(t-1)$이다. 따라서 극한을 구할 식은 $t^2(t+2)$이고 극한값은 $3$이다.
+    why: 두 식의 $y$값을 같게 놓고, 이후 $g(t)=f(t)/(t-1)$을 대입한다.
+pitfalls:
+  - $t=1$을 분모가 남은 식에 바로 대입하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

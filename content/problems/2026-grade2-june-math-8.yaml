@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 8
+paperPage: 3
+problem:
+  body: $0\le x<2\pi$일 때, 부등식 $2\cos x-\sqrt2\le0$을 만족시키는 모든 $x$의 값의 범위는 $\alpha\le x\le\beta$이다. $\beta-\alpha$의 값은? [3점]
+  choices:
+  - $\pi$
+  - $\frac76\pi$
+  - $\frac43\pi$
+  - $\frac32\pi$
+  - $\frac53\pi$
+format: choice
+answer:
+  value: $\frac32\pi$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: 삼각부등식
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: $\cos x\le\cdots$ 꼴로 만들고 코사인 그래프와 수평선 $y=\frac{\sqrt2}{2}$의 위치를 비교해 보자.
+firstIdea: $y=\cos x$의 그래프가 직선 $y=\frac{\sqrt2}{2}$ 아래(또는 위)에 있는 구간이 해다.
+steps:
+- title: 코사인 부등식으로 바꾸기
+  body: $2\cos x-\sqrt2\le0$에서 $\cos x\le\frac{\sqrt2}{2}$.
+  why: 양변에 $\sqrt2$를 더하고 $2$로 나눈다.
+- title: 경계 찾기
+  body: $0\le x<2\pi$에서 $\cos x=\frac{\sqrt2}{2}$인 $x$는 $\frac\pi4,\ \frac74\pi$. $y=\cos x$가 $\frac{\sqrt2}{2}$ 이하인 구간은 이 사이이므로 $\frac\pi4\le x\le\frac74\pi$.
+  why: $x=0$ 근처에서는 코사인 값이 $1$에 가까워 부등식이 성립하지 않는다.
+- title: 차 구하기
+  body: $$\begin{aligned}\beta-\alpha &= \frac74\pi-\frac14\pi \\ &= \frac32\pi\end{aligned}$$
+  why: $\alpha=\frac\pi4$, $\beta=\frac74\pi$로 정한 뒤 뺀다.
+pitfalls:
+- $\cos x\le\frac{\sqrt2}{2}$의 해를 $0\le x\le\frac\pi4$ 쪽으로 잡기 쉽다. 코사인은 $x=0$에서 최대다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

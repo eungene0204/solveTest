@@ -1,0 +1,51 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 19
+paperPage: 8
+problem:
+  body: $f(x)=\lvert4^x-18\rvert$이다. 아래 조건을 만족하는 양수 $k$를 모두 더하라. [4점]
+  choices:
+    - $\frac{19}{4}$
+    - $\frac{39}{8}$
+    - $5$
+    - $\frac{41}{8}$
+    - $\frac{21}{4}$
+  conditions:
+    - $(f(x)-14)(f(x-k)-14)=0$의 서로 다른 실근을 작은 수부터 나열하면 등차수열이 된다.
+format: choice
+answer:
+  value: $\frac{21}{4}$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 지수함수와 등차수열
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 인수의 영점 집합은 서로 평행이동한 관계다.
+firstIdea: $f(x)=14$의 두 근 사이 거리만 구하면 네 근의 배치를 비교할 수 있다.
+steps:
+  - title: 지수함수와 등차수열 적용하기
+    body: 두 근은 $1,5/2$로 거리 $d=3/2$다. $k<d$이면 간격은 $k,d-k,k$라 $k=d/2$다. $k=d$면 세 근이 등간격이다. $k>d$이면 간격은 $d,k-d,d$라 $k=2d$다. 합은 $21/4$다.
+    why: 두 번째 인수의 근은 첫 번째 인수의 근에 $k$를 더한 값이다.
+pitfalls:
+  - $k=d$에서 가운데 근이 중복되므로 서로 다른 세 근으로 판정한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

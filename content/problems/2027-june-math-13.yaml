@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: math
+  part: common
+number: 13
+paperType: odd
+paperPage: 5
+paperCrop: [ 0.099, 0.128, 0.492, 0.407 ]
+problem:
+  body: |-
+    두 다항함수 $f(x)$와 $g(x)$가 모든 실수 $x$에 대하여 $f(x)>g(x)$를 만족시키고, $f(1)=g(1)+1$이다. 양수 $t$에 대하여 두 곡선 $y=f(x)$, $y=g(x)$와 두 직선 $x=0$, $x=t$로 둘러싸인 도형의 넓이를 $S(t)$라 할 때,
+    $$
+    S'(t)=t^2-2t+a
+    $$
+    이다. <보기>에서 옳은 것만을 있는 대로 고른 것은? (단, $a$는 상수이다.) [4점]
+  boxTitle: 보기
+  conditions:
+    - ㄱ. $a=1$
+    - ㄴ. $S(3)=6$
+    - ㄷ. 두 곡선 $y=f(x)$, $y=g(x)$와 두 직선 $x=-2$, $x=2$로 둘러싸인 도형의 넓이는 $S(4)$의 값과 같다.
+  choices:
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄴ, ㄷ
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 정적분과 넓이
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 끝점이 움직일 때 넓이가 얼마나 늘어나는지 생각해 보자.
+firstIdea: 항상 $f$가 위에 있으므로 $S'(t)$는 그 점에서 두 그래프의 높이 차다.
+steps:
+  - title: 높이 차 구하기
+    body: $f(x)-g(x)=x^2-2x+a$이고 $x=1$을 대입하면 $a=2$다. 따라서 ㄱ은 거짓이다.
+    why: 정적분의 기본정리로 양수 $x$에서 성립한 두 다항식의 등식은 모든 실수에서 성립한다.
+  - title: 두 넓이 비교하기
+    body: 원시함수 $F(x)=x^3/3-x^2+2x$를 쓰면 $S(3)=6$이고, $F(2)-F(-2)=40/3=F(4)-F(0)$이다. 따라서 ㄴ과 ㄷ은 참이다.
+    why: 높이 차가 양수이므로 각 구간에서 높이 차를 그대로 적분한다.
+pitfalls:
+  - $S'(3)$과 $S(3)$을 혼동하면 넓이 대신 한 점의 높이 차를 계산한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 평가원 공식 수학 정답표와 선택지 번호·단답·배점 대조. 6월 16일 이의신청 결과 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 축소본과 본문·조건·선택지를 문항별로 대조하고 해설의 식과 풀이 조건을 재검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

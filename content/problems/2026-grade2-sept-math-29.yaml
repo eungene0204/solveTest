@@ -1,0 +1,51 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 29
+paperPage: 12
+problem:
+  body: 자연수 $k$에 대해 수열 $\{a_n\}$을 다음과 같이 정한다. [4점]
+  conditions:
+    - $a_1=0$이다.
+    - $a_n\le0$이면 다음 항은 $a_n+k$이다.
+    - $a_n>0$이면 다음 항은 $a_n-2$이다.
+  after: $a_m=0$인 자연수 $m\le50$이 네 개가 되는 모든 $k$의 합을 구하라.
+format: short
+answer:
+  value: "132"
+status: published
+difficulty: hard
+concepts:
+  - label: 수열의 주기
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 처음 $0$으로 돌아오는 데 걸리는 단계 수를 $k$의 홀짝별로 세어 보자.
+firstIdea: 수열이 $0$으로 돌아오면 바로 앞과 똑같은 전이가 반복된다.
+steps:
+  - title: 수열의 주기 적용하기
+    body: 짝수 $k=2r$의 첫 귀환은 $r+1$단계다. 홀수 $k=2r+1$은 $-1$에 처음 도달하는 데 $r+2$단계, 이후 $2r$로 올라가 $0$까지 $r+1$단계가 더 걸려 주기는 $k+2$다. 주기 $T$는 $\lfloor49/T\rfloor=3$에서 $13$부터 $16$이다. 짝수 $k$는 $24,26,28,30$, 홀수 $k$는 $11,13$으로 합은 $132$다.
+    why: $a_1=0$도 포함하므로 50항까지 추가 귀환에 쓸 수 있는 단계는 $49$다.
+pitfalls:
+  - $k$가 홀수이면 양수에서 $2$씩 빼는 구간은 곧바로 $0$에 닿지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-01
+    note: 문제의 점화식을 50항까지 직접 전개하는 프로그램으로 모든 후보 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

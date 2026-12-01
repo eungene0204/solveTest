@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 13
+paperPage: 5
+problem:
+  body: 그림과 같이 함수 $f(x)=x^3+2x^2+x+2$에 대하여 곡선 $y=f(x)$와 직선 $y=4x+2$가 제$1$사분면에서 만나는 점을 P, $y$축 위에서 만나는 점을 Q라 하자. 직선 $y=4x+2$가 $x$축과 만나는 점을 R이라 할 때, 곡선 $y=f(x)$와 $x$축 및 선분 RQ로 둘러싸인 부분의 넓이를 $A$, 곡선 $y=f(x)$와 선분 QP로 둘러싸인 부분의 넓이를 $B$라 하자. $A-B$의 값은? [4점]
+  figure: 2026-grade3-july-math-13
+  choices:
+    - "2"
+    - $\frac94$
+    - $\frac52$
+    - $\frac{11}{4}$
+    - "3"
+format: choice
+answer:
+  value: $\frac94$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 정적분과 넓이
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 두 도형의 경계가 되는 점들의 좌표부터 구하자.
+firstIdea: $f(x)-(4x+2)=x(x+3)(x-1)$로 인수분해되어 교점의 $x$좌표가 $0$, $1$이다. 곡선이 $x$축과 만나는 점도 구한다.
+steps:
+  - title: 점들의 좌표 구하기
+    body: $x^3+2x^2+x+2=4x+2$에서 $x(x+3)(x-1)=0$이므로 제$1$사분면의 교점 P는 $x=1$, 즉 $(1,6)$이다. Q$(0,2)$, R$\left(-\frac12,0\right)$이다. 또 $f(x)=(x+2)(x^2+1)$이므로 곡선은 $x=-2$에서 $x$축과 만난다.
+    why: 교점의 $x$좌표는 두 식의 차를 인수분해해 구한다.
+  - title: A 구하기
+    body: $\displaystyle\int_{-2}^0f(x)\,dx=\left[\frac{x^4}{4}+\frac{2x^3}{3}+\frac{x^2}{2}+2x\right]_{-2}^0=\frac{10}{3}$이다. 이 중 삼각형 ROQ의 넓이 $\frac12\times\frac12\times2=\frac12$을 빼면 $A=\frac{10}{3}-\frac12=\frac{17}{6}$이다.
+    why: 곡선과 $x$축 사이 넓이에는 직선 RQ의 오른쪽 삼각형 부분이 포함되어 있다.
+  - title: B 구하고 빼기
+    body: $B=\displaystyle\int_0^1\{(4x+2)-f(x)\}\,dx=\int_0^1(-x^3-2x^2+3x)\,dx=-\frac14-\frac23+\frac32=\frac{7}{12}$이다. 따라서 $A-B=\frac{17}{6}-\frac{7}{12}=\frac94$이다.
+    why: $0\le x\le1$에서 직선이 곡선 위쪽에 있다.
+pitfalls:
+  - $A$는 곡선 아래 넓이에서 삼각형 ROQ를 빼야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점·그림을 옮겨 적은 뒤 풀이를 처음부터 재계산함. 375px 문제 영역 캡처를 원문 이미지와 대조해 상자·그림·선택지 일치를 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

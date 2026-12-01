@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: dongguk-mock
+  subject: math
+  part: common
+number: 1
+paperPage: 2
+problem:
+  body: |-
+    **[자연계열 문제 1]**
+
+    좌표평면 위를 움직이는 점 P가 시각 $t=0$일 때 위치는 원점이며 속력은 $v$이고 속도가 $x$축의 양의 방향과 이루는 각이 $\theta\ \left(0<\theta\le\dfrac\pi2\right)$이다. 점 P의 가속도가 항상 $(a,-a)$일 때, 점 P의 자취가 이루는 곡선이 $x$축과 만나는 점(원점 제외)의 $x$좌표가 최대가 되도록 하는 $\theta$의 값을 구하시오. (단, $v$와 $a$는 양의 상수)
+format: short
+answer:
+  value: $\dfrac{3\pi}8$
+status: published
+difficulty: standard
+concepts:
+  - label: 속도·가속도와 삼각함수의 합성
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 가속도가 상수이므로 시각 $t$의 속도와 위치를 $t$에 대한 식으로 쓸 수 있다. $y=0$이 되는 시각을 먼저 구해 보자.
+firstIdea: 처음 속도 $(v\cos\theta,\ v\sin\theta)$에서 가속도를 적분하면 위치가 $t$의 이차식으로 나온다. $x$축과 다시 만나는 시각은 $y(t)=0$의 $t>0$인 해이고, 그 시각의 $x$좌표가 $\theta$의 함수가 되므로 그 최대를 찾으면 된다.
+steps:
+  - title: 속도와 위치 구하기
+    body: |-
+      $x'(t)=v\cos\theta+at$, $y'(t)=v\sin\theta-at$이고 $t=0$에서 원점이므로
+      $$x(t)=vt\cos\theta+\frac a2t^2,\qquad y(t)=vt\sin\theta-\frac a2t^2$$
+    why: 가속도 $(a,-a)$가 상수이므로 $x'',\ y''$을 한 번씩 적분하고 처음 속도를 적분상수로 쓴다.
+  - title: $x$축과 만나는 시각 구하기
+    body: $y(t)=t\left(v\sin\theta-\dfrac a2t\right)=0$에서 원점이 아닌 점은 $t=\dfrac{2v\sin\theta}a$이다.
+    why: $t=0$은 원점이므로 제외하고 $t>0$인 해만 쓴다.
+  - title: 그때의 $x$좌표를 $\theta$로 나타내기
+    body: $$x=v\cos\theta\cdot\frac{2v\sin\theta}a+\frac a2\cdot\frac{4v^2\sin^2\theta}{a^2}=\frac{2v^2}a\left(\sin\theta\cos\theta+\sin^2\theta\right)$$
+    why: $v,\ a$는 상수이므로 괄호 안 $h(\theta)=\sin\theta\cos\theta+\sin^2\theta$가 클수록 $x$가 크다.
+  - title: 삼각함수의 합성으로 최대 구하기
+    body: |-
+      $$h(\theta)=\frac{\sin2\theta-\cos2\theta+1}2=\frac{1+\sqrt2\sin\left(2\theta-\frac\pi4\right)}2$$
+      $0<\theta\le\dfrac\pi2$에서 $2\theta-\dfrac\pi4$의 범위는 $\left(-\dfrac\pi4,\ \dfrac{3\pi}4\right]$이다. 이 범위에서 $\sin$이 최대인 $2\theta-\dfrac\pi4=\dfrac\pi2$일 때 $\theta=\dfrac{3\pi}8$이다.
+    why: $\sin2\theta-\cos2\theta=\sqrt2\sin\left(2\theta-\frac\pi4\right)$로 묶으면 최댓값이 바로 보이고, 범위 안에 $\frac\pi2$가 들어 있는지만 확인하면 된다.
+  - title: 답 확인
+    body: 이때 최대 $x$좌표는 $\dfrac{(1+\sqrt2)v^2}a$이다. 미분으로 풀면 $h'(\theta)=\cos2\theta+\sin2\theta=0$, 즉 $\tan2\theta=-1$이고 $\theta=\dfrac{3\pi}8$에서 $h'$의 부호가 양에서 음으로 바뀐다.
+    why: 제시문 가의 극대 판정과 같은 결과다.
+pitfalls:
+  - $y=0$의 해 $t=0$은 원점이므로 버려야 한다. 이 해를 그대로 쓰면 $x$좌표가 $0$이 되어 최대를 묻는 문제가 성립하지 않는다.
+  - $2\theta-\frac\pi4$의 범위를 확인하지 않고 $\sin$이 최대인 각을 곧바로 쓰면 범위 밖의 $\theta$를 답으로 쓸 수 있다.
+  - 최댓값이 아니라 최대가 되는 $\theta$를 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 동국대학교 입학처가 배포한 2026년도 모의논술 자연계열 문항카드의 예시답안과 대조해 일치. 정답표가 아니라 예시답안이다. $v=a=1$에서 $\theta$를 잘게 나누어 $\sin\theta\cos\theta+\sin^2\theta$의 최대 위치를 수치로 구해 $\frac{3\pi}8$임을 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 본문·조건·수식을 옮겨 적은 내용과 대조하고, 각 단계의 식 변형과 결론을 다시 검산함. 문제지 텍스트 레이어는 수식과 문자가 빠져 이미지로 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(문항 7쪽, 회차 목록 포함) 가로 넘침·JS 오류·실패 리소스 0건. 긴 별도 줄 수식의 가로 스크롤도 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

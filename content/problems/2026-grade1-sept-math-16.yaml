@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 16
+paperPage: 6
+problem:
+  body: $x$에 대한 삼차방정식 $x^3-2(m+1)x^2+4(m+1)x-8=0$의 서로 다른 실근의 개수가 $1$이 되도록 하는 모든 정수 $m$의 개수는? [4점]
+  choices:
+    - "3"
+    - "4"
+    - "5"
+    - "6"
+    - "7"
+format: choice
+answer:
+  value: "4"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 삼차방정식의 실근
+    course2015: 수학
+    course2022: 공통수학1
+hint: 어떤 $m$에서든 성립하는 실근 하나를 찾아 보자.
+firstIdea: $x=2$를 대입하면 $m$을 포함한 항끼리 없어지므로 $x-2$로 인수분해할 수 있다.
+steps:
+  - title: 이차 인수 분리하기
+    body: 좌변은 $(x-2)(x^2-2mx+4)$이다.
+    why: 상수항을 비교해 이차 인수의 상수항을 확인할 수 있다.
+  - title: 서로 다른 실근 세기
+    body: $m^2<4$이면 이차 인수에 실근이 없어 $m=-1,0,1$이다. 판별식이 0이면 이차 인수의 중근은 $m$이므로 $m=2$도 가능하다.
+    why: 판별식이 양수라면 이차 인수에 서로 다른 실근이 둘이므로 제외한다. 가능한 정수는 총 4개이다.
+pitfalls:
+  - 이차 인수가 2를 중근으로 갖는 경우에도 서로 다른 실근은 하나이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

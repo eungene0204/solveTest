@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'skku-mock', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -19,6 +19,14 @@ export const PARTS = ['common', 'elective'] as const;
 export type Part = (typeof PARTS)[number];
 
 export const KIND_LABEL: Record<ExamKind, string> = {
+  'grade1-sept': '9월 고1 전국연합학력평가',
+  'grade2-sept': '9월 고2 전국연합학력평가',
+  'grade2-june': '6월 고2 전국연합학력평가',
+  'grade3-july': '7월 고3 전국연합학력평가',
+  'hanyang-mock': '한양대 모의논술',
+  'sookmyung-mock': '숙명여대 모의논술',
+  'skku-mock': '성균관대 모의논술',
+  'dongguk-mock': '동국대 모의논술',
   grade9: '국가직 9급 공채 필기시험',
   hist81: '제81회 한국사능력검정시험 심화',
   hist80: '제80회 한국사능력검정시험 심화',
@@ -219,7 +227,9 @@ export const AREA_LABEL: Record<Subject, string> = {
   'cs-accounting': '국가직 9급 전문과목 회계학',
 };
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
-export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => (e.kind === 'grade9' ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
+export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july';
+
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -248,6 +258,8 @@ export interface Exam {
   curriculum: '2015' | '2022' | 'civil-service' | 'history-exam';
   /** 공식 문제지 PDF. 비어 있으면 해당 회차 문항은 공개할 수 없다. */
   paperUrl?: string;
+  /** 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개하는 회차(사용자 결정 2026-12-01). 공개 조건에서 paperUrl을 면제한다. */
+  noOfficialPaper?: true;
   /** 공식 정답표 위치 */
   answerKeyUrl?: string;
   rights: RightsRecord;
@@ -299,6 +311,137 @@ function areas2026(
 }
 
 export const EXAMS: Exam[] = [
+  {
+    year: 2027,
+    kind: 'june',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=7004ebc34b2cae2f21bfa9a7e1f5860d',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=1e7c4b353937b93b9646b8d9ea796b80',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2027,
+    kind: 'sept',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=380e084955fddafc34860091b653685f',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=4261f4b4b9f510e5468295e6e4db0ec6',
+    rights: UNCHECKED,
+  },
+  {
+    // 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개한다(사용자 결정 2026-12-01). 정답표는 EBSi 정답·해설 PDF.
+    year: 2026,
+    kind: 'sept',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    noOfficialPaper: true,
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20250903/go3/math_main_hsj_1194A154_1.pdf',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2027,
+    kind: 'skku-mock',
+    subject: 'math',
+    part: 'common',
+    count: 10,
+    curriculum: '2015',
+    paperUrl: 'https://admission.skku.edu/upload/board/202608141442104CALUU.pdf',
+    answerKeyUrl: 'https://admission.skku.edu/upload/board/2026072709590766PNTB.pdf',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2027,
+    kind: 'sookmyung-mock',
+    subject: 'korean',
+    part: 'common',
+    count: 4,
+    curriculum: '2015',
+    paperUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518001.zip',
+    answerKeyUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518002.zip',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2027,
+    kind: 'sookmyung-mock',
+    subject: 'math',
+    part: 'common',
+    count: 6,
+    curriculum: '2015',
+    paperUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518001.zip',
+    answerKeyUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518002.zip',
+    rights: { ...UNCHECKED, thirdPartyMaterial: false },
+  },
+  {
+    // 한양대가 2026년 8월에 배포한 모의논술. 자연계열 문제 1·2의 물음 6개(1~6번)와 상경계열 문제 2의 물음 3개(7~9번)만 싣는다.
+    year: 2027,
+    kind: 'hanyang-mock',
+    subject: 'math',
+    part: 'common',
+    count: 9,
+    curriculum: '2015',
+    noOfficialPaper: true,
+    rights: UNCHECKED,
+  },
+  {
+    // 동국대가 2026년 9월에 배포한 온라인 모의논술. 자연계열 문제 1~3의 물음 7개만 싣는다(문제1 → 1번, 문제2 (1)~(3) → 2~4번, 문제3 (1)~(3) → 5~7번).
+    year: 2027,
+    kind: 'dongguk-mock',
+    subject: 'math',
+    part: 'common',
+    count: 7,
+    curriculum: '2015',
+    noOfficialPaper: true,
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade2-june',
+    subject: 'math',
+    part: 'common',
+    count: 30,
+    curriculum: '2022',
+    noOfficialPaper: true,
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade3-july',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    noOfficialPaper: true,
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade1-sept',
+    subject: 'math',
+    part: 'common',
+    count: 30,
+    curriculum: '2022',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/go1/math_mun_7L76TL61.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/mobile/h1_m_math_ans_GA64B4EQ.png',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade2-sept',
+    subject: 'math',
+    part: 'common',
+    count: 30,
+    curriculum: '2022',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/go2/math_mun_895U99J8.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/mobile/h2_m_math_ans_7AR91IGE.png',
+    rights: UNCHECKED,
+  },
   // 국사편찬위원회 한국사능력검정시험 시험자료실의 회차별 심화 문제지·정답표
   ...HIST_SESSIONS.map((n): Exam => ({
     year: HIST_SESSION_YEAR[n],
@@ -522,11 +665,16 @@ export const examPath = (e: ExamKey) => `${examYearPath(e)}${e.subject}/`;
 export const problemPath = (e: ExamKey, n: number) => `${examPath(e)}${n}/`;
 /** 학년도가 아니라 연도로 부르는 시험(공무원, 한국사능력검정시험) */
 export const isHistExam = (kind: ExamKind) => kind.startsWith('hist');
-export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || isHistExam(kind);
-export const yearLabel = (e: ExamYearKey) => `${e.year}${isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
+export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || isSchoolSeptExam(kind) || isHistExam(kind);
+export const yearLabel = (e: ExamYearKey) => `${e.year}${isSchoolSeptExam(e.kind) ? '년' : isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
 export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e.kind]}`;
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;
-export const problemTitle = (e: ExamKey, n: number) => `${examTitle(e)} ${n}번`;
+export const problemNumberLabel = (kind: ExamKind, n: number) =>
+  kind === 'sookmyung-mock' ? `${Math.ceil(n / 2)}-${(n - 1) % 2 + 1}` :
+  kind === 'skku-mock' ? (n <= 3 ? `1-${n}` : n <= 7 ? `2-${n - 3}` : `3-${n - 7}`) : String(n);
+
+export const problemTitle = (e: ExamKey, n: number) =>
+  `${examYearTitle(e)} ${e.kind === 'sookmyung-mock' || e.kind === 'skku-mock' ? areaLabel(e) : SUBJECT_LABEL[e.subject]} ${problemNumberLabel(e.kind, n)}번`;
 
 export function examYears(): ExamYear[] {
   const groups = new Map<string, ExamYear>();

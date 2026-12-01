@@ -1,0 +1,53 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 25
+paperPage: 10
+problem:
+  body: 양수 $a$에 대하여 $\log_32\times\log_4a=2$일 때, $a$의 값을 구하시오. [3점]
+format: short
+answer:
+  value: '81'
+status: published
+difficulty: standard
+concepts:
+- label: 로그의 밑변환
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: $\log_4a$를 밑이 $2$인 로그로 바꾸면 $\log_32$와 이어진다.
+firstIdea: $\log_32=\frac{1}{\log_23}$이므로 $\log_23$을 이용하면 $a$를 $3$의 거듭제곱으로 쓸 수 있다.
+steps:
+- title: 밑 통일하기
+  body: |-
+    $$\begin{aligned}\log_4a &= \frac{\log_2a}{\log_24} \\ &= \frac12\log_2a\end{aligned}$$
+
+    이고 $\log_32=\frac{1}{\log_23}$이므로 주어진 식은 $\frac{\log_2a}{2\log_23}=2$.
+  why: 밑변환 공식으로 모든 로그를 밑 $2$로 바꾸면 비교가 쉬워진다.
+- title: $a$ 구하기
+  body: |-
+    $$\begin{aligned}\log_2a &= 4\log_23 \\ &= \log_23^4\end{aligned}$$
+
+    이므로
+
+    $$\begin{aligned}a &= 3^4 \\ &= 81\end{aligned}$$
+  why: 두 로그가 같으면 진수가 같다.
+pitfalls:
+- $\log_4a=2\log_2a$로 잘못 바꾸지 않는다. 밑이 $4=2^2$이므로 $\frac12\log_2a$다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

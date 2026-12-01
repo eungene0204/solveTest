@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 8
+paperPage: 3
+problem:
+  body: 다항식 $(x^2-3x+11)(x^2-3x-3)-15$가 $(x-4)(x+1)(x^2+ax+b)$로 인수분해될 때, 두 상수 $a$, $b$에 대하여 $b-a$의 값은? [3점]
+  choices:
+    - "11"
+    - "12"
+    - "13"
+    - "14"
+    - "15"
+format: choice
+answer:
+  value: "15"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 치환을 이용한 인수분해
+    course2015: 수학
+    course2022: 공통수학1
+hint: 두 괄호에 반복되는 이차식을 한 문자로 두어 보자.
+firstIdea: $x^2-3x$를 한 문자로 묶으면 주어진 식은 그 문자에 대한 이차식이 된다.
+steps:
+  - title: 치환해 인수분해하기
+    body: $t=x^2-3x$라 하면 $(t+11)(t-3)-15=t^2+8t-48=(t-4)(t+12)$이다.
+    why: 곱이 $-48$, 합이 $8$인 두 수는 $-4$와 $12$이다.
+  - title: 원래 문자로 되돌리기
+    body: $t-4=(x-4)(x+1)$이므로 나머지 인수는 $t+12=x^2-3x+12$이다. 따라서 $b-a=15$이다.
+    why: 같은 인수 $(x-4)(x+1)$를 제외하고 남은 이차식의 계수를 비교한다.
+pitfalls:
+  - 치환한 식의 상수항에는 괄호 밖의 $-15$도 포함한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

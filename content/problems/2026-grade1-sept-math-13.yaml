@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 13
+paperPage: 5
+problem:
+  body: 양수 $k$에 대하여 $2-k\le x\le5+k$에서 이차함수 $f(x)=x^2-6x-2k+9$의 최댓값이 $12$일 때, $f(6)$의 값은? [3점]
+  choices:
+    - "4"
+    - "5"
+    - "6"
+    - "7"
+    - "8"
+format: choice
+answer:
+  value: "5"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 이차함수의 구간 최댓값
+    course2015: 수학
+    course2022: 공통수학1
+hint: 꼭짓점을 기준으로 두 끝점까지의 거리를 비교하자.
+firstIdea: $f(x)=(x-3)^2-2k$이므로 3에서 가장 먼 끝점에서 최댓값이 나온다.
+steps:
+  - title: 오른쪽 끝점 선택하기
+    body: $3$에서 양 끝점까지의 거리는 $1+k$, $2+k$이다. 따라서 최댓값은 $(2+k)^2-2k$이다.
+    why: 제곱 항은 3에서 멀어질수록 커진다.
+  - title: 조건에서 $k$ 구하기
+    body: $(2+k)^2-2k=12$에서 $(k+4)(k-2)=0$이다. $k>0$이므로 $k=2$이고 $f(6)=9-4=5$이다.
+    why: 같은 함수에 $x=6$을 대입해 요구한 함숫값을 구한다.
+pitfalls:
+  - $k$는 양수라는 조건으로 이차방정식의 근을 고른다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

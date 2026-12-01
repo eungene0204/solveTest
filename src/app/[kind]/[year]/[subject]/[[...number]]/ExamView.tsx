@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
-import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, lastNumber } from '../../../../../lib/exams';
+import Breadcrumbs from '../../../../../components/Breadcrumbs';
+import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, isSchoolSeptExam, lastNumber, problemNumberLabel } from '../../../../../lib/exams';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, inExam, isListed, urlOf } from '../../../../../lib/problems';
 
@@ -20,8 +21,8 @@ function load(params: ExamParams) {
 export function examMetadata(params: ExamParams) {
   const { exam, publishedCount } = load(params);
   return pageMeta({
-    title: `${examYearTitle(exam)} ${areaLabel(exam)} 풀이`,
-    description: `${examYearTitle(exam)} ${areaLabel(exam)} ${firstNumber(exam)}~${lastNumber(exam)}번 힌트와 단계별 풀이`,
+    title: `${examYearTitle(exam)} ${areaLabel(exam)} 기출문제와 해설`,
+    description: `${examYearTitle(exam)} ${areaLabel(exam)} ${problemNumberLabel(exam.kind, firstNumber(exam))}~${problemNumberLabel(exam.kind, lastNumber(exam))}번 문항 목록입니다. 공개된 문항의 해설과 정답을 확인할 수 있습니다.`,
     path: examPath(exam),
     noindex: publishedCount === 0,
   });
@@ -32,12 +33,14 @@ export default function ExamView({ params }: { params: ExamParams }) {
   const byNumber = new Map(listed.map((p) => [p.data.number, p]));
   return (
     <>
-      <nav className="crumbs" aria-label="위치">
-        <a href="/">시험 목록</a> › <a href={examYearPath(exam)}>{examYearTitle(exam)}</a>
-      </nav>
+      <Breadcrumbs
+        parents={[{ label: examYearTitle(exam), href: examYearPath(exam) }]}
+        current={{ label: areaLabel(exam), href: examPath(exam) }}
+        indexable={publishedCount > 0}
+      />
       <h1>{examYearTitle(exam)} {areaLabel(exam)}</h1>
       <p className="muted small">
-        풀이 공개 {publishedCount}/{exam.count}문항
+        {publishedCount}/{exam.count}문항 공개
         {exam.paperUrl && (
           <>
             {' · '}
@@ -50,11 +53,22 @@ export default function ExamView({ params }: { params: ExamParams }) {
           <>
             {' · '}
             <a href={exam.answerKeyUrl} target="_blank" rel="noopener">
-              공식 정답표 ↗
+              {exam.kind === 'sookmyung-mock' ? '공식 문항카드·예시 답안' : exam.kind === 'skku-mock' ? '공식 해설지' : '공식 정답표'} ↗
             </a>
           </>
         )}
       </p>
+      {exam.kind === 'hanyang-mock' && (
+        <p className="muted small">출처: 한양대학교 2027학년도 수시 모의논술 문제지·예시답안. 1~6번은 자연계열, 7~9번은 상경계열의 수학 물음이다.</p>
+      )}
+      {exam.kind === 'dongguk-mock' && (
+        <p className="muted small">출처: 동국대학교 2026년도(2027학년도 대비) 온라인 모의논술 자연계열 문제지·문항카드. 1번은 문제 1, 2~4번은 문제 2의 (1)~(3), 5~7번은 문제 3의 (1)~(3)이다.</p>
+      )}
+      {isSchoolSeptExam(exam.kind) && (
+        <p className="muted small">
+          {exam.kind === 'grade2-june' ? `출처: ${examYearTitle(exam)} 수학 문제지·정답표` : `출처: 인천광역시교육청 · EBSi ${examYearTitle(exam)} 수학`}
+        </p>
+      )}
       <ul className="grid">
         {Array.from({ length: exam.count }, (_, i) => firstNumber(exam) + i).map((n) => {
           const p = byNumber.get(n);
@@ -67,12 +81,12 @@ export default function ExamView({ params }: { params: ExamParams }) {
                   className={isDraft ? 'draft' : p.data.answerOnly ? 'listening' : undefined}
                   title={p.data.concepts.map((c) => c.label).join(', ')}
                 >
-                  {n}
+                  {problemNumberLabel(exam.kind, n)}
                   {p.data.answerOnly && <span className="number-status">듣기</span>}
                   {isDraft && <span className="number-status">초안</span>}
                 </a>
               ) : (
-                <span>{n}<span className="number-status">준비 중</span></span>
+                <span>{problemNumberLabel(exam.kind, n)}<span className="number-status">준비 중</span></span>
               )}
             </li>
           );

@@ -1,0 +1,70 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 8
+paperType: odd
+paperPage: 3
+paperCrop: [0.099, 0.125, 0.492, 0.24]
+problem:
+  body: |
+    두 양수 $a$, $b$ 가
+
+    $$
+    \begin{aligned}
+    &\log_{\sqrt2}a+\log_2b=2,\\
+    &\log_2a+\log_2b^2=7
+    \end{aligned}
+    $$
+
+    을 만족시킬 때, $a\times b$ 의 값은? [3점]
+  choices: ["2", "4", "8", "16", "32"]
+format: choice
+answer:
+  value: "8"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: 로그의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  밑이 $\sqrt2$ 와 $2$ 로 섞여 있다. 밑을 $2$ 로 통일하면 $\log_2a$, $\log_2b$ 에 대한 연립방정식이 된다.
+firstIdea: |
+  $\log_{\sqrt2}a=\dfrac{\log_2a}{\log_2\sqrt2}=2\log_2a$ 이므로 $x=\log_2a$, $y=\log_2b$ 로 놓으면 두 식이 $x$, $y$ 의 일차연립방정식이 된다.
+steps:
+  - title: 밑을 2로 통일하기
+    body: |
+      $\log_{\sqrt2}a=2\log_2a$, $\log_2b^2=2\log_2b$ 이므로 $x=\log_2a$, $y=\log_2b$ 라 하면
+      $$
+      2x+y=2,\quad x+2y=7
+      $$
+    why: |
+      밑변환 공식으로 $\log_{\sqrt2}a=\dfrac{\log_2a}{\frac12}=2\log_2a$.
+  - title: 연립방정식 풀기
+    body: |
+      두 식을 연립하면 $x=-1$, $y=4$.
+    why: |
+      첫째 식의 2배에서 둘째 식을 빼면 $3x=-3$.
+  - title: $a\times b$ 구하기
+    body: |
+      $\log_2(ab)=x+y=3$ 이므로 $ab=2^3=8$.
+    why: |
+      $\log_2a+\log_2b=\log_2ab$.
+pitfalls:
+  - |
+    $\log_{\sqrt2}a$ 를 $\dfrac12\log_2a$ 로 잘못 바꾸는 실수. 밑이 $\sqrt2=2^{1/2}$ 이면 지수가 역수로 나와 $2\log_2a$ 다.
+  - |
+    $\log_2b^2$ 를 $(\log_2b)^2$ 으로 읽어 일차식이 아니게 만드는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

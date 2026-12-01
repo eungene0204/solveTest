@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 28
+paperPage: 11
+problem:
+  body: $f(x)=2^{x-4}+9/2$, $g(x)=\log_2(x-6)+5/2$이다. $A,B$는 $y=f(x)$ 위의 점으로 $A$의 $x$좌표가 더 작다. $A,B$에서 기울기 $-1$인 직선을 그어 $y=g(x)$와 만나는 점을 각각 $C,D$라 한다. $ACDB$가 넓이 $6$인 직사각형이고 $AC$의 중점이 $y=f^{-1}(x)$ 위에 있을 때 $A,B$의 $y$좌표의 합을 구하라. [4점]
+format: short
+answer:
+  value: "12"
+status: published
+difficulty: hard
+concepts:
+  - label: 지수함수와 역함수
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 곡선에서 기울기 $1$인 변이 같은 가로 변화량과 세로 변화량을 가진다.
+firstIdea: $A=(x,y)$, $B=(x+u,y+u)$로 놓고 두 그래프의 증가량을 비교하면 $C$를 $A$로 나타낼 수 있다.
+steps:
+  - title: 지수함수와 역함수 적용하기
+    body: $C=(c,d)$라 하자. $f$에서 $2^{x-4}(2^u-1)=u$, $g$에서 $(c-6)(2^u-1)=u$이므로 $c=y+3/2$, $d=x-3/2$다. 중점을 $(v+3/2,v)$라 하면 $f(v)=v+3/2$여서 $2^{v-4}+3=v$다. 해는 $v=4,5$이고, $x+f(x)=2v+3/2$에서 $x=4,5$가 각각 나온다.
+    why: 직사각형의 두 변 $AB$와 $CD$는 기울기가 $1$이고 길이가 같다. 지수함수와 직선의 교점은 지수함수의 엄격한 볼록성으로 최대 두 개다.
+  - title: 넓이로 후보 확인하기
+    body: $x=4,5$ 모두 $c-x=3$이다. 넓이는 $2(c-x)u=6$이므로 $u=1$이다. 앞에서 얻은 $2^{x-4}(2^u-1)=u$를 만족하는 값은 $x=4$뿐이다. 따라서 $f(4)+f(5)=11/2+13/2=12$다.
+    why: 두 변의 길이는 각각 $\sqrt2(c-x)$와 $\sqrt2u$이다. 중점 조건만으로 얻은 두 후보는 넓이 조건으로 걸러야 한다.
+pitfalls:
+  - 중점을 역함수에 직접 대입할 때는 두 좌표를 뒤집어 $f(v)=v+3/2$로 써야 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-01
+    note: 두 곡선과 직사각형·중점의 좌표 조건을 수치 연립식으로 만들어 정답 계산.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

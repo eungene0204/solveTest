@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 18
+paperPage: 7
+problem:
+  body: 수열 $\{a_n\}$의 부분합을 $S_n=\sum_{k=1}^{n}a_k$라 하자. 다음 조건을 이용해 빈칸을 채운다. [4점]
+  choices:
+    - "85"
+    - "86"
+    - "87"
+    - "88"
+    - "89"
+  conditions:
+    - $a_1=5$
+    - $n\ge2$에서 $S_n=\frac45a_n+2^n+3$이다.
+  middle: 아래는 다섯 항의 합을 구하는 과정이다.
+  conditions2:
+    - $n\ge2$에서 $a_{n+1}=S_{n+1}-S_n$이므로
+    - $a_{n+1}=\frac45(a_{n+1}-a_n)+\text{(가)}$이다.
+    - 정리하면 $a_{n+1}+4a_n=5\times\text{(가)}$이다.
+    - $n=2$인 부분합 식에서 $a_2=\text{(나)}$이다.
+    - 따라서 $\sum_{k=1}^5(a_{k+1}+4a_k)=\text{(다)}$이다.
+  after: (가)의 식을 $f(n)$, (나)와 (다)의 값을 각각 $p,q$라 할 때 $\frac{p+q}{f(2)}$를 구하라.
+format: choice
+answer:
+  value: "85"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 수열의 부분합
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 이웃한 두 부분합을 빼서 마지막 항만 남겨 보자.
+firstIdea: 부분합의 차로 $a_{n+1}+4a_n$을 구하면 여러 항을 각각 구할 필요가 없다.
+steps:
+  - title: 수열의 부분합 적용하기
+    body: $S_{n+1}-S_n$에서 $f(n)=2^{n+1}-2^n=2^n$이다. 정리하면 $a_{n+1}+4a_n=5\cdot2^n$이다. $S_2=5+a_2=\frac45a_2+7$에서 $p=10$. $q=(10+20)+5(4+8+16+32)=330$이므로 답은 $340/4=85$다.
+    why: 주어진 부분합 식은 $n\ge2$에서만 성립하므로 $k=1$의 항을 따로 더한다.
+pitfalls:
+  - 원자료의 항은 $2n$이 아니라 $2^n$이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

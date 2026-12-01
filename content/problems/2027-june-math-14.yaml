@@ -1,0 +1,60 @@
+exam:
+  year: 2027
+  kind: june
+  subject: math
+  part: common
+number: 14
+paperType: odd
+paperPage: 5
+paperCrop: [ 0.514, 0.128, 0.902, 0.248 ]
+problem:
+  body: |-
+    양수 $a$와 자연수 $b$에 대하여 $0\le x\le2$일 때 $x$에 대한 방정식
+    $$
+    \begin{aligned}&\left(\cos(b\pi x)-\frac12\right)\\&\times\left(a\cos(b\pi x)+\frac{a+2}{2}\right)=0\end{aligned}
+    $$
+    의 서로 다른 실근의 개수는 15이다. $a+b$의 값은? [4점]
+  choices:
+    - "6"
+    - $\frac{13}{2}$
+    - "7"
+    - $\frac{15}{2}$
+    - "8"
+format: choice
+answer:
+  value: "7"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 삼각방정식
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 코사인 그래프의 한 주기에서 높이에 따라 교점 수가 어떻게 달라지는지 보자.
+firstIdea: 두 인수가 0이 되는 높이는 서로 다르고, 각도의 범위에는 정확히 $b$주기가 들어 있다.
+steps:
+  - title: 높이별 해 세기
+    body: 첫 높이 $1/2$에서는 주기마다 두 해가 나온다. 둘째 높이 $-1/2-1/a$가 $-1$보다 작으면 0개, $-1$이면 $b$개, $-1$보다 크면 $2b$개다.
+    why: 두 높이 모두 1보다 작아 각도 $0$과 $2b\pi$에서는 해가 없다. 높이가 $-1$일 때만 주기마다 최저점 하나와 만난다.
+  - title: 홀수 조건 이용하기
+    body: 전체가 15개이므로 짝수인 $2b$, $4b$는 불가능하다. $3b=15$에서 $b=5$이고 $-1/2-1/a=-1$에서 $a=2$다. 따라서 합은 7이다.
+    why: 둘째 높이가 최솟값과 일치할 때에만 전체가 홀수가 될 수 있다.
+pitfalls:
+  - 코사인의 최솟값에서 한 주기에 교점 두 개를 세지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 평가원 공식 수학 정답표와 선택지 번호·단답·배점 대조. 6월 16일 이의신청 결과 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 축소본과 본문·조건·선택지를 문항별로 대조하고 해설의 식과 풀이 조건을 재검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

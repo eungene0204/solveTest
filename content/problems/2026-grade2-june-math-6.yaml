@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 6
+paperPage: 2
+problem:
+  body: $4\le x\le 11$에서 함수 $f(x)=\log_2(x-3)+5$의 최댓값과 최솟값의 합은? [3점]
+  choices:
+  - '11'
+  - '13'
+  - '15'
+  - '17'
+  - '19'
+format: choice
+answer:
+  value: '13'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+- label: 로그함수의 최대·최소
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 밑이 $1$보다 크면 로그함수는 증가함수다. 끝점에서의 값만 보면 된다.
+firstIdea: 증가함수이므로 최솟값은 $x=4$, 최댓값은 $x=11$에서 생긴다.
+steps:
+- title: 끝점의 함숫값 구하기
+  body: |-
+    $f$는 증가하므로 최솟값은
+
+    $$\begin{aligned}f(4) &= \log_21+5 \\ &= 5\end{aligned}$$
+
+    최댓값은
+
+    $$\begin{aligned}f(11) &= \log_28+5 \\ &= 8\end{aligned}$$
+  why: 밑 $2$가 $1$보다 크므로 $x$가 커질수록 $\log_2(x-3)$도 커진다.
+- title: 합 구하기
+  body: $5+8=13$.
+  why: 문제가 최댓값과 최솟값의 합을 묻는다.
+pitfalls:
+- $x-3$의 값을 진수에 넣어야 한다. $f(4)$를 $\log_24$로 계산하지 않는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

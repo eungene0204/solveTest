@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: dongguk-mock
+  subject: math
+  part: common
+number: 7
+paperPage: 5
+problem:
+  body: |-
+    **[자연계열 문제 3 - (3)]**
+
+    다음 〈조건〉을 만족하는 최고차항의 계수가 $1$인 사차함수 $f(x)$가 $x>0$에서 역함수 $g(x)$를 갖는다고 하자.
+
+    〈 조 건 〉
+
+    - ① $f(x)$의 도함수 $f'(x)$는 원점 $(0,0)$에 대하여 대칭이다.
+    - ② $g(4)=1$이고 $g'(4)=\dfrac1{10}$이다.
+
+    (3) $\displaystyle\int_4^{28}\frac{g(x)}{\sqrt x}\,dx$를 구하시오.
+format: short
+answer:
+  value: $\dfrac{10\sqrt7+4}3$
+status: published
+difficulty: standard
+concepts:
+  - label: 치환적분과 역함수
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 적분 변수를 $x$에서 $g(x)=t$로 바꾸면 $x=f(t)$이므로 $g$가 사라진다. 적분 구간 $x=4,\ 28$에 대응하는 $t$의 값을 먼저 찾아 보자.
+firstIdea: $g$의 식을 직접 구하기는 어렵지만 $x=f(t)$로 치환하면 $g(x)=t$, $dx=f'(t)\,dt$이고 $\sqrt x=\sqrt{f(t)}$가 $t$의 식이 된다. 구간 끝 $x=4,\ 28$은 $f(1)=4$, $f(2)=28$에서 $t=1,\ 2$이다.
+steps:
+  - title: $t$로 치환하기
+    body: $g(x)=t$라 하면 $x=f(t)=t^4+3t^2$이고 $dx=f'(t)\,dt=(4t^3+6t)\,dt$이다. $f(1)=4$, $f(2)=28$이므로 $x:4\to28$일 때 $t:1\to2$이다. $x>0$에서 $\sqrt x=\sqrt{t^2(t^2+3)}=t\sqrt{t^2+3}$이다.
+    why: $f$가 증가함수라 $x$의 구간 $[4,28]$이 $t$의 구간 $[1,2]$로 하나씩 대응한다.
+  - title: 피적분함수 정리하기
+    body: $$I=\int_1^2\frac{t\,(4t^3+6t)}{t\sqrt{t^2+3}}\,dt=\int_1^2\frac{4t^3+6t}{\sqrt{t^2+3}}\,dt=\int_1^2\frac{4(t^2+3)-6}{\sqrt{t^2+3}}\,t\,dt$$
+    why: $4t^2+6=4(t^2+3)-6$으로 고쳐 $u=t^2+3$ 치환을 준비한다.
+  - title: $u=t^2+3$으로 치환해 계산하기
+    body: |-
+      $u=t^2+3$이면 $t\,dt=\dfrac{du}2$이고 $t:1\to2$일 때 $u:4\to7$이다.
+      $$I=\int_4^7\frac{2u-3}{\sqrt u}\,du=\int_4^7\left(2u^{\frac12}-3u^{-\frac12}\right)du=\left[\frac43u^{\frac32}-6u^{\frac12}\right]_4^7$$
+      $$=\left(\frac{28\sqrt7}3-6\sqrt7\right)-\left(\frac{32}3-12\right)=\frac{10\sqrt7}3+\frac43=\frac{10\sqrt7+4}3$$
+    why: 제시문 다의 치환적분을 두 번 쓴 셈이다. 첫 번째는 $x\to t$, 두 번째는 $t\to u$이다.
+pitfalls:
+  - $\sqrt{f(t)}=\sqrt{t^4+3t^2}$를 $t^2\sqrt{t^2+3}$으로 정리하는 실수가 잦다. $t^4+3t^2=t^2(t^2+3)$이므로 $t\sqrt{t^2+3}$이다.
+  - 치환하면서 구간을 $x$의 값 $4,\ 28$ 그대로 두거나, $g(4)=1$, $g(28)=2$로 바꾸는 것을 빼먹으면 틀린다.
+  - 두 번째 치환에서 $t\,dt=\frac{du}2$의 $\frac12$를 빼먹기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 동국대학교 입학처가 배포한 2026년도 모의논술 자연계열 문항카드의 예시답안과 대조해 일치. 정답표가 아니라 예시답안이다. $g$를 이분법으로 구해 $\int_4^{28}\frac{g(x)}{\sqrt x}dx$를 $200$만 구간 중점합으로 계산한 결과 $10.1525$가 $\frac{10\sqrt7+4}3\approx10.1525$와 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 본문·조건·수식을 옮겨 적은 내용과 대조하고, 각 단계의 식 변형과 결론을 다시 검산함. 문제지 텍스트 레이어는 수식과 문자가 빠져 이미지로 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(문항 7쪽, 회차 목록 포함) 가로 넘침·JS 오류·실패 리소스 0건. 긴 별도 줄 수식의 가로 스크롤도 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

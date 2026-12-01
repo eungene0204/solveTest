@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 12
+paperPage: 4
+problem:
+  body: $2\le n\le100$인 자연수 중 $\log_2n+1/\log_n4$가 자연수가 되는 $n$을 모두 더하라. [3점]
+  choices:
+    - "66"
+    - "72"
+    - "78"
+    - "84"
+    - "90"
+format: choice
+answer:
+  value: "84"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 로그의 밑 변환
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 항을 모두 진수가 $n$인 로그로 바꾸자.
+firstIdea: 로그의 역수는 밑과 진수를 바꾼 로그이므로 두 항을 하나로 합칠 수 있다.
+steps:
+  - title: 로그의 밑 변환 적용하기
+    body: 합은 $\frac32\log_2 n$이다. 이를 자연수 $k$라 하면 $n^3=2^{2k}$다. 따라서 $n$은 지수가 짝수인 $2$의 거듭제곱이고 범위 안의 $4,16,64$를 더하면 $84$다.
+    why: $n=2^j$를 대입하면 $3j=2k$이므로 $j$가 짝수다.
+pitfalls:
+  - $n=8$처럼 $2$의 거듭제곱이어도 지수가 홀수면 조건을 만족하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

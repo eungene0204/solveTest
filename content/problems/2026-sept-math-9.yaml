@@ -1,0 +1,59 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 9
+paperType: odd
+paperPage: 3
+paperCrop: [0.099, 0.525, 0.492, 0.61]
+problem:
+  body: |
+    다항함수 $f(x)$ 의 한 부정적분을 $F(x)$ 라 하고, 함수 $2f(x)+1$ 의 한 부정적분을 $G(x)$ 라 하자. $G(3)=2F(3)$ 일 때, $G(5)-2F(5)$ 의 값은? [4점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "2"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: 부정적분, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  $G$ 와 $F$ 는 모두 부정적분이라 적분상수가 있다. $G$ 를 $F$ 로 표현해 보자.
+firstIdea: |
+  $G'(x)=2f(x)+1=2F'(x)+1$ 이므로 $G(x)-2F(x)$ 의 도함수는 상수 $1$ 이다. 곧 $G(x)-2F(x)=x+C$ 꼴이다.
+steps:
+  - title: $G-2F$ 의 꼴
+    body: |
+      $\{G(x)-2F(x)\}'=2f(x)+1-2f(x)=1$ 이므로
+      $$
+      G(x)-2F(x)=x+C
+      $$
+    why: |
+      도함수가 같은 두 함수는 상수만큼 차이가 난다.
+  - title: 상수 $C$ 와 값 구하기
+    body: |
+      $G(3)=2F(3)$ 에서 $0=3+C$ 이므로 $C=-3$. 따라서
+      $$
+      G(5)-2F(5)=5-3=2
+      $$
+    why: |
+      $x=3$ 에서 $G-2F=0$ 이라는 조건으로 $C$ 가 정해진다.
+pitfalls:
+  - |
+    $G(x)=2F(x)+x$ 로 적분상수 없이 놓으면 $G(3)=2F(3)$ 조건과 모순이 되어($3=0$) 막힌다.
+  - |
+    $G(5)-2F(5)$ 에 $x=5$ 를 넣을 때 $x$ 항 $5$ 만 쓰고 $C=-3$ 을 빠뜨려 $5$ 를 고르는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

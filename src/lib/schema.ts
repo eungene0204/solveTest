@@ -22,7 +22,7 @@ const concept = z.object({
   label: z.string().min(1),
   /** 수학은 과목명, 영어·국어·한국사·탐구·제2외국어는 영역(과목)명을 쓴다. */
   course2015: z.string().min(1),
-  course2022: z.enum(['대수', '미적분Ⅰ', '확률과 통계', '미적분Ⅱ', '기하']).optional(),
+  course2022: z.enum(['공통수학1', '대수', '미적분Ⅰ', '확률과 통계', '미적분Ⅱ', '기하']).optional(),
 });
 
 const date = z.coerce.date();
@@ -129,7 +129,7 @@ export function publishBlockers(p: ProblemData): string[] {
     if (p.exam.kind === 'grade9' && p.paperType !== 'ga') out.push('9급 문항의 기준 책형은 가책형이어야 함');
     if (p.exam.kind !== 'grade9' && p.paperType === 'ga') out.push('가책형은 9급 문항에만 사용 가능');
     if (p.exam.kind === 'grade9' && p.answer.choiceOtherPaper != null) out.push('9급 문항에 수능 홀짝형 정답을 기록할 수 없음');
-    if (!exam.paperUrl) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
+    if (!exam.paperUrl && !exam.noOfficialPaper) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
     if (p.number < firstNumber(exam) || p.number > lastNumber(exam))
       out.push(`문항 번호가 영역 범위(${firstNumber(exam)}~${lastNumber(exam)}번)를 벗어남`);
   }

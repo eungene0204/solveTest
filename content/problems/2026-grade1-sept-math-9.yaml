@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+problem:
+  body: $x$에 대한 연립부등식 $$\begin{cases}x-2<-2x+k\\3x+5<5x+7\end{cases}$$ 을 만족시키는 정수 $x$의 개수가 $4$가 되도록 하는 모든 자연수 $k$의 값의 합은? [3점]
+  choices:
+    - "18"
+    - "21"
+    - "24"
+    - "27"
+    - "30"
+format: choice
+answer:
+  value: "27"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 연립부등식의 정수 해
+    course2015: 수학
+    course2022: 공통수학1
+hint: 두 부등식을 각각 풀어 정수 해가 어디서 시작하는지 확인하자.
+firstIdea: 아래쪽 경계는 고정되어 있으므로 가능한 네 정수와 그다음 정수로 위쪽 경계를 제한한다.
+steps:
+  - title: 해의 범위 구하기
+    body: 두 식을 정리하면 $-1<x<\frac{k+2}{3}$이다.
+    why: 두 부등식을 동시에 만족하는 구간은 각각의 해의 교집합이다.
+  - title: 마지막 정수와 다음 정수 비교하기
+    body: 해가 $0,1,2,3$이어야 하므로 $3<\frac{k+2}{3}\le4$이다. $7<k\le10$에서 $8+9+10=27$이다.
+    why: 3은 범위 안에 있고 4는 범위 밖에 있어야 한다.
+pitfalls:
+  - 위쪽 경계와 같은 정수는 원래 부등식의 해가 아니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

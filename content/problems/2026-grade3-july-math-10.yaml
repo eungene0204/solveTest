@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 10
+paperPage: 3
+problem:
+  body: 양수 $a$에 대하여 닫힌구간 $[0,2a]$에서 정의된 함수 $f(x)=\cos\frac{\pi x}{a}$가 있다. 함수 $y=f(x)$의 그래프가 직선 $y=\frac12$과 만나는 두 점을 각각 A, B라 하고, 함수 $y=f(x)$의 그래프가 직선 $y=-\frac12$과 만나는 두 점을 각각 C, D라 하자. 사각형 ACDB의 넓이가 $\frac32$일 때, $a\times\overline{AB}$의 값은? (단, 점 A의 $x$좌표는 점 B의 $x$좌표보다 작고, 점 C의 $x$좌표는 점 D의 $x$좌표보다 작다.) [4점]
+  figure: 2026-grade3-july-math-10
+  choices:
+    - "3"
+    - $\frac{19}{6}$
+    - $\frac{10}{3}$
+    - $\frac72$
+    - $\frac{11}{3}$
+format: choice
+answer:
+  value: "3"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 삼각함수의 그래프와 사각형의 넓이
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 네 점의 $x$좌표를 $\cos$ 값으로 구하면 사각형이 어떤 모양인지 보인다.
+firstIdea: $\frac{\pi x}{a}$가 $0$에서 $2\pi$까지 변하는 동안 $\cos=\pm\frac12$인 각을 찾아 $x$좌표를 $a$로 나타낸다.
+steps:
+  - title: 네 점의 x좌표 구하기
+    body: $0\le\frac{\pi x}{a}\le2\pi$에서 $\cos\frac{\pi x}{a}=\frac12$이면 $\frac{\pi x}{a}=\frac\pi3,\frac{5\pi}{3}$이므로 A, B의 $x$좌표는 $\frac a3,\frac{5a}{3}$이다. $\cos\frac{\pi x}{a}=-\frac12$이면 $\frac{\pi x}{a}=\frac{2\pi}{3},\frac{4\pi}{3}$이므로 C, D의 $x$좌표는 $\frac{2a}{3},\frac{4a}{3}$이다.
+    why: 단위원에서 코사인이 $\pm\frac12$인 각을 구간 $[0,2\pi]$ 안에서 모두 찾은 것이다.
+  - title: 넓이로 a 구하기
+    body: $\overline{AB}=\frac{4a}{3}$, $\overline{CD}=\frac{2a}{3}$이고 두 직선 $y=\pm\frac12$ 사이의 거리는 $1$이므로 넓이는 $\frac12\left(\frac{4a}{3}+\frac{2a}{3}\right)\times1=a$이다. 따라서 $a=\frac32$이다.
+    why: 두 밑변이 모두 $x$축과 평행하므로 사다리꼴 넓이 공식을 쓸 수 있다.
+  - title: 구하는 값 계산하기
+    body: $\overline{AB}=\frac43\times\frac32=2$이므로 $a\times\overline{AB}=\frac32\times2=3$이다.
+    why: 구한 $a$를 $\overline{AB}$의 식에 다시 넣는다.
+pitfalls:
+  - 사각형 ACDB는 윗변이 $\overline{AB}$, 아랫변이 $\overline{CD}$인 사다리꼴이다. 높이는 두 직선 사이 거리 $1$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점·그림을 옮겨 적은 뒤 풀이를 처음부터 재계산함. 375px 문제 영역 캡처를 원문 이미지와 대조해 상자·그림·선택지 일치를 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

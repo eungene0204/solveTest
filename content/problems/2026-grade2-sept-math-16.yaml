@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 16
+paperPage: 6
+problem:
+  body: $a>1/2$, $b>0$이고 $0\le x\le2/b$에서 $f(x)=a\cos(b\pi x)+1/2$이다. $A$는 $y$축 교점, $B,C$는 차례로 두 $x$축 교점이다. 원점 $O$에 대해 $OB=BC$이고 $\triangle ABC$의 넓이가 $1$일 때 $a+b$를 구하라. [4점]
+  choices:
+    - $\frac76$
+    - $\frac65$
+    - $\frac54$
+    - $\frac43$
+    - $\frac32$
+  figure: 2026-grade2-sept-math-16
+format: choice
+answer:
+  value: $\frac32$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 코사인함수의 대칭
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 영점은 한 주기 가운데에 있는 최솟값의 좌우에 놓인다.
+firstIdea: 대칭축의 위치와 $OB=BC$를 함께 써서 영점의 각을 정할 수 있다.
+steps:
+  - title: 코사인함수의 대칭 적용하기
+    body: $B,C$의 $x$좌표를 $u,2u$라 하면 가운데는 $1/b$이므로 $u=2/(3b)$다. $\cos(2\pi/3)=-1/2$라서 $a=1$이다. 넓이는 $\frac12\cdot\frac{2}{3b}\cdot\frac32=1$이므로 $b=1/2$이고 $a+b=3/2$다.
+    why: 코사인 그래프의 최솟값은 $b\pi x=\pi$에서이고, 밑변 $BC$의 길이는 $u$다.
+pitfalls:
+  - 삼각형의 높이는 $a$가 아니라 $f(0)=a+1/2$다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

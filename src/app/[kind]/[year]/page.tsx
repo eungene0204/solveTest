@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
-import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, areaLabel, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
+import Breadcrumbs from '../../../components/Breadcrumbs';
+import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, problemNumberLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
@@ -38,7 +39,7 @@ function load({ kind, year }: Params) {
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   return pageMeta({
-    title,
+    title: `${title} 기출문제`,
     description: `${title} 영역별 기출문항과 풀이를 찾아보세요.`,
     path: examYearPath(examYear),
     noindex: areas.every(({ publishedCount }) => publishedCount === 0),
@@ -51,11 +52,13 @@ export default async function Page({ params }: { params: Promise<Params> }) {
 
   return (
     <>
-      <nav className="crumbs" aria-label="위치">
-        <a href="/">시험 목록</a>
-      </nav>
+      <Breadcrumbs
+        parents={isHistExam(examYear.kind) ? [{ label: '한국사능력검정시험', href: '/history-exam/2026/' }] : []}
+        current={{ label: title, href: examYearPath(examYear) }}
+        indexable={areas.some(({ publishedCount }) => publishedCount > 0)}
+      />
       <h1>{title}</h1>
-      {examYear.kind === 'grade9' && <p className="muted">공통과목 국어·영어·한국사와 직렬별 전문과목 48과목의 문항별 힌트와 풀이입니다.</p>}
+      {examYear.kind === 'grade9' && <p className="muted">공통과목 국어·영어·한국사와 직렬별 전문과목의 문항 목록입니다. 과목별로 공개된 문항 수를 확인할 수 있습니다.</p>}
       <div className="exam-subjects">
         {SUBJECT_SECTIONS.map(({ key, label }) => {
           const sectionAreas = areas.filter(({ exam }) => exam.subject === key || exam.subject.startsWith(`${key}-`));
@@ -63,14 +66,14 @@ export default async function Page({ params }: { params: Promise<Params> }) {
 
           const headingId = `subject-${key}`;
           return (
-            <section key={key} className="exam-subject-section" aria-labelledby={headingId}>
+            <section key={key} className={`exam-subject-section${key === 'cs' ? ' exam-subject-section-wide' : ''}`} aria-labelledby={headingId}>
               <h2 id={headingId}>{label}</h2>
               <ul className="exam-subject-cards">
                 {sectionAreas.map(({ exam, publishedCount }) => (
                   <li key={examPath(exam)}>
                     <a className="card card-link" href={examPath(exam)}>
                       <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
-                      <div className="small muted">{firstNumber(exam)}~{lastNumber(exam)}번 · 풀이 공개 {publishedCount}/{exam.count}문항</div>
+                      <div className="small muted">{problemNumberLabel(exam.kind, firstNumber(exam))}~{problemNumberLabel(exam.kind, lastNumber(exam))}번 · {publishedCount}/{exam.count}문항 공개</div>
                     </a>
                   </li>
                 ))}

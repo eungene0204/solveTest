@@ -1,0 +1,95 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 20
+paperPage: 8
+problem:
+  body: |-
+    그림과 같이 집합 $\{x\mid 0\le x\le4\pi,\ x\ne2\pi\}$에서 정의된 함수
+
+    $$f(x)=3\tan\frac x4+\left|\tan\frac x4\right|$$
+
+    의 그래프와 한 점 $\text{P}(4\pi,\ 0)$이 있다. 두 점 $\text{A}(a,\ f(a))$, $\text{B}(b,\ 0)$을 지나고 기울기가 음수인 직선이 함수 $y=f(x)$의 그래프와 만나는 점 중 A가 아닌 점을 C라 하자. 세 점 A, B, C가 다음 조건을 만족시킬 때, $a+b$의 값은? (단, O는 원점이고, $0<a<2\pi,\ 0<b<4\pi$이다.) [4점]
+  figure: 2026-grade2-june-math-20
+  conditions:
+  - (가) 두 점 A, C의 $x$좌표의 합은 $4\pi$이다.
+  - (나) 삼각형 AOB와 삼각형 BCP의 넓이의 비는 $7:3$이다.
+  choices:
+  - $\frac{47}{13}\pi$
+  - $\frac{48}{13}\pi$
+  - $\frac{49}{13}\pi$
+  - $\frac{50}{13}\pi$
+  - $\frac{51}{13}\pi$
+format: choice
+answer:
+  value: $\frac{48}{13}\pi$
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: 탄젠트함수의 그래프
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: 절댓값 기호 때문에 $0<x<2\pi$와 $2\pi<x<4\pi$에서 $f(x)$의 식이 다르다. 각각 먼저 정리해 보자.
+firstIdea: $\tan\frac x4$의 부호가 $x=2\pi$를 경계로 바뀌므로 $f(x)$는 앞쪽에서 $4\tan\frac x4$, 뒤쪽에서 $2\tan\frac x4$다.
+steps:
+- title: $f(x)$ 간단히 하기
+  body: |-
+    $0<x<2\pi$에서 $\tan\frac x4>0$이므로 $f(x)=4\tan\frac x4$. $2\pi<x\le4\pi$에서 $\tan\frac x4<0$이므로
+
+    $$\begin{aligned}f(x) &= 3\tan\frac x4-\tan\frac x4 \\ &= 2\tan\frac x4\end{aligned}$$
+  why: $|t|$는 $t>0$이면 $t$, $t<0$이면 $-t$다.
+- title: 조건 (가)로 C의 좌표 구하기
+  body: |-
+    $\tan\frac a4=t$라 하면 A$(a,4t)$. C의 $x$좌표는 $4\pi-a$이고
+
+    $$\begin{aligned}\tan\frac{4\pi-a}{4} &= \tan\left(\pi-\frac a4\right) \\ &= -t\end{aligned}$$
+
+    이므로
+
+    $$\begin{aligned}f(4\pi-a) &= 2\cdot(-t) \\ &= -2t\end{aligned}$$
+
+    따라서 C$(4\pi-a,\ -2t)$.
+  why: $\tan(\pi-\theta)=-\tan\theta$다.
+- title: B의 위치 구하기
+  body: |-
+    직선 AC가 $x$축과 만나는 점이 B이다. A의 높이 $4t$, C의 높이 $-2t$이므로 B는 AC를 $4:2=2:1$로 나누는 점이다. 따라서
+
+    $$\begin{aligned}b &= a+\frac23\left[(4\pi-a)-a\right] \\ &= \frac{8\pi-a}{3}\end{aligned}$$
+  why: 높이가 $4t$에서 $-2t$로 변하는 동안 $0$을 지나는 위치는 전체 변화량의 $\frac{4t}{6t}=\frac23$ 지점이다.
+- title: 조건 (나)로 $a,\ b$ 구하기
+  body: |-
+    $$\begin{aligned}\triangle\text{AOB} &= \frac12\cdot b\cdot4t \\ &= 2bt\end{aligned}$$
+
+    $$\begin{aligned}\triangle\text{BCP} &= \frac12(4\pi-b)\cdot2t \\ &= (4\pi-b)t\end{aligned}$$
+
+    비가 $7:3$이므로 $2b:(4\pi-b)=7:3$에서 $6b=28\pi-7b$, $b=\frac{28}{13}\pi$. $3b=8\pi-a$에서
+
+    $$\begin{aligned}a &= 8\pi-\frac{84}{13}\pi \\ &= \frac{20}{13}\pi\end{aligned}$$
+
+    ($0<a<2\pi$를 만족). 따라서 $a+b=\frac{48}{13}\pi$.
+  why: 두 삼각형의 높이가 각각 점 A, C의 $y$좌표의 절댓값 $4t,\ 2t$다.
+pitfalls:
+- $f(x)$를 $x>2\pi$에서도 $4\tan\frac x4$로 쓰면 C의 높이를 잘못 잡는다. 높이의 비는 $4:2$다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: independent-resolve
+  by: Claude
+  date: '2026-12-01'
+  note: 해설을 보지 않은 새 맥락의 에이전트가 문제 본문만으로 재풀이해 답 48π/13 일치(풀이 경로 동일).
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

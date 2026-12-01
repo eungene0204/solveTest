@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 14
+paperPage: 5
+problem:
+  body: 그림과 같이 $\overline{AB}=4$, $\overline{AC}=8$, $\angle CBA>\frac\pi2$인 삼각형 ABC의 외접원의 반지름의 길이가 $\frac{16\sqrt{15}}{15}$이다. 선분 AB의 중점을 M, 선분 AC의 중점을 N이라 할 때, 두 점 M, N을 각각 중심으로 하고 점 A를 지나는 두 원 $C_1$, $C_2$가 있다. 두 원 $C_1$, $C_2$가 만나는 점 중 A가 아닌 점을 D라 하고, 점 M에서 선분 DN에 내린 수선의 발을 H라 하자. 선분 MH의 길이는? [4점]
+  figure: 2026-grade3-july-math-14
+  choices:
+    - $\frac{5\sqrt{15}}{16}$
+    - $\frac{11\sqrt{15}}{32}$
+    - $\frac{5\sqrt5}{8}$
+    - $\frac{3\sqrt{15}}{8}$
+    - $\frac{3\sqrt5}{4}$
+format: choice
+answer:
+  value: $\frac{3\sqrt{15}}{8}$
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 사인법칙과 두 원의 교점
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 외접원의 반지름이 주어졌으니 사인법칙으로 $\angle B$의 크기를 먼저 알아내자. 두 원이 만나는 두 점은 중심선에 대해 어떤 관계일까?
+firstIdea: 두 원의 교점 A, D는 중심선 MN에 대해 대칭이다. $\overline{MN}\parallel\overline{BC}$이므로 삼각형 MDN의 넓이를 구해 높이 MH를 얻는다.
+steps:
+  - title: 각 B와 변 BC 구하기
+    body: 사인법칙에서 $\frac{8}{\sin B}=2\times\frac{16\sqrt{15}}{15}$이므로 $\sin B=\frac{\sqrt{15}}{4}$이고, $B$가 둔각이므로 $\cos B=-\frac14$이다. 코사인법칙 $64=16+\overline{BC}^2-2\times4\times\overline{BC}\times\left(-\frac14\right)$에서 $\overline{BC}^2+2\overline{BC}-48=0$이므로 $\overline{BC}=6$이다.
+    why: 둔각이므로 $\sin B=\frac{\sqrt{15}}{4}$에서 $\cos B=-\sqrt{1-\frac{15}{16}}=-\frac14$이다.
+  - title: 점 D의 위치 알아내기
+    body: B$(0,0)$, C$(6,0)$, A$(-1,\sqrt{15})$로 좌표를 잡으면 $\overline{AB}=\sqrt{1+15}=4$, $\overline{AC}=\sqrt{49+15}=8$이다. M$\left(-\frac12,\frac{\sqrt{15}}{2}\right)$, N$\left(\frac52,\frac{\sqrt{15}}{2}\right)$이므로 직선 MN은 $y=\frac{\sqrt{15}}{2}$이다. 두 원의 교점 A, D는 이 직선에 대해 대칭이므로 D$(-1,0)$이다.
+    why: 두 원의 공통현은 중심선에 수직이고 중심선이 그 공통현을 이등분한다.
+  - title: MH 구하기
+    body: $\overline{DN}=\sqrt{\left(\frac72\right)^2+\frac{15}{4}}=4$이다. 삼각형 MDN의 넓이는 $\frac12\times\overline{MN}\times\frac{\sqrt{15}}{2}=\frac12\times3\times\frac{\sqrt{15}}{2}=\frac{3\sqrt{15}}{4}$이므로 $\frac12\times4\times\overline{MH}=\frac{3\sqrt{15}}{4}$에서 $\overline{MH}=\frac{3\sqrt{15}}{8}$이다.
+    why: 같은 삼각형의 넓이를 밑변 DN과 밑변 MN 두 방법으로 나타내 비교한다.
+pitfalls:
+  - $\angle CBA$가 둔각이므로 $\cos B$는 음수이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점·그림을 옮겨 적은 뒤 풀이를 처음부터 재계산함. 375px 문제 영역 캡처를 원문 이미지와 대조해 상자·그림·선택지 일치를 확인함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-01
+    note: 문제 본문만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

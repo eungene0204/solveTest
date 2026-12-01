@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 5
+paperPage: 2
+problem:
+  body: 다음은 상용로그표의 일부이다.
+  figure: 2026-grade2-june-math-5
+  after: 위의 표를 이용하여 $\log 24.5$의 값을 구한 것은? [3점]
+  choices:
+  - '1.3711'
+  - '1.3874'
+  - '1.3892'
+  - '2.3874'
+  - '2.3892'
+format: choice
+answer:
+  value: '1.3892'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+- label: 상용로그
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: $24.5$를 $10$의 거듭제곱과 $1$과 $10$ 사이의 수의 곱으로 나눠 보자.
+firstIdea: 표에는 $1$과 $10$ 사이의 수의 로그값만 있으므로 $24.5=2.45\times10$으로 바꾼다.
+steps:
+- title: 표에서 읽을 수 있는 꼴로 바꾸기
+  body: |-
+    $24.5=2.45\times10$이므로
+
+    $$\begin{aligned}\log24.5 &= \log2.45+\log10 \\ &= \log2.45+1\end{aligned}$$
+  why: 상용로그표는 $1\le N<10$인 수의 로그값만 싣기 때문에 $10$의 거듭제곱을 따로 뺀다.
+- title: 표 읽기
+  body: 표에서 $2.4$인 행과 $5$인 열이 만나는 값이 $\log2.45=0.3892$다. 따라서 $\log24.5=1.3892$.
+  why: 행은 소수 첫째 자리까지, 열은 소수 둘째 자리를 나타낸다.
+pitfalls:
+- $\log24.5$를 $\log2.45$로 착각하거나 정수 부분 $1$을 빼먹기 쉽다. 선택지에 $.3892$와 $2.3892$가 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+problem:
+  body: 곡선 $y=x^2$과 직선 $y=\sqrt n\,x$의 제1사분면 교점을 $A_n$, 그 점에서 $x$축으로 내린 수선의 발을 $B_n$이라 한다. 원점 $O$에 대해 $\triangle OA_nB_n$의 넓이가 $S_n$일 때 $\sum_{k=1}^{24}(S_{k+1}-S_k)$를 구하라. [4점]
+  choices:
+    - "59"
+    - "60"
+    - "61"
+    - "62"
+    - "63"
+format: choice
+answer:
+  value: "62"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 수열의 합
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 합을 몇 항만 풀어 써서 서로 지워지는 항을 찾자.
+firstIdea: 연속하는 두 넓이의 차를 더하면 처음과 마지막 넓이만 남는다.
+steps:
+  - title: 수열의 합 적용하기
+    body: 합은 $S_{25}-S_1$이다. 교점은 $(\sqrt n,n)$이므로 $S_n=n\sqrt n/2$이고, 차는 $(125-1)/2=62$다.
+    why: 제1사분면에서는 $x\ne0$이므로 교점 방정식의 양변을 $x$로 나눌 수 있다.
+pitfalls:
+  - $k=24$에 해당하는 차의 첫 항은 $S_{25}$다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

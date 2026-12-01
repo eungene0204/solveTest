@@ -1,0 +1,73 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: math
+  part: common
+number: 28
+paperPage: 11
+problem:
+  body: 그림과 같이 $\overline{AB}=2\sqrt5$, $\overline{AC}=\overline{BC}=5$인 삼각형 ABC에 대하여 선분 BC를 지름으로 하는 반원이 선분 AC와 만나는 점 중 C가 아닌 점을 D라 하자. 호 CD 위에 점 E를 삼각형 DCE의 넓이가 $\frac35$가 되도록 잡는다. 선분 CE의 길이를 $k$라 할 때, $60k^2$의 값을 구하시오. (단, $\overline{CE}<\overline{DE}$) [4점]
+  figure: 2026-grade2-june-math-28
+format: short
+answer:
+  value: '48'
+status: published
+difficulty: hard
+concepts:
+- label: 원과 삼각형, 코사인법칙
+  course2015: 수학Ⅰ
+  course2022: 대수
+hint: $\overline{BC}$가 지름이므로 $\angle\text{BDC}$는 직각이다. 먼저 $\overline{CD}$의 길이를 구해 보자.
+firstIdea: 삼각형 DCE에서 $\angle\text{CED}$의 크기는 호 CD를 기준으로 $\angle\text{CBD}$와 보각이다.
+steps:
+- title: $\overline{CD}$ 구하기
+  body: |-
+    삼각형 ABC에서
+
+    $$\begin{aligned}\cos C &= \frac{5^2+5^2-(2\sqrt5)^2}{2\cdot5\cdot5} \\ &= \frac35\end{aligned}$$
+
+    $\angle\text{BDC}=90^\circ$이므로
+
+    $$\begin{aligned}\overline{CD} &= \overline{BC}\cos C \\ &= 3\end{aligned}$$
+
+    $\overline{BD}=4$.
+  why: 지름에 대한 원주각은 $90^\circ$이므로 삼각형 BCD는 직각삼각형이다.
+- title: $\angle\text{CED}$ 구하기
+  body: |-
+    $$\begin{aligned}\sin\angle\text{CBD} &= \frac{\overline{CD}}{\overline{BC}} \\ &= \frac35\end{aligned}$$
+
+    $\cos\angle\text{CBD}=\frac45$. 점 E는 B와 반대쪽 호 위에 있으므로 $\angle\text{CED}=\pi-\angle\text{CBD}$이고 $\sin\angle\text{CED}=\frac35$, $\cos\angle\text{CED}=-\frac45$.
+  why: 한 현에 대해 반대쪽 호 위의 두 원주각의 합은 $\pi$다.
+- title: $k$ 구하기
+  body: |-
+    $\overline{DE}=m$이라 하면 넓이에서 $\frac12km\cdot\frac35=\frac35$이므로 $km=2$. 코사인법칙에서
+
+    $$\begin{aligned}3^2 &= k^2+m^2-2km\cdot\left(-\frac45\right) \\ &= k^2+m^2+\frac{16}5\end{aligned}$$
+
+    이므로 $k^2+m^2=\frac{29}5$. $m=\frac2k$를 넣으면 $5k^4-29k^2+20=0$, $k^2=5$ 또는 $\frac45$. $k<m$이므로 $k^2<km=2$여서 $k^2=\frac45$.
+  why: $k<m$과 $km=2$에서 $k^2<2$이므로 큰 근 $5$는 버린다.
+- title: 값 구하기
+  body: $$\begin{aligned}60k^2 &= 60\times\frac45 \\ &= 48\end{aligned}$$
+  why: 구한 $k^2$에 $60$을 곱한다.
+pitfalls:
+- $\angle\text{CED}$를 $\angle\text{CBD}$와 같다고 보면 코사인 값의 부호가 바뀌어 $k$가 달라진다. 또 근 두 개 중 $\overline{CE}<\overline{DE}$로 하나를 골라야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-01'
+  note: 2026학년도 6월 고2 전국연합학력평가 수학 정답표(레전드스터디에 게시된 정답 및 해설 PDF의 정답란, 이미지로 판독)와 선택지 번호·값을 대조해 일치 확인. 공식 사이트 원본이 아니라 게시본이므로 확정 정답 재대조는 별도로 남음.
+- step: solution-review
+  by: Claude
+  date: '2026-12-01'
+  note: 문제지 쪽 이미지(줄인 사본)를 한 번 열어 배점·수식·조건·선택지 순서를 옮겨 적은 본문과 대조하고, 각 단계의 식 변형과 정답을 다시 검산함.
+- step: independent-resolve
+  by: Claude
+  date: '2026-12-01'
+  note: 해설을 보지 않은 새 맥락의 에이전트가 재풀이해 답 48 일치. $\angle\text{CED}$가 둔각인 점과 $k^2=5$ 기각을 함께 확인함.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-01'
+  note: 375px Chrome(Playwright)에서 30문항 쪽 전체를 풀이·힌트를 펼친 상태로 검사해 문서·수식 가로 넘침 0건(긴 풀이 수식은 aligned로 나눔). 그림(5·11·16·18·20·28·29번)과 조건 상자·빈칸 상자(13·18·20·21·30번)는 줄인 캡처로 라벨·상자 구조를 확인함.
+changelog:
+- date: '2026-12-01'
+  note: 최초 공개

@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 11
+paperPage: 4
+problem:
+  body: $x$에 대한 다항식 $x^3+ax^2+(3-a)x-13$을 $x-2$로 나누었을 때의 몫은 $Q(x)$이고 나머지는 $3$이다. $Q(x)$를 $x-a$로 나눈 나머지는? (단, $a$는 상수이다.) [3점]
+  choices:
+    - "12"
+    - "13"
+    - "14"
+    - "15"
+    - "16"
+format: choice
+answer:
+  value: "12"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 나머지정리
+    course2015: 수학
+    course2022: 공통수학1
+hint: 첫 다항식에 2를 대입해 보자.
+firstIdea: 첫 번째 나머지 조건에서 $a$를 구한 뒤 몫에 나머지정리를 한 번 더 적용한다.
+steps:
+  - title: 나머지로 상수 구하기
+    body: $P(2)=1+2a=3$에서 $a=1$이다.
+    why: $x-2$로 나눈 나머지는 $P(2)$이다.
+  - title: 몫의 나머지 구하기
+    body: $P(x)=(x-2)(x^2+3x+8)+3$이므로 $Q(1)=1+3+8=12$이다.
+    why: 분해식에서 몫을 읽은 뒤 $x-a=x-1$이므로 1을 대입한다.
+pitfalls:
+  - 두 번째 나눗셈의 대상은 처음 다항식이 아니라 몫 $Q(x)$이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  kind: skku-mock
+  year: 2027
+  subject: math
+  part: common
+number: 9
+paperPage: 5
+problem:
+  body: >-
+    **[문제 3-ⅱ] (10점)**
+
+
+    0 이상인 수직선을 길이 $1/3$인 구간으로 나눈다. 각 구간은 왼쪽 끝을 포함하고 오른쪽 끝은 제외한다. 0에서 시작해 구간 번호
+    1부터 6까지를 반복해서 붙인다. $a_n=\sqrt{n^2+kn}$이고 $500\le n\le2027$이다.
+
+
+    $k=41$일 때 5번 구간에 들어가는 항의 수를 구하라.
+format: short
+answer:
+  value: 394개
+status: published
+difficulty: standard
+concepts:
+  - label: 무리식의 비교와 구간의 주기
+    course2015: 수학
+    course2022: 공통수학1
+hint: $a_n$과 $n+20.5$ 사이의 차이를 조사하고 번호가 반복되는 주기를 찾아보자.
+firstIdea: 길이 2마다 구간 번호가 반복되므로 정수 부분의 홀짝과 소수 부분만 확인하면 된다.
+steps:
+  - title: 항의 위치 좁히기
+    body: $d=n+20.5-a_n$이라 두면 $0<d<41^2/(8n)<1/2$이다. 따라서 $a_n=n+20+(1/2-d)$이다.
+    why: 두 수의 제곱 차는 $41^2/4$이고, 그 차를 두 수의 합으로 나누면 $d$가 된다.
+  - title: 5번 구간에 닿는 조건
+    body: $n$은 홀수여야 하고 $1/2-d\ge1/3$이어야 한다. 즉 $a_n\ge n+61/3$이다. 이를 양변 제곱하면
+      $n\ge3721/3$이다.
+    why: 5번 구간은 홀수에서 시작하는 단위 구간 안에서 소수 부분이 $1/3$ 이상 $2/3$ 미만인 곳이다.
+  - title: 개수 세기
+    body: 조건을 만족하는 홀수는 1241, 1243, …, 2027로 모두 394개다.
+    why: 양 끝을 포함하므로 두 끝점의 차를 2로 나누고 1을 더한다.
+pitfalls:
+  - 구간의 왼쪽 끝은 포함하고 오른쪽 끝은 제외한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 8월 14일 수정 문제지와 공식 수리형 예시 답안의 번호 및 결과 대조. 정수 제곱근으로 모든 해당 항의 구간을 정확히
+      다시 계산함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 쪽 이미지와 재서술한 조건·수식·배점을 대조함. 구간의 열린 끝·닫힌 끝과 정수 제곱의 부등식 및 개수를 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 과목 목록에서 문항 이동, 힌트·풀이 펼침, 정답과 단계 링크, 문서·수식 너비 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

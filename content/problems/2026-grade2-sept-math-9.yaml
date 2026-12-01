@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+problem:
+  body: $a,b>1$이고 $\log_5a\cdot\log_b5=2$, $\log_4a=\log_4(b+4)+\log_ab$이다. $a+b$를 구하라. [3점]
+  choices:
+    - "20"
+    - "25"
+    - "30"
+    - "35"
+    - "40"
+format: choice
+answer:
+  value: "20"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 로그의 밑 변환
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 첫째 식의 두 로그를 같은 밑으로 정리해 보자.
+firstIdea: 첫째 식에서 $a$와 $b$의 거듭제곱 관계를 알면 둘째 식의 $\log_ab$가 정해진다.
+steps:
+  - title: 로그의 밑 변환 적용하기
+    body: $\log_ba=2$이므로 $a=b^2$이며 $\log_ab=1/2$다. 둘째 식은 $a=2(b+4)$로 바뀐다. $(b-4)(b+2)=0$에서 $b=4$, $a=16$이므로 합은 $20$이다.
+    why: 밑 변환으로 첫 식의 밑 $5$가 소거되고, 둘째 식에는 $1/2=\log_4 2$를 적용한다.
+pitfalls:
+  - $b=-2$는 $b>1$을 만족하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

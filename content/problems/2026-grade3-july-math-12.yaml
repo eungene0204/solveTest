@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 12
+paperPage: 4
+problem:
+  body: 모든 항이 양수인 등비수열 $\{a_n\}$의 첫째항부터 제 $n$항까지의 합을 $S_n$이라 하자. $$a_5\times(a_6+a_7)=20a_{10},\quad S_4=65$$ 일 때, $a_2$의 값은? [4점]
+  choices:
+    - "12"
+    - "14"
+    - "16"
+    - "18"
+    - "20"
+format: choice
+answer:
+  value: "12"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 등비수열
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 첫째항과 공비로 모든 항을 나타내면 첫 번째 식에서 첫째항과 공비 사이의 관계가 나온다.
+firstIdea: 첫째항을 $a$, 공비를 $r$이라 하고 $a_n=ar^{n-1}$을 대입한다.
+steps:
+  - title: 첫째항과 공비의 관계 구하기
+    body: $ar^4\times(ar^5+ar^6)=20ar^9$에서 $a^2r^9(1+r)=20ar^9$이므로 $a(1+r)=20$이다.
+    why: 양변을 $ar^9\ (>0)$으로 나눌 수 있다.
+  - title: 공비 구하기
+    body: $S_4=a(1+r)(1+r^2)=20(1+r^2)=65$에서 $r^2=\frac94$이고, $r>0$이므로 $r=\frac32$이다.
+    why: $a+ar+ar^2+ar^3=a(1+r)(1+r^2)$로 묶인다.
+  - title: a2 구하기
+    body: $a(1+r)=20$에서 $a=8$이므로 $a_2=ar=12$이다.
+    why: $a_2=ar$이다.
+pitfalls:
+  - 모든 항이 양수이므로 공비 $r$도 양수여야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점을 옮겨 적은 뒤 풀이를 처음부터 재계산해 정답과 각 단계 값을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

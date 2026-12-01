@@ -1,0 +1,78 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 12
+paperType: odd
+paperPage: 4
+paperCrop: [0.513, 0.125, 0.902, 0.285]
+problem:
+  body: |
+    상수 $a\,(a>1)$ 과 양수 $t$ 에 대하여 곡선 $y=a^x$ 과 두 직선 $x=t$, $x=2t$ 가 만나는 점을 각각 A, B라 하고, 점 B에서 $x$ 축에 내린 수선의 발을 C라 하자. $\overline{\mathrm{AB}}=\overline{\mathrm{AC}}$ 이고 삼각형 ACB의 넓이가 $8$ 일 때, $a\times t$ 의 값은? [4점]
+  choices: ['$2^{\frac94}$', '$2^{\frac{23}8}$', '$2^{\frac72}$', '$2^{\frac{33}8}$', '$2^{\frac{19}4}$']
+format: choice
+answer:
+  value: '$2^{\frac94}$'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 지수함수의 그래프, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  세 점의 좌표를 $a^t$ 로 나타내 보자. $\overline{\mathrm{AB}}=\overline{\mathrm{AC}}$ 는 길이의 식으로 쓰면 $a^t$ 의 값을 정해 준다.
+firstIdea: |
+  $a^t=u$ 로 놓으면 $\mathrm{A}(t,u)$, $\mathrm{B}(2t,u^2)$, $\mathrm{C}(2t,0)$ 이다. 두 선분의 길이를 $t$ 와 $u$ 로 쓰면 $t^2$ 이 양변에서 같아 $u$ 만 남는다.
+steps:
+  - title: 좌표 놓기
+    body: |
+      $u=a^t$ 라 하면 $a^{2t}=u^2$ 이므로 $\mathrm{A}(t,u)$, $\mathrm{B}(2t,u^2)$, $\mathrm{C}(2t,0)$.
+    why: |
+      $x=t$, $x=2t$ 에서의 함숫값이 각각 $a^t$, $a^{2t}$ 다.
+  - title: $\overline{\mathrm{AB}}=\overline{\mathrm{AC}}$ 로 $u$ 구하기
+    body: |
+      $$
+      \begin{aligned}
+      \overline{\mathrm{AB}}^2&=t^2+(u^2-u)^2\\
+      \overline{\mathrm{AC}}^2&=t^2+u^2
+      \end{aligned}
+      $$
+      이므로 $(u^2-u)^2=u^2$. $a>1$ 에서 $u>1$ 이므로 $u^2-u=u$, 곧 $u=2$.
+    why: |
+      $a>1,\ t>0$ 이면 $u=a^t>1$ 이므로 $u^2-u>0$ 이고 양변의 양의 제곱근을 취할 수 있다.
+  - title: 넓이로 $t$ 구하기
+    body: |
+      선분 BC는 길이 $u^2=4$ 이고, A에서 직선 BC($x=2t$)까지의 거리는 $t$ 이므로
+      $$
+      \begin{aligned}
+      \triangle\mathrm{ACB}&=\frac12\times4\times t=2t=8\\
+      t&=4
+      \end{aligned}
+      $$
+    why: |
+      BC가 $y$ 축과 평행하므로 밑변을 BC, 높이를 A와 직선 BC 사이의 거리로 둔다.
+  - title: $a$ 구하기
+    body: |
+      $a^t=a^4=2$ 이므로 $a=2^{\frac14}$. 따라서
+      $$
+      a\times t=4\cdot2^{\frac14}=2^{2+\frac14}=2^{\frac94}
+      $$
+    why: |
+      $4=2^2$ 로 바꾸면 밑이 같은 지수의 합으로 정리된다.
+pitfalls:
+  - |
+    삼각형의 높이를 A의 $y$ 좌표 $u$ 로 잡는 실수. BC가 수직이므로 높이는 수평 거리 $t$ 다.
+  - |
+    $u^2-u=\pm u$ 를 모두 남겨 $u=0$ 같은 해를 처리하지 못하는 실수. $a>1$ 이면 $u>1$ 이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 크롭 이미지로 위첨자·분수·빈칸 위치까지 다시 확인. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

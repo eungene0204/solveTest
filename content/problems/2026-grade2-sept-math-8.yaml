@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 8
+paperPage: 3
+problem:
+  body: 등차수열 $\{a_n\}$의 부분합을 $S_n$이라 하자. $a_4=6$, $S_4=S_6$일 때 $a_1$은? [3점]
+  choices:
+    - "10"
+    - "12"
+    - "14"
+    - "16"
+    - "18"
+format: choice
+answer:
+  value: "18"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - label: 등차수열의 합
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 부분합을 빼서 남는 항을 확인하자.
+firstIdea: $S_6-S_4$에 다섯째항과 여섯째항만 남으므로 두 항을 공차로 나타낸다.
+steps:
+  - title: 등차수열의 합 적용하기
+    body: 공차를 $d$라 하면 $(6+d)+(6+2d)=0$이어서 $d=-4$다. $a_1=6-3d=18$이다.
+    why: 넷째항을 기준으로 뒤쪽은 공차를 더하고 앞쪽은 공차를 뺀다.
+pitfalls:
+  - 다섯째항과 여섯째항의 합이 $0$이어도 각 항이 $0$일 필요는 없다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

@@ -1,0 +1,42 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 25
+paperPage: 10
+problem:
+  body: $a>0$이고 $\pi/3\le x\le4\pi/3$에서 $f(x)=2a\cos x+a$이다. 최댓값과 최솟값의 곱이 $-8$이면 $a$는? [3점]
+format: short
+answer:
+  value: "2"
+status: published
+difficulty: basic
+concepts:
+  - label: 코사인함수
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 구간에서 $\cos x$의 최솟값이 끝점에 있는지 확인하자.
+firstIdea: 구간에 $\pi$가 포함되어 코사인의 최솟값은 $-1$이다. 양끝값과 함께 비교한다.
+steps:
+  - title: 코사인함수 적용하기
+    body: 코사인은 구간에서 $-1\le\cos x\le1/2$다. 따라서 함수의 두 극값은 $-a,2a$다. $-2a^2=-8$이고 $a>0$이므로 $a=2$다.
+    why: 코사인은 $\pi$까지 감소했다가 증가한다. 두 끝의 코사인 값은 $1/2,-1/2$다.
+pitfalls:
+  - 오른쪽 끝의 코사인 $-1/2$를 최솟값으로 놓지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개
