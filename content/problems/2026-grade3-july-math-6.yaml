@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 6
+paperPage: 2
+problem:
+  body: $1$보다 큰 두 실수 $a$, $b$가 $$\log_{\sqrt a}b=6,\quad \log_4a+\log_2b=14$$ 를 만족시킬 때, $\log_2\frac ba$의 값은? [3점]
+  choices:
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+    - "10"
+format: choice
+answer:
+  value: "8"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 로그의 성질
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 밑이 서로 다른 로그를 하나의 밑으로 모아 보자.
+firstIdea: $\log_2a=x$, $\log_2b=y$로 두고 모든 식을 밑이 $2$인 로그로 바꾼다.
+steps:
+  - title: 밑을 2로 바꾸어 식 세우기
+    body: $\log_{\sqrt a}b=\frac{y}{\frac x2}=\frac{2y}{x}=6$에서 $y=3x$이다. 또 $\log_4a=\frac x2$이므로 $\frac x2+y=14$이다.
+    why: 밑변환 공식으로 모든 로그를 두 문자 $x$, $y$로 나타낼 수 있다.
+  - title: 연립해서 구하기
+    body: $\frac x2+3x=14$에서 $x=4$, $y=12$이다. 따라서 $\log_2\frac ba=y-x=8$이다.
+    why: $\log_2\frac ba=\log_2b-\log_2a$이다.
+pitfalls:
+  - $\log_{\sqrt a}b$는 밑을 $\sqrt a$로 두므로 $\frac{\log_2b}{\frac12\log_2a}$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점을 옮겨 적은 뒤 풀이를 처음부터 재계산해 정답과 각 단계 값을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

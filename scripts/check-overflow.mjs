@@ -75,7 +75,7 @@ try {
         if (doc.scrollWidth > doc.clientWidth + 1) out.push(`문서 ${doc.scrollWidth}>${doc.clientWidth}`);
         for (const el of document.querySelectorAll('body *')) {
           const s = getComputedStyle(el);
-          if (!['auto', 'scroll'].includes(s.overflowX) && el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0 && !el.closest('.katex-display, svg')) {
+          if (!['auto', 'scroll'].includes(s.overflowX) && el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0 && !el.closest('.katex-display, .katex-mathml, svg')) {
             const r = el.getBoundingClientRect();
             if (r.right > doc.clientWidth + 1) out.push(`${el.tagName.toLowerCase()}.${el.className} ${Math.round(r.right)}px "${el.textContent.trim().slice(0, 40)}"`);
           }

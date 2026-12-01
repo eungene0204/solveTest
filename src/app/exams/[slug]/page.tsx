@@ -22,6 +22,15 @@ export default async function ExamIntro({ params }: Props) {
   const { slug } = await params;
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
+  if (slug === '2027-hanyang-mock-essay') {
+    return <ExamView params={{ kind: 'hanyang-mock', year: '2027', subject: 'math' }} />;
+  }
+  if (slug === '2026-06-grade2') {
+    return <ExamView params={{ kind: 'grade2-june', year: '2026', subject: 'math' }} />;
+  }
+  if (slug === '2026-07-grade3') {
+    return <ExamView params={{ kind: 'grade3-july', year: '2026', subject: 'math' }} />;
+  }
   if (slug === '2026-09-grade1') {
     return <ExamView params={{ kind: 'grade1-sept', year: '2026', subject: 'math' }} />;
   }

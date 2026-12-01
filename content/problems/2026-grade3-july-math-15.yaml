@@ -1,0 +1,69 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+problem:
+  body: 두 실수 $a$, $b$에 대하여 두 함수 $$f(x)=\frac16x^3+\frac12ax^2+b,\quad g(x)=\frac23x^3+ax^2$$ 이 있다. 함수 $h(x)$를 $$h(x)=f(x)+|f(x)-g(x)|$$ 라 할 때, 함수 $h(x)$는 다음 조건을 만족시킨다.
+  conditions:
+    - (가) 함수 $h(x)$는 $x=-1$에서만 미분가능하지 않다.
+    - (나) 함수 $h(x)$는 $x=0$에서 극대이고 $x=\alpha$, $x=\beta$ $(\alpha<\beta)$에서 극소이다.
+  after: $h(\alpha)\ge h(\beta)$일 때, $a+b$의 최댓값을 $M$, 최솟값을 $m$이라 하자. $M-m$의 값은? [4점]
+  choices:
+    - $\frac32$
+    - $\frac94$
+    - "3"
+    - $\frac{15}{4}$
+    - $\frac92$
+format: choice
+answer:
+  value: $\frac32$
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: 절댓값을 포함한 함수의 극값
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: $f+|f-g|$는 $f-g$의 부호에 따라 두 함수 중 하나로 정리된다. 어느 쪽으로 바뀌는지 보자.
+firstIdea: $h(x)=\max\{2f(x)-g(x),\,g(x)\}$이다. 두 함수의 차 $x^3+ax^2-2b$의 부호가 바뀌는 점이 $h$의 미분 불가능한 점이다.
+steps:
+  - title: h를 두 함수의 최댓값으로 나타내기
+    body: $f-g\ge0$이면 $h=2f-g=-\frac13x^3+2b$, $f-g<0$이면 $h=g$이다. 두 식의 차 $g-(2f-g)=x^3+ax^2-2b=\varphi(x)$라 하면 $\varphi(x)\ge0$에서 $h=g$, $\varphi(x)<0$에서 $h=2f-g$이다.
+    why: $h=f+|f-g|$는 $f-g$의 부호에 따라 $2f-g$ 또는 $g$이다.
+  - title: 조건 (가) 적용하기
+    body: $h$는 $\varphi$의 부호가 바뀌는 점에서 미분 불가능하다. 따라서 $\varphi(-1)=0$이어야 하므로 $-1+a-2b=0$, 즉 $b=\frac{a-1}{2}$이다. 이때 $\varphi(x)=(x+1)\{x^2+(a-1)x+1-a\}$이고, $-1$ 이외의 다른 점에서는 미분 불가능하면 안 되므로 이차식은 실근이 없거나 중근이어야 한다. 판별식 $(a-1)(a+3)\le0$에서 $-3\le a\le1$이다.
+    why: 이차식이 서로 다른 두 실근을 가지면 그 점에서도 $h$가 미분 불가능해진다.
+  - title: 조건 (나) 적용하기
+    body: $\varphi(0)=-2b=1-a>0$이므로 $x=0$ 근처에서 $h=g=\frac23x^3+ax^2$이고, $g'(x)=2x(x+a)$이다. $x=0$에서 극대이려면 $a<0$이고, $x=-a$에서 극소이다. 또 $x=-1$ 근처에서 $h$는 감소하다가 증가하므로 극소이다. 따라서 $\alpha=-1$, $\beta=-a>0$이고 이때 $-3\le a<0$이다. 한편 $\beta$에서 $g$의 극소값이 $\varphi$ 조건을 만족하는지도 $\varphi(-a)=-2b=1-a>0$으로 확인된다.
+    why: 극값의 위치가 정해진 뒤에는 두 극소값의 크기를 비교하는 조건이 남는다.
+  - title: h(α) ≥ h(β) 조건 적용하기
+    body: $h(\alpha)=h(-1)=2f(-1)-g(-1)=\frac13+2b=a-\frac23$, $h(\beta)=g(-a)=\frac{a^3}{3}$이다. $a-\frac23\ge\frac{a^3}{3}$, 즉 $a^3-3a+2\le0$이다. $(a-1)^2(a+2)\le0$이므로 $a\le-2$이다. 따라서 $-3\le a\le-2$이다.
+    why: 조건은 $a^3-3a+2=(a-1)^2(a+2)$의 부호로 정리된다.
+  - title: 최댓값과 최솟값의 차 구하기
+    body: $a+b=\frac{3a-1}{2}$는 $a$에 대해 증가한다. $a=-2$일 때 $M=-\frac72$, $a=-3$일 때 $m=-5$이다. 따라서 $M-m=\frac32$이다.
+    why: $a+b$가 $a$의 일차식이므로 구간의 양 끝에서 최댓값과 최솟값을 가진다.
+pitfalls:
+  - $h$가 미분 불가능하지 않은 점에서는 두 함수가 접하거나 부호가 바뀌지 않는다. 중근이 되는 경우를 놓치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점·그림을 옮겨 적은 뒤 풀이를 처음부터 재계산함. 375px 문제 영역 캡처를 원문 이미지와 대조해 상자·그림·선택지 일치를 확인함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-01
+    note: 문제 본문만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

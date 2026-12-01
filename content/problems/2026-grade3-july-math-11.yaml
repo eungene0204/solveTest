@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 11
+paperPage: 4
+problem:
+  body: 시각 $t=0$일 때 원점을 출발하여 수직선 위를 움직이는 점 P가 있다. 실수 $k$에 대하여 시각 $t$ $(t\ge0)$일 때 점 P의 속도 $v(t)$가 $$v(t)=3t^2-6t+k$$ 이다. &lt;보기&gt;에서 옳은 것만을 있는 대로 고른 것은? [4점]
+  boxTitle: 보기
+  conditions:
+    - ㄱ. $k=0$이면, 시각 $t=1$일 때 점 P의 위치는 $-2$이다.
+    - ㄴ. $k=2$이면, 시각 $t=0$에서 $t=3$까지 점 P가 움직인 거리는 점 P의 위치의 변화량과 같다.
+    - ㄷ. $k=-9$이면, 시각 $t=0$에서 $t=4$까지 점 P가 움직인 거리는 $34$이다.
+  choices:
+    - ㄱ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄷ
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 속도와 위치, 움직인 거리
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 위치는 속도의 적분, 움직인 거리는 속도의 절댓값의 적분이다. 속도의 부호가 바뀌는지 보자.
+firstIdea: 출발점이 원점이므로 위치 $x(t)=\int_0^tv(s)\,ds=t^3-3t^2+kt$이다. 각 보기마다 $k$를 넣어 속도의 부호를 조사한다.
+steps:
+  - title: 위치 구하기
+    body: $x(t)=\displaystyle\int_0^t(3s^2-6s+k)\,ds=t^3-3t^2+kt$이다.
+    why: $t=0$에서 원점이므로 적분 상수가 $0$이다.
+  - title: ㄱ, ㄴ 판단하기
+    body: ㄱ. $k=0$이면 $x(1)=1-3=-2$이므로 참이다. ㄴ. $k=2$이면 $v(0)=2>0$, $v(1)=-1<0$으로 속도의 부호가 바뀐다. 그러면 $\int_0^3|v|\,dt>\int_0^3v\,dt$이므로 움직인 거리가 위치의 변화량과 같지 않아 거짓이다.
+    why: 움직인 거리와 위치의 변화량이 같으려면 구간에서 $v\ge0$ 이거나 $v\le0$ 이어야 한다.
+  - title: ㄷ 판단하기
+    body: ㄷ. $k=-9$이면 $v(t)=3(t-3)(t+1)$이므로 $0\le t\le3$에서 $v\le0$, $3\le t\le4$에서 $v\ge0$이다. $x(t)=t^3-3t^2-9t$에서 $x(3)=-27$, $x(4)=-20$이므로 움직인 거리는 $|x(3)-x(0)|+|x(4)-x(3)|=27+7=34$이다. 참이다.
+    why: 속도의 부호가 바뀌는 시각 $t=3$에서 구간을 나눠 각 구간의 위치 변화량의 절댓값을 더한다.
+pitfalls:
+  - 속도의 부호가 바뀌면 위치의 변화량과 움직인 거리가 같지 않다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점·그림을 옮겨 적은 뒤 풀이를 처음부터 재계산함. 375px 문제 영역 캡처를 원문 이미지와 대조해 상자·그림·선택지 일치를 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

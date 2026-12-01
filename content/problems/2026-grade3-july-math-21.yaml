@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 21
+paperPage: 8
+problem:
+  body: 두 양수 $a$, $b$에 대하여 함수 $f(x)$는 $$\begin{aligned}f(x)&=(x-a)(x-4)\\&\qquad\left(a\le x\le\frac32a\right)\\f(x)&=(x-a)(x-b)\\&\qquad\left(x<a\text{ 또는 }x>\frac32a\right)\end{aligned}$$ 이다. 양의 실수 $t$에 대하여 $x$에 대한 방정식 $|f(x)|=t$의 서로 다른 실근의 개수를 $g(t)$라 하자. 함수 $g(t)$가 다음 조건을 만족시킨다.
+  conditions:
+    - (가) $\displaystyle\lim_{t\to0+}g(t)=6$
+    - (나) 함수 $g(t)$는 $t=\alpha$, $t=\beta$ $(\alpha\ne\beta)$에서만 불연속이고, $\displaystyle\lim_{t\to\alpha+}g(t)=\lim_{t\to\beta-}g(t)=1$이다.
+  after: $f(0)=p+q\sqrt2$일 때, $p^2+q^2$의 값을 구하시오. (단, $p$와 $q$는 유리수이다.) [4점]
+format: short
+answer:
+  value: "320"
+status: published
+difficulty: hard
+concepts:
+  - label: 절댓값 함수와 방정식의 실근의 개수
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: $|f(x)|=t$의 근의 개수는 $y=|f(x)|$와 수평선 $y=t$의 교점 수이다. $t$가 $0$에 가까울 때부터 커질 때까지 교점 수가 어디서 바뀌는지 보자.
+firstIdea: (가)에서 $f$의 영점 세 개가 서로 달라야 함을 알아내고, (나)에서 $g$가 바뀌는 $t$값(꼭짓점 높이, 점프 값)이 모두 한곳에 모여야 함을 이용한다.
+steps:
+  - title: (가)로 영점의 위치 정하기
+    body: $t\to0+$일 때 근은 $|f|$의 영점마다 $2$개씩 생기므로 $6$개가 되려면 영점이 서로 다른 $3$개여야 한다. 영점은 $x=a$, $x=4$(구간 $\left[a,\frac32a\right]$ 안에 있을 때), $x=b$(구간 밖에 있을 때)이다. 따라서 $a<4\le\frac32a$이고 $b\ne a$는 구간 밖이다.
+    why: 구간 안의 포물선은 $x=a$, $x=4$에서 $0$이고, 구간 밖의 포물선은 $x=a$, $x=b$에서 $0$이다.
+  - title: (나)로 구조 정하기
+    body: $t$가 충분히 크면 $g(t)=2$이다. (나)는 $g$가 $6\to1\to2$로만 바뀐다는 뜻이다. $g(t)=1$이 되려면 $x\to-\infty$ 쪽 근 하나만 남아야 하므로 $b<a$이다. 이때 $|f|$의 모양은 $x<b$에서 $+\infty$로 감소해 $x=b$에서 $0$이고, $(b,a)$에서 높이 $H=\left(\frac{a-b}{2}\right)^2$인 볼록 구간, $[a,4]$에서 깊이 $D=\frac{(4-a)^2}{4}$인 볼록 구간, $\left[4,\frac32a\right]$에서 $0$에서 $u=\frac a2\left(\frac32a-4\right)$까지 증가이다. $x=\frac32a$에서 점프해 $v=\frac a2\left(\frac32a-b\right)$에서 시작해 증가한다.
+    why: 근의 개수는 $t$가 $H$, $D$, $u$, $v$를 지날 때만 바뀐다.
+  - title: H=D=u 조건 풀기
+    body: 불연속점이 $\alpha$, $\beta$ 두 개뿐이고 $g=1$인 구간이 $(\alpha,\beta)$이므로 $H=D=u=\alpha$이고 $v=\beta$이다. $H=D$에서 $a-b=4-a$, 즉 $b=2a-4$이다. $D=u$에서 $(4-a)^2=a(3a-4)$이므로 $a^2=8$, $a=2\sqrt2$이다. 따라서 $b=4\sqrt2-4$이다. 이때 $\alpha=6-4\sqrt2$, $\beta=4\sqrt2-2$로 $\alpha<\beta$이다.
+    why: 세 값이 같아야 $g$가 $6$에서 한 번에 $1$로 떨어진다.
+  - title: f(0) 구하기
+    body: $0<b$이므로 $x=0$은 $x<b$에 속하지 않는다. $0$이 구간 $x<a$의 근처이므로 $f(0)=(0-a)(0-b)=ab=2\sqrt2(4\sqrt2-4)=16-8\sqrt2$이다. $p=16$, $q=-8$이므로 $p^2+q^2=320$이다.
+    why: $b=4\sqrt2-4\approx1.66>0$이고 $a<4$, 점프 위치 $\frac32a\approx4.24$도 조건을 만족한다.
+pitfalls:
+  - $x=\frac32a$에서 $f$가 불연속일 수 있으므로 그래프에 점프가 생긴다. 점프 양끝의 값이 교점 수 변화의 후보가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점·그림을 옮겨 적은 뒤 풀이를 처음부터 재계산함. 375px 문제 영역 캡처를 원문 이미지와 대조해 상자·그림·선택지 일치를 확인함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-01
+    note: 문제 본문만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

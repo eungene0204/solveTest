@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 19
+paperPage: 7
+problem:
+  body: 닫힌구간 $[0,3]$에서 정의된 함수 $f(x)=x^3-12x+k$의 최댓값이 $40$일 때, 최솟값을 구하시오. (단, $k$는 상수이다.) [3점]
+format: short
+answer:
+  value: "24"
+status: published
+difficulty: standard
+concepts:
+  - label: 구간에서 함수의 최댓값과 최솟값
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 도함수로 증가·감소를 조사한 뒤 구간의 양 끝과 극값을 비교하자.
+firstIdea: $f'(x)=3(x-2)(x+2)$이므로 구간 안에서는 $x=2$에서 극소이다.
+steps:
+  - title: 증감 조사하기
+    body: $f'(x)=3x^2-12=3(x+2)(x-2)$이므로 $[0,3]$에서 $0\le x<2$에서 감소, $2<x\le3$에서 증가한다.
+    why: 구간 밖의 $x=-2$는 고려하지 않는다.
+  - title: 최댓값 조건으로 k 구하기
+    body: $f(0)=k$, $f(2)=k-16$, $f(3)=k-9$이므로 최댓값은 $f(0)=k=40$이다.
+    why: 세 값 중 $k$가 가장 크다.
+  - title: 최솟값 구하기
+    body: 최솟값은 $f(2)=k-16=24$이다.
+    why: 극소값이 곧 구간의 최솟값이다.
+pitfalls:
+  - 닫힌구간에서는 끝점 $x=0$, $x=3$의 값도 함께 비교해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점을 옮겨 적은 뒤 풀이를 처음부터 재계산해 정답과 각 단계 값을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

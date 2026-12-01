@@ -212,15 +212,15 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 ))}
               </ol>
             )}
-            <p className="problem-source">
+            {!isSchoolSeptExam(d.exam.kind) && (
+              <p className="problem-source">
               {isHistExam(d.exam.kind)
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
-                  : isSchoolSeptExam(d.exam.kind)
-                    ? <>출처: 인천광역시교육청 · EBSi {examYearTitle(d.exam)} 수학</>
-                    : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
-            </p>
+                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
+              </p>
+            )}
           </section>
         )}
 

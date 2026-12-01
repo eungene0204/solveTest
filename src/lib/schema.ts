@@ -129,7 +129,7 @@ export function publishBlockers(p: ProblemData): string[] {
     if (p.exam.kind === 'grade9' && p.paperType !== 'ga') out.push('9급 문항의 기준 책형은 가책형이어야 함');
     if (p.exam.kind !== 'grade9' && p.paperType === 'ga') out.push('가책형은 9급 문항에만 사용 가능');
     if (p.exam.kind === 'grade9' && p.answer.choiceOtherPaper != null) out.push('9급 문항에 수능 홀짝형 정답을 기록할 수 없음');
-    if (!exam.paperUrl) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
+    if (!exam.paperUrl && !exam.noOfficialPaper) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
     if (p.number < firstNumber(exam) || p.number > lastNumber(exam))
       out.push(`문항 번호가 영역 범위(${firstNumber(exam)}~${lastNumber(exam)}번)를 벗어남`);
   }

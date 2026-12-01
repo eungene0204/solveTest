@@ -45,7 +45,7 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
   {
     title: '대학별 논술',
     exams: [
-      { slug: '2027-hanyang-mock-essay', title: '2027학년도 한양대 모의논술' },
+      { slug: '2027-hanyang-mock-essay', kind: 'hanyang-mock', year: 2027, title: '2027학년도 한양대 모의논술' },
       { slug: '2027-sookmyung-mock-essay', title: '2027학년도 숙명여대 모의논술' },
       { slug: '2027-dongguk-mock-essay', title: '2027학년도 동국대 모의논술' },
       { slug: '2027-soongsil-mock-essay', title: '2027학년도 숭실대 모의논술' },

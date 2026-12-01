@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../../../components/Breadcrumbs';
-import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, lastNumber } from '../../../../../lib/exams';
+import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, isSchoolSeptExam, lastNumber } from '../../../../../lib/exams';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, inExam, isListed, urlOf } from '../../../../../lib/problems';
 
@@ -58,6 +58,14 @@ export default function ExamView({ params }: { params: ExamParams }) {
           </>
         )}
       </p>
+      {exam.kind === 'hanyang-mock' && (
+        <p className="muted small">출처: 한양대학교 2027학년도 수시 모의논술 문제지·예시답안. 1~6번은 자연계열, 7~9번은 상경계열의 수학 물음이다.</p>
+      )}
+      {isSchoolSeptExam(exam.kind) && (
+        <p className="muted small">
+          {exam.kind === 'grade2-june' ? `출처: ${examYearTitle(exam)} 수학 문제지·정답표` : `출처: 인천광역시교육청 · EBSi ${examYearTitle(exam)} 수학`}
+        </p>
+      )}
       <ul className="grid">
         {Array.from({ length: exam.count }, (_, i) => firstNumber(exam) + i).map((n) => {
           const p = byNumber.get(n);

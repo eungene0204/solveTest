@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 2
+paperPage: 1
+problem:
+  body: 함수 $f(x)=x^2+3x-1$에 대하여 $\displaystyle\lim_{h\to0}\frac{f(3+h)-f(3)}{h}$의 값은? [2점]
+  choices:
+    - "7"
+    - "9"
+    - "11"
+    - "13"
+    - "15"
+format: choice
+answer:
+  value: "9"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 미분계수의 정의
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 이 극한식이 어떤 값의 정의와 같은 모양인지 보자.
+firstIdea: 주어진 극한은 $x=3$에서의 미분계수 $f'(3)$의 정의이다.
+steps:
+  - title: 미분계수로 바꾸기
+    body: $\displaystyle\lim_{h\to0}\frac{f(3+h)-f(3)}{h}=f'(3)$이다.
+    why: 미분계수의 정의 그대로이다.
+  - title: 도함수에 대입하기
+    body: $f'(x)=2x+3$이므로 $f'(3)=9$이다.
+    why: 다항함수는 항별로 미분한다.
+pitfalls:
+  - $f(3)$을 직접 대입해 극한을 계산하려고 하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점을 옮겨 적은 뒤 풀이를 처음부터 재계산해 정답과 각 단계 값을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

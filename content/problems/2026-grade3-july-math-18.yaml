@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 18
+paperPage: 7
+problem:
+  body: 부등식 $$\log_3(x+4)\le3+\log_{\frac13}(x-2)$$ 를 만족시키는 모든 정수 $x$의 값의 합을 구하시오. [3점]
+format: short
+answer:
+  value: "12"
+status: published
+difficulty: standard
+concepts:
+  - label: 로그부등식
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 진수 조건을 먼저 정하고, 밑이 다른 로그를 같은 밑으로 맞춰 보자.
+firstIdea: $\log_{\frac13}(x-2)=-\log_3(x-2)$로 바꾸어 한 변에 모으면 $\log_3(x+4)(x-2)\le3$이다.
+steps:
+  - title: 진수 조건과 식 정리
+    body: 진수가 양수여야 하므로 $x>2$이다. $\log_{\frac13}(x-2)=-\log_3(x-2)$이므로 부등식은 $\log_3(x+4)+\log_3(x-2)\le3$, 즉 $\log_3(x+4)(x-2)\le3$이다.
+    why: 밑이 $\frac13$인 로그는 밑이 $3$인 로그에 $-1$을 곱한 것이다.
+  - title: 부등식 풀기
+    body: $(x+4)(x-2)\le27$에서 $x^2+2x-35\le0$, $(x+7)(x-5)\le0$이므로 $-7\le x\le5$이다. $x>2$와 합치면 $2<x\le5$이다.
+    why: 밑 $3$이 $1$보다 크므로 부등호 방향이 유지된다.
+  - title: 정수의 합 구하기
+    body: 정수 $x$는 $3$, $4$, $5$이므로 합은 $12$이다.
+    why: $x>2$이므로 $x=2$는 포함되지 않는다.
+pitfalls:
+  - 진수 조건 $x>2$를 빠뜨리면 정수의 범위가 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점을 옮겨 적은 뒤 풀이를 처음부터 재계산해 정답과 각 단계 값을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

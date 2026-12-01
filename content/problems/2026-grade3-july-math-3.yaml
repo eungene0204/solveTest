@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math
+  part: common
+number: 3
+paperPage: 1
+problem:
+  body: 수열 $\{a_n\}$에 대하여 $\displaystyle\sum_{k=1}^{5}(k+3a_k)=27$일 때, $\displaystyle\sum_{k=1}^{5}a_k$의 값은? [3점]
+  choices:
+    - "4"
+    - "5"
+    - "6"
+    - "7"
+    - "8"
+format: choice
+answer:
+  value: "4"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 시그마의 성질
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 시그마를 합의 꼴로 나누면 구하려는 합이 나타난다.
+firstIdea: $\sum(k+3a_k)=\sum k+3\sum a_k$로 나누고, $\sum_{k=1}^{5}k=15$를 쓴다.
+steps:
+  - title: 시그마 분리하기
+    body: $\displaystyle\sum_{k=1}^{5}k=1+2+3+4+5=15$이므로 $15+3\sum_{k=1}^{5}a_k=27$이다.
+    why: 합의 시그마는 각각의 시그마의 합이고, 상수배는 시그마 밖으로 나온다.
+  - title: 값 구하기
+    body: $3\sum_{k=1}^{5}a_k=12$에서 $\sum_{k=1}^{5}a_k=4$이다.
+    why: 일차방정식 하나로 구하는 값이 정해진다.
+pitfalls:
+  - $\sum 3a_k=3\sum a_k$이므로 $3$을 묶어 낸 뒤 등식을 풀어야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 1쪽의 정답표와 번호별로 대조하고, 모든 문항을 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 쪽 이미지를 크롭해 문구·수식·선택지·배점을 옮겨 적은 뒤 풀이를 처음부터 재계산해 정답과 각 단계 값을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: Chrome 375px에서 문항 페이지의 힌트·풀이를 연 상태로 가로 넘침 0건을 수치로 확인함(scripts/check-overflow.mjs). 그림·상자 문항은 캡처로 정답 선택지까지 표시를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개
