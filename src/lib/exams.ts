@@ -324,6 +324,17 @@ export const EXAMS: Exam[] = [
   },
   {
     year: 2027,
+    kind: 'sept',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=380e084955fddafc34860091b653685f',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=4261f4b4b9f510e5468295e6e4db0ec6',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2027,
     kind: 'skku-mock',
     subject: 'math',
     part: 'common',
