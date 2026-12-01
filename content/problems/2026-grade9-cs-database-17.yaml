@@ -46,18 +46,31 @@ difficulty: standard
 concepts:
   - label: "외래키 참조 동작: ON DELETE CASCADE"
     course2015: 데이터베이스론
-hint: ON DELETE CASCADE는 부모 행을 삭제할 때 그것을 참조하는 자식 행도 함께 삭제한다. 자식 테이블(student)에서 행을 지우는 (가)와 부모 테이블(department)에서 지우는 (나)의 영향 방향이 다르다.
+hint: ON DELETE CASCADE는 부모 행을 삭제할 때 그것을 참조하는 자식 행도 함께 삭제한다. 자식 테이블(student)에서 행을 지우는 (가)와 부모
+  테이블(department)에서 지우는 (나)의 영향 방향이 다르다.
 firstIdea: (가)와 (나)를 순서대로 실행하며 각 테이블의 행 수를 추적한다. (가)는 자식 테이블 삭제이고 (나)는 부모 테이블 삭제임에 유의한다.
 steps:
   - title: (가)를 실행한다
-    body: (가)는 student에서 dept가 D1인 두 행(100, 200)을 지운다. 자식 테이블의 행을 지우는 것이므로 참조 제약에 걸리지 않고 정상 실행된다. 이제 student는 (300, D2), (400, D3)의 2행이고 department는 3행이다.
+    body: (가)는 student에서 dept가 D1인 두 행(100, 200)을 지운다. 자식 테이블의 행을 지우는 것이므로 참조 제약에 걸리지 않고 정상 실행된다. 이제 student는
+      (300, D2), (400, D3)의 2행이고 department는 3행이다.
     why: 외래키 제약은 자식 행의 삽입·수정과 부모 행의 삭제·수정에서 문제가 된다. 자식 행의 삭제는 문제가 없다.
   - title: (나)를 실행한다
-    body: (나)는 department에서 D3을 지운다. student의 (400, D3)이 D3을 참조하므로 ON DELETE CASCADE에 따라 이 행도 함께 삭제된다. 결과적으로 department는 2행(D1, D2), student는 1행(300, D2)이 되어 정답은 ③.
+    body: (나)는 department에서 D3을 지운다. student의 (400, D3)이 D3을 참조하므로 ON DELETE CASCADE에 따라 이 행도 함께 삭제된다. 결과적으로
+      department는 2행(D1, D2), student는 1행(300, D2)이 되어 정답은 ③.
     why: CASCADE가 있어 오류 없이 참조 행이 함께 삭제된다. CASCADE가 없다면 (나)가 오류가 된다.
 pitfalls:
   - (나)에서 참조되는 행이 있으니 오류가 난다고 보는 실수(①). ON DELETE CASCADE가 있어 연쇄 삭제된다.
   - CASCADE가 student의 행 삭제에도 부모에게 영향을 준다고 착각해 (가)가 department를 줄인다고 보는 실수.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 PNG미완료를 원문PDF 4쪽 본문·SQL·모든선지·표·ERD·간선의 직접 대조로 해소. 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개 원문PNG4쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SVG7개 Chrome렌더를 원문의 값·키밑줄·연결방향과 대조.11 GROUP BY/HAVING·13 LEFT
+      JOIN·17 CASCADE를SQLite로실행해결과확인,16 충돌그래프4간선 코드검산.12 힌트의 단계순서노출축약,15 T1세차례읽기 명시. 기존 검수의 PNG미확인 해소. 독립·모바일
+      아님.
 changelog: []

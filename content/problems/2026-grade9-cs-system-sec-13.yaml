@@ -30,7 +30,8 @@ hint: 각 로그 파일 이름과 그것을 읽는 명령어의 짝이 맞는지
 firstIdea: lastlog, btmp, boot.log 각각의 기록 내용을 기억에서 확인한다.
 steps:
   - title: 로그별 내용을 확인한다
-    body: lastlog는 사용자별 최근 로그인 기록을 lastlog 명령으로, btmp는 실패한 로그인 시도를 기록한 바이너리 파일을 lastb 명령으로 확인한다. boot.log는 부팅 시 시스템 서비스(데몬)의 시작 관련 정보를 기록한다.
+    body: lastlog는 사용자별 최근 로그인 기록을 lastlog 명령으로, btmp는 실패한 로그인 시도를 기록한 바이너리 파일을 lastb 명령으로 확인한다. boot.log는 부팅 시
+      시스템 서비스(데몬)의 시작 관련 정보를 기록한다.
     why: 세 서술은 모두 로그의 정의와 명령 짝이 맞다.
   - title: 판정한다
     body: ㄱ, ㄴ, ㄷ이 모두 옳으므로 ④.
@@ -38,5 +39,15 @@ steps:
 pitfalls:
   - btmp를 성공 로그인 기록(wtmp)으로 헷갈리는 실수.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 PNG미완료를 원문PDF 2쪽 본문·상자·코드·모든선지 직접 대조로 해소. 공식최종정답표 번호 일치.6~10번 실제쪽을1쪽으로 교정.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개 원문2쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SQLite로7번 주입문이 두사용자 모두 반환함 재현, 권한4755/655 비트계산 검산. Linux/GNU
+      shadow·chown·realpath 문서와 Google 연산자·S/MIME RFC/원저자교재의 로컬신뢰 비교 확인.9번 스레드문맥교환을 부정한 함정 교정,18번 인증서형식과 신뢰모델
+      구분. 독립·모바일 아님.
 changelog: []

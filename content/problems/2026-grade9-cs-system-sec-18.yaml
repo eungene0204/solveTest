@@ -9,15 +9,15 @@ paperPage: 2
 problem:
   body: PGP와 S/MIME에 대한 설명으로 옳은 것만을 모두 고르면?
   conditions:
-  - ㄱ. PGP에서 전자 서명을 위해 DSS 또는 RSA를 사용한다.
-  - ㄴ. PGP에서 타임스탬프, KeyID, 공개키, 암호화된 개인키, 인증서, 사용자 ID는 개인키 링에 포함되어 있다.
-  - ㄷ. S/MIME에서 봉인된 데이터(enveloped data)는 메시지의 비밀성을 제공하기 위해 사용된다.
-  - ㄹ. S/MIME에서 키 관리는 X.509와 PGP에서 사용되는 키 관리의 조합 방법을 사용한다.
+    - ㄱ. PGP에서 전자 서명을 위해 DSS 또는 RSA를 사용한다.
+    - ㄴ. PGP에서 타임스탬프, KeyID, 공개키, 암호화된 개인키, 인증서, 사용자 ID는 개인키 링에 포함되어 있다.
+    - ㄷ. S/MIME에서 봉인된 데이터(enveloped data)는 메시지의 비밀성을 제공하기 위해 사용된다.
+    - ㄹ. S/MIME에서 키 관리는 X.509와 PGP에서 사용되는 키 관리의 조합 방법을 사용한다.
   choices:
-  - ㄱ, ㄷ
-  - ㄱ, ㄹ
-  - ㄱ, ㄷ, ㄹ
-  - ㄴ, ㄷ, ㄹ
+    - ㄱ, ㄷ
+    - ㄱ, ㄹ
+    - ㄱ, ㄷ, ㄹ
+    - ㄴ, ㄷ, ㄹ
 format: choice
 answer:
   value: ㄱ, ㄷ, ㄹ
@@ -25,19 +25,31 @@ answer:
 status: draft
 difficulty: hard
 concepts:
-- label: PGP와 S/MIME
-  course2015: 정보시스템 보안
+  - label: PGP와 S/MIME
+    course2015: 정보시스템 보안
 hint: PGP의 키 보관 정보와 S/MIME의 메시지 형식·키 관리 규칙을 별개 항목으로 나누어 판단하자.
 firstIdea: PGP 개인키 링 구성, S/MIME 봉인 데이터, 키 관리 방식을 각각 확인한다.
 steps:
-- title: ㄱ·ㄷ·ㄹ을 확인한다
-  body: PGP 전자서명은 DSS(또는 RSA)와 SHA를 사용한다. S/MIME의 enveloped data는 메시지 기밀성을 제공하고 signed data는 서명을 제공한다. S/MIME 키 관리는 X.509 인증 계층 구조와 PGP의 신뢰 웹을 혼합한 방식이다.
-  why: 세 항목은 표준 설명이다.
-- title: ㄴ을 확인한다
-  body: PGP의 개인키 링에는 타임스탬프, 키 ID, 공개키, 암호화된 개인키, 사용자 ID가 들어간다. 인증서는 포함되지 않으므로 ㄴ은 옳지 않다. 정답은 ㄱ, ㄷ, ㄹ인 ③.
-  why: 나열된 항목에 인증서가 끼어 있다.
+  - title: ㄱ·ㄷ·ㄹ을 확인한다
+    body: PGP 전자서명은 DSS(또는 RSA)와 SHA를 사용한다. S/MIME의 enveloped data는 메시지 기밀성을 제공하고 signed data는 서명을 제공한다. S/MIME 키 관리는 X.509 인증 계층 구조와 PGP의 신뢰 웹을 혼합한 방식이다. 이 조합은 CA가 서명한 X.509 인증서에 대해 이용자·관리자가 로컬 신뢰 목록을 관리한다는 신뢰 모델상의 비교다. S/MIME에 PGP 인증서 형식을 그대로 사용한다는 뜻은 아니다.
+    why: 세 항목은 표준 설명이다.
+  - title: ㄴ을 확인한다
+    body: PGP의 개인키 링에는 타임스탬프, 키 ID, 공개키, 암호화된 개인키, 사용자 ID가 들어간다. 인증서는 포함되지 않으므로 ㄴ은 옳지 않다. 정답은 ㄱ, ㄷ, ㄹ인 ③.
+    why: 나열된 항목에 인증서가 끼어 있다.
 pitfalls:
-- ㄴ의 목록이 거의 맞아 보여 통과시키는 실수. 하나라도 틀린 항목이 있으면 거짓이다.
+  - ㄴ의 목록이 거의 맞아 보여 통과시키는 실수. 하나라도 틀린 항목이 있으면 거짓이다.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 PNG미완료를 원문PDF 2쪽 본문·상자·코드·모든선지 직접 대조로 해소. 공식최종정답표 번호 일치.6~10번 실제쪽을1쪽으로 교정.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개 원문2쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SQLite로7번 주입문이 두사용자 모두 반환함 재현, 권한4755/655 비트계산 검산. Linux/GNU shadow·chown·realpath 문서와 Google 연산자·S/MIME RFC/원저자교재의 로컬신뢰 비교 확인.9번 스레드문맥교환을 부정한 함정 교정,18번 인증서형식과 신뢰모델 구분. 독립·모바일 아님.
+  - step: independent-resolve
+    by: Codex (독립 작업자 3)
+    date: 2026-12-01
+    note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 3가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. PGP 전자서명 DSS/RSA와 S/MIME 봉인 데이터의 기밀성은 참. 개인키 링에 타인 인증서를 포함한다는 ㄴ은 거짓. S/MIME 키 관리는 X.509 인증서 기반에 사용자의 신뢰 판단을 결합하므로 ㄹ도 참.
 changelog: []

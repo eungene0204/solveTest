@@ -7,7 +7,8 @@ number: 15
 paperType: ga
 paperPage: 2
 problem:
-  body: RSA 암호 알고리즘은 키를 생성하는 과정에서 법(modulus) 연산의 곱셈에 대한 역원(multiplicative inverse)을 찾아야 한다. 법 26에 관한 완전잉여계 집합 $Z_{26}$ = {0, 1, …, 25}에 속한 원소 중에서 곱셈에 대한 역원이 존재하지 않는 것은?
+  body: RSA 암호 알고리즘은 키를 생성하는 과정에서 법(modulus) 연산의 곱셈에 대한 역원(multiplicative inverse)을 찾아야 한다. 법 26에 관한 완전잉여계 집합
+    $Z_{26}$ = {0, 1, …, 25}에 속한 원소 중에서 곱셈에 대한 역원이 존재하지 않는 것은?
   choices:
     - "7"
     - "11"
@@ -34,5 +35,14 @@ steps:
 pitfalls:
   - 법이 소수가 아니어서 모든 원소에 역원이 있다고 보는 실수. 합성수에서는 약수를 공유하는 원소는 역원이 없다.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 인계의 PNG 대조 미완료를 이번 원문PDF 2쪽 본문·조건·모든선지 직접 대조로 해소. 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개의 원문PNG2쪽·모든풀이/힌트/첫발상/why/함정 직접 읽고 대조. RFC4251 SSH3계층, 대검찰청 증거규정, 개인정보위원5년요건, 보안관제15명/20억원/70점 공식자료
+      확인. 법26 역원4개 전수코드검산.14번 CBC SVG를 원문과 대조하고 n bits/n 라벨 누락 보완. 독립 재풀이·모바일 아님.
 changelog: []

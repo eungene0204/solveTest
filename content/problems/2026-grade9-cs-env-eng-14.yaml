@@ -7,7 +7,8 @@ number: 14
 paperType: ga
 paperPage: 2
 problem:
-  body: 생물학적 반응조 내부에 주입된 기질 C의 분해는 1차 반응식을 따른다고 한다. 시간($t$)에 따른 $[\mathrm{C}]_t$를 표현한 식은? (단, $[\mathrm{C}]_0$ = 초기농도, $k$ = 반응속도상수이다)
+  body: 생물학적 반응조 내부에 주입된 기질 C의 분해는 1차 반응식을 따른다고 한다. 시간($t$)에 따른 $[\mathrm{C}]_t$를 표현한 식은? (단, $[\mathrm{C}]_0$ =
+    초기농도, $k$ = 반응속도상수이다)
   choices:
     - $[\mathrm{C}]_t=[\mathrm{C}]_0+e^{-kt}$
     - $[\mathrm{C}]_t=[\mathrm{C}]_0\times(-kt)$
@@ -22,11 +23,12 @@ difficulty: basic
 concepts:
   - label: 1차 반응 속도식
     course2015: 환경공학개론
-hint: 1차 반응의 속도식 $\dfrac{d[\mathrm{C}]}{dt}=-k[\mathrm{C}]$를 적분하면 어떤 꼴이 되는지 생각하자.
+hint: 1차 분해에서 농도가 시간에 따라 감소하는 모양과 초기 시각의 조건을 함께 확인해 보자.
 firstIdea: 속도식을 변수 분리해 적분하여 $[\mathrm{C}]_t$를 $[\mathrm{C}]_0$와 $t$로 나타낸다.
 steps:
   - title: 적분
-    body: $\dfrac{d[\mathrm{C}]}{[\mathrm{C}]}=-k\,dt$를 $0\to t$로 적분하면 $\ln\dfrac{[\mathrm{C}]_t}{[\mathrm{C}]_0}=-kt$이다.
+    body: $\dfrac{d[\mathrm{C}]}{[\mathrm{C}]}=-k\,dt$를 $0\to t$로 적분하면
+      $\ln\dfrac{[\mathrm{C}]_t}{[\mathrm{C}]_0}=-kt$이다.
     why: 1차 반응은 속도가 농도에 비례한다.
   - title: 식으로 쓴다
     body: $[\mathrm{C}]_t=[\mathrm{C}]_0e^{-kt}$이므로 정답 ④. 농도는 지수적으로 감소하며 $t=0$일 때 $[\mathrm{C}]_0$가 된다.
@@ -35,5 +37,14 @@ pitfalls:
   - $e^{-kt}$를 더하거나 빼는 꼴(①, ③)로 쓰는 실수. 이 경우 $t=0$에서 초기농도와 일치하지 않는다.
   - 0차 반응($[\mathrm{C}]_t=[\mathrm{C}]_0-kt$)과 혼동하는 실수.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문PDF 2쪽 본문·선지·보기와 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문2쪽과 전체20개 풀이·힌트·첫발상·why·함정 직접 검토(12번 분류근거는 별도 보류). DO/BOD·기체환산·유속·1차반응·소독·경도·집진 검산. 법령정보센터 측정망/토양오염물질과
+      EPA 다이옥신75/135 확인. 4번 과도한 가스군서열 제거,5·14번 힌트 핵심식노출 축약. 독립 재풀이 아님.
 changelog: []

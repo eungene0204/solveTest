@@ -10,12 +10,12 @@ problem:
   body: 기둥을 지지하는 기초판에서 2방향 전단(뚫림전단)의 위험단면 위치는? (단, $d$는 기초판의 유효깊이이다)
   choices:
     - 기둥의 외면
-    - 기둥의 외면에서 만큼 떨어진 주변 단면
-    - 기둥의 외면에서 /2만큼 떨어진 주변 단면
+    - 기둥의 외면에서 $d$만큼 떨어진 주변 단면
+    - 기둥의 외면에서 $d$/2만큼 떨어진 주변 단면
     - 기초판의 외단부
 format: choice
 answer:
-  value: 기둥의 외면에서 /2만큼 떨어진 주변 단면
+  value: 기둥의 외면에서 $d$/2만큼 떨어진 주변 단면
   choice: 3
 status: draft
 difficulty: standard
@@ -31,5 +31,14 @@ steps:
 pitfalls:
   - 일방향 전단의 d 위치를 그대로 쓰지 않는다.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문PDF 3쪽 본문·선지·단서 및 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 원문3쪽과 전체20개 풀이·힌트·첫발상·why·함정을 직접 검토. 응력·최소휨강도·유효율·유효세장비·이음·전단강도7개 코드검산, 압축철근 위치SVG Chrome 대조. KCSC
+      볼트연단가공과 공공자료 압축이음/PSC등급/균열모멘트 규정 확인. 15번 d 사설영역문자를 정상 수식으로 교정. 독립 재풀이 아님.
 changelog: []

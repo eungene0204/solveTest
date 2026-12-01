@@ -32,5 +32,17 @@ steps:
 pitfalls:
   - 보 길이를 L이나 하중을 q로 그대로 사용하지 않는다.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문PDF 4쪽 본문·선지·하중·지지조건과 공식최종정답표 번호를 대조해 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 전체20개 원문4쪽과 모든 풀이·힌트·첫발상·why·함정을 직접 검토. SVG15개 Chrome 렌더 대조, 반력·응력·처짐·좌굴11개 수치 코드검산. 17번 원주율 사설영역글자를 수식π로 교정. 독립 재풀이 아님.
+  - step: independent-resolve
+    by: Codex (독립 작업자 1)
+    date: 2026-12-01
+    note: "정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 1가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. 원문 하중2q, 보 길이L/3. B 처짐조건: 2q×(L/3)^4/(8EI)=R_B×(L/3)^3/(3EI). R_B=qL/4."
 changelog: []

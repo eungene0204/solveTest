@@ -18,10 +18,10 @@ problem:
 
     ㄷ. $P(-3\le3X-4Y\le5)=0.5670$'
   choices:
-  - ㄱ, ㄴ
-  - ㄱ, ㄷ
-  - ㄴ, ㄷ
-  - ㄱ, ㄴ, ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
 format: choice
 answer:
   choice: 4
@@ -29,17 +29,21 @@ answer:
 status: draft
 difficulty: hard
 concepts:
-- label: 독립 정규변수 선형결합
-  course2015: 통계학개론
+  - label: 독립 정규변수 선형결합
+    course2015: 통계학개론
 hint: 독립성으로 곱의 기댓값과 합의 분산을 정리하자.
 firstIdea: 독립 정규변수의 선형결합도 정규분포다.
 steps:
-- title: 독립 정규변수 선형결합 적용
-  body: ㄱ E(X²Y²)=E(X²)E(Y²)=1. ㄴ 독립이므로 공분산0. ㄷ 3X−4Y~N(0,25), 표준화하면 P(−0.6≤Z≤1)=0.8413−0.2743=0.5670. 셋 다 참이다.
-  why: 분산은 3²+(-4)²=25이며 표준편차5로 나눈다.
+  - title: 독립 정규변수 선형결합 적용
+    body: ㄱ E(X²Y²)=E(X²)E(Y²)=1. ㄴ 독립이므로 공분산0. ㄷ 3X−4Y~N(0,25), 표준화하면 P(−0.6≤Z≤1)=0.8413−0.2743=0.5670. 셋 다 참이다.
+    why: 분산은 3²+(-4)²=25이며 표준편차5로 나눈다.
 pitfalls:
-- 계수3과−4를 제곱하지 않고 분산을 더하지 않는다.
+  - 계수3과−4를 제곱하지 않고 분산을 더하지 않는다.
 related:
-- 2026-grade9-cs-statistics-4
-reviews: []
+  - 2026-grade9-cs-statistics-4
+reviews:
+  - step: independent-resolve
+    by: Codex (독립 작업자 3)
+    date: 2026-12-01
+    note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 3가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. 독립이므로 E(X²Y²)=E(X²)E(Y²)=1, Cov=0. 3X-4Y는 분산25인 정규분포. -0.6≤Z≤1 확률=0.8413-0.2743=0.5670. 코드 검산.
 changelog: []

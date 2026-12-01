@@ -7,7 +7,8 @@ number: 9
 paperType: ga
 paperPage: 1
 problem:
-  body: 다음은 300 K, 1 atm에서 $\mathrm{AgCl}(s)$의 용해 평형에 대한 자료이다. 용해 과정의 $\Delta G^\circ$[kJ mol$^{-1}$]는? (단, 기체상수는 8.3 J mol$^{-1}$ K$^{-1}$이다)
+  body: 다음은 300 K, 1 atm에서 $\mathrm{AgCl}(s)$의 용해 평형에 대한 자료이다. 용해 과정의 $\Delta
+    G^\circ$[kJ mol$^{-1}$]는? (단, 기체상수는 8.3 J mol$^{-1}$ K$^{-1}$이다)
   conditions:
     - $\mathrm{AgCl}(s)\rightleftharpoons\mathrm{Ag^+}(aq)+\mathrm{Cl^-}(aq)$　　$K_{\mathrm{sp}}=10^{-9.8}$
   choices:
@@ -28,15 +29,27 @@ hint: 표준 깁스 자유 에너지 변화와 평형 상수 사이의 관계식
 firstIdea: $\Delta G^\circ=-RT\ln K$를 쓴다. $RT$를 계산해 kJ 단위로 바꾸면 선택지의 계수 2.49가 나온다.
 steps:
   - title: 관계식과 $RT$
-    body: $\Delta G^\circ=-RT\ln K_{\mathrm{sp}}$이고 $RT=8.3\times300=2490\ \mathrm{J\,mol^{-1}}=2.49\ \mathrm{kJ\,mol^{-1}}$이다.
+    body: $\Delta G^\circ=-RT\ln K_{\mathrm{sp}}$이고 $RT=8.3\times300=2490\
+      \mathrm{J\,mol^{-1}}=2.49\ \mathrm{kJ\,mol^{-1}}$이다.
     why: $K$가 평형 상수이므로 자연로그 $\ln$을 쓰고, 부호는 음이다.
   - title: 대입한다
-    body: $\Delta G^\circ=-2.49\times\ln10^{-9.8}$ [kJ mol$^{-1}$]이므로 정답은 ①. 값은 약 $+56.2$ kJ mol$^{-1}$이다. 이는 표준 반응 깁스 에너지가 양수라는 뜻이며, 실제 용해 방향은 반응지수 $Q$를 포함한 $\Delta G=\Delta G^\circ+RT\ln Q$로 판단한다.
+    body: $\Delta G^\circ=-2.49\times\ln10^{-9.8}$ [kJ mol$^{-1}$]이므로 정답은 ①. 값은 약
+      $+56.2$ kJ mol$^{-1}$이다. 이는 표준 반응 깁스 에너지가 양수라는 뜻이며, 실제 용해 방향은 반응지수 $Q$를
+      포함한 $\Delta G=\Delta G^\circ+RT\ln Q$로 판단한다.
     why: $K_{\mathrm{sp}}<1$이면 $\Delta G^\circ>0$이다.
 pitfalls:
   - $\Delta G^\circ=RT\ln K$로 부호를 반대로 쓰는 실수.
   - $\ln$ 대신 $\log$를 쓰는 실수. $\Delta G^\circ=-2.303RT\log K$는 계수가 달라진다.
 related:
   - 2026-grade9-cs-chemistry-13
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문PDF2쪽 본문·선지·표·분자그림 대조. 공식최종정답표20번호와 코드대조 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 전체20개의풀이·힌트·첫발상·why·함정을직접검토. 몰수·원자보존·동위원소·기체압력·ΔG·속도차수·중화·전지·평형·전자배치와분자식
+      검토. 8개수치식코드교차검산. 표2개/분자그림3개Chrome렌더대조,6번수식aligned분리,13번힌트축약.
 changelog: []

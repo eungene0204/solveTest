@@ -15,10 +15,10 @@ problem:
 
     ○문자열 B: anthem'
   choices:
-  - '5'
-  - '6'
-  - '7'
-  - '9'
+    - '5'
+    - '6'
+    - '7'
+    - '9'
 format: choice
 answer:
   choice: 2
@@ -26,16 +26,20 @@ answer:
 status: draft
 difficulty: hard
 concepts:
-- label: 편집 거리
-  course2015: 알고리즘
+  - label: 편집 거리
+    course2015: 알고리즘
 hint: 접두 문자열별 최소 비용을 표로 구하자.
 firstIdea: 삽입·삭제·교체 비용이 각각1이므로 세 이전 상태 중 최소를 취한다.
 steps:
-- title: 편집 거리 적용
-  body: D(i,j)=min(D(i−1,j)+1,D(i,j−1)+1,D(i−1,j−1)+[aᵢ≠bⱼ])다. D(i,0)=i,D(0,j)=j로 계산하면 D(9,6)=6이다. 최종 행은9,8,8,7,7,6,6이다.
-  why: 마지막 연산을 삭제·삽입·교체 또는 일치로 나누면 모든 변환을 포함한다.
+  - title: 편집 거리 적용
+    body: D(i,j)=min(D(i−1,j)+1,D(i,j−1)+1,D(i−1,j−1)+[aᵢ≠bⱼ])다. D(i,0)=i,D(0,j)=j로 계산하면 D(9,6)=6이다. 최종 행은9,8,8,7,7,6,6이다.
+    why: 마지막 연산을 삭제·삽입·교체 또는 일치로 나누면 모든 변환을 포함한다.
 pitfalls:
-- 문자열 길이 차3만으로 편집 거리를 결정하지 않는다.
+  - 문자열 길이 차3만으로 편집 거리를 결정하지 않는다.
 related: []
-reviews: []
+reviews:
+  - step: independent-resolve
+    by: Codex (독립 작업자 3)
+    date: 2026-12-01
+    note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 3가 문제 전용 입력과 원문으로 재풀이. 선택지 2 일치. 삽입·삭제·교체 비용 1의 동적계획법으로 전체 접두사 쌍을 계산한 결과 편집거리 6.
 changelog: []

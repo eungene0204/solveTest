@@ -27,7 +27,8 @@ hint: 그림에서 복호화 박스의 출력이 곧바로 평문이 되는지, 
 firstIdea: 각 모드의 복호 식을 떠올린다. 복호기(D)를 쓰는 모드와 암호기(E)를 쓰는 모드를 먼저 가른다.
 steps:
   - title: 그림에서 식을 읽는다
-    body: 각 암호 블록 $C_i$가 복호화 박스 $D_K$에 들어가고, 출력이 XOR에서 이전 암호 블록 $C_{i-1}$(첫 블록은 IV)과 합쳐져 평문 $P_i$가 된다. 즉 $P_i = D_K(C_i)\oplus C_{i-1}$.
+    body: 각 암호 블록 $C_i$가 복호화 박스 $D_K$에 들어가고, 출력이 XOR에서 이전 암호 블록 $C_{i-1}$(첫 블록은 IV)과 합쳐져 평문 $P_i$가 된다. 즉 $P_i =
+      D_K(C_i)\oplus C_{i-1}$.
     why: XOR 상대가 직전 암호문이라는 것이 모드를 정한다.
   - title: 모드를 고른다
     body: ECB는 XOR이 없고, CFB와 CTR는 복호 때도 복호기가 아닌 암호기 $E_K$를 쓴다. 위 식은 CBC의 복호이므로 ②.
@@ -36,5 +37,14 @@ pitfalls:
   - XOR이 있다는 이유로 CFB를 고르는 실수. CFB는 복호에도 암호기를 쓰고, 이 그림은 복호화 박스를 쓴다.
 related:
   - 2026-grade9-cs-network-sec-10
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 인계의 PNG 대조 미완료를 이번 원문PDF 2쪽 본문·조건·모든선지 직접 대조로 해소. 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개의 원문PNG2쪽·모든풀이/힌트/첫발상/why/함정 직접 읽고 대조. RFC4251 SSH3계층, 대검찰청 증거규정, 개인정보위원5년요건, 보안관제15명/20억원/70점 공식자료
+      확인. 법26 역원4개 전수코드검산.14번 CBC SVG를 원문과 대조하고 n bits/n 라벨 누락 보완. 독립 재풀이·모바일 아님.
 changelog: []

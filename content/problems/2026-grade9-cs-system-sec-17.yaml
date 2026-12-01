@@ -30,7 +30,8 @@ hint: 세 항목은 각각 웹 점검 도구, DB 권한, 리눅스 계정 정책
 firstIdea: 도구·명령의 용도 정의를 각각 확인한다.
 steps:
   - title: 항목을 확인한다
-    body: OWASP ZAP은 오픈소스 웹 취약점 점검(프록시 기반) 도구다. REVOKE는 GRANT로 부여한 권한을 취소하는 SQL 명령이다. chage는 패스워드 만료일, 최소·최대 사용 기간 등 에이징 정보를 변경한다.
+    body: OWASP ZAP은 오픈소스 웹 취약점 점검(프록시 기반) 도구다. REVOKE는 GRANT로 부여한 권한을 취소하는 SQL 명령이다. chage는 패스워드 만료일, 최소·최대 사용 기간
+      등 에이징 정보를 변경한다.
     why: 세 서술 모두 사실이다.
   - title: 판정한다
     body: ㄱ, ㄴ, ㄷ 모두 옳으므로 ④.
@@ -39,5 +40,15 @@ pitfalls:
   - REVOKE를 권한 삭제가 아닌 계정 삭제 명령으로 오해하는 실수.
 related:
   - 2026-grade9-cs-infosec-3
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 PNG미완료를 원문PDF 2쪽 본문·상자·코드·모든선지 직접 대조로 해소. 공식최종정답표 번호 일치.6~10번 실제쪽을1쪽으로 교정.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개 원문2쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SQLite로7번 주입문이 두사용자 모두 반환함 재현, 권한4755/655 비트계산 검산. Linux/GNU
+      shadow·chown·realpath 문서와 Google 연산자·S/MIME RFC/원저자교재의 로컬신뢰 비교 확인.9번 스레드문맥교환을 부정한 함정 교정,18번 인증서형식과 신뢰모델
+      구분. 독립·모바일 아님.
 changelog: []

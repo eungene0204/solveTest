@@ -26,7 +26,8 @@ hint: SQL 명령어는 정의(DDL)·조작(DML)·제어(DCL)로 나뉜다. 권�
 firstIdea: 네 명령어의 소속 분류를 확인한다.
 steps:
   - title: 분류한다
-    body: ALTER는 객체 구조를 바꾸는 DDL, INSERT는 데이터를 넣는 DML, COMMIT은 트랜잭션을 확정하는 TCL(DCL로 묶기도 함), GRANT는 사용자에게 권한을 부여하는 DCL이다.
+    body: ALTER는 객체 구조를 바꾸는 DDL, INSERT는 데이터를 넣는 DML, COMMIT은 트랜잭션을 확정하는 TCL(DCL로 묶기도 함), GRANT는 사용자에게 권한을 부여하는
+      DCL이다.
     why: 권한을 주고 회수하는 명령은 GRANT와 REVOKE다.
   - title: 판정한다
     body: 정답은 ② GRANT.
@@ -35,5 +36,14 @@ pitfalls:
   - COMMIT을 DCL로 분류된다는 이유로 고르는 실수. 권한 부여가 아니라 트랜잭션 확정이다.
 related:
   - 2026-grade9-cs-system-sec-17
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 인계의 PNG 대조 미완료를 이번 원문PDF 1쪽 본문·조건·모든선지 직접 대조로 해소. 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개의 원문PNG2쪽·모든풀이/힌트/첫발상/why/함정 직접 읽고 대조. RFC4251 SSH3계층, 대검찰청 증거규정, 개인정보위원5년요건, 보안관제15명/20억원/70점 공식자료
+      확인. 법26 역원4개 전수코드검산.14번 CBC SVG를 원문과 대조하고 n bits/n 라벨 누락 보완. 독립 재풀이·모바일 아님.
 changelog: []

@@ -9,7 +9,8 @@ paperPage: 2
 problem:
   body: (가), (나)에 들어갈 용어를 바르게 연결한 것은?
   conditions:
-    - IPSec(RFC 2401)에서 【(가)】는 기밀성(confidentiality), 데이터 발신 인증(data origin authentication), 비연결 무결성(connectionless integrity) 등을 제공하는 프로토콜이다. 이 프로토콜은 기밀성을 제공하기 위해 【(나)】 암호 알고리즘을 사용하여 데이터를 암호화한다.
+    - IPSec(RFC 2401)에서 【(가)】는 기밀성(confidentiality), 데이터 발신 인증(data origin authentication), 비연결
+      무결성(connectionless integrity) 등을 제공하는 프로토콜이다. 이 프로토콜은 기밀성을 제공하기 위해 【(나)】 암호 알고리즘을 사용하여 데이터를 암호화한다.
   choices:
     - (가) AH, (나) 공개키
     - (가) AH, (나) 대칭키
@@ -37,5 +38,14 @@ pitfalls:
   - AH도 인증을 하니 “데이터 발신 인증” 때문에 AH를 고르는 실수. 기밀성이 함께 제시된다.
 related:
   - 2026-grade9-cs-network-sec-4
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 기존 인계의 PNG 대조 미완료를 이번 원문PDF 2쪽 본문·조건·모든선지 직접 대조로 해소. 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 전체20개의 원문PNG2쪽·모든풀이/힌트/첫발상/why/함정 직접 읽고 대조. RFC4251 SSH3계층, 대검찰청 증거규정, 개인정보위원5년요건, 보안관제15명/20억원/70점 공식자료
+      확인. 법26 역원4개 전수코드검산.14번 CBC SVG를 원문과 대조하고 n bits/n 라벨 누락 보완. 독립 재풀이·모바일 아님.
 changelog: []

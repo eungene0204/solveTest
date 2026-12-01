@@ -9,10 +9,10 @@ paperPage: 2
 problem:
   body: 정격 6660/333 [V], 50 [Hz]인 단상변압기의 2차측 권수가 50회일 때, 변압기의 최대 자속[Wb]은?
   choices:
-  - $0.02$
-  - $0.03$
-  - $0.04$
-  - $0.05$
+    - $0.02$
+    - $0.03$
+    - $0.04$
+    - $0.05$
 format: choice
 answer:
   value: $0.03$
@@ -20,22 +20,31 @@ answer:
 status: draft
 difficulty: basic
 concepts:
-- label: 변압기의 유기기전력과 자속
-  course2015: 전기기기
+  - label: 변압기의 유기기전력과 자속
+    course2015: 전기기기
 hint: 정격 전압 중 어느 쪽 권수가 주어졌는지에 맞춰, 그쪽 전압과 권수로 최대 자속을 구하는 식을 쓰자.
 firstIdea: 유기기전력 $E=4.44fN\Phi_m$에서 2차측 값(권수 50, 전압 333 V)을 쓰면 1차측 권수를 구할 필요가 없다.
 steps:
-- title: 식 세우기
-  body: '2차측: $V_2=4.44fN_2\Phi_m$ 이므로 $\Phi_m=\dfrac{V_2}{4.44fN_2}$.'
-  why: 주어진 권수가 2차측이므로 2차측 전압을 쓰는 것이 가장 짧다.
-- title: 계산
-  body: $\Phi_m=\dfrac{333}{4.44\times50\times50}=\dfrac{333}{11100}=0.03$ [Wb]. 정답 ②.
-  why: $4.44\times50\times50=11100$이므로 분모가 깔끔하게 정리된다.
+  - title: 식 세우기
+    body: "2차측: $V_2=4.44fN_2\\Phi_m$ 이므로 $\\Phi_m=\\dfrac{V_2}{4.44fN_2}$."
+    why: 주어진 권수가 2차측이므로 2차측 전압을 쓰는 것이 가장 짧다.
+  - title: 계산
+    body: $\Phi_m=\dfrac{333}{4.44\times50\times50}=\dfrac{333}{11100}=0.03$ [Wb]. 정답 ②.
+    why: $4.44\times50\times50=11100$이므로 분모가 깔끔하게 정리된다.
 pitfalls:
-- 6660 V에 2차 권수 50을 대입하는 실수. 전압과 권수는 같은 쪽의 값을 써야 한다.
-- 4.44 대신 $2\pi$, $\sqrt2$ 등을 섞어 계수를 틀리는 실수. 실효값 기준 계수는 4.44이다.
+  - 6660 V에 2차 권수 50을 대입하는 실수. 전압과 권수는 같은 쪽의 값을 써야 한다.
+  - 4.44 대신 $2\pi$, $\sqrt2$ 등을 섞어 계수를 틀리는 실수. 실효값 기준 계수는 4.44이다.
 related:
-- 2026-grade9-cs-elec-machines-2
-- 2026-grade9-cs-elec-machines-11
-reviews: []
+  - 2026-grade9-cs-elec-machines-2
+  - 2026-grade9-cs-elec-machines-11
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-11-30
+    note: 원문PDF 2쪽 모든본문·선지·곡선·소자기호와 공식최종정답표 번호 일치.
+  - step: solution-review
+    by: Codex
+    date: 2026-11-30
+    note: 전체20개 원문3쪽·모든풀이·힌트·첫발상·why·함정 검토. SVG4개 Chrome 대조. 변압기 전압/전류/자속·전동기저항 수치검산, 동기기 복소전압·슬립·권선·컨버터 경로 확인. 1번
+      단락환/슬립링 혼동 제거,11번 자화전류근사 명시,20번 동일극수 정렬토크 설명 교정. 독립 재풀이 아님.
 changelog: []

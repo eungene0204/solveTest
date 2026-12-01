@@ -30,9 +30,17 @@ steps:
     why: 질문은 “통계 현황”이므로 statistics의 s다.
   - title: 판정한다
     body: 정답은 ④ -s.
-    why: -p는 통계가 아니라 연결 목록을 지정한 프로토콜 기준으로 출력한다.
+    why: -s는 통계 출력이다. Windows의 -p는 특정 프로토콜 연결을, Linux의 -p는 소켓을 사용 중인 프로그램 정보를 표시한다.
 pitfalls:
-  - “protocol”의 p를 보고 ②를 고르는 실수. -p는 프로토콜별 통계가 아니라 특정 프로토콜 연결 정보를 보여 준다.
+  - “protocol”의 p를 보고 ②를 고르는 실수. Windows에서 -p는 특정 프로토콜 연결을 지정하며, Linux에서는 프로그램 정보를 표시한다. 프로토콜별 통계는 -s다.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 공식 최종정답 PDF 직접 추출 결과와 가책형 번호·선택지 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 문제지 PNG 1·2쪽의 본문·조건·선지 전항목 대조, 4번 ESP SVG 범위 대조. 힌트·첫 발상·각 단계와 이유·함정 검토. RFC 4303·6101·5280, Nmap 문서와 OWASP LLM03 원문 교차확인. 11번 폐기된 메시지의 역사적 의미와 15번 OS별 옵션 차이 보강.
 changelog: []

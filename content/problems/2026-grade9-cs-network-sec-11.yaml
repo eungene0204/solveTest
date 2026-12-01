@@ -26,13 +26,21 @@ hint: 각 프로토콜이 변환하거나 전달하는 값(주소 종류)이 무
 firstIdea: 선택지마다 프로토콜의 기본 기능을 하나씩 확인한다.
 steps:
   - title: 선택지를 확인한다
-    body: SMTP는 메일 서버 간 전송, DHCP는 IP 주소 자동 할당, ICMP Source Quench는 혼잡 알림과 전송 속도 감소 요구다.
-    why: ①·②·④는 각 프로토콜의 표준 기능이다.
+    body: SMTP는 메일 서버 간 전송, DHCP는 IP 주소 자동 할당을 담당한다. ICMP Source Quench는 과거 혼잡 알림과 전송 속도 감소 요구에 쓰인 메시지다. 현재는 폐기된 기능이지만 선택지의 메시지 의미는 맞다.
+    why: ①·②는 각 프로토콜의 기능이고, ④는 Source Quench의 역사적 의미를 설명한다.
   - title: 틀린 것을 찾는다
     body: ARP는 IP 주소로 같은 LAN 노드의 MAC 주소를 알아내는 프로토콜이며 포트 번호와는 무관하다. 정답은 ③.
     why: 포트 번호는 전송 계층(TCP/UDP)의 식별자이고 ARP는 IP→MAC 변환이다.
 pitfalls:
   - Source Quench를 현재 사용되지 않는다는 이유로 틀린 것으로 보는 실수. 문항은 메시지의 의미를 묻는다.
 related: []
-reviews: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 공식 최종정답 PDF 직접 추출 결과와 가책형 번호·선택지 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 문제지 PNG 1·2쪽의 본문·조건·선지 전항목 대조, 4번 ESP SVG 범위 대조. 힌트·첫 발상·각 단계와 이유·함정 검토. RFC 4303·6101·5280, Nmap 문서와 OWASP LLM03 원문 교차확인. 11번 폐기된 메시지의 역사적 의미와 15번 OS별 옵션 차이 보강.
 changelog: []

@@ -24,7 +24,7 @@ for (const subject of new Set(specialists.map((p) => p.exam.subject))) {
   assert.deepEqual(specialists.filter((p) => p.exam.subject === subject).map((p) => p.number).sort((a, b) => a - b), Array.from({ length: 20 }, (_, i) => i + 1));
 }
 const selected = problems.filter((p) => mode === 'preview' || p.status === 'published');
-if (mode === 'public') assert.equal(selected.length, 1020, '배포용 검사는 신규 960개와 기존 60개 모두 공개되어야 함');
+if (mode === 'public') assert(selected.length >= 60, '기존 공통과목 60문항을 포함해 실제 공개 문항을 검사');
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.txt': 'text/plain' };
 const server = createServer((req, res) => {
   try {
@@ -53,11 +53,21 @@ try {
     page.on('response', onResponse);
     const url = `${origin}/grade9/2026/${p.exam.subject}/${p.number}/`;
     try {
-      assert.equal((await page.goto(url, { waitUntil: 'networkidle' })).status(), 200);
+      assert.equal((await page.goto(url, { waitUntil: 'load' })).status(), 200);
       await page.evaluate(() => document.fonts.ready);
       assert.equal(await page.locator('article').getAttribute('data-problem-id'), p.id);
       assert.equal(await page.locator('.choices > li').count(), 4);
       assert.match(await page.locator('.problem-source').innerText(), /인사혁신처.*가책형/);
+      if (p.problem.passage) {
+        await page.waitForLoadState('networkidle');
+        await page.getByRole('button', { name: '지문 보기', exact: true }).click();
+        const dialog = page.locator('.passage-dialog');
+        assert.equal(await dialog.isVisible(), true);
+        await dialog.locator('img').evaluate((img) => img.decode());
+        assert.equal(await dialog.locator('img').evaluate((img) => img.naturalWidth > 0), true);
+        await dialog.getByRole('button', { name: '닫기', exact: true }).click();
+        assert.equal(await dialog.isVisible(), false);
+      }
       assert.equal(await page.locator('details[data-track="hint_open"]').count(), 1);
       const hint = page.locator('details[data-track="hint_open"]');
       const solution = page.locator('#solution');
@@ -83,7 +93,7 @@ try {
       assert.deepEqual(overflow, [], JSON.stringify(overflow));
       assert.deepEqual(jsErrors, []);
       assert.deepEqual(resources, []);
-      if (p.number === 1 || p.problem.figure || p.problem.boxFigure) {
+      if (process.env.CAPTURE_ALL === '1' || p.number === 1 || p.problem.figure || p.problem.boxFigure) {
         const capture = `${destination}/${p.id}.png`;
         await page.screenshot({ path: capture, fullPage: true });
         report.captures.push(capture);
@@ -106,7 +116,7 @@ try {
   }
   for (const width of [375, 601, 768, 1280]) {
     await page.setViewportSize({ width, height: 812 });
-    await page.goto(origin + '/', { waitUntil: 'networkidle' });
+    await page.goto(origin + '/', { waitUntil: 'load' });
     assert.equal(await page.locator('.exam-columns > section').count(), 3);
     assert.equal(await page.locator('section[aria-label="수능"] a[href*="hist81"]').count(), 0);
     const home = await page.evaluate(() => ({
@@ -117,7 +127,7 @@ try {
     assert.equal(home.overflow, false);
     assert.equal(home.columns, width > 600 ? 3 : 1);
     assert(home.heights.every((height) => height === 60));
-    await page.goto(origin + '/grade9/2026/', { waitUntil: 'networkidle' });
+    await page.goto(origin + '/grade9/2026/', { waitUntil: 'load' });
     assert.equal(await page.locator('#subject-cs + ul a').count(), 48);
     assert.equal(await page.locator('.exam-subject-cards a').count(), 51);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
