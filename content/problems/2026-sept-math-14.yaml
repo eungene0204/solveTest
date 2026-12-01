@@ -1,0 +1,84 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 14
+paperType: odd
+paperPage: 5
+paperCrop: [0.513, 0.125, 0.902, 0.59]
+problem:
+  body: |
+    양수 $k$ 에 대하여 집합 $\left\{x\,\middle|\,0\le x<\dfrac{3k\pi}{2},\ x\ne\dfrac{k\pi}{2}\right\}$ 에서 정의된 함수 $f(x)=\tan\dfrac xk$ 가 있다. 점 $\mathrm{P}(0,p)\,(p>0)$ 을 지나며 $x$ 축에 평행한 직선이 함수 $y=f(x)$ 의 그래프와 만나는 두 점을 A, B$\,(\overline{\mathrm{PA}}<\overline{\mathrm{PB}})$ 라 하고, 직선 $y=-p$ 가 함수 $y=f(x)$ 의 그래프와 만나는 점을 C라 하자. $\overline{\mathrm{AB}}=3\overline{\mathrm{PA}}$ 이고 삼각형 OCB의 넓이가 $\dfrac{5\pi}3$ 일 때, $k+p$ 의 값은? (단, O는 원점이다.) [4점]
+  figure: 2026-sept-math-14
+  choices: ['$\dfrac{4\sqrt3}3$', '$\dfrac{13\sqrt3}9$', '$\dfrac{14\sqrt3}9$', '$\dfrac{5\sqrt3}3$', '$\dfrac{16\sqrt3}9$']
+format: choice
+answer:
+  value: '$\dfrac{14\sqrt3}9$'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - { label: 삼각함수의 그래프, course2015: 수학Ⅰ, course2022: 대수 }
+  - { label: 탄젠트 함수의 주기와 점근선, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  주기가 $k\pi$ 인 탄젠트 함수다. A는 첫 번째 가지, B와 C는 두 번째 가지 위에 있다. 세 점의 $x$ 좌표를 $\tan\dfrac xk=\pm p$ 에서 $k$ 와 한 각으로 나타내 보자.
+firstIdea: |
+  $\tan\alpha=p\,\left(0<\alpha<\dfrac\pi2\right)$ 로 놓으면 $x$ 좌표가 A는 $k\alpha$, B는 $k(\pi+\alpha)$, C는 $k(\pi-\alpha)$ 다. $\overline{\mathrm{AB}}=3\overline{\mathrm{PA}}$ 는 $\alpha$ 를, 넓이 조건은 $k$ 를 정한다.
+steps:
+  - title: 세 점의 좌표
+    body: |
+      $\tan\alpha=p\ \left(0<\alpha<\dfrac\pi2\right)$ 라 하자. 정의역 $0\le x<\dfrac{3k\pi}2$, $x\ne\dfrac{k\pi}2$ 에서
+      $$
+      \begin{aligned}
+      &\mathrm{A}(k\alpha,\,p)\\
+      &\mathrm{B}\big(k(\pi+\alpha),\,p\big)\\
+      &\mathrm{C}\big(k(\pi-\alpha),\,-p\big)
+      \end{aligned}
+      $$
+    why: |
+      $x=k\theta$ 로 보면 $\tan\theta=p$ 의 해는 $\theta=\alpha$ 와 $\alpha+\pi$ (두 번째 가지), $\tan\theta=-p$ 의 해는 $\pi-\alpha$ 다.
+  - title: $\overline{\mathrm{AB}}=3\overline{\mathrm{PA}}$ 로 $\alpha$, $p$ 구하기
+    body: |
+      $\overline{\mathrm{PA}}=k\alpha$, $\overline{\mathrm{AB}}=k\pi$ 이므로 $k\pi=3k\alpha$, $\alpha=\dfrac\pi3$. 따라서 $p=\tan\dfrac\pi3=\sqrt3$.
+    why: |
+      A, B는 같은 높이의 점이므로 길이는 $x$ 좌표의 차다.
+  - title: 넓이로 $k$ 구하기
+    body: |
+      $\mathrm{B}\left(\dfrac{4k\pi}3,\sqrt3\right)$, $\mathrm{C}\left(\dfrac{2k\pi}3,-\sqrt3\right)$ 이므로
+      $$
+      \begin{aligned}
+      &\triangle\mathrm{OCB}\\
+      &=\frac12\left|x_By_C-x_Cy_B\right|\\
+      &=\frac12\left|\frac{4k\pi}3\cdot(-\sqrt3)\right.\\
+      &\qquad\left.-\frac{2k\pi}3\cdot\sqrt3\right|\\
+      &=\sqrt3\,k\pi=\frac{5\pi}3
+      \end{aligned}
+      $$
+      에서 $k=\dfrac5{3\sqrt3}=\dfrac{5\sqrt3}9$.
+    why: |
+      원점 O, B, C의 좌표를 알면 $\frac12|x_By_C-x_Cy_B|$ 로 넓이가 바로 나온다.
+  - title: $k+p$
+    body: |
+      $$
+      k+p=\frac{5\sqrt3}9+\sqrt3=\frac{14\sqrt3}9
+      $$
+    why: |
+      $\sqrt3=\dfrac{9\sqrt3}9$ 로 통분한다.
+pitfalls:
+  - |
+    함수의 주기를 $\pi$ 로 착각해 B의 $x$ 좌표를 $\pi+k\alpha$ 로 쓰는 실수. 주기는 $k\pi$ 이고 $x$ 좌표에 $k$ 가 곱해진다.
+  - |
+    B와 C를 같은 가지의 점으로 생각해 C의 $x$ 좌표를 $k(\pi+\alpha)$ 쪽에서 구하는 실수. 대칭 관계상 C는 $k(\pi-\alpha)$ 다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 크롭 이미지로 위첨자·분수·빈칸 위치까지 다시 확인. 그림 SVG의 점·라벨·선 구성을 원문과 대조. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

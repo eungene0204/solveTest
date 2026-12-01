@@ -1,0 +1,90 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 13
+paperType: odd
+paperPage: 5
+paperCrop: [0.099, 0.125, 0.492, 0.27]
+problem:
+  body: |
+    함수 $f(x)=x^2+6x+12$ 에 대하여 다음 조건을 만족시키는 모든 정수 $k$ 의 개수는? [4점]
+  conditions:
+    - |
+      모든 실수 $a$ 에 대하여
+
+      $\displaystyle\lim_{x\to a}\dfrac{x^2}{\{f(x)\}^2-k(x+2)f(x)}$ 의 값이 존재한다.
+  choices: ["5", "6", "7", "8", "9"]
+format: choice
+answer:
+  value: "8"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: 함수의 극한, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+  - { label: 이차방정식의 판별식, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  분모를 $f(x)$ 로 묶어 인수분해해 보자. 극한이 존재하지 않는 경우는 분모가 $0$ 이 되는 점에서 분자가 $0$ 이 아닐 때다. 분모가 $0$ 이 되는 점이 어디일 수 있는지 따져 보자.
+firstIdea: |
+  $f(x)$ 는 판별식이 음수라 항상 양수이므로 분모가 $0$ 이 되는 것은 $f(x)-k(x+2)=0$ 일 때뿐이다. 그 근이 $x=0$ 이외에 있으면 분자 $a^2\ne0$ 이라 극한이 발산하므로, 그런 근이 없어야 한다.
+steps:
+  - title: 분모를 인수분해하기
+    body: |
+      $$
+      \begin{aligned}
+      &\{f(x)\}^2-k(x+2)f(x)\\
+      &=f(x)\{f(x)-k(x+2)\}
+      \end{aligned}
+      $$
+      $f(x)=(x+3)^2+3>0$ 이므로 분모가 $0$ 이 되는 것은 $g(x)=f(x)-k(x+2)=x^2+(6-k)x+12-2k$ 가 $0$ 일 때뿐이다.
+    why: |
+      $f(x)>0$ 이면 곱이 $0$ 인 조건은 둘째 인수가 $0$ 인 경우로 좁혀진다.
+  - title: 극한이 존재할 조건
+    body: |
+      $g(a)=0$ 인 실수 $a$ 가 있을 때, $a\ne0$ 이면 분자 $a^2\ne0$ 이라 $x\to a$ 에서 극한이 발산한다. 따라서 $g(x)=0$ 의 실근은 없거나 $x=0$ 뿐이어야 한다.
+    why: |
+      분자가 $0$ 이 아닌 값으로 가고 분모가 $0$ 으로 가면 극한값이 존재하지 않는다.
+  - title: 경우 나누기
+    body: |
+      (i) 실근이 없는 경우: 판별식
+      $$
+      \begin{aligned}
+      &(6-k)^2-4(12-2k)\\
+      &=k^2-4k-12\\
+      &=(k+2)(k-6)<0
+      \end{aligned}
+      $$
+      에서 $-2<k<6$, 정수는 $-1,0,1,\dots,5$ 의 $7$개.
+
+      (ii) 실근이 $x=0$ 뿐인 경우: $g(0)=12-2k=0$ 에서 $k=6$. 이때 $g(x)=x^2$ 이므로 실근은 $0$ 뿐이고, $x\to0$ 에서 $\dfrac{x^2}{f(x)\,x^2}=\dfrac1{f(x)}\to\dfrac1{12}$ 로 극한이 존재한다.
+
+      (iii) $k=-2$: $g(x)=(x+4)^2$ 의 근 $x=-4\ne0$ 에서 발산하므로 제외.
+
+      따라서 $7+1=8$ 개.
+    why: |
+      판별식이 $0$ 인 경계($k=-2,\ 6$)는 근의 위치까지 따로 확인해야 한다.
+pitfalls:
+  - |
+    $k=6$ 을 판별식 $=0$ 이라는 이유만으로 빼는 실수. 중근이 $x=0$ 이면 분자와 약분되어 극한이 존재한다.
+  - |
+    $k=-2$ 도 판별식이 $0$ 이라는 이유로 넣는 실수. 중근이 $x=-4$ 이면 분자가 $16\ne0$ 이라 발산한다.
+  - |
+    $k$ 가 양수라고 가정하고 $-1$, $0$ 을 빠뜨리는 실수. 문제는 모든 정수 $k$ 를 센다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. k=-2…6 범위를 기계로 훑어 개수 8 확인.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-01
+    note: 해설을 보지 않은 새 맥락의 에이전트가 본문만 보고 재풀이해 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

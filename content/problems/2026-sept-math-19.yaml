@@ -1,0 +1,60 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 19
+paperType: odd
+paperPage: 7
+paperCrop: [0.099, 0.53, 0.492, 0.58]
+problem:
+  body: |
+    함수 $f(x)=2x^3-3ax^2+5a$ 의 극솟값이 $a$ 일 때, 함수 $f(x)$ 의 극댓값을 구하시오. (단, $a$ 는 상수이다.) [3점]
+format: short
+answer:
+  value: "10"
+status: published
+difficulty: standard
+concepts:
+  - { label: 함수의 극대·극소, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  도함수의 영점이 두 개다. $a$ 의 부호에 따라 어느 쪽이 극솟값인지 달라지므로 먼저 $a$ 의 부호를 정하자.
+firstIdea: |
+  $f'(x)=6x(x-a)$ 이므로 극값은 $x=0$ 과 $x=a$ 에서 생긴다. 삼차함수의 최고차항 계수가 양수이므로 작은 근에서 극대, 큰 근에서 극소다.
+steps:
+  - title: 극값의 위치
+    body: |
+      $f'(x)=6x^2-6ax=6x(x-a)$. $a=0$ 이면 극값이 없으므로 $a\ne0$ 이다. 최고차항의 계수가 양수이므로 두 근 중 작은 쪽에서 극대, 큰 쪽에서 극소다.
+    why: |
+      $f'$ 가 $+\to-\to+$ 로 바뀌므로 작은 근에서 극대, 큰 근에서 극소다.
+  - title: 경우 나누기
+    body: |
+      (i) $a>0$: 극소는 $x=a$ 에서이고 $f(a)=-a^3+5a=a$ 에서 $a(a^2-4)=0$, $a=2$.
+
+      (ii) $a<0$: 극소는 $x=0$ 에서이고 $f(0)=5a=a$ 에서 $a=0$ 이므로 $a<0$ 에 모순.
+
+      따라서 $a=2$.
+    why: |
+      $a$ 의 부호에 따라 극소가 생기는 위치가 $x=a$ 와 $x=0$ 으로 갈린다.
+  - title: 극댓값
+    body: |
+      $a=2$ 이면 극대는 $x=0$ 에서이고 $f(0)=5a=10$.
+    why: |
+      $a=2>0$ 이므로 작은 근 $x=0$ 에서 극대다.
+pitfalls:
+  - |
+    $a$ 의 부호를 따지지 않고 항상 $x=a$ 를 극솟값 위치로 두는 실수. $a<0$ 이면 극소가 $x=0$ 에서 생기므로, 이 경우가 모순임을 확인해야 $a=2$ 가 유일하다고 말할 수 있다.
+  - |
+    극댓값 대신 $f(a)=a=2$ 를 답으로 쓰는 실수. 극댓값은 $f(0)$ 이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

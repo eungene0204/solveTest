@@ -334,6 +334,18 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+    // 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개한다(사용자 결정 2026-12-01). 정답표는 EBSi 정답·해설 PDF.
+    year: 2026,
+    kind: 'sept',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    noOfficialPaper: true,
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20250903/go3/math_main_hsj_1194A154_1.pdf',
+    rights: UNCHECKED,
+  },
+  {
     year: 2027,
     kind: 'skku-mock',
     subject: 'math',
@@ -378,16 +390,6 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
-    year: 2026,
-    kind: 'grade2-june',
-    subject: 'math',
-    part: 'common',
-    count: 30,
-    curriculum: '2022',
-    noOfficialPaper: true,
-    rights: UNCHECKED,
-  },
-  {
     // 동국대가 2026년 9월에 배포한 온라인 모의논술. 자연계열 문제 1~3의 물음 7개만 싣는다(문제1 → 1번, 문제2 (1)~(3) → 2~4번, 문제3 (1)~(3) → 5~7번).
     year: 2027,
     kind: 'dongguk-mock',
@@ -395,6 +397,16 @@ export const EXAMS: Exam[] = [
     part: 'common',
     count: 7,
     curriculum: '2015',
+    noOfficialPaper: true,
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade2-june',
+    subject: 'math',
+    part: 'common',
+    count: 30,
+    curriculum: '2022',
     noOfficialPaper: true,
     rights: UNCHECKED,
   },

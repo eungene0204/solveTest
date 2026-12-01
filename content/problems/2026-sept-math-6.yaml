@@ -1,0 +1,59 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.099, 0.505, 0.492, 0.58]
+problem:
+  body: |
+    $\cos(\theta-\pi)=\dfrac35$ 이고 $\tan\theta<0$ 일 때, $\sin\theta$ 의 값은? [3점]
+  choices: ['$-\dfrac45$', '$-\dfrac35$', '$\dfrac15$', '$\dfrac35$', '$\dfrac45$']
+format: choice
+answer:
+  value: '$\dfrac45$'
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: 삼각함수의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  $\theta-\pi$ 꼴을 $\theta$ 의 삼각함수로 바꾼 뒤, $\tan\theta<0$ 이 알려 주는 부호를 이용해 $\sin\theta$ 의 부호를 정하자.
+firstIdea: |
+  $\cos(\theta-\pi)=-\cos\theta$ 이므로 $\cos\theta$ 를 먼저 구한다. $\cos\theta$ 가 음수이고 $\tan\theta=\dfrac{\sin\theta}{\cos\theta}<0$ 이면 $\sin\theta$ 는 양수다.
+steps:
+  - title: $\cos\theta$ 구하기
+    body: |
+      $\cos(\theta-\pi)=-\cos\theta=\dfrac35$ 이므로 $\cos\theta=-\dfrac35$.
+    why: |
+      $\cos$ 은 $\pi$ 만큼 이동하면 부호가 바뀐다.
+  - title: $\sin\theta$ 의 부호와 값
+    body: |
+      $\cos\theta<0$ 이고 $\tan\theta<0$ 이므로 $\sin\theta>0$ 이다. 따라서
+      $$
+      \begin{aligned}
+      \sin\theta&=\sqrt{1-\cos^2\theta}\\
+      &=\sqrt{1-\frac9{25}}=\frac45
+      \end{aligned}
+      $$
+    why: |
+      $\sin^2\theta+\cos^2\theta=1$ 에서 제곱근을 취할 때 부호는 $\tan\theta<0$ 으로 정한다.
+pitfalls:
+  - |
+    $\cos(\theta-\pi)=\cos\theta$ 라고 착각하면 $\cos\theta=\frac35$ 가 되어 $\sin\theta$ 의 부호 판단이 뒤집힌다(답 $-\frac45$ 를 고르게 된다).
+  - |
+    제곱근을 취한 뒤 부호 판단 없이 $\pm\dfrac45$ 중 아무거나 고르는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

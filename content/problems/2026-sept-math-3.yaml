@@ -1,0 +1,58 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [0.513, 0.19, 0.902, 0.27]
+problem:
+  body: |
+    수열 $\{a_n\}$ 에 대하여 $\displaystyle\sum_{k=1}^{6}(2a_k-1)=30$ 일 때, $\displaystyle\sum_{k=1}^{6}a_k$ 의 값은? [3점]
+  choices: ["2", "6", "10", "14", "18"]
+format: choice
+answer:
+  value: "18"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: 시그마의 성질, course2015: 수학Ⅰ, course2022: 대수 }
+hint: |
+  시그마는 합과 상수배를 항별로 나눌 수 있다. $\sum(2a_k-1)$ 을 $\sum a_k$ 와 상수의 합으로 쪼개 보자.
+firstIdea: |
+  구하는 것이 $\sum a_k$ 이므로 주어진 식을 $2\sum a_k-\sum1$ 로 나누어 $\sum a_k$ 에 대한 방정식으로 만든다.
+steps:
+  - title: 시그마를 쪼개기
+    body: |
+      $$
+      \begin{aligned}
+      \sum_{k=1}^{6}(2a_k-1)&=2\sum_{k=1}^{6}a_k-\sum_{k=1}^{6}1\\
+      &=2\sum_{k=1}^{6}a_k-6
+      \end{aligned}
+      $$
+    why: |
+      $\sum(ca_k+d)=c\sum a_k+\sum d$ 이고, 상수 $1$ 을 6번 더하면 $6$ 이다.
+  - title: 값 구하기
+    body: |
+      $2\sum a_k-6=30$ 에서 $\displaystyle\sum_{k=1}^{6}a_k=18$.
+    why: |
+      식이 $\sum a_k$ 에 대한 일차방정식이다.
+pitfalls:
+  - |
+    $\sum_{k=1}^{6}1$ 을 $1$ 로 계산해 $2\sum a_k=31$ 로 두는 실수. 항의 개수 6을 곱해야 한다.
+  - |
+    $\sum a_k=30$ 이라고 보고 $30$ 이나 $15$ 를 고르는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }

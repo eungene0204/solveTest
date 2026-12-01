@@ -1,0 +1,63 @@
+exam: { year: 2026, kind: sept, subject: math, part: common }
+number: 4
+paperType: odd
+paperPage: 1
+paperCrop: [0.513, 0.535, 0.902, 0.84]
+problem:
+  body: |
+    닫힌구간 $[-2,2]$ 에서 정의된 함수 $y=f(x)$ 의 그래프가 그림과 같다.
+  figure: 2026-sept-math-4
+  after: |
+    $\displaystyle\lim_{x\to0-}f(x)+\lim_{x\to1+}f(x)$ 의 값은? [3점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "1"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: 함수의 극한, course2015: 수학Ⅱ, course2022: 미적분Ⅰ }
+hint: |
+  극한값은 그 점에서의 함숫값이 아니라 가까이 다가갈 때의 값이다. 빈 점과 찬 점이 어디에 있는지 보고, 왼쪽·오른쪽 어느 쪽에서 오는지 구분하자.
+firstIdea: |
+  $x\to0-$ 는 $x<0$ 쪽, $x\to1+$ 는 $x>1$ 쪽에서 오는 것이므로 각각 그 구간의 그래프가 향하는 $y$ 값을 읽는다.
+steps:
+  - title: $x\to0-$ 의 극한
+    body: |
+      $x<0$ 에서 그래프는 위쪽에서 내려와 $(0,-1)$ 의 빈 점으로 향한다. 따라서
+      $$
+      \lim_{x\to0-}f(x)=-1
+      $$
+    why: |
+      극한은 점이 비어 있어도 그래프가 향하는 값으로 정해진다.
+  - title: $x\to1+$ 의 극한
+    body: |
+      $x>1$ 에서 그래프는 $(1,2)$ 의 빈 점에서 오른쪽 위로 올라가므로
+      $$
+      \lim_{x\to1+}f(x)=2
+      $$
+      따라서 합은 $-1+2=1$.
+    why: |
+      $x=1$ 에서의 함숫값 $f(1)=0$ 은 오른쪽 극한과 무관하다.
+pitfalls:
+  - |
+    $x\to0-$ 에서 $f(0)=2$ 나 $(0,1)$ 의 빈 점 값을 읽는 실수. 왼쪽 극한은 $x<0$ 의 곡선만 본다.
+  - |
+    $x\to1+$ 에서 $f(1)=0$ 을 읽는 실수. 오른쪽 극한은 $x>1$ 의 선분만 본다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이(최근 수정일 2025-09-08) 공통 1~22번 정답표와 값·선택지 번호 대조 일치. 풀이와 별도로 직접 계산한 값과도 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 원문 크롭(.cache/crops)과 본문·선택지·조건 상자를 한 줄씩 대조해 일치. 그림 SVG의 점·라벨·선 구성을 원문과 대조. 각 단계의 식 변형과 자주 틀리는 지점의 수치를 다시 계산해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+changelog:
+  - { date: 2026-12-01, note: 최초 공개 }
