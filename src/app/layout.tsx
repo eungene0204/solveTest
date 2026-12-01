@@ -4,6 +4,7 @@ import type { Metadata, Viewport } from 'next';
 import SearchForm from '../components/SearchForm';
 import Tracking from '../components/Tracking';
 import { pageMeta, SITE_URL } from '../lib/meta';
+import { statisticsPages, statisticsPath } from '../lib/statistics';
 import { SITE_NAME } from '../site';
 
 export const metadata: Metadata = { metadataBase: new URL(SITE_URL), ...pageMeta({ title: SITE_NAME }), verification: { google: 'cOA8DP13fw3PpXDn9N9_fsSPMHXQ8r98E7iRKy4n4bo' } };
@@ -18,8 +19,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <a className="brand" href="/">
               {SITE_NAME}
             </a>
-            <nav aria-label="주 메뉴">
-              <a className="site-menu-link" href="/#exam-menu">시험 목록</a>
+            <nav className="site-statistics-nav" aria-label="통계 메뉴">
+              {statisticsPages.map(({ category, title }) => (
+                <a key={category} href={statisticsPath(category)}>{title}</a>
+              ))}
             </nav>
             <SearchForm />
           </div>
