@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import ExamView from '../../[kind]/[year]/[subject]/[[...number]]/ExamView';
+import ExamYear from '../../[kind]/[year]/page';
 import { pageMeta } from '../../../lib/meta';
 import { titleOnlyExamGroups } from '../../../lib/planned-exams';
 
@@ -22,6 +23,9 @@ export default async function ExamIntro({ params }: Props) {
   const { slug } = await params;
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
+  if (slug === '2027-sookmyung-mock-essay') {
+    return <ExamYear params={Promise.resolve({ kind: 'sookmyung-mock', year: '2027' })} />;
+  }
   if (slug === '2027-hanyang-mock-essay') {
     return <ExamView params={{ kind: 'hanyang-mock', year: '2027', subject: 'math' }} />;
   }

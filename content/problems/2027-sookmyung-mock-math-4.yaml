@@ -1,0 +1,97 @@
+exam:
+  year: 2027
+  kind: sookmyung-mock
+  subject: math
+  part: common
+number: 4
+paperPage: 2
+paperCrop: [0.06, 0.095, 0.95, 0.71]
+problem:
+  body: "**계열 문항**"
+  conditions:
+    - |-
+      **\<다>**
+
+      첫째항이 $b$ ($b\ne0$), 공비가 $r$ ($r\ne1$)인 등비수열의 첫째항부터 제$n$항까지의 합을 $S_n$이라고 하면
+
+      $$
+      S_n=\frac{b(1-r^n)}{1-r}
+      $$
+
+      이고, 등비급수 $\displaystyle\sum_{n=1}^{\infty}br^{n-1}$은
+
+      $|r|<1$일 때 수렴하고 그 합은 $\dfrac{b}{1-r}$,
+
+      $|r|\ge1$일 때 발산한다.
+
+      $$
+      \begin{aligned}
+      T_n&=b+2br+3br^2+\cdots+nbr^{n-1}\\
+      &=\sum_{k=1}^{n}kbr^{k-1}
+      \end{aligned}
+      $$
+
+      이라고 하면
+
+      $$
+      \begin{aligned}
+      T_n-rT_n&=(1-r)T_n\\
+      &=b+br+br^2+\cdots\\
+      &\quad+br^{n-1}-nbr^n\\
+      &=S_n-nbr^n
+      \end{aligned}
+      $$
+
+      이 되고 $T_n=\dfrac{S_n-nbr^n}{1-r}$이 된다. $|r|<1$일 때, $\displaystyle\lim_{n\to\infty}nr^n=0$임이 알려져 있으므로
+
+      $$
+      \begin{aligned}
+      \lim_{n\to\infty}T_n
+      &=\lim_{n\to\infty}\frac{S_n-nbr^n}{1-r}\\
+      &=\frac{b}{(1-r)^2}
+      \end{aligned}
+      $$
+
+      따라서 $\displaystyle\sum_{n=1}^{\infty}nbr^{n-1}$은 수렴하고 그 합은 $\dfrac{b}{(1-r)^2}$이다.
+  after: |-
+    수열 $\{a_n\}$은 첫째항이 $a$, 공차가 $d$인 등차수열이고 $b_n=e^{a_n}$이다. 제시문을 읽고 다음 문제에 답하시오.
+
+    **2-2.** $e^a+e^d=1$일 때, 급수 $\displaystyle\sum_{n=1}^{\infty}nb_{2n}$의 합을 $a$에 대한 식으로 나타내시오.
+format: short
+answer:
+  value: 급수의 합은 $\dfrac{1-e^a}{e^a(2-e^a)^2}$이다.
+status: published
+difficulty: standard
+concepts:
+  - label: 자연수 계수가 붙은 등비급수
+    course2015: 미적분
+hint: 짝수 번째 항만 뽑았을 때의 첫째항과 공비를 각각 구하고 제시문 <다>의 마지막 식을 살펴보세요.
+firstIdea: 급수의 각 항에는 $n$이 곱해져 있다. 짝수 번째 항을 모은 수열을 등비수열로 쓰면 제시문 <다>의 $nbr^{n-1}$ 꼴과 대응한다.
+steps:
+  - title: 짝수 번째 항을 등비수열로 쓴다
+    body: $b_{2n}=e^{a+(2n-1)d}=e^{a+d}(e^{2d})^{n-1}$이다. 첫째항은 $e^{a+d}$이고 공비는 $e^{2d}$이다.
+    why: 이웃한 짝수 번째 항 사이의 첨자는 2만큼 증가한다.
+  - title: 수렴을 확인하고 합을 구한다
+    body: $e^d=1-e^a$이고 두 지수함수 값은 모두 양수이므로 $0<e^{2d}<1$이다. 그러므로 제시문 <다>에 따라 합은 $\dfrac{e^{a+d}}{(1-e^{2d})^2}$이다.
+    why: 공비가 수렴 조건을 만족하므로 자연수 계수가 곱해진 등비급수의 합을 쓸 수 있다.
+  - title: 공차를 없앤다
+    body: $1-e^{2d}=(1-e^d)(1+e^d)=e^a(2-e^a)$이고 $e^{a+d}=e^a(1-e^a)$이다. 이를 대입하면 합은 $\dfrac{1-e^a}{e^a(2-e^a)^2}$이다.
+    why: 주어진 관계로 $e^d$를 $a$에 대한 식으로 바꾸면 된다. $e^a>0$이므로 약분할 수 있다.
+pitfalls:
+  - $b_{2n}$에서 $n=1$에 해당하는 항은 $b_2$이며, 공비는 $e^d$의 제곱이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 문항카드 7쪽과 대조하고 급수 합의 지수식 변형을 기호 계산으로 검산함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 작성 후 문제지 2쪽의 제시문과 논제를 대조하고, 각 풀이 단계의 계산과 적용 조건을 따로 검토함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 제시문과 수식 폭, 목록 이동, 힌트·풀이 펼치기, 단계 링크와 답안 핵심을 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

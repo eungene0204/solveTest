@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../components/Breadcrumbs';
-import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
+import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, problemNumberLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
@@ -73,7 +73,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                   <li key={examPath(exam)}>
                     <a className="card card-link" href={examPath(exam)}>
                       <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
-                      <div className="small muted">{firstNumber(exam)}~{lastNumber(exam)}번 · {publishedCount}/{exam.count}문항 공개</div>
+                      <div className="small muted">{problemNumberLabel(exam.kind, firstNumber(exam))}~{problemNumberLabel(exam.kind, lastNumber(exam))}번 · {publishedCount}/{exam.count}문항 공개</div>
                     </a>
                   </li>
                 ))}

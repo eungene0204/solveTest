@@ -1,0 +1,70 @@
+exam:
+  year: 2027
+  kind: sookmyung-mock
+  subject: math
+  part: common
+number: 2
+paperPage: 1
+paperCrop: [0.06, 0.095, 0.95, 0.66]
+problem:
+  body: "**계열 문항**"
+  conditions:
+    - |-
+      **\<가>**
+
+      두 함수 $f(x)$, $g(x)$가 닫힌구간 $[a,b]$에서 연속일 때,
+
+      (1) $f(x)\ge0$이면, $\displaystyle\int_a^b f(x)\,dx\ge0$
+
+      (2) $f(x)\le g(x)$이면, $\displaystyle\int_a^b f(x)\,dx\le\int_a^b g(x)\,dx$
+    - |-
+      **\<나>**
+
+      $a>0$, $b>0$이면, $\dfrac{a+b}{2}\ge\sqrt{ab}$
+  after: |-
+    제시문을 읽고 다음 문제에 답하시오.
+
+    **1-2.** 부등식
+
+    $$
+    \int_1^2\frac{x^3}{x^6+x^3+1}\,dx\le\frac13
+    $$
+
+    이 성립함을 증명하시오.
+format: short
+answer:
+  value: 분모를 $x^3$으로 나누면 피적분함수는 $\dfrac13$ 이하이다.
+status: published
+difficulty: standard
+concepts:
+  - label: 산술·기하평균과 정적분
+    course2015: 수학Ⅱ
+hint: 분자가 1인 꼴로 바꾸면 산술평균과 기하평균을 비교할 두 항이 보입니다.
+firstIdea: 우변이 상수이고 적분 구간의 길이가 1이므로, 피적분함수의 상한을 상수로 잡는다. 분모의 $x^6$과 $1$을 분자의 $x^3$으로 나누면 서로 역수인 두 항이 생긴다.
+steps:
+  - title: 분모에서 역수 관계를 찾는다
+    body: $1\le x\le2$에서 피적분함수는 $\dfrac{1}{x^3+1+x^{-3}}$이다. 제시문 <나>에 따라 $x^3+x^{-3}\ge2\sqrt{x^3x^{-3}}=2$이다.
+    why: 두 항이 양수이고 곱이 1이어서 기하평균이 1로 일정하다.
+  - title: 상수를 적분한다
+    body: |-
+      분모가 $3$ 이상이므로 피적분함수는 $1/3$ 이하이다. 제시문 <가>의 (2)를 쓰면
+      $$\int_1^2\frac{x^3}{x^6+x^3+1}\,dx\le\int_1^2\frac13\,dx=\frac13.$$
+    why: 양수의 역수를 취하면 대소가 반대로 바뀌고, 비교할 두 함수는 해당 구간에서 연속이다.
+pitfalls:
+  - 분모의 하한을 구한 뒤 분수도 같은 방향의 부등식으로 쓰면 안 된다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 문항카드 7쪽과 대조하고 분모와 분자의 세 배의 차를 기호 계산으로 검산함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 작성 후 문제지 1쪽의 제시문과 논제를 대조하고, 각 풀이 단계의 계산과 적용 조건을 따로 검토함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 제시문과 수식 폭, 목록 이동, 힌트·풀이 펼치기, 단계 링크와 답안 핵심을 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

@@ -5,7 +5,7 @@ import JsonLd from '../../../../../components/JsonLd';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
 import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
-import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam } from '../../../../../lib/exams';
+import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam, problemNumberLabel } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
 import { pageMeta, SITE_URL } from '../../../../../lib/meta';
 import { SITE_NAME } from '../../../../../site';
@@ -111,10 +111,12 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const related = d.related.map((id) => list.find((p) => p.id === id)).filter((p): p is Problem => !!p);
 
   const blockers = PREVIEW && !published ? publishBlockers(d) : [];
+  const isSookmyungEssay = d.exam.kind === 'sookmyung-mock';
+  const numberLabel = problemNumberLabel(d.exam.kind, d.number);
   const noPaperType = isCalendarYearExam(d.exam.kind);
   const paperTypeLabel = d.paperType === 'ga' ? '가책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
-  const formatLabel = d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
+  const formatLabel = isSookmyungEssay ? '논술형' : d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
   const lastReviewed = d.reviews.map((r) => r.date).sort((a, b) => +b - +a)[0];
   const pr = d.problem;
 
@@ -139,7 +141,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const answer = (
     <>
       <p className="answer">
-        <strong>정답</strong>{' '}
+        <strong>{isSookmyungEssay ? '답안의 핵심' : '정답'}</strong>{' '}
         {d.format === 'choice' && d.answer.choice != null ? (
           <>
             {paperTypeLabel && `${paperTypeLabel} `}{CIRCLED[d.answer.choice - 1]}
@@ -178,18 +180,18 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
             { label: examYearTitle(exam), href: examYearPath(exam) },
             { label: areaLabel(exam), href: examPath(exam) },
           ]}
-          current={{ label: `${d.number}번`, href: urlOf(problem) }}
+          current={{ label: `${numberLabel}번`, href: urlOf(problem) }}
           indexable={published}
         />
         <h1>{title}</h1>
         <p className="muted small" style={{ margin: 0 }}>
-          {yearLabel(d.exam)} · {KIND_LABEL[d.exam.kind]} · {areaLabel(d.exam)} · {d.number}번 · {formatLabel}
+          {yearLabel(d.exam)} · {KIND_LABEL[d.exam.kind]} · {areaLabel(d.exam)} · {numberLabel}번 · {formatLabel}
           {d.answerOnly && <span className="badge-listening">듣기</span>}
         </p>
 
         {pr && (
           <section className="problem" aria-label="문제">
-            <div className="problem-text" {...html(withNumber(d.number, renderMarkdown(pr.body)))} />
+            <div className="problem-text" {...html(isSookmyungEssay ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
             {pr.passage && (
               <div className="passage-control">
                 <PassageDialog src={`/passages/${pr.passage}.png`} label={title} />
@@ -214,7 +216,9 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
             )}
             {!isSchoolSeptExam(d.exam.kind) && (
               <p className="problem-source">
-              {isHistExam(d.exam.kind)
+              {isSookmyungEssay
+                ? <>출처: 숙명여자대학교 {yearLabel(d.exam)} 모의논술 {areaLabel(d.exam)}</>
+                : isHistExam(d.exam.kind)
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
@@ -328,10 +332,10 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         )}
 
         <nav className="pager" aria-label="앞뒤 문항">
-          {prev ? <a href={urlOf(prev)}>← {prev.data.number}번</a> : <span>처음 문항</span>}
+          {prev ? <a href={urlOf(prev)}>← {problemNumberLabel(d.exam.kind, prev.data.number)}번</a> : <span>처음 문항</span>}
           {next ? (
             <a className="next" href={urlOf(next)}>
-              {next.data.number}번 →
+              {problemNumberLabel(d.exam.kind, next.data.number)}번 →
             </a>
           ) : (
             <span className="next">마지막 문항</span>

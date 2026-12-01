@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -24,6 +24,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'grade2-june': '6월 고2 전국연합학력평가',
   'grade3-july': '7월 고3 전국연합학력평가',
   'hanyang-mock': '한양대 모의논술',
+  'sookmyung-mock': '숙명여대 모의논술',
   grade9: '국가직 9급 공채 필기시험',
   hist81: '제81회 한국사능력검정시험 심화',
   hist80: '제80회 한국사능력검정시험 심화',
@@ -226,7 +227,7 @@ export const AREA_LABEL: Record<Subject, string> = {
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
 export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july';
 
-export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => (e.kind === 'grade9' || e.kind === 'hanyang-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (e.kind === 'grade9' || e.kind === 'hanyang-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -308,6 +309,28 @@ function areas2026(
 }
 
 export const EXAMS: Exam[] = [
+  {
+    year: 2027,
+    kind: 'sookmyung-mock',
+    subject: 'korean',
+    part: 'common',
+    count: 4,
+    curriculum: '2015',
+    paperUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518001.zip',
+    answerKeyUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518002.zip',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2027,
+    kind: 'sookmyung-mock',
+    subject: 'math',
+    part: 'common',
+    count: 6,
+    curriculum: '2015',
+    paperUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518001.zip',
+    answerKeyUrl: 'https://admission.sookmyung.ac.kr/upload/BBS0006/20260807093518002.zip',
+    rights: { ...UNCHECKED, thirdPartyMaterial: false },
+  },
   {
     // 한양대가 2026년 8월에 배포한 모의논술. 자연계열 문제 1·2의 물음 6개(1~6번)와 상경계열 문제 2의 물음 3개(7~9번)만 싣는다.
     year: 2027,
@@ -588,7 +611,11 @@ export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || isSch
 export const yearLabel = (e: ExamYearKey) => `${e.year}${isSchoolSeptExam(e.kind) ? '년' : isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
 export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e.kind]}`;
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;
-export const problemTitle = (e: ExamKey, n: number) => `${examTitle(e)} ${n}번`;
+export const problemNumberLabel = (kind: ExamKind, n: number) =>
+  kind === 'sookmyung-mock' ? `${Math.ceil(n / 2)}-${(n - 1) % 2 + 1}` : String(n);
+
+export const problemTitle = (e: ExamKey, n: number) =>
+  `${examYearTitle(e)} ${e.kind === 'sookmyung-mock' ? areaLabel(e) : SUBJECT_LABEL[e.subject]} ${problemNumberLabel(e.kind, n)}번`;
 
 export function examYears(): ExamYear[] {
   const groups = new Map<string, ExamYear>();

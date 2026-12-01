@@ -54,7 +54,7 @@ export default function Home() {
     {
       title: '대학별 논술',
       links: years
-        .filter((exam) => exam.kind === 'hanyang-mock')
+        .filter((exam) => exam.kind === 'hanyang-mock' || exam.kind === 'sookmyung-mock')
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
     },
     {
@@ -70,7 +70,9 @@ export default function Home() {
   ];
 
   for (const { title, exams } of titleOnlyExamGroups()) {
-    const links = exams.map(({ slug, title }) => ({ href: `/exams/${slug}/`, label: title }));
+    const links = exams
+      .filter(({ slug }) => slug !== '2027-sookmyung-mock-essay')
+      .map(({ slug, title }) => ({ href: `/exams/${slug}/`, label: title }));
     const existingGroup = examGroups.find((group) => group.title === title);
     if (existingGroup) existingGroup.links.push(...links);
     else examGroups.push({ title, links });
