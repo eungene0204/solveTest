@@ -111,12 +111,13 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const related = d.related.map((id) => list.find((p) => p.id === id)).filter((p): p is Problem => !!p);
 
   const blockers = PREVIEW && !published ? publishBlockers(d) : [];
-  const isSookmyungEssay = d.exam.kind === 'sookmyung-mock';
+  const essayUniversity = d.exam.kind === 'skku-mock' ? '성균관대학교'
+    : d.exam.kind === 'sookmyung-mock' ? '숙명여자대학교' : undefined;
   const numberLabel = problemNumberLabel(d.exam.kind, d.number);
   const noPaperType = isCalendarYearExam(d.exam.kind);
   const paperTypeLabel = d.paperType === 'ga' ? '가책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
-  const formatLabel = isSookmyungEssay ? '논술형' : d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
+  const formatLabel = essayUniversity ? '논술형' : d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
   const lastReviewed = d.reviews.map((r) => r.date).sort((a, b) => +b - +a)[0];
   const pr = d.problem;
 
@@ -141,7 +142,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const answer = (
     <>
       <p className="answer">
-        <strong>{isSookmyungEssay ? '답안의 핵심' : '정답'}</strong>{' '}
+        <strong>{essayUniversity ? '답안의 핵심' : '정답'}</strong>{' '}
         {d.format === 'choice' && d.answer.choice != null ? (
           <>
             {paperTypeLabel && `${paperTypeLabel} `}{CIRCLED[d.answer.choice - 1]}
@@ -191,7 +192,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
         {pr && (
           <section className="problem" aria-label="문제">
-            <div className="problem-text" {...html(isSookmyungEssay ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
+            <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
             {pr.passage && (
               <div className="passage-control">
                 <PassageDialog src={`/passages/${pr.passage}.png`} label={title} />
@@ -216,8 +217,8 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
             )}
             {!isSchoolSeptExam(d.exam.kind) && (
               <p className="problem-source">
-              {isSookmyungEssay
-                ? <>출처: 숙명여자대학교 {yearLabel(d.exam)} 모의논술 {areaLabel(d.exam)}</>
+              {essayUniversity
+                ? <>출처: {essayUniversity} {yearLabel(d.exam)} 모의논술 {areaLabel(d.exam)}</>
                 : isHistExam(d.exam.kind)
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'

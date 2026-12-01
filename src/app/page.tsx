@@ -54,7 +54,7 @@ export default function Home() {
     {
       title: '대학별 논술',
       links: years
-        .filter((exam) => exam.kind === 'hanyang-mock' || exam.kind === 'sookmyung-mock')
+        .filter((exam) => exam.kind === 'hanyang-mock' || exam.kind === 'sookmyung-mock' || exam.kind === 'skku-mock')
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
     },
     {

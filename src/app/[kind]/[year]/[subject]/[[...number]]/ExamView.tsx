@@ -53,7 +53,7 @@ export default function ExamView({ params }: { params: ExamParams }) {
           <>
             {' · '}
             <a href={exam.answerKeyUrl} target="_blank" rel="noopener">
-              {exam.kind === 'sookmyung-mock' ? '공식 문항카드·예시 답안' : '공식 정답표'} ↗
+              {exam.kind === 'sookmyung-mock' ? '공식 문항카드·예시 답안' : exam.kind === 'skku-mock' ? '공식 해설지' : '공식 정답표'} ↗
             </a>
           </>
         )}

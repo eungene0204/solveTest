@@ -1,0 +1,59 @@
+exam:
+  kind: skku-mock
+  year: 2027
+  subject: math
+  part: common
+number: 4
+paperPage: 4
+problem:
+  body: >-
+    **[문제 2-ⅰ] (10점)**
+
+
+    $F$는 주기가 1인 함수다. $0\le x\le1/2$에서 $F(x)=-2x^2+x$, $1/2\le x<1$에서
+    $F(x)=2x^2-3x+1$이다. $A=(0,-1)$, $B=(3,-5)$, $C=(c,F(c))$이다. $C$에서 그은 접선과 직선
+    $AB$의 교점을 $D$라 한다.
+
+
+    $AB$의 식을 구하고 모든 $C$에 대해 $D$가 유일함을 보여라. $C=(n,0)$이고 $n$이 정수일 때 $D$를 구하라.
+format: short
+answer:
+  value: $y=-4x/3-1$, $D=\bigl(3(n-1)/7,-(4n+3)/7\bigr)$
+status: published
+difficulty: standard
+concepts:
+  - label: 접선의 기울기와 교점
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 두 직선의 기울기가 같아질 수 있는지 살펴보자.
+firstIdea: 함수의 기울기는 한 주기 안에서 범위를 구하면 전체에서 알 수 있다.
+steps:
+  - title: 직선과 접선의 기울기
+    body: $AB$의 기울기는 $-4/3$이고 $y$절편은 $-1$이다. 각 반주기에서 $F'$는 $1$에서 $-1$까지 또는 $-1$에서
+      $1$까지 변한다. 접합점에서도 양쪽 기울기가 일치한다.
+    why: 서로 기울기가 다르므로 두 직선은 정확히 한 점에서 만난다.
+  - title: 교점의 가로 좌표 나타내기
+    body: $s=F'(c)$, $d=x_D$라 두면 $d=(cs-F(c)-1)/(s+4/3)$이다. $s$는 항상 $[-1,1]$에 속한다.
+    why: 접선의 식과 $AB$의 식을 연립한다. 분모는 언제나 양수다.
+  - title: 정수에서의 교점
+    body: 정수 $n$에서 $s=1$이고 $F(n)=0$이라서 $d=3(n-1)/7$이다. 이를 $AB$의 식에 넣으면
+      $y_D=-(4n+3)/7$이다.
+    why: 주기에 의해 정수에서의 함수값과 기울기는 0에서와 같다.
+pitfalls:
+  - 주기가 있다는 사실만으로 미분 가능하다고 결론 내릴 수 없다. 접합점의 좌우 기울기를 대조한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 8월 14일 수정 문제지와 공식 수리형 예시 답안의 번호 및 결과 대조. 접선 교점의 끝값과 반주기별 범위로 교차 검산함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 공식 문제지 쪽 이미지와 재서술한 조건·수식·배점을 대조함. 접선 식, 경계값과 부호를 분리해 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 과목 목록에서 문항 이동, 힌트·풀이 펼침, 정답과 단계 링크, 문서·수식 너비 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

@@ -5,15 +5,19 @@ import { pageMeta } from '../../../lib/meta';
 import { titleOnlyExamGroups } from '../../../lib/planned-exams';
 
 const exams = titleOnlyExamGroups().flatMap(({ exams }) => exams);
+const skkuSlug = '2027-skku-mock-essay';
 
 export function generateStaticParams() {
-  return exams.map(({ slug }) => ({ slug }));
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }];
 }
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
+  if (slug === skkuSlug) {
+    return pageMeta({ title: '2027학년도 성균관대 모의논술 수리형', path: '/skku-mock/2027/math/', noindex: true });
+  }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
   return pageMeta({ title: exam.title, path: `/exams/${slug}/`, noindex: true });
@@ -21,6 +25,9 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function ExamIntro({ params }: Props) {
   const { slug } = await params;
+  if (slug === skkuSlug) {
+    return <ExamView params={{ kind: 'skku-mock', year: '2027', subject: 'math' }} />;
+  }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
   if (slug === '2027-sookmyung-mock-essay') {
