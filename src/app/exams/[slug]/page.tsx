@@ -36,6 +36,9 @@ export default async function ExamIntro({ params }: Props) {
   if (slug === '2027-hanyang-mock-essay') {
     return <ExamView params={{ kind: 'hanyang-mock', year: '2027', subject: 'math' }} />;
   }
+  if (slug === '2027-dongguk-mock-essay') {
+    return <ExamView params={{ kind: 'dongguk-mock', year: '2027', subject: 'math' }} />;
+  }
   if (slug === '2026-06-grade2') {
     return <ExamView params={{ kind: 'grade2-june', year: '2026', subject: 'math' }} />;
   }

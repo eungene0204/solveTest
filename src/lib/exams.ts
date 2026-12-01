@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'skku-mock', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'skku-mock', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -26,6 +26,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'hanyang-mock': '한양대 모의논술',
   'sookmyung-mock': '숙명여대 모의논술',
   'skku-mock': '성균관대 모의논술',
+  'dongguk-mock': '동국대 모의논술',
   grade9: '국가직 9급 공채 필기시험',
   hist81: '제81회 한국사능력검정시험 심화',
   hist80: '제80회 한국사능력검정시험 심화',
@@ -228,7 +229,7 @@ export const AREA_LABEL: Record<Subject, string> = {
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
 export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july';
 
-export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (e.kind === 'grade9' || e.kind === 'hanyang-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -365,6 +366,17 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+  {
+    // 동국대가 2026년 9월에 배포한 온라인 모의논술. 자연계열 문제 1~3의 물음 7개만 싣는다(문제1 → 1번, 문제2 (1)~(3) → 2~4번, 문제3 (1)~(3) → 5~7번).
+    year: 2027,
+    kind: 'dongguk-mock',
+    subject: 'math',
+    part: 'common',
+    count: 7,
+    curriculum: '2015',
+    noOfficialPaper: true,
+    rights: UNCHECKED,
+  },
     year: 2026,
     kind: 'grade3-july',
     subject: 'math',
