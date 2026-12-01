@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import ExamView from '../../[kind]/[year]/[subject]/[[...number]]/ExamView';
 import { pageMeta } from '../../../lib/meta';
 import { titleOnlyExamGroups } from '../../../lib/planned-exams';
 
@@ -21,6 +22,12 @@ export default async function ExamIntro({ params }: Props) {
   const { slug } = await params;
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
+  if (slug === '2026-09-grade1') {
+    return <ExamView params={{ kind: 'grade1-sept', year: '2026', subject: 'math' }} />;
+  }
+  if (slug === '2026-09-grade2') {
+    return <ExamView params={{ kind: 'grade2-sept', year: '2026', subject: 'math' }} />;
+  }
 
   return (
     <>

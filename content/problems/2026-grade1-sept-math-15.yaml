@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+problem:
+  body: 두 이차정사각행렬 $A$, $B$가 $A+B=\begin{pmatrix}1&4\\a&-4\end{pmatrix}$, $2A+B=\begin{pmatrix}3&5\\b&-2\end{pmatrix}$를 만족시킨다. $AB=O$일 때, $a+b$의 값은? (단, $a$와 $b$는 상수이고, $O$는 영행렬이다.) [4점]
+  choices:
+    - "10"
+    - "13"
+    - "16"
+    - "19"
+    - "22"
+format: choice
+answer:
+  value: "16"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 행렬의 곱
+    course2015: 해당 없음
+    course2022: 공통수학1
+hint: 두 행렬식의 차에서 $A$를 구한 뒤 곱의 위쪽 행부터 살펴보자.
+firstIdea: 두 식을 빼면 $A$가 결정되고, 첫 식에 대입하면 $B$도 표현된다.
+steps:
+  - title: 각 행렬 구하기
+    body: $A=\begin{pmatrix}2&1\\b-a&2\end{pmatrix}$, $B=\begin{pmatrix}-1&3\\2a-b&-6\end{pmatrix}$이다.
+    why: 두 번째 식에서 첫 번째 식을 빼고, 첫 번째 식에서 구한 $A$를 뺀다.
+  - title: 영행렬의 성분 이용하기
+    body: $AB$의 왼쪽 위 성분에서 $2a-b=2$이다. 오른쪽 아래 성분에서 $3(b-a)-12=0$이므로 $b-a=4$이다. 따라서 $a=6$, $b=10$이다.
+    why: 두 식을 만족하면 $AB$의 나머지 두 성분도 0이 된다. 따라서 $a+b=16$이다.
+pitfalls:
+  - $AB$의 성분을 구할 때 $BA$로 순서를 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

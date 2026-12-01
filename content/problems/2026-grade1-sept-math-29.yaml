@@ -1,0 +1,53 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 29
+paperPage: 12
+problem:
+  body: 다음 조건을 만족시키는 $9$ 이하의 자연수 $a$, $b$, $c$, $d$, $e$의 모든 순서쌍 $(a,b,c,d,e)$의 개수를 구하시오. [4점]
+  conditions:
+    - (가) $a<b<c<d<e$
+    - (나) $2(b-a)<e-b$
+    - (다) $b\times e$는 짝수이다.
+format: short
+answer:
+  value: "66"
+status: published
+difficulty: hard
+concepts:
+  - label: 조합과 정수 간격
+    course2015: 수학
+    course2022: 공통수학1
+hint: 양끝에 가까운 $a,b,e$를 먼저 정하면 가운데 두 수는 어떻게 고를 수 있을까?
+firstIdea: $b,e$를 고정하면 $a$의 가능한 개수와 $c,d$의 가능한 개수를 따로 곱할 수 있다.
+steps:
+  - title: 각 끝점의 기여 계산하기
+    body: $b<e$를 정하고 $b$ 또는 $e$가 짝수인 경우만 남긴다. $a=b-j$라 두면 $1\le j\le\min(b-1,\lfloor(e-b-1)/2\rfloor)$이다. 각 $a$에 대해 $c,d$를 고르는 방법은 $\binom{e-b-1}{2}$가지이다.
+    why: 조건 (나)를 정수 간격 $j$로 바꾸면 상한이 나오고, 가운데에서 고른 두 수는 작은 것부터 쓰면 순서가 정해진다.
+  - title: 끝점별로 합하기
+    body: $e=5,6,7,8,9$별로 위 곱을 합하면 각각 $1,4,7,26,28$가지이다. 따라서 모두 $66$가지이다.
+    why: $ele4$에서는 다섯 자연수를 오름차순으로 고를 수 없다.
+pitfalls:
+  - $2(b-a)<e-b$가 엄격한 부등식이므로 등호를 포함하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 에이전트
+    date: 2026-12-01
+    note: 이전 대화 없이 해당 문제 이미지로만 재풀이. b,e를 고정한 조합 계산과 1~9의 오중 순회가 일치함. 공식 정답 66와 일치.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

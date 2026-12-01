@@ -1,0 +1,53 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 18
+paperPage: 7
+problem:
+  body: $2\le m\le6$인 실수 $m$에 대하여 이차함수 $f(x)=x^2+x-4$의 그래프와 직선 $y=mx+4$가 만나는 두 점을 각각 $A$, $B$라 하자. 두 점 $C(0,-4)$, $D(0,4)$에 대하여 삼각형 $OAC$의 넓이를 $S_1$, 삼각형 $OBD$의 넓이를 $S_2$라 할 때, $(S_1+S_2)^2$의 최솟값은? (단, $O$는 원점이고, 점 $A$의 $x$좌표는 점 $B$의 $x$좌표보다 작다.) [4점]
+  choices:
+    - "130"
+    - "132"
+    - "134"
+    - "136"
+    - "138"
+  figure: 2026-grade1-sept-math-18
+format: choice
+answer:
+  value: "132"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 교점의 거리와 삼각형 넓이
+    course2015: 수학
+    course2022: 공통수학1
+hint: 두 삼각형의 밑변을 $y$축 위에 두고 높이를 나타내자.
+firstIdea: 두 교점의 가로 좌표를 근으로 두면 넓이 합이 두 근 사이 거리의 2배가 된다.
+steps:
+  - title: 넓이 합 나타내기
+    body: 교점의 가로 좌표를 $u<v$라 하면 $x^2+(1-m)x-8=0$의 두 근이다. $uv=-8$이므로 $u<0<v$이고 $S_1+S_2=2(v-u)$이다.
+    why: 밑변의 길이는 모두 4이며 각 높이는 $y$축에서 교점까지의 거리이다.
+  - title: 제곱하고 최솟값 구하기
+    body: $4(v-u)^2=4((m-1)^2+32)$이다. $2$부터 $6$까지는 $m=2$에서 가장 작아 $132$이다.
+    why: 두 근의 차의 제곱은 합의 제곱에서 곱의 네 배를 뺀 값이고, 이 구간에서 $m-1$은 양수이다.
+pitfalls:
+  - 넓이에는 가로 좌표의 절댓값이 들어간다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

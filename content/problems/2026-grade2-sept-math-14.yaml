@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 14
+paperPage: 5
+problem:
+  body: 자연수 $n\ge2$에 대해 상용로그 $\log(n/5)$의 실수 $n$제곱근 개수를 $f(n)$이라 하자. $\sum_{n=2}^{10} f(n)$을 구하라. [4점]
+  choices:
+    - "8"
+    - "9"
+    - "10"
+    - "11"
+    - "12"
+format: choice
+answer:
+  value: "10"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 거듭제곱근
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 로그의 부호를 먼저 나누고 근의 차수가 홀수인지 짝수인지 보자.
+firstIdea: 진수가 $1$보다 작은 구간과 큰 구간에서는 로그의 부호가 달라진다.
+steps:
+  - title: 거듭제곱근 적용하기
+    body: $2,3,4$에서는 음수라 개수가 $0,1,0$이고, $5$에서는 로그가 $0$이라 근이 하나다. $6,7,8,9,10$에서는 양수라 차례로 $2,1,2,1,2$개다. 총 $10$개다.
+    why: 홀수 제곱은 모든 실수를 값으로 갖고, 짝수 제곱의 양수 해에는 두 부호가 존재한다.
+pitfalls:
+  - $n=5$일 때 서로 다른 실근은 $0$ 하나다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

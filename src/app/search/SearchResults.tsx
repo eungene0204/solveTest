@@ -2,7 +2,7 @@
 
 import { useSearchParams } from 'next/navigation';
 import { useEffect, useMemo } from 'react';
-import { KIND_LABEL, isCalendarYearExam, SUBJECT_LABEL, type ExamKind, type Subject } from '../../lib/exams';
+import { examYearTitle, SUBJECT_LABEL, type ExamKind, type Subject } from '../../lib/exams';
 import { search, type IndexEntry } from '../../lib/query';
 import { track } from '../../lib/track';
 
@@ -56,7 +56,7 @@ function Results({ r, exams }: { r: ReturnType<typeof search>; exams: ExamInfo[]
   const { year, kind = 'suneung', subject, number } = r.parsed;
   if (year != null && (number != null || subject != null)) {
     const exam = exams.find((e) => e.year === year && e.kind === kind && e.subject === (subject ?? 'math'));
-    const label = `${year}${isCalendarYearExam(kind) ? '년도' : '학년도'} ${KIND_LABEL[kind]} ${SUBJECT_LABEL[subject ?? 'math']}${number == null ? '' : ` ${number}번`}`;
+    const label = `${examYearTitle({ year, kind })} ${SUBJECT_LABEL[subject ?? 'math']}${number == null ? '' : ` ${number}번`}`;
     if (!exam) return <p>{label}는 아직 지원하지 않는 시험입니다.</p>;
     if (number != null && (number < exam.first || number > exam.last)) {
       return <p><a href={exam.url}>{SUBJECT_LABEL[exam.subject]} 문항 목록</a>에는 {exam.first}~{exam.last}번이 있습니다.</p>;

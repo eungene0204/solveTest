@@ -1,0 +1,42 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 26
+paperPage: 10
+problem:
+  body: 첫째항이 같은 양의 등비수열 $\{a_n\},\{b_n\}$에 대해 $a_7=b_3$, $\sum_{k=1}^3 b_k/a_k=91$이다. $\sum_{k=1}^3 a_{k+1}/b_k=q/p$를 기약분수로 쓸 때 $p+q$를 구하라. [4점]
+format: short
+answer:
+  value: "118"
+status: published
+difficulty: standard
+concepts:
+  - label: 등비수열
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 첫째항이 같으므로 항의 비를 두 공비의 비로 나타낼 수 있다.
+firstIdea: 두 수열의 공비를 $r,s$라 하면 $a_7=b_3$에서 $s=r^3$이다.
+steps:
+  - title: 등비수열 적용하기
+    body: $u=s/r$라 하면 $1+u+u^2=91$이므로 $u=9$다. $u=r^2$라서 $r=3$이다. 구하는 합은 $3(1+1/9+1/81)=91/27$이고 답은 $118$이다.
+    why: 양의 공비만 가능하다. $a_{k+1}/b_k=r(r/s)^{k-1}$이다.
+pitfalls:
+  - 마지막 합에서는 첫 번째 합에 사용한 공비의 비가 뒤집힌다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

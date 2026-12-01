@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 27
+paperPage: 11
+problem:
+  body: 모든 항의 계수가 실수인 두 다항식 $f(x)$, $g(x)$가 다음 조건을 만족시킨다.
+  conditions:
+    - (가) $f(x)$를 $g(x)+x^2$으로 나눈 몫은 $x$이고, 나머지는 $g(x)-2x^2+4x$이다.
+    - (나) $f(x)$는 $g(x)$로 나누어떨어진다.
+  after: $f(3)$의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "77"
+status: published
+difficulty: hard
+concepts:
+  - label: 다항식의 나눗셈과 나머지의 차수
+    course2015: 수학
+    course2022: 공통수학1
+hint: 몫과 나머지로 $f$를 복원하고 $g$로 나누어떨어지는 부분을 표시하자.
+firstIdea: 두 조건에서 $g$는 하나의 고정된 삼차식을 나누며, 나머지 차수 조건은 $g$의 최고차항을 정한다.
+steps:
+  - title: $g$가 나누는 식 찾기
+    body: $f=(x+1)g+x(x^2-2x+4)$이므로 $g$는 $x(x^2-2x+4)$의 약수이다.
+    why: 조건 (가)의 나눗셈 식을 정리하고 조건 (나)를 적용한다.
+  - title: 차수와 계수 제한하기
+    body: $g$의 차수가 3이면 나머지의 차수도 3이라 불가능하다. 2보다 작아도 나머지의 차수가 2라 불가능하다. 따라서 $g$는 이차식이고 그 최고차항 계수는 2이다.
+    why: 나머지에서 $x^2$항이 사라져야 한다.
+  - title: 함숫값 구하기
+    body: $x^2-2x+4$는 실수에서 인수분해되지 않으므로 $g=2(x^2-2x+4)$이다. 따라서 $f(3)=4cdot14+3cdot7=77$이다.
+    why: 고정된 삼차식의 이차 약수는 이 인수의 상수배뿐이다.
+pitfalls:
+  - 나머지의 차수는 나누는 식의 차수보다 작아야 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 에이전트
+    date: 2026-12-01
+    note: 이전 대화 없이 해당 문제 이미지로만 재풀이. 나머지의 차수로 이차항 계수를 결정하고, 실수 다항식의 약수 조건에서 g를 구함. 공식 정답 77와 일치.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

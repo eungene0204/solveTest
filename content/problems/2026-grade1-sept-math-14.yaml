@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 14
+paperPage: 5
+problem:
+  body: 최고차항의 계수가 $1$인 이차함수 $y=f(x)$의 그래프의 꼭짓점이 직선 $y=3x$ 위에 있다. 함수 $y=f(x)$의 그래프와 $x$축이 서로 다른 두 점 $A$, $B$에서 만날 때, 두 점 $A$, $B$의 $x$좌표를 각각 $\alpha$, $\beta$라 하자. $\alpha^2+\beta^2=20$일 때, $f(2)$의 값은? [4점]
+  choices:
+    - "8"
+    - "9"
+    - "10"
+    - "11"
+    - "12"
+format: choice
+answer:
+  value: "10"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 이차함수의 꼭짓점과 두 근
+    course2015: 수학
+    course2022: 공통수학1
+hint: 꼭짓점의 가로 좌표 하나로 함수를 표현하자.
+firstIdea: 꼭짓점이 직선 위에 있으므로 그 점을 $(t,3t)$로 두면 함수의 계수가 모두 $t$로 표현된다.
+steps:
+  - title: 근의 제곱합 나타내기
+    body: $f(x)=(x-t)^2+3t$에서 $\alpha+\beta=2t$, $\alpha\beta=t^2+3t$이다. 따라서 $\alpha^2+\beta^2=2t^2-6t$이다.
+    why: 제곱합은 합의 제곱에서 곱의 두 배를 빼면 된다.
+  - title: 꼭짓점 조건 적용하기
+    body: $t^2-3t=10$에서 $t=-2$ 또는 $5$이다. $3t<0$이므로 $t=-2$, 따라서 $f(2)=16-6=10$이다.
+    why: 서로 다른 두 실근을 갖는 경우만 남긴다.
+pitfalls:
+  - 위로 열린 포물선이 $x$축과 두 번 만나면 꼭짓점은 $x$축 아래에 있어야 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

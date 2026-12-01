@@ -22,7 +22,7 @@ const concept = z.object({
   label: z.string().min(1),
   /** 수학은 과목명, 영어·국어·한국사·탐구·제2외국어는 영역(과목)명을 쓴다. */
   course2015: z.string().min(1),
-  course2022: z.enum(['대수', '미적분Ⅰ', '확률과 통계', '미적분Ⅱ', '기하']).optional(),
+  course2022: z.enum(['공통수학1', '대수', '미적분Ⅰ', '확률과 통계', '미적분Ⅱ', '기하']).optional(),
 });
 
 const date = z.coerce.date();

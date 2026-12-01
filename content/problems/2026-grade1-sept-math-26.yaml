@@ -1,0 +1,45 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: math
+  part: common
+number: 26
+paperPage: 10
+problem:
+  body: $x$에 대한 연립부등식 $$\begin{cases}|x-a|\le2\\x^2+(a^2-5)x-5a^2\le0\end{cases}$$ 을 만족시키는 정수 $x$의 개수가 $5$가 되도록 하는 모든 자연수 $a$의 값의 합을 구하시오. [4점]
+format: short
+answer:
+  value: "6"
+status: published
+difficulty: standard
+concepts:
+  - label: 절댓값 부등식과 구간의 교집합
+    course2015: 수학
+    course2022: 공통수학1
+hint: 첫 부등식만 만족하는 정수가 몇 개인지 세어 보자.
+firstIdea: 첫 구간에 정수가 정확히 다섯 개 있으므로 다섯 개가 모두 두 번째 구간에 있어야 한다.
+steps:
+  - title: 각 해의 구간 구하기
+    body: 첫 식은 $a-2\le x\le a+2$이고 둘째 식은 $(x-5)(x+a^2)\le0$이므로 $-a^2\le x\le5$이다.
+    why: 절댓값은 중심으로부터의 거리를 뜻하고, 두 일차 인수의 곱은 두 근 사이에서 0 이하이다.
+  - title: 양 끝 확인하기
+    body: $a\ge1$이면 $-a^2\le a-2$가 성립한다. 따라서 $a+2\le5$이면 충분하다. 가능한 $a$는 $1,2,3$이므로 합은 $6$이다.
+    why: 첫 구간의 양 끝이 정수이므로 두 끝이 모두 포함되어야 다섯 개를 유지한다.
+pitfalls:
+  - 교집합에서 정수를 세므로 합집합으로 구간을 합치지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: EBSi 공식 정답표와 공식 해설 첫 쪽의 정답을 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 원문 12쪽의 확대 이미지에서 해당 문항의 문구·배점·수식·선택지 및 그림을 대조하고 작성 후 계산과 조건을 다시 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: Chrome 375px에서 목록→문항 이동, 힌트와 풀이를 연 상태의 가로 넘침, 정답 표시와 단계 링크를 확인함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

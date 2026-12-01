@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 21
+paperPage: 9
+problem:
+  body: |-
+    모든 항이 $0$이 아닌 정수이고 공차가 음수인 등차수열 $\{a_n\}$이 있다. 수열 $\{b_n\}$을 다음과 같이 정한다. [4점]
+
+    $$b_n=\sum_{k=1}^n\lvert a_k\rvert-\left\lvert\sum_{k=1}^n a_k\right\rvert$$
+  choices:
+    - "20"
+    - "24"
+    - "28"
+    - "32"
+    - "36"
+  conditions:
+    - (가) $b_3=0$이고 $b_4\ne0$이다.
+    - (나) $b_4,b_5,b_6$은 이 순서로 등차수열을 이룬다.
+  after: $b_{10}=48$일 때 $b_5$를 구하라.
+format: choice
+answer:
+  value: "28"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+  - label: 등차수열과 절댓값
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 절댓값 안팎에서 양수 항과 음수 항의 크기를 각각 합쳐 보자.
+firstIdea: 양수 항의 합을 $P$, 음수 항의 절댓값 합을 $N$이라 두면 두 합 중 작은 쪽이 두 번 세어진다.
+steps:
+  - title: 등차수열과 절댓값 적용하기
+    body: 공차를 $-d$라 하면 $2d<a_1<3d$이고 $d\ge2$다. $N_{10}=7(6d-a_1)>21d>24$이므로 $P=24$다. $3(a_1-d)=24$에서 $a_1=d+8$이므로 $d=5,6,7$이다. 이때 $(b_4,b_5,b_6)$은 각각 $(4,18,42)$, $(8,28,48)$, $(12,38,48)$이다. 가운데 경우만 등차수열이므로 답은 $28$이다.
+    why: $b_n=P+N-\lvert P-N\rvert=2\min(P,N)$이다. 처음 세 항은 양수, 넷째항부터 음수다.
+pitfalls:
+  - 음수 항의 절댓값 합이 $P$를 넘으면 $b_n$은 $2P$에서 더 커지지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-01
+    note: 정수 첫째항·공차를 열거하고 원문에 정의된 두 합을 직접 계산해 조건을 만족하는 조합 확인.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

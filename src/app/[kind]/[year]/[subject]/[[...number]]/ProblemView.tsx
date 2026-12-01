@@ -5,7 +5,7 @@ import JsonLd from '../../../../../components/JsonLd';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
 import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
-import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam } from '../../../../../lib/exams';
+import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
 import { pageMeta, SITE_URL } from '../../../../../lib/meta';
 import { SITE_NAME } from '../../../../../site';
@@ -217,14 +217,10 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
-                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
+                  : isSchoolSeptExam(d.exam.kind)
+                    ? <>출처: 인천광역시교육청 · EBSi {examYearTitle(d.exam)} 수학</>
+                    : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
             </p>
-            {(exam.paperUrl || exam.answerKeyUrl) && (
-              <ul className="problem-source-links" aria-label="공식 자료">
-                {exam.paperUrl && <li><a href={exam.paperUrl}>공식 문제지</a></li>}
-                {exam.answerKeyUrl && <li><a href={exam.answerKeyUrl}>공식 정답표</a></li>}
-              </ul>
-            )}
           </section>
         )}
 

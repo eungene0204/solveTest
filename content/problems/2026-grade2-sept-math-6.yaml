@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: math
+  part: common
+number: 6
+paperPage: 2
+problem:
+  body: $8^x<1024\cdot2^x$를 만족하는 자연수 $x$를 모두 더하라. [3점]
+  choices:
+    - "7"
+    - "8"
+    - "9"
+    - "10"
+    - "11"
+format: choice
+answer:
+  value: "10"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 지수부등식
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 양변을 $2$의 거듭제곱으로 바꿔 보자.
+firstIdea: 밑을 통일하면 증가함수의 성질에 따라 지수만 비교할 수 있다.
+steps:
+  - title: 지수부등식 적용하기
+    body: $2^{3x}<2^{10+x}$이므로 $x<5$다. 자연수 해의 합은 $1+2+3+4=10$이다.
+    why: $8=2^3$이고 $1024=2^{10}$이다.
+pitfalls:
+  - $x=5$에서는 두 변이 같으므로 합에서 제외한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-01
+    note: 2026년 9월 고2 수학 EBSi 공식 정답표와 정답 및 해설의 정답란을 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-01
+    note: 해당 문제지 쪽을 열어 배점·수식·조건·선택지 순서를 대조하고, 단계의 계산과 정답을 다시 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-01
+    note: 375px Chrome에서 문제·힌트·풀이·정답과 접기/펼치기를 확인. 가로 넘침 및 수식 오류 없음.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개
