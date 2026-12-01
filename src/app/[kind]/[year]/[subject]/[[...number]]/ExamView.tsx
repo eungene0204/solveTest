@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import Breadcrumbs from '../../../../../components/Breadcrumbs';
 import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, lastNumber } from '../../../../../lib/exams';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, inExam, isListed, urlOf } from '../../../../../lib/problems';
@@ -20,8 +21,8 @@ function load(params: ExamParams) {
 export function examMetadata(params: ExamParams) {
   const { exam, publishedCount } = load(params);
   return pageMeta({
-    title: `${examYearTitle(exam)} ${areaLabel(exam)} 풀이`,
-    description: `${examYearTitle(exam)} ${areaLabel(exam)} ${firstNumber(exam)}~${lastNumber(exam)}번 힌트와 단계별 풀이`,
+    title: `${examYearTitle(exam)} ${areaLabel(exam)} 기출문제와 해설`,
+    description: `${examYearTitle(exam)} ${areaLabel(exam)} ${firstNumber(exam)}~${lastNumber(exam)}번 문항 목록입니다. 공개된 문항의 해설과 정답을 확인할 수 있습니다.`,
     path: examPath(exam),
     noindex: publishedCount === 0,
   });
@@ -32,12 +33,14 @@ export default function ExamView({ params }: { params: ExamParams }) {
   const byNumber = new Map(listed.map((p) => [p.data.number, p]));
   return (
     <>
-      <nav className="crumbs" aria-label="위치">
-        <a href="/">시험 목록</a> › <a href={examYearPath(exam)}>{examYearTitle(exam)}</a>
-      </nav>
+      <Breadcrumbs
+        parents={[{ label: examYearTitle(exam), href: examYearPath(exam) }]}
+        current={{ label: areaLabel(exam), href: examPath(exam) }}
+        indexable={publishedCount > 0}
+      />
       <h1>{examYearTitle(exam)} {areaLabel(exam)}</h1>
       <p className="muted small">
-        풀이 공개 {publishedCount}/{exam.count}문항
+        {publishedCount}/{exam.count}문항 공개
         {exam.paperUrl && (
           <>
             {' · '}

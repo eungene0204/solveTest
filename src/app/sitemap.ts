@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastmod = (dates: Date[]) => (dates.length ? [...dates].sort((a, b) => +b - +a)[0].toISOString().slice(0, 10) : undefined);
   const url = (loc: string, lastModified?: string) => ({ url: new URL(loc, SITE_URL).href, lastModified });
 
-  const out: MetadataRoute.Sitemap = [url('/')];
+  const out: MetadataRoute.Sitemap = [url('/'), url('/history-exam/2026/'), url('/terms/')];
   for (const examYear of examYears()) {
     const yearDates: Date[] = [];
     for (const exam of examYear.exams) {

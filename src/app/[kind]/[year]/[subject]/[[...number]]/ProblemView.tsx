@@ -1,11 +1,14 @@
 import { notFound } from 'next/navigation';
 import AdSlot from '../../../../../components/AdSlot';
+import Breadcrumbs from '../../../../../components/Breadcrumbs';
+import JsonLd from '../../../../../components/JsonLd';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
 import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
 import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
-import { pageMeta } from '../../../../../lib/meta';
+import { pageMeta, SITE_URL } from '../../../../../lib/meta';
+import { SITE_NAME } from '../../../../../site';
 import { allProblems, figureSvg, hasPage, inExam, isListed, PREVIEW, titleOf, urlOf, type Problem } from '../../../../../lib/problems';
 import { publishBlockers } from '../../../../../lib/schema';
 
@@ -80,11 +83,16 @@ function load(params: ProblemParams): Problem {
 export function problemMetadata(params: ProblemParams) {
   const problem = load(params);
   const title = titleOf(problem);
+  const { answerOnly, concepts, status } = problem.data;
+  const topics = concepts.map(({ label }) => label).join('·');
   return pageMeta({
-    title: `${title} 풀이`,
-    description: `${title} 힌트와 단계별 풀이. 첫 식을 세우는 근거와 자주 틀리는 지점을 함께 정리했습니다.`,
+    title: `${title} ${answerOnly ? '듣기 문제와 정답' : '풀이'}`,
+    description: status === 'withdrawn' ? `${title} 풀이는 수정 중입니다.`
+      : answerOnly ? `${title} 듣기 문항의 문제와 공식 정답을 확인할 수 있습니다.`
+        : `${title} 기출문제와 힌트, 단계별 풀이를 확인할 수 있습니다.${topics ? ` 관련 개념은 ${topics}입니다.` : ''}`,
     path: urlOf(problem),
-    noindex: problem.data.status !== 'published',
+    noindex: status !== 'published',
+    type: 'article',
   });
 }
 
@@ -114,15 +122,18 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const adSlot = process.env.PUBLIC_ADSENSE_SLOT;
   const showAd = published && !PREVIEW && adClient && adSlot;
 
+  const modified = d.changelog.map(({ date }) => date).sort((a, b) => +b - +a)[0];
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'LearningResource',
     name: `${title} 풀이`,
+    url: new URL(urlOf(problem), SITE_URL).href,
     inLanguage: 'ko',
-    educationalLevel: d.exam.kind === 'grade9' ? '공무원 시험 준비' : '고등학교 3학년',
-    learningResourceType: '해설',
+    publisher: { '@type': 'Organization', name: SITE_NAME, url: new URL('/', SITE_URL).href },
+    learningResourceType: '단계별 풀이',
     about: d.concepts.map((c) => c.label),
-    dateModified: lastReviewed ? fmt(lastReviewed) : undefined,
+    citation: [exam.paperUrl, exam.answerKeyUrl].filter(Boolean),
+    dateModified: modified ? fmt(modified) : undefined,
   };
 
   const answer = (
@@ -148,7 +159,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
   return (
     <>
-      {published && <script type="application/ld+json" {...html(JSON.stringify(jsonLd).replace(/</g, '\\u003c'))} />}
+      {published && !PREVIEW && !d.answerOnly && <JsonLd data={jsonLd} />}
 
       {blockers.length > 0 && (
         <details className="banner">
@@ -162,10 +173,14 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
       )}
 
       <article data-problem-id={problem.id}>
-        <nav className="crumbs" aria-label="위치">
-          <a href="/">시험 목록</a> › <a href={examYearPath(exam)}>{examYearTitle(exam)}</a> ›{' '}
-          <a href={examPath(exam)}>{areaLabel(exam)}</a>
-        </nav>
+        <Breadcrumbs
+          parents={[
+            { label: examYearTitle(exam), href: examYearPath(exam) },
+            { label: areaLabel(exam), href: examPath(exam) },
+          ]}
+          current={{ label: `${d.number}번`, href: urlOf(problem) }}
+          indexable={published}
+        />
         <h1>{title}</h1>
         <p className="muted small" style={{ margin: 0 }}>
           {yearLabel(d.exam)} · {KIND_LABEL[d.exam.kind]} · {areaLabel(d.exam)} · {d.number}번 · {formatLabel}
@@ -202,8 +217,14 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
-                  : <>출처: 한국교육과정평가원 {d.exam.year}학년도 대학수학능력시험 {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
+                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
             </p>
+            {(exam.paperUrl || exam.answerKeyUrl) && (
+              <ul className="problem-source-links" aria-label="공식 자료">
+                {exam.paperUrl && <li><a href={exam.paperUrl}>공식 문제지</a></li>}
+                {exam.answerKeyUrl && <li><a href={exam.answerKeyUrl}>공식 정답표</a></li>}
+              </ul>
+            )}
           </section>
         )}
 
@@ -242,7 +263,11 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 <div className="body">
                   {d.firstIdea && d.steps && (
                     <>
-                      <div className="first-idea" {...html(renderMarkdown(d.firstIdea))} />
+                      <div className="first-idea">
+                        <h2>첫 발상</h2>
+                        <div {...html(renderMarkdown(d.firstIdea))} />
+                      </div>
+                      <h2 className="solution-heading">단계별 풀이</h2>
                       {d.steps.length > 1 && (
                         <nav className="step-nav" aria-label="단계로 이동">
                           {d.steps.map((_, i) => (
