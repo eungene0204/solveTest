@@ -73,6 +73,7 @@ h2 { font-size: 1.15rem; margin: 2em 0 0.6em; }
 
 .exam-subjects { display: grid; gap: 24px 16px; margin-top: 24px; }
 .exam-subject-section { min-width: 0; border-top: 1px solid var(--line); padding-top: 12px; }
+.exam-subject-section-wide { grid-column: 1 / -1; }
 .exam-subject-section h2 { margin: 0 0 8px; }
 .exam-subject-cards {
   display: grid;
@@ -87,9 +88,11 @@ h2 { font-size: 1.15rem; margin: 2em 0 0.6em; }
 @media (min-width: 560px) {
   .exam-subjects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .exam-subject-cards { grid-template-columns: minmax(0, 1fr); }
+  .exam-subject-section-wide .exam-subject-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 720px) {
   .exam-subjects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .exam-subject-section-wide .exam-subject-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 8px 0 0; list-style: none; }

@@ -66,7 +66,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
 
           const headingId = `subject-${key}`;
           return (
-            <section key={key} className="exam-subject-section" aria-labelledby={headingId}>
+            <section key={key} className={`exam-subject-section${key === 'cs' ? ' exam-subject-section-wide' : ''}`} aria-labelledby={headingId}>
               <h2 id={headingId}>{label}</h2>
               <ul className="exam-subject-cards">
                 {sectionAreas.map(({ exam, publishedCount }) => (
