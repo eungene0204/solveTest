@@ -46,6 +46,18 @@ export default function Home() {
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
     },
     {
+      title: '고1·고2·고3 모의고사',
+      links: years
+        .filter((exam) => exam.kind === 'grade1-sept' || exam.kind === 'grade2-sept' || exam.kind === 'grade2-june' || exam.kind === 'grade3-july')
+        .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
+    },
+    {
+      title: '대학별 논술',
+      links: years
+        .filter((exam) => exam.kind === 'hanyang-mock')
+        .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
+    },
+    {
       title: '국가직 9급',
       links: years
         .filter((exam) => exam.kind === 'grade9')

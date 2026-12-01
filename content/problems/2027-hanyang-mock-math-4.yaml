@@ -1,0 +1,75 @@
+exam:
+  year: 2027
+  kind: hanyang-mock
+  subject: math
+  part: common
+number: 4
+paperPage: 2
+problem:
+  body: |-
+    **[자연계열 문제 2 - 1]**
+
+    곡선 $y=x+\dfrac1x$ 위의 점 $\left(t,\ t+\dfrac1t\right)$에서의 접선과 점 $\left(s,\ s+\dfrac1s\right)$에서의 접선, 그리고 $x$축으로 둘러싸인 도형의 넓이가 $\dfrac{32}{15}$일 때, $t=\dfrac12$에서 $\dfrac{ds}{dt}$의 값을 구하시오. (단, $0<t<1<s$)
+format: short
+answer:
+  value: "4"
+status: published
+difficulty: hard
+concepts:
+  - label: 접선으로 둘러싸인 삼각형의 넓이와 음함수 미분
+    course2015: 미적분
+    course2022: 미적분Ⅰ
+hint: 두 접선과 $x$축으로 이루어진 도형은 삼각형이다. 밑변은 두 $x$절편의 차, 높이는 두 접선의 교점의 $y$좌표다. 넓이를 $t,\ s$의 식으로 쓴 뒤, $s$가 $t$의 함수라고 보고 양변을 $t$로 미분한다.
+firstIdea: 넓이가 항상 $\frac{32}{15}$로 일정하므로 넓이를 $t,\ s$로 쓴 식은 상수함수다. 이 식을 $t$로 미분하면 $\frac{ds}{dt}$가 나온다.
+steps:
+  - title: 두 접선과 $x$절편 구하기
+    body: $y'=1-\dfrac1{x^2}$이므로 점 $\left(t,t+\frac1t\right)$에서의 접선은 $y=\left(1-\dfrac1{t^2}\right)x+\dfrac2t$이고 $x$절편은 $\dfrac{2t}{1-t^2}$이다. 같은 방법으로 $s$에서의 접선은 $y=\left(1-\dfrac1{s^2}\right)x+\dfrac2s$이고 $x$절편은 $-\dfrac{2s}{s^2-1}$이다.
+    why: $0<t<1<s$라서 $1-t^2>0$, $s^2-1>0$이다. $x$절편의 부호는 각각 양수, 음수다.
+  - title: 두 접선의 교점
+    body: 두 접선의 식을 같다고 놓으면 $x=\dfrac{2ts}{t+s}$이고, 이때 $y=\dfrac{2(ts+1)}{t+s}$이다.
+    why: $\left(\frac1{s^2}-\frac1{t^2}\right)x=\frac2s-\frac2t$를 $t-s$로 약분하면 깔끔하게 정리된다.
+  - title: 넓이를 $t,\ s$로 쓰기
+    body: |-
+      밑변의 길이는 $\dfrac{2t}{1-t^2}+\dfrac{2s}{s^2-1}=\dfrac{2(s-t)(ts+1)}{(1-t^2)(s^2-1)}$이고 높이는 교점의 $y$좌표이므로
+      $$\frac12\cdot\frac{2(s-t)(ts+1)}{(1-t^2)(s^2-1)}\cdot\frac{2(ts+1)}{t+s}=\frac{2(s-t)(ts+1)^2}{(1-t^2)(s^2-1)(t+s)}=\frac{32}{15}$$
+    why: 두 $x$절편의 부호가 달라서 밑변은 두 절편의 절댓값을 더한 길이다.
+  - title: $t=\frac12$일 때의 $s$ 구하기
+    body: 위 식에 $t=\frac12$을 넣고 정리하면 $5\left(s-\frac12\right)\left(\frac s2+1\right)^2=4(s^2-1)\left(s+\frac12\right)$이고, 이는 $22s^3-19s^2-52s+4=(s-2)(22s^2+25s-2)=0$이다. $h(s)=22s^2+25s-2$는 $h(1)=45>0$이고 $s>1$에서 증가하므로 $s>1$에서 $h(s)>0$이다. 따라서 $s=2$이다.
+    why: $s>1$이라는 조건으로 이차식의 근을 모두 버릴 수 있다.
+  - title: 양변의 로그를 $t$로 미분하기
+    body: |-
+      넓이 식의 양변에 $\ln$을 취하면
+      $$\ln(s-t)+2\ln(ts+1)-\ln(1-t^2)-\ln(s^2-1)-\ln(t+s)=\text{상수}$$
+      이다. $s$를 $t$의 함수로 보고 $t$로 미분하여 $s'=\dfrac{ds}{dt}$라 하면
+      $$\frac{s'-1}{s-t}+\frac{2(s+ts')}{ts+1}+\frac{2t}{1-t^2}-\frac{2ss'}{s^2-1}-\frac{1+s'}{t+s}=0$$
+      이다.
+    why: 곱과 몫으로 이루어진 식은 로그를 취하면 합과 차가 되어 미분이 쉬워진다.
+  - title: $t=\frac12,\ s=2$ 대입하기
+    body: |-
+      $s-t=\frac32$, $ts+1=2$, $1-t^2=\frac34$, $s^2-1=3$, $t+s=\frac52$이므로
+      $$\frac23(s'-1)+\left(2+\frac{s'}2\right)+\frac43-\frac43s'-\frac25(1+s')=0$$
+      이고, $s'$의 계수는 $\frac23+\frac12-\frac43-\frac25=-\frac{17}{30}$, 상수항은 $-\frac23+2+\frac43-\frac25=\frac{34}{15}$이다. $-\frac{17}{30}s'+\frac{34}{15}=0$에서 $\dfrac{ds}{dt}=4$이다.
+    why: 식이 $s'$에 대한 일차식이라 그대로 풀린다.
+pitfalls:
+  - $s$는 $t$에 따라 변하는 값이다. $ts$나 $s^2$을 미분할 때 $\frac{ds}{dt}$ 항을 빠뜨리기 쉽다. $\frac{d}{dt}(ts)=s+ts'$, $\frac d{dt}s^2=2ss'$이다.
+  - $s$쪽 접선의 $x$절편은 음수다. 밑변을 $\frac{2t}{1-t^2}-\left(-\frac{2s}{s^2-1}\right)$로 더해야 하는데 부호를 놓치면 넓이 식이 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 한양대학교가 배포한 2027학년도 모의논술 예시답안 PDF(레전드스터디 게시본, 자연계열)의 최종 결과와 대조해 일치. 정답표가 아니라 예시답안이며 한양대 원본 사이트가 아닌 게시본이다. 넓이 식에 $t=\frac12,\ s=2$를 넣어 $\frac{32}{15}$를 확인하고, 유한차분으로 $-F_t/F_s\approx4.0000$ 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 문제지와 예시답안의 쪽 이미지(줄인 사본)를 한 번 열어 본문·조건·수식을 옮겨 적은 내용과 대조하고, 각 단계의 식 변형과 결론을 다시 검산함. 문제지 텍스트 레이어는 수식이 깨져 이미지로 대조함.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-01
+    note: 해설을 보지 않은 새 맥락(별도 에이전트)이 문제 본문만 보고 재풀이해 답 $4$이 일치함. 수치 검산도 함께 수행.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(목록 포함 10쪽) 가로 넘침·JS 오류·실패 리소스 0건. 6번은 다시 그린 SVG를 줄인 사본으로 열어 호·작은 원·PQ·R 라벨이 잘리지 않음을 확인. 3번은 긴 수식을 aligned로 더 나눠 넘침을 해소함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

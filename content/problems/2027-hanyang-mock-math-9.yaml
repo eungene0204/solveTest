@@ -1,0 +1,67 @@
+exam:
+  year: 2027
+  kind: hanyang-mock
+  subject: math
+  part: common
+number: 9
+paperPage: 2
+problem:
+  body: |-
+    **[상경계열 문제 2 - 3]**
+
+    어떤 기업에서 제품 출시 이후의 $1$년 동안의 판매 성과를 분석하고자 한다.
+
+    출시 후 시점 $t$에서의 순수익 $g(t)$는 아래와 같이 주어진다.
+    $$g(t)=t^2-2at+a^2-a\quad(0\le t\le1,\ a\text{는 실수})$$
+    또한 출시 후 시점 $t$까지의 누적 순수익 $P(t)$는 아래와 같이 주어진다.
+    $$P(t)=\int_0^tg(x)\,dx\quad(0\le t\le1)$$
+    출시 이후 어느 시점 $t\ (0\le t\le1)$에서도 누적 순수익이 음수가 되지 않도록 하는 실수 $a$의 값의 범위를 구하시오.
+format: short
+answer:
+  value: $a\le0$ 또는 $a\ge1+\dfrac{\sqrt6}3$
+status: published
+difficulty: standard
+concepts:
+  - label: 정적분과 이차함수의 최솟값
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: $P(t)$를 먼저 계산하면 $t$를 인수로 갖는다. $t>0$에서 $P(t)\ge0$은 $\frac{P(t)}t\ge0$과 같으므로, 이차함수의 최솟값을 축의 위치에 따라 나누어 구한다.
+firstIdea: $P(0)=0$이므로 $t=0$은 따로 볼 필요가 없다. $0<t\le1$에서 $P(t)\ge0$이려면 $\frac{P(t)}t$의 구간 안 최솟값이 $0$ 이상이어야 한다.
+steps:
+  - title: $P(t)$ 구하기
+    body: $P(t)=\displaystyle\int_0^t(x^2-2ax+a^2-a)\,dx=\dfrac{t^3}3-at^2+(a^2-a)t$이다. $0<t\le1$에서 $M(t)=\dfrac{P(t)}t=\dfrac{t^2}3-at+a^2-a$라 하면 $P(t)\ge0\iff M(t)\ge0$이다.
+    why: $t>0$으로 나누면 부등호의 방향이 그대로다.
+  - title: 축의 위치에 따라 나누기
+    body: $M(t)=\dfrac13\left(t-\dfrac{3a}2\right)^2+\dfrac{a^2}4-a$는 아래로 볼록하고 축이 $t=\dfrac{3a}2$이다. 구간 $[0,1]$에서 최솟값이 $0$ 이상이면 된다.
+    why: 이차함수의 구간 최솟값은 축이 구간의 왼쪽·안·오른쪽 중 어디에 있는지에 따라 달라진다.
+  - title: $a<0$
+    body: 축이 구간의 왼쪽에 있어 $M(t)$는 증가한다. 최솟값은 $M(0)=a^2-a=a(a-1)>0$이므로 모든 $a<0$이 조건을 만족한다.
+    why: $a<0$이면 $a$와 $a-1$이 모두 음수라 곱이 양수다.
+  - title: $0\le a\le\frac23$
+    body: 축이 $[0,1]$ 안에 있다. 최솟값은 $M\!\left(\dfrac{3a}2\right)=\dfrac{a^2}4-a=\dfrac a4(a-4)\ge0$이어야 한다. $0\le a\le\frac23$이므로 $a=0$뿐이다.
+    why: $a-4<0$이므로 $a\ge0$에서 곱이 $0$ 이상이려면 $a=0$이어야 한다.
+  - title: $a>\frac23$
+    body: 축이 구간의 오른쪽에 있어 $M(t)$는 감소하고, 최솟값은 $M(1)=a^2-2a+\dfrac13\ge0$이다. $(a-1)^2\ge\dfrac23$에서 $a\le1-\sqrt{\frac23}$ 또는 $a\ge1+\sqrt{\frac23}$이다. $a>\frac23$이고 $1-\sqrt{\frac23}<\frac23$이므로 $a\ge1+\sqrt{\frac23}$이다.
+    why: $1-\sqrt{2/3}\approx0.18$이라 $a>\frac23$에는 맞지 않는다.
+  - title: 범위 합치기
+    body: $a<0$, $a=0$, $a\ge1+\sqrt{\frac23}=1+\frac{\sqrt6}3$을 합치면 $a\le0$ 또는 $a\ge1+\dfrac{\sqrt6}3$이다.
+    why: $a=0$은 $a<0$의 경계라 하나로 이어진다.
+pitfalls:
+  - $a=0$을 빠뜨리기 쉽다. $a=0$이면 $M(t)=\frac{t^2}3\ge0$이라 조건을 만족하므로, $a<0$과 합쳐서 $a\le0$이다.
+  - $a>\frac23$에서 $a\le1-\sqrt{\frac23}$도 나오는데, 이 값은 가정 $a>\frac23$과 어긋나므로 버려야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 한양대학교가 배포한 2027학년도 모의논술 예시답안 PDF(레전드스터디 게시본, 상경계열)의 최종 결과와 대조해 일치. 정답표가 아니라 예시답안이며 한양대 원본 사이트가 아닌 게시본이다. 경우 나누기를 각 경계값($a=0,\ \frac23,\ 1+\sqrt{2/3}$)에서 다시 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 문제지와 예시답안의 쪽 이미지(줄인 사본)를 한 번 열어 본문·조건·수식을 옮겨 적은 내용과 대조하고, 각 단계의 식 변형과 결론을 다시 검산함. 문제지 텍스트 레이어는 수식이 깨져 이미지로 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(목록 포함 10쪽) 가로 넘침·JS 오류·실패 리소스 0건. 6번은 다시 그린 SVG를 줄인 사본으로 열어 호·작은 원·PQ·R 라벨이 잘리지 않음을 확인. 3번은 긴 수식을 aligned로 더 나눠 넘침을 해소함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개

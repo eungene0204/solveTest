@@ -1,0 +1,55 @@
+exam:
+  year: 2027
+  kind: hanyang-mock
+  subject: math
+  part: common
+number: 6
+paperPage: 2
+problem:
+  body: |-
+    **[자연계열 문제 2 - 3]**
+
+    그림과 같이 길이가 $4$인 선분 AB가 지름인 반원의 호 위에 두 점 P, Q가 있다. 선분 PQ는 선분 AB와 점 R에서 접하는 작은 반원의 지름이다. 점 R이 점 A에서 점 B까지 선분 AB 위에서 움직일 때, 선분 PQ의 중점 O가 이루는 곡선과 선분 AB로 둘러싸인 도형의 넓이를 구하시오.
+  figure: 2027-hanyang-mock-math-6
+format: short
+answer:
+  value: $\sqrt2\pi$
+status: published
+difficulty: standard
+concepts:
+  - label: 원과 타원의 방정식, 도형의 넓이
+    course2015: 기하
+    course2022: 기하
+hint: $\mathrm{A}(-2,0)$, $\mathrm{B}(2,0)$으로 좌표를 잡고, $\mathrm{O}(x,y)$를 기준으로 $\mathrm{P},\ \mathrm{Q}$의 좌표 조건을 식으로 써 보자. 작은 반원이 $x$축에 접하는 것에서 $\overline{\mathrm{PQ}}$의 길이가 나온다.
+firstIdea: 작은 반원이 선분 AB에 접하므로 중심 O에서 AB까지의 거리 $y$가 작은 반원의 반지름이다. 그래서 $\overline{\mathrm{PQ}}=2y$다. 이것과 P, Q가 큰 원 위에 있다는 조건에서 $x,\ y$의 관계가 나온다.
+steps:
+  - title: 좌표 조건 세우기
+    body: $\mathrm{P}(a,b)$, $\mathrm{Q}(c,d)$, $\mathrm{O}(x,y)$라 하면 $a^2+b^2=4$, $c^2+d^2=4$, $\dfrac{a+c}2=x$, $\dfrac{b+d}2=y$이다. 작은 반원의 반지름이 $y$이므로 $\overline{\mathrm{PQ}}=2y$, 곧 $(a-c)^2+(b-d)^2=4y^2$이다.
+    why: 반원이 $x$축에 접하므로 중심 O의 높이가 곧 반지름이다.
+  - title: $a,b,c,d$ 없애기
+    body: $(a+c)^2+(b+d)^2=4x^2+4y^2$와 $(a-c)^2+(b-d)^2=4y^2$을 더하면 $2(a^2+b^2+c^2+d^2)=16=4x^2+8y^2$이므로 $x^2+2y^2=4$, 곧 $y=\dfrac1{\sqrt2}\sqrt{4-x^2}$이다.
+    why: 두 식을 더하면 $ac$, $bd$가 포함된 교차항이 사라진다.
+  - title: 넓이 구하기
+    body: |-
+      O의 $x$좌표는 R의 $x$좌표와 같으므로 $-2\le x\le2$를 움직인다. O가 그리는 곡선은 타원 $\dfrac{x^2}4+\dfrac{y^2}2=1$의 위쪽 절반이고, 구하는 넓이는
+      $$\frac1{\sqrt2}\int_{-2}^{2}\sqrt{4-x^2}\,dx=\frac1{\sqrt2}\cdot2\pi=\sqrt2\pi$$
+      이다. ($\int_{-2}^2\sqrt{4-x^2}\,dx$는 반지름 $2$인 반원의 넓이 $2\pi$이다.)
+    why: $y$가 반원의 높이 $\sqrt{4-x^2}$를 $\frac1{\sqrt2}$배 한 값이어서 넓이도 같은 비율로 줄어든다.
+pitfalls:
+  - 작은 반원이 AB에 접한다는 조건이 $\overline{\mathrm{PQ}}=2y$로 이어지는 것을 놓치기 쉽다. 이 조건이 없으면 P, Q의 위치가 정해지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-01
+    note: 한양대학교가 배포한 2027학년도 모의논술 예시답안 PDF(레전드스터디 게시본, 자연계열)의 최종 결과와 대조해 일치. 정답표가 아니라 예시답안이며 한양대 원본 사이트가 아닌 게시본이다. $x=0.9$에서 $\mathrm{P},\mathrm{Q}$를 직접 구해 큰 원 위에 놓임과 $\overline{\mathrm{PQ}}=2y$를 확인(그림 작성에 사용).
+  - step: solution-review
+    by: Claude
+    date: 2026-12-01
+    note: 문제지와 예시답안의 쪽 이미지(줄인 사본)를 한 번 열어 본문·조건·수식을 옮겨 적은 내용과 대조하고, 각 단계의 식 변형과 결론을 다시 검산함. 문제지 텍스트 레이어는 수식이 깨져 이미지로 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-01
+    note: 375px 헤드리스 검사(목록 포함 10쪽) 가로 넘침·JS 오류·실패 리소스 0건. 6번은 다시 그린 SVG를 줄인 사본으로 열어 호·작은 원·PQ·R 라벨이 잘리지 않음을 확인. 3번은 긴 수식을 aligned로 더 나눠 넘침을 해소함.
+changelog:
+  - date: 2026-12-01
+    note: 최초 공개
