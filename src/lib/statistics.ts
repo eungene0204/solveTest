@@ -1,7 +1,10 @@
+import { grade9Statistics, historyStatistics } from './other-exam-statistics';
+
 export const statisticsPages = [
   { category: 'suneung', title: '수능 통계', description: '수능 전체 응시자 수와 주요 영역·수학 선택과목별 응시 현황' },
   { category: 'mock', title: '모의고사 통계', description: '평가원 6월·9월 모의평가의 전체 및 영역별 응시 현황 비교' },
   { category: 'university', title: '대학 통계', description: '전국 대학교의 대학 소재지별 입학 현황, 경쟁률과 신입생 남녀 비율' },
+  { category: 'other', title: '그 외 통계', description: '국가직 9급 공채 경쟁률과 한국사능력검정시험 회차별 인증률' },
 ] as const;
 
 export type StatisticsCategory = (typeof statisticsPages)[number]['category'];
@@ -156,6 +159,7 @@ export const statisticsYears = {
   suneung: Object.keys(suneungStatistics).map(Number).reverse(),
   mock: Object.keys(mockStatistics).map(Number).reverse(),
   university: Object.keys(universityStatistics).map(Number).reverse(),
+  other: [...new Set([...Object.keys(grade9Statistics), ...Object.keys(historyStatistics)])].map(Number).sort((a, b) => b - a),
 };
 
 export function statisticsRoutes() {

@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import UniversityAdmissions from '../../../../components/UniversityAdmissions';
 import { universityAdmissions } from '../../../../lib/university-admissions';
+import { grade9Statistics, historyStatistics } from '../../../../lib/other-exam-statistics';
 import { pageMeta } from '../../../../lib/meta';
 import {
   examSource,
@@ -36,7 +37,7 @@ async function getPage(params: Props['params']) {
   const years = statisticsYears[page.category];
   const selectedYear = segments.length ? years.slice(1).find((year) => String(year) === segments[0]) : years[0];
   if (selectedYear === undefined) notFound();
-  return { ...page, years, selectedYear, yearUnit: page.category === 'university' ? '년' : '학년도' };
+  return { ...page, years, selectedYear, yearUnit: page.category === 'suneung' || page.category === 'mock' ? '학년도' : '년' };
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -60,7 +61,9 @@ export default async function StatisticsPage({ params }: Props) {
           </a>
         ))}
       </nav>
-      {category === 'university' ? <UniversityStatistics year={selectedYear} /> : <ExamStatistics year={selectedYear} isMock={category === 'mock'} />}
+      {category === 'other' && <OtherExamStatistics year={selectedYear} />}
+      {category === 'university' && <UniversityStatistics year={selectedYear} />}
+      {(category === 'suneung' || category === 'mock') && <ExamStatistics year={selectedYear} isMock={category === 'mock'} />}
     </article>
   );
 }
@@ -166,6 +169,74 @@ function UniversityStatistics({ year }: { year: number }) {
         합격률을 계산하는 데 필요한 최초·충원 합격자 수는 이 자료에서 제공하지 않습니다.
       </p>
       <p className="small muted">출처 · <a href={universityStatisticsSource}>교육부 대학알리미, 학과별 신입생 충원 현황</a></p>
+    </>
+  );
+}
+
+const twoDecimals = new Intl.NumberFormat('ko-KR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+function OtherExamStatistics({ year }: { year: number }) {
+  const grade9 = grade9Statistics[year];
+  const history = historyStatistics[year];
+  const grade9Source = (id: number) =>
+    `https://www.mpm.go.kr/mpm/comm/newsPress/newsPressRelease/?boardId=bbs_0000000000000029&cntId=${id}&mode=view`;
+  const historySource = (id: string) =>
+    `https://www.history.go.kr/board/boardDetail.do?itemId=${id}&menuId=000000000944`;
+
+  return (
+    <>
+      {grade9 && (
+        <section aria-labelledby="grade9-statistics">
+          <h2 id="grade9-statistics">{year}년 국가직 9급 공채</h2>
+          <table aria-labelledby="grade9-statistics">
+            <tbody>
+              <tr><th scope="row">지원자</th><td>{integer.format(grade9.applicants)}명</td></tr>
+              <tr><th scope="row">선발 예정 인원</th><td>{integer.format(grade9.planned)}명</td></tr>
+              <tr><th scope="row">원서접수 경쟁률</th><td>{decimal.format(grade9.applicants / grade9.planned)} 대 1</td></tr>
+              <tr><th scope="row">필기 합격자</th><td>{integer.format(grade9.written)}명</td></tr>
+              <tr><th scope="row">최종 합격자</th><td>{integer.format(grade9.final)}명</td></tr>
+            </tbody>
+          </table>
+          <p className="small muted">
+            출처 · 인사혁신처
+            {grade9.sources.map((id, index) => (
+              <span key={id}> · <a href={grade9Source(id)}>{['원서접수', '필기 합격', '최종 합격'][index]}</a></span>
+            ))}
+          </p>
+        </section>
+      )}
+      {history && (
+        <section aria-labelledby="history-statistics">
+          <h2 id="history-statistics">{year}년 한국사능력검정시험</h2>
+          <table aria-labelledby="history-statistics" aria-describedby="history-statistics-method">
+            <thead>
+              <tr>
+                <th scope="col">회차</th>
+                <th scope="col">시험 종류</th>
+                <th scope="col">응시자</th>
+                <th scope="col">인증 인원</th>
+                <th scope="col">인증률</th>
+              </tr>
+            </thead>
+            <tbody>
+              {history.map(([session, level, attendees, certified, article]) => (
+                <tr key={session}>
+                  <th scope="row"><a href={historySource(article)} aria-label={`제${session}회 공식 채점 결과`}>제{session}회</a></th>
+                  <td>{level}</td>
+                  <td>{integer.format(attendees)}</td>
+                  <td>{integer.format(certified)}</td>
+                  <td>{twoDecimals.format(certified / attendees * 100)}%</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p id="history-statistics-method" className="small muted">
+            인증률은 인증 인원을 응시자로 나눈 값입니다. 심화와 기본을 함께 시행한 회차는 전체 합계를 사용했습니다.
+            회차를 누르면 국사편찬위원회 발표를 확인할 수 있습니다.
+            {year === 2025 && ' 제76회 인증 인원은 보도자료의 채점 결과표 기준입니다.'}
+          </p>
+        </section>
+      )}
     </>
   );
 }
