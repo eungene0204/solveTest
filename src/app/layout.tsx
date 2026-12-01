@@ -4,15 +4,25 @@ import type { Metadata, Viewport } from 'next';
 import SearchForm from '../components/SearchForm';
 import Tracking from '../components/Tracking';
 import { pageMeta, SITE_URL } from '../lib/meta';
+import { PREVIEW } from '../lib/problems';
 import { statisticsPages, statisticsPath } from '../lib/statistics';
 import { SITE_NAME } from '../site';
 
-export const metadata: Metadata = { metadataBase: new URL(SITE_URL), ...pageMeta({ title: SITE_NAME }), verification: { google: 'cOA8DP13fw3PpXDn9N9_fsSPMHXQ8r98E7iRKy4n4bo' } };
+export const metadata: Metadata = { metadataBase: new URL(SITE_URL), ...pageMeta({ title: SITE_NAME }), verification: { google: 'cOA8DP13fw3PpXDn9N9_fsSPMHXQ8r98E7iRKy4n4bo', other: { 'naver-site-verification': 'fb7c49032d8923f67231d5a996d3f010daef24db' } } };
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ko">
+      {!PREVIEW && (
+        <head>
+          <script
+            async
+            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8335444243080631"
+            crossOrigin="anonymous"
+          />
+        </head>
+      )}
       <body>
         <header className="site-header">
           <div className="wrap">
