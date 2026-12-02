@@ -42,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="wrap footer-content">
             <small className="footer-copyright">© 2026 {SITE_NAME}</small>
             <nav className="footer-links" aria-label="사이트 안내">
+              <a href="/contact/">문의하기</a>
               <a href="/terms/">이용약관</a>
             </nav>
           </div>

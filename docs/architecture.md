@@ -13,7 +13,7 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
                           └──   페이지 생성
 ```
 
-모든 콘텐츠는 저장소 안의 파일이다. 빌드가 곧 검수 게이트이며, 런타임에 서버가 하는 일은 없다(오류 신고 수신만 외부 엔드포인트).
+문항 콘텐츠는 저장소 안의 파일이다. 빌드가검수 게이트이며 문의 게시판은 Vercel 함수와 Neon 데이터베이스를 사용한다.
 
 ## 빌드 모드
 
@@ -42,6 +42,7 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | `src/app/[kind]/[year]/page.tsx` | 학년도별 시험 페이지에서 등록된 영역 목록을 보여준다. 예를 들어 `/suneung/2027/`에서 수학 공통으로 이동한다. |
 | `src/app/[kind]/[year]/[subject]/[[...number]]/` | `page.tsx`가 주소를 보고 `ExamView`(영역별 문항 목록) 또는 `ProblemView`(문항 페이지)로 나눈다. |
 | `src/app/search/` | 검색. 색인은 빌드 시 페이지에 넣고 `SearchResults`(클라이언트)가 `?q=`를 해석 |
+| `src/app/contact/`, `api/board.js` | 공개 문의·답변 화면과 Vercel 함수. DB 스키마는 `scripts/board/schema.sql` |
 | `src/app/sitemap.ts`, `robots.ts`, `not-found.tsx` | 공개 문항 기준 사이트맵, 모드별 robots, 404 |
 | `src/components/` | `ReportForm`·`AdSlot`·`Tracking`·`OpenSolutionOnHash`(클라이언트), `SearchForm`(헤더에만 하나, `?q=`를 읽어 채움) |
 | `scripts/` | 초안 생성(`new`), 원문 대조 이미지 생성(`crop`, macOS PDFKit) |
@@ -78,9 +79,12 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | - | - | - |
 | `SITE_URL` | canonical, 사이트맵 | `https://www.examatlas.study` |
 | `PUBLIC_REPORT_ENDPOINT` | 오류 신고 POST(JSON) 수신처 | 미정 → 신고 폼은 “준비 중” |
+| `DATABASE_URL`, `BOARD_RATE_SECRET` | 문의 게시판 DB 연결과 등록 횟수 제한 | Vercel 환경변수로 설정 |
 | `PUBLIC_ADSENSE_CLIENT`, `PUBLIC_ADSENSE_SLOT` | 광고 | 미설정 → 광고 없음 |
 
 분석 도구는 아직 없다. `track.ts`는 `window.dataLayer`에 이벤트를 쌓기만 한다.
+
+게시판 글과 답변은 모두 공개되며, 운영자는 Neon 콘솔에서 `board_posts` 또는 `board_replies`의 해당 행을 삭제할 수 있다. 글을 삭제하면 답변도 삭제된다. 미리보기와 운영 배포는 현재 같은 데이터베이스를 사용한다.
 
 ## 확장 지점
 

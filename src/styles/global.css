@@ -191,6 +191,17 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .footer-content { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .footer-copyright { font-size: inherit; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 32px; font-weight: 600; text-decoration: none; }
+.footer-links { display: flex; gap: 16px; }
+.board-form { display: grid; gap: 12px; margin: 20px 0; }
+.board-form label { display: grid; gap: 4px; font-weight: 600; }
+.board-form :is(input, textarea) { width: 100%; min-width: 0; padding: 10px; border: 1px solid var(--control-line); border-radius: 8px; font: inherit; }
+.board-form textarea { min-height: 100px; resize: vertical; }
+.board-form button { justify-self: start; }
+.board-list { padding: 0; list-style: none; }
+.board-list > li { border-top: 1px solid var(--line); padding: 16px 0; }
+.board-list summary { cursor: pointer; font-weight: 700; }
+.board-text { white-space: pre-wrap; }
+.board-reply { border-left: 2px solid var(--line); margin: 12px 0; padding-left: 12px; }
 
 /* 문제 본문: 원문을 텍스트·수식·SVG로 다시 입력한 것 */
 .problem { margin: 16px 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; font-size: 1.02rem; line-height: 1.75; }
