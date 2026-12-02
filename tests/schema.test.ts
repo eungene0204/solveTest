@@ -36,6 +36,12 @@ describe('공개 조건', () => {
   it('9급 가책형 4지선다를 공개할 수 있다', () => {
     expect(problemSchema.safeParse(grade9).success).toBe(true);
   });
+  it('2025년 9급 나책형만 해당 회차 기준 책형으로 인정한다', () => {
+    const na = { ...grade9, exam: { ...grade9.exam, year: 2025, subject: 'korean' }, paperType: 'na' };
+    expect(problemSchema.safeParse(na).success).toBe(true);
+    expect(problemSchema.safeParse({ ...na, paperType: 'ga' }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...grade9, paperType: 'na' }).success).toBe(false);
+  });
   it('9급 5지선다와 잘못된 책형·정답 번호를 막는다', () => {
     expect(problemSchema.safeParse({ ...grade9, problem: { ...grade9.problem, choices: [...grade9.problem.choices, '오답5'] } }).success).toBe(false);
     expect(problemSchema.safeParse({ ...grade9, paperType: 'odd' }).success).toBe(false);
@@ -66,7 +72,7 @@ describe('공개 조건', () => {
   // 문제지 링크가 아직 없는 회차로 검사한다. 모든 회차에 링크가 채워지면 건너뛴다.
   const noPaper = EXAMS.find((e) => !e.paperUrl && !e.noOfficialPaper);
   it.skipIf(!noPaper)('문제지 링크가 없는 회차는 공개 불가', () => {
-    const p = problemFields.parse({ ...base, exam: { ...base.exam, year: noPaper!.year } });
+    const p = problemFields.parse({ ...base, exam: noPaper });
     expect(publishBlockers(p)).toContain('회차의 공식 문제지 링크(paperUrl) 없음');
   });
   it('문제 본문이 없으면 공개 불가', () => {

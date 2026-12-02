@@ -116,7 +116,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     : d.exam.kind === 'sookmyung-mock' ? '숙명여자대학교' : undefined;
   const numberLabel = problemNumberLabel(d.exam.kind, d.number);
   const noPaperType = d.exam.kind === 'sogang-mock' || isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
-  const paperTypeLabel = d.paperType === 'ga' ? '가책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
+  const paperTypeLabel = d.paperType === 'ga' ? '가책형' : d.paperType === 'na' ? '나책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
   const formatLabel = essayUniversity ? '논술형' : d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
   const lastReviewed = d.reviews.map((r) => r.date).sort((a, b) => +b - +a)[0];

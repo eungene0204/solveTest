@@ -8,11 +8,12 @@ const exams = titleOnlyExamGroups().flatMap(({ exams }) => exams);
 const sogangSlug = '2027-sogang-mock-essay';
 const skkuSlug = '2027-skku-mock-essay';
 const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
+const grade9Slug = '2025-grade9';
 const gedHighSlug = '2026-ged-high-1';
 const septYears = new Map([['2027-sept', '2027'], ['2025-sept', '2025']]);
 
 export function generateStaticParams() {
-  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }];
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }, { slug: grade9Slug }];
 }
 
 type Props = { params: Promise<{ slug: string }> };
@@ -35,6 +36,9 @@ export async function generateMetadata({ params }: Props) {
   }
   if (septYear) {
     return pageMeta({ title: `${septYear}학년도 9월 모의평가 수학 공통`, path: `/sept/${septYear}/math/`, noindex: true });
+  }
+  if (slug === grade9Slug) {
+    return pageMeta({ title: '2025년도 국가직 9급 공채', path: '/grade9/2025/', noindex: true });
   }
   if (slug === gedHighSlug) {
     return pageMeta({ title: '2026년도 제1회 고졸 검정고시', path: '/ged-high-1/2026/', noindex: true });
@@ -62,6 +66,9 @@ export default async function ExamIntro({ params }: Props) {
   }
   if (septYear) {
     return <ExamView params={{ kind: 'sept', year: septYear, subject: 'math' }} />;
+  }
+  if (slug === grade9Slug) {
+    return <ExamYear params={Promise.resolve({ kind: 'grade9', year: '2025' })} />;
   }
   if (slug === gedHighSlug) {
     return <ExamYear params={Promise.resolve({ kind: 'ged-high-1', year: '2026' })} />;

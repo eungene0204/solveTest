@@ -259,6 +259,8 @@ export interface Exam {
   first?: number;
   /** 문항이 출제된 교육과정 (2028학년도부터 2022 개정 교육과정) */
   curriculum: '2015' | '2022' | 'civil-service' | 'history-exam';
+  /** 국가직 9급 기준 책형. 생략하면 가책형 */
+  grade9PaperType?: 'ga' | 'na';
   /** 공식 문제지 PDF. 비어 있으면 해당 회차 문항은 공개할 수 없다. */
   paperUrl?: string;
   /** 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개하는 회차(사용자 결정 2026-12-01). 공개 조건에서 paperUrl을 면제한다. */
@@ -511,29 +513,26 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://www.historyexam.go.kr/pst/list.do?bbs=dat',
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   })),
-  ...(['korean', 'english', 'history'] as const).map((subject): Exam => ({
-    year: 2026,
-    kind: 'grade9',
-    subject,
-    part: 'common',
-    count: 20,
-    curriculum: 'civil-service',
-    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5986',
-    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5993',
-    rights: { ...UNCHECKED },
-  })),
-  ...(['cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const).map((subject): Exam => ({
-    year: 2026,
-    kind: 'grade9',
-    subject,
-    part: 'elective',
-    count: 20,
-    curriculum: 'civil-service',
-    // 전문과목 48과목. 과목별 원문은 공식 공고 첨부(내려받기 차단)를 대신해 동일 문서 사본으로 확보했다(docs/roadmap.md).
-    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5986',
-    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5993',
-    rights: { ...UNCHECKED },
-  })),
+  ...([2026, 2025] as const).flatMap((year) => {
+    const common = ['korean', 'english', 'history'] as const;
+    const specialist = ['cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const;
+    return [...common, ...specialist].map((subject): Exam => ({
+      year,
+      kind: 'grade9',
+      subject,
+      part: subject.startsWith('cs-') ? 'elective' : 'common',
+      count: 20,
+      curriculum: 'civil-service',
+      grade9PaperType: year === 2025 ? 'na' : 'ga',
+      paperUrl: year === 2026
+        ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5986'
+        : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EA%B5%AD%EC%96%B4-%EB%82%98%EC%B1%85%ED%98%95-%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf' : undefined,
+      answerKeyUrl: year === 2026
+        ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5993'
+        : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EC%B5%9C%EC%A2%85%EC%A0%95%EB%8B%B5.pdf' : undefined,
+      rights: { ...UNCHECKED },
+    }));
+  }),
   {
     year: 2027,
     kind: 'suneung',
