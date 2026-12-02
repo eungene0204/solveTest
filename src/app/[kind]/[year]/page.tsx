@@ -32,6 +32,16 @@ const GRADE9_2023_SUBJECTS = [
   'cs-chem-eng', 'cs-accounting-principles', 'cs-accounting',
 ] as const;
 
+// 2022년도 가책형에는 데이터베이스론과 알고리즘이 없다.
+const GRADE9_2022_SUBJECTS = GRADE9_2023_SUBJECTS.filter(
+  (subject) => subject !== 'cs-database' && subject !== 'cs-algorithm',
+);
+
+const GRADE9_PENDING_SUBJECTS = new Map<number, readonly (typeof SUBJECTS)[number][]>([
+  [2022, GRADE9_2022_SUBJECTS],
+  [2023, GRADE9_2023_SUBJECTS],
+]);
+
 export const dynamicParams = false;
 
 export function generateStaticParams(): Params[] {
@@ -63,8 +73,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
-  const listedSubjects = examYear.kind === 'grade9' && examYear.year === 2023
-    ? GRADE9_2023_SUBJECTS
+  const listedSubjects = examYear.kind === 'grade9'
+    ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []
     : examYear.kind === 'sept' && examYear.year === 2025
       ? SUBJECTS.filter((subject) => !subject.startsWith('cs-'))
       : [];

@@ -514,6 +514,18 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   })),
   {
+    year: 2022,
+    kind: 'grade9',
+    subject: 'korean',
+    part: 'common',
+    count: 20,
+    curriculum: 'civil-service',
+    grade9PaperType: 'ga',
+    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4107',
+    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4112',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2023,
     kind: 'grade9',
     subject: 'korean',

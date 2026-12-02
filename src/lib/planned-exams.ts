@@ -62,7 +62,6 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
       { slug: '2025-grade9', kind: 'grade9', year: 2025, title: '2025년도 국가직 9급 공채' },
       { slug: '2024-grade9', kind: 'grade9', year: 2024, title: '2024년도 국가직 9급 공채' },
       { slug: '2023-grade9', kind: 'grade9', year: 2023, title: '2023년도 국가직 9급 공채' },
-      { slug: '2022-grade9', kind: 'grade9', year: 2022, title: '2022년도 국가직 9급 공채' },
     ],
   },
   {
