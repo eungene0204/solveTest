@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -26,6 +26,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'hanyang-mock': '한양대 모의논술',
   'sookmyung-mock': '숙명여대 모의논술',
   'skku-mock': '성균관대 모의논술',
+  'sogang-mock': '서강대 모의논술',
   'dongguk-mock': '동국대 모의논술',
   'ged-high-1': '제1회 고졸 검정고시',
   'ged-middle-1': '제1회 중졸 검정고시',
@@ -231,7 +232,7 @@ export const AREA_LABEL: Record<Subject, string> = {
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
 export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july';
 
-export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? '자연계열' : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -379,6 +380,16 @@ export const EXAMS: Exam[] = [
     noOfficialPaper: true,
     answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20250903/go3/math_main_hsj_1194A154_1.pdf',
     rights: UNCHECKED,
+  },
+  {
+    year: 2027,
+    kind: 'sogang-mock',
+    subject: 'math',
+    part: 'common',
+    count: 4,
+    curriculum: '2015',
+    paperUrl: 'https://jinhak.gwe.go.kr/board.do?act=read&bbsid=041200&bbsidx=21213',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
   },
   {
     year: 2027,
@@ -708,10 +719,10 @@ export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;
 export const problemNumberLabel = (kind: ExamKind, n: number) =>
   kind === 'sookmyung-mock' ? `${Math.ceil(n / 2)}-${(n - 1) % 2 + 1}` :
-  kind === 'skku-mock' ? (n <= 3 ? `1-${n}` : n <= 7 ? `2-${n - 3}` : `3-${n - 7}`) : String(n);
+  kind === 'sogang-mock' ? `1-${n}` : kind === 'skku-mock' ? (n <= 3 ? `1-${n}` : n <= 7 ? `2-${n - 3}` : `3-${n - 7}`) : String(n);
 
 export const problemTitle = (e: ExamKey, n: number) =>
-  `${examYearTitle(e)} ${e.kind === 'sookmyung-mock' || e.kind === 'skku-mock' ? areaLabel(e) : SUBJECT_LABEL[e.subject]} ${problemNumberLabel(e.kind, n)}번`;
+  `${examYearTitle(e)} ${e.kind === 'sookmyung-mock' || e.kind === 'skku-mock' || e.kind === 'sogang-mock' ? areaLabel(e) : SUBJECT_LABEL[e.subject]} ${problemNumberLabel(e.kind, n)}번`;
 
 export function examYears(): ExamYear[] {
   const groups = new Map<string, ExamYear>();

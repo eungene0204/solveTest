@@ -49,7 +49,7 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
       { slug: '2027-sookmyung-mock-essay', title: '2027학년도 숙명여대 모의논술' },
       { slug: '2027-dongguk-mock-essay', kind: 'dongguk-mock', year: 2027, title: '2027학년도 동국대 모의논술' },
       { slug: '2027-skku-mock-essay', kind: 'skku-mock', year: 2027, title: '2027학년도 성균관대 모의논술' },
-      { slug: '2027-sogang-mock-essay', title: '2027학년도 서강대 모의논술' },
+      { slug: '2027-sogang-mock-essay', kind: 'sogang-mock', year: 2027, title: '2027학년도 서강대 모의논술' },
       { slug: '2027-kyunghee-mock-essay', title: '2027학년도 경희대 모의논술' },
       { slug: '2026-hanyang-essay', title: '2026학년도 한양대 수시 논술' },
       { slug: '2026-hufs-essay', title: '2026학년도 한국외대 수시 논술' },

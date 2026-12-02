@@ -45,7 +45,7 @@ export default function ExamView({ params }: { params: ExamParams }) {
           <>
             {' · '}
             <a href={exam.paperUrl} target="_blank" rel="noopener">
-              공식 문제지 ↗
+              {exam.kind === 'sogang-mock' ? '공식 문제지·예시답안 자료집' : '공식 문제지'} ↗
             </a>
           </>
         )}

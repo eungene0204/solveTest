@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: sogang-mock
+  subject: math
+  part: common
+number: 2
+paperPage: 3
+problem:
+  body: |-
+    **제시문**
+
+    [가] 두 함수 $f(x)$, $g(x)$가 닫힌구간 $[a,b]$에서 연속일 때, 두 곡선 $y=f(x)$, $y=g(x)$ 및 두 직선 $x=a$, $x=b$로 둘러싸인 도형의 넓이 $S$는 다음과 같다.
+
+    $$
+    S=\int_a^b |f(x)-g(x)|\,dx
+    $$
+
+    [나] 곡선 $y=f(x)$ 위의 점 $\mathrm P(a,f(a))$에 대하여 $x=a$의 좌우에서 곡선의 모양이 아래로 볼록에서 위로 볼록으로 변하거나 위로 볼록에서 아래로 볼록으로 변할 때, 점 $\mathrm P$를 곡선 $y=f(x)$의 변곡점이라고 한다.
+
+    **【1-2】** 두 정수 $a$, $b$에 대하여, 곡선 $y=x-\sqrt x$ ($1\le x\le100$)과 두 직선 $y=0$, $x=100$으로 둘러싸인 도형에 포함되는 순서쌍 $(a,b)$의 개수를 구하시오. (단, 도형은 둘레를 포함한다.)
+format: short
+answer:
+  value: $4435$개
+status: published
+difficulty: standard
+hint: 가로 좌표 $a$를 하나 정하면 세로 좌표 $b$는 어디부터 어디까지 가능한가? $\sqrt a$가 같은 두 정수 사이에 놓이는 $a$끼리 묶어 보자.
+firstIdea: 정수 격자점을 세로줄별로 세면 $b$의 최댓값만 알면 된다. 그 최댓값은 $\sqrt a$가 어느 제곱수 구간에 속하는지에 따라 정해진다.
+pitfalls:
+  - $b=0$도 포함하므로 $0$부터 $a-j$까지의 개수는 $a-j+1$이다.
+concepts:
+  - label: 제곱수로 구간을 나눈 수열의 합
+    course2015: 수학Ⅰ
+    course2022: 대수
+steps:
+  - title: 세로줄 하나에서 세기
+    body: $(j-1)^2<a\le j^2$이면 $j-1<\sqrt a\le j$이다. 이때 $0\le b\le a-\sqrt a$인 정수 $b$는 $0$부터 $a-j$까지이므로 $a-j+1$개이다.
+    why: 정수인 끝값은 둘레 위에 놓여도 포함한다.
+  - title: 세로줄 전체를 합치기
+    body: |-
+      각 $j=1,\dots,10$에 해당하는 $a$는 $2j-1$개이다. 따라서 전체 개수는 다음과 같다.
+
+      $$
+      \begin{aligned}
+      &\sum_{a=1}^{100}(a+1)-\sum_{j=1}^{10}j(2j-1)\\
+      &=5150-(2\cdot385-55)\\
+      &=4435.
+      \end{aligned}
+      $$
+    why: 첫 합은 각 세로줄의 $a+1$을 모두 더한 값이다. 두 번째 합은 그 세로줄에서 빼는 $j$를 제곱수 구간별로 합친 값이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 자료집 7~8쪽 예시답안과 대조하고 정수 격자점을 전수 계산해 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 자료집 3~4쪽의 본문과 제시문을 이미지로 대조하고, 단계별 식 변형과 경계값을 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 문서·별도 줄 수식의 가로 넘침이 없으며 힌트와 풀이 펼치기, 단계 이동, 정답 표시를 확인함.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개
