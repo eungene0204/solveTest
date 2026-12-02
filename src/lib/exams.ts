@@ -513,10 +513,14 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://www.historyexam.go.kr/pst/list.do?bbs=dat',
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   })),
-  ...([2026, 2025] as const).flatMap((year) => {
+  ...([2026, 2025, 2024] as const).flatMap((year) => {
     const common = ['korean', 'english', 'history'] as const;
     const specialist = ['cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const;
-    return [...common, ...specialist].map((subject): Exam => ({
+    // 2024년도 최종정답표에는 화학과 환경공학개론이 없다.
+    const subjects = [...common, ...specialist].filter(
+      (subject) => year !== 2024 || (subject !== 'cs-chemistry' && subject !== 'cs-env-eng'),
+    );
+    return subjects.map((subject): Exam => ({
       year,
       kind: 'grade9',
       subject,
@@ -524,13 +528,17 @@ export const EXAMS: Exam[] = [
       count: 20,
       curriculum: 'civil-service',
       grade9PaperType: year === 2025 ? 'na' : 'ga',
-      paperUrl: year === 2026
+      paperUrl: year === 2024
+        ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4461'
+        : year === 2026
         ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5986'
         : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EA%B5%AD%EC%96%B4-%EB%82%98%EC%B1%85%ED%98%95-%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf' : undefined,
-      answerKeyUrl: year === 2026
+      answerKeyUrl: year === 2024
+        ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4464'
+        : year === 2026
         ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5993'
         : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EC%B5%9C%EC%A2%85%EC%A0%95%EB%8B%B5.pdf' : undefined,
-      rights: { ...UNCHECKED },
+      rights: year === 2024 && subject === 'korean' ? { ...UNCHECKED, thirdPartyMaterial: true } : { ...UNCHECKED },
     }));
   }),
   {
