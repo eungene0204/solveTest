@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+paperCrop: [0.095, 0.279, 0.505, 0.402]
+problem:
+  body: |-
+    함수 $f(x)=x^2+ax$에 대하여
+    $$
+    \begin{aligned}&\int_{-3}^3(x+1)f(x)\,dx\\&\qquad=36+\int_{-3}^3f(x)\,dx\end{aligned}
+    $$
+    일 때, 상수 $a$의 값은? [4점]
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "2"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 대칭 구간의 적분
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 양변의 적분을 같은 적분 구간에서 정리해 보자.
+firstIdea: 양변에서 $f(x)$의 적분을 빼면 $xf(x)$만 남아 대칭 구간의 성질을 쓸 수 있다.
+steps:
+  - title: 홀수 차수 항 없애기
+    body: $36=\int_{-3}^3(x^3+ax^2)\,dx=18a$에서 $a=2$다.
+    why: 기함수 $x^3$의 적분은 대칭 구간에서 0이고, $x^2$의 적분은 $2\cdot3^3/3=18$이다.
+pitfalls:
+  - $f(x)$의 홀수 차수 항 $ax$는 $x$를 곱한 뒤 짝수 차수 항이 된다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

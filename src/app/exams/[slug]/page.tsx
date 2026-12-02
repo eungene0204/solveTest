@@ -6,11 +6,11 @@ import { titleOnlyExamGroups } from '../../../lib/planned-exams';
 
 const exams = titleOnlyExamGroups().flatMap(({ exams }) => exams);
 const skkuSlug = '2027-skku-mock-essay';
-const juneSlug = '2027-june';
+const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
 const septSlug = '2027-sept';
 
 export function generateStaticParams() {
-  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: juneSlug }, { slug: septSlug }];
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), { slug: septSlug }];
 }
 
 type Props = { params: Promise<{ slug: string }> };
@@ -20,8 +20,9 @@ export async function generateMetadata({ params }: Props) {
   if (slug === skkuSlug) {
     return pageMeta({ title: '2027학년도 성균관대 모의논술 수리형', path: '/skku-mock/2027/math/', noindex: true });
   }
-  if (slug === juneSlug) {
-    return pageMeta({ title: '2027학년도 6월 모의평가 수학 공통', path: '/june/2027/math/', noindex: true });
+  const juneYear = juneYears.get(slug);
+  if (juneYear) {
+    return pageMeta({ title: `${juneYear}학년도 6월 모의평가 수학 공통`, path: `/june/${juneYear}/math/`, noindex: true });
   }
   if (slug === septSlug) {
     return pageMeta({ title: '2027학년도 9월 모의평가 수학 공통', path: '/sept/2027/math/', noindex: true });
@@ -36,8 +37,9 @@ export default async function ExamIntro({ params }: Props) {
   if (slug === skkuSlug) {
     return <ExamView params={{ kind: 'skku-mock', year: '2027', subject: 'math' }} />;
   }
-  if (slug === juneSlug) {
-    return <ExamView params={{ kind: 'june', year: '2027', subject: 'math' }} />;
+  const juneYear = juneYears.get(slug);
+  if (juneYear) {
+    return <ExamView params={{ kind: 'june', year: juneYear, subject: 'math' }} />;
   }
   if (slug === septSlug) {
     return <ExamView params={{ kind: 'sept', year: '2027', subject: 'math' }} />;

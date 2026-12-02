@@ -323,6 +323,17 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+    year: 2026,
+    kind: 'june',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=f7c9912a9d6f1a4f1abaa0e03a9de362',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=57cae81789edc45110da855b6461ccca',
+    rights: UNCHECKED,
+  },
+  {
     year: 2027,
     kind: 'sept',
     subject: 'math',

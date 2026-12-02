@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 22
+paperPage: 8
+paperCrop: [0.505, 0.13, 0.912, 0.32]
+problem:
+  body: |-
+    $k>1$인 실수 $k$에 대하여 두 곡선
+    $$
+    \begin{aligned}y&=2^x+\frac k2,\\y&=k\times\left(\frac12\right)^x+k-2\end{aligned}
+    $$
+    가 만나는 점을 A라 하고, 점 A를 지나고 기울기가 $-1$인 직선이 곡선 $y=2^{x-2}-3$과 만나는 점을 B라 하자.
+    삼각형 AOB의 넓이가 $16$일 때, $k+\log_2k=\frac qp$이다.
+    $p+q$의 값을 구하시오. (단, O는 원점이고, $p$와 $q$는 서로소인 자연수이다.) [4점]
+format: short
+answer:
+  value: "38"
+status: published
+difficulty: hard
+concepts:
+  - label: 지수함수와 직선의 교점
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 곡선의 식을 같게 놓고 $2^x$를 하나의 문자로 두어 보자.
+firstIdea: 감소하는 지수항은 $2^x$의 역수이므로 교점의 방정식을 이차식으로 바꿀 수 있다.
+steps:
+  - title: 점 A의 좌표 구하기
+    body: $u=2^x>0$으로 놓으면 $u+k/2=k/u+k-2$다. 정리하면 $(u-k/2)(u+2)=0$이므로 $A=(\log_2k-1,k)$이다.
+    why: $u$는 양수여서 음의 근을 버리고, 첫 곡선에 대입해 $y$좌표를 얻는다.
+  - title: 점 B의 좌표 구하기
+    body: A에서 오른쪽으로 3만큼 가면 직선의 높이는 $k-3$이다. 그 위치에서 $2^{(\log_2k-1+3)-2}-3=k-3$이므로 $B=(\log_2k+2,k-3)$이다.
+    why: 지수곡선은 증가하고 직선은 감소하므로 두 높이가 같은 점은 하나뿐이다.
+  - title: 넓이로 분수 구하기
+    body: 직선 $x+y=k+\log_2k-1$에서 원점까지의 거리는 $(k+\log_2k-1)/\sqrt2$이고, $\mathrm{AB}=3\sqrt2$다. 넓이 $16$은 $\frac32(k+\log_2k-1)$이므로 $k+\log_2k=35/3$이고 $p+q=38$이다.
+    why: $k>1$이므로 직선의 상수항은 양수다. AB를 밑변으로 삼으면 원점에서 직선까지의 거리가 높이다.
+pitfalls:
+  - $3$은 두 점의 가로 차이고 실제 선분 AB의 길이는 $3\sqrt2$다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-02
+    note: 별도 Codex 검수자가 공식 원문만 보고 두 교점의 유일성과 넓이 조건을 확인해 38을 얻음.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

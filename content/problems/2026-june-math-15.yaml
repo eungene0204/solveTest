@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+paperCrop: [0.095, 0.13, 0.505, 0.372]
+problem:
+  body: |-
+    상수 $k$와 $f'(0)=6$인 삼차함수 $f(x)$에 대하여 함수
+    $$
+    g(x)=\begin{cases}f(x)+k&(|x|>1)\\-f(x)&(|x|\le1)\end{cases}
+    $$
+    이 다음 조건을 만족시킬 때, $k+f\left(\frac12\right)$의 값은? [4점]
+  conditions:
+    - (가) 모든 실수 $a$에 대하여 $\displaystyle\lim_{x\to a^+}\frac{g(x)-g(a)}{x-a}$의 값이 존재하고 그 값은 $0$ 이하이다.
+    - (나) $x$에 대한 방정식 $g(x)=t$의 서로 다른 실근의 개수가 $2$가 되도록 하는 실수 $t$의 최댓값은 $13$이다.
+  choices:
+    - $\frac{15}4$
+    - $\frac{27}4$
+    - $\frac{39}4$
+    - $\frac{51}4$
+    - $\frac{63}4$
+format: choice
+answer:
+  value: $\frac{15}4$
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: 미분과 방정식의 실근
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 조건 (가)에서 구간마다 어느 함수의 도함수가 0 이하인지 살펴보자.
+firstIdea: 구간 경계에서 $g$의 식이 바뀌므로 도함수의 부호와 우연속 조건을 따로 적용한다.
+steps:
+  - title: 삼차함수 정하기
+    body: $f'$는 $(-1,1)$에서 0 이상, 바깥에서 0 이하이다. 연속인 $f'$는 $-1,1$에서 0이고 $f'(0)=6$이므로 $f'(x)=6(1-x^2)$이다. 따라서 $f(x)=-2x^3+6x+c$이다.
+    why: 열린 구간에서는 우미분계수가 보통의 미분계수와 같고, 안쪽에서는 $g=-f$이다.
+  - title: 이어지는 경계 찾기
+    body: $x=1$의 우연속에서 $f(1)+k=-f(1)$이므로 $k=-2(c+4)$이다. $x=-1$에서 함수값은 안쪽 식으로 정해져 우연속이 성립한다.
+    why: 유한한 우미분계수가 존재하면 분자의 극한이 0이어야 한다. $x=1$의 우미분계수는 이 조건에서 $f'(1)=0$이고, $x=-1$에서는 $-f'(-1)=0$이다.
+  - title: 두 실근을 갖는 높이
+    body: $x<-1$에서 $g$는 감소하며 치역은 $(-c-12,\infty)$다. $x\ge-1$에서도 $g$는 연속으로 감소하며 치역은 $(-\infty,4-c]$다. 두 치역의 교집합에서 각각 한 번씩 만나므로 최댓값 $4-c=13$에서 $c=-9$이다.
+    why: 왼쪽 치역의 끝은 좌극한 $f(-1)+k$이고, 오른쪽 치역의 윗끝은 함수값 $-f(-1)$이다. 두 구간 모두 도함수의 부호가 내부에서 음수다.
+  - title: 요구한 값 계산하기
+    body: $k=10$이고 $f(1/2)=-1/4+3-9=-25/4$이므로 합은 $15/4$이다.
+    why: 함숫값에는 $k$가 포함되지 않은 원래 삼차함수를 쓴다.
+pitfalls:
+  - 조건 (가)는 우극한만 묻기 때문에 $x=-1$에서 좌극한과 함수값을 같게 놓을 필요가 없다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-02
+    note: 별도 Codex 검수자가 공식 원문만 보고 조각별 치역과 경계의 우미분을 확인해 ①과 15/4를 얻음.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인. 해당 그림·조건 상자 캡처 대조.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

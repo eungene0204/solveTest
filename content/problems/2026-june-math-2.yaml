@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 2
+paperPage: 1
+paperCrop: [0.095, 0.55, 0.505, 0.641]
+problem:
+  body: 함수 $f(x)=x^2-x+1$에 대하여 $\displaystyle\lim_{h\to0}\frac{f(1+h)-f(1)}h$의 값은? [2점]
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "1"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 미분계수
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 극한식에서 고정된 입력값을 찾아보자.
+firstIdea: 분자는 입력이 $1$에서 $1+h$로 바뀔 때 함수값의 변화량이다.
+steps:
+  - title: 미분계수 구하기
+    body: 주어진 극한은 $f'(1)$이다. $f'(x)=2x-1$이므로 $f'(1)=1$이다.
+    why: 변화량을 입력의 변화 $h$로 나눈 뒤 $h\to0$으로 보내는 것이 미분계수의 정의다.
+pitfalls:
+  - 극한을 구하기 전에 분모에 $h=0$을 대입하면 안 된다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

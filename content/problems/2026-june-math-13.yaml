@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 13
+paperPage: 5
+paperCrop: [0.095, 0.13, 0.505, 0.586]
+problem:
+  body: |-
+    그림과 같이 함수 $f(x)=3x^2-7x+2$에 대하여 곡선 $y=f(x)$와 직선 $y=\frac13x-\frac23$ 및 $y$축으로 둘러싸인 영역을 A,
+    곡선 $y=f(x)$와 직선 $y=\frac13x-\frac23$로 둘러싸인 영역을 B,
+    곡선 $y=f(x)$와 두 직선 $y=\frac13x-\frac23$, $x=k$ ($k>2$)로 둘러싸인 영역을 C라 하자.
+    $$
+    \begin{aligned}&\text{(A의 넓이)}+\text{(C의 넓이)}\\&\qquad=\text{(B의 넓이)}\end{aligned}
+    $$
+    일 때, 상수 $k$의 값은? [4점]
+  figure: 2026-june-math-13
+  choices:
+    - $\frac{29}{12}$
+    - $\frac52$
+    - $\frac{31}{12}$
+    - $\frac83$
+    - $\frac{11}4$
+format: choice
+answer:
+  value: $\frac83$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 곡선과 직선 사이의 넓이
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 위아래가 바뀌는 구간에서는 곡선과 직선의 차가 어떤 부호인지 살펴보자.
+firstIdea: B만 직선이 곡선보다 위에 있으므로 넓이 조건을 부호 있는 하나의 적분으로 바꿀 수 있다.
+steps:
+  - title: 차의 부호 판단하기
+    body: 곡선에서 직선을 빼면 $3x^2-\frac{22}3x+\frac83=3(x-\frac49)(x-2)$이다.
+    why: 두 교점 사이에서만 차가 음수여서 A와 C는 양수, B는 음수로 적분된다.
+  - title: 적분이 0이 되는 끝점 구하기
+    body: $0=\int_0^k(3x^2-\frac{22}3x+\frac83)\,dx=k(k-1)(k-\frac83)$이다. $k>2$를 만족하는 근은 $\frac83$이다.
+    why: 부호 있는 적분이 A의 넓이에서 B의 넓이를 빼고 C의 넓이를 더한 값이다.
+pitfalls:
+  - 세 영역의 넓이를 전부 양수로 더하면 문제의 등식을 표현할 수 없다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인. 해당 그림·조건 상자 캡처 대조.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개
