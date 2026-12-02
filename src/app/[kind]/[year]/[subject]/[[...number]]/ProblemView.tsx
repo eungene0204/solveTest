@@ -115,7 +115,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     : d.exam.kind === 'sogang-mock' ? '서강대학교'
     : d.exam.kind === 'sookmyung-mock' ? '숙명여자대학교' : undefined;
   const numberLabel = problemNumberLabel(d.exam.kind, d.number);
-  const noPaperType = d.exam.kind === 'sogang-mock' || isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
+  const noPaperType = d.paperType === 'shared' || d.exam.kind === 'sogang-mock' || isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
   const paperTypeLabel = d.paperType === 'ga' ? '가책형' : d.paperType === 'na' ? '나책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
   const formatLabel = essayUniversity ? '논술형' : d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
@@ -204,6 +204,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               <ConditionBox items={pr.conditions ?? []} title={pr.boxTitle} figure={pr.boxFigure} />
             )}
             {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
+            {pr.middleFigure && <div className="problem-figure" {...html(figureSvg(pr.middleFigure))} />}
             {pr.conditions2 && <ConditionBox items={pr.conditions2} title={pr.boxTitle2} />}
             {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
             {pr.choices && (

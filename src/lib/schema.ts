@@ -36,7 +36,7 @@ export const problemFields = z.object({
   }),
   number: z.number().int().min(1).max(50),
   /** 정답 선택지 번호의 기준 시험지 유형 */
-  paperType: z.enum(['odd', 'even', 'ga', 'na']).default('odd'),
+  paperType: z.enum(['odd', 'even', 'ga', 'na', 'shared']).default('odd'),
   /** 공식 PDF에서 이 문항이 있는 쪽 */
   paperPage: z.number().int().min(1).optional(),
   /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 화면에는 쓰지 않는다. */
@@ -64,6 +64,8 @@ export const problemFields = z.object({
       boxTitle: z.string().trim().min(1).optional(),
       /** 첫 번째 상자와 두 번째 상자 사이의 문장 */
       middle: md.optional(),
+      /** 첫 번째 상자 뒤에 오는 자료 그림 */
+      middleFigure: z.string().optional(),
       /** 두 번째 테두리 상자 (예: 빈칸이 있는 증명 과정). 항목 규칙은 conditions와 같다. */
       conditions2: z.array(md).optional(),
       /** 두 번째 상자 위쪽 가운데 제목 (예: 공문서, 개요) */
