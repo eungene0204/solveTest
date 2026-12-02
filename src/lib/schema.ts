@@ -124,8 +124,9 @@ export function publishBlockers(p: ProblemData): string[] {
   const exam = findExam(p.exam);
   if (!exam) out.push('exams.ts에 등록되지 않은 회차');
   else {
-    if (p.format === 'choice' && p.problem?.choices && p.problem.choices.length !== (p.exam.kind === 'grade9' ? 4 : 5))
-      out.push(p.exam.kind === 'grade9' ? '9급 선택형은 선택지 4개 필요' : '수능·한능검 선택형은 선택지 5개 필요');
+    const choiceCount = exam.kind === 'grade9' || exam.kind === 'ged-middle-1' ? 4 : 5;
+    if (p.format === 'choice' && p.problem?.choices && p.problem.choices.length !== choiceCount)
+      out.push(`선택형은 선택지 ${choiceCount}개 필요`);
     if (p.exam.kind === 'grade9' && p.paperType !== 'ga') out.push('9급 문항의 기준 책형은 가책형이어야 함');
     if (p.exam.kind !== 'grade9' && p.paperType === 'ga') out.push('가책형은 9급 문항에만 사용 가능');
     if (p.exam.kind === 'grade9' && p.answer.choiceOtherPaper != null) out.push('9급 문항에 수능 홀짝형 정답을 기록할 수 없음');

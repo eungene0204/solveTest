@@ -67,6 +67,12 @@ export default function Home() {
       title: '한국사능력검정시험',
       links: [{ href: '/history-exam/2026/', label: '심화 회차 보기' }],
     },
+    {
+      title: '그 밖의 시험',
+      links: years
+        .filter((exam) => exam.kind === 'ged-middle-1')
+        .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
+    },
   ];
 
   for (const { title, exams } of titleOnlyExamGroups()) {
