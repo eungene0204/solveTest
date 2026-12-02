@@ -18,6 +18,20 @@ const SUBJECT_SECTIONS = [
   { key: 'cs', label: '전문과목' },
 ];
 
+// 인사혁신처 2023년도 나책형 문제지·최종정답표에 실린 과목.
+const GRADE9_2023_SUBJECTS = [
+  'korean', 'english', 'history', 'cs-arch-plan', 'cs-arch-struct',
+  'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education',
+  'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec',
+  'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law',
+  'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt',
+  'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics',
+  'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture',
+  'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law',
+  'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro',
+  'cs-chem-eng', 'cs-accounting-principles', 'cs-accounting',
+] as const;
+
 export const dynamicParams = false;
 
 export function generateStaticParams(): Params[] {
@@ -49,9 +63,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
-  const pendingSubjects = examYear.kind === 'sept' && examYear.year === 2025
-    ? SUBJECTS.filter((subject) => !subject.startsWith('cs-') && !areas.some(({ exam }) => exam.subject === subject))
-    : [];
+  const listedSubjects = examYear.kind === 'grade9' && examYear.year === 2023
+    ? GRADE9_2023_SUBJECTS
+    : examYear.kind === 'sept' && examYear.year === 2025
+      ? SUBJECTS.filter((subject) => !subject.startsWith('cs-'))
+      : [];
+  const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
 
   return (
     <>
