@@ -22,6 +22,14 @@ export default async function handler(req, res) {
   const sql = neon(process.env.DATABASE_URL);
   try {
     if (req.method === 'GET') {
+      if (req.query?.id !== undefined) {
+        const id = Number(req.query.id);
+        if (!Number.isSafeInteger(id) || id < 1) return res.status(400).json({ error: '잘못된 요청입니다.' });
+        const posts = await sql`SELECT id, title, body, created_at, password_hash IS NOT NULL AS can_delete FROM board_posts WHERE id = ${id}`;
+        if (!posts.length) return res.status(404).json({ error: '문의를 찾을 수 없습니다.' });
+        const replies = await sql`SELECT id, post_id, body, created_at, password_hash IS NOT NULL AS can_delete FROM board_replies WHERE post_id = ${id} ORDER BY id`;
+        return res.status(200).json({ ...posts[0], replies });
+      }
       const before = Number(req.query?.before || 2147483647);
       if (!Number.isSafeInteger(before) || before < 1) return res.status(400).json({ error: '잘못된 요청입니다.' });
       const posts = await sql`SELECT id, title, body, created_at, password_hash IS NOT NULL AS can_delete FROM board_posts WHERE id < ${before} ORDER BY id DESC LIMIT 20`;
