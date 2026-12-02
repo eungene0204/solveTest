@@ -49,6 +49,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
+  const pendingSubjects = examYear.kind === 'sept' && examYear.year === 2025
+    ? SUBJECTS.filter((subject) => !subject.startsWith('cs-') && !areas.some(({ exam }) => exam.subject === subject))
+    : [];
 
   return (
     <>
@@ -62,7 +65,8 @@ export default async function Page({ params }: { params: Promise<Params> }) {
       <div className="exam-subjects">
         {SUBJECT_SECTIONS.map(({ key, label }) => {
           const sectionAreas = areas.filter(({ exam }) => exam.subject === key || exam.subject.startsWith(`${key}-`));
-          if (sectionAreas.length === 0) return null;
+          const sectionPending = pendingSubjects.filter((subject) => subject === key || subject.startsWith(`${key}-`));
+          if (sectionAreas.length === 0 && sectionPending.length === 0) return null;
 
           const headingId = `subject-${key}`;
           return (
@@ -75,6 +79,14 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                       <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
                       <div className="small muted">{problemNumberLabel(exam.kind, firstNumber(exam))}~{problemNumberLabel(exam.kind, lastNumber(exam))}번 · {publishedCount}/{exam.count}문항 공개</div>
                     </a>
+                  </li>
+                ))}
+                {sectionPending.map((subject) => (
+                  <li key={subject} className="card">
+                    <div>
+                      <strong>{areaLabel({ kind: examYear.kind, subject })}</strong>
+                      <div className="small muted">준비 중</div>
+                    </div>
                   </li>
                 ))}
               </ul>

@@ -9,10 +9,10 @@ const sogangSlug = '2027-sogang-mock-essay';
 const skkuSlug = '2027-skku-mock-essay';
 const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
 const gedHighSlug = '2026-ged-high-1';
-const septSlug = '2027-sept';
+const septYears = new Map([['2027-sept', '2027'], ['2025-sept', '2025']]);
 
 export function generateStaticParams() {
-  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), { slug: septSlug }, { slug: gedHighSlug }];
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }];
 }
 
 type Props = { params: Promise<{ slug: string }> };
@@ -29,8 +29,12 @@ export async function generateMetadata({ params }: Props) {
   if (juneYear) {
     return pageMeta({ title: `${juneYear}학년도 6월 모의평가 수학 공통`, path: `/june/${juneYear}/math/`, noindex: true });
   }
-  if (slug === septSlug) {
-    return pageMeta({ title: '2027학년도 9월 모의평가 수학 공통', path: '/sept/2027/math/', noindex: true });
+  const septYear = septYears.get(slug);
+  if (septYear === '2025') {
+    return pageMeta({ title: '2025학년도 9월 모의평가 영역별 기출문제', path: '/sept/2025/', noindex: true });
+  }
+  if (septYear) {
+    return pageMeta({ title: `${septYear}학년도 9월 모의평가 수학 공통`, path: `/sept/${septYear}/math/`, noindex: true });
   }
   if (slug === gedHighSlug) {
     return pageMeta({ title: '2026년도 제1회 고졸 검정고시', path: '/ged-high-1/2026/', noindex: true });
@@ -52,8 +56,12 @@ export default async function ExamIntro({ params }: Props) {
   if (juneYear) {
     return <ExamView params={{ kind: 'june', year: juneYear, subject: 'math' }} />;
   }
-  if (slug === septSlug) {
-    return <ExamView params={{ kind: 'sept', year: '2027', subject: 'math' }} />;
+  const septYear = septYears.get(slug);
+  if (septYear === '2025') {
+    return <ExamYear params={Promise.resolve({ kind: 'sept', year: septYear })} />;
+  }
+  if (septYear) {
+    return <ExamView params={{ kind: 'sept', year: septYear, subject: 'math' }} />;
   }
   if (slug === gedHighSlug) {
     return <ExamYear params={Promise.resolve({ kind: 'ged-high-1', year: '2026' })} />;

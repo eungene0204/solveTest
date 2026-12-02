@@ -382,6 +382,17 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+    year: 2025,
+    kind: 'sept',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20240904/go3/mathA_1_mun_122RDH64_1.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20240904/go3/math_main_hsj_724Y538P.pdf',
+    rights: UNCHECKED,
+  },
+  {
     year: 2027,
     kind: 'sogang-mock',
     subject: 'math',

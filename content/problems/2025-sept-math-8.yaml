@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math
+  part: common
+number: 8
+paperPage: 3
+paperCrop:
+  - 0.099
+  - 0.128
+  - 0.492
+  - 0.198
+problem:
+  body: $a>2$인 상수 $a$에 대하여 두 수 $\log_2a$, $\log_a8$의 합과 곱이 각각 $4$, $k$일 때, $a+k$의 값은? [3점]
+  choices:
+    - "11"
+    - "12"
+    - "13"
+    - "14"
+    - "15"
+format: choice
+answer:
+  value: "11"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 로그의 밑 변환
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 로그를 밑이 $2$인 로그 하나로 표현해 보자.
+firstIdea: 밑을 $2$로 통일하면 한 로그는 $t$, 다른 로그는 $3/t$가 되어 합과 곱을 동시에 다룰 수 있다.
+steps:
+  - title: 로그를 바꾼다
+    body: $t=\log_2 a>1$이라 놓으면 $\log_a8=3/t$이므로 $k=3$이다.
+    why: 밑 변환 공식에서 $\log_2 8=3$이다.
+  - title: 합에서 $a$를 구한다
+    body: $t+3/t=4$에서 $(t-1)(t-3)=0$. $t=3$이므로 $a+k=8+3=11$.
+    why: $a>2$이므로 $t=1$은 제외한다.
+pitfalls:
+  - $t=3$은 $a=3$이 아니라 $a=2^3$을 뜻한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 문제지의 선택지 순서와 EBSi 수학 공통 정답 자료의 문항별 번호·값을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 문제지에서 본문·수식·조건·배점·선택지를 대조하고 해설의 식과 계산을 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

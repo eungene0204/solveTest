@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math
+  part: common
+number: 11
+paperPage: 4
+paperCrop:
+  - 0.099
+  - 0.128
+  - 0.492
+  - 0.275
+problem:
+  body: |-
+    수직선 위를 움직이는 두 점 $\mathrm P$, $\mathrm Q$의 시각 $t$ ($t\ge0$)에서의 위치가 각각
+    $$x_1=t^2+t-6,\quad x_2=-t^3+7t^2$$
+    이다. 두 점 $\mathrm P$, $\mathrm Q$의 위치가 같아지는 순간 두 점 $\mathrm P$, $\mathrm Q$의 가속도를 각각 $p$, $q$라 할 때, $p-q$의 값은? [4점]
+  choices:
+    - "24"
+    - "27"
+    - "30"
+    - "33"
+    - "36"
+format: choice
+answer:
+  value: "24"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 속도와 가속도
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 위치가 같아지는 시각부터 구한 뒤 가속도를 그 시각에서 계산하자.
+firstIdea: 같은 위치라는 조건으로 $t$를 정하고, 위치를 시간에 대해 두 번 미분한다.
+steps:
+  - title: 위치가 같아지는 시각을 찾는다
+    body: $x_1-x_2=(t-6)(t^2+1)$이므로 $t=6$.
+    why: $t^2+1$은 실수에서 항상 양수다.
+  - title: 가속도의 차를 구한다
+    body: $x_1''(6)=2$, $x_2''(6)=14-36=-22$이므로 차는 $24$다.
+    why: 위치의 첫 도함수는 속도, 둘째 도함수는 가속도다.
+pitfalls:
+  - 위치가 같아지는 조건이 두 점의 속도까지 같다는 뜻은 아니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 문제지의 선택지 순서와 EBSi 수학 공통 정답 자료의 문항별 번호·값을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 문제지에서 본문·수식·조건·배점·선택지를 대조하고 해설의 식과 계산을 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

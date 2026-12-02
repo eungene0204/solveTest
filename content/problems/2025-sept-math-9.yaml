@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+paperCrop:
+  - 0.099
+  - 0.29
+  - 0.492
+  - 0.429
+problem:
+  body: |-
+    함수 $f(x)=x^2+x$에 대하여
+    $$5\int_0^1f(x)\,dx-\int_0^1(5x+f(x))\,dx$$
+    의 값은? [4점]
+  choices:
+    - $\frac16$
+    - $\frac13$
+    - $\frac12$
+    - $\frac23$
+    - $\frac56$
+format: choice
+answer:
+  value: $\frac56$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 정적분의 성질
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 두 적분의 구간이 같은 점을 이용하자.
+firstIdea: 동일 구간의 정적분이라 적분하기 전에 하나의 다항식으로 합칠 수 있다.
+steps:
+  - title: 적분할 식을 정리한다
+    body: $5f(x)-(5x+f(x))=4x^2-x$.
+    why: 두 번째 적분 앞의 빼기 부호가 괄호 안의 두 항 모두에 적용된다.
+  - title: 정적분을 계산한다
+    body: $\int_0^1(4x^2-x)\,dx=4/3-1/2=5/6$.
+    why: 원시함수 $4x^3/3-x^2/2$의 끝점에서의 차를 구한다.
+pitfalls:
+  - 두 번째 적분의 $f(x)$ 앞에도 빼기 부호를 붙여야 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 문제지의 선택지 순서와 EBSi 수학 공통 정답 자료의 문항별 번호·값을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 문제지에서 본문·수식·조건·배점·선택지를 대조하고 해설의 식과 계산을 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

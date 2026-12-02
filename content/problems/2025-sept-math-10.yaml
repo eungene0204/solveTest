@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math
+  part: common
+number: 10
+paperPage: 3
+paperCrop:
+  - 0.51
+  - 0.128
+  - 0.902
+  - 0.29
+problem:
+  body: |-
+    $\angle\mathrm A>\frac\pi2$인 삼각형 $\mathrm{ABC}$의 꼭짓점 $\mathrm A$에서 선분 $\mathrm{BC}$에 내린 수선의 발을 $\mathrm H$라 하자.
+    $$\overline{\mathrm{AB}}:\overline{\mathrm{AC}}=\sqrt2:1,\quad \overline{\mathrm{AH}}=2$$
+    이고, 삼각형 $\mathrm{ABC}$의 외접원의 넓이가 $50\pi$일 때, 선분 $\mathrm{BH}$의 길이는? [4점]
+  choices:
+    - "6"
+    - $\frac{25}4$
+    - $\frac{13}2$
+    - $\frac{27}4$
+    - "7"
+format: choice
+answer:
+  value: "6"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 사인법칙과 삼각형의 넓이
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 삼각형의 넓이를 높이와 끼인각을 써서 각각 나타내 보자.
+firstIdea: 밑변과 높이로 구한 넓이에 사인법칙을 연결하면 밑변의 길이가 소거되고 두 변의 곱이 남는다.
+steps:
+  - title: 두 변의 곱을 구한다
+    body: 외접반지름 $R=5\sqrt2$이고 $BC=2R\sin A$다. 넓이 공식으로 $AB\cdot AC\sin A=BC\cdot AH$이므로 $AB\cdot AC=20\sqrt2$.
+    why: 두 넓이 표현의 $1/2$을 없애고 양수인 $\sin A$를 약분한다.
+  - title: 직각삼각형에 적용한다
+    body: 비가 $\sqrt2:1$이므로 $AC^2=20$, $AB^2=40$. 따라서 $BH=\sqrt{40-2^2}=6$.
+    why: $\mathrm{ABH}$에서 $AB$는 빗변이다.
+pitfalls:
+  - $50\pi$는 반지름이 아니라 원의 넓이다. $\pi R^2=50\pi$에서 $R$을 구한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 문제지의 선택지 순서와 EBSi 수학 공통 정답 자료의 문항별 번호·값을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 문제지에서 본문·수식·조건·배점·선택지를 대조하고 해설의 식과 계산을 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개
