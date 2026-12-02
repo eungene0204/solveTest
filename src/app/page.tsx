@@ -1,13 +1,13 @@
 import SearchForm from '../components/SearchForm';
 import JsonLd from '../components/JsonLd';
-import { examYearPath, examYears, examYearTitle, isGedExam, yearLabel } from '../lib/exams';
+import { examYearPath, examYears, examYearTitle, isGedExam, isHistExam, yearLabel } from '../lib/exams';
 import { pageMeta, SITE_URL } from '../lib/meta';
 import { titleOnlyExamGroups } from '../lib/planned-exams';
 import { SITE_NAME } from '../site';
 
 export const metadata = pageMeta({ title: '수능·국가직 9급·한능검 기출문제와 해설', path: '/' });
 
-const visibleExamLimit = 4;
+const visibleExamLimit = 5;
 const examGroupPriority = new Map([
   ['수능', 0],
   ['고1·고2·고3 모의고사', 1],
@@ -65,7 +65,12 @@ export default function Home() {
     },
     {
       title: '한국사능력검정시험',
-      links: [{ href: '/history-exam/2026/', label: '심화 회차 보기' }],
+      links: [
+        ...years
+          .filter(({ kind }) => isHistExam(kind))
+          .map((exam) => ({ href: examYearPath(exam), label: `제${exam.kind.slice(4)}회 한국사능력검정시험` })),
+        { href: '/history-exam/2026/', label: '전체 회차 보기' },
+      ],
     },
     {
       title: '그 밖의 시험',
