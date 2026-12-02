@@ -69,7 +69,7 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
     title: '그 밖의 시험',
     exams: [
       { slug: '2026-ged-middle-1', kind: 'ged-middle-1', year: 2026, title: '2026년도 제1회 중졸 검정고시' },
-      { slug: '2026-ged-high-1', title: '2026년도 제1회 고졸 검정고시' },
+      { slug: '2026-ged-high-1', kind: 'ged-high-1', year: 2026, title: '2026년도 제1회 고졸 검정고시' },
     ],
   },
 ];

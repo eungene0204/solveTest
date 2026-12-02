@@ -7,10 +7,11 @@ import { titleOnlyExamGroups } from '../../../lib/planned-exams';
 const exams = titleOnlyExamGroups().flatMap(({ exams }) => exams);
 const skkuSlug = '2027-skku-mock-essay';
 const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
+const gedHighSlug = '2026-ged-high-1';
 const septSlug = '2027-sept';
 
 export function generateStaticParams() {
-  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), { slug: septSlug }];
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), { slug: septSlug }, { slug: gedHighSlug }];
 }
 
 type Props = { params: Promise<{ slug: string }> };
@@ -26,6 +27,9 @@ export async function generateMetadata({ params }: Props) {
   }
   if (slug === septSlug) {
     return pageMeta({ title: '2027학년도 9월 모의평가 수학 공통', path: '/sept/2027/math/', noindex: true });
+  }
+  if (slug === gedHighSlug) {
+    return pageMeta({ title: '2026년도 제1회 고졸 검정고시', path: '/ged-high-1/2026/', noindex: true });
   }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
@@ -43,6 +47,9 @@ export default async function ExamIntro({ params }: Props) {
   }
   if (slug === septSlug) {
     return <ExamView params={{ kind: 'sept', year: '2027', subject: 'math' }} />;
+  }
+  if (slug === gedHighSlug) {
+    return <ExamYear params={Promise.resolve({ kind: 'ged-high-1', year: '2026' })} />;
   }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();

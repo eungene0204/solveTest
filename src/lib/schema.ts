@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { EXAM_KINDS, PARTS, SUBJECTS, findExam, firstNumber, lastNumber } from './exams';
+import { EXAM_KINDS, PARTS, SUBJECTS, findExam, firstNumber, lastNumber, isGedExam } from './exams';
 
 /**
  * 발행 흐름: 초안 → 정답 대조 → 풀이 검수 → 모바일 미리보기 → 공개.
@@ -124,7 +124,7 @@ export function publishBlockers(p: ProblemData): string[] {
   const exam = findExam(p.exam);
   if (!exam) out.push('exams.ts에 등록되지 않은 회차');
   else {
-    const choiceCount = exam.kind === 'grade9' || exam.kind === 'ged-middle-1' ? 4 : 5;
+    const choiceCount = exam.kind === 'grade9' || isGedExam(exam.kind) ? 4 : 5;
     if (p.format === 'choice' && p.problem?.choices && p.problem.choices.length !== choiceCount)
       out.push(`선택형은 선택지 ${choiceCount}개 필요`);
     if (p.exam.kind === 'grade9' && p.paperType !== 'ga') out.push('9급 문항의 기준 책형은 가책형이어야 함');

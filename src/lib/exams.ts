@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'skku-mock', 'ged-middle-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -27,6 +27,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'sookmyung-mock': '숙명여대 모의논술',
   'skku-mock': '성균관대 모의논술',
   'dongguk-mock': '동국대 모의논술',
+  'ged-high-1': '제1회 고졸 검정고시',
   'ged-middle-1': '제1회 중졸 검정고시',
   grade9: '국가직 9급 공채 필기시험',
   hist81: '제81회 한국사능력검정시험 심화',
@@ -230,7 +231,7 @@ export const AREA_LABEL: Record<Subject, string> = {
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
 export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july';
 
-export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (e.kind === 'ged-middle-1' || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -321,6 +322,17 @@ export const EXAMS: Exam[] = [
     curriculum: '2015',
     paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=b81a27dcc96a8a18519f100141929537',
     answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2026,
+    kind: 'ged-high-1',
+    subject: 'math',
+    part: 'common',
+    count: 20,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=9755695bc33d9dcf8314ea24900cce8b',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=7b08866222e8c9a87e676d0a0cf7c231',
     rights: { ...UNCHECKED },
   },
   {
@@ -686,9 +698,11 @@ export const problemId = (e: ExamKey, n: number) => `${e.year}-${e.kind}-${e.sub
 export const examYearPath = (e: ExamYearKey) => `/${e.kind}/${e.year}/`;
 export const examPath = (e: ExamKey) => `${examYearPath(e)}${e.subject}/`;
 export const problemPath = (e: ExamKey, n: number) => `${examPath(e)}${n}/`;
+export const isGedExam = (kind: ExamKind) => kind === 'ged-middle-1' || kind === 'ged-high-1';
+
 /** 학년도가 아니라 연도로 부르는 시험(공무원, 한국사능력검정시험) */
 export const isHistExam = (kind: ExamKind) => kind.startsWith('hist');
-export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || kind === 'ged-middle-1' || isSchoolSeptExam(kind) || isHistExam(kind);
+export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || isGedExam(kind) || isSchoolSeptExam(kind) || isHistExam(kind);
 export const yearLabel = (e: ExamYearKey) => `${e.year}${isSchoolSeptExam(e.kind) ? '년' : isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
 export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e.kind]}`;
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;

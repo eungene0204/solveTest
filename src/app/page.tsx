@@ -1,6 +1,6 @@
 import SearchForm from '../components/SearchForm';
 import JsonLd from '../components/JsonLd';
-import { examYearPath, examYears, examYearTitle, yearLabel } from '../lib/exams';
+import { examYearPath, examYears, examYearTitle, isGedExam, yearLabel } from '../lib/exams';
 import { pageMeta, SITE_URL } from '../lib/meta';
 import { titleOnlyExamGroups } from '../lib/planned-exams';
 import { SITE_NAME } from '../site';
@@ -70,7 +70,7 @@ export default function Home() {
     {
       title: '그 밖의 시험',
       links: years
-        .filter((exam) => exam.kind === 'ged-middle-1')
+        .filter((exam) => isGedExam(exam.kind))
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
     },
   ];
