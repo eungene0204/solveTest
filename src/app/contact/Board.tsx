@@ -5,7 +5,7 @@ type Reply = { id: number; body: string; created_at: string; can_delete: boolean
 type Post = { id: number; title: string; body: string; created_at: string; can_delete: boolean; replies: Reply[] };
 
 function PasswordField() {
-  return <label>삭제 비밀번호 <span className="muted small">8~128자 · 잊어버리면 직접 삭제할 수 없습니다</span><input name="password" type="password" minLength={8} maxLength={128} autoComplete="new-password" required /></label>;
+  return <label>삭제 비밀번호 <span className="muted small">잊어버리면 직접 삭제할 수 없습니다</span><input name="password" type="password" autoComplete="new-password" required /></label>;
 }
 
 function DeleteForm({ id, type, onDeleted }: { id: number; type: 'post' | 'reply'; onDeleted: () => void }) {
@@ -24,7 +24,7 @@ function DeleteForm({ id, type, onDeleted }: { id: number; type: 'post' | 'reply
   }
   return <details><summary>{type === 'post' ? '문의 삭제' : '답변 삭제'}</summary><form className="board-form" onSubmit={remove}>
     {type === 'post' && <p>문의를 삭제하면 달린 답변도 모두 삭제됩니다.</p>}
-    <label>삭제 비밀번호<input name="password" type="password" minLength={8} maxLength={128} autoComplete="current-password" required /></label>
+    <label>삭제 비밀번호<input name="password" type="password" autoComplete="current-password" required /></label>
     <button disabled={busy}>삭제하기</button><span role="alert">{error}</span>
   </form></details>;
 }

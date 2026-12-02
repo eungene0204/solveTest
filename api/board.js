@@ -3,7 +3,7 @@ import { createHash, randomBytes, scrypt as scryptCallback, timingSafeEqual } fr
 import { promisify } from 'node:util';
 
 const scrypt = promisify(scryptCallback);
-const validPassword = password => typeof password === 'string' && password.length >= 8 && password.length <= 128;
+const validPassword = password => typeof password === 'string' && password.length > 0;
 async function hashPassword(password) {
   const salt = randomBytes(16).toString('hex');
   const hash = await scrypt(password, salt, 64);
@@ -34,7 +34,7 @@ export default async function handler(req, res) {
     const text = typeof body === 'string' ? body.trim() : '';
     const heading = typeof title === 'string' ? title.trim() : '';
     const isReply = postId !== undefined && postId !== null;
-    if (!validPassword(password)) return res.status(400).json({ error: '삭제 비밀번호는 8자 이상 128자 이하로 입력해 주세요.' });
+    if (!validPassword(password)) return res.status(400).json({ error: '삭제 비밀번호를 입력해 주세요.' });
     if (req.method === 'POST' && (!text || text.length > 2000 || (!isReply && (!heading || heading.length > 100)) || (isReply && (!Number.isSafeInteger(postId) || postId < 1)))) return res.status(400).json({ error: '제목은 100자, 내용은 2,000자 이내로 입력해 주세요.' });
     if (req.method === 'DELETE' && (!Number.isSafeInteger(id) || id < 1 || !['post', 'reply'].includes(type))) return res.status(400).json({ error: '잘못된 요청입니다.' });
     const ip = req.headers['x-real-ip'] || req.socket.remoteAddress || 'unknown';
