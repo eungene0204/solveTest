@@ -57,7 +57,7 @@ export default function Board() {
   }
   const date = (value: string) => new Date(value).toLocaleDateString('ko-KR', { timeZone: 'Asia/Seoul' });
   return <>
-    <details><summary>문의 글 쓰기</summary><form className="board-form" onSubmit={event => void submit(event)}>
+    <details open><summary>문의 글 쓰기</summary><form className="board-form" onSubmit={event => void submit(event)}>
       <label>제목<input name="title" required maxLength={100} /></label>
       <label>내용<textarea name="body" required maxLength={2000} /></label>
       <PasswordField />
