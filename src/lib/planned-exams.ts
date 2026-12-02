@@ -68,9 +68,6 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
   {
     title: '그 밖의 시험',
     exams: [
-      { slug: 'military-academy', title: '사관학교 1차 시험' },
-      { slug: 'police-university', title: '경찰대학 1차 시험' },
-      { slug: 'national-achievement', title: '국가수준 학업성취도 평가' },
       { slug: '2026-ged-middle-1', title: '2026년도 제1회 중졸 검정고시' },
       { slug: '2026-ged-high-1', title: '2026년도 제1회 고졸 검정고시' },
     ],
