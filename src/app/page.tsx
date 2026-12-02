@@ -1,6 +1,6 @@
 import SearchForm from '../components/SearchForm';
 import JsonLd from '../components/JsonLd';
-import { examYearPath, examYears, examYearTitle } from '../lib/exams';
+import { examYearPath, examYears, examYearTitle, yearLabel } from '../lib/exams';
 import { pageMeta, SITE_URL } from '../lib/meta';
 import { titleOnlyExamGroups } from '../lib/planned-exams';
 import { SITE_NAME } from '../site';
@@ -61,7 +61,7 @@ export default function Home() {
       title: '국가직 9급',
       links: years
         .filter((exam) => exam.kind === 'grade9')
-        .map((exam) => ({ href: examYearPath(exam), label: `${exam.year}년도 공채` })),
+        .map((exam) => ({ href: examYearPath(exam), label: `${yearLabel(exam)} 국가직 9급 공채` })),
     },
     {
       title: '한국사능력검정시험',
