@@ -344,7 +344,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           )}
         </nav>
 
-        <ReportForm problemId={problem.id} endpoint={process.env.PUBLIC_REPORT_ENDPOINT || ''} />
+        <ReportForm problemId={problem.id} endpoint={process.env.PUBLIC_REPORT_ENDPOINT || '/api/reports'} />
 
         {(lastReviewed || d.changelog.length > 0) && (
           <details className="fold">

@@ -46,7 +46,7 @@
 - [x] Vercel에서 `examatlas.study`가 리디렉션되는 `https://www.examatlas.study`를 대표 주소 기본값으로 적용. 도메인을 바꿀 때 `SITE_URL` 지정
 - [ ] 검색 개선 배포 직후 홈·한능검 목록·대표 문항의 대표 주소와 색인 상태를 확인하고 Google Search Console과 네이버 서치어드바이저에 사이트맵을 제출
 - [ ] 배포 14일 후 두 검색 도구의 색인·노출·클릭을 확인하고, ‘2027 수능 수학 22번 풀이’, ‘제81회 한능검 12번 해설’ 검색에서 인용 URL을 기록
-- [ ] 오류 신고 수신 엔드포인트 (요청 제한 포함) → `PUBLIC_REPORT_ENDPOINT`
+- [ ] 오류 신고 운영 연결 → Neon에 `scripts/reports/schema.sql` 적용, `REPORT_CONSOLE_TOKEN` 설정 후 배포
 - [ ] 분석 도구 선택 + 개인정보처리방침 (`src/lib/track.ts` 연결)
 - [ ] 정적 호스팅 선택과 배포
 - [ ] (광고 적용 시) AdSense 정책 확인 후 `PUBLIC_ADSENSE_*` 설정

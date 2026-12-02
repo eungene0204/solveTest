@@ -1,11 +1,7 @@
 'use client';
 
-/**
- * 오류 신고: 유형과 짧은 설명만 받는다. 연락처는 받지 않는다.
- * PUBLIC_REPORT_ENDPOINT 로 JSON을 POST한다. 서버 쪽에서는 IP 기준 요청 제한을 걸어야 한다.
- * endpoint는 빌드 시점에 서버 컴포넌트가 환경변수에서 읽어 넘겨준다.
- */
 import { useState, type FormEvent } from 'react';
+import { reportTypes } from '../lib/report-types';
 import { track } from '../lib/track';
 
 interface Props {
@@ -22,6 +18,13 @@ export default function ReportForm({ problemId, endpoint }: Props) {
     const form = e.currentTarget;
     const data = new FormData(form);
     if (data.get('website')) return; // 봇
+    const message = String(data.get('message') ?? '').trim();
+    if (!message) {
+      setStatus('설명을 입력해 주세요.');
+      return;
+    }
+
+    setStatus('');
     setSending(true);
     try {
       const res = await fetch(endpoint, {
@@ -30,10 +33,18 @@ export default function ReportForm({ problemId, endpoint }: Props) {
         body: JSON.stringify({
           problemId,
           type: data.get('type'),
-          message: String(data.get('message') ?? '').slice(0, 500),
+          message,
           page: location.pathname,
         }),
       });
+      if (res.status === 429) {
+        setStatus('오늘 신고할 수 있는 횟수를 초과했습니다.');
+        return;
+      }
+      if (res.status === 503) {
+        setStatus('오류 신고 접수 설정이 아직 완료되지 않았습니다.');
+        return;
+      }
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
       setStatus('신고가 접수됐습니다. 고맙습니다.');
@@ -50,15 +61,13 @@ export default function ReportForm({ problemId, endpoint }: Props) {
       <summary>오류 신고</summary>
       <div className="body">
         {endpoint ? (
-          <form onSubmit={onSubmit}>
+          <form method="post" onSubmit={onSubmit}>
             <label>
               유형
               <select name="type" required>
-                <option value="answer">정답이 틀림</option>
-                <option value="logic">풀이 논리가 틀림</option>
-                <option value="typo">오타·수식 깨짐</option>
-                <option value="source">문항 정보·원문 링크 오류</option>
-                <option value="other">기타</option>
+                {Object.entries(reportTypes).map(([value, label]) => (
+                  <option key={value} value={value}>{label}</option>
+                ))}
               </select>
             </label>
             <label>
