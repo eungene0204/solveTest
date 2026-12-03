@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys1
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.102, 0.651, 0.487, 0.903]
+problem:
+  body: 그림 (가)와 같이 실로 연결된 물체 A~D가 등가속도 운동을 하고 있다. 그림 (나)는 (가)에서 빗면과 나란한 실 p가 끊어진 후 B, C가 각각 등가속도 운동을 하는 모습을 나타낸 것이다. (나)에서 B, C의 가속도의 크기는 각각 $\frac25g$, $\frac13g$이다. A, D의 질량은 각각 $5m$, $m$이고, B와 C의 질량은 같다.
+  figure: 2026-suneung-sci-phys1-18
+  after: (가)에서 p가 C를 당기는 힘의 크기는? (단, 중력 가속도는 $g$이고, 실의 질량, 모든 마찰과 공기 저항은 무시한다.)
+  choices:
+    - $\frac52mg$
+    - $\frac{11}{4}mg$
+    - $3mg$
+    - $\frac{13}{4}mg$
+    - $\frac72mg$
+format: choice
+answer:
+  value: $\frac{11}{4}mg$
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 뉴턴 운동 법칙과 장력
+    course2015: 물리학Ⅰ
+hint: 실이 끊어진 뒤에는 A와 B, C와 D가 서로 독립이다. 두 쌍에서 알짜힘을 따로 구해 보자.
+firstIdea: 끊어진 뒤 두 가속도가 주어졌으므로 B와 C의 질량과 빗면 방향 중력 성분을 먼저 정할 수 있다.
+steps:
+  - title: 실이 끊어진 뒤의 두 쌍을 분석한다
+    body: B와 C의 질량을 $M$, 각 물체의 아래쪽 빗면 방향 중력 성분을 $G$라 하면 $5mg-G=(5m+M)\frac25g$, $mg+G=(m+M)\frac13g$이다. 두 식을 더해 $M=5m$을 얻고, 첫 식에서 $G=mg$를 얻는다.
+    why: A는 B를 빗면 위로 당겨 B의 중력 성분과 반대 방향으로 움직인다. C와 D는 각각 중력 성분과 중력이 운동을 돕는다.
+  - title: 끊어지기 전 가속도와 장력을 구한다
+    body: (가)에서 A가 내려가는 쪽을 양으로 잡으면 전체의 구동력은 $5mg-mg-2G=2mg$이고 전체 질량은 $16m$이다. 가속도는 $g/8$이다. C와 D만 묶으면 $T-mg-G=6m\cdot g/8$이므로 $T=11mg/4$이다.
+    why: (가)에서는 B와 C가 모두 빗면 위쪽으로 가속하므로 두 물체의 중력 성분을 모두 뺀다. C와 D를 묶으면 두 물체 사이의 장력은 내부 힘이 된다.
+pitfalls:
+  - (나)에서는 B와 C가 반대쪽으로 가속하지만 (가)에서는 같은 쪽으로 가속한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-03
+    note: EBSi에 공개된 평가원 2026학년도 과학탐구 물리학Ⅰ 정답표와 정답 선택지 번호를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-03
+    note: 공식 원문과 발문·배점·선지·그림을 대조하고, 각 조건에 따른 선택지 판단과 풀이 계산을 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-03
+    note: Chrome 375px에서 캡처의 그림·상자·선지를 확인함. 힌트와 풀이 열기, 단계 이동, 정답 표시, 가로 넘침을 검사함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-03
+    note: 해설과 정답표를 보지 않은 별도 Codex가 재풀이함. 첫 계산에서 빠진 B, C의 중력 성분을 원문 그림과 다시 대조해 +5mg, -mg, -mg, -mg로 합산함. 가속도 g/8, 장력 11mg/4로 ②와 일치하며 분수 연산 코드로도 확인함.
+changelog:
+  - date: 2026-12-03
+    note: 최초 공개

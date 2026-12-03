@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys1
+  part: elective
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.515, 0.13, 0.903, 0.405]
+problem:
+  body: 그림과 같이 빗면의 높이가 $15h$인 지점에 질량이 $m$인 물체 A를 가만히 놓는다. A는 빗면의 마찰 구간 Ⅰ을 등속도로 지난 후, 높이가 $9h$인 평면 위에 정지해 있던 질량이 $2m$인 물체 B와 충돌한 후 정지한다. B는 충돌 후 빗면의 마찰 구간 Ⅱ를 등속도로 지난다. 점 p와 q, r와 s는 각각 Ⅰ, Ⅱ의 양 끝점이다. p, s의 높이는 각각 $2H$, $H$이고, q와 r의 높이는 서로 같다. Ⅱ에서 손실되는 B의 역학적 에너지는 Ⅰ에서 손실되는 A의 역학적 에너지의 2배이다. p에서 A의 운동 에너지와 s에서 B의 운동 에너지는 서로 같다.
+  figure: 2026-suneung-sci-phys1-19
+  after: $H$는? (단, 물체의 크기, 공기 저항, 마찰 구간 외의 모든 마찰은 무시한다.) [3점]
+  choices:
+    - $\frac{23}{5}h$
+    - $\frac{14}{3}h$
+    - $\frac{19}{4}h$
+    - $\frac{24}{5}h$
+    - $5h$
+format: choice
+answer:
+  value: $\frac{24}{5}h$
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 운동량 보존과 역학적 에너지
+    course2015: 물리학Ⅰ
+hint: 마찰 구간에서 속력이 일정할 때 어떤 종류의 에너지만 줄어드는지 확인하자.
+firstIdea: q와 r의 높이를 같은 미지수로 두고 각 마찰 구간의 에너지 손실을 높이 차이로 표현한다. 충돌 직전과 직후는 운동량으로 잇는다.
+steps:
+  - title: 마찰 구간의 에너지 손실로 공통 높이를 구한다
+    body: q와 r의 높이를 $z$라 하자. Ⅰ의 손실은 $mg(2H-z)$이고 Ⅱ의 손실은 $2mg(z-H)$이다. 두 번째가 첫 번째의 2배이므로 $z=3H/2$이다.
+    why: 마찰 구간에서는 속력이 일정해 운동 에너지가 변하지 않는다. 따라서 역학적 에너지 손실은 중력 퍼텐셜 에너지의 감소분이다.
+  - title: 충돌 전후의 운동 에너지를 잇는다
+    body: A는 충돌 직전까지 높이 변화와 Ⅰ의 손실을 반영하여 운동 에너지 $mg(6h-H/2)$를 얻는다. 충돌 뒤 B는 A의 운동량을 그대로 넘겨받으나 질량이 두 배이므로 운동 에너지는 절반이다.
+    why: 충돌에서 두 물체 계의 수평 운동량은 보존된다. 같은 운동량에서 운동 에너지는 질량에 반비례한다.
+  - title: p와 s에서 운동 에너지를 비교한다
+    body: B는 충돌 지점에서 r까지 $2mg(9h-3H/2)$를 더 얻고, r에서 s까지 운동 에너지를 유지한다. 따라서 $K_s=mg(21h-13H/4)$이다. $K_p=mg(15h-2H)$와 같으므로 $H=24h/5$이다.
+    why: p까지는 마찰이 없고 s의 속력은 마찰 구간 시작점 r의 속력과 같다.
+pitfalls:
+  - 충돌 과정에 운동 에너지 보존을 적용하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-03
+    note: EBSi에 공개된 평가원 2026학년도 과학탐구 물리학Ⅰ 정답표와 정답 선택지 번호를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-03
+    note: 공식 원문과 발문·배점·선지·그림을 대조하고, 각 조건에 따른 선택지 판단과 풀이 계산을 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-03
+    note: Chrome 375px에서 캡처의 그림·상자·선지를 확인함. 힌트와 풀이 열기, 단계 이동, 정답 표시, 가로 넘침을 검사함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-03
+    note: 해설과 정답표를 전달하지 않은 별도 Codex가 마찰 구간의 공통 높이와 충돌 전후 운동량으로 H=24h/5를 도출해 ④와 일치함.
+changelog:
+  - date: 2026-12-03
+    note: 최초 공개

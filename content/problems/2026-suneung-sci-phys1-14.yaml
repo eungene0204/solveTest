@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys1
+  part: elective
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.101, 0.751, 0.488, 0.903]
+problem:
+  body: 그림은 동일 직선상에서 같은 가속도로 등가속도 운동을 하는 물체 A, B의 위치를 시간에 따라 나타낸 것이다. A, B의 속력은 각각 시간이 $t_0$, $2t_0$일 때 0이다. A와 B가 만나는 순간 A, B의 속력은 각각 $v_A$, $v_B$이다.
+  figure: 2026-suneung-sci-phys1-14
+  after: $\dfrac{v_A}{v_B}$는? [3점]
+  choices:
+    - $\frac32$
+    - $\frac53$
+    - $\frac74$
+    - $\frac95$
+    - $2$
+format: choice
+answer:
+  value: $\frac53$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 등가속도 운동
+    course2015: 물리학Ⅰ
+hint: 각 곡선의 가장 높은 점에서 속도가 0이다. 그곳에서부터의 시간으로 위치와 속도를 나타내 보자.
+firstIdea: A와 B의 가속도가 같으므로, 최고점에서 같은 시간만큼 떨어진 순간에는 두 물체가 최고점에서 떨어진 거리도 같다.
+steps:
+  - title: 공통 가속도의 크기를 구한다
+    body: 가속도의 크기를 $a$라 하자. B는 시각 0에서 $2t_0$까지 $2d$ 올라갔다. 최고점의 속도가 0이므로 $2d=\frac12a(2t_0)^2$, 즉 $a=d/t_0^2$이다.
+    why: 최고점에서 시간을 거꾸로 재면 이동 거리는 초기 속도가 0인 등가속도 운동의 거리 식으로 쓸 수 있다.
+  - title: 만나는 시각과 속력의 비를 구한다
+    body: 만나는 시각을 $t$라 하면 $4d-\frac12a(t-t_0)^2=2d-\frac12a(t-2t_0)^2$이다. 대입하여 정리하면 $2t/t_0-3=4$이고 $t=\frac72t_0$이다. 속력의 비는 $(t-t_0):(t-2t_0)=5:3$이다.
+    why: 속력이 0인 시각을 각 물체의 기준으로 잡으면, 속력은 그 시각부터 흐른 시간에 비례한다.
+pitfalls:
+  - 두 물체가 만나는 순간이 같아도 각 물체가 최고점을 지난 뒤 흐른 시간은 다르다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-03
+    note: EBSi에 공개된 평가원 2026학년도 과학탐구 물리학Ⅰ 정답표와 정답 선택지 번호를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-03
+    note: 공식 원문과 발문·배점·선지·그림을 대조하고, 각 조건에 따른 선택지 판단과 풀이 계산을 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-03
+    note: Chrome 375px에서 캡처의 그림·상자·선지를 확인함. 힌트와 풀이 열기, 단계 이동, 정답 표시, 가로 넘침을 검사함.
+changelog:
+  - date: 2026-12-03
+    note: 최초 공개
