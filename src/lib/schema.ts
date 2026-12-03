@@ -141,7 +141,12 @@ export function publishBlockers(p: ProblemData): string[] {
   if (p.format === 'choice' && p.answer.choice == null) out.push('선택형인데 정답 선택지 번호(answer.choice) 없음');
   if (p.format === 'short' && p.answer.choice != null) out.push('단답형인데 선택지 번호가 있음');
 
-  if (!p.problem) out.push('문제 본문(problem) 없음');
+  if (exam?.solutionOnly) {
+    if (p.problem || p.translation) out.push('자체 해설 전용 회차에는 원문과 전체 해석을 싣지 않음');
+    if (!exam.paperUrl) out.push('자체 해설 전용 회차의 공식 문제지 링크 없음');
+    if (p.answerOnly || p.format !== 'choice' || p.answer.choice == null || p.answer.value !== '①②③④⑤'[p.answer.choice - 1])
+      out.push('자체 해설 전용 문항에는 풀이와 공식 정답 번호가 필요');
+  } else if (!p.problem) out.push('문제 본문(problem) 없음');
   else {
     if (p.format === 'choice' && !p.problem.choices) out.push('선택형인데 선택지(problem.choices) 없음');
     if (p.answer.choice != null && p.problem.choices && p.answer.choice > p.problem.choices.length)

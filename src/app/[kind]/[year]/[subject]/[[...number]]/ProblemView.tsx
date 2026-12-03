@@ -191,6 +191,9 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           {d.answerOnly && <span className="badge-listening">듣기</span>}
         </p>
 
+        {exam.solutionOnly && (
+          <p className="muted small">출처: 인천광역시교육청 · EBSi. <a href={examPath(exam)}>영어 문항 목록</a>에서 공식 문제지의 {numberLabel}번을 확인하세요.</p>
+        )}
         {pr && (
           <section className="problem" aria-label="문제">
             <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />

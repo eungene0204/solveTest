@@ -80,6 +80,21 @@ describe('공개 조건', () => {
     const p = problemFields.parse(rest);
     expect(publishBlockers(p)).toContain('문제 본문(problem) 없음');
   });
+  it('자체 해설 전용 회차는 본문 없이 검수된 풀이와 정답 번호를 공개한다', () => {
+    const { problem: _, ...rest } = base;
+    const english = {
+      ...rest,
+      exam: { year: 2026, kind: 'grade3-july', subject: 'english', part: 'common' },
+      number: 1,
+      format: 'choice',
+      answer: { value: '②', choice: 2 },
+    };
+    expect(problemSchema.safeParse(english).success).toBe(true);
+    expect(problemSchema.safeParse({ ...english, problem: base.problem }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...english, answer: { value: '③', choice: 2 } }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...english, hint: undefined }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...english, reviews: [] }).success).toBe(false);
+  });
   it('정답 값과 정답 번호 선택지가 다르면 공개 불가', () => {
     const choices = ['$\\dfrac{11}{4}$', '3', '$\\dfrac{13}{4}$', '$\\dfrac{7}{2}$', '$\\dfrac{15}{4}$'];
     const ok = problemFields.parse({ ...base, format: 'choice', answer: { value: '\\frac{7}{2}', choice: 4 }, problem: { body: '문제', choices } });

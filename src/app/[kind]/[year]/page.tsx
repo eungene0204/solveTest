@@ -42,6 +42,11 @@ const GRADE9_PENDING_SUBJECTS = new Map<number, readonly (typeof SUBJECTS)[numbe
   [2023, GRADE9_2023_SUBJECTS],
 ]);
 
+const JULY_2026_GRADE3_SUBJECTS = SUBJECTS.filter((subject) =>
+  ['english', 'history'].includes(subject) ||
+  ['korean-', 'math-', 'soc-', 'sci-'].some((prefix) => subject.startsWith(prefix)),
+);
+
 export const dynamicParams = false;
 
 export function generateStaticParams(): Params[] {
@@ -77,7 +82,9 @@ export default async function Page({ params }: { params: Promise<Params> }) {
     ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []
     : examYear.kind === 'sept' && examYear.year === 2025
       ? SUBJECTS.filter((subject) => !subject.startsWith('cs-'))
-      : [];
+      : examYear.kind === 'grade3-july' && examYear.year === 2026
+        ? JULY_2026_GRADE3_SUBJECTS
+        : [];
   const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
 
   return (
@@ -104,7 +111,11 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                   <li key={examPath(exam)}>
                     <a className="card card-link" href={examPath(exam)}>
                       <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
-                      <div className="small muted">{problemNumberLabel(exam.kind, firstNumber(exam))}~{problemNumberLabel(exam.kind, lastNumber(exam))}번 · {publishedCount}/{exam.count}문항 공개</div>
+                      <div className="small muted">
+                        {exam.kind === 'grade3-july' && exam.subject === 'english' && publishedCount === 0
+                          ? '1~45번 · 공식 문제지·정답표'
+                          : `${problemNumberLabel(exam.kind, firstNumber(exam))}~${problemNumberLabel(exam.kind, lastNumber(exam))}번 · ${publishedCount}/${exam.count}문항 공개`}
+                      </div>
                     </a>
                   </li>
                 ))}

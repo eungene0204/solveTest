@@ -267,6 +267,8 @@ export interface Exam {
   noOfficialPaper?: true;
   /** 공식 정답표 위치 */
   answerKeyUrl?: string;
+  /** 공식 문제지를 별도로 열어 보는 자체 해설 전용 회차 */
+  solutionOnly?: true;
   rights: RightsRecord;
 }
 
@@ -478,6 +480,18 @@ export const EXAMS: Exam[] = [
     curriculum: '2015',
     noOfficialPaper: true,
     rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade3-july',
+    subject: 'english',
+    part: 'common',
+    count: 45,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260708/go3/eng_mun_K1WJ5947.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260708/go3/eng_hsj_1T4E89N4.pdf',
+    solutionOnly: true,
+    rights: { ...UNCHECKED, thirdPartyMaterial: true, checkedAt: '2026-12-03' },
   },
   {
     year: 2026,
