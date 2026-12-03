@@ -114,7 +114,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const essayUniversity = d.exam.kind === 'skku-mock' ? '성균관대학교'
     : d.exam.kind === 'sogang-mock' ? '서강대학교'
     : d.exam.kind === 'sookmyung-mock' ? '숙명여자대학교' : undefined;
-  const numberLabel = problemNumberLabel(d.exam.kind, d.number);
+  const numberLabel = problemNumberLabel(d.exam, d.number);
   const noPaperType = d.paperType === 'shared' || d.exam.kind === 'sogang-mock' || isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
   const paperTypeLabel = d.paperType === 'ga' ? '가책형' : d.paperType === 'na' ? '나책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
@@ -338,10 +338,10 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         )}
 
         <nav className="pager" aria-label="앞뒤 문항">
-          {prev ? <a href={urlOf(prev)}>← {problemNumberLabel(d.exam.kind, prev.data.number)}번</a> : <span>처음 문항</span>}
+          {prev ? <a href={urlOf(prev)}>← {problemNumberLabel(d.exam, prev.data.number)}번</a> : <span>처음 문항</span>}
           {next ? (
             <a className="next" href={urlOf(next)}>
-              {problemNumberLabel(d.exam.kind, next.data.number)}번 →
+              {problemNumberLabel(d.exam, next.data.number)}번 →
             </a>
           ) : (
             <span className="next">마지막 문항</span>

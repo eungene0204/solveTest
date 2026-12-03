@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../components/Breadcrumbs';
-import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, problemNumberLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
+import { examPath, examYearPath, examYears, examYearTitle, problemRangeLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
@@ -114,7 +114,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                       <div className="small muted">
                         {exam.kind === 'grade3-july' && exam.subject === 'english' && publishedCount === 0
                           ? '1~45번 · 공식 문제지·정답표'
-                          : `${problemNumberLabel(exam.kind, firstNumber(exam))}~${problemNumberLabel(exam.kind, lastNumber(exam))}번 · ${publishedCount}/${exam.count}문항 공개`}
+                          : `${problemRangeLabel(exam)}번 · ${publishedCount}/${exam.count}문항 공개`}
                       </div>
                     </a>
                   </li>

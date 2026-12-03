@@ -21,7 +21,7 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   if (slug === sogangSlug) {
-    return pageMeta({ title: '2027학년도 서강대 모의논술 자연계열', path: '/sogang-mock/2027/math/', noindex: true });
+    return pageMeta({ title: '2027학년도 서강대 모의논술', path: '/sogang-mock/2027/', noindex: true });
   }
   if (slug === skkuSlug) {
     return pageMeta({ title: '2027학년도 성균관대 모의논술 수리형', path: '/skku-mock/2027/math/', noindex: true });
@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function ExamIntro({ params }: Props) {
   const { slug } = await params;
   if (slug === sogangSlug) {
-    return <ExamView params={{ kind: 'sogang-mock', year: '2027', subject: 'math' }} />;
+    return <ExamYear params={Promise.resolve({ kind: 'sogang-mock', year: '2027' })} />;
   }
   if (slug === skkuSlug) {
     return <ExamView params={{ kind: 'skku-mock', year: '2027', subject: 'math' }} />;

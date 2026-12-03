@@ -232,7 +232,7 @@ export const AREA_LABEL: Record<Subject, string> = {
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
 export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july';
 
-export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? '자연계열' : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? (e.subject === 'math' ? '자연계열' : '인문계열') : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -402,6 +402,16 @@ export const EXAMS: Exam[] = [
     subject: 'math',
     part: 'common',
     count: 4,
+    curriculum: '2015',
+    paperUrl: 'https://jinhak.gwe.go.kr/board.do?act=read&bbsid=041200&bbsidx=21213',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2027,
+    kind: 'sogang-mock',
+    subject: 'korean',
+    part: 'common',
+    count: 1,
     curriculum: '2015',
     paperUrl: 'https://jinhak.gwe.go.kr/board.do?act=read&bbsid=041200&bbsidx=21213',
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
@@ -773,12 +783,19 @@ export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || isGed
 export const yearLabel = (e: ExamYearKey) => `${e.year}${isSchoolSeptExam(e.kind) ? '년' : isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
 export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e.kind]}`;
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;
-export const problemNumberLabel = (kind: ExamKind, n: number) =>
+export const problemNumberLabel = ({ kind, subject }: ExamKey, n: number) =>
   kind === 'sookmyung-mock' ? `${Math.ceil(n / 2)}-${(n - 1) % 2 + 1}` :
-  kind === 'sogang-mock' ? `1-${n}` : kind === 'skku-mock' ? (n <= 3 ? `1-${n}` : n <= 7 ? `2-${n - 3}` : `3-${n - 7}`) : String(n);
+  kind === 'sogang-mock' && subject === 'math' ? `1-${n}` : kind === 'skku-mock' ? (n <= 3 ? `1-${n}` : n <= 7 ? `2-${n - 3}` : `3-${n - 7}`) : String(n);
+
+export function problemRangeLabel(exam: Exam): string {
+  const first = firstNumber(exam);
+  const last = lastNumber(exam);
+  const firstLabel = problemNumberLabel(exam, first);
+  return first === last ? firstLabel : `${firstLabel}~${problemNumberLabel(exam, last)}`;
+}
 
 export const problemTitle = (e: ExamKey, n: number) =>
-  `${examYearTitle(e)} ${e.kind === 'sookmyung-mock' || e.kind === 'skku-mock' || e.kind === 'sogang-mock' ? areaLabel(e) : SUBJECT_LABEL[e.subject]} ${problemNumberLabel(e.kind, n)}번`;
+  `${examYearTitle(e)} ${e.kind === 'sookmyung-mock' || e.kind === 'skku-mock' || e.kind === 'sogang-mock' ? areaLabel(e) : SUBJECT_LABEL[e.subject]} ${problemNumberLabel(e, n)}번`;
 
 export function examYears(): ExamYear[] {
   const groups = new Map<string, ExamYear>();

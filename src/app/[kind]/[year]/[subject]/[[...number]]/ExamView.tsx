@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../../../components/Breadcrumbs';
-import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, isSchoolSeptExam, lastNumber, problemNumberLabel } from '../../../../../lib/exams';
+import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, isSchoolSeptExam, lastNumber, problemNumberLabel, problemRangeLabel } from '../../../../../lib/exams';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, inExam, isListed, urlOf } from '../../../../../lib/problems';
 
@@ -22,7 +22,7 @@ export function examMetadata(params: ExamParams) {
   const { exam, publishedCount } = load(params);
   return pageMeta({
     title: `${examYearTitle(exam)} ${areaLabel(exam)} 기출문제와 해설`,
-    description: `${examYearTitle(exam)} ${areaLabel(exam)} ${problemNumberLabel(exam.kind, firstNumber(exam))}~${problemNumberLabel(exam.kind, lastNumber(exam))}번 문항 목록입니다. 공개된 문항의 해설과 정답을 확인할 수 있습니다.`,
+    description: `${examYearTitle(exam)} ${areaLabel(exam)} ${problemRangeLabel(exam)}번 문항 목록입니다. 공개된 문항의 해설과 정답을 확인할 수 있습니다.`,
     path: examPath(exam),
     noindex: publishedCount === 0,
   });
@@ -82,12 +82,12 @@ export default function ExamView({ params }: { params: ExamParams }) {
                   className={isDraft ? 'draft' : p.data.answerOnly ? 'listening' : undefined}
                   title={p.data.concepts.map((c) => c.label).join(', ')}
                 >
-                  {problemNumberLabel(exam.kind, n)}
+                  {problemNumberLabel(exam, n)}
                   {p.data.answerOnly && <span className="number-status">듣기</span>}
                   {isDraft && <span className="number-status">초안</span>}
                 </a>
               ) : (
-                <span>{problemNumberLabel(exam.kind, n)}<span className="number-status">준비 중</span></span>
+                <span>{problemNumberLabel(exam, n)}<span className="number-status">준비 중</span></span>
               )}
             </li>
           );
