@@ -352,6 +352,17 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+    year: 2027,
+    kind: 'june',
+    subject: 'english',
+    part: 'common',
+    count: 45,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go3/eng_mun_Z9BAMG39.zip',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go3/eng_main_ans_HU53D7OC_1.png',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2026,
     kind: 'june',
     subject: 'math',

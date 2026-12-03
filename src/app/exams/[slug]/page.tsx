@@ -27,6 +27,9 @@ export async function generateMetadata({ params }: Props) {
     return pageMeta({ title: '2027학년도 성균관대 모의논술 수리형', path: '/skku-mock/2027/math/', noindex: true });
   }
   const juneYear = juneYears.get(slug);
+  if (juneYear === '2027') {
+    return pageMeta({ title: '2027학년도 6월 모의평가 영역별 기출문제', path: '/june/2027/', noindex: true });
+  }
   if (juneYear) {
     return pageMeta({ title: `${juneYear}학년도 6월 모의평가 수학 공통`, path: `/june/${juneYear}/math/`, noindex: true });
   }
@@ -58,6 +61,9 @@ export default async function ExamIntro({ params }: Props) {
     return <ExamView params={{ kind: 'skku-mock', year: '2027', subject: 'math' }} />;
   }
   const juneYear = juneYears.get(slug);
+  if (juneYear === '2027') {
+    return <ExamYear params={Promise.resolve({ kind: 'june', year: juneYear })} />;
+  }
   if (juneYear) {
     return <ExamView params={{ kind: 'june', year: juneYear, subject: 'math' }} />;
   }

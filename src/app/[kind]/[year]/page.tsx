@@ -78,9 +78,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
+  const showAllSuneungSubjects = (examYear.kind === 'sept' && examYear.year === 2025) ||
+    (examYear.kind === 'june' && examYear.year === 2027);
   const listedSubjects = examYear.kind === 'grade9'
     ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []
-    : examYear.kind === 'sept' && examYear.year === 2025
+    : showAllSuneungSubjects
       ? SUBJECTS.filter((subject) => !subject.startsWith('cs-'))
       : examYear.kind === 'grade3-july' && examYear.year === 2026
         ? JULY_2026_GRADE3_SUBJECTS
@@ -112,8 +114,9 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                     <a className="card card-link" href={examPath(exam)}>
                       <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
                       <div className="small muted">
-                        {exam.kind === 'grade3-july' && exam.subject === 'english' && publishedCount === 0
-                          ? '1~45번 · 공식 문제지·정답표'
+                        {exam.subject === 'english' && publishedCount === 0 && exam.paperUrl && exam.answerKeyUrl &&
+                        (exam.kind === 'grade3-july' || exam.kind === 'june')
+                          ? `${problemRangeLabel(exam)}번 · 공식 문제지·정답표`
                           : `${problemRangeLabel(exam)}번 · ${publishedCount}/${exam.count}문항 공개`}
                       </div>
                     </a>
