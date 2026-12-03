@@ -1,0 +1,73 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-bio1
+  part: elective
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop:
+  - 0.1
+  - 0.545
+  - 0.489
+  - 0.904
+problem:
+  body: |+
+    어떤 동물 종(2$n$)의 유전 형질 ㉮는 서로 다른 3개의 상염색체에 있는 3쌍의 대립유전자 A와 a, B와 b, D와 d에 의해 결정된다. 표는 이 동물 종의 개체 P, Q, R의 세포 (가)～(마)에서 ㉠～㉥의 유무, A와 D의 DNA 상대량을 더한 값(A＋D), b와 d의 DNA 상대량을 더한 값(b＋d)을 나타낸 것이다. (가)～(마) 중 2개는 G₁기 세포 Ⅰ로부터 형성되어 핵상이 $n$인 P의 세포이고, 2개는 Q의 세포이며, 나머지 1개는 R의 세포이다. P와 Q 사이에서 R가 태어났다. ㉠～㉥은 A, a, B, b, D, d를 순서 없이 나타낸 것이고, 이 동물 종의 성염색체는 암컷이 XX, 수컷이 XY이다.
+
+  figure: 2026-suneung-sci-bio1-14
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이와 교차는 고려하지 않으며, A, a, B, b, D, d 각각의 1개당 DNA 상대량은 1이다.) [3점]
+  conditions2:
+    - ㄱ. ㉠은 ㉤과 대립유전자이다.
+    - ㄴ. (다)는 Q의 세포이다.
+    - ㄷ. P의 ㉮의 유전자형은 AabbDD이다.
+  boxTitle2: 보 기
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄴ, ㄷ
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 감수 분열과 대립유전자
+    course2015: 생명과학Ⅰ
+hint: ○가 네 개 이상인 행부터 핵상을 정해 보자.
+firstIdea: (나)와 (라)는 한 세포에 서로 다른 대립유전자가 4종류 이상 있으므로 핵상이 2n이다.
+steps:
+  - title: (나)와 (라)의 유전자형을 구한다
+    body: (나)는 대립유전자 5종을 가지므로 두 자리만 이형 접합이다. AA면 D가 0이라 d만 2개여서 불가능하고, aa면 DD에 Bb가 되어 4종뿐이다. 따라서 (나)는 AaBBDd이고 유일하게 없는 ㉡은 b이다. (라)는 b가 있으면서 A＋D=2, b＋d=1이므로 aaBbDD이다.
+    why: (라)는 b가 이미 있으므로 d가 없고 b가 한 개만 있다.
+  - title: 나머지 세포의 대립유전자를 배정한다
+    body: (나)와 (라)의 차이에서 ㉠과 ㉢은 A와 d, ㉤은 a이다. d가 없는 (다)에 ㉢이 있으므로 ㉢은 A, ㉠은 d이다. (가)는 abD, (다)는 ABD, (마)는 AbD이다.
+    why: b＋d=0인 (다)에는 b와 d가 없으며, A＋D=2를 만족하려면 A와 D가 모두 있어야 한다. ㉥이 있는 (다)와 ㉤이 없는 (마)를 대조하면 ㉣은 D, ㉥은 B임을 알 수 있다.
+  - title: 부모와 자손을 배정한다
+    body: (나)가 자손이라면 A와 d는 (라)의 유전자형을 가진 Q에게서 받을 수 없어 둘 다 P에게서 받아야 한다. 그러나 A가 있는 두 핵상 n 세포 (다), (마)를 P에 배정하면 P는 DD여서 모순이다. 따라서 (나)는 Q, (라)는 R이다. Q는 BB이므로 (다)가 Q이고 (가), (마)가 P이다.
+    why: P의 두 핵상 n 세포가 A와 a, b와 b, D와 D를 가지므로 P는 AabbDD이다. ㉠ d의 대립유전자는 ㉣ D이므로 ㄱ은 틀리다.
+pitfalls:
+  - 핵상 n이라는 사실만으로 모두 P의 세포라고 판단하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-03
+    note: EBSi에 게시된 2026학년도 수능 과학탐구 생명과학Ⅰ 정답표와 평가원 정답표의 선택지 번호를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-03
+    note: 공식 PDF의 발문·보기·선택지와 자료 구조를 대조하고, 각 판단과 계산을 별도로 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-03
+    note: Chrome 375px에서 본문과 자료 렌더링, 힌트·풀이 펼치기, 단계 이동, 정답 및 가로 넘침을 확인함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-03
+    note: 문제지의 조건만 입력한 별도 계산 과정에서 재풀이함. 대립유전자 기호와 부모·자손 후보를 가능한 배우자 조합으로 대조함. 공식 정답과 일치함.
+changelog:
+  - date: 2026-12-03
+    note: 최초 공개
