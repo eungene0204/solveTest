@@ -82,6 +82,8 @@ export const problemFields = z.object({
     value: z.string().trim().min(1),
     /** 선택형일 때 paperType 기준 선택지 번호 */
     choice: z.number().int().min(1).max(5).optional(),
+    /** 같은 책형에서 공식적으로 인정된 추가 정답 번호 */
+    additionalChoices: z.array(z.number().int().min(1).max(5)).nonempty().optional(),
     /** 홀수형과 짝수형의 선택지 번호가 다를 때 반대 유형의 번호 */
     choiceOtherPaper: z.number().int().min(1).max(5).optional(),
   }),
@@ -140,6 +142,16 @@ export function publishBlockers(p: ProblemData): string[] {
 
   if (p.format === 'choice' && p.answer.choice == null) out.push('선택형인데 정답 선택지 번호(answer.choice) 없음');
   if (p.format === 'short' && p.answer.choice != null) out.push('단답형인데 선택지 번호가 있음');
+  if (p.answer.additionalChoices) {
+    const choices = [p.answer.choice, ...p.answer.additionalChoices];
+    const choiceCount = p.problem?.choices?.length;
+    if (p.format !== 'choice' || choiceCount == null || p.answer.choice == null)
+      out.push('복수정답은 선택지가 있는 선택형 문항에만 기록할 수 있음');
+    else if (p.answer.additionalChoices.some((choice) => choice > choiceCount))
+      out.push('추가 정답 번호가 선택지 개수를 벗어남');
+    if (new Set(choices).size !== choices.length) out.push('복수정답 번호가 중복됨');
+  }
+
 
   if (exam?.solutionOnly) {
     if (p.problem || p.translation) out.push('자체 해설 전용 회차에는 원문과 전체 해석을 싣지 않음');
