@@ -420,6 +420,17 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+    year: 2027,
+    kind: 'sept',
+    subject: 'english',
+    part: 'common',
+    count: 45,
+    curriculum: '2015',
+    paperUrl: 'https://cdn.kice.re.kr/09mo-27suneung/09mo-27suneung_3.pdf',
+    answerKeyUrl: 'https://cdn.kice.re.kr/09mo-27suneung/09mo-27suneung_3a.pdf',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     // 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개한다(사용자 결정 2026-12-01). 정답표는 EBSi 정답·해설 PDF.
     year: 2026,
     kind: 'sept',

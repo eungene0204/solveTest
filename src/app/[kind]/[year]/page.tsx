@@ -78,7 +78,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
-  const showAllSuneungSubjects = (examYear.kind === 'sept' && examYear.year === 2025) ||
+  const showAllSuneungSubjects = (examYear.kind === 'sept' && (examYear.year === 2025 || examYear.year === 2027)) ||
     (examYear.kind === 'june' && examYear.year === 2027);
   const listedSubjects = examYear.kind === 'grade9'
     ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []
