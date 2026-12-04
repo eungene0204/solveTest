@@ -1,0 +1,51 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+problem:
+  body: 콘크리트의 설계기준압축강도가 30 MPa일 때, 콘크리트 등가 직사각형 압축응력블록의 깊이 계수 $\beta_1$의 값은?
+  choices:
+    - "0.8"
+    - "0.85"
+    - "0.9"
+    - "1.0"
+format: choice
+answer:
+  value: "0.8"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 등가 응력블록 계수
+    course2015: 건축구조
+hint: 설계기준압축강도 30 MPa가 계수표의 어느 범위인지 확인하자.
+firstIdea: 묻는 계수는 등가 압축블록의 깊이와 중립축 깊이를 연결한다.
+steps:
+  - title: 계수의 의미
+    body: 등가 직사각형 압축영역의 깊이는 $a=\beta_1c$로 나타낸다.
+    why: 압축응력이 일정한 직사각형으로 바뀌므로 실제 중립축 깊이와 등가 깊이를 구분한다.
+  - title: 강도 범위 적용
+    body: KDS 14 20 20 표 4.1-2에서 30 MPa는 40 MPa 이하 범위다. 이 범위의 $\beta_1$은 0.80이다.
+    why: 응력 크기에 곱하는 계수와 깊이 계수는 서로 다른 열에 있다.
+pitfalls:
+  - 등가 응력 표현의 0.85를 깊이 계수로 가져오기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

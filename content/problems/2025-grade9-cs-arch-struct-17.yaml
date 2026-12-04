@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 17
+paperType: na
+paperPage: 2
+problem:
+  body: 그림과 같은 캔틸레버보에서 자유단에 집중하중($P$)이 작용할 때의 자유단 처짐($\delta_a$)과 등분포하중($w$)이 작용할
+    때의 자유단 처짐($\delta_b$)이 동일할 경우, 등분포하중($w$)의 크기는? (단, 두 보의 휨강성은 $EI$로 동일하며,
+    선형탄성거동 하고 자중을 포함한 기타 하중의 영향은 무시한다)
+  choices:
+    - $\frac{P}{6l}$
+    - $\frac{8P}{5l}$
+    - $\frac{8P}{3l}$
+    - $\frac{128P}{5l}$
+  figure: 2025-grade9-cs-arch-struct-17
+format: choice
+answer:
+  value: $\frac{8P}{3l}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 캔틸레버 자유단 처짐
+    course2015: 건축구조
+hint: 같은 길이와 휨강성을 가진 두 보의 자유단 처짐식을 나란히 쓰자.
+firstIdea: 두 처짐이 같으므로 하중별 공식에서 공통인 휨강성과 길이 인자를 지울 수 있다.
+steps:
+  - title: 하중별 처짐
+    body: 자유단 집중하중은 $\delta_a=Pl^3/(3EI)$, 전 구간 등분포하중은 $\delta_b=wl^4/(8EI)$를 만든다.
+    why: 등분포하중은 단위길이당 하중이므로 처짐식에 길이가 한 번 더 곱해진다.
+  - title: 두 값 비교
+    body: 두 처짐을 같게 놓고 $l^3/EI$를 약분하면 $P/3=wl/8$이다. 따라서 $w=8P/(3l)$이다.
+    why: 결과 단위는 힘을 길이로 나눈 값으로, 분포하중의 단위와 맞는다.
+pitfalls:
+  - 등분포하중을 단일 합력으로 대체하면 자유단 처짐까지 같다고 생각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다. 주어진 수치와 단위로 결과를 재계산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

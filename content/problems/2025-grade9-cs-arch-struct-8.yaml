@@ -1,0 +1,52 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+problem:
+  body: 그림과 같이 내민보에 등분포하중 10 kN/m가 작용할 때, A 지점의 수직반력[kN]은? (단, 보의 자중은 무시한다)
+  choices:
+    - "30"
+    - "40"
+    - "60"
+    - "80"
+  figure: 2025-grade9-cs-arch-struct-8
+format: choice
+answer:
+  value: "30"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 내민보 지점반력
+    course2015: 건축구조
+hint: 등분포하중을 하나의 합력으로 바꾸고 B점에 대한 모멘트를 쓰자.
+firstIdea: B를 모멘트 기준으로 잡으면 구하려는 A 반력만 식에 남는다.
+steps:
+  - title: 하중 합력 위치
+    body: 하중이 작용하는 전체 길이는 12 m이므로 합력은 120 kN이고 A에서 6 m 떨어진 곳에 작용한다.
+    why: 균일한 분포하중의 합력은 분포 구간 중앙에 놓인다.
+  - title: 모멘트 평형
+    body: B에서 합력까지 2 m, A까지 8 m다. $8R_A=120\times2$이므로 A의 수직반력은 위쪽 30 kN이다.
+    why: B의 반력은 B점에 대한 모멘트를 만들지 않는다.
+pitfalls:
+  - 내민 부분 4 m를 분포하중 길이에서 빼면 합력 크기와 위치가 모두 틀린다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다. 주어진 수치와 단위로 결과를 재계산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

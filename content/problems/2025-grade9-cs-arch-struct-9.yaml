@@ -1,0 +1,53 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+problem:
+  body: 하중저항계수 설계법에 따른 강구조 부재설계 기준에서 압축부재의 상단부가 회전고정 및 이동자유, 하단부가 회전자유 및 이동고정일 경우
+    유효길이계수 K의 이론값은?
+  choices:
+    - "0.8"
+    - "1.2"
+    - "2.0"
+    - "2.1"
+format: choice
+answer:
+  value: "2.0"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 압축재 유효길이
+    course2015: 건축구조
+hint: 상단과 하단의 회전·이동 구속을 두 항목씩 표시하자.
+firstIdea: 단부가 회전하지 않는다는 조건과 옆으로 움직이지 않는다는 조건은 별도로 읽는다.
+steps:
+  - title: 경계조건 대응
+    body: 상단은 회전이 구속되고 횡이동은 자유롭다. 하단은 회전이 자유롭고 횡이동은 구속된다.
+    why: 유효길이계수 표의 각 그림은 회전과 이동의 조합으로 구분된다.
+  - title: 이론값 읽기
+    body: 위 조합에서 강구조 설계기준의 이론값은 $K=2.0$이다. 2.1은 한쪽이 이동과 회전 모두 고정되고 다른 쪽은 둘 다 자유로운
+      경우의 설계값이다.
+    why: 문제는 표에서 설계값이 아닌 이상화된 구속조건의 이론값 행을 요구한다.
+pitfalls:
+  - 두 경우의 이론값은 같으므로 구속 조건을 비교할 때는 회전과 횡이동을 각각 표시한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개
