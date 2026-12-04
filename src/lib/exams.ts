@@ -476,6 +476,17 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+    year: 2025,
+    kind: 'sept',
+    subject: 'korean',
+    part: 'common',
+    count: 34,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20240904/go3/korB_1_mun_4II3M1ST_1.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20240904/go3/live_main_answer_1_kor_5X85M576.pdf',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2027,
     kind: 'sogang-mock',
     subject: 'math',
