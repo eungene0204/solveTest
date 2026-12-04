@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-plan
+  part: elective
+number: 11
+paperType: na
+paperPage: 1
+problem:
+  body: 다음과 같은 조건의 도서관에서 실내 이산화탄소 농도를 1,000 ppm으로 유지하기 위해 필요한 환기량[m³/h]은? (단, 실내
+    연소물에 의한 이산화탄소 배출은 없다)
+  choices:
+    - "100"
+    - "200"
+    - "300"
+    - "600"
+  conditions:
+    - "○ 재실자 수: 20인"
+    - "○ 1인당 이산화탄소 배출량: 0.018 m³/hㆍ인"
+    - "○ 외기의 이산화탄소 농도: 400 ppm"
+format: choice
+answer:
+  value: "600"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 정상상태 환기량
+    course2015: 건축계획
+hint: 한 시간 동안 사람이 만드는 이산화탄소와 환기로 제거되는 양을 같게 두자.
+firstIdea: 목표 농도가 일정하게 유지되는 정상상태에서는 사람의 배출량에 외기 유입량을 더한 값과 배기로 빠지는 양이 같다.
+steps:
+  - title: 시간당 발생량
+    body: 재실자 20명이 시간당 $20\times0.018=0.36\,\mathrm{m^3}$의 이산화탄소를 배출한다.
+    why: 인원수에 1인당 배출량을 곱하면 실내 전체의 발생량을 얻는다.
+  - title: 농도차로 환기량 계산
+    body: 외기 1 m³가 들어오고 실내 공기 1 m³가 빠져나갈 때 제거되는 이산화탄소는
+      $(1000-400)\times10^{-6}=0.0006\,\mathrm{m^3}$이다. 따라서
+      $0.36/0.0006=600\,\mathrm{m^3/h}$이다.
+    why: 외기도 이산화탄소를 들여오므로 제거 효과는 실내외 농도차에 비례한다.
+pitfalls:
+  - 목표 농도 1,000 ppm을 그대로 나누는 값에 넣으면 외기에서 들어오는 400 ppm을 빠뜨린다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 2025년 4월 5일 시행 국가직 9급 건축계획 나책형 최종정답표의 문항별 정답 번호와 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 나책형 문제지의 본문·선택지 순서·조건과 해설의 판단 근거를 대조했다. 발생량과 실내외 농도차로 600 m³/h를 재계산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동 링크, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개
