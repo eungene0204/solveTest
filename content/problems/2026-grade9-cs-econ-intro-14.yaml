@@ -7,24 +7,17 @@ number: 14
 paperType: ga
 paperPage: 2
 problem:
-  body: |-
-    A국의 고용 현황이 다음과 같을 때, 옳은 것만을 모두 고르면?
-
-    ○생산연령인구(생산가능인구): 4,000만 명
-
-    ○취업자: 2,500만 명
-
-    ○실업자: 500만 명
-
-    ○비경제활동인구: 1,000만 명
-
-    ㄱ. 경제활동인구는 3,000만 명이다.
-
-    ㄴ. 고용률은 62.5 %이다.
-
-    ㄷ. 실업률은 15 %이다.
-
-    ㄹ. 경제활동참가율은 75 %이다.
+  body: "A국의 고용 현황이 다음과 같을 때, 옳은 것만을 모두 고르면?"
+  conditions:
+    - "○ 생산연령인구(생산가능인구): 4,000만 명"
+    - "○ 취업자: 2,500만 명"
+    - "○ 실업자: 500만 명"
+    - "○ 비경제활동인구: 1,000만 명"
+  conditions2:
+    - "ㄱ. 경제활동인구는 3,000만 명이다."
+    - "ㄴ. 고용률은 62.5 %이다."
+    - "ㄷ. 실업률은 15 %이다."
+    - "ㄹ. 경제활동참가율은 75 %이다."
   choices:
     - ㄱ, ㄴ
     - ㄱ, ㄴ, ㄹ
@@ -34,7 +27,7 @@ format: choice
 answer:
   choice: 2
   value: ㄱ, ㄴ, ㄹ
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 고용 지표
@@ -48,5 +41,19 @@ steps:
 pitfalls:
   - 실업률을 전체 인구나 생산가능인구로 나누지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 가책형 원문 3쪽에서 해당 본문·보기·선지를 대조하고 공식 최종정답표와 번호 일치를 확인했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 원문의 조건으로 힌트·첫 발상·해설 단계·함정을 검토했다. 과목의 산술 결과와 독점 이윤을 코드로 검산하고 표·그래프를 원문과 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침·힌트·풀이·단계 링크·정답을 검사하고 표·그래프·조건 상자 캡처를 확인했다.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개
