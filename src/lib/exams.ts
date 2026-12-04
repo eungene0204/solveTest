@@ -365,6 +365,18 @@ export const EXAMS: Exam[] = [
   {
     year: 2027,
     kind: 'june',
+    subject: 'korean-speech',
+    part: 'elective',
+    count: 11,
+    first: 35,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go3/kor_main_mun_95L2VLUY.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go3/kor_main_ans_1A2J81O5.png',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2027,
+    kind: 'june',
     subject: 'english',
     part: 'common',
     count: 45,
