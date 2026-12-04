@@ -1,0 +1,59 @@
+exam: { year: 2027, kind: june, subject: math-prob, part: elective }
+number: 29
+paperType: odd
+paperPage: 12
+paperCrop: [0.095, 0.163, 0.488, 0.253]
+problem:
+  body: |-
+    서로 다른 다섯 개의 주사위를 동시에 던져 나온 다섯 개의 눈의 수의 곱이 홀수일 때, 이 다섯 개의 눈의 수의 합이 $15$일 확률은 $\frac qp$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]
+format: short
+answer:
+  value: "98"
+status: published
+difficulty: hard
+concepts:
+  - { label: 조건부확률과 같은 것이 있는 순열, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  곱이 홀수인 경우에 나올 수 있는 눈만 남기고, 다섯 눈이 모두 3일 때의 합과 비교해 보자.
+firstIdea: |-
+  홀수 눈은 1, 3, 5다. 합이 15가 되려면 1이 만들어 내는 감소분과 5가 만들어 내는 증가분이 같아야 한다.
+steps:
+  - title: 조건을 만족하는 전체 경우 세기
+    body: |-
+      $1,3,5$ 중 하나가 각 주사위에서 나오므로 $3^5=243$가지다.
+    why: |-
+      한 눈이라도 짝수이면 곱이 짝수다. 서로 다른 다섯 주사위의 눈을 차례로 기록하면 각 배열은 같은 확률을 갖는다.
+  - title: 합이 15인 배열 세기
+    body: |-
+      1과 5가 각각 $0$, $1$, $2$번 나오는 경우를 센다. 경우의 수는 각각 $1$, $\frac{5!}{3!}=20$, $\frac{5!}{2!2!}=30$이므로 합은 $51$이다.
+    why: |-
+      3을 기준으로 1은 합을 2 줄이고 5는 합을 2 늘린다. 1과 5의 개수는 같아야 하고, 남은 자리는 모두 3이다.
+  - title: 확률을 기약분수로 나타내기
+    body: |-
+      $\frac{51}{243}=\frac{17}{81}$이므로 $p=81$, $q=17$이다. 따라서 $p+q=98$이다.
+    why: |-
+      문제에서 $q$가 분자이고 $p$가 분모이며, 두 수는 서로소여야 한다.
+pitfalls:
+  - |-
+    분모를 $6^5$로 두면 곱이 홀수라는 조건을 반영하지 못한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 평가원 공식 수학 정답표의 확률과 통계 열과 정답·배점을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 공식 문제지의 본문·조건·기호·배점·선택지와 대조하고, 풀이의 경우 분류와 계산을 별도로 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-04
+    note: 문제지 12쪽만 본 별도 Codex 맥락에서 1과 5의 개수를 비교하고 홀수 눈 배열 243개를 열거해 98 확인.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

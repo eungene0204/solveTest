@@ -1,0 +1,52 @@
+exam: { year: 2027, kind: june, subject: math-prob, part: elective }
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.095, 0.125, 0.489, 0.178]
+problem:
+  body: |-
+    다항식 $(x+4)^6(3x+2)$의 전개식에서 $x^6$의 계수는? [3점]
+  choices: ["74", "78", "82", "86", "90"]
+format: choice
+answer:
+  value: "74"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: 이항정리, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  마지막 괄호에서 고르는 항에 따라 앞 괄호에서 필요한 차수가 달라진다.
+firstIdea: |-
+  $3x$를 고르면 앞에서 $x^5$항이, $2$를 고르면 앞에서 $x^6$항이 필요하다.
+steps:
+  - title: 앞 괄호에서 필요한 계수 구하기
+    body: |-
+      $(x+4)^6$의 $x^5$ 계수는 $\binom65\cdot4=24$, $x^6$ 계수는 $1$이다.
+    why: |-
+      $x^5$를 만들려면 여섯 인수 중 하나에서만 $4$를 고른다. $x^6$을 만들려면 여섯 인수에서 모두 $x$를 고른다.
+  - title: 두 기여분 합치기
+    body: |-
+      $x^6$의 계수는 $24\cdot3+1\cdot2=74$이다.
+    why: |-
+      곱의 차수는 고른 두 항의 차수를 더한 값이다.
+pitfalls:
+  - |-
+    $3x$에서 생기는 $72$만 세기 쉽다. 상수항 $2$도 앞 괄호의 $x^6$항과 곱해진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 평가원 공식 수학 정답표의 확률과 통계 열과 정답·배점을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 공식 문제지의 본문·조건·기호·배점·선택지와 대조하고, 풀이의 경우 분류와 계산을 별도로 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

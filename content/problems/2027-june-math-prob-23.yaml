@@ -1,0 +1,47 @@
+exam: { year: 2027, kind: june, subject: math-prob, part: elective }
+number: 23
+paperType: odd
+paperPage: 9
+paperCrop: [0.095, 0.222, 0.485, 0.292]
+problem:
+  body: |-
+    4개의 문자 $x$, $y$, $z$, $z$를 모두 일렬로 나열하는 경우의 수는? [2점]
+  choices: ["8", "10", "12", "14", "16"]
+format: choice
+answer:
+  value: "12"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - { label: 같은 것이 있는 순열, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  두 개의 $z$를 서로 바꾸었을 때 나열이 달라지는지 생각해 보자.
+firstIdea: |-
+  두 $z$를 잠시 구별해서 배열을 센 뒤, 같은 배열을 몇 번씩 셌는지 확인한다.
+steps:
+  - title: 중복으로 센 배열을 정리하기
+    body: |-
+      네 문자를 모두 구별하면 $4!$가지다. 두 $z$를 바꾼 배열은 서로 같으므로 $4!/2!=12$가지다.
+    why: |-
+      원래 배열 하나마다 두 $z$에 이름을 붙이는 방법이 정확히 두 가지다.
+pitfalls:
+  - |-
+    네 문자를 모두 다르다고 보고 $24$가지로 세면 두 $z$를 바꾼 배열을 두 번 센다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 평가원 공식 수학 정답표의 확률과 통계 열과 정답·배점을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 공식 문제지의 본문·조건·기호·배점·선택지와 대조하고, 풀이의 경우 분류와 계산을 별도로 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

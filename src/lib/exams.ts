@@ -354,6 +354,18 @@ export const EXAMS: Exam[] = [
   {
     year: 2027,
     kind: 'june',
+    subject: 'math-prob',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=7004ebc34b2cae2f21bfa9a7e1f5860d',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=1e7c4b353937b93b9646b8d9ea796b80',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2027,
+    kind: 'june',
     subject: 'korean',
     part: 'common',
     count: 34,
