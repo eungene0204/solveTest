@@ -487,6 +487,17 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   },
   {
+    year: 2025,
+    kind: 'sept',
+    subject: 'english',
+    part: 'common',
+    count: 45,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=b35961824de3be60ec0ca07c944ff58e',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=f67f72182c83b25568116030e57fcd15',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2027,
     kind: 'sogang-mock',
     subject: 'math',
