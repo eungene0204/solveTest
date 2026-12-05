@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 166" role="img" aria-label="A는 갑만, B는 병만, C는 을과 병만, D는 갑·을·병의 공통 입장">
+  <defs>
+    <pattern id="e9-vertical" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M2 0v4" stroke="currentColor" opacity=".28"/></pattern>
+    <pattern id="e9-diagonal" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0l5 5" stroke="currentColor" opacity=".28"/></pattern>
+    <clipPath id="e9-left"><circle cx="57" cy="112" r="41"/></clipPath>
+    <clipPath id="e9-right"><circle cx="106" cy="112" r="41"/></clipPath>
+  </defs>
+  <circle cx="81.5" cy="69" r="41" fill="url(#e9-vertical)"/>
+  <circle cx="106" cy="112" r="41" fill="url(#e9-diagonal)"/>
+  <circle cx="57" cy="112" r="41" fill="var(--fig-bg,white)"/>
+  <circle cx="81.5" cy="69" r="41" fill="var(--fig-bg,white)" clip-path="url(#e9-left)"/>
+  <circle cx="81.5" cy="69" r="41" fill="var(--fig-bg,white)" clip-path="url(#e9-right)"/>
+  <g clip-path="url(#e9-left)">
+    <circle cx="106" cy="112" r="41" fill="url(#e9-diagonal)"/>
+    <circle cx="106" cy="112" r="41" fill="url(#e9-vertical)"/>
+  </g>
+  <g fill="none" stroke="currentColor">
+    <circle cx="81.5" cy="69" r="41"/>
+    <circle cx="57" cy="112" r="41"/>
+    <circle cx="106" cy="112" r="41"/>
+    <rect x="162" y="43" width="162" height="93" rx="2"/>
+  </g>
+  <g fill="currentColor" font-size="13">
+    <text x="81" y="21" text-anchor="middle">갑</text>
+    <text x="12" y="149">을</text><text x="145" y="149">병</text>
+    <g text-anchor="middle" font-weight="bold" stroke="var(--fig-bg,white)" stroke-width="3" paint-order="stroke">
+      <text x="82" y="61">A</text><text x="124" y="122">B</text>
+      <text x="82" y="128">C</text><text x="82" y="102">D</text>
+    </g>
+    <text x="243" y="60" text-anchor="middle">범례</text>
+    <text x="172" y="78">A: 갑만의 입장</text><text x="172" y="95">B: 병만의 입장</text>
+    <text x="172" y="112">C: 을과 병만의 공통 입장</text><text x="172" y="129">D: 갑과 을과 병의 공통 입장</text>
+  </g>
+</svg>
