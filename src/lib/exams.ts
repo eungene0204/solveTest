@@ -342,6 +342,17 @@ export const EXAMS: Exam[] = [
   },
   {
     year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'english',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=0b322ce978338375ba945c4f64d33846',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
     kind: 'ged-high-1',
     subject: 'math',
     part: 'common',
