@@ -943,6 +943,19 @@ export const EXAMS: Exam[] = [
   {
     year: 2025,
     kind: 'suneung',
+    subject: 'korean-speech',
+    part: 'elective',
+    count: 11,
+    first: 35,
+    curriculum: '2015',
+    // 평가원 홀수형 문제지의 화법과 작문은 13~16쪽이다.
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=f69d814736f441f73178e9fadbdbd309',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=2dbf59c5b70f143d01ca2545229d96ff',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2025,
+    kind: 'suneung',
     subject: 'math',
     part: 'common',
     count: 22,
