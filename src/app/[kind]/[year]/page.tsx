@@ -18,6 +18,8 @@ const SUBJECT_SECTIONS = [
   { key: 'cs', label: '전문과목' },
 ];
 
+const MIDDLE_GED_PENDING_SUBJECTS = ['영어', '사회', '과학', '도덕', '기술·가정', '체육', '음악', '미술', '정보'];
+
 // 인사혁신처 2023년도 나책형 문제지·최종정답표에 실린 과목.
 const GRADE9_2023_SUBJECTS = [
   'korean', 'english', 'history', 'cs-arch-plan', 'cs-arch-struct',
@@ -134,6 +136,19 @@ export default async function Page({ params }: { params: Promise<Params> }) {
             </section>
           );
         })}
+        {examYear.kind === 'ged-middle-1' && examYear.year === 2026 &&
+          MIDDLE_GED_PENDING_SUBJECTS.filter((label) =>
+            !areas.some(({ exam }) => SUBJECT_LABEL[exam.subject] === label),
+          ).map((label, index) => (
+            <section key={label} className="exam-subject-section" aria-labelledby={`ged-subject-${index}`}>
+              <h2 id={`ged-subject-${index}`}>{label}</h2>
+              <ul className="exam-subject-cards">
+                <li className="card">
+                  <div className="small muted">준비 중</div>
+                </li>
+              </ul>
+            </section>
+          ))}
       </div>
     </>
   );
