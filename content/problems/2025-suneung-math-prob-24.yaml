@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 24
+paperType: odd
+paperPage: 9
+paperCrop:
+  - 0.513
+  - 0.185
+  - 0.902
+  - 0.31
+problem:
+  body: |-
+    두 사건 $A$, $B$에 대하여
+
+    $$
+    \begin{aligned}
+    \mathrm{P}(A\mid B)&=\mathrm{P}(A)=\frac12,\\
+    \mathrm{P}(A\cap B)&=\frac15
+    \end{aligned}
+    $$
+
+    일 때, $\mathrm{P}(A\cup B)$의 값은? [3점]
+  choices:
+    - $\frac12$
+    - $\frac35$
+    - $\frac7{10}$
+    - $\frac45$
+    - $\frac9{10}$
+format: choice
+answer:
+  value: $\frac7{10}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 조건부확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 합사건의 확률을 구하는 데 필요한 값 중 아직 주어지지 않은 것이 무엇인지 찾아보자.
+firstIdea: $\mathrm{P}(B)$가 주어지지 않았지만, 조건부확률의 분모에 이 값이 들어 있다.
+steps:
+  - title: $B$가 일어날 확률 구하기
+    body: $\mathrm{P}(B)=\dfrac{\mathrm{P}(A\cap B)}{\mathrm{P}(A\mid B)}=\dfrac{1/5}{1/2}=\dfrac25$이다.
+    why: $\mathrm{P}(A\mid B)$의 분모는 조건으로 주어진 사건 $B$의 확률이다.
+  - title: 겹친 부분 한 번 빼기
+    body: $\mathrm{P}(A\cup B)=\dfrac12+\dfrac25-\dfrac15=\dfrac7{10}$이다.
+    why: 두 사건의 확률을 더하면 교집합을 두 번 세므로 한 번 빼 준다.
+pitfalls:
+  - 교집합을 빼지 않고 $\frac12+\frac25$만 계산하면 ⑤가 나온다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 정답표의 확률과 통계 정답 및 배점이 일치함을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 문제지의 문구·수식·선택지·배점을 대조하고 풀이를 확인. 조건부확률과 덧셈정리를 유리수로 재계산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·상자와 선택지 폭, 힌트·풀이 접기 및 단계 링크, 공식 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

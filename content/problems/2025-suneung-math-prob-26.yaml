@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop:
+  - 0.513
+  - 0.128
+  - 0.902
+  - 0.266
+problem:
+  body: 어느 학급의 학생 $16$명을 대상으로 과목 A와 과목 B에 대한 선호도를 조사하였다. 이 조사에 참여한 학생은 과목 A와 과목 B 중 하나를 선택하였고, 과목 A를 선택한 학생은 $9$명, 과목 B를 선택한 학생은 $7$명이다. 이 조사에 참여한 학생 $16$명 중에서 임의로 $3$명을 선택할 때, 선택한 $3$명의 학생 중에서 적어도 한 명이 과목 B를 선택한 학생일 확률은? [3점]
+  choices:
+    - $\frac34$
+    - $\frac45$
+    - $\frac{17}{20}$
+    - $\frac9{10}$
+    - $\frac{19}{20}$
+format: choice
+answer:
+  value: $\frac{17}{20}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 여사건의 확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 과목 B를 선택한 학생이 한 명도 뽑히지 않으려면 어떤 학생들만 뽑혀야 할까?
+firstIdea: 각 학생은 두 과목 중 하나만 골랐다. 세 명 중 B를 선택한 학생이 없으면 세 명 모두 A를 선택한 학생이다.
+steps:
+  - title: 세 명 모두 A를 선택했을 확률 구하기
+    body: 전체는 $\binom{16}{3}=560$가지이고, 세 명 모두 A를 선택한 경우는 $\binom{9}{3}=84$가지다. 확률은 $\dfrac{84}{560}=\dfrac3{20}$이다.
+    why: 뽑는 순서와 관계없이 세 명의 조합을 모두 같은 가능성으로 센다.
+  - title: 여사건의 확률 구하기
+    body: 구하는 확률은 $1-\dfrac3{20}=\dfrac{17}{20}$이다.
+    why: B를 선택한 학생이 한 명도 없는 경우를 빼면 한 명, 두 명, 세 명인 경우가 모두 남는다.
+pitfalls:
+  - B를 고른 학생이 정확히 한 명인 경우만 세면 두 명과 세 명인 경우가 빠진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 정답표의 확률과 통계 정답 및 배점이 일치함을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 문제지의 문구·수식·선택지·배점을 대조하고 풀이를 확인. 학생 세 명의 모든 조합에서 B 선택 여부를 직접 집계.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·상자와 선택지 폭, 힌트·풀이 접기 및 단계 링크, 공식 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개
