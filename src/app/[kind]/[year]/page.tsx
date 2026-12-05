@@ -132,8 +132,9 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                     <a className="card card-link" href={examPath(exam)}>
                       <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
                       <div className="small muted">
-                        {exam.subject === 'english' && publishedCount === 0 && exam.paperUrl && exam.answerKeyUrl &&
-                        (exam.kind === 'grade3-july' || exam.kind === 'june')
+                        {publishedCount === 0 && exam.paperUrl && exam.answerKeyUrl &&
+                        ((exam.kind === 'ged-high-1' && exam.subject === 'korean') ||
+                          (exam.subject === 'english' && (exam.kind === 'grade3-july' || exam.kind === 'june')))
                           ? `${problemRangeLabel(exam)}번 · 공식 문제지·정답표`
                           : `${problemRangeLabel(exam)}번 · ${publishedCount}/${exam.count}문항 공개`}
                       </div>
