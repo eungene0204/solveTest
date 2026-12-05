@@ -157,7 +157,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
       </p>
       {d.format === 'choice' && d.answer.choiceOtherPaper != null && (
         <p className="small muted">
-          {otherPaperLabel}은 {CIRCLED[d.answer.choiceOtherPaper - 1]}번입니다. 값으로 확인하세요.
+          {otherPaperLabel}은 {CIRCLED[d.answer.choiceOtherPaper - 1]}번입니다.{!exam.solutionOnly && ' 값으로 확인하세요.'}
         </p>
       )}
     </>
@@ -194,7 +194,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         </p>
 
         {exam.solutionOnly && (
-          <p className="muted small">출처: 인천광역시교육청 · EBSi. <a href={examPath(exam)}>영어 문항 목록</a>에서 공식 문제지의 {numberLabel}번을 확인하세요.</p>
+          <p className="muted small">출처: {exam.kind === 'suneung' ? '한국교육과정평가원' : '인천광역시교육청 · EBSi'}. <a href={examPath(exam)}>영어 문항 목록</a>에서 공식 문제지의 {numberLabel}번을 확인하세요.</p>
         )}
         {pr && (
           <section className="problem" aria-label="문제">
