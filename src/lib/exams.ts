@@ -1017,6 +1017,19 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   },
   {
+    year: 2025,
+    kind: 'suneung',
+    subject: 'math-geom',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    // 평가원 홀수형 문제지의 기하는 17~20쪽이다.
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=20b8f2daf89db9ff668b257f6b51ea75',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=e6db150eafd49585cea94f1770b59326',
+    rights: { ...UNCHECKED },
+  },
+  {
     year: 2024,
     kind: 'suneung',
     subject: 'math',

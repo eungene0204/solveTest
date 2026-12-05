@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 25
+paperType: odd
+paperPage: 18
+paperCrop: [0.1, 0.133, 0.484, 0.23]
+problem:
+  body: 좌표공간의 두 점 $\mathrm A(a,b,6)$, $\mathrm B(-4,-2,c)$에 대하여 선분 $\mathrm{AB}$를 $3:2$로 내분하는 점이 $z$축 위에 있고, 선분 $\mathrm{AB}$를 $3:2$로 외분하는 점이 $xy$평면 위에 있을 때, $a+b+c$의 값은? [3점]
+  choices:
+    - "11"
+    - "12"
+    - "13"
+    - "14"
+    - "15"
+format: choice
+answer:
+  value: "13"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 공간좌표의 내분과 외분
+    course2015: 기하
+    course2022: 기하
+hint: $z$축 위의 점과 $xy$평면 위의 점에서 각각 어떤 좌표가 $0$인지 생각해 보자.
+firstIdea: 두 분점의 좌표를 전부 구할 필요 없이, 각각 $0$이 되는 성분만 비교하면 된다.
+steps:
+  - title: 내분점에서 두 좌표 구하기
+    body: 내분점의 $x$, $y$좌표가 $0$이므로 $2a-12=0$, $2b-6=0$이다. 따라서 $a=6$, $b=3$이다.
+    why: $3:2$ 내분점은 A에서 B까지의 변위의 $3/5$만큼 간 점이다. 각 좌표에서 A에 $2/5$, B에 $3/5$를 곱한다.
+  - title: 외분점에서 마지막 좌표 구하기
+    body: 외분점의 $z$좌표가 $0$이므로 $3c-2\cdot6=0$이다. $c=4$이므로 $a+b+c=13$이다.
+    why: $3:2$ 외분점은 A에서 B까지의 변위의 $3/(3-2)$만큼 간 점이다.
+pitfalls:
+  - 내분비가 $3:2$일 때 A의 좌표에 곱하는 비중은 $2/5$이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형 문제지와 홀수형·짝수형 정답표의 기하 정답 및 배점을 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 원문의 문구·수식·배점과 대조. 내분점의 두 성분과 외분점의 z성분을 재검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·선택지와 그림을 확인. 힌트·풀이 접기와 펼치기, 단계 링크, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

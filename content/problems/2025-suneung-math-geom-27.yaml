@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 27
+paperType: odd
+paperPage: 19
+paperCrop: [0.1, 0.132, 0.486, 0.48]
+problem:
+  body: 그림과 같이 $\overline{\mathrm{AB}}=6$, $\overline{\mathrm{BC}}=4\sqrt5$인 사면체 $\mathrm{ABCD}$에 대하여 선분 $\mathrm{BC}$의 중점을 $\mathrm M$이라 하자. 삼각형 $\mathrm{AMD}$가 정삼각형이고 직선 $\mathrm{BC}$는 평면 $\mathrm{AMD}$와 수직일 때, 삼각형 $\mathrm{ACD}$에 내접하는 원의 평면 $\mathrm{BCD}$ 위로의 정사영의 넓이는? [3점]
+  figure: 2025-suneung-math-geom-27
+  choices:
+    - $\dfrac{\sqrt{10}}{4}\pi$
+    - $\dfrac{\sqrt{10}}{6}\pi$
+    - $\dfrac{\sqrt{10}}{8}\pi$
+    - $\dfrac{\sqrt{10}}{10}\pi$
+    - $\dfrac{\sqrt{10}}{12}\pi$
+format: choice
+answer:
+  value: $\dfrac{\sqrt{10}}{4}\pi$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 정사영의 넓이
+    course2015: 기하
+    course2022: 기하
+hint: 원과 삼각형을 같은 평면에 정사영하면 넓이에 곱해지는 비율이 같다. 삼각형의 정사영부터 생각해 보자.
+firstIdea: 직선 BC가 평면 AMD에 수직이므로 두 직각삼각형에서 AC와 DC를 구하고, A를 평면 BCD에 내린 위치도 찾을 수 있다.
+steps:
+  - title: 내접원의 넓이 구하기
+    body: $\mathrm{BM}=\mathrm{CM}=2\sqrt5$이고 $\mathrm{AM}=\sqrt{36-20}=4$이다. 정삼각형에서 $\mathrm{AD}=\mathrm{DM}=4$이므로 $\mathrm{AC}=\mathrm{DC}=6$이다. 삼각형 ACD의 넓이는 $8\sqrt2$, 반둘레는 $8$이다. 내접원의 반지름은 $\sqrt2$, 넓이는 $2\pi$이다.
+    why: AD를 밑변으로 잡으면 높이는 피타고라스 정리로 구할 수 있다. 삼각형의 넓이는 내접원의 반지름과 반둘레의 곱이다.
+  - title: 삼각형의 정사영 구하기
+    body: A에서 MD에 내린 수선의 발 H는 MD의 중점이다. AH는 MD와 BC에 모두 수직이므로 H는 A의 평면 BCD 위 정사영이다. 삼각형 HCD의 넓이는 $\dfrac12\cdot 2\cdot2\sqrt5=2\sqrt5$이다.
+    why: 평면 BCD에는 MD와 BC가 있다. MD를 밑변의 직선으로 보면 C에서 이 직선에 내린 수선의 발은 M이다.
+  - title: 같은 넓이 비율 적용하기
+    body: 정사영의 넓이 비율은 $\dfrac{2\sqrt5}{8\sqrt2}=\dfrac{\sqrt{10}}8$이다. 따라서 구하는 넓이는 $\dfrac{\sqrt{10}}4\pi$이다.
+    why: 같은 평면에 있는 도형의 넓이는 같은 방향으로 정사영할 때 같은 비율로 줄어든다.
+pitfalls:
+  - 내접원의 넓이 전체에 정사영의 넓이 비율을 한 번 곱한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형 문제지와 홀수형·짝수형 정답표의 기하 정답 및 배점을 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 원문의 문구·수식·배점과 대조. 사면체 도형, 내접원의 반지름과 정사영 넓이비을 재검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·선택지와 그림을 확인. 힌트·풀이 접기와 펼치기, 단계 링크, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

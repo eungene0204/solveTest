@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 24
+paperType: odd
+paperPage: 17
+paperCrop: [0.512, 0.189, 0.899, 0.256]
+problem:
+  body: 꼭짓점의 좌표가 $(1,0)$이고, 준선이 $x=-1$인 포물선이 점 $(3,a)$를 지날 때, 양수 $a$의 값은? [3점]
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "4"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 포물선
+    course2015: 기하
+    course2022: 기하
+hint: 꼭짓점에서 준선까지의 거리를 이용해 초점의 좌표를 찾아 보자.
+firstIdea: 꼭짓점은 축 위에서 초점과 준선 사이의 중점이다. 준선이 수직선이므로 축은 수평이다.
+steps:
+  - title: 초점의 좌표 구하기
+    body: 준선과 축의 교점은 $(-1,0)$이다. 꼭짓점 $(1,0)$에 대칭인 점 $(3,0)$이 초점이다.
+    why: 꼭짓점에서 초점까지의 거리와 준선까지의 거리는 같다.
+  - title: 두 거리 비교하기
+    body: 점 $(3,a)$에서 초점 $(3,0)$까지의 거리는 $a$, 준선 $x=-1$까지의 거리는 $4$이다. 따라서 $a=4$이다.
+    why: 포물선 위의 점에서 초점과 준선까지의 거리는 같다.
+pitfalls:
+  - 꼭짓점과 준선 사이의 거리 $2$를 점 $(3,a)$에서 준선까지의 거리로 쓰지 않도록 주의한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형 문제지와 홀수형·짝수형 정답표의 기하 정답 및 배점을 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 원문의 문구·수식·배점과 대조. 꼭짓점과 초점·준선까지의 거리을 재검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·선택지와 그림을 확인. 힌트·풀이 접기와 펼치기, 단계 링크, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개
