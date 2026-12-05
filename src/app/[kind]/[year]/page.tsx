@@ -20,6 +20,20 @@ const SUBJECT_SECTIONS = [
 
 const MIDDLE_GED_PENDING_SUBJECTS = ['영어', '사회', '과학', '도덕', '기술·가정', '체육', '음악', '미술', '정보'];
 
+const HIGH_GED_SUBJECT_SECTIONS = [
+  { key: 'korean', label: '국어' },
+  { key: 'math', label: '수학' },
+  { key: 'english', label: '영어' },
+  { key: 'social', label: '사회' },
+  { key: 'science', label: '과학' },
+  { key: 'history', label: '한국사' },
+  { key: 'ethics', label: '도덕' },
+  { key: 'technology', label: '기술·가정' },
+  { key: 'pe', label: '체육' },
+  { key: 'music', label: '음악' },
+  { key: 'art', label: '미술' },
+];
+
 // 인사혁신처 2023년도 나책형 문제지·최종정답표에 실린 과목.
 const GRADE9_2023_SUBJECTS = [
   'korean', 'english', 'history', 'cs-arch-plan', 'cs-arch-struct',
@@ -90,6 +104,8 @@ export default async function Page({ params }: { params: Promise<Params> }) {
         ? JULY_2026_GRADE3_SUBJECTS
         : [];
   const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
+  const showHighGedSubjects = examYear.kind === 'ged-high-1' && examYear.year === 2026;
+  const subjectSections = showHighGedSubjects ? HIGH_GED_SUBJECT_SECTIONS : SUBJECT_SECTIONS;
 
   return (
     <>
@@ -101,10 +117,10 @@ export default async function Page({ params }: { params: Promise<Params> }) {
       <h1>{title}</h1>
       {examYear.kind === 'grade9' && <p className="muted">공통과목 국어·영어·한국사와 직렬별 전문과목의 문항 목록입니다. 과목별로 공개된 문항 수를 확인할 수 있습니다.</p>}
       <div className="exam-subjects">
-        {SUBJECT_SECTIONS.map(({ key, label }) => {
+        {subjectSections.map(({ key, label }) => {
           const sectionAreas = areas.filter(({ exam }) => exam.subject === key || exam.subject.startsWith(`${key}-`));
           const sectionPending = pendingSubjects.filter((subject) => subject === key || subject.startsWith(`${key}-`));
-          if (sectionAreas.length === 0 && sectionPending.length === 0) return null;
+          if (!showHighGedSubjects && sectionAreas.length === 0 && sectionPending.length === 0) return null;
 
           const headingId = `subject-${key}`;
           return (
@@ -132,6 +148,11 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                     </div>
                   </li>
                 ))}
+                {showHighGedSubjects && sectionAreas.length === 0 && (
+                  <li className="card">
+                    <div className="small muted">준비 중</div>
+                  </li>
+                )}
               </ul>
             </section>
           );
