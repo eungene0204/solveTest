@@ -994,6 +994,19 @@ export const EXAMS: Exam[] = [
   {
     year: 2025,
     kind: 'suneung',
+    subject: 'math-calc',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    // 평가원 홀수형 문제지의 미적분은 13~16쪽이다.
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=20b8f2daf89db9ff668b257f6b51ea75',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=e6db150eafd49585cea94f1770b59326',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2025,
+    kind: 'suneung',
     subject: 'english',
     part: 'common',
     count: 45,

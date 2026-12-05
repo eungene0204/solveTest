@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 27
+paperType: odd
+paperPage: 15
+paperCrop: [0.099, 0.129, 0.492, 0.277]
+problem:
+  body: |-
+    최고차항의 계수가 $1$인 삼차함수 $f(x)$에 대하여 함수 $g(x)$를
+
+    $$
+    g(x)=f(e^x)+e^x
+    $$
+
+    이라 하자. 곡선 $y=g(x)$ 위의 점 $(0,g(0))$에서의 접선이 $x$축이고 함수 $g(x)$가 역함수 $h(x)$를 가질 때, $h'(8)$의 값은? [3점]
+  choices:
+    - $\dfrac1{36}$
+    - $\dfrac1{18}$
+    - $\dfrac1{12}$
+    - $\dfrac19$
+    - $\dfrac5{36}$
+format: choice
+answer:
+  value: $\dfrac1{36}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 역함수의 미분법
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 접선의 방정식에서 접점의 높이와 기울기를 각각 읽고, 역함수가 존재한다는 조건을 함께 써 보자.
+firstIdea: $e^0=1$이므로 접선 조건을 삼차식 $P(u)=f(u)+u$의 $u=1$에서의 값과 기울기에 대한 조건으로 옮길 수 있다.
+steps:
+  - title: 삼차식의 중근 찾기
+    body: $g(0)=0$, $g'(0)=0$이다. $g(x)=P(e^x)$와 $g'(x)=e^xP'(e^x)$에서 $P(1)=P'(1)=0$이므로 $P(u)=(u-1)^2(u-1+c)$로 쓸 수 있다.
+    why: $x$축이 접선이면 접점은 $x$축 위에 있고 접선의 기울기도 $0$이다.
+  - title: 역함수 조건으로 남은 계수 정하기
+    body: $c\ne0$이면 $u=1$ 양쪽 가까이에서 $P(u)$의 부호가 모두 $c$의 부호와 같다. 그러면 $g$는 $x=0$에서 극값을 가지므로 연속인 일대일 함수가 될 수 없다. 따라서 $c=0$이고 $g(x)=(e^x-1)^3$이다.
+    why: 연속인 일대일 함수는 한 방향으로만 증가하거나 감소한다. $e^x$가 $1$의 양쪽 값을 모두 지나므로 중근의 양쪽을 모두 확인해야 한다.
+  - title: 출력값 8에서 역함수 미분하기
+    body: $g(\ln3)=8$이고 $g'(\ln3)=3\cdot2^2\cdot3=36$이다. 따라서 $h'(8)=\dfrac1{36}$이다.
+    why: $g(h(x))=x$를 미분하면 $g'(h(x))h'(x)=1$이다.
+pitfalls:
+  - $h'(8)$을 구할 때 $g'(8)$이 아니라 $g$의 값이 $8$이 되는 입력에서의 기울기를 써야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 공식 정답표의 미적분 정답과 배점 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 문제지의 본문·수식·배점·선택지 대조. 중근의 양쪽 부호와 역함수 조건을 대조하고 도함수를 수치 차분으로 교차확인.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-05
+    note: 별도 맥락에서 공식 원문 이미지만 보고 재풀이. 삼차식 도함수의 부호를 사용해 ①을 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·선택지 폭, 힌트·풀이 접기와 단계 링크, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개
