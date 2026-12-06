@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: soc-kgeo
+  part: elective
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop:
+  - 0.51231
+  - 0.2124
+  - 0.901984
+  - 0.423
+problem:
+  body: 다음 <조건>만을 고려하여 대형 마트를 새로 건설하고자 할 때, 가장 적합한 후보지를 고른 것은?
+  figure: 2025-suneung-soc-kgeo-3
+  choices:
+    - A
+    - B
+    - C
+    - D
+    - E
+format: choice
+answer:
+  choice: 2
+  value: B
+status: draft
+difficulty: standard
+concepts:
+  - label: 지리 정보와 최적 입지
+    course2015: 한국지리
+hint: 두 기준을 모두 만족해야 하는 조건부터 적용해 보자.
+firstIdea: 조건 2는 조건 1을 통과한 후보만 대상으로 한다. 두 단계의 대상이 다르다.
+steps:
+  - title: 도로와 인구 기준 적용하기
+    body: 도로 연장이 0.7을 초과하고 인구 밀도가 150을 초과하는 곳은 B, C, D이다. A와 E는 도로 연장 기준을 통과하지 못한다.
+    why: AND가 붙은 두 부등식을 동시에 충족해야 하므로 인구 밀도가 높아도 도로 기준에 미달하면 제외된다.
+  - title: 나머지 후보에 OR 적용하기
+    body: B, C, D의 전통 시장 수는 각각 4, 5, 6개로 모두 3개 이상이다. 1인당 지역 내 총생산이 7천만 원을 넘는 곳은 B(11.1천만 원)뿐이다.
+    why: OR 조건에서는 둘 중 하나가 참이면 통과한다. B는 전통 시장 수에 관계없이 지역 내 총생산 기준으로 선별된다.
+pitfalls:
+  - 0.7과 같은 값을 0.7 초과에 포함하거나, 두 번째 조건을 AND로 읽기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 2025학년도 수능 한국지리 공식 정답표와 YAML의 정답 번호 및 해당 선택지 값을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 원문과 발문·자료·선지 순서 및 배점을 대조하고, EBS 해설과 지역·개념 판별 및 정답 근거를 대조함. 조건을 코드로 다시 적용해 중간 판정을 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-06
+    note: Chrome 375px에서 회차·과목 목록과 문항 상세 이동, 문제 자료·보기·선지의 가로 넘침, 힌트·풀이 펼치기, 단계 이동 및 정답 표시를 확인함.
