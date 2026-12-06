@@ -1,0 +1,70 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [0.514, 0.3765, 0.901, 0.6659]
+paperType: shared
+problem:
+  body: 그림은 열기관에서 일정량의 이상 기체가 상태 A → B → C → D → A를 따라 순환하는 동안 기체의 압력과 절대 온도를 나타낸
+    것이다. A → B는 부피가 일정한 과정, B → C는 압력이 일정한 과정, C → D는 단열 과정, D → A는 등온 과정이다. 표는
+    각 과정에서 기체가 외부에 한 일 또는 외부로부터 받은 일을 나타낸 것이다. 기체가 흡수하거나 방출한 열량은 A → B 과정과 B → C
+    과정에서 같다.
+  figure: 2025-suneung-sci-phys1-15
+  boxTitle2: 보기
+  conditions2:
+    - ㄱ. 기체의 부피는 A에서가 C에서보다 작다.
+    - ㄴ. B → C 과정에서 기체의 내부 에너지 증가량은 $24\,\mathrm{J}$이다.
+    - ㄷ. 열기관의 열효율은 $0.25$이다.
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 열기관과 열역학 제1법칙
+    course2015: 물리학Ⅰ
+hint: C → D와 D → A에서 내부 에너지 변화를 먼저 구하고 한 순환 전체에 적용하세요.
+firstIdea: 이상 기체의 내부 에너지는 온도로 결정된다. 한 순환의 내부 에너지 변화는 0이다.
+steps:
+  - title: 조건 해석
+    body: C → D에서는 단열 팽창으로 내부 에너지가 $64\,\mathrm{J}$ 감소한다. 등온 압축 D → A의 내부 에너지 변화는
+      0이다. 앞 두 과정의 내부 에너지 증가량을 $X,Y$라 하면 $X+Y=64$이고 같은 열량을 받아 $X=Y+16$이다.
+    why: 이상 기체의 내부 에너지는 온도로 결정된다. 한 순환의 내부 에너지 변화는 0이다.
+  - title: 결론 도출
+    body: 따라서 $Y=24\,\mathrm{J}$이고 흡수 열량은 $80\,\mathrm{J}$, 순일은
+      $16+64-60=20\,\mathrm{J}$이다. 열효율은 $0.25$다. A와 B의 부피가 같고 B → C는 팽창하므로 ㄱ도
+      옳다. 답은 ⑤이다.
+    why: A → B에는 부피 변화가 없어 일이 0이고, B → C에는 흡수열 중 일부가 외부에 한 일로 나간다.
+pitfalls:
+  - 표는 일의 크기를 주므로 압축 일과 팽창 일의 부호를 각각 정해야 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 공식 정답표·EBS 해설의 정답과 문제지 배점을 대조함. 평가원 정답 확정 보도자료의 정답 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 문제지와 발문·선지·자료를 대조하고, EBS 해설 및 계산·부호 검산으로 풀이 근거를 확인함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-06
+    note: 별도 Codex 맥락에 해설과 정답 없이 평가원 원문 이미지만 전달해 독립적으로 다시 풀었고 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-06
+    note: 375px Chrome에서 가로 넘침, 문항 이동, 정답, 힌트·풀이 펼치기와 단계 링크를 검사하고 문제 자료 캡처를 확인함.
+changelog:
+  - date: 2026-12-06
+    note: 최초 공개
