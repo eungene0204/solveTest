@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop:
+  - 0.0979
+  - 0.5825
+  - 0.4882
+  - 0.9017
+problem:
+  figure: 2025-suneung-sci-chem2-14
+  body: |-
+    다음은 $\mathrm A(g)$와 $\mathrm B(g)$가 반응하여 $\mathrm C(g)$가 생성되는 반응의 화학 반응식과 온도 $T$에서 농도로 정의되는 평형 상수($K$)이다.
+
+    $$\mathrm A(g)+\mathrm B(g)\rightleftharpoons2\mathrm C(g)\qquad K$$
+
+    그림 (가)는 온도 $T$에서 강철 용기에 $\mathrm A(g)$~$\mathrm C(g)$를 넣은 초기 상태를, (나)는 $[\mathrm C]_0$에 따른 $K/Q_0$를 나타낸 것이다.
+  after: |-
+    초기 상태의 반응 지수는 $Q_0=\frac{[\mathrm C]_0^2}{[\mathrm A]_0[\mathrm B]_0}$이고, $[\mathrm A]_0$, $[\mathrm B]_0$, $[\mathrm C]_0$는 각각 초기 상태의 $\mathrm A(g)$~$\mathrm C(g)$의 농도이다. $[\mathrm C]_0=x\,\mathrm M$일 때, 반응이 진행되어 도달한 평형에서 $\mathrm C(g)$의 몰 분율은 $y$이다.
+
+    $x\times y$는? (단, 온도는 $T$로 일정하다.) [3점]
+  choices:
+    - $1$
+    - $\frac54$
+    - $\frac43$
+    - $\frac32$
+    - $2$
+format: choice
+answer:
+  choice: 1
+  value: $1$
+status: published
+difficulty: standard
+concepts:
+  - label: 반응 지수와 평형 상수
+    course2015: 화학Ⅱ
+hint: C의 초기 농도가 0.5 M인 점을 이용해 그래프의 비를 평형 상수로 바꿔 보세요.
+firstIdea: A와 B의 초기 농도가 각각 0.5 M로 고정되어 있어 그래프의 한 점만으로 K를 구할 수 있다.
+steps:
+  - title: 평형 상수와 C의 초기값을 읽는다
+    body: $[\mathrm C]_0=0.5$ M일 때 $Q_0=1$이고 그래프에서 $K/Q_0=4$이다. 따라서 $K=4$이다. $[\mathrm C]_0=x$일 때 $K/Q_0=1/4$이므로 $Q_0=16$, $x=2$이다.
+    why: 그래프의 세로축은 평형 상수와 반응 지수의 비다.
+  - title: 평형의 몰 분율을 구한다
+    body: 초기 몰수는 A, B, C 순서로 $(1,1,4)$이다. 역반응이 $z$ mol 진행하면 $(1+z,1+z,4-2z)$이다. $\frac{4-2z}{1+z}=2$에서 $z=0.5$, $y=3/6$이다. 따라서 $xy=1$이다.
+    why: 초기 반응 지수가 평형 상수보다 커서 C가 줄어든다. 평형식에서 부피가 약분되고 음이 아닌 몰수로부터 양의 제곱근을 취한다.
+pitfalls:
+  - 세로축이 K/Q₀이므로 값이 1보다 작으면 역반응 쪽으로 진행한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 그래프의 K/Q₀와 역반응의 평형 조성을 문항과 풀이에서 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개

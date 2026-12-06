@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.5118
+  - 0.42
+  - 0.8998
+  - 0.7083
+problem:
+  figure: 2025-suneung-sci-phys2-20
+  body: 그림 (가)와 같이 $xy$ 평면에서 시간 $t=0$일 때 물체 A는 $+x$ 방향으로 속력 $v_1$로 $y$축상의 $y=2d$인 점을 지나고, 물체 B는 $+y$ 방향으로 속력 $v_2$로 $x$축상의 $x=d$인 점을 지난다. A와 B는 각각 등가속도 운동을 하다가, $t=t_1$일 때 $+x$축상의 $x=x_1$인 점에서 만난다. 이때 A의 속도의 $x$성분 크기는 $y$성분 크기의 $9/4$배이다.
+  after: |-
+    그림 (나)는 A, B의 위치를 각각 $(A_x,A_y)$, $(B_x,B_y)$라 할 때, $L_x=A_x-B_x$, $L_y=A_y-B_y$를 $t$에 따라 나타낸 것이다.
+
+    $x_1$은? (단, 물체의 크기는 무시한다.) [3점]
+  choices:
+    - $5d$
+    - $\frac92d$
+    - $\frac72d$
+    - $3d$
+    - $\frac52d$
+format: choice
+answer:
+  choice: 1
+  value: $5d$
+status: published
+difficulty: hard
+concepts:
+  - label: 상대 위치와 평면 등가속도 운동
+    course2015: 물리학Ⅱ
+hint: 두 그래프의 기울기가 일정하다는 사실을 A와 B의 속도 차이와 연결해 보세요.
+firstIdea: 상대 위치가 시간의 일차 함수이면 두 물체의 가속도 성분 차이가 0이다.
+steps:
+  - title: 두 물체의 연직 속도를 구한다
+    body: 상대 위치 기울기에서 $v_1=d/t_1$, $v_2=2d/t_1$이다. B는 처음과 끝에서 모두 $y=0$이므로 최종 연직 속도는 $-v_2$이다. A, B의 연직 가속도가 같아 A의 최종 연직 속도는 $-2v_2=-4v_1$이다.
+    why: 등가속도 운동에서 평균 속도는 시작과 끝 속도의 산술평균이다.
+  - title: 수평 속도의 부호를 정해 변위를 구한다
+    body: A의 최종 수평 속도 크기는 $9v_1$이다. $-9v_1$이면 평균 수평 속도가 음수라 $+x$축에서 만날 수 없으므로 최종 속도는 $+9v_1$이다. 평균 수평 속도가 $5v_1$이므로 $x_1=5v_1t_1=5d$이다.
+    why: 초기 A의 수평 위치는 0이다. 최종 수평 위치가 양수라는 조건으로 마지막 속도 성분의 가능한 부호를 판별할 수 있다.
+pitfalls:
+  - 속도 성분의 크기 비만으로 방향을 정할 수 없다. 마지막 만남의 위치로 부호를 확인한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 상대 위치 그래프의 초기값·가속도 및 최종 속도의 부호을 문항과 풀이에서 다시 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 작업자
+    date: 2026-12-07
+    note: 정답과 작성 풀이를 보지 않고 평가원 문제지만 사용함. 상대 위치 기울기와 평균 속도 식으로 수평 속도의 두 부호를 비교해 +x축의 5d, ① 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개

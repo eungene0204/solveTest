@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 17
+paperType: shared
+paperPage: 3
+paperCrop:
+  - 0.5118
+  - 0.6275
+  - 0.8998
+  - 0.9017
+problem:
+  figure: 2025-suneung-sci-chem2-17
+  body: 그림은 25℃에서 $x\,\mathrm M$ 약산 $\mathrm{HA}(aq)$ 400 mL와 $0.75\,\mathrm M$ 약산 $\mathrm{HB}(aq)$ 200 mL에 각각 $0.5\,\mathrm M$ $\mathrm{NaOH}(aq)$을 가할 때, 평형 상태에서 혼합 용액의 $[\mathrm{Na}^+]$에 따른 $[\mathrm{HA}]/[\mathrm A^-]$ 또는 $[\mathrm{HB}]/[\mathrm B^-]$를 나타낸 것이다.
+  after: |-
+    P와 Q에서 pH는 같고, 25℃에서 HA와 HB의 이온화 상수($K_a$)는 각각 $a$와 $b$이다.
+
+    $y\times\dfrac ab$는? (단, 수용액의 온도는 25℃로 일정하고, 혼합 용액의 부피는 혼합 전 각 용액의 부피의 합과 같다.) [3점]
+  choices:
+    - "12"
+    - "16"
+    - "18"
+    - "20"
+    - "24"
+format: choice
+answer:
+  choice: 2
+  value: "16"
+status: published
+difficulty: hard
+concepts:
+  - label: 약산의 중화와 완충 용액
+    course2015: 화학Ⅱ
+hint: 가한 NaOH의 양을 알면 중화로 생긴 짝염기의 양과 남은 약산의 양을 함께 나타낼 수 있습니다.
+firstIdea: 그래프의 가로축은 중화 뒤 Na⁺의 농도이다. 희석을 반영해 NaOH의 양으로 환산한다.
+steps:
+  - title: HA의 초기 양을 구한다
+    body: $[\mathrm{Na}^+]=1/18$ M일 때 $0.5V/(400+V)=1/18$에서 NaOH 용액 부피는 50 mL이다. 생성된 짝염기는 0.025 mol이고 그래프의 비가 3이므로 처음 HA는 0.100 mol이다.
+    why: 당량점 전에는 가한 OH⁻의 양만큼 짝염기가 생성된다. 약산의 자체 이온화에 따른 추가량을 중화량 계산에서 무시하며, 같은 용액의 농도비는 몰수비와 같다.
+  - title: Q와 P의 약산 대 짝염기 비를 계산한다
+    body: Q에서 NaOH는 160 mL로 0.080 mol이므로 비는 $(0.100-0.080)/0.080=1/4$이다. P에서 NaOH는 100 mL로 0.050 mol이고, 처음 HB는 0.150 mol이므로 $y=2$이다.
+    why: 각 지점의 Na⁺ 농도는 가한 몰수를 전체 부피로 나눈 값이다.
+  - title: 같은 pH 조건을 적용한다
+    body: Q의 $[\mathrm H_3\mathrm O^+]$는 $a/4$, P는 $2b$이다. 두 값이 같아 $a/b=8$이고 결과는 16이다.
+    why: 산의 이온화 상수에 약산과 짝염기의 농도비를 곱하면 수소 이온 농도가 된다.
+pitfalls:
+  - P와 Q의 pH가 같아도 산의 종류가 다르므로 약산과 짝염기의 농도비가 같을 필요는 없다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 그래프 P·Q의 가로축과 중화량·같은 pH 조건을 문항과 풀이에서 다시 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 작업자
+    date: 2026-12-07
+    note: 정답과 작성 풀이를 보지 않고 평가원 문제지만 사용함. 중화량 근사에서 Q의 비 1/4와 P의 비 2를 구하고 같은 pH를 적용해 16, ② 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개

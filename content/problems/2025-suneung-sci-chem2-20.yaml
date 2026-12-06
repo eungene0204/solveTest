@@ -1,0 +1,71 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.5118
+  - 0.1292
+  - 0.8998
+  - 0.43
+problem:
+  figure: 2025-suneung-sci-chem2-20
+  body: |-
+    다음은 $\mathrm A(g)$로부터 $\mathrm B(g)$와 $\mathrm C(g)$가 생성되는 반응의 화학 반응식과 반응 속도식이다. $k$는 반응 속도 상수이다.
+
+    $$\mathrm A(g)\to\mathrm B(g)+\mathrm C(g)\qquad v=k[\mathrm A]$$
+
+    표는 부피가 같은 2개의 강철 용기에 물질의 종류와 양을 달리하여 넣고 반응시킨 실험 (가)와 (나)에 대한 자료이다. (가)와 (나)의 온도는 각각 $T_1\,\mathrm K$와 $T_2\,\mathrm K$로 일정하다. $t=2\,\mathrm{min}$일 때, $\dfrac{\text{(가)에서 B의 부분 압력}}{\text{(나)에서 A의 부분 압력}}=3$이다.
+  after: $t=4\,\mathrm{min}$일 때, $\dfrac{\text{(가)에서 C의 부분 압력}}{\text{(나)에서 C의 부분 압력}}$은? (단, 역반응은 일어나지 않는다.) [3점]
+  choices:
+    - $\frac65$
+    - $\frac54$
+    - $\frac43$
+    - $\frac32$
+    - $\frac53$
+format: choice
+answer:
+  choice: 1
+  value: $\frac65$
+status: published
+difficulty: hard
+concepts:
+  - label: 1차 반응과 기체 혼합물
+    course2015: 화학Ⅱ
+hint: 표의 몰수 비에 2를 더하면 분자가 반응이 진행되어도 일정한 식으로 바뀝니다.
+firstIdea: A가 1몰 줄 때 B와 C의 합은 2몰 늘어나므로 A의 두 배와 B, C의 합은 일정하다.
+steps:
+  - title: (가)의 2분당 잔류 비율을 구한다
+    body: 2분마다 A의 양을 $q$로 곱한다고 두면 $a=2(q^{-1}-1)$, $7a=2(q^{-3}-1)$이다. 따라서 $1+q^{-1}+q^{-2}=7$이고 $q=1/2$이다.
+    why: (가)의 B와 C는 처음 없고 A에서만 만들어진다.
+  - title: (나)의 초기 조성과 잔류 비율을 구한다
+    body: 표의 각 몰수 비에 2를 더하면 같은 시간 간격의 연속값이 등비수열이다. $(10b+2)^2=(b+2)(46b+2)$에서 $b=1$이고 2분당 잔류 비율은 $3/12=1/4$이다. 처음 A와 B는 각각 $3n$ mol이다.
+    why: 보정한 비의 분자는 $2n_A+n_B+n_C$로 일정하여 A의 양에 반비례한다. 처음부터 B가 있으므로 $b>0$이다.
+  - title: 온도비를 반영해 부분 압력을 계산한다
+    body: 2분에 (가)의 B는 $5n/2$, (나)의 A는 $3n/4$이므로 $T_1/T_2=9/10$이다. 4분의 C는 각각 $15n/4$, $45n/16$이다. 압력비는 $(4/3)(9/10)=6/5$이다.
+    why: 두 용기의 부피는 같지만 온도가 다르므로 압력비에서 온도비가 남는다.
+pitfalls:
+  - 용기 (나)는 B가 처음부터 들어 있다. 4분 뒤의 C는 전체 생성물의 절반이 아니라 소비된 A와 같은 양이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 2분 간격 몰수비·온도비 및 4분 부분 압력을 문항과 풀이에서 다시 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 작업자
+    date: 2026-12-07
+    note: 정답과 작성 풀이를 보지 않고 평가원 문제지만 사용함. 표의 비에 2를 더한 등비수열에서 온도비와 부분 압력을 계산해 6/5, ① 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개

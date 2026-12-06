@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.0979
+  - 0.1292
+  - 0.4882
+  - 0.3925
+problem:
+  figure: 2025-suneung-sci-chem2-18
+  body: |-
+    다음은 $\mathrm A(g)$로부터 $\mathrm B(g)$가 생성되는 반응의 화학 반응식과 농도로 정의되는 평형 상수($K$)이다.
+
+    $$2\mathrm A(g)\rightleftharpoons\mathrm B(g)\qquad K$$
+
+    표는 실린더 속에 $\mathrm A(g)$와 $\mathrm B(g)$가 들어 있는 초기 상태, 초기 상태에서 반응이 일어나 도달한 평형 Ⅰ, Ⅰ에서 온도를 변화시켜 도달한 평형 Ⅱ에 대한 자료이다.
+  after: $x\times\dfrac{K_1}{K_2}$은? (단, 실린더 속 기체의 압력은 $P\,\mathrm{atm}$으로 일정하다.)
+  choices:
+    - "24"
+    - "32"
+    - "40"
+    - "48"
+    - "56"
+format: choice
+answer:
+  choice: 4
+  value: "48"
+status: published
+difficulty: hard
+concepts:
+  - label: 기체 밀도와 평형 상수
+    course2015: 화학Ⅱ
+hint: 같은 압력에서 두 평형의 밀도로 부피비를 구하고, 온도비를 함께 사용해 전체 몰수를 비교해 보세요.
+firstIdea: 두 상태에서 전체 질량은 같지만 A와 B의 합계 몰수와 온도가 바뀌므로 부피비만으로 몰수비를 판단할 수 없다.
+steps:
+  - title: 평형 Ⅱ의 양과 두 평형의 몰수비를 구한다
+    body: 초기 질량을 A 1 g, B 14 g으로 두면 평형 Ⅱ의 질량은 9 g, 6 g이다. A의 분자량을 $M$이라 하면 B는 $2M$이고 평형 Ⅱ의 전체 양은 $12/M$ mol이다. 밀도비에서 $V_1:V_2=2:3$, 온도비는 $8:9$이므로 몰수비는 $3:4$이다.
+    why: 일정한 압력에서 몰수는 부피를 절대 온도로 나눈 값에 비례한다.
+  - title: 평형 Ⅰ의 조성과 상수 비를 구한다
+    body: Ⅰ의 전체 양은 $9/M$ mol이다. 질량 합이 15 g이므로 A와 B는 3 g, 12 g이고 $x=4$이다. $K=Vn_B/n_A^2$에서 $K_1/K_2=(2/3)(6/3)(9/3)^2=12$이므로 결과는 48이다.
+    why: 농도 대신 몰수를 평형식에 넣을 때 분모의 A 농도는 제곱이므로 부피가 한 번 남는다.
+pitfalls:
+  - 반응식에서 B 1몰의 질량은 A 2몰의 질량과 같다. 질량비를 그대로 몰수비로 쓰면 안 된다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 두 평형의 밀도·절대 온도 및 질량 보존을 문항과 풀이에서 다시 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 작업자
+    date: 2026-12-07
+    note: 정답과 작성 풀이를 보지 않고 평가원 문제지만 사용함. 평균 몰질량과 몰 분율을 이용한 별해로 두 평형 상수의 비 12 및 결과 48, ④ 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
