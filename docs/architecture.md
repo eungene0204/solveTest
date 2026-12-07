@@ -45,6 +45,7 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | `src/app/console/`, `api/reports.js` | 문항 오류 신고 접수와 운영자 전용 목록. DB 스키마는 `scripts/reports/schema.sql` |
 | `src/app/contact/`, `api/board.js` | 공개 문의·답변 화면과 Vercel 함수. DB 스키마는 `scripts/board/schema.sql` |
 | `src/app/sitemap.ts`, `robots.ts`, `not-found.tsx` | 공개 문항 기준 사이트맵, 모드별 robots, 404 |
+| `src/app/feed.xml/route.ts`, `src/lib/feed.ts` | 새로 공개된 문항 페이지 RSS (최근 100개, 미리보기 빌드는 빈 피드) |
 | `src/components/` | `ReportForm`·`AdSlot`·`Tracking`·`OpenSolutionOnHash`(클라이언트), `SearchForm`(헤더에만 하나, `?q=`를 읽어 채움) |
 | `scripts/` | 초안 생성(`new`), 원문 대조 이미지 생성(`crop`, macOS PDFKit) |
 | `tests/` | 검색어 해석, 공개 조건 (Vitest) |

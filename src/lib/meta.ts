@@ -22,7 +22,8 @@ export function pageMeta({ title, description = SITE_DESCRIPTION, path, noindex 
   return {
     title: { absolute: fullTitle },
     description,
-    alternates: canonical ? { canonical } : undefined,
+    // RSS 구독기가 어느 페이지에서든 피드를 찾도록 모든 페이지에 피드 링크를 단다.
+    alternates: { canonical, types: { 'application/rss+xml': [{ url: '/feed.xml', title: SITE_NAME }] } },
     robots: noindex || PREVIEW ? { index: false, follow: false } : undefined,
     openGraph: { title: fullTitle, description, url: canonical, type, siteName: SITE_NAME, locale: 'ko_KR' },
   };
