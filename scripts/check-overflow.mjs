@@ -68,7 +68,7 @@ try {
       if (res.status() !== 200) problems.push(`HTTP ${res.status()}`);
       await page.evaluate(() => document.fonts.ready);
       // 풀이·힌트를 펼친 상태까지 검사한다.
-      for (const d of await page.locator('details:not([open]) > summary').all()) await d.click().catch(() => {});
+      await page.evaluate(() => { for (const d of document.querySelectorAll('details')) d.open = true; });
       const overflow = await page.evaluate(() => {
         const out = [];
         const doc = document.documentElement;
