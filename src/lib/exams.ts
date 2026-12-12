@@ -1251,6 +1251,18 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED },
   },
   {
+    year: 2025,
+    kind: 'suneung',
+    subject: 'l2-de',
+    part: 'elective',
+    count: 30,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=36087ca59c454adae20f119ca37d5494',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=44e46b404620f6f78a07443c8bb2f462',
+    solutionOnly: true,
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2024,
     kind: 'suneung',
     subject: 'math',
