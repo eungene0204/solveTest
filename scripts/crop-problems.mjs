@@ -4,12 +4,14 @@
 // macOS(PDFKit) 전용.
 // 사용법: npm run crop            # 이미지가 없는 문항만
 //         npm run crop -- --all   # 전부 다시
+//         npm run crop -- <id> …  # 지정한 문항만 다시 (다른 회차의 public/passages를 건드리지 않는다)
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const all = process.argv.includes('--all');
+const ids = new Set(process.argv.slice(2).filter((a) => !a.startsWith('--')));
+const all = process.argv.includes('--all') || ids.size > 0;
 const outDir = `${root}.cache/crops`;
 const cacheDir = `${root}.cache/papers`;
 mkdirSync(outDir, { recursive: true });
@@ -35,6 +37,7 @@ async function paperFile(url) {
 const dir = `${root}content/problems`;
 for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.startsWith('_'))) {
   const id = name.replace(/\.yaml$/, '');
+  if (ids.size && !ids.has(id)) continue;
   const out = `${outDir}/${id}.png`;
   const passageName = readFileSync(`${dir}/${name}`, 'utf8').match(/^  passage:\s*([\w-]+)/m)?.[1];
   if (!all && existsSync(out) && (!passageName || existsSync(`${root}public/passages/${passageName}.png`))) continue;

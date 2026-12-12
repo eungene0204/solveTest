@@ -5,13 +5,11 @@ exam:
   part: elective
 number: 5
 paperPage: 1
-paperCrop:
-  - 0.51533
-  - 0.66167
-  - 0.89976
-  - 0.89667
+paperCrop: [0.5113, 0.6638, 0.9026, 0.9009]
 paperType: shared
 problem:
+  passage: 2026-suneung-soc-kgeo-5
+  passageOnly: true
   body: |-
     그래프는 지도에 표시된 네 지역군의 인구 자료를 나타낸 것이다.
       (가)～(라) 지역군에 대한 설명으로 옳은 것은?
@@ -21,7 +19,6 @@ problem:
     - (다)는 (나)보다 노년 부양비가 높다.
     - (다)는 (라)보다 제조업 출하액이 많다.
     - (라)는 (가)보다 남성 인구가 많다.
-  figure: 2026-suneung-soc-kgeo-5
 format: choice
 answer:
   value: (다)는 (나)보다 노년 부양비가 높다.
@@ -44,9 +41,15 @@ reviews:
     by: Codex
     date: 2026-12-03
     note: 375px에서 자료의 지도·기호·라벨, 목록 이동, 가로 넘침, 힌트·풀이 열기와 정답 표시를 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 자료가 잘림 없이 보이고 가로 넘침이 없음을 확인함.
 changelog:
   - date: 2026-12-03
     note: 최초 공개
+  - date: 2026-12-12
+    note: 문제를 공식 문제지에서 자른 문항 전체 이미지로 교체
 hint: 인구 규모와 성비를 함께 보고 산업 도시가 포함된 지역군을 찾아보자.
 firstIdea: 성비가 크게 높은 지역군을 먼저 구분하면 나머지 점을 인구 규모와 지역 성격으로 좁힐 수 있다.
 steps:

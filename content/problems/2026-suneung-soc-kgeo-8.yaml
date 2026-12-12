@@ -5,13 +5,11 @@ exam:
   part: elective
 number: 8
 paperPage: 2
-paperCrop:
-  - 0.10024
-  - 0.6825
-  - 0.48467
-  - 0.89667
+paperCrop: [0.0974, 0.6851, 0.4889, 0.9009]
 paperType: shared
 problem:
+  passage: 2026-suneung-soc-kgeo-8
+  passageOnly: true
   body: |-
     다음은 한국지리 수업 장면의 일부이다. 교사의 질문에 옳게 답한
      학생만을 있는 대로 고른 것은? [3점]
@@ -21,7 +19,6 @@ problem:
     - 을, 병
     - 갑, 병, 정
     - 을, 병, 정
-  figure: 2026-suneung-soc-kgeo-8
   conditions:
     - "교사: 지도의 A～H 지역 중 두 지역을 선택한 후 해당 지역의 특징을 설명해 볼까요?"
     - "갑: A와 F에는 혁신도시가 있습니다."
@@ -50,9 +47,15 @@ reviews:
     by: Codex
     date: 2026-12-03
     note: 375px에서 자료의 지도·기호·라벨, 목록 이동, 가로 넘침, 힌트·풀이 열기와 정답 표시를 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 자료가 잘림 없이 보이고 가로 넘침이 없음을 확인함.
 changelog:
   - date: 2026-12-03
     note: 최초 공개
+  - date: 2026-12-12
+    note: 문제를 공식 문제지에서 자른 문항 전체 이미지로 교체
 hint: 각 학생이 짝지은 두 지역에서 공통으로 나타나는 특징을 확인해 보자.
 firstIdea: 두 지역 중 한 곳에만 해당하는 특징이면 그 학생의 답은 틀린다.
 steps:
