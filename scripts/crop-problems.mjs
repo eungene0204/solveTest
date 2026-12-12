@@ -83,7 +83,7 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     console.log(`지문 ${dest}`);
     continue;
   }
-  // 팝업으로 보여줄 지문은 배포 폴더에도 둔다 (ADR 0007).
+  // 문항 본문에 표시할 지문은 배포 폴더에도 둔다 (ADR 0007).
   const passage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
   if (passage && passage === id) {
     mkdirSync(`${root}public/passages`, { recursive: true });

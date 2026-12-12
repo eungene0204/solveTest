@@ -4,7 +4,6 @@ import Breadcrumbs from '../../../../../components/Breadcrumbs';
 import JsonLd from '../../../../../components/JsonLd';
 import OfficialProblemPage from '../../../../../components/OfficialProblemPage';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
-import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
 import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam, problemNumberLabel } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
@@ -205,9 +204,12 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           <section className="problem" aria-label="문제">
             <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
             {pr.passage && (
-              <div className="passage-control">
-                <PassageDialog src={`/passages/${pr.passage}.png`} label={title} />
-              </div>
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                className="problem-passage"
+                src={`/passages/${pr.passage}.png`}
+                alt={`${title} 지문 또는 자료 (공식 문제지 일부)`}
+              />
             )}
             {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
             {(pr.conditions || pr.boxFigure) && (

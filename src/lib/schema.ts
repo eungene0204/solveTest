@@ -41,18 +41,18 @@ export const problemFields = z.object({
   paperPage: z.number().int().min(1).optional(),
   /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 자체 해설 문항에서는 공식 PDF의 문항 표시 범위로도 사용한다. */
   paperCrop: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
-  /** 지문이 2단에 걸칠 때 두 번째 영역. 첫 영역 아래에 이어 붙여 팝업 이미지로 쓴다. */
-  /** 여러 문항이 함께 쓰는 지문 팝업 이미지를 만들 영역들 [쪽, x0, y0, x1, y1]. 위아래로 이어 붙인다. 지문의 첫 문항에만 적는다. */
+  /** 지문이 2단에 걸칠 때 두 번째 영역. 첫 영역 아래에 이어 붙여 지문 이미지로 쓴다. */
+  /** 여러 문항이 함께 쓰는 지문 이미지를 만들 영역들 [쪽, x0, y0, x1, y1]. 위아래로 이어 붙인다. 지문의 첫 문항에만 적는다. */
   passageCrops: z.array(z.tuple([z.number(), z.number(), z.number(), z.number(), z.number()])).optional(),
   paperCrop2: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   /**
    * 문제 본문. 원문 이미지 대신 텍스트·수식으로 다시 입력해 보여준다.
-   * 화면 순서: body → figure → conditions(상자) → after → choices
+   * 화면 순서: body → passage → figure → conditions(상자) → after → choices
    */
   problem: z
     .object({
       body: md,
-      /** 긴 지문. 공식 문제지에서 잘라 public/passages/<이름>.png 로 두고, 문항 페이지에서 팝업으로 연다(ADR 0007). */
+      /** 긴 지문. 공식 문제지에서 잘라 public/passages/<이름>.png 로 두고, 문항 본문에 바로 표시한다(ADR 0007). */
       passage: z.string().regex(/^[\w-]+$/).optional(),
       /** src/figures/<이름>.svg 의 이름. 그래프·도형을 SVG로 다시 그린 것 */
       figure: z.string().optional(),
