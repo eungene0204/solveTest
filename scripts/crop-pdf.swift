@@ -28,4 +28,21 @@ ctx.scaleBy(x: scale, y: scale)
 ctx.translateBy(x: -x0 * b.width, y: -(1 - y1) * b.height)
 page.draw(with: .mediaBox, to: ctx)
 NSGraphicsContext.restoreGraphicsState()
-try! rep.representation(using: .png, properties: [:])!.write(to: URL(fileURLWithPath: a[8]))
+
+// 무채색 시험지는 8비트 회색조로 저장해 파일 크기를 줄인다. 색이 있으면 그대로 둔다.
+func grayscale(_ src: NSBitmapImageRep) -> NSBitmapImageRep? {
+  guard let p = src.bitmapData,
+        let out = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: src.pixelsWide, pixelsHigh: src.pixelsHigh, bitsPerSample: 8,
+                                   samplesPerPixel: 1, hasAlpha: false, isPlanar: false, colorSpaceName: .deviceWhite,
+                                   bytesPerRow: 0, bitsPerPixel: 0), let q = out.bitmapData else { return nil }
+  for y in 0..<src.pixelsHigh {
+    for x in 0..<src.pixelsWide {
+      let i = y * src.bytesPerRow + x * 4
+      let r = Int(p[i]), g = Int(p[i + 1]), b = Int(p[i + 2])
+      if max(r, g, b) - min(r, g, b) > 12 { return nil }
+      q[y * out.bytesPerRow + x] = UInt8((r + g + b) / 3)
+    }
+  }
+  return out
+}
+try! (grayscale(rep) ?? rep).representation(using: .png, properties: [:])!.write(to: URL(fileURLWithPath: a[8]))

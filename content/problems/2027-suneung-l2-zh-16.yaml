@@ -2,8 +2,10 @@ exam: { year: 2027, kind: suneung, subject: l2-zh, part: elective }
 number: 16
 paperType: odd
 paperPage: 2
-paperCrop: [0.53, 0.72, 0.9, 0.9]
+paperCrop: [0.5113, 0.7195, 0.9026, 0.8976]
 problem:
+  passage: 2027-suneung-l2-zh-16
+  passageOnly: true
   body: |
     대화에서 대답을 찾을 수 없는 질문은? [1점] (메신저 화면은 팝업 이미지에서 확인한다.)
   conditions:
@@ -13,7 +15,6 @@ problem:
       (친구) [△△烤鸭店 지도]
     - |
       (나) 好，下午五点在餐厅见！
-  passage: 2027-suneung-l2-zh-16
   choices: ["吃什么？", "几点见？", "星期几见？", "在哪儿见？", "坐什么去？"]
 format: choice
 answer:
@@ -50,5 +51,11 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

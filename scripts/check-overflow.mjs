@@ -75,13 +75,13 @@ try {
         if (doc.scrollWidth > doc.clientWidth + 1) out.push(`문서 ${doc.scrollWidth}>${doc.clientWidth}`);
         for (const el of document.querySelectorAll('body *')) {
           const s = getComputedStyle(el);
-          if (!['auto', 'scroll'].includes(s.overflowX) && el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0 && !el.closest('.katex-display, .katex-mathml, svg')) {
+          if (!['auto', 'scroll'].includes(s.overflowX) && el.scrollWidth > el.clientWidth + 1 && el.clientWidth > 0 && !el.closest('.katex-display, .katex-mathml, svg, .sr-only')) {
             const r = el.getBoundingClientRect();
             if (r.right > doc.clientWidth + 1) out.push(`${el.tagName.toLowerCase()}.${el.className} ${Math.round(r.right)}px "${el.textContent.trim().slice(0, 40)}"`);
           }
         }
         // 수식은 가로 스크롤 상자라 넘침이 숨겨진다. 375px에서 스크롤이 생기면 aligned로 나눌 대상이다.
-        for (const el of document.querySelectorAll('.katex-display')) if (el.scrollWidth > el.clientWidth + 1) out.push(`수식 스크롤 ${el.scrollWidth}>${el.clientWidth} "${el.textContent.slice(0, 40)}"`);
+        for (const el of document.querySelectorAll('.katex-display')) if (!el.closest('.sr-only') && el.scrollWidth > el.clientWidth + 1) out.push(`수식 스크롤 ${el.scrollWidth}>${el.clientWidth} "${el.textContent.slice(0, 40)}"`);
         return out.slice(0, 10);
       });
       problems.push(...overflow);
