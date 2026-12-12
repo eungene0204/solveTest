@@ -2,9 +2,18 @@
 
 import { useEffect, useRef, useState } from 'react';
 import type { PDFDocumentLoadingTask, RenderTask } from 'pdfjs-dist';
+import type { ProblemData } from '../lib/schema';
 
-export default function OfficialProblemPage({ url, page, number }: { url: string; page: number; number: string }) {
-  const canvas = useRef<HTMLCanvasElement>(null);
+type Props = {
+  url: string;
+  page: number;
+  number: string;
+  crop?: ProblemData['paperCrop'];
+  passages?: ProblemData['passageCrops'];
+};
+
+export default function OfficialProblemPage({ url, page, number, crop, passages }: Props) {
+  const scroll = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
   const [zoomed, setZoomed] = useState(false);
 
@@ -15,18 +24,27 @@ export default function OfficialProblemPage({ url, page, number }: { url: string
 
     async function render() {
       const pdf = await import('pdfjs-dist');
-      if (!active || !canvas.current) return;
+      if (!active || !scroll.current) return;
       pdf.GlobalWorkerOptions.workerSrc = new URL('pdfjs-dist/build/pdf.worker.min.mjs', import.meta.url).href;
       document = pdf.getDocument({ url, enableXfa: false });
       const source = await document.promise;
-      const sheet = await source.getPage(page);
-      if (!active || !canvas.current) return;
-      const viewport = sheet.getViewport({ scale: 2.4 });
-      const target = canvas.current;
-      target.width = viewport.width;
-      target.height = viewport.height;
-      drawing = sheet.render({ canvas: target, viewport });
-      await drawing.promise;
+      if (!active || !scroll.current) return;
+      const canvases = scroll.current.querySelectorAll('canvas');
+      const regions = [...(passages ?? []), crop ? [page, ...crop] : [page, 0, 0, 1, 1]];
+      for (const [index, [pageNumber, left, top, right, bottom]] of regions.entries()) {
+        const sheet = await source.getPage(pageNumber);
+        if (!active) return;
+        const viewport = sheet.getViewport({ scale: 2.4 });
+        const target = canvases[index];
+        target.width = Math.ceil(viewport.width * (right - left));
+        target.height = Math.ceil(viewport.height * (bottom - top));
+        drawing = sheet.render({
+          canvas: target,
+          viewport,
+          transform: [1, 0, 0, 1, -left * viewport.width, -top * viewport.height],
+        });
+        await drawing.promise;
+      }
       if (active) setStatus('ready');
     }
 
@@ -39,12 +57,12 @@ export default function OfficialProblemPage({ url, page, number }: { url: string
       drawing?.cancel();
       void document?.destroy().catch(() => {});
     };
-  }, [url, page]);
+  }, [url, page, crop, passages]);
 
   return (
     <section className="problem official-problem-page" aria-label="문제">
       <div className="official-problem-toolbar">
-        <h2>공식 문제지 {page}쪽</h2>
+        <h2>{crop ? `공식 문제지 ${number}번` : `공식 문제지 ${page}쪽`}</h2>
         {status === 'ready' && (
           <button type="button" aria-pressed={zoomed} onClick={() => setZoomed(!zoomed)}>
             {zoomed ? '화면에 맞추기' : '확대하기'}
@@ -53,8 +71,11 @@ export default function OfficialProblemPage({ url, page, number }: { url: string
       </div>
       {status === 'loading' && <p role="status">문제지를 불러오는 중입니다.</p>}
       {status === 'error' && <p role="status">문제지를 불러오지 못했습니다. 과목 목록에서 공식 문제지를 열 수 있습니다.</p>}
-      <div className="official-problem-scroll" hidden={status !== 'ready'} tabIndex={status === 'ready' ? 0 : undefined} aria-label="문제지 화면">
-        <canvas ref={canvas} className={zoomed ? 'is-zoomed' : undefined} role="img" aria-label={`${number}번이 있는 공식 문제지 ${page}쪽`} />
+      <div ref={scroll} className="official-problem-scroll" hidden={status !== 'ready'} tabIndex={status === 'ready' ? 0 : undefined} aria-label="문제지 화면">
+        {passages?.map(([passagePage, left, top]) => (
+          <canvas key={`${passagePage}-${left}-${top}`} className={zoomed ? 'is-zoomed' : undefined} role="img" aria-label={`${number}번 공통 자료`} />
+        ))}
+        <canvas className={zoomed ? 'is-zoomed' : undefined} role="img" aria-label={crop ? `공식 문제지 ${number}번` : `${number}번이 있는 공식 문제지 ${page}쪽`} />
       </div>
     </section>
   );

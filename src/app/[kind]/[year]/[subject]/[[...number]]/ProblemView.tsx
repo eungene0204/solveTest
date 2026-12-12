@@ -199,7 +199,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           <p className="muted small">출처: {exam.kind === 'suneung' ? '한국교육과정평가원' : '인천광역시교육청 · EBSi'}. <a href={examPath(exam)}>{SUBJECT_LABEL[exam.subject]} 문항 목록</a>에서 공식 문제지의 {numberLabel}번을 확인하세요.</p>
         )}
         {exam.solutionOnly && inlinePaperUrl && d.paperPage && (
-          <OfficialProblemPage key={title} url={inlinePaperUrl} page={d.paperPage} number={numberLabel} />
+          <OfficialProblemPage key={title} url={inlinePaperUrl} page={d.paperPage} number={numberLabel} crop={d.paperCrop} passages={d.passageCrops} />
         )}
         {pr && (
           <section className="problem" aria-label="문제">

@@ -40,7 +40,7 @@ if (ids.size) {
 if (!paths.size) { console.error('검사할 페이지가 없다. 사용법은 파일 머리 주석 참고.'); process.exit(1); }
 
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ? pathToFileURL(resolve(process.env.PLAYWRIGHT_MODULE)).href : 'playwright');
-const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.txt': 'text/plain' };
+const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.txt': 'text/plain' };
 // 단일 스레드 python 서버는 청크 요청을 끊는다(docs/gotchas.md). readFileSync Node 서버를 쓴다.
 const server = createServer((req, res) => {
   try {
