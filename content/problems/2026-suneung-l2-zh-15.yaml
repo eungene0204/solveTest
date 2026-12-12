@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: l2-zh
+  part: elective
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [ 0.511, 0.7193, 0.906, 0.8988 ]
+problem:
+  body: 생성형 인공 지능과의 대화이다. 빈칸에 들어갈 말로 알맞은 것은?
+  passage: 2026-suneung-l2-zh-15
+  passageOnly: true
+  conditions:
+    - "这个暑假\\_\\_\\_\\_好呢? AI: 如果你要看历史文化, 可以去北京或者西安。如果你喜欢看风景, 可以去云南。"
+  choices:
+    - 看什么书
+    - 跟谁一起去
+    - 吃什么水果
+    - 去哪儿旅行
+    - 怎么锻炼身体
+format: choice
+answer:
+  choice: 4
+  value: 去哪儿旅行
+status: published
+difficulty: standard
+concepts:
+  - label: 여행지 추천받기
+    course2015: 중국어Ⅰ
+hint: 인공 지능의 대답에 공통으로 나오는 낱말들이 무엇의 이름인지 보자.
+translation: |-
+  이번 여름 방학에 어디로 여행 가면 좋을까?
+
+  AI: 역사와 문화를 보려면 베이징이나 시안에 가면 됩니다. 풍경 보는 것을 좋아하면 윈난에 가면 됩니다.
+firstIdea: 대답에서 거꾸로 질문을 찾는다. 北京, 西安, 云南은 모두 지역 이름이다.
+steps:
+  - title: 질문 찾기
+    body: 갈 만한 곳을 추천하고 있으므로 ‘어디로 여행 가면 좋을까’라는 뜻이 되는 去哪儿旅行이 들어간다. 정답은 ④이다.
+    why: 대답에 可以去(～에 가면 된다)가 두 번 나온다.
+  - title: 오답 확인
+    body: ①은 무슨 책을 볼지, ②는 누구와 갈지, ③은 어떤 과일을 먹을지, ⑤는 어떻게 운동할지를 묻는다.
+    why: 대답에는 책, 사람, 과일, 운동에 관한 내용이 없다.
+pitfalls:
+  - 历史文化(역사 문화)를 보고 책 이야기로 생각해 ①을 고르지 않도록 한다. 뒤의 可以去가 장소를 말한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-12
+    note: EBSi에 게시된 2026학년도 수능 공식 정답표 이미지에서 중국어Ⅰ 15번 정답 ④를 확인하고 풀이의 결론과 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-12
+    note: 공식 문제지 크롭에서 번호·발문·자료·선택지 다섯 개가 모두 들어 있고 다른 문항이 섞이지 않았음을 확인함. 선택지의 정오를 하나씩 따져 풀이의 결론이 정답과 맞는지 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+changelog:
+  - date: 2026-12-12
+    note: 최초 공개
