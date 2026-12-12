@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop:
+  - 0.51069
+  - 0.1288
+  - 0.90736
+  - 0.33501
+problem:
+  body: 그림과 같이 동일한 재질의 원통형 금속 막대 X, Y, Z와 스위치 S₁, S₂를 전압이 V로 일정한 전원에 연결하여 회로를
+    구성하였다. X, Y, Z의 길이는 L로 모두 같고, 단면적은 각각 A, 2A, 4A이다. S₁은 X, Y의 길이가 각각 절반인 지점에,
+    S₂는 Y, Z의 길이가 각각 절반인 지점에 연결되어 있다. S₁과 S₂가 모두 열려 있을 때, 회로 전체에서 소비되는 전력은 P₀이다.
+  middle: S₁과 S₂가 모두 닫혀 있을 때, 회로 전체에서 소비되는 전력은? (단, 금속 막대의 비저항은 일정하다.)
+  passage: 2026-suneung-sci-phys2-14
+  passageOnly: true
+  choices:
+    - 13P₀/4
+    - 7P₀/2
+    - 15P₀/4
+    - 4P₀
+    - 17P₀/4
+format: choice
+answer:
+  choice: 3
+  value: 15P₀/4
+status: published
+difficulty: standard
+concepts:
+  - label: 스위치와 금속 막대의 합성 저항
+    course2015: 물리학Ⅱ
+hint: 스위치를 닫은 뒤 세 막대의 가운데 점이 같은 접점이 되는지 확인해 보자.
+firstIdea: 막대가 접점에서 반으로 나뉜 후 실제로 전원까지 연결된 저항만 그리면 병렬과 직렬을 구분할 수 있다.
+steps:
+  - title: 스위치와 금속 막대의 합성 저항
+    body: X 전체의 저항을 R이라 두면 스위치가 열릴 때 X만 전류가 흘러 P₀=V²/R이다. 닫으면 왼쪽 X 반쪽 R/2와 Y 반쪽 R/4가
+      병렬이어서 R/6, 오른쪽 X 반쪽 R/2와 Z 반쪽 R/8이 병렬이어서 R/10이다. 두 묶음은 직렬이므로 합성 저항은 4R/15,
+      소비 전력은 15P₀/4이다.
+    why: 저항은 길이에 비례하고 단면적에 반비례한다. 전압을 고정하면 전체 전력은 합성 저항에 반비례한다.
+pitfalls:
+  - Y 오른쪽 반쪽과 Z 왼쪽 반쪽은 끝이 연결되지 않아 전류 경로가 아니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-12
+    note: EBSi 공개 과학탐구 정답표의 물리학Ⅱ 번호와 원문 선택지를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-12
+    note: 연결되지 않은 끝과 스위치가 연결한 공통 접점을 확인하고 왼쪽과 오른쪽 합성 저항을 각각 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-12
+    note: 375px에서 공식 문항 이미지의 발문부터 마지막 선지까지와 목록 이동, 힌트·풀이 열기, 정답 표시 및 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-12
+    note: 최초 공개
