@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // 문항 YAML의 paperPage + paperCrop 으로 공식 문제지에서 문항 영역을 잘라
-// .cache/crops/<id>.png 로 저장한다. 문제를 텍스트로 옮겨 적을 때 원문과 대조하는 용도이며 화면에는 쓰지 않는다.
+// .cache/crops/<id>.png 로 저장한다. 원문 대조에 쓰고, problem.passage가 있으면 public/passages/ 에도 두어 화면에 표시한다.
 // macOS(PDFKit) 전용.
 // 사용법: npm run crop            # 이미지가 없는 문항만
 //         npm run crop -- --all   # 전부 다시
