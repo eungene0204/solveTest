@@ -54,6 +54,8 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
   }
   // zip으로만 배포되는 과목은 압축을 풀어 .cache/papers/<년도>-<과목키>.pdf 로 두면 그것을 쓴다.
   const pdf = existsSync(local) ? local : await paperFile(url);
+  // 문항 전체를 이미지로 보여주는 문항은 본문 글자까지 읽어야 하므로 더 크게 자른다.
+  const scale = /^  passageOnly: true/m.test(src) ? '4.8' : '2.4';
   const crop2 = src.match(/^paperCrop2:\s*\[([^\]]+)\]/m)?.[1]?.split(',').map((s) => s.trim());
   if (crop2) {
     // 2단에 걸친 지문: 두 영역을 잘라 위아래로 이어 붙인다.
@@ -63,7 +65,7 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop2, '2.4', part2], { stdio: 'inherit' });
     execFileSync('swift', [`${root}scripts/stack-images.swift`, out, part1, part2], { stdio: 'inherit' });
   } else {
-    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, '2.4', out], { stdio: 'inherit' });
+    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, scale, out], { stdio: 'inherit' });
   }
   console.log(`생성 ${out}`);
   // 여러 문항이 함께 쓰는 지문: passageCrops 영역들을 잘라 이어 붙인다.

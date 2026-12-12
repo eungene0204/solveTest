@@ -202,33 +202,39 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         )}
         {pr && (
           <section className="problem" aria-label="문제">
-            <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
-            {pr.passage && (
+            {pr.passage && pr.passageOnly && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img
-                className="problem-passage"
-                src={`/passages/${pr.passage}.png`}
-                alt={`${title} 지문 또는 자료 (공식 문제지 일부)`}
-              />
+              <img className="problem-passage" src={`/passages/${pr.passage}.png`} alt={`${title} 문제 전체 (공식 문제지 일부)`} />
             )}
-            {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
-            {(pr.conditions || pr.boxFigure) && (
-              <ConditionBox items={pr.conditions ?? []} title={pr.boxTitle} figure={pr.boxFigure} />
-            )}
-            {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
-            {pr.middleFigure && <div className="problem-figure" {...html(figureSvg(pr.middleFigure))} />}
-            {pr.conditions2 && <ConditionBox items={pr.conditions2} title={pr.boxTitle2} />}
-            {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
-            {pr.choices && (
-              <ol className={pr.choices.some((c) => c.length > 10) ? 'choices choices-text' : pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
-                {pr.choices.map((c, i) => (
-                  <li key={i}>
-                    <span className="choice-no">{CIRCLED[i]}</span>
-                    {c !== CIRCLED[i] && <> <span {...html(renderInline(c))} /></>}
-                  </li>
-                ))}
-              </ol>
-            )}
+            <div className={pr.passageOnly ? 'sr-only' : undefined}>
+              <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
+              {pr.passage && !pr.passageOnly && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  className="problem-passage"
+                  src={`/passages/${pr.passage}.png`}
+                  alt={`${title} 지문 또는 자료 (공식 문제지 일부)`}
+                />
+              )}
+              {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
+              {(pr.conditions || pr.boxFigure) && (
+                <ConditionBox items={pr.conditions ?? []} title={pr.boxTitle} figure={pr.boxFigure} />
+              )}
+              {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
+              {pr.middleFigure && <div className="problem-figure" {...html(figureSvg(pr.middleFigure))} />}
+              {pr.conditions2 && <ConditionBox items={pr.conditions2} title={pr.boxTitle2} />}
+              {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
+              {pr.choices && (
+                <ol className={pr.choices.some((c) => c.length > 10) ? 'choices choices-text' : pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
+                  {pr.choices.map((c, i) => (
+                    <li key={i}>
+                      <span className="choice-no">{CIRCLED[i]}</span>
+                      {c !== CIRCLED[i] && <> <span {...html(renderInline(c))} /></>}
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </div>
             {!isSchoolSeptExam(d.exam.kind) && (
               <p className="problem-source">
               {essayUniversity
@@ -237,7 +243,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
-                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
+                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && (pr.passageOnly ? ' · 문제 이미지는 공식 문제지 일부' : ' · 지문은 공식 문제지 일부')}
               </p>
             )}
           </section>

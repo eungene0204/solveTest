@@ -54,6 +54,8 @@ export const problemFields = z.object({
       body: md,
       /** 긴 지문. 공식 문제지에서 잘라 public/passages/<이름>.png 로 두고, 문항 본문에 바로 표시한다(ADR 0007). */
       passage: z.string().regex(/^[\w-]+$/).optional(),
+      /** passage 이미지가 발문·자료·선택지를 모두 담은 문항 전체 크롭일 때 true. 화면에는 이미지만 보이고 나머지 텍스트는 스크린리더용으로만 남는다(ADR 0007). */
+      passageOnly: z.literal(true).optional(),
       /** src/figures/<이름>.svg 의 이름. 그래프·도형을 SVG로 다시 그린 것 */
       figure: z.string().optional(),
       /** 조건 상자의 항목. "(가) ...", "ㄱ. ..." 형태로 쓰면 라벨이 내어쓰기된다. 라벨 없는 항목은 그대로 보인다. */
@@ -174,6 +176,7 @@ export function publishBlockers(p: ProblemData): string[] {
     ? [pr.body, pr.middle ?? '', pr.after ?? '', ...(pr.conditions ?? []), ...(pr.conditions2 ?? []), ...(pr.choices ?? [])]
     : [];
   const text = [...problemText, p.translation ?? '', p.hint ?? '', p.firstIdea ?? '', ...(p.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(p.pitfalls ?? []), p.answer.value];
+  if (pr?.passageOnly && !pr.passage) out.push('passageOnly인데 문항 이미지(problem.passage) 없음');
   if (text.some((t) => TODO.test(t))) out.push('본문에 TODO가 남아 있음');
   if (p.changelog.length === 0) out.push('수정 기록(changelog) 없음');
   return out;
