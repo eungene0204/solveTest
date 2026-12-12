@@ -10,13 +10,11 @@ type Props = {
   number: string;
   crop?: ProblemData['paperCrop'];
   passages?: ProblemData['passageCrops'];
-  fitToWidth?: boolean;
 };
 
-export default function OfficialProblemPage({ url, page, number, crop, passages, fitToWidth }: Props) {
+export default function OfficialProblemPage({ url, page, number, crop, passages }: Props) {
   const scroll = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
-  const [zoomed, setZoomed] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -62,21 +60,14 @@ export default function OfficialProblemPage({ url, page, number, crop, passages,
 
   return (
     <section className="problem official-problem-page" aria-label="문제">
-      <div className="official-problem-toolbar">
-        <h2>{crop ? `공식 문제지 ${number}번` : `공식 문제지 ${page}쪽`}</h2>
-        {status === 'ready' && !fitToWidth && (
-          <button type="button" aria-pressed={zoomed} onClick={() => setZoomed(!zoomed)}>
-            {zoomed ? '화면에 맞추기' : '확대하기'}
-          </button>
-        )}
-      </div>
+      <h2 className="official-problem-title">{crop ? `공식 문제지 ${number}번` : `공식 문제지 ${page}쪽`}</h2>
       {status === 'loading' && <p role="status">문제지를 불러오는 중입니다.</p>}
       {status === 'error' && <p role="status">문제지를 불러오지 못했습니다. 과목 목록에서 공식 문제지를 열 수 있습니다.</p>}
       <div ref={scroll} className="official-problem-scroll" hidden={status !== 'ready'} tabIndex={status === 'ready' ? 0 : undefined} aria-label="문제지 화면">
         {passages?.map(([passagePage, left, top]) => (
-          <canvas key={`${passagePage}-${left}-${top}`} className={zoomed ? 'is-zoomed' : undefined} role="img" aria-label={`${number}번 공통 자료`} />
+          <canvas key={`${passagePage}-${left}-${top}`} role="img" aria-label={`${number}번 공통 자료`} />
         ))}
-        <canvas className={zoomed ? 'is-zoomed' : undefined} role="img" aria-label={crop ? `공식 문제지 ${number}번` : `${number}번이 있는 공식 문제지 ${page}쪽`} />
+        <canvas role="img" aria-label={crop ? `공식 문제지 ${number}번` : `${number}번이 있는 공식 문제지 ${page}쪽`} />
       </div>
     </section>
   );

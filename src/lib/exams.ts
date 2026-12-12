@@ -265,8 +265,6 @@ export interface Exam {
   paperUrl?: string;
   /** 상세 화면에 해당 쪽을 표시할 때 사용하는 공식 PDF 주소 */
   inlinePaperUrl?: string;
-  /** 문항 상세에서 문제지를 화면 너비로만 표시하는 회차 */
-  fitPaperToWidth?: true;
   /** 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개하는 회차(사용자 결정 2026-12-01). 공개 조건에서 paperUrl을 면제한다. */
   noOfficialPaper?: true;
   /** 공식 정답표 위치 */
@@ -1278,7 +1276,6 @@ export const EXAMS: Exam[] = [
     curriculum: '2015',
     paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=36087ca59c454adae20f119ca37d5494',
     inlinePaperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/2nd_gr_mun_D7T1HN7C.pdf',
-    fitPaperToWidth: true,
     answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=44e46b404620f6f78a07443c8bb2f462',
     solutionOnly: true,
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
