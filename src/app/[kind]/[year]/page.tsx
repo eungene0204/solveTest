@@ -94,7 +94,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
-  const showAllSuneungSubjects = (examYear.kind === 'sept' && (examYear.year === 2025 || examYear.year === 2027)) ||
+  const showAllSuneungSubjects = (examYear.kind === 'sept' && [2025, 2026, 2027].includes(examYear.year)) ||
     (examYear.kind === 'june' && (examYear.year === 2026 || examYear.year === 2027)) ||
     (examYear.kind === 'suneung' && examYear.year === 2025);
   const listedSubjects = examYear.kind === 'grade9'
@@ -135,7 +135,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                       <div className="small muted">
                         {publishedCount === 0 && exam.paperUrl && exam.answerKeyUrl &&
                         ((exam.kind === 'ged-high-1' && exam.subject === 'korean') ||
-                          (exam.subject === 'english' && (exam.kind === 'grade3-july' || exam.kind === 'june')))
+                          (exam.subject === 'english' && (exam.kind === 'grade3-july' || exam.kind === 'june' || exam.kind === 'sept')))
                           ? `${problemRangeLabel(exam)}번 · 공식 문제지·정답표`
                           : `${problemRangeLabel(exam)}번 · ${publishedCount}/${exam.count}문항 공개`}
                       </div>
