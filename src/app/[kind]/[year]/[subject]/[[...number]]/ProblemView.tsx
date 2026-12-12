@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import AdSlot from '../../../../../components/AdSlot';
 import Breadcrumbs from '../../../../../components/Breadcrumbs';
 import JsonLd from '../../../../../components/JsonLd';
+import OfficialProblemPage from '../../../../../components/OfficialProblemPage';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
 import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
@@ -115,6 +116,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     : d.exam.kind === 'sogang-mock' ? '서강대학교'
     : d.exam.kind === 'sookmyung-mock' ? '숙명여자대학교' : undefined;
   const numberLabel = problemNumberLabel(d.exam, d.number);
+  const inlinePaperUrl = exam.inlinePaperUrl ?? (exam.paperUrl?.endsWith('.pdf') ? exam.paperUrl : undefined);
   const noPaperType = d.paperType === 'shared' || d.exam.kind === 'sogang-mock' || isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
   const paperTypeLabel = d.paperType === 'ga' ? '가책형' : d.paperType === 'na' ? '나책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
@@ -195,6 +197,9 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
         {exam.solutionOnly && (
           <p className="muted small">출처: {exam.kind === 'suneung' ? '한국교육과정평가원' : '인천광역시교육청 · EBSi'}. <a href={examPath(exam)}>{SUBJECT_LABEL[exam.subject]} 문항 목록</a>에서 공식 문제지의 {numberLabel}번을 확인하세요.</p>
+        )}
+        {exam.solutionOnly && inlinePaperUrl && d.paperPage && (
+          <OfficialProblemPage key={title} url={inlinePaperUrl} page={d.paperPage} number={numberLabel} />
         )}
         {pr && (
           <section className="problem" aria-label="문제">

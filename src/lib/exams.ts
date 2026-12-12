@@ -263,6 +263,8 @@ export interface Exam {
   grade9PaperType?: 'ga' | 'na';
   /** 공식 문제지 PDF. 비어 있으면 해당 회차 문항은 공개할 수 없다. */
   paperUrl?: string;
+  /** 상세 화면에 해당 쪽을 표시할 때 사용하는 공식 PDF 주소 */
+  inlinePaperUrl?: string;
   /** 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개하는 회차(사용자 결정 2026-12-01). 공개 조건에서 paperUrl을 면제한다. */
   noOfficialPaper?: true;
   /** 공식 정답표 위치 */
@@ -1036,6 +1038,7 @@ export const EXAMS: Exam[] = [
     count: 45,
     curriculum: '2015',
     paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=1050e33a51398273bdb891bd1d4cc2e4',
+    inlinePaperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/eng_1_mun_ZAJ67FV9_1.pdf',
     answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=8a38c5eb0033817b668427c0fcfdd593',
     solutionOnly: true,
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
@@ -1246,6 +1249,7 @@ export const EXAMS: Exam[] = [
     count: 20,
     curriculum: '2015',
     paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=3c087966e91f08276b7f7e2ec51000e1',
+    inlinePaperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/J_sjl_mun_G628995C.pdf',
     answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=e2ec125906cd1b21fbaf2ade965f6b28',
     solutionOnly: true,
     rights: { ...UNCHECKED },
@@ -1258,6 +1262,7 @@ export const EXAMS: Exam[] = [
     count: 30,
     curriculum: '2015',
     paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=36087ca59c454adae20f119ca37d5494',
+    inlinePaperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20241114/go3/2nd_gr_mun_D7T1HN7C.pdf',
     answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=44e46b404620f6f78a07443c8bb2f462',
     solutionOnly: true,
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
