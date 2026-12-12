@@ -10,9 +10,10 @@ type Props = {
   number: string;
   crop?: ProblemData['paperCrop'];
   passages?: ProblemData['passageCrops'];
+  fitToWidth?: boolean;
 };
 
-export default function OfficialProblemPage({ url, page, number, crop, passages }: Props) {
+export default function OfficialProblemPage({ url, page, number, crop, passages, fitToWidth }: Props) {
   const scroll = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
   const [zoomed, setZoomed] = useState(false);
@@ -63,7 +64,7 @@ export default function OfficialProblemPage({ url, page, number, crop, passages 
     <section className="problem official-problem-page" aria-label="문제">
       <div className="official-problem-toolbar">
         <h2>{crop ? `공식 문제지 ${number}번` : `공식 문제지 ${page}쪽`}</h2>
-        {status === 'ready' && (
+        {status === 'ready' && !fitToWidth && (
           <button type="button" aria-pressed={zoomed} onClick={() => setZoomed(!zoomed)}>
             {zoomed ? '화면에 맞추기' : '확대하기'}
           </button>
