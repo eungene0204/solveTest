@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.629509, 0.912, 0.89847]
+problem:
+  body: 수평면에서 정지해 있는 음파 측정기 S와, 진동수가 각각 f₀와 (4/3)f₀인 음파를 발생시키며 직선 운동하는 음원 A, B가 있다. t=t₀일 때 S가 측정한 두 음원의 진동수는 f₁로 같고, t=3t₀일 때 S가 측정한 B의 진동수는 f₂이다. f₂/f₁은? [3점]
+  conditions:
+  - s_A는 0에서 4s₀, 4t₀에서 s₀이다. s_B는 0에서 s₀, 2t₀에서 3s₀, 4t₀에서 2s₀이다.
+  - S, A, B는 동일 직선상에 있고, 음속은 일정하다.
+  passage: 2024-suneung-sci-phys2-10
+  passageOnly: true
+  choices:
+  - 25/22
+  - 13/11
+  - 27/22
+  - 14/11
+  - 29/22
+format: choice
+answer:
+  value: 14/11
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: 움직이는 음원의 도플러 효과
+  course2015: 물리학Ⅱ
+hint: 거리 그래프의 기울기로 접근과 후퇴를 구별하고, 두 음원의 측정 진동수가 같은 시점부터 써 보세요.
+firstIdea: 거리 감소는 접근이므로 도플러 식의 분모에서 음원 속력을 뺍니다.
+steps:
+- title: 자료를 선택지에 적용하기
+  body: s₀/t₀를 속력 단위로 잡으면 A는 3/4로 접근하고 B는 1로 멀어지다가 1/2로 접근한다. f₁ 조건 3(c+1)=4(c−3/4)에서 음속 c=6이고, f₂/f₁=(6+1)/(6−1/2)=14/11이다.
+  why: 측정기가 정지해 있을 때 접근하는 음원의 파장은 줄고 멀어지는 음원의 파장은 늘어납니다. 두 B 측정값의 비에서는 B의 발생 진동수가 소거됩니다.
+pitfalls:
+- B가 t₀와 3t₀에서 반대 방향으로 움직인다는 점을 놓치면 분모 부호가 틀립니다.
+reviews:
+- step: answer-check
+  by: Codex
+  date: '2026-12-13'
+  note: 평가원 정답표에서 문항 번호별 선택지와 배점을 대조함.
+- step: solution-review
+  by: Codex
+  date: "2026-12-13"
+  note: 독립 풀이를 바탕으로 한 해설을 원문 크롭의 조건·선택지와 대조함. 도식·보기·분수 표기 및 13번의 선택지 순서를 교정함.
+- step: independent-resolve
+  by: Codex
+  date: "2026-12-13"
+  note: 해설과 정답표를 보지 않은 새 맥락에서 원문으로 재풀이한 답 4번이 공식 정답과 일치함.
+- step: mobile-preview
+  by: Codex
+  date: "2026-12-13"
+  note: 375px Chrome에서 문항 이미지와 원문 자료 표시, 가로 넘침, 힌트·풀이 열기와 정답을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개
