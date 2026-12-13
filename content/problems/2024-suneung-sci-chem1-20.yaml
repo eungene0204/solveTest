@@ -1,0 +1,59 @@
+exam: { year: 2024, kind: suneung, subject: sci-chem1, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.486973, 0.912, 0.750474]
+problem:
+  body: 실험 Ⅱ의 $x$에 C와 B의 분자량 비를 곱한 값은? [3점]
+  conditions:
+  - 반응식은 2A(g) + 3B(g) → 2C(g) + 2D(g)이다. 실험 Ⅰ과 Ⅱ에서 남은 반응물의 종류는 서로 다르다. 반응 전 A의 부피는 $4V,5V$, B의 질량은 6, 25 g이다. 반응 후 남은 반응물의 질량은 $17w,40w$ g이고, 전체 몰수를 C의 몰수로 나눈 값은 $3,x$이다. Ⅱ에서 생긴 D의 질량은 $45/8$ g이다. 온도와
+    압력은 일정하다.
+  passage: 2024-suneung-sci-chem1-20
+  passageOnly: true
+  choices:
+  - $3/2$
+  - $3$
+  - $9/2$
+  - $6$
+  - $9$
+format: choice
+answer:
+  value: $6$
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: 제한 반응물과 질량 보존
+  course2015: 화학Ⅰ
+hint: 두 실험 사이에서 A와 B 중 어느 쪽이 상대적으로 더 많이 늘었는지 비교하자.
+firstIdea: Ⅱ에서 B가 A보다 더 크게 늘며 남는 반응물이 바뀌므로, Ⅰ에서는 B, Ⅱ에서는 A가 전부 반응한다.
+steps:
+- title: 조건에서 관계 구하기
+  body: A가 Ⅰ에서 $4n$ mol, B가 $3q$ mol이면 Ⅰ의 C와 D는 각각 $2q$ mol, 남은 A는 $4n-2q$ mol이다. 전체가 C의 3배이므로 $4n+2q=6q$, 즉 $q=n$이다. Ⅱ에서는 처음 A와 B가 $5n,25n/2$ mol이고, 반응 후 B·C·D가 각 $5n$ mol이라 $x=3$이다.
+  why: Ⅱ에서 B가 A보다 더 크게 늘며 남는 반응물이 바뀌므로, Ⅰ에서는 B, Ⅱ에서는 A가 전부 반응한다.
+- title: 선택지 판단
+  body: 따라서 정답은 ④이다.
+  why: B $n$ mol의 질량은 2 g이다. Ⅱ의 남은 B가 10 g이므로 $w=1/4$다. Ⅰ의 남은 A $2n$ mol의 질량은 $17/4$ g이고, Ⅱ의 D $5n$ mol의 질량은 $45/8$ g이다. 따라서 $n$ mol의 질량은 A가 $17/8$, D가 $9/8$ g이다. 계수별 질량 보존에서 C는 $17/8+3-9/8=4$ g이어서 구하는
+    값은 $3(4/2)=6$이다.
+pitfalls:
+- 생성된 C와 D의 몰수는 반응 계수가 같아 서로 같지만, 질량까지 같다고 둘 수 없다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호·배점과 EBS 정답 목록을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 발문·제시문·도표·보기·선택지와 풀이의 판단 근거를 전수 대조함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-13
+    note: 원문만 보고 두 제한 반응물과 반응 전후 몰수 및 질량을 각각 계산해 ④ 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

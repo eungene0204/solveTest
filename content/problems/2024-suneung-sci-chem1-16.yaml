@@ -1,0 +1,57 @@
+exam: { year: 2024, kind: suneung, subject: sci-chem1, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.529995, 0.912, 0.897444]
+problem:
+  body: 식초 B 1 g에 들어 있는 아세트산 질량 $x$는?
+  conditions:
+  - 25℃에서 식초 A, B의 밀도는 각각 $d_A,d_B$ g/mL이다. A 20 mL를 100 mL로 희석한 용액 Ⅰ의 50 mL, B 20 mL를 100 g으로 희석한 용액 Ⅱ의 50 g을 같은 NaOH로 적정한다. 소비 부피는 각각 10 mL, 25 mL이다. A 1 g에는 아세트산 0.02 g이 있다. 아세트산과 NaOH는 1:1로 반응한다.
+  passage: 2024-suneung-sci-chem1-16
+  passageOnly: true
+  choices:
+  - $d_A/(20d_B)$
+  - $d_A/(10d_B)$
+  - $d_B/(50d_A)$
+  - $d_B/(20d_A)$
+  - $d_B/(10d_A)$
+format: choice
+answer:
+  value: $d_A/(20d_B)$
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: 중화 적정과 희석
+  course2015: 화학Ⅰ
+hint: 희석액의 절반에 들어 있는 원래 식초의 양을 각각 구하자.
+firstIdea: 부피 또는 질량으로 희석해도 용액의 절반을 덜었다면 원래 넣은 아세트산의 절반을 적정한다.
+steps:
+- title: 조건에서 관계 구하기
+  body: 두 표본에는 각각 원래 식초 10 mL의 아세트산이 들어 있다. 같은 농도의 NaOH를 썼으므로 B 쪽 아세트산 질량은 A 쪽의 $25/10=5/2$배다.
+  why: 부피 또는 질량으로 희석해도 용액의 절반을 덜었다면 원래 넣은 아세트산의 절반을 적정한다.
+- title: 선택지 판단
+  body: 따라서 정답은 ①이다.
+  why: A 표본의 아세트산 질량은 $0.02(10d_A)$ g이다. B 표본의 질량은 $10d_B$ g이므로 $x=(5/2)(0.02)(10d_A)/(10d_B)=d_A/(20d_B)$이다.
+pitfalls:
+- 몰수 비를 구할 때는 적정액의 부피를 쓰고, 식초 1 g당 값으로 바꿀 때는 각 식초의 밀도를 쓴다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호·배점과 EBS 정답 목록을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 발문·제시문·도표·보기·선택지와 풀이의 판단 근거를 전수 대조함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-13
+    note: 원문만 보고 각 적정에 들어간 원식초의 양과 표준액 소비 부피를 대조해 ① 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

@@ -1580,6 +1580,17 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   },
   {
+    year: 2024,
+    kind: 'suneung',
+    subject: 'sci-chem1',
+    part: 'elective',
+    count: 20,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=5b4a832bfff0c33e38eb6a6a47e3ca8c',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=b6374573301e2600f871b71580724be2',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2023,
     kind: 'suneung',
     subject: 'math',
