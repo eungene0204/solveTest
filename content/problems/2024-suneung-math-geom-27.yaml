@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 27
+paperType: odd
+paperPage: 19
+paperCrop: [0.09857,0.12942,0.49406,0.24624]
+problem:
+  body: 초점이 $\mathrm F$인 포물선 $y^2=8x$ 위의 한 점 $\mathrm A$에서 준선에 내린 수선의 발을 $\mathrm B$라 하고, 직선 $\mathrm{BF}$와 포물선이 만나는 두 점을 각각 $\mathrm C,\mathrm D$라 하자. $\overline{\mathrm{BC}}=\overline{\mathrm{CD}}$일 때, 삼각형 $\mathrm{ABD}$의 넓이는? (단, $\overline{\mathrm{CF}}<\overline{\mathrm{DF}}$이고 $\mathrm A$는 원점이 아니다.) [3점]
+  passage: 2024-suneung-math-geom-27
+  passageOnly: true
+  choices:
+    - $100\sqrt2$
+    - $104\sqrt2$
+    - $108\sqrt2$
+    - $112\sqrt2$
+    - $116\sqrt2$
+format: choice
+answer:
+  value: $108\sqrt2$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 포물선과 직선
+    course2015: 기하
+    course2022: 기하
+hint: 직선 위의 점을 $\mathrm B$에서 $\mathrm F$ 쪽으로 움직이는 비율로 표현해 보자.
+firstIdea: 직선 위에서는 거리의 비를 매개변수의 차로 바꿀 수 있어 교점 조건과 중점 조건을 함께 쓸 수 있다.
+steps:
+  - title: 두 교점의 매개변수 구하기
+    body: $\mathrm B=(-2,b)$, $\mathrm F=(2,0)$이므로 직선 위 점은 $(-2+4t,b(1-t))$다. 대입하면 교점의 두 매개변수 합은 $2+32/b^2$, 곱은 $1+16/b^2$다.
+    why: 포물선 식에 대입하면 $b^2(1-t)^2=8(-2+4t)$인 이차방정식이 된다. $b\ne0$이다.
+  - title: 중점 조건 적용하기
+    body: $\mathrm F$는 두 교점 사이에 있고 $t=1$이다. $\mathrm{BC}=\mathrm{CD}$와 $\mathrm{CF}<\mathrm{DF}$에서 두 근을 $u,2u$로 놓으면 $3u=4u^2$이므로 $u=\frac34$다.
+    why: 두 근은 양수이며, 가까운 교점 $\mathrm C$는 작은 근이다. $\mathrm D$가 작은 근이라면 $\mathrm{BC}>\mathrm{CD}$가 된다.
+  - title: 넓이 계산하기
+    body: 근의 곱이 $\frac98$이어서 $b^2=128$이다. $\mathrm A=(16,b)$이고 $\mathrm D$의 높이 좌표는 $-b/2$이므로 넓이는 $\frac12\cdot18\cdot\frac32
+    why: b
+pitfalls:
+  - $\mathrm A$가 준선 위에 있는 점은 $\mathrm B$이므로 밑변을 정할 때 준선 좌표 $-2$를 사용한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

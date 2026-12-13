@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 27
+paperType: odd
+paperPage: 15
+paperCrop: [0.09857,0.12956,0.49406,0.26104]
+problem:
+  body: 실수 $t$에 대하여 원점을 지나고 곡선 $y=\frac1{e^x}+e^t$에 접하는 직선의 기울기를 $f(t)$라 하자. $f(a)=-e\sqrt e$를 만족시키는 상수 $a$에 대하여 $f'(a)$의 값은? [3점]
+  passage: 2024-suneung-math-calc-27
+  passageOnly: true
+  choices:
+    - $-\frac13e\sqrt e$
+    - $-\frac12e\sqrt e$
+    - $-\frac23e\sqrt e$
+    - $-\frac56e\sqrt e$
+    - $-e\sqrt e$
+format: choice
+answer:
+  value: $-\frac13e\sqrt e$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 접선과 매개변수
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 접점의 $x$좌표로 기울기와 원점을 지나는 조건을 표시해 보자.
+firstIdea: 접점의 좌표를 $s$라 놓으면 기울기와 $t$를 모두 $s$로 표현할 수 있다.
+steps:
+  - title: 접점 찾기
+    body: 기울기는 $-e^{-s}$다. 절편이 $0$이므로 $e^t=-(s+1)e^{-s}$이고, $t=a$에서 $s=-\frac32$다.
+    why: 접선은 $(s,e^{-s}+e^t)$를 지나므로 절편은 $(s+1)e^{-s}+e^t$이다.
+  - title: 기울기의 변화율 구하기
+    body: $t=\ln(-s-1)-s$이므로 $\frac{dt}{ds}=\frac1{s+1}-1$이고 해당 점에서 $-3$이다. 따라서 $f'(a)=\frac{e^{3/2}}{-3}$이다.
+    why: 기울기 $-e^{-s}$의 $s$에 대한 도함수를 $t$의 $s$에 대한 도함수로 나눈다.
+pitfalls:
+  - 접선의 기울기 $f(a)$와 그 기울기의 변화율 $f'(a)$를 구별한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

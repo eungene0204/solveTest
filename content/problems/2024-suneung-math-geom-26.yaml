@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 26
+paperType: odd
+paperPage: 18
+paperCrop: [0.51306,0.13072,0.90974,0.34145]
+problem:
+  body: 좌표공간의 평면 $\alpha$ 위에 있지 않은 서로 다른 두 점 $\mathrm A,\mathrm B$의 $\alpha$ 위로의 정사영을 각각 $\mathrm A',\mathrm B'$이라 할 때 $\overline{\mathrm{AB}}=\overline{\mathrm{A'B'}}=6$이다. 선분 $\mathrm{AB}$의 중점 $\mathrm M$의 정사영을 $\mathrm M'$이라 하고, $\overline{\mathrm{PM'}}\perp\overline{\mathrm{A'B'}}$, $\overline{\mathrm{PM'}}=6$인 평면 $\alpha$ 위의 점 $\mathrm P$를 잡는다. 삼각형 $\mathrm{A'B'P}$의 평면 $\mathrm{ABP}$ 위로의 정사영의 넓이가 $\frac92$일 때, $\overline{\mathrm{PM}}$의 길이는? [3점]
+  passage: 2024-suneung-math-geom-26
+  passageOnly: true
+  choices:
+    - "12"
+    - "15"
+    - "18"
+    - "21"
+    - "24"
+format: choice
+answer:
+  value: "24"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 정사영과 이면각
+    course2015: 기하
+    course2022: 기하
+hint: 길이가 정사영 전후에 같으면 그 선분은 평면에 대해 어떻게 놓이는지 보자.
+firstIdea: 두 밑변이 평행이므로 중점을 지나는 수직 단면에서 두 평면 사이의 각을 읽을 수 있다.
+steps:
+  - title: 넓이로 각 구하기
+    body: $\mathrm{AB}$는 $\alpha$와 평행하다. $\triangle\mathrm{A'B'P}$의 넓이는 $18$이어서 두 평면 사이 각의 코사인은 $\frac{9/2}{18}=\frac14$이다.
+    why: 선분 길이가 투영 후에도 같으면 수직 방향 변화가 $0$이다. 넓이는 정사영에서 이면각의 코사인만큼 줄어든다.
+  - title: 중점 단면 쓰기
+    body: $\mathrm{PM}$과 $\mathrm{PM'}$은 각 평면에서 교선에 수직이고 $\angle\mathrm{MPM'}$의 코사인은 $\frac6{\overline{\mathrm{PM}}}$이다. 따라서 $\overline{\mathrm{PM}}=24$다.
+    why: 교선은 $\mathrm P$를 지나 $\mathrm{AB}$와 평행하며, $\mathrm{PMM'}$은 $\mathrm M'$에서 직각인 삼각형이다.
+pitfalls:
+  - $18$은 투영 전 넓이이며 두 넓이의 비는 $\frac14$다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

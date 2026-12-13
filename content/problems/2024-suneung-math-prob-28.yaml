@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 28
+paperType: odd
+paperPage: 11
+paperCrop: [0.51306,0.13021,0.90974,0.5867]
+problem:
+  body: 주머니에 $1,2,3,4$가 하나씩 적힌 카드 $4$장이 있고, 상자 A에는 흰 공과 검은 공이 각각 $8$개 이상, 상자 B는 비어 있다. 카드를 한 장 임의로 꺼내 수를 확인하고 되넣는다. $1$이면 A의 흰 공 $1$개, $2$ 또는 $3$이면 흰 공 $1$개와 검은 공 $1$개, $4$이면 흰 공 $2$개와 검은 공 $1$개를 B에 옮긴다. 이 시행을 $4$번 반복한 후 B의 공이 $8$개일 때, 검은 공이 $2$개일 확률은? [4점]
+  passage: 2024-suneung-math-prob-28
+  passageOnly: true
+  choices:
+    - $\frac{3}{70}$
+    - $\frac{2}{35}$
+    - $\frac{1}{14}$
+    - $\frac{3}{35}$
+    - $\frac{1}{10}$
+format: choice
+answer:
+  value: $\frac{3}{35}$
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 조건부확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 공이 두 개씩 들어오는 경우를 기준으로 각 카드가 공의 총수를 얼마나 바꾸는지 보자.
+firstIdea: 카드 $1$과 $4$가 공의 총수를 각각 하나 줄이고 늘리므로, 공이 $8$개가 되려면 두 카드의 횟수가 같아야 한다.
+steps:
+  - title: 조건을 만족하는 배열 세기
+    body: $1,4$가 각각 $0,1,2$번이면 배열 수는 각각 $2^4=16$, $4\cdot3\cdot2^2=48$, $\binom42=6$이다.
+    why: 먼저 $1,4$의 자리를 정하고, 남은 자리마다 $2$와 $3$ 중 하나를 고른다.
+  - title: 검은 공이 두 개인 배열 고르기
+    body: 검은 공은 $1$ 이외의 카드에서 한 개씩 늘어난다. 따라서 $1$이 두 번인 배열만 골라 $\frac{6}{16+48+6}=\frac3{35}$를 얻는다.
+    why: 복원추출이라 네 카드의 순서열은 전부 같은 확률이다.
+pitfalls:
+  - $2$와 $3$은 같은 공을 옮기지만 서로 다른 카드라 배열 수에 각각 반영한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: independent-resolve
+    by: Codex (별도 검수 에이전트)
+    date: 2026-12-13
+    note: 공식 원문만 받은 새 맥락에서 독립 재풀이. 카드열 256개를 전수 열거하고 유효한 70개 중 6개, ④와 일치 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

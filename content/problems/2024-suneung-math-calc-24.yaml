@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 24
+paperType: odd
+paperPage: 13
+paperCrop: [0.51306,0.18986,0.90974,0.31151]
+problem:
+  body: 매개변수 $t$ ($t>0$)으로 나타내어진 곡선 $x=\ln(t^3+1)$, $y=\sin\pi t$에서 $t=1$일 때, $\frac{dy}{dx}$의 값은? [3점]
+  passage: 2024-suneung-math-calc-24
+  passageOnly: true
+  choices:
+    - $-\frac13\pi$
+    - $-\frac23\pi$
+    - $-\pi$
+    - $-\frac43\pi$
+    - $-\frac53\pi$
+format: choice
+answer:
+  value: $-\frac23\pi$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 매개변수 미분법
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: $t$가 변할 때 $x,y$가 각각 얼마나 변하는지 구해 보자.
+firstIdea: 두 좌표를 모두 $t$로 미분할 수 있으므로 변화율의 비로 접선 기울기를 얻는다.
+steps:
+  - title: 두 도함수 구하기
+    body: $x'(t)=\frac{3t^2}{t^3+1}$, $y'(t)=\pi\cos\pi t$다.
+    why: 합성함수 미분에서 안쪽 함수의 도함수도 곱한다.
+  - title: 변화율의 비 구하기
+    body: $t=1$에서 $\frac{y'(1)}{x'(1)}=\frac{-\pi}{3/2}=-\frac23\pi$다.
+    why: $x'(1)\ne0$이므로 $t$에 대한 두 미분계수의 비가 $x$에 대한 $y$의 미분계수다.
+pitfalls:
+  - $\cos\pi=-1$이고 $\sin(\pi t)$를 미분하면 $\pi$가 곱해진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

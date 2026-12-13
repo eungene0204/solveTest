@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [0.51306,0.13072,0.90974,0.6164]
+problem:
+  body: 두 평면 $\alpha,\beta$의 교선 위에 $\overline{\mathrm{AB}}=18$인 두 점 $\mathrm A,\mathrm B$가 있다. $\alpha$ 위에 $\mathrm{AB}$를 지름으로 하는 원 $C_1$, $\beta$ 위에 $\mathrm{AB}$를 장축으로 하고 $\mathrm F,\mathrm F'$을 초점으로 하는 타원 $C_2$가 있다. $C_1$ 위의 점 $\mathrm P$에서 $\beta$에 내린 수선의 발을 $\mathrm H$라 할 때 $\overline{\mathrm{HF'}}<\overline{\mathrm{HF}}$, $\angle\mathrm{HFF'}=\frac\pi6$이다. 직선 $\mathrm{HF}$와 $C_2$의 교점 중 $\mathrm H$와 가까운 점을 $\mathrm Q$라 하면 $\overline{\mathrm{FH}}<\overline{\mathrm{FQ}}$이다. $\beta$ 위에서 $\mathrm H$를 중심으로 $\mathrm Q$를 지나는 원은 반지름이 $4$이고 직선 $\mathrm{AB}$에 접한다. 두 평면이 이루는 각 $\theta$에 대해 $\cos\theta$의 값은? (단, $\mathrm P$는 $\beta$ 위에 있지 않다.) [4점]
+  passage: 2024-suneung-math-geom-28
+  passageOnly: true
+  choices:
+    - $\frac{2\sqrt{66}}{33}$
+    - $\frac{4\sqrt{69}}{69}$
+    - $\frac{\sqrt2}{3}$
+    - $\frac{4\sqrt3}{15}$
+    - $\frac{2\sqrt{78}}{39}$
+format: choice
+answer:
+  value: $\frac{2\sqrt{78}}{39}$
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+  - label: 타원의 초점과 정사영
+    course2015: 기하
+    course2022: 기하
+hint: $\mathrm H$에서 교선까지의 거리와 $\mathrm{HQ}$의 길이를 각각 읽어 보자.
+firstIdea: 두 거리가 모두 $4$이므로 직선 $\mathrm{FH}$ 위에서 $\mathrm Q$의 위치가 정해지고, 타원의 초점 거리 합을 쓸 수 있다.
+steps:
+  - title: 초점 거리 구하기
+    body: $\mathrm H$의 교선까지 거리는 $4$라서 $\mathrm{FH}=8$이다. $\mathrm{HQ}=4$이고 $\mathrm{FQ}>\mathrm{FH}$이므로 $\mathrm{FQ}=12$, $\mathrm{F'Q}=6$이다.
+    why: 각 $\angle\mathrm{HFF'}$가 $30^\circ$이고 타원의 초점 거리 합은 장축 길이 $18$이다.
+  - title: 교선 위의 발 구하기
+    body: $\mathrm Q$의 교선까지 거리가 $12\sin30^\circ=6$이라 $\mathrm F'$은 $\mathrm Q$의 수선의 발이다. 따라서 $\mathrm{FF'}=6\sqrt3$이고 원의 중심에서 $\mathrm H$의 수선의 발까지 거리는 $\sqrt3$이다.
+    why: $\mathrm F$에서 $\mathrm H$의 발까지는 $8\cos30^\circ=4\sqrt3$이고 장축의 중심은 두 초점의 중점이다.
+  - title: 수직 단면에서 각 읽기
+    body: $\mathrm P$에서 교선까지 거리는 $\sqrt{9^2-(\sqrt3)^2}=\sqrt{78}$이다. 따라서 $\cos\theta=\frac4{\sqrt{78}}=\frac{2\sqrt{78}}{39}$다.
+    why: $\mathrm H$와 $\mathrm P$의 교선 위 수선의 발은 같고, 반지름 $9$인 원의 반지름과 그 수선이 직각삼각형을 만든다.
+pitfalls:
+  - 각을 구할 때는 초점에서 잰 거리 대신 교선에 수직인 두 길이의 비를 쓴다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: independent-resolve
+    by: Codex (별도 검수 에이전트)
+    date: 2026-12-13
+    note: 공식 원문만 받은 새 맥락에서 독립 재풀이. 평면 β에 초점 좌표를 두고 타원의 거리합과 수직 단면을 계산해 ⑤ 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개
