@@ -1,0 +1,55 @@
+exam: { year: 2024, kind: suneung, subject: sci-earth2, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.429252, 0.496, 0.673585]
+problem:
+  body: 그림은 수심이 1 m인 어느 해역에서 파장이 30 m인 해파가 진행할 때 해수면에서 물 입자의 타원 운동을 모식적으로 나타낸 것이다. 해수면의 물 입자가 운동하는 궤적의 짧은반지름은 0.1 m이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 10 m/s²이다.)
+  conditions:
+  - ㄱ. 해파의 파고는 0.1 m이다.
+  - ㄴ. 해파의 속도는 √10 m/s이다.
+  - ㄷ. 해저면에서 물 입자는 직선 왕복 운동을 한다.
+  passage: 2024-suneung-sci-earth2-7
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄴ, ㄷ
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: 해파의 종류와 속도
+  course2015: 지구과학Ⅱ
+hint: 수심을 파장과 비교해 이 해파가 심해파인지 천해파인지 먼저 정해 보자.
+firstIdea: 해파의 속도와 물 입자의 운동은 수심과 파장의 비에 따라 달라진다. 수심이 파장의 1/20보다 얕은지부터 확인한다.
+steps:
+- title: 해파의 종류와 속도 구하기
+  body: 파장 30 m의 1/20은 1.5 m이고 수심은 1 m로 이보다 얕으므로 천해파이다. 속도는 $\sqrt{gh}=\sqrt{10\times1}=\sqrt{10}$ m/s이므로 ㄴ은 옳다.
+  why: 천해파의 속도는 파장과 상관없이 중력 가속도 g와 수심 h로 정해진다.
+- title: 파고와 물 입자의 운동 판단하기
+  body: 해수면의 물 입자는 위아래로 짧은반지름의 2배인 0.2 m를 움직이므로 파고는 0.2 m이다. ㄱ은 틀리다. 천해파에서는 깊어질수록 타원이 납작해져 해저면에서는 직선 왕복 운동을 하므로 ㄷ은 옳다. 정답은 ④이다.
+  why: 파고는 마루와 골의 높이 차이며, 물 입자가 궤적의 가장 높은 곳과 가장 낮은 곳에 있을 때 각각 마루와 골이 된다.
+pitfalls:
+- 짧은반지름 0.1 m를 파고로 읽기 쉽다. 반지름은 진폭에 해당하고 파고는 그 2배이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

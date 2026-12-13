@@ -1,0 +1,64 @@
+exam: { year: 2024, kind: suneung, subject: sci-bio2, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.131322, 0.496, 0.397485]
+problem:
+  body: 그림은 효모의 알코올 발효에서 물질 전환 과정 Ⅰ~Ⅲ을, 표는 Ⅰ~Ⅲ에서 생성되는 물질 ㉠~㉣ 중 2개의 분자 수를 더한 값을 나타낸 것이다. A~D는 과당 2인산, 아세트알데하이드, 에탄올, 포도당을 순서 없이 나타낸 것이고, ㉠~㉣은 ADP, ATP, CO₂, NAD⁺를 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - '그림: Ⅰ은 피루브산 → A, Ⅱ는 B → C, Ⅲ은 C → 2D이다.'
+  - '분자 수를 더한 값: Ⅰ은 ㉠+㉡ 2, ㉠+㉢ ?, ㉡+㉣ 1 / Ⅱ는 ㉠+㉡ ?, ㉠+㉢ 2, ㉡+㉣ 0 / Ⅲ은 ㉠+㉡ 2, ㉠+㉢ 2, ㉡+㉣ 4'
+  - ㄱ. ㉡은 NAD⁺이다.
+  - ㄴ. 1분자당 C의 탄소 수/(B의 탄소 수+D의 탄소 수)=3/4이다.
+  - ㄷ. Ⅲ에서 탈수소 반응이 일어난다.
+  passage: 2024-suneung-sci-bio2-7
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: 알코올 발효의 물질 전환
+  course2015: 생명과학Ⅱ
+hint: C 한 분자가 D 두 분자로 된다. 네 물질 중 두 분자로 나뉠 수 있는 것과 그 앞 단계의 물질을 찾아보자.
+firstIdea: Ⅱ와 Ⅲ이 C로 이어져 있다. 포도당이 과당 2인산으로 되고, 과당 2인산이 두 분자의 탄소 2개짜리 물질로 되는 흐름에 맞추어 본다.
+steps:
+- title: A~D 정하기
+  body: B는 포도당, C는 과당 2인산이다. A와 D는 아세트알데하이드와 에탄올 중 하나씩이다. Ⅰ에서 ㉠+㉡이 2이므로 두 물질이 하나씩 생성되어야 한다. 피루브산이 에탄올까지 되면 CO₂와 NAD⁺가 1분자씩 생기므로 A는 에탄올, D는 아세트알데하이드이다.
+  why: 피루브산이 아세트알데하이드까지만 되면 CO₂ 1분자만 생겨 합이 2가 될 수 없다.
+- title: ㉠~㉣ 정하기
+  body: Ⅰ에서 ㉠과 ㉡은 CO₂와 NAD⁺이다. Ⅱ에서는 ADP만 2분자 생기므로 ㉠+㉢=2에서 ㉢은 ADP이고, ㉣은 ATP이다. Ⅲ에서는 ATP 4분자, CO₂ 2분자가 생기고 ADP와 NAD⁺는 생기지 않는다. ㉠+㉢=2이므로 ㉠은 CO₂, ㉡은 NAD⁺이다. ㄱ은 옳다.
+  why: Ⅱ는 ATP 2분자를 쓰는 단계이다. Ⅲ은 ATP를 만들고 NAD⁺를 NADH로 환원시키는 단계를 포함한다.
+- title: 보기 판단하기
+  body: 탄소 수는 C가 6, B가 6, D가 2이므로 6/(6+2)=3/4이고 ㄴ은 옳다. Ⅲ에서 NAD⁺가 NADH로 환원될 때 기질에서 수소가 떨어지는 탈수소 반응이 일어나므로 ㄷ도 옳다. 정답은 ⑤이다.
+  why: NAD⁺는 기질에서 떨어져 나온 수소와 전자를 받아 NADH가 된다.
+pitfalls:
+- Ⅲ에서 NADH가 생기는 것을 NAD⁺의 생성으로 세기 쉽다. 이 과정에서 NAD⁺는 소비되므로 생성량은 0이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 고칠 곳 없음.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-13
+    note: 해설·정답을 주지 않은 새 맥락의 에이전트가 원문 이미지만 보고 기호 판별과 염기 서열·빈도 계산을 다시 해 재풀이함. ⑤로 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

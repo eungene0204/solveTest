@@ -1,0 +1,54 @@
+exam: { year: 2024, kind: suneung, subject: soc-econ, part: elective }
+number: 12
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.447292, 0.496, 0.621935]
+problem:
+  body: 표는 갑국의 연도별 전년 대비 명목 GDP 증가율과 경제 성장률을 나타낸다. 이에 대한 분석으로 옳은 것은? (단, 기준 연도는 2019년이고, 물가 수준은 GDP 디플레이터로 측정함.)
+  conditions:
+  - '명목 GDP 증가율(%): 2020년 0, 2021년 1, 2022년 5'
+  - '경제 성장률(%): 2020년 -5, 2021년 1, 2022년 4'
+  passage: 2024-suneung-soc-econ-12
+  passageOnly: true
+  choices:
+  - 2020년의 GDP 디플레이터는 100보다 작다.
+  - 2021년의 실질 GDP와 명목 GDP는 같다.
+  - 2020년의 물가 수준은 2021년보다 낮다.
+  - 2022년의 경제 규모는 2019년보다 크다.
+  - 2022년의 전년 대비 물가 상승률은 2021년보다 높다.
+format: choice
+answer:
+  value: 2022년의 전년 대비 물가 상승률은 2021년보다 높다.
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: 명목 GDP, 실질 GDP와 물가
+  course2015: 경제
+hint: 기준 연도의 명목 GDP와 실질 GDP를 모두 100으로 놓고 해마다 값을 이어서 구해 보자.
+firstIdea: 경제 성장률은 실질 GDP의 증가율이다. 기준 연도에는 명목 GDP와 실질 GDP가 같으므로 둘 다 100에서 출발한다.
+steps:
+- title: 연도별 값 구하기
+  body: 명목 GDP는 2020년 100, 2021년 101, 2022년 106.05이고, 실질 GDP는 95, 95.95, 99.788이다. 2020년의 GDP 디플레이터는 약 105.3으로 100보다 크고, 2021년에는 명목과 실질이 같은 비율로 늘어 디플레이터가 그대로이다.
+  why: GDP 디플레이터는 (명목 GDP÷실질 GDP)×100이다. 두 값의 증가율이 같으면 변하지 않는다.
+- title: 선택지 판단하기
+  body: 2021년의 물가 상승률은 0%이고, 2022년에는 명목 GDP 증가율 5%가 경제 성장률 4%보다 크므로 물가가 올랐다. 따라서 ⑤가 옳다. ② 2021년 실질 GDP는 명목 GDP보다 작다. ③ 2020년과 2021년의 물가 수준은 같다. ④ 2022년 실질 GDP는 99.788로 2019년보다 작다.
+  why: 경제 규모는 물가 변화를 없앤 실질 GDP로 비교한다.
+pitfalls:
+- -5%, 1%, 4%를 더해 0%라고 보면 ④의 크기 비교를 정확히 할 수 없다. 증가율은 매번 바뀐 값에 곱해진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

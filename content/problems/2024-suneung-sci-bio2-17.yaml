@@ -1,0 +1,72 @@
+exam: { year: 2024, kind: suneung, subject: sci-bio2, part: elective }
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.092, 0.131322, 0.496, 0.624745]
+problem:
+  body: 다음은 어떤 진핵생물의 유전자 x와, x에서 돌연변이가 일어난 유전자 y의 발현에 대한 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 핵산 염기 서열 변화는 고려하지 않는다.) [3점]
+  conditions:
+  - x와 y로부터 각각 폴리펩타이드 X와 Y가 합성된다.
+  - 36개의 염기쌍으로 구성된 x의 DNA 이중 가닥 중 전사 주형 가닥의 염기 서열은 5′-(가)-(나)-3′이며, 표의 Ⅰ과 Ⅱ는 (가)와 (나)를 순서 없이 나타낸 것이다. ⓐ는 5′ 말단과 3′ 말단 중 하나이다. ㉠은 3개의 피리미딘 계열 염기와 2개의 퓨린 계열 염기로 구성된다.
+  - 'Ⅰ: 5′-CGCTACGTCACGCATGCG / Ⅱ: ⓐ-CTTACGACTAG[㉠]AT'
+  - X는 8개의 아미노산으로 구성되고, 1개의 세린, 1개의 아스파트산을 가진다.
+  - y는 x의 전사 주형 가닥에서 연속된 2개의 동일한 염기가 1회 결실된 것이다.
+  - Y는 9개의 아미노산으로 구성된다.
+  - X와 Y의 합성은 개시 코돈 AUG에서 시작하여 종결 코돈에서 끝나며, 표는 유전부호를 나타낸 것이다. 세린은 UCU, UCC, UCA, UCG, AGU, AGC이고 아스파트산은 GAU, GAC이며 종결 코돈은 UAA, UAG, UGA이다.
+  - ㄱ. ⓐ는 5′ 말단이다.
+  - ㄴ. X의 세린을 암호화하는 코돈의 3′ 말단 염기는 구아닌(G)이다.
+  - ㄷ. Y의 5번째 아미노산은 세린이다.
+  passage: 2024-suneung-sci-bio2-17
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄴ
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: 유전자 발현과 돌연변이
+  course2015: 생명과학Ⅱ
+hint: 주형 가닥에서 개시 코돈 AUG에 해당하는 서열은 5′-CAT-3′이다. 이 서열이 주형 가닥의 어느 쪽 끝 가까이에 있어야 할까?
+firstIdea: mRNA는 주형 가닥의 3′ 쪽부터 읽어 만들어진다. 개시 코돈에 해당하는 5′-CAT-3′은 (나) 쪽에, 종결 코돈에 해당하는 서열은 거기서 24개 염기만큼 5′ 쪽에 있어야 한다.
+steps:
+- title: 가닥의 배열 정하기
+  body: 주형 가닥을 5′-Ⅰ-Ⅱ-3′으로 놓고 ⓐ를 3′ 말단으로 하면 Ⅱ는 5′-TA[㉠]GATCAGCATTC-3′으로 읽힌다. 32~34번의 CAT에서 시작해 3개씩 5′ 쪽으로 가면 9번째 묶음인 8~10번이 TCA, 즉 종결 코돈 UGA가 되어 X가 아미노산 8개가 된다. ⓐ는 3′ 말단이므로 ㄱ은 틀리다.
+  why: ⓐ가 5′ 말단이거나 Ⅰ이 3′ 쪽에 있으면 8번째 아미노산 바로 다음에 종결 코돈이 오도록 읽을 수 없다.
+- title: X의 서열과 ㉠ 구하기
+  body: X의 코돈은 AUG CUG AUC □□□ □□U ACG CAU GCG UGA이다. 빈칸 두 개가 세린과 아스파트산이다. ㉠에 피리미딘 계열 3개, 퓨린 계열 2개가 있으려면 4번째가 세린 UCA 또는 UCG, 5번째가 아스파트산 GAU이어야 한다.
+  why: 아스파트산이 4번째이거나 세린이 AGU, AGC이면 ㉠의 염기 구성이 조건과 맞지 않는다.
+- title: 결실 위치로 세린의 코돈 정하기
+  body: 세린이 UCG이면 주형 가닥에 CC가 생긴다. 이 두 염기가 없어지면 mRNA에서 GG가 빠져 AUG CUG AUC UCA UAC GCA UGC GUG ACG UAG가 되고, Y는 아미노산 9개가 된다. 세린이 UCA이면 개시 코돈 앞의 TT 말고는 연속된 같은 염기가 없어 이런 Y를 만들 수 없다. 따라서 세린의 코돈은 UCG이고 ㄴ은 옳다.
+  why: 아미노산이 8개에서 9개로 늘어난 것은 결실로 코돈을 읽는 틀이 바뀌어 종결 코돈이 뒤로 밀렸기 때문이다.
+- title: Y의 아미노산 확인하기
+  body: Y의 4번째 코돈이 UCA로 세린이고, 5번째 코돈은 UAC로 타이로신이다. ㄷ은 틀리고 정답은 ②이다.
+  why: 메싸이오닌을 첫 번째로 세어야 한다.
+pitfalls:
+- 주형 가닥의 5′-ATG-3′을 개시 코돈의 자리로 찾기 쉽다. mRNA의 AUG와 짝인 주형 가닥은 5′-CAT-3′이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 고칠 곳 없음.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-13
+    note: 해설·정답을 주지 않은 새 맥락의 에이전트가 원문 이미지만 보고 기호 판별과 염기 서열·빈도 계산을 다시 해 재풀이함. ②로 공식 정답과 일치. 조건을 만족하는 경우를 코드로도 전수 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

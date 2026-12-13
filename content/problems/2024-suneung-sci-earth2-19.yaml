@@ -1,0 +1,59 @@
+exam: { year: 2024, kind: suneung, subject: sci-earth2, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.131322, 0.912, 0.458778]
+problem:
+  body: 그림은 정역학 평형과 지형류 평형이 이루어진 북반구 어느 해역의 동서 단면을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 이 해역의 밀도는 일정하고, 중력 가속도는 10 m/s², 2Ωsinφ=10⁻⁴/s이다.) [3점]
+  conditions:
+  - '그림: 해수면은 서쪽에서 동쪽으로 높아지며, 동서 거리 10⁶ m에 대해 높이 차는 1 m이다. 서쪽 끝 해수면과 같은 높이의 수평면을 기준으로, P는 해수면이 0.5 m 높은 곳에서 기준면보다 0.5 m 아래에 있고, Q는 해수면이 0.75 m 높은 곳에서 기준면과 같은 높이에 있다. Ω는 지구 자전 각속도, φ는 이 해역의 위도이다.'
+  - ㄱ. 수압의 크기는 P가 Q의 4/3배이다.
+  - ㄴ. Q에서 지형류의 유속은 1 m/s이다.
+  - ㄷ. 연직 수압 경도력의 크기/수평 수압 경도력의 크기는 P가 Q보다 크다.
+  passage: 2024-suneung-sci-earth2-19
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: 정역학 평형과 지형류
+  course2015: 지구과학Ⅱ
+hint: P와 Q에서 해수면까지의 깊이를 각각 구하고, 해수면의 경사를 계산해 보자.
+firstIdea: 밀도가 일정하므로 수압은 해수면까지의 깊이에, 수평 수압 경도력은 해수면의 경사에 따라 정해진다.
+steps:
+- title: 수압 비교하기
+  body: P 위의 물기둥은 0.5+0.5=1 m, Q 위의 물기둥은 0.75 m이다. 수압은 깊이에 비례하므로 P가 Q의 1/0.75=4/3배이고 ㄱ은 옳다.
+  why: 정역학 평형에서 수압은 밀도×중력 가속도×깊이이다.
+- title: 유속 구하기
+  body: 해수면의 경사는 1/10⁶이다. 지형류의 유속은 $v=\frac{g}{2\Omega\sin\varphi}\times\frac{\Delta z}{\Delta x}=\frac{10}{10^{-4}}\times10^{-6}=0.1$ m/s이므로 ㄴ은 틀리다.
+  why: 지형류 평형에서는 수평 수압 경도력과 전향력의 크기가 같다.
+- title: 수압 경도력의 비 비교하기
+  body: 단위 질량에 작용하는 연직 수압 경도력은 중력과 평형을 이루어 g로 같고, 수평 수압 경도력은 g×(해수면의 경사)로 같다. 비가 P와 Q에서 같으므로 ㄷ은 틀리고 정답은 ①이다.
+  why: 밀도가 일정하고 해수면의 경사가 일정하면 수평 수압 경도력은 깊이에 따라 변하지 않는다.
+pitfalls:
+- P가 더 깊으므로 수압 경도력도 크다고 생각하기 쉽다. 수압의 크기와 거리에 따른 수압의 변화는 서로 다른 양이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 지적된 문장을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개
