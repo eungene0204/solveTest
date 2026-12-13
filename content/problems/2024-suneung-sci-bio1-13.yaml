@@ -1,0 +1,62 @@
+exam: { year: 2024, kind: suneung, subject: sci-bio1, part: elective }
+number: 13
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.579433, 0.496, 0.898773]
+problem:
+  body: 다음은 사람의 유전 형질 (가)～(다)에 대한 자료이다. ⓐ의 유전자형이 aabbDF일 확률은? (단, 돌연변이는 고려하지 않는다.) [3점]
+  conditions:
+  - (가)～(다)의 유전자는 서로 다른 3개의 상염색체에 있다. (가)는 대립유전자 A와 a에 의해 결정되며 A는 a에 대해 완전 우성이다. (나)는 대립유전자 B와 b에 의해 결정되며 유전자형이 다르면 표현형이 다르다. (다)는 1쌍의 대립유전자에 의해 결정되며 대립유전자에는 D, E, F가 있다. D는 E, F에 대해, E는 F에 대해 각각 완전 우성이다.
+  - P의 유전자형은 AaBbDF이고, P와 Q는 (나)의 표현형이 서로 다르다.
+  - P와 Q 사이에서 ⓐ가 태어날 때, ⓐ가 P와 (가)～(다)의 표현형이 모두 같을 확률은 $\dfrac{3}{16}$이다. ⓐ가 유전자형이 AAbbFF인 사람과 (가)～(다)의 표현형이 모두 같을 확률은 $\dfrac{3}{32}$이다.
+  passage: 2024-suneung-sci-bio1-13
+  passageOnly: true
+  choices:
+  - $\dfrac{1}{4}$
+  - $\dfrac{1}{8}$
+  - $\dfrac{1}{16}$
+  - $\dfrac{1}{32}$
+  - $\dfrac{1}{64}$
+format: choice
+answer:
+  value: $\dfrac{1}{32}$
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: 사람의 유전과 확률
+  course2015: 생명과학Ⅰ
+hint: 세 형질은 독립적으로 유전되므로 각 형질의 확률을 나누어 생각해 보자. (나)부터 정하면 쉽다.
+firstIdea: P와 Q의 (나) 표현형이 다르다는 조건에서 Q는 BB 또는 bb이다. bb인 자녀가 태어날 수 있다는 두 번째 확률로 하나가 정해진다.
+steps:
+- title: Q의 (나) 정하기
+  body: ⓐ가 bb일 수 있으므로 Q는 bb이다. 이때 ⓐ가 Bb일 확률과 bb일 확률은 각각 $\frac12$이다.
+  why: Q가 BB라면 자녀는 b를 하나만 가질 수 있어 두 번째 확률이 0이 된다.
+- title: Q의 (가)와 (다) 정하기
+  body: ⓐ가 A를 가질 확률을 $x$라 하면 (다)가 D 표현형일 확률과의 곱은 $\frac38$, FF일 확률과의 곱은 $\frac{3}{16}$이다. FF일 확률은 P가 F를 하나만 가지므로 $\frac14$ 또는 $\frac12$이다. $\frac14$일 때 $x=\frac34$이고 D 표현형일 확률은 $\frac12$이다. 따라서 Q는 Aa이고, F는 하나 있으며 D는 없으므로 EF이다.
+  why: FF일 확률이 $\frac12$이면 $x=\frac38$이 되어 A를 가질 확률로 가능한 $\frac12$, $\frac34$, 1에 맞지 않는다. Q에 D가 있으면 D 표현형일 확률은 $\frac34$ 이상이다.
+- title: 확률 구하기
+  body: P(AaBbDF)와 Q(AabbEF) 사이에서 aa, bb, DF일 확률은 각각 $\frac14$, $\frac12$, $\frac14$이므로 구하는 값은 $\frac14\times\frac12\times\frac14=\frac1{32}$이다. 정답은 ④이다.
+  why: DF는 P에게서 D를, Q에게서 F를 받은 경우뿐이다.
+pitfalls:
+- DF인 자녀가 P의 F와 Q의 D로도 생긴다고 세어 확률을 2배로 구하기 쉽다. Q는 D를 갖지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 고칠 곳 없음.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-13
+    note: 해설·정답을 주지 않은 새 맥락의 에이전트가 원문 이미지만 보고 유전자형·길이·시간 등을 다시 구해 재풀이함. ④로 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

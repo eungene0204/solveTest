@@ -1,0 +1,54 @@
+exam: { year: 2024, kind: suneung, subject: soc-kgeo, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.507, 0.693841, 0.912, 0.90067]
+problem:
+  body: 다음 <조건>만을 고려하여 아동 복지 시설의 입지를 선정하고자 할 때, 가장 적절한 곳을 지도의 A～E에서 고른 것은? [3점]
+  conditions:
+  - '조건 1: ‘시(市)’ 단위 행정 구역인 곳. 조건 2: 유소년층 인구 비율이 10% 이상인 곳. 조건 3: 조건 1과 조건 2를 만족한 지역 중 총부양비가 가장 높은 곳'
+  - '0~14세, 15~64세, 65세 이상 인구 비율(%): A 12.8, 70.7, 16.5 / B 8.9, 60.5, 30.6 / C 8.4, 61.8, 29.8 / D 8.9, 63.8, 27.3 / E 14.5, 74.4, 11.1'
+  passage: 2024-suneung-soc-kgeo-5
+  passageOnly: true
+  choices:
+  - A
+  - B
+  - C
+  - D
+  - E
+format: choice
+answer:
+  value: A
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: 지리 정보와 최적 입지
+  course2015: 한국지리
+hint: 표의 수치만으로 걸러지는 조건부터 적용하면 비교할 지역이 크게 줄어든다.
+firstIdea: 조건 3은 앞의 두 조건을 통과한 지역끼리만 비교한다. 표에서 바로 확인되는 조건 2를 먼저 쓰면 빠르다.
+steps:
+- title: 조건 1·2로 거르기
+  body: 유소년층 비율이 10% 이상인 곳은 A(12.8%)와 E(14.5%)뿐이다. 두 곳은 진주시와 김해시로 모두 시이다.
+  why: B, C, D는 유소년층 비율이 8%대여서 시인지 군인지 따질 필요 없이 빠진다.
+- title: 총부양비 비교하기
+  body: 총부양비는 A가 $(12.8+16.5)\div70.7\times100\approx41.4$, E가 $(14.5+11.1)\div74.4\times100\approx34.4$이다. 더 높은 A가 답이므로 ①이다.
+  why: 총부양비는 15~64세 인구에 대한 유소년층과 노년층 인구의 비율이다. 세 비율의 합이 100%이므로 청장년층 비율이 낮을수록 총부양비가 높다.
+pitfalls:
+- 총부양비만 보고 청장년층 비율이 가장 낮은 B를 고르거나, 아동 복지 시설이라는 말에 끌려 유소년층 비율이 가장 높은 E를 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개
