@@ -1,0 +1,58 @@
+exam: { year: 2024, kind: suneung, subject: sci-phys1, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.484252, 0.912, 0.73643]
+problem:
+  body: $H$는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기, 공기 저항, 마찰 구간 외의 모든 마찰은 무시한다.)
+  conditions:
+  - 질량 $m$인 A를 높이 $9h$에서 정지 상태로 놓으면 마찰 구간 Ⅰ을 지나 수평면에서 정지한 질량 $2m$인 B와 충돌한다. 충돌 뒤 A는 왼쪽으로 돌아가 Ⅰ을 지나 높이 $H$에서 멈추고, B는 오른쪽으로 Ⅱ를 지나 높이 $7h/2$에서 멈춘다. A가 Ⅰ을 한 번 통과할 때의 에너지 손실은 B가 Ⅱ를 통과할 때의 손실과 같다. 충돌로 손실되는 역학적
+    에너지는 없다.
+  passage: 2024-suneung-sci-phys1-20
+  passageOnly: true
+  choices:
+  - $5h/17$
+  - $7h/17$
+  - $9h/17$
+  - $11h/17$
+  - $13h/17$
+format: choice
+answer:
+  value: $7h/17$
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: 탄성 충돌과 마찰 손실
+  course2015: 물리학Ⅰ
+hint: 충돌 전후 속도를 먼저 비교하고, 마찰로 잃은 에너지는 별도 항으로 두자.
+firstIdea: 충돌에서는 운동량과 운동 에너지가 각각 보존되며, 마찰 손실은 세 개의 경로에 따로 적용한다.
+steps:
+- title: 조건에서 관계 구하기
+  body: 충돌 직전 A의 속도를 $v$, 직후 속도를 $u_A,u_B$라 하면 $v=u_A+2u_B$, $v^2=u_A^2+2u_B^2$이다. 충돌 뒤 두 물체가 움직이는 해는 $u_A=-v/3$, $u_B=2v/3$이다. 따라서 충돌 전 A와 충돌 후 A·B의 운동 에너지는 $9E,E,8E$로 둘 수 있다.
+  why: 충돌에서는 운동량과 운동 에너지가 각각 보존되며, 마찰 손실은 세 개의 경로에 따로 적용한다.
+- title: 선택지 판단
+  body: 따라서 정답은 ②이다.
+  why: 공통 마찰 손실을 $W$라 하면 $9E+W=9mgh$, $8E-W=7mgh$, $E-W=mgH$이다. 처음 두 식을 더해 $E=16mgh/17$, 이어서 $W=9mgh/17$을 얻는다. 따라서 $H=7h/17$이다.
+pitfalls:
+- A는 Ⅰ을 충돌 전과 충돌 후 한 번씩 지난다. B의 마지막 위치 에너지는 질량 $2m$을 사용해 $7mgh$이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호·배점과 EBS 정답 목록을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 발문·제시문·도표·보기·선택지와 풀이의 판단 근거를 전수 대조함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-13
+    note: 원문만 보고 탄성 충돌과 세 번의 마찰 구간 통과를 구분해 ② 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개
