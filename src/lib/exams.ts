@@ -1547,6 +1547,17 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   },
   {
+    year: 2024,
+    kind: 'suneung',
+    subject: 'soc-ethics',
+    part: 'elective',
+    count: 20,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=7a3d9e0ba25bcc30acdbfb18a34ae224',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=c27fd4766ee2e7844a77e421ca311e90',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2023,
     kind: 'suneung',
     subject: 'math',
