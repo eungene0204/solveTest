@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.5526, 0.497, 0.6572]
+problem:
+  body: "밑줄 친 부분을 아랍 숫자로 바르게 표기한 것은? [1점]"
+  conditions:
+  - "A: مَا رَقْمُ غُرْفَتِكَ؟"
+  - "B: رَقْمُهَا ⟪719⟫."
+  passage: 2023-suneung-l2-ar-4
+  passageOnly: true
+  choices:
+  - "٧١٩"
+  - "٧٣١"
+  - "٧٥٤"
+  - "٨٦٣"
+  - "٨٩٦"
+format: choice
+answer:
+  value: "٧١٩"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "아랍 숫자 표기"
+  course2015: 아랍어Ⅰ
+hint: "719의 각 자리 숫자가 아랍 숫자로 어떤 모양인지 하나씩 떠올려 보세요."
+firstIdea: "숫자는 아랍어에서도 왼쪽에서 오른쪽으로, 큰 자리부터 적는다."
+steps:
+- title: "자리별로 바꾸기"
+  body: "7은 ٧, 1은 ١, 9는 ٩이다."
+  why: "٧은 위가 벌어진 모양이고, 아래가 벌어진 ٨은 8이다."
+- title: "이어 쓰기"
+  body: "차례로 적으면 ٧١٩이다. 정답은 ①."
+  why: "②는 731, ③은 754, ④는 863, ⑤는 896이다."
+pitfalls:
+- "٧(7)과 ٨(8)은 위아래가 뒤집힌 모양이라 헷갈리기 쉽다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 19
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.126, 0.497, 0.3912]
+problem:
+  body: "Huế의 날씨 정보를 이해한 내용으로 알맞은 것은? [1점]"
+  conditions:
+  - "Dự báo thời tiết Huế"
+  - "Thứ 5: 흐림, 21℃-22℃"
+  - "Thứ 6: 비, 23℃-25℃"
+  - "Thứ 7: 해와 구름, 26℃-28℃"
+  passage: 2023-suneung-l2-vi-19
+  passageOnly: true
+  choices:
+  - "Thứ 6 trời nắng."
+  - "Thứ 7 trời mưa to."
+  - "Thứ 5 nhiệt độ cao nhất là 22℃."
+  - "Thứ 7 nhiệt độ thấp nhất là 27℃."
+  - "Trong 3 ngày, nhiệt độ thứ 6 cao nhất."
+format: choice
+answer:
+  value: "Thứ 5 nhiệt độ cao nhất là 22℃."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "일기 예보"
+  course2015: 베트남어Ⅰ
+hint: "요일마다 날씨 그림과 두 기온을 정리하고, 각 문장이 어느 요일의 무엇을 말하는지 확인해 보세요."
+firstIdea: "예보에는 요일별로 날씨 그림, 최저 기온, 최고 기온이 있다. 문장마다 해당하는 칸만 보면 된다."
+steps:
+- title: "날씨 문장"
+  body: "금요일(thứ 6)은 비, 토요일(thứ 7)은 해와 구름이다. 그래서 맑다고 한 ①과 비가 많이 온다고 한 ②는 틀리다."
+  why: "trời nắng은 ‘맑다’, mưa to는 ‘비가 많이 오다’이다."
+- title: "기온 문장"
+  body: "목요일(thứ 5)은 21~22℃이므로 최고 기온이 22℃인 ③이 맞다. 정답은 ③."
+  why: "토요일의 최저 기온은 26℃이고, 사흘 가운데 가장 더운 날은 토요일이다."
+pitfalls:
+- "베트남어 요일은 일요일을 첫째로 센다. thứ 5는 목요일이다. cao nhất(가장 높은)과 thấp nhất(가장 낮은)도 구별한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 22
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.1264, 0.908, 0.2814]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "Mẹ: Con nói bị đau bụng từ sáng nay. Con ____?"
+  - "Con: Rồi ạ. Nhưng con vẫn đau mẹ ạ."
+  - "Mẹ: Thế, bây giờ con đi bệnh viện với mẹ nhé."
+  passage: 2023-suneung-l2-vi-22
+  passageOnly: true
+  choices:
+  - "viết cái gì"
+  - "ngồi chỗ nào"
+  - "dậy lúc mấy giờ"
+  - "uống thuốc rồi chứ"
+  - "nấu cho bao nhiêu người"
+format: choice
+answer:
+  value: "uống thuốc rồi chứ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "아플 때의 대화"
+  course2015: 베트남어Ⅰ
+hint: "아이의 대답이 어떤 말로 시작하는지 보고, 각 선택지의 질문에 그렇게 답할 수 있는지 확인해 보세요."
+firstIdea: "질문의 종류는 대답의 첫마디로 알 수 있다. 이어지는 Nhưng(그런데) 뒤의 내용도 실마리이다."
+steps:
+- title: "대답 살피기"
+  body: "아이는 ‘네, 했어요. 그런데 아직도 아파요’라고 답한다."
+  why: "Rồi ạ는 어떤 일을 이미 했다는 대답이다. 의문사로 묻는 말에는 이렇게 답하지 않는다."
+- title: "질문 고르기"
+  body: "배가 아프다는 아이에게 ‘약은 먹었지?’라고 묻는 것이 자연스럽다. 정답은 ④."
+  why: "①은 무엇을 쓰는지, ②는 어디에 앉는지, ③은 몇 시에 일어났는지, ⑤는 몇 명분을 요리하는지 묻는다."
+pitfalls:
+- "sáng nay(오늘 아침)만 보고 일어난 시각을 묻는 ③을 고르지 않는다. ‘네, 했어요’가 시각의 대답이 될 수 없다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

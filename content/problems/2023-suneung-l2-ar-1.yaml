@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.2081, 0.497, 0.3128]
+problem:
+  body: "밑줄 친 부분에 공통으로 사용된 자음은? [1점]"
+  conditions:
+  - "هَذَا ⟪قَلَمٌ⟫."
+  - "هَذِهِ ⟪بَقَرَةٌ⟫."
+  passage: 2023-suneung-l2-ar-1
+  passageOnly: true
+  choices:
+  - "ب"
+  - "ر"
+  - "ق"
+  - "ل"
+  - "م"
+format: choice
+answer:
+  value: "ق"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "아랍어 자음의 연결형"
+  course2015: 아랍어Ⅰ
+hint: "밑줄 친 두 낱말을 글자 하나하나로 떼어 쓴 다음 서로 견주어 보세요."
+firstIdea: "아랍 글자는 낱말 속 위치에 따라 모양이 달라진다. 이어 쓴 글자를 독립형으로 되돌리면 비교할 수 있다."
+steps:
+- title: "글자로 나누기"
+  body: "قَلَمٌ(연필, 펜)은 ق-ل-م이고 بَقَرَةٌ(소)는 ب-ق-ر-ة이다."
+  why: "이어 쓴 글자는 점의 개수와 위치로 알아본다."
+- title: "공통 자음 고르기"
+  body: "두 낱말에 모두 있는 자음은 ق이다. 정답은 ③."
+  why: "ل과 م은 قَلَمٌ에만, ب와 ر는 بَقَرَةٌ에만 있다."
+pitfalls:
+- "ق은 낱말의 첫머리와 가운데에서 모양이 조금 다르다. 위에 찍힌 점 두 개를 보고 같은 글자임을 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

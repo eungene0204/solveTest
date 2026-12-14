@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.6803, 0.497, 0.7748]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "Người Việt Nam hay xem ____ khi làm nhà."
+  - "Bố mẹ thường ____ các con đi theo con đường tốt đẹp."
+  passage: 2023-suneung-l2-vi-5
+  passageOnly: true
+  choices:
+  - "đất"
+  - "gió"
+  - "khen"
+  - "nhắc"
+  - "hướng"
+format: choice
+answer:
+  value: "hướng"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "여러 품사로 쓰이는 낱말"
+  course2015: 베트남어Ⅰ
+hint: "첫 문장의 빈칸은 xem의 목적어이고 둘째 문장의 빈칸은 문장의 동사입니다. 두 자리에 다 쓸 수 있는 낱말인지 하나씩 넣어 보세요."
+firstIdea: "두 빈칸의 품사가 다르다. 명사로도 동사로도 쓰이는 낱말을 찾아야 한다."
+steps:
+- title: "첫 문장"
+  body: "집을 지을 때 살펴보는 것이므로 명사가 필요하다. xem hướng은 ‘방향을 보다’이다."
+  why: "đất(땅)과 gió(바람)도 명사이지만 둘째 문장의 동사 자리에는 쓸 수 없다."
+- title: "둘째 문장"
+  body: "‘부모는 자녀가 좋은 길로 가도록 이끈다’가 되어야 한다. hướng은 ‘이끌다, 향하게 하다’라는 동사로도 쓰인다. 정답은 ⑤."
+  why: "khen은 ‘칭찬하다’, nhắc은 ‘일깨우다’로 첫 문장의 목적어 자리에 맞지 않는다."
+pitfalls:
+- "둘째 문장만 보면 nhắc도 어울려 보이고, 첫 문장만 보면 đất도 그럴듯하다. 두 문장에 모두 넣어 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

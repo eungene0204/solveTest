@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.4196, 0.497, 0.5552]
+problem:
+  body: "그림의 모든 글자를 순서대로 바르게 연결한 것은? [1점]"
+  conditions:
+  - "(그림) 오른쪽에서 왼쪽으로 화살표가 그려진 네 칸에 차례로 مَ، نْ، زِ، لٌ이 적혀 있음"
+  passage: 2023-suneung-l2-ar-3
+  passageOnly: true
+  choices:
+  - "تَاجِرٌ"
+  - "جَدْوَلٌ"
+  - "دَجَاجٌ"
+  - "مَنْزِلٌ"
+  - "عَطْشَانُ"
+format: choice
+answer:
+  value: "مَنْزِلٌ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "글자 이어 쓰기"
+  course2015: 아랍어Ⅰ
+hint: "화살표가 어느 쪽에서 시작하는지 확인하고, 그 순서대로 글자를 이어 보세요."
+firstIdea: "아랍어는 오른쪽에서 왼쪽으로 쓴다. 화살표도 같은 방향이므로 맨 오른쪽 칸이 첫 글자이다."
+steps:
+- title: "순서 읽기"
+  body: "맨 오른쪽부터 مَ(마), نْ(ㄴ), زِ(지), لٌ(룬)이다."
+  why: "모음 부호까지 함께 읽어야 낱말의 소리를 알 수 있다."
+- title: "이어 쓰기"
+  body: "네 글자를 이으면 مَنْزِلٌ(집)이다. 정답은 ④."
+  why: "ز는 뒤 글자와 이어지지 않으므로 ل은 떨어져 나온다."
+pitfalls:
+- "왼쪽 칸부터 읽으면 글자 순서가 거꾸로 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

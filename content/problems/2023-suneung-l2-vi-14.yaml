@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 14
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.7201, 0.497, 0.9008]
+problem:
+  body: "Mai에 관한 글에서 대답을 찾을 수 있는 질문은?"
+  conditions:
+  - "Tôi tên là Mai. Năm nay, tôi 32 tuổi. Tôi đã tốt nghiệp Đại học Luật Hà Nội. Hiện nay, tôi đang làm việc tại một công ti luật ở Thành phố Hồ Chí Minh. Mỗi ngày, tôi tập thể dục để có sức khoẻ tốt."
+  passage: 2023-suneung-l2-vi-14
+  passageOnly: true
+  choices:
+  - "Tập thể dục từ bao giờ?"
+  - "Sống với gia đình không?"
+  - "Năm nay, bao nhiêu tuổi?"
+  - "Tốt nghiệp đại học năm nào?"
+  - "Dạo này, làm việc từ mấy giờ?"
+format: choice
+answer:
+  value: "Năm nay, bao nhiêu tuổi?"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "자기소개 글과 질문"
+  course2015: 베트남어Ⅰ
+hint: "선택지마다 의문사가 무엇을 묻는지 표시하고, 글에 그 정보가 실제로 적혀 있는지 확인해 보세요."
+firstIdea: "선택지의 소재는 대부분 글에 나온다. 묻는 정보까지 글에 있는지가 기준이다."
+steps:
+- title: "글의 정보"
+  body: "마이는 32살이고, 하노이 법과대학을 졸업했으며, 호찌민시의 법률 회사에서 일하고, 매일 운동한다."
+  why: "tuổi는 나이를 세는 말이다."
+- title: "질문 고르기"
+  body: "대답이 글에 있는 질문은 ‘올해 몇 살이니?’이다. 정답은 ③."
+  why: "운동을 언제 시작했는지, 가족과 사는지, 몇 년에 졸업했는지, 몇 시부터 일하는지는 글에 없다."
+pitfalls:
+- "졸업, 일, 운동은 글에 나오지만 ①, ④, ⑤가 묻는 시점은 나오지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

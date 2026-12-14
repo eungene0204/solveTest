@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 10
+paperType: shared
+paperPage: 1
+paperCrop: [0.507, 0.7229, 0.908, 0.9006]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?"
+  conditions:
+  - "(그림) 학교에서 책가방을 멘 학생과 손을 든 교사"
+  - "A: Cô ơi, em về trước ạ."
+  - "B: Ừ, ____."
+  - "A: Em gặp cô ngày mai ạ."
+  - "<보기> a. đừng về"
+  - "<보기> b. hẹn gặp lại"
+  - "<보기> c. tạm biệt em"
+  - "<보기> d. không đồng ý"
+  passage: 2023-suneung-l2-vi-10
+  passageOnly: true
+  choices:
+  - "a, c"
+  - "a, d"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "b, c"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "선생님과 학생의 인사"
+  course2015: 베트남어Ⅰ
+hint: "A가 무엇을 하려고 하는지, B의 첫마디 Ừ가 어떤 태도를 나타내는지 생각하며 네 표현을 하나씩 넣어 보세요."
+firstIdea: "B의 대답은 Ừ로 시작하고, 학생은 ‘내일 뵙겠습니다’로 이어 간다. 두 말과 모두 어울려야 한다."
+steps:
+- title: "상황 파악"
+  body: "학생이 ‘선생님, 먼저 가 보겠습니다’라고 인사하고 선생님이 ‘그래’ 하고 받는다."
+  why: "về는 ‘돌아가다’, Ừ는 아랫사람에게 하는 ‘응, 그래’이다."
+- title: "알맞은 말"
+  body: "헤어질 때 하는 말은 b ‘또 보자’와 c ‘잘 가’이다. 정답은 ③."
+  why: "a는 ‘가지 마’, d는 ‘동의하지 않아’로 ‘그래’와 이어지지 않는다."
+pitfalls:
+- "a에는 앞말의 về가 다시 나오고 d도 대답으로 쓰는 말이라 그럴듯하지만, 앞의 Ừ가 이미 허락을 나타낸다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

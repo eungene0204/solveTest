@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 23
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.4632, 0.908, 0.5972]
+problem:
+  body: "대화의 내용으로 보아 A가 이용할 교통 수단은?"
+  conditions:
+  - "A: لَوْ سَمَحْتَ، كَيْفَ أَذْهَبُ إِلَى الْجَامِعَةِ الْأُرْدُنِّيَّةِ؟"
+  - "B: هِيَ بَعِيدَةٌ عَنْ هُنَا. اِرْكَبِ الْأُوتُوبِيسَ أَوِ التَّاكْسِي."
+  - "A: حَسَنًا، سَأَرْكَبُ الْأُوتُوبِيسَ."
+  passage: 2023-suneung-l2-ar-23
+  passageOnly: true
+  choices:
+  - "기차"
+  - "버스"
+  - "택시"
+  - "비행기"
+  - "지하철"
+format: choice
+answer:
+  value: "버스"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "길 묻기와 교통 수단"
+  course2015: 아랍어Ⅰ
+hint: "B가 권한 교통 수단을 모두 적고, A가 마지막에 무엇이라고 하는지 확인해 보세요."
+firstIdea: "B는 방법을 권할 뿐이고, 실제로 무엇을 탈지는 A가 정한다."
+steps:
+- title: "B의 안내"
+  body: "요르단 대학교는 여기서 멀기 때문에 버스나 택시를 타라고 한다."
+  why: "أَوْ는 ‘또는’, اِرْكَبْ는 ‘타라’이다."
+- title: "A의 결정"
+  body: "A는 ‘좋아요, 버스를 탈게요’라고 한다. 정답은 ②."
+  why: "سَأَرْكَبُ의 سَـ는 앞으로 할 일을 나타낸다."
+pitfalls:
+- "B의 말에는 택시도 나온다. 묻는 것은 A가 고른 교통 수단이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

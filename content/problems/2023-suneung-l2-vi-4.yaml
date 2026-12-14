@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.5638, 0.497, 0.6734]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "(Trên xe buýt)"
+  - "A: Anh ơi, xe buýt này có đi qua Chợ Lớn không?"
+  - "B: Không, chị lên ____ xe rồi. Xe này không đi qua đó."
+  passage: 2023-suneung-l2-vi-4
+  passageOnly: true
+  choices:
+  - "chọn"
+  - "nhầm"
+  - "quên"
+  - "tăng"
+  - "thăng"
+format: choice
+answer:
+  value: "nhầm"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "버스에서의 대화"
+  course2015: 베트남어Ⅰ
+hint: "B가 이 버스의 노선을 어떻게 설명하는지 읽고, 각 낱말을 lên과 xe 사이에 넣어 뜻을 확인해 보세요."
+firstIdea: "빈칸 뒤의 문장이 B가 왜 그렇게 말했는지 알려 준다."
+steps:
+- title: "상황 파악"
+  body: "A는 이 버스가 쩌런에 가는지 묻고, B는 그곳에 가지 않는다고 한다."
+  why: "đi qua는 ‘지나가다’이다."
+- title: "알맞은 낱말"
+  body: "lên nhầm xe는 ‘차를 잘못 타다’이다. 정답은 ②."
+  why: "chọn은 ‘고르다’, quên은 ‘잊다’, tăng은 ‘늘다’, thăng은 ‘오르다, 승진하다’이다."
+pitfalls:
+- "lên(오르다) 때문에 ‘오르다, 늘다’를 뜻하는 낱말을 고르지 않는다. nhầm은 동사 뒤에서 ‘잘못 ~하다’를 나타낸다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

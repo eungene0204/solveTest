@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 17
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.6299, 0.908, 0.902]
+problem:
+  body: "대화의 상황을 표현한 그림은?"
+  conditions:
+  - "A: مَاذَا تَشْتَرِينَ؟"
+  - "B: أُرِيدُ أَنْ أَشْتَرِيَ خِيَارًا."
+  - "A: كَمْ كِيلُو تُرِيدِينَ؟"
+  - "B: أَعْطِنِي كِيلُو خِيَارٍ."
+  passage: 2023-suneung-l2-ar-17
+  passageOnly: true
+  choices:
+  - "(그림) 환전소 창구"
+  - "(그림) 채소 가게"
+  - "(그림) 책이 쌓인 책상이 있는 도서관"
+  - "(그림) 안내소"
+  - "(그림) 호텔 접수대"
+format: choice
+answer:
+  value: "(그림) 채소 가게"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "대화가 이루어지는 장소"
+  course2015: 아랍어Ⅰ
+hint: "대화에 나온 동사와 명사, 단위의 뜻을 적고 그림 속 장소와 하나씩 견주어 보세요."
+firstIdea: "장소를 직접 말하지 않아도 대화에 나온 동사와 명사, 단위를 보면 어디인지 알 수 있다."
+steps:
+- title: "대화 파악"
+  body: "B는 오이를 사고 싶다고 하고, 1킬로그램을 달라고 한다."
+  why: "خِيَارٌ는 ‘오이’, أَعْطِنِي는 ‘저에게 주세요’이다."
+- title: "그림 고르기"
+  body: "오이를 무게로 파는 곳은 채소 가게이다. 정답은 ②."
+  why: "환전소, 도서관, 안내소, 호텔 접수대에서는 킬로그램 단위로 물건을 사지 않는다."
+pitfalls:
+- "أُرِيدُ(원하다)만 읽으면 창구에서 무언가를 부탁하는 다른 그림도 가능해 보인다. 무엇을 사려는지와 كِيلُو(킬로그램)까지 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

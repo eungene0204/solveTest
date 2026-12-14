@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.3326, 0.497, 0.4574]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "A: Cậu ____?"
+  - "B: Tớ có một anh trai, một em gái."
+  passage: 2023-suneung-l2-vi-12
+  passageOnly: true
+  choices:
+  - "đi đâu đấy"
+  - "đổi hay trả lại"
+  - "có việc gì thế"
+  - "có mấy anh chị em"
+  - "là người Hàn Quốc à"
+format: choice
+answer:
+  value: "có mấy anh chị em"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "대답에 맞는 질문 찾기"
+  course2015: 베트남어Ⅰ
+hint: "B의 대답이 무엇에 관한 정보인지 확인하고, 각 질문에 이 대답이 어울리는지 따져 보세요."
+firstIdea: "질문의 내용은 대답에 드러난다. B가 무엇에 대해 말하는지 먼저 파악한다."
+steps:
+- title: "대답 이해"
+  body: "B는 ‘나는 형(오빠)이 한 명, 여동생이 한 명 있어’라고 한다."
+  why: "anh trai는 ‘형, 오빠’, em gái는 ‘여동생’이다."
+- title: "질문 고르기"
+  body: "형제자매가 몇 명인지 묻는 có mấy anh chị em이 맞다. 정답은 ④."
+  why: "①은 ‘어디 가?’, ②는 ‘교환할래, 반품할래?’, ③은 ‘무슨 일 있어?’, ⑤는 ‘한국 사람이야?’이다."
+pitfalls:
+- "③에도 대답과 같은 동사 có가 있다. 동사만 맞추지 말고 có 뒤의 내용까지 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

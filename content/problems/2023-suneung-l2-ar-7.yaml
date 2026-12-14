@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 7
+paperType: shared
+paperPage: 1
+paperCrop: [0.507, 0.2095, 0.908, 0.3351]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "A: هَلْ أَنْتَ مِصْرِيٌّ؟"
+  - "B: لَا، لَسْتُ ____. أَنَا لُبْنَانِيٌّ."
+  passage: 2023-suneung-l2-ar-7
+  passageOnly: true
+  choices:
+  - "مِصْرِيٌّ"
+  - "مِصْرِيٍّ"
+  - "مِصْرِيًّا"
+  - "مِصْرِيَّةٌ"
+  - "مِصْرِيَّةٍ"
+format: choice
+answer:
+  value: "مِصْرِيًّا"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "لَيْسَ가 쓰인 부정문"
+  course2015: 아랍어Ⅰ
+hint: "B의 성별을 확인하고, لَسْتُ 뒤에 오는 술어가 어떤 격이 되는지 떠올려 보세요."
+firstIdea: "선택지는 성(남성·여성)과 격이 서로 다르다. 성은 대화에서, 격은 لَسْتُ에서 정해진다."
+steps:
+- title: "성 정하기"
+  body: "A가 남성형 أَنْتَ로 물었고 B도 남성형 لُبْنَانِيٌّ(레바논 사람)로 답하므로 남성형이 필요하다."
+  why: "여성형에는 어미 ـَةٌ가 붙는다."
+- title: "격 정하기"
+  body: "لَسْتُ는 ‘나는 ~이 아니다’로, لَيْسَ의 술어는 목적격으로 쓴다. 그래서 مِصْرِيًّا이다. 정답은 ③."
+  why: "لَيْسَ는 주어를 주격, 술어를 목적격으로 만든다."
+pitfalls:
+- "A의 질문에 나온 주격 مِصْرِيٌّ를 그대로 옮기지 않는다. لَيْسَ가 없는 문장의 술어와 격이 다르다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

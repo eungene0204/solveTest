@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-han, part: elective }
+number: 6
+paperType: shared
+paperPage: 1
+paperCrop: [0.507, 0.7387, 0.908, 0.8998]
+problem:
+  body: "화살표 방향으로 성어를 채울 때, ㉠에 들어갈 것은?"
+  conditions:
+  - "(그림) 가로 네 칸과 세로 네 칸이 만나는 낱말 퍼즐. ㉠은 가로의 넷째 칸이자 세로의 셋째 칸"
+  - "【가로 열쇠】 나아가지도 물러나지도 못하는 어려운 처지."
+  - "【세로 열쇠】 누구를 형이라 하기도 어렵고 아우라 하기도 어려움."
+  passage: 2023-suneung-l2-han-6
+  passageOnly: true
+  choices:
+  - "難"
+  - "弟"
+  - "兄"
+  - "兩"
+  - "退"
+format: choice
+answer:
+  value: "難"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "사자성어 낱말 퍼즐"
+  course2015: 한문Ⅰ
+hint: "두 열쇠에 맞는 성어를 각각 떠올린 뒤, ㉠이 가로와 세로에서 몇째 칸인지 세어 보세요."
+firstIdea: "㉠은 두 성어가 만나는 칸이다. 두 성어를 모두 채워 겹치는 글자를 확인한다."
+steps:
+- title: "가로 성어"
+  body: "나아가지도 물러나지도 못하는 처지는 進退兩難(진퇴양난)이다. 넷째 칸은 難이다."
+  why: "進은 나아가다, 退는 물러나다, 兩은 둘, 難은 어렵다이다."
+- title: "세로 성어"
+  body: "형이라 하기도 아우라 하기도 어렵다는 말은 難兄難弟(난형난제)이다. 셋째 칸도 難이므로 정답은 ①."
+  why: "두 성어의 글자가 일치하는지로 답을 확인할 수 있다."
+pitfalls:
+- "선택지의 弟와 兄은 세로 성어의, 兩과 退는 가로 성어의 글자이다. 칸의 순서를 세지 않으면 다른 글자를 고르기 쉽다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

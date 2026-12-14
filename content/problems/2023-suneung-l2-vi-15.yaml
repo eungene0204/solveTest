@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.1264, 0.908, 0.2775]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? [1점]"
+  conditions:
+  - "A: Chiều ngày mai, cậu đi mua sách với tớ nhé?"
+  - "B: Không được, vì tớ ____."
+  - "<보기> a. có ba cái ghế"
+  - "<보기> b. không bận lắm"
+  - "<보기> c. có hẹn khác rồi"
+  - "<보기> d. cần đi thăm ông bà"
+  passage: 2023-suneung-l2-vi-15
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, d"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "c, d"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "제안에 대한 대답과 까닭"
+  course2015: 베트남어Ⅰ
+hint: "B가 제안에 어떻게 답했는지, vì 뒤에는 어떤 내용이 와야 하는지 생각하고 네 표현을 하나씩 넣어 보세요."
+firstIdea: "vì는 까닭을 나타낸다. 앞의 Không được을 뒷받침하는 내용인지 판단하면 된다."
+steps:
+- title: "상황 파악"
+  body: "A가 내일 오후에 책을 사러 가자고 하자 B는 ‘안 돼’라고 답하고 까닭을 말한다."
+  why: "Không được은 ‘안 된다’이다."
+- title: "알맞은 까닭"
+  body: "c ‘다른 약속이 있다’와 d ‘할아버지 할머니를 뵈러 가야 한다’가 갈 수 없는 까닭이 된다. 정답은 ⑤."
+  why: "a ‘의자가 세 개 있다’는 관계가 없고, b ‘별로 바쁘지 않다’는 거절하는 까닭이 되지 못한다."
+pitfalls:
+- "b에 bận(바쁘다)이 있다고 고르지 않는다. 앞에 không이 있어 뜻이 반대가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

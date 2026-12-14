@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: l2-han, part: elective }
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.507, 0.2085, 0.908, 0.3837]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? [1점]"
+  conditions:
+  - "(그림) 교실에서 네 학생이 한자 ㉠에 대해 이야기함"
+  - "이 한자의 음은 ‘潮’와 같아."
+  - "총획은 ‘車’와 같지."
+  - "부수는 ‘勤’과 같아."
+  - "이 글자 앞에 ‘共’을 결합하면 ‘여러 사람이 함께 도와줌.’을 뜻하는 말로 쓰여."
+  passage: 2023-suneung-l2-han-3
+  passageOnly: true
+  choices:
+  - "早"
+  - "加"
+  - "志"
+  - "助"
+  - "有"
+format: choice
+answer:
+  value: "助"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "한자의 음·총획·부수"
+  course2015: 한문Ⅰ
+hint: "네 학생이 말한 조건을 음, 총획, 부수, 낱말의 뜻으로 나누고, 다섯 글자에 하나씩 적용해 보세요."
+firstIdea: "조건이 네 가지이므로 하나의 조건만으로 정하지 말고 모두 만족하는 글자를 찾는다."
+steps:
+- title: "조건 풀기"
+  body: "음은 潮(조수 조)와 같은 ‘조’, 총획은 車와 같은 7획, 부수는 勤과 같은 力이다."
+  why: "勤(부지런할 근)의 부수는 오른쪽의 力이다."
+- title: "글자 고르기"
+  body: "음이 ‘조’이고 부수가 力이며 7획인 글자는 助(도울 조)이다. 共助(공조)는 ‘여러 사람이 함께 도와줌’이라는 뜻이다. 정답은 ④."
+  why: "早는 음이 ‘조’이지만 부수가 日이고 6획이다. 加는 부수가 力이지만 음이 ‘가’이고 5획이다. 志는 7획이지만 음이 ‘지’이다."
+pitfalls:
+- "음만 보면 早, 부수만 보면 加, 총획만 보면 志도 맞는다. 네 조건을 모두 확인해야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

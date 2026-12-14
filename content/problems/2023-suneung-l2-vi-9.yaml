@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 9
+paperType: shared
+paperPage: 1
+paperCrop: [0.507, 0.5917, 0.908, 0.7164]
+problem:
+  body: "문장 표현이 옳은 것만을 고른 것은? [1점]"
+  conditions:
+  - "a. Các em phải đến đúng giờ không trừ ai nào cả."
+  - "b. Ngày nào tôi cũng đi bơi sau xong mọi việc nhà."
+  - "c. Vào mùa mưa, ai đi đâu cũng phải mang áo mưa."
+  - "d. Còn một tiếng nữa mới đến giờ xe lửa khởi hành mà."
+  passage: 2023-suneung-l2-vi-9
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, d"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "c, d"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "문장 표현의 옳고 그름"
+  course2015: 베트남어Ⅰ
+hint: "a는 ai 주변의 낱말, b는 sau 뒤의 구조, c는 의문사와 cũng의 호응, d는 còn ~ nữa mới의 짝을 확인해 보세요."
+firstIdea: "네 문장에는 각각 자주 쓰는 문형이 하나씩 들어 있다. 문형이 온전한지 따로 확인한다."
+steps:
+- title: "옳은 문장"
+  body: "c는 ‘우기에는 누가 어디를 가든 비옷을 가져가야 한다’로, 의문사 ai, đâu가 cũng과 어울려 ‘누구든, 어디든’을 뜻한다. d는 ‘기차 출발 시각까지 아직 한 시간 남았잖아’로 còn ~ nữa mới가 바르게 쓰였다. 정답은 ⑤."
+  why: "còn + 시간 + nữa mới는 ‘~이 더 지나야 비로소’이다."
+- title: "틀린 문장"
+  body: "a의 ‘누구도 예외 없이’는 không trừ một ai 또는 không trừ ai cả로 쓰며 ai 뒤에 nào를 붙이지 않는다. b의 ‘일을 마친 뒤에’는 sau khi xong으로 써야 한다."
+  why: "sau 뒤에 동작이 올 때는 khi를 넣어 sau khi ~로 쓴다."
+pitfalls:
+- "b는 뜻이 잘 통해서 옳아 보인다. sau 바로 뒤에 동사가 이어지면 khi가 빠졌는지 살펴본다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

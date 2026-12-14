@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 21
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.7206, 0.497, 0.9006]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것은?"
+  conditions:
+  - "A: Bạn thích học môn gì nhất?"
+  - "B: Mình thích môn Toán nhất."
+  - "A: Môn Toán khó quá! Mình thích học môn Lịch sử."
+  - "B: Mình thấy học môn Lịch sử cũng hay."
+  passage: 2023-suneung-l2-vi-21
+  passageOnly: true
+  choices:
+  - "A thấy môn Toán khó."
+  - "B muốn cùng hát với A."
+  - "A thường học nhiều hơn B."
+  - "A không thích học môn Lịch sử."
+  - "B thích môn Lịch sử hơn môn Toán."
+format: choice
+answer:
+  value: "A thấy môn Toán khó."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "좋아하는 과목"
+  course2015: 베트남어Ⅰ
+hint: "A와 B가 수학과 역사에 대해 각각 어떻게 말했는지 표로 정리한 뒤 선택지와 견주어 보세요."
+firstIdea: "두 사람과 두 과목이 나온다. 누가 어떤 과목을 어떻게 생각하는지 나누어 정리한다."
+steps:
+- title: "생각 정리"
+  body: "B는 수학을 가장 좋아하고 역사도 재미있다고 한다. A는 수학은 너무 어렵고 역사를 좋아한다고 한다."
+  why: "nhất은 ‘가장’, cũng hay는 ‘~도 재미있다’이다."
+- title: "선택지 확인"
+  body: "A가 Môn Toán khó quá!라고 했으므로 ‘A는 수학이 어렵다고 생각한다’가 맞다. 정답은 ①."
+  why: "④는 A의 말과 반대이고, ⑤는 B가 수학을 가장 좋아하므로 틀리다. 노래를 함께 부르는 일이나 공부하는 양은 나오지 않는다."
+pitfalls:
+- "B의 마지막 말은 역사도 재미있다는 뜻이지, 수학보다 좋다는 뜻이 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

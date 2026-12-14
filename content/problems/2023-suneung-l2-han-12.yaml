@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-han, part: elective }
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.5626, 0.908, 0.7633]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? [1점]"
+  conditions:
+  - "(그림) 세로 족자에 ‘室家和則百事告’라고 쓰여 있음"
+  - "“집안이 화목하면 모든 일이 잘된다.”라는 뜻의 글을 쓴 것 같은데, 잘못 쓴 글자가 있네."
+  - "맞아. 그런 의미가 되려면 마지막 글자를 ( ㉠ )(으)로 써야 해."
+  passage: 2023-suneung-l2-han-12
+  passageOnly: true
+  choices:
+  - "分"
+  - "古"
+  - "吉"
+  - "凶"
+  - "末"
+format: choice
+answer:
+  value: "吉"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "모양이 비슷한 한자"
+  course2015: 한문Ⅰ
+hint: "족자의 글을 뜻풀이와 한 글자씩 맞추어 보고, 마지막 글자 자리에 어떤 뜻이 와야 하는지 정해 보세요."
+firstIdea: "뜻풀이가 주어져 있으므로 마지막 글자의 뜻을 정할 수 있다. 잘못 쓴 글자와 모양도 견주어 본다."
+steps:
+- title: "글 풀이"
+  body: "室家和는 ‘집안이 화목하다’, 則은 ‘~하면’, 百事는 ‘모든 일’이다. 마지막 글자는 ‘잘된다’에 해당한다."
+  why: "족자의 告는 ‘알리다’이므로 뜻이 통하지 않는다."
+- title: "글자 고르기"
+  body: "‘좋다, 잘되다’를 뜻하는 吉(길할 길)이 맞다. 정답은 ③."
+  why: "分은 나누다, 古는 옛날, 凶은 흉하다, 末은 끝이다."
+pitfalls:
+- "告와 모양이 비슷한 古를 고르기 쉽다. 모양이 아니라 뜻풀이의 ‘잘된다’에 맞추어야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

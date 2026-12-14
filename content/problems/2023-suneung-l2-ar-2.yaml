@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.3139, 0.497, 0.4222]
+problem:
+  body: "밑줄 친 낱말과 동일한 모음 배열을 가진 것은? [1점]"
+  conditions:
+  - "A: هَلِ الشُّبَّاكُ ⟪مَفْتُوحٌ⟫؟"
+  - "B: لَا، هُوَ مُغْلَقٌ."
+  passage: 2023-suneung-l2-ar-2
+  passageOnly: true
+  choices:
+  - "زَيْتٌ"
+  - "سَبَبٌ"
+  - "نَظِيفٌ"
+  - "وَاسِعٌ"
+  - "مَحْمُولٌ"
+format: choice
+answer:
+  value: "مَحْمُولٌ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "낱말의 모음 배열"
+  course2015: 아랍어Ⅰ
+hint: "밑줄 친 낱말의 모음 부호를 차례로 읽고, 각 선택지도 같은 방법으로 모음만 뽑아 적어 보세요."
+firstIdea: "자음은 무시하고 짧은모음, 긴모음, 모음 없음(수쿤)의 순서만 비교하면 된다."
+steps:
+- title: "기준 낱말"
+  body: "مَفْتُوحٌ는 ‘마프투훈’으로, 모음은 아 - (모음 없음) - 우(긴모음) - 운의 순서이다."
+  why: "ف 위의 동그라미 모양 부호 수쿤은 모음이 없다는 표시이다."
+- title: "선택지 비교"
+  body: "مَحْمُولٌ는 ‘마흐물룬’으로 같은 배열이다. 정답은 ⑤."
+  why: "زَيْتٌ는 자이툰, سَبَبٌ는 사바분, نَظِيفٌ는 나디푼, وَاسِعٌ는 와시운으로 배열이 다르다."
+pitfalls:
+- "نَظِيفٌ와 وَاسِعٌ에도 긴모음이 있지만 종류와 위치가 다르다. 긴모음이 있다는 것만 보고 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

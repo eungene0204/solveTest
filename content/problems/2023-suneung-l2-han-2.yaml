@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-han, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.7699, 0.497, 0.9006]
+problem:
+  body: "상반되는 뜻을 지닌 한자끼리 연결한 것만을 <보기>에서 고른 것은? [1점]"
+  conditions:
+  - "<보기> ㄱ. 同 - 異"
+  - "<보기> ㄴ. 中 - 央"
+  - "<보기> ㄷ. 強 - 弱"
+  - "<보기> ㄹ. 價 - 値"
+  passage: 2023-suneung-l2-han-2
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄷ"
+  - "ㄱ, ㄹ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "한자의 뜻 관계"
+  course2015: 한문Ⅰ
+hint: "여덟 글자의 뜻을 하나씩 적고, 짝마다 뜻이 서로 맞서는지 비슷한지 나누어 보세요."
+firstIdea: "‘상반되는 뜻’은 서로 반대되는 뜻이다. 두 글자를 묶은 낱말을 떠올려도 관계를 알 수 있다."
+steps:
+- title: "반대되는 짝"
+  body: "同(같다)과 異(다르다), 強(강하다)과 弱(약하다)은 뜻이 서로 반대이다. 정답은 ①."
+  why: "同異, 強弱처럼 반대되는 두 글자가 모여 낱말이 되기도 한다."
+- title: "비슷한 짝"
+  body: "中(가운데)과 央(가운데), 價(값)와 値(값)는 뜻이 비슷하다."
+  why: "中央과 價値는 비슷한 뜻의 글자가 모인 낱말이다."
+pitfalls:
+- "익숙한 낱말인 中央과 價値를 보고 짝이 맞는다고만 여기지 않는다. 묻는 것은 반대되는 뜻이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

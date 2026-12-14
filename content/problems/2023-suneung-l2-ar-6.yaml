@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 6
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.8054, 0.497, 0.9022]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "A: مَا اسْمُكِ؟"
+  - "B: ____ لَيْلَى."
+  passage: 2023-suneung-l2-ar-6
+  passageOnly: true
+  choices:
+  - "اِسْمُهُ"
+  - "اِسْمُهَا"
+  - "اِسْمُكَ"
+  - "اِسْمُكِ"
+  - "اِسْمِي"
+format: choice
+answer:
+  value: "اِسْمِي"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "이름 묻고 답하기와 인칭 접미사"
+  course2015: 아랍어Ⅰ
+hint: "A가 누구의 이름을 물었는지, 그러면 B는 누구의 이름을 말해야 하는지 생각하고 اِسْم 뒤의 접미사를 견주어 보세요."
+firstIdea: "선택지는 모두 ‘이름’에 소유를 나타내는 접미사가 붙은 꼴이다. 누구의 이름인지만 가려내면 된다."
+steps:
+- title: "대화 파악"
+  body: "A는 여성인 상대에게 ‘네 이름이 뭐니?’라고 물었고, B는 자기 이름을 말한다."
+  why: "اسْمُكِ의 ـكِ는 ‘너(여성)의’이다."
+- title: "접미사 고르기"
+  body: "‘나의’를 나타내는 접미사는 ـِي이므로 اِسْمِي(내 이름)가 맞다. 정답은 ⑤."
+  why: "ـهُ는 ‘그의’, ـهَا는 ‘그녀의’, ـكَ는 ‘너(남성)의’이다."
+pitfalls:
+- "질문에 나온 اسْمُكِ를 그대로 따라 쓰면 ‘네 이름은 라일라야’가 되어 버린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

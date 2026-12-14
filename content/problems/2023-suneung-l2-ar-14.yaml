@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 14
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.7385, 0.497, 0.9034]
+problem:
+  body: "대화의 내용으로 보아 기차가 출발하는 시각은? [1점]"
+  conditions:
+  - "(그림) 기차 승강장에서 한 사람이 역무원에게 기차를 가리키며 물음"
+  - "A: مَتَى يُغَادِرُ هَذَا الْقِطَارُ، يَا سَيِّدِي؟"
+  - "B: فِي السَّاعَةِ الثَّالِثَةِ."
+  - "A: أَشْكُرُكَ."
+  - "B: عَفْوًا."
+  passage: 2023-suneung-l2-ar-14
+  passageOnly: true
+  choices:
+  - "(그림) 1시를 가리키는 시계"
+  - "(그림) 2시를 가리키는 시계"
+  - "(그림) 3시를 가리키는 시계"
+  - "(그림) 4시를 가리키는 시계"
+  - "(그림) 5시를 가리키는 시계"
+format: choice
+answer:
+  value: "(그림) 3시를 가리키는 시계"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "시각 표현과 서수"
+  course2015: 아랍어Ⅰ
+hint: "B의 대답에서 السَّاعَةِ 뒤에 나온 수가 몇인지 읽어 보세요."
+firstIdea: "아랍어에서 시각은 1시를 빼면 ‘제 몇의 시간’처럼 서수로 나타낸다."
+steps:
+- title: "질문 확인"
+  body: "A는 이 기차가 언제 떠나는지 묻는다."
+  why: "يُغَادِرُ는 ‘떠나다’이다."
+- title: "시각 읽기"
+  body: "السَّاعَةُ الثَّالِثَةُ는 3시이다. 정답은 ③."
+  why: "ثَالِثَة는 ثَلَاثَة(3)의 서수 여성형이다. السَّاعَةُ가 여성 명사라서 여성형을 쓴다."
+pitfalls:
+- "ثَالِثَة(세 번째)와 ثَانِيَة(두 번째)는 첫 글자가 같다. 뒤의 자음까지 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

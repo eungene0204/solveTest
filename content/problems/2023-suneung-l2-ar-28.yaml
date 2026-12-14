@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 28
+paperType: shared
+paperPage: 4
+paperCrop: [0.09, 0.63, 0.497, 0.9026]
+problem:
+  body: "대화에서 설명하고 있는 것에 해당하는 그림은?"
+  conditions:
+  - "A: مَا هَذَا؟"
+  - "B: هَذَا مَلْبَسٌ عَرَبِيٌّ تَقْلِيدِيٌّ. وَلَهُ أَلْوَانٌ وَأَشْكَالٌ مُخْتَلِفَةٌ."
+  - "A: يُعْجِبُنِي كَثِيرًا. هَلْ تَلْبَسُهُ النِّسَاءُ؟"
+  - "B: نَعَمْ، وَهُنَاكَ نَوْعٌ خَاصٌّ لِلرِّجَالِ."
+  passage: 2023-suneung-l2-ar-28
+  passageOnly: true
+  choices:
+  - "(그림) 쟁반에 놓인 주전자와 찻잔"
+  - "(그림) 돔 지붕과 첨탑이 있는 건물"
+  - "(그림) 낙타"
+  - "(그림) 꼬치구이"
+  - "(그림) 긴 옷 두 벌"
+format: choice
+answer:
+  value: "(그림) 긴 옷 두 벌"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "아랍의 전통문화"
+  course2015: 아랍어Ⅰ
+hint: "B의 첫 대답에서 무엇이라고 소개하는지, A의 둘째 질문에 어떤 동사가 쓰였는지 살펴보세요."
+firstIdea: "‘이것은 무엇이니?’에 대한 대답이 대상을 알려 주고, 뒤의 대화가 특징을 덧붙인다."
+steps:
+- title: "설명 이해"
+  body: "B는 이것이 아랍의 전통 의상이고 색깔과 모양이 다양하다고 한다."
+  why: "مَلْبَسٌ는 ‘옷’이고, 같은 뿌리에서 나온 동사 تَلْبَسُ는 ‘입다’이다."
+- title: "그림 고르기"
+  body: "여성이 입고 남성용도 따로 있다고 하므로 긴 전통 의상 그림이 맞다. 정답은 ⑤."
+  why: "나머지 그림은 커피 주전자와 잔, 건축물, 낙타, 꼬치구이로 입는 것이 아니다."
+pitfalls:
+- "‘전통적인’, ‘색과 모양이 다양하다’만 읽으면 다른 그림도 가능해 보인다. ‘입다’라는 동사를 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

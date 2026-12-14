@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 16
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.2965, 0.908, 0.4534]
+problem:
+  body: "대화의 내용으로 보아 B의 취미에 해당하는 것은? [1점]"
+  conditions:
+  - "A: Sở thích của em là gì?"
+  - "B: Sở thích của em là chơi bóng đá. Còn anh?"
+  - "A: Anh thích chụp ảnh."
+  passage: 2023-suneung-l2-vi-16
+  passageOnly: true
+  choices:
+  - "(그림) 축구공을 차는 사람"
+  - "(그림) 사진을 찍는 사람"
+  - "(그림) 피아노를 치는 사람"
+  - "(그림) 요리하는 사람"
+  - "(그림) 농구를 하는 사람"
+format: choice
+answer:
+  value: "(그림) 축구공을 차는 사람"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "취미 말하기"
+  course2015: 베트남어Ⅰ
+hint: "A와 B가 각자 무엇을 좋아한다고 했는지 나누어 적고, 누구의 취미를 묻는지 다시 확인해 보세요."
+firstIdea: "대화에는 두 사람의 취미가 모두 나온다. 말한 사람을 구별해야 한다."
+steps:
+- title: "B의 말"
+  body: "B는 자기 취미가 chơi bóng đá라고 한다."
+  why: "bóng은 ‘공’, đá는 ‘차다’이므로 bóng đá는 축구이다."
+- title: "그림 고르기"
+  body: "축구공을 차는 그림이 맞다. 정답은 ①."
+  why: "사진 찍기(chụp ảnh)는 A의 취미이고, 피아노, 요리, 농구는 대화에 나오지 않는다. 농구는 bóng rổ이다."
+pitfalls:
+- "대화 끝에 나오는 chụp ảnh은 A의 취미이다. 질문은 B의 취미를 묻는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

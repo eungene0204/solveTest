@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.4203, 0.497, 0.6915]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?"
+  conditions:
+  - "A: Mình muốn đi du lịch Đà Nẵng. Bạn đã đi Đà Nẵng bao giờ chưa?"
+  - "B: Rồi, mình ____."
+  - "A: Thế à! Bạn đã đi khi nào?"
+  - "B: Mình ____."
+  - "A: Từ đây đến đó mất bao lâu?"
+  - "B: Đi bằng máy bay ____."
+  - "<보기> a. đi 1 lần rồi"
+  - "<보기> b. mất khoảng 1 tiếng"
+  - "<보기> c. đi cách đây 2 năm rồi"
+  passage: 2023-suneung-l2-vi-20
+  passageOnly: true
+  choices:
+  - "a - b - c"
+  - "a - c - b"
+  - "b - c - a"
+  - "c - a - b"
+  - "c - b - a"
+format: choice
+answer:
+  value: "a - c - b"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "질문과 대답의 짝"
+  course2015: 베트남어Ⅰ
+hint: "A의 세 질문에서 의문 표현을 찾아 각각 무엇을 묻는지 적은 뒤 <보기>와 짝지어 보세요."
+firstIdea: "세 빈칸은 모두 바로 앞 질문에 대한 대답이다. 질문의 의문 표현이 대답의 종류를 정한다."
+steps:
+- title: "첫째와 둘째"
+  body: "đã ~ bao giờ chưa는 ‘~한 적이 있니?’이므로 ‘한 번 가 봤어’인 a가, khi nào는 ‘언제’이므로 ‘2년 전에 갔어’인 c가 온다."
+  why: "cách đây는 ‘지금부터 ~ 전에’이다."
+- title: "셋째"
+  body: "mất bao lâu는 ‘얼마나 걸리니?’이므로 ‘한 시간쯤 걸려’인 b가 온다. 정답은 ②."
+  why: "mất은 시간이 든다는 뜻이다."
+pitfalls:
+- "c에도 đi와 rồi가 있어 첫 빈칸에 넣기 쉽다. 그러면 둘째 질문 ‘언제’에 답할 말이 남지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

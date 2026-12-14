@@ -1,0 +1,59 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.6126, 0.497, 0.9014]
+problem:
+  body: "대화의 내용으로 보아 A의 제안에 찬성하지 ⟪않는⟫ 사람은?"
+  conditions:
+  - "(그림) 휴대 전화 단체 대화방"
+  - "A: مَا رَأْيُكُمْ فِي أَنْ نَلْعَبَ كُرَةَ السَّلَّةِ غَدًا؟"
+  - "(a): أَنَا مَعَكَ."
+  - "(b): بِكُلِّ سُرُورٍ."
+  - "(c): فِكْرَةٌ جَمِيلَةٌ."
+  - "(d): آسِفٌ، أَنَا مَشْغُولٌ."
+  - "(e): طَبْعًا، سَأَلْعَبُ مَعَكُمْ."
+  passage: 2023-suneung-l2-ar-20
+  passageOnly: true
+  choices:
+  - "(a)"
+  - "(b)"
+  - "(c)"
+  - "(d)"
+  - "(e)"
+format: choice
+answer:
+  value: "(d)"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "제안에 대한 대답"
+  course2015: 아랍어Ⅰ
+hint: "A가 무엇을 하자고 했는지 확인하고, 다섯 대답이 각각 함께하겠다는 뜻인지 아닌지 표시해 보세요."
+firstIdea: "مَا رَأْيُكُمْ فِي는 ‘~하는 것 어때?’로 제안하는 말이다. 대답마다 함께하겠다는 뜻인지 살펴본다."
+steps:
+- title: "찬성하는 대답"
+  body: "(a)는 ‘나도 너와 함께할게’, (b)는 ‘기꺼이’, (c)는 ‘좋은 생각이야’, (e)는 ‘물론이지, 너희와 함께 할게’이다."
+  why: "모두 내일 농구를 하자는 제안을 받아들이는 말이다."
+- title: "찬성하지 않는 대답"
+  body: "(d)는 ‘미안해, 나는 바빠’로 거절이다. 정답은 ④."
+  why: "آسِفٌ는 ‘미안하다’, مَشْغُولٌ는 ‘바쁘다’이다."
+pitfalls:
+- "أَنَا مَعَكَ는 글자 그대로 ‘나는 너와 함께’이지만 제안에 대한 대답으로는 찬성의 뜻이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

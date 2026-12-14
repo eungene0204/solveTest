@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-ar, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.1245, 0.497, 0.3686]
+problem:
+  body: "대화의 내용으로 보아 مَسْقَطُ와 دِمَشْقُ의 현재 날씨는?"
+  conditions:
+  - "(그림) 두 사람이 서로 다른 곳에서 전화 통화를 함"
+  - "A: كَيْفَ الْجَوُّ فِي مَسْقَطَ الْآنَ؟"
+  - "B: الْجَوُّ مُشْمِسٌ. كَيْفَ الْجَوُّ فِي دِمَشْقَ؟"
+  - "A: الْجَوُّ مُمْطِرٌ الْآنَ."
+  passage: 2023-suneung-l2-ar-11
+  passageOnly: true
+  choices:
+  - "(그림) مَسْقَطُ 구름 - دِمَشْقُ 해"
+  - "(그림) مَسْقَطُ 구름 - دِمَشْقُ 비"
+  - "(그림) مَسْقَطُ 해 - دِمَشْقُ 눈"
+  - "(그림) مَسْقَطُ 해 - دِمَشْقُ 비"
+  - "(그림) مَسْقَطُ 비 - دِمَشْقُ 눈"
+format: choice
+answer:
+  value: "(그림) مَسْقَطُ 해 - دِمَشْقُ 비"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "두 도시의 날씨"
+  course2015: 아랍어Ⅰ
+hint: "각 질문에 나온 도시 이름을 확인하고, 바로 이어지는 대답의 날씨 낱말과 짝지어 보세요."
+firstIdea: "A가 묻는 도시와 B가 묻는 도시가 다르다. 질문마다 도시와 날씨를 짝짓는다."
+steps:
+- title: "مَسْقَطُ의 날씨"
+  body: "무스카트의 날씨를 묻자 B가 ‘화창하다’고 답한다."
+  why: "مُشْمِسٌ는 شَمْسٌ(해)에서 나온 말이다."
+- title: "دِمَشْقُ의 날씨"
+  body: "다마스쿠스의 날씨를 묻자 A가 ‘비가 온다’고 답한다. 해와 비를 짝지은 것을 고르면 정답은 ④."
+  why: "مُمْطِرٌ는 مَطَرٌ(비)에서 나온 말이다."
+pitfalls:
+- "묻는 사람이 있는 곳의 날씨로 거꾸로 짝짓지 않는다. 무스카트에 있는 사람은 대답하는 B이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

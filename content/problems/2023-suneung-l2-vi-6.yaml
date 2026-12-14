@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 6
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.7796, 0.497, 0.9006]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "A: Chị học tiếng Việt lâu chưa?"
+  - "B: Chị học ____ rồi."
+  passage: 2023-suneung-l2-vi-6
+  passageOnly: true
+  choices:
+  - "đã năm nửa được"
+  - "đã được nửa năm"
+  - "được đã năm nửa"
+  - "được nửa năm đã"
+  - "năm nửa được đã"
+format: choice
+answer:
+  value: "đã được nửa năm"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "기간을 나타내는 어순"
+  course2015: 베트남어Ⅰ
+hint: "먼저 nửa와 năm을 어떤 순서로 써야 기간이 되는지 정하고, 나머지 두 낱말의 자리를 생각해 보세요."
+firstIdea: "네 낱말 đã, được, nửa, năm의 순서만 다르다. 확실한 짝부터 묶으면 선택지가 줄어든다."
+steps:
+- title: "기간 묶기"
+  body: "‘반년’은 nửa năm이다."
+  why: "nửa(절반)는 단위를 나타내는 말 앞에 온다. 뒤에 오면 năm nửa가 되어 반년을 뜻하지 못한다."
+- title: "나머지 자리"
+  body: "‘~한 지 (기간)이 되었다’는 ‘동사 + đã được + 기간 + rồi’로 쓴다. 정답은 ②."
+  why: "được은 기간 앞에서 그만큼의 시간이 흘렀음을 나타내고, đã는 그 앞에 온다."
+pitfalls:
+- "một năm rưỡi(1년 반)처럼 ‘반’이 뒤에 오는 표현과 헷갈리지 않는다. 그때는 nửa가 아니라 rưỡi를 쓴다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

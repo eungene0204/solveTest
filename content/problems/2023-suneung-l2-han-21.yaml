@@ -1,0 +1,59 @@
+exam: { year: 2023, kind: suneung, subject: l2-han, part: elective }
+number: 21
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.7543, 0.908, 0.8019]
+passageCrops:
+  - [3, 0.507, 0.6649, 0.908, 0.7533]
+problem:
+  body: "㉠에서 마지막으로 풀이되는 것은?"
+  conditions:
+  - "古聖賢不能長存而施敎. 故必著書垂後, 欲使後人, 由言而尋跡, ㉠⟪由跡而推理⟫. - 『순암집』 -"
+  passage: 2023-suneung-l2-han-21
+  questionImage: true
+  choices:
+  - "由"
+  - "跡"
+  - "而"
+  - "推"
+  - "理"
+format: choice
+answer:
+  value: "推"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "한문의 풀이 순서"
+  course2015: 한문Ⅰ
+hint: "㉠을 우리말로 자연스럽게 옮긴 다음, 각 글자가 우리말 문장의 몇 번째에 오는지 번호를 매겨 보세요."
+firstIdea: "한문은 서술어가 목적어 앞에 오지만 우리말은 목적어가 먼저 온다. 而를 사이에 둔 앞뒤를 나누어 풀이한다."
+steps:
+- title: "앞부분"
+  body: "由跡은 ‘자취로 말미암아’로, 跡을 먼저 풀고 由를 푼다."
+  why: "바로 앞의 由言而尋跡(말로 말미암아 자취를 찾다)과 짜임이 같다."
+- title: "뒷부분"
+  body: "而는 ‘그리고’로 앞뒤를 잇고, 推理는 ‘이치를 미루어 헤아리다’이므로 理를 먼저, 推를 나중에 푼다. 정답은 ④."
+  why: "推는 서술어, 理는 목적어이다."
+pitfalls:
+- "推理를 한 낱말 ‘추리’로 읽어 마지막 글자 理를 고르기 쉽다. 여기서는 서술어와 목적어로 나누어 풀어야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

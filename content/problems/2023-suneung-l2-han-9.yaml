@@ -1,0 +1,59 @@
+exam: { year: 2023, kind: suneung, subject: l2-han, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.6655, 0.497, 0.9]
+problem:
+  body: "그림의 한자로 만들 수 있는 사자성어의 의미와 관계있는 것은?"
+  conditions:
+  - "(그림) 여덟 마리 동물의 몸에 한자가 하나씩 적혀 있음"
+  - "水 魚 之 忍"
+  - "不 我 交 背"
+  passage: 2023-suneung-l2-han-9
+  passageOnly: true
+  choices:
+  - "저 사람은 자기 입장에서만 생각해."
+  - "한 사람 때문에 모두가 피해를 봤군."
+  - "둘은 떼려야 뗄 수 없는 단짝이 되었네."
+  - "승리를 위해서는 더 이상 물러날 수 없어."
+  - "불의를 보고서 차마 지나칠 수 없겠더라고."
+format: choice
+answer:
+  value: "둘은 떼려야 뗄 수 없는 단짝이 되었네."
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "한자로 사자성어 만들기"
+  course2015: 한문Ⅰ
+hint: "선택지마다 어울리는 사자성어를 떠올리고, 그 성어의 네 글자가 그림에 모두 있는지 확인해 보세요."
+firstIdea: "그림에는 쓰지 않는 글자도 섞여 있다. 네 글자가 빠짐없이 있는 성어만 만들 수 있다."
+steps:
+- title: "성어 만들기"
+  body: "水, 魚, 之, 交로 水魚之交(수어지교)를 만들 수 있다. 물과 물고기처럼 떨어질 수 없는 친한 사이라는 뜻이다."
+  why: "남은 글자 忍, 不, 我, 背만으로는 성어가 되지 않는다."
+- title: "의미 고르기"
+  body: "떼려야 뗄 수 없는 단짝이라는 말과 관계있다. 정답은 ③."
+  why: "①은 我田引水, ②는 一魚濁水, ④는 背水之陣, ⑤는 不忍之心과 어울리지만 田·引, 一·濁, 陣, 心이 그림에 없다."
+pitfalls:
+- "背, 水, 之가 있다고 背水之陣으로, 不, 忍, 之가 있다고 不忍之心으로 보기 쉽다. 네 글자가 다 있는지 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

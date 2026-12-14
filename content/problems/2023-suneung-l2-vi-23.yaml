@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-vi, part: elective }
+number: 23
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.2919, 0.908, 0.461]
+problem:
+  body: "대화의 내용으로 보아 연극이 시작되는 시각은? [1점]"
+  conditions:
+  - "A: Anh ơi, bây giờ là mấy giờ ạ?"
+  - "B: 7 giờ 30 phút rồi."
+  - "A: Thế, mấy giờ kịch bắt đầu ạ?"
+  - "B: 30 phút sau, kịch sẽ bắt đầu."
+  passage: 2023-suneung-l2-vi-23
+  passageOnly: true
+  choices:
+  - "(그림) 7시를 가리키는 시계"
+  - "(그림) 7시 30분을 가리키는 시계"
+  - "(그림) 8시를 가리키는 시계"
+  - "(그림) 8시 30분을 가리키는 시계"
+  - "(그림) 9시를 가리키는 시계"
+format: choice
+answer:
+  value: "(그림) 8시를 가리키는 시계"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "시각 계산"
+  course2015: 베트남어Ⅰ
+hint: "대화에 나온 시각이 무엇의 시각인지 확인하고, 마지막 말의 sau가 어떤 뜻인지 생각해 보세요."
+firstIdea: "시작 시각을 바로 말하지 않고 지금 시각과 남은 시간을 알려 준다."
+steps:
+- title: "지금 시각"
+  body: "B는 지금 7시 30분이라고 한다."
+  why: "bây giờ는 ‘지금’이다."
+- title: "시작 시각"
+  body: "30분 뒤에 시작하므로 7시 30분에 30분을 더하면 8시이다. 정답은 ③."
+  why: "시간 + sau는 ‘~ 뒤에’이다."
+pitfalls:
+- "대화에 직접 나온 7시 30분은 지금 시각이다. sau를 ‘전’으로 읽어 7시로 계산하지도 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
