@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6141, 0.915, 0.8976]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "원형 매질 B의 왼쪽은 매질 A, 오른쪽은 매질 C이다. (가) P가 A에서 B로 입사각 $θ_1$로 들어가 B와 C의 경계에 임계각 $θ_c$로 입사한다. (나) P가 C에서 B로 입사해 B와 A의 경계에서 굴절각 $θ_2$로 나간다."
+  - "ㄱ. P의 파장은 A에서가 B에서보다 길다."
+  - "ㄴ. $θ_1 < θ_2$이다."
+  - "ㄷ. A와 B 사이의 임계각은 $θ_c$보다 작다."
+  passage: 2023-suneung-sci-phys1-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "빛의 굴절과 전반사"
+  course2015: 물리학Ⅰ
+hint: "원 안의 현은 양 끝에서 반지름과 같은 각을 이룬다는 점을 쓰자."
+firstIdea: "(가)에서 A에서 B로 꺾인 굴절각은 반대쪽 경계의 입사각 $θ_c$와 같다."
+steps:
+- title: "굴절률 비교"
+  body: "(가)에서 B 안의 굴절각은 현의 성질에 의해 $θ_c$이다. $n_A\\sin θ_1 = n_B\\sin θ_c = n_C$이므로 $n_C < n_A$이다. 그림에서 $θ_1>θ_c$이므로 $n_A<n_B$이다."
+  why: "원형 경계의 기하 조건이 두 경계의 각을 연결해 준다."
+- title: "보기 판단"
+  body: "$n_A<n_B$이므로 A에서 파장이 더 길다(ㄱ). (나)에서는 C에서 B로 들어간 빛의 각이 $θ_c$보다 작으므로 $θ_2<θ_1$이다. $n_A>n_C$이므로 A–B 임계각은 $θ_c$보다 크다. 정답은 ㄱ이다."
+  why: "임계각의 사인은 굴절률 비이므로 $n_A$와 $n_C$를 비교하면 된다."
+pitfalls:
+- "(나)의 B 안 각도를 $θ_c$와 같다고 두지 않는다. C에서 B로 들어온 빛의 굴절각은 $θ_c$보다 작다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1275, 0.915, 0.4711]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "한 변 $4d$인 정사각형 고리가 +x방향으로 등속 운동한다. 영역 Ⅰ($2d$~$4d$)은 들어가는 방향, Ⅱ($4d$~$6d$)는 나오는 방향, Ⅲ($6d$~$8d$)의 자기장 세기는 모두 $B_0$이다. 고리 오른쪽 변의 점 p가 $x=7d$를 지날 때 유도 전류가 없다."
+  - "ㄱ. 자기장의 방향은 Ⅰ에서와 Ⅲ에서가 같다."
+  - "ㄴ. p가 $x=3d$를 지날 때 p에 흐르는 유도 전류는 +y방향이다."
+  - "ㄷ. p에 흐르는 유도 전류의 세기는 p가 $x=5d$를 지날 때가 $x=3d$를 지날 때보다 크다."
+  passage: 2023-suneung-sci-phys1-10
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "전자기 유도"
+  course2015: 물리학Ⅰ
+hint: "고리의 앞 변과 뒤 변이 각각 어느 자기장 영역을 지나는지 표시하자."
+firstIdea: "자기 선속의 변화율은 앞 변이 만나는 자기장에서 뒤 변이 만나는 자기장을 뺀 것에 비례한다."
+steps:
+- title: "Ⅲ의 방향"
+  body: "p가 $7d$일 때 뒤 변은 $3d$(영역 Ⅰ)에 있다. 전류가 없으려면 두 변이 있는 곳의 자기장이 같아야 하므로 Ⅲ은 들어가는 방향이다."
+  why: "전류가 0이라는 조건은 선속 변화가 0이라는 뜻이다."
+- title: "3d와 5d"
+  body: "$3d$에서는 앞 변만 Ⅰ에 있어 들어가는 선속이 늘고, 반시계 방향 전류가 흘러 p에서는 +y방향이다. $5d$에서도 앞 변의 자기장 세기 $B_0$, 뒤 변은 자기장 밖이라 전류 세기가 같다. 정답은 ㄱ, ㄴ이다."
+  why: "세기는 두 변이 있는 곳의 자기장 차이로, 방향은 렌츠 법칙으로 정한다."
+pitfalls:
+- "영역을 두 개 지났다고 $5d$에서 전류가 더 크다고 보지 않는다. 변이 있는 위치의 자기장만 영향을 준다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.6346, 0.497, 0.8979]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) A는 속력 $v$로 구간 P에 들어가 $2v$로 나온다. (나) B는 $3v$로 들어가 $v_B$로 나온다. 두 물체는 질량이 같고 P에서 +x방향으로 같은 일정한 힘을 받는다."
+  - "ㄱ. P를 지나는 데 걸리는 시간은 A가 B보다 크다."
+  - "ㄴ. 물체가 받은 충격량의 크기는 (가)에서가 (나)에서보다 크다."
+  - "ㄷ. $v_B = 4v$이다."
+  passage: 2023-suneung-sci-phys1-9
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "일·운동 에너지와 충격량"
+  course2015: 물리학Ⅰ
+hint: "힘과 거리가 같으면 같은 것, 시간이 다르면 달라지는 것을 나누자."
+firstIdea: "같은 힘과 거리이므로 속력의 제곱 변화가 같고, 빠른 물체는 시간이 짧다."
+steps:
+- title: "나중 속력"
+  body: "같은 힘, 같은 거리이므로 운동 에너지 변화가 같다. $(2v)^2-v^2 = v_B^2-(3v)^2$에서 $v_B=2\\sqrt{3}\\,v$이다."
+  why: "거리가 주어진 상황에서는 일·운동 에너지 정리가 바로 쓰인다."
+- title: "시간과 충격량"
+  body: "평균 속력은 B가 커서 P를 지나는 시간은 A가 크다. 충격량은 $F\\Delta t$이므로 A가 크다. ㄱ, ㄴ은 옳고 ㄷ은 틀리다. 정답은 ㄱ, ㄴ이다."
+  why: "힘이 같으므로 충격량 비교는 시간 비교로 끝난다."
+pitfalls:
+- "속력 증가량이 같다고 보고 $v_B=4v$로 쓰지 않는다. 가속 시간이 서로 다르다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

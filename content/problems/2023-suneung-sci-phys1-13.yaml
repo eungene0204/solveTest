@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 13
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.4033, 0.497, 0.688]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "열효율 0.2인 열기관의 순환. A→B는 등압 팽창, B→C는 단열 팽창, C→A는 등온 압축이다. 기체가 한 일 또는 받은 일(J)은 A→B 60, B→C 90, C→A ㉠이다."
+  - "ㄱ. 기체의 온도는 B에서가 C에서보다 높다."
+  - "ㄴ. A→B에서 기체가 흡수한 열량은 150 J이다."
+  - "ㄷ. ㉠은 120이다."
+  passage: 2023-suneung-sci-phys1-13
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "열역학 법칙과 열효율"
+  course2015: 물리학Ⅰ
+hint: "순환에서 내부 에너지 변화의 합이 0임을 쓰자."
+firstIdea: "C→A가 등온이므로 A→B의 내부 에너지 증가량은 B→C의 감소량과 같다."
+steps:
+- title: "흡수한 열"
+  body: "B→C는 단열 팽창이라 온도가 내려가고 내부 에너지가 90 J 감소한다. C와 A의 온도가 같으므로 A→B에서 90 J 증가한다. 흡수한 열은 $60+90=150$ J이다."
+  why: "열의 출입이 없는 과정과 온도 변화가 없는 과정이 내부 에너지 관계를 알려 준다."
+- title: "열효율"
+  body: "순환 동안 한 알짜 일은 $0.2×150=30$ J이므로 $60+90-㉠=30$에서 ㉠ $=120$이다. ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "흡수한 열은 A→B뿐이므로 열효율의 분모가 정해진다."
+pitfalls:
+- "C→A에서는 일을 받은 만큼 열을 방출하므로 흡수한 열에 넣지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

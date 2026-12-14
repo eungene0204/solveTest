@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5859, 0.915, 0.8967]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "벽 p, q 사이가 8 m인 물체 A가 4 m/s로 운동하고 그 안에서 B가 운동한다. p와 B 사이 거리는 0초에 4 m, 1초에 8 m(q와 충돌), 3초에 0(p와 충돌)이며 이후 0이다. 3초 이후 A의 속력은 5 m/s이다."
+  - "ㄱ. 질량은 A가 B의 3배이다."
+  - "ㄴ. 2초일 때 A의 속력은 6 m/s이다."
+  - "ㄷ. 2초일 때 A와 B의 운동 방향은 같다."
+  passage: 2023-suneung-sci-phys1-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "운동량 보존과 상대 속도"
+  course2015: 물리학Ⅰ
+hint: "거리 그래프의 기울기는 A에 대한 B의 상대 속도다."
+firstIdea: "처음과 3초 이후의 전체 운동량이 같다."
+steps:
+- title: "질량비"
+  body: "처음 B의 상대 속도는 $+4$ m/s이므로 B의 속력은 8 m/s이다. 3초 뒤에는 둘이 함께 5 m/s이다. $4m_A+8m_B = 5(m_A+m_B)$에서 $m_A=3m_B$이다."
+  why: "벽과의 충돌은 A와 B 사이의 내부 힘이라 전체 운동량은 보존된다."
+- title: "2초의 속력"
+  body: "1~3초에는 상대 속도가 $-4$ m/s이므로 B는 $v_A-4$이다. $3v_A+(v_A-4)=20$에서 $v_A=6$, B는 2 m/s로 같은 방향이다. ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "각 구간의 상대 속도를 운동량 보존식에 넣으면 두 속도가 정해진다."
+pitfalls:
+- "그래프의 기울기를 B의 속도로 읽지 않는다. A에 대한 상대 속도다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
