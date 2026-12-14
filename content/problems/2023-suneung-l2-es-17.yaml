@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: l2-es, part: elective }
+number: 17
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.1264, 0.497, 0.2646]
+problem:
+  body: "달력과 대화의 내용으로 보아 밑줄 친 부분에 해당하는 요일은?"
+  conditions:
+  - "(2022년 11월 달력. 요일은 L, M, X, J, V, S, D 순이고 첫째 주는 1일 M부터 6일 D까지, 둘째 주는 7일 L부터 13일 D까지이다.)"
+  - "A: ¿A cuántos estamos hoy?"
+  - "B: Estamos a doce de noviembre."
+  - "A: Ayer tu tío llegó a casa, ¿no?"
+  - "B: No, llegó ⟪anteayer⟫."
+  passage: 2023-suneung-l2-es-17
+  passageOnly: true
+  choices:
+  - "lunes"
+  - "martes"
+  - "miércoles"
+  - "jueves"
+  - "viernes"
+format: choice
+answer:
+  value: "jueves"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "날짜와 요일"
+  course2015: 스페인어Ⅰ
+hint: "오늘 날짜를 숫자로 적고, 밑줄 친 말이 오늘에서 며칠 전인지 세어 달력에서 찾아보세요."
+firstIdea: "오늘이 doce de noviembre라고 했으므로 달력에서 12일을 먼저 찾는다."
+steps:
+- title: "날짜 계산"
+  body: "anteayer는 ‘그저께’이다. 오늘이 11월 12일이므로 그저께는 10일이다."
+  why: "ayer(어제)는 11일이고 anteayer는 그보다 하루 앞이다."
+- title: "요일 찾기"
+  body: "달력에서 10일은 J 칸에 있다. J는 jueves(목요일)이므로 정답은 ④."
+  why: "달력의 X는 miércoles를 나타낸다. martes와 첫 글자가 같아 구별하려고 X로 적는다."
+pitfalls:
+- "anteayer를 ‘어제’로 읽으면 11일인 viernes를 고르게 된다. B는 어제가 아니라고 답했다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

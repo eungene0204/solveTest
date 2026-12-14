@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ja, part: elective }
+number: 29
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.3441, 0.908, 0.5521]
+problem:
+  body: "포스터의 □에 들어갈 글자를 조합하여 만들 수 있는 낱말은?"
+  conditions:
+  - "(서로 손을 흔들며 웃는 두 학생 포스터) 今日も 一日 元気 よく 笑□う"
+  - "(점자 블록 위에 세워진 자전거와 안내견과 함께 걷는 사람 포스터) 大切な 道 物を 置□ないで！"
+  passage: 2023-suneung-l2-ja-29
+  passageOnly: true
+  choices:
+  - "川"
+  - "角"
+  - "音"
+  - "青"
+  - "顔"
+format: choice
+answer:
+  value: "顔"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "동사의 활용"
+  course2015: 일본어Ⅰ
+hint: "첫째 포스터는 함께 하자는 말, 둘째 포스터는 하지 말라는 말이다. 두 동사를 그 꼴로 활용해 보세요."
+firstIdea: "笑う와 置く는 모두 1그룹 동사라서 활용할 때 끝소리가 바뀐다."
+steps:
+- title: "빈칸의 글자"
+  body: "笑う의 의지형은 笑おう이므로 첫 칸은 お이다. 置く의 부정형은 置かない이므로 둘째 칸은 か이다."
+  why: "1그룹 동사는 의지형에서 お단, 부정형에서 あ단으로 바뀐다."
+- title: "낱말 만들기"
+  body: "お와 か로 만들 수 있는 낱말은 かお(顔, 얼굴)이다. 정답은 ⑤."
+  why: "川는 かわ, 角는 かど, 音은 おと, 青는 あお로 다른 글자가 들어간다."
+pitfalls:
+- "글자를 나온 순서대로만 붙여 おか로 두면 선택지에 없다. 조합하는 문제이므로 순서를 바꾸어 본다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

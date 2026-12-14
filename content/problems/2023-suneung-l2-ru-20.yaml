@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.6167, 0.908, 0.7744]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 ⟪않은⟫ 것은?"
+  conditions:
+  - "А: Люда, какие планы на пятницу?"
+  - "Б: ____. А что?"
+  - "А: Я хочу купить диван. Пойдём выберем его вместе."
+  - "Б: С удовольствием."
+  passage: 2023-suneung-l2-ru-20
+  passageOnly: true
+  choices:
+  - "Нет проблем"
+  - "Ещё не знаю"
+  - "Буду сидеть дома"
+  - "Пока нет никаких"
+  - "Ничего особенного"
+format: choice
+answer:
+  value: "Нет проблем"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "계획 묻고 답하기"
+  course2015: 러시아어Ⅰ
+hint: "선택지마다 ‘금요일에 무슨 계획이 있어?’라는 물음에 바로 이어 붙여 읽어 보세요."
+firstIdea: "첫 질문은 계획이 있는지 묻는 것이고, 소파를 사러 가자는 제안은 그다음에 나온다."
+steps:
+- title: "어울리지 않는 말"
+  body: "Нет проблем은 ‘문제없어’로 부탁이나 제안을 받아들일 때 쓴다. 아직 제안을 듣기 전이므로 계획을 묻는 말의 답이 될 수 없다. 정답은 ①."
+  why: "빈칸 뒤에서 А что?(왜?)라고 까닭을 되묻고 있다."
+- title: "어울리는 말"
+  body: "②는 아직 몰라, ③은 집에 있을 거야, ④는 아직 아무 계획도 없어, ⑤는 특별한 건 없어이다."
+  why: "④의 никаких 뒤에는 планов가 생략되어 있다."
+pitfalls:
+- "B가 마지막에 제안을 받아들였다고 ①도 맞다고 여기지 않는다. 빈칸은 제안보다 앞에 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

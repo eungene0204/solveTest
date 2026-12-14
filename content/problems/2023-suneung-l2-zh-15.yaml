@@ -1,0 +1,59 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.667, 0.908, 0.9021]
+problem:
+  body: "안내문을 이해한 내용으로 알맞지 ⟪않은⟫ 것은?"
+  conditions:
+  - "图书馆借书说明"
+  - "一、每个人可以借十本书"
+  - "二、每本书可以借两个星期"
+  - "三、借书的时间可以延长一个星期"
+  - "四、每本书只能延长一次"
+  - "五、还书时间: 09:00～17:00"
+  - "延长: 연장하다"
+  passage: 2023-suneung-l2-zh-15
+  passageOnly: true
+  choices:
+  - "한 명당 10권까지 대출할 수 있다."
+  - "한 권당 최대 한 달간 대출할 수 있다."
+  - "대출 기간은 일주일 연장할 수 있다."
+  - "대출한 책은 기간을 1회만 연장할 수 있다."
+  - "오전 9시부터 오후 5시까지 반납이 가능하다."
+format: choice
+answer:
+  value: "한 권당 최대 한 달간 대출할 수 있다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "도서관 안내문"
+  course2015: 중국어Ⅰ
+hint: "선택지마다 안내문의 몇 번째 항목을 보고 판단해야 하는지 적어 보세요. 항목 하나로 부족한 선택지가 있는지도 살펴보세요."
+firstIdea: "선택지 대부분은 항목 하나와 짝이 된다. 여러 항목을 합쳐야 하는 선택지를 찾아 계산한다."
+steps:
+- title: "대출 기간 계산"
+  body: "기본 대출 기간은 두 주이고, 한 번만 한 주 연장할 수 있다. 한 권을 가장 오래 빌려도 3주이므로 한 달이라고 한 ②가 정답이다."
+  why: "只能延长一次의 只能은 ‘~만 할 수 있다’로 연장 횟수를 제한한다."
+- title: "맞는 내용"
+  body: "한 사람당 열 권(①), 일주일 연장(③), 연장은 한 번(④), 반납은 9시부터 17시까지(⑤)이다."
+  why: "17:00은 오후 5시이다."
+pitfalls:
+- "연장을 여러 번 할 수 있다고 보면 한 달이 될 수 있다. 네 번째 항목이 그것을 막는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

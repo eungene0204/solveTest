@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 23
+paperType: shared
+paperPage: 4
+paperCrop: [0.09, 0.34, 0.497, 0.4661]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "А: Всё было очень вкусно. ____?"
+  - "Б: Три тысячи рублей. Приходите ещё!"
+  passage: 2023-suneung-l2-ru-23
+  passageOnly: true
+  choices:
+  - "Что делать"
+  - "Чем платить"
+  - "Сколько с меня"
+  - "Кто это приготовил"
+  - "Что вы посоветуете"
+format: choice
+answer:
+  value: "Сколько с меня"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "식당에서의 대화"
+  course2015: 러시아어Ⅰ
+hint: "A가 식사를 마쳤는지 확인하고, B가 알려 준 것이 무엇인지 보세요."
+firstIdea: "A는 다 맛있었다고 과거형으로 말했고 B는 3천 루블이라고 답했다."
+steps:
+- title: "금액을 묻는 말"
+  body: "Сколько с меня?는 ‘얼마를 내면 되나요?’이다. 금액으로 답했으므로 정답은 ③."
+  why: "с меня는 ‘나에게서 받을’이라는 뜻으로 계산할 때 쓴다."
+- title: "다른 질문"
+  body: "①은 어떻게 하지, ②는 무엇으로 내지, ④는 누가 만들었나요, ⑤는 무엇을 추천하시나요라는 말이다."
+  why: "⑤는 음식을 고르기 전에 하는 질문이다."
+pitfalls:
+- "платить가 들어 있는 ②를 고르지 않는다. чем으로 물으면 현금이나 카드 같은 수단으로 답한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: l2-ja, part: elective }
+number: 19
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.7152, 0.497, 0.9015]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?"
+  conditions:
+  - "A: えー、どうしよう。"
+  - "B: ____。"
+  - "A: コピーを たのまれたんですが、今から 会議が あって……。"
+  - "B: そうですか。じゃ、ぼくが して おきますよ。"
+  - "<보기> a. どうしたんですか"
+  - "<보기> b. どうだったんですか"
+  - "<보기> c. 何か あったんですか"
+  - "<보기> d. 何が いいでしょうか"
+  passage: 2023-suneung-l2-ja-19
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, c"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "a, c"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "곤란해하는 사람에게 말 걸기"
+  course2015: 일본어Ⅰ
+hint: "A가 빈칸 다음에 자기 사정을 설명하고 있다. 보기마다 무엇을 묻는 말인지 옮겨 보세요."
+firstIdea: "A는 ‘어떡하지’라고 혼잣말을 했고, B의 말을 들은 뒤 복사와 회의가 겹쳤다고 설명한다."
+steps:
+- title: "사정을 묻는 말"
+  body: "どうしたんですか(무슨 일이에요?)와 何か あったんですか(무슨 일 있었어요?)는 모두 상대의 사정을 묻는다. a, c이므로 정답은 ②."
+  why: "곤란한 모습을 보고 까닭을 물을 때 쓰는 표현이다."
+- title: "맞지 않는 말"
+  body: "どうだったんですか는 이미 겪은 일이 어땠는지 묻고, 何が いいでしょうか는 무엇이 좋을지 묻는다."
+  why: "A의 대답은 감상도 추천도 아닌 지금의 사정이다."
+pitfalls:
+- "a와 b는 글자가 비슷하다. どうした는 무슨 일인지, どうだった는 어땠는지를 묻는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

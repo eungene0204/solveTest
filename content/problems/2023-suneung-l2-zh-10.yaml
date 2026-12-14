@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.2565, 0.497, 0.4493]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "(진료실에서 의사와 배를 움켜쥔 아이가 마주 앉은 그림)"
+  - "의사: ____?"
+  - "아이: 我肚子很疼。"
+  passage: 2023-suneung-l2-zh-10
+  passageOnly: true
+  choices:
+  - "哪个更好"
+  - "你要吃什么"
+  - "你什么时候去"
+  - "你哪儿不舒服"
+  - "你是跟谁来的"
+format: choice
+answer:
+  value: "你哪儿不舒服"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "병원에서의 대화"
+  course2015: 중국어Ⅰ
+hint: "그림의 장소와 아이의 대답을 함께 보고, 의사가 무엇을 물었을지 생각해 보세요."
+firstIdea: "아이는 배가 아프다고 했다. 이 대답이 나올 질문을 찾으면 된다."
+steps:
+- title: "의사의 질문"
+  body: "肚子很疼은 ‘배가 많이 아파요’이다. 아픈 곳을 묻는 ‘어디가 불편하니?’인 ④가 정답이다."
+  why: "不舒服는 몸이 편하지 않다, 곧 아프다는 뜻이다."
+- title: "다른 질문"
+  body: "①은 어느 것이 더 좋은지, ②는 무엇을 먹을지, ③은 언제 가는지, ⑤는 누구와 왔는지를 묻는다."
+  why: "대답에 나온 것은 몸의 한 부분이므로 물건, 음식, 때, 사람을 묻는 말은 맞지 않는다."
+pitfalls:
+- "肚子(배)를 보고 음식을 묻는 ②를 고르지 않는다. 疼은 아프다는 뜻이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 22
+paperType: shared
+paperPage: 4
+paperCrop: [0.09, 0.1264, 0.497, 0.324]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?"
+  conditions:
+  - "А: Молодой человек! Скажите, пожалуйста, где станция метро «Университет»?"
+  - "Б: Идите прямо, а потом налево."
+  - "А: ____!"
+  - "Б: Пожалуйста."
+  - "<보기> a. Благодарю вас"
+  - "<보기> b. Большое спасибо"
+  - "<보기> c. Счастливого пути"
+  - "<보기> d. Добро пожаловать"
+  passage: 2023-suneung-l2-ru-22
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, c"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "a, b"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "길 묻고 답하기"
+  course2015: 러시아어Ⅰ
+hint: "길 안내를 들은 A가 무슨 말을 할지, B의 마지막 Пожалуйста가 어떤 뜻으로 쓰였는지 생각해 보세요."
+firstIdea: "B는 길을 알려 준 뒤 Пожалуйста로 답한다. 어떤 말에 대한 답인지 거꾸로 찾는다."
+steps:
+- title: "알맞은 말"
+  body: "여기서 Пожалуйста는 ‘천만에요’이므로 앞에는 감사의 말이 온다. ‘감사합니다’인 a와 ‘정말 고맙습니다’인 b가 맞다. 정답은 ①."
+  why: "благодарить는 대격을 받아 благодарю вас가 된다."
+- title: "맞지 않는 말"
+  body: "c는 떠나는 사람에게 하는 ‘좋은 여행 되세요’, d는 ‘어서 오세요, 환영합니다’이다."
+  why: "길을 떠나는 쪽은 A이므로 A가 c를 말하는 것은 어색하다."
+pitfalls:
+- "Пожалуйста를 첫 문장처럼 ‘부탁합니다’로 읽으면 앞뒤가 이어지지 않는다. 자리에 따라 뜻이 달라진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-es, part: elective }
+number: 16
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.5311, 0.908, 0.9022]
+problem:
+  body: "지하철에서의 자전거 휴대 승차에 관한 안내문을 이해한 내용으로 알맞은 것은?"
+  conditions:
+  - "(자전거를 끌고 지하철에 타는 사람들 그림) TU BICICLETA VIAJA EN EL METRO. Ya puedes llevar tu bicicleta en el metro. De lunes a sábado: 14:00-17:00 y 21:00-24:00. Domingos y días festivos: 05:00-24:00. Las bicicletas plegables se permiten todos los días durante todo el horario de servicio."
+  - "día festivo: 국경일, plegable: 접이식의"
+  passage: 2023-suneung-l2-es-16
+  passageOnly: true
+  choices:
+  - "주중에는 오전에도 휴대 승차가 가능하다."
+  - "토요일의 휴대 승차 시간은 주중과 다르다."
+  - "일요일의 휴대 승차 시간은 주중보다 길다."
+  - "국경일의 휴대 승차 시간은 토요일과 동일하다."
+  - "접이식 자전거는 주중에만 휴대 승차가 가능하다."
+format: choice
+answer:
+  value: "일요일의 휴대 승차 시간은 주중보다 길다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "이용 안내문 읽기"
+  course2015: 스페인어Ⅰ
+hint: "시간표가 요일을 몇 묶음으로 나누었는지 보고, 묶음마다 허용되는 시간을 모두 더해 보세요."
+firstIdea: "안내문은 월요일~토요일과 일요일·국경일의 두 묶음으로 시간을 나눈다. 선택지는 이 두 묶음을 비교한다."
+steps:
+- title: "시간 비교"
+  body: "월~토는 14~17시와 21~24시로 모두 6시간이고, 일요일과 국경일은 5시부터 24시까지 19시간이다. 일요일이 더 길므로 정답은 ③."
+  why: "De lunes a sábado는 ‘월요일부터 토요일까지’로 토요일이 주중과 같은 묶음에 들어간다."
+- title: "어긋난 내용"
+  body: "주중은 14시부터이므로 오전에는 안 된다(①). 토요일은 주중과 같다(②). 국경일은 일요일과 같다(④). 접이식 자전거는 매일(todos los días) 운행 시간 내내 된다(⑤)."
+  why: "선택지마다 어느 묶음의 정보인지 확인하면 가려진다."
+pitfalls:
+- "토요일을 주말이라고 일요일과 묶지 않는다. 안내문에서 토요일은 주중과 같은 시간을 쓴다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

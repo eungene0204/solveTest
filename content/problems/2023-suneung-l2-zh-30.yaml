@@ -1,0 +1,59 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 30
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.6756, 0.908, 0.7825]
+problem:
+  body: "문장 표현이 옳은 것만을 있는 대로 고른 것은?"
+  conditions:
+  - "a. 杯子被弟弟打破了。"
+  - "b. 他被送到医院去了。"
+  - "c. 我的话被他没听见。"
+  passage: 2023-suneung-l2-zh-30
+  passageOnly: true
+  choices:
+  - "a"
+  - "c"
+  - "a, b"
+  - "b, c"
+  - "a, b, c"
+format: choice
+answer:
+  value: "a, b"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "被를 쓰는 피동문"
+  course2015: 중국어Ⅰ
+hint: "동작을 한 사람이 꼭 나와야 하는지, 부정하는 말은 어디에 놓아야 하는지 한 문장씩 따져 보세요."
+firstIdea: "세 문장에 모두 被가 있다. 被 뒤의 행위자와 부정사의 위치를 확인한다."
+steps:
+- title: "바른 문장"
+  body: "a는 ‘컵이 남동생에게 깨졌다’로 被 뒤에 행위자와 동사, 결과가 차례로 왔다. b는 행위자를 생략하고 被 바로 뒤에 동사를 썼는데 이것도 맞다. a, b이므로 정답은 ③."
+  why: "被 뒤의 행위자는 누구인지 모르거나 말할 필요가 없으면 생략할 수 있다."
+- title: "틀린 문장"
+  body: "부정하는 没는 被 앞에 와야 하므로 c는 我的话没被他听见으로 써야 한다."
+  why: "被 문장의 부정사와 조동사는 모두 被 앞에 놓인다."
+pitfalls:
+- "b에 행위자가 없다고 틀린 문장으로 보지 않는다. ①을 고르게 되는 까닭이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

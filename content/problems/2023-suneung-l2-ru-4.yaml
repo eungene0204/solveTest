@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.6812, 0.497, 0.7917]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "Татьяна сейчас ____ новые слова и текст."
+  - "Моя мама ____ детей современному танцу."
+  passage: 2023-suneung-l2-ru-4
+  passageOnly: true
+  choices:
+  - "учит"
+  - "узнаёт"
+  - "изучает"
+  - "преподаёт"
+  - "представляет"
+format: choice
+answer:
+  value: "учит"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "동사의 여러 가지 뜻과 격"
+  course2015: 러시아어Ⅰ
+hint: "첫 문장은 사람이 낱말을 어떻게 하는지, 둘째 문장은 엄마가 아이들에게 무엇을 하는지 생각하고 명사의 격을 확인해 보세요."
+firstIdea: "둘째 문장에는 대격 детей와 여격 танцу가 함께 있다. 이 두 격을 모두 받는 동사를 찾는다."
+steps:
+- title: "두 문장에 넣기"
+  body: "учить는 ‘~을 익히다, 외우다’와 ‘~에게 ~을 가르치다’라는 두 뜻이 있다. ‘새 낱말과 글을 외우고 있다’, ‘아이들에게 현대 무용을 가르친다’가 된다. 정답은 ①."
+  why: "가르친다는 뜻일 때 배우는 사람은 대격, 배우는 내용은 여격으로 쓴다."
+- title: "다른 동사"
+  body: "преподавать는 가르치는 내용을 대격, 사람을 여격으로 써서 둘째 문장과 격이 반대이다. изучать는 ‘연구하다, 배우다’, узнавать는 ‘알게 되다’, представлять는 ‘소개하다’이다."
+  why: "뜻이 맞아 보여도 격이 어긋나면 쓸 수 없다."
+pitfalls:
+- "преподаёт도 ‘가르친다’라서 둘째 문장에 넣기 쉽다. детей가 여격이 아니라는 점을 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

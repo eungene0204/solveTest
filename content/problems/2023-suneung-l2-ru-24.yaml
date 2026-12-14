@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 24
+paperType: shared
+paperPage: 4
+paperCrop: [0.09, 0.4819, 0.497, 0.712]
+problem:
+  body: "대화의 내용으로 보아 Катя의 모습을 나타낸 그림은?"
+  conditions:
+  - "А: Посмотри, это фотография нашей группы."
+  - "Б: Хорошая фотография! А где твоя подруга Катя?"
+  - "А: Она стоит с сумкой в длинной юбке. У неё короткие волосы."
+  - "Б: А, вот она."
+  passage: 2023-suneung-l2-ru-24
+  passageOnly: true
+  choices:
+  - "(그림) 긴 머리, 짧은 치마, 어깨에 멘 가방"
+  - "(그림) 짧은 머리, 긴 치마, 손에 든 가방"
+  - "(그림) 짧은 머리, 긴 치마, 가방 없음"
+  - "(그림) 긴 머리, 짧은 치마, 가방 없음"
+  - "(그림) 긴 머리, 긴 치마, 팔에 건 가방"
+format: choice
+answer:
+  value: "(그림) 짧은 머리, 긴 치마, 손에 든 가방"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "겉모습 설명하기"
+  course2015: 러시아어Ⅰ
+hint: "가방, 치마 길이, 머리 길이의 세 가지를 차례로 확인하며 그림을 하나씩 지워 보세요."
+firstIdea: "A의 둘째 말에 카탸의 모습이 모두 나온다. с는 가진 물건을, в는 입은 옷을 나타낸다."
+steps:
+- title: "조건 세 가지"
+  body: "с сумкой는 가방을 들고, в длинной юбке는 긴 치마를 입고, короткие волосы는 짧은 머리라는 뜻이다."
+  why: "длинный(긴)와 короткий(짧은)는 반대말이다."
+- title: "그림 고르기"
+  body: "긴 치마는 ②, ③, ⑤이고 그중 짧은 머리는 ②와 ③이다. 가방이 있는 것은 ②이므로 정답은 ②."
+  why: "조건을 하나씩 적용하면 그림이 하나만 남는다."
+pitfalls:
+- "длинный가 머리에, короткий가 치마에 붙는다고 바꿔 읽으면 ①을 고르게 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

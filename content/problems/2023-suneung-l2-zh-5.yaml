@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.7778, 0.497, 0.9014]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "我毕业后__(a)__没见过她。"
+  - "两个队都很厉害, 这次比赛不__(b)__谁赢呢。"
+  passage: 2023-suneung-l2-zh-5
+  passageOnly: true
+  choices:
+  - "(a) 一直 (b) 必须"
+  - "(a) 继续 (b) 必须"
+  - "(a) 经常 (b) 应该"
+  - "(a) 一直 (b) 一定"
+  - "(a) 继续 (b) 一定"
+format: choice
+answer:
+  value: "(a) 一直 (b) 一定"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "부사의 쓰임"
+  course2015: 중국어Ⅰ
+hint: "(a)는 졸업한 뒤부터 지금까지의 일이고, (b)는 두 팀이 모두 강할 때 할 수 있는 말이다. 하나씩 뜻을 정해 보세요."
+firstIdea: "毕业后와 没见过가 (a)의 시간 흐름을, 都很厉害가 (b)의 결과를 짐작하게 한다."
+steps:
+- title: "(a)"
+  body: "졸업한 뒤로 ‘줄곧’ 그녀를 만난 적이 없다는 뜻이므로 一直가 알맞다."
+  why: "继续는 하던 동작을 이어서 한다는 동사이고, 经常은 ‘자주’라서 没见过와 어울리지 않는다."
+- title: "(b)"
+  body: "不一定은 ‘꼭 그렇지는 않다, 확실하지 않다’이다. ‘누가 이길지 모른다’가 되므로 一定이 들어간다. 정답은 ④."
+  why: "必须는 不를 앞에 붙이지 않고, 不应该는 ‘~해서는 안 된다’라는 뜻이 된다."
+pitfalls:
+- "(a)만 보고 ①을 고르지 않는다. ①과 ④는 (b)에서 갈린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

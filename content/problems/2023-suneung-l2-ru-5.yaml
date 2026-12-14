@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.7939, 0.497, 0.9014]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "А: Как ты себя чувствуешь?"
+  - "Б: Так себе. У меня ещё болит ____."
+  passage: 2023-suneung-l2-ru-5
+  passageOnly: true
+  choices:
+  - "голос"
+  - "горло"
+  - "аппетит"
+  - "лекарство"
+  - "температура"
+format: choice
+answer:
+  value: "горло"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "건강 상태 말하기"
+  course2015: 러시아어Ⅰ
+hint: "동사 болит의 주어가 될 수 있는 것이 무엇인지 생각해 보세요."
+firstIdea: "A는 몸 상태를 물었고 B는 그저 그렇다며 아직 어디가 아프다고 한다."
+steps:
+- title: "아픈 곳"
+  body: "болеть는 몸의 한 부분을 주어로 하여 ‘~가 아프다’를 나타낸다. 몸의 부분은 горло(목)뿐이므로 정답은 ②."
+  why: "у меня болит + 몸의 부분이 기본 문형이다."
+- title: "다른 낱말"
+  body: "голос는 목소리, аппетит는 식욕, лекарство는 약, температура는 체온이다."
+  why: "열이 있을 때는 у меня температура라고 하고 болит를 쓰지 않는다."
+pitfalls:
+- "감기와 관련된 낱말이라고 температура를 고르지 않는다. 체온은 아픈 부위가 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

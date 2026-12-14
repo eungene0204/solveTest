@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.1264, 0.497, 0.3666]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "(오전 9시의 단체 대화방) 看这里! 11月20日 上午10点 △△咖啡店门口见!"
+  - "첫째 사람: 明天去爬北汉山, 我们说一说____。"
+  - "둘째 사람: 我准备面包。"
+  - "셋째 사람: 我带几瓶矿泉水吧。"
+  - "넷째 사람: 我买水果。明天见!"
+  passage: 2023-suneung-l2-zh-16
+  passageOnly: true
+  choices:
+  - "几点出发"
+  - "在哪儿见面"
+  - "每个人准备什么"
+  - "爬山有什么好处"
+  - "去爬山还是去公园"
+format: choice
+answer:
+  value: "每个人准备什么"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "모임 준비하기"
+  course2015: 중국어Ⅰ
+hint: "뒤의 세 사람이 각각 무엇에 대해 말했는지 적고 공통점을 찾아보세요."
+firstIdea: "첫째 사람이 이야기할 내용을 정하자 세 사람이 빵, 생수, 과일을 차례로 말했다."
+steps:
+- title: "세 대답의 공통점"
+  body: "세 사람은 빵을 준비하고, 생수를 가져가고, 과일을 사겠다고 했다. 각자 무엇을 준비할지 이야기하는 것이므로 정답은 ③."
+  why: "准备, 带, 买는 모두 물건을 마련하는 동작이다."
+- title: "다른 선택지"
+  body: "시간과 장소는 위쪽 공지에 이미 정해져 있고(①, ②), 산에 가는 것도 정해졌다(⑤). 등산의 좋은 점에 대한 대답도 없다(④)."
+  why: "이미 정해진 일은 다시 의논할 필요가 없다."
+pitfalls:
+- "공지에 시각과 장소가 나온다고 ①이나 ②를 고르지 않는다. 빈칸은 뒤에 이어진 대답에 맞아야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

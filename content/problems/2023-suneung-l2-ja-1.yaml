@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ja, part: elective }
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.2089, 0.497, 0.3551]
+problem:
+  body: "낱말 카드의 □에 공통으로 들어갈 글자는? [1점]"
+  conditions:
+  - "(농구, 탁구, 축구를 하는 아이들 그림) □ポーツ"
+  - "(화면에 NEWS라고 쓰인 방송 장면 그림) ニュー□"
+  passage: 2023-suneung-l2-ja-1
+  passageOnly: true
+  choices:
+  - "ス"
+  - "フ"
+  - "オ"
+  - "チ"
+  - "ソ"
+format: choice
+answer:
+  value: "ス"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "가타카나 낱말"
+  course2015: 일본어Ⅰ
+hint: "두 그림이 나타내는 외래어를 먼저 소리 내어 말하고, 빈 자리의 소리를 가타카나로 써 보세요."
+firstIdea: "그림과 남은 글자를 보면 두 낱말이 모두 영어에서 온 말임을 알 수 있다."
+steps:
+- title: "두 낱말 완성"
+  body: "운동을 나타내는 スポーツ와 뉴스를 나타내는 ニュース이다. 두 칸에 모두 ス가 들어가므로 정답은 ①."
+  why: "일본어에서는 sports의 첫 s와 news의 끝 s 자리를 모두 ス로 적는다. news의 s는 영어에서 [z]로 소리 나지만 일본어에서는 ニュース로 굳어졌다."
+- title: "모양이 비슷한 글자"
+  body: "フ는 ‘후’, オ는 ‘오’, チ는 ‘치’, ソ는 ‘소’로 읽는다."
+  why: "ス와 フ는 아래로 뻗는 획이 하나인지 둘인지로 구별한다."
+pitfalls:
+- "フ와 ス는 첫 획이 비슷하다. 첫 획의 중간에서 오른쪽 아래로 뻗는 획이 하나 더 있는 글자가 ス이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

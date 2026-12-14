@@ -1,0 +1,51 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.4251, 0.497, 0.5349]
+problem:
+  body: "밑줄 친 부분의 발음이 나머지 넷과 ⟪다른⟫ 것은? [1점]"
+  passage: 2023-suneung-l2-ru-2
+  passageOnly: true
+  choices:
+  - "Там вы увидите выхо⟪д⟫."
+  - "Мы ре⟪д⟫ко ходим в горы."
+  - "Эта шапка мне не по⟪д⟫ходит."
+  - "Расскажи мне о своей поез⟪д⟫ке."
+  - "Химия – мой любимый пре⟪д⟫мет."
+format: choice
+answer:
+  value: "Химия – мой любимый пре⟪д⟫мет."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "자음 д의 발음"
+  course2015: 러시아어Ⅰ
+hint: "밑줄 친 д가 낱말의 끝에 있는지, 바로 뒤에 어떤 자음이 오는지 하나씩 확인해 보세요."
+firstIdea: "유성 자음은 낱말 끝이나 무성 자음 앞에서 무성음으로 바뀐다. д의 바로 뒤를 보면 된다."
+steps:
+- title: "무성음으로 바뀌는 경우"
+  body: "выход는 낱말 끝, редко와 поездке는 무성음 к 앞, подходит는 무성음 х 앞이다. 모두 [т]로 발음한다."
+  why: "유성음 [д]의 짝이 되는 무성음이 [т]이다."
+- title: "바뀌지 않는 경우"
+  body: "предмет의 д는 м 앞에 있다. м은 앞 자음을 무성음으로 바꾸지 않으므로 [д]로 발음한다. 정답은 ⑤."
+  why: "м, н, л, р는 무성음 짝이 없는 자음이라 앞소리에 영향을 주지 않는다."
+pitfalls:
+- "자음 앞이면 모두 [т]가 된다고 여기지 않는다. 뒤의 자음이 무성음일 때만 바뀐다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

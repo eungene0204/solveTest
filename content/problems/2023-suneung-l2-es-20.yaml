@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-es, part: elective }
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.6535, 0.497, 0.9021]
+problem:
+  body: "광고문을 이해한 내용으로 알맞은 것은?"
+  conditions:
+  - "(책이 쌓인 그림과 ‘La mejor web para Leer Libros en Línea’라는 문구) DigitaLibros es una biblioteca digital para leer libros en línea. Cuenta con 8000 libros de 3500 escritores que puedes leer 24 horas al día, todo el año. Este servicio cuesta solo 100 pesos por mes. Si te inscribes en nuestra web hasta el 30 de septiembre, no tienes que pagar el primer mes."
+  - "inscribirse: 가입하다"
+  passage: 2023-suneung-l2-es-20
+  passageOnly: true
+  choices:
+  - "온라인으로 책을 사고팔 수 있다."
+  - "8,000명의 작가들 책을 읽을 수 있다."
+  - "가입한 날로부터 100일 동안 무료이다."
+  - "9월 30일까지 가입하면 추첨하여 경품을 준다."
+  - "이용 시간의 제한이 없는 연중무휴 서비스이다."
+format: choice
+answer:
+  value: "이용 시간의 제한이 없는 연중무휴 서비스이다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "광고문 읽기"
+  course2015: 스페인어Ⅰ
+hint: "광고문의 숫자마다 뒤에 붙은 단위를 적고 선택지의 숫자와 비교해 보세요."
+firstIdea: "광고문에는 8000, 3500, 24, 100, 30이 나온다. 숫자가 무엇을 세는지 알면 선택지를 가릴 수 있다."
+steps:
+- title: "맞는 내용"
+  body: "24 horas al día, todo el año는 ‘하루 24시간, 일 년 내내’이므로 시간 제한이 없고 쉬는 날도 없다. 정답은 ⑤."
+  why: "puedes leer가 이용할 수 있는 시간을 설명한다."
+- title: "어긋난 내용"
+  body: "책을 읽는 디지털 도서관이지 사고파는 곳이 아니다(①). 8000은 책의 수이고 작가는 3500명이다(②). 100은 한 달 요금 100페소이다(③). 9월 30일까지 가입하면 첫 달 요금을 내지 않는다(④)."
+  why: "②, ③, ④는 광고문에 나온 숫자를 쓰면서 단위나 내용을 바꾸었다."
+pitfalls:
+- "광고문의 숫자가 선택지에 그대로 나온다고 맞다고 여기지 않는다. ②와 ③은 숫자가 세는 대상이 다르고, ④는 가입 기한은 맞지만 혜택이 다르다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 13
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.1264, 0.908, 0.3743]
+problem:
+  body: "광고문에서 대답을 찾을 수 ⟪없는⟫ 질문은?"
+  conditions:
+  - "新的一年, 新的快乐。为了欢迎春节, 我们△△超市2023年1月12日到1月20日有大减价活动! 满三百块钱就送到家。大家快来吧!"
+  - "(닭고기 11.95, 생선 56.30, 기름 35.90의 가격표가 붙은 그림)"
+  - "地址: 南京路12××号, 电话: 6322-12××"
+  - "减价: 세일하다"
+  passage: 2023-suneung-l2-zh-13
+  passageOnly: true
+  choices:
+  - "△△超市在哪儿?"
+  - "活动一共有几天?"
+  - "△△超市几点开?"
+  - "活动几月几号结束?"
+  - "满多少钱可以送到家?"
+format: choice
+answer:
+  value: "△△超市几点开?"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "광고문에서 정보 찾기"
+  course2015: 중국어Ⅰ
+hint: "질문마다 장소, 기간, 시각, 날짜, 금액 중 무엇을 묻는지 적고 광고문에서 짝을 찾아보세요."
+firstIdea: "광고문에는 날짜, 금액, 주소, 전화번호가 나온다. 다섯 질문을 여기에 맞춰 본다."
+steps:
+- title: "답이 있는 질문"
+  body: "주소는 南京路(①), 행사는 1월 12일부터 20일까지 9일(②)이며 1월 20일에 끝난다(④). 300위안이 되면 집까지 배달한다(⑤)."
+  why: "满三百块钱就送到家의 满은 금액이 그만큼 찬다는 뜻이다."
+- title: "답이 없는 질문"
+  body: "문을 여는 시각은 광고문에 없다. 정답은 ③."
+  why: "광고문에는 날짜만 있고 点으로 나타낸 시각이 없다."
+pitfalls:
+- "②는 며칠인지 직접 적혀 있지 않지만 시작일과 마지막 날로 계산할 수 있으므로 답이 있는 질문이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

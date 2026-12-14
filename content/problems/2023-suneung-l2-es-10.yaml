@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-es, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.1264, 0.497, 0.2974]
+problem:
+  body: "그림과 대화의 내용으로 보아 빈칸에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "(책상 그림: 책상 위 왼쪽부터 모니터와 키보드, 컴퓨터 본체, 손목시계, 유리컵이 있고, 책상 아래에 배낭과 곰 인형이 있다.)"
+  - "A: ¿Sabes dónde está mi reloj?"
+  - "B: Sí, está ____."
+  passage: 2023-suneung-l2-es-10
+  passageOnly: true
+  choices:
+  - "debajo de la mesa"
+  - "enfrente de la mesa"
+  - "al lado de la mochila"
+  - "encima del ordenador"
+  - "entre el ordenador y el vaso"
+format: choice
+answer:
+  value: "entre el ordenador y el vaso"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "위치를 나타내는 표현"
+  course2015: 스페인어Ⅰ
+hint: "A가 찾는 물건을 그림에서 먼저 찾고, 선택지마다 기준이 되는 사물과 견주어 위치를 확인해 보세요."
+firstIdea: "reloj는 시계이다. 시계가 놓인 자리를 그림에서 확인한 뒤 선택지의 위치 표현과 맞춰 본다."
+steps:
+- title: "시계의 위치"
+  body: "시계는 책상 위에서 컴퓨터와 유리컵 사이에 있다. entre A y B는 ‘A와 B 사이에’이므로 정답은 ⑤."
+  why: "ordenador는 컴퓨터, vaso는 유리컵이다."
+- title: "다른 위치"
+  body: "①은 책상 아래, ②는 책상 맞은편, ③은 배낭 옆, ④는 컴퓨터 위이다. 책상 아래에는 배낭과 곰 인형만 있다."
+  why: "위치 표현의 앞부분과 기준이 되는 사물을 모두 그림과 대조한다."
+pitfalls:
+- "시계가 책상 위에 있다고 encima를 고르지 않는다. ④의 기준은 책상이 아니라 컴퓨터이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

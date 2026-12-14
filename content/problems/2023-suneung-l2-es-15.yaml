@@ -1,0 +1,62 @@
+exam: { year: 2023, kind: suneung, subject: l2-es, part: elective }
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.2508, 0.908, 0.5135]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?"
+  conditions:
+  - "A: ¡Buenas tardes! ¿____?"
+  - "B: Necesito una chaqueta para esta primavera."
+  - "A: ¿____?"
+  - "B: Algo ligera y de color claro, por favor."
+  - "A: ¿____?"
+  - "B: Me gusta. ¿Me la puedo probar?"
+  - "A: Claro que sí. Aquí tiene."
+  - "<보기> a. En qué puedo ayudarle"
+  - "<보기> b. Cómo la quiere"
+  - "<보기> c. Qué tal esta de color blanco"
+  passage: 2023-suneung-l2-es-15
+  passageOnly: true
+  choices:
+  - "a-b-c"
+  - "b-a-c"
+  - "b-c-a"
+  - "c-a-b"
+  - "c-b-a"
+format: choice
+answer:
+  value: "a-b-c"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "옷 가게에서의 대화"
+  course2015: 스페인어Ⅰ
+hint: "빈칸마다 바로 뒤에 오는 손님의 대답이 무엇을 말하는지 적고, 그 대답이 나올 질문을 고르세요."
+firstIdea: "손님 B의 대답은 필요한 물건, 원하는 특징, 마음에 든다는 반응의 순서로 나온다."
+steps:
+- title: "첫째와 둘째 빈칸"
+  body: "‘봄에 입을 재킷이 필요해요’는 무엇을 도와 드릴지 묻는 a에 대한 답이다. ‘가볍고 밝은색으로요’는 어떤 것을 원하는지 묻는 b에 대한 답이다."
+  why: "b의 la는 앞에서 말한 chaqueta를 받으므로 재킷이 나온 뒤에 와야 한다."
+- title: "셋째 빈칸"
+  body: "‘마음에 들어요. 입어 봐도 될까요?’는 흰색 재킷을 권하는 c에 대한 반응이다. 순서는 a-b-c이므로 정답은 ①."
+  why: "밝은색을 원한다는 말을 들은 뒤에 흰색 옷을 보여 준다."
+pitfalls:
+- "색을 말하는 c를 ‘de color claro’ 앞에 두지 않는다. 점원은 손님의 조건을 들은 다음에 알맞은 옷을 권한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

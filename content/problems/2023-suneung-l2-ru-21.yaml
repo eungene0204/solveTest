@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 21
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.7783, 0.908, 0.9013]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점]"
+  conditions:
+  - "А: Ты так хорошо играешь в теннис! ____ ты играешь?"
+  - "Б: Уже почти пять лет."
+  passage: 2023-suneung-l2-ru-21
+  passageOnly: true
+  choices:
+  - "С кем"
+  - "Как давно"
+  - "Во сколько"
+  - "В какие дни"
+  - "В котором часу"
+format: choice
+answer:
+  value: "Как давно"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "대답에 맞는 의문사"
+  course2015: 러시아어Ⅰ
+hint: "B의 대답이 시각, 요일, 기간 가운데 무엇인지 먼저 정해 보세요."
+firstIdea: "B는 ‘벌써 거의 5년’이라고 했다. 이 답이 나올 의문사를 찾는다."
+steps:
+- title: "알맞은 의문사"
+  body: "пять лет는 이어져 온 기간이므로 ‘얼마나 오래’를 묻는 Как давно가 들어간다. 정답은 ②."
+  why: "질문의 играешь가 현재형이므로 5년 전부터 지금까지 쳐 왔다는 뜻이다."
+- title: "다른 의문사"
+  body: "①은 누구와, ③과 ⑤는 몇 시에, ④는 무슨 요일에인지 묻는다."
+  why: "③의 Во сколько는 수가 들어간 대답이 나오지만 시각을 묻는 말이다."
+pitfalls:
+- "сколько가 있다고 ③을 고르지 않는다. во сколько는 ‘몇 시에’이다. 기간을 물을 때는 Сколько лет처럼 전치사 во 없이 쓴다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

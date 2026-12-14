@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: l2-ja, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.784, 0.497, 0.9015]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "パク: いつも 早いですね。小林さんも 電車ですか。"
+  - "小林: いいえ、私は 車です。おそく なると 道が こむので、____ いる 時間に 来るんです。"
+  passage: 2023-suneung-l2-ja-5
+  passageOnly: true
+  choices:
+  - "すいて"
+  - "やんで"
+  - "つづいて"
+  - "とおって"
+  - "とまって"
+format: choice
+answer:
+  value: "すいて"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "교통 상황을 나타내는 동사"
+  course2015: 일본어Ⅰ
+hint: "고바야시가 일찍 오는 까닭을 찾아보고, 빈칸의 말이 어떤 시간을 꾸미는지 생각해 보세요."
+firstIdea: "늦어지면 길이 붐비기 때문에(ので) 일찍 온다고 했다."
+steps:
+- title: "반대 상태 찾기"
+  body: "道が こむ는 ‘길이 막히다’이고 道が すく는 ‘길이 한산하다’이다. ‘한산한 시간에 온다’가 되므로 정답은 ①."
+  why: "ので가 이유를 나타내므로 그 이유를 피하는 행동이 뒤에 온다."
+- title: "다른 동사"
+  body: "やむ는 ‘(비가) 그치다’, つづく는 ‘이어지다’, とおる는 ‘지나다’, とまる는 ‘멈추다’이다."
+  why: "비가 그치거나, 길이 이어지거나, 차가 지나거나 멈추는 것은 모두 길에 차가 적다는 뜻이 아니다."
+pitfalls:
+- "길이 나온다고 とおって를 고르지 않는다. 빈칸은 시간을 꾸미는 말로, 길이 어떤 상태인 시간인지 나타낸다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

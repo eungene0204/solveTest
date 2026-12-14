@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 27
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.1264, 0.908, 0.3296]
+problem:
+  body: "빈칸에 들어갈 말을 <보기>의 낱말 카드로 완성할 때 순서대로 바르게 배열한 것은? [1점]"
+  conditions:
+  - "A: 我有____你。"
+  - "B: 什么事? 你说吧。"
+  - "<보기> a. 事, b. 问, c. 想"
+  passage: 2023-suneung-l2-zh-27
+  passageOnly: true
+  choices:
+  - "a-b-c"
+  - "a-c-b"
+  - "b-a-c"
+  - "b-c-a"
+  - "c-a-b"
+format: choice
+answer:
+  value: "a-c-b"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "동사가 이어지는 문장의 어순"
+  course2015: 중국어Ⅰ
+hint: "세 낱말이 각각 명사인지 동사인지 적고, 빈칸 앞의 有와 빈칸 뒤의 你에 어떤 말이 이어질 수 있는지 생각해 보세요."
+firstIdea: "빈칸 앞에는 有, 뒤에는 你가 있다. 有 뒤에는 명사가, 你 앞에는 동사가 와야 한다."
+steps:
+- title: "有의 목적어"
+  body: "有 뒤에 올 명사는 事이다. 有事는 ‘일이 있다’이고, B가 什么事?라고 되묻는 것과 맞는다."
+  why: "有 뒤의 명사로 무엇을 할지 덧붙일 때는 ‘有+명사+동사’의 순서로 쓴다."
+- title: "想과 问"
+  body: "想은 ‘~하고 싶다’로 동사 앞에 오고, 问은 你를 목적어로 받는다. 我有事想问你(너에게 묻고 싶은 일이 있어)이므로 a-c-b, 정답은 ②."
+  why: "조동사는 동사 앞에 놓인다."
+pitfalls:
+- "우리말 순서대로 ‘묻고 싶은 일’을 有 뒤에 그대로 놓지 않는다. 명사가 먼저 온다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 25
+paperType: shared
+paperPage: 4
+paperCrop: [0.09, 0.7228, 0.497, 0.9014]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?"
+  conditions:
+  - "А: Наташа, помоги мне сделать домашнее задание. Оно очень трудное."
+  - "Б: ____, я занята."
+  - "А: Ничего."
+  - "<보기> a. Прости"
+  - "<보기> b. Извини"
+  - "<보기> c. Попроси"
+  - "<보기> d. Осторожно"
+  passage: 2023-suneung-l2-ru-25
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, c"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "a, b"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "부탁에 답하기"
+  course2015: 러시아어Ⅰ
+hint: "B가 바쁘다고 말하기 전에 어떤 말을 할지, A의 Ничего가 무엇에 대한 대답인지 생각해 보세요."
+firstIdea: "A는 숙제를 도와 달라고 했고 B는 바쁘다고 한다. A는 괜찮다고 답했다."
+steps:
+- title: "알맞은 말"
+  body: "도와주지 못해 ‘미안해, 바빠’라고 말하는 상황이다. Прости와 Извини는 모두 ‘미안해’이므로 a와 b가 맞다. 정답은 ①."
+  why: "둘 다 ты로 부르는 사이에 쓰는 명령형이다."
+- title: "맞지 않는 말"
+  body: "Попроси는 ‘부탁해 봐’, Осторожно는 ‘조심해’이다."
+  why: "‘괜찮아’라는 대답은 사과를 들었을 때 나온다."
+pitfalls:
+- "Прости와 Попроси는 글자가 비슷하다. простить는 용서하다, попросить는 부탁하다이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

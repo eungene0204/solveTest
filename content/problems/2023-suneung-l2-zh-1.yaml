@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.2085, 0.497, 0.3846]
+problem:
+  body: "그림의 발음 기호 중 두 개를 조합하여 만들 수 있는 발음에 해당하는 글자는? [1점]"
+  conditions:
+  - "(돌사자 네 마리 그림. 들고 있는 원에 차례로 g, d, uō, àn이 적혀 있다.)"
+  passage: 2023-suneung-l2-zh-1
+  passageOnly: true
+  choices:
+  - "多"
+  - "做"
+  - "歌"
+  - "带"
+  - "班"
+format: choice
+answer:
+  value: "多"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "성모와 운모의 결합"
+  course2015: 중국어Ⅰ
+hint: "성모 두 개와 운모 두 개로 만들 수 있는 발음을 모두 적고, 성조까지 같은 글자를 찾아보세요."
+firstIdea: "g와 d는 성모이고 uō와 àn은 성조가 붙은 운모이다. 성모 하나와 운모 하나를 묶으면 된다."
+steps:
+- title: "만들 수 있는 발음"
+  body: "guō, duō, gàn, dàn의 네 가지가 나온다. 이 가운데 선택지에 있는 것은 duō로 읽는 多이다. 정답은 ①."
+  why: "운모에 성조가 이미 표시되어 있으므로 성조를 바꿀 수 없다."
+- title: "다른 글자"
+  body: "做는 zuò, 歌는 gē, 带는 dài, 班은 bān이다."
+  why: "做는 성모와 성조가, 歌와 带는 운모가, 班은 성모와 성조가 주어진 기호와 다르다."
+pitfalls:
+- "做의 운모가 uo이고 歌의 성모가 g라서 헷갈리기 쉽다. 성모, 운모, 성조가 모두 맞아야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

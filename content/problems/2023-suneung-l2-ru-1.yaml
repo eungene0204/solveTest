@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: l2-ru, part: elective }
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.2086, 0.497, 0.42]
+problem:
+  body: "□에 들어갈 글자를 순서대로 조합하여 만들 수 있는 낱말에 해당하는 그림은? [1점]"
+  conditions:
+  - "(물가 바위에 웅크려 앉은 소녀를 그린 그림) Автором ка□тины «Алёнушка» является русский х□дожник Виктор Васнецов. Он написал пе□альную девуш□у, которая уст□ла от тяжёлой жизни."
+  passage: 2023-suneung-l2-ru-1
+  passageOnly: true
+  choices:
+  - "(그림) 셔츠"
+  - "(그림) 숟가락"
+  - "(그림) 펜"
+  - "(그림) 고양이"
+  - "(그림) 전등"
+format: choice
+answer:
+  value: "(그림) 펜"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "낱말의 철자"
+  course2015: 러시아어Ⅰ
+hint: "글이 화가와 그림에 관한 내용임을 떠올리며 다섯 낱말을 완성하고, 빈칸의 글자만 순서대로 적어 보세요."
+firstIdea: "글은 그림 «Алёнушка»와 화가를 소개한다. 그림, 화가, 슬픈, 소녀, 지쳤다에 해당하는 낱말을 떠올린다."
+steps:
+- title: "글자 채우기"
+  body: "картины, художник, печальную, девушку, устала이므로 빈칸은 차례로 р, у, ч, к, а이다."
+  why: "девушку는 написал의 목적어라서 대격 어미 -у가 붙은 꼴이다."
+- title: "낱말 만들기"
+  body: "р-у-ч-к-а를 이으면 ручка(펜)이다. 정답은 ③."
+  why: "①은 рубашка, ②는 ложка, ④는 кошка, ⑤는 лампа이다."
+pitfalls:
+- "рубашка도 р, у로 시작하고 -ка로 끝난다. 글자가 다섯 개뿐임을 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

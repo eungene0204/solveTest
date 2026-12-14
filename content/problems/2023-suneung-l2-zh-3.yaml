@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.5406, 0.497, 0.662]
+problem:
+  body: "밑줄 친 부분의 한자 표기가 옳은 것만을 고른 것은?"
+  conditions:
+  - "a. 请拿一下⟪行季⟫。"
+  - "b. 我喜欢听⟪音东⟫。"
+  - "c. 我要⟪参观⟫故宫。"
+  - "d. 你别再⟪生气⟫了。"
+  passage: 2023-suneung-l2-zh-3
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, c"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "c, d"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "한자 표기"
+  course2015: 중국어Ⅰ
+hint: "문장마다 밑줄 친 낱말이 무슨 뜻이어야 하는지 정하고, 그 낱말을 직접 써서 비교해 보세요."
+firstIdea: "a와 b는 밑줄 앞의 동사 拿(들다), 听(듣다)이, c는 밑줄 뒤의 故宫(고궁)이 어떤 낱말이 와야 하는지 알려 준다."
+steps:
+- title: "잘못 쓴 낱말"
+  body: "a는 ‘짐을 들어 주세요’이므로 行李로, b는 ‘음악 듣기를 좋아한다’이므로 音乐로 써야 한다."
+  why: "季와 李, 东과 乐는 모양이 비슷해 바꿔 쓰기 쉽다."
+- title: "바르게 쓴 낱말"
+  body: "c의 参观(둘러보다)과 d의 生气(화내다)는 표기가 맞다. c, d이므로 정답은 ⑤."
+  why: "故宫은 고궁 박물관이므로 参观과 어울리고, 别…了는 ‘~하지 마’이다."
+pitfalls:
+- "季는 季节(계절)에 쓰는 글자이다. 윗부분에 획이 하나 더 있는지 살펴 李와 구별한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

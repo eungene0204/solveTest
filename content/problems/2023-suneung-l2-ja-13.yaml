@@ -1,0 +1,59 @@
+exam: { year: 2023, kind: suneung, subject: l2-ja, part: elective }
+number: 13
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.2795, 0.908, 0.4643]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "A: コーヒーと お茶しか ないんだけど、__(a)__？"
+  - "B: お茶の ほうが いいな。コーヒー __(b)__。"
+  - "A: わかった。ちょっと 待ってて。"
+  passage: 2023-suneung-l2-ja-13
+  passageOnly: true
+  choices:
+  - "(a) どっちが 好き (b) 飲みたいね"
+  - "(a) どっちが いい (b) 飲めないんだ"
+  - "(a) どれが ほしい (b) 飲みたく ない"
+  - "(a) どれでも いい (b) まだ 飲んでないよ"
+  - "(a) どんな 物が ほしい (b) 飲みたがってる"
+format: choice
+answer:
+  value: "(a) どっちが いい (b) 飲めないんだ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "고르기를 묻고 답하기"
+  course2015: 일본어Ⅰ
+hint: "A가 내놓은 음료가 몇 가지인지 세고, B가 차를 고른 까닭으로 무엇이 자연스러운지 생각해 보세요."
+firstIdea: "고를 것은 커피와 차 두 가지이고, B는 ～の ほうが로 하나를 골랐다."
+steps:
+- title: "(a)"
+  body: "둘 중 하나를 고르게 할 때는 どっち를 쓴다. どれ는 셋 이상일 때 쓰므로 ③, ④는 맞지 않고, 마실 것이 이미 정해져 있으므로 어떤 물건인지 묻는 ⑤도 맞지 않는다."
+  why: "お茶の ほうが いい는 둘을 견준 대답이다."
+- title: "(b)"
+  body: "차를 고른 뒤 커피에 대해 덧붙이는 말이므로 ‘커피는 못 마시거든’이 자연스럽다. ①처럼 ‘커피 마시고 싶네’라고 하면 앞말과 어긋난다. 정답은 ②."
+  why: "～んだ는 까닭을 설명할 때 붙인다."
+pitfalls:
+- "(b)만 보면 ③의 飲みたく ない도 들어갈 수 있다. (a)의 의문사로 걸러야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

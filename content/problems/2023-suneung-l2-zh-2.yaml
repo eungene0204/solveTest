@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.09, 0.3963, 0.497, 0.5289]
+problem:
+  body: "밑줄 친 부분과 성조 배열이 같은 것만을 <보기>에서 고른 것은?"
+  conditions:
+  - "您多大⟪年纪⟫?"
+  - "<보기> a. 电话"
+  - "<보기> b. 文化"
+  - "<보기> c. 妈妈"
+  - "<보기> d. 学校"
+  passage: 2023-suneung-l2-zh-2
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, c"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "b, d"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "성조의 배열"
+  course2015: 중국어Ⅰ
+hint: "年纪를 소리 내어 읽고 두 글자의 성조를 숫자로 적은 뒤 보기의 낱말도 같은 방식으로 적어 보세요."
+firstIdea: "성조 배열은 글자마다 성조를 적으면 바로 비교할 수 있다."
+steps:
+- title: "기준 낱말"
+  body: "年纪는 niánjì로 제2성과 제4성이 이어진다."
+  why: "您多大年纪?는 나이를 정중하게 묻는 말이다."
+- title: "보기 비교"
+  body: "文化는 wénhuà, 学校는 xuéxiào로 모두 제2성 뒤에 제4성이 온다. 电话는 diànhuà로 제4성이 두 번, 妈妈는 māma로 제1성 뒤에 경성이 온다. b, d이므로 정답은 ④."
+  why: "첫 글자가 제2성인지부터 보면 a와 c를 바로 지울 수 있다."
+pitfalls:
+- "电话는 뒤 글자가 제4성이라 같아 보인다. 첫 글자의 성조도 확인해야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

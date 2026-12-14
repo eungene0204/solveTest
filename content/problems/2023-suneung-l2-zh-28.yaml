@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 28
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.3696, 0.908, 0.491]
+problem:
+  body: "문장 표현이 옳은 것만을 고른 것은?"
+  conditions:
+  - "a. 他正在到车站。"
+  - "b. 王老师正在上汉语课。"
+  - "c. 他来的时候, 我正在玩儿电脑。"
+  - "d. 我正在休息休息, 别给我打电话。"
+  passage: 2023-suneung-l2-zh-28
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, c"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "b, c"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "동작의 진행을 나타내는 正在"
+  course2015: 중국어Ⅰ
+hint: "네 문장의 동사가 한동안 이어질 수 있는 동작인지, 동사의 모양이 바뀌지 않았는지 살펴보세요."
+firstIdea: "네 문장에 모두 正在가 있다. 正在와 함께 쓸 수 없는 동사를 찾는 문제이다."
+steps:
+- title: "바른 문장"
+  body: "上课(수업하다)와 玩儿电脑(컴퓨터를 하다)는 한동안 이어지는 동작이므로 正在와 함께 쓸 수 있다. b, c이므로 정답은 ③."
+  why: "正在는 ‘지금 ~하고 있다’로 이어지고 있는 동작을 나타낸다."
+- title: "틀린 문장"
+  body: "到는 ‘도착하다’로 그 순간에 끝나므로 正在와 쓰지 않는다(a). 休息休息처럼 동사를 겹치면 ‘잠깐 ~하다’라는 뜻이 되어 진행과 함께 쓸 수 없다(d)."
+  why: "d는 我正在休息로 고치면 된다."
+pitfalls:
+- "d는 우리말로 ‘쉬고 있으니 전화하지 마’가 자연스러워 맞아 보인다. 동사를 겹쳤는지 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

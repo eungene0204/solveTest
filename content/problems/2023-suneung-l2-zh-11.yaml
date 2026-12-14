@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: l2-zh, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.09, 0.4724, 0.497, 0.6518]
+problem:
+  body: "대화를 이해한 내용으로 알맞지 ⟪않은⟫ 것은?"
+  conditions:
+  - "A: 妈, 这只小狗真可爱。你从哪儿带来的?"
+  - "B: 从奶奶家。它才三个月大, 我们好好儿照顾它吧。"
+  - "A: 那我先给它起个名字吧。它毛白白的, 就叫小白, 怎么样?"
+  - "B: 好, 这名字真好听!"
+  passage: 2023-suneung-l2-zh-11
+  passageOnly: true
+  choices:
+  - "小白는 A가 지어 준 이름이다."
+  - "小白는 털이 하얘서 지은 이름이다."
+  - "B는 할머니 댁에서 小白를 데려왔다."
+  - "小白는 태어난 지 겨우 3개월이 되었다."
+  - "A는 할머니 댁에서 小白를 본 적이 있다."
+format: choice
+answer:
+  value: "A는 할머니 댁에서 小白를 본 적이 있다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "대화 내용 파악"
+  course2015: 중국어Ⅰ
+hint: "강아지를 데려온 사람, 이름을 지은 사람, 강아지의 나이를 대화에서 각각 찾아 표시해 보세요."
+firstIdea: "A는 자녀, B는 엄마이다. 누가 한 일인지 나누어 읽으면 선택지를 확인하기 쉽다."
+steps:
+- title: "어긋난 내용"
+  body: "A는 강아지를 어디에서 데려왔느냐고 물었다. 할머니 댁에서 본 적이 있다는 말은 없고 처음 보는 상황이므로 정답은 ⑤."
+  why: "경험을 나타내는 过도 쓰이지 않았다."
+- title: "맞는 내용"
+  body: "A가 给它起个名字라며 이름을 지었고(①), 毛白白的가 이유이다(②). 从奶奶家는 할머니 댁에서 데려왔다는 말이고(③), 才三个月大는 겨우 3개월이라는 뜻이다(④)."
+  why: "才는 숫자 앞에서 ‘겨우’라는 뜻을 더한다."
+pitfalls:
+- "할머니 댁이 나온다고 ⑤를 맞다고 여기지 않는다. 그곳에 다녀온 사람은 B이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
