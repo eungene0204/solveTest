@@ -310,16 +310,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                         <h2>첫 발상</h2>
                         <div {...html(renderMarkdown(d.firstIdea))} />
                       </div>
-                      <h2 className="solution-heading">단계별 풀이</h2>
-                      {d.steps.length > 1 && (
-                        <nav className="step-nav" aria-label="단계로 이동">
-                          {d.steps.map((_, i) => (
-                            <a key={i} href={`#step-${i + 1}`}>
-                              {i + 1}단계
-                            </a>
-                          ))}
-                        </nav>
-                      )}
+                      <h2 className="solution-heading">풀이</h2>
                       <ol className="steps">
                         {d.steps.map((s, i) => (
                           <li
