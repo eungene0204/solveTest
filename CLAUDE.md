@@ -19,6 +19,7 @@
 
 - **완료 기준**: `npm test`, `npm run check`, `npm run build:preview`, `npm run build` 네 개가 모두 통과하고, 바꾼 문항 페이지를 375px 폭에서 확인해 가로 넘침이 없어야 끝난 것이다.
 - **자동 커밋**: 작업에 필요한 검증을 마치면 최종 응답 전에 이번 작업에서 변경한 내용만 스테이징하고 한국어 메시지로 로컬 커밋한다. 커밋 해시를 확인해 최종 응답에 적는다.
+- **배포**: 배포하기 전에 항상 푸시한다. 운영 배포는 `npm run deploy`로만 한다(현재 브랜치를 푸시한 뒤 그 커밋만 Vercel에 올린다). `vercel deploy`를 직접 실행하지 않는다.
 - **문항 콘텐츠**: `content/problems/<id>.yaml` 한 파일이 한 문항이다. 공개 조건은 `src/lib/schema.ts`의 `publishBlockers`가 유일한 기준이며, 조건을 우회하지 말고 빠진 검수 기록을 채운다. 공식 문제지 주소를 구하지 못한 회차는 사용자가 정한 경우에만 `exams.ts`의 `noOfficialPaper`로 `paperUrl` 요구를 면제한다.
 - **문항 작업 전반**(본문 옮기기·해설·검수·업로드): Claude와 Codex는 저장소의 [low-token-verification](.claude/skills/low-token-verification/SKILL.md)을 적용한다. 새 문항 발행에는 아래 발행 스킬도 적용한다.
 - **검수**: 작성과 분리된 절차로 수행한다(ADR 0006, 절차는 `docs/review-sheet.md`). `by`에는 실제로 검수한 주체(Codex·Claude·사람 등)를, `note`에는 방법을 적는다. 독립 재풀이는 해설을 보지 않은 새 맥락에서 푼 것만 인정한다.
