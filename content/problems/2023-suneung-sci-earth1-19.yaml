@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth1, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1275, 0.915, 0.47]
+problem:
+  body: "그림 (가)와 (나)는 어느 두 지역의 지질 단면을, (다)는 시간에 따른 방사성 원소 X와 Y의 붕괴 곡선을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "화강암 A, B에는 X와 Y 중 서로 다른 한 종류만 있고 현재 함량은 25%, 12.5% 중 서로 다른 하나. 두 지역의 셰일에서는 삼엽충이 산출된다. X의 반감기는 약 1억 년, Y는 약 0.5억 년. (가)는 화강암 A에 셰일 조각이 있고 (나)는 셰일에 화강암 B 조각이 있다."
+  - "ㄱ. (가)에서는 관입이 나타난다."
+  - "ㄴ. B에 포함되어 있는 방사성 원소는 X이다."
+  - "ㄷ. 현재의 함량으로부터 1억 년 후의 (A의 방사성 원소 함량)/(B의 함량)은 1이다."
+  passage: 2023-suneung-sci-earth1-19
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "상대 연령과 방사성 동위 원소"
+  course2015: 지구과학Ⅰ
+hint: "암석 조각이 어느 쪽에 들어 있는지로 선후를 정하자."
+firstIdea: "B는 셰일보다 오래되었다."
+steps:
+- title: "선후 관계"
+  body: "(가)는 A가 셰일을 관입했고, (나)는 B가 셰일보다 먼저다. 삼엽충 셰일은 고생대이므로 B는 3억 년(X, 12.5%), A는 1억 년(Y, 25%)이다."
+  why: "포획된 조각이 더 오래된 암석이다."
+- title: "보기 판단"
+  body: "1억 년 후 A는 25%의 1/4, B는 12.5%의 1/2로 모두 6.25%가 되어 ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "반감기를 지난 횟수만큼 절반이 된다."
+pitfalls:
+- "반감기가 다른 두 원소는 같은 시간에도 감소 비율이 다르다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

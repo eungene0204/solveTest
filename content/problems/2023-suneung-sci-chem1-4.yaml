@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.2096, 0.915, 0.6118]
+problem:
+  body: "다음은 학생 A가 수행한 탐구 활동이다. 학생 A의 결론이 타당할 때, 다음 중 ㉠으로 적절한 것은?"
+  conditions:
+  - "가설: 극성 공유 결합을 형성한 어떤 원자의 부분 전하 부호는 다른 분자에서도 바뀌지 않는다."
+  - "가설에 일치하는 분자 쌍: HF와 $CH_4$, HF와 $OF_2$. 어긋나는 분자 쌍: $OF_2$와 $CO_2$, ㉠."
+  passage: 2023-suneung-sci-chem1-4
+  passageOnly: true
+  choices:
+  - "$H_2O$과 $CH_4$"
+  - "$H_2O$과 $CO_2$"
+  - "$CO_2$와 $CF_4$"
+  - "$NH_3$와 $NF_3$"
+  - "$NF_3$와 $OF_2$"
+format: choice
+answer:
+  value: "$NH_3$와 $NF_3$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "전기 음성도와 결합의 극성"
+  course2015: 화학Ⅰ
+hint: "두 분자에 공통인 원자의 부분 전하가 뒤바뀌는 쌍을 찾자."
+firstIdea: "결합 상대의 전기 음성도가 부호를 정한다."
+steps:
+- title: "부호 판정"
+  body: "$NH_3$의 N은 H보다 전기 음성도가 커서 $\\delta^-$, $NF_3$의 N은 F보다 작아 $\\delta^+$이다."
+  why: "전기 음성도가 큰 원자가 음전하를 띤다."
+- title: "정답"
+  body: "다른 쌍의 공통 원자는 부호가 같으므로 ㉠은 $NH_3$와 $NF_3$이다."
+  why: "가설에 어긋나려면 부호가 바뀌어야 한다."
+pitfalls:
+- "한 분자 안의 부호가 아니라 두 분자에 공통인 원자를 비교한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

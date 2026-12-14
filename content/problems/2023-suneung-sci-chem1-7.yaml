@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.3636, 0.497, 0.6831]
+problem:
+  body: "그림은 온도가 다른 두 밀폐된 진공 용기 (가)와 (나)에 같은 양의 H₂O(l)을 넣은 후 시간에 따른 H₂O(l)의 양 / H₂O(g)의 양을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가)에서는 $t_2$, (나)에서는 $t_3$에 동적 평형에 도달하였다. $0 < t_1 < t_2 < t_3$. 그래프의 비는 (가)에서 $t_1$일 때보다 $t_2$일 때가 작고 $t_3$일 때는 $t_2$일 때와 같으며, (나)에서는 $t_1$, $t_2$, $t_3$ 순으로 작아진다."
+  - "ㄱ. (가)에서 $H_2O(g)$의 양은 $t_2$일 때가 $t_1$일 때보다 많다."
+  - "ㄴ. (나)에서 $t_3$일 때 $H_2O(g)$가 $H_2O(l)$로 되는 반응은 일어나지 않는다."
+  - "ㄷ. $t_2$일 때 증발 속도/응축 속도는 (가)가 (나)보다 크다."
+  passage: 2023-suneung-sci-chem1-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "동적 평형"
+  course2015: 화학Ⅰ
+hint: "평형 전에는 증발 속도가 응축 속도보다 크다."
+firstIdea: "비가 작아지면 기체가 늘어난 것이다."
+steps:
+- title: "그래프 해석"
+  body: "(가)의 비가 $t_1$에서 $t_2$로 작아졌으므로 기체가 늘었다. 따라서 ㄱ은 옳다. 평형에서도 증발과 응축은 같은 속도로 계속되므로 ㄴ은 틀리다."
+  why: "전체 $H_2O$의 양은 일정하다."
+- title: "속도 비교"
+  body: "$t_2$에서 증발 속도/응축 속도는 평형인 (가)가 1이고, 평형 전인 (나)는 1보다 크다. 따라서 ㄷ은 틀리고 옳은 것은 ㄱ뿐이다."
+  why: "평형에서는 두 속도가 같고, 평형 전에는 증발이 응축보다 빠르다."
+pitfalls:
+- "동적 평형은 반응이 멈춘 상태가 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

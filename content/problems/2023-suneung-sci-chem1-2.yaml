@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.4487, 0.497, 0.6683]
+problem:
+  body: "그림은 2주기 원소 X～Z로 구성된 분자 (가)와 (나)의 루이스 전자점식을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(단, X～Z는 임의의 원소 기호이다.)"
+  - "(가)는 Y를 가운데 두고 두 X가 각각 2중 결합을 한다. (나)는 Y가 X와 2중 결합, 두 Z와 단일 결합을 하며 X, Z는 비공유 전자쌍을 가진다."
+  - "ㄱ. X는 산소(O)이다."
+  - "ㄴ. (나)에서 단일 결합의 수는 3이다."
+  - "ㄷ. 비공유 전자쌍 수는 (나)가 (가)의 2배이다."
+  passage: 2023-suneung-sci-chem1-2
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "루이스 전자점식"
+  course2015: 화학Ⅰ
+hint: "가운데 원자가 2중 결합 2개를 만드는 분자를 떠올리자."
+firstIdea: "(가)는 CO₂, (나)는 COF₂다."
+steps:
+- title: "분자 정하기"
+  body: "(가)는 $CO_2$이므로 X는 O, Y는 C이고, (나)는 $COF_2$이므로 Z는 F이다."
+  why: "원자가 전자 수가 결합 수를 정한다."
+- title: "보기 판단"
+  body: "(나)의 단일 결합은 2개이므로 ㄴ은 틀리다. 비공유 전자쌍은 $CO_2$ 4개, $COF_2$ 8개로 ㄷ은 옳다. 정답은 ㄱ, ㄷ이다."
+  why: "원자별 비공유 전자쌍을 더한다."
+pitfalls:
+- "2중 결합을 단일 결합으로 세지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

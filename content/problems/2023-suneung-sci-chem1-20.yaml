@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.5137, 0.915, 0.7131]
+problem:
+  body: "표는 t℃, 1기압에서 실린더 (가)와 (나)에 들어 있는 기체에 대한 자료이다. (X_bY_c의 분자량 / X_aY_2b의 분자량) × c/a는? (단, X와 Y는 임의의 원소 기호이다.)"
+  conditions:
+  - "(가): 질량비 $X_aY_{2b} : X_bY_c = 1 : 2$, 밀도 상댓값 9, X 원자 수/Y 원자 수 $\\frac{13}{24}$. (나): 질량비 3 : 1, 밀도 8, $\\frac{11}{28}$."
+  passage: 2023-suneung-sci-chem1-20
+  passageOnly: true
+  choices:
+  - "$\\frac{2}{3}$"
+  - "$\\frac{4}{3}$"
+  - "2"
+  - "$\\frac{8}{3}$"
+  - "$\\frac{10}{3}$"
+format: choice
+answer:
+  value: "$\\frac{8}{3}$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "기체의 밀도와 몰비"
+  course2015: 화학Ⅰ
+hint: "같은 온도·압력에서 밀도는 평균 분자량에 비례한다."
+firstIdea: "두 실린더에서 분자량을 연립한다."
+steps:
+- title: "분자량"
+  body: "$\\frac{3}{1/M_1+2/M_2}=9k$, $\\frac{4}{3/M_1+1/M_2}=8k$를 풀면 $M_2/M_1=\\frac{4}{3}$이다. 몰비는 (가) 2:3, (나) 4:1이다."
+  why: "질량을 분자량으로 나누면 몰수다."
+- title: "원자 수"
+  body: "$\\frac{2a+3b}{4b+3c}=\\frac{13}{24}$, $\\frac{4a+b}{8b+c}=\\frac{11}{28}$에서 $a:b:c=2:3:4$이다. $\\frac{4}{3}\\times 2=\\frac{8}{3}$."
+  why: "두 식으로 세 미지수의 비가 정해진다."
+pitfalls:
+- "질량비를 그대로 몰비로 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

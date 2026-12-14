@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio1, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1275, 0.915, 0.5585]
+problem:
+  body: "다음은 어떤 집안의 유전 형질 (가)와 (나)에 대한 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가), (나)의 유전자는 같은 염색체에 있다. (가)는 A가 a에 대해 완전 우성. (나)는 E, F, G에 의해 결정되며 E는 F, G에, F는 G에 우성이다."
+  - "가계도: 1(발현 남)과 2(정상 여)의 딸 3(정상), ⓐ. ⓐ와 4(정상 남)의 아들 5(발현). (E+F, F+G 상대량) 1: ?, ㉠ / 2: ?, ? / 3: 1, 1 / ⓐ: ㉡, 1 / 4: 0, 1 / 5: 1, ㉢. ㉠～㉢은 0, 1, 2."
+  - "ㄱ. ⓐ의 (가)의 유전자형은 동형 접합성이다."
+  - "ㄴ. 이 가계도 구성원 중 A와 G를 모두 갖는 사람은 2명이다."
+  - "ㄷ. 5의 동생이 태어날 때 (가), (나)의 표현형이 모두 2와 같을 확률은 1/2이다."
+  passage: 2023-suneung-sci-bio1-19
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "연관 유전과 가계도 분석"
+  course2015: 생명과학Ⅰ
+hint: "4의 값으로 상염색체인지 X 염색체인지부터 정하자."
+firstIdea: "X 염색체 유전이다."
+steps:
+- title: "유전자형"
+  body: "4는 E+F=0, F+G=1이다. 상염색체라면 GG로 F+G=2여야 하므로 X 염색체 유전이고 4는 G다. 남자인 1, 5의 F+G(㉠, ㉢)는 0 또는 1이므로 ㉡=2이고 ⓐ는 E와 F다. 3(E+F=1, F+G=1)은 E와 G이고, ⓐ와 3은 아버지에게서 같은 X를 받으므로 1은 E다(㉠=0, ㉢=1, 5는 F). (가)가 우성이면 발현한 1의 딸 3도 발현해야 하므로 a가 열성이다. 1의 E 염색체에 a가 있고, 5의 a는 ⓐ의 F 염색체, 곧 2에게서 온 것이다. 따라서 ⓐ는 aa다."
+  why: "아들은 어머니의 X 염색체를 받는다."
+- title: "보기 판단"
+  body: "2(정상이므로 G 염색체에 A), 3, 4가 A와 G를 함께 가져 3명이므로 ㄴ은 틀리다. 5의 동생이 2와 같은 표현형(정상, F)일 확률은 1/4이므로 ㄷ은 틀리다. 옳은 것은 ㄱ뿐이다."
+  why: "자녀 4가지 경우를 직접 적어 센다."
+pitfalls:
+- "(나)의 표현형 F는 유전자형 FG에서도 나타난다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

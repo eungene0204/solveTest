@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1275, 0.915, 0.378]
+problem:
+  body: "다음은 A(l)를 이용한 실험이다. y/x는? (단, A의 분자량은 a이고, 온도는 25℃로 일정하다.)"
+  conditions:
+  - "(가) 25℃에서 밀도가 $d_1$ g/mL인 A(l) 준비. (나) A 10 mL에 물을 넣어 수용액 Ⅰ 100 mL. (다) A 10 mL에 물을 넣어 수용액 Ⅱ 100 g을 만들고 밀도 측정."
+  - "Ⅰ의 몰 농도 x M, Ⅱ의 밀도 $d_2$ g/mL, 몰 농도 y M."
+  passage: 2023-suneung-sci-chem1-9
+  passageOnly: true
+  choices:
+  - "$\\frac{d_1}{d_2}$"
+  - "$\\frac{d_2}{d_1}$"
+  - "$d_2$"
+  - "$\\frac{10}{d_1}$"
+  - "$\\frac{10}{d_2}$"
+format: choice
+answer:
+  value: "$d_2$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "몰 농도"
+  course2015: 화학Ⅰ
+hint: "두 수용액에 든 A의 양은 같다. 부피만 비교하자."
+firstIdea: "농도비는 부피의 역비다."
+steps:
+- title: "부피 구하기"
+  body: "용질의 양은 같고 Ⅰ의 부피는 100 mL, Ⅱ의 부피는 $\\frac{100}{d_2}$ mL이다."
+  why: "질량을 밀도로 나누면 부피다."
+- title: "비 계산"
+  body: "$\\frac{y}{x} = \\frac{100}{100/d_2} = d_2$이다."
+  why: "용질의 양이 같으면 몰 농도는 부피에 반비례한다."
+pitfalls:
+- "Ⅱ는 100 mL가 아니라 100 g이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

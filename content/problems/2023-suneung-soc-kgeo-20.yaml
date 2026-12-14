@@ -1,0 +1,55 @@
+exam: { year: 2023, kind: suneung, subject: soc-kgeo, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.4431, 0.915, 0.8195]
+problem:
+  body: "다음 자료는 도(道)별 농업 특성에 관한 것이다. 이에 대한 설명으로 옳은 것은?"
+  conditions:
+  - "(단, (가)～(라)는 각각 A～D 중 하나임.)"
+  - "순서도: 농가당 작물 재배 면적, 농가당 과수·채소 재배 면적, 전국에서의 채소·과수 재배 면적 순위로 9개 도를 분류한다."
+  - "그래프: 도별 농가 비율과 작물 재배 면적 비율, 채소와 과수 재배 면적 비율."
+  passage: 2023-suneung-soc-kgeo-20
+  passageOnly: true
+  choices:
+  - "A는 D보다 전업농가 수가 많다."
+  - "(라)는 채소 재배 면적이 과수 재배 면적보다 넓다."
+  - "(다)는 (나)보다 농가당 작물 재배 면적이 넓다."
+  - "(라)는 (나)보다 경지율이 높다."
+  - "(가)는 A, (다)는 B이다."
+format: choice
+answer:
+  value: "(가)는 A, (다)는 B이다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "도별 농업 특성"
+  course2015: 한국지리
+hint: "대각선을 기준으로 농가당 작물 재배 면적이 평균보다 넓은지 판단하자."
+firstIdea: "대각선 아래의 도는 농가당 면적이 평균보다 넓다."
+steps:
+- title: "자료의 단서"
+  body: "농가 비율보다 작물 재배 면적 비율이 큰 A, D는 농가당 면적이 평균보다 넓고, B, C는 좁다. 과수 비율이 가장 큰 C는 경북이다."
+  why: "두 비율의 비가 농가당 면적이다."
+- title: "선택지 판단"
+  body: "A는 과수 비중이 커 (가), D는 채소 면적이 가장 넓어 (나), 농가당 면적이 좁은 B는 농가 비율보다 채소 면적 비율이 커 (다), C는 과수 면적이 가장 넓어 (라)에 해당하므로 (가)는 A, (다)는 B이다. 순서도의 질문을 도별 자료에 차례로 적용하면 된다."
+  why: "순서도는 위에서부터 한 질문씩 판정한다."
+pitfalls:
+- "과수 면적이 넓은 도라도 농가당 면적은 따로 따져야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

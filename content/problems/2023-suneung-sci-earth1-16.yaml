@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth1, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.6167, 0.915, 0.9086]
+problem:
+  body: "표는 태양과 별 (가), (나), (다)의 물리량을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가), (나), (다) 중 주계열성은 2개이고 (나)와 (다)의 겉보기 밝기는 같다."
+  - "(복사 최대 파장 μm, 절대 등급, 반지름): 태양 0.50, +4.8, 1 / (가) ㉠, −0.2, 2.5 / (나) 0.10, ( ), 4 / (다) 0.25, +9.8, ( )."
+  - "ㄱ. ㉠은 0.125이다."
+  - "ㄴ. 중심핵에서 (p–p 반응 에너지 생성량)/(CNO 순환 반응 에너지 생성량)은 (나)가 태양보다 작다."
+  - "ㄷ. 지구로부터의 거리는 (나)가 (다)의 1000배이다."
+  passage: 2023-suneung-sci-earth1-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "별의 물리량"
+  course2015: 지구과학Ⅰ
+hint: "빈의 법칙과 L∝R²T⁴를 함께 쓰자."
+firstIdea: "(가)의 광도는 태양의 100배다."
+steps:
+- title: "물리량"
+  body: "(가)는 $T$가 태양의 2배라 ㉠은 0.25다. (나)는 $L=10^4$(절대 등급 −5.2), (다)는 백색 왜성이다. 따라서 (가), (나)가 주계열성이다."
+  why: "$T^4 = L/R^2$로 온도를 구한다."
+- title: "보기 판단"
+  body: "질량이 큰 (나)는 CNO 순환이 우세하고, (나)와 (다)의 등급 차 15는 광도 $10^6$배라 거리가 1000배다. 정답은 ㄴ, ㄷ이다."
+  why: "같은 겉보기 밝기면 거리는 광도의 제곱근에 비례한다."
+pitfalls:
+- "(다)는 주계열성이 아니므로 질량-광도 관계를 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

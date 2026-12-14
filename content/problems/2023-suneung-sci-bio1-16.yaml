@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio1, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5716, 0.915, 0.909]
+problem:
+  body: "다음은 핵상이 2n인 동물 A～C의 세포 (가)～(라)에 대한 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A와 B는 같은 종, B와 C는 다른 종이며 B와 C의 체세포 염색체 수는 다르다. (가)～(라) 중 2개는 암컷, 2개는 수컷의 세포이다. 암컷 XX, 수컷 XY. 그림은 모든 상염색체와 ㉠(X 또는 Y)을 나타낸다."
+  - "(가): 7개(상염색체 6개 + 짙은 ㉠ 1개). (나): 상염색체 3개. (다): 큰 흰색 염색체 등 3개(짙은 ㉠ 포함). (라): 복제된 염색체 4개(짙은 ㉠ 포함)."
+  - "ㄱ. ㉠은 Y 염색체이다."
+  - "ㄴ. (가)와 (라)는 서로 다른 개체의 세포이다."
+  - "ㄷ. C의 체세포 분열 중기의 세포 1개당 상염색체의 염색 분체 수는 8이다."
+  passage: 2023-suneung-sci-bio1-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "핵형과 성염색체"
+  course2015: 생명과학Ⅰ
+hint: "2n인 (가)에 ㉠이 1개만 있다는 것에 주목하자."
+firstIdea: "(가)는 수컷이고, ㉠이 Y라면 수컷 세포가 너무 많아진다."
+steps:
+- title: "㉠ 정하기"
+  body: "2n 세포 (가)에 ㉠이 1개이므로 (가)는 수컷이다. ㉠이 Y라면 ㉠이 있는 (다), (라)까지 수컷이 되어 2개 조건에 어긋나므로 ㉠은 X다. ㉠이 없는 (나)는 Y를 가진 수컷 세포이고, (다), (라)는 암컷 세포다."
+  why: "암수가 2개씩이라는 조건을 사용한다."
+- title: "보기 판단"
+  body: "수컷 (가)와 암컷 (라)는 다른 개체이다. 모양이 다른 (다)가 C이며 n=3(상염색체 2)이므로 체세포 중기 상염색체의 분체는 4×2=8이다. 정답은 ㄴ, ㄷ이다."
+  why: "복제된 염색체는 분체 2개다."
+pitfalls:
+- "그림에 없는 성염색체(Y)가 있다는 것을 잊지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

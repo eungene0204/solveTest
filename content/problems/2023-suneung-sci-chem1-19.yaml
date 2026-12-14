@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1324, 0.915, 0.3871]
+problem:
+  body: "다음은 a M HA(aq), b M H₂B(aq), 5a/2 M NaOH(aq)의 부피를 달리하여 혼합한 수용액 (가)～(다)에 대한 자료이다. y/x는?"
+  conditions:
+  - "HA, H₂B는 모두 이온화되고 (가)는 중성이다."
+  - "부피(mL) HA, H₂B, NaOH와 모든 양이온의 몰 농도 합(상댓값): (가) 3V, V, 2V, 5 / (나) V, xV, 2xV, 9 / (다) xV, xV, 3V, y."
+  passage: 2023-suneung-sci-chem1-19
+  passageOnly: true
+  choices:
+  - "1"
+  - "2"
+  - "3"
+  - "4"
+  - "5"
+format: choice
+answer:
+  value: "2"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "중화 반응의 양적 관계"
+  course2015: 화학Ⅰ
+hint: "(가)가 중성이라는 조건에서 b부터 구하자."
+firstIdea: "중성이면 양이온은 Na⁺뿐이다."
+steps:
+- title: "b와 기준"
+  body: "(가)에서 $3a+2b=5a$이므로 $b=a$이다. 양이온 농도는 $\\frac{5aV}{6V}$이고 이것이 상댓값 5이다."
+  why: "산의 $H^+$와 염기의 $OH^-$ 양이 같다."
+- title: "x, y"
+  body: "(나)가 산성이나 중성이면 상댓값이 6 이하이므로 (나)는 염기성이다. $\\frac{30x}{1+3x}=9$에서 $x=3$이다. (다)는 산성이라 양이온 총량이 산의 $H^+$ 양 9aV와 같고 농도 a, 곧 $y=6$이다. $\\frac{y}{x}=2$."
+  why: "산성에서는 $Na^+$와 $H^+$의 합이 산이 낸 전하와 같다."
+pitfalls:
+- "H₂B는 1 mol이 H⁺ 2 mol을 낸다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: soc-kgeo, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.3948, 0.497, 0.6623]
+problem:
+  body: "다음은 한국지리 수업 장면의 일부이다. 교사의 질문에 옳게 답한 학생을 고른 것은?"
+  conditions:
+  - "서울의 구별 초등학교 학생 수(가로)와 종사자 500인 이상 사업체 수(세로). A는 학생 수가 적고 사업체가 많으며 B는 학생 수가 많고 사업체가 적다."
+  - "교사의 질문: A에 대한 B의 상대적 특성. 갑: 주간 인구 지수가 높다. 을: 주거 기능이 우세하다. 병: 중심 업무 기능이 우세하다. 정: 상업 용지의 평균 지가가 높다. 무: 금융 및 보험업 사업체 수가 많다."
+  passage: 2023-suneung-soc-kgeo-7
+  passageOnly: true
+  choices:
+  - "갑"
+  - "을"
+  - "병"
+  - "정"
+  - "무"
+format: choice
+answer:
+  value: "을"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "도시 내부 구조"
+  course2015: 한국지리
+hint: "A와 B 중 어느 쪽이 도심 지역인지 판단하자."
+firstIdea: "A는 도심, B는 주거 지역이다."
+steps:
+- title: "자료의 단서"
+  body: "학생 수가 적고 대규모 사업체가 많은 A는 도심, 학생 수가 많고 사업체가 적은 B는 주변의 주거 지역이다."
+  why: "상주인구와 업무 기능의 관계로 구분한다."
+- title: "선택지 판단"
+  body: "A에 대해 B가 큰 것은 주거 기능이다. 주간 인구 지수, 중심 업무 기능, 상업 지가, 금융업 사업체는 A가 크다."
+  why: "‘A에 대한 B’이므로 주거 지역의 특성을 고른다."
+pitfalls:
+- "비교 방향을 반대로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

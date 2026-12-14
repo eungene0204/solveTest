@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 8
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.6915, 0.497, 0.9091]
+problem:
+  body: "표는 수소(H)와 2주기 원소 X～Z로 구성된 분자 (가)～(다)에 대한 자료이다. (가)～(다)에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "중심 원자는 모두 옥텟 규칙을 만족한다. (단, X～Z는 임의의 원소 기호이다.)"
+  - "(가) $XH_a$ 공유 전자쌍 2, (나) $YH_b$ 공유 전자쌍 3, (다) $ZH_c$ 공유 전자쌍 4."
+  - "ㄱ. (가)의 분자 모양은 직선형이다."
+  - "ㄴ. 결합각은 (다) > (나)이다."
+  - "ㄷ. 극성 분자는 3가지이다."
+  passage: 2023-suneung-sci-chem1-8
+  passageOnly: true
+  choices:
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "분자의 구조와 극성"
+  course2015: 화학Ⅰ
+hint: "H는 결합을 하나씩 만드므로 공유 전자쌍 수가 H의 수다."
+firstIdea: "H₂O, NH₃, CH₄다."
+steps:
+- title: "분자 정하기"
+  body: "(가)는 $H_2O$, (나)는 $NH_3$, (다)는 $CH_4$이다."
+  why: "옥텟을 만족하는 2주기 수소 화합물은 정해져 있다."
+- title: "보기 판단"
+  body: "$H_2O$은 굽은 형이고 극성 분자는 $H_2O$, $NH_3$ 2가지이다. 결합각은 $CH_4$이 $NH_3$보다 크므로 옳은 것은 ㄴ뿐이다."
+  why: "비공유 전자쌍이 결합각을 줄인다."
+pitfalls:
+- "$CH_4$은 극성 결합이 있어도 대칭이라 무극성 분자다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

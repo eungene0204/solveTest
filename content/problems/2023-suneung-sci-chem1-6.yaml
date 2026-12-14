@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 6
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.1275, 0.497, 0.3552]
+problem:
+  body: "다음은 바닥상태 원자 W～Z에 대한 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "원자 번호는 각각 8～14 중 하나이다."
+  - "W～Z에는 모두 홀전자가 있다. 전기 음성도는 W가 가장 크고 X가 가장 작다. 전자가 2개 들어 있는 오비탈 수의 비는 X : Y : Z = 2 : 2 : 1이다."
+  - "ㄱ. Z는 2주기 원소이다."
+  - "ㄴ. Ne의 전자 배치를 갖는 이온의 반지름은 X > W이다."
+  - "ㄷ. 원자가 전자가 느끼는 유효 핵전하는 Y > X이다."
+  passage: 2023-suneung-sci-chem1-6
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "원자의 전자 배치와 주기성"
+  course2015: 화학Ⅰ
+hint: "홀전자가 있는 후보의 ‘짝지은 오비탈 수’를 표로 만들자."
+firstIdea: "후보는 O, F, Na, Al, Si다."
+steps:
+- title: "원자 정하기"
+  body: "짝지은 오비탈 수는 O 3, F 4, Na 5, Al 6, Si 6이다. 2:2:1이므로 Z는 O, X와 Y는 Al과 Si이다. X의 전기 음성도가 가장 작으므로 X는 Al, Y는 Si이다. W는 Z(O)보다 전기 음성도가 커야 하므로 F이다."
+  why: "후보의 값 3, 4, 5, 6 가운데 2:1이 되는 짝은 6과 3뿐이다."
+- title: "보기 판단"
+  body: "Z(O)는 2주기이므로 ㄱ은 옳다. $Al^{3+}$은 $F^-$보다 작아 ㄴ은 틀리고, 유효 핵전하는 Si > Al이라 ㄷ은 옳다. 정답은 ㄱ, ㄷ이다."
+  why: "등전자 이온은 핵전하가 클수록 작다."
+pitfalls:
+- "이온 반지름은 주기가 아니라 핵전하량으로 비교한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

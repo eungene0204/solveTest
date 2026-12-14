@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6831, 0.915, 0.9089]
+problem:
+  body: "그림은 수소 원자의 오비탈 (가)～(라)의 n+l과 (n+l+mₗ)/n을 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "n은 주 양자수, l은 방위(부) 양자수, $m_l$은 자기 양자수."
+  - "(n+l, 상댓값): (가) (2, 6), (나) (3, 12), (다) (3, 9), (라) (4, 8)."
+  - "ㄱ. (나)는 3s이다."
+  - "ㄴ. 에너지 준위는 (가)와 (다)가 같다."
+  - "ㄷ. $m_l$는 (가)와 (라)가 같다."
+  passage: 2023-suneung-sci-chem1-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "양자수와 오비탈"
+  course2015: 화학Ⅰ
+hint: "n+l=2인 오비탈은 하나뿐이다. 거기서 상댓값의 기준을 잡자."
+firstIdea: "(가)는 2s이고 실제 값 1이 상댓값 6이다."
+steps:
+- title: "오비탈 정하기"
+  body: "(가)는 2s(값 1)이므로 (나)는 값 2, (다)는 1.5, (라)는 $\\frac{4}{3}$이다. (나)는 $m_l=+1$인 2p, (다)는 $m_l=0$인 2p, (라)는 $m_l=0$인 3p이다."
+  why: "n+l과 값을 함께 만족하는 조합은 하나다."
+- title: "보기 판단"
+  body: "(나)는 2p라 ㄱ은 틀리다. 수소 원자는 n이 같으면 에너지가 같고, (가)와 (라)의 $m_l$은 모두 0이다. 정답은 ㄴ, ㄷ이다."
+  why: "수소 원자의 에너지는 주 양자수만으로 정해진다."
+pitfalls:
+- "다전자 원자의 에너지 순서를 수소 원자에 적용하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

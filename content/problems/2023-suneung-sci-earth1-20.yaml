@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth1, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.474, 0.915, 0.8428]
+problem:
+  body: "그림은 어느 외계 행성계에서 식 현상을 일으키는 행성에 의한 중심별의 상대적 밝기 변화를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "행성 반지름은 중심별의 1/20, 두 중심 사이의 거리는 중심별 반지름의 4.2배. A는 식 현상이 끝난 직후. t₁, t₅에 행성과 별의 중심은 시선 방향에 놓인다. 행성은 원 궤도를 돈다."
+  - "ㄱ. t₁일 때 중심별의 상대적 밝기는 원래 광도의 99.75%이다."
+  - "ㄴ. t₂→t₃ 동안 흡수선의 파장은 점차 길어진다."
+  - "ㄷ. 중심별의 시선 속도는 A일 때가 t₂일 때의 1/4배이다."
+  passage: 2023-suneung-sci-earth1-20
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "외계 행성의 식과 시선 속도"
+  course2015: 지구과학Ⅰ
+hint: "밝기 감소는 면적비, 식이 끝나는 각도는 삼각비로 구하자."
+firstIdea: "sin θ = (1 + 1/20)/4.2 = 1/4이다."
+steps:
+- title: "식과 시선 속도"
+  body: "가려지는 비율은 $(1/20)^2 = 0.25\\%$이다. t₂는 식 뒤 4분의 1 주기라 별이 가장 빠르게 다가오고, t₂→t₃에는 그 접근 속도가 줄어 파장이 길어진다."
+  why: "행성과 별은 반대 방향으로 움직인다."
+- title: "A의 속도"
+  body: "A에서는 $\\sin\\theta = \\frac{1.05}{4.2} = \\frac{1}{4}$이므로 시선 속도는 최댓값의 1/4이다. ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "원운동의 시선 성분은 각도의 사인에 비례한다."
+pitfalls:
+- "식이 끝나는 위치는 두 반지름의 합을 쓴다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

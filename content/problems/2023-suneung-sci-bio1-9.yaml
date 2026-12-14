@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio1, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.6716, 0.497, 0.9085]
+problem:
+  body: "다음은 사람의 유전 형질 (가)～(라)에 대한 자료이다. ⓐ가 (가)～(라) 중 적어도 2가지 형질의 유전자형을 이형 접합성으로 가질 확률은?"
+  conditions:
+  - "(가)～(라)는 각각 A와 a, B와 b, D와 d, E와 e에 의해 결정되며 대문자가 완전 우성이다. 유전자는 서로 다른 2개의 상염색체에 있고 (가)～(다)의 유전자는 (라)의 유전자와 다른 염색체에 있다."
+  - "(가)～(라)의 표현형이 모두 우성인 부모 사이에서 태어난 ⓐ의 표현형이 모두 부모와 같을 확률은 3/16이다."
+  passage: 2023-suneung-sci-bio1-9
+  passageOnly: true
+  choices:
+  - "$\\frac{7}{8}$"
+  - "$\\frac{3}{4}$"
+  - "$\\frac{5}{8}$"
+  - "$\\frac{1}{2}$"
+  - "$\\frac{3}{8}$"
+format: choice
+answer:
+  value: "$\\frac{3}{4}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "연관과 독립의 확률"
+  course2015: 생명과학Ⅰ
+hint: "3/16을 두 염색체의 확률 곱으로 분해하자."
+firstIdea: "3/4 × 1/4이다."
+steps:
+- title: "부모 정하기"
+  body: "(라)가 부모와 같을 확률은 1 또는 3/4이고, 연관된 세 형질은 0, 1/4, 1/2, 3/4, 1 중 하나다. 곱이 3/16이려면 (라)는 3/4(부모 모두 Ee), 연관된 세 형질은 1/4이어야 한다. 연관 유전자에서 자녀 4가지 조합 중 하나만 모두 우성이 되려면 부모의 염색체는 예를 들어 ABd/abD, Abd/aBD이다."
+  why: "확률의 분모가 가능한 배치를 제한한다."
+- title: "이형 접합 세기"
+  body: "연관 세 형질에서 이형 접합 수는 1, 2, 2, 1가지이다. 2가지인 경우(1/2)는 모두 성공하고, 1가지인 경우(1/2)는 Ee(1/2)여야 하므로 $\\frac{1}{2} + \\frac{1}{4} = \\frac{3}{4}$이다."
+  why: "적어도 2가지 조건을 경우별로 나눈다."
+pitfalls:
+- "(라)의 이형 접합도 형질 수에 포함한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

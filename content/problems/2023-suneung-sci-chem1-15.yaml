@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1275, 0.915, 0.4315]
+problem:
+  body: "표는 원소 X와 Y에 대한 자료이고, a+b = c+d = 100이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "X(원자 번호 17): ³⁵X a%, ³⁷X b%, 평균 원자량 35.5. Y(31): ⁶⁹Y c%, ⁷¹Y d%, 평균 원자량 69.8. ³⁵X, ³⁷X, ⁶⁹Y, ⁷¹Y의 원자량은 각각 35.0, 37.0, 69.0, 71.0이다."
+  - "ㄱ. d/c = 2/3이다."
+  - "ㄴ. (1 g의 ⁶⁹Y의 양성자수)/(1 g의 ⁷¹Y의 양성자수) > 1이다."
+  - "ㄷ. $X_2$ 1 mol에 ³⁵X와 ³⁷X의 존재 비율이 각각 a, b일 때 중성자의 양은 37 mol이다."
+  passage: 2023-suneung-sci-chem1-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "동위 원소와 평균 원자량"
+  course2015: 화학Ⅰ
+hint: "평균 원자량에서 존재 비율을 먼저 구하자."
+firstIdea: "c=60, d=40, a=75, b=25다."
+steps:
+- title: "존재 비율"
+  body: "$69 + 2d/100 = 69.8$에서 $d=40$, $c=60$이고 같은 방법으로 $a=75$, $b=25$이다."
+  why: "평균값의 치우침이 비율이다."
+- title: "보기 판단"
+  body: "ㄱ은 옳고, 같은 질량에는 가벼운 $^{69}Y$ 원자가 많아 ㄴ도 옳다. X 원자의 평균 중성자 수는 18.5이므로 $X_2$ 1 mol에는 37 mol이 있다. 정답은 ㄱ, ㄴ, ㄷ이다."
+  why: "평균 질량수에서 원자 번호를 뺀다."
+pitfalls:
+- "$X_2$ 1 mol에는 X 원자가 2 mol 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

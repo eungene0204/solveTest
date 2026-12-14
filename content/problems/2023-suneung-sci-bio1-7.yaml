@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio1, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.1275, 0.497, 0.4365]
+problem:
+  body: "사람의 유전 형질 ㉮는 2쌍의 대립유전자 A와 a, B와 b에 의해 결정된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "사람 P의 G₁기 세포 Ⅰ로부터 정자가 형성되는 과정(Ⅰ→Ⅱ. Ⅱ에서 생긴 두 세포 중 한쪽이 Ⅲ, 다른 쪽에서 생긴 정세포가 Ⅳ). (가)～(라)는 Ⅰ～Ⅳ를, ㉠～㉢은 A, a, b를 순서 없이 나타낸 것이다. Ⅱ와 Ⅲ은 중기 세포이다."
+  - "(㉠, ㉡, ㉢ 유무; a, B의 DNA 상대량) (가): ×, ×, ○; ?, 2. (나): ○, ?, ○; 2, ?. (다): ?, ?, ×; 1, 1. (라): ○, ?, ?; 1, ?."
+  - "ㄱ. Ⅳ에 ㉠이 있다."
+  - "ㄴ. (나)의 핵상은 2n이다."
+  - "ㄷ. P의 ㉮의 유전자형은 AaBb이다."
+  passage: 2023-suneung-sci-bio1-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "감수 분열과 DNA 상대량"
+  course2015: 생명과학Ⅰ
+hint: "대립유전자 두 종류가 없는 (가)는 어떤 세포일지부터 생각하자."
+firstIdea: "(가)는 n 상태의 중기 세포 Ⅲ이다."
+steps:
+- title: "세포 정하기"
+  body: "(가)는 ㉠, ㉡이 없고 B가 2다. (나), (라)에 ㉠이 있어 P는 ㉠을 가지므로 (가)는 ㉠이 빠진 반수성 세포이고, B가 2이니 Ⅲ이다. (다)는 a가 1인데 ㉢이 없으므로 ㉢은 a가 아니고, Ⅲ에 B가 있으니 b도 아니다. 즉 ㉢은 A, ㉠·㉡은 a·b다. (나)는 A가 있고 a가 2이므로 Ⅱ이고 P는 Aa다. A가 없고 a, B가 1인 (다)는 Ⅳ, 남은 (라)는 Ⅰ이다. Ⅲ과 그 반대쪽에서 생긴 Ⅳ가 모두 B를 가지므로 P는 BB다. 따라서 ㉠은 a, ㉡은 b다."
+  why: "반수성 세포에는 대립유전자가 쌍 중 하나만 있다."
+- title: "보기 판단"
+  body: "Ⅳ에는 a(㉠)가 있고 Ⅱ의 핵상은 2n이므로 ㄱ, ㄴ은 옳다. P는 AaBB이므로 ㄷ은 틀리다. 정답은 ㄱ, ㄴ이다."
+  why: "Ⅱ는 감수 1분열 중기라 상동 염색체를 모두 갖는다."
+pitfalls:
+- "㉠～㉢에 b가 들어 있다고 P가 b를 갖는 것은 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

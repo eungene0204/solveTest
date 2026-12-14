@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio1, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1275, 0.915, 0.5176]
+problem:
+  body: "다음은 민말이집 신경 Ⅰ～Ⅲ의 흥분 전도와 전달에 대한 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "Ⅰ과 Ⅱ의 P, Ⅲ의 Q에 역치 이상의 자극을 동시에 1회 주고 4 ms일 때 d₁～d₅(0, 2, 3, 4, 5 cm)의 막전위: Ⅰ d₁ −70, d₂ ⓐ, d₄ ⓑ / Ⅱ d₁ ⓒ, d₂ ⓐ, d₄ ⓒ, d₅ ⓑ / Ⅲ d₁ ⓒ, d₂ −80, d₄ ⓐ."
+  - "Ⅰ은 d₁과 d₂ 사이에 시냅스가 있는 두 뉴런이다. Ⅰ의 두 뉴런 속도는 2v, Ⅱ와 Ⅲ은 각각 3v, 6v. 막전위는 도착 후 약 1.7 ms에 +30(최고), 3 ms에 −80, 4 ms에 −70이 된다."
+  - "ㄱ. Q는 d₄이다."
+  - "ㄴ. Ⅱ의 흥분 전도 속도는 2 cm/ms이다."
+  - "ㄷ. ㉠(경과 시간)이 5 ms일 때 Ⅰ의 d₅에서 재분극이 일어나고 있다."
+  passage: 2023-suneung-sci-bio1-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "흥분 전도와 전달"
+  course2015: 생명과학Ⅰ
+hint: "Ⅲ의 d₂가 −80이라는 것은 도착 후 3 ms가 지났다는 뜻이다."
+firstIdea: "Ⅲ에서 Q부터 d₂까지 1 ms 걸린다."
+steps:
+- title: "속도와 자극점"
+  body: "Ⅲ의 d₂가 −80이므로 흥분이 Q에서 d₂까지 1 ms 걸렸고, 6v(cm/ms)의 값은 Q와 d₂ 사이 거리와 같다. Q=d₂면 d₂가 −70이라 모순이다. Q=d₁(6v=2)이면 ⓒ=−70, ⓐ는 도착 후 2 ms 값이다. Ⅱ의 d₂가 ⓐ이려면 P는 d₁ 또는 d₄인데, 그러면 Ⅰ의 d₂는 도착 후 1 ms 이하라 ⓐ가 될 수 없다. Q=d₃(6v=1)이면 ⓐ=−80이라 Ⅱ의 P가 d₂에서 0.5 cm 떨어져야 해 모순이다. Q=d₅(6v=3)이면 ⓒ는 도착 후 7/3 ms 값이다. Ⅱ의 d₁, d₄가 같으려면 P=d₂인데 그 값은 도착 후 8/3 ms 값이라 모순이다. 따라서 Q=d₄, 6v=2 cm/ms, v=1/3 cm/ms다. ⓐ=−70, ⓒ는 도착 후 2 ms 값이고, Ⅱ(1 cm/ms)에서 d₂=ⓐ, d₁=d₄=ⓒ이므로 P=d₂다."
+  why: "같은 막전위는 같은 경과 시간이나 휴지 상태다."
+- title: "보기 판단"
+  body: "Ⅱ의 속도는 1 cm/ms라 ㄴ은 틀리다. Ⅰ의 속도는 2/3 cm/ms라 5 ms에 d₅는 도착 후 약 0.5 ms로 탈분극 중이므로 ㄷ도 틀리다. 옳은 것은 ㄱ뿐이다."
+  why: "거리를 속도로 나눠 도착 시간을 구한다."
+pitfalls:
+- "Ⅰ은 시냅스 앞 방향의 d₁로는 흥분이 가지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

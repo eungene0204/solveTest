@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.6893, 0.497, 0.909]
+problem:
+  body: "그림은 화합물 A₂B와 CBD를 화학 결합 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(단, A～D는 임의의 원소 기호이다.)"
+  - "$A_2B$는 $A^+$ 2개와 $B^{2-}$ 1개의 이온 결합. CBD는 C–B–D 공유 결합 분자로, 전자 껍질 수는 C 1개, B 2개, D 3개이다."
+  - "ㄱ. A(s)는 전성(펴짐성)이 있다."
+  - "ㄴ. A와 D의 안정한 화합물은 AD이다."
+  - "ㄷ. $C_2B$는 공유 결합 물질이다."
+  passage: 2023-suneung-sci-chem1-3
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "화학 결합의 종류"
+  course2015: 화학Ⅰ
+hint: "전자 배치 모형의 전자 수로 A, B, D를 찾자."
+firstIdea: "A는 Na, B는 O, C는 H, D는 Cl이다."
+steps:
+- title: "원소 정하기"
+  body: "$A^+$가 Ne의 전자 배치이므로 A는 Na, $B^{2-}$에서 B는 O이다. 결합 모형에서 공유 전자를 하나씩 나눠 세면 C는 전자 1개인 H, D는 전자 17개인 Cl이다."
+  why: "이온의 전하와 전자 수로 원자를 되찾는다."
+- title: "보기 판단"
+  body: "Na는 금속이므로 전성이 있고, NaCl은 AD이며, $H_2O$는 공유 결합 물질이다. 정답은 ㄱ, ㄴ, ㄷ이다."
+  why: "금속·이온·공유 결합의 성질을 적용한다."
+pitfalls:
+- "알칼리 금속도 금속이므로 전성이 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

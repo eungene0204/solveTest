@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.6444, 0.915, 0.9091]
+problem:
+  body: "표는 25℃의 물질 (가)～(다)에 대한 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가)～(다)는 HCl(aq), H₂O(l), NaOH(aq)을 순서 없이 나타낸 것이고, H₃O⁺의 양은 (가)가 (나)의 200배이다."
+  - "[H₃O⁺]/[OH⁻](상댓값): (가) 10⁸, (나) 1, (다) 10¹⁴. 부피: (가) 10 mL, (나) x mL."
+  - "ㄱ. (가)는 HCl(aq)이다."
+  - "ㄴ. x = 500이다."
+  - "ㄷ. (나)의 pOH/(다)의 pH > 1이다."
+  passage: 2023-suneung-sci-chem1-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "물의 자동 이온화와 pH"
+  course2015: 화학Ⅰ
+hint: "비가 가장 작은 것이 NaOH이고, 물의 실제 비는 1이다."
+firstIdea: "(나)는 NaOH(aq)다."
+steps:
+- title: "물질 정하기"
+  body: "(다)가 물이면 (가)의 실제 비가 1보다 작아 HCl이 될 수 없다. 따라서 (가)는 물, (나)는 NaOH, (다)는 HCl이고 실제 비는 (나)가 $10^{-8}$, (다)가 $10^{6}$이다. $[H_3O^+][OH^-]=10^{-14}$이므로 (나)의 $[H_3O^+]=10^{-11}$ M, (다)는 $10^{-4}$ M이다."
+  why: "상댓값을 물의 실제 값 1에 맞춘다."
+- title: "보기 판단"
+  body: "$10^{-7} \\times 10 = 200 \\times 10^{-11} \\times x$에서 $x=500$이다. (나)의 pOH는 3, (다)의 pH는 4이므로 ㄷ은 틀리다. 옳은 것은 ㄴ뿐이다."
+  why: "양은 농도와 부피의 곱이다."
+pitfalls:
+- "표의 값은 상댓값이므로 그대로 pH를 구하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

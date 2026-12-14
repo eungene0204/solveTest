@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio1, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.4168, 0.915, 0.6819]
+problem:
+  body: "표는 방형구법을 이용하여 어떤 지역의 식물 군집을 두 시점 t₁과 t₂일 때 조사한 결과를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(개체 수, 상대 빈도%, 상대 피도%, 중요치) t₁: A 9, ?, 30, 68 / B 19, 20, 20, ? / C ?, 20, 15, 49 / D 15, 40, ?, ?. t₂: A 0, ?, ?, ? / B 33, ?, 39, ? / C ?, 20, 24, ? / D 21, 40, ?, 112."
+  - "ㄱ. t₁일 때 우점종은 D이다."
+  - "ㄴ. t₂일 때 지표를 덮고 있는 면적이 가장 큰 종은 B이다."
+  - "ㄷ. C의 상대 밀도는 t₁일 때가 t₂일 때보다 작다."
+  passage: 2023-suneung-sci-bio1-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "방형구법과 중요치"
+  course2015: 생명과학Ⅰ
+hint: "상대 빈도와 상대 피도의 합이 100%임을 먼저 쓰자."
+firstIdea: "A의 중요치에서 전체 개체 수를 구한다."
+steps:
+- title: "t₁"
+  body: "A의 상대 빈도는 20%, 상대 밀도는 18%이므로 전체는 50개체, C는 7개체(14%)다. 중요치는 A 68, B 78, C 49, D 105이므로 D가 우점종이다."
+  why: "상대값의 합은 100%다."
+- title: "t₂"
+  body: "D의 상대 피도는 100−39−24=37%이므로 중요치에서 상대 밀도는 35%, 전체는 60개체이고 C는 6개체(10%)다. 상대 피도는 B 39%가 가장 크다. C의 상대 밀도는 t₁이 더 크므로 ㄷ은 틀리고 정답은 ㄱ, ㄴ이다."
+  why: "A가 사라져 A의 모든 값이 0이다."
+pitfalls:
+- "덮은 면적은 상대 피도로 비교한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

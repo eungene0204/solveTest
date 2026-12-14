@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem1, part: elective }
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.6712, 0.497, 0.9091]
+problem:
+  body: "다음은 A(g)와 B(g)가 반응하여 C(g)와 D(g)를 생성하는 반응의 화학 반응식이다. x+y는?"
+  conditions:
+  - "$A(g) + 4B(g) → 3C(g) + 2D(g)$. Ⅰ, Ⅱ에서 B는 모두 반응하였고 Ⅰ의 생성물 질량은 21w g."
+  - "Ⅰ: A 15w g, B 16w g, 생성물의 양/남은 반응물의 양(상댓값) 3. Ⅱ: A 10w g, B xw g, 값 2. Ⅲ: A 10w g, B 48w g, 값 y."
+  passage: 2023-suneung-sci-chem1-18
+  passageOnly: true
+  choices:
+  - "11"
+  - "12"
+  - "13"
+  - "14"
+  - "15"
+format: choice
+answer:
+  value: "11"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "기체 반응의 양적 관계"
+  course2015: 화학Ⅰ
+hint: "Ⅰ에서 반응한 A의 질량은 질량 보존으로 구한다."
+firstIdea: "반응 질량비 A:B = 5:16이다."
+steps:
+- title: "분자량 비"
+  body: "Ⅰ에서 B 16w g과 A 5w g이 반응하므로 A의 분자량을 5w, B를 4w로 둘 수 있다. Ⅰ의 실제 비는 $\\frac{5}{2}$이고 이것이 상댓값 3이다."
+  why: "계수비와 질량비로 분자량비를 구한다."
+- title: "x, y"
+  body: "상댓값 3이 실제 비 $\\frac{5}{2}$이므로 Ⅱ의 상댓값 2는 $\\frac{5}{3}$이다. Ⅱ는 $\\frac{5x/16}{2-x/16} = \\frac{5}{3}$에서 $x=8$이다. Ⅲ은 A 2 mol이 모두 반응해 생성물 10 mol, B 4 mol이 남아 비가 $\\frac{5}{2}$이므로 $y=3$이다. $x+y=11$."
+  why: "같은 상댓값 환산을 적용한다."
+pitfalls:
+- "Ⅲ에서는 한계 반응물이 A로 바뀐다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ 선택지 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
