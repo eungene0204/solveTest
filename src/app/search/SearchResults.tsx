@@ -46,7 +46,6 @@ function Results({ r, exams }: { r: ReturnType<typeof search>; exams: ExamInfo[]
           {r.results.map((e) => (
             <li className="card" key={e.id}>
               <a href={e.url}>{e.title}</a>
-              <div className="small muted">{e.concepts.join(' · ')}</div>
             </li>
           ))}
         </ul>

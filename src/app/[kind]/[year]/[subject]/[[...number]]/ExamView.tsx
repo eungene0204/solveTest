@@ -80,7 +80,6 @@ export default function ExamView({ params }: { params: ExamParams }) {
                 <a
                   href={urlOf(p)}
                   className={isDraft ? 'draft' : p.data.answerOnly ? 'listening' : undefined}
-                  title={p.data.concepts.map((c) => c.label).join(', ')}
                 >
                   {problemNumberLabel(exam, n)}
                   {p.data.answerOnly && <span className="number-status">듣기</span>}

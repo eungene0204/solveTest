@@ -83,13 +83,12 @@ function load(params: ProblemParams): Problem {
 export function problemMetadata(params: ProblemParams) {
   const problem = load(params);
   const title = titleOf(problem);
-  const { answerOnly, concepts, status } = problem.data;
-  const topics = concepts.map(({ label }) => label).join('·');
+  const { answerOnly, status } = problem.data;
   return pageMeta({
     title: `${title} ${answerOnly ? '듣기 문제와 정답' : '풀이'}`,
     description: status === 'withdrawn' ? `${title} 풀이는 수정 중입니다.`
       : answerOnly ? `${title} 듣기 문항의 문제와 공식 정답을 확인할 수 있습니다.`
-        : `${title} 기출문제와 힌트, 단계별 풀이를 확인할 수 있습니다.${topics ? ` 관련 개념은 ${topics}입니다.` : ''}`,
+        : `${title} 기출문제와 힌트, 단계별 풀이를 확인할 수 있습니다.`,
     path: urlOf(problem),
     noindex: status !== 'published',
     type: 'article',
@@ -136,7 +135,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     inLanguage: 'ko',
     publisher: { '@type': 'Organization', name: SITE_NAME, url: new URL('/', SITE_URL).href },
     learningResourceType: '단계별 풀이',
-    about: d.concepts.map((c) => c.label),
     citation: [exam.paperUrl, exam.answerKeyUrl].filter(Boolean),
     dateModified: modified ? fmt(modified) : undefined,
   };
@@ -162,6 +160,15 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         </p>
       )}
     </>
+  );
+
+  // 개념 라벨은 정답을 드러낼 수 있어 풀이를 펼친 뒤(듣기는 정답 아래)에만 보인다.
+  const tags = (
+    <ul className="tags" aria-label="개념">
+      {d.concepts.map((c) => (
+        <li key={c.label}>{c.label}</li>
+      ))}
+    </ul>
   );
 
   return (
@@ -258,12 +265,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           </div>
         ) : (
           <>
-            <ul className="tags" aria-label="개념">
-              {d.concepts.map((c) => (
-                <li key={c.label}>{c.label}</li>
-              ))}
-            </ul>
-
             {d.hint && (
               <details className="fold" data-track="hint_open">
                 <summary>힌트 보기</summary>
@@ -278,7 +279,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </details>
             )}
 
-            {d.answerOnly ? answer : (
+            {d.answerOnly ? <>{answer}{tags}</> : (
               <details className="fold" id="solution" data-track="solution_open">
                 <summary>풀이 보기</summary>
                 <div className="body">
@@ -314,6 +315,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                     </>
                   )}
                   {answer}
+                  {tags}
                 </div>
               </details>
             )}
@@ -343,7 +345,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                   {related.map((r) => (
                     <li className="card" key={r.id}>
                       <a href={urlOf(r)}>{titleOf(r)}</a>
-                      <div className="small muted">{r.data.concepts.map((c) => c.label).join(' · ')}</div>
                     </li>
                   ))}
                 </ul>
