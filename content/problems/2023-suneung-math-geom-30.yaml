@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 30
+paperType: odd
+paperPage: 20
+paperCrop: [0.51306,0.1282,0.90974,0.48045]
+problem:
+  body: 좌표공간에 정사면체 $ABCD$가 있다. 정삼각형 $BCD$의 외심을 중심으로 하고 점 $B$를 지나는 구를 $S$라 하자. 구 $S$와 선분 $AB$가 만나는 점 중 $B$가 아닌 점을 $P$, 구 $S$와 선분 $AC$가 만나는 점 중 $C$가 아닌 점을 $Q$, 구 $S$와 선분 $AD$가 만나는 점 중 $D$가 아닌 점을 $R$라 하고, 점 $P$에서 구 $S$에 접하는 평면을 $\alpha$라 하자. 구 $S$의 반지름의 길이가 $6$일 때, 삼각형 $PQR$의 평면 $\alpha$ 위로의 정사영의 넓이는 $k$이다. $k^2$의 값을 구하시오. [4점]
+  passage: 2023-suneung-math-geom-30
+  passageOnly: true
+format: short
+answer:
+  value: "24"
+status: published
+difficulty: hard
+concepts:
+  - label: 구와 정사영
+    course2015: 기하
+    course2022: 기하
+hint: 외심을 원점에 놓고 $P$의 좌표를 구해 보자.
+firstIdea: 정사영의 넓이에는 삼각형 $PQR$의 넓이와 두 평면이 이루는 각의 코사인이 필요하다.
+steps:
+  - title: 좌표 설정
+    body: 외심을 $O$라 하고 $B(6,0,0)$으로 두면 정사면체의 한 변은 $6\sqrt3$, 높이는 $6\sqrt2$이므로 $A(0,0,6\sqrt2)$이다.
+    why: 정삼각형의 한 변은 외접원 반지름의 $\sqrt3$배이고, 정사면체의 높이는 한 변의 $\frac{\sqrt6}3$배이다.
+  - title: 점 $P$
+    body: 선분 $AB$를 $A$에서 $t:(1-t)$로 나눈 점이 구 위에 있으면 $3t^2-4t+1=0$이다. $t=\frac13$에서 $P(2,0,4\sqrt2)$이다.
+    why: $t=1$은 점 $B$다.
+  - title: 삼각형 $PQR$
+    body: $\triangle PQR$는 밑면과 평행한 정삼각형이고 외접원의 반지름이 $2$이므로 넓이는 $3\sqrt3$이다.
+    why: 정사면체의 대칭성에 의해 $Q,R$도 같은 비율의 점이다.
+  - title: 정사영
+    body: 평면 $\alpha$의 법선은 $\overrightarrow{OP}$ 방향이므로 두 평면이 이루는 각의 코사인은 $\frac{4\sqrt2}6=\frac{2\sqrt2}3$이다. $k=3\sqrt3\cdot\frac{2\sqrt2}3=2\sqrt6$, $k^2=24$이다.
+    why: 구의 접평면은 접점을 지나는 반지름에 수직이다.
+pitfalls:
+  - 접평면 $\alpha$를 정사면체의 옆면으로 착각하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-14
+    note: 해설·정답표 없이 원문 크롭만 받은 새 맥락에서 재풀이, 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

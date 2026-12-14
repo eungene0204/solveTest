@@ -1,0 +1,53 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+problem:
+  body: 철근콘크리트 보의 휨설계에서 인장철근의 설계기준항복강도 $f_y$가 500 MPa일 때, 최외단 인장철근의 순인장변형률
+    $\varepsilon_t$의 최솟값은? (단, 보의 단면은 인장지배단면이다)
+  choices:
+    - "0.004"
+    - "0.005"
+    - "0.006"
+    - "0.00625"
+format: choice
+answer:
+  value: "0.00625"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 인장지배단면 변형률
+    course2015: 건축구조
+hint: 주어진 항복강도를 400 MPa와 비교한 뒤 철근의 항복변형률을 구하자.
+firstIdea: 500 MPa는 400 MPa를 초과하므로 높은 항복강도에 적용하는 예외를 쓴다.
+steps:
+  - title: 철근 항복변형률
+    body: 철근 탄성계수 $E_s=200000$ MPa를 써서 $\varepsilon_y=500/200000=0.0025$를 얻는다.
+    why: 탄성 구간에서 항복변형률은 항복강도를 탄성계수로 나눈 값이다.
+  - title: 인장지배 한계
+    body: KDS 14 20 20에서 400 MPa 초과 철근의 인장지배변형률 한계는 항복변형률의 2.5배다. 따라서
+      $2.5\times0.0025=0.00625$다.
+    why: 단면이 인장지배라고 주어졌으므로 일반 휨부재의 최소 허용변형률과 구별한다.
+pitfalls:
+  - 일반 휨부재의 최소 허용 한계인 2배를 적용하면 0.005가 된다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다. 주어진 수치와 단위로 결과를 재계산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

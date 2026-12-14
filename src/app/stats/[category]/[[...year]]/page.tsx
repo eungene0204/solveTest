@@ -3,6 +3,7 @@ import UniversityAdmissions from '../../../../components/UniversityAdmissions';
 import { universityAdmissions } from '../../../../lib/university-admissions';
 import { grade9Statistics, historyStatistics } from '../../../../lib/other-exam-statistics';
 import { pageMeta } from '../../../../lib/meta';
+import { suneungGradeCuts } from '../../../../lib/suneung-grade-cuts';
 import {
   examSource,
   mockStatistics,
@@ -77,6 +78,7 @@ function ExamStatistics({ year, isMock }: { year: number; isMock: boolean }) {
   return (
     <>
       <p className="muted">{year}학년도 {isMock ? '평가원 모의평가' : '대학수학능력시험'} · {year - 1}년 시행</p>
+      {!isMock && <SuneungGradeCuts year={year} />}
       <dl className="statistics-summary">
         {exams.map(({ label, total }) => (
           <div className="card" key={label}>
@@ -109,6 +111,68 @@ function ExamStatistics({ year, isMock }: { year: number; isMock: boolean }) {
         ))}
       </p>
     </>
+  );
+}
+
+function SuneungGradeCuts({ year }: { year: number }) {
+  const { main, social, science, vocational, secondLanguages } = suneungGradeCuts(year);
+  const grades = main[0][1].map((_, index) => `${index + 1}등급`);
+  const groups = [
+    { title: '사회탐구', unit: '표준점수', subjects: social },
+    { title: '과학탐구', unit: '표준점수', subjects: science },
+    { title: '직업탐구', unit: '표준점수', subjects: vocational },
+    { title: '제2외국어·한문', unit: '원점수', subjects: secondLanguages },
+  ];
+
+  return (
+    <section aria-labelledby="suneung-grade-cuts">
+      <h2 id="suneung-grade-cuts">수능 등급컷</h2>
+      <p className="small muted">각 등급의 구분 점수입니다. 국어와 수학은 선택과목을 통합한 표준점수 기준입니다.</p>
+      <table aria-label="국어·수학·영어·한국사 등급컷">
+        <thead>
+          <tr>
+            <th scope="col">등급</th>
+            {main.map(([subject], index) => (
+              <th scope="col" key={subject}>
+                {subject}<br /><span className="small">{index < 2 ? '표준점수' : '원점수'}</span>
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {grades.map((grade, index) => (
+            <tr key={grade}>
+              <th scope="row">{grade}</th>
+              {main.map(([subject, cuts]) => <td key={subject}>{cuts[index]}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {groups.map(({ title, unit, subjects }) => (
+        <details className="statistics-cuts" key={title}>
+          <summary>{title} 등급컷 <span className="small muted">({unit})</span></summary>
+          <div className="statistics-cuts-scroll" role="region" aria-label={`${title} 등급컷 표`} tabIndex={0}>
+            <table aria-label={`${title} 등급컷 (${unit})`}>
+              <thead>
+                <tr>
+                  <th scope="col">과목</th>
+                  {grades.map((grade) => <th scope="col" key={grade}>{grade}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {subjects.map(([subject, cuts]) => (
+                  <tr key={subject}>
+                    <th scope="row">{subject}</th>
+                    {grades.map((grade, index) => <td key={grade}>{cuts[index] === '-' ? '—' : cuts[index]}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      ))}
+      <p className="small muted">출처 · <a href={examSource(suneungStatistics[year][0])}>한국교육과정평가원 수능 채점 결과</a></p>
+    </section>
   );
 }
 

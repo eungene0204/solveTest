@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 7
+paperPage: 2
+paperCrop: [0.505, 0.133, 0.912, 0.235]
+problem:
+  body: |-
+    다항함수 $f(x)$에 대하여 함수 $g(x)$를
+    $$
+    g(x)=5x^2+xf(x)
+    $$
+    라 하자. $f(3)=2$, $f'(3)=1$일 때, $g'(3)$의 값은? [3점]
+  choices:
+    - "31"
+    - "32"
+    - "33"
+    - "34"
+    - "35"
+format: choice
+answer:
+  value: "35"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - label: 곱의 미분법
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 값을 대입하기 전에 $xf(x)$를 미분해 보자.
+firstIdea: $xf(x)$에는 $x$와 $f(x)$가 모두 변하므로 곱의 미분법이 필요하다.
+steps:
+  - title: 미분한 식에 대입하기
+    body: $g'(x)=10x+f(x)+xf'(x)$이므로 $g'(3)=30+2+3=35$이다.
+    why: 곱을 미분하면 첫째 인자만 미분한 항과 둘째 인자만 미분한 항을 더한다.
+pitfalls:
+  - $xf(x)$를 미분할 때 $x$를 미분해서 생기는 $f(x)$를 빠뜨리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

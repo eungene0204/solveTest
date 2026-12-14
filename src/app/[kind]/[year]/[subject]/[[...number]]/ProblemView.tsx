@@ -2,8 +2,8 @@ import { notFound } from 'next/navigation';
 import AdSlot from '../../../../../components/AdSlot';
 import Breadcrumbs from '../../../../../components/Breadcrumbs';
 import JsonLd from '../../../../../components/JsonLd';
+import OfficialProblemPage from '../../../../../components/OfficialProblemPage';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
-import PassageDialog from '../../../../../components/PassageDialog';
 import ReportForm from '../../../../../components/ReportForm';
 import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam, problemNumberLabel } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
@@ -83,13 +83,12 @@ function load(params: ProblemParams): Problem {
 export function problemMetadata(params: ProblemParams) {
   const problem = load(params);
   const title = titleOf(problem);
-  const { answerOnly, concepts, status } = problem.data;
-  const topics = concepts.map(({ label }) => label).join('·');
+  const { answerOnly, status } = problem.data;
   return pageMeta({
     title: `${title} ${answerOnly ? '듣기 문제와 정답' : '풀이'}`,
     description: status === 'withdrawn' ? `${title} 풀이는 수정 중입니다.`
       : answerOnly ? `${title} 듣기 문항의 문제와 공식 정답을 확인할 수 있습니다.`
-        : `${title} 기출문제와 힌트, 단계별 풀이를 확인할 수 있습니다.${topics ? ` 관련 개념은 ${topics}입니다.` : ''}`,
+        : `${title} 기출문제와 힌트, 단계별 풀이를 확인할 수 있습니다.`,
     path: urlOf(problem),
     noindex: status !== 'published',
     type: 'article',
@@ -112,10 +111,12 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
   const blockers = PREVIEW && !published ? publishBlockers(d) : [];
   const essayUniversity = d.exam.kind === 'skku-mock' ? '성균관대학교'
+    : d.exam.kind === 'sogang-mock' ? '서강대학교'
     : d.exam.kind === 'sookmyung-mock' ? '숙명여자대학교' : undefined;
-  const numberLabel = problemNumberLabel(d.exam.kind, d.number);
-  const noPaperType = isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
-  const paperTypeLabel = d.paperType === 'ga' ? '가책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
+  const numberLabel = problemNumberLabel(d.exam, d.number);
+  const inlinePaperUrl = exam.inlinePaperUrl ?? (exam.paperUrl?.endsWith('.pdf') ? exam.paperUrl : undefined);
+  const noPaperType = d.paperType === 'shared' || d.exam.kind === 'sogang-mock' || isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
+  const paperTypeLabel = d.paperType === 'ga' ? '가책형' : d.paperType === 'na' ? '나책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
   const formatLabel = essayUniversity ? '논술형' : d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
   const lastReviewed = d.reviews.map((r) => r.date).sort((a, b) => +b - +a)[0];
@@ -134,7 +135,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     inLanguage: 'ko',
     publisher: { '@type': 'Organization', name: SITE_NAME, url: new URL('/', SITE_URL).href },
     learningResourceType: '단계별 풀이',
-    about: d.concepts.map((c) => c.label),
     citation: [exam.paperUrl, exam.answerKeyUrl].filter(Boolean),
     dateModified: modified ? fmt(modified) : undefined,
   };
@@ -146,7 +146,9 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         {d.format === 'choice' && d.answer.choice != null ? (
           <>
             {paperTypeLabel && `${paperTypeLabel} `}{CIRCLED[d.answer.choice - 1]}
-            {d.answer.value !== CIRCLED[d.answer.choice - 1] && <> <span {...html(renderInline(d.answer.value))} /></>}
+            {d.answer.additionalChoices
+              ? <>{d.answer.additionalChoices.map((choice) => `, ${CIRCLED[choice - 1]}`).join('')} (복수정답)</>
+              : d.answer.value !== CIRCLED[d.answer.choice - 1] && <> <span {...html(renderInline(d.answer.value))} /></>}
           </>
         ) : (
           <span {...html(renderInline(d.answer.value))} />
@@ -154,10 +156,32 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
       </p>
       {d.format === 'choice' && d.answer.choiceOtherPaper != null && (
         <p className="small muted">
-          {otherPaperLabel}은 {CIRCLED[d.answer.choiceOtherPaper - 1]}번입니다. 값으로 확인하세요.
+          {otherPaperLabel}은 {CIRCLED[d.answer.choiceOtherPaper - 1]}번입니다.{!exam.solutionOnly && ' 값으로 확인하세요.'}
         </p>
       )}
     </>
+  );
+
+  const pitfalls = d.pitfalls && (
+    <>
+      <h2 className="solution-heading">자주 틀리는 지점</h2>
+      <div className="pitfalls">
+        <ul>
+          {d.pitfalls.map((p, i) => (
+            <li key={i} {...html(renderInline(p))} />
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+
+  // 개념 라벨은 정답을 드러낼 수 있어 풀이를 펼친 뒤(듣기는 정답 아래)에만 보인다.
+  const tags = (
+    <ul className="tags" aria-label="개념">
+      {d.concepts.map((c) => (
+        <li key={c.label}>{c.label}</li>
+      ))}
+    </ul>
   );
 
   return (
@@ -190,31 +214,55 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           {d.answerOnly && <span className="badge-listening">듣기</span>}
         </p>
 
+        {exam.solutionOnly && (
+          <p className="muted small">출처: {exam.kind === 'suneung' ? '한국교육과정평가원' : '인천광역시교육청 · EBSi'}. <a href={examPath(exam)}>{SUBJECT_LABEL[exam.subject]} 문항 목록</a>에서 공식 문제지의 {numberLabel}번을 확인하세요.</p>
+        )}
+        {exam.solutionOnly && inlinePaperUrl && d.paperPage && (
+          <OfficialProblemPage key={title} url={inlinePaperUrl} page={d.paperPage} number={numberLabel} crop={d.paperCrop} passages={d.passageCrops} />
+        )}
         {pr && (
           <section className="problem" aria-label="문제">
-            <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
-            {pr.passage && (
-              <div className="passage-control">
-                <PassageDialog src={`/passages/${pr.passage}.png`} label={title} />
-              </div>
+            {pr.passage && pr.passageOnly && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img className="problem-passage" src={`/passages/${pr.passage}.png`} alt={`${title} 문제 전체 (공식 문제지 일부)`} />
             )}
-            {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
-            {(pr.conditions || pr.boxFigure) && (
-              <ConditionBox items={pr.conditions ?? []} title={pr.boxTitle} figure={pr.boxFigure} />
+            {pr.passage && pr.questionImage && (
+              <>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="problem-passage" src={`/passages/${pr.passage}.png`} alt={`${title} 지문 또는 자료 (공식 문제지 일부)`} />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="problem-passage" src={`/passages/${problem.id}-question.png`} alt={`${title} 발문과 선택지 (공식 문제지 일부)`} />
+              </>
             )}
-            {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
-            {pr.conditions2 && <ConditionBox items={pr.conditions2} title={pr.boxTitle2} />}
-            {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
-            {pr.choices && (
-              <ol className={pr.choices.some((c) => c.length > 10) ? 'choices choices-text' : pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
-                {pr.choices.map((c, i) => (
-                  <li key={i}>
-                    <span className="choice-no">{CIRCLED[i]}</span>
-                    {c !== CIRCLED[i] && <> <span {...html(renderInline(c))} /></>}
-                  </li>
-                ))}
-              </ol>
-            )}
+            <div className={pr.passageOnly || pr.questionImage ? 'sr-only' : undefined}>
+              <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
+              {pr.passage && !pr.passageOnly && !pr.questionImage && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  className="problem-passage"
+                  src={`/passages/${pr.passage}.png`}
+                  alt={`${title} 지문 또는 자료 (공식 문제지 일부)`}
+                />
+              )}
+              {pr.figure && <div className="problem-figure" {...html(figureSvg(pr.figure))} />}
+              {(pr.conditions || pr.boxFigure) && (
+                <ConditionBox items={pr.conditions ?? []} title={pr.boxTitle} figure={pr.boxFigure} />
+              )}
+              {pr.middle && <div className="problem-text" {...html(renderMarkdown(pr.middle))} />}
+              {pr.middleFigure && <div className="problem-figure" {...html(figureSvg(pr.middleFigure))} />}
+              {pr.conditions2 && <ConditionBox items={pr.conditions2} title={pr.boxTitle2} />}
+              {pr.after && <div className="problem-text" {...html(renderMarkdown(pr.after))} />}
+              {pr.choices && (
+                <ol className={pr.choices.some((c) => c.length > 10) ? 'choices choices-text' : pr.choices.some((c) => choiceLength(c) > 4) ? 'choices choices-wide' : 'choices'}>
+                  {pr.choices.map((c, i) => (
+                    <li key={i}>
+                      <span className="choice-no">{CIRCLED[i]}</span>
+                      {c !== CIRCLED[i] && <> <span {...html(renderInline(c))} /></>}
+                    </li>
+                  ))}
+                </ol>
+              )}
+            </div>
             {!isSchoolSeptExam(d.exam.kind) && (
               <p className="problem-source">
               {essayUniversity
@@ -223,7 +271,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
-                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && ' · 지문은 공식 문제지 일부'}
+                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && (pr.passageOnly || pr.questionImage ? ' · 문제 이미지는 공식 문제지 일부' : ' · 지문은 공식 문제지 일부')}
               </p>
             )}
           </section>
@@ -238,12 +286,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           </div>
         ) : (
           <>
-            <ul className="tags" aria-label="개념">
-              {d.concepts.map((c) => (
-                <li key={c.label}>{c.label}</li>
-              ))}
-            </ul>
-
             {d.hint && (
               <details className="fold" data-track="hint_open">
                 <summary>힌트 보기</summary>
@@ -258,7 +300,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </details>
             )}
 
-            {d.answerOnly ? answer : (
+            {d.answerOnly ? <>{answer}{pitfalls}{tags}</> : (
               <details className="fold" id="solution" data-track="solution_open">
                 <summary>풀이 보기</summary>
                 <div className="body">
@@ -268,16 +310,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                         <h2>첫 발상</h2>
                         <div {...html(renderMarkdown(d.firstIdea))} />
                       </div>
-                      <h2 className="solution-heading">단계별 풀이</h2>
-                      {d.steps.length > 1 && (
-                        <nav className="step-nav" aria-label="단계로 이동">
-                          {d.steps.map((_, i) => (
-                            <a key={i} href={`#step-${i + 1}`}>
-                              {i + 1}단계
-                            </a>
-                          ))}
-                        </nav>
-                      )}
+                      <h2 className="solution-heading">풀이</h2>
                       <ol className="steps">
                         {d.steps.map((s, i) => (
                           <li
@@ -294,24 +327,14 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                     </>
                   )}
                   {answer}
+                  {pitfalls}
+                  {tags}
                 </div>
               </details>
             )}
 
             {d.answerOnly && (
               <p className="small muted">듣기 문항은 평가원이 대본을 공개하지 않아 풀이를 싣지 않았습니다. 문제지와 공식 정답만 정리했습니다.</p>
-            )}
-            {d.pitfalls && (
-              <>
-                <h2>자주 틀리는 지점</h2>
-                <div className="pitfalls">
-                  <ul>
-                    {d.pitfalls.map((p, i) => (
-                      <li key={i} {...html(renderInline(p))} />
-                    ))}
-                  </ul>
-                </div>
-              </>
             )}
 
             {showAd && <AdSlot client={adClient} slot={adSlot} />}
@@ -323,7 +346,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                   {related.map((r) => (
                     <li className="card" key={r.id}>
                       <a href={urlOf(r)}>{titleOf(r)}</a>
-                      <div className="small muted">{r.data.concepts.map((c) => c.label).join(' · ')}</div>
                     </li>
                   ))}
                 </ul>
@@ -333,17 +355,17 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
         )}
 
         <nav className="pager" aria-label="앞뒤 문항">
-          {prev ? <a href={urlOf(prev)}>← {problemNumberLabel(d.exam.kind, prev.data.number)}번</a> : <span>처음 문항</span>}
+          {prev ? <a href={urlOf(prev)}>← {problemNumberLabel(d.exam, prev.data.number)}번</a> : <span>처음 문항</span>}
           {next ? (
             <a className="next" href={urlOf(next)}>
-              {problemNumberLabel(d.exam.kind, next.data.number)}번 →
+              {problemNumberLabel(d.exam, next.data.number)}번 →
             </a>
           ) : (
             <span className="next">마지막 문항</span>
           )}
         </nav>
 
-        <ReportForm problemId={problem.id} endpoint={process.env.PUBLIC_REPORT_ENDPOINT || ''} />
+        <ReportForm problemId={problem.id} endpoint={process.env.PUBLIC_REPORT_ENDPOINT || '/api/reports'} />
 
         {(lastReviewed || d.changelog.length > 0) && (
           <details className="fold">

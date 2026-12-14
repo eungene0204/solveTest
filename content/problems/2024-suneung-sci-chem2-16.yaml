@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.507, 0.131322, 0.912, 0.446184]
+problem:
+  body: 2A(g) → 2B(g) + C(g)이고 반응 속도식은 v=k[A]이다. 실험 (가)와 (나)의 강철 용기 부피는 같고, 각각 T₁과 T₂로 온도가 일정하다. x×[(나)의 4분에서 C의 질량]/[(가)의 3분에서 B의 질량]은? [3점]
+  conditions:
+  - (가)의 초기 전체 몰수는 3n이고 A와 B가 있다. (n_B+n_C)/n_전체는 t=0, 2, 3분에 각각 1/9, x, 23/25이다.
+  - (나)의 초기 전체 몰수는 2n이고 A와 C가 있다. (n_B+n_C)/n_전체는 t=0, 2분에 각각 1/5, 2/3이다.
+  - (가) 1분에서 A의 질량을 (나) 2분에서 B의 질량으로 나눈 값은 3이다.
+  - 역반응은 일어나지 않는다.
+  passage: 2024-suneung-sci-chem2-16
+  passageOnly: true
+  choices:
+  - 1/2
+  - 2/3
+  - '1'
+  - 4/3
+  - 5/3
+format: choice
+answer:
+  value: 1/2
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: 1차 반응의 반감기와 생성물 질량
+  course2015: 화학Ⅱ
+hint: 표의 생성물 합 몰 분율을 남은 A의 몰 분율로 바꿔 보세요.
+firstIdea: 몰수를 n 단위로 쓰고 A의 소비량 q만큼 전체 몰수가 q/2 증가한다고 둔다.
+steps:
+- title: 자료를 선택지에 적용하기
+  body: 몰수를 n 단위로 두면 (가) A는 처음 8/3이고 t=3의 A/전체=2/25에서 A는 1/3이다. 1차 반응이므로 매 분 절반이 남아 t=1의 A=4/3, t=2의 A=2/3이고 x=5/6이다. (나)는 t=2의 A/전체=1/3에서 A 소비량과 B 생성량이 4/5이므로 A의 반감기는 2분이다. t=4의 C는 2/5+(6/5)/2=1이고 (가) t=3의 B는 8/3이다. 질량비 조건에서 M_A/M_B=9/5, 질량 보존에서 M_C/M_B=8/5이므로 결과는 (5/6)×(8/5)/(8/3)=1/2이다.
+  why: A의 소비량을 표의 몰 분율에서 구하면 두 실험의 반감기를 각각 결정할 수 있다. 반응식의 질량 보존으로 2M_A=2M_B+M_C이다.
+pitfalls:
+- (나)의 C에는 반응 전부터 들어 있던 2n/5도 더해야 한다.
+reviews:
+- step: answer-check
+  by: Codex
+  date: '2026-12-13'
+  note: 평가원 정답표에서 문항 번호별 선택지와 배점을 대조함.
+- step: solution-review
+  by: Codex
+  date: "2026-12-13"
+  note: 작성과 분리된 검수에서 원문 크롭, 선택지 및 풀이를 대조하고 정량 문항을 재계산함. 숨은 보기와 분수 표기를 복원함.
+- step: independent-resolve
+  by: Codex
+  date: "2026-12-13"
+  note: 해설과 정답표를 보지 않은 새 맥락에서 원문으로 재풀이한 답 1번이 공식 정답과 일치함.
+- step: mobile-preview
+  by: Codex
+  date: "2026-12-13"
+  note: 375px Chrome에서 문항 이미지와 원문 자료 표시, 가로 넘침, 힌트·풀이 열기와 정답을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

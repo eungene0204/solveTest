@@ -1,0 +1,72 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.5113, 0.5174, 0.9026, 0.7865]
+paperType: shared
+problem:
+  passage: 2025-suneung-sci-phys1-20
+  passageOnly: true
+  body: 그림 (가)와 같이 높이 $4h$인 평면에서 용수철 P에 연결된 물체 A에 물체 B를 접촉시켜 P를 원래 길이에서 $2d$만큼
+    압축시킨 후 가만히 놓았더니, B는 A와 분리된 후 높이 차가 $H$인 마찰 구간을 등속도로 지나 수평면에 놓인 용수철 Q를 향해
+    운동한다. 이후 그림 (나)와 같이 A는 P를 원래 길이에서 최대 $d$만큼 압축시키며 직선 운동하고, B는 Q를 원래 길이에서 최대
+    $3d$만큼 압축시킨 후 다시 마찰 구간을 지나 높이 $4h$인 지점에서 정지한다. B가 마찰 구간을 올라갈 때 손실된 역학적 에너지는
+    내려갈 때와 같고, P, Q의 용수철 상수는 같다.
+  after: $H$는? (단, 물체는 동일 연직면상에서 운동하고, 용수철의 질량, 물체의 크기, 공기 저항, 마찰 구간 외의 모든 마찰은 무시한다.)
+  choices:
+    - $\frac35 h$
+    - $\frac45 h$
+    - $h$
+    - $\frac65 h$
+    - $\frac75 h$
+format: choice
+answer:
+  choice: 2
+  value: $\frac45 h$
+status: published
+difficulty: hard
+concepts:
+  - label: 역학적 에너지와 마찰
+    course2015: 물리학Ⅰ
+hint: 처음 압축한 용수철 에너지 중 A의 운동에 남는 양과 B에 넘겨진 양을 나눠 보세요.
+firstIdea: B가 아래로 갈 때 마찰 구간에서 속력이 일정하므로 그 구간의 위치 에너지 감소량만큼 역학적 에너지가 손실된다.
+steps:
+  - title: 조건 해석
+    body: 용수철 상수를 $k$, B의 질량을 $m$이라 하면 출발 시 총 탄성 에너지는 $2kd^2$이고 A의 운동에 남은 에너지는
+      $kd^2/2$이다. B는 분리 직후 $3kd^2/2$의 운동 에너지를 갖는다.
+    why: B가 아래로 갈 때 마찰 구간에서 속력이 일정하므로 그 구간의 위치 에너지 감소량만큼 역학적 에너지가 손실된다.
+  - title: 결론 도출
+    body: 왕복 뒤 높이 $4h$에서 정지하므로 $3kd^2/2=2mgH$이다. 되돌아올 때 $9kd^2/2=4mgh+mgH$이므로
+      $4mgh=15kd^2/4$, 따라서 $H=4h/5$이다.
+    why: 올라갈 때 Q의 탄성 에너지는 높이 $4h$의 위치 에너지와 마찰 손실로 나뉜다.
+pitfalls:
+  - 마찰 구간의 높이 차 $H$와 출발점 전체 높이 $4h$를 구분한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 공식 정답표·EBS 해설의 정답과 문제지 배점을 대조함. 평가원 정답 확정 보도자료의 정답 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 문제지와 발문·선지·자료를 대조하고, EBS 해설 및 계산·부호 검산으로 풀이 근거를 확인함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-06
+    note: 별도 Codex 맥락에 해설과 정답 없이 평가원 원문 이미지만 전달해 독립적으로 다시 풀었고 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-06
+    note: 375px Chrome에서 가로 넘침, 문항 이동, 정답, 힌트·풀이 펼치기와 단계 링크를 검사하고 문제 자료 캡처를 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-06
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

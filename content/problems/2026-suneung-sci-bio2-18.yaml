@@ -1,0 +1,76 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-bio2
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [ 0.0962, 0.38991, 0.49287, 0.89673 ]
+problem:
+  body: 다음은 어떤 진핵생물의 유전자 x와 돌연변이 유전자 y, z의 발현에 대한 자료이다.
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 핵산 염기 서열 변화는 고려하지
+    않는다.) [3점]
+  passage: 2026-suneung-sci-bio2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+  conditions:
+    - x, y, z로부터 각각 X, Y, Z가 합성된다. x의 이중 가닥 중 한 가닥은 5′-ATCAT [8염기 (가)] T [6염기
+      (나)] ATC-3′이다.
+    - 표의 아미노산 순서가 라이신, 류신, 메싸이오닌, 발린, 아르지닌일 때 X는 2, 0, 2, 1, 1이며 Y는 1, ⓐ, 1, 0,
+      0, Z는 ⓑ, 1, ?, 1, ?이다. ⓐ와 ⓑ는 1과 2 중 서로 다른 값이다.
+    - y는 x의 전사 주형에서 C 하나가 결실된 것이다. z는 y의 전사 주형에서 이웃한 같은 염기 두 개가 한 번 결실된 것이다. 개시
+      코돈은 AUG이며 번역은 종결 코돈에서 끝난다.
+  boxTitle2: 보 기
+  conditions2:
+    - ㄱ. X에 있는 2개의 라이신을 암호화하는 각 코돈의 염기 서열은 서로 같다.
+    - ㄴ. Y가 합성될 때 사용된 종결 코돈은 UAA이다.
+    - ㄷ. Z는 1개의 메싸이오닌을 가진다.
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 염기 결실과 번역 틀
+    course2015: 생명과학Ⅱ
+hint: X에 필요한 코돈 수로 개시 코돈이 놓일 수 있는 범위를 먼저 좁히자.
+firstIdea: X는 아미노산 6개와 종결 코돈에 21염기가 필요하다. 주어진 23염기에서 앞부분을 비교하면 제시된 DNA는 전사 주형
+  가닥이고 mRNA를 읽으려면 방향부터 뒤집어야 한다.
+steps:
+  - title: 염기 결실과 번역 틀
+    body: X의 조성을 만족하는 코돈 순서를 만들고, 원문의 고정 염기 및 상보 조건에 맞는 것만 남긴다. 그 후보에서 G 1개를 빼고 난 뒤
+      Y의 조성, 이어 같은 염기 두 개를 빼고 난 뒤 Z의 조성을 차례로 검사하면 X의 번역 구간은
+      AUG–CGU–AAA–GUU–AUG–AAA–UGA이다. X의 두 라이신 코돈은 모두 AAA이다.
+    why: 두 번째 코돈 CGU에서 G가 빠지면 Y는 AUG–CUA–AAG–UUA–UGA로 번역된다. 그 다음 연속한 A 두 개를 빼면 Z는
+      AUG–CUA–GUU–AUG–AAA–UGA가 된다. 따라서 Y의 종결 코돈은 UGA이고, Z의 메싸이오닌은 두 개이다. ㄱ만 옳다.
+pitfalls:
+  - 주형 DNA에서 C가 빠질 때 mRNA에서 빠지는 상보 염기는 G이다. 결실 뒤에는 개시 코돈부터 읽는 틀을 다시 나눈다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 2026학년도 수능 생명과학Ⅱ 평가원 공개 정답표와 EBS 해설 첫 쪽의 번호를 대조하고 해당 번호의 원문 선택지를 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 작성 후 별도 단계에서 원문과 EBS 해설 및 답안을 대조함. 고정 염기, 번역 산물의 아미노산 수, 결실 조건에 맞는 코돈 후보를
+      코드로 전수 비교함.
+  - step: independent-resolve
+    by: Codex 검수 에이전트
+    date: 2026-12-13
+    note: 정답과 기존 풀이를 보지 않은 새 맥락에서 원문 이미지만 재풀이함. 원문 결실 조건과 코돈을 대조해 X의 AAA 두 개, Y의 UGA
+      종결, Z의 AUG 두 개를 확인함. 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 공식 원문 이미지와 마지막 선택지, 목록 이동, 힌트·풀이 열기, 공식 정답 표시와 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

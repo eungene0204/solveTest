@@ -1,0 +1,58 @@
+exam: { year: 2024, kind: suneung, subject: sci-chem1, part: elective }
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.627678, 0.496, 0.901123]
+problem:
+  body: 원자 A~D에 대한 설명으로 옳은 것만을 고르시오. [3점]
+  conditions:
+  - A~D는 두 원소 X와 Y의 동위 원소이며 X의 원자 번호가 더 크다. 중성자 수 합은 76이다. 중성자 수에서 원자 번호를 뺀 값은 A~D 각각 0, 1, 2, 3이며 질량수는 각각 $m-1,m-2,m+1,m$이다. 원자량은 각 질량수와 같다. ㄱ. B와 D는 Y의 동위 원소다. ㄴ. 1 g당 중성자 수 비 C/A는 20/19다. ㄷ. 1 mol당 양성자
+    수 비 D/A는 1보다 작다.
+  passage: 2024-suneung-sci-chem1-14
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: 동위 원소와 질량수
+  course2015: 화학Ⅰ
+hint: 질량수에서 ‘중성자 수 − 원자 번호’를 빼면 무엇이 남는지 확인하자.
+firstIdea: 질량수와 표의 차이를 이용해 두 원소의 원자 번호를 직접 분리한다.
+steps:
+- title: 조건에서 관계 구하기
+  body: 원자 번호는 질량수에서 표의 차이를 뺀 뒤 2로 나눈 값이다. 따라서 A·C는 $(m-1)/2$, B·D는 $(m-3)/2$이고 B·D가 Y이므로 ㄱ이 옳다. 중성자 수의 합은 $2m+2=76$이라서 $m=37$이다.
+  why: 질량수와 표의 차이를 이용해 두 원소의 원자 번호를 직접 분리한다.
+- title: 선택지 판단
+  body: 따라서 정답은 ⑤이다.
+  why: A와 C의 중성자 수와 질량수는 각각 (18, 36), (20, 38)이다. 1 g당 중성자 수 비는 $(20/38)/(18/36)=20/19$이다. 1 mol당 양성자 수 비는 $17/18$이므로 ㄴ과 ㄷ도 옳다.
+pitfalls:
+- 1 g의 두 동위 원소는 원자의 개수가 다르지만, 1 mol이면 원자 개수는 같다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호·배점과 EBS 정답 목록을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 발문·제시문·도표·보기·선택지와 풀이의 판단 근거를 전수 대조함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-13
+    note: 원문만 보고 질량수와 중성자 수 조건을 연립해 ⑤ 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

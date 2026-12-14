@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.09857,0.13072,0.49406,0.31632]
+problem:
+  body: 숫자 $1,2,3,4,5,6$이 하나씩 적혀 있는 $6$장의 카드가 있다. 이 $6$장의 카드를 모두 한 번씩 사용하여 일렬로 임의로 나열할 때, 양 끝에 놓인 카드에 적힌 두 수의 합이 $10$ 이하가 되도록 카드가 놓일 확률은? [3점]
+  passage: 2024-suneung-math-prob-25
+  passageOnly: true
+  choices:
+    - $\frac{8}{15}$
+    - $\frac{19}{30}$
+    - $\frac{11}{15}$
+    - $\frac{5}{6}$
+    - $\frac{14}{15}$
+format: choice
+answer:
+  value: $\frac{14}{15}$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 여사건의 확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 양 끝의 합이 $10$을 넘는 짝부터 찾아보자.
+firstIdea: 양 끝이 정해지면 가운데 네 카드의 배열 수는 항상 같으므로 양 끝만 세면 된다.
+steps:
+  - title: 가능한 양 끝 세기
+    body: 좌우를 구별한 끝 카드의 짝은 $6\cdot5=30$가지다.
+    why: 각 짝에 대해 가운데 네 장을 배열하는 방법이 $4!$가지로 같다.
+  - title: 여사건 빼기
+    body: 합이 $10$을 넘는 것은 $(5,6),(6,5)$뿐이므로 답은 $1-\frac{2}{30}=\frac{14}{15}$이다.
+    why: 서로 다른 두 카드 중 최댓값 두 개로만 합 $11$을 만들 수 있다.
+pitfalls:
+  - 합이 정확히 $10$인 짝은 조건을 만족한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

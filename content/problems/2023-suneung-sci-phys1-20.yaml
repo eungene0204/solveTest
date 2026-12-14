@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.4714, 0.915, 0.7393]
+problem:
+  body: "t와 s 사이의 높이차는?"
+  conditions:
+  - "왼쪽 빗면의 p에서 가만히 놓은 물체가 q까지 가속도 $3a$로 운동하고 마찰 구간을 등속으로 지난 뒤, 오른쪽 빗면의 r, s를 지나 q와 높이가 같은 t에서 멈춘다. r~t의 가속도 크기는 $2a$이다. 마찰 구간 통과 시간과 r에서 s까지의 시간이 같고, p와 q, s와 r의 높이차는 $h$이다."
+  passage: 2023-suneung-sci-phys1-20
+  passageOnly: true
+  choices:
+  - "$\\frac{16}{9}h$"
+  - "$2h$"
+  - "$\\frac{20}{9}h$"
+  - "$\\frac{7}{3}h$"
+  - "$\\frac{8}{3}h$"
+format: choice
+answer:
+  value: "$\\frac{16}{9}h$"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "역학적 에너지와 등가속도 운동"
+  course2015: 물리학Ⅰ
+hint: "마찰로 잃은 에너지는 처음 높이와 마지막 높이의 차이로 알 수 있다."
+firstIdea: "t가 q와 같은 높이이므로 마찰 구간의 높이차는 $h$이다."
+steps:
+- title: "마찰 구간"
+  body: "q에서의 속력을 $v$라 하면 $v^2=2gh$이다. p에서 t까지 잃은 에너지는 $mgh$이고, 등속 구간에서는 잃은 에너지가 낮아진 위치 에너지와 같으므로 마찰 구간의 높이차는 $h$이다. 왼쪽 빗면은 $g\\sin θ_1=3a$이므로 통과 시간은 $\\frac{h/\\sin θ_1}{v}=\\frac{gh}{3av}$이다."
+  why: "등속이면 운동 에너지가 그대로이므로 마찰 손실이 높이 감소와 같다."
+- title: "r에서 s"
+  body: "r, s의 속력을 $v_r, v_s$라 하면 $v_r^2-v_s^2=2gh=v^2$이고, 시간은 $(v_r-v_s)/(2a)=gh/(3av)$이므로 $v_r-v_s=v/3$, $v_r+v_s=3v$이다. $v_s=4v/3$이므로 t와 s의 높이차는 $v_s^2/(2g)=\\frac{16}{9}h$이다."
+  why: "속력의 제곱 차와 속력 차를 함께 쓰면 두 속력이 나온다."
+pitfalls:
+- "마찰 구간의 높이차를 주어진 것으로 착각하지 않는다. 에너지 보존으로 구해야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: 해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

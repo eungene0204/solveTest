@@ -1,0 +1,75 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [ 0.0962, 0.46135, 0.49287, 0.89673 ]
+problem:
+  body: 다음은 기체 반응과 관련된 실험이다. 1 atm은 760 mmHg이다.
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 T로 일정하고, 수은의 증기 압력과 연결관의
+    부피는 무시한다.) [3점]
+  passage: 2026-suneung-sci-chem2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+  conditions:
+    - xA(g)+B(g)→2D(g), B(g)+C(g)→2E(g).
+    - (가) 온도 T에서 왼쪽에 V L의 A 3 atm과 V L의 B 2 atm이 있고, 오른쪽에는 yV L의 C와 V L의 B 2
+      atm이 있다. 꼭지 1과 2는 닫혀 있으며 수은 기둥은 오른쪽이 380 mm 더 높다.
+    - (나) 꼭지 1을 열어 A를 모두 반응시키면 수은 기둥의 높이 차가 0이다.
+    - (다) 꼭지 2를 열어 반응을 끝내면 수은 기둥의 높이 차가 76 mm다.
+  boxTitle2: 보 기
+  conditions2:
+    - ㄱ. x=2이다.
+    - ㄴ. y=4이다.
+    - ㄷ. (다) 과정 후 E(g)의 부분 압력은 1/5 atm이다.
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 기체 반응과 수은 압력계
+    course2015: 화학Ⅱ
+hint: 수은 기둥이 더 높은 쪽의 기체 압력이 어떠한지 판단하고 높이 차이를 atm으로 바꿔 보자.
+firstIdea: 온도가 일정하므로 압력과 부피의 곱을 기체 몰수에 비례하는 양으로 두면 두 반응의 몰수 변화를 계산할 수 있다.
+steps:
+  - title: 기체 반응과 수은 압력계
+    body: 높이 차 380 mm는 0.5 atm이므로 처음 C의 압력은 1.5 atm이다. 기체량을 V/(RT) 단위로 두면 왼쪽의 A가 3,
+      B가 2이며 (나) 후는 2V와 1.5 atm으로 총 3이다. 5+(1−x)×3/x=3에서 x=3이다. 오른쪽 (다) 후 총량은
+      1.5y+2로 그대로이며, 압력은 1.5보다 0.1 atm 큰 1.6이다. (1.5y+2)/(y+1)=1.6에서 y=4이다.
+    why: 오른쪽 반응은 B와 C를 하나씩 써 E를 두 개 만들므로 총 기체 몰수는 일정하다. B 2에 의해 E 4가 생기고 부피는 5V이므로
+      E의 부분 압력은 4/5 atm이다.
+pitfalls:
+  - 수은 기둥이 높은 쪽의 압력이 더 낮다. 76 mm를 1 atm으로 잘못 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: EBSi에 공개된 화학Ⅱ 정답표의 번호와 원문 선택지 조합을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문항 이미지와 정답표, 독립 재풀이의 계산을 대조함. 수은 높이 차를 압력 차로 환산하고 두 전후 기체량을 계산하여 계수
+      x=3, y=4, E의 부분 압력 4/5 atm을 구함.
+  - step: independent-resolve
+    by: Codex 검수 에이전트
+    date: 2026-12-13
+    note: 기존 해설과 정답표가 없는 새 맥락에서 원문 이미지만 읽고 독립 재풀이함. 수은 높이 차를 압력 차로 환산하고 두 전후 기체량을
+      계산하여 계수 x=3, y=4, E의 부분 압력 4/5 atm을 구함. 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 독립 풀이 반영 뒤 375px Chrome에서 목록 이동, 공식 문제 이미지와 마지막 선지, 힌트·풀이 열기, 정답, 가로 넘침을
+      확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

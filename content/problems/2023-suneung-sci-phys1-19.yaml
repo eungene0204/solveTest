@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1275, 0.915, 0.371]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) 점전하 A($x=0$), B($x=d$, 양전하), C($x=2d$). A, B가 받는 전기력 방향은 같다. (나) $x=3d$에 음전하 D를 고정하면 B가 받는 전기력이 0이 된다. C가 받는 전기력의 크기는 (가)에서가 (나)에서보다 크다."
+  - "ㄱ. (가)에서 C가 받는 전기력은 +x방향이다."
+  - "ㄴ. A는 음전하이다."
+  - "ㄷ. 전하량의 크기는 A가 C보다 크다."
+  passage: 2023-suneung-sci-phys1-19
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "쿨롱 법칙"
+  course2015: 물리학Ⅰ
+hint: "D가 B에 주는 힘의 방향을 알면 (가)에서 B가 받는 힘의 방향이 정해진다."
+firstIdea: "세 전하만 있을 때 전체 전기력의 합은 0이다."
+steps:
+- title: "힘의 방향"
+  body: "음전하 D는 B를 +x로 당기므로 (가)에서 B가 받는 힘은 −x, A도 −x이다. 세 힘의 합이 0이므로 C가 받는 힘은 +x이다. D를 넣어 C의 힘이 작아지려면 D가 C에 −x로 작용해야 하므로 C는 음전하이다."
+  why: "작용 반작용 때문에 고립된 전하들의 힘의 합은 0이다."
+- title: "A의 부호와 크기"
+  body: "C(음)는 B(양)를 +x로 당기는데 B의 알짜힘은 −x이므로 A의 힘은 −x이고 더 커야 한다. A는 음전하이고, 같은 거리에서 $|q_A|>|q_C|$이다. ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "B에서 A, C까지 거리가 같아 힘의 크기 비교가 전하량 비교가 된다."
+pitfalls:
+- "D를 넣었을 때 A, B, C 사이의 힘은 그대로이고 D에 의한 힘만 더해진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: 해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

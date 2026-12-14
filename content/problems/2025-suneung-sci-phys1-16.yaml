@@ -1,0 +1,70 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [0.5113, 0.7032, 0.9026, 0.8982]
+paperType: shared
+problem:
+  passage: 2025-suneung-sci-phys1-16
+  passageOnly: true
+  body: 그림과 같이 직선 경로에서 물체 A가 속력 $v$로 $x=0$을 지나는 순간 $x=0$에 정지해 있던 물체 B가 출발하여, A와 B는
+    $x=4L$을 동시에 지나고, $x=9L$을 동시에 지난다. A가 $x=9L$을 지나는 순간 A의 속력은 $5v$이다. 표는 구간 Ⅰ,
+    Ⅱ, Ⅲ에서 A, B의 운동을 나타낸 것이다. Ⅰ에서 B의 가속도의 크기는 $a$이다.
+  after: Ⅲ에서 B의 가속도의 크기는? (단, 물체의 크기는 무시한다.) [3점]
+  choices:
+    - $\frac{11}{5}a$
+    - $2a$
+    - $\frac95a$
+    - $\frac85a$
+    - $\frac75a$
+format: choice
+answer:
+  choice: 4
+  value: $\frac85a$
+status: published
+difficulty: hard
+concepts:
+  - label: 구간별 등가속도 운동
+    course2015: 물리학Ⅰ
+hint: 두 물체가 동시에 지나는 경계에서 각 구간의 이동 시간을 연결해 보세요.
+firstIdea: 구간 끝에서 만난다는 조건은 전체 시간의 일치를 뜻한다. 중간의 $x=L$에서는 두 물체의 통과 시간이 같다는 조건이 없다.
+steps:
+  - title: 조건 해석
+    body: A의 Ⅰ, Ⅱ 시간은 각각 $L/v$, $3L/(3v)=L/v$이다. B가 Ⅰ에서 속력 $u$에 도달하면 Ⅰ, Ⅱ 시간은
+      $2L/u$, $3L/u$이고 합이 $2L/v$이므로 $u=5v/2$이다.
+    why: 구간 끝에서 만난다는 조건은 전체 시간의 일치를 뜻한다. 중간의 $x=L$에서는 두 물체의 통과 시간이 같다는 조건이 없다.
+  - title: 결론 도출
+    body: Ⅲ 시간은 $L/v$이며 B의 평균 속력은 $5v$이다. B의 속력 변화량은 $5v$로 가속도는 $5v^2/L$이다. Ⅰ의
+      $a=u^2/(2L)=25v^2/(8L)$이므로 답은 $8a/5$, ④이다.
+    why: 등가속도 구간에서 평균 속력은 처음과 끝 속력의 산술평균이다.
+pitfalls:
+  - Ⅱ의 거리 $3L$을 B의 Ⅰ 도착 시간과 합치면서 두 물체가 $x=L$에서 만난다고 가정하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 공식 정답표·EBS 해설의 정답과 문제지 배점을 대조함. 평가원 정답 확정 보도자료의 정답 변경 없음 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-06
+    note: 평가원 문제지와 발문·선지·자료를 대조하고, EBS 해설 및 계산·부호 검산으로 풀이 근거를 확인함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-06
+    note: 별도 Codex 맥락에 해설과 정답 없이 평가원 원문 이미지만 전달해 독립적으로 다시 풀었고 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-06
+    note: 375px Chrome에서 가로 넘침, 문항 이동, 정답, 힌트·풀이 펼치기와 단계 링크를 검사하고 문제 자료 캡처를 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-06
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

@@ -1,0 +1,61 @@
+exam: { year: 2024, kind: suneung, subject: sci-earth1, part: elective }
+number: 12
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.131322, 0.496, 0.377054]
+problem:
+  body: 다음은 외부 은하 A, B, C에 대한 설명이다. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 빛의 속도는 $3\times10^5$ km/s이고, 세 은하는 허블 법칙을 만족한다.) [3점]
+  conditions:
+  - A와 B 사이의 거리는 30 Mpc이다.
+  - A에서 관측할 때 B와 C의 시선 방향은 90°를 이룬다.
+  - A에서 측정한 B와 C의 후퇴 속도는 각각 2100 km/s와 2800 km/s이다.
+  - ㄱ. 허블 상수는 70 km/s/Mpc이다.
+  - ㄴ. B에서 측정한 C의 후퇴 속도는 3500 km/s이다.
+  - ㄷ. B에서 측정한 A의 $\left(\dfrac{\text{관측 파장}-\text{기준 파장}}{\text{기준 파장}}\right)$은 0.07이다.
+  passage: 2024-suneung-sci-earth1-12
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: 허블 법칙
+  course2015: 지구과학Ⅰ
+hint: 세 은하를 꼭짓점으로 하는 삼각형을 그리고 변의 길이를 구해 보자.
+firstIdea: 거리와 후퇴 속도가 모두 주어진 A와 B에서 허블 상수를 먼저 구한다. 90° 조건은 세 은하가 직각삼각형을 이룬다는 뜻이다.
+steps:
+- title: 허블 상수와 거리 구하기
+  body: 허블 상수는 $2100\div30=70$ km/s/Mpc이므로 ㄱ이 옳다. A와 C 사이의 거리는 $2800\div70=40$ Mpc이다.
+  why: 허블 법칙에서 후퇴 속도는 허블 상수와 거리의 곱이다.
+- title: B와 C 사이 계산하기
+  body: B와 C 사이의 거리는 $\sqrt{30^2+40^2}=50$ Mpc이므로 후퇴 속도는 $70\times50=3500$ km/s이다. ㄴ이 옳다.
+  why: 어느 은하에서 관측해도 허블 법칙은 같은 상수로 성립한다.
+- title: 적색 편이 구하기
+  body: B에서 본 A의 후퇴 속도는 2100 km/s이므로 구하는 값은 $\dfrac{2100}{3\times10^5}=0.007$이다. ㄷ은 틀리고 정답은 ③이다.
+  why: 파장이 늘어난 비율은 후퇴 속도를 빛의 속도로 나눈 값과 같다.
+pitfalls:
+- $3\times10^5$으로 나눌 때 자릿수를 하나 놓치면 0.07이 된다. 2100은 30만의 1%보다 작다는 점으로 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호와 배점을 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 작성과 분리된 새 맥락의 검수 에이전트가 원문 크롭과 본문·자료·선택지·풀이를 대조함. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

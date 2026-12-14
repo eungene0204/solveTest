@@ -1,0 +1,74 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.0974, 0.5594, 0.4889, 0.8982]
+problem:
+  passage: 2025-suneung-sci-chem2-19
+  passageOnly: true
+  body: |-
+    다음은 $\mathrm A(g)$와 $\mathrm B(g)$가 반응하여 $\mathrm C(g)$와 $\mathrm D(g)$가 생성되는 반응의 화학 반응식이다.
+
+    $$\mathrm A(g)+2\mathrm B(g)\to\mathrm C(g)+4\mathrm D(g)$$
+
+    그림 (가)는 온도 $T$에서 강철 용기에 $\mathrm A(g)$~$\mathrm C(g)$를 넣은 초기 상태를 나타낸 것이다. 초기 상태에서 $\mathrm C(g)$의 양은 0.5 mol이고 전체 기체의 양은 $n$ mol로 일정하다.
+  after: |-
+    (나)는 (가)에서 $\mathrm A(g)$와 $\mathrm B(g)$의 양(mol)을 달리하여 반응을 완결시켰을 때, 초기 상태의 $\mathrm A(g)$의 몰 분율($\chi_A$)에 따른 $\dfrac{\text{D의 부분 압력}(P_D)}{\text{C의 부분 압력}(P_C)}$을 나타낸 것이고, $P_D/P_C$의 최댓값은 2이다. 초기 상태의 $\chi_A$이 $\frac95a$일 때, 반응이 완결된 후 $\mathrm A(g)$의 부분 압력은 $x\,\mathrm{atm}$이다.
+
+    $n\times x$는? (단, 온도는 $T$로 일정하다.) [3점]
+  choices:
+    - $\frac25$
+    - $\frac35$
+    - $\frac23$
+    - $\frac34$
+    - $\frac45$
+format: choice
+answer:
+  choice: 2
+  value: $\frac35$
+status: published
+difficulty: hard
+concepts:
+  - label: 한계 반응물과 부분 압력
+    course2015: 화학Ⅱ
+hint: 그래프 꼭대기의 양쪽에서 각각 어떤 반응물이 먼저 바닥나는지 생각해 보세요.
+firstIdea: D와 C의 부분 압력비는 반응한 A의 양이 늘수록 커지므로, 최댓값의 위치에서 전체 반응량이 가장 크다.
+steps:
+  - title: 그래프 최댓값에서 초기 전체 몰수를 구한다
+    body: 최대일 때 A와 B를 1:2로 모두 소비한다. 반응한 A를 $z$ mol이라 하면 $4z/(0.5+z)=2$이므로 $z=0.5$이다. 초기 몰수의 합은 $0.5+1+0.5=2$이다.
+    why: 반응량은 A의 초기 몰수와 B의 초기 몰수 절반 중 작은 값이다. A와 B의 합이 고정이면 두 값이 같을 때 최대이다.
+  - title: B가 모두 반응한 뒤 A의 압력을 구한다
+    body: $\chi_A=9a/5$이면 A가 0.9 mol, B가 0.6 mol이다. B가 모두 반응하면 A가 0.6 mol 남는다. 처음 2 mol의 압력이 1 atm이므로 $x=0.3$이고 $nx=3/5$이다.
+    why: 온도와 부피가 고정되어 같은 비례 상수로 초기 전체 압력과 최종 부분 압력을 계산할 수 있다.
+pitfalls:
+  - 비의 분모에 새로 만들어진 C뿐 아니라 처음부터 들어 있던 0.5 mol도 포함한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 반응 진행량의 최대와 부분 압력비을 문항과 풀이에서 다시 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 작업자
+    date: 2026-12-07
+    note: 정답과 작성 풀이를 보지 않고 평가원 문제지만 사용함. 반응 진행량과 압력비의 단조성, 제한 반응물을 적용해 3/5, ② 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: l2-vi
+  part: elective
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [ 0.511, 0.3485, 0.906, 0.4658 ]
+problem:
+  body: 대화의 내용으로 보아 기차가 출발하는 시각은? [1점]
+  passage: 2026-suneung-l2-vi-15
+  passageOnly: true
+  conditions:
+    - "A: Bây giờ là 9 giờ rồi. Xe lửa khởi hành lúc mấy giờ? B: 30 phút nữa ạ."
+    - 선택지는 디지털시계 그림이다.
+  choices:
+    - 09:00
+    - 09:30
+    - 10:00
+    - 10:30
+    - 11:00
+format: choice
+answer:
+  choice: 2
+  value: 09:30
+status: published
+difficulty: standard
+concepts:
+  - label: 시각 계산
+    course2015: 베트남어Ⅰ
+hint: nữa는 지금부터 시간이 더 지난 뒤를 나타낸다.
+translation: |-
+  A: 벌써 9시네요. 기차는 몇 시에 출발하나요?
+
+  B: 30분 뒤에요.
+firstIdea: 현재 시각과 B가 말한 시간을 더한다.
+steps:
+  - title: 출발 시각 계산
+    body: 지금은 9시이고 30 phút nữa는 ‘30분 뒤’이다. 기차는 9시 30분에 출발하므로 정답은 ②이다.
+    why: 시간+nữa는 ‘앞으로 ～ 뒤’라는 뜻이다.
+pitfalls:
+  - 9 giờ만 듣고 ①을 고르기 쉽다. 9시는 현재 시각이고, 물어본 것은 출발 시각이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-13
+    note: EBSi에 게시된 2026학년도 수능 공식 정답표 이미지에서 베트남어Ⅰ 15번 정답 ②를 확인하고 풀이의 결론과 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 번호·발문·자료·선택지 다섯 개가 모두 들어 있고 다른 문항이 섞이지 않았음을 확인함. 선택지의 정오를 하나씩 따져 풀이의 결론이 정답과 맞는지 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-13
+    note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

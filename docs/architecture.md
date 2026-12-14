@@ -13,7 +13,7 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
                           └──   페이지 생성
 ```
 
-모든 콘텐츠는 저장소 안의 파일이다. 빌드가 곧 검수 게이트이며, 런타임에 서버가 하는 일은 없다(오류 신고 수신만 외부 엔드포인트).
+문항 콘텐츠는 저장소 안의 파일이다. 빌드가검수 게이트이며 문의 게시판은 Vercel 함수와 Neon 데이터베이스를 사용한다.
 
 ## 빌드 모드
 
@@ -42,7 +42,10 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | `src/app/[kind]/[year]/page.tsx` | 학년도별 시험 페이지에서 등록된 영역 목록을 보여준다. 예를 들어 `/suneung/2027/`에서 수학 공통으로 이동한다. |
 | `src/app/[kind]/[year]/[subject]/[[...number]]/` | `page.tsx`가 주소를 보고 `ExamView`(영역별 문항 목록) 또는 `ProblemView`(문항 페이지)로 나눈다. |
 | `src/app/search/` | 검색. 색인은 빌드 시 페이지에 넣고 `SearchResults`(클라이언트)가 `?q=`를 해석 |
+| `src/app/console/`, `api/reports.js` | 문항 오류 신고 접수와 운영자 전용 목록. DB 스키마는 `scripts/reports/schema.sql` |
+| `src/app/contact/`, `api/board.js` | 공개 문의·답변 화면과 Vercel 함수. DB 스키마는 `scripts/board/schema.sql` |
 | `src/app/sitemap.ts`, `robots.ts`, `not-found.tsx` | 공개 문항 기준 사이트맵, 모드별 robots, 404 |
+| `src/app/feed.xml/route.ts`, `src/lib/feed.ts` | 새로 공개된 문항 페이지 RSS (최근 100개, 미리보기 빌드는 빈 피드) |
 | `src/components/` | `ReportForm`·`AdSlot`·`Tracking`·`OpenSolutionOnHash`(클라이언트), `SearchForm`(헤더에만 하나, `?q=`를 읽어 채움) |
 | `scripts/` | 초안 생성(`new`), 원문 대조 이미지 생성(`crop`, macOS PDFKit) |
 | `tests/` | 검색어 해석, 공개 조건 (Vitest) |
@@ -77,10 +80,16 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | 변수 | 용도 | 현재 |
 | - | - | - |
 | `SITE_URL` | canonical, 사이트맵 | `https://www.examatlas.study` |
-| `PUBLIC_REPORT_ENDPOINT` | 오류 신고 POST(JSON) 수신처 | 미정 → 신고 폼은 “준비 중” |
+| `PUBLIC_REPORT_ENDPOINT` | 오류 신고 POST(JSON) 수신처 재정의 | 기본값 `/api/reports` |
+| `REPORT_CONSOLE_TOKEN` | 오류 신고 목록 조회용 운영자 토큰 | Vercel 서버 환경변수로 설정 |
+| `DATABASE_URL`, `BOARD_RATE_SECRET` | 문의·오류 신고 DB 연결과 등록 횟수 제한 | Vercel 환경변수로 설정 |
 | `PUBLIC_ADSENSE_CLIENT`, `PUBLIC_ADSENSE_SLOT` | 광고 | 미설정 → 광고 없음 |
 
 분석 도구는 아직 없다. `track.ts`는 `window.dataLayer`에 이벤트를 쌓기만 한다.
+
+게시판 글과 답변은 모두 공개되며, 새 글과 답변의 삭제 비밀번호는 개별 salt를 적용한 scrypt 해시로 저장한다. 비밀번호 기능 도입 전의 글은 작성자가 직접 삭제할 수 없다. 운영자는 Neon 콘솔에서 `board_posts` 또는 `board_replies`의 해당 행을 삭제할 수 있다. 글을 삭제하면 답변도 삭제된다. 미리보기와 운영 배포는 현재 같은 데이터베이스를 사용한다. 스키마 변경 시 `scripts/board/schema.sql`을 DB에 적용한다.
+
+오류 신고를 활성화하려면 기존 Neon DB에 `scripts/reports/schema.sql`을 적용하고, `openssl rand -hex 32`로 생성한 토큰을 Vercel의 `REPORT_CONSOLE_TOKEN`에 설정한 뒤 배포한다. 운영자는 `/console/`에서 해당 토큰을 입력해 접수된 신고를 볼 수 있다. 토큰은 화면을 열어 둔 동안 메모리에만 남는다. 기본 수신처는 IP별로 UTC 하루에 10건까지 접수한다. 신고에는 문항 ID, 경로, 유형, 설명, 접수 시각만 저장하고 요청 제한에는 일별로 생성한 IP 해시를 사용한다.
 
 ## 확장 지점
 

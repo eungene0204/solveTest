@@ -1,0 +1,54 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 30
+paperType: odd
+paperPage: 20
+paperCrop: [0.51306,0.13021,0.90974,0.30896]
+problem:
+  body: 한 변의 길이가 $4$인 정삼각형 $\mathrm{ABC}$에서 $\mathrm D,\mathrm E,\mathrm F$는 각각 선분 $\mathrm{AB},\mathrm{BC},\mathrm{CA}$를 $1:3$으로 내분하는 점이다. 네 점 $\mathrm P,\mathrm Q,\mathrm R,\mathrm X$는 (가) $|\overrightarrow{\mathrm{DP}}|=|\overrightarrow{\mathrm{EQ}}|=|\overrightarrow{\mathrm{FR}}|=1$, (나) $\overrightarrow{\mathrm{AX}}=\overrightarrow{\mathrm{PB}}+\overrightarrow{\mathrm{QC}}+\overrightarrow{\mathrm{RA}}$를 만족시킨다. $|\overrightarrow{\mathrm{AX}}|$가 최대일 때 삼각형 $\mathrm{PQR}$의 넓이를 $S$라 하자. $16S^2$의 값을 구하시오. [4점]
+  passage: 2024-suneung-math-geom-30
+  passageOnly: true
+format: short
+answer:
+  value: "147"
+status: published
+difficulty: hard
+concepts:
+  - label: 벡터의 합과 삼각형 넓이
+    course2015: 기하
+    course2022: 기하
+hint: $\overrightarrow{\mathrm{PB}}$를 $\mathrm D$를 거치는 두 벡터의 합으로 바꿔 보자.
+firstIdea: 변을 따라가는 고정 벡터의 합이 사라지면 길이 $1$인 세 벡터의 합만 남는다.
+steps:
+  - title: 최대가 되는 배치 찾기
+    body: $\overrightarrow{\mathrm{DB}}+\overrightarrow{\mathrm{EC}}+\overrightarrow{\mathrm{FA}}=\vec0$이므로 $\overrightarrow{\mathrm{AX}}=-(\overrightarrow{\mathrm{DP}}+\overrightarrow{\mathrm{EQ}}+\overrightarrow{\mathrm{FR}})$이다. 길이의 최댓값 $3$은 세 벡터가 같은 방향일 때 얻는다.
+    why: 고정 벡터는 각각 정삼각형의 변을 순서대로 $\frac34$배 한 것이다. 벡터의 합의 길이는 길이의 합 이하이며, 같은 방향이면 등호가 성립한다.
+  - title: 원래 삼각형의 넓이 구하기
+    body: $\mathrm{PQR}$은 $\mathrm{DEF}$의 평행이동이다. 대칭으로 $\mathrm{DEF}$는 정삼각형이고, $\mathrm{DE}^2=3^2+1^2-2\cdot3\cdot1\cos60^\circ=7$이다. 따라서 $S=\frac{7\sqrt3}{4}$이고 $16S^2=147$이다.
+    why: $\mathrm{DB}=3$, $\mathrm{BE}=1$, $\angle\mathrm{DBE}=60^\circ$이므로 코사인법칙을 적용할 수 있다.
+pitfalls:
+  - 세 이동 벡터가 독립적으로 최대를 만드는 조건은 방향까지 일치하는 것이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: independent-resolve
+    by: Codex (별도 검수 에이전트)
+    date: 2026-12-13
+    note: 공식 원문만 받은 새 맥락에서 독립 재풀이. 위치벡터와 코사인법칙을 적용해 147 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

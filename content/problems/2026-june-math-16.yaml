@@ -1,0 +1,43 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 16
+paperPage: 6
+paperCrop: [0.505, 0.168, 0.912, 0.23]
+problem:
+  body: 방정식 $\log_5(x+1)+\log_5(x-1)=\log_{25}9$를 만족시키는 실수 $x$의 값을 구하시오. [3점]
+format: short
+answer:
+  value: "2"
+status: published
+difficulty: basic
+concepts:
+  - label: 로그방정식
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 진수가 모두 양수가 되는 범위를 먼저 정하자.
+firstIdea: $x>1$에서 왼쪽 로그를 합치고 오른쪽도 밑이 5인 로그로 나타낼 수 있다.
+steps:
+  - title: 밑을 맞춰 방정식 풀기
+    body: $\log_{25}9=\log_5 3$이므로 $\log_5(x^2-1)=\log_5 3$이다. $x^2=4$에서 $x>1$인 해는 2다.
+    why: $25=5^2$, $9=3^2$이므로 오른쪽 로그의 밑과 진수에 붙은 제곱이 상쇄된다.
+pitfalls:
+  - $-2$는 원래 로그의 진수 조건을 만족하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

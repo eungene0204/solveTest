@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: korean
+  part: common
+number: 11
+paperType: odd
+paperPage: 4
+paperCrop:
+  - 0.505
+  - 0.45533
+  - 0.91
+  - 0.60243
+problem:
+  body: 윗글을 이해한 내용으로 가장 적절한 것은?
+  passage: 2025-suneung-korean-10
+  choices:
+    - 노이즈 생성기는 순확산 과정에서만 작동한다.
+    - 확산 모델에서의 학습은 역확산 과정에서 이루어진다.
+    - 이미지 연산기와 노이즈 예측기는 모두 확산 이미지를 출력한다.
+    - 노이즈 예측기를 학습시킬 때는 예측된 노이즈가 정답으로 사용된다.
+    - 역확산 과정에서 단계가 반복될수록 출력되는 확산 이미지는 원본 이미지와의 유사성이 줄어든다.
+format: choice
+answer:
+  choice: 1
+  value: 노이즈 생성기는 순확산 과정에서만 작동한다.
+status: published
+difficulty: standard
+concepts:
+  - label: 독서
+    course2015: 국어
+hint: 노이즈를 공급하는 장치와 예측하는 장치를 과정별로 구분하자.
+firstIdea: 순확산과 역확산의 각 단계에서 이미지에 무엇을 하는지 비교한다.
+steps:
+  - title: 근거 확인
+    body: 순확산에서는 생성기가 만든 노이즈를 더한다. 역확산에서는 예측기가 예측한 노이즈를 빼므로 생성기는 순확산 과정에서만 작동한다. 정답은 ①이다.
+    why: 두 과정은 이미지 연산기를 공유하지만 노이즈를 얻는 방법은 다르다.
+pitfalls:
+  - 학습에서 예측값과 실제로 더한 노이즈 중 어느 쪽이 정답인지 뒤바꾸기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 정답표에서 번호와 정답을 맞추고 홀수형 배점을 대조. 2024-11-26 이의신청 심사 결과에서 정답 변경이 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 작성 후 평가원 홀수형 원문 1~12쪽의 본문·선지·지문과 해설을 대조해 표현과 판단 근거를 교정.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 상세의 문서·본문 상자·선지 폭, 힌트와 풀이 접기·펼치기, 정답, 지문 팝업을 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

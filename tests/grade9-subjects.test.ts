@@ -2,11 +2,17 @@ import { describe, expect, it } from 'vitest';
 import { EXAMS, SUBJECT_LABEL } from '../src/lib/exams';
 import { parseQuery, search, type IndexEntry } from '../src/lib/query';
 
-const specialist = EXAMS.filter((exam) => exam.kind === 'grade9' && exam.subject.startsWith('cs-'));
+const rounds = EXAMS.filter((exam) => exam.kind === 'grade9');
+const specialist = rounds.filter((exam) => exam.year === 2026 && exam.subject.startsWith('cs-'));
 
 describe('국가직 9급 전문과목', () => {
   it('공통 3과목과 전문 48과목을 별개 회차로 등록한다', () => {
-    expect(EXAMS.filter((exam) => exam.kind === 'grade9')).toHaveLength(51);
+    for (const year of [2025, 2026]) {
+      const subjects = rounds.filter((exam) => exam.year === year);
+      expect(subjects.filter(({ part }) => part === 'common')).toHaveLength(3);
+      expect(subjects.filter(({ part }) => part === 'elective')).toHaveLength(48);
+      expect(new Set(subjects.map(({ subject }) => subject)).size).toBe(51);
+    }
     expect(specialist).toHaveLength(48);
     expect(new Set(specialist.map((exam) => exam.subject)).size).toBe(48);
     for (const exam of specialist) {

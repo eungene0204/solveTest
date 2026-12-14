@@ -1,0 +1,68 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.51069
+  - 0.1288
+  - 0.90736
+  - 0.37783
+problem:
+  body: 그림과 같이 높이 2h인 곳에서 가만히 놓은 물체가 궤도를 따라 운동하여 수평면의 구간 Ⅰ을 지나고 높이 3h인 수평 구간 Ⅱ에서
+    정지한다. Ⅰ, Ⅱ에서 이동하는 동안 물체에는 수평 방향으로 같은 크기의 일정한 힘이 각각 작용하며, 물체가 Ⅱ에서 이동하는 데 걸리는
+    시간은 Ⅰ을 지나는 데 걸리는 시간의 √3배이다. Ⅰ과 Ⅱ에서 역학적 에너지 변화량의 크기는 각각 E_Ⅰ, E_Ⅱ이다.
+  middle: E_Ⅰ/E_Ⅱ는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기, 공기 저항, 모든 마찰은 무시한다.)
+  passage: 2026-suneung-sci-phys2-19
+  passageOnly: true
+  choices:
+    - 13/9
+    - 14/9
+    - 5/3
+    - 16/9
+    - "2"
+format: choice
+answer:
+  choice: 3
+  value: 5/3
+status: published
+difficulty: hard
+concepts:
+  - label: 수평 구간에서 한 일과 에너지
+    course2015: 물리학Ⅱ
+hint: Ⅰ에 들어갈 때의 속력과 Ⅱ에 들어갈 때의 속력을 각각 에너지와 감속 시간으로 나타내 보자.
+firstIdea: 총 역학적 에너지가 증가했으므로 정지하는 Ⅱ에서는 에너지를 빼앗고, Ⅰ에서는 에너지를 더한다. 두 구간에서 일정한 가속도의 크기는 같다.
+steps:
+  - title: 수평 구간에서 한 일과 에너지
+    body: Ⅰ에 들어갈 때 속력은 2√(gh)이다. 가속도 크기를 a, Ⅰ의 이동 시간을 T, aT/√(gh)를 x로 두면 Ⅰ 출구의 속력은
+      (2+x)√(gh), Ⅱ 입구의 속력은 √3x√(gh)이다. 경사 구간에서 에너지 보존을 적용하면 (2+x)²=6+3x²이므로
+      x=1이다.
+    why: Ⅰ에서는 속력 제곱이 4gh에서 9gh로 변하고, Ⅱ에서는 3gh에서 0으로 변한다. 수평 구간에서 에너지 변화량은 운동 에너지
+      변화량이므로 비는 5/3이다.
+pitfalls:
+  - 높이 변화는 두 수평 구간 사이에서만 에너지 방정식에 넣고, 수평 구간의 변화량은 속력으로 비교한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-12
+    note: EBSi 공개 과학탐구 정답표의 물리학Ⅱ 번호와 원문 선택지를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-12
+    note: 원문, 확대 공식 정답표와 독립 풀이를 대조했으며 도출식에 수치를 역대입해 확인함. 같은 힘과 구간 시간비를 적용해
+      (x−u/2)²=0과 에너지 변화량의 비 5/3을 계산함.
+  - step: independent-resolve
+    by: Codex 검수 에이전트
+    date: 2026-12-12
+    note: 기존 풀이와 정답을 보지 않은 새 맥락에서 문제 원문 이미지만 보고 풀이함. 같은 힘과 구간 시간비를 적용해 (x−u/2)²=0과
+      에너지 변화량의 비 5/3을 계산함. 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-12
+    note: 375px에서 공식 문항 이미지의 발문부터 마지막 선지까지와 목록 이동, 힌트·풀이 열기, 정답 표시 및 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-12
+    note: 최초 공개

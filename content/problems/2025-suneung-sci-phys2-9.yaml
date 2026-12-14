@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.0974, 0.7139, 0.4889, 0.8985]
+problem:
+  passage: 2025-suneung-sci-phys2-9
+  passageOnly: true
+  body: 그림과 같이 질량이 같은 위성 A, B가 행성을 한 초점으로 하는 타원 궤도를 따라 각각 공전하고 있다. 점 p는 A, B가 행성으로부터 가장 가까운 지점이다. A에 작용하는 중력의 크기는 A가 행성으로부터 가장 가까운 지점에서 $9F_0$이고 가장 먼 지점에서 $F_0$이다. A, B의 공전 주기는 각각 $T$, $2\sqrt2 T$이고, B에 작용하는 중력의 크기의 최솟값은 $F_B$이다.
+  after: $F_B$는? (단, 위성에는 행성에 의한 중력만 작용한다.) [3점]
+  choices:
+    - $\frac5{49}F_0$
+    - $\frac17F_0$
+    - $\frac9{49}F_0$
+    - $\frac{11}{49}F_0$
+    - $\frac27F_0$
+format: choice
+answer:
+  choice: 3
+  value: $\frac9{49}F_0$
+status: published
+difficulty: standard
+concepts:
+  - label: 만유인력과 케플러 제3법칙
+    course2015: 물리학Ⅱ
+hint: A의 가장 가까운 거리와 가장 먼 거리의 비를 중력의 크기에서 구해 보세요.
+firstIdea: 두 타원이 같은 최근점을 공유하므로 A의 궤도와 공전 주기비를 이용해 B의 가장 먼 거리를 구할 수 있다.
+steps:
+  - title: 두 타원의 긴반지름을 구한다
+    body: 최근 거리를 $d$라 하면 A의 가장 먼 거리는 $3d$이고 긴반지름은 $2d$이다. 주기비 $2\sqrt2$에 대응하는 긴반지름비는 2이므로 B의 긴반지름은 $4d$이다.
+    why: 중력은 거리의 제곱에 반비례하며, 같은 행성에서 공전 주기의 제곱은 긴반지름의 세제곱에 비례한다.
+  - title: 가장 먼 곳의 중력을 비교한다
+    body: B의 최근 거리와 원일점거리의 합은 $8d$이므로 B의 가장 먼 거리는 $7d$이다. A가 $3d$에서 받는 중력이 $F_0$이므로 $F_B=(3/7)^2F_0$이다.
+    why: 타원의 두 끝과 한 초점 사이의 거리를 더하면 장축의 길이가 된다.
+pitfalls:
+  - 긴반지름은 행성에서 위성까지의 최대 거리가 아니다. 행성은 타원의 중심이 아닌 초점에 있다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 타원의 최근점·원일점·주기 법칙을 문항과 풀이에서 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

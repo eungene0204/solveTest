@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math
+  part: common
+number: 12
+paperPage: 4
+paperCrop:
+  - 0.51
+  - 0.128
+  - 0.902
+  - 0.283
+problem:
+  body: |-
+    수열 $\{a_n\}$은 등차수열이고, 수열 $\{b_n\}$은 모든 자연수 $n$에 대하여
+    $$b_n=\sum_{k=1}^n(-1)^{k+1}a_k$$
+    를 만족시킨다. $b_2=-2$, $b_3+b_7=0$일 때, 수열 $\{b_n\}$의 첫째항부터 제$9$항까지의 합은? [4점]
+  choices:
+    - "-22"
+    - "-20"
+    - "-18"
+    - "-16"
+    - "-14"
+format: choice
+answer:
+  value: "-20"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 등차수열과 합
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 교대로 더하고 빼는 항을 두 개씩 묶어 보자.
+firstIdea: 등차수열이므로 $a_{2j-1}-a_{2j}$는 언제나 공차의 반대값이다.
+steps:
+  - title: 첫째항과 공차를 구한다
+    body: 첫째항을 $a$, 공차를 $d$라 하면 $b_{2j}=-jd$, $b_{2j+1}=a+jd$이다. $b_2=-2$와 $b_3+b_7=0$에서 $d=2$, $2a+4d=0$, $a=-4$다.
+    why: 첫 $2j$항은 $j$쌍이고, 홀수 번째까지는 마지막 항 $a+2jd$가 추가된다.
+  - title: 아홉 항을 묶어 더한다
+    body: $b_{2j-1}+b_{2j}=a-d=-6$이고 $b_9=a+4d=4$이므로 합은 $4(-6)+4=-20$이다.
+    why: 처음 여덟 항은 네 쌍이고 마지막 항은 따로 더한다.
+pitfalls:
+  - 구하는 합은 $a_n$의 합이나 $b_9$ 하나가 아니라 $b_1+\cdots+b_9$다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 문제지의 선택지 순서와 EBSi 수학 공통 정답 자료의 문항별 번호·값을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 문제지에서 본문·수식·조건·배점·선택지를 대조하고 해설의 식과 계산을 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

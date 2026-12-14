@@ -1,0 +1,52 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+problem:
+  body: 그림과 같은 2방향 직사각형 독립 기초판의 단변방향으로 배근할 전체 철근량이 15,000 mm²이면, 유효폭 내에 배근해야 하는 단변방향 철근량[mm²]은?
+  choices:
+    - 10,000
+    - 12,000
+    - 12,500
+    - 13,500
+  figure: 2023-grade9-cs-arch-struct-15
+format: choice
+answer:
+  value: 12,000
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 2방향 기초판 철근
+    course2015: 건축구조
+hint: 장변과 단변의 길이 비가 중앙 유효폭의 배근량을 어떻게 바꾸는지 살펴보자.
+firstIdea: 직사각형 기초판에서는 단변 방향 철근을 기둥 주위에 집중 배치한다.
+steps:
+  - title: 장단변비
+    body: 장변이 6 m이고 단변이 4 m이므로 장단변비 $\beta=6/4=1.5$다.
+    why: 공식의 $\beta$는 장변을 단변으로 나눈 값이다.
+  - title: 유효폭 철근량
+    body: 중앙 유효폭에 두는 단변 방향 철근은 전체의 $2/(\beta+1)=0.8$이다. 따라서 $15000\times0.8=12000\,\mathrm{mm^2}$이다.
+    why: 정해진 비율로 중앙대에 집중하고 남은 철근은 바깥쪽 영역으로 배치한다.
+pitfalls:
+  - 유효폭의 길이 비인 $4/6$을 철근량 비율로 바로 적용하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2023년 4월 8일 시행 건축구조 나책형 공식 최종정답표와 정답 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 나책형 문제지와 본문·선지·조건을 대조하고 구조역학의 계산과 출제 기준의 판단 근거를 다시 확인했다. 식에 지지조건 또는 치수를 다시 대입했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 나책형 정답을 확인했다. 원문과 그림·표의 캡처를 대조했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

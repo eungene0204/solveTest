@@ -1,0 +1,52 @@
+exam: { year: 2027, kind: june, subject: math-prob, part: elective }
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop: [0.505, 0.125, 0.902, 0.232]
+problem:
+  body: |-
+    주머니에 1부터 10까지의 자연수가 하나씩 적혀 있는 10개의 공이 들어 있다. 이 주머니에서 임의로 4개의 공을 동시에 꺼낼 때, 꺼낸 공에 적혀 있는 네 자연수의 곱이 5의 배수일 확률은? [3점]
+  choices: ["$\\frac25$", "$\\frac7{15}$", "$\\frac8{15}$", "$\\frac35$", "$\\frac23$"]
+format: choice
+answer:
+  value: "$\\frac23$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: 여사건과 조합, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  곱이 5의 배수가 되지 않으려면 어떤 공들이 빠져야 하는지 생각해 보자.
+firstIdea: |-
+  5는 소수이므로 곱이 5의 배수가 되려면 5 또는 10이 하나 이상 뽑혀야 한다.
+steps:
+  - title: 두 공이 모두 빠지는 경우 세기
+    body: |-
+      전체는 $\binom{10}4=210$가지이고, 5와 10이 모두 빠지는 경우는 $\binom84=70$가지다.
+    why: |-
+      공을 동시에 뽑으므로 순서를 무시한다. 5와 10을 빼면 8개의 공이 남는다.
+  - title: 여사건으로 계산하기
+    body: |-
+      구하는 확률은 $1-\frac{70}{210}=\frac23$이다.
+    why: |-
+      전체에서 5와 10이 둘 다 빠진 경우를 빼면 하나만 뽑히거나 둘 다 뽑힌 경우가 남는다.
+pitfalls:
+  - |-
+    5가 뽑히는 경우와 10이 뽑히는 경우를 그대로 더하면 두 공이 모두 뽑힌 경우를 두 번 센다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 평가원 공식 수학 정답표의 확률과 통계 열과 정답·배점을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 공식 문제지의 본문·조건·기호·배점·선택지와 대조하고, 풀이의 경우 분류와 계산을 별도로 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

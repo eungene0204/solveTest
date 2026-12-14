@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop: [0.51306,0.13072,0.90974,0.28235]
+problem:
+  body: $4$개의 동전을 동시에 던져서 앞면이 나오는 동전의 개수를 확률변수 $X$라 하고, 이산확률변수 $Y$를 $X$가 $0$ 또는 $1$의 값을 가지는 경우에는 $Y=X$, $X$가 $2$ 이상의 값을 가지는 경우에는 $Y=2$라 하자. $\mathrm E(Y)$의 값은? [3점]
+  passage: 2024-suneung-math-prob-26
+  passageOnly: true
+  choices:
+    - $\frac{25}{16}$
+    - $\frac{13}{8}$
+    - $\frac{27}{16}$
+    - $\frac{7}{4}$
+    - $\frac{29}{16}$
+format: choice
+answer:
+  value: $\frac{13}{8}$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 이산확률변수의 기댓값
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 앞면이 두 개 이상인 결과를 하나의 값으로 모아 보자.
+firstIdea: $Y$는 $0,1,2$만 가지므로 앞면이 각각 $0,1$개인 경우부터 세면 편하다.
+steps:
+  - title: 확률분포 구하기
+    body: $\mathrm P(Y=0)=\frac1{16}$, $\mathrm P(Y=1)=\frac4{16}$, $\mathrm P(Y=2)=\frac{11}{16}$이다.
+    why: 앞면이 없으면 한 가지이고, 앞면이 하나라면 그 동전을 고르는 네 가지다. 나머지는 모두 $Y=2$다.
+  - title: 기댓값 구하기
+    body: $\mathrm E(Y)=0+\frac4{16}+2\cdot\frac{11}{16}=\frac{13}{8}$이다.
+    why: 각 값에 그 값이 나올 확률을 곱해 더한다.
+pitfalls:
+  - $X=3,4$인 결과에도 $Y=2$를 곱한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

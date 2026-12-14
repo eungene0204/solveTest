@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.0962
+  - 0.7345
+  - 0.49287
+  - 0.89673
+problem:
+  body: 그림과 같이 각각 일정한 전류가 흐르는 가늘고 무한히 긴 직선 도선 A, B, C, D가 xy 평면에 수직으로 고정되어 있다. 원점
+    O에서 A, B, C에 흐르는 전류에 의한 자기장의 방향은 +x방향이고 자기장의 세기는 2B₀이다. O에서 B, C, D에 흐르는 전류에
+    의한 자기장의 x 성분은 −B₀이고 y 성분은 −4B₀이다.
+  middle: O에서 A, B, C, D에 흐르는 전류에 의한 자기장의 세기는? [3점]
+  passage: 2026-suneung-sci-phys2-18
+  passageOnly: true
+  choices:
+    - 2B₀
+    - √6B₀
+    - 3B₀
+    - √13B₀
+    - 4B₀
+format: choice
+answer:
+  choice: 4
+  value: √13B₀
+status: published
+difficulty: hard
+concepts:
+  - label: 전류가 만드는 자기장의 벡터 합
+    course2015: 물리학Ⅱ
+hint: 주어진 두 벡터 합에서 공통으로 들어가는 B와 C를 없애 보자.
+firstIdea: 도선 A와 D가 각각 만드는 자기장은 해당 도선에서 O로 향한 선에 수직이다. 두 합의 차에 이 방향 조건을 적용한다.
+steps:
+  - title: 전류가 만드는 자기장의 벡터 합
+    body: B₀을 단위로 두면 D의 자기장 빼기 A의 자기장은 (−3,−4)이다. A의 자기장을 (2k,k)로 두면 D의 자기장은
+      (2k−3,k−4)이다. D의 위치 벡터 (2,1)과 자기장이 수직이므로 2(2k−3)+(k−4)=0에서 k=2이다. D의 자기장은
+      (1,−2)이고 A+B+C와 더한 결과는 (3,−2)이다.
+    why: 자기장의 벡터 성분은 독립적으로 합할 수 있고, (3,−2)의 크기는 √13이다.
+pitfalls:
+  - 두 벡터 합의 크기끼리 빼면 방향 정보가 사라진다. x와 y 성분을 각각 빼야 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-12
+    note: EBSi 공개 과학탐구 정답표의 물리학Ⅱ 번호와 원문 선택지를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-12
+    note: 원문, 확대 공식 정답표와 독립 풀이를 대조했으며 도출식에 수치를 역대입해 확인함. 공통 항 B+C를 제거해 두 도선 자기장의 차를
+      얻고, 위치 벡터와의 수직 조건으로 최종 성분 (3, −2)B₀를 계산함.
+  - step: independent-resolve
+    by: Codex 검수 에이전트
+    date: 2026-12-12
+    note: 기존 풀이와 정답을 보지 않은 새 맥락에서 문제 원문 이미지만 보고 풀이함. 공통 항 B+C를 제거해 두 도선 자기장의 차를 얻고,
+      위치 벡터와의 수직 조건으로 최종 성분 (3, −2)B₀를 계산함. 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-12
+    note: 375px에서 공식 문항 이미지의 발문부터 마지막 선지까지와 목록 이동, 힌트·풀이 열기, 정답 표시 및 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-12
+    note: 최초 공개

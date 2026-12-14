@@ -5,26 +5,47 @@ import { pageMeta } from '../../../lib/meta';
 import { titleOnlyExamGroups } from '../../../lib/planned-exams';
 
 const exams = titleOnlyExamGroups().flatMap(({ exams }) => exams);
+const sogangSlug = '2027-sogang-mock-essay';
 const skkuSlug = '2027-skku-mock-essay';
-const juneSlug = '2027-june';
-const septSlug = '2027-sept';
+const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
+const grade9Years = new Map([['2025-grade9', '2025'], ['2024-grade9', '2024'], ['2023-grade9', '2023'], ['2022-grade9', '2022']]);
+const gedHighSlug = '2026-ged-high-1';
+const septYears = new Map([['2027-sept', '2027'], ['2025-sept', '2025']]);
 
 export function generateStaticParams() {
-  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: juneSlug }, { slug: septSlug }];
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }, ...Array.from(grade9Years.keys(), (slug) => ({ slug }))];
 }
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
+  if (slug === sogangSlug) {
+    return pageMeta({ title: '2027학년도 서강대 모의논술', path: '/sogang-mock/2027/', noindex: true });
+  }
   if (slug === skkuSlug) {
     return pageMeta({ title: '2027학년도 성균관대 모의논술 수리형', path: '/skku-mock/2027/math/', noindex: true });
   }
-  if (slug === juneSlug) {
-    return pageMeta({ title: '2027학년도 6월 모의평가 수학 공통', path: '/june/2027/math/', noindex: true });
+  const juneYear = juneYears.get(slug);
+  if (juneYear === '2027') {
+    return pageMeta({ title: '2027학년도 6월 모의평가 영역별 기출문제', path: '/june/2027/', noindex: true });
   }
-  if (slug === septSlug) {
-    return pageMeta({ title: '2027학년도 9월 모의평가 수학 공통', path: '/sept/2027/math/', noindex: true });
+  if (juneYear) {
+    return pageMeta({ title: `${juneYear}학년도 6월 모의평가 수학 공통`, path: `/june/${juneYear}/math/`, noindex: true });
+  }
+  const septYear = septYears.get(slug);
+  if (septYear === '2025') {
+    return pageMeta({ title: '2025학년도 9월 모의평가 영역별 기출문제', path: '/sept/2025/', noindex: true });
+  }
+  if (septYear) {
+    return pageMeta({ title: `${septYear}학년도 9월 모의평가 수학 공통`, path: `/sept/${septYear}/math/`, noindex: true });
+  }
+  const grade9Year = grade9Years.get(slug);
+  if (grade9Year) {
+    return pageMeta({ title: `${grade9Year}년도 국가직 9급 공채`, path: `/grade9/${grade9Year}/`, noindex: true });
+  }
+  if (slug === gedHighSlug) {
+    return pageMeta({ title: '2026년도 제1회 고졸 검정고시', path: '/ged-high-1/2026/', noindex: true });
   }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
@@ -33,14 +54,32 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function ExamIntro({ params }: Props) {
   const { slug } = await params;
+  if (slug === sogangSlug) {
+    return <ExamYear params={Promise.resolve({ kind: 'sogang-mock', year: '2027' })} />;
+  }
   if (slug === skkuSlug) {
     return <ExamView params={{ kind: 'skku-mock', year: '2027', subject: 'math' }} />;
   }
-  if (slug === juneSlug) {
-    return <ExamView params={{ kind: 'june', year: '2027', subject: 'math' }} />;
+  const juneYear = juneYears.get(slug);
+  if (juneYear === '2027') {
+    return <ExamYear params={Promise.resolve({ kind: 'june', year: juneYear })} />;
   }
-  if (slug === septSlug) {
-    return <ExamView params={{ kind: 'sept', year: '2027', subject: 'math' }} />;
+  if (juneYear) {
+    return <ExamView params={{ kind: 'june', year: juneYear, subject: 'math' }} />;
+  }
+  const septYear = septYears.get(slug);
+  if (septYear === '2025') {
+    return <ExamYear params={Promise.resolve({ kind: 'sept', year: septYear })} />;
+  }
+  if (septYear) {
+    return <ExamView params={{ kind: 'sept', year: septYear, subject: 'math' }} />;
+  }
+  const grade9Year = grade9Years.get(slug);
+  if (grade9Year) {
+    return <ExamYear params={Promise.resolve({ kind: 'grade9', year: grade9Year })} />;
+  }
+  if (slug === gedHighSlug) {
+    return <ExamYear params={Promise.resolve({ kind: 'ged-high-1', year: '2026' })} />;
   }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();

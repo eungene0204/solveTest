@@ -1,0 +1,52 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+problem:
+  body: 부재의 길이가 1 m이고 한변의 길이가 10 mm인 정사각형 단면에 2 kN의 축방향 인장력이 작용하여 길이가 1 mm 늘어났을
+    경우, 재료의 탄성계수[MPa]는? (단, 재료는 탄성범위 내에서 거동한다)
+  choices:
+    - "200"
+    - 2,000
+    - 20,000
+    - 200,000
+format: choice
+answer:
+  value: 20,000
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 축인장 탄성계수
+    course2015: 건축구조
+hint: 인장응력과 늘어난 길이의 비를 각각 구해 보자.
+firstIdea: 탄성범위에서는 응력과 변형률을 연결하는 기울기가 탄성계수다.
+steps:
+  - title: 응력 계산
+    body: 단면적은 $10\times10=100$ mm²다. 인장응력은 $2000/100=20$ MPa다.
+    why: $1\,\mathrm{N/mm^2}=1\,\mathrm{MPa}$이므로 힘을 N으로 바꾸면 바로 계산된다.
+  - title: 변형률로 나누기
+    body: 축변형률은 $1/1000=0.001$이다. 따라서 $E=20/0.001=20000$ MPa다.
+    why: 변형률은 늘어난 길이를 원래 길이로 나눈 무차원 값이다.
+pitfalls:
+  - 1 mm를 그대로 변형률로 쓰거나 2 kN을 2 N처럼 넣기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다. 주어진 수치와 단위로 결과를 재계산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

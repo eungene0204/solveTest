@@ -7,14 +7,11 @@ number: 2
 paperType: ga
 paperPage: 1
 problem:
-  body: |-
-    어느 한 해 A국의 경제활동이 다음과 같을 때, 이 국가에서 창출된  부가가치의 합은?
-
-    ○농부가 밀을 경작해 제분업자에게 30억 원에 판매했다.
-
-    ○제분업자는 밀가루를 만들어 제빵업자에게 22억 원, 국수업자에게 18억 원에 판매했다.
-
-    ○제빵업자는 빵 판매로 40억 원의 매출을, 국수업자는 국수  판매로 35억 원의 매출을 올렸다.
+  body: "어느 한 해 A국의 경제활동이 다음과 같을 때, 이 국가에서 창출된  부가가치의 합은?"
+  conditions:
+    - "○ 농부가 밀을 경작해 제분업자에게 30억 원에 판매했다."
+    - "○ 제분업자는 밀가루를 만들어 제빵업자에게 22억 원, 국수업자에게 18억 원에 판매했다."
+    - "○ 제빵업자는 빵 판매로 40억 원의 매출을, 국수업자는 국수  판매로 35억 원의 매출을 올렸다."
   choices:
     - 75억 원
     - 105억 원
@@ -24,7 +21,7 @@ format: choice
 answer:
   choice: 1
   value: 75억 원
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: 부가가치
@@ -38,5 +35,19 @@ steps:
 pitfalls:
   - 30+40+40+35로 모든 매출을 합하면 중복 계산이다.
 related: []
-reviews: []
-changelog: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 가책형 원문 3쪽에서 해당 본문·보기·선지를 대조하고 공식 최종정답표와 번호 일치를 확인했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 원문의 조건으로 힌트·첫 발상·해설 단계·함정을 검토했다. 과목의 산술 결과와 독점 이윤을 코드로 검산하고 표·그래프를 원문과 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침·힌트·풀이·단계 링크·정답을 검사하고 표·그래프·조건 상자 캡처를 확인했다.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

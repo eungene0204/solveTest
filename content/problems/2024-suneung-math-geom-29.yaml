@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 29
+paperType: odd
+paperPage: 20
+paperCrop: [0.09857,0.16805,0.49406,0.33682]
+problem:
+  body: 양수 $c$에 대하여 두 점 $\mathrm F(c,0)$, $\mathrm F'(-c,0)$을 초점으로 하고 주축의 길이가 $6$인 쌍곡선이 있다. 이 쌍곡선 위에 다음 조건을 만족시키는 서로 다른 두 점 $\mathrm P,\mathrm Q$가 존재하도록 하는 모든 $c$의 값의 합을 구하시오. (가) $\mathrm P$는 제1사분면 위에 있고 $\mathrm Q$는 직선 $\mathrm{PF'}$ 위에 있다. (나) 삼각형 $\mathrm{PF'F}$는 이등변삼각형이다. (다) 삼각형 $\mathrm{PQF}$의 둘레는 $28$이다. [4점]
+  passage: 2024-suneung-math-geom-29
+  passageOnly: true
+format: short
+answer:
+  value: "11"
+status: published
+difficulty: hard
+concepts:
+  - label: 쌍곡선의 초점과 거리 차
+    course2015: 기하
+    course2022: 기하
+hint: $\mathrm F'$에서 직선 $\mathrm{F'P}$를 따라 움직이며 두 초점까지 거리의 차를 비교해 보자.
+firstIdea: 쌍곡선 위에서는 두 초점까지의 거리 차가 $6$이므로 직선을 따라 그 차가 $\pm6$이 되는 위치를 가려낼 수 있다.
+steps:
+  - title: 교점 순서 밝히기
+    body: 쌍곡선은 $\frac{x^2}{9}-\frac{y^2}{c^2-9}=1$이다. $\mathrm{F}'$과 $\mathrm P$를 잇는 선분이 $y$축에 닿기 전에 왼쪽 가지를 지난다. 그 교점이 $\mathrm Q$다.
+    why: 방정식의 왼쪽은 $\mathrm{F}'$에서 $1$보다 크고 $y$축에서는 $1$보다 작다. 직선 위의 점을 대입하면 매개변수에 대한 많아야 이차식이므로 이미 알려진 $\mathrm P$ 외에 교점이 하나뿐이다.
+  - title: 둘레 사용하기
+    body: $\mathrm Q$는 $\mathrm F'$과 $\mathrm P$ 사이에 있고 $\mathrm{QF}=\mathrm{QF'}+6$이다. 둘레는 $\mathrm{PF'}+6+\mathrm{PF}=2\mathrm{PF'}$라서 $\mathrm{PF'}=14$, $\mathrm{PF}=8$이다.
+    why: $\mathrm P$에서 거리 차 $\mathrm{F'P}-\mathrm{FP}$는 $6$이고, 그보다 앞에서 값 $-6$을 한 번 지난다.
+  - title: 이등변 조건 적용하기
+    body: $\mathrm{FF'}$는 $8$ 또는 $14$라서 $c=4,7$이다. 두 경우 모두 길이 $8,14,2c$가 삼각형을 이루며 $\mathrm P$는 오른쪽 위에 놓을 수 있으므로 합은 $11$이다.
+    why: 두 원의 교점은 위쪽에 하나 있고, 오른쪽 초점과의 거리가 더 짧으므로 그 점의 $x$좌표가 양수다.
+pitfalls:
+  - 초점까지 두 거리는 서로 다르므로 밑변 후보를 하나로 제한하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: independent-resolve
+    by: Codex (별도 검수 에이전트)
+    date: 2026-12-13
+    note: 공식 원문만 받은 새 맥락에서 독립 재풀이. 왼쪽 가지 교점의 존재와 유일성을 확인하고 둘레와 이등변 조건으로 11 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

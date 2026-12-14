@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 14
+paperPage: 5
+paperCrop: [0.505, 0.13, 0.912, 0.402]
+problem:
+  body: |-
+    $\overline{\mathrm{AB}}=2\sqrt7$인 삼각형 ABC에서 선분 BC의 중점을 P, 선분 BC를 $5:1$로 내분하는 점을 Q라 하자.
+    $$
+    \begin{gathered}\overline{\mathrm{AQ}}=3\sqrt2,\\ \sin(\angle\mathrm{QAP}):\sin(\angle\mathrm{APQ})=\sqrt2:3\end{gathered}
+    $$
+    일 때, 삼각형 ABC의 외접원의 넓이는? [4점]
+  figure: 2026-june-math-14
+  choices:
+    - $\frac{85}9\pi$
+    - $\frac{88}9\pi$
+    - $\frac{91}9\pi$
+    - $\frac{94}9\pi$
+    - $\frac{97}9\pi$
+format: choice
+answer:
+  value: $\frac{88}9\pi$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 사인법칙과 외접원
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 삼각형 APQ에서 주어진 두 각의 맞은편 변을 찾아보자.
+firstIdea: 사인법칙으로 PQ를 구하면 P와 Q가 BC를 나누는 비에서 BC를 정할 수 있다.
+steps:
+  - title: 밑변 정하기
+    body: $\mathrm{PQ}:\mathrm{AQ}=\sqrt2:3$이므로 $\mathrm{PQ}=2$다. $\mathrm{PQ}=(\frac56-\frac12)\mathrm{BC}=\frac13\mathrm{BC}$이므로 $\mathrm{BC}=6$이다.
+    why: 한 삼각형에서 변의 길이의 비는 맞은편 각의 사인값의 비와 같다.
+  - title: 꼭짓점 좌표 구하기
+    body: $B=(0,0)$, $C=(6,0)$, $Q=(5,0)$, $A=(u,v)$로 놓는다. $u^2+v^2=28$, $(u-5)^2+v^2=18$을 빼면 $u=7/2$이고 $v^2=63/4$다. 따라서 $\mathrm{AC}^2=(u-6)^2+v^2=22$다.
+    why: 두 거리의 제곱을 빼면 높이의 제곱이 소거된다.
+  - title: 외접원 넓이 구하기
+    body: $\sin\angle\mathrm{ABC}=|v|/\mathrm{AB}$이므로 외접원의 반지름은 $R=\mathrm{AC}\cdot\mathrm{AB}/(2|v|)$이다. 따라서 $\pi R^2=\frac{22\cdot28}{63}\pi=\frac{88}9\pi$다.
+    why: 확장된 사인법칙에서 각의 맞은편 변을 그 각의 사인으로 나누면 지름이다.
+pitfalls:
+  - $\angle\mathrm{QAP}$의 맞은편 변은 AQ가 아니라 PQ다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인. 해당 그림·조건 상자 캡처 대조.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

@@ -4,7 +4,7 @@
   src: url('/fonts/hangul-jamo.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
-  unicode-range: U+110F, U+1169, U+11F0;
+  unicode-range: U+1100, U+1102, U+1103, U+1105, U+1106, U+1107, U+1109, U+110A, U+110C, U+110F, U+1112, U+1122, U+112B, U+112D, U+112F, U+1132, U+1136, U+1140, U+114C, U+1161, U+1162, U+1166, U+1169, U+116C, U+116E, U+1174, U+1175, U+119E, U+11A1, U+11AB, U+11AF, U+11B7, U+11B8, U+11BC, U+11DA, U+11EB, U+11F0;
 }
 
 :root {
@@ -77,6 +77,10 @@ h2 { font-size: 1.15rem; margin: 2em 0 0.6em; }
 .statistics :is(th, td) { padding: 8px 4px; border-bottom: 1px solid var(--line); text-align: end; }
 .statistics thead { background: var(--accent-soft); }
 .statistics th:first-child { text-align: start; }
+.statistics-cuts { border-bottom: 1px solid var(--line); }
+.statistics-cuts summary { padding: 10px 4px; cursor: pointer; font-weight: 600; }
+.statistics-cuts-scroll { overflow-x: auto; }
+.statistics-cuts-scroll :is(th, td) { white-space: nowrap; }
 .university-search { display: grid; gap: 4px; max-width: 340px; margin-bottom: 12px; }
 .university-search label { font-size: 0.875rem; font-weight: 600; }
 .university-search input {
@@ -146,14 +150,11 @@ details.fold > .body { padding: 0 16px 14px; }
 .pitfalls { border-left: 4px dashed var(--control-line); background: var(--accent-soft); padding: 10px 14px; border-radius: 0 8px 8px 0; }
 .pitfalls ul { margin: 4px 0 0; padding-left: 1.2em; }
 
-.steps { list-style: none; padding: 0; margin: 12px 0 0; counter-reset: step; }
+.steps { list-style: none; padding: 0; margin: 12px 0 0; }
 .step { padding: 12px 0; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
 .step h3 { font-size: 1rem; margin: 0 0 4px; }
-.step h3::before { counter-increment: step; content: counter(step) '단계 · '; color: var(--accent); }
 .why { font-size: 0.93rem; color: var(--muted); margin-top: 6px; }
 .why strong { color: var(--text); }
-.step-nav { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
-.step-nav a { font-size: 0.85rem; padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
 
 .answer { font-size: 1.15rem; font-weight: 700; }
 
@@ -191,6 +192,33 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .footer-content { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .footer-copyright { font-size: inherit; }
 .footer-links a { display: inline-flex; align-items: center; min-height: 32px; font-weight: 600; text-decoration: none; }
+.footer-links { display: flex; gap: 16px; }
+.board-form { display: grid; gap: 12px; margin: 20px 0; }
+.board-form label { display: grid; gap: 4px; font-weight: 600; }
+.board-form :is(input, textarea) { width: 100%; min-width: 0; padding: 10px; border: 1px solid var(--control-line); border-radius: 8px; font: inherit; }
+.board-form textarea { min-height: 100px; resize: vertical; }
+.board-form button { justify-self: start; }
+.board-view { margin-top: 32px; }
+.board-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--text); padding-bottom: 12px; }
+.board-heading h2 { margin: 0; }
+.board-heading > a:not(.btn) { font-size: 0.9rem; }
+.board-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.board-actions .btn, .board-actions button { min-width: 76px; text-align: center; }
+.board-empty { text-align: center; color: var(--muted); padding: 44px 12px; border-bottom: 1px solid var(--line); }
+.board-list { padding: 0; list-style: none; }
+.board-list > li { border-bottom: 1px solid var(--line); }
+.board-list > li > a { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; padding: 16px 4px; text-decoration: none; }
+.board-list > li > a:hover .board-list-title { text-decoration: underline; }
+.board-list-title { font-weight: 600; }
+.board-list-meta { color: var(--muted); font-size: 0.85rem; }
+.board-post-header { padding: 20px 0; border-bottom: 1px solid var(--line); }
+.board-post-header h3 { margin: 0 0 4px; font-size: 1.1rem; }
+.board-post-body { min-height: 100px; margin: 0; padding: 24px 0; }
+.board-delete summary { cursor: pointer; color: var(--muted); font-size: 0.875rem; }
+.board-replies { margin-top: 32px; border-top: 1px solid var(--line); }
+.board-replies h3 { font-size: 1rem; }
+.board-text { white-space: pre-wrap; }
+.board-reply { border-bottom: 1px solid var(--line); padding: 12px 0; }
 
 /* 문제 본문: 원문을 텍스트·수식·SVG로 다시 입력한 것 */
 .problem { margin: 16px 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; font-size: 1.02rem; line-height: 1.75; }
@@ -224,11 +252,9 @@ footer { border-top: 1px solid var(--line); padding: 20px 0 32px; font-size: 0.8
 .choice-no { margin-right: 2px; }
 .problem-source { font-size: 0.75rem; color: var(--muted); margin: 14px 0 0; }
 
-.passage-control { margin: 1em 0; }
-.passage-dialog { width: min(96vw, 720px); max-height: 92vh; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); }
-.passage-dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
-.passage-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; position: sticky; top: 0; background: var(--surface); border-bottom: 1px solid var(--line); }
-.passage-dialog img { display: block; width: 100%; height: auto; background: #fff; }
+.problem-conditions img { display: block; max-width: 100%; height: auto; margin: 0.5em auto; background: #fff; }
+.problem-passage { display: block; width: 100%; max-width: 720px; height: auto; margin: 1em auto; background: #fff; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* 홈은 시험별 탐색을 위한 폭을 확보하고 문항 화면은 읽기 폭을 유지한다. */
 body:has(.home) > :is(header, footer) .wrap,
@@ -332,3 +358,7 @@ body:has(.home) .brand { color: #174839; font-weight: 800; }
 @media (min-width: 680px) {
   .home-exams { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
 }
+
+.official-problem-page .official-problem-title { margin: 0 0 12px; font-size: 1rem; }
+.official-problem-scroll { overflow: auto; }
+.official-problem-scroll canvas { display: block; width: 100%; height: auto; background: white; }

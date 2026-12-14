@@ -1,0 +1,56 @@
+exam: { year: 2027, kind: june, subject: math-prob, part: elective }
+number: 24
+paperType: odd
+paperPage: 9
+paperCrop: [0.505, 0.186, 0.902, 0.311]
+problem:
+  body: |-
+    두 사건 $A$, $B$에 대하여
+    $$
+    \mathrm{P}(A\cap B)=\frac13,\quad \mathrm{P}(A\cap B^C)=\frac38
+    $$
+    일 때, $\mathrm{P}(A^C)$의 값은? [3점]
+  choices: ["$\\frac14$", "$\\frac7{24}$", "$\\frac13$", "$\\frac38$", "$\\frac5{12}$"]
+format: choice
+answer:
+  value: "$\\frac7{24}$"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - { label: 여사건과 확률의 덧셈정리, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  사건 $A$가 일어난 경우를 $B$가 일어났는지에 따라 나누어 보자.
+firstIdea: |-
+  주어진 두 교집합은 서로 겹치지 않으며 둘을 합치면 사건 $A$가 된다.
+steps:
+  - title: 사건 $A$의 확률 구하기
+    body: |-
+      $\mathrm{P}(A)=\frac13+\frac38=\frac{17}{24}$이다.
+    why: |-
+      사건 $A$가 일어나면 $B$가 일어나거나 일어나지 않는 두 경우 중 하나에 속한다.
+  - title: 여사건의 확률 구하기
+    body: |-
+      $\mathrm{P}(A^C)=1-\frac{17}{24}=\frac7{24}$이다.
+    why: |-
+      $A$와 $A^C$는 전체를 둘로 나눈다.
+pitfalls:
+  - |-
+    $1-\frac13$은 $A\cap B$의 여사건 확률이다. 이를 $A^C$의 확률로 쓰면 $A\cap B^C$가 포함된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 평가원 공식 수학 정답표의 확률과 통계 열과 정답·배점을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 공식 문제지의 본문·조건·기호·배점·선택지와 대조하고, 풀이의 경우 분류와 계산을 별도로 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

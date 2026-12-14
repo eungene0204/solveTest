@@ -1,0 +1,52 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+problem:
+  body: "그림과 같은 양단 지지조건을 가지는 강구조 압축재에 대한 탄성 좌굴하중의 비 (a) : (b) : (c)는? (단, 압축재의 길이, 재질 및 단면은 모두 동일하며, 자중은 무시하고 유효좌굴길이계수는 이론값을 적용한다)"
+  choices:
+    - "4 : 2 : 1"
+    - "1 : 2 : 4"
+    - "16 : 4 : 1"
+    - "1 : 4 : 16"
+  figure: 2023-grade9-cs-arch-struct-4
+format: choice
+answer:
+  value: "1 : 4 : 16"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 오일러 좌굴
+    course2015: 건축구조
+hint: 세 그림에서 단부의 회전과 횡이동이 허용되는지 표시해 보자.
+firstIdea: 길이와 휨강성이 같으므로 지지조건이 결정하는 유효길이만 비교한다.
+steps:
+  - title: 유효길이
+    body: 고정–자유, 양단 핀, 양단 고정의 이론 유효길이계수는 각각 2, 1, 0.5다.
+    why: 단부 회전과 횡이동을 더 많이 구속할수록 좌굴 변형이 형성되는 유효길이가 짧아진다.
+  - title: 하중비
+    body: 오일러 좌굴하중은 $P_{cr}=\pi^2 EI/(KL)^2$이므로 하중비는 $1/4:1:4=1:4:16$이다.
+    why: 공통인 $\pi^2EI/L^2$가 비에서 약분된다.
+pitfalls:
+  - (a)의 위쪽 원을 상부 횡이동을 막는 핀 지지로 읽거나 길이비에 제곱을 빠뜨리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2023년 4월 8일 시행 건축구조 나책형 공식 최종정답표와 정답 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 나책형 문제지와 본문·선지·조건을 대조하고 구조역학의 계산과 출제 기준의 판단 근거를 다시 확인했다. 식에 지지조건 또는 치수를 다시 대입했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 나책형 정답을 확인했다. 원문과 그림·표의 캡처를 대조했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

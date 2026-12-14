@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 26
+paperType: odd
+paperPage: 14
+paperCrop: [0.51306,0.12956,0.90974,0.45496]
+problem:
+  body: 그림과 같이 곡선 $y=\sqrt{(1-2x)\cos x}$ ($\frac34\pi\le x\le\frac54\pi$)와 $x$축 및 두 직선 $x=\frac34\pi$, $x=\frac54\pi$로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 정사각형일 때, 이 입체도형의 부피는? [3점]
+  passage: 2024-suneung-math-calc-26
+  passageOnly: true
+  choices:
+    - $\sqrt2\pi-\sqrt2$
+    - $\sqrt2\pi-1$
+    - $2\sqrt2\pi-\sqrt2$
+    - $2\sqrt2\pi-1$
+    - $2\sqrt2\pi$
+format: choice
+answer:
+  value: $2\sqrt2\pi-\sqrt2$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 정적분과 부피
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 각 $x$에서 정사각형의 한 변과 넓이를 구분해 보자.
+firstIdea: 곡선의 높이가 정사각형의 변이므로 이를 제곱하면 적분할 단면적이 된다.
+steps:
+  - title: 단면적 적분하기
+    body: 부피는 $\int_{3\pi/4}^{5\pi/4}(1-2x)\cos x\,dx$다.
+    why: 정사각형 단면의 넓이는 변의 길이의 제곱이다.
+  - title: 원시함수 대입하기
+    body: 원시함수 $(1-2x)\sin x-2\cos x$의 양 끝점 차는 $2\sqrt2\pi-\sqrt2$다.
+    why: 부분적분을 쓰면 위 원시함수를 얻고, 두 끝점의 코사인은 같고 사인은 부호가 반대다.
+pitfalls:
+  - 곡선의 높이 자체를 적분하면 밑면의 넓이가 된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

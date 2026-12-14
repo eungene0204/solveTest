@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 27
+paperType: odd
+paperPage: 11
+paperCrop:
+  - 0.099
+  - 0.128
+  - 0.492
+  - 0.386
+problem:
+  body: 숫자 $1$, $3$, $5$, $7$, $9$가 각각 하나씩 적혀 있는 $5$장의 카드가 들어 있는 주머니가 있다. 이 주머니에서 임의로 $1$장의 카드를 꺼내어 카드에 적혀 있는 수를 확인한 후 다시 넣는 시행을 한다. 이 시행을 $3$번 반복하여 확인한 세 개의 수의 평균을 $\overline X$라 하자. $\mathrm{V}(a\overline X+6)=24$일 때, 양수 $a$의 값은? [3점]
+  figure: 2025-suneung-math-prob-27
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "3"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 표본평균의 분포
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 카드를 한 번 뽑아서 얻은 수의 분산과 세 수의 평균의 분산을 각각 생각해 보자.
+firstIdea: 카드를 매번 다시 넣으므로 세 번의 결과는 서로 독립이고 같은 분포를 따른다.
+steps:
+  - title: 한 번 뽑은 수의 분산 구하기
+    body: 평균은 가운데 값인 $5$이다. 다섯 값의 편차가 $-4,-2,0,2,4$이므로 분산은 $(16+4+0+4+16)/5=8$이다.
+    why: 다섯 카드가 뽑힐 확률은 모두 같으므로 제곱편차의 평균을 구하면 된다.
+  - title: 표본평균의 분산으로 $a$ 구하기
+    body: $\mathrm{V}(\overline X)=\dfrac83$이다. 따라서 $a^2\cdot\dfrac83=24$이고, $a>0$이므로 $a=3$이다.
+    why: 세 독립 확률변수의 합의 분산은 $3\times8$이다. 평균을 만들 때 $3$으로 나누면 분산은 $3^2$으로 나뉜다. 상수 $6$을 더해도 분산은 그대로다.
+pitfalls:
+  - 확률변수에 $a$를 곱하면 분산은 $a^2$배가 된다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 정답표의 확률과 통계 정답 및 배점이 일치함을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 문제지의 문구·수식·선택지·배점을 대조하고 풀이를 확인. 복원추출 125가지에서 표본평균 분산을 직접 계산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·상자와 선택지 폭, 힌트·풀이 접기 및 단계 링크, 공식 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

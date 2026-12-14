@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 27
+paperType: odd
+paperPage: 11
+paperCrop: [0.09857,0.12942,0.49406,0.25415]
+problem:
+  body: 정규분포 $\mathrm N(m,5^2)$을 따르는 모집단에서 크기가 $49$인 표본을 임의추출하여 얻은 표본평균이 $\bar x$일 때, 모평균 $m$에 대한 신뢰도 $95\%$의 신뢰구간이 $a\le m\le\frac65a$이다. $\bar x$의 값은? (단, $Z$가 표준정규분포를 따르는 확률변수일 때, $\mathrm P(|Z|\le1.96)=0.95$로 계산한다.) [3점]
+  passage: 2024-suneung-math-prob-27
+  passageOnly: true
+  choices:
+    - "15.2"
+    - "15.4"
+    - "15.6"
+    - "15.8"
+    - "16.0"
+format: choice
+answer:
+  value: "15.4"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 모평균의 추정
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 두 끝점의 차이와 가운데 값을 각각 이용해 보자.
+firstIdea: 신뢰구간의 길이는 오차 한계의 두 배이고 표본평균은 구간의 중심이다.
+steps:
+  - title: 길이 구하기
+    body: 오차 한계는 $1.96\cdot\frac5{\sqrt{49}}=1.4$다. 따라서 $\frac65 a-a=2.8$에서 $a=14$다.
+    why: 표본평균의 표준편차는 모표준편차를 표본 크기의 제곱근으로 나눈 값이다.
+  - title: 중심 구하기
+    body: $\bar x=14+1.4=15.4$다.
+    why: 신뢰구간 아래 끝점에서 오차 한계만큼 올라가면 중심이다.
+pitfalls:
+  - 구간 길이 $2.8$을 오차 한계로 쓰면 중심을 벗어난다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

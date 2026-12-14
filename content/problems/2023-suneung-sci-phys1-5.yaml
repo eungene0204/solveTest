@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.4418, 0.915, 0.6971]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "에너지 준위 $n=2$부터 $n=5$까지. a는 $n=3$에서 $n=5$로, b는 $n=4$에서 $n=3$으로 내려오는 전이이고, c는 $n=4$에서 $n=2$로, d는 $n=5$에서 $n=2$로 내려오는 전이이다."
+  - "광자 1개의 에너지(eV): a 0.97, b 0.66, c ㉠, d 2.86."
+  - "ㄱ. a에서는 빛이 방출된다."
+  - "ㄴ. 빛의 파장은 b에서가 d에서보다 길다."
+  - "ㄷ. ㉠은 2.55이다."
+  passage: 2023-suneung-sci-phys1-5
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "보어의 수소 원자 모형"
+  course2015: 물리학Ⅰ
+hint: "각 전이 화살표의 방향과 준위 차의 덧셈 관계를 보자."
+firstIdea: "광자 에너지는 두 준위의 차이이므로 화살표를 이어 붙이면 더하고 뺄 수 있다."
+steps:
+- title: "전이 방향과 에너지"
+  body: "a는 낮은 준위에서 높은 준위로 올라가므로 빛을 흡수한다. d는 $E_5-E_2=2.86$, a는 $E_5-E_3=0.97$, b는 $E_4-E_3=0.66$이다."
+  why: "방향은 흡수와 방출을, 시작과 끝 준위는 에너지 크기를 정한다."
+- title: "보기 판단"
+  body: "c의 에너지는 $E_4-E_2 = 2.86-0.97+0.66 = 2.55$ eV이다. 파장은 에너지에 반비례해 b가 d보다 길다. 정답은 ㄴ, ㄷ이다."
+  why: "직접 주어지지 않은 준위 차는 다른 전이의 차이를 조합해 구한다."
+pitfalls:
+- "a는 위로 향하는 전이이므로 방출이 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

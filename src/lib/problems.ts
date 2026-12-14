@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { parse } from 'yaml';
 import { problemId, problemPath, problemTitle, type Exam } from './exams';
@@ -16,33 +16,52 @@ export const PREVIEW = process.env.PREVIEW === 'true';
 
 const CONTENT_DIR = path.join(process.cwd(), 'content/problems');
 
-/** 문항 하나당 YAML 파일 하나. 밑줄로 시작하는 파일은 무시한다. 스키마 검사에 실패하면 빌드를 멈춘다(ADR 0002). */
+/** 문항 하나당 YAML 파일 하나. 스키마 검사에 실패하면 빌드를 멈춘다(ADR 0002). */
+function loadProblem(file: string): Problem {
+  const id = file.replace(/\.yaml$/, '');
+  const raw = parse(readFileSync(path.join(CONTENT_DIR, file), 'utf8'));
+  const result = problemSchema.safeParse(raw);
+  if (!result.success) {
+    const issues = result.error.issues.map((i) => `  - ${i.path.join('.') || '(문항)'}: ${i.message}`).join('\n');
+    throw new Error(`content/problems/${file} 검사 실패:\n${issues}`);
+  }
+  const expected = problemId(result.data.exam, result.data.number);
+  if (id !== expected) throw new Error(`파일명 ${id}.yaml 이 내용(${expected})과 맞지 않습니다.`);
+  const passage = result.data.problem?.passage;
+  if (passage && !existsSync(path.join(process.cwd(), 'public/passages', `${passage}.png`)))
+    throw new Error(`public/passages/${passage}.png 없음 (npm run crop)`);
+  if (result.data.problem?.questionImage && !existsSync(path.join(process.cwd(), 'public/passages', `${id}-question.png`)))
+    throw new Error(`public/passages/${id}-question.png 없음 (npm run crop)`);
+  return { id, data: result.data };
+}
+
+/** localeCompare를 매번 부르면 5천 문항 정렬에 약 80ms가 걸려 비교기를 재사용한다(약 3ms). */
+const byId = new Intl.Collator('en', { numeric: true });
+
+/** 파일별 파싱 결과. 수정 시각이나 크기가 바뀐 파일만 다시 읽는다. */
+const parsed = new Map<string, { stamp: string; problem: Problem }>();
+
+/** 밑줄로 시작하는 파일은 무시한다. */
 function loadProblems(): Problem[] {
   const files = readdirSync(CONTENT_DIR, { recursive: true, encoding: 'utf8' }).filter(
     (f) => f.endsWith('.yaml') && !path.basename(f).startsWith('_'),
   );
   const list = files.map((file) => {
-    const id = file.replace(/\.yaml$/, '');
-    const raw = parse(readFileSync(path.join(CONTENT_DIR, file), 'utf8'));
-    const result = problemSchema.safeParse(raw);
-    if (!result.success) {
-      const issues = result.error.issues.map((i) => `  - ${i.path.join('.') || '(문항)'}: ${i.message}`).join('\n');
-      throw new Error(`content/problems/${file} 검사 실패:\n${issues}`);
-    }
-    const expected = problemId(result.data.exam, result.data.number);
-    if (id !== expected) throw new Error(`파일명 ${id}.yaml 이 내용(${expected})과 맞지 않습니다.`);
-    const passage = result.data.problem?.passage;
-    if (passage && !existsSync(path.join(process.cwd(), 'public/passages', `${passage}.png`)))
-      throw new Error(`public/passages/${passage}.png 없음 (npm run crop)`);
-    return { id, data: result.data };
+    const { mtimeMs, size } = statSync(path.join(CONTENT_DIR, file));
+    const stamp = `${mtimeMs}:${size}`;
+    const hit = parsed.get(file);
+    if (hit?.stamp === stamp) return hit.problem;
+    const problem = loadProblem(file);
+    parsed.set(file, { stamp, problem });
+    return problem;
   });
-  return list.sort((a, b) => a.id.localeCompare(b.id, 'en', { numeric: true }));
+  return list.sort((a, b) => byId.compare(a.id, b.id));
 }
 
 let cache: Problem[] | undefined;
 
 export function allProblems(): Problem[] {
-  // 개발 서버에서는 YAML 수정이 바로 보이도록 매번 읽는다.
+  // 개발 서버에서는 YAML 수정이 바로 보이도록 호출마다 바뀐 파일을 확인한다. 전체를 다시 파싱하면 호출당 약 2초가 걸린다.
   if (process.env.NODE_ENV === 'development') return loadProblems();
   return (cache ??= loadProblems());
 }

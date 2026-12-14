@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 23
+paperType: odd
+paperPage: 9
+paperCrop: [0.09857,0.2281,0.49406,0.28992]
+problem:
+  body: $5$개의 문자 $x,x,y,y,z$를 모두 일렬로 나열하는 경우의 수는? [2점]
+  passage: 2024-suneung-math-prob-23
+  passageOnly: true
+  choices:
+    - "10"
+    - "20"
+    - "30"
+    - "40"
+    - "50"
+format: choice
+answer:
+  value: "30"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 같은 것이 있는 순열
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 같은 문자끼리 자리를 바꾸면 새 배열이 되는지 생각해 보자.
+firstIdea: 문자에 임시로 번호를 붙이면 모든 문자를 구별해 세고 중복을 나중에 제거할 수 있다.
+steps:
+  - title: 구별해서 배열하기
+    body: 임시 번호를 붙인 다섯 문자를 나열하는 방법은 $5!$가지다.
+    why: 첫 자리부터 선택지가 $5,4,3,2,1$개로 줄어든다.
+  - title: 중복 제거하기
+    body: $5!/(2!2!)=30$이다.
+    why: $x$끼리와 $y$끼리 각각 순서를 바꾼 네 배열은 번호를 떼면 같다.
+pitfalls:
+  - $z$는 하나뿐이므로 중복을 제거할 때 별도 인수가 생기지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

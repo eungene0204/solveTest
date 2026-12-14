@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 6
+paperType: shared
+paperPage: 1
+paperCrop: [0.5113, 0.7743, 0.9026, 0.8982]
+problem:
+  passage: 2025-suneung-sci-phys2-6
+  passageOnly: true
+  body: 그림과 같이 저항값이 같은 저항 4개, 스위치, 전류계, 전압이 일정한 전원으로 회로를 구성하였다. 스위치를 a에 연결했을 때, 전류계에 흐르는 전류의 세기는 $I_0$이다.
+  after: 스위치를 b에 연결했을 때, 전류계에 흐르는 전류의 세기는? [3점]
+  choices:
+    - $\frac16 I_0$
+    - $\frac13 I_0$
+    - $\frac12 I_0$
+    - $\frac56 I_0$
+    - $\frac76 I_0$
+format: choice
+answer:
+  choice: 2
+  value: $\frac13 I_0$
+status: published
+difficulty: standard
+concepts:
+  - label: 저항의 직렬 연결과 병렬 연결
+    course2015: 물리학Ⅱ
+hint: 스위치 a와 b에서 전류계가 든 가지의 양끝이 전원의 어느 단자와 이어지는지 표시해 보세요.
+firstIdea: 구하려는 것은 회로 전체가 아니라 전류계가 들어 있는 한 가지의 전류이다.
+steps:
+  - title: 스위치를 a에 연결한다
+    body: 전류계가 있는 가지의 저항에 전원 전압 $V$가 그대로 걸린다. 그 저항을 $R$이라 하면 $I_0=V/R$이다.
+    why: 스위치가 a에 있으면 전류계와 한 저항의 양끝이 전원의 두 단자에 직접 연결된다.
+  - title: 스위치를 b에 옮긴다
+    body: 위쪽 두 저항의 병렬 합성 저항은 $R/2$이고, 이것은 가운데 세로 저항 $R$과 직렬이다. 위쪽 두 저항에 걸리는 전압은 $V/3$이므로 전류계의 값은 $I_0/3$이다.
+    why: 직렬 구간의 전압은 저항에 비례하고 전류계 쪽 저항의 양끝 전압은 병렬부 전체의 전압과 같다.
+pitfalls:
+  - 스위치를 옮긴 뒤에도 아래쪽 저항 가지가 병렬로 연결되어 있다. 이 가지의 전류를 전류계 값에 더하지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 a·b에서 회로 연결과 전압 분배을 문항과 풀이에서 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { EXAM_KINDS, PARTS, SUBJECTS, findExam, firstNumber, lastNumber } from './exams';
+import { EXAM_KINDS, PARTS, SUBJECTS, findExam, firstNumber, lastNumber, isGedExam } from './exams';
 
 /**
  * 발행 흐름: 초안 → 정답 대조 → 풀이 검수 → 모바일 미리보기 → 공개.
@@ -36,24 +36,28 @@ export const problemFields = z.object({
   }),
   number: z.number().int().min(1).max(50),
   /** 정답 선택지 번호의 기준 시험지 유형 */
-  paperType: z.enum(['odd', 'even', 'ga']).default('odd'),
+  paperType: z.enum(['odd', 'even', 'ga', 'na', 'shared']).default('odd'),
   /** 공식 PDF에서 이 문항이 있는 쪽 */
   paperPage: z.number().int().min(1).optional(),
-  /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 화면에는 쓰지 않는다. */
+  /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 자체 해설 문항에서는 공식 PDF의 문항 표시 범위로도 사용한다. */
   paperCrop: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
-  /** 지문이 2단에 걸칠 때 두 번째 영역. 첫 영역 아래에 이어 붙여 팝업 이미지로 쓴다. */
-  /** 여러 문항이 함께 쓰는 지문 팝업 이미지를 만들 영역들 [쪽, x0, y0, x1, y1]. 위아래로 이어 붙인다. 지문의 첫 문항에만 적는다. */
+  /** 지문이 2단에 걸칠 때 두 번째 영역. 첫 영역 아래에 이어 붙여 지문 이미지로 쓴다. */
+  /** 여러 문항이 함께 쓰는 지문 이미지를 만들 영역들 [쪽, x0, y0, x1, y1]. 위아래로 이어 붙인다. 지문의 첫 문항에만 적는다. */
   passageCrops: z.array(z.tuple([z.number(), z.number(), z.number(), z.number(), z.number()])).optional(),
   paperCrop2: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
   /**
    * 문제 본문. 원문 이미지 대신 텍스트·수식으로 다시 입력해 보여준다.
-   * 화면 순서: body → figure → conditions(상자) → after → choices
+   * 화면 순서: body → passage → figure → conditions(상자) → after → choices
    */
   problem: z
     .object({
       body: md,
-      /** 긴 지문. 공식 문제지에서 잘라 public/passages/<이름>.png 로 두고, 문항 페이지에서 팝업으로 연다(ADR 0007). */
+      /** 긴 지문. 공식 문제지에서 잘라 public/passages/<이름>.png 로 두고, 문항 본문에 바로 표시한다(ADR 0007). */
       passage: z.string().regex(/^[\w-]+$/).optional(),
+      /** passage 이미지가 발문·자료·선택지를 모두 담은 문항 전체 크롭일 때 true. 화면에는 이미지만 보이고 나머지 텍스트는 스크린리더용으로만 남는다(ADR 0007). */
+      passageOnly: z.literal(true).optional(),
+      /** 지문을 함께 쓰는 문항에서 true. passage(공통 지문) 아래에 public/passages/<문항 id>-question.png(발문·보기·선택지 크롭)를 보여주고, 텍스트는 스크린리더용으로만 남는다(ADR 0007). */
+      questionImage: z.literal(true).optional(),
       /** src/figures/<이름>.svg 의 이름. 그래프·도형을 SVG로 다시 그린 것 */
       figure: z.string().optional(),
       /** 조건 상자의 항목. "(가) ...", "ㄱ. ..." 형태로 쓰면 라벨이 내어쓰기된다. 라벨 없는 항목은 그대로 보인다. */
@@ -64,6 +68,8 @@ export const problemFields = z.object({
       boxTitle: z.string().trim().min(1).optional(),
       /** 첫 번째 상자와 두 번째 상자 사이의 문장 */
       middle: md.optional(),
+      /** 첫 번째 상자 뒤에 오는 자료 그림 */
+      middleFigure: z.string().optional(),
       /** 두 번째 테두리 상자 (예: 빈칸이 있는 증명 과정). 항목 규칙은 conditions와 같다. */
       conditions2: z.array(md).optional(),
       /** 두 번째 상자 위쪽 가운데 제목 (예: 공문서, 개요) */
@@ -80,6 +86,8 @@ export const problemFields = z.object({
     value: z.string().trim().min(1),
     /** 선택형일 때 paperType 기준 선택지 번호 */
     choice: z.number().int().min(1).max(5).optional(),
+    /** 같은 책형에서 공식적으로 인정된 추가 정답 번호 */
+    additionalChoices: z.array(z.number().int().min(1).max(5)).nonempty().optional(),
     /** 홀수형과 짝수형의 선택지 번호가 다를 때 반대 유형의 번호 */
     choiceOtherPaper: z.number().int().min(1).max(5).optional(),
   }),
@@ -124,10 +132,12 @@ export function publishBlockers(p: ProblemData): string[] {
   const exam = findExam(p.exam);
   if (!exam) out.push('exams.ts에 등록되지 않은 회차');
   else {
-    if (p.format === 'choice' && p.problem?.choices && p.problem.choices.length !== (p.exam.kind === 'grade9' ? 4 : 5))
-      out.push(p.exam.kind === 'grade9' ? '9급 선택형은 선택지 4개 필요' : '수능·한능검 선택형은 선택지 5개 필요');
-    if (p.exam.kind === 'grade9' && p.paperType !== 'ga') out.push('9급 문항의 기준 책형은 가책형이어야 함');
-    if (p.exam.kind !== 'grade9' && p.paperType === 'ga') out.push('가책형은 9급 문항에만 사용 가능');
+    const choiceCount = exam.kind === 'grade9' || isGedExam(exam.kind) ? 4 : 5;
+    if (p.format === 'choice' && p.problem?.choices && p.problem.choices.length !== choiceCount)
+      out.push(`선택형은 선택지 ${choiceCount}개 필요`);
+    const grade9PaperType = exam.grade9PaperType ?? 'ga';
+    if (exam.kind === 'grade9' && p.paperType !== grade9PaperType) out.push(`9급 문항의 기준 책형은 ${grade9PaperType === 'na' ? '나' : '가'}책형이어야 함`);
+    if (p.exam.kind !== 'grade9' && (p.paperType === 'ga' || p.paperType === 'na')) out.push('가·나책형은 9급 문항에만 사용 가능');
     if (p.exam.kind === 'grade9' && p.answer.choiceOtherPaper != null) out.push('9급 문항에 수능 홀짝형 정답을 기록할 수 없음');
     if (!exam.paperUrl && !exam.noOfficialPaper) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
     if (p.number < firstNumber(exam) || p.number > lastNumber(exam))
@@ -136,8 +146,23 @@ export function publishBlockers(p: ProblemData): string[] {
 
   if (p.format === 'choice' && p.answer.choice == null) out.push('선택형인데 정답 선택지 번호(answer.choice) 없음');
   if (p.format === 'short' && p.answer.choice != null) out.push('단답형인데 선택지 번호가 있음');
+  if (p.answer.additionalChoices) {
+    const choices = [p.answer.choice, ...p.answer.additionalChoices];
+    const choiceCount = p.problem?.choices?.length;
+    if (p.format !== 'choice' || choiceCount == null || p.answer.choice == null)
+      out.push('복수정답은 선택지가 있는 선택형 문항에만 기록할 수 있음');
+    else if (p.answer.additionalChoices.some((choice) => choice > choiceCount))
+      out.push('추가 정답 번호가 선택지 개수를 벗어남');
+    if (new Set(choices).size !== choices.length) out.push('복수정답 번호가 중복됨');
+  }
 
-  if (!p.problem) out.push('문제 본문(problem) 없음');
+
+  if (exam?.solutionOnly) {
+    if (p.problem || p.translation) out.push('자체 해설 전용 회차에는 원문과 전체 해석을 싣지 않음');
+    if (!exam.paperUrl) out.push('자체 해설 전용 회차의 공식 문제지 링크 없음');
+    if (p.answerOnly || p.format !== 'choice' || p.answer.choice == null || p.answer.value !== '①②③④⑤'[p.answer.choice - 1])
+      out.push('자체 해설 전용 문항에는 풀이와 공식 정답 번호가 필요');
+  } else if (!p.problem) out.push('문제 본문(problem) 없음');
   else {
     if (p.format === 'choice' && !p.problem.choices) out.push('선택형인데 선택지(problem.choices) 없음');
     if (p.answer.choice != null && p.problem.choices && p.answer.choice > p.problem.choices.length)
@@ -153,6 +178,8 @@ export function publishBlockers(p: ProblemData): string[] {
     ? [pr.body, pr.middle ?? '', pr.after ?? '', ...(pr.conditions ?? []), ...(pr.conditions2 ?? []), ...(pr.choices ?? [])]
     : [];
   const text = [...problemText, p.translation ?? '', p.hint ?? '', p.firstIdea ?? '', ...(p.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(p.pitfalls ?? []), p.answer.value];
+  if (pr?.passageOnly && !pr.passage) out.push('passageOnly인데 문항 이미지(problem.passage) 없음');
+  if (pr?.questionImage && (!pr.passage || pr.passageOnly)) out.push('questionImage는 공통 지문(problem.passage)과 함께 쓰고 passageOnly와 겹치지 않아야 함');
   if (text.some((t) => TODO.test(t))) out.push('본문에 TODO가 남아 있음');
   if (p.changelog.length === 0) out.push('수정 기록(changelog) 없음');
   return out;

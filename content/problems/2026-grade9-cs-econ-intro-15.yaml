@@ -7,16 +7,11 @@ number: 15
 paperType: ga
 paperPage: 3
 problem:
-  body: '다음과 같은 조건에서 X재 시장 내 독점기업 A의 이윤극대화 생산량은?
-
-
-    ○ X재의 시장수요곡선: $Q^D=20-\frac12P$
-
-
-    ○ A의 평균비용곡선: $AC=Q^2-6Q+24$
-
-
-    (단, $Q^D$는 시장수요량, $P$는 시장가격, $AC$는 평균비용, $Q$는 생산량이다)'
+  body: "다음과 같은 조건에서 X재 시장 내 독점기업 A의 이윤극대화 생산량은?"
+  conditions:
+    - "○ X재의 시장수요곡선: $Q^D=20-\\frac12P$"
+    - "○ A의 평균비용곡선: $AC=Q^2-6Q+24$"
+    - "(단, $Q^D$는 시장수요량, $P$는 시장가격, $AC$는 평균비용, $Q$는 생산량이다)"
   choices:
     - '2'
     - '3'
@@ -26,7 +21,7 @@ format: choice
 answer:
   choice: 3
   value: '4'
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 독점 이윤극대화
@@ -45,4 +40,18 @@ reviews:
     by: Codex (독립 작업자 1)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 1가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. 역수요 P=40-2Q. TR=40Q-2Q², TC=Q³-6Q²+24Q. MR=40-4Q=MC=3Q²-12Q+24 -> Q=4(양의근). 이윤이차미분8-6Q=-16<0.
-changelog: []
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 가책형 원문 3쪽에서 해당 본문·보기·선지를 대조하고 공식 최종정답표와 번호 일치를 확인했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 원문의 조건으로 힌트·첫 발상·해설 단계·함정을 검토했다. 과목의 산술 결과와 독점 이윤을 코드로 검산하고 표·그래프를 원문과 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침·힌트·풀이·단계 링크·정답을 검사하고 표·그래프·조건 상자 캡처를 확인했다.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

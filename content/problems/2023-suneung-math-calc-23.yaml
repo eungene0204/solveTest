@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 23
+paperType: odd
+paperPage: 13
+paperCrop: [0.09857,0.23057,0.49406,0.28614]
+problem:
+  body: $\lim_{x\to0}\frac{\ln(x+1)}{\sqrt{x+4}-2}$의 값은? [2점]
+  passage: 2023-suneung-math-calc-23
+  passageOnly: true
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "4"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 함수의 극한
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 분모를 유리화하면 익숙한 극한이 보인다.
+firstIdea: $x\to0$에서 분자와 분모가 모두 $0$으로 가는 꼴이다.
+steps:
+  - title: 유리화
+    body: 식은 $\frac{\ln(1+x)}{x}(\sqrt{x+4}+2)$와 같다.
+    why: $(\sqrt{x+4}-2)(\sqrt{x+4}+2)=x$이다.
+  - title: 극한 계산
+    body: 극한값은 $1\cdot4=4$이다.
+    why: $\lim_{x\to0}\frac{\ln(1+x)}{x}=1$이다.
+pitfalls:
+  - 유리화한 식의 $\sqrt{x+4}+2$를 $2$로 계산하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 28
+paperType: odd
+paperPage: 15
+paperCrop: [0.51306,0.13047,0.90974,0.33519]
+problem:
+  body: 실수 전체의 집합에서 연속인 함수 $f(x)$가 모든 실수 $x$에 대하여 $f(x)\ge0$이고, $x<0$일 때 $f(x)=-4xe^{4x^2}$이다. 모든 양수 $t$에 대하여 방정식 $f(x)=t$의 서로 다른 실근은 두 개이고 작은 값은 $g(t)$, 큰 값은 $h(t)$이며, $2g(t)+h(t)=k$ ($k$는 상수)이다. $\int_0^7 f(x)\,dx=e^4-1$일 때, $\frac{f(9)}{f(8)}$의 값은? [4점]
+  passage: 2024-suneung-math-calc-28
+  passageOnly: true
+  choices:
+    - $\frac32e^5$
+    - $\frac43e^7$
+    - $\frac54e^9$
+    - $\frac65e^{11}$
+    - $\frac76e^{13}$
+format: choice
+answer:
+  value: $\frac43e^7$
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 역함수와 정적분
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 같은 높이에 있는 두 점의 $x$좌표가 어떤 관계인지 먼저 보자.
+firstIdea: 음수 쪽에서 모든 양의 높이를 한 번씩 지나므로 실근 관계를 이용하면 나머지 가지가 정해진다.
+steps:
+  - title: 두 가지 연결하기
+    body: 왼쪽 가지는 음수 전체에서 감소하며 값의 범위가 $(0,\infty)$다. 작은 근은 음수, 큰 근은 양수이므로 $h(t)=k-2g(t)$의 범위는 $(k,\infty)$이고 $k\ge0$이다.
+    why: 왼쪽 가지의 도함수는 $-4(1+8x^2)e^{4x^2}<0$이고 연속성 때문에 $f(0)=0$이다.
+  - title: 양수 쪽 식 구하기
+    body: $x>k$이면 $f(x)=f((k-x)/2)=2(x-k)e^{(x-k)^2}$이고, $0\le x\le k$에서는 $f(x)=0$이다.
+    why: 양의 함수값을 갖는 $x\ge0$은 모두 큰 근 $h(t)$의 범위에 속한다.
+  - title: 적분과 비 계산하기
+    body: 적분이 양수라 $7>k$이고 $e^{(7-k)^2}-1=e^4-1$에서 $k=5$다. 따라서 $f(9)/f(8)=\frac{8e^{16}}{6e^9}=\frac43 e^7$이다.
+    why: $e^{(x-k)^2}$를 미분하면 $x>k$에서 $f(x)$가 나온다.
+pitfalls:
+  - $7-k$는 양수이므로 제곱식을 풀 때 음의 값을 택하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: independent-resolve
+    by: Codex (별도 검수 에이전트)
+    date: 2026-12-13
+    note: 공식 원문만 받은 새 맥락에서 독립 재풀이. 두 역함수 가지의 치역과 정적분을 계산해 ② 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

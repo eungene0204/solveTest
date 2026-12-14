@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys1
+  part: elective
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.5113, 0.1317, 0.9026, 0.4146]
+problem:
+  passage: 2026-suneung-sci-phys1-15
+  passageOnly: true
+  body: 그림과 같이 $xy$ 평면에 가늘고 무한히 긴 직선 도선 A, B, C가 고정되어 있다. B에는 세기가 $I_0$인 전류가 화살표 방향으로 흐르고, A와 C에는 각각 세기가 $I$인 전류가 흐른다. 표는 $xy$ 평면의 점 p, q, r에서 A, B, C의 전류에 의한 자기장의 세기를 나타낸 것이다.
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  boxTitle2: 보기
+  conditions2:
+    - ㄱ. C에 흐르는 전류의 방향은 $+x$ 방향이다.
+    - ㄴ. $I=4\sqrt{2}I_0$이다.
+    - ㄷ. ㉠은 $B_0$이다.
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 직선 전류의 자기장
+    course2015: 물리학Ⅰ
+hint: q에서 도선 A와 C까지의 거리를 비교하자. 둘 중 어느 도선이 더 강한 자기장을 만들까?
+firstIdea: q에서 B가 만드는 자기장은 평면 안쪽이다. q에 더 가까운 C가 A와 반대 방향의 자기장을 만들어도 두 도선의 합성 방향은 C가 정한다.
+steps:
+  - title: C의 전류 방향을 정한다
+    body: q와 A 사이 거리는 $3d$, q와 C 사이 거리는 $2d$다. 두 전류의 세기가 같아 q에서는 C의 기여가 더 크다. q에서 B의 자기장을 상쇄하려면 C의 자기장은 평면 바깥쪽이어야 한다. 따라서 C 전류는 $+x$ 방향이고 ㄱ은 옳다.
+    why: 직선 전류에 의한 자기장 세기는 도선으로부터의 수직 거리에 반비례한다. 방향은 오른손 법칙으로 정한다.
+  - title: p의 영점 조건으로 A를 판별한다
+    body: p와 q는 B까지의 거리가 $d/\sqrt2$로 같고 같은 쪽에 있다. 만약 A의 전류가 $-y$ 방향이면 A와 C의 자기장이 바깥쪽으로 같으며, p와 q에서 두 도선까지 거리가 서로 바뀔 뿐이라 p의 합성 자기장도 0이 된다. p에서는 $B_0$이므로 A 전류는 $+y$ 방향이다.
+    why: p에서 자기장 세기가 0이 아니라는 조건으로 A의 방향을 결정할 수 있다.
+  - title: 전류와 r의 자기장을 계산한다
+    body: 바깥쪽을 양으로 하고 공통 인자를 빼면 q에서 $I/2-I/3-\sqrt2 I_0=0$이므로 $I=6\sqrt2 I_0$다. p의 합은 $I/3-I/2-\sqrt2 I_0=-2\sqrt2 I_0$, r의 합은 $I-I/2+\sqrt2 I_0=4\sqrt2 I_0$이다. 따라서 ㄴ, ㄷ은 틀리다.
+    why: r은 B의 반대편이므로 B가 만드는 자기장의 방향이 p, q와 반대다.
+pitfalls:
+  - 대각선 도선까지의 거리는 격자 칸 수가 아니라 도선에 내린 수선의 길이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-03
+    note: EBSi에 공개된 평가원 2026학년도 과학탐구 물리학Ⅰ 정답표와 정답 선택지 번호를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-03
+    note: 공식 원문과 발문·배점·선지·그림을 대조하고, 각 조건에 따른 선택지 판단과 풀이 계산을 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-03
+    note: Chrome 375px에서 캡처의 그림·상자·선지를 확인함. 힌트와 풀이 열기, 단계 이동, 정답 표시, 가로 넘침을 검사함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-03
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 28
+paperType: odd
+paperPage: 11
+paperCrop: [0.51306,0.1282,0.90974,0.34839]
+problem:
+  body: 연속확률변수 $X$가 갖는 값의 범위는 $0\le X\le a$이고, $X$의 확률밀도함수의 그래프는 원점, 점 $(b,c)$, 점 $(a,0)$을 차례로 이은 두 선분이다. $P(X\le b)-P(X\ge b)=\frac14$, $P(X\le\sqrt5)=\frac12$일 때, $a+b+c$의 값은? (단, $a,b,c$는 상수이다.) [4점]
+  passage: 2023-suneung-math-prob-28
+  passageOnly: true
+  choices:
+    - $\frac{11}{2}$
+    - "6"
+    - $\frac{13}{2}$
+    - "7"
+    - $\frac{15}{2}$
+format: choice
+answer:
+  value: "7"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 확률밀도함수
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 전체 넓이와 $b$에서 나뉜 두 삼각형의 넓이를 식으로 써 보자.
+firstIdea: 확률이 곧 넓이이므로 전체 넓이 $1$과 주어진 차에서 왼쪽 삼각형의 넓이가 정해진다.
+steps:
+  - title: 두 넓이 정하기
+    body: $P(X\le b)+P(X\ge b)=1$과 차 $\frac14$에서 $P(X\le b)=\frac58$이다. 따라서 $\frac12ac=1$, $\frac12bc=\frac58$이다.
+    why: 전체 삼각형의 넓이는 $1$이고 왼쪽 삼각형의 밑변은 $b$, 높이는 $c$다.
+  - title: $\sqrt5$의 위치
+    body: $\frac12<\frac58$이므로 $\sqrt5<b$이다. 그 점의 높이는 $\frac cb\sqrt5$이므로 $\frac12\cdot\sqrt5\cdot\frac cb\sqrt5=\frac12$에서 $b=5c$이다.
+    why: 누적 넓이가 $\frac58$보다 작은 곳은 첫 번째 선분 아래에 있다.
+  - title: 상수 구하기
+    body: $bc=\frac54$와 $b=5c$에서 $c=\frac12$, $b=\frac52$이고 $a=\frac2c=4$이다. 따라서 $a+b+c=7$이다.
+    why: 확률밀도함수의 값과 $b$는 양수다.
+pitfalls:
+  - $\sqrt5$가 $b$의 어느 쪽인지 확인하지 않고 일차함수의 식을 고르지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-14
+    note: 해설·정답표 없이 원문 크롭만 받은 새 맥락에서 재풀이, 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

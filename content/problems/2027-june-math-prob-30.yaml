@@ -1,0 +1,59 @@
+exam: { year: 2027, kind: june, subject: math-prob, part: elective }
+number: 30
+paperType: odd
+paperPage: 12
+paperCrop: [0.505, 0.125, 0.904, 0.204]
+problem:
+  body: |-
+    노란색 공 4개, 보라색 공 4개, 검은색 공 4개가 있다. 이 12개의 공을 모두 일렬로 나열할 때, 노란색 공이 보라색 공과 이웃하지 않게 나열하는 경우의 수를 구하시오. (단, 같은 색 공끼리는 서로 구별하지 않는다.) [4점]
+format: short
+answer:
+  value: "780"
+status: published
+difficulty: hard
+concepts:
+  - { label: 중복조합과 경우 나누기, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  검은색 공을 먼저 놓고, 그 사이와 양 끝의 빈 구간에 어떤 색을 넣을 수 있는지 살펴보자.
+firstIdea: |-
+  검은색 공 네 개가 만드는 다섯 구간 안에서는 노란색과 보라색을 섞을 수 없다. 각 색이 차지하는 구간 수부터 정한다.
+steps:
+  - title: 사용하는 구간 수에 따라 세기
+    body: |-
+      노란색 구간이 $a$개, 보라색 구간이 $b$개라면 $1\le a,b\le4$이고 $a+b\le5$이다. 구간을 정하는 방법은 $\binom5a\binom{5-a}b$가지다.
+    why: |-
+      한 구간 안에 두 색이 모두 있으면 색이 바뀌는 위치에서 두 공이 이웃한다. 서로 다른 구간에 든 공들은 검은 공으로 구분된다.
+  - title: 각 색의 공 네 개 나누기
+    body: |-
+      노란색 공을 $a$구간에 나누는 방법은 $\binom3{a-1}$가지, 보라색 공을 $b$구간에 나누는 방법은 $\binom3{b-1}$가지다.
+    why: |-
+      사용하는 구간에는 공이 한 개 이상이다. 같은 색 공 네 개 사이의 세 곳 중 경계를 놓을 곳을 고르면 왼쪽부터 각 구간에 들어갈 개수가 정해진다.
+  - title: 노란색 구간 수별로 합치기
+    body: |-
+      앞의 네 조합을 곱한 값을 가능한 $b$에 대해 더한다. $a=1,2,3,4$일 때 소계는 각각 $175$, $450$, $150$, $5$다. 총 $175+450+150+5=780$가지다.
+    why: |-
+      어떤 나열이든 두 색이 사용한 구간과 각 구간의 공 개수는 하나로 정해진다.
+pitfalls:
+  - |-
+    양 끝 구간을 빼먹으면 검은 공이 첫 자리나 끝 자리에 없는 나열을 놓친다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 평가원 공식 수학 정답표의 확률과 통계 열과 정답·배점을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 공식 문제지의 본문·조건·기호·배점·선택지와 대조하고, 풀이의 경우 분류와 계산을 별도로 검산함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-04
+    note: 문제지 12쪽만 본 별도 Codex 맥락에서 사용 구간 수별로 계산하고 색 배치를 전수 열거해 780 확인.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

@@ -3,10 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "PREVIEW=true next dev -p 4321",
+    "dev": "PREVIEW=true node scripts/dev.mjs",
     "build": "next build",
     "build:preview": "PREVIEW=true next build",
     "preview": "npx serve out",
+    "deploy": "node scripts/deploy.mjs",
     "check": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "new": "node scripts/new-problem.mjs",
@@ -16,8 +17,10 @@
     "overflow": "node scripts/check-overflow.mjs"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "katex": "^0.16.47",
     "next": "^16.4.6",
+    "pdfjs-dist": "6.5.438",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "rehype-katex": "^7.0.1",

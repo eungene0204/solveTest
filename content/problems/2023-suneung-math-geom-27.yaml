@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 27
+paperType: odd
+paperPage: 19
+paperCrop: [0.09857,0.1282,0.49406,0.41728]
+problem:
+  body: 좌표공간에 직선 $AB$를 포함하는 평면 $\alpha$가 있다. 평면 $\alpha$ 위에 있지 않은 점 $C$에 대하여 직선 $AB$와 직선 $AC$가 이루는 예각의 크기를 $\theta_1$이라 할 때 $\sin\theta_1=\frac45$이고, 직선 $AC$와 평면 $\alpha$가 이루는 예각의 크기는 $\frac\pi2-\theta_1$이다. 평면 $ABC$와 평면 $\alpha$가 이루는 예각의 크기를 $\theta_2$라 할 때, $\cos\theta_2$의 값은? [3점]
+  passage: 2023-suneung-math-geom-27
+  passageOnly: true
+  choices:
+    - $\frac{\sqrt7}4$
+    - $\frac{\sqrt7}5$
+    - $\frac{\sqrt7}6$
+    - $\frac{\sqrt7}7$
+    - $\frac{\sqrt7}8$
+format: choice
+answer:
+  value: $\frac{\sqrt7}4$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 이면각
+    course2015: 기하
+    course2022: 기하
+hint: $C$에서 직선 $AB$와 평면 $\alpha$에 각각 수선을 내려 보자.
+firstIdea: 두 수선의 발이 만드는 직각삼각형에 이면각 $\theta_2$가 들어 있다.
+steps:
+  - title: 두 수선
+    body: $\overline{AC}=1$로 두고 $C$에서 직선 $AB$, 평면 $\alpha$에 내린 수선의 발을 $D,H$라 하면 $\overline{CD}=\frac45$, $\overline{CH}=\sin\left(\frac\pi2-\theta_1\right)=\frac35$이다.
+    why: 삼수선의 정리에 의해 $HD\perp AB$이다.
+  - title: 이면각
+    body: $\sin\theta_2=\frac{\overline{CH}}{\overline{CD}}=\frac34$이므로 $\cos\theta_2=\frac{\sqrt7}4$이다.
+    why: 직각삼각형 $CHD$에서 $\angle CDH=\theta_2$이다.
+pitfalls:
+  - 직선과 평면이 이루는 각을 이면각으로 그대로 쓰지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

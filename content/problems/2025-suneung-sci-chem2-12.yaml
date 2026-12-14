@@ -1,0 +1,70 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-chem2
+  part: elective
+number: 12
+paperType: shared
+paperPage: 3
+paperCrop: [0.0974, 0.132, 0.4889, 0.3432]
+problem:
+  passage: 2025-suneung-sci-chem2-12
+  passageOnly: true
+  body: |-
+    다음은 $\mathrm A(g)$로부터 $\mathrm B(g)$가 생성되는 반응의 화학 반응식과 반응 속도식이다. $k$는 반응 속도 상수이다.
+
+    $$\mathrm A(g)\to2\mathrm B(g)\qquad v=k[\mathrm A]$$
+
+    표는 온도 $T$에서 부피가 같은 진공 강철 용기 Ⅰ과 Ⅱ에 $\mathrm A(g)$를 각각 넣고 반응시킬 때, 반응 시간($t$)에 따른 $[\mathrm B]$를 나타낸 자료이다.
+  after: $\frac{\text{Ⅰ에서 0~2 min 동안 A}(g)\text{의 평균 반응 속도}}{\text{Ⅱ에서 2~3 min 동안 A}(g)\text{의 평균 반응 속도}}$는? (단, 온도는 $T$로 일정하다.)
+  choices:
+    - "4"
+    - "6"
+    - "8"
+    - "12"
+    - "24"
+format: choice
+answer:
+  choice: 4
+  value: "12"
+status: published
+difficulty: standard
+concepts:
+  - label: 1차 반응과 평균 반응 속도
+    course2015: 화학Ⅱ
+hint: Ⅰ에서 1분마다 남는 A의 비율이 일정하다고 두고, 1분과 3분의 B 농도를 비교해 보세요.
+firstIdea: 1차 반응에서는 같은 시간마다 A의 잔류 비율이 같다. B의 증가량은 소비된 A의 두 배이다.
+steps:
+  - title: 1분 동안 A의 잔류 비율을 구한다
+    body: 1분당 잔류 비율을 $q$라 하면 Ⅰ에서 $14a/(8a)=(1-q^3)/(1-q)=1+q+q^2$이다. $0<q<1$에서 $q=1/2$이다.
+    why: B의 초기 농도는 0이고 같은 용기에서 소비된 A와 만들어진 B의 양은 비례한다.
+  - title: 용기 Ⅱ의 초기 A를 구한다
+    body: Ⅰ에서 1분 동안 소비된 A는 $2n$ mol이므로 $8a=4n/V$이다. Ⅱ에서 2분 동안 소비된 A는 $3x/4$ mol이므로 $3a=3x/(2V)$이다. 따라서 $x=n$이다.
+    why: 두 용기의 부피는 같고 온도가 같아 1분당 A의 잔류 비율도 같다.
+  - title: 두 구간의 평균 속도를 비교한다
+    body: Ⅰ의 첫 2분은 A가 $3n$ mol 감소하고, Ⅱ의 2~3분은 A가 $n/8$ mol 감소한다. 비는 $(3n/2)/(n/8)=12$이다.
+    why: 같은 부피에서 농도 감소량을 비교할 때 부피는 약분되지만 각 구간의 시간은 따로 나누어야 한다.
+pitfalls:
+  - 0~2분과 2~3분은 시간 길이가 다르다. 소비된 양의 비를 그대로 고르면 24가 된다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 시간별 B 농도 및 두 구간의 평균 속도을 문항과 풀이에서 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

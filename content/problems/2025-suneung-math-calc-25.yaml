@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 25
+paperType: odd
+paperPage: 14
+paperCrop: [0.099, 0.128, 0.492, 0.232]
+problem:
+  body: |-
+    수열 $\{a_n\}$에 대하여 $\displaystyle\lim_{n\to\infty}\dfrac{na_n}{n^2+3}=1$일 때,
+
+    $$
+    \lim_{n\to\infty}\left(\sqrt{a_n^2+n}-a_n\right)
+    $$
+
+    의 값은? [3점]
+  choices:
+    - $\dfrac13$
+    - $\dfrac12$
+    - "1"
+    - "2"
+    - "3"
+format: choice
+answer:
+  value: $\dfrac12$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 수열의 극한
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 주어진 극한에서 분자와 분모를 같은 거듭제곱으로 나누어 보자. 구하려는 식에는 켤레식을 이용해 보자.
+firstIdea: $a_n$이 $n$에 비해 얼마나 큰지 알면 유리화한 분모의 각 항을 $n$으로 나누어 극한을 구할 수 있다.
+steps:
+  - title: 주어진 극한에서 비율 얻기
+    body: $\dfrac{a_n}{n}=\dfrac{na_n}{n^2+3}\left(1+\dfrac3{n^2}\right)$이므로 $\dfrac{a_n}{n}\to1$이다.
+    why: 오른쪽 첫 인수가 문제에서 주어졌고 둘째 인수는 $1$로 수렴한다.
+  - title: 유리화한 뒤 분모 정리하기
+    body: |-
+      유리화하면 $\dfrac{n}{\sqrt{a_n^2+n}+a_n}$이다. 분자와 분모를 $n$으로 나누면
+
+      $$
+      \frac{1}{\sqrt{(a_n/n)^2+1/n}+a_n/n}
+      $$
+
+      이므로 극한값은 $\dfrac1{1+1}=\dfrac12$이다.
+    why: 두 제곱의 차가 $n$이고 자연수 $n$은 양수이므로 근호 안의 항을 $n^2$으로 나눌 수 있다.
+pitfalls:
+  - 유리화한 뒤 $n/n^2$은 $1/n$이다. 이 항의 극한을 $1$로 두면 분모가 달라진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 공식 정답표의 미적분 정답과 배점 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 문제지의 본문·수식·배점·선택지 대조. 유리화한 식을 큰 자연수에서 수치 대입해 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·선택지 폭, 힌트·풀이 접기와 단계 링크, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

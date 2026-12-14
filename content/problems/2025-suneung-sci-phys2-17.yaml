@@ -1,0 +1,71 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.0974, 0.132, 0.4889, 0.5355]
+problem:
+  passage: 2025-suneung-sci-phys2-17
+  passageOnly: true
+  body: 그림 (가)와 같이 반원 모양의 금속 고리를 균일한 자기장 영역 Ⅰ, Ⅱ가 있는 $xy$ 평면상에서 원점 O를 중심으로 시계 방향으로 회전시킨다. O와 고리상의 점 A가 이루는 선분이 $y$축과 이루는 각을 $\theta$라고 할 때, 고리는 $0\le\theta<\pi/2$, $\pi/2\le\theta<3\pi/2$에서 각각 $\omega_1$, $\omega_2$의 일정한 각속도로 회전한다. 그림 (나)는 (가)에서 고리에 유도되는 전류를 $\theta$에 따라 나타낸 것이다. Ⅰ, Ⅱ에서 자기장의 세기는 각각 $B_{\mathrm I}$, $B_{\mathrm{II}}$이고, 자기장의 방향은 $xy$ 평면에 수직이다. $\theta=0$일 때, Ⅰ, Ⅱ의 자기장이 고리면을 통과하는 자기 선속은 $\Phi$이다.
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 고리의 굵기는 무시한다.)
+  boxTitle2: 보 기
+  conditions2:
+    - ㄱ. $\omega_2=\frac32\omega_1$이다.
+    - ㄴ. $B_{\mathrm{II}}=2B_{\mathrm I}$이다.
+    - ㄷ. $\theta=\pi/4$일 때, Ⅰ, Ⅱ의 자기장이 고리면을 통과하는 자기 선속은 $\Phi/4$이다.
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 패러데이 법칙과 회전 고리
+    course2015: 물리학Ⅱ
+hint: 각 90° 구간에서 고리와 겹치는 넓이가 변하는 영역을 하나씩 표시해 보세요.
+firstIdea: 고리와 자기장 영역이 겹치는 넓이의 변화율은 각속도에 비례한다. 같은 영역이 변하는 구간의 전류를 비교하면 각속도비를 구할 수 있다.
+steps:
+  - title: 영역과 각속도를 구분한다
+    body: 세 구간에서 변하는 것은 차례로 Ⅱ의 넓이 감소, Ⅰ의 넓이 감소, Ⅱ의 넓이 증가이다. 첫째와 셋째의 전류 크기 비가 2:3이므로 $\omega_2/\omega_1=3/2$이다. 같은 각속도인 둘째와 셋째를 비교하면 $B_{\mathrm{II}}=3B_{\mathrm I}$이다.
+    why: 같은 고리에서 유도 전류는 자기 선속의 시간 변화율에 비례하고 각도당 부채꼴의 넓이 변화는 일정하다.
+  - title: 두 선속에 방향을 붙인다
+    body: 첫째와 둘째는 모두 넓이가 감소하는데 전류 부호가 반대이므로 두 자기장의 방향은 반대이다. 사분원의 넓이를 $S$라 하면 $\Phi=(3-1)B_{\mathrm I}S$이고, $\theta=\pi/4$에서는 Ⅱ의 넓이가 절반이 되어 $\Phi'=(3/2-1)B_{\mathrm I}S=\Phi/4$이다. ㄱ과 ㄷ만 옳다.
+    why: 겹치는 넓이가 줄어드는 방향은 같으므로 반대 부호는 자기장의 방향 차이에서 온다.
+pitfalls:
+  - 자기 선속을 더할 때 서로 반대 방향인 두 자기장의 기여를 둘 다 양수로 놓지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 구간별 유도 전류 부호·각속도·겹침 면적을 문항과 풀이에서 다시 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 작업자
+    date: 2026-12-07
+    note: 정답과 작성 풀이를 보지 않고 평가원 문제지만 사용함. 겹치는 부채꼴 각을 구간별로 세워 BⅡ=3BⅠ을 도출하고 초기·중간 선속을 역대입해 Φ/4, ④ 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

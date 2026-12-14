@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 26
+paperType: odd
+paperPage: 14
+paperCrop: [0.51306,0.13495,0.90974,0.44246]
+problem:
+  body: 곡선 $y=\sqrt{\sec^2x+\tan x}$ $\left(0\le x\le\frac\pi3\right)$와 $x$축, $y$축 및 직선 $x=\frac\pi3$로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 정사각형일 때, 이 입체도형의 부피는? [3점]
+  passage: 2023-suneung-math-calc-26
+  passageOnly: true
+  choices:
+    - $\frac{\sqrt3}2+\frac{\ln2}2$
+    - $\frac{\sqrt3}2+\ln2$
+    - $\sqrt3+\frac{\ln2}2$
+    - $\sqrt3+\ln2$
+    - $\sqrt3+2\ln2$
+format: choice
+answer:
+  value: $\sqrt3+\ln2$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 입체도형의 부피
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 위치 $x$에서의 단면의 넓이를 먼저 식으로 쓰자.
+firstIdea: 단면이 정사각형이므로 넓이는 곡선의 높이를 제곱한 값이다.
+steps:
+  - title: 단면의 넓이
+    body: 한 변의 길이가 $y$이므로 넓이는 $\sec^2x+\tan x$이다.
+    why: 제곱하면 근호가 사라진다.
+  - title: 적분
+    body: $V=\left[\tan x-\ln(\cos x)\right]_0^{\pi/3}=\sqrt3+\ln2$이다.
+    why: $\tan x$의 원시함수는 $-\ln|\cos x|$이다.
+pitfalls:
+  - 부피를 $\pi y^2$의 적분으로 계산하지 않는다. 회전체가 아니다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

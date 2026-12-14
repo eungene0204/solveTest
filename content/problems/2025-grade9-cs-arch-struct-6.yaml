@@ -1,0 +1,52 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+problem:
+  body: 철근콘크리트 구조물 휨부재의 추가 장기처짐 설계에서 5년 이상 지속압축하중을 받는 구조물의 지속하중에 대한 시간경과계수 $\xi$의 값은?
+  choices:
+    - "1.0"
+    - "1.2"
+    - "1.4"
+    - "2.0"
+format: choice
+answer:
+  value: "2.0"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 장기처짐 시간경과계수
+    course2015: 건축구조
+hint: 지속하중 5년 이상이 표의 어느 행인지 확인하자.
+firstIdea: 추가 장기처짐 배율 전체와 지속 기간으로 결정하는 계수를 구분한다.
+steps:
+  - title: 기간에 해당하는 행
+    body: KDS 콘크리트구조 사용성 설계기준의 지속 기간별 시간경과계수는 3개월 1.0, 6개월 1.2, 12개월 1.4, 5년 이상
+      2.0이다.
+    why: 같은 즉시처짐이라도 지속 기간이 길어지면 장기변형 영향이 커진다.
+  - title: 묻는 값 확인
+    body: 5년 이상이므로 $\xi=2.0$이다.
+    why: 압축철근비는 이 계수를 정하는 입력이 아니라 추가 장기처짐 배율을 계산할 때 별도로 사용한다.
+pitfalls:
+  - 1년 값 1.4를 적용하거나 이미 계산된 장기처짐 배율로 오해하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

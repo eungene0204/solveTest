@@ -1,0 +1,51 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+problem:
+  body: 철근콘크리트 설계에서 적용되는 강도감소계수가 가장 작은 것은?
+  choices:
+    - 인장지배단면
+    - 포스트텐션 정착구역
+    - 스트럿－타이모델에서 스트럿, 절점부 및 지압부
+    - 무근콘크리트의 휨모멘트, 압축력, 전단력, 지압력
+format: choice
+answer:
+  value: 무근콘크리트의 휨모멘트, 압축력, 전단력, 지압력
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 강도감소계수
+    course2015: 건축구조
+hint: 각 항목에서 인장철근의 항복처럼 연성 거동을 기대할 수 있는지 비교해 보자.
+firstIdea: 공칭강도를 설계강도로 환산하는 기준표에서 네 항목을 대조한다.
+steps:
+  - title: 기준 적용
+    body: KDS 14 20 10에서 인장지배단면과 포스트텐션 정착구역은 각각 0.85이고, 스트럿·절점·지압부는 0.75다.
+    why: 계수는 설계기준이 정한 파괴 모드와 설계 항목별로 다르다.
+  - title: 최솟값
+    body: 무근콘크리트의 휨·압축·전단·지압에 대한 강도감소계수는 0.55이므로 ④가 가장 작다.
+    why: 철근이 없는 부재는 균열 후 하중을 재분배하거나 연성 거동을 확보하기 어렵다.
+pitfalls:
+  - 강도감소계수가 작다는 것은 공칭강도에 곱하는 값이 작다는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2023년 4월 8일 시행 건축구조 나책형 공식 최종정답표와 정답 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 나책형 문제지와 본문·선지·조건을 대조하고 구조역학의 계산과 출제 기준의 판단 근거를 다시 확인했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

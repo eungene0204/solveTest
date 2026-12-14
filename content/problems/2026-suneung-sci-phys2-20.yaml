@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.51069
+  - 0.5023
+  - 0.90736
+  - 0.71704
+problem:
+  body: 그림과 같이 수평면상의 점 p에서 물체 A, B를 속력 v로 던졌더니 A, B가 각각 포물선 운동을 하여 수평면상의 점 q에
+    도달하였다. A, B의 최고점 높이의 차는 4R이고, p와 q 사이의 거리는 15R이다. A, B가 p에서 q까지 가는 데 걸린 시간은
+    각각 t_A, t_B이다.
+  middle: t_A/t_B는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기는 무시한다.) [3점]
+  passage: 2026-suneung-sci-phys2-20
+  passageOnly: true
+  choices:
+    - 13/12
+    - 6/5
+    - 5/4
+    - 8/5
+    - 5/3
+format: choice
+answer:
+  choice: 5
+  value: 5/3
+status: published
+difficulty: hard
+concepts:
+  - label: 포물선 사거리와 비행 시간
+    course2015: 물리학Ⅱ
+hint: 속력이 같은 두 발사에서 사거리도 같을 때 발사각의 관계를 찾아보자.
+firstIdea: 사거리에서 두 발사각은 서로 여각이 된다. 따라서 한 물체의 수직 초기 속도가 다른 물체의 수평 속도와 같다.
+steps:
+  - title: 포물선 사거리와 비행 시간
+    body: 공통 사거리가 15R이므로 초기 수평·수직 속력의 곱은 15gR/2이다. 여각 관계와 t=2v_y/g를 적용하면 t_A
+      t_B=30R/g이다. 최고점 높이가 gt²/8이므로 t_A²−t_B²=32R/g이다.
+    why: 두 식을 나누고 r=t_A/t_B라 놓으면 r−1/r=16/15이다. r>1인 해는 5/3이다.
+pitfalls:
+  - 최고점까지 걸리는 시간은 전체 비행 시간의 절반이므로 높이 계산에 전체 시간을 그대로 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-12
+    note: EBSi 공개 과학탐구 정답표의 물리학Ⅱ 번호와 원문 선택지를 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-12
+    note: 원문, 확대 공식 정답표와 독립 풀이를 대조했으며 도출식에 수치를 역대입해 확인함. 공통 사거리와 같은 초기 속력으로 비행 시간 곱을
+      구하고, 최고 높이 차로 시간 제곱의 차를 구해 시간비 5/3을 확인함.
+  - step: independent-resolve
+    by: Codex 검수 에이전트
+    date: 2026-12-12
+    note: 기존 풀이와 정답을 보지 않은 새 맥락에서 문제 원문 이미지만 보고 풀이함. 공통 사거리와 같은 초기 속력으로 비행 시간 곱을
+      구하고, 최고 높이 차로 시간 제곱의 차를 구해 시간비 5/3을 확인함. 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-12
+    note: 375px에서 공식 문항 이미지의 발문부터 마지막 선지까지와 목록 이동, 힌트·풀이 열기, 정답 표시 및 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-12
+    note: 최초 공개

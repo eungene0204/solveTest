@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-earth2
+  part: elective
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [ 0.0962, 0.1288, 0.49287, 0.41268 ]
+problem:
+  body: 표는 어느 지역에서 관측한 높이에 따른 기온(T₁)과 각 높이의 공기가 단열 하강하여 높이 0 km인 지표에 도달했을 때의
+    온도(T₂)를 나타낸 것이다. 지표 기온은 20℃이고, 대기는 불포화 상태이다.
+  middle: 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 건조 단열 감률은 일정하고, 제시된 높이 사이의
+    기온 감률은 각각 일정하다.) [3점]
+  passage: 2026-suneung-sci-earth2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+  boxTitle2: 보 기
+  conditions2:
+    - ㄱ. ㉠은 18이다.
+    - ㄴ. 높이 0.5~1.5 km 구간의 안정도는 중립이다.
+    - ㄷ. 지표에서 22℃로 가열된 공기 덩어리가 자발적으로 단열 상승할 수 있는 높이는 2.0 km보다 낮다.
+  conditions:
+    - "높이별 (T₁, T₂): 3.0 km는 (−4℃, 26℃), 2.0 km는 (0℃, ㉠), 1.5 km는 (빈칸, 15℃), 0.5
+      km는 (10℃, 빈칸)이다."
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 건조 단열 감률과 대기 안정도
+    course2015: 지구과학Ⅱ
+hint: 3 km 공기 덩어리의 하강 전후 기온 차를 높이 차로 나누어 보자.
+firstIdea: 표의 T₂는 지표에서 실제로 측정된 바깥 기온이 아니라, 각 높이에서 출발한 공기 덩어리가 지표에 도달했을 때의 온도다.
+steps:
+  - title: 건조 단열 감률과 대기 안정도
+    body: 건조 단열 감률은 (26−(−4))/3=10℃/km이다. 따라서 2 km의 0℃ 공기가 지표에 도달하면 20℃가 된다. 1.5 km의
+      실제 기온은 15−10×1.5=0℃이므로, 0.5~1.5 km 실제 감률은 10℃/km이고 건조 단열 감률과 같다.
+    why: 22℃로 출발한 공기 덩어리는 2 km에서도 2℃로 주변 0℃보다 따뜻하다. 제시된 각 중간 높이에서도 주변보다 따뜻하며, 구간 사이
+      온도는 선형이므로 먼저 상승을 멈추는 구간이 없다.
+pitfalls:
+  - 환경 기온 감률은 같은 T₁ 열의 두 값으로 구하고, 건조 단열 감률은 한 높이의 T₁과 T₂ 차로 구한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: EBSi에 공개된 지구과학Ⅱ 정답표의 번호와 원문 선택지 조합을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 각 높이의 기온과 하강 뒤 온도를 대조하고 감률 및 상승 공기와 주변의 온도 차를 검산함. 크롭에는 번호부터 마지막 선지까지
+      포함되며, 원문 및 EBSi 해설과 대조함.
+  - step: independent-resolve
+    by: Codex 검수 에이전트
+    date: 2026-12-13
+    note: 정답과 기존 풀이를 보지 않은 새 맥락에서 원문 이미지만 재풀이함. 공기 덩어리와 주변 기온의 감률을 각각 10℃/km로 검산하고
+      22℃ 덩어리가 2km를 넘음을 확인함. 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 공식 원문 이미지와 마지막 선택지, 목록 이동, 힌트·풀이 열기, 공식 정답 표시와 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

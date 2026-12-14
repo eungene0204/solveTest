@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 24
+paperType: odd
+paperPage: 13
+paperCrop: [0.513, 0.187, 0.902, 0.272]
+problem:
+  body: $\displaystyle\int_0^{10}\dfrac{x+2}{x+1}\,dx$의 값은? [3점]
+  choices:
+    - $10+\ln5$
+    - $10+\ln7$
+    - $10+2\ln3$
+    - $10+\ln11$
+    - $10+\ln13$
+format: choice
+answer:
+  value: $10+\ln11$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 여러 가지 적분법
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 분자를 분모와 나머지의 합으로 나타내 보자.
+firstIdea: 분자의 $x$항과 분모의 $x$항이 같으므로, 분자에서 분모를 빼면 상수만 남는다.
+steps:
+  - title: 적분할 식 나누기
+    body: $x+2=(x+1)+1$이므로 피적분함수는 $1+\dfrac1{x+1}$이다.
+    why: 분자를 두 항으로 나누면 각각 상수와 로그의 도함수 꼴이 된다.
+  - title: 양 끝값 대입하기
+    body: $\left[x+\ln(x+1)\right]_0^{10}=10+\ln11$이다.
+    why: 적분 구간에서 $x+1>0$이고 아래끝에서 $\ln(0+1)=0$이다.
+pitfalls:
+  - 위끝에서 로그 안에 $10$이 아니라 $10+1$을 대입해야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 공식 정답표의 미적분 정답과 배점 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 문제지의 본문·수식·배점·선택지 대조. 분자 분리와 구간 수치적분으로 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·선택지 폭, 힌트·풀이 접기와 단계 링크, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

@@ -1,0 +1,79 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.5113, 0.132, 0.9026, 0.5156]
+problem:
+  passage: 2025-suneung-sci-phys2-10
+  passageOnly: true
+  body: 다음은 구심력에 대한 실험이다.
+  conditions:
+    - |-
+      [실험 과정]
+
+      (가) 그림과 같이 줄의 한쪽은 질량 $m$인 고무마개에 연결하고 다른 쪽은 플라스틱관을 통과시켜 질량 $20m$인 추에 연결한다.
+
+      (나) 원 궤도의 반지름 $r$를 일정하게 유지하면서 고무마개를 등속 원운동시켜 주기 $T$를 구한다.
+
+      (다) 추의 개수를 바꾸어 (나)를 반복한다.
+
+      (라) $r$를 바꾸어 (나), (다)를 반복한다.
+    - "[실험 결과]"
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  boxTitle2: 보 기
+  conditions2:
+    - ㄱ. 줄이 고무마개를 당기는 힘의 크기는 추의 개수가 2개일 때가 1개일 때보다 크다.
+    - ㄴ. $r=r_1$일 때, 고무마개의 속력은 추의 개수가 2개일 때가 1개일 때보다 크다.
+    - ㄷ. $r_1>r_2$이다.
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 원운동의 주기와 구심력
+    course2015: 물리학Ⅱ
+hint: 같은 반지름에서 추 개수를 바꾸는 비교와, 같은 추 개수에서 반지름을 바꾸는 비교를 나눠 보세요.
+firstIdea: 줄의 장력이 고무마개의 구심력으로 작용하고 매단 추의 무게가 장력의 크기를 정한다.
+steps:
+  - title: 같은 반지름에서 장력과 속력을 비교한다
+    body: 추를 두 개 달면 장력이 커져 ㄱ이 옳다. $r_1$에서 $1/T^2$가 커졌으므로 주기는 짧아지고 $2\pi r_1/T$는 커진다. ㄴ도 옳다.
+    why: 한 바퀴의 거리가 같으면 주기가 짧을수록 속력이 크다.
+  - title: 같은 장력에서 반지름을 비교한다
+    body: $F=4\pi^2mr/T^2$이다. 추 개수가 같을 때 $r_1$에서 $1/T^2$가 더 작으므로 $r_1$이 더 크다. ㄷ도 옳다.
+    why: 구심력과 고무마개 질량이 고정이면 반지름과 주기의 제곱이 비례한다.
+pitfalls:
+  - 반지름을 비교할 때 추의 개수도 동시에 바꾸면 장력까지 달라진다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 추 개수·주기 표의 네 수치·장력과 반지름을 문항과 풀이에서 다시 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.4665, 0.497, 0.6978]
+problem:
+  body: "제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  conditions:
+  - "두 스피커에서 같은 진동수의 소리를 같은 위상으로 내고 소음 측정기로 세기를 잰다."
+  - "학생 A: 두 스피커에서 거리가 같은 지점 P에서는 보강 간섭한다."
+  - "학생 B: 두 소리가 만날 때 위상이 서로 반대이면 상쇄 간섭한다."
+  - "학생 C: 상쇄 간섭은 소음 제거 이어폰에 활용된다."
+  passage: 2023-suneung-sci-phys1-2
+  passageOnly: true
+  choices:
+  - "A"
+  - "B"
+  - "A, C"
+  - "B, C"
+  - "A, B, C"
+format: choice
+answer:
+  value: "A, B, C"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "파동의 간섭"
+  course2015: 물리학Ⅰ
+hint: "같은 위상의 두 파원에서 경로차가 0인 점을 생각하자."
+firstIdea: "보강과 상쇄는 만나는 순간의 위상 관계로 정해진다."
+steps:
+- title: "위상 관계"
+  body: "P는 두 스피커까지의 거리가 같아 두 소리가 같은 위상으로 도달하므로 보강 간섭한다. 위상이 반대면 진폭이 줄어 상쇄 간섭한다."
+  why: "같은 위상의 파원에서는 경로차가 위상차를 결정한다."
+- title: "학생 판단"
+  body: "소음 제거 이어폰은 소음과 위상이 반대인 소리를 만들어 상쇄시킨다. A, B, C 모두 옳다."
+  why: "간섭의 원리와 활용을 각각 확인한다."
+pitfalls:
+- "‘상쇄’는 소리가 반드시 완전히 사라진다는 뜻이 아니라 진폭이 줄어드는 것이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

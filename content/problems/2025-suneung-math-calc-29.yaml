@@ -1,0 +1,81 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 29
+paperType: odd
+paperPage: 16
+paperCrop: [0.099, 0.164, 0.492, 0.333]
+problem:
+  body: |-
+    등비수열 $\{a_n\}$이
+
+    $$
+    \begin{aligned}
+    \sum_{n=1}^{\infty}(|a_n|+a_n)&=\frac{40}{3},\\
+    \sum_{n=1}^{\infty}(|a_n|-a_n)&=\frac{20}{3}
+    \end{aligned}
+    $$
+
+    을 만족시킨다. 부등식
+
+    $$
+    \lim_{n\to\infty}\sum_{k=1}^{2n}
+    \left((-1)^{\frac{k(k+1)}2}\times a_{m+k}\right)
+    >\frac1{700}
+    $$
+
+    을 만족시키는 모든 자연수 $m$의 값의 합을 구하시오. [4점]
+format: short
+answer:
+  value: "25"
+status: published
+difficulty: hard
+concepts:
+  - label: 등비급수
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 절댓값을 더한 식과 뺀 식이 각각 어느 부호의 항만 남기는지 살펴보자. 부등식 왼쪽에서는 처음 네 항의 부호를 써 보자.
+firstIdea: 두 급수에서 양수인 항들의 합과 음수인 항들의 절댓값 합을 따로 읽을 수 있다. 이 두 합의 크기와 비율로 공비와 첫째항을 정한다.
+steps:
+  - title: 공비와 첫째항 정하기
+    body: 양수인 항들의 합은 $\dfrac{20}{3}$, 음수인 항들의 절댓값 합은 $\dfrac{10}{3}$이다. 두 부호가 모두 있으므로 공비 $r$은 음수이고, 절댓값의 합이 유한하므로 $|r|<1$이다. 첫째항과 같은 부호의 항들의 절댓값 합이 더 크므로 $a_1>0$이다. 두 합의 비가 $|r|=\dfrac12$이므로 $r=-\dfrac12$이고 $a_1=\dfrac{20}{3}(1-r^2)=5$이다.
+    why: 첫째항과 같은 부호의 항은 홀수 번째에 있고, 바로 다음 짝수 번째 항의 절댓값은 각각 그 $|r|$배이다.
+  - title: 두 항씩 묶어 극한 구하기
+    body: |-
+      $(-1)^{k(k+1)/2}$는 $-,-,+,+$를 반복한다. 처음 두 항의 묶음은 $-a_mr(1+r)$이고, 뒤의 각 묶음은 직전 묶음에 $-r^2$을 곱한 값이다. 따라서 극한은
+
+      $$
+      \frac{-a_mr(1+r)}{1+r^2}
+      =\frac{a_m}{5}=\left(-\frac12\right)^{m-1}
+      $$
+
+      이다.
+    why: 합의 마지막 번호가 $2n$이므로 두 항씩 빠짐없이 묶을 수 있다. 묶음의 크기는 $r^2$배가 되고 부호는 바뀐다.
+  - title: 부등식을 만족시키는 홀수 찾기
+    body: 극한이 양수이려면 $m$은 홀수이다. 이때 부등식은 $2^{m-1}<700$과 같다. $2^8=256<700<1024=2^{10}$이므로 가능한 값은 $1,3,5,7,9$이다. 합은 $25$이다.
+    why: 양변의 역수를 취할 때 부등호가 바뀐다. 홀수 $m$을 하나씩 늘리면 지수 $m-1$은 $2$씩 증가한다.
+pitfalls:
+  - 공비 $r$ 자체가 음수인 것과 문제에서 항에 곱하는 $-,-,+,+$ 부호를 따로 계산해야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 평가원 홀수형·짝수형 공식 정답표의 미적분 정답과 배점 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 공식 홀수형 문제지의 본문·수식·배점·선택지 대조. 공비·부호 주기를 대조하고 유리수 부분합으로 후보를 교차확인.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-05
+    note: 별도 맥락에서 공식 원문 이미지만 보고 재풀이. 항의 부호에 따른 합을 나누고 두 항씩 묶어 25를 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: Chrome 375px에서 본문·수식·선택지 폭, 힌트·풀이 접기와 단계 링크, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

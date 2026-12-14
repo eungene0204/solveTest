@@ -1,0 +1,53 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+problem:
+  body: 한쪽에만 슬래브가 있는 반 T형보의 유효폭 산정 조건으로 옳지 않은 것은? (단, $b_w$는 반 T형보의 복부 폭이며, 두께가
+    균일한 슬래브와 보를 일체로 타설하였다)
+  choices:
+    - 보의 경간의 1/4
+    - (보의 경간의 1/12) + $b_w$
+    - (인접 보와 내측 거리의 1/2) + $b_w$
+    - (한쪽으로 내민 플랜지 두께의 6배) + $b_w$
+format: choice
+answer:
+  value: 보의 경간의 1/4
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 반 T형보 플랜지 유효폭
+    course2015: 건축구조
+hint: 슬래브가 한쪽에만 연결된 단면의 유효돌출폭 제한을 떠올려 보자.
+firstIdea: 복부 폭과 한쪽 플랜지가 기여하는 폭을 따로 놓고 읽는다.
+steps:
+  - title: 한쪽 플랜지 조건
+    body: 반 T형보는 복부 폭에 한쪽 유효돌출폭을 더한다. 돌출폭은 보 경간의 1/12, 인접 보와 내측 거리의 1/2, 플랜지 두께의 6배를
+      각각 초과할 수 없다.
+    why: 한쪽 슬래브가 압축에 기여하는 범위는 경간, 인접 보 간격, 두께로 제한된다.
+  - title: 다른 단면 조건 판별
+    body: 경간의 1/4은 양쪽에 슬래브가 있는 T형보의 유효폭 제한이다. 반 T형보에 적용한 ①이 틀렸다.
+    why: 슬래브가 어느 쪽에 연결되는지에 따라 경간에 곱하는 비율이 달라진다.
+pitfalls:
+  - 유효돌출폭과 복부까지 포함하는 전체 유효폭을 섞기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

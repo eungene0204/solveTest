@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.1275, 0.497, 0.3708]
+problem:
+  body: "$M$은?"
+  conditions:
+  - "(가) 왼쪽 빗면의 A(질량 M)와 오른쪽 빗면의 B(m), C(2m)가 실로 연결되어 p에서 출발해 A가 q를 속력 $2v$로 지날 때 B와 C 사이 실이 끊어진다. (나) 이후 A, B는 등속도, C는 등가속도 운동하며 A가 r를 $2v$로 지날 때 C의 속력은 $5v$이다. pq와 qr의 거리는 같다."
+  passage: 2023-suneung-sci-phys1-17
+  passageOnly: true
+  choices:
+  - "$2m$"
+  - "$3m$"
+  - "$4m$"
+  - "$5m$"
+  - "$6m$"
+format: choice
+answer:
+  value: "$3m$"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "뉴턴 운동 법칙"
+  course2015: 물리학Ⅰ
+hint: "실이 끊어진 뒤 A, B가 등속이라는 조건은 어떤 힘의 평형일까?"
+firstIdea: "p→q와 q→r의 시간비로 C의 가속도를 처음 가속도와 비교한다."
+steps:
+- title: "가속도 비"
+  body: "p→q는 평균 속력 $v$, q→r는 $2v$이므로 걸린 시간이 $t_1$과 $t_1/2$이다. 처음 가속도는 $a=2v/t_1$, C는 $3v/(t_1/2)=3a$이다. 즉 오른쪽 빗면의 중력 가속도 성분은 $3a$이다."
+  why: "C는 홀로 남아 빗면 성분만 받으므로 빗면의 가속도를 알려 준다."
+- title: "운동 방정식"
+  body: "A, B가 등속이므로 A에 작용하는 중력의 빗면 성분은 $3ma$이다. 끊어지기 전 $9ma-3ma=(M+3m)a$에서 $M=3m$이다."
+  why: "같은 빗면 성분을 끊어지기 전 전체의 식에 다시 넣으면 $a$가 약분된다."
+pitfalls:
+- "C의 가속도를 끊어지기 전 전체의 가속도와 같게 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: 해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

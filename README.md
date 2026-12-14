@@ -16,7 +16,9 @@ npm test               # 검색어 해석·공개 조건 테스트
 npm run check          # 타입 검사
 ```
 
-배포는 `out/`을 정적 호스팅에 올리면 된다. 환경변수는 `.env.example` 참고.
+`npm run dev`는 Node.js 24에서 문항 화면과 오류 신고 API를 함께 실행한다. 로컬 신고는 별도 설정 없이 `.cache/local-reports/reports.sqlite`에 저장된다. 로컬 `/console/`에는 `.cache/local-reports/console-token` 파일의 토큰을 입력한다. 배포 환경변수는 `.env.example`을 참고한다.
+
+배포용 화면은 `out/`에 생성된다. 오류 신고 저장과 조회는 Vercel 함수에서 처리한다.
 
 ## 구조
 

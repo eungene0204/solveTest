@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.7098, 0.497, 0.9029]
+problem:
+  body: "$v_B/v_A$는?"
+  conditions:
+  - "(가) 빗면의 점 p에 A를 가만히 놓는다. (나) A의 속력이 $v$가 되는 순간, 내려오던 B가 p를 속력 $2v$로 지난다. 이후 A, B는 각각 속력 $v_A$, $v_B$로 만난다."
+  passage: 2023-suneung-sci-phys1-14
+  passageOnly: true
+  choices:
+  - "$\\frac{5}{4}$"
+  - "$\\frac{4}{3}$"
+  - "$\\frac{3}{2}$"
+  - "$\\frac{5}{3}$"
+  - "$\\frac{7}{4}$"
+format: choice
+answer:
+  value: "$\\frac{5}{3}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "등가속도 운동과 상대 속도"
+  course2015: 물리학Ⅰ
+hint: "두 물체의 가속도가 같으면 상대 운동은 어떻게 될까?"
+firstIdea: "가속도가 같으므로 A와 B의 상대 속도는 $v$로 일정하다."
+steps:
+- title: "간격과 시간"
+  body: "A의 가속도를 $a$라 하면 A가 $v$가 될 때까지 $t_0=v/a$가 걸리고 p에서 $vt_0/2$만큼 앞서 있다. 상대 속도가 $v$이므로 $t_0/2$ 뒤에 만난다."
+  why: "같은 가속도인 두 물체는 서로에 대해 등속으로 보인다."
+- title: "만날 때의 속력"
+  body: "그동안 두 물체의 속력은 $at_0/2=v/2$ 늘어 $v_A=1.5v$, $v_B=2.5v$이므로 $v_B/v_A=5/3$이다."
+  why: "만나는 시간을 알면 처음 속력에 같은 증가량을 더하면 된다."
+pitfalls:
+- "B가 p를 지나는 순간의 A는 p에 있지 않다. A가 이미 이동한 거리를 빼먹지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

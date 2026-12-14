@@ -1,0 +1,57 @@
+exam: { year: 2024, kind: suneung, subject: sci-chem1, part: elective }
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.092, 0.132162, 0.496, 0.417193]
+problem:
+  body: 25℃ 수용액 (가)~(다)에 대한 설명으로 옳은 것만을 고르시오. [3점]
+  conditions:
+  - 세 수용액은 산성, 중성, 염기성이 각각 하나다. pH와 pOH 차의 절댓값은 (가)가 (나)보다 4 크다. pH/pOH는 각각 $3/25,x,y$이며 부피는 0.2, 0.4, 0.5 L이고 OH⁻의 양은 각각 $a,b,c$ mol이다. $K_w=10^{-14}$이다. ㄱ. (나)는 중성이다. ㄴ. $x+y=4$이다. ㄷ. $bc/a=100$이다.
+  passage: 2024-suneung-sci-chem1-17
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄴ, ㄷ
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: pH·pOH와 이온의 양
+  course2015: 화학Ⅰ
+hint: pH와 pOH의 합을 이용해 (가)의 pH를 계산한 뒤, 세 액성 조건으로 나머지를 배정하자.
+firstIdea: 25℃에서는 pH와 pOH의 합이 14이며, 두 값의 차의 절댓값이 0이면 중성이다.
+steps:
+- title: 조건에서 관계 구하기
+  body: (가)의 pH와 pOH는 1.5와 12.5로 산성이다. 차가 11이므로 (나)의 차는 7이다. (나)는 산성도 중성도 될 수 없어서 염기성이며 pH 10.5, pOH 3.5이다. (다)는 중성이다. $x=3,y=1$이므로 ㄱ은 틀리고 ㄴ은 옳다.
+  why: 25℃에서는 pH와 pOH의 합이 14이며, 두 값의 차의 절댓값이 0이면 중성이다.
+- title: 선택지 판단
+  body: 따라서 정답은 ⑤이다.
+  why: 각 OH⁻ 몰수는 부피에 $10^{-\mathrm{pOH}}$를 곱한 값이다. $bc/a$의 부피 인수는 $0.4(0.5)/0.2=1$이고 지수는 $-3.5-7+12.5=2$이므로 100이다. ㄷ도 옳다.
+pitfalls:
+- pOH는 농도의 로그 척도다. 몰수를 구하려면 농도로 되돌린 뒤 부피를 곱해야 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호·배점과 EBS 정답 목록을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 발문·제시문·도표·보기·선택지와 풀이의 판단 근거를 전수 대조함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-13
+    note: 원문만 보고 pH·pOH와 OH⁻의 농도·몰수 관계를 계산해 ⑤ 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../components/Breadcrumbs';
-import { examPath, examYearPath, examYears, examYearTitle, firstNumber, lastNumber, problemNumberLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
+import { examPath, examYearPath, examYears, examYearTitle, problemRangeLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
@@ -17,6 +17,51 @@ const SUBJECT_SECTIONS = [
   { key: 'l2', label: '제2외국어·한문' },
   { key: 'cs', label: '전문과목' },
 ];
+
+const MIDDLE_GED_PENDING_SUBJECTS = ['영어', '사회', '과학', '도덕', '기술·가정', '체육', '음악', '미술', '정보'];
+
+const HIGH_GED_SUBJECT_SECTIONS = [
+  { key: 'korean', label: '국어' },
+  { key: 'math', label: '수학' },
+  { key: 'english', label: '영어' },
+  { key: 'social', label: '사회' },
+  { key: 'science', label: '과학' },
+  { key: 'history', label: '한국사' },
+  { key: 'ethics', label: '도덕' },
+  { key: 'technology', label: '기술·가정' },
+  { key: 'pe', label: '체육' },
+  { key: 'music', label: '음악' },
+  { key: 'art', label: '미술' },
+];
+
+// 인사혁신처 2023년도 나책형 문제지·최종정답표에 실린 과목.
+const GRADE9_2023_SUBJECTS = [
+  'korean', 'english', 'history', 'cs-arch-plan', 'cs-arch-struct',
+  'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education',
+  'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec',
+  'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law',
+  'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt',
+  'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics',
+  'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture',
+  'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law',
+  'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro',
+  'cs-chem-eng', 'cs-accounting-principles', 'cs-accounting',
+] as const;
+
+// 2022년도 가책형에는 데이터베이스론과 알고리즘이 없다.
+const GRADE9_2022_SUBJECTS = GRADE9_2023_SUBJECTS.filter(
+  (subject) => subject !== 'cs-database' && subject !== 'cs-algorithm',
+);
+
+const GRADE9_PENDING_SUBJECTS = new Map<number, readonly (typeof SUBJECTS)[number][]>([
+  [2022, GRADE9_2022_SUBJECTS],
+  [2023, GRADE9_2023_SUBJECTS],
+]);
+
+const JULY_2026_GRADE3_SUBJECTS = SUBJECTS.filter((subject) =>
+  ['english', 'history'].includes(subject) ||
+  ['korean-', 'math-', 'soc-', 'sci-'].some((prefix) => subject.startsWith(prefix)),
+);
 
 export const dynamicParams = false;
 
@@ -49,6 +94,19 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { examYear, title, areas } = load(await params);
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
+  const showAllSuneungSubjects = (examYear.kind === 'sept' && [2025, 2026, 2027].includes(examYear.year)) ||
+    (examYear.kind === 'june' && (examYear.year === 2026 || examYear.year === 2027)) ||
+    (examYear.kind === 'suneung' && [2023, 2024, 2025].includes(examYear.year));
+  const listedSubjects = examYear.kind === 'grade9'
+    ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []
+    : showAllSuneungSubjects
+      ? SUBJECTS.filter((subject) => !subject.startsWith('cs-'))
+      : examYear.kind === 'grade3-july' && examYear.year === 2026
+        ? JULY_2026_GRADE3_SUBJECTS
+        : [];
+  const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
+  const showHighGedSubjects = examYear.kind === 'ged-high-1' && examYear.year === 2026;
+  const subjectSections = showHighGedSubjects ? HIGH_GED_SUBJECT_SECTIONS : SUBJECT_SECTIONS;
 
   return (
     <>
@@ -60,9 +118,10 @@ export default async function Page({ params }: { params: Promise<Params> }) {
       <h1>{title}</h1>
       {examYear.kind === 'grade9' && <p className="muted">공통과목 국어·영어·한국사와 직렬별 전문과목의 문항 목록입니다. 과목별로 공개된 문항 수를 확인할 수 있습니다.</p>}
       <div className="exam-subjects">
-        {SUBJECT_SECTIONS.map(({ key, label }) => {
+        {subjectSections.map(({ key, label }) => {
           const sectionAreas = areas.filter(({ exam }) => exam.subject === key || exam.subject.startsWith(`${key}-`));
-          if (sectionAreas.length === 0) return null;
+          const sectionPending = pendingSubjects.filter((subject) => subject === key || subject.startsWith(`${key}-`));
+          if (!showHighGedSubjects && sectionAreas.length === 0 && sectionPending.length === 0) return null;
 
           const headingId = `subject-${key}`;
           return (
@@ -73,14 +132,46 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                   <li key={examPath(exam)}>
                     <a className="card card-link" href={examPath(exam)}>
                       <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
-                      <div className="small muted">{problemNumberLabel(exam.kind, firstNumber(exam))}~{problemNumberLabel(exam.kind, lastNumber(exam))}번 · {publishedCount}/{exam.count}문항 공개</div>
+                      <div className="small muted">
+                        {publishedCount === 0 && exam.paperUrl && exam.answerKeyUrl &&
+                        ((exam.kind === 'ged-high-1' && exam.subject === 'korean') ||
+                          (exam.subject === 'english' && (exam.kind === 'grade3-july' || exam.kind === 'june' || exam.kind === 'sept')))
+                          ? `${problemRangeLabel(exam)}번 · 공식 문제지·정답표`
+                          : `${problemRangeLabel(exam)}번 · ${publishedCount}/${exam.count}문항 공개`}
+                      </div>
                     </a>
                   </li>
                 ))}
+                {sectionPending.map((subject) => (
+                  <li key={subject} className="card">
+                    <div>
+                      <strong>{areaLabel({ kind: examYear.kind, subject })}</strong>
+                      <div className="small muted">준비 중</div>
+                    </div>
+                  </li>
+                ))}
+                {showHighGedSubjects && sectionAreas.length === 0 && (
+                  <li className="card">
+                    <div className="small muted">준비 중</div>
+                  </li>
+                )}
               </ul>
             </section>
           );
         })}
+        {examYear.kind === 'ged-middle-1' && examYear.year === 2026 &&
+          MIDDLE_GED_PENDING_SUBJECTS.filter((label) =>
+            !areas.some(({ exam }) => SUBJECT_LABEL[exam.subject] === label),
+          ).map((label, index) => (
+            <section key={label} className="exam-subject-section" aria-labelledby={`ged-subject-${index}`}>
+              <h2 id={`ged-subject-${index}`}>{label}</h2>
+              <ul className="exam-subject-cards">
+                <li className="card">
+                  <div className="small muted">준비 중</div>
+                </li>
+              </ul>
+            </section>
+          ))}
       </div>
     </>
   );

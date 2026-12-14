@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-chem1
+  part: elective
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop:
+  - 0.512
+  - 0.129
+  - 0.9
+  - 0.459
+problem:
+  body: 다음은 중화 적정 실험이다.
+  conditions:
+    - "[자료]"
+    - ○ CH₃COOH의 분자량은 60이다.
+    - ○ 25 ℃에서 식초의 밀도는 $d$ g/mL이다.
+    - "[실험 과정 및 결과]"
+    - (가) 25 ℃에서 식초 10 mL에 물을 넣어 수용액 Ⅰ 50 mL를 만들었다.
+    - (나) 25 mL의 Ⅰ과 $x$ M HCl(aq) 20 mL를 혼합한 후, 물을 넣어 수용액 Ⅱ 100 mL를 만들었다.
+    - (다) 20 mL의 Ⅱ에 페놀프탈레인 용액을 2～3방울 넣고 0.1 M NaOH(aq)으로 적정하였을 때, 수용액 전체가 붉게 변하는 순간까지 넣어 준 NaOH(aq)의 부피는 15 mL이었다.
+    - (라) 적정 결과로부터 구한 식초 100 g에 들어 있는 CH₃COOH의 질량은 $w$ g이었다.
+  after: $x$는? (단, 온도는 25 ℃로 일정하고, 중화 적정 과정에서 식초에 포함된 물질 중 CH₃COOH만 NaOH과 반응한다.) [3점]
+  choices:
+    - $\frac38-\frac{dw}{24}$
+    - $\frac38-\frac{w}{24d}$
+    - $\frac38-\frac{dw}{30}$
+    - $\frac12-\frac{dw}{24}$
+    - $\frac12-\frac{w}{30d}$
+format: choice
+answer:
+  value: $\frac38-\frac{dw}{24}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 중화 적정
+    course2015: 화학Ⅰ
+hint: 적정에 사용한 수용액은 Ⅱ 전체의 얼마인지 표시하고, 산의 두 출처를 따로 계산하자.
+firstIdea: 적정으로 구한 산의 양을 Ⅱ 전체로 환산하면 식초에서 온 아세트산과 첨가한 염산의 양을 더한 값이 된다.
+steps:
+  - title: 산의 총 몰수를 구한다
+    body: 20 mL의 Ⅱ에는 0.0015 mol의 NaOH가 필요하므로 100 mL의 Ⅱ에 들어 있는 두 산의 합은 0.0075 mol이다.
+    why: 두 산은 모두 1 mol당 NaOH 1 mol과 중화하고, 20 mL는 전체의 5분의 1이다.
+  - title: 아세트산의 기여를 뺀다
+    body: 25 mL의 Ⅰ에는 식초 5 mL가 들어 있다. 그 질량이 $5d$ g이므로 아세트산은 $dw/1200$ mol이다. $0.02x+dw/1200=0.0075$에서 $x=3/8-dw/24$이다.
+    why: 식초에 들어 있는 아세트산 질량은 식초 질량의 $w/100$배이고, 이를 60으로 나누면 몰수가 된다.
+pitfalls:
+  - 첫 번째로 덜어 낸 25 mL와 적정에 사용한 20 mL는 서로 다른 수용액을 기준으로 한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-03
+    note: 2026학년도 수능 과학탐구 화학Ⅰ 정답표의 선택지 번호와 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-03
+    note: 공식 원문과 발문·자료·보기·선지를 대조하고, 공식 정답에 이르는 조건 적용과 계산을 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-03
+    note: Chrome 375px에서 본문과 그림을 캡처로 확인하고, 힌트·풀이 펼치기, 단계 이동, 정답과 가로 넘침을 검사함.
+changelog:
+  - date: 2026-12-03
+    note: 최초 공개

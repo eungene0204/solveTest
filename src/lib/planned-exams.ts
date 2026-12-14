@@ -49,7 +49,7 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
       { slug: '2027-sookmyung-mock-essay', title: '2027학년도 숙명여대 모의논술' },
       { slug: '2027-dongguk-mock-essay', kind: 'dongguk-mock', year: 2027, title: '2027학년도 동국대 모의논술' },
       { slug: '2027-skku-mock-essay', kind: 'skku-mock', year: 2027, title: '2027학년도 성균관대 모의논술' },
-      { slug: '2027-sogang-mock-essay', title: '2027학년도 서강대 모의논술' },
+      { slug: '2027-sogang-mock-essay', kind: 'sogang-mock', year: 2027, title: '2027학년도 서강대 모의논술' },
       { slug: '2027-kyunghee-mock-essay', title: '2027학년도 경희대 모의논술' },
       { slug: '2026-hanyang-essay', title: '2026학년도 한양대 수시 논술' },
       { slug: '2026-hufs-essay', title: '2026학년도 한국외대 수시 논술' },
@@ -62,17 +62,13 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
       { slug: '2025-grade9', kind: 'grade9', year: 2025, title: '2025년도 국가직 9급 공채' },
       { slug: '2024-grade9', kind: 'grade9', year: 2024, title: '2024년도 국가직 9급 공채' },
       { slug: '2023-grade9', kind: 'grade9', year: 2023, title: '2023년도 국가직 9급 공채' },
-      { slug: '2022-grade9', kind: 'grade9', year: 2022, title: '2022년도 국가직 9급 공채' },
     ],
   },
   {
     title: '그 밖의 시험',
     exams: [
-      { slug: 'military-academy', title: '사관학교 1차 시험' },
-      { slug: 'police-university', title: '경찰대학 1차 시험' },
-      { slug: 'national-achievement', title: '국가수준 학업성취도 평가' },
-      { slug: '2026-ged-middle-1', title: '2026년도 제1회 중졸 검정고시' },
-      { slug: '2026-ged-high-1', title: '2026년도 제1회 고졸 검정고시' },
+      { slug: '2026-ged-middle-1', kind: 'ged-middle-1', year: 2026, title: '2026년도 제1회 중졸 검정고시' },
+      { slug: '2026-ged-high-1', kind: 'ged-high-1', year: 2026, title: '2026년도 제1회 고졸 검정고시' },
     ],
   },
 ];

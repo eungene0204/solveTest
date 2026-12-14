@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-phys2
+  part: elective
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.0974, 0.6613, 0.4889, 0.8982]
+problem:
+  passage: 2025-suneung-sci-phys2-14
+  passageOnly: true
+  body: 그림과 같이 경사면을 따라 내려오던 물체 A가 점 p를 속력 $v_A$로 지나는 순간, 물체 B를 경사면과 수평면이 만나는 점 q에서 수평면에 대해 45°의 각으로 $v_B$의 속력으로 던졌다. A는 등가속도 직선 운동을 하고 B는 포물선 운동을 하여 경사면 위의 점 r에서 서로 만난다. p, r의 높이는 각각 $2h$, $h$이고, q에서 r까지 B의 수평 이동 거리는 $3h$이다.
+  after: $v_B/v_A$는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기, 모든 마찰은 무시한다.) [3점]
+  choices:
+    - $\frac{3\sqrt5}{2}$
+    - $\frac{5\sqrt5}{4}$
+    - $\sqrt5$
+    - $\frac{3\sqrt5}{4}$
+    - $\frac{\sqrt5}{4}$
+format: choice
+answer:
+  choice: 4
+  value: $\frac{3\sqrt5}{4}$
+status: published
+difficulty: hard
+concepts:
+  - label: 경사면 운동과 포물선 운동
+    course2015: 물리학Ⅱ
+hint: 두 물체가 만나는 데 걸린 시간을 하나의 문자로 놓고 먼저 B의 수평·연직 변위를 이용해 보세요.
+firstIdea: 출발 시각과 도착 시각이 같아 두 운동은 같은 시간 간격으로 연결된다.
+steps:
+  - title: B의 이동 시간과 속력을 연결한다
+    body: 걸린 시간을 $t$라 하면 B의 두 초기 성분은 각각 $3h/t$이다. $h=3h-gt^2/2$에서 $gt^2=4h$, $v_B=3\sqrt2 h/t$이다.
+    why: 발사각이 45°여서 수평과 연직의 초기 성분이 같고 수평 방향으로는 가속도가 없다.
+  - title: A의 속력을 구해 비교한다
+    body: 경사면의 높이와 수평 거리 비가 1:3이므로 p에서 r까지는 $\sqrt{10}h$, 가속도는 $g/\sqrt{10}$이다. 따라서 $v_At=\sqrt{10}h-2h/\sqrt{10}=8h/\sqrt{10}$이고 $v_B/v_A=3\sqrt5/4$이다.
+    why: 경사면 방향의 중력 성분은 $mgsin	heta$이고 A에는 마찰이 없다.
+pitfalls:
+  - A의 이동 거리를 그림의 수평 거리 3h로 바로 쓰면 경사면 방향 변위와 섞인다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 과목별 정답표와 EBSi 정답을 문항 번호로 교차 대조하고 원문 배점을 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 원문과 EBSi 해설을 기준으로 p·q·r의 높이와 거리·두 이동 시간을 문항과 풀이에서 다시 확인함.
+  - step: independent-resolve
+    by: Codex 독립 검수 작업자
+    date: 2026-12-07
+    note: 정답과 작성 풀이를 보지 않고 평가원 문제지만 사용함. 두 물체의 이동 시간과 기울기에서 속력비 3√5/4, ④ 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 그림과 표 화면, 펼친 힌트·풀이, 단계 링크, 선택지·정답, 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

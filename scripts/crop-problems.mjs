@@ -1,15 +1,17 @@
 #!/usr/bin/env node
 // 문항 YAML의 paperPage + paperCrop 으로 공식 문제지에서 문항 영역을 잘라
-// .cache/crops/<id>.png 로 저장한다. 문제를 텍스트로 옮겨 적을 때 원문과 대조하는 용도이며 화면에는 쓰지 않는다.
+// .cache/crops/<id>.png 로 저장한다. 원문 대조에 쓰고, problem.passage가 있으면 public/passages/ 에도 두어 화면에 표시한다.
 // macOS(PDFKit) 전용.
 // 사용법: npm run crop            # 이미지가 없는 문항만
 //         npm run crop -- --all   # 전부 다시
+//         npm run crop -- <id> …  # 지정한 문항만 다시 (다른 회차의 public/passages를 건드리지 않는다)
 import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const all = process.argv.includes('--all');
+const ids = new Set(process.argv.slice(2).filter((a) => !a.startsWith('--')));
+const all = process.argv.includes('--all') || ids.size > 0;
 const outDir = `${root}.cache/crops`;
 const cacheDir = `${root}.cache/papers`;
 mkdirSync(outDir, { recursive: true });
@@ -35,10 +37,13 @@ async function paperFile(url) {
 const dir = `${root}content/problems`;
 for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.startsWith('_'))) {
   const id = name.replace(/\.yaml$/, '');
+  if (ids.size && !ids.has(id)) continue;
   const out = `${outDir}/${id}.png`;
   const passageName = readFileSync(`${dir}/${name}`, 'utf8').match(/^  passage:\s*([\w-]+)/m)?.[1];
-  if (!all && existsSync(out) && (!passageName || existsSync(`${root}public/passages/${passageName}.png`))) continue;
   const src = readFileSync(`${dir}/${name}`, 'utf8');
+  const questionImage = /^  questionImage: true/m.test(src);
+  const questionOut = `${root}public/passages/${id}-question.png`;
+  if (!all && existsSync(out) && (!passageName || existsSync(`${root}public/passages/${passageName}.png`)) && (!questionImage || existsSync(questionOut))) continue;
   const page = src.match(/^paperPage:\s*(\d+)/m)?.[1];
   const crop = src.match(/^paperCrop:\s*\[([^\]]+)\]/m)?.[1]?.split(',').map((s) => s.trim());
   if (!page || !crop) {
@@ -54,6 +59,8 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
   }
   // zip으로만 배포되는 과목은 압축을 풀어 .cache/papers/<년도>-<과목키>.pdf 로 두면 그것을 쓴다.
   const pdf = existsSync(local) ? local : await paperFile(url);
+  // 문항 전체를 이미지로 보여주는 문항은 본문 글자까지 읽어야 하므로 더 크게 자른다.
+  const scale = /^  passageOnly: true/m.test(src) || questionImage ? '4.8' : '2.4';
   const crop2 = src.match(/^paperCrop2:\s*\[([^\]]+)\]/m)?.[1]?.split(',').map((s) => s.trim());
   if (crop2) {
     // 2단에 걸친 지문: 두 영역을 잘라 위아래로 이어 붙인다.
@@ -63,9 +70,13 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop2, '2.4', part2], { stdio: 'inherit' });
     execFileSync('swift', [`${root}scripts/stack-images.swift`, out, part1, part2], { stdio: 'inherit' });
   } else {
-    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, '2.4', out], { stdio: 'inherit' });
+    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, scale, out], { stdio: 'inherit' });
   }
   console.log(`생성 ${out}`);
+  if (questionImage) {
+    mkdirSync(`${root}public/passages`, { recursive: true });
+    copyFileSync(out, questionOut);
+  }
   // 여러 문항이 함께 쓰는 지문: passageCrops 영역들을 잘라 이어 붙인다.
   const pc = src.match(/^passageCrops:\s*\n((?:  - \[[^\]]+\]\n?)+)/m)?.[1];
   const sharedPassage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
@@ -83,9 +94,9 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     console.log(`지문 ${dest}`);
     continue;
   }
-  // 팝업으로 보여줄 지문은 배포 폴더에도 둔다 (ADR 0007).
+  // 문항 본문에 표시할 지문은 배포 폴더에도 둔다 (ADR 0007).
   const passage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
-  if (passage && passage === id) {
+  if (passage && passage === id && !questionImage) {
     mkdirSync(`${root}public/passages`, { recursive: true });
     copyFileSync(out, `${root}public/passages/${passage}.png`);
   }

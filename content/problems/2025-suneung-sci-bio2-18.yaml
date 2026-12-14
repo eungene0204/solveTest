@@ -1,0 +1,77 @@
+exam:
+  year: 2025
+  kind: suneung
+  subject: sci-bio2
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.0974, 0.4306, 0.4889, 0.8999]
+problem:
+  passage: 2025-suneung-sci-bio2-18
+  passageOnly: true
+  body: 다음은 어떤 진핵생물의 유전자 x와, x에서 돌연변이가 일어난 유전자 y의 발현에 대한 자료이다.
+  conditions:
+    - ◦x와 y로부터 각각 폴리펩타이드 X와 Y가 합성된다.
+    - ◦x의 DNA 이중 가닥 중 한 가닥의 염기 서열은 다음과 같다. ㉠～㉣은 A, C, G, T를 순서 없이 나타낸 것이고, ㉠과 ㉡은 모두 퓨린 계열 염기이다.
+    - ◦y는 x의 전사 주형 가닥에서 연속된 2 개의 동일한 염기가 1 회 결실되고, 다른 위치에서 1 개의 피리미딘 계열 염기가 다른 염기로 치환된 것이다. X의 아미노산 ⓐ는 Y에서 아이소류신으로 바뀐다.
+    - ◦X는 8 개의 아미노산으로 구성되고, Y는 5 개의 아미노산으로 구성된다.
+    - ◦X와 Y의 합성은 개시 코돈 AUG에서 시작하여 종결 코돈에서 끝나며, 표는 유전부호를 나타낸 것이다.
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 핵산 염기 서열 변화는 고려하지 않는다.) [3점]
+  conditions2:
+    - ㄱ. ㉣은 사이토신(C)이다.
+    - ㄴ. ⓐ는 아르지닌이다.
+    - ㄷ. X와 Y가 합성될 때 사용된 종결 코돈의 염기 서열은 같다.
+  boxTitle2: 보기
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 염기 서열과 번역
+    course2015: 생명과학Ⅱ
+hint: 주형과 비주형 각각에서 AUG부터 코돈 단위로 읽고, 결실 뒤 읽는 틀을 다시 잡아 보세요.
+firstIdea: 같은 염기 두 개가 사라지면 이후 코돈 경계가 바뀌며, 번역 길이와 아이소류신이 후보를 제한한다.
+steps:
+  - title: 변이 후보를 걸러 낸다
+    body: ㉠·㉡에 A/G, ㉢·㉣에 C/T를 두 순서로 넣고, 같은 염기 두 자리 결실 뒤 다른 피리미딘 한 자리를 바꾼다. 비주형으로 읽는 경우는 길이와 아이소류신 조건을 동시에 만족하지 않는다.
+    why: 각 후보에서 AUG 다음부터 세 글자씩 읽어 첫 종결 코돈 전의 아미노산이 X는 8개, Y는 5개여야 한다.
+  - title: 남은 서열의 번역을 비교한다
+    body: 주형으로 읽으면 ㉠=G, ㉡=A, ㉢=T, ㉣=C가 맞는다. ⓐ는 AGU가 지정한 세린이며, X는 UAG, Y는 UGA에서 종결하므로 ㄱ만 옳다.
+    why: 주형은 3′에서 5′ 방향으로 읽고, 상보적인 mRNA를 5′부터 번역한다.
+pitfalls:
+  - 염기가 두 개 결실된 뒤에도 이전 코돈의 경계를 그대로 유지하면 종결 위치가 어긋난다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 문제지 배점과 과목별 정답표를 확인하고 EBSi 정답과 문항 번호별로 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-07
+    note: 평가원 문제지의 발문·보기·자료·선지와 전사본을 대조하고, EBSi 해설과 계산을 기준으로 풀이와 오답 판단을 점검함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-07
+    note: 원문의 기호 염기·가닥 방향·결실 위치·치환 위치를 열거해 ㉣이 C이고 종결 코돈이 UAG와 UGA임을 확인함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-07
+    note: 375px Chrome에서 본문·자료와 선택지, 힌트·풀이 펼치기, 단계 이동·정답 표시 및 가로 넘침을 확인함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+changelog:
+  - date: 2026-12-07
+    note: 최초 공개
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

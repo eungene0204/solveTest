@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-chem1
+  part: elective
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.512
+  - 0.49
+  - 0.9
+  - 0.73
+problem:
+  body: "표는 $t$ ℃, 1기압에서 실린더 (가)와 (나)에 들어 있는 기체에 대한 자료이다. (가)와 (나)에 들어 있는 전체 기체의 밀도는 같고, (나)에서 X～Z의 질량비는 X : Y : Z = 7 : 7 : 1이다."
+  figure: 2026-suneung-sci-chem1-20
+  after: $\frac{\mathrm{X}_a\mathrm{Z}_b\text{의 분자량}}{\mathrm{Y}_c\mathrm{Z}_b\text{의 분자량}}$은? (단, X～Z는 임의의 원소 기호이다.) [3점]
+  choices:
+    - $\frac{4}{5}$
+    - $\frac{9}{10}$
+    - "1"
+    - $\frac{8}{7}$
+    - $\frac{9}{5}$
+format: choice
+answer:
+  value: $\frac{4}{5}$
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: 혼합 기체의 밀도와 분자량
+    course2015: 화학Ⅰ
+hint: 온도와 압력이 같을 때 밀도와 질량의 관계를 몰수의 비로 옮겨 보자.
+firstIdea: 두 실린더는 밀도가 같으므로 기체의 부피와 몰수는 각각 질량에 비례한다.
+steps:
+  - title: 혼합물의 몰수와 아래첨자를 구한다
+    body: "$5:9=(m+2n):(3m+2n)$이므로 $m=4n/3$이다. (가)의 X : Y 원자 수에서 $(m+2an)/m=4$이므로 $a=2$이다. (나)에서는 $(3m+an)/(3m+cn)=6/7$이므로 $c=3$이다."
+    why: 각 기체의 몰수에 해당 분자 하나에 들어 있는 X 또는 Y 원자 수를 곱해 합한다.
+  - title: 원자량 비에서 분자량 비로 바꾼다
+    body: "Z의 질량비 $(m+2bn):(3m+2bn)=7:9$에서 $b=4$이다. (나)의 X, Y, Z 원자 수 비는 6 : 7 : 12이고 질량비는 7 : 7 : 1이므로 원자량 비는 14 : 12 : 1이다. 따라서 분자량 비는 $(2×14+4):(3×12+4)=4:5$이다."
+    why: 같은 원소의 원자 수는 그 원소 질량에 비례한다. 서로 다른 원소의 원자량 비는 각 질량을 각 원자 수로 나누어 구한다.
+pitfalls:
+  - "7 : 7 : 1은 원소의 질량비이므로 원자량 비로 바로 사용할 수 없다."
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-03
+    note: 2026학년도 수능 과학탐구 화학Ⅰ 정답표의 선택지 번호와 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-03
+    note: 공식 원문과 발문·자료·보기·선지를 대조하고, 공식 정답에 이르는 조건 적용과 계산을 점검함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-03
+    note: Chrome 375px에서 본문과 그림을 캡처로 확인하고, 힌트·풀이 펼치기, 단계 이동, 정답과 가로 넘침을 검사함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-03
+    note: 정답과 작성 해설을 제외한 공식 원문만 본 별도 Codex 검수에서 재풀이함. 밀도와 질량에서 m:n=4:3, 원자 수와 질량에서 a=2, b=4, c=3을 구함. 원자량 비 14:12:1을 분자량 식에 대입해 4/5를 얻음. 공식 정답과 일치함.
+changelog:
+  - date: 2026-12-03
+    note: 최초 공개

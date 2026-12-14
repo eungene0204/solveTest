@@ -1,0 +1,43 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 19
+paperPage: 7
+paperCrop: [0.095, 0.62, 0.505, 0.68]
+problem:
+  body: 상수 $a$에 대하여 함수 $f(x)=3x^3-9x^2+a$의 극댓값이 $20$일 때, 함수 $f(x)$의 극솟값을 구하시오. [3점]
+format: short
+answer:
+  value: "8"
+status: published
+difficulty: standard
+concepts:
+  - label: 함수의 극대와 극소
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 도함수의 부호가 어느 방향으로 바뀌는지 살펴보자.
+firstIdea: 상수항은 도함수에 영향을 주지 않으므로 극대와 극소가 생기는 위치를 먼저 알 수 있다.
+steps:
+  - title: 증감과 함수값 구하기
+    body: $f'(x)=9x(x-2)$의 부호는 $+, -, +$ 순이므로 $x=0$에서 극대, $x=2$에서 극소다. $f(0)=a=20$이므로 $f(2)=24-36+20=8$이다.
+    why: 증가에서 감소로 바뀌면 극대이고, 감소에서 증가로 바뀌면 극소다.
+pitfalls:
+  - 도함수의 근 $0,2$는 극값 자체가 아니라 극값을 갖는 입력이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

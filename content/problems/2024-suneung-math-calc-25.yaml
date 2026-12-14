@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 25
+paperType: odd
+paperPage: 14
+paperCrop: [0.09857,0.1356,0.49406,0.294]
+problem:
+  body: 양의 실수 전체의 집합에서 정의되고 미분가능한 두 함수 $f(x),g(x)$가 있다. $g(x)$는 $f(x)$의 역함수이고, $g'(x)$는 양의 실수 전체의 집합에서 연속이다. 모든 양수 $a$에 대하여 $\int_1^a\frac{1}{g'(f(x))f(x)}\,dx=2\ln a+\ln(a+1)-\ln2$이고 $f(1)=8$일 때, $f(2)$의 값은? [3점]
+  passage: 2024-suneung-math-calc-25
+  passageOnly: true
+  choices:
+    - "36"
+    - "40"
+    - "44"
+    - "48"
+    - "52"
+format: choice
+answer:
+  value: "48"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 역함수와 로그미분
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: $g(f(x))$를 미분해 적분 속 $g'$를 바꿔 보자.
+firstIdea: 역함수 관계를 미분하면 적분 안에 $\ln f(x)$의 도함수가 나타난다.
+steps:
+  - title: 적분식 바꾸기
+    body: $g'(f(x))f'(x)=1$이므로 적분의 왼쪽은 $\ln f(a)-\ln 8$이다.
+    why: $\frac{1}{g'(f(x))}=f'(x)$이고 $f(x)>0$이므로 $\frac{f'(x)}{f(x)}=(\ln f(x))'$이다.
+  - title: $a=2$ 대입하기
+    body: $\ln f(2)-\ln8=\ln6$이어서 $f(2)=48$이다.
+    why: 오른쪽은 $2\ln2+\ln3-\ln2=\ln6$이다.
+pitfalls:
+  - 정적분의 아래 끝점 $1$의 값 $\ln8$도 빼야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 수학 영역 홀수형·짝수형 정답표의 선택과목 문항 번호, 배점 및 정답 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지의 문항 번호·배점·발문·선택지와 크롭을 대조하고 풀이의 계산과 조건 적용을 검토.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

@@ -2,12 +2,13 @@ exam: { year: 2026, kind: suneung, subject: math, part: common }
 number: 7
 paperType: odd
 paperPage: 2
-paperCrop: [0.513, 0.128, 0.902, 0.442]   # 원문 대조용 영역 (쪽 대비 비율 x0, y0, x1, y1)
+paperCrop: [0.5113, 0.131, 0.9028, 0.4343]
 problem:
+  passage: 2026-suneung-math-7
+  passageOnly: true
   body: |
     두 곡선 $y=x^2+3$, $y=-\dfrac{1}{5}x^2+3$ 과 직선 $x=2$ 로 둘러싸인 부분의 넓이는? [3점]
   choices: ['$\dfrac{18}{5}$', '$\dfrac{7}{2}$', '$\dfrac{17}{5}$', '$\dfrac{33}{10}$', '$\dfrac{16}{5}$']
-  figure: 2026-suneung-math-7
 format: choice
 answer:
   value: '\frac{16}{5}'
@@ -56,5 +57,11 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - date: 2026-12-12
+    note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체

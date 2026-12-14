@@ -7,14 +7,11 @@ number: 18
 paperType: ga
 paperPage: 3
 problem:
-  body: |-
-    어느 경제의 통화공급 모형이 다음과 같다. 요구불예금에 대한 현금통화 비율이 0.2, 요구불예금에 대한 지급준비율이 0.1, 본원통화가 100조 원일 때, 통화공급은?
-
-    ○ 통화공급: $M=C+D$
-
-    ○ 본원통화: $B=C+R$
-
-    (단, $C$는 현금통화, $D$는 요구불예금, $R$은 지급준비금이다)
+  body: "어느 경제의 통화공급 모형이 다음과 같다. 요구불예금에 대한 현금통화 비율이 0.2, 요구불예금에 대한 지급준비율이 0.1, 본원통화가 100조 원일 때, 통화공급은?"
+  conditions:
+    - "○ 통화공급: $M=C+D$"
+    - "○ 본원통화: $B=C+R$"
+    - "(단, $C$는 현금통화, $D$는 요구불예금, $R$은 지급준비금이다)"
   choices:
     - 100조 원
     - 200조 원
@@ -24,7 +21,7 @@ format: choice
 answer:
   choice: 4
   value: 400조 원
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 통화승수
@@ -38,5 +35,19 @@ steps:
 pitfalls:
   - 현금통화 비율을 무시한 1/r을 승수로 쓰지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-04
+    note: 가책형 원문 3쪽에서 해당 본문·보기·선지를 대조하고 공식 최종정답표와 번호 일치를 확인했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-04
+    note: 원문의 조건으로 힌트·첫 발상·해설 단계·함정을 검토했다. 과목의 산술 결과와 독점 이윤을 코드로 검산하고 표·그래프를 원문과 대조했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-04
+    note: 375px Chrome에서 가로 넘침·힌트·풀이·단계 링크·정답을 검사하고 표·그래프·조건 상자 캡처를 확인했다.
+changelog:
+  - date: 2026-12-04
+    note: 최초 공개

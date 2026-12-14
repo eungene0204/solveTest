@@ -1,0 +1,74 @@
+exam:
+  year: 2026
+  kind: suneung
+  subject: sci-bio2
+  part: elective
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [ 0.51069, 0.57314, 0.90736, 0.89673 ]
+problem:
+  body: 다음은 이중 가닥 DNA X와 mRNA Y에 대한 자료이다.
+  middle: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않는다.) [3점]
+  passage: 2026-suneung-sci-bio2-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+  conditions:
+    - X는 서로 상보적인 단일 가닥 X₁과 X₂로 구성된다. 두 가닥 중 하나로부터 Y가 전사되었고, X의 염기 개수는 100개, Y는
+      50개이다.
+    - 표의 ㉠, ㉡, ㉢, ㉣ 염기 수는 Ⅰ이 10, ?, 10, ?이며, Ⅱ가 30, 10, ?, ?이다. Ⅰ과 Ⅱ는 X₁과 X₂ 중
+      하나이다. ㉠~㉣은 A, C, G, T 중 서로 다른 하나이고 ㉢은 퓨린 계열이다.
+    - G는 X₂가 X₁보다 많고, X₂에서 (G+T)/(A+C)는 1보다 작다. Y에서는 ㉡이 ㉣보다 많다.
+  boxTitle2: 보 기
+  conditions2:
+    - ㄱ. ㉡은 아데닌(A)이다.
+    - ㄴ. X에서 염기 간 수소 결합의 총개수는 110개이다.
+    - ㄷ. Y는 X₁로부터 전사되었다.
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: DNA 염기 조성과 전사
+    course2015: 생명과학Ⅱ
+hint: 각 가닥이 50개라는 점과 상보적인 두 염기의 개수가 서로 맞물린다는 점부터 사용하자.
+firstIdea: Ⅱ의 ㉠ 30개와 짝을 이루는 염기는 Ⅰ에 30개 있어야 한다. 따라서 Ⅰ의 ㉡과 ㉣은 30개와 0개이다.
+steps:
+  - title: DNA 염기 조성과 전사
+    body: 만약 X₂가 Ⅱ라면 G는 Ⅱ에 10개, Ⅰ에 0개인 쪽이어야 한다. 그런데 Ⅱ에서 30개인 ㉠은 A 또는 C이고, Ⅰ에 G가 0개인
+      조건과 맞는 상보 배치를 만들 수 없다. 따라서 Ⅰ이 X₂이다. X₂에서 G가 30개이면 (G+T)/(A+C)<1일 수 없으므로 퓨린
+      후보 ㉢은 G이다.
+    why: Ⅱ의 ㉡과 ㉣은 10개씩이라 Y처럼 두 수가 달라지려면 Y가 X₁(Ⅱ)의 상보 가닥에 해당해야 한다. 따라서 Ⅰ에서 ㉡=30,
+      ㉣=0이다. G가 ㉢이므로 ㉣은 C이다. ㉡이 T이면 X₂에서 G+T가 40개가 되어 조건에 어긋나므로 ㉡은 A, ㉠은 T이다.
+      A–T 40쌍과 G–C 10쌍의 수소 결합 수는 40×2+10×3=110개이다.
+pitfalls:
+  - 두 DNA 가닥을 모두 쓴 100개는 염기쌍 수가 아니라 개별 염기 수이다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 2026학년도 수능 생명과학Ⅱ 평가원 공개 정답표와 EBS 해설 첫 쪽의 번호를 대조하고 해당 번호의 원문 선택지를 확인함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 작성 후 별도 단계에서 원문과 EBS 해설 및 답안을 대조함. 원문 표의 염기 수와 상보 관계, 주형 방향, 110개 결합 수를
+      EBS 해설과 대조함.
+  - step: independent-resolve
+    by: Codex 검수 에이전트
+    date: 2026-12-13
+    note: 정답과 기존 풀이를 보지 않은 새 맥락에서 원문 이미지만 재풀이함. 조성비 조건으로 ㉠=T, ㉢=G를 도출하고 전사 주형 및 A–T
+      40쌍과 G–C 10쌍의 수소 결합 110개를 확인함. 공식 정답과 일치함.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 공식 원문 이미지와 마지막 선택지, 목록 이동, 힌트·풀이 열기, 공식 정답 표시와 가로 넘침을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

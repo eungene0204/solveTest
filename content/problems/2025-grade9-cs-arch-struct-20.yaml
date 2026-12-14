@@ -1,0 +1,53 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+problem:
+  body: 그림과 같은 조건을 갖는 단순보의 전단력도와 휨모멘트도로 옳은 것은? (단, 보의 자중은 무시한다)
+  choices:
+    - 전단력 +4/−6 kN, 휨모멘트 최댓값 16 kN·m
+    - 전단력 +6/−4 kN, 휨모멘트 최댓값 24 kN·m
+    - 전단력 +4/−6 kN, 휨모멘트 최댓값 24 kN·m
+    - 전단력 +6/−4 kN, 휨모멘트 최댓값 16 kN·m
+  figure: 2025-grade9-cs-arch-struct-20
+format: choice
+answer:
+  value: 전단력 +6/−4 kN, 휨모멘트 최댓값 24 kN·m
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 전단력도와 휨모멘트도
+    course2015: 건축구조
+hint: 두 지점반력을 구하고 집중하중의 좌우에서 전단력 부호를 비교하자.
+firstIdea: 집중하중이 A에서 4 m, B에서 6 m 떨어져 있으므로 왼쪽과 오른쪽 반력이 다르다.
+steps:
+  - title: 반력과 전단력
+    body: A에 대한 모멘트 평형에서 $10R_B=10\times4$이므로 $R_B=4$ kN이고 $R_A=6$ kN이다. 하중점에서 전단력이
+      10 kN 떨어져 +6에서 −4로 바뀐다.
+    why: 분포하중이 없는 구간에서는 전단력이 일정하고 집중하중에서만 점프한다.
+  - title: 휨모멘트도
+    body: 양 끝에서 휨모멘트는 0이고 하중점에서 $6\times4=24$ kN·m이다. 각 구간의 모멘트도는 직선이므로 ②가 맞다.
+    why: 전단력은 휨모멘트도의 기울기이므로 부호가 양에서 음으로 바뀌는 하중점이 최댓값이다.
+pitfalls:
+  - A와 B의 반력을 뒤집거나 +6 kN을 오른쪽 6 m에 곱하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-05
+    note: 2025년 4월 5일 시행 국가직 9급 건축구조 나책형 최종정답표와 문항별 선택지 번호를 대조했다.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-05
+    note: 건축구조 나책형의 발문·조건·보기와 해설의 판단 근거를 대조했다. 주어진 수치와 단위로 결과를 재계산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-05
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 접고 펴기, 단계 이동, 나책형 정답을 확인했다.
+changelog:
+  - date: 2026-12-05
+    note: 최초 공개

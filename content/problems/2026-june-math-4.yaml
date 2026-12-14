@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: math
+  part: common
+number: 4
+paperPage: 1
+paperCrop: [0.505, 0.5, 0.912, 0.64]
+problem:
+  body: |-
+    함수
+    $$
+    f(x)=\begin{cases}-x^2+a&(x<3)\\5x-a&(x\ge3)\end{cases}
+    $$
+    이 실수 전체의 집합에서 연속일 때, 상수 $a$의 값은? [3점]
+  choices:
+    - "10"
+    - "11"
+    - "12"
+    - "13"
+    - "14"
+format: choice
+answer:
+  value: "12"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 함수의 연속
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 함수의 식이 바뀌는 지점에서 연속을 확인하자.
+firstIdea: 각 구간의 다항식은 연속이므로 두 식이 이어지는 $x=3$만 확인하면 된다.
+steps:
+  - title: 경계의 값을 맞추기
+    body: 좌극한은 $-9+a$, 우극한과 함수값은 $15-a$다. $-9+a=15-a$에서 $a=12$를 얻는다.
+    why: 연속이려면 좌극한과 우극한이 모두 함수값과 같아야 한다.
+pitfalls:
+  - $x=3$의 함수값에는 등호가 있는 둘째 식을 사용한다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-02
+    note: 평가원 공식 정답표의 정답과 배점을 대조하고 2025년 6월 17일 확정 결과에서 변경 없음을 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-02
+    note: 공식 문제지와 문구·수식·배점·선지를 대조하고, 풀이의 조건과 식을 다시 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-02
+    note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+changelog:
+  - date: 2026-12-02
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys1, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1275, 0.915, 0.5045]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "전지 두 개를 S1(a 또는 b)로 골라 연결하는 다이오드 4개의 다리 모양 회로. 왼쪽 가운데 c와 오른쪽 가운데 d 사이에 검류계와 저항이 있고, X는 오른쪽 위 다이오드의 위쪽 반도체이다. A는 왼쪽 아래 다이오드, S2는 아래 오른쪽 가지의 스위치이다. ㉠은 S2를 열면 전류가 없고 닫으면 c→d, ㉡은 열어도 닫아도 c→d이다."
+  - "ㄱ. X는 n형 반도체이다."
+  - "ㄴ. ‘b에 연결’은 ㉠에 해당한다."
+  - "ㄷ. S1을 a에 연결하고 S2를 닫으면 A에는 순방향 전압이 걸린다."
+  passage: 2023-suneung-sci-phys1-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "p-n 접합 다이오드"
+  course2015: 물리학Ⅰ
+hint: "S2를 열어도 전류가 흐르는 연결은 A를 거치는 길이어야 한다."
+firstIdea: "전류의 길을 a와 b 각각에 대해 그려 본다."
+steps:
+- title: "전류 경로"
+  body: "a는 위쪽이 (+)극이다. c→d로 흐르려면 오른쪽 아래 가지로 빠져나가야 해서 S2를 닫아야 한다. b는 아래쪽이 (+)극이라 A → c → d → X로 흘러 S2와 무관하다. 따라서 a가 ㉠, b가 ㉡이다."
+  why: "S2에 따라 결과가 달라지는지로 어느 연결인지 구별한다."
+- title: "X와 A"
+  body: "b일 때 전류가 X를 아래에서 위로 지나 순방향이므로 위쪽 X는 n형이다. A는 b에서 순방향이므로 전지가 반대인 a에서는 역방향이다. 정답은 ㄱ이다."
+  why: "순방향 전류는 p형에서 n형 쪽으로 흐른다."
+pitfalls:
+- "검류계의 전류 방향이 같다고 해서 같은 다이오드들을 지나는 것은 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 후 별도 대조: 크롭 60개에 번호~마지막 선택지가 있고 옆 문항이 없음을 확인, 발문·문장형 선택지를 PDF 텍스트와 스크립트 대조, 자료 요약과 풀이 근거를 원문 그림과 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음과 대표 화면(생활과 윤리 10번)으로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

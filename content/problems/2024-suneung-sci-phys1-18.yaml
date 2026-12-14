@@ -1,0 +1,58 @@
+exam: { year: 2024, kind: suneung, subject: sci-phys1, part: elective }
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.092, 0.685059, 0.496, 0.897728]
+problem:
+  body: r에서 A, B, C에 흐르는 전류에 의한 자기장의 세기는? [3점]
+  conditions:
+  - 도선 A는 수평이고 $+x$로 $I_0$가 흐른다. B는 오른쪽 위로 기울고 전류 세기는 $I_0$이며, C는 오른쪽 아래로 기울고 전류 세기는 $I_C$이다. 세 도선은 정삼각형을 구성한다. O는 외접원 중심으로 반지름은 $2d$이며 A에서 O까지 거리는 $d$다. 원 위 왼쪽 p, 오른쪽 q, 아래 r에서 A·B·C까지 수직 거리는 각각 $(2d,d,2d)$,
+    $(2d,2d,d)$, $(d,2d,2d)$이다. O에서 A에 의한 세기는 $B_0$, p와 q에서 합성 세기는 각각 0, $3B_0$이다.
+  passage: 2024-suneung-sci-phys1-18
+  passageOnly: true
+  choices:
+  - $0$
+  - $B_0/2$
+  - $B_0$
+  - $2B_0$
+  - $3B_0$
+format: choice
+answer:
+  value: $3B_0$
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: 세 직선 도선의 합성 자기장
+  course2015: 물리학Ⅰ
+hint: 종이면에서 나오는 방향을 양으로 두고, 오른손 법칙으로 세 점의 부호를 먼저 적어 보자.
+firstIdea: 긴 직선 도선의 자기장 세기는 전류에 비례하고 도선까지의 수직 거리에 반비례한다.
+steps:
+- title: 조건에서 관계 구하기
+  body: B의 전류가 오른쪽 위이면 $b=1$, 반대이면 $b=-1$로 두자. C의 오른쪽 아래 방향을 양으로 잰 전류를 $cI_0$라 하자. p의 합성 자기장을 $B_0$ 단위로 쓰면 $1/2+b-c/2=0$이므로 $c=1+2b$다.
+  why: 긴 직선 도선의 자기장 세기는 전류에 비례하고 도선까지의 수직 거리에 반비례한다.
+- title: 선택지 판단
+  body: 따라서 정답은 ⑤이다.
+  why: q에서 합은 $1/2-b/2+c=3(1+b)/2$다. 그 크기가 3이므로 $b=1,c=3$이다. r에서 합은 $-1-b/2-c/2=-3$이어서 세기는 $3B_0$이다.
+pitfalls:
+- 도선까지의 수직 거리와 원의 반지름을 혼동하면 각 항의 비가 달라진다. q의 $3B_0$는 부호가 정해진 값이 아니라 세기다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호·배점과 EBS 정답 목록을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 발문·제시문·도표·보기·선택지와 풀이의 판단 근거를 전수 대조함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-13
+    note: 원문만 보고 도선까지의 수직 거리와 자기장 부호를 적용해 ⑤ 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam: { year: 2024, kind: suneung, subject: sci-phys1, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.507, 0.132162, 0.912, 0.384831]
+problem:
+  body: $v_A/v_B$는? [3점]
+  conditions:
+  - 같은 순간 A는 P를 속력 $v_A$로, B는 Q를 속력 $v_B$로 지나 S에 동시에 도착한다. P·Q·R·S는 왼쪽부터 같은 간격 $L$로 놓인다. 가속도는 같은 방향이며 A의 크기는 B의 $2/3$이다. B의 Q→R 시간은 R→S 시간의 절반이다.
+  passage: 2024-suneung-sci-phys1-19
+  passageOnly: true
+  choices:
+  - $9/4$
+  - $3/2$
+  - $7/6$
+  - $8/7$
+  - $8/9$
+format: choice
+answer:
+  value: $8/7$
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: 등가속도 운동에서 시간비
+  course2015: 물리학Ⅰ
+hint: B가 같은 거리를 이동하는 두 구간에서 시간이 다른 이유부터 판단하자.
+firstIdea: 뒤 구간에서 같은 거리를 가는 데 두 배 시간이 걸리므로 두 차 모두 운동 방향과 반대로 가속한다.
+steps:
+- title: 조건에서 관계 구하기
+  body: B의 감속 크기를 $a$, Q→R 시간을 $t$라 하자. 두 거리 식은 $L=v_Bt-at^2/2$와 $L=2t(v_B-at)-2at^2$다. 두 식을 같게 놓으면 $v_B=7at/2$, $L=3at^2$이다.
+  why: 뒤 구간에서 같은 거리를 가는 데 두 배 시간이 걸리므로 두 차 모두 운동 방향과 반대로 가속한다.
+- title: 선택지 판단
+  body: 따라서 정답은 ④이다.
+  why: A는 $3t$ 동안 $3L$을 움직이며 감속 크기가 $2a/3$이다. $3L=3tv_A-3at^2$에 $L=3at^2$를 대입하면 $v_A=4at$이다. 비는 $8/7$이다.
+pitfalls:
+- B의 Q→R 시간이 $t$이면 Q→S 전체 시간은 $3t$다. R→S의 시작 속력은 Q에서의 속력보다 작다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-13
+    note: 평가원 정답표의 선택지 번호·배점과 EBS 정답 목록을 대조함.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-13
+    note: 공식 문제지 크롭에서 발문·제시문·도표·보기·선택지와 풀이의 판단 근거를 전수 대조함.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-13
+    note: 원문만 보고 두 자동차의 등가속도 변위식을 연립해 ④ 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-13
+    note: 375px Chrome에서 원문 이미지, 가로 넘침, 힌트·풀이·정답, 단계 이동을 확인함.
+changelog:
+  - date: 2026-12-13
+    note: 최초 공개
