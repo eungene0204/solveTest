@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6654, 0.915, 0.909]
+problem:
+  body: "다음 자료에 대한 분석 및 추론으로 옳은 것은?"
+  conditions:
+  - "X재의 유일한 공급자 A 기업. 생산량 1~6개의 총수입은 140, 240, 300, 320, 300, 240원, 총비용은 10, 30, 60, 100, 150, 210원이다."
+  passage: 2023-suneung-soc-econ-10
+  passageOnly: true
+  choices:
+  - "생산량이 3개에서 4개로 늘어날 때 시장 가격은 20원 상승한다."
+  - "이윤을 극대화하는 생산량은 5개이다."
+  - "가격이 120원일 때 이윤이 극대화된다."
+  - "이윤이 극대화될 때 소비자 잉여는 120원이다."
+  - "60원에서 가격 상한이 시행된다면 소비자 잉여와 이윤의 합은 증가한다."
+format: choice
+answer:
+  value: "60원에서 가격 상한이 시행된다면 소비자 잉여와 이윤의 합은 증가한다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "독점 기업의 이윤과 잉여"
+  course2015: 경제
+hint: "총수입÷생산량으로 수량별 가격부터 구하자."
+firstIdea: "가격은 140, 120, 100, 80, 60, 40원이고 이윤은 3개에서 최대다."
+steps:
+- title: "자료의 단서"
+  body: "이윤은 130, 210, 240, 220, 150, 30원이므로 3개(가격 100원)에서 최대이고 소비자 잉여는 $40+20+0=60$원, 합은 300원이다."
+  why: "가격 규제 전의 기준값이다."
+- title: "선택지 판단"
+  body: "상한 60원이면 5개까지 60원에 팔 수 있고 이윤은 5개에서 150원이다. 소비자 잉여 $500-300=200$원과의 합은 350원으로 늘어난다."
+  why: "상한이 있으면 가격이 고정되어 더 많이 생산한다."
+pitfalls:
+- "상한제가 항상 총잉여를 줄인다고 생각하지 않는다. 독점에서는 늘어날 수 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

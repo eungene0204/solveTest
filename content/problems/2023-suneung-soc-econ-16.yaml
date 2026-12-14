@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 16
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.1265, 0.497, 0.4007]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "갑국 15세 이상 인구 1,000만 명. A는 B+C보다 200만 명 적고, B는 C보다 100만 명 많다. 비경제 활동 인구(만 명)·실업률: A 150·20%, B 100·40%, C 50·25%."
+  passage: 2023-suneung-soc-econ-16
+  passageOnly: true
+  choices:
+  - "전체 실업률은 40%보다 높다."
+  - "전체 경제 활동 참가율은 75%이다."
+  - "A 지역의 실업자 수가 가장 많다."
+  - "C 지역의 취업자 수는 B 지역보다 많다."
+  - "고용률이 갑국 전체보다 높은 지역은 C 지역뿐이다."
+format: choice
+answer:
+  value: "고용률이 갑국 전체보다 높은 지역은 C 지역뿐이다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "고용 지표의 계산"
+  course2015: 경제
+hint: "지역별 15세 이상 인구를 먼저 구하자."
+firstIdea: "A 400, B 350, C 250만 명이다."
+steps:
+- title: "자료의 단서"
+  body: "경제 활동 인구는 A 250, B 250, C 200만 명이고 실업자는 50, 100, 50만 명, 취업자는 200, 150, 150만 명이다."
+  why: "실업률의 분모는 경제 활동 인구이다."
+- title: "선택지 판단"
+  body: "고용률은 전체 50%, A 50%, B 약 43%, C 60%이므로 전체보다 높은 곳은 C뿐이다."
+  why: "A는 전체와 같아 '높은' 지역이 아니다."
+pitfalls:
+- "A의 고용률 50%를 '높다'에 넣지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

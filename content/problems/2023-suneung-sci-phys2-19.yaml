@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1275, 0.915, 0.4007]
+problem:
+  body: "$L$은?"
+  conditions:
+  - "A가 높은 수평 구간 p에서 속력 $v$로 지날 때, B는 30° 빗면 아래 q에서 $2v$로 발사된다. A는 $L$ 등속 뒤 포물선(수평 $3d$), B는 빗면 $4d$를 오른 뒤 포물선(수평 $2\\sqrt3d$) 운동해 r에 동시에 도달한다."
+  passage: 2023-suneung-sci-phys2-19
+  passageOnly: true
+  choices:
+  - "$2d$"
+  - "$\\sqrt6d$"
+  - "$2\\sqrt2d$"
+  - "$3d$"
+  - "$2\\sqrt3d$"
+format: choice
+answer:
+  value: "$3d$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "등가속도 운동과 포물선 운동"
+  course2015: 물리학Ⅱ
+hint: "B의 포물선 운동부터 풀면 빗면 끝 속력이 나온다."
+firstIdea: "빗면 꼭대기 높이는 $2d$다."
+steps:
+- title: "B의 포물선"
+  body: "빗면 끝에서 B의 속력을 $v_B$, 포물선 운동 시간을 $t$라 하자. $v_B\\cos30^\\circ t=2\\sqrt3d$, $-2d=v_B\\sin30^\\circ t-\\tfrac12gt^2$에서 $t=\\sqrt{8d/g}$, $v_B=\\sqrt{2gd}$."
+  why: "발사 높이 $4d\\sin30^\\circ=2d$."
+- title: "빗면과 A"
+  body: "$4v^2-2\\cdot\\tfrac g2\\cdot4d=v_B^2$에서 $v=\\sqrt{3gd/2}$. 빗면 시간 $\\dfrac{8d}{2v+v_B}$와 $t$의 합은 $2\\sqrt{6d/g}$. $L+3d=v\\times2\\sqrt{6d/g}=6d$이므로 $L=3d$."
+  why: "A의 전체 시간은 $(L+3d)/v$이다."
+pitfalls:
+- "빗면에서의 감속 가속도는 $g\\sin30^\\circ=g/2$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

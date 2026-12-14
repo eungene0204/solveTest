@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.2085, 0.915, 0.5043]
+problem:
+  body: "그림은 갑의 8월, 9월 모든 수입과 지출을 나타낸다. 이에 대한 설명으로 옳은 것은?"
+  conditions:
+  - "8월 수입 450만 원(월급 400, 주식 배당금 50), 지출 300만 원(생활용품비 50, 식비 150, 여행 경비 50, 대출 이자 50)."
+  - "9월 수입 700만 원(월급 400, 명절 상여금 275, 복권 당첨금 25), 지출 400만 원(생활용품비 90, 식비 210, 재산세 50, 대출 이자 50)."
+  passage: 2023-suneung-soc-econ-4
+  passageOnly: true
+  choices:
+  - "8월의 재산 소득은 50만 원이다."
+  - "9월의 이전 소득은 25만 원이다."
+  - "9월의 근로 소득은 700만 원이다."
+  - "비소비 지출은 8월과 9월이 같다."
+  - "비경상 소득은 8월이 9월의 2배이다."
+format: choice
+answer:
+  value: "8월의 재산 소득은 50만 원이다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "가계의 수입과 지출 분류"
+  course2015: 경제
+hint: "각 수입 항목이 어떤 소득인지 하나씩 이름 붙이자."
+firstIdea: "배당금은 재산 소득이다."
+steps:
+- title: "자료의 단서"
+  body: "월급·상여금은 근로 소득, 배당금은 재산 소득, 복권 당첨금은 비경상 소득이다. 비소비 지출은 세금과 이자이다."
+  why: "분류 기준이 선택지를 가른다."
+- title: "선택지 판단"
+  body: "8월의 재산 소득은 주식 배당금 50만 원이다."
+  why: "배당은 자산에서 생긴 소득이다."
+pitfalls:
+- "비소비 지출은 8월 50만 원, 9월 100만 원(재산세 포함)이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

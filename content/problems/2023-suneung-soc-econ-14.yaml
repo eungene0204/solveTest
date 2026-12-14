@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1265, 0.915, 0.4945]
+problem:
+  body: "다음 자료에 대한 옳은 분석 및 추론만을 <보기>에서 고른 것은?"
+  conditions:
+  - "원화 1,000만 원 1년 투자. (가) 달러화 매입. (나) 달러로 바꿔 미국 주식 S 매입. (다) 원/달러 환율이 10% 이상 오르거나 내리면 원금의 90%만, 아니면 원금+15% 이자를 주는 원화 펀드."
+  - "ㄱ. 환율 12% 하락 시 (가)의 원화 표시 자산은 (다)보다 작다."
+  - "ㄴ. 환율 10% 하락 시 (가)의 달러화 표시 자산은 (다)보다 크다."
+  - "ㄷ. 환율 10% 하락, 주가 10% 상승 시 (나)의 원화 수익률은 음(−)이다."
+  - "ㄹ. 환율 8% 상승, 주가 7% 상승 시 (다) 선택이 원화 자산을 극대화한다."
+  passage: 2023-suneung-soc-econ-14
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "환율 변동과 투자 수익"
+  course2015: 경제
+hint: "환율·주가 변화율을 곱해 원화 평가액을 비교하자."
+firstIdea: "(다)는 변동 폭이 10% 이상이면 900만 원이다."
+steps:
+- title: "자료의 단서"
+  body: "12% 하락 시 (가)는 880만 원, (다)는 900만 원이다(ㄱ). (나)는 10% 하락·10% 상승에서 $0.9×1.1=0.99$배로 손실이다(ㄷ)."
+  why: "원화 평가액은 환율 배수×달러 자산 배수이다."
+- title: "선택지 판단"
+  body: "10% 하락 시 (다) 900만 원을 달러로 바꾸면 처음 (가)의 달러액과 같다. 8% 상승이면 (나) $1.08×1.07=1.1556$배가 (다) 1.15배보다 크다."
+  why: "ㄴ, ㄹ은 거짓이다."
+pitfalls:
+- "달러화 표시 자산은 원화액을 그때의 환율로 나눈 값이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

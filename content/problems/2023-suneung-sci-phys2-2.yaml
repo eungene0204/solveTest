@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.4389, 0.497, 0.6666]
+problem:
+  body: "제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  conditions:
+  - "보어의 수소 원자 모형(양자 조건 $2\\pi rmv=nh$)에 대해 A: 전자는 양자 조건을 만족하는 원 궤도를 따라 운동해. B: 물질파를 적용하면 궤도 둘레는 전자의 물질파 파장의 정수배가 돼. C: 이 모형은 불확정성 원리로 전자의 운동을 설명해."
+  passage: 2023-suneung-sci-phys2-2
+  passageOnly: true
+  choices:
+  - "A"
+  - "C"
+  - "A, B"
+  - "B, C"
+  - "A, B, C"
+format: choice
+answer:
+  value: "A, B"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "보어 원자 모형"
+  course2015: 물리학Ⅱ
+hint: "양자 조건 식을 물질파 파장으로 바꿔 써 보자."
+firstIdea: "$\\lambda=h/mv$를 양자 조건에 넣는다."
+steps:
+- title: "A, B 판단"
+  body: "A는 양자 조건 그대로이다. $2\\pi r=n\\dfrac{h}{mv}=n\\lambda$이므로 B도 옳다."
+  why: "물질파 파장 $\\lambda=h/mv$를 쓴다."
+- title: "C 판단"
+  body: "보어 모형은 전자가 정해진 궤도를 정해진 속력으로 돈다고 보므로 불확정성 원리를 쓰지 않는다."
+  why: "궤도와 속력이 동시에 정해지는 것은 불확정성 원리와 어긋난다."
+pitfalls:
+- "보어 모형과 현대 양자 역학 모형을 섞지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.4962, 0.915, 0.7768]
+problem:
+  body: "수평면으로부터 O까지의 높이는?"
+  conditions:
+  - "A(실 $10l$, 반지름 $6l$), B(실 $5l$, 반지름 $4l$)가 같은 높이에서 O를 중심으로 등속 원운동하다 실이 동시에 끊어져 수평면의 한 점에 동시에 도달한다."
+  passage: 2023-suneung-sci-phys2-20
+  passageOnly: true
+  choices:
+  - "$10l$"
+  - "$11l$"
+  - "$12l$"
+  - "$13l$"
+  - "$14l$"
+format: choice
+answer:
+  value: "$12l$"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "원뿔 진자와 포물선 운동"
+  course2015: 물리학Ⅱ
+hint: "원뿔 진자의 속력을 구한 뒤 접선 방향으로 날아간 거리를 따지자."
+firstIdea: "착지점까지 축에서의 거리가 같다."
+steps:
+- title: "속력"
+  body: "매단 점에서 원 궤도면까지의 높이는 A가 $8l$, B가 $3l$이다. $v^2=gr^2/h$에서 $v_A^2=\\tfrac92gl$, $v_B^2=\\tfrac{16}{3}gl$."
+  why: "원뿔 진자는 $\\omega^2=g/h$이다."
+- title: "착지점"
+  body: "접선 방향으로 $vt$ 날아가므로 축에서의 거리² $=r^2+v^2t^2$, $t^2=2H/g$. $36l^2+9lH=16l^2+\\tfrac{32}{3}lH$에서 $H=12l$."
+  why: "처음 위치에서 접선은 반지름에 수직이다."
+pitfalls:
+- "착지점까지 거리를 $r+vt$로 더하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

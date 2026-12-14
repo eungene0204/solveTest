@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 8
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.7548, 0.497, 0.9049]
+problem:
+  body: "R의 저항값은?"
+  conditions:
+  - "1 Ω 저항 3개와 R, 전류계, 스위치로 만든 회로. 스위치를 b에 연결했을 때 전류계 전류가 a에 연결했을 때의 7배이다."
+  passage: 2023-suneung-sci-phys2-8
+  passageOnly: true
+  choices:
+  - "$\\frac13$ Ω"
+  - "$\\frac12$ Ω"
+  - "1 Ω"
+  - "2 Ω"
+  - "3 Ω"
+format: choice
+answer:
+  value: "$\\frac12$ Ω"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "저항의 직병렬 연결"
+  course2015: 물리학Ⅱ
+hint: "a, b 각각에서 전류계가 있는 가지에 걸리는 전압을 따져 보자."
+firstIdea: "b에 연결하면 전류계 가지(1 Ω)에 전원 전압이 그대로 걸린다."
+steps:
+- title: "b 연결"
+  body: "전류계가 있는 1 Ω에 전원 전압 $V$가 걸려 전류는 $V$(A)이다."
+  why: "다른 가지는 병렬이라 영향이 없다."
+- title: "a 연결"
+  body: "1 Ω 뒤에서 R과 (1 Ω+1 Ω)이 병렬이다. 전류계 전류는 $\\dfrac{V}{1+\\frac{2R}{R+2}}\\cdot\\dfrac{R}{R+2}=\\dfrac{VR}{3R+2}$. $\\dfrac{3R+2}{R}=7$에서 $R=\\tfrac12$ Ω."
+  why: "전체 전류를 구한 뒤 분배한다."
+pitfalls:
+- "a에 연결하면 전류계 가지는 2 Ω 직렬이 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

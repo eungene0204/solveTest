@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-law, part: elective }
+number: 11
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.1265, 0.497, 0.3685]
+problem:
+  body: "다음 사례에 대한 법적 판단으로 옳은 것은?"
+  conditions:
+  - "갑(17세)은 법정 대리인 을의 동의 없이 병과 ㉠ 노트북 구매 계약을 맺었고, 병은 다음날 미성년자임을 알았다. 갑은 태블릿을 정(22세)에게 팔면서 을 명의 동의서를 제시했으나, 정은 다음날 동의서가 위조된 것을 알았다."
+  passage: 2023-suneung-soc-law-11
+  passageOnly: true
+  choices:
+  - "갑과 정의 계약 내용에 따른 권리와 의무는 을에게 있다."
+  - "병의 사기로 ㉠이 체결된 경우라면, 을은 사기를 이유로 ㉠을 취소할 수 없다."
+  - "병과 달리 정은 갑에게 계약 체결의 의사 표시를 철회할 수 없다."
+  - "병이 을에게 확답을 촉구하여야 을은 갑과 병의 계약을 추인할 수 있다."
+  - "갑과 달리 을은 갑의 행위 능력 제한을 이유로 갑과 정의 계약을 취소할 수 있다."
+format: choice
+answer:
+  value: "병과 달리 정은 갑에게 계약 체결의 의사 표시를 철회할 수 없다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "제한 능력자의 계약"
+  course2015: 정치와 법
+hint: "상대방이 계약 당시 미성년자임을 알았는지 비교하자."
+firstIdea: "병은 몰랐고 정은 알았다."
+steps:
+- title: "자료의 단서"
+  body: "병은 계약 당시 갑이 미성년자임을 몰랐고, 정은 위조 동의서를 보았으므로 알고 있었다."
+  why: "철회권은 몰랐던 상대방에게 있다."
+- title: "선택지 판단"
+  body: "선의의 상대방만 철회할 수 있으므로 정은 철회할 수 없다. 갑이 위조 동의서로 정에게 법정 대리인의 동의가 있다고 믿게 했으므로, 갑과 을 모두 이 계약을 취소할 수 없다."
+  why: "속임수가 있으면 취소권이 배제된다."
+pitfalls:
+- "계약 당사자는 갑이므로 권리·의무도 갑에게 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

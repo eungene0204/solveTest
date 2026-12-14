@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.6634, 0.497, 0.9004]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "점전하 A, B는 $x=2d, 3d$, C는 $y=3d$에 고정. 원점 O와 $P(4d,0)$에서 전기장 방향은 모두 $+y$이고 A의 전하량 크기는 $q$."
+  - "ㄱ. A는 음전하. ㄴ. C의 전하량 크기는 $\\tfrac{125}{2}q$. ㄷ. 전기장 세기는 O가 P의 $\\tfrac{125}{27}$배."
+  passage: 2023-suneung-sci-phys2-14
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "점전하의 전기장"
+  course2015: 물리학Ⅱ
+hint: "O, P에서 $x$성분이 0이라는 조건을 각각 쓰자."
+firstIdea: "O의 $+y$ 전기장은 C가 음전하임을 뜻한다."
+steps:
+- title: "O에서"
+  body: "O에서 $+y$는 C 쪽이므로 C는 음전하. $x$성분이 0이려면 $\\dfrac{q_A}{4}+\\dfrac{q_B}{9}=0$, $q_B=-\\tfrac94q_A$."
+  why: "A, B는 O에서 $x$방향 전기장만 만든다."
+- title: "P에서"
+  body: "$\\dfrac{q_A}{4}+q_B=\\dfrac{4|q_C|}{125}$ ($x$성분 상쇄)에서 $-2q_A=\\dfrac{4|q_C|}{125}$, A는 음전하, $|q_C|=\\tfrac{125}{2}q$. $E_O=\\dfrac{k|q_C|}{9d^2}$, $E_P=\\dfrac{3k|q_C|}{125d^2}$이므로 비는 $\\tfrac{125}{27}$. 모두 옳다."
+  why: "C에서 P까지 거리는 $5d$이고 성분비는 $4:3$이다."
+pitfalls:
+- "거리 제곱과 방향 성분을 둘 다 반영한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

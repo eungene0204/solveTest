@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: soc-law, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.3219, 0.915, 0.84]
+problem:
+  body: "다음 자료에 대한 분석 및 추론으로 옳은 것은?"
+  conditions:
+  - "갑국 의회 20석: 지역구 10(단순 다수제) + 비례 10(정수 배분 후 소수점 큰 순). 10개 선거구의 A~E당 득표와 정당 득표율(31.6, 22, 15, 12.4, 19%) 표."
+  - "C당·D당이 F당으로 합당한다고 가정. <1안> 총 20석을 비례 방식으로 먼저 정당에 할당한 뒤 지역구 당선자를 뺀 만큼 비례 의석 배정(초과 의석 인정). <2안> 선거구마다 2명씩 선출."
+  passage: 2023-suneung-soc-law-20
+  passageOnly: true
+  choices:
+  - "현행에서 A당과 B당의 의석수 차이는 1석이다."
+  - "<1안> 적용 시 B당이 얻는 초과 의석수는 2석이다."
+  - "<1안> 적용 시 F당은 현행에서 C당과 D당이 얻은 의석수의 합보다 1석을 더 얻게 된다."
+  - "<1안> 적용 시와 <2안> 적용 시 F당의 총의석률은 동일하다."
+  - "<2안> 적용 시 A당과 E당의 의석수 차이는 <1안> 적용 시 A당과 E당의 의석수 차이의 4배이다."
+format: choice
+answer:
+  value: "<2안> 적용 시 A당과 E당의 의석수 차이는 <1안> 적용 시 A당과 E당의 의석수 차이의 4배이다."
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "선거 제도와 의석 배분"
+  course2015: 정치와 법
+hint: "현행·1안·2안의 정당별 의석을 차례로 표로 만들자."
+firstIdea: "현행은 A7·B7·C3·D1·E2다."
+steps:
+- title: "자료의 단서"
+  body: "지역구는 A4·B5·C1, 비례는 A3·B2·C2·D1·E2로 현행은 A7·B7·C3·D1·E2이다. 1안은 A6·B4·F6·E4를 할당하지만 B의 지역구가 5석이라 초과 1석, 총 21석(A6·B5·F6·E4)이다."
+  why: "각 안의 배분 순서를 따른다."
+- title: "선택지 판단"
+  body: "2안은 선거구별 상위 2명이므로 A8·B6·F6이고 E는 0석이다. A−E는 2안 8석, 1안 2석으로 4배이다."
+  why: "득표 합산 후 상위 2명을 고른다."
+pitfalls:
+- "1안에서 초과 의석이 생기면 총의석이 21석이 되어 의석률의 분모가 달라진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

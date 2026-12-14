@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 13
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.7377, 0.497, 0.9088]
+problem:
+  body: "표는 금융 상품의 일반적인 특징에 대한 질문과 학생의 답변을 나타낸다. 모두 옳게 답변한 학생은?"
+  conditions:
+  - "질문 ① 요구불 예금은 예금자 보호를 받는가 ② 주식은 이자 소득을 기대할 수 있는가 ③ 채권은 시세 차익을 기대할 수 있는가 ④ 펀드는 직접 투자 상품인가."
+  - "답(○/×): 갑 ○×○×, 을 ×○○×, 병 ○○×○, 정 ○×××, 무 ×○×○."
+  passage: 2023-suneung-soc-econ-13
+  passageOnly: true
+  choices:
+  - "갑"
+  - "을"
+  - "병"
+  - "정"
+  - "무"
+format: choice
+answer:
+  value: "갑"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "금융 상품의 특징"
+  course2015: 경제
+hint: "네 질문의 옳은 답을 먼저 정하고 학생과 대조하자."
+firstIdea: "정답 순서는 예, 아니요, 예, 아니요다."
+steps:
+- title: "자료의 단서"
+  body: "요구불 예금은 보호 대상이고, 주식 소득은 배당과 시세 차익이며, 채권은 매매 차익이 가능하고, 펀드는 간접 투자 상품이다."
+  why: "상품별 수익 형태를 구분한다."
+- title: "선택지 판단"
+  body: "○×○×로 답한 학생은 갑이다."
+  why: "네 답이 모두 맞는 학생을 고른다."
+pitfalls:
+- "채권은 이자뿐 아니라 시세 차익도 얻을 수 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

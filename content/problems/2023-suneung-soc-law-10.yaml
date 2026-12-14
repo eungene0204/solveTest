@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: soc-law, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.5336, 0.915, 0.9081]
+problem:
+  body: "다음 자료에 대한 분석 및 추론으로 옳은 것은?"
+  conditions:
+  - "t~t+3시기 정부 형태는 대통령제 또는 의원 내각제이며 1회 바뀌었고, t시기는 직전과 같다. 수반의 정당은 t+1시기를 뺀 모든 시기에 제1당이다. t시기 A 160·B 120·C 20석."
+  - "직전 시기 대비 증감률(A, B, C): t+1 −40%, +50%, +20%. t+2 +25%, −20%, +50%. t+3 −15%, +25%, −50%. 총의석 300석."
+  passage: 2023-suneung-soc-law-10
+  passageOnly: true
+  choices:
+  - "t+1시기에 과반 의석을 차지한 다수당의 내각 불신임 결의로 국정 불안이 초래될 수 있다."
+  - "t시기에 내각의 존립이 의회의 신임에 의존한다면, t+2시기 의회는 여대야소 상황이므로 행정부 수반이 제출한 법률안이 의회에서 통과될 가능성이 높다."
+  - "t+3시기에 국가 원수와 행정부 수반이 동일인이라면, t시기에 의회 의원이 각료를 겸직할 수 없다."
+  - "t+2시기에 내각이 의회 해산권을 가진다면, t+3시기 행정부 수반과 달리 t시기 행정부 수반은 법률안 거부권을 가진다."
+  - "t+1시기와 t+3시기에 정부 형태가 서로 같다면, t+2시기와 달리 t시기에 행정부 수반의 임기가 엄격하게 보장된다."
+format: choice
+answer:
+  value: "t+2시기에 내각이 의회 해산권을 가진다면, t+3시기 행정부 수반과 달리 t시기 행정부 수반은 법률안 거부권을 가진다."
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "정부 형태와 의회 구성"
+  course2015: 정치와 법
+hint: "의석수를 계산한 뒤 t+1시기의 수반이 다수당이 아닌 형태를 정하자."
+firstIdea: "t+1은 대통령제다."
+steps:
+- title: "자료의 단서"
+  body: "t+1: A96·B180·C24, t+2: 120·144·36, t+3: 102·180·18이다. t+1에 수반이 다수당이 아니므로 대통령제이다."
+  why: "내각제의 수반은 다수당에서 나온다."
+- title: "선택지 판단"
+  body: "t+2가 내각제라면 t·t+1은 대통령제, t+2·t+3은 내각제로 바뀐 것이다. 대통령인 t시기 수반만 거부권을 가진다."
+  why: "변경이 1회라는 조건을 쓴다."
+pitfalls:
+- "t+3이 대통령제라면 정부 형태가 1회만 바뀌었으므로 t시기는 의원 내각제여서 의원이 각료를 겸직할 수 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

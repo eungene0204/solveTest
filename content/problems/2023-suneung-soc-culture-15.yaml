@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: soc-culture, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5693, 0.915, 0.9076]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "A는 보편적, B는 선별적 복지 성격이 강한 사회 보험·공공 부조. 수급자 비율(%): t년 A (가)46·(나)36·전체40, B 30·20·24, 중복 15·10·12. t+20년 A 46·52·50, B 30·42·38, 중복 6·18·14."
+  - "전체 인구는 t+20년이 t년보다 20% 많다."
+  passage: 2023-suneung-soc-culture-15
+  passageOnly: true
+  choices:
+  - "상호 부조의 원리가 적용되는 제도의 수급자 수는 t+20년의 (가) 지역이 t년의 (가) 지역보다 20% 많다."
+  - "수혜자 비용 부담 원칙이 적용되는 제도의 수급자 수는 t+20년의 (가) 지역이 t년의 (나) 지역보다 많다."
+  - "t년의 (가) 지역에서 정부 재정으로 비용을 전액 충당하는 것을 원칙으로 하는 제도에만 해당하는 수급자 수는 A와 B 중복 수급자 수의 2배이다."
+  - "t+20년에 사전 예방적 성격보다 사후 처방적 성격이 강한 제도에만 해당하는 수급자 수는 (나) 지역이 (가) 지역의 2배이다."
+  - "t+20년에 A와 B 중복 수급자 수는 (나) 지역이 (가) 지역의 3배이다."
+format: choice
+answer:
+  value: "t+20년에 사전 예방적 성격보다 사후 처방적 성격이 강한 제도에만 해당하는 수급자 수는 (나) 지역이 (가) 지역의 2배이다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "사회 보장 제도"
+  course2015: 사회·문화
+hint: "전체 비율로 지역별 인구 비중부터 구하자."
+firstIdea: "t년은 40:60, t+20년은 40:80이다."
+steps:
+- title: "자료의 단서"
+  body: "전체 비율의 가중 평균에서 t년 (가):(나)=40:60, t+20년(총 120)=40:80이다. A는 사회 보험, B는 공공 부조이다."
+  why: "지역 인구를 알아야 수를 비교할 수 있다."
+- title: "선택지 판단"
+  body: "t+20년 B에만 해당하는 수급자는 (가) $40×24\\%=9.6$, (나) $80×24\\%=19.2$로 2배이다."
+  why: "B 비율에서 중복을 뺀다."
+pitfalls:
+- "비율이 같아도 인구가 다르면 수급자 수는 다르다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

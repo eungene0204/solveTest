@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 8
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1265, 0.915, 0.3842]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "실효성 있는 가격 규제 (가): 규제 가격 2달러, 거래량 2개, 초과 수요량 6개. (나): 규제 가격 5달러, 거래량 2개, 초과 수요량 −3개. 수요·공급 곡선은 직선."
+  passage: 2023-suneung-soc-econ-8
+  passageOnly: true
+  choices:
+  - "균형 가격은 4달러이다."
+  - "균형 거래량은 3개이다."
+  - "(가)는 공급자의 이익 보호를 목적으로 한다."
+  - "(나)를 시행할 경우 공급량은 2개 증가한다."
+  - "(가)를 시행할 경우의 수요량은 (나)를 시행할 경우의 공급량보다 적다."
+format: choice
+answer:
+  value: "균형 가격은 4달러이다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "가격 규제와 수요·공급"
+  course2015: 경제
+hint: "각 정책에서 수요량과 공급량을 먼저 복원하자."
+firstIdea: "(가)는 최고 가격제, (나)는 최저 가격제다."
+steps:
+- title: "자료의 단서"
+  body: "(가) 2달러에서 공급량 2개, 수요량 8개. (나) 5달러에서 수요량 2개, 공급량 5개이다. 두 점을 이으면 수요량 $=12-2P$, 공급량 $=P$이다."
+  why: "거래량은 수요량과 공급량 중 작은 값이다."
+- title: "선택지 판단"
+  body: "$12-2P=P$에서 균형 가격은 4달러, 거래량은 4개이다."
+  why: "직선이므로 두 점으로 식이 정해진다."
+pitfalls:
+- "(가)의 수요량 8개는 (나)의 공급량 5개보다 많다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

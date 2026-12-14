@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.6202, 0.915, 0.9016]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "극판 면적이 같은 축전기 A(간격 $d$, 유전율 $\\varepsilon$), B(간격 $4d$, 유전율 $2\\varepsilon$)를 전원에 병렬 연결했다. 전압–전하량 그래프에서 ㉠은 $(2V_0, 2Q_0)$, ㉡은 $(2V_0, Q_0)$를 지난다."
+  - "ㄱ. 전기 용량은 B가 A의 2배이다. ㄴ. ㉠은 A이다. ㄷ. 전압이 $V_0$일 때 A의 전기 에너지는 $Q_0V_0$이다."
+  passage: 2023-suneung-sci-phys2-5
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "축전기의 전기 용량"
+  course2015: 물리학Ⅱ
+hint: "$C=\\varepsilon S/d$를 두 축전기에 적용하자."
+firstIdea: "A의 전기 용량이 B의 2배다."
+steps:
+- title: "전기 용량"
+  body: "$C_A=\\varepsilon S/d$, $C_B=2\\varepsilon S/4d=C_A/2$이다. 기울기가 큰 ㉠이 A이다."
+  why: "그래프의 기울기 $Q/V$가 전기 용량이다."
+- title: "에너지"
+  body: "$V_0$에서 A의 전하량은 $Q_0$이므로 에너지는 $\\tfrac12Q_0V_0$이다. ㄴ만 옳다."
+  why: "$U=\\tfrac12QV$를 쓴다."
+pitfalls:
+- "에너지 식의 $\\tfrac12$을 빠뜨리지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

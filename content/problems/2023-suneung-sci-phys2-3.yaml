@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.6759, 0.497, 0.9018]
+problem:
+  body: "㉠, ㉡으로 가장 적절한 것은?"
+  conditions:
+  - "이중 슬릿 간섭 실험. 이웃한 밝은 무늬 간격 $\\Delta x$가 같은 실험 Ⅰ~Ⅲ의 (파장 nm, 슬릿 간격 mm, 거리 m): Ⅰ (600, 0.20, 1.0), Ⅱ (600, ㉠, 2.0), Ⅲ (㉡, 0.50, 3.0)."
+  passage: 2023-suneung-sci-phys2-3
+  passageOnly: true
+  choices:
+  - "㉠ 0.10, ㉡ 500"
+  - "㉠ 0.10, ㉡ 600"
+  - "㉠ 0.10, ㉡ 700"
+  - "㉠ 0.40, ㉡ 500"
+  - "㉠ 0.40, ㉡ 700"
+format: choice
+answer:
+  value: "㉠ 0.40, ㉡ 500"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "빛의 간섭"
+  course2015: 물리학Ⅱ
+hint: "$\\Delta x=\\dfrac{L\\lambda}{d}$가 세 실험에서 같다."
+firstIdea: "$\\lambda L/d$를 일정하게 둔다."
+steps:
+- title: "기준값"
+  body: "Ⅰ에서 $\\lambda L/d=600\\times1.0/0.20=3000$이다."
+  why: "단위를 같게 쓰면 비교만 하면 된다."
+- title: "빈칸"
+  body: "Ⅱ의 슬릿 간격을 $d$라 하면 $600\\times2.0/d=3000$에서 $d=0.40$(㉠). Ⅲ의 파장을 $\\lambda$라 하면 $\\lambda\\times3.0/0.50=3000$에서 $\\lambda=500$(㉡)."
+  why: "같은 식에 대입한다."
+pitfalls:
+- "간격은 슬릿 간격 $d$에 반비례한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

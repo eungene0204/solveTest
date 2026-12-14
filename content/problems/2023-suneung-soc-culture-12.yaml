@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: soc-culture, part: elective }
+number: 12
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.5397, 0.497, 0.905]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "현재 A 10%, B 40%, C 50%의 다이아몬드형이며 하층이 상층보다 크다."
+  - "t년 후 예측1: A 30·B 20·C 50%. 예측2: A 20·B 65·C 15%."
+  passage: 2023-suneung-soc-culture-12
+  passageOnly: true
+  choices:
+  - "[예측 1]대로 된 경우의 중층 비율은 현재의 중층 비율보다 크다."
+  - "[예측 1]대로 된 경우의 상층 비율은 현재의 상층 비율의 2배이다."
+  - "[예측 2]대로 된 경우의 계층 구조는 피라미드형이다."
+  - "[예측 2]대로 된 경우의 하층 비율은 [예측 2]대로 된 경우의 중층 비율의 4배보다 크다."
+  - "[예측 2]대로 된 경우의 중층 비율은 [예측 1]대로 된 경우의 상층 비율의 2배보다 크다."
+format: choice
+answer:
+  value: "[예측 2]대로 된 경우의 하층 비율은 [예측 2]대로 된 경우의 중층 비율의 4배보다 크다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "계층 구조"
+  course2015: 사회·문화
+hint: "다이아몬드형과 하층>상층 조건으로 A, B, C를 정하자."
+firstIdea: "A 상층, C 중층, B 하층이다."
+steps:
+- title: "자료의 단서"
+  body: "중층이 가장 큰 다이아몬드형이므로 C가 중층, 하층>상층이므로 B가 하층, A가 상층이다."
+  why: "조건 두 개로 대응시킨다."
+- title: "선택지 판단"
+  body: "예측2의 하층 65%는 중층 15%의 4배(60%)보다 크다."
+  why: "비율을 직접 비교한다."
+pitfalls:
+- "예측2는 중층이 가장 작은 모래시계형이라 피라미드형이 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

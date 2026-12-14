@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1275, 0.915, 0.3405]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "트랜지스터 A를 이용한 전류 증폭 회로. 단자 Y에서 화살표 방향(Y에서 나가는 방향)으로 $I_Y$가 흐르고 Z에는 $I_Y$보다 매우 큰 전류가 흐른다."
+  - "ㄱ. A는 n-p-n형. ㄴ. 전위는 X가 Y보다 높다. ㄷ. Z의 전류 방향은 ㉠."
+  passage: 2023-suneung-sci-phys2-9
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "트랜지스터 증폭 회로"
+  course2015: 물리학Ⅱ
+hint: "베이스 전류가 나가는지 들어오는지가 종류를 정한다."
+firstIdea: "베이스에서 전류가 나가므로 p-n-p형이다."
+steps:
+- title: "종류"
+  body: "그림 기호에서 화살표가 있는 X가 이미터, Y가 베이스이다. 전류가 베이스 Y에서 흘러나오므로 A는 p-n-p형이다. 이미터-베이스에는 순방향 전압이 걸리므로 X의 전위가 Y보다 높다."
+  why: "p-n-p형은 이미터에서 전류가 들어간다."
+- title: "컬렉터 전류"
+  body: "이미터로 들어간 전류의 대부분이 컬렉터 Z에서 밖으로 흘러 방향은 ㉠이다. ㄴ, ㄷ이 옳다."
+  why: "이미터 전류 = 베이스 + 컬렉터 전류이다."
+pitfalls:
+- "Y에서 나가는 전류를 들어가는 것으로 잘못 보면 n-p-n형으로 판정하게 된다. 기호의 화살표가 베이스 쪽을 향하는 것도 p-n-p형임을 보여 준다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

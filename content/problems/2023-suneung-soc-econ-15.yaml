@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5557, 0.915, 0.9082]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "국제 가격 10달러. 국내 수요는 가격+수량=100, 국내 공급은 가격=수량(달러, 개). (가) 1개당 관세 20달러, (나) 수입량을 국내 생산량의 50% 이하로 제한, (다) 둘 다 시행."
+  passage: 2023-suneung-soc-econ-15
+  passageOnly: true
+  choices:
+  - "(가)의 경우 관세 수입은 1,200달러이다."
+  - "(나)의 경우 수입량은 15개이다."
+  - "(다)의 경우 국내 가격은 30달러이다."
+  - "(나)의 경우 국내 생산량은 (가)보다 많다."
+  - "(다)의 경우 국내 소비량은 (나)보다 적다."
+format: choice
+answer:
+  value: "(나)의 경우 국내 생산량은 (가)보다 많다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "무역 정책의 효과"
+  course2015: 경제
+hint: "각 정책의 국내 가격부터 구하자."
+firstIdea: "(가)는 30달러, (나)는 수입이 생산의 절반이 되는 가격이다."
+steps:
+- title: "자료의 단서"
+  body: "(가)는 가격 30달러, 생산 30개, 수입 40개, 관세 수입 800달러이다. (나)는 $100-P=1.5P$에서 가격 40달러, 생산 40개, 수입 20개이다."
+  why: "수입 제한은 가격을 끌어올린다."
+- title: "선택지 판단"
+  body: "(나)의 생산량 40개는 (가)의 30개보다 많다. (다)는 수입 제한이 더 강하게 작동해 (나)와 같은 결과이다."
+  why: "두 제한 중 더 빡빡한 것이 결과를 정한다."
+pitfalls:
+- "(다)의 가격을 관세 30달러로만 보면 수입 40개가 제한(15개)을 넘는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

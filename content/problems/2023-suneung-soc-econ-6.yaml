@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 6
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.1265, 0.497, 0.4486]
+problem:
+  body: "다음 자료에 대한 분석 및 추론으로 옳은 것은?"
+  conditions:
+  - "갑은 상품 A(X+Y), B(X+Z), C(Y+Z) 중 하나를 고른다. 재화별 편익·가격(원): X 10,000·㉠7,000, Y 15,000·8,000, Z 12,000·6,000."
+  passage: 2023-suneung-soc-econ-6
+  passageOnly: true
+  choices:
+  - "각 상품 선택의 명시적 비용은 모두 같다."
+  - "상품 B 선택의 순편익이 가장 크다."
+  - "상품 A 선택의 암묵적 비용은 상품 C 선택의 암묵적 비용과 같다."
+  - "상품 C 선택의 기회비용은 상품 B 선택의 기회비용보다 크다."
+  - "㉠이 '6,000'으로 변동해도 갑의 선택에는 변함이 없다."
+format: choice
+answer:
+  value: "㉠이 '6,000'으로 변동해도 갑의 선택에는 변함이 없다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "합리적 선택과 기회비용"
+  course2015: 경제
+hint: "세 상품의 편익·가격·순편익을 먼저 표로 만들자."
+firstIdea: "순편익은 A 10,000, B 9,000, C 13,000원이다."
+steps:
+- title: "자료의 단서"
+  body: "A는 편익 25,000·가격 15,000, B는 22,000·13,000, C는 27,000·14,000원이므로 순편익은 10,000, 9,000, 13,000원이다."
+  why: "암묵적 비용은 포기한 대안 중 최대 순편익이다."
+- title: "선택지 판단"
+  body: "X재 가격이 6,000원이 되면 순편익은 A 11,000, B 10,000, C 13,000원이라 여전히 C를 선택한다."
+  why: "바뀐 값으로 다시 비교한다."
+pitfalls:
+- "기회비용은 명시적 비용+암묵적 비용이다. C는 14,000+10,000=24,000원, B는 13,000+13,000=26,000원이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

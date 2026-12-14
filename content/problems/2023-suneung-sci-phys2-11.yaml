@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6277, 0.915, 0.8998]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "초점 거리 $f$인 볼록 렌즈에서 (가)는 물체가 $3f$에 있어 실상, (나)는 렌즈 가까이 있어 허상이 생긴다. 상의 크기는 (나)가 (가)의 4배이다."
+  - "ㄱ. (가)의 상은 물체보다 작다. ㄴ. (나)의 상 거리는 물체 거리보다 크다. ㄷ. 상 거리는 (가)가 (나)의 3배이다."
+  passage: 2023-suneung-sci-phys2-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "렌즈의 상"
+  course2015: 물리학Ⅱ
+hint: "렌즈 식으로 (가)의 배율부터 구하자."
+firstIdea: "(가)는 물체 거리가 $3f$로 주어졌으므로 배율을 먼저 구하고, 4배 조건으로 (나)의 배율을 정한다."
+steps:
+- title: "(가)"
+  body: "$\\tfrac1{3f}+\\tfrac1b=\\tfrac1f$에서 $b=1.5f$, 배율 0.5이므로 상은 물체보다 작다."
+  why: "배율은 $b/a$이다."
+- title: "(나)"
+  body: "상의 크기가 (가)의 4배이므로 배율은 $4\\times0.5=2$이다. 허상이므로 상 거리는 $2a$이고 $\\tfrac1a-\\tfrac1{2a}=\\tfrac1f$에서 $a=f/2$, 상 거리는 $f$이다. (가)의 상 거리 $1.5f$는 이것의 1.5배이므로 ㄷ은 틀리고 ㄱ, ㄴ이 옳다."
+  why: "허상은 상 거리를 음으로 둔다."
+pitfalls:
+- "'상의 크기 4배'는 배율 비이지 상 거리 비가 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

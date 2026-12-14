@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.4519, 0.497, 0.7336]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "텅 빈 우주 공간에서 우주선이 $+y$방향으로 등가속도 운동한다. 우주선의 Q가 A($m$)를 $+y$방향으로 속력 $v_0$으로 던지니 $d$만큼 올라간 뒤 되돌아왔다. P는 정지해 있다."
+  - "ㄱ. P가 볼 때 A는 등속 직선 운동. ㄴ. Q가 볼 때 관성력 방향은 $+y$. ㄷ. 관성력 크기는 $\\dfrac{mv_0^2}{2d}$."
+  passage: 2023-suneung-sci-phys2-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "가속 좌표계와 관성력"
+  course2015: 물리학Ⅱ
+hint: "던진 뒤 A에 실제로 작용하는 힘이 있는지 생각하자."
+firstIdea: "P에게 A는 힘을 받지 않는다."
+steps:
+- title: "두 관찰자"
+  body: "A에는 실제 힘이 없으므로 P가 보면 등속 직선 운동한다. Q가 보면 우주선 가속 반대 방향 $-y$로 관성력을 받는다."
+  why: "관성력은 좌표계 가속의 반대 방향이다."
+- title: "크기"
+  body: "Q가 볼 때 $v_0^2=2ad$이므로 관성력은 $ma=\\dfrac{mv_0^2}{2d}$이다. ㄱ, ㄷ이 옳다."
+  why: "등가속도 식으로 가속도를 구한다."
+pitfalls:
+- "던진 방향($+y$)을 관성력 방향으로 착각하지 않는다. Q가 볼 때 A를 되돌아오게 하는 $-y$방향이 관성력 방향이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

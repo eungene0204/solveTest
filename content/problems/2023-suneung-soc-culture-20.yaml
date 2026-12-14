@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: soc-culture, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.497, 0.915, 0.7723]
+problem:
+  body: "다음 자료에 대한 분석 및 추론으로 옳은 것은?"
+  conditions:
+  - "t년 노년 인구 비율 20%, t+50년 유소년 비율 28%. t+50년에 전체 인구 25% 증가, 유소년 12.5% 감소, 노년 부양비 150% 증가. 부양비는 각각 유소년·노년 인구÷부양 인구×100이다."
+  passage: 2023-suneung-soc-culture-20
+  passageOnly: true
+  choices:
+  - "t년의 유소년 인구와 t+50년의 노년 인구는 동일하다."
+  - "t년 대비 t+50년에 전체 인구 증가율은 피부양 인구 증가율보다 크다."
+  - "t년 대비 t+50년에 유소년 인구 감소율과 유소년 부양비 감소율은 동일하다."
+  - "t년보다 t+50년에 전체 인구에서 부양 인구가 차지하는 비율이 크다."
+  - "t년보다 t+50년에 부양 인구 감소로 인해 경제 성장 동력이 약화될 가능성이 높다."
+format: choice
+answer:
+  value: "t년 대비 t+50년에 유소년 인구 감소율과 유소년 부양비 감소율은 동일하다."
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "인구 구조와 부양비"
+  course2015: 사회·문화
+hint: "t년 전체를 100으로 놓고 세 인구를 구하자."
+firstIdea: "유소년·부양·노년 인구는 t년 40·40·20, t+50년 35·40·50이다."
+steps:
+- title: "자료의 단서"
+  body: "t년 전체를 100으로 두면 t+50년은 125이다. 유소년은 t+50년 $125×0.28=35$, t년 $35÷0.875=40$이다. t년 노년은 20이므로 부양 인구는 40, 노년 부양비는 50이다. t+50년 노년 부양비는 150% 증가한 125이므로, $125-35=90$을 $1:1.25$로 나누면 부양 40, 노년 50이다."
+  why: "기준을 100으로 두면 계산이 쉽다."
+- title: "선택지 판단"
+  body: "유소년 부양비는 $40/40$에서 $35/40$으로 12.5% 감소해 유소년 인구 감소율과 같다."
+  why: "부양 인구가 40으로 같기 때문이다."
+pitfalls:
+- "부양 인구 수는 변하지 않았고 비율만 낮아졌다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

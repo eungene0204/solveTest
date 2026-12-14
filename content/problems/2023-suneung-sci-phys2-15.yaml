@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1275, 0.915, 0.4078]
+problem:
+  body: "$m_A/m_B$는?"
+  conditions:
+  - "길이 $14L$, 질량 $m$의 막대가 길이 $2L$ 받침대(왼쪽 끝에서 $4L$~$6L$)에 놓여 있다. A는 $L$, B는 $x$ 위치에 있고, 질량 $m$인 C는 $10L$ 위치와 실로 연결된 채 수평면에 있다. 평형을 유지하는 $x$의 최솟값 $3L$, 최댓값 $9L$."
+  passage: 2023-suneung-sci-phys2-15
+  passageOnly: true
+  choices:
+  - "$\\frac23$"
+  - "$\\frac34$"
+  - "$\\frac45$"
+  - "$\\frac67$"
+  - "$\\frac78$"
+format: choice
+answer:
+  value: "$\\frac23$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "돌림힘의 평형"
+  course2015: 물리학Ⅱ
+hint: "실의 장력은 0에서 $mg$ 사이에서 저절로 정해진다."
+firstIdea: "$x$ 최대일 때 장력 0, 최소일 때 장력 $mg$다."
+steps:
+- title: "x 최대"
+  body: "$x=9L$이면 장력 0이고 전체 무게 중심이 $6L$: $m_A+9m_B+7m=6(m_A+m_B+m)$에서 $-5m_A+3m_B+m=0$."
+  why: "오른쪽으로 넘어가기 직전이다."
+- title: "x 최소"
+  body: "$x=3L$이면 장력이 $mg$이고, 이 장력까지 포함한 아래 방향 힘들의 합력 작용점이 $4L$: $-3m_A-m_B+9m=0$. 연립하면 $m_A=2m$, $m_B=3m$이므로 $\\tfrac23$."
+  why: "C가 들리기 직전 장력은 C의 무게이다."
+pitfalls:
+- "C는 수평면에 놓여 있어 장력이 $mg$를 넘으면 들린다. 또 실은 밀 수 없으므로 장력은 0 이상 $mg$ 이하이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-culture, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6003, 0.915, 0.905]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "연령대별 (여성 임금비, 남성·여성의 20대 대비 상대 임금): 10대 88·40·39, 20대 90·100·100, 30대 75·㉠·145, 40대 61·200·㉡, 50대 50·190·105, 60대 47·114·60."
+  passage: 2023-suneung-soc-culture-10
+  passageOnly: true
+  choices:
+  - "㉠은 180보다 작고, ㉡은 130보다 크다."
+  - "평균 임금은 남성과 여성에서 모두 40대가 가장 높다."
+  - "40대 여성 평균 임금은 40대 전체 평균 임금의 60%보다 작다."
+  - "연령대별 남녀 평균 임금 차이는 20대부터 60대까지 지속적으로 증가한다."
+  - "50대 남성 취업자 수가 50대 여성 취업자 수의 1.5배라면, 50대 여성 임금 총액은 50대 남성 임금 총액의 40%보다 크다."
+format: choice
+answer:
+  value: "㉠은 180보다 작고, ㉡은 130보다 크다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "성 불평등 자료 분석"
+  course2015: 사회·문화
+hint: "20대 남성 평균 임금을 100으로 두고 실제 값으로 바꾸자."
+firstIdea: "20대 여성은 90이다."
+steps:
+- title: "자료의 단서"
+  body: "남성 20대를 100이라 하면 여성 20대는 90이다. 30대 여성은 $90×1.45=130.5$이고 여성 임금비가 75이므로 ㉠은 약 $130.5÷0.75=174$이다. 40대 여성은 약 $200×0.61=122$이므로 ㉡은 약 $122÷90×100≈136$이다."
+  why: "공통 기준값으로 맞춘다."
+- title: "선택지 판단"
+  body: "㉠ 174는 180보다 작고 ㉡ 약 136은 130보다 크다."
+  why: "계산값과 비교한다."
+pitfalls:
+- "남녀의 상대 임금은 각 성별 20대 기준이라 그대로 비교하면 안 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

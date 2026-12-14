@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.1275, 0.497, 0.5029]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "반지름 $2d$ 금속 고리. 영역 Ⅰ(반지름 $d$ 원, 자기장 들어가는 방향)은 $4B_0$에서 $2t_0$ 이후 $t_0$마다 $2B_0$씩 감소, 영역 Ⅱ(나머지)는 $t_0$마다 $B_0/3$씩 증가. $t_0$, $3t_0$의 유도 기전력은 모두 $V_0$."
+  - "ㄱ. $V_0=\\dfrac{\\pi d^2B_0}{t_0}$. ㄴ. Ⅱ의 자기장은 들어가는 방향. ㄷ. $t_0$과 $3t_0$의 유도 전류 방향은 반대."
+  passage: 2023-suneung-sci-phys2-17
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "전자기 유도"
+  course2015: 물리학Ⅱ
+hint: "$t_0$에는 어느 영역만 변하는지 보자."
+firstIdea: "Ⅱ의 넓이는 $3\\pi d^2$이다."
+steps:
+- title: "t₀"
+  body: "Ⅰ은 일정하므로 $V_0=3\\pi d^2\\times\\dfrac{B_0}{3t_0}=\\dfrac{\\pi d^2B_0}{t_0}$."
+  why: "자속 변화율은 변하는 영역만 센다."
+- title: "3t₀"
+  body: "Ⅰ의 변화율은 $-2\\pi d^2B_0/t_0$이다. 합이 $V_0$이려면 Ⅱ의 증가분 $+\\pi d^2B_0/t_0$가 같은 방향 자속이어야 한다. $t_0$에는 들어가는 자속 증가, $3t_0$에는 감소이므로 전류 방향이 반대. 모두 옳다."
+  why: "방향이 반대였다면 크기가 $3V_0$이 된다."
+pitfalls:
+- "Ⅱ의 넓이를 고리 전체 $4\\pi d^2$로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

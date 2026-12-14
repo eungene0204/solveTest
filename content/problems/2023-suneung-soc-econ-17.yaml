@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.4208, 0.497, 0.6218]
+problem:
+  body: "표는 갑국의 연도별 GDP 디플레이터를 나타낸다. 이에 대한 분석 및 추론으로 옳은 것은?"
+  conditions:
+  - "GDP 디플레이터: 2018년 90, 2019년 100, 2020년 150, 2021년 120."
+  passage: 2023-suneung-soc-econ-17
+  passageOnly: true
+  choices:
+  - "2018년도 실질 GDP는 명목 GDP보다 작다."
+  - "2019년의 물가 수준은 기준 연도와 같다."
+  - "2020년 대비 2021년의 물가 상승률은 −30%이다."
+  - "2018년과 2019년의 실질 GDP가 같다면 명목 GDP는 2019년이 2018년보다 작다."
+  - "모든 연도의 명목 GDP가 같다면 갑국의 경제 규모는 지속적으로 증가한다."
+format: choice
+answer:
+  value: "2019년의 물가 수준은 기준 연도와 같다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "GDP 디플레이터"
+  course2015: 경제
+hint: "디플레이터는 명목 GDP÷실질 GDP×100이다."
+firstIdea: "100이면 기준 연도와 물가가 같다."
+steps:
+- title: "자료의 단서"
+  body: "디플레이터 100은 명목 GDP와 실질 GDP가 같다는 뜻이다."
+  why: "정의에서 바로 나온다."
+- title: "선택지 판단"
+  body: "2019년은 물가 수준이 기준 연도와 같다."
+  why: "지수 100이 기준이다."
+pitfalls:
+- "2021년 물가 상승률은 $(120-150)/150=-20\\%$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

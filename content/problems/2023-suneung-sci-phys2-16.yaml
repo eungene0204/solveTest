@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5861, 0.915, 0.9009]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "같은 행성을 초점으로 타원 운동하는 위성 A, B의 중력 크기–시간 그래프. A는 $2F$~$8F$, 주기 $t_1$. B는 $F$~$9F$, 주기 $2t_2$, $t_2=\\sqrt2t_1$."
+  - "ㄱ. 긴반지름은 B가 A의 2배. ㄴ. $r_B$의 최솟값은 $r_A$의 최댓값보다 크다. ㄷ. 질량은 B가 A의 $\\tfrac{81}{32}$배."
+  passage: 2023-suneung-sci-phys2-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "케플러 법칙과 중력"
+  course2015: 물리학Ⅱ
+hint: "힘의 최댓값/최솟값 비가 거리비의 제곱이다."
+firstIdea: "주기비가 $2\\sqrt2$이므로 긴반지름비는 2다."
+steps:
+- title: "긴반지름"
+  body: "$T_B/T_A=2\\sqrt2$이므로 $a_B/a_A=2$. A의 $r_{max}/r_{min}=2$, B는 3이다."
+  why: "케플러 제3법칙 $T^2\\propto a^3$."
+- title: "거리와 질량"
+  body: "A의 긴반지름을 $a$라 하면 $r_A$는 $\\tfrac23a$~$\\tfrac43a$, $r_B$는 $a$~$3a$. $r_B$ 최솟값 $a$가 더 작다. $8F(\\tfrac23a)^2$와 $9Fa^2$의 비에서 $m_B/m_A=\\tfrac{81}{32}$. ㄱ, ㄷ이 옳다."
+  why: "$F=GMm/r^2$에서 $m=Fr^2/GM$이다."
+pitfalls:
+- "B의 그래프 주기는 $2t_2$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.5173, 0.915, 0.831]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "갑국은 X, 을국은 Y, 병국은 Z만 생산한다. 갑국 X의 일부는 국내 판매, 나머지는 을·병의 유일한 원료가 된다. 교역은 갑–을, 갑–병 사이에만 있다."
+  - "(억 달러) 생산액 1,000 / 2,000 / 2,100, 부가 가치 1,000 / 1,500 / ㉠, 소비 600 / 650 / 700, 투자 400 / 500 / 600, 정부 200 / 250 / 400."
+  passage: 2023-suneung-soc-econ-20
+  passageOnly: true
+  choices:
+  - "㉠은 2,000이다."
+  - "갑국에서 생산된 X재의 20%는 국내에서 판매된다."
+  - "을국의 Y재 수출액은 500억 달러이다."
+  - "을국에서 GDP 대비 X재 수입액의 비율은 25%이다."
+  - "병국의 Z재 수출액은 100억 달러이다."
+format: choice
+answer:
+  value: "갑국에서 생산된 X재의 20%는 국내에서 판매된다."
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "GDP의 생산·지출 측면"
+  course2015: 경제
+hint: "각국 순수출을 구한 뒤, 세 나라 순수출의 합이 0임을 쓰자."
+firstIdea: "순수출은 갑 −200, 을 100, 병 100억 달러다."
+steps:
+- title: "자료의 단서"
+  body: "갑의 순수출은 $1000-1200=-200$, 을은 $1500-1400=100$이므로 병은 100이고 ㉠ $=700+600+400+100=1{,}800$이다."
+  why: "무역 상대가 세 나라뿐이라 합이 0이다."
+- title: "선택지 판단"
+  body: "X 사용액은 을 $2000-1500=500$, 병 $2100-1800=300$억 달러이므로 갑의 국내 판매는 $1000-800=200$억 달러, 20%이다."
+  why: "중간재 = 생산액 − 부가 가치."
+pitfalls:
+- "을의 Y 수출액은 순수출 100+수입 500=600억 달러, 병의 Z 수출액은 400억 달러이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

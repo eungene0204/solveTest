@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 13
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.4118, 0.497, 0.6643]
+problem:
+  body: "$L$은?"
+  conditions:
+  - "높이 $5h$에서 놓은 물체가 수평 구간 Ⅰ(길이 $L$), 높이 $2h$의 Ⅱ(길이 $5d$)를 지나 높이 $3h$에서 멈춘 뒤, 되돌아와 Ⅱ에서 $4d$ 이동해 정지한다. Ⅰ, Ⅱ에서는 운동 반대 방향으로 $F_0$이 작용한다."
+  passage: 2023-suneung-sci-phys2-13
+  passageOnly: true
+  choices:
+  - "$\\frac32d$"
+  - "$2d$"
+  - "$\\frac52d$"
+  - "$3d$"
+  - "$\\frac72d$"
+format: choice
+answer:
+  value: "$3d$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "일과 역학적 에너지"
+  course2015: 물리학Ⅱ
+hint: "올라갈 때와 내려올 때의 에너지 식을 각각 세우자."
+firstIdea: "물체의 질량을 $m$, 중력 가속도를 $g$라 하면 돌아오는 구간에서 $mgh=4F_0d$다."
+steps:
+- title: "돌아오는 길"
+  body: "$3h$에서 Ⅱ(높이 $2h$)로 내려와 $4d$ 만에 멈추므로 $mgh=4F_0d$."
+  why: "멈출 때까지 줄어든 위치 에너지만큼 힘 $F_0$에 대해 일을 한다."
+- title: "올라가는 길"
+  body: "$5h$에서 $3h$까지 $2mgh=F_0(L+5d)$이므로 $8F_0d=F_0(L+5d)$, $L=3d$."
+  why: "Ⅰ, Ⅱ 전체 길이에 힘이 작용한다."
+pitfalls:
+- "돌아올 때는 Ⅱ의 $4d$만 지난다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.558, 0.497, 0.8924]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "$x$축에 나란한 도선 A($y=2d$, 전류 $I_A$), $xy$평면에 수직인 B($x=-d$, $2I_0$), C($x=d$, $I_0$). 원점 O와 $P(0,d)$에서 세 도선의 자기장 세기가 같다."
+  - "ㄱ. B, C의 전류 방향은 반대. ㄴ. 자기장은 $Q(2d,0)$에서가 P에서보다 작다. ㄷ. $I_A<3I_0$."
+  passage: 2023-suneung-sci-phys2-18
+  passageOnly: true
+  choices:
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "직선 전류에 의한 자기장"
+  course2015: 물리학Ⅱ
+hint: "A의 자기장은 평면에 수직, B·C의 자기장은 평면 안에 있다."
+firstIdea: "두 성분은 수직이라 제곱해 더한다."
+steps:
+- title: "O와 P"
+  body: "$k$를 생략하고, O에서 B, C에 의한 자기장의 세기를 $X$라 하면 $B_O^2=(I_A/2d)^2+X^2$, $B_P^2=(I_A/d)^2+\\tfrac52(I_0/d)^2$. $B_O=B_P$이려면 $X$가 $3I_0/d$(B, C 반대 방향)여야 하고, 같은 방향이면 $X=I_0/d$라 불가능하다."
+  why: "P에서 B, C의 자기장은 서로 수직이다."
+- title: "$I_A$와 Q"
+  body: "$\\tfrac34I_A^2=(9-\\tfrac52)I_0^2$에서 $I_A^2=\\tfrac{26}{3}I_0^2$, $I_A<3I_0$. Q에서는 평면 성분이 $I_0/3d$, A 성분이 $I_A/2d$로 모두 P보다 작다. 모두 옳다."
+  why: "전류 방향이 반대이면 Q에서 B, C의 자기장이 서로 반대 방향이라 일부가 상쇄된다."
+pitfalls:
+- "평면 안 자기장과 수직 자기장을 그냥 더하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

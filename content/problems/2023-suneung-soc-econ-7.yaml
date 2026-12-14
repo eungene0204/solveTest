@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.4794, 0.497, 0.9088]
+problem:
+  body: "다음 자료에 대한 옳은 분석 및 추론만을 <보기>에서 고른 것은?"
+  conditions:
+  - "수요 곡선은 가격 0~100원, 수량 0~100개를 잇는 직선(가격+수량=100). 공급자는 70명이며 최소 요구 금액 30원 20명, 50원 20명, 70원 10명, 90원 20명이 1개씩 공급한다."
+  - "ㄱ. 균형 가격은 50원이다."
+  - "ㄴ. 균형에서 판매 수입은 2,400원이다."
+  - "ㄷ. 생산자에게 1개당 10원의 세금을 부과하면 균형 거래량은 감소한다."
+  - "ㄹ. 소비자에게 1개당 20원의 보조금을 지급하면 균형 가격은 10원 상승한다."
+  passage: 2023-suneung-soc-econ-7
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄴ, ㄹ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "계단형 공급과 균형"
+  course2015: 경제
+hint: "가격대별 공급량을 누적해 수요와 만나는 곳을 찾자."
+firstIdea: "가격 50~70원 사이에서 공급량은 40개로 일정하다."
+steps:
+- title: "자료의 단서"
+  body: "누적 공급량은 30원 20개, 50원 40개, 70원 50개, 90원 70개이다. 수요량 40개가 되는 60원에서 균형을 이루어 판매 수입은 $60×40=2{,}400$원이다(ㄴ)."
+  why: "계단형 공급에서는 세로 구간에서 균형이 생길 수 있다."
+- title: "선택지 판단"
+  body: "세금 10원이면 최소 요구 금액이 40, 60, …원이 되어도 60원에서 40개로 거래량이 같다. 보조금 20원이면 수요가 가격+수량=120이 되어 70원에서 50개가 거래되므로 10원 오른다(ㄹ)."
+  why: "정책 후 균형을 다시 계산한다."
+pitfalls:
+- "균형 가격을 최소 요구 금액 중 하나로만 생각하면 50원이라 오판한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

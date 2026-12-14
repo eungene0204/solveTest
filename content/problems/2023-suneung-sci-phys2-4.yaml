@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.2096, 0.915, 0.6219]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "단진자를 5°로 당겨 놓고 길이 $L$을 바꿔 주기 $T$를 잰 실험. $T^2$–$L$ 그래프는 원점을 지나는 직선(기울기 $k$)이며, 중력 가속도 크기는 ㉠이다."
+  - "ㄱ. $T$는 $L=80$ cm일 때가 40 cm일 때의 2배이다."
+  - "ㄴ. 최대 속력은 $L=70$ cm와 50 cm일 때가 같다."
+  - "ㄷ. $4\\pi^2/k$는 ㉠에 해당한다."
+  passage: 2023-suneung-sci-phys2-4
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄷ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "단진자"
+  course2015: 물리학Ⅱ
+hint: "$T=2\\pi\\sqrt{L/g}$를 제곱해 그래프와 비교하자."
+firstIdea: "기울기는 $4\\pi^2/g$이다."
+steps:
+- title: "주기와 속력"
+  body: "$T\\propto\\sqrt L$이므로 80 cm의 주기는 40 cm의 $\\sqrt2$배이다. 최대 속력 $\\sqrt{2gL(1-\\cos5^\\circ)}$는 $L$에 따라 다르다."
+  why: "길이가 2배여도 주기는 2배가 아니다."
+- title: "중력 가속도"
+  body: "$T^2=\\dfrac{4\\pi^2}{g}L$에서 $k=4\\pi^2/g$이므로 $g=4\\pi^2/k$이다. ㄷ만 옳다."
+  why: "그래프의 기울기를 식과 대응시킨다."
+pitfalls:
+- "진폭 각도가 같아도 낙하 높이 $L(1-\\cos\\theta)$는 길이에 비례해 달라진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.3565, 0.915, 0.6115]
+problem:
+  body: "$f_1/f_0$은?"
+  conditions:
+  - "정지한 음파 측정기와 음원(진동수 $f_0$) 사이 거리: $t=0$에서 $d$, $6t_0$에서 $4d$까지 늘고, $8t_0$에 $d$가 된다. $3t_0$, $7t_0$에 낸 음파의 측정 진동수는 $f_1$, $\\tfrac{25}{21}f_1$이다."
+  passage: 2023-suneung-sci-phys2-10
+  passageOnly: true
+  choices:
+  - "$\\frac{24}{25}$"
+  - "$\\frac{23}{25}$"
+  - "$\\frac{22}{25}$"
+  - "$\\frac{21}{25}$"
+  - "$\\frac45$"
+format: choice
+answer:
+  value: "$\\frac{24}{25}$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "도플러 효과"
+  course2015: 물리학Ⅱ
+hint: "그래프 기울기로 두 구간의 속력을 비교하자."
+firstIdea: "거리-시간 그래프의 기울기에서, 멀어지는 속력을 $u$라 하면 다가오는 속력은 $3u$다."
+steps:
+- title: "속력"
+  body: "멀어지는 속력은 $d/2t_0=u$, 다가오는 속력은 $3d/2t_0=3u$이다."
+  why: "거리-시간 그래프의 기울기이다."
+- title: "진동수"
+  body: "$\\dfrac{V+u}{V-3u}=\\dfrac{25}{21}$에서 $u=V/24$이므로 $\\dfrac{f_1}{f_0}=\\dfrac{V}{V+u}=\\dfrac{24}{25}$."
+  why: "멀어지면 분모에 $+u$, 다가오면 $-3u$를 쓴다."
+pitfalls:
+- "멀어질 때와 다가올 때의 분모 부호를 서로 바꿔 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

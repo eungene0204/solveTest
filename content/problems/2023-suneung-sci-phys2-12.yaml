@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 12
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.1275, 0.497, 0.4136]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A는 $(0,L)$에서 $x$축과 30°, 속력 $v_0$로, B는 원점에서 60°, $v_B$로 동시에 발사해 같은 가속도로 운동하여 $p(\\sqrt3L,3L)$에 동시에 도달한다."
+  - "ㄱ. $v_B=\\tfrac{\\sqrt3}{2}v_0$. ㄴ. 걸린 시간 $L/v_0$. ㄷ. 가속도 크기 $\\tfrac{2\\sqrt3v_0^2}{L}$."
+  passage: 2023-suneung-sci-phys2-12
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "포물선(등가속도) 운동의 상대 운동"
+  course2015: 물리학Ⅱ
+hint: "가속도가 같으므로 두 물체의 상대 운동은 등속이다."
+firstIdea: "$x$성분 속도가 같아야 만난다."
+steps:
+- title: "상대 운동"
+  body: "$x$ 방향 처음 위치가 같으므로 $v_0\\cos30^\\circ=v_B\\cos60^\\circ$, $v_B=\\sqrt3v_0$. $y$에서 $L=(v_B\\sin60^\\circ-v_0\\sin30^\\circ)t=v_0t$이므로 $t=L/v_0$."
+  why: "같은 가속도는 상대 위치에서 사라진다."
+- title: "가속도"
+  body: "$x$: $\\sqrt3L=\\tfrac{\\sqrt3}{2}L+\\tfrac12a_xt^2$에서 $a_x=\\sqrt3v_0^2/L$. $y$: $3L=L+\\tfrac L2+\\tfrac12a_yt^2$에서 $a_y=3v_0^2/L$. 크기 $2\\sqrt3v_0^2/L$. ㄴ, ㄷ이 옳다."
+  why: "성분별 등가속도 식을 쓴다."
+pitfalls:
+- "B의 속력은 A보다 크다. 30°와 60°의 코사인을 바꾸지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

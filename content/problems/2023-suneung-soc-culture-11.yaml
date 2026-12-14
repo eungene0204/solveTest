@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: soc-culture, part: elective }
+number: 11
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.1265, 0.497, 0.5243]
+problem:
+  body: "다음은 문화 이해의 태도 A~C를 구분하는 질문에 대한 학생의 답변과 교사의 채점 결과이다. 이에 대한 설명으로 옳은 것은?"
+  conditions:
+  - "A~C는 자문화 중심주의·문화 사대주의·문화 상대주의. 질문 'A는 B·C와 달리 특정 사회의 문화를 기준으로 자문화를 낮게 평가하는가?'(갑 예, 을 예), 'C는 A·B와 달리 국수주의로 변질될 수 있다는 비판을 받는가?'(갑 예, 을 아니요), (가)(갑 ㉠, 을 아니요), (나)(갑 ㉡, 을 예). 갑 4점, 을 2점."
+  passage: 2023-suneung-soc-culture-11
+  passageOnly: true
+  choices:
+  - "㉠이 '예'라면, (나)에는 'C는 B와 달리 문화 간 우열을 평가할 수 없다고 보는가?'가 들어갈 수 있다."
+  - "㉡이 '아니요'라면, (가)에는 'A는 C와 달리 타문화와의 마찰을 초래할 가능성이 큰가?'가 들어갈 수 없다."
+  - "(가)가 'B는 A와 달리 문화의 다양성을 보존하는 데 기여하는가?'라면, ㉡은 '아니요'이다."
+  - "(나)가 'B는 C와 달리 자기 문화의 가치만을 중시하는가?'라면, ㉠은 '아니요'이다."
+  - "(가)가 'A는 B와 달리 자문화의 정체성을 상실할 수 있다는 비판을 받는가?'라면, (나)에는 'C는 A와 달리 타문화를 무비판적으로 수용할 가능성이 높은가?'가 들어갈 수 있다."
+format: choice
+answer:
+  value: "(나)가 'B는 C와 달리 자기 문화의 가치만을 중시하는가?'라면, ㉠은 '아니요'이다."
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "문화 이해의 태도"
+  course2015: 사회·문화
+hint: "갑의 4점과 을의 2점에서 ㉠, ㉡의 관계를 먼저 구하자."
+firstIdea: "㉠과 ㉡은 같은 답이다."
+steps:
+- title: "자료의 단서"
+  body: "갑의 4점으로 A는 사대주의, C는 자문화 중심주의, B는 상대주의이다. 을은 둘째 문항을 틀렸으므로 셋째·넷째 중 하나만 맞아 ㉠, ㉡이 (예, 예) 또는 (아니요, 아니요)이다."
+  why: "점수에서 조건을 뽑는다."
+- title: "선택지 판단"
+  body: "(나) 'B는 C와 달리 자기 문화만 중시'는 거짓이므로 ㉡은 아니요, 따라서 ㉠도 아니요이다."
+  why: "참·거짓을 판정한 뒤 관계를 적용한다."
+pitfalls:
+- "을이 2점이므로 (가)·(나)를 모두 맞히거나 모두 틀릴 수 없다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

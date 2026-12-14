@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: soc-econ, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.5037, 0.915, 0.9088]
+problem:
+  body: "밑줄 친 ㉠~㉣ 가치의 당해 연도 GDP 포함 여부에 대한 판단으로 옳은 것은?"
+  conditions:
+  - "㉠ 2년 탄 중고차(매입가에 ㉡ 중개 서비스 수수료를 더해 판매). ㉢ 공연 입장권을 두 배 비싸게 파는 ㉣ 암표 판매(불법)."
+  passage: 2023-suneung-soc-econ-5
+  passageOnly: true
+  choices:
+  - "㉠ 포함, ㉡ 포함, ㉢ 미포함, ㉣ 미포함"
+  - "㉠ 포함, ㉡ 미포함, ㉢ 미포함, ㉣ 포함"
+  - "㉠ 미포함, ㉡ 포함, ㉢ 포함, ㉣ 포함"
+  - "㉠ 미포함, ㉡ 포함, ㉢ 포함, ㉣ 미포함"
+  - "㉠ 미포함, ㉡ 미포함, ㉢ 포함, ㉣ 포함"
+format: choice
+answer:
+  value: "㉠ 미포함, ㉡ 포함, ㉢ 포함, ㉣ 미포함"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "국내 총생산의 측정"
+  course2015: 경제
+hint: "올해 새로 생산된 가치인지, 시장에서 합법적으로 거래되는지 따져 보자."
+firstIdea: "중고품 자체는 올해 생산물이 아니다."
+steps:
+- title: "자료의 단서"
+  body: "GDP는 당해 연도에 새로 생산해 시장에서 거래된 최종 생산물의 가치이다. 중고차는 과거에 생산되었고 중개 서비스는 올해 생산이다."
+  why: "기준은 '새로운 생산'이다."
+- title: "선택지 판단"
+  body: "공연은 올해 생산된 서비스라 입장권 가치는 포함되고, 불법 암표 거래는 집계되지 않는다."
+  why: "불법 거래는 GDP에서 빠진다."
+pitfalls:
+- "중고차 매매에서 빠지는 것은 차의 가격이고, 중개 수수료는 포함된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

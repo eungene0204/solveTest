@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-phys2, part: elective }
+number: 6
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.1275, 0.497, 0.43]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "문턱 진동수 $f_0$인 금속판에 단색광 A($7f_0$), B, C($5f_0$)를 비췄다. A, B의 정지 전압은 $V_1$, C는 $V_2$이며, 최대 광전류는 A>B이다."
+  - "ㄱ. B의 진동수는 $7f_0$. ㄴ. 세기는 A가 B보다 크다. ㄷ. $V_1=\\tfrac32V_2$."
+  passage: 2023-suneung-sci-phys2-6
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "광전 효과"
+  course2015: 물리학Ⅱ
+hint: "$eV_{\\text{정지}}=h(f-f_0)$를 쓰자."
+firstIdea: "정지 전압이 같으면 진동수가 같다."
+steps:
+- title: "진동수와 정지 전압"
+  body: "$eV_1=6hf_0$이고 B도 $V_1$이므로 B는 $7f_0$이다. $eV_2=4hf_0$이므로 $V_1=\\tfrac32V_2$이다."
+  why: "정지 전압은 최대 운동 에너지를 나타낸다."
+- title: "세기"
+  body: "진동수가 같은 A, B에서 광전류가 큰 A의 세기가 더 크다. ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "광전류는 방출 광전자 수에 비례한다."
+pitfalls:
+- "정지 전압은 빛의 세기와 무관하다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·문장형 선택지와 ㄱㄴㄷ 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
