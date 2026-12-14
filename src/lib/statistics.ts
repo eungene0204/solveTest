@@ -1,7 +1,7 @@
 import { grade9Statistics, historyStatistics } from './other-exam-statistics';
 
 export const statisticsPages = [
-  { category: 'suneung', title: '수능 통계', description: '수능 전체 응시자 수와 주요 영역·수학 선택과목별 응시 현황' },
+  { category: 'suneung', title: '수능 통계', description: '학년도별 수능 등급컷과 주요 영역·수학 선택과목별 응시 현황' },
   { category: 'mock', title: '모의고사 통계', description: '평가원 6월·9월 모의평가의 전체 및 영역별 응시 현황 비교' },
   { category: 'university', title: '대학 통계', description: '전국 대학교의 대학 소재지별 입학 현황, 경쟁률과 신입생 남녀 비율' },
   { category: 'other', title: '그 외 통계', description: '국가직 9급 공채 경쟁률과 한국사능력검정시험 회차별 인증률' },
@@ -16,11 +16,12 @@ export function statisticsPath(category: StatisticsCategory, year?: number) {
 export const universityStatisticsSource = 'https://www.data.go.kr/data/15163924/fileData.do';
 
 export type ExamCounts = [
-  board: number, total: number, korean: number, math: number, english: number,
+  source: number | string, total: number, korean: number, math: number, english: number,
   probability: number, calculus: number, geometry: number,
 ];
 
-export function examSource(board: number) {
+export function examSource(board: number | string) {
+  if (typeof board === 'string') return board;
   return `https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=${board}&lev=0&m=020402&opType=N&page=1&s=moe`;
 }
 
@@ -30,6 +31,7 @@ export const suneungStatistics: Record<number, ExamCounts> = {
   2024: [97319, 444870, 443090, 426625, 442105, 192230, 217380, 17015],
   2025: [101848, 463486, 461252, 443233, 459352, 202266, 227232, 13735],
   2026: [104758, 493896, 490989, 471374, 487941, 264355, 193395, 13624],
+  2027: ['https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793174', 488134, 485024, 466277, 481630, 299124, 154870, 12283],
 };
 
 export const mockStatistics: Record<number, [june: ExamCounts, september: ExamCounts]> = {
