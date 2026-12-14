@@ -162,6 +162,19 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     </>
   );
 
+  const pitfalls = d.pitfalls && (
+    <>
+      <h2 className="solution-heading">자주 틀리는 지점</h2>
+      <div className="pitfalls">
+        <ul>
+          {d.pitfalls.map((p, i) => (
+            <li key={i} {...html(renderInline(p))} />
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+
   // 개념 라벨은 정답을 드러낼 수 있어 풀이를 펼친 뒤(듣기는 정답 아래)에만 보인다.
   const tags = (
     <ul className="tags" aria-label="개념">
@@ -279,7 +292,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </details>
             )}
 
-            {d.answerOnly ? <>{answer}{tags}</> : (
+            {d.answerOnly ? <>{answer}{pitfalls}{tags}</> : (
               <details className="fold" id="solution" data-track="solution_open">
                 <summary>풀이 보기</summary>
                 <div className="body">
@@ -315,6 +328,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                     </>
                   )}
                   {answer}
+                  {pitfalls}
                   {tags}
                 </div>
               </details>
@@ -322,18 +336,6 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
             {d.answerOnly && (
               <p className="small muted">듣기 문항은 평가원이 대본을 공개하지 않아 풀이를 싣지 않았습니다. 문제지와 공식 정답만 정리했습니다.</p>
-            )}
-            {d.pitfalls && (
-              <>
-                <h2>자주 틀리는 지점</h2>
-                <div className="pitfalls">
-                  <ul>
-                    {d.pitfalls.map((p, i) => (
-                      <li key={i} {...html(renderInline(p))} />
-                    ))}
-                  </ul>
-                </div>
-              </>
             )}
 
             {showAd && <AdSlot client={adClient} slot={adSlot} />}
