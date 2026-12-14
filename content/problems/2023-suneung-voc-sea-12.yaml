@@ -1,0 +1,64 @@
+exam: { year: 2023, kind: suneung, subject: voc-sea, part: elective }
+number: 12
+paperType: shared
+paperPage: 3
+paperCrop: [0.09, 0.628, 0.497, 0.9025]
+problem:
+  body: "다음은 조피볼락을 사육하는 A, B양식장의 [사육 결과]이다. 이에 대한 분석 내용으로 옳은 것만을 <보기>에서 고른 것은? (단, A, B양식장의 사육 시작 시와 종료 시의 조피볼락 개체 수 및 사육 기간, 공급한 사료의 종류와 중량당 가격은 모두 같다.)"
+  conditions:
+  - "[사육 결과] (단위: kg). 조피볼락 총중량, 사육 시작 시: A양식장 200, B양식장 200. 조피볼락 총중량, 사육 종료 시: A양식장 400, B양식장 440. 총 사료 공급량: A양식장 400, B양식장 360"
+  - "ㄱ. A양식장의 생산량은 B양식장보다 많다."
+  - "ㄴ. A양식장의 사료 효율은 B양식장보다 낮다."
+  - "ㄷ. B양식장의 사료 계수는 A양식장보다 낮다."
+  - "ㄹ. B양식장의 사료 비용은 A양식장보다 많이 든다."
+  passage: 2023-suneung-voc-sea-12
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "양식장의 사육 성과 분석"
+  course2015: 수산·해운 산업 기초
+hint: "두 양식장에서 무게가 얼마나 늘었는지 구하고, 그만큼 늘리는 데 준 사료와 비교해 보세요."
+firstIdea: "사료 계수와 사료 효율은 모두 증가한 무게와 사료의 양으로 구한다. 표에서 시작과 종료의 차이를 먼저 계산한다."
+steps:
+- title: "증가한 무게"
+  body: "A양식장은 400 - 200 = 200kg, B양식장은 440 - 200 = 240kg이 늘었다. 늘어난 무게도 종료 시의 무게도 B가 많으므로 ㄱ은 틀리다."
+  why: "시작할 때의 무게는 기른 결과가 아니므로 빼고 비교한다."
+- title: "사료 효율과 사료 계수"
+  body: "사료 효율은 (증가한 무게 ÷ 사료의 양) × 100으로 A는 50%, B는 240 ÷ 360으로 약 67%이다. 사료 계수는 사료의 양 ÷ 증가한 무게로 A는 2, B는 1.5이다. ㄴ과 ㄷ은 옳다. 정답은 ③."
+  why: "사료 계수가 낮을수록 적은 사료로 많이 키운 것이므로 두 값은 서로 반대로 움직인다."
+- title: "사료 비용"
+  body: "사료의 중량당 가격이 같으므로 비용은 사료의 양에 비례한다. B의 사료는 360kg으로 A의 400kg보다 적으므로 ㄹ은 틀리다."
+  why: "단서에서 사료의 종류와 중량당 가격이 같다고 했다."
+pitfalls:
+- "사료 계수의 숫자가 크면 좋은 것으로 보기 쉽다. 사료 계수는 1kg을 늘리는 데 든 사료의 양이므로 낮을수록 좋다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
