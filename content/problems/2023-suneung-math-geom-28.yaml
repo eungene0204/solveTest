@@ -1,0 +1,67 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [0.51306,0.1282,0.90974,0.46867]
+problem:
+  body: 두 초점이 $F(c,0)$, $F'(-c,0)$ $(c>0)$인 쌍곡선 $C$와 $y$축 위의 점 $A$가 있다. 쌍곡선 $C$가 선분 $AF$와 만나는 점을 $P$, 선분 $AF'$과 만나는 점을 $P'$이라 하자. 직선 $AF$는 쌍곡선 $C$의 한 점근선과 평행하고 $\overline{AP}:\overline{PP'}=5:6$, $\overline{PF}=1$일 때, 쌍곡선 $C$의 주축의 길이는? [4점]
+  passage: 2023-suneung-math-geom-28
+  passageOnly: true
+  choices:
+    - $\frac{13}6$
+    - $\frac94$
+    - $\frac73$
+    - $\frac{29}{12}$
+    - $\frac52$
+format: choice
+answer:
+  value: $\frac94$
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 쌍곡선의 성질
+    course2015: 기하
+    course2022: 기하
+hint: 점근선과 평행하다는 조건으로 직선 $AF$의 기울어진 정도를 $a$, $c$로 나타내자.
+firstIdea: 좌우 대칭이므로 $PP'$은 $x$축에 평행하고, $P$의 $x$좌표는 $PP'$의 절반이다.
+steps:
+  - title: 길이 정하기
+    body: $\overline{AP}=5k$, $\overline{PP'}=6k$라 하면 $P$의 $x$좌표는 $3k$이다.
+    why: $A$가 $y$축 위에 있어 $P$와 $P'$은 $y$축에 대하여 대칭이다.
+  - title: 점근선 조건
+    body: 직선 $AF$가 $x$축과 이루는 예각의 코사인은 $\frac ac$이다. 따라서 $3k=5k\cdot\frac ac$에서 $a=3m$, $c=5m$, $b=4m$이다.
+    why: 점근선의 기울기의 크기는 $\frac ba$이고 $c^2=a^2+b^2$이다.
+  - title: 초점까지의 거리
+    body: $\overline{PF}=\frac ca\cdot3k-a=5k-3m=1$이다. 또 $\overline{AF}=\frac{c}{a/c}=\frac{25}3m$이고 $\overline{AF}=5k+1$이다.
+    why: 오른쪽 가지 위의 점에서 오른쪽 초점까지의 거리는 $ex-a$이다.
+  - title: 주축의 길이
+    body: $5k=1+3m$을 대입하면 $2+3m=\frac{25}3m$에서 $m=\frac38$이다. 주축의 길이는 $6m=\frac94$이다.
+    why: 주축의 길이는 $2a$이다.
+pitfalls:
+  - 주축의 길이를 $a$나 초점 사이의 거리 $2c$로 답하지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-14
+    note: 해설·정답표 없이 원문 크롭만 받은 새 맥락에서 재풀이, 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

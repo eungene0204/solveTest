@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-prob
+  part: elective
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.09857,0.1282,0.49406,0.23549]
+problem:
+  body: 흰색 마스크 $5$개, 검은색 마스크 $9$개가 들어 있는 상자가 있다. 이 상자에서 임의로 $3$개의 마스크를 동시에 꺼낼 때, 꺼낸 $3$개의 마스크 중에서 적어도 한 개가 흰색 마스크일 확률은? [3점]
+  passage: 2023-suneung-math-prob-25
+  passageOnly: true
+  choices:
+    - $\frac{8}{13}$
+    - $\frac{17}{26}$
+    - $\frac{9}{13}$
+    - $\frac{19}{26}$
+    - $\frac{10}{13}$
+format: choice
+answer:
+  value: $\frac{10}{13}$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 여사건의 확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "'적어도 한 개'의 반대 상황을 생각하자."
+firstIdea: 흰색이 한 개 이상인 경우는 여러 갈래지만, 그 반대는 세 개 모두 검은색인 한 가지다.
+steps:
+  - title: 반대 사건
+    body: 세 개가 모두 검은색일 확률은 ${}_9C_3/{}_{14}C_3=84/364=3/13$이다.
+    why: 마스크 $14$개 중 $3$개를 고르는 모든 경우는 같은 가능성으로 일어난다.
+  - title: 여사건
+    body: 구하는 확률은 $1-\frac3{13}=\frac{10}{13}$이다.
+    why: 흰색이 하나도 없는 사건을 빼면 적어도 한 개가 흰색인 사건만 남는다.
+pitfalls:
+  - 흰색이 정확히 한 개인 경우만 세지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

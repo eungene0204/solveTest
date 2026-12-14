@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 27
+paperType: odd
+paperPage: 15
+paperCrop: [0.09857,0.1282,0.49406,0.76124]
+problem:
+  body: 중심이 $O$, 반지름의 길이가 $1$이고 중심각의 크기가 $\frac\pi2$인 부채꼴 $OA_1B_1$이 있다. 호 $A_1B_1$ 위에 점 $P_1$, 선분 $OA_1$ 위에 점 $C_1$, 선분 $OB_1$ 위에 점 $D_1$을 사각형 $OC_1P_1D_1$이 $\overline{OC_1}:\overline{OD_1}=3:4$인 직사각형이 되도록 잡는다. 부채꼴 $OA_1B_1$의 내부에 점 $Q_1$을 $\overline{P_1Q_1}=\overline{A_1Q_1}$, $\angle P_1Q_1A_1=\frac\pi2$가 되도록 잡고, 이등변삼각형 $P_1Q_1A_1$에 색칠하여 얻은 그림을 $R_1$이라 하자. 그림 $R_1$에서 선분 $OA_1$ 위의 점 $A_2$와 선분 $OB_1$ 위의 점 $B_2$를 $\overline{OQ_1}=\overline{OA_2}=\overline{OB_2}$가 되도록 잡고, 중심이 $O$, 반지름의 길이가 $\overline{OQ_1}$, 중심각의 크기가 $\frac\pi2$인 부채꼴 $OA_2B_2$를 그린다. 그림 $R_1$을 얻은 것과 같은 방법으로 $R_2$를 얻는다. 이와 같은 과정을 계속하여 $n$번째 얻은 그림 $R_n$에 색칠되어 있는 부분의 넓이를 $S_n$이라 할 때, $\lim_{n\to\infty}S_n$의 값은? [3점]
+  passage: 2023-suneung-math-calc-27
+  passageOnly: true
+  choices:
+    - $\frac9{40}$
+    - $\frac14$
+    - $\frac{11}{40}$
+    - $\frac3{10}$
+    - $\frac{13}{40}$
+format: choice
+answer:
+  value: $\frac14$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 도형의 닮음과 등비급수
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: $O$를 원점에 놓고 $P_1$, $Q_1$의 좌표를 구해 보자.
+firstIdea: 첫 삼각형의 넓이와 다음 부채꼴의 반지름의 비만 알면 등비급수가 된다.
+steps:
+  - title: 첫 삼각형
+    body: $P_1\left(\frac35,\frac45\right)$, $A_1(1,0)$이므로 $\overline{P_1A_1}^2=\frac45$이고 삼각형의 넓이는 $\frac15$이다.
+    why: 빗변의 길이가 $h$인 직각이등변삼각형의 넓이는 $\frac{h^2}4$이다.
+  - title: 닮음비
+    body: 선분 $P_1A_1$의 중점에서 원점 쪽으로 빗변의 절반만큼 수직 이동하면 $Q_1\left(\frac25,\frac15\right)$이다. $\overline{OQ_1}=\frac1{\sqrt5}$이다.
+    why: $\overline{OA_1}=1$이므로 닮음비가 $\frac1{\sqrt5}$, 넓이의 비가 $\frac15$이다.
+  - title: 급수의 합
+    body: $\lim S_n=\frac{1/5}{1-1/5}=\frac14$이다.
+    why: 첫째항이 $\frac15$, 공비가 $\frac15$인 등비급수다.
+pitfalls:
+  - 넓이의 공비를 길이의 비 $\frac1{\sqrt5}$로 두지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,67 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 28
+paperType: odd
+paperPage: 15
+paperCrop: [0.51306,0.1282,0.90974,0.46836]
+problem:
+  body: 중심이 $O$이고 길이가 $2$인 선분 $AB$를 지름으로 하는 반원 위에 $\angle AOC=\frac\pi2$인 점 $C$가 있다. 호 $BC$ 위에 점 $P$와 호 $CA$ 위에 점 $Q$를 $\overline{PB}=\overline{QC}$가 되도록 잡고, 선분 $AP$ 위에 점 $R$를 $\angle CQR=\frac\pi2$가 되도록 잡는다. 선분 $AP$와 선분 $CO$의 교점을 $S$라 하자. $\angle PAB=\theta$일 때, 삼각형 $POB$의 넓이를 $f(\theta)$, 사각형 $CQRS$의 넓이를 $g(\theta)$라 하자. $\lim_{\theta\to0+}\frac{3f(\theta)-2g(\theta)}{\theta^2}$의 값은? (단, $0<\theta<\frac\pi4$) [4점]
+  passage: 2023-suneung-math-calc-28
+  passageOnly: true
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "2"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 삼각함수의 극한
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 선분 $CQ$가 선분 $AP$와 어떤 위치 관계인지 먼저 확인하자.
+firstIdea: 현의 길이가 같으면 중심각이 같다. $Q$의 위치가 $\theta$로 정해지면 $CQ$의 방향이 보인다.
+steps:
+  - title: 점의 위치
+    body: $\angle POB=2\theta$이므로 $f(\theta)=\frac12\sin2\theta$이다. 원점을 $O$로 두면 $Q(-\sin2\theta,\cos2\theta)$, $C(0,1)$, $S(0,\tan\theta)$이다.
+    why: $\overline{QC}=\overline{PB}$이므로 $\angle QOC=2\theta$이다.
+  - title: 사다리꼴 확인
+    body: 선분 $QC$의 방향각은 $\theta$이므로 $CQ\parallel AP$이다. $\overline{CQ}=2\sin\theta$이고, $C$에서 직선 $AP$까지의 거리 $\overline{QR}=\cos\theta-\sin\theta$이다.
+    why: $C-Q=2\sin\theta(\cos\theta,\sin\theta)$이고 $QR\perp CQ$이다.
+  - title: 나머지 밑변
+    body: $\overline{RS}=\sin\theta(1+\tan\theta)$이므로 $g(\theta)=\frac12(3\sin\theta+\sin\theta\tan\theta)(\cos\theta-\sin\theta)$이다.
+    why: 직선 $AP$ 방향으로 보면 $R$의 좌표는 $-\sin\theta$, $S$의 좌표는 $\sin\theta\tan\theta$이다.
+  - title: 극한
+    body: $f(\theta)$는 $\theta$와 $\theta^3$ 이상의 차이만 있고, $g(\theta)$는 $\frac32\theta-\theta^2$과 $\theta^3$ 이상의 차이만 있다. 따라서 $3f-2g$의 주된 항은 $2\theta^2$이므로 극한값은 $2$이다.
+    why: 일차항 $3\theta$가 서로 지워지므로 $g$는 이차항까지 남겨야 한다.
+pitfalls:
+  - $g(\theta)$를 $\frac32\theta$로만 근사하면 이차항이 사라진다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-14
+    note: 해설·정답표 없이 원문 크롭만 받은 새 맥락에서 재풀이, 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

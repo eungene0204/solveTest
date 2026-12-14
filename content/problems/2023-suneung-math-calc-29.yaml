@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 29
+paperType: odd
+paperPage: 16
+paperCrop: [0.09857,0.16639,0.49406,0.35203]
+problem:
+  body: 세 상수 $a,b,c$에 대하여 함수 $f(x)=ae^{2x}+be^x+c$가 다음 조건을 만족시킨다. 함수 $f(x)$의 역함수를 $g(x)$라 할 때, $\int_0^{14}g(x)\,dx=p+q\ln2$이다. $p+q$의 값을 구하시오. (단, $p,q$는 유리수이고, $\ln2$는 무리수이다.) [4점]
+  passage: 2023-suneung-math-calc-29
+  passageOnly: true
+  conditions:
+    - (가) $\lim_{x\to-\infty}\frac{f(x)+6}{e^x}=1$
+    - (나) $f(\ln2)=0$
+format: short
+answer:
+  value: "26"
+status: published
+difficulty: hard
+concepts:
+  - label: 역함수의 정적분
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: (가)의 극한이 존재하려면 분자가 어디로 가야 하는지 생각하자.
+firstIdea: 상수를 정한 뒤에는 역함수를 직접 구하지 않고, 두 그래프의 대칭을 이용해 $f$의 적분으로 바꾼다.
+steps:
+  - title: 상수 정하기
+    body: $e^x\to0$이므로 $c+6=0$이고, 극한값에서 $b=1$이다. $f(\ln2)=4a-4=0$에서 $a=1$이다.
+    why: 분모가 $0$으로 가는데 극한이 존재하면 분자도 $0$으로 가야 한다.
+  - title: 적분 구간
+    body: $f(x)=e^{2x}+e^x-6$에서 $f(\ln2)=0$, $f(\ln4)=14$이다.
+    why: $f$는 증가하므로 역함수의 구간 $[0,14]$는 $[\ln2,\ln4]$에 대응한다.
+  - title: 역함수의 적분
+    body: $\int_0^{14}g(x)\,dx=14\ln4-\int_{\ln2}^{\ln4}f(x)\,dx$이다.
+    why: $y=f(x)$ 그래프에서 가로 $\ln4$, 세로 $14$인 직사각형의 넓이를 두 부분으로 나눈 것이다.
+  - title: 계산
+    body: $\int_{\ln2}^{\ln4}f(x)\,dx=8-6\ln2$이므로 값은 $-8+34\ln2$이다. 따라서 $p+q=26$이다.
+    why: 원시함수는 $\frac12e^{2x}+e^x-6x$이다.
+pitfalls:
+  - 역함수의 적분에서 $-6x$의 값 $-6\ln2$를 뺄 때 부호를 바꾸는 것을 빠뜨리지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-14
+    note: 해설·정답표 없이 원문 크롭만 받은 새 맥락에서 재풀이, 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

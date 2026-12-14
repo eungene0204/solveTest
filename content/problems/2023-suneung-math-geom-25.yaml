@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-geom
+  part: elective
+number: 25
+paperType: odd
+paperPage: 18
+paperCrop: [0.09857,0.1348,0.49406,0.23561]
+problem:
+  body: 타원 $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ 위의 점 $(2,1)$에서의 접선의 기울기가 $-\frac12$일 때, 이 타원의 두 초점 사이의 거리는? (단, $a,b$는 양수이다.) [3점]
+  passage: 2023-suneung-math-geom-25
+  passageOnly: true
+  choices:
+    - $2\sqrt3$
+    - "4"
+    - $2\sqrt5$
+    - $2\sqrt6$
+    - $2\sqrt7$
+format: choice
+answer:
+  value: $2\sqrt6$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 타원의 접선
+    course2015: 기하
+    course2022: 기하
+hint: 접선의 방정식을 쓰고 기울기를 읽어 보자.
+firstIdea: 점이 타원 위에 있다는 조건과 기울기 조건으로 $a^2$, $b^2$이 모두 정해진다.
+steps:
+  - title: 기울기 조건
+    body: 접선은 $\frac{2x}{a^2}+\frac{y}{b^2}=1$이므로 $-\frac{2b^2}{a^2}=-\frac12$, 즉 $a^2=4b^2$이다.
+    why: 타원 위의 점 $(x_1,y_1)$에서의 접선 공식을 쓴다.
+  - title: 점의 조건
+    body: $\frac4{a^2}+\frac1{b^2}=1$에서 $b^2=2$, $a^2=8$이다.
+    why: 접점은 타원 위에 있다.
+  - title: 초점 거리
+    body: $c^2=a^2-b^2=6$이므로 거리는 $2\sqrt6$이다.
+    why: 긴지름이 $x$축 방향이다.
+pitfalls:
+  - 초점 사이의 거리는 $c$가 아니라 $2c$이다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

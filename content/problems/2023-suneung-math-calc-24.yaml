@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: suneung
+  subject: math-calc
+  part: elective
+number: 24
+paperType: odd
+paperPage: 13
+paperCrop: [0.51306,0.19409,0.90974,0.26119]
+problem:
+  body: $\lim_{n\to\infty}\frac1n\sum_{k=1}^n\sqrt{1+\frac{3k}{n}}$의 값은? [3점]
+  passage: 2023-suneung-math-calc-24
+  passageOnly: true
+  choices:
+    - $\frac43$
+    - $\frac{13}9$
+    - $\frac{14}9$
+    - $\frac53$
+    - $\frac{16}9$
+format: choice
+answer:
+  value: $\frac{14}9$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 급수와 정적분
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: $\frac kn$을 $x$로 보고 정적분으로 바꾸자.
+firstIdea: $\frac1n$은 구간의 폭, $\frac kn$은 각 구간의 오른쪽 끝점이다.
+steps:
+  - title: 정적분으로 바꾸기
+    body: 극한값은 $\int_0^1\sqrt{1+3x}\,dx$이다.
+    why: 구간 $[0,1]$을 $n$등분한 합의 극한이다.
+  - title: 적분하기
+    body: 원시함수는 $\frac29(1+3x)^{3/2}$이므로 값은 $\frac29(8-1)=\frac{14}9$이다.
+    why: 안쪽 일차식의 계수 $3$으로 나누어야 한다.
+pitfalls:
+  - 적분할 때 $\frac13$을 빠뜨리지 않는다.
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: 평가원 2023학년도 수학 정답표 홀수형 선택과목의 문항 번호·배점·정답과 대조 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: 원문 크롭과 번호·배점·발문·조건·선택지를 대조하고 풀이의 계산과 조건 적용을 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
