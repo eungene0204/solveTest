@@ -21,7 +21,7 @@ format: choice
 answer:
   value: "spielt"
   choice: 5
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: "동사의 여러 가지 뜻"
@@ -33,8 +33,8 @@ steps:
   body: "spielen은 ‘(역을) 연기하다’, ‘(작품이 어떤 곳을) 배경으로 하다’, ‘가지고 놀다, 만지작거리다’라는 뜻이 있다. ‘그녀는 경찰관 역을 한다’, ‘그 영화는 드레스덴이 배경이다’, ‘페터는 머리카락을 만지작거린다’가 된다. 정답은 ⑤."
   why: "공통 빈칸은 세 문장 모두에서 뜻이 통해야 한다."
 - title: "한 문장만 맞는 말"
-  body: "Der Film läuft in Dresden(드레스덴에서 상영 중이다)은 가능하지만 läuft는 첫째 문장에 들어갈 수 없다."
-  why: "eine Polizistin을 4격 목적어로 받을 동사가 필요하다."
+  body: "Der Film läuft in Dresden(드레스덴에서 상영 중이다)은 가능하지만 läuft는 첫째 문장에 들어갈 수 없다. findet은 첫째 문장에는 넣을 수 있지만 둘째와 셋째 문장에는 찾는 대상이 없어 맞지 않는다."
+  why: "첫째 문장에는 4격 목적어가 있고, 둘째와 셋째 문장에는 없다."
 pitfalls:
 - "둘째 문장만 보고 läuft를 고르지 않는다."
 reviews:
@@ -42,3 +42,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

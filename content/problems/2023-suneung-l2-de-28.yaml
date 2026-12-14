@@ -20,7 +20,7 @@ format: choice
 answer:
   value: "(a) am, (b) darüber"
   choice: 1
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: "전치사와 da-결합형"
@@ -35,9 +35,24 @@ steps:
   body: "‘~에 대해 이야기하다’는 sprechen über + 4격이고, 앞 내용을 받으면 darüber가 된다. ‘바로 그것에 대해 이야기하자’이므로 정답은 ①."
   why: "da(r)-는 앞에서 말한 사물이나 내용을 대신한다."
 pitfalls:
-- "(b)만 보면 ③도 맞아 보인다. ins는 방향을 나타내므로 시간 표현에 쓸 수 없다."
+- "(b)만 보면 ③도 맞아 보인다. ‘주말에’라는 때는 am으로 나타내며, ins는 4격이라 뒤의 nächsten과 어미도 맞지 않는다."
 reviews:
   - step: answer-check
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

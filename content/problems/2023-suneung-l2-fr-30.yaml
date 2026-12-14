@@ -21,12 +21,12 @@ format: choice
 answer:
   value: "a, b, c"
   choice: 5
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: "전치사 de의 쓰임"
   course2015: 프랑스어Ⅰ
-hint: "세 문장의 de 뒤에 관사가 없는 까닭을 하나씩 생각해 보세요."
+hint: "세 문장의 de 뒤에는 관사가 없습니다. 각각 관사 없이 써도 되는 자리인지 확인해 보세요."
 firstIdea: "세 문장 모두 관사 없는 de가 쓰였으므로 나라 이름, 동사 표현, 부정의 뜻으로 나누어 검사한다."
 steps:
 - title: "나라 이름과 동사 표현"
@@ -42,3 +42,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

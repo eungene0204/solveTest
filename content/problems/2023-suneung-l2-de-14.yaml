@@ -21,7 +21,7 @@ format: choice
 answer:
   value: "Wie lange möchten Sie bleiben"
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: "호텔 예약 표현"
@@ -31,7 +31,7 @@ firstIdea: "‘3박이요’는 머무는 기간을 나타낸다."
 steps:
 - title: "기간 묻기"
   body: "대답이 기간이므로 ‘얼마 동안 머무실 건가요?’인 ③이 정답이다."
-  why: "für + 기간은 예정된 동안을 나타낸다."
+  why: "für + 기간은 앞으로 얼마 동안 머물지처럼 예정된 기간을 나타낸다."
 - title: "다른 질문"
   body: "①은 짐의 위치, ②는 방의 크기, ④는 오늘 날짜, ⑤는 방의 개수를 묻는다."
   why: "drei가 세는 것은 방이 아니라 Nächte(밤)이다."
@@ -42,3 +42,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -19,7 +19,7 @@ format: choice
 answer:
   value: "exact"
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: "x의 발음"
@@ -29,7 +29,7 @@ firstIdea: "exercice는 ex- 뒤에 모음이 오는 낱말이다."
 steps:
 - title: "발음 규칙"
   body: "낱말 첫머리의 ex- 뒤에 모음이 오면 x는 [gz]로 발음한다. exact도 같은 환경이므로 정답은 ③."
-  why: "모음 사이에서 x가 울림소리로 바뀐다."
+  why: "첫머리 ex- 뒤에 모음이 이어지면 [ks]가 울림소리 [gz]로 바뀐다."
 - title: "나머지 낱말"
   body: "doux와 voix의 x는 소리 나지 않고, dixième은 [z], soixante는 [s]로 발음한다."
   why: "x의 소리는 낱말에 따라 [gz], [ks], [z], [s], 묵음으로 나뉜다."
@@ -40,3 +40,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

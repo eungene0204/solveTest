@@ -21,10 +21,10 @@ format: choice
 answer:
   value: "Du musst mich nicht fragen"
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
-- label: "허락하기"
+- label: "부탁에 답하기"
   course2015: 독일어Ⅰ
 hint: "Ja, klar와 같은 방향의 말인지, 거절하는 말인지로 선택지를 나누어 보세요."
 firstIdea: "B가 이미 흔쾌히 허락했고 A도 고맙다고 했으므로 허락을 이어 가는 말이 온다."
@@ -42,3 +42,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

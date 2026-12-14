@@ -22,7 +22,7 @@ format: choice
 answer:
   value: "Die 2 Euro sind für Sie"
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: "식당에서 계산하기"
@@ -34,7 +34,7 @@ steps:
   body: "거스름돈 2유로를 팁으로 주는 상황이므로 ‘2유로는 당신 거예요’인 ③이 정답이다."
   why: "팁을 받았기 때문에 종업원이 감사 인사를 했다."
 - title: "다른 선택지"
-  body: "현금을 건넸으므로 카드로 낸다는 ①은 맞지 않고, 거스름돈은 2유로이므로 5유로를 돌려 달라는 ④도 맞지 않다. ②와 ⑤는 금액이 대화와 다르다."
+  body: "현금을 건넸으므로 카드로 낸다는 ①은 맞지 않고, 거스름돈은 2유로이므로 5유로를 돌려 달라는 ④도 맞지 않다. 30유로는 손님이 낸 돈이지 받는 돈이 아니므로 ②도 틀리고, 음식값은 28유로이므로 ⑤도 틀리다."
   why: "숫자를 대화의 금액과 대조한다."
 pitfalls:
 - "58유로는 28과 30을 더한 값이다. 30유로는 음식값이 아니라 건넨 돈이다."
@@ -43,3 +43,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

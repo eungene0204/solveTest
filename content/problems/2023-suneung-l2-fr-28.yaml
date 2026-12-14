@@ -4,7 +4,7 @@ paperType: shared
 paperPage: 4
 paperCrop: [0.507, 0.3924, 0.908, 0.4996]
 problem:
-  body: "문장 표현이 옳지 않은 것은?"
+  body: "문장 표현이 옳지 ⟪않은⟫ 것은?"
   conditions:
   - "다섯 문장 가운데 어법에 맞지 않는 것을 고른다."
   passage: 2023-suneung-l2-fr-28
@@ -19,7 +19,7 @@ format: choice
 answer:
   value: "Elle laisse ouvrir la porte son ami."
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: "동사원형을 이끄는 동사의 어순"
@@ -28,8 +28,8 @@ hint: "두 번째 동사인 동사원형에 자기 목적어가 있는지, 그 �
 firstIdea: "모두 ‘동사 + 동사원형’ 구문이므로 동사원형의 주어와 목적어의 자리를 확인한다."
 steps:
 - title: "틀린 어순"
-  body: "④에서 문을 여는 사람은 son ami이고 ouvrir에는 목적어 la porte가 있다. laisser는 행동하는 사람을 동사원형 앞에 두어 Elle laisse son ami ouvrir la porte라고 해야 한다. 정답은 ④."
-  why: "행동하는 사람과 목적어를 동사원형 뒤에 나란히 두면 관계를 알 수 없다."
+  body: "④에서 문을 여는 사람은 son ami이고 ouvrir에는 목적어 la porte가 있다. 이때 행동하는 사람을 전치사 없이 쓰려면 동사원형 앞에 두어 Elle laisse son ami ouvrir la porte라고 한다. 정답은 ④."
+  why: "목적어 la porte 뒤에 son ami를 전치사 없이 덧붙일 수는 없다."
 - title: "옳은 문장"
   body: "①의 faire는 동사원형을 바로 뒤에 두므로 fait venir son fils가 맞다. ②, ③의 지각 동사와 ⑤의 envoyer는 행동하는 사람이나 사물을 동사원형 앞에 두었다."
   why: "faire 구문은 어순이 다르므로 따로 익힌다."
@@ -40,3 +40,18 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

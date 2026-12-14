@@ -26,12 +26,12 @@ format: choice
 answer:
   value: "b-c-a"
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: "공항에서의 대화"
   course2015: 프랑스어Ⅰ
-hint: "각 빈칸 바로 뒤의 대답이 생김새, 부탁에 대한 응답, 출발지 중 무엇인지 보세요."
+hint: "각 빈칸 바로 뒤의 대답이 출발지, 생김새, 부탁에 대한 응답 중 무엇인지 보세요."
 firstIdea: "빈칸이 모두 질문이므로 다음 사람의 대답에서 거꾸로 질문을 정한다."
 steps:
 - title: "대답과 짝짓기"
@@ -44,3 +44,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

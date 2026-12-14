@@ -20,13 +20,13 @@ format: choice
 answer:
   value: "단계1"
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: "관리기의 시동 조작"
   course2015: 농업 기초 기술
-hint: "각 단계가 연료, 전기, 동력 전달 중 무엇과 관련되는지 적고, 시동할 때 기계가 움직여도 되는지 생각해 보세요."
-firstIdea: "단계마다 시동에 필요한 상태인지 확인하면 어긋난 조작을 찾을 수 있다."
+hint: "각 단계가 연료, 전기, 동력 전달 중 무엇과 관련되는지 적고, 시동을 걸 때 알맞은 위치인지 확인해 보세요."
+firstIdea: "[순서]대로 다시 해도 시동이 걸리지 않았으므로, 적힌 순서 가운데 시동 조건에 맞지 않는 단계가 있다."
 steps:
 - title: "잘못된 단계"
   body: "주클러치는 엔진의 동력을 바퀴와 작업기로 전달하거나 끊는 장치이다. 시동할 때는 ‘끊김’ 위치에 두어야 하는데 ‘연결’로 두었으므로 단계 1이 원인이다. 정답은 ①."
@@ -41,3 +41,14 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

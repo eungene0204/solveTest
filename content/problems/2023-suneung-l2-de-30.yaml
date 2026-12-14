@@ -22,7 +22,7 @@ format: choice
 answer:
   value: "b, c"
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: "동사가 요구하는 격과 전치사"
@@ -34,7 +34,7 @@ steps:
   body: "zeigen auf + 4격은 ‘~을 가리키다’이고 Wagen은 남성이므로 auf ihren roten Wagen이 맞다(b). versprechen은 사람은 3격, 사물은 4격으로 받으므로 ihr ein Eis가 맞다(c). 정답은 ③."
   why: "방향을 나타내는 auf 뒤에는 4격이 온다."
 - title: "틀린 문장"
-  body: "glauben은 사람을 3격으로 받으므로 dich가 아니라 dir여야 한다(a). reisen은 목적어를 바로 받지 않으므로 um die ganze Welt reisen이라고 해야 한다(d)."
+  body: "glauben은 사람을 3격으로 받으므로 dich가 아니라 dir여야 한다(a). reisen은 목적어를 바로 받지 않으므로 um die ganze Welt나 durch die ganze Welt처럼 전치사가 있어야 한다(d)."
   why: "a는 격, d는 전치사가 잘못되었다."
 pitfalls:
 - "‘너를 믿다’, ‘세계를 여행하다’라는 우리말 조사 때문에 a와 d를 맞다고 보기 쉽다."
@@ -43,3 +43,18 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
