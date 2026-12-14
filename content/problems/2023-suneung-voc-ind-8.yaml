@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: voc-ind, part: elective }
+number: 8
+paperType: shared
+paperPage: 2
+paperCrop: [0.507, 0.1265, 0.908, 0.3733]
+problem:
+  body: "다음 소방 안전 교육 사례에 대한 분석 내용으로 적절한 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "소방 안전 교육. ○○기업에서 작업자 A씨가 금형 교체 작업 후 금형 일부분을 LPG 토치로 가열하던 중 작업자의 부주의로 인해 토치 불꽃이 근처에 적재된 포장용 종이 상자에 옮겨 붙어 화재가 발생하였습니다. 이에 물을 뿌려 발화점 이하로 온도를 낮추는 소화 방법으로 초기에 화재를 진압할 수 있었습니다."
+  - "ㄱ. 화재 유형의 구분색은 ‘백색’이다."
+  - "ㄴ. 화재의 초기 소화 방법은 ‘냉각 소화법’에 해당한다."
+  - "ㄷ. 발생한 화재에서 토치 불꽃은 연소의 3요소 중 ‘점화원’에 해당한다."
+  passage: 2023-suneung-voc-ind-8
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "화재의 분류와 소화 방법"
+  course2015: 공업 일반
+hint: "실제로 불이 붙어 탄 물질이 무엇인지 찾고, 물을 뿌려 무엇을 변화시켰는지 확인해 보세요."
+firstIdea: "화재 유형은 탄 물질로, 소화 방법은 연소의 요소 가운데 무엇을 없앴는지로 정하므로 사례에서 두 가지를 찾는다."
+steps:
+- title: "화재 유형"
+  body: "불이 붙은 것은 종이 상자이므로 일반 화재(A급)이고 구분색은 백색이다. ㄱ은 옳다."
+  why: "종이, 나무, 섬유처럼 타고 나서 재가 남는 물질의 화재가 A급이다."
+- title: "소화 방법과 연소의 3요소"
+  body: "물을 뿌려 발화점 이하로 온도를 낮추었으므로 냉각 소화법이다(ㄴ). 종이 상자는 가연물, 토치 불꽃은 불을 붙인 점화원이다(ㄷ). 모두 옳으므로 정답은 ⑤."
+  why: "연소의 3요소는 가연물, 산소 공급원, 점화원이다."
+pitfalls:
+- "LPG 토치가 나온다고 가스 화재로 분류하지 않는다. 가스는 불꽃을 내는 데 쓰였고, 화재로 탄 것은 종이 상자이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. 발문·선택지와 기호 배열은 PDF 텍스트와 스크립트 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 이미지는 최종 크롭을 전부 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

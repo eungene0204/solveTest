@@ -2250,6 +2250,17 @@ export const EXAMS: Exam[] = [
   {
     year: 2023,
     kind: 'suneung',
+    subject: 'voc-ind',
+    part: 'elective',
+    count: 20,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=ac023993684d663e8e589d44512e7899',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=576a1469866c3a9a447b93aafc3635bc',
+    rights: { ...UNCHECKED },
+  },
+  {
+    year: 2023,
+    kind: 'suneung',
     subject: 'l2-de',
     part: 'elective',
     count: 30,
