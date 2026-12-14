@@ -226,9 +226,17 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               // eslint-disable-next-line @next/next/no-img-element
               <img className="problem-passage" src={`/passages/${pr.passage}.png`} alt={`${title} 문제 전체 (공식 문제지 일부)`} />
             )}
-            <div className={pr.passageOnly ? 'sr-only' : undefined}>
+            {pr.passage && pr.questionImage && (
+              <>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="problem-passage" src={`/passages/${pr.passage}.png`} alt={`${title} 지문 또는 자료 (공식 문제지 일부)`} />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="problem-passage" src={`/passages/${problem.id}-question.png`} alt={`${title} 발문과 선택지 (공식 문제지 일부)`} />
+              </>
+            )}
+            <div className={pr.passageOnly || pr.questionImage ? 'sr-only' : undefined}>
               <div className="problem-text" {...html(essayUniversity ? renderMarkdown(pr.body) : withNumber(d.number, renderMarkdown(pr.body)))} />
-              {pr.passage && !pr.passageOnly && (
+              {pr.passage && !pr.passageOnly && !pr.questionImage && (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   className="problem-passage"
@@ -263,7 +271,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
                 : d.exam.kind === 'grade9'
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
-                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && (pr.passageOnly ? ' · 문제 이미지는 공식 문제지 일부' : ' · 지문은 공식 문제지 일부')}
+                  : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && (pr.passageOnly || pr.questionImage ? ' · 문제 이미지는 공식 문제지 일부' : ' · 지문은 공식 문제지 일부')}
               </p>
             )}
           </section>

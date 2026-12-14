@@ -30,6 +30,8 @@ function loadProblem(file: string): Problem {
   const passage = result.data.problem?.passage;
   if (passage && !existsSync(path.join(process.cwd(), 'public/passages', `${passage}.png`)))
     throw new Error(`public/passages/${passage}.png 없음 (npm run crop)`);
+  if (result.data.problem?.questionImage && !existsSync(path.join(process.cwd(), 'public/passages', `${id}-question.png`)))
+    throw new Error(`public/passages/${id}-question.png 없음 (npm run crop)`);
   return { id, data: result.data };
 }
 

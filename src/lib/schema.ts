@@ -56,6 +56,8 @@ export const problemFields = z.object({
       passage: z.string().regex(/^[\w-]+$/).optional(),
       /** passage 이미지가 발문·자료·선택지를 모두 담은 문항 전체 크롭일 때 true. 화면에는 이미지만 보이고 나머지 텍스트는 스크린리더용으로만 남는다(ADR 0007). */
       passageOnly: z.literal(true).optional(),
+      /** 지문을 함께 쓰는 문항에서 true. passage(공통 지문) 아래에 public/passages/<문항 id>-question.png(발문·보기·선택지 크롭)를 보여주고, 텍스트는 스크린리더용으로만 남는다(ADR 0007). */
+      questionImage: z.literal(true).optional(),
       /** src/figures/<이름>.svg 의 이름. 그래프·도형을 SVG로 다시 그린 것 */
       figure: z.string().optional(),
       /** 조건 상자의 항목. "(가) ...", "ㄱ. ..." 형태로 쓰면 라벨이 내어쓰기된다. 라벨 없는 항목은 그대로 보인다. */
@@ -177,6 +179,7 @@ export function publishBlockers(p: ProblemData): string[] {
     : [];
   const text = [...problemText, p.translation ?? '', p.hint ?? '', p.firstIdea ?? '', ...(p.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(p.pitfalls ?? []), p.answer.value];
   if (pr?.passageOnly && !pr.passage) out.push('passageOnly인데 문항 이미지(problem.passage) 없음');
+  if (pr?.questionImage && (!pr.passage || pr.passageOnly)) out.push('questionImage는 공통 지문(problem.passage)과 함께 쓰고 passageOnly와 겹치지 않아야 함');
   if (text.some((t) => TODO.test(t))) out.push('본문에 TODO가 남아 있음');
   if (p.changelog.length === 0) out.push('수정 기록(changelog) 없음');
   return out;

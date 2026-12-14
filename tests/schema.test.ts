@@ -57,6 +57,11 @@ describe('공개 조건', () => {
     const r = problemSchema.safeParse({ ...base, reviews: base.reviews.slice(0, 1) });
     expect(r.success).toBe(false);
   });
+  it('questionImage는 공통 지문이 있어야 한다', () => {
+    const problem = { ...base.problem, questionImage: true };
+    expect(publishBlockers(problemSchema.parse({ ...base, problem: { ...problem, passage: '2027-suneung-math-1' }, status: 'draft' }))).not.toContainEqual(expect.stringContaining('questionImage'));
+    expect(publishBlockers(problemSchema.parse({ ...base, problem, status: 'draft' }))).toContainEqual(expect.stringContaining('questionImage'));
+  });
   it('고난도는 독립 재풀이가 필요', () => {
     const p = problemFields.parse({ ...base, difficulty: 'hard' });
     expect(publishBlockers(p)).toEqual(['독립 재풀이 기록 없음']);
