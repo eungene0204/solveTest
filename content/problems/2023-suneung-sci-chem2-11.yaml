@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.4429, 0.91, 0.7112]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) 100 mL: [HA] = 0.2 M, $[A^-]$ = 0.4 M, pH 5.0. (나) 200 mL: [HA] = 0.1 M, $[A^-]$ = $a$ M, pH 5.0."
+  - "ㄱ. $a=0.2$. ㄴ. (가)에 1 M NaA 10 mL를 넣으면 pH < 5.0. ㄷ. (나)에 1 M HCl 1 mL를 넣으면 $[A^-]>2[HA]$."
+  passage: 2023-suneung-sci-chem2-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "완충 용액"
+  course2015: 화학Ⅱ
+hint: "두 용액의 pH가 같다는 것에서 두 농도의 비를 비교하자."
+firstIdea: "같은 온도에서 pH가 같으면 $[A^-]/[HA]$가 같다."
+steps:
+- title: "a"
+  body: "$\\dfrac{a}{0.1}=\\dfrac{0.4}{0.2}$이므로 $a=0.2$이다. ㄱ은 옳다."
+  why: "$K_a=[H_3O^+][A^-]/[HA]$를 쓴다."
+- title: "첨가"
+  body: "NaA를 넣으면 $[A^-]/[HA]$가 커져 pH는 5.0보다 커진다. (나)에 HCl 0.001 mol을 넣으면 HA 0.021 mol, $A^-$ 0.039 mol이라 $0.039<0.042$이다. ㄴ, ㄷ은 틀리다."
+  why: "넣은 $H^+$는 $A^-$와 반응해 HA가 된다."
+pitfalls:
+- "HCl을 넣으면 $A^-$의 감소뿐 아니라 HA의 증가도 함께 반영한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

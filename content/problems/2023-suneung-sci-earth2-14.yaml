@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1285, 0.91, 0.5009]
+problem:
+  body: "이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "우리은하 회전 속도 곡선. a=1 kpc에서 220 km/s, b=3 kpc에서 200 km/s이고 ㉠(10~13 kpc)에서는 속도가 거의 일정하다."
+  - "ㄱ. ㉠에서 세페이드의 회전은 케플러 회전. ㄴ. $M_b>3M_a$. ㄷ. 회전 속도로 구한 질량이 빛을 내는 천체의 총질량보다 크다."
+  passage: 2023-suneung-sci-earth2-14
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄷ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "은하의 회전 속도와 질량"
+  course2015: 지구과학Ⅱ
+hint: "원운동을 떠올려, 반지름 안의 질량에 속도와 거리가 어떻게 들어가는지 따져 보자."
+firstIdea: "두 거리의 속도를 그래프에서 읽어 비교한다."
+steps:
+- title: "케플러"
+  body: "케플러 회전이면 속도가 $1/\\sqrt r$로 줄어야 하는데 거의 일정하다. ㄱ은 틀리다."
+  why: "바깥에도 질량이 많다는 뜻이다."
+- title: "질량"
+  body: "$M\\propto v^2r$: $M_a\\propto48400$, $M_b\\propto120000<3\\times48400$. ㄴ은 틀리다."
+  why: "원운동에서 $M=v^2r/G$."
+- title: "암흑 물질"
+  body: "평탄한 회전 곡선은 빛을 내지 않는 물질이 있음을 보여 준다. ㄷ만 옳다."
+  why: "빛을 내는 물질만 있다면 바깥에서 속도가 줄어야 한다."
+pitfalls:
+- "b가 a의 3배라고 질량도 3배를 넘는다고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1285, 0.91, 0.4964]
+problem:
+  body: "$\\dfrac{a}{x\\times b}$는?"
+  conditions:
+  - "$2A+B\\rightleftharpoons2C$. 외부 $P$ atm, $T$ K에서 (가)에 B 4 g, C 20 g(30 L), (나)에 B 4 g(10 L)."
+  - "평형 Ⅰ: $T$, (가) 밀도 $x$ g/L, $K=a$. 평형 Ⅱ(꼭지 열림): $T$, 49/80 g/L. 평형 Ⅲ: $\\tfrac76T$, 1/2 g/L, $K=b$."
+  passage: 2023-suneung-sci-chem2-20
+  passageOnly: true
+  choices:
+  - "12"
+  - "14"
+  - "16"
+  - "18"
+  - "20"
+format: choice
+answer:
+  value: "12"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "화학 평형과 기체의 밀도"
+  course2015: 화학Ⅱ
+hint: "(나)의 B 4 g이 10 L라는 것으로 부피를 기체의 양의 단위로 삼자."
+firstIdea: "밀도 = 전체 질량/전체 부피이므로 밀도에서 전체 기체의 양이 나온다."
+steps:
+- title: "단위"
+  body: "$T$에서 1 L에 해당하는 양을 1단위로 하면 (나)의 B 4 g이 10 L이므로 10단위이고, (가)의 C는 $30-10=20$단위이다. B 1단위는 0.4 g, C는 1 g, A는 0.8 g이다."
+  why: "$2M_A+M_B=2M_C$를 쓴다."
+- title: "Ⅱ"
+  body: "전체 28 g이므로 부피 $\\tfrac{320}{7}$ L. C $2z$가 분해되면 전체 $40+z=\\tfrac{320}{7}$, $z=\\tfrac{40}{7}$. A $\\tfrac{80}{7}$, B $\\tfrac{180}{7}$, C $\\tfrac{60}{7}$에서 $K=1$(단위 상수 생략), 즉 $a=1$."
+  why: "$K=\\dfrac{n_C^2V}{n_A^2n_B}$이다."
+- title: "Ⅲ"
+  body: "부피 56 L, 온도 $\\tfrac76T$이므로 양은 48단위, $z=8$. A 16, B 28, C 4에서 $b=\\tfrac18$."
+  why: "같은 압력에서 1단위의 부피는 온도에 비례해 $\\tfrac76$ L가 된다."
+- title: "Ⅰ"
+  body: "(가)에서 C $2w$가 분해되면 A $2w$, B $10+w$, C $20-2w$, 부피 $30+w$ L이다. $K=1$에서 $w=6$, 부피 36 L, 질량 24 g이라 $x=\\tfrac23$. $\\dfrac{a}{xb}=12$."
+  why: "(나)에는 B만 있어 반응이 일어나지 않는다."
+pitfalls:
+- "평형 Ⅲ에서 온도가 달라진 것을 무시하고 56 L를 56단위로 세지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1285, 0.91, 0.4606]
+problem:
+  body: "$a\\times\\dfrac{\\text{Ⅰ에서 }P_2}{P_1}$는?"
+  conditions:
+  - "$A+B\\rightleftharpoons C$, $K=a$. 30 L 용기에 A 5, B 6 mol, 20 L 용기에 A 3, B 3 mol, 실린더에 A 1 mol($P_1$ atm, 고정)."
+  - "평형 Ⅰ에서 C는 $2x$, $x$ mol이고 30 L 용기의 압력은 $P_2$. 꼭지를 모두 열고 고정 장치를 풀면 평형 Ⅱ의 실린더 부피는 10 L이다."
+  passage: 2023-suneung-sci-chem2-16
+  passageOnly: true
+  choices:
+  - "6"
+  - "8"
+  - "10"
+  - "12"
+  - "15"
+format: choice
+answer:
+  value: "6"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "화학 평형"
+  course2015: 화학Ⅱ
+hint: "두 강철 용기의 평형 상수가 같다는 식으로 $x$를 구하자."
+firstIdea: "온도가 같으면 용기가 달라도 $K$가 같다."
+steps:
+- title: "평형 Ⅰ"
+  body: "$\\dfrac{60x}{(5-2x)(6-2x)}=\\dfrac{20x}{(3-x)^2}$에서 $x=1$이고 $a=5$이다."
+  why: "$x=3$은 A의 양이 음수가 되어 제외한다."
+- title: "평형 Ⅱ"
+  body: "전체 60 L에 처음 A 9, B 9 mol이 있다. C를 $z$ mol이라 하면 $\\dfrac{60z}{(9-z)^2}=5$에서 $z=3$, 전체 15 mol이다."
+  why: "중간 평형을 거쳐도 처음 양에서 계산하면 된다."
+- title: "압력비"
+  body: "고정 장치를 풀었으므로 평형 Ⅱ의 압력은 외부 압력 $P_1$이다. $P_1$은 15 mol/60 L, $P_2$는 9 mol/30 L에 해당하므로 $P_2/P_1=\\tfrac65$이다. 곱은 6이다."
+  why: "같은 온도에서 압력은 몰 농도에 비례한다."
+pitfalls:
+- "평형 Ⅱ의 전체 부피에서 강철 용기 50 L를 빠뜨리지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

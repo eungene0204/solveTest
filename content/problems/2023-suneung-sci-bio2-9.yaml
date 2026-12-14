@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.7016, 0.495, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(㉠ 있음, ㉡ 없음) → (㉠ 없음, ㉡ 있음) → (㉠ 있음, ㉡ 없음) 순으로 바꿨을 때 마지막 구간 시작($t_1$) 직후에만 광합성 속도가 잠깐 증가했다. ㉠, ㉡은 빛과 CO₂이다."
+  - "ㄱ. ㉠은 빛. ㄴ. 구간 Ⅰ에서 CO₂ 고정이 일어난다. ㄷ. 스트로마의 NADPH 농도는 $t_1$일 때가 $t_2$일 때보다 낮다."
+  passage: 2023-suneung-sci-bio2-9
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "광합성의 요인"
+  course2015: 생명과학Ⅱ
+hint: "어느 조건을 먼저 준 뒤에야 속도가 잠깐 솟는지 보자."
+firstIdea: "마지막 구간의 일시적인 증가는 바로 앞 구간에서 쌓인 물질이 있다는 뜻이다."
+steps:
+- title: "조건"
+  body: "세 번째 구간에서 속도가 잠깐 오르려면 앞 구간에서 명반응 산물이 쌓였어야 한다. 따라서 ㉡은 빛, ㉠은 CO₂이고 ㄱ은 틀리다."
+  why: "빛에서 만든 ATP와 NADPH가 남아 있어야 한다."
+- title: "보기"
+  body: "구간 Ⅰ에서는 CO₂가 고정된다. $t_1$에는 쌓인 NADPH가 많고 $t_2$에는 소모되어 적으므로 ㄷ은 틀리고 ㄴ만 옳다."
+  why: "빛이 없으면 NADPH가 새로 생기지 않는다."
+pitfalls:
+- "㉠을 빛으로 놓으면 마지막에 CO₂가 없어 속도가 솟을 수 없다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

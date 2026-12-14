@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.3659, 0.91, 0.6392]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "X(가닥 $X_1$, $X_2$)에서 (㉠+㉡)/(㉢+㉣)=3/4, 수소 결합 170개. ㉠은 퓨린, ㉡은 피리미딘. $X_1$에서 ㉠/㉡=2/3, ㉢/㉣=3/5, G/A=4/5."
+  - "ㄱ. 뉴클레오타이드는 140개. ㄴ. ㉢은 T. ㄷ. $X_2$의 ㉡은 18개."
+  passage: 2023-suneung-sci-bio2-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "DNA의 염기 조성"
+  course2015: 생명과학Ⅱ
+hint: "(㉠+㉡)/(㉢+㉣)이 1이 아니라는 데서 ㉠과 ㉡의 관계를 정하자."
+firstIdea: "이중 가닥에서 A=T, G=C이므로 ㉠과 ㉡이 상보적이어야 비가 3/4이 될 수 있다."
+steps:
+- title: "염기쌍"
+  body: "㉠과 ㉡은 상보적이고 ㉢과 ㉣도 상보적이다. ㉠=A로 두면 X의 비 3/4과 $X_1$의 G/A=4/5를 동시에 만족할 수 없으므로 ㉠=G, ㉡=C이다."
+  why: "㉠이 퓨린이므로 A 또는 G이다."
+- title: "개수"
+  body: "$X_1$에서 G=$2k$, C=$3k$, (㉢, ㉣)=$(3m, 5m)$이면 $5k:8m=3:4$에서 $5k=6m$. G/A=4/5에서 ㉢=A, ㉣=T이다."
+  why: "A $=\\tfrac54$G $=3m$이 되어야 한다."
+- title: "수소 결합"
+  body: "$34m=170$에서 $m=5$, $k=6$이다. $X_1$은 G 12, C 18, A 15, T 25이므로 X의 뉴클레오타이드는 140개이고, $X_2$의 C는 12개이다. ㄱ만 옳다."
+  why: "G−C 쌍은 3개, A−T 쌍은 2개의 수소 결합을 한다."
+pitfalls:
+- "$X_2$의 C 수를 $X_1$의 C 수와 같다고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

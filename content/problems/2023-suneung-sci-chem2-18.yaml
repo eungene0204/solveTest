@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.1285, 0.495, 0.4158]
+problem:
+  body: "㉠에서 A(g)의 몰 분율은?"
+  conditions:
+  - "$A\\to B+2C$. 실린더(외부 $P$ atm)에 A 40 g. 생성된 B의 질량-밀도 그래프에서 (4/5 g/L, 5 g), ㉠(6/7 g/L), (9/10 g/L, 5/2 g)."
+  passage: 2023-suneung-sci-chem2-18
+  passageOnly: true
+  choices:
+  - "2/3"
+  - "3/4"
+  - "4/5"
+  - "5/6"
+  - "6/7"
+format: choice
+answer:
+  value: "3/4"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "기체의 밀도와 양적 관계"
+  course2015: 화학Ⅱ
+hint: "질량이 일정하므로 밀도에서 부피를 구하자."
+firstIdea: "B 1 mol이 생길 때마다 기체는 2 mol 늘어난다."
+steps:
+- title: "부피"
+  body: "전체 질량 40 g이므로 밀도 $\\tfrac45$, $\\tfrac67$, $\\tfrac9{10}$에서 부피는 $50$, $\\tfrac{140}{3}$, $\\tfrac{400}{9}$ L이다."
+  why: "$V=m/d$이다."
+- title: "처음 부피"
+  body: "B 5 g과 2.5 g의 부피 차 $\\tfrac{50}{9}$ L가 B 2.5 g 생성에 따른 증가량이다. 처음 부피는 $50-\\tfrac{100}{9}=\\tfrac{350}{9}$ L이다."
+  why: "부피 증가량은 생성된 B의 질량에 비례한다."
+- title: "㉠"
+  body: "증가량은 $\\tfrac{140}{3}-\\tfrac{350}{9}=\\tfrac{70}{9}$ L이므로 B의 부피는 $\\tfrac{35}{9}$ L, 남은 A는 $\\tfrac{315}{9}$ L이다. A의 몰 분율은 $\\tfrac{315}{420}=\\tfrac34$."
+  why: "같은 온도·압력에서 부피비가 몰비이다."
+pitfalls:
+- "부피 증가량을 B의 부피로 그대로 쓰지 않는다. 증가량은 B의 2배이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

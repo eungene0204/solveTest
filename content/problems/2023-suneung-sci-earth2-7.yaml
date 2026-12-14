@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.6859, 0.495, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "북반구, 남북 방향 등압선(4 hPa 간격, 거리 d). A에서 북풍 계열 지상풍이 10 m/s로 불고 등압선과 60°를 이룬다. 공기 밀도 1.0 kg/m³, $2\\Omega\\sin\\phi=10^{-4}$/s."
+  - "ㄱ. 기압은 서쪽이 높다. ㄴ. 전향력이 마찰력보다 크다. ㄷ. d는 100 km."
+  passage: 2023-suneung-sci-earth2-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "지상풍"
+  course2015: 지구과학Ⅱ
+hint: "지상풍에 작용하는 세 힘을 벡터로 그리자."
+firstIdea: "마찰력은 바람 반대 방향, 전향력은 바람의 직각 방향이라 둘의 합이 기압 경도력과 맞선다."
+steps:
+- title: "기압"
+  body: "북풍 계열이고 북반구이므로 저기압은 동쪽이다. 서쪽이 높아 ㄱ은 옳다."
+  why: "바람은 저기압을 왼쪽에 두고 비스듬히 분다."
+- title: "힘"
+  body: "기압 경도력 $G$를 분해하면 전향력 $=G\\cos60^\\circ$, 마찰력 $=G\\sin60^\\circ$이므로 마찰력이 더 크다. ㄴ은 틀리다."
+  why: "전향력과 마찰력은 서로 수직이다."
+- title: "d"
+  body: "$fv=10^{-3}$에서 $G=2\\times10^{-3}$ m/s². $d=\\dfrac{400}{1.0\\times2\\times10^{-3}}$ m = 200 km이다. ㄷ은 틀리다."
+  why: "$G=\\dfrac{\\Delta P}{\\rho d}$."
+pitfalls:
+- "지균풍처럼 전향력을 기압 경도력과 같다고 놓지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

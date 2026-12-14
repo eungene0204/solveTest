@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.6218, 0.495, 0.905]
+problem:
+  body: "이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가)는 0° 선이 비스듬히 지나며 A는 −15° 선 위, B는 0° 선 위이다. (나)는 0° 선이 적도 부근을 가로로 지나며 A는 B보다 복각이 크다."
+  - "ㄱ. 복각 분포는 (가). ㄴ. 자침 N극과 진북이 이루는 각은 A>B. ㄷ. 수평 자기력/전 자기력은 B>A."
+  passage: 2023-suneung-sci-earth2-18
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "지구 자기장"
+  course2015: 지구과학Ⅱ
+hint: "0° 선이 어떻게 지나가는지 비교해 편각과 복각을 나누자."
+firstIdea: "복각 0°선(자기 적도)은 대체로 지리적 적도를 따라간다."
+steps:
+- title: "구분"
+  body: "적도를 따라 0° 선이 있고 고위도로 갈수록 커지는 (나)가 복각, (가)가 편각이다. ㄱ은 틀리다."
+  why: "복각은 자기 적도에서 0°이다."
+- title: "비교"
+  body: "편각 크기는 A가 15°, B가 0°로 A가 크다. 수평/전 자기력 = $\\cos$(복각)이고 B의 복각이 작아 B가 크다. ㄴ, ㄷ이 옳다."
+  why: "편각은 자북과 진북이 이루는 각이다."
+pitfalls:
+- "편각의 부호(−)를 크기 비교에 그대로 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

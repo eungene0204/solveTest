@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.6595, 0.495, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "해수면의 물 입자는 타원 운동을 하며, 그림에서 마루의 입자는 동쪽으로 움직인다. 이 해파는 천해파와 심해파 중 하나이다."
+  - "ㄱ. 진행 방향은 서→동. ㄴ. 속도는 파장의 제곱근에 비례. ㄷ. 내려갈수록 궤적의 짧은반지름이 작아진다."
+  passage: 2023-suneung-sci-earth2-2
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "해파"
+  course2015: 지구과학Ⅱ
+hint: "마루에서 물 입자가 움직이는 방향과 궤적의 모양을 보자."
+firstIdea: "해수면에서 궤적이 타원인 것이 해파의 종류를 알려 준다."
+steps:
+- title: "진행 방향과 종류"
+  body: "마루에서 입자가 움직이는 방향이 파의 진행 방향이므로 서→동이다. 타원 궤도이므로 천해파이다."
+  why: "심해파는 원운동을 한다."
+- title: "보기"
+  body: "천해파 속도는 $\\sqrt{gh}$로 수심에 따라 정해진다. 해저면으로 갈수록 짧은반지름은 작아진다. ㄱ, ㄷ이 옳다."
+  why: "해저면에서는 수평 왕복 운동만 한다."
+pitfalls:
+- "파장의 제곱근에 비례하는 것은 심해파이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

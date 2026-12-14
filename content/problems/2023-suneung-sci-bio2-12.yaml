@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6544, 0.91, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A~F는 2개 역으로 분류된다. A와 C는 다른 ㉠, A와 D는 다른 ㉡. A·F, C·E는 같은 ㉠. B·D, E·F는 같은 ㉡. ㉠, ㉡은 역과 계이다."
+  - "ㄱ. ㉠은 역. ㄴ. 3개의 계로 분류된다. ㄷ. A와 E는 진핵생물역에 속한다."
+  passage: 2023-suneung-sci-bio2-12
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "3역 6계 분류"
+  course2015: 생명과학Ⅱ
+hint: "㉠을 역이라고 가정하면 모순이 생기는지 확인하자."
+firstIdea: "같은 계의 생물은 반드시 같은 역이다."
+steps:
+- title: "㉠ 판정"
+  body: "㉠이 역이면 E는 C와, F는 A와 같은 역이므로 E와 F는 역이 다르다. 그러면 E와 F가 같은 계일 수 없다. 따라서 ㉠=계, ㉡=역이고 ㄱ은 틀리다."
+  why: "계는 역 안에 포함된다."
+- title: "분류"
+  body: "한 역에는 A, C, E, F가 (A·F), (C·E) 두 계로 있고, 다른 역에는 B, D가 있다. 계가 둘 이상인 역은 진핵생물역이므로 계는 모두 3개이다. ㄴ, ㄷ이 옳다."
+  why: "세균역과 고세균역은 각각 계가 하나이다."
+pitfalls:
+- "B와 D가 다른 계일 것이라고 짐작해 계를 4개로 세지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

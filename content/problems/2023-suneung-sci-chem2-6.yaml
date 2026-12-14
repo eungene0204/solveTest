@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 6
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.6809, 0.91, 0.905]
+problem:
+  body: "25 ℃, 1 atm에서 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "C(흑연) → C(다이아몬드) $\\Delta H=a$ kJ ($a>0$), C(흑연) + $O_2$ → $CO_2$ $\\Delta H=b$ kJ."
+  - "ㄱ. 1 mol의 엔탈피는 흑연 < 다이아몬드. ㄴ. 다이아몬드의 생성 엔탈피는 0보다 작다. ㄷ. 다이아몬드 1 mol 연소 시 방출하는 열은 $|a-b|$ kJ."
+  passage: 2023-suneung-sci-chem2-6
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "열화학 반응식"
+  course2015: 화학Ⅱ
+hint: "흑연을 기준으로 엔탈피 높낮이를 그려 보자."
+firstIdea: "원소의 가장 안정한 홑원소 물질은 생성 엔탈피가 0이며, 탄소는 흑연이 기준이다."
+steps:
+- title: "ㄱ, ㄴ"
+  body: "$a>0$이므로 다이아몬드가 흑연보다 엔탈피가 크고, 다이아몬드의 생성 엔탈피는 $a$로 0보다 크다. ㄱ, ㄴ 중에서는 ㄱ만 옳다."
+  why: "생성 엔탈피의 기준 물질은 흑연이다."
+- title: "ㄷ"
+  body: "다이아몬드 연소의 $\\Delta H=b-a$이다. 연소는 발열이라 $b<0$이므로 방출 열은 $a-b=|a-b|$이다. ㄷ도 옳다."
+  why: "헤스 법칙으로 흑연을 거치는 경로를 쓴다."
+pitfalls:
+- "방출하는 열을 부호까지 붙여 $b-a$로 답하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

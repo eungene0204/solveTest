@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1285, 0.91, 0.4326]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "NaCl(l), NaCl(aq), $H_2O$(l)을 전기 분해한다. (가)의 (-)극 ㉠, (나)의 (+)극 ㉡·(-)극 ㉠, (다)의 (+)극 ㉡이며 ㉠, ㉡은 $H_2$, $Cl_2$ 중 하나이다."
+  - "ㄱ. ㉠은 $H_2$. ㄴ. (나)에서 생성된 양은 ㉡이 ㉠의 2배. ㄷ. (다)는 $H_2O$(l)."
+  passage: 2023-suneung-sci-chem2-10
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "전기 분해"
+  course2015: 화학Ⅱ
+hint: "(-)극에 공통으로 생기는 ㉠부터 정하자."
+firstIdea: "(+)극에서는 산화, (-)극에서는 환원이 일어난다는 것으로 각 기체가 생길 수 있는 전극을 따진다."
+steps:
+- title: "기체 판정"
+  body: "(-)극에서는 환원이 일어나므로 ㉠은 $H_2$, ㉡은 $Cl_2$이다. ㄱ은 옳다."
+  why: "음이온이 산화되어 $Cl_2$가 된다."
+- title: "물질 대응"
+  body: "$H_2$와 $Cl_2$가 모두 나오는 (나)는 NaCl(aq)이다. (가)는 $H_2O$, (다)는 NaCl(l)이다. ㄷ은 틀리다."
+  why: "NaCl(l)의 (-)극에서는 Na이 생긴다."
+- title: "양적 관계"
+  body: "두 기체 모두 전자 2 mol당 1 mol 생기므로 양이 같다. ㄴ은 틀리다."
+  why: "두 전극을 지난 전자의 양은 같다."
+pitfalls:
+- "물의 전기 분해에서의 2 : 1을 NaCl 수용액에 적용하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

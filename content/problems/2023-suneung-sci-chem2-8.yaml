@@ -1,0 +1,57 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 8
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.2872, 0.495, 0.6237]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) 400 K, 1 atm에서 X(g) 5 L, Y(g) 10 L. (나) 아래 피스톤을 고정하고 $T_1$ K로 바꾸면 Y는 9 L, X는 액체와 공존하며 0.6 atm. $T_2$ K에서는 Y가 모두 액화한다."
+  - "ㄱ. $T_1$ K에서 X의 증기 압력은 0.9 atm. ㄴ. 기준 끓는점은 X > Y. ㄷ. (나)에서 X(g)/X(l) 질량비는 3/2."
+  passage: 2023-suneung-sci-chem2-8
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "증기 압력"
+  course2015: 화학Ⅱ
+hint: "(가)에서 (나)로 갈 때 Y의 부피 변화로 온도를 구하자."
+firstIdea: "Y는 계속 1 atm의 기체라서 부피가 절대 온도에 비례한다."
+steps:
+- title: "온도"
+  body: "$T_1=400\\times\\tfrac{9}{10}=360$ K이다. X는 액체와 공존하므로 증기 압력은 0.6 atm이고 ㄱ은 틀리다."
+  why: "동적 평형에서 기체의 압력이 증기 압력이다."
+- title: "끓는점"
+  body: "360 K에서 X의 증기 압력은 1 atm보다 작아 X의 끓는점은 360 K보다 높다. Y는 360 K, 1 atm에서 기체라 끓는점이 더 낮다. ㄴ은 옳다."
+  why: "끓는점은 증기 압력이 1 atm이 되는 온도이다."
+- title: "질량비"
+  body: "기체로 남은 비율은 $\\dfrac{0.6\\times5/360}{1\\times5/400}=\\dfrac23$이므로 기체/액체 = 2이다. ㄷ은 틀리다."
+  why: "$n=PV/RT$로 처음 양과 비교한다."
+pitfalls:
+- "온도 변화를 빼고 0.6 : 0.4로 질량비를 정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

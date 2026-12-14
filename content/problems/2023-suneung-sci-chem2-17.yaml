@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 17
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5852, 0.91, 0.905]
+problem:
+  body: "$y\\times\\dfrac{\\beta}{\\alpha}$는?"
+  conditions:
+  - "약염기 X, Y의 $K_b$는 $\\alpha$, $\\beta$. (0.1 M X, $x$ M Y, $2x$ M HCl의 mL): (가) 100, 0, 20; (나) 100, 0, 50, pH 9.0; (다) 0, 100, 20; (라) 0, 100, 50, pH 5.0."
+  - "(가)에서 $\\dfrac{[X]}{[X]+[XH^+]}=\\dfrac45$, (다)에서 $\\dfrac{[Y]}{[Y]+[YH^+]}=y$."
+  passage: 2023-suneung-sci-chem2-17
+  passageOnly: true
+  choices:
+  - "1/10"
+  - "1/5"
+  - "3/10"
+  - "2/5"
+  - "1/2"
+format: choice
+answer:
+  value: "1/5"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "약염기의 이온화 평형"
+  course2015: 화학Ⅱ
+hint: "(가)의 비율에서 $x$를 먼저 구하자."
+firstIdea: "(가)에서 X의 $\\tfrac15$이 HCl과 반응했다는 것이 HCl의 양을 알려 준다."
+steps:
+- title: "x와 α"
+  body: "(가)에서 HCl은 X 10 mmol의 $\\tfrac15$인 2 mmol이므로 $40x=2$, $x=0.05$이다. (나)는 X의 절반이 중화되어 $\\alpha=[OH^-]=10^{-5}$이다."
+  why: "$[X]=[XH^+]$이면 $K_b=[OH^-]$이다."
+- title: "β"
+  body: "(라)는 Y 5 mmol과 HCl 5 mmol이 만난 $\\tfrac1{30}$ M $YH^+$ 용액이다. $K_a=(10^{-5})^2\\times30=3\\times10^{-9}$이므로 $\\beta=\\tfrac13\\times10^{-5}$이다."
+  why: "$K_aK_b=K_w$이다."
+- title: "y"
+  body: "(다)는 Y 3 mmol, $YH^+$ 2 mmol이므로 $y=\\tfrac35$이다. $y\\beta/\\alpha=\\tfrac15$."
+  why: "약염기와 그 짝산이 함께 있는 완충 용액이다."
+pitfalls:
+- "(라)는 완충 용액이 아니라 $YH^+$ 용액이므로 $K_b=[OH^-]$로 놓지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,50 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.7766, 0.495, 0.905]
+problem:
+  body: "25 ℃, 1 atm에서 역반응의 활성화 에너지(kJ/mol)는?"
+  conditions:
+  - "$A(g)\\rightleftharpoons B(g)$, $\\Delta H=90$ kJ, 정반응의 활성화 에너지는 250 kJ/mol이다."
+  passage: 2023-suneung-sci-chem2-3
+  passageOnly: true
+  choices:
+  - "90"
+  - "125"
+  - "160"
+  - "250"
+  - "340"
+format: choice
+answer:
+  value: "160"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "활성화 에너지"
+  course2015: 화학Ⅱ
+hint: "그래프에서 A, B, 꼭대기의 높이 차이를 따져 보자."
+firstIdea: "정반응과 역반응은 같은 꼭대기를 넘는다."
+steps:
+- title: "식 세우기"
+  body: "흡열 반응이므로 B는 A보다 90 kJ 위에 있다. 역반응 활성화 에너지는 $250-90=160$ kJ/mol이다."
+  why: "$\\Delta H=E_a(\\text{정})-E_a(\\text{역})$이다."
+pitfalls:
+- "$250+90$으로 더하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

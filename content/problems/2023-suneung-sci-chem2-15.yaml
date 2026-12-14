@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.6309, 0.495, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "$2A\\to 2B+C$, $v=k[A]$. 처음 A $x$ mol, C $y$ mol. C의 질량 백분율은 0, 3, 6 min에서 10.0, 40.0, 47.5 %이다."
+  - "ㄱ. $x=12y$. ㄴ. 6 min에서 B의 몰 분율은 10/17. ㄷ. 순간 반응 속도는 3 min이 6 min의 4배."
+  passage: 2023-suneung-sci-chem2-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "1차 반응"
+  course2015: 화학Ⅱ
+hint: "질량 백분율의 증가량을 3분 간격으로 비교하자."
+firstIdea: "강철 용기에서는 전체 질량이 일정해 C의 질량 백분율 증가량이 반응한 A의 양에 비례한다."
+steps:
+- title: "반감기"
+  body: "증가량이 30 %p, 7.5 %p이므로 A는 3분마다 $\\tfrac14$만 남는다. 반감기는 1.5 min이다."
+  why: "1차 반응은 같은 시간마다 같은 비율이 남는다."
+- title: "x와 y"
+  body: "3분에 A의 $\\tfrac34$이 반응해 C의 질량 백분율이 30 %p 늘었으므로 완전 반응하면 50 %가 된다. 처음 A의 질량 90 %에서 C가 40 %포인트 생기므로 $M_C=\\tfrac89M_A$이고, $\\dfrac{yM_C}{xM_A}=\\dfrac19$에서 $x=8y$이다. ㄱ은 틀리다."
+  why: "$2M_A=2M_B+M_C$이며 질량은 보존된다."
+- title: "ㄴ, ㄷ"
+  body: "$x=8$, $y=1$이면 6분에 A 0.5, B 7.5, C 4.75로 B의 몰 분율은 $\\tfrac{10}{17}$이다. [A]는 3분이 6분의 4배이므로 속도도 4배이다. ㄴ, ㄷ이 옳다."
+  why: "1차 반응 속도는 [A]에 비례한다."
+pitfalls:
+- "질량 백분율을 몰 분율처럼 다루지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

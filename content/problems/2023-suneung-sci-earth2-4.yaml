@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.416, 0.91, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "P파, S파 도착 시각: A 12:00:48, 12:00:53 / B 12:00:52, 12:00:59 / C 12:00:56, 12:01:05. P파 6 km/s, S파 4 km/s. 20 km를 1 cm로 환산해 원 Ⅰ~Ⅲ을 그리고 공통현의 교점 X를 찾는다."
+  - "ㄱ. '진원 거리'는 ㉠. ㄴ. 관측소 A의 원은 Ⅱ. ㄷ. 진원과 진앙이 일치한다."
+  passage: 2023-suneung-sci-earth2-4
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "지진의 진원과 진앙"
+  course2015: 지구과학Ⅱ
+hint: "각 관측소의 PS시와 거리를 구해 원의 크기와 견주자."
+firstIdea: "PS시가 길수록 진원에서 멀어 원이 크다."
+steps:
+- title: "거리"
+  body: "PS시는 A 5 s, B 7 s, C 9 s이고 $d=12\\times$PS시 (km)이므로 60, 84, 108 km이다. ㉠은 진원 거리이다."
+  why: "$d=\\dfrac{v_Pv_S}{v_P-v_S}\\times t$."
+- title: "원"
+  body: "가장 작은 원 Ⅱ가 A이다. 세 원이 한 점에서 만나지 않으므로 진원은 진앙 아래 깊은 곳에 있다. ㄱ, ㄴ이 옳다."
+  why: "진원 깊이가 0이면 원들이 X에서 만난다."
+pitfalls:
+- "공통현의 교점을 진원으로 착각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

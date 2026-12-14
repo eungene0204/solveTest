@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.4292, 0.91, 0.6829]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "1 M $A^{2+}$ 용액의 A 전극과 1 M $B^{2+}$ 용액의 B 전극을 연결했을 때 전자는 B에서 A 쪽으로 이동한다."
+  - "ㄱ. B 전극은 (-)극. ㄴ. A 전극 반응은 $A\\to A^{2+}+2e^-$. ㄷ. A 전극 질량 / B 전극 질량은 감소한다."
+  passage: 2023-suneung-sci-chem2-5
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "화학 전지"
+  course2015: 화학Ⅱ
+hint: "전자가 나오는 전극부터 정하자."
+firstIdea: "전자는 (-)극에서 도선을 따라 (+)극으로 이동한다."
+steps:
+- title: "전극 판정"
+  body: "전자가 B에서 나오므로 B가 산화되는 (-)극, A가 환원되는 (+)극이다. ㄱ은 옳다."
+  why: "산화가 일어나 전자를 내놓는 쪽이 (-)극이다."
+- title: "반응과 질량"
+  body: "A에서는 $A^{2+}+2e^-\\to A$가 일어나 ㄴ은 틀리다. A의 질량은 늘고 B는 줄어 비가 증가하므로 ㄷ도 틀리다."
+  why: "환원되는 금속은 전극에 석출된다."
+pitfalls:
+- "전자가 도착하는 A를 산화 전극으로 착각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

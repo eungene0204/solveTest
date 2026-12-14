@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.7227, 0.91, 0.905]
+problem:
+  body: "$y/x$는?"
+  conditions:
+  - "물 100 g에 녹인 (A, B)의 질량과 $\\Delta T_b$: (가) $(a, 9b)$, $k$; (나) $(5a, 5b)$, $x$; (다) $(9a, b)$, $k$; (라) $(10a, 5b)$, $y$."
+  passage: 2023-suneung-sci-chem2-12
+  passageOnly: true
+  choices:
+  - "5/4"
+  - "4/3"
+  - "3/2"
+  - "5/3"
+  - "2"
+format: choice
+answer:
+  value: "3/2"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "끓는점 오름"
+  course2015: 화학Ⅱ
+hint: "(가)와 (다)의 끓는점 오름이 같다는 조건부터 쓰자."
+firstIdea: "물의 질량이 같으므로 끓는점 오름은 전체 용질의 양에 비례한다."
+steps:
+- title: "몰수 비"
+  body: "A $a$ g을 $p$ mol, B $b$ g을 $q$ mol이라 하면 $p+9q=9p+q$에서 $p=q$이다."
+  why: "(가)와 (다)의 전체 몰수가 같다."
+- title: "비"
+  body: "(나)는 $10p$, (라)는 $15p$이므로 $y/x=3/2$이다."
+  why: "비전해질이라 입자 수가 그대로이다."
+pitfalls:
+- "질량을 그대로 더해 비교하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

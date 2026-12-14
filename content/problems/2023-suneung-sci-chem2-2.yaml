@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.4523, 0.495, 0.7503]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "고체 Li, C(흑연), Cu를 '공유 결정인가?', '체심 입방 구조인가?'로 분류해 X, Y, Z를 얻는다."
+  - "ㄱ. X는 흑연. ㄴ. Y의 단위 세포 속 원자 수는 2. ㄷ. Z는 금속 결합 결정."
+  passage: 2023-suneung-sci-chem2-2
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "결정의 종류와 단위 세포"
+  course2015: 화학Ⅱ
+hint: "흐름도의 질문을 세 고체에 차례로 적용하자."
+firstIdea: "세 고체를 이루는 결합의 종류와 단위 세포 속 원자 위치를 차례로 확인한다."
+steps:
+- title: "분류"
+  body: "공유 결정인 X는 흑연이다. 남은 둘 중 체심 입방인 Y는 Li, 면심 입방인 Z는 Cu다."
+  why: "그림에서 Li는 중심에, Cu는 면 중심에 원자가 있다."
+- title: "보기 판단"
+  body: "체심 입방의 원자 수는 $\\tfrac18\\times8+1=2$이고, Cu는 금속 결정이다. ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "꼭짓점 원자는 8개의 단위 세포가 나눠 갖는다."
+pitfalls:
+- "체심 입방의 원자 수를 모형에 보이는 점의 수 9로 세지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

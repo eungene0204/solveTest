@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.641, 0.495, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "삼중점은 0.0098 ℃, 0.006 atm이고 융해 곡선은 음의 기울기이다. $P_0<P_1<P_2<P_3$이다. $P_1$에서 안정한 상의 수는 $t_1$ ℃ 1, $t_2$ ℃ 2이고, $P_2$에서는 둘 다 2이다."
+  - "ㄱ. $t_1>0.0098$. ㄴ. $P_1<0.006$. ㄷ. $t_2$ ℃, $\\tfrac{P_1+P_2}{2}$ atm에서 고체가 안정하다."
+  passage: 2023-suneung-sci-chem2-9
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "상평형 그림"
+  course2015: 화학Ⅱ
+hint: "두 온도 모두에서 상이 2개가 되는 압력을 그림에서 찾자."
+firstIdea: "안정한 상이 2개라는 것은 그 점이 경계선 위라는 뜻이다."
+steps:
+- title: "t₂의 위치"
+  body: "$t_2$는 두 압력에서 경계선 위이므로 삼중점보다 낮은 온도이다. $P_1$은 승화 곡선, $P_2$는 융해 곡선 위의 압력이다."
+  why: "삼중점보다 높은 온도에는 액체–기체 경계 하나뿐이다. 낮은 온도에서는 융해 곡선의 기울기가 음수라 승화와 융해 두 경계를 지날 수 있다."
+- title: "t₁과 보기"
+  body: "$P_2$에서 $t_2$와 다른 온도 $t_1$도 경계이므로 그것은 증기 압력 곡선 위의 점이고 $t_1>0.0098$이다. $P_1<0.006$이고, 두 경계 사이의 압력에서는 고체이다. 모두 옳다."
+  why: "한 압력에서 각 곡선은 한 온도만 지난다."
+pitfalls:
+- "융해 곡선의 기울기가 음수인 점을 놓치지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

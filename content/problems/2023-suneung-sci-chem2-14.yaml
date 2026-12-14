@@ -1,0 +1,60 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.3826, 0.495, 0.6184]
+problem:
+  body: "$x\\times y$는?"
+  conditions:
+  - "$2A(g)+2B(g)\\to C(g)+2D(g)$. 실린더에는 1 atm의 A 3 L, 2 L 강철 용기에는 B 1 atm과 He $x$ atm이 있다. 꼭지를 열어 반응을 완결하면 실린더 속 부피는 $y$ L, C의 몰 분율은 1/5이다."
+  passage: 2023-suneung-sci-chem2-14
+  passageOnly: true
+  choices:
+  - "1/2"
+  - "2/3"
+  - "1"
+  - "3/2"
+  - "5/2"
+format: choice
+answer:
+  value: "3/2"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "기체의 양적 관계"
+  course2015: 화학Ⅱ
+hint: "온도가 같으니 '압력×부피'를 기체의 양으로 놓자."
+firstIdea: "반응 후 몰 분율 조건이 He의 양을 정한다."
+steps:
+- title: "반응"
+  body: "atm·L를 양의 단위로 하면 A 3, B 2, He $2x$이다. B가 모두 반응해 A 1, C 1, D 2가 남는다."
+  why: "A와 B는 1 : 1로 반응한다."
+- title: "x"
+  body: "$\\dfrac{1}{4+2x}=\\dfrac15$에서 $x=\\tfrac12$이다."
+  why: "He도 전체 기체의 양에 들어간다."
+- title: "y"
+  body: "전체 5는 1 atm에서 5 L를 차지하고, 용기 2 L를 빼면 $y=3$이다. $xy=\\tfrac32$."
+  why: "꼭지가 열려 있어 용기와 실린더가 함께 1 atm이다."
+pitfalls:
+- "전체 부피 5 L를 $y$로 답하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

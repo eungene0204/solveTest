@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.3708, 0.495, 0.6105]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "30일 동안의 공전 각도: A 30°, B 60°, C 120°. A에서 본 B, C의 최대 이각은 $\\theta_B$, $\\theta_C$. A에서 본 B의 회합 주기는 S이다."
+  - "ㄱ. A의 공전 주기는 360일. ㄴ. B에서 본 C의 회합 주기는 2S. ㄷ. $\\sin\\theta_B=2\\sin\\theta_C$."
+  passage: 2023-suneung-sci-earth2-17
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "행성의 운동"
+  course2015: 지구과학Ⅱ
+hint: "30일 동안의 각도에서 공전 주기를 구하자."
+firstIdea: "회합 주기는 두 행성의 각속도 차로 구한다."
+steps:
+- title: "주기"
+  body: "주기는 A 360, B 180, C 90일이다. ㄱ은 옳다."
+  why: "$360^\\circ/$(하루 각도)."
+- title: "회합 주기"
+  body: "S는 $1/(1/180-1/360)=360$일이고 B에서 본 C는 $1/(1/90-1/180)=180$일 = S/2이다. ㄴ은 틀리다."
+  why: "빠른 행성의 각속도에서 느린 쪽을 뺀다."
+- title: "이각"
+  body: "B, C는 A보다 안쪽이고 $\\sin\\theta=a/a_A=(P/P_A)^{2/3}$. 비는 $2^{2/3}$이라 ㄷ은 틀리다."
+  why: "내행성의 최대 이각에서 시선은 궤도에 접한다."
+pitfalls:
+- "주기의 비를 그대로 궤도 반지름의 비로 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

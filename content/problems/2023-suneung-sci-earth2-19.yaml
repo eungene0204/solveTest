@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1285, 0.91, 0.4662]
+problem:
+  body: "㉠ 시기에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "북반구(남 A, 중 B, 북 C, A~C 2000 km). 지표에서 600 hPa 면까지의 평균 밀도가 1.05에서 A 1.00, C 1.10 kg/m³이 되었다. 지상 기압은 1000 hPa로 일정하고, A~C 상공의 600 hPa 면 기울기는 일정하다. $g=10$ m/s², $2\\Omega\\sin\\phi=10^{-4}$/s."
+  - "ㄱ. B 상공 600 hPa 면에서 동풍 계열. ㄴ. A의 공기 기둥 질량은 4000 kg/m². ㄷ. B 상공 풍속은 20 m/s보다 크다."
+  passage: 2023-suneung-sci-earth2-19
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "정역학 평형과 지균풍"
+  course2015: 지구과학Ⅱ
+hint: "공기 기둥의 질량은 기압 차로 정해진다."
+firstIdea: "지표와 600 hPa의 기압이 어디서나 같으므로 밀도가 작을수록 층이 두껍다."
+steps:
+- title: "질량"
+  body: "$m=\\Delta P/g=40000/10=4000$ kg/m². ㄴ은 옳다."
+  why: "정역학 평형 $\\Delta P=mg$."
+- title: "높이와 풍향"
+  body: "층 두께는 A 4000 m, C $4000/1.1\\approx3636$ m이다. 남쪽이 높아 북반구에서는 서풍이 분다. ㄱ은 틀리다."
+  why: "지균풍은 높은 쪽을 오른쪽에 둔다."
+- title: "풍속"
+  body: "$v=\\dfrac{g\\,\\Delta z}{f\\,L}=\\dfrac{10\\times364}{10^{-4}\\times2\\times10^6}\\approx18$ m/s. ㄷ은 틀리다."
+  why: "등압면 경사로 지균풍을 구한다."
+pitfalls:
+- "밀도가 큰 C 쪽의 600 hPa 면이 더 높다고 거꾸로 판단하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 16
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.1285, 0.495, 0.3593]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "춘분날 04시, 우리나라의 남동쪽 하늘(방위각 100°~160°)에 목성과 두 별이 A(약 114°, 30°), B(약 137°, 30°), C(160°, 30°)에 있다. A는 점선, C는 실선 위에 있다. 점선·실선은 황도와 적도."
+  - "ㄱ. 적경은 A>B. ㄴ. 이날 남중 고도는 태양이 B보다 크다. ㄷ. 1년 뒤 같은 시각의 A와 C 방위각 차는 지금보다 크다."
+  passage: 2023-suneung-sci-earth2-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "천구 좌표"
+  course2015: 지구과학Ⅱ
+hint: "춘분날 4시의 태양 위치와 항성시를 먼저 구하자."
+firstIdea: "남동쪽 하늘에서는 적위가 낮은 선이 황도이고 행성은 황도 위에 있다."
+steps:
+- title: "선과 천체"
+  body: "태양 적경 0h, 4시의 항성시는 16h라 남동쪽에는 적경 17~20h 부근이 있다. 그곳 황도는 적도보다 남쪽이므로 낮은 실선이 황도, C가 목성이다."
+  why: "황도는 동지점 부근에서 가장 남쪽이다."
+- title: "적경·고도"
+  body: "서쪽일수록 적경이 작으므로 남중에 더 가까운 B의 적경은 A보다 작다. B는 적도보다 남쪽이라 남중 고도가 태양(적위 0°)보다 낮다."
+  why: "그림의 좌표로 계산하면 A는 약 19.5h, B는 약 18.5h이다."
+- title: "1년 뒤"
+  body: "목성은 동쪽(적경 증가)으로 약 30° 옮겨 A에 가까운 쪽으로 가므로 방위각 차가 줄어든다. ㄱ, ㄴ이 옳다."
+  why: "항성은 1년 뒤 같은 날 같은 시각에 같은 위치이다."
+pitfalls:
+- "목성이 별처럼 같은 자리에 있다고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

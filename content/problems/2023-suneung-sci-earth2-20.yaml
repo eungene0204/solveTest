@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.4938, 0.91, 0.813]
+problem:
+  body: "이 초거성에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "$A_V$는 $E(B-V)$에 비례하며 0.9에서 3등급이다. 절대 등급 −5.2, 고유 색지수 0, 관측 색지수 0.6, 겉보기 등급 6.8."
+  - "ㄱ. 색초과는 0.6. ㄴ. 보정 밝기/관측 밝기 $=100^{2/5}$. ㄷ. 보정한 거리는 2000 pc보다 가깝다."
+  passage: 2023-suneung-sci-earth2-20
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "성간 소광과 별의 거리"
+  course2015: 지구과학Ⅱ
+hint: "색초과로 소광량을 먼저 읽자."
+firstIdea: "고유 색지수가 0이라 관측 색지수가 곧 색초과이다."
+steps:
+- title: "소광"
+  body: "$E(B-V)=0.6-0=0.6$이고 그래프에서 $A_V=2$이다."
+  why: "색초과 = 관측 색지수 − 고유 색지수."
+- title: "밝기"
+  body: "2등급만큼 밝아지므로 밝기 비는 $100^{2/5}$이다."
+  why: "5등급 차가 100배이다."
+- title: "거리"
+  body: "보정 등급 4.8, $m-M=10$에서 $d=1000$ pc. ㄱ, ㄴ, ㄷ 모두 옳다."
+  why: "$m-M=5\\log d-5$."
+pitfalls:
+- "소광 등급을 겉보기 등급에 더하지 않는다. 빼야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

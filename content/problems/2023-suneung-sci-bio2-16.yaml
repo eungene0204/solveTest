@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5513, 0.91, 0.905]
+problem:
+  body: "Ⅲ에서 임의의 암컷과 수컷이 교배해 낳은 F₁에게서 (가)가 발현될 확률은?"
+  conditions:
+  - "Ⅰ~Ⅲ은 평형 집단이고 개체 수는 Ⅰ=Ⅱ≠Ⅲ. AA*에서 (가)가 발현된다. ㉠(AA 또는 AA*)을 제외한 개체의 A* 빈도는 Ⅰ 4/5, Ⅱ 1/10."
+  - "(가) 발현 개체의 ⓐ 빈도는 Ⅰ이 Ⅱ의 2배. Ⅲ의 발현 개체 수 / Ⅱ의 ⓐ 수 = 3. Ⅱ+Ⅲ의 발현 비율 13/16."
+  passage: 2023-suneung-sci-bio2-16
+  passageOnly: true
+  choices:
+  - "9/25"
+  - "7/16"
+  - "5/9"
+  - "3/4"
+  - "15/16"
+format: choice
+answer:
+  value: "3/4"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "하디·바인베르크 평형"
+  course2015: 생명과학Ⅱ
+hint: "제외하는 유전자형에 따라 남은 개체의 A* 빈도 범위가 어떻게 달라지는지 따져 보자."
+firstIdea: "㉠이 AA일 때와 AA*일 때 남은 개체의 A* 빈도 범위를 비교한다."
+steps:
+- title: "빈도"
+  body: "㉠=AA*이다. A* 빈도를 $q$라 하면 $\\dfrac{q^2}{p^2+q^2}$에서 Ⅰ은 $q=\\tfrac23$, Ⅱ는 $q=\\tfrac14$이다."
+  why: "$q/p$가 Ⅰ은 2, Ⅱ는 1/3이다."
+- title: "우열"
+  body: "A가 우성이면 발현 개체의 A* 빈도는 $\\tfrac{q}{1+q}$로 Ⅰ $\\tfrac25$, Ⅱ $\\tfrac15$이 되어 2배가 성립한다. ⓐ=A*이다. ⓐ를 A로 잡으면 어느 쪽이 우성이어도 2배가 되지 않는다."
+  why: "A*가 우성이면 2배가 되지 않는다."
+- title: "Ⅲ"
+  body: "Ⅱ의 개체 수를 $n$, Ⅲ의 개체 수를 $m$이라 하면 A* 수는 $\\tfrac n2$, Ⅲ 발현 수는 $\\tfrac32n$. $\\dfrac{15n/16+3n/2}{n+m}=\\dfrac{13}{16}$에서 $m=2n$이라 Ⅲ의 발현 비율은 $\\tfrac34$이다."
+  why: "평형 집단의 무작위 교배에서는 비율이 유지되어 F₁ 확률도 $\\tfrac34$이다."
+pitfalls:
+- "ⓐ의 수는 개체 수가 아니라 대립유전자 수이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

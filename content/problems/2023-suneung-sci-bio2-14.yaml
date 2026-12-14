@@ -1,0 +1,62 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.4354, 0.495, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "결합 부위: (가) A, C / (나) C, D / (다) A, B, D. (가)·(나)는 한 부위 이상, (다)는 두 부위 이상 결합해야 전사된다. W~Z는 서로 다른 한 부위에 결합한다. 발현 인자는 Ⅰ 2가지, Ⅱ 3가지."
+  - "(가, 나, 다) Ⅰ: 없음 ○○○, w ○○○, x ○○○, y ○×ⓐ, z ×○×. Ⅱ: 없음 ○○○, w ○○×, x ×○○, y ○○×, z ○?○."
+  - "ㄱ. ⓐ는 ×. ㄴ. W의 결합 부위는 C. ㄷ. Ⅰ에서 X가 발현된다."
+  passage: 2023-suneung-sci-bio2-14
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "전사 인자와 전사 조절"
+  course2015: 생명과학Ⅱ
+hint: "한 유전자를 없애자 전사가 꺼진 칸부터 표시하자."
+firstIdea: "제거해서 결과가 바뀌면 그 전사 인자는 발현되고 있던 것이다."
+steps:
+- title: "Ⅱ"
+  body: "x, w, y를 없애면 결과가 바뀌므로 Ⅱ에서는 W, X, Y가 발현된다. x 제거로 (가)만 꺼지고, w·y 제거로 (다)가 꺼지므로 X는 C이다(X가 A라면 w를 없애도 (다)에 두 부위가 남는다). (가)는 X만으로 켜지므로 A에는 Ⅱ에서 발현되지 않는 Z가 결합하고, W와 Y는 B와 D이다."
+  why: "(다)는 두 부위가 필요해 W, Y 중 하나만 없어도 꺼진다."
+- title: "Ⅰ"
+  body: "z 제거로 (가), (다)가 꺼지고 y 제거로 (나)가 꺼지므로 Ⅰ에서는 Y와 Z만 발현된다. X(C)는 Ⅰ에서 발현되지 않으므로 (나)는 D로만 켜진다. 따라서 Y는 D, W는 B이다."
+  why: "C에는 결합하는 인자가 없다."
+- title: "보기"
+  body: "y를 없애면 (다)에는 A만 남아 ⓐ는 ×이다. W는 B이고 Ⅰ에서 X는 발현되지 않는다. ㄱ만 옳다."
+  why: "(다)는 두 부위 이상이 필요하다."
+pitfalls:
+- "Ⅱ에서 정한 W, Y 후보를 Ⅰ의 결과 확인 없이 확정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

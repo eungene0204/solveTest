@@ -1,0 +1,62 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.4039, 0.495, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "X: Met-Ser-Glu-His-Thr-Leu-Val-Tyr. y는 x의 주형 가닥에서 피리미딘 2개(서로 다른 염기) ⓐ가 1회 결실되고 다른 위치에 ⓐ가 삽입된 것이다."
+  - "y의 주형 가닥은 (가)-(나)-(다)이며 Ⅰ 3′-㉢㉠㉡㉠㉢㉣㉢㉡㉢㉣, Ⅱ 3′-㉢㉣㉢㉠㉡㉣㉡㉢㉠㉣, Ⅲ 3′-㉡㉡㉠㉣㉡㉠㉢㉡㉠㉠. Y에는 아미노산 ㉮가 2개 있다."
+  - "ㄱ. ㉡은 A. ㄴ. ㉮는 세린. ㄷ. X, Y의 종결 코돈은 같다."
+  passage: 2023-suneung-sci-bio2-18
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "돌연변이와 유전부호"
+  course2015: 생명과학Ⅱ
+hint: "개시 코돈 AUG의 주형인 3′-TAC-5′가 될 수 있는 자리를 찾자."
+firstIdea: "X의 아미노산 서열과 비교해야 하므로 어느 조각이 (가)인지부터 정한다."
+steps:
+- title: "염기 대응"
+  body: "Ⅱ에 개시 코돈의 주형이 있어 (가)이고, ㉠=T, ㉡=A, ㉢=G, ㉣=C이다. ㉠㉡㉣=TAC, 남은 ㉢=G로 두고 Ⅱ-Ⅰ-Ⅲ 순으로 읽으면 개시 코돈 뒤에 X처럼 세린 코돈이 이어지고, 결실과 삽입 한 번씩으로 X의 서열이 된다."
+  why: "㉠㉡㉣=TAC가 된다."
+- title: "Y"
+  body: "mRNA는 AUG UCA GCA UAC GCU CGU UAG이므로 Y는 Met-Ser-Ala-Tyr-Ala-Arg이다. ㉮는 알라닌이다."
+  why: "첫 AUG부터 3개씩 읽는다."
+- title: "X"
+  body: "주형의 3′-TC-5′(mRNA의 AG)를 되돌리면 AUG UCA GAG CAU ACG CUC GUU UAC UAA이다. X의 종결 코돈은 UAA, Y는 UAG이다. ㄱ만 옳다."
+  why: "Y의 mRNA에서 삽입된 AG(주형 3′-TC-5′)를 빼고, 결실된 AG를 첫 번째 세린 코돈 뒤 원래 자리에 다시 넣는다."
+pitfalls:
+- "주형 가닥을 그대로 mRNA처럼 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

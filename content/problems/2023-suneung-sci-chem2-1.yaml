@@ -1,0 +1,53 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.2106, 0.495, 0.4246]
+problem:
+  body: "㉠~㉢으로 가장 적절한 것은?"
+  conditions:
+  - "실험 Ⅰ~Ⅲ의 A 초기 농도는 모두 $a$ M, 초기 반응 속도(상댓값)는 ㉠ 3, ㉡ 10, ㉢ 1이다."
+  passage: 2023-suneung-sci-chem2-1
+  passageOnly: true
+  choices:
+  - "없음, 부촉매, 정촉매"
+  - "없음, 정촉매, 부촉매"
+  - "정촉매, 없음, 부촉매"
+  - "정촉매, 부촉매, 없음"
+  - "부촉매, 정촉매, 없음"
+format: choice
+answer:
+  value: "없음, 정촉매, 부촉매"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "반응 속도와 촉매"
+  course2015: 화학Ⅱ
+hint: "같은 농도에서 속도를 크기순으로 놓자."
+firstIdea: "농도가 같으므로 속도 차이는 촉매에서만 생긴다."
+steps:
+- title: "속도 비교"
+  body: "속도는 ㉡(10) > ㉠(3) > ㉢(1)이다."
+  why: "초기 농도와 온도가 같아 촉매 종류만 다르다."
+- title: "촉매 대응"
+  body: "가장 빠른 ㉡이 정촉매, 가장 느린 ㉢이 부촉매, 중간인 ㉠이 없음이다."
+  why: "정촉매는 활성화 에너지를 낮추고 부촉매는 높인다."
+pitfalls:
+- "가운데 값인 실험을 정촉매로 놓지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

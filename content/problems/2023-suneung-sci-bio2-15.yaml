@@ -1,0 +1,63 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1285, 0.91, 0.5367]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "x(42 염기쌍)의 한 가닥: 5′-CTCAT ㉠ CCGGT ㉡ TCCACGA ㉢ ATGGACC-3′. ㉠~㉢은 6염기."
+  - "BamHⅠ G|GATCC, KpnⅠ GGTAC|C, NdeⅠ CA|TATG, PvuⅠ CGAT|CG."
+  - "조각의 염기 수: Ⅰ(ⓐ) 2조각 ?, Ⅱ(ⓑ) 32·52, Ⅲ(ⓒ) 20·24·40, Ⅳ(ⓓ) 10·14·60, Ⅴ(두 가지) 14·20·24·26."
+  - "ㄱ. ㉠의 3′ 말단은 A. ㄴ. Ⅰ에서 염기 26개 조각이 생긴다. ㄷ. Ⅴ에는 NdeⅠ과 PvuⅠ."
+  passage: 2023-suneung-sci-bio2-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "제한 효소"
+  course2015: 생명과학Ⅱ
+hint: "조각의 염기 수에서 절단 위치를 거꾸로 계산하자."
+firstIdea: "염기 수는 두 가닥을 합한 값이라 조각 염기 수의 합은 84이다."
+steps:
+- title: "Ⅱ~Ⅳ"
+  body: "KpnⅠ 자리 GGTACC는 CCGGT와 ㉡ 앞의 ACC로 생겨 32, 52가 된다(ⓑ). BamHⅠ 자리 GGATCC는 ㉠ 끝의 GGAT와 CC, ㉡ 끝의 GGA와 TCC로 두 번 생겨 20, 24, 40이 된다(ⓒ). NdeⅠ 자리 CATATG 두 곳은 10, 14, 60을 만든다(ⓓ). ㉠=ATGGAT, ㉡=ACCGGA이고 ㉢은 CAT로 끝난다."
+  why: "NdeⅠ 자리 CATATG는 앞의 CAT와 ㉠의 ATG, ㉢의 CAT와 뒤의 ATG에서 생긴다."
+- title: "Ⅰ과 Ⅴ"
+  body: "남은 ⓐ PvuⅠ의 자리 CGATCG는 TCCACGA 끝의 CGA와 ㉢ 앞의 TCG에 있어 Ⅰ의 조각은 58과 26이다. Ⅴ는 BamHⅠ과 PvuⅠ일 때 14, 20, 24, 26이 된다."
+  why: "㉢은 TCGCAT이다."
+- title: "보기"
+  body: "㉠의 3′ 말단은 T이고, Ⅴ는 BamHⅠ과 PvuⅠ이다. ㄴ만 옳다."
+  why: "㉠=ATGGAT이다."
+pitfalls:
+- "염기 수를 염기쌍 수로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.4141, 0.91, 0.6505]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A는 타원 궤도(근일점 5 AU, 원일점 15 AU), B는 반지름 10 AU, C는 반지름 20 AU의 원 궤도이다."
+  - "ㄱ. 공전 주기는 A가 B보다 길다. ㄴ. A의 이심률은 0.5. ㄷ. 공전 속도는 B가 C의 $\\sqrt2$배."
+  passage: 2023-suneung-sci-earth2-9
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "케플러 법칙"
+  course2015: 지구과학Ⅱ
+hint: "A의 긴반지름을 근일점·원일점 거리로 구하자."
+firstIdea: "타원의 긴반지름은 (근일점 거리 + 원일점 거리)/2이다."
+steps:
+- title: "A"
+  body: "$a=10$ AU, $e=\\dfrac{15-5}{15+5}=0.5$이다. $a$가 B와 같아 주기도 같다."
+  why: "$P^2\\propto a^3$."
+- title: "속도"
+  body: "원 궤도 속도는 $\\propto1/\\sqrt r$이므로 B는 C의 $\\sqrt2$배이다. ㄴ, ㄷ이 옳다."
+  why: "$v=\\sqrt{GM/r}$."
+pitfalls:
+- "타원이 더 길게 뻗었다고 주기가 길다고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

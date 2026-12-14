@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.2106, 0.91, 0.3994]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "고장액에 있던 식물 세포 X를 저장액에 넣었을 때 세포 부피에 따른 A, B를 나타냈다. A, B는 팽압과 삼투압이다."
+  - "ㄱ. B는 팽압. ㄴ. 흡수력은 $V_2$일 때가 $V_1$일 때보다 크다. ㄷ. $V_3$일 때 원형질 분리 상태이다."
+  passage: 2023-suneung-sci-bio2-4
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "삼투와 팽압"
+  course2015: 생명과학Ⅱ
+hint: "부피가 커질 때 늘어나는 압력과 줄어드는 압력을 구분하자."
+firstIdea: "저장액에서 세포가 물을 흡수하면 세포액은 묽어지고 세포벽을 미는 힘은 커진다."
+steps:
+- title: "곡선 판정"
+  body: "부피가 커지며 증가하는 B가 팽압, 감소하는 A가 삼투압이다. ㄱ은 옳다."
+  why: "물이 들어오면 세포액 농도가 낮아진다."
+- title: "흡수력"
+  body: "흡수력 = 삼투압 − 팽압이므로 부피가 클수록 작다. $V_3$은 둘이 같아진 최대 팽윤 상태이다. ㄴ, ㄷ은 틀리다."
+  why: "원형질 분리가 일어난 상태에서는 팽압이 0이다."
+pitfalls:
+- "흡수력을 삼투압과 같다고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

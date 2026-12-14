@@ -1,0 +1,64 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.085, 0.5918, 0.495, 0.905]
+problem:
+  body: "$\\dfrac{T_1}{T_2}\\times\\dfrac{\\text{(나) 30 min 전체 압력}}{\\text{(가) 15 min 전체 압력}}$은?"
+  conditions:
+  - "$A\\to2B$, $v=k[A]$. 부피 $V$ L 강철 용기 (가)($T_1$ K)에 A, (나)($T_2$ K)에 A와 B."
+  - "B 질량/A 질량: (가) 0, 10, 30 min에 0, $a$, $21a$. (나) 0, 10, 20 min에 $b$, $4b$, $10b$. (나) 10 min의 A의 양 / (가) 20 min의 B의 양 = 1/2."
+  passage: 2023-suneung-sci-chem2-19
+  passageOnly: true
+  choices:
+  - "9/4"
+  - "5/2"
+  - "11/4"
+  - "23/8"
+  - "25/8"
+format: choice
+answer:
+  value: "23/8"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "1차 반응과 기체의 압력"
+  course2015: 화학Ⅱ
+hint: "A가 남은 비율을 $r$로 놓고 질량비를 식으로 쓰자."
+firstIdea: "A의 분자량은 B의 2배이고 전체 질량은 일정하다."
+steps:
+- title: "(가)"
+  body: "10분마다 A가 $r$배 남으면 $\\dfrac{1-r^3}{r^3}=21\\cdot\\dfrac{1-r}{r}$에서 $r=\\tfrac14$이다. 반감기는 5분이다."
+  why: "질량비는 (반응한 질량)/(남은 질량)이다."
+- title: "(나)"
+  body: "처음 A 질량 1, B 질량 $b$, 10분 뒤 A가 $s$배 남으면 $b+1=s(4b+1)=s^2(10b+1)$이다. $b=\\tfrac12$, $s=\\tfrac12$로 반감기는 10분이다."
+  why: "두 식에서 $s$를 소거한다."
+- title: "양"
+  body: "(가)의 처음 A를 $n$ mol, (나)의 처음 A를 $m$ mol이라 하면 (나)의 처음 B는 $m$ mol이다. $\\dfrac{m/2}{15n/8}=\\dfrac12$에서 $m=\\tfrac{15}{8}n$이다."
+  why: "B의 몰 질량을 $M$이라 하면 A는 $2M$이다. $b=\\tfrac12$이므로 처음 B의 질량은 $2Mm\\times\\tfrac12=Mm$, 즉 $m$ mol이다."
+- title: "압력"
+  body: "(가) 15분의 전체 양은 $\\tfrac{15}{8}n$, (나) 30분은 $\\tfrac{23}{8}m$이다. $P\\propto nT$라 온도는 약분되어 값은 $\\tfrac{23m}{15n}=\\tfrac{23}{8}$이다."
+  why: "$P=nRT/V$이고 부피가 같다."
+pitfalls:
+- "(나)에 처음부터 있던 B를 빠뜨리지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

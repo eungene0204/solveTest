@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 13
+paperType: shared
+paperPage: 3
+paperCrop: [0.085, 0.1285, 0.495, 0.3705]
+problem:
+  body: "이 자료로부터 구한 $6a+2b-c$는?"
+  conditions:
+  - "C(g) → C(s, 흑연) $\\Delta H=x$ kJ. 생성 엔탈피(kJ/mol): C(g) $-x$, $CH_3OH$(g) $-201$."
+  - "결합 에너지(kJ/mol): C−H $a$, C−O $b$, O−H 463, H−H 436, O=O $c$."
+  passage: 2023-suneung-sci-chem2-13
+  passageOnly: true
+  choices:
+  - "$2x+610$"
+  - "$2x+1525$"
+  - "$-2x+610$"
+  - "$-2x+1220$"
+  - "$-2x+1525$"
+format: choice
+answer:
+  value: "$-2x+1220$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "결합 에너지"
+  course2015: 화학Ⅱ
+hint: "메탄올의 생성 반응식을 쓰고 끊는 결합과 만드는 결합을 나누자."
+firstIdea: "반응물의 C(s)는 먼저 C(g)로 만들어야 결합 에너지를 쓸 수 있다."
+steps:
+- title: "생성 반응"
+  body: "$C(s)+2H_2+\\tfrac12O_2\\to CH_3OH$, $\\Delta H=-201$ kJ이다. C(s)를 C(g)로 바꾸는 데 $-x$ kJ이 든다."
+  why: "$x<0$이라 $-x$가 양수이다."
+- title: "결합 계산"
+  body: "$\\begin{aligned}-201&=(-x+872+\\tfrac c2)\\\\&\\quad-(3a+b+463)\\end{aligned}$이므로 $3a+b-\\tfrac c2=-x+610$, 따라서 $6a+2b-c=-2x+1220$이다."
+  why: "$\\Delta H$ = 끊는 에너지 − 만드는 에너지."
+pitfalls:
+- "C(s)를 기체 원자로 만드는 에너지를 빠뜨리지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

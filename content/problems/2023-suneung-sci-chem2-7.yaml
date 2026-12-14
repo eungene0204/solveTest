@@ -1,0 +1,56 @@
+exam: { year: 2023, kind: suneung, subject: sci-chem2, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.1285, 0.495, 0.2697]
+problem:
+  body: "(가)~(다)를 모두 혼합해 만든 A 수용액의 몰랄 농도가 1 m일 때, $x$는?"
+  conditions:
+  - "(가) 1 M, 100 mL, 밀도 1.1 g/mL. (나) 0.5 m, $x$ g. (다) 10 %, 100 g. A의 화학식량은 100이다."
+  passage: 2023-suneung-sci-chem2-7
+  passageOnly: true
+  choices:
+  - "18"
+  - "21"
+  - "25"
+  - "27"
+  - "30"
+format: choice
+answer:
+  value: "21"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "용액의 농도"
+  course2015: 화학Ⅱ
+hint: "세 용액에서 A의 양(mol)과 물의 질량을 각각 구하자."
+firstIdea: "혼합 용액의 몰랄 농도는 용질의 양과 용매의 질량을 각각 더해 구한다."
+steps:
+- title: "(가)와 (다)"
+  body: "(가)는 A 0.1 mol(10 g), 물 100 g이다. (다)는 A 0.1 mol, 물 90 g이다."
+  why: "(가)의 용액 질량은 110 g이다."
+- title: "(나)"
+  body: "0.5 m 용액은 물 1000 g에 A 50 g이므로 $x$ g에는 A $\\tfrac{x}{2100}$ mol, 물 $\\tfrac{20x}{21}$ g이 있다."
+  why: "용액 1050 g 기준의 비율이다."
+- title: "혼합"
+  body: "$\\dfrac{0.2+x/2100}{(190+20x/21)/1000}=1$에서 $x=21$이다."
+  why: "1 m은 물 1 kg에 A 1 mol이다."
+pitfalls:
+- "몰랄 농도의 분모에 용액의 질량을 넣지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

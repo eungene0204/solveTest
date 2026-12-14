@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.085, 0.2106, 0.495, 0.5606]
+problem:
+  body: "제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  conditions:
+  - "암염, 흑연, 니켈을 '금속 광물 자원인가?', '열과 (㉠)에 의해 변성되어 생성되었는가?'로 분류해 X, Y, Z를 얻는다."
+  - "학생 A: X는 니켈. 학생 B: '압력'은 ㉠에 해당. 학생 C: Z는 퇴적 광상에서 산출."
+  passage: 2023-suneung-sci-earth2-1
+  passageOnly: true
+  choices:
+  - "A"
+  - "B"
+  - "A, C"
+  - "B, C"
+  - "A, B, C"
+format: choice
+answer:
+  value: "A, B, C"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "광상과 광물 자원"
+  course2015: 지구과학Ⅱ
+hint: "금속인지, 변성 작용으로 생기는지를 차례로 따지자."
+firstIdea: "세 자원의 생성 방식이 서로 다르다."
+steps:
+- title: "분류"
+  body: "금속인 X는 니켈, 변성 작용으로 생기는 Y는 흑연, 남은 Z는 암염이다."
+  why: "변성 작용은 열과 압력이 일으킨다."
+- title: "발언"
+  body: "암염은 물이 증발하며 침전한 퇴적 광상에서 난다. A, B, C 모두 옳다."
+  why: "해수의 증발 잔류물이다."
+pitfalls:
+- "암염을 화성 광상 자원으로 생각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

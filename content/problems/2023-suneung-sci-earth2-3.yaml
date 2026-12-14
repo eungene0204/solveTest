@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.2106, 0.91, 0.4089]
+problem:
+  body: "㉠, ㉡, ㉢에 해당하는 것으로 가장 적절한 것은?"
+  conditions:
+  - "(㉠)이 통과해 해수면의 기압이 10 hPa 변했고, (㉡)하는 해수면 높이 변화량은 (㉢) m이다. 해저면 압력은 일정하다."
+  - "중력 가속도 10 m/s², 해수 밀도 1000 kg/m³."
+  passage: 2023-suneung-sci-earth2-3
+  passageOnly: true
+  choices:
+  - "저기압, 하강, 1"
+  - "저기압, 상승, 0.1"
+  - "저기압, 상승, 1"
+  - "고기압, 상승, 0.1"
+  - "고기압, 하강, 1"
+format: choice
+answer:
+  value: "저기압, 상승, 0.1"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "해수의 정역학 평형"
+  course2015: 지구과학Ⅱ
+hint: "해저면 압력이 일정하니 기압 변화만큼 물기둥이 바뀐다."
+firstIdea: "해저면 압력 = 기압 + 해수에 의한 압력이다."
+steps:
+- title: "크기"
+  body: "$\\Delta h=\\dfrac{\\Delta P}{\\rho g}=\\dfrac{1000}{1000\\times10}=0.1$ m이다."
+  why: "10 hPa는 1000 Pa이다."
+- title: "방향"
+  body: "저기압이면 기압이 낮아진 만큼 물기둥이 높아져 해수면이 상승한다. 따라서 저기압, 상승, 0.1이 맞다."
+  why: "해저면 압력(기압과 수압의 합)이 일정해야 한다."
+pitfalls:
+- "hPa를 Pa로 바꾸지 않고 계산하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

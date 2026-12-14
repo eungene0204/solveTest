@@ -1,0 +1,61 @@
+exam: { year: 2023, kind: suneung, subject: sci-earth2, part: elective }
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5678, 0.91, 0.905]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A, B가 높이 H인 산을 넘는다. 응결 고도 $h_A<h_B$, $T_A=T_B$, 응결된 물은 모두 비로 내린다. 건조 10, 습윤 5, 이슬점 2 ℃/km."
+  - "ㄱ. $t_A>t_B$. ㄴ. H가 커지면 $|T'_A-T'_B|$가 커진다. ㄷ. A가 정상까지 오르는 동안 (기온−이슬점)의 감률은 8 ℃/km."
+  passage: 2023-suneung-sci-earth2-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "푄 현상"
+  course2015: 지구과학Ⅱ
+hint: "지표의 이슬점을 상승 응결 고도로 나타내자."
+firstIdea: "응결 고도에서 기온과 이슬점이 같다."
+steps:
+- title: "이슬점"
+  body: "$T-10h=t-2h$에서 $t=T-8h$이다. $h_A<h_B$이므로 $t_A>t_B$."
+  why: "응결 전에는 기온과 이슬점이 각자 감률로 낮아진다."
+- title: "산 넘은 뒤"
+  body: "$T'=T-10h-5(H-h)+10H=T+5(H-h)$. 차이는 $5(h_B-h_A)$로 H와 무관하다. ㄴ은 틀리다."
+  why: "하강은 건조 단열로 데워진다."
+- title: "감률"
+  body: "$h_A$ 위에서는 포화되어 (기온−이슬점)이 0으로 일정하다. 전 구간이 8 ℃/km는 아니다. ㄱ만 옳다."
+  why: "포화 구간에서 두 값이 같다."
+pitfalls:
+- "상승 구간 전체에서 (기온−이슬점)이 8 ℃/km씩 줄어든다고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-14
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개

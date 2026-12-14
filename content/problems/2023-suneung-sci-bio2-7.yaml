@@ -1,0 +1,54 @@
+exam: { year: 2023, kind: suneung, subject: sci-bio2, part: elective }
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.085, 0.1285, 0.495, 0.5597]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A, B의 엽록체를 pH ㉮, ㉯ 용액에 두었다가 pH 7.0 용액에 옮겨 암실에서 ADP와 Pᵢ를 넣었다. ATP 합성량은 ㉠(A) 10, ㉡(A, X) ?, ㉢(A, Y) ⓐ, ㉣(B) 0."
+  - "ㄱ. ㉯는 3.8. ㄴ. ⓐ<10. ㄷ. ㉡에서 화학 삼투 인산화가 일어났다."
+  passage: 2023-suneung-sci-bio2-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "화학 삼투 인산화"
+  course2015: 생명과학Ⅱ
+hint: "플라스크 ㉠에서 ATP가 생긴 것은 H⁺ 농도 차 때문이다."
+firstIdea: "암실에서는 (가)에서 맞춘 틸라코이드 내부 pH와 (나)의 바깥 pH 7.0의 차이가 ATP 합성의 동력이다."
+steps:
+- title: "pH"
+  body: "ATP가 만들어진 A는 틸라코이드 내부가 바깥(7.0)보다 산성이므로 ㉮=3.8, ㉯=8.0이다. ㄱ은 틀리다."
+  why: "H⁺이 내부에서 스트로마로 나가며 ATP를 만든다."
+- title: "X와 Y"
+  body: "Y는 H⁺을 새게 해 합성량이 줄어 ⓐ<10이다. X는 전자 전달을 막지만 pH 차는 이미 있으므로 ㉡에서도 합성된다. ㄴ, ㄷ이 옳다."
+  why: "암실이라 전자 전달은 원래 일어나지 않는다."
+pitfalls:
+- "X를 넣으면 ATP가 안 생긴다고 단정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-14
+    note: "평가원 과목별 정답표의 선택지 번호와 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-14
+    note: "작성 맥락과 분리한 과목별 Claude 에이전트가 문항 크롭과 해설을 전 문항 대조하고, 지적 사항을 Claude가 반영함. ㄱㄴㄷ·숫자 선택지 배열은 PDF 텍스트 스크립트 대조와 눈 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-14
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음, 힌트·풀이 펼침). 문항 이미지는 크롭 모음으로 확인."
+changelog:
+  - date: 2026-12-14
+    note: 최초 공개
