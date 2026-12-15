@@ -1,0 +1,76 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [0.502, 0.2078, 0.906, 0.6647]
+problem:
+  body: |-
+    다음은 학생 A가 수행한 탐구 활동이다.
+
+    [가설] 25℃에서 부피가 다른 밀폐된 진공 용기에 같은 질량의 $\mathrm{H_2O}(l)$을 넣으면 $\mathrm{H_2O}(l)$과 $\mathrm{H_2O}(g)$가 동적 평형 상태에 도달하는 시간은 같다.
+
+    [탐구 과정 및 결과]
+
+    (가) 25℃에서 부피가 다른 밀폐된 진공 용기 Ⅰ과 Ⅱ에 각각 같은 질량의 $\mathrm{H_2O}(l)$을 넣는다.
+
+    (나) 그림은 시간에 따른 용기 속 $\mathrm{H_2O}(g)$의 질량을 나타낸 것이다. (그래프: Ⅰ은 $t_2$부터, Ⅱ는 $t_3$부터 질량이 일정하고, 일정해진 질량은 Ⅱ가 Ⅰ보다 크다.)
+
+    (다) Ⅰ에서는 $t_2$일 때, Ⅱ에서는 $t_3$일 때 $\mathrm{H_2O}(l)$과 $\mathrm{H_2O}(g)$는 동적 평형 상태에 도달하였다.
+
+    [결론] 동적 평형 상태에 도달하는 시간이 다르므로, 가설은 옳지 않다.
+
+    학생 A의 탐구 과정 및 결과와 결론이 타당할 때, 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 일정하다.)
+  conditions:
+  - ㄱ. $t_1$일 때 Ⅱ에서 $\mathrm{H_2O}(g)$의 응축은 일어나지 않는다.
+  - ㄴ. $t_2$ 이후 Ⅰ에서 $\dfrac{\mathrm{H_2O}(g)\text{의 양(mol)}}{\mathrm{H_2O}(l)\text{의 양(mol)}}$은 증가한다.
+  - ㄷ. $t_3$일 때 $\dfrac{\mathrm{H_2O}(g)\text{의 응축 속도}}{\mathrm{H_2O}(l)\text{의 증발 속도}}$는 Ⅰ에서와 Ⅱ에서가 같다.
+  passage: 2026-grade3-july-sci-chem1-4
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 동적 평형
+  course2015: 화학Ⅰ
+hint: 그래프에서 세 시각마다 두 용기가 평형에 이르렀는지 먼저 표시해 보자. 평형에서는 무엇이 일정하고 무엇이 같은지 떠올린다.
+firstIdea: 수증기의 질량이 더 늘지 않는 때가 동적 평형에 이른 때이다. 시각마다 증발과 응축을 비교한다.
+steps:
+- title: ㄱ 판단
+  body: $t_1$일 때 Ⅱ에는 이미 수증기가 있으므로 응축도 일어난다. ㄱ은 옳지 않다.
+  why: 평형에 이르기 전에는 증발 속도가 응축 속도보다 빠를 뿐, 응축이 없는 것은 아니다.
+- title: ㄴ 판단
+  body: Ⅰ은 $t_2$에 평형에 이르렀다. 그 뒤로는 수증기와 물의 양이 변하지 않으므로 비율도 일정하다. ㄴ은 옳지 않다.
+  why: 평형에서는 증발하는 양과 응축하는 양이 같다.
+- title: ㄷ 판단
+  body: $t_3$일 때는 Ⅰ과 Ⅱ가 모두 평형이다. 응축 속도와 증발 속도가 같으므로 비율은 둘 다 1이다. ㄷ은 옳다. 답은 ②이다.
+  why: 용기의 부피가 달라도 평형에서 두 속도의 비는 1이다.
+pitfalls:
+- 동적 평형은 증발과 응축이 멈춘 상태가 아니다. 두 변화가 같은 속도로 계속 일어나는 상태이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

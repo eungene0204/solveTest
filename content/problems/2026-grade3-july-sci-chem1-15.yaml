@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [0.502, 0.43, 0.906, 0.6939]
+problem:
+  body: |-
+    표는 원소 X~Z로 구성된 분자 (가)~(다)에 대한 자료이고, X~Z는 N, O, F을 순서 없이 나타낸 것이다. (가)~(다)의 분자당 구성 원자 수는 4 이하이며, 분자에서 모든 원자는 옥텟 규칙을 만족한다.
+
+    (표: 구성 원소는 (가) X, Y, (나) X, Z, (다) X, Y, Z이다. $\dfrac{\text{구성 원자 수}}{\text{X의 원자 수}}$(상댓값)는 (가) 4, (나) 6, (다) 9이다. 비공유 전자쌍 수−공유 전자쌍 수는 (가) $a$, (다) 3이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  conditions:
+  - ㄱ. $a=6$이다.
+  - ㄴ. (다)는 직선형이다.
+  - ㄷ. (가)~(다) 중 무극성 공유 결합이 있는 분자는 1가지이다.
+  passage: 2026-grade3-july-sci-chem1-15
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 분자의 구조와 전자쌍
+  course2015: 화학Ⅰ
+hint: 원자가 4개 이하이고 세 원소가 모두 들어 있는 (다)의 후보부터 적고, $\dfrac{\text{구성 원자 수}}{\text{X의 원자 수}}$의 실제 값을 정해 보자.
+firstIdea: 상댓값 $4:6:9$에 같은 수를 곱해 실제 값을 만들고, 전자쌍 수의 차이로 (다)를 확인한다.
+steps:
+- title: (다) 정하기
+  body: N, O, F이 모두 있고 전자쌍 수의 차이가 3인 분자는 NOF이다. 비공유 전자쌍은 6, 공유 전자쌍은 3이다. 원자 수 비의 실제 값은 3이므로 (가)는 $\dfrac43$, (나)는 2이다.
+  why: NOF는 $\mathrm{O{=}N{-}F}$ 구조로 모든 원자가 옥텟 규칙을 만족한다.
+- title: (가), (나) 정하기
+  body: (가)의 비가 $\dfrac43$이려면 원자 4개 중 3개가 X이다. 이런 분자는 $\mathrm{NF_3}$이므로 X는 F, Y는 N, Z는 O이다. (나)는 F과 O로 이루어지고 비가 2이므로 $\mathrm{O_2F_2}$이다.
+  why: $\mathrm{OF_2}$는 비가 $\dfrac32$이므로 조건에 맞지 않는다. X를 N으로 보면 (가)는 $\mathrm{FN_3}$, (나)는 $\mathrm{N_2O_2}$가 되는데, 교과에서 다루는 분자가 아니고 이때는 ㄱ~ㄷ이 모두 틀려 맞는 선택지도 없다.
+- title: 보기 판단
+  body: $\mathrm{NF_3}$의 비공유 전자쌍은 10, 공유 전자쌍은 3이므로 $a=7$이다. ㄱ은 옳지 않다. NOF는 중심 원자 N에 비공유 전자쌍이 있어 굽은 형이다. ㄴ도 옳지 않다. 무극성 공유 결합은 $\mathrm{O_2F_2}$의 O−O 결합뿐이므로 ㄷ은 옳다. 답은 ③이다.
+  why: 같은 원자끼리의 공유 결합이 무극성 공유 결합이다.
+pitfalls:
+- 원자 세 개가 이어졌다고 모두 직선형은 아니다. 중심 원자의 비공유 전자쌍이 있으면 굽은 형이 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음. 독립 재풀이에서 나온 의견에 따라 X가 N인 경우를 2단계 이유에 보탬.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ③을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

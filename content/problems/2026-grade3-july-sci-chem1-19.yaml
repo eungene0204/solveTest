@@ -1,0 +1,69 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [0.502, 0.1387, 0.906, 0.3865]
+problem:
+  body: |-
+    표는 0.1 M HX($aq$), $a$ M HY($aq$), $b$ M NaOH($aq$)의 부피를 달리하여 혼합한 용액 (가)~(다)에 대한 자료이다.
+
+    (표: 혼합 전 용액의 부피(mL)는 0.1 M HX($aq$), $a$ M HY($aq$), $b$ M NaOH($aq$) 순으로 (가) $2x$, 20, 10, (나) 30, $x$, 15, (다) 20, 15, $y$이다. 모든 음이온 수 비율은 (가) $\dfrac15$, $\dfrac45$, (나) $\dfrac19$, $\dfrac29$, $\dfrac23$, (다) $\dfrac25$, $\dfrac35$이다. 모든 이온의 몰 농도(M) 합은 (가) $5n$, (다) $4n$이다.)
+
+    $b\times(x+y)$는? (단, 혼합 용액의 부피는 혼합 전 각 용액의 부피의 합과 같고, 수용액에서 HX는 $\mathrm{H^+}$과 $\mathrm{X^-}$으로, HY는 $\mathrm{H^+}$과 $\mathrm{Y^-}$으로 모두 이온화되며, 물의 자동 이온화는 무시한다.) [3점]
+  passage: 2026-grade3-july-sci-chem1-19
+  passageOnly: true
+  choices:
+  - $\dfrac{2}{3}$
+  - $\dfrac{9}{2}$
+  - '6'
+  - $\dfrac{20}{3}$
+  - '15'
+format: choice
+answer:
+  choice: 3
+  value: '6'
+status: published
+difficulty: hard
+concepts:
+- label: 산 염기 중화 반응의 양적 관계
+  course2015: 화학Ⅰ
+hint: 음이온이 두 종류인 용액과 세 종류인 용액을 나누어 보자. 어느 용액이 염기성인지 알면 각 음이온의 양을 쓸 수 있다.
+firstIdea: 음이온이 세 종류인 (나)에만 $\mathrm{OH^-}$이 남아 있다. (가)와 (다)의 음이온은 $\mathrm{X^-}$과 $\mathrm{Y^-}$뿐이다.
+steps:
+- title: $a$, $x$의 후보 정하기
+  body: 양을 mmol로 쓰면 (다)의 $\mathrm{X^-}$은 2, $\mathrm{Y^-}$은 $15a$이다. 두 양의 비가 $2:3$ 또는 $3:2$이므로 $a=\dfrac15$ 또는 $a=\dfrac4{45}$이다. (가)의 $\mathrm{X^-}$은 $\dfrac x5$, $\mathrm{Y^-}$은 $20a$이고 비가 $1:4$ 또는 $4:1$이다.
+  why: 0.1 M 용액 20 mL에는 2 mmol이 들어 있다.
+- title: (나)로 확인하기
+  body: (나)의 $\mathrm{X^-}$은 3, $\mathrm{Y^-}$은 $ax$이고 음이온의 비는 $6:2:1$이다. $a=\dfrac15$, $x=5$이면 $\mathrm{X^-}$ 3, $\mathrm{Y^-}$ 1로 $6:2$에 맞는다. 이때 $\mathrm{OH^-}$은 0.5이다. 나머지 후보는 3과 $ax$의 비가 $6:2:1$에 나오는 어떤 비와도 같지 않다.
+  why: 나머지 후보의 $ax$는 $a=\dfrac15$, $x=80$일 때 16이고, $a=\dfrac4{45}$일 때 $x=\dfrac{20}9$이면 약 0.2, $x=\dfrac{320}9$이면 약 3.2이다.
+- title: $b$ 구하기
+  body: (나)의 $\mathrm{Na^+}$은 $3+1+0.5=4.5$이므로 $15b=4.5$에서 $b=0.3$이다.
+  why: 용액은 전기적으로 중성이므로 $\mathrm{Na^+}$의 양은 음이온 전체의 양과 같다.
+- title: $y$ 구하기
+  body: (가)와 (다)의 음이온은 모두 5 mmol이고 전체 이온은 10 mmol이다. (가)의 부피는 40 mL이므로 $5n=\dfrac{10}{40}$, $n=\dfrac1{20}$이다. (다)에서 $4n=\dfrac{10}{35+y}$이므로 $y=15$이다. $b(x+y)=0.3\times20=6$이고 답은 ③이다.
+  why: 이온이 모두 +1가와 −1가이므로 전체 이온의 양은 음이온의 두 배이다.
+pitfalls:
+- (가)의 HX($aq$) 부피는 $x$가 아니라 $2x$ mL이다. 표의 숫자를 옮길 때 자주 놓친다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ③을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

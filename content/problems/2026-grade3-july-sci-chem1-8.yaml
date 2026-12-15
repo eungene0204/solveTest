@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [0.095, 0.6437, 0.499, 0.9085]
+problem:
+  body: |-
+    다음은 바닥상태 원자 X~Z에 대한 자료이다. $n$은 주 양자수이고, $l$은 방위(부) 양자수이다.
+
+    (표: 전자가 들어 있는 오비탈 중 $l=0$인 오비탈 수는 X 2, Y $x$, Z 4이다. $l=1$인 오비탈 수는 X 3, Y 5, Z 6이다. 홀전자 수는 X $a$, Y $b$, Z 1이다.)
+
+    $a>b$이다.
+
+    전자가 들어 있는 오비탈의 $n+l$는 각각 4 이하이다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X~Z는 임의의 원소 기호이다.)
+  conditions:
+  - ㄱ. $x=4$이다.
+  - ㄴ. 전자가 2개 들어 있는 오비탈 수는 Y가 X의 3배이다.
+  - ㄷ. $n-l=2$인 모든 오비탈에 들어 있는 전자 수는 Z가 Y의 2배이다.
+  passage: 2026-grade3-july-sci-chem1-8
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 바닥상태 전자 배치
+  course2015: 화학Ⅰ
+hint: $l=0$은 s, $l=1$은 p이다. p 오비탈에 전자가 들어 있는 개수로 2p와 3p를 나누고 홀전자 수 조건을 더해 보자.
+firstIdea: 오비탈의 개수에서 가능한 원자를 추린 뒤 $a>b$와 $n+l\le4$로 하나씩 정한다.
+steps:
+- title: Y와 Z 정하기
+  body: Y는 전자가 들어 있는 p 오비탈이 5개이므로 2p 세 개와 3p 두 개이다. 3p에 전자가 2개인 Si이고, $x=3$, $b=2$이다. Z는 s 오비탈이 4개, p 오비탈이 6개이고 홀전자가 1개이다. 3d는 $n+l=5$라 쓸 수 없으므로 Z는 K이다.
+  why: Si의 s 오비탈은 1s, 2s, 3s이다.
+- title: X 정하기
+  body: X는 s 오비탈 2개, p 오비탈 3개인 N, O, F, Ne 중 하나이다. 홀전자 수가 $b=2$보다 커야 하므로 $a=3$인 N이다. ㄱ은 $x=3$이므로 옳지 않다.
+  why: 2p에 전자가 3개일 때 홀전자가 3개로 가장 많다.
+- title: ㄴ, ㄷ 판단
+  body: 전자가 2개 들어 있는 오비탈은 Si가 1s, 2s, 2p 세 개, 3s로 6개이고 N가 1s, 2s로 2개이다. ㄴ은 옳다. $n-l=2$인 오비탈은 2s와 3p이다. 이 오비탈의 전자는 K이 $2+6=8$개, Si가 $2+2=4$개이다. ㄷ도 옳다. 옳은 것은 ㄴ, ㄷ이고 답은 ④이다.
+  why: 2s는 $2-0$, 3p는 $3-1$로 둘 다 2이다.
+pitfalls:
+- $n-l=2$인 오비탈로 3p만 떠올리기 쉽다. 2s를 빼면 전자 수가 6과 2가 되어 3배로 잘못 계산한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

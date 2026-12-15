@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [0.095, 0.4671, 0.499, 0.6769]
+problem:
+  body: |-
+    다음은 A와 $\mathrm{B_2}$가 반응하여 $\mathrm{A_2B_3}$를 생성하는 반응의 화학 반응식이다.
+
+    $a\mathrm{A}+b\mathrm{B_2}\to c\mathrm{A_2B_3}$ ($a\sim c$는 반응 계수)
+
+    표는 용기에 A와 $\mathrm{B_2}$를 넣고 반응을 완결시켰을 때, 용기에 들어 있는 물질에 대한 자료이다.
+
+    (표: 반응 전 물질의 양은 A 0.2 mol, $\mathrm{B_2}$ 0.3 mol이고, 반응 후에는 ㉠과 $\mathrm{A_2B_3}$ ㉡ mol이 들어 있다.)
+
+    ㉠과 ㉡으로 가장 적절한 것은? (단, A와 B는 임의의 원소 기호이다.) [3점]
+  passage: 2026-grade3-july-sci-chem1-2
+  passageOnly: true
+  choices:
+  - ㉠ A, ㉡ 0.1
+  - ㉠ A, ㉡ 0.2
+  - ㉠ $\mathrm{B_2}$, ㉡ 0.1
+  - ㉠ $\mathrm{B_2}$, ㉡ 0.15
+  - ㉠ $\mathrm{B_2}$, ㉡ 0.2
+format: choice
+answer:
+  choice: 3
+  value: ㉠ $\mathrm{B_2}$, ㉡ 0.1
+status: published
+difficulty: basic
+concepts:
+- label: 화학 반응식과 양적 관계
+  course2015: 화학Ⅰ
+hint: 반응식의 계수를 먼저 맞추고, 넣은 두 물질 가운데 어느 쪽이 먼저 없어지는지 확인해 보자.
+firstIdea: 반응 후 남은 물질이 무엇인지는 계수비와 넣은 양의 비를 비교하면 알 수 있다.
+steps:
+- title: 계수 맞추기
+  body: 반응식은 $4\mathrm{A}+3\mathrm{B_2}\to2\mathrm{A_2B_3}$이다.
+  why: B 원자의 수를 맞추려면 $\mathrm{B_2}$의 계수는 3의 배수, $\mathrm{A_2B_3}$의 계수는 2의 배수여야 한다.
+- title: 남는 물질 찾기
+  body: A 0.2 mol이 모두 반응하는 데 필요한 $\mathrm{B_2}$는 $0.2\times\frac34=0.15$ mol이다. $\mathrm{B_2}$는 0.3 mol 있으므로 0.15 mol이 남는다. ㉠은 $\mathrm{B_2}$이다.
+  why: 넣은 양이 필요한 양보다 많은 물질이 남는다.
+- title: 생성물의 양
+  body: 생성된 $\mathrm{A_2B_3}$는 $0.2\times\frac24=0.1$ mol이다. ㉡은 0.1이므로 답은 ③이다.
+  why: 생성물의 양은 모두 반응한 A의 양으로 계산한다.
+pitfalls:
+- ④의 0.15는 남은 $\mathrm{B_2}$의 양이다. ㉡은 생성된 $\mathrm{A_2B_3}$의 양을 묻고 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

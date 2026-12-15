@@ -1,0 +1,78 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-bio1
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [0.095, 0.1387, 0.499, 0.5418]
+problem:
+  body: |-
+    다음은 골격근의 수축 과정에 대한 자료이다.
+
+    그림은 근육 원섬유 마디 X의 구조를 나타낸 것이다. X는 좌우 대칭이고, $\mathrm{Z_1}$과 $\mathrm{Z_2}$는 X의 Z선이다.
+
+    구간 ㉠은 액틴 필라멘트만 있는 부분이고, ㉡은 액틴 필라멘트와 마이오신 필라멘트가 겹치는 부분이며, ㉢은 마이오신 필라멘트만 있는 부분이다.
+
+    표는 골격근 수축 과정의 두 시점 $t_1$과 $t_2$일 때, ㉠의 길이를 ㉡의 길이로 나눈 값(㉠/㉡), ㉢의 길이를 ㉡의 길이로 나눈 값(㉢/㉡), X의 길이를 나타낸 것이다. p, q, L은 0보다 크다.
+
+    (표: ㉠/㉡, ㉢/㉡, X의 길이 순으로 $t_1$은 2p, 3p, ?이고 $t_2$는 4q, (가), L이다.)
+
+    $t_1$일 때 ㉡의 길이는 $\frac{1}{12}\mathrm{L}$이고, $t_1$일 때 ㉠의 길이를 $t_2$일 때 ㉢의 길이로 나눈 값은 2이다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  conditions:
+  - ㄱ. (가)는 4q이다.
+  - ㄴ. $t_1$일 때 X의 길이는 $t_2$일 때 A대의 길이의 2배이다.
+  - ㄷ. $t_2$일 때, $\mathrm{Z_1}$로부터 $\mathrm{Z_2}$ 방향으로 거리가 $\frac15\mathrm{L}$인 지점은 ㉡에 해당한다.
+  passage: 2026-grade3-july-sci-bio1-12
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 골격근의 수축
+  course2015: 생명과학Ⅰ
+hint: 수축할 때 ㉠이 줄어드는 만큼 ㉡은 늘고 ㉢은 그 두 배만큼 줄어든다. $t_1$의 세 길이를 한 문자로 나타내 보자.
+firstIdea: $t_1$에서 ㉠과 ㉢의 비가 $2:3$이고 $t_2$의 ㉢이 $t_1$의 ㉠의 절반이라는 조건으로 변한 길이를 구한다.
+steps:
+- title: 변한 길이 구하기
+  body: $t_1$에서 ㉠을 $2k$, ㉢을 $3k$라 하면 $t_2$에서 ㉢은 $k$이다. ㉢이 $2k$ 줄었으므로 ㉠은 $k$ 줄어 $k$가 되고, ㉡은 $\frac{1}{12}\mathrm{L}+k$가 된다. $t_2$에서 ㉠과 ㉢이 같으므로 (가)는 4q이다. ㄱ은 옳다.
+  why: ㉢은 양쪽에서 함께 줄어 변화량이 ㉠의 두 배이다.
+- title: $k$ 구하기
+  body: $t_2$에서 X의 길이는 $2\left(k+\frac{1}{12}\mathrm{L}+k\right)+k=\mathrm{L}$이므로 $k=\frac16\mathrm{L}$이다. $t_2$에서 ㉠은 $\frac16\mathrm{L}$, ㉡은 $\frac14\mathrm{L}$, ㉢은 $\frac16\mathrm{L}$이다.
+  why: X는 ㉠과 ㉡을 두 번씩, ㉢을 한 번 포함한다.
+- title: ㄴ, ㄷ 판단
+  body: $t_1$에서 X는 $\mathrm{L}+2k=\frac43\mathrm{L}$이다. $t_2$에서 A대는 $2\times\frac14\mathrm{L}+\frac16\mathrm{L}=\frac23\mathrm{L}$이므로 ㄴ은 옳다. $\frac15\mathrm{L}$은 $\frac16\mathrm{L}$과 $\frac5{12}\mathrm{L}$ 사이에 있으므로 ㉡에 해당한다. ㄷ도 옳다. 답은 ⑤이다.
+  why: A대는 마이오신 필라멘트가 있는 부분으로 ㉡ 두 개와 ㉢을 더한 길이이다.
+pitfalls:
+- X의 길이를 ㉠+㉡+㉢으로 쓰면 안 된다. ㉠과 ㉡은 좌우에 하나씩 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 생명과학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ⑤을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

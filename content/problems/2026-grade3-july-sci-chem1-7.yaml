@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [0.095, 0.4009, 0.499, 0.6225]
+problem:
+  body: |-
+    표는 수소(H)와 원소 X와 Y로 구성된 분자 (가)~(다)에 대한 자료이다. X와 Y는 탄소(C)와 산소(O)를 순서 없이 나타낸 것이고, (가)~(다)에서 X와 Y는 옥텟 규칙을 만족한다. ㉠과 ㉡은 극성과 무극성 중 하나이다.
+
+    (표: 분자식은 (가) $\mathrm{YH}_a$, (나) $\mathrm{XH}_b$, (다) $\mathrm{XYH}_b$이고, 분자의 극성 여부는 (가) ㉠, (나) ㉡, (다) ㉡이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. ㉡은 무극성이다.
+  - ㄴ. $a>b$이다.
+  - ㄷ. (다)에서 X는 부분적인 음전하($\delta^-$)를 띤다.
+  passage: 2026-grade3-july-sci-chem1-7
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 분자의 구조와 극성
+  course2015: 화학Ⅰ
+hint: X가 탄소인 경우와 산소인 경우를 각각 넣어 보고, 어느 쪽에서 (나)와 (다)의 극성이 같아지는지 확인해 보자.
+firstIdea: 탄소와 산소가 수소와 결합하는 수가 정해져 있으므로 $\mathrm{YH}_a$와 $\mathrm{XH}_b$에서 바로 후보를 쓸 수 있다.
+steps:
+- title: X와 Y 정하기
+  body: X가 탄소라면 (나)는 $\mathrm{CH_4}$로 무극성, (다)는 $\mathrm{CH_3OH}$로 극성이어서 같은 ㉡이 될 수 없다. 따라서 X는 산소, Y는 탄소이다. (가)는 $\mathrm{CH_4}$, (나)는 $\mathrm{H_2O}$, (다)는 $\mathrm{CH_2O}$이다.
+  why: 표에서 (나)와 (다)의 극성 여부는 둘 다 ㉡이다.
+- title: ㄱ, ㄴ 판단
+  body: $\mathrm{H_2O}$과 $\mathrm{CH_2O}$는 극성이므로 ㉡은 극성이다. ㄱ은 옳지 않다. $a=4$, $b=2$이므로 ㄴ은 옳다.
+  why: $\mathrm{CH_4}$는 정사면체형이라 결합의 극성이 상쇄된다.
+- title: ㄷ 판단
+  body: (다)에서 X인 산소는 탄소보다 전기 음성도가 크므로 부분적인 음전하를 띤다. ㄷ은 옳다. 옳은 것은 ㄴ, ㄷ이고 답은 ④이다.
+  why: 전기 음성도가 큰 원자가 공유 전자쌍을 더 세게 당긴다.
+pitfalls:
+- (다)의 화학식 $\mathrm{XYH}_b$에서 $b$는 (나)와 같은 수이다. 이 조건을 놓치면 X를 정하기 어렵다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

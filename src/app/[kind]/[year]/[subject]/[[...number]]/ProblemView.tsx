@@ -147,7 +147,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           <>
             {paperTypeLabel && `${paperTypeLabel} `}{CIRCLED[d.answer.choice - 1]}
             {d.answer.additionalChoices
-              ? <>{d.answer.additionalChoices.map((choice) => `, ${CIRCLED[choice - 1]}`).join('')} (복수정답)</>
+              ? <>{d.answer.additionalChoices.map((choice) => `, ${CIRCLED[choice - 1]}`).join('')} ({d.answer.additionalChoices.length + 1 === d.problem?.choices?.length ? '모두 정답 처리' : '복수정답'})</>
               : d.answer.value !== CIRCLED[d.answer.choice - 1] && <> <span {...html(renderInline(d.answer.value))} /></>}
           </>
         ) : (

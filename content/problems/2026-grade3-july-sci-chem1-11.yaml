@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [0.502, 0.743, 0.906, 0.9085]
+problem:
+  body: |-
+    다음은 금속 X와 관련된 산화 환원 반응의 화학 반응식에 대한 자료이다. X의 산화물에서 산소(O)의 산화수는 $-2$이다.
+
+    화학 반응식: $a\mathrm{XO}_4^{m-}+b\mathrm{C_2O_4^{2-}}+c\mathrm{OH^-}\to a\mathrm{XO}_n+d\mathrm{CO_3^{2-}}+e\mathrm{H_2O}$ ($a\sim e$는 반응 계수)
+
+    X의 산화수는 3만큼 감소한다.
+
+    산화제 1 mol이 반응하면 $\mathrm{H_2O}$ 1 mol이 생성된다.
+
+    $m+n$은? (단, X는 임의의 원소 기호이다.) [3점]
+  passage: 2026-grade3-july-sci-chem1-11
+  passageOnly: true
+  choices:
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+format: choice
+answer:
+  choice: 2
+  value: '3'
+status: published
+difficulty: hard
+concepts:
+- label: 산화 환원 반응식
+  course2015: 화학Ⅰ
+hint: 탄소의 산화수가 얼마나 변하는지 구하고, 주고받은 전자 수가 같다는 조건으로 $a$와 $b$의 비를 정해 보자.
+firstIdea: 전자 수, 산화제와 물의 몰비, 원자 수, 전하량 순으로 조건을 하나씩 식으로 바꾼다.
+steps:
+- title: $a:b$ 구하기
+  body: 탄소의 산화수는 $\mathrm{C_2O_4^{2-}}$에서 $+3$, $\mathrm{CO_3^{2-}}$에서 $+4$이다. $\mathrm{C_2O_4^{2-}}$ 하나가 전자 2개를 잃고 X 하나가 3개를 얻으므로 $3a=2b$이다. $a=2$, $b=3$, $d=6$이다.
+  why: 잃은 전자 수와 얻은 전자 수는 같다.
+- title: $c$, $e$, $n$ 구하기
+  body: 산화제 1 mol에 물 1 mol이 생기므로 $e=a=2$이다. H 원자 수에서 $c=2e=4$이다. O 원자 수는 $8+12+4=2n+18+2$이므로 $n=2$이다.
+  why: 산화제는 산화수가 줄어드는 X를 포함한 $\mathrm{XO_4^{\mathit{m}-}}$이다.
+- title: $m$ 구하기
+  body: 전하량은 $-2m-6-4=-12$이므로 $m=1$이다. $m+n=3$이고 답은 ②이다.
+  why: X의 산화수는 $+7$에서 $+4$로 3만큼 줄어 조건과 맞는다.
+pitfalls:
+- $\mathrm{C_2O_4^{2-}}$에는 탄소가 두 개 있다. 탄소 하나의 변화인 1만 쓰면 $a:b$가 틀린다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

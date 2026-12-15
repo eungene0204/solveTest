@@ -1,0 +1,84 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [0.095, 0.1387, 0.499, 0.5496]
+problem:
+  body: |-
+    다음은 식초 A, B에 들어 있는 아세트산($\mathrm{CH_3COOH}$)의 질량을 알아보기 위한 중화 적정 실험이다.
+
+    [실험 과정]
+
+    (가) 식초 A, B를 준비한다.
+
+    (나) A $x$ g에 물을 넣어 25℃에서 밀도가 $d_1$ g/mL인 수용액 Ⅰ 100 g을 만든다.
+
+    (다) 20 mL의 Ⅰ에 페놀프탈레인 용액을 2~3방울 넣고 0.1 M NaOH($aq$)으로 적정하였을 때, 수용액 전체가 붉게 변하는 순간까지 넣어 준 NaOH($aq$)의 부피($V$)를 측정한다.
+
+    (라) 25℃에서 밀도가 $d_2$ g/mL인 B $y$ mL에 물을 넣어 수용액 Ⅱ 100 mL를 만든다.
+
+    (마) 20 mL의 Ⅰ 대신 20 mL의 Ⅱ를 이용하여 (다)를 반복한다.
+
+    [실험 결과]
+
+    (다)에서 $V$: 10 mL
+
+    (마)에서 $V$: 20 mL
+
+    식초 A, B 각 1 g에 들어 있는 $\mathrm{CH_3COOH}$의 질량은 A $5w$ g, B $4w$ g이다.
+
+    $\dfrac{y}{x}$는? (단, $\mathrm{CH_3COOH}$의 분자량은 60이고, 온도는 25℃로 일정하다. 중화 적정 과정에서 식초에 포함된 물질 중 $\mathrm{CH_3COOH}$만 NaOH과 반응한다.) [3점]
+  passage: 2026-grade3-july-sci-chem1-12
+  passageOnly: true
+  choices:
+  - $\dfrac{d_1}{2d_2}$
+  - $\dfrac{5d_1}{2d_2}$
+  - $\dfrac{2d_2}{5d_1}$
+  - $\dfrac{d_2}{2d_1}$
+  - $\dfrac{5d_2}{2d_1}$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{5d_1}{2d_2}$
+status: published
+difficulty: hard
+concepts:
+- label: 중화 적정
+  course2015: 화학Ⅰ
+hint: 수용액 Ⅰ은 100 g, Ⅱ는 100 mL로 만들었다. 적정에는 둘 다 20 mL를 썼으므로 Ⅰ의 부피부터 구해 보자.
+firstIdea: 적정에 쓴 20 mL 속 아세트산의 질량을 $x$와 $y$로 나타내고, NaOH 부피의 비와 같다고 놓는다.
+steps:
+- title: Ⅰ 20 mL 속 아세트산
+  body: A $x$ g에 든 아세트산은 $5wx$ g이다. Ⅰ 100 g의 부피는 $\dfrac{100}{d_1}$ mL이므로 20 mL에는 $5wx\times\dfrac{20d_1}{100}=wxd_1$ g이 들어 있다.
+  why: Ⅰ은 질량을 100 g에 맞추었으므로 밀도로 부피를 바꿔야 한다.
+- title: Ⅱ 20 mL 속 아세트산
+  body: B $y$ mL의 질량은 $d_2y$ g이고 든 아세트산은 $4wd_2y$ g이다. 20 mL에는 $4wd_2y\times\dfrac{20}{100}=\dfrac45wd_2y$ g이 들어 있다.
+  why: Ⅱ는 부피를 100 mL에 맞추었으므로 부피의 비만 곱하면 된다.
+- title: 적정 결과와 비교
+  body: 넣은 NaOH의 부피가 10 mL와 20 mL이므로 아세트산의 양의 비는 $1:2$이다. $\dfrac45wd_2y=2wxd_1$에서 $\dfrac yx=\dfrac{5d_1}{2d_2}$이다. 답은 ②이다.
+  why: 아세트산과 NaOH는 $1:1$로 반응한다.
+pitfalls:
+- $d_1$은 수용액 Ⅰ의 밀도이고 $d_2$는 식초 B의 밀도이다. 둘을 같은 단계에 쓰면 식이 뒤바뀐다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [0.095, 0.6122, 0.499, 0.9085]
+problem:
+  body: |-
+    그림은 25℃에서 물질 (가)~(다)의 $\dfrac{\mathrm{pH}}{\mathrm{pOH}}$와 $|\mathrm{pH}-\mathrm{pOH}|$을 나타낸 것이고, (가)~(다)는 각각 HCl($aq$), NaOH($aq$), $\mathrm{H_2O}(l)$ 중 하나이다.
+
+    (그래프: $\dfrac{\mathrm{pH}}{\mathrm{pOH}}$와 $|\mathrm{pH}-\mathrm{pOH}|$은 (가)가 $2a$와 $b-1$, (나)가 $5a$와 0, (다)가 $15a$와 $b$이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 25℃에서 물의 이온화 상수($K_\mathrm{w}$)는 $1\times10^{-14}$이다.)
+  conditions:
+  - ㄱ. (가)는 NaOH($aq$)이다.
+  - ㄴ. $\dfrac{b}{a}=35$이다.
+  - ㄷ. (다)의 pH는 10보다 작다.
+  passage: 2026-grade3-july-sci-chem1-13
+  passageOnly: true
+  choices:
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+- label: 수용액의 pH와 pOH
+  course2015: 화학Ⅰ
+hint: pH와 pOH가 같은 물질이 그래프의 어느 점인지 먼저 찾자. 그 점의 가로 좌표로 $a$를 구할 수 있다.
+firstIdea: 순수한 물은 pH와 pOH가 같아 세로 좌표가 0이다. 이 점에서 시작해 $\mathrm{pH}+\mathrm{pOH}=14$를 이용한다.
+steps:
+- title: (나)에서 $a$ 구하기
+  body: 세로 좌표가 0인 (나)는 $\mathrm{H_2O}(l)$이다. $\dfrac{\mathrm{pH}}{\mathrm{pOH}}=1=5a$이므로 $a=\dfrac15$이다.
+  why: 25℃의 순수한 물은 pH와 pOH가 모두 7이다.
+- title: (가), (다)의 pH 구하기
+  body: (가)는 $\dfrac{\mathrm{pH}}{\mathrm{pOH}}=\dfrac25$이므로 pH 4, pOH 10이다. (다)는 비가 3이므로 pH 10.5, pOH 3.5이다.
+  why: 두 값의 합은 14이므로 비에 맞추어 나누면 된다.
+- title: 보기 판단
+  body: (가)는 pH가 7보다 작으므로 HCl($aq$)이다. ㄱ은 옳지 않다. (다)에서 $b=10.5-3.5=7$이므로 $\dfrac ba=35$이다. ㄴ은 옳다. (다)의 pH는 10.5이므로 ㄷ은 옳지 않다. 답은 ①이다.
+  why: (가)의 차이는 6으로 $b-1$과 맞는다.
+pitfalls:
+- 가로축은 pH가 아니라 pH를 pOH로 나눈 값이다. 1보다 작으면 산성, 크면 염기성이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ①을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

@@ -1,0 +1,78 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-bio1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [0.095, 0.5804, 0.499, 0.908]
+problem:
+  body: |-
+    다음은 사람의 유전 형질 (가)~(다)에 대한 자료이다.
+
+    (가)는 대립유전자 A와 a에 의해 결정되며, A는 a에 대해 완전 우성이다.
+
+    (나)는 대립유전자 B와 b에 의해 결정되며, 유전자형이 다르면 표현형이 다르다.
+
+    (다)는 1쌍의 대립유전자에 의해 결정되며, 대립유전자에는 D, E, F가 있다. ㉠은 ㉡과 ㉢에 대해, ㉡은 ㉢에 대해 각각 완전 우성이다. ㉠~㉢은 각각 D, E, F 중 하나이다.
+
+    그림은 P의 체세포에 들어 있는 일부 상염색체와 유전자를 나타낸 것이다. (그림: 한 쌍의 상염색체 중 하나에는 A와 F가, 다른 하나에는 a와 E가 있다. 다른 한 쌍에는 B와 b가 하나씩 있다.)
+
+    P와 Q는 (가)와 (나)의 표현형이 서로 같고, (다)의 표현형이 서로 다르다.
+
+    P와 Q 사이에서 ⓐ가 태어날 때, ⓐ가 유전자형이 AaBbFF인 사람과 (가)~(다)의 유전자형이 모두 같을 확률은 $\frac18$이다.
+
+    ⓐ의 (다)의 표현형이 P와 같을 확률은 $\frac14$이다.
+
+    ⓐ의 (가)~(다)의 표현형 중 (가)와 (나)만 Q와 같을 확률은? (단, 돌연변이와 교차는 고려하지 않는다.) [3점]
+  passage: 2026-grade3-july-sci-bio1-13
+  passageOnly: true
+  choices:
+  - $\frac18$
+  - $\frac3{16}$
+  - $\frac14$
+  - $\frac38$
+  - $\frac34$
+format: choice
+answer:
+  choice: 1
+  value: $\frac18$
+status: published
+difficulty: hard
+concepts:
+- label: 유전자 연관과 표현형 확률
+  course2015: 생명과학Ⅰ
+hint: 그림에서 A와 F, a와 E가 한 염색체에 있다. ⓐ가 AaFF가 되려면 P와 Q가 각각 어떤 염색체를 주어야 하는지 생각해 보자.
+firstIdea: P와 Q는 모두 Bb이므로 (나)의 확률을 먼저 떼어 내면 (가)와 (다)만 남는다.
+steps:
+- title: Q의 염색체 구하기
+  body: (나)가 Bb일 확률은 $\frac12$이므로 AaFF일 확률은 $\frac14$이다. P가 AF를 줄 확률이 $\frac12$이므로 Q는 aF를 $\frac12$의 확률로 준다. Q는 (가)의 표현형이 P와 같아 A를 가지므로, Q의 다른 염색체에는 A가 있다.
+  why: (나)는 유전자형이 다르면 표현형이 다르므로 Q도 Bb이다.
+- title: (다)의 우열 정하기
+  body: Q의 A가 있는 염색체에 E가 있으면 Q는 EF여서 (다)의 표현형이 P와 같다. F가 있으면 ⓐ는 EF나 FF가 $\frac12$씩이어서 P와 표현형이 같을 확률이 $\frac12$ 이상이다. 둘 다 조건에 맞지 않으므로 Q는 AD/aF이다. ⓐ의 (다) 유전자형은 DF, FF, DE, EF가 $\frac14$씩이다. P(EF)와 표현형이 같은 것이 하나뿐이려면 D가 E에, E가 F에 우성이다.
+  why: F가 E에 우성이면 FF와 EF의 표현형이 같고, E가 D에 우성이면 DE와 EF의 표현형이 같다.
+- title: 확률 구하기
+  body: Q의 표현형은 A_, Bb, D_이다. (다)만 Q와 다르려면 ⓐ가 D를 받지 않아야 하므로 Q에게서 aF를 받는다. A_이려면 P에게서 AF를 받아야 한다. 확률은 $\frac12\times\frac12\times\frac12=\frac18$이고 답은 ①이다.
+  why: 마지막 $\frac12$은 (나)가 Bb일 확률이다.
+pitfalls:
+- (가)와 (다)를 서로 독립이라고 보고 A를 가질 확률 $\frac34$, D가 없을 확률 $\frac12$, Bb일 확률 $\frac12$을 곱하면 $\frac3{16}$인 ②가 나온다. (가)와 (다)의 유전자는 한 염색체에 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 생명과학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 검수 의견에 따라 (다)의 우열을 정하는 근거와 자주 틀리는 지점의 계산을(를) 고침.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ①을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

@@ -1,0 +1,73 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.502, 0.4835, 0.906, 0.7458]
+problem:
+  body: |-
+    다음은 A($g$)와 B($g$)가 반응하여 C($g$)와 D($g$)를 생성하는 반응의 화학 반응식이다.
+
+    $a\mathrm{A}(g)+b\mathrm{B}(g)\to4\mathrm{C}(g)+a\mathrm{D}(g)$ ($a$, $b$는 반응 계수)
+
+    표는 A($g$) $x$ mol이 들어 있는 용기에 B($g$)의 양을 달리하여 넣고 반응을 완결시킨 실험 Ⅰ~Ⅲ에 대한 자료이다.
+
+    (표: 반응 전 B($g$)의 양(mol)은 Ⅰ $y$, Ⅱ $3y$, Ⅲ $4y$이고, 반응 후 $\dfrac{\mathrm{C}(g)\text{의 양(mol)}}{\text{전체 기체의 양(mol)}}$은 Ⅰ $\dfrac49$, Ⅱ $\dfrac47$, Ⅲ $\dfrac49$이다.)
+
+    $\dfrac ab\times\dfrac xy$는? [3점]
+  passage: 2026-grade3-july-sci-chem1-20
+  passageOnly: true
+  choices:
+  - $\dfrac{2}{5}$
+  - $\dfrac{3}{5}$
+  - '1'
+  - $\dfrac{3}{2}$
+  - '2'
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{2}{5}$
+status: published
+difficulty: hard
+concepts:
+- label: 화학 반응의 양적 관계
+  course2015: 화학Ⅰ
+hint: B를 적게 넣으면 B가, 많이 넣으면 A가 모두 반응한다. 값이 커졌다가 작아지는 순서를 보고 실험마다 모두 반응한 물질을 정해 보자.
+firstIdea: A의 양은 같고 B만 늘렸는데 Ⅰ과 Ⅲ의 값이 같다. 두 실험에서 먼저 없어진 물질이 다르다는 뜻이다.
+steps:
+- title: Ⅰ에서 식 세우기
+  body: Ⅰ에서는 B가 모두 반응한다. 반응 후 C는 $\dfrac{4y}{b}$, 전체는 $x+y+\dfrac{(4-b)y}{b}=x+\dfrac{4y}{b}$ mol이다. 비가 $\dfrac49$이므로 $bx=5y$이다.
+  why: Ⅰ과 Ⅲ에서 모두 A가 다 반응했다면 남은 B의 양이 달라 값이 같을 수 없다.
+- title: Ⅱ에서 모두 반응한 물질
+  body: Ⅱ에서도 B가 모두 반응했다면 $\dfrac{12y}{bx+12y}=\dfrac47$에서 $bx=9y$가 되어 맞지 않는다. 따라서 Ⅱ와 Ⅲ에서는 A가 모두 반응한다.
+  why: 같은 $x$, $y$에 대해 $bx$의 값은 하나여야 한다.
+- title: Ⅱ, Ⅲ에서 식 세우기
+  body: A가 모두 반응하면 C는 $\dfrac{4x}{a}$ mol이다. 전체 기체는 Ⅱ가 $7\times\dfrac{x}{a}$, Ⅲ이 $9\times\dfrac{x}{a}$ mol이다. Ⅲ은 Ⅱ보다 남은 B가 $y$만큼 많으므로 $\dfrac{2x}{a}=y$, 곧 $ay=2x$이다.
+  why: 생성된 C와 D의 양은 Ⅱ와 Ⅲ에서 같고 남은 B만 다르다.
+- title: $a$, $b$ 구하기
+  body: $bx=5y$와 $ay=2x$를 곱하면 $ab=10$이다. Ⅱ의 전체 기체는 남은 B $\left(3y-\dfrac{bx}{a}\right)$, C $\dfrac{4x}{a}$, D $x$의 합이고 이것이 $\dfrac{7x}{a}$이다. $y=\dfrac{2x}{a}$를 넣어 정리하면 $6-b+4+a=7$, 곧 $b=a+3$이다. 따라서 $a=2$, $b=5$이고 $x=y$이다. 구하는 값은 $\dfrac25$이고 답은 ①이다.
+  why: 반응 후 전체는 남은 B와 생성된 C, D를 더한 값이다.
+pitfalls:
+- 전체 기체의 양에 D를 빠뜨리기 쉽다. D의 계수도 $a$이므로 A가 줄어든 만큼 D가 생긴다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 화학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 검수 의견에 따라 자주 틀리는 지점을(를) 고침.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ①을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개
