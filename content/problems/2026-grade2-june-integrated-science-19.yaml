@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: integrated-science
+  part: common
+number: 19
+paperPage: 5
+paperCrop: [0.095, 0.1395, 0.499, 0.4435]
+problem:
+  body: '그림은 지구에 도달하는 태양 복사 에너지양을 100이라고 할 때, 복사 평형 상태에 있는 지구 열수지를 나타낸 것이다. (그림: 태양 복사 100, 반사 30, 지구 복사 a, 지표가 흡수하는 태양 복사 b, 지표 방출 c, 대기 방출 중 지표가 흡수하는 양 d) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [2점]'
+  conditions:
+  - ㄱ. a는 100이다.
+  - ㄴ. b는 c보다 크다.
+  - ㄷ. 대기 중 온실 기체의 농도가 증가하면 d가 증가한다.
+  passage: 2026-grade2-june-integrated-science-19
+  passageOnly: true
+  choices:
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 지구의 열수지와 온실 효과
+  course2015: 통합과학
+hint: 지구 전체로 보면 들어온 100 가운데 반사 30을 뺀 나머지만큼 지구가 다시 내보내야 한다.
+firstIdea: 지구 전체, 지표의 복사 평형을 각각 식으로 세운다.
+steps:
+- title: ㄱ 판단
+  body: 복사 평형에서 지구에 들어온 태양 복사 100은 반사 30과 지구 복사 a의 합과 같다. $a = 100 - 30 = 70$이므로 틀리다.
+  why: 반사된 30은 흡수되지 않았으므로 다시 방출할 필요가 없다.
+- title: ㄴ 판단
+  body: 지표는 태양 복사 b와 대기 복사 d를 흡수하고 c 등을 방출해 평형을 이룬다. 지표가 흡수한 태양 복사 b보다 대기에서 받는 d가 더해지므로 지표 방출 c가 b보다 크다. 틀리다.
+  why: 지표 흡수(b + d) = 지표 방출(c) + 대류·증발 등으로 나가는 양.
+- title: ㄷ 판단
+  body: 온실 기체가 늘면 지표 복사를 대기가 더 많이 흡수하고, 대기가 방출해 지표로 되돌려 보내는 에너지 d가 증가한다. 옳다. 답은 ②이다.
+  why: 이것이 온실 효과 강화로 지표 온도가 오르는 원리이다.
+pitfalls:
+- a를 100으로 착각하지 않는다. 지구 복사는 흡수한 70만큼만 방출한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 6월 고2 전국연합학력평가 통합과학 정답(EBSi에 게시된 공식 정답 및 해설 PDF의 정답표, 텍스트 레이어로 판독)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude
+  date: '2026-12-15'
+  note: 작성을 마친 뒤 해설 전체를 정답 선택지와 나란히 다시 읽어 결론 일치를 확인하고, 같은 PDF의 해설과 근거를 대조함. 크롭 이미지(문항 번호부터 마지막 선택지까지)를 줄인 사본으로 눈으로 확인해 옆 문항·확인 사항 상자가 섞이지 않았음을 확인함. 숨은 발문·<보기>·선택지는 PDF 텍스트 레이어와 기계 대조하고, 텍스트 레이어에서 깨진 수식·첨자와 그림·표·그래프에서 옮긴 값은 크롭과 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

@@ -12,7 +12,7 @@ export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sep
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
-export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'integrated-social', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han', 'cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const;
+export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'integrated-social', 'integrated-science', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han', 'cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
 export const PARTS = ['common', 'elective'] as const;
@@ -56,6 +56,7 @@ export const SUBJECT_LABEL: Record<Subject, string> = {
   'korean-lang': '국어(언어와 매체)',
   'history': '한국사',
   'integrated-social': '통합사회',
+  'integrated-science': '통합과학',
   'soc-ethics': '생활과 윤리',
   'soc-thought': '윤리와 사상',
   'soc-kgeo': '한국지리',
@@ -150,6 +151,7 @@ export const AREA_LABEL: Record<Subject, string> = {
   'korean-lang': '국어 언어와 매체',
   'history': '한국사',
   'integrated-social': '통합사회',
+  'integrated-science': '통합과학',
   'soc-ethics': '사회탐구 생활과 윤리',
   'soc-thought': '사회탐구 윤리와 사상',
   'soc-kgeo': '사회탐구 한국지리',
@@ -673,6 +675,28 @@ export const EXAMS: Exam[] = [
     curriculum: '2022',
     paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/s_soc_mun_495QA87G.pdf',
     answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_s_soc_ans_6BIQ3U6M.png',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade2-june',
+    subject: 'history',
+    part: 'common',
+    count: 20,
+    curriculum: '2022',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/s_his_1_mun_LW45H47Q.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_s_his_1_ans_29AN346Z.png',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade2-june',
+    subject: 'integrated-science',
+    part: 'common',
+    count: 25,
+    curriculum: '2022',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/g_sci_mun_TB11Z59F.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_g_sci_ans_94W53669.png',
     rights: UNCHECKED,
   },
   {

@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: integrated-science
+  part: common
+number: 11
+paperPage: 3
+paperCrop: [0.095, 0.1395, 0.499, 0.3847]
+problem:
+  body: '그림은 태양 전지판에서의 에너지 전환을, 표는 태양 전지판 A와 B의 에너지 전환 과정에서 각각 공급받은 빛에너지와 생산한 전기 에너지, 열에너지 등 버려지는 에너지를 나타낸 것이다. 에너지 효율은 A와 B가 서로 같다. (표: A — 공급받은 빛에너지 40E₀, 생산한 전기 에너지 ㉠, 버려지는 에너지 32E₀. B — 생산한 전기 에너지 6E₀, 버려지는 에너지 ㉡, 공급받은 빛에너지는 비어 있음) ㉠/㉡은? [2.5점]'
+  passage: 2026-grade2-june-integrated-science-11
+  passageOnly: true
+  choices:
+  - 1/3
+  - 1/2
+  - 2/3
+  - '1'
+  - '2'
+format: choice
+answer:
+  choice: 1
+  value: 1/3
+status: published
+difficulty: hard
+concepts:
+- label: 에너지 보존과 에너지 효율
+  course2015: 통합과학
+hint: A에서 공급받은 에너지 = 전기 에너지 + 버려지는 에너지로 ㉠부터 구해 보자.
+firstIdea: 에너지 보존으로 ㉠을 구하고, 같은 효율을 이용해 B의 공급 에너지와 ㉡을 구한다.
+steps:
+- title: A의 ㉠과 효율
+  body: 에너지 보존에 따라 $40E_0 = ㉠ + 32E_0$이므로 ㉠ $= 8E_0$이다. A의 효율은 $\dfrac{8E_0}{40E_0} = 0.2$(20 %)이다.
+  why: 효율 = 유용하게 전환된 에너지 ÷ 공급한 에너지.
+- title: B의 ㉡
+  body: B의 효율도 0.2이므로 공급받은 빛에너지는 $\dfrac{6E_0}{0.2} = 30E_0$이고, ㉡ $= 30E_0 - 6E_0 = 24E_0$이다.
+  why: B의 빈칸(공급받은 빛에너지)을 효율로 먼저 채운다.
+- title: 비 계산
+  body: $\dfrac{\text{㉠}}{\text{㉡}} = \dfrac{8E_0}{24E_0} = \dfrac{1}{3}$이다. 답은 ①이다.
+  why: 단위 $E_0$는 약분된다.
+pitfalls:
+- A의 버려지는 에너지 32E₀을 B의 ㉡으로 그대로 쓰지 않는다. 효율이 같아도 B가 공급받은 빛에너지는 30E₀로 A와 다르다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 6월 고2 전국연합학력평가 통합과학 정답(EBSi에 게시된 공식 정답 및 해설 PDF의 정답표, 텍스트 레이어로 판독)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude
+  date: '2026-12-15'
+  note: 작성을 마친 뒤 해설 전체를 정답 선택지와 나란히 다시 읽어 결론 일치를 확인하고, 같은 PDF의 해설과 근거를 대조함. 크롭 이미지(문항 번호부터 마지막 선택지까지)를 줄인 사본으로 눈으로 확인해 옆 문항·확인 사항 상자가 섞이지 않았음을 확인함. 숨은 발문·<보기>·선택지는 PDF 텍스트 레이어와 기계 대조하고, 텍스트 레이어에서 깨진 수식·첨자와 그림·표·그래프에서 옮긴 값은 크롭과 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ①(1/3)을 골라 정답표와 일치. 에너지 보존으로 ㉠ 8E₀, 같은 효율(20 %)로 B의 공급 30E₀·㉡ 24E₀을 구함. 애매한 점 없음.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

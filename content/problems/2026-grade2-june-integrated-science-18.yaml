@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade2-june
+  subject: integrated-science
+  part: common
+number: 18
+paperPage: 4
+paperCrop: [0.502, 0.5324, 0.906, 0.9129]
+problem:
+  body: '그림은 세포에서 일어나는 유전 정보의 흐름을 나타낸 것이다. Ⅰ과 Ⅱ는 하나의 DNA를 구성하는 각 가닥이며, (가)와 (나)는 각각 번역과 전사 중 하나이다. ㉠, ㉡, ㉢은 아데닌(A), 유라실(U), 타이민(T)을 순서 없이 나타낸 것이다. (그림: DNA 가닥 Ⅰ의 염기는 왼쪽부터 ㉡, ㉠, ?, C, C, ?, ?, ㉠, ?이고, 가닥 Ⅱ는 ?, ?, G, ?, G, C, ?, ?, ?이다. (가)로 만들어진 RNA는 ㉠, ?, G, ?, ?, C, ㉢, ?, ㉠이고, (나)를 거쳐 단백질이 된다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않는다.) [2.5점]'
+  conditions:
+  - ㄱ. ㉠은 타이민(T)이다.
+  - ㄴ. (가)에 이용된 DNA 가닥은 Ⅱ이다.
+  - ㄷ. (나)는 라이보솜에서 일어난다.
+  passage: 2026-grade2-june-integrated-science-18
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 전사와 번역
+  course2015: 통합과학
+hint: ㉠은 DNA에도 RNA에도 들어 있다. A, U, T 중 두 곳 모두에 있는 염기는 무엇일까?
+firstIdea: ㉠이 DNA와 RNA에 모두 나타난다는 점에서 ㉠을 정하고, RNA와 상보적인 가닥으로 주형을 찾는다.
+steps:
+- title: ㉠·㉡·㉢ 정하기
+  body: ㉠은 DNA 가닥 Ⅰ과 RNA에 모두 있으므로 DNA와 RNA에 공통인 아데닌(A)이다. ㉢은 RNA에만 있으므로 유라실(U), 남은 ㉡은 타이민(T)이다. ㄱ은 틀리다.
+  why: T는 DNA에만, U는 RNA에만 있다.
+- title: 주형 가닥 찾기
+  body: (가)는 DNA → RNA이므로 전사, (나)는 RNA → 단백질이므로 번역이다. RNA 셋째 염기 G에 대응하는 Ⅱ의 셋째 염기도 G이므로 Ⅱ는 RNA와 같은 서열(주형이 아님)이고, Ⅰ의 첫째 ㉡(T)이 RNA 첫째 ㉠(A)과 상보적이다. RNA의 여섯째 C도 Ⅱ의 여섯째 C와 같다. 따라서 주형은 Ⅰ이고 ㄴ은 틀리다.
+  why: 주형 가닥과 RNA는 상보적이고, 반대쪽 가닥은 RNA와 같은 서열(T↔U만 다름)이다.
+- title: ㄷ 판단
+  body: 번역은 세포질의 라이보솜에서 mRNA의 유전 암호에 따라 아미노산을 연결하는 과정이다. ㄷ은 옳다. 답은 ②이다.
+  why: 전사는 핵, 번역은 라이보솜에서 일어난다.
+pitfalls:
+- RNA와 같은 염기(G, C)가 같은 위치에 있는 가닥을 주형으로 착각하지 않는다. 주형은 RNA와 상보적인 가닥이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 6월 고2 전국연합학력평가 통합과학 정답(EBSi에 게시된 공식 정답 및 해설 PDF의 정답표, 텍스트 레이어로 판독)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude
+  date: '2026-12-15'
+  note: 작성을 마친 뒤 해설 전체를 정답 선택지와 나란히 다시 읽어 결론 일치를 확인하고, 같은 PDF의 해설과 근거를 대조함. 크롭 이미지(문항 번호부터 마지막 선택지까지)를 줄인 사본으로 눈으로 확인해 옆 문항·확인 사항 상자가 섞이지 않았음을 확인함. 숨은 발문·<보기>·선택지는 PDF 텍스트 레이어와 기계 대조하고, 텍스트 레이어에서 깨진 수식·첨자와 그림·표·그래프에서 옮긴 값은 크롭과 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②(ㄷ)를 골라 정답표와 일치. ㉠ A·㉡ T·㉢ U, 주형 가닥 Ⅰ로 판단. 애매한 점 없음.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

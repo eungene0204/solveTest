@@ -12,6 +12,7 @@ const SUBJECT_SECTIONS = [
   { key: 'english', label: '영어' },
   { key: 'history', label: '한국사' },
   { key: 'integrated-social', label: '통합사회' },
+  { key: 'integrated-science', label: '통합과학' },
   { key: 'soc', label: '사회탐구' },
   { key: 'sci', label: '과학탐구' },
   { key: 'voc', label: '직업탐구' },
@@ -19,9 +20,8 @@ const SUBJECT_SECTIONS = [
   { key: 'cs', label: '전문과목' },
 ];
 
-// 2026년 6월 고2 학력평가 영역 중 아직 문항을 올리지 않은 것. 통합과학은 과목 키가 없어 이름만 둔다.
-const JUNE_2026_GRADE2_SUBJECTS = ['korean', 'math', 'english', 'history', 'integrated-social'] as const;
-const JUNE_2026_GRADE2_PENDING_LABELS = ['통합과학'];
+// 2026년 6월 고2 학력평가 영역. 문항이 없는 과목은 '준비 중'으로 표시한다.
+const JUNE_2026_GRADE2_SUBJECTS = ['korean', 'math', 'english', 'history', 'integrated-social', 'integrated-science'] as const;
 
 const MIDDLE_GED_PENDING_SUBJECTS = ['영어', '사회', '과학', '도덕', '기술·가정', '체육', '음악', '미술', '정보'];
 
@@ -106,7 +106,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   const listedSubjects = examYear.kind === 'grade9'
     ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []
     : showAllSuneungSubjects
-      ? SUBJECTS.filter((subject) => !subject.startsWith('cs-') && subject !== 'integrated-social')
+      ? SUBJECTS.filter((subject) => !subject.startsWith('cs-') && subject !== 'integrated-social' && subject !== 'integrated-science')
       : examYear.kind === 'grade3-july' && examYear.year === 2026
         ? JULY_2026_GRADE3_SUBJECTS
         : isJune2026Grade2
@@ -167,17 +167,6 @@ export default async function Page({ params }: { params: Promise<Params> }) {
             </section>
           );
         })}
-        {isJune2026Grade2 &&
-          JUNE_2026_GRADE2_PENDING_LABELS.map((label, index) => (
-            <section key={label} className="exam-subject-section" aria-labelledby={`grade2-june-subject-${index}`}>
-              <h2 id={`grade2-june-subject-${index}`}>{label}</h2>
-              <ul className="exam-subject-cards">
-                <li className="card">
-                  <div className="small muted">준비 중</div>
-                </li>
-              </ul>
-            </section>
-          ))}
         {examYear.kind === 'ged-middle-1' && examYear.year === 2026 &&
           MIDDLE_GED_PENDING_SUBJECTS.filter((label) =>
             !areas.some(({ exam }) => SUBJECT_LABEL[exam.subject] === label),
