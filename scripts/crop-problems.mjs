@@ -66,8 +66,11 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     // 2단에 걸친 지문: 두 영역을 잘라 위아래로 이어 붙인다.
     const part1 = `${outDir}/${id}.part1.png`;
     const part2 = `${outDir}/${id}.part2.png`;
-    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, '2.4', part1], { stdio: 'inherit' });
-    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop2, '2.4', part2], { stdio: 'inherit' });
+    // 다음 쪽으로 이어지는 문항은 paperPage2에 둘째 영역의 쪽을 적는다.
+    const page2 = src.match(/^paperPage2:\s*(\d+)/m)?.[1] ?? page;
+    const partScale = questionImage ? scale : '2.4';
+    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, partScale, part1], { stdio: 'inherit' });
+    execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page2, ...crop2, partScale, part2], { stdio: 'inherit' });
     execFileSync('swift', [`${root}scripts/stack-images.swift`, out, part1, part2], { stdio: 'inherit' });
   } else {
     execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, scale, out], { stdio: 'inherit' });

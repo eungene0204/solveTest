@@ -45,6 +45,8 @@ export const problemFields = z.object({
   /** 여러 문항이 함께 쓰는 지문 이미지를 만들 영역들 [쪽, x0, y0, x1, y1]. 위아래로 이어 붙인다. 지문의 첫 문항에만 적는다. */
   passageCrops: z.array(z.tuple([z.number(), z.number(), z.number(), z.number(), z.number()])).optional(),
   paperCrop2: z.tuple([z.number(), z.number(), z.number(), z.number()]).optional(),
+  /** paperCrop2가 다음 쪽에 있을 때의 쪽 번호. 없으면 paperPage와 같은 쪽이다. */
+  paperPage2: z.number().int().min(1).optional(),
   /**
    * 문제 본문. 원문 이미지 대신 텍스트·수식으로 다시 입력해 보여준다.
    * 화면 순서: body → passage → figure → conditions(상자) → after → choices
