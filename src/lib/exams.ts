@@ -638,7 +638,8 @@ export const EXAMS: Exam[] = [
     part: 'common',
     count: 30,
     curriculum: '2022',
-    noOfficialPaper: true,
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/math_mun_3U2G34HF.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_math_ans_6TJ6TE43.png',
     rights: UNCHECKED,
   },
   {
@@ -648,7 +649,8 @@ export const EXAMS: Exam[] = [
     part: 'common',
     count: 45,
     curriculum: '2022',
-    noOfficialPaper: true,
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/kor_mun_KM362181.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_kor_ans_79FS58R8.png',
     rights: UNCHECKED,
   },
   {
@@ -658,7 +660,8 @@ export const EXAMS: Exam[] = [
     part: 'common',
     count: 45,
     curriculum: '2022',
-    noOfficialPaper: true,
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/eng_1_mun_XR3H2NW8.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_eng_1_ans_9Y9AL6YP.png',
     rights: UNCHECKED,
   },
   {
@@ -668,7 +671,8 @@ export const EXAMS: Exam[] = [
     part: 'common',
     count: 25,
     curriculum: '2022',
-    noOfficialPaper: true,
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/s_soc_mun_495QA87G.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_s_soc_ans_6BIQ3U6M.png',
     rights: UNCHECKED,
   },
   {
