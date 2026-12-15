@@ -50,7 +50,7 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     console.log(`건너뜀 ${id}: paperPage 또는 paperCrop 없음`);
     continue;
   }
-  const [, year, kind, subject] = id.match(/^(\d{4})-(\w+?)-([a-z0-9]+(?:-[a-z0-9]+)?)-\d+$/);
+  const [, year, kind, subject] = id.match(/^(\d{4})-(\w+?)-([a-z0-9-]+)-\d+$/);
   const local = `${cacheDir}/${year}-${subject}.pdf`;
   const url = existsSync(local) ? local : paperUrl(year, kind, subject);
   if (!url) {

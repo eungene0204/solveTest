@@ -11,6 +11,7 @@ const SUBJECT_SECTIONS = [
   { key: 'math', label: '수학' },
   { key: 'english', label: '영어' },
   { key: 'history', label: '한국사' },
+  { key: 'integrated-social', label: '통합사회' },
   { key: 'soc', label: '사회탐구' },
   { key: 'sci', label: '과학탐구' },
   { key: 'voc', label: '직업탐구' },
@@ -18,9 +19,9 @@ const SUBJECT_SECTIONS = [
   { key: 'cs', label: '전문과목' },
 ];
 
-// 2026년 6월 고2 학력평가 영역 중 아직 문항을 올리지 않은 것. 통합사회·통합과학은 과목 키가 없어 이름만 둔다.
-const JUNE_2026_GRADE2_SUBJECTS = ['korean', 'math', 'english', 'history'] as const;
-const JUNE_2026_GRADE2_PENDING_LABELS = ['통합사회', '통합과학'];
+// 2026년 6월 고2 학력평가 영역 중 아직 문항을 올리지 않은 것. 통합과학은 과목 키가 없어 이름만 둔다.
+const JUNE_2026_GRADE2_SUBJECTS = ['korean', 'math', 'english', 'history', 'integrated-social'] as const;
+const JUNE_2026_GRADE2_PENDING_LABELS = ['통합과학'];
 
 const MIDDLE_GED_PENDING_SUBJECTS = ['영어', '사회', '과학', '도덕', '기술·가정', '체육', '음악', '미술', '정보'];
 
@@ -105,7 +106,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   const listedSubjects = examYear.kind === 'grade9'
     ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []
     : showAllSuneungSubjects
-      ? SUBJECTS.filter((subject) => !subject.startsWith('cs-'))
+      ? SUBJECTS.filter((subject) => !subject.startsWith('cs-') && subject !== 'integrated-social')
       : examYear.kind === 'grade3-july' && examYear.year === 2026
         ? JULY_2026_GRADE3_SUBJECTS
         : isJune2026Grade2
