@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [0.095, 0.2126, 0.499, 0.4495]
+problem:
+  body: '그림은 보어의 수소 원자 모형에서 양자수 $n$에 따른 에너지 준위의 일부, 전자의 전이 a, b와 a, b에서 방출되는 빛의 스펙트럼에 대해 학생 A, B, C가 대화하는 모습을 나타낸 것이다. (그림: a는 $n=3$에서 $n=2$로, b는 $n=4$에서 $n=2$로의 전이이다. 스펙트럼에서 오른쪽으로 갈수록 파장이 길고, 왼쪽 선이 ㉠, 오른쪽 선이 ㉡이다. ㉠, ㉡은 a, b에서 방출되는 빛의 스펙트럼 선 중 하나이다.) 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?'
+  conditions:
+  - '학생 A: b에서 방출되는 빛은 적외선에 해당해.'
+  - '학생 B: 수소 원자 내의 전자는 불연속적인 에너지 준위를 가져.'
+  - '학생 C: ㉠은 a에서 방출되는 빛의 스펙트럼선이야.'
+  passage: 2026-grade3-july-sci-phys1-1
+  passageOnly: true
+  choices:
+  - A
+  - B
+  - A, C
+  - B, C
+  - A, B, C
+format: choice
+answer:
+  choice: 2
+  value: B
+status: published
+difficulty: basic
+concepts:
+- label: 보어의 수소 원자 모형
+  course2015: 물리학Ⅰ
+hint: 두 전이의 화살표 길이가 무엇을 뜻하는지, 그리고 방출되는 광자의 에너지와 파장이 어떤 관계인지 떠올려 보자.
+firstIdea: 전이에서 나오는 광자의 에너지는 두 준위의 차이와 같고, 에너지가 클수록 파장이 짧다.
+steps:
+- title: 학생 A, B 판단
+  body: a, b는 모두 $n=2$로 떨어지는 전이이고, 이때 나오는 빛은 가시광선이다. 학생 A는 옳지 않다. 전자가 정해진 에너지만 가지므로 에너지 준위는 불연속적이다. 학생 B는 옳다.
+  why: 적외선은 $n=3$ 이상의 준위로 떨어지는 전이에서 나온다.
+- title: 학생 C 판단
+  body: 광자의 에너지는 b가 a보다 크므로 파장은 b가 더 짧다. 파장이 짧은 왼쪽 선 ㉠은 b에서 나온 빛이다. 학생 C는 옳지 않다. 답은 ②이다.
+  why: $E=\dfrac{hc}{\lambda}$에서 에너지와 파장은 반비례한다.
+pitfalls:
+- 스펙트럼의 가로축이 파장인지 진동수인지 먼저 확인해야 한다. 이 그림은 파장이 오른쪽으로 커지므로 에너지는 왼쪽이 크다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 검수 의견에 따라 그림 요약과 1단계 문장을(를) 고침.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

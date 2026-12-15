@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [0.502, 0.4927, 0.906, 0.9085]
+problem:
+  body: '다음은 p-n 접합 발광 다이오드(LED)의 특성을 알아보는 실험이다. [실험 과정] (가) 그림과 같이 전압이 같은 직류 전원 2개, p-n 접합 발광 다이오드(LED) A, A와 동일한 LED 3개, 저항, 스위치 $S_1$, $S_2$로 회로를 구성한다. X는 p형 반도체와 n형 반도체 중 하나이다. (나) $S_1$을 a 또는 b에 연결하고, $S_2$를 c 또는 d에 각각 연결한 후 LED를 관찰한다. (그림: X가 왼쪽에 있는 LED와 저항이 직렬로 연결되고, A와 $S_2$, c 또는 d쪽 LED가 직렬로 연결되어 두 부분이 전원에 병렬이다. $S_1$을 a에 연결하면 회로의 왼쪽이 전원의 (−)극에, b에 연결하면 (+)극에 연결된다.) [실험 결과] 빛이 방출되는 LED의 개수는 a와 c에 연결할 때 0, a와 d에 연결할 때 2, b와 c에 연결할 때 1, b와 d에 연결할 때 ㉠이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?'
+  conditions:
+  - ㄱ. X는 n형 반도체이다.
+  - ㄴ. $S_1$을 a에, $S_2$를 d에 연결하면 A에는 역방향 전압이 걸린다.
+  - ㄷ. ㉠은 1이다.
+  passage: 2026-grade3-july-sci-phys1-10
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: p-n 접합 다이오드
+  course2015: 물리학Ⅰ
+hint: 회로를 X가 있는 줄과 A가 있는 줄로 나누어, 네 경우마다 어느 LED가 켜졌는지 표로 정리해 보자.
+firstIdea: 켜진 개수가 0인 경우와 2인 경우를 비교하면 각 LED의 방향이 정해진다.
+steps:
+- title: a에 연결한 경우
+  body: a와 c에 연결할 때 0개이므로 X가 있는 LED는 역방향이다. a와 d에 연결할 때 켜진 2개는 직렬로 연결된 A와 d쪽 LED이다. 따라서 A에는 순방향 전압이 걸린다. ㄴ은 옳지 않다.
+  why: 직렬로 연결된 LED는 모두 순방향이어야 함께 켜진다.
+- title: X 정하기
+  body: a에 연결하면 회로의 왼쪽이 전원의 (−)극에 연결된다. 이때 왼쪽에 X가 있는 LED가 역방향이므로 X는 p형 반도체이다. ㄱ은 옳지 않다.
+  why: p형 쪽이 (+)극, n형 쪽이 (−)극에 연결될 때 순방향이다.
+- title: ㉠ 구하기
+  body: b에 연결하면 전압의 방향이 반대가 되어 X가 있는 LED는 켜지고 A는 역방향이 된다. A가 있는 줄에는 $S_2$의 위치와 상관없이 전류가 흐르지 않으므로 켜지는 LED는 1개이다. ㄷ은 옳다. 답은 ②이다.
+  why: b와 c에 연결할 때 1개가 켜진 결과와도 맞는다.
+pitfalls:
+- 전지 기호에서 긴 선이 (+)극, 짧고 굵은 선이 (−)극이다. 반대로 읽으면 X의 종류가 바뀐다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 검수 의견에 따라 숨은 본문의 LED 표기을(를) 고침.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

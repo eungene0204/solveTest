@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [0.095, 0.6606, 0.499, 0.9085]
+problem:
+  body: '그림과 같이 직선 경로에서 서로 다른 가속도로 등가속도 직선 운동을 하는 물체 A, B가 시간 $t=0$일 때 기준선 P를 속력 $5v$로 지난 후, $t=t_0$일 때 기준선 Q, R를 각각 속력 $v$로 서로 반대 방향으로 지난다. P와 Q 사이의 거리는 $L$이다. (그림: $t_0$일 때 A는 Q에서 왼쪽으로, B는 R에서 오른쪽으로 운동한다. R는 Q보다 오른쪽에 있다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체의 크기는 무시한다.) [3점]'
+  conditions:
+  - ㄱ. 가속도의 크기는 A가 B보다 작다.
+  - ㄴ. $t=\dfrac{5}{6}t_0$일 때, A의 속력은 0이다.
+  - ㄷ. Q와 R 사이의 거리는 $\dfrac{1}{2}L$이다.
+  passage: 2026-grade3-july-sci-phys1-3
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 등가속도 직선 운동
+  course2015: 물리학Ⅰ
+hint: 오른쪽을 (+)로 정하고 $t_0$일 때 A와 B의 속도를 부호까지 붙여 써 보자. 이동 거리는 평균 속도를 쓰면 간단하다.
+firstIdea: A는 중간에 방향이 바뀌었으므로 나중 속도를 $-v$로 놓는 것이 출발점이다.
+steps:
+- title: 가속도 구하기
+  body: 오른쪽을 (+)로 하면 A의 속도는 $5v$에서 $-v$로, B의 속도는 $5v$에서 $v$로 바뀐다. 가속도의 크기는 A가 $\dfrac{6v}{t_0}$, B가 $\dfrac{4v}{t_0}$이다. ㄱ은 옳지 않다.
+  why: 가속도는 속력이 아니라 속도의 변화량으로 구한다.
+- title: A가 멈추는 때
+  body: $5v-\dfrac{6v}{t_0}t=0$에서 $t=\dfrac{5}{6}t_0$이다. ㄴ은 옳다.
+  why: 운동 방향이 바뀌는 순간 속력은 0이다.
+- title: 거리 비교
+  body: 평균 속도를 쓰면 A의 변위는 $\dfrac{5v-v}{2}t_0=2vt_0=L$, B의 변위는 $\dfrac{5v+v}{2}t_0=3vt_0=\dfrac{3}{2}L$이다. Q와 R 사이의 거리는 $\dfrac{1}{2}L$이다. ㄷ은 옳다. 답은 ④이다.
+  why: 등가속도 운동에서 평균 속도는 처음 속도와 나중 속도의 평균이다.
+pitfalls:
+- A와 B의 나중 속력이 같다고 가속도의 크기까지 같다고 보면 안 된다. 방향이 다르면 속도 변화량이 달라진다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

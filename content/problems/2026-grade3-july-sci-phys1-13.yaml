@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [0.095, 0.645, 0.499, 0.9082]
+problem:
+  body: '그림 (가), (나)와 같이 단색광 A가 매질과 진공의 경계면상의 점 p로부터 매질 Ⅰ, Ⅱ를 지나 각각 점 q, r에 임계각으로 입사한다. Ⅰ과 Ⅱ의 두께는 $d$로 같다. (그림: (가)는 아래가 Ⅰ, 위가 Ⅱ이고 A가 Ⅰ에서 Ⅱ로 들어갈 때 법선 쪽으로 꺾인다. (나)는 아래가 Ⅱ, 위가 Ⅰ이고 A가 Ⅱ에서 Ⅰ로 들어갈 때 법선에서 멀어지는 쪽으로 꺾인다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]'
+  conditions:
+  - ㄱ. 굴절률은 Ⅰ이 Ⅱ보다 작다.
+  - ㄴ. A의 파장은 Ⅰ에서가 Ⅱ에서보다 길다.
+  - ㄷ. (가)에서 p와 q 사이의 거리는 (나)에서 p와 r 사이의 거리보다 크다.
+  passage: 2026-grade3-july-sci-phys1-13
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 굴절과 전반사
+  course2015: 물리학Ⅰ
+hint: (가)와 (나)에서 각 경계면마다 굴절 법칙을 쓰고, 임계각 조건까지 이어서 비교해 보자.
+firstIdea: 나란한 경계면에서는 굴절률과 $\sin$값의 곱이 모든 매질에서 같다는 점을 이용한다.
+steps:
+- title: 굴절률과 파장
+  body: (가)에서 빛이 Ⅰ에서 Ⅱ로 갈 때 법선 쪽으로 꺾이므로 굴절률은 Ⅱ가 크다. 파장은 굴절률이 작은 Ⅰ에서 더 길다. ㄱ, ㄴ은 옳다.
+  why: 굴절률이 큰 매질에서 빛은 느려지고 파장이 짧아진다.
+- title: 각도 비교
+  body: 임계각으로 입사하면 $n\sin\theta=1$이다. Ⅰ, Ⅱ에서 법선과 이루는 각을 $\theta_1$, $\theta_2$라 하면 (가)와 (나)에서 모두 $n_1\sin\theta_1=n_2\sin\theta_2=1$이다. 따라서 $\theta_1$과 $\theta_2$는 두 그림에서 각각 같다.
+  why: 굴절 법칙에서 $n\sin\theta$의 값은 경계면을 지나도 변하지 않는다.
+- title: 거리 비교
+  body: 두 그림에서 빛이 가로로 이동한 거리는 모두 $d\tan\theta_1+d\tan\theta_2$이고 세로로 이동한 거리도 $2d$로 같다. p와 q 사이의 거리와 p와 r 사이의 거리는 같으므로 ㄷ은 옳지 않다. 답은 ③이다.
+  why: 매질을 지나는 순서만 바뀌었을 뿐 각 매질에서 이동한 거리는 같다.
+pitfalls:
+- 그림에서 꺾이는 모양이 달라 거리도 다를 것처럼 보인다. 눈으로 어림하지 말고 각 매질에서의 각도를 비교해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ③을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

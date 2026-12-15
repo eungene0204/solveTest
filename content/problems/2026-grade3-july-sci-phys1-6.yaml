@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [0.095, 0.1387, 0.499, 0.4673]
+problem:
+  body: 그림 (가), (나)는 마찰이 없는 수평면에서 물체 A가 속력 $v$로 등속도 운동하여 각각 정지해 있던 물체 B, C에 충돌한 후의 모습을 나타낸 것이다. A는 충돌한 후, (가)에서는 충돌 전과 같은 방향으로 속력 $\dfrac{1}{3}v$로, (나)에서는 충돌 전과 반대 방향으로 속력 $\dfrac{1}{5}v$로 등속도 운동한다. 충돌하는 동안 A가 각각 B, C로부터 힘을 받은 시간은 (가)에서가 (나)에서의 $\dfrac{2}{3}$배이다. A, B, C의 질량은 각각 $2m$, $m$, $3m$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체는 동일 직선상에서 운동한다.) [3점]
+  conditions:
+  - ㄱ. 충돌 후 속력은 B가 C보다 작다.
+  - ㄴ. 충돌 전후 운동량 변화량의 크기는 B가 C의 $\dfrac{5}{9}$배이다.
+  - ㄷ. 충돌하는 동안 A가 받은 평균 힘의 크기는 (가)에서가 (나)에서보다 크다.
+  passage: 2026-grade3-july-sci-phys1-6
+  passageOnly: true
+  choices:
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 운동량 보존과 충격량
+  course2015: 물리학Ⅰ
+hint: 두 충돌에서 A의 운동량이 얼마나 변했는지 부호에 주의해 구해 보자. 평균 힘은 운동량 변화량과 시간으로 구할 수 있다.
+firstIdea: A가 잃은 운동량이 곧 B 또는 C가 얻은 운동량이라는 점에서 시작한다.
+steps:
+- title: 운동량 변화량
+  body: A의 운동량 변화량의 크기는 (가)에서 $2mv-\dfrac{2}{3}mv=\dfrac{4}{3}mv$, (나)에서 $2mv+\dfrac{2}{5}mv=\dfrac{12}{5}mv$이다. B, C가 얻은 운동량도 각각 이와 같으므로 비는 $\dfrac{4}{3}\div\dfrac{12}{5}=\dfrac{5}{9}$이다. ㄴ은 옳다.
+  why: (나)에서는 A의 방향이 바뀌었으므로 크기를 더해야 한다.
+- title: 충돌 후 속력
+  body: B의 속력은 $\dfrac{4}{3}v$이고, C의 속력은 $\dfrac{12}{5}mv\div 3m=\dfrac{4}{5}v$이다. B가 C보다 빠르므로 ㄱ은 옳지 않다.
+  why: 얻은 운동량을 질량으로 나누면 속력이다.
+- title: 평균 힘 비교
+  body: 힘을 받은 시간의 비가 $2:3$이므로 평균 힘의 비는 $\dfrac{5}{9}\div\dfrac{2}{3}=\dfrac{5}{6}$이다. (가)에서가 (나)에서보다 작으므로 ㄷ은 옳지 않다. 답은 ①이다.
+  why: 평균 힘은 충격량을 시간으로 나눈 값이다.
+pitfalls:
+- (가)의 충돌 시간이 짧다는 것만 보고 힘이 더 크다고 판단하기 쉽다. 충격량도 (가)가 작으므로 둘을 함께 계산해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ①을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

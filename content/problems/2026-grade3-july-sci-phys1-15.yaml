@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [0.502, 0.4597, 0.906, 0.7068]
+problem:
+  body: '그림은 시간 $t=0$일 때, $x$축과 나란하게 매질 A에서 매질 B로 진행하는 파동의 변위를 위치 $x$에 따라 나타낸 것이다. $t=0$일 때, $x$축상의 점 p, q에서는 각각 파동의 마루와 골이 지난다. $t=0$ 이후, $t=1$초일 때 p와 q에서 파동의 변위는 처음으로 같아진다. (그래프: 매질의 경계는 $x=3\,\mathrm{m}$이다. A에서는 0~3 m에 파장 2개가, B에서는 3~7 m에 파장 2개가 들어 있다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?'
+  conditions:
+  - ㄱ. A에서 파동의 파장은 3 m이다.
+  - ㄴ. 파동의 진행 속력은 A에서가 B에서의 $\dfrac{3}{4}$배이다.
+  - ㄷ. p에서 파동의 변위는 $t=1$초일 때와 $t=3$초일 때가 같다.
+  passage: 2026-grade3-july-sci-phys1-15
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 파동의 진행과 파장
+  course2015: 물리학Ⅰ
+hint: 두 매질에서 이웃한 마루 사이의 거리를 각각 읽어 보자. 마루와 골에 있던 두 점의 변위가 처음으로 같아지는 때는 한 주기의 얼마쯤일까?
+firstIdea: p와 q의 변위는 크기가 같고 부호가 반대이므로, 같아지려면 둘 다 0이어야 한다.
+steps:
+- title: 파장과 속력
+  body: 그래프에서 A의 파장은 $\dfrac{3}{2}\,\mathrm{m}$, B의 파장은 2 m이다. 매질이 바뀌어도 진동수는 같으므로 속력의 비는 파장의 비 $\dfrac{3}{2}:2=3:4$이다. ㄱ은 옳지 않고 ㄴ은 옳다.
+  why: $v=f\lambda$에서 $f$가 같으면 속력은 파장에 비례한다.
+- title: 주기와 변위
+  body: 마루와 골에 있던 두 점의 변위는 $\dfrac{1}{4}$주기 뒤에 처음으로 모두 0이 된다. 이때가 1초이므로 주기는 4초이다. p의 변위는 1초와 3초일 때 모두 0이므로 ㄷ은 옳다. 답은 ⑤이다.
+  why: 마루에서 시작한 점은 $\dfrac{1}{4}$주기와 $\dfrac{3}{4}$주기에 평형 위치를 지난다.
+pitfalls:
+- $x=3\,\mathrm{m}$는 매질의 경계이지 A에서의 파장이 아니다. 경계까지 파장이 몇 개 들어 있는지 세어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

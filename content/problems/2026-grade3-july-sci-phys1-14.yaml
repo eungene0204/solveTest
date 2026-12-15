@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [0.502, 0.1387, 0.906, 0.4455]
+problem:
+  body: '그림 (가)와 같이 물체 A, B, C가 실 p, q로 연결되어 정지해 있다. 그림 (나)는 (가)에서 p가 끊어진 후, B가 등가속도 운동하는 모습을 나타낸 것이다. B의 가속도의 크기는 $\dfrac{5}{2}\,\mathrm{m/s^2}$이다. 수평면이 A를 떠받치는 힘의 크기는 (나)에서가 (가)에서의 2배이다. A, B의 질량은 각각 2 kg이다. (그림: A는 수평면에 놓여 p로 B와 연결되고, B는 높은 평면 위에, C는 빗면 위에 있으며 q로 연결되어 있다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $10\,\mathrm{m/s^2}$이고, 실의 질량, 모든 마찰과 공기 저항은 무시한다.)'
+  conditions:
+  - ㄱ. C의 질량은 2 kg이다.
+  - ㄴ. (나)에서 C에 작용하는 알짜힘의 크기는 5 N이다.
+  - ㄷ. q가 C를 당기는 힘의 크기는 (가)에서가 (나)에서의 2배이다.
+  passage: 2026-grade3-july-sci-phys1-14
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 뉴턴 운동 법칙과 실로 연결된 물체
+  course2015: 물리학Ⅰ
+hint: (나)에서 A에 작용하는 힘부터 살펴보자. 그 값을 이용하면 (가)에서 p가 당기는 힘을 구할 수 있다.
+firstIdea: A가 받는 떠받치는 힘의 조건에서 실 p의 장력을 구하고, 이를 B와 C로 이어 간다.
+steps:
+- title: 실 p, q의 장력
+  body: (나)에서 수평면이 A를 떠받치는 힘은 A의 무게 20 N이므로 (가)에서는 10 N이다. (가)에서 p가 A를 당기는 힘은 $20-10=10\,\mathrm{N}$이고, B가 정지해 있으므로 q의 장력도 10 N이다.
+  why: (가)에서 A는 떠받치는 힘과 실이 당기는 힘의 합이 무게와 같아 정지해 있다.
+- title: C의 질량
+  body: (가)에서 C에 빗면 아래 방향으로 작용하는 중력의 성분은 10 N이다. (나)에서 B와 C는 이 힘으로 함께 가속되므로 $10=(2+m_C)\times\dfrac{5}{2}$에서 $m_C=2\,\mathrm{kg}$이다. ㄱ은 옳다.
+  why: p가 끊어지면 B와 C를 잡아 주던 힘 10 N이 사라진다.
+- title: 알짜힘과 장력
+  body: (나)에서 C의 알짜힘은 $2\times\dfrac{5}{2}=5\,\mathrm{N}$이다. ㄴ은 옳다. q의 장력은 B를 가속하는 힘이므로 $2\times\dfrac{5}{2}=5\,\mathrm{N}$이고, (가)의 10 N은 그 2배이다. ㄷ은 옳다. 답은 ⑤이다.
+  why: B에는 운동 방향으로 q의 장력만 작용한다.
+pitfalls:
+- p가 끊어져도 q의 장력이 그대로라고 생각하면 안 된다. 물체가 가속되면 장력도 새로 구해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ⑤을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

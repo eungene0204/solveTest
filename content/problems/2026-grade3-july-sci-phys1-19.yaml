@@ -1,0 +1,68 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [0.502, 0.1387, 0.906, 0.483]
+problem:
+  body: '그림 (가)는 마찰이 없는 수평면에서 물체 A가 정지해 있는 물체 B, C를 향해 $+x$방향으로 속력 $3v$로 등속도 운동하는 모습을, (나)는 B의 위치를 시간 $t$에 따라 나타낸 것이다. $t=0$일 때 $x=0$에서 A와 B가 처음 충돌하고, $t=\dfrac{3d}{2v}$와 $t=\dfrac{3d}{v}$에서 B의 운동량의 크기는 같다. A, B의 질량은 각각 $2m$, $m$이다. (그래프: B는 $t=0$에 $x=0$, $t=\dfrac{d}{v}$에 $x=4d$에 있고, 되돌아오다가 $t=t_0$에 다시 방향을 바꾸어 $t=\dfrac{3d}{v}$에 $x=4d$를 지난다. C는 처음에 $x=4d$에 정지해 있다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체는 동일 직선상에서 운동하고, 물체의 크기는 무시한다.) [3점]'
+  conditions:
+  - ㄱ. $t_0=\dfrac{2d}{v}$이다.
+  - ㄴ. $t=\dfrac{5d}{2v}$일 때, 속력은 A와 B가 같다.
+  - ㄷ. $t=\dfrac{3d}{v}$일 때, 운동량의 크기는 C가 A의 3배이다.
+  passage: 2026-grade3-july-sci-phys1-19
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 운동량 보존과 위치-시간 그래프
+  course2015: 물리학Ⅰ
+hint: 그래프의 기울기가 B의 속도이다. 꺾이는 시각마다 B가 누구와 충돌했는지 적고, 충돌할 때마다 운동량 보존을 써 보자.
+firstIdea: 두 시각에서 B의 운동량의 크기가 같다는 조건은 되돌아올 때와 다시 나아갈 때의 속력이 같다는 뜻이다.
+steps:
+- title: 첫 충돌
+  body: $0$부터 $\dfrac{d}{v}$까지 B의 속도는 $4v$이다. $2m\times 3v=2mv_A+m\times 4v$에서 첫 충돌 후 A의 속도는 $v$이다.
+  why: 그래프의 기울기 $4d\div\dfrac{d}{v}$가 B의 속도이다.
+- title: $t_0$ 구하기
+  body: B는 $x=4d$에서 C와 충돌해 되돌아오고, $t_0$에 A와 다시 충돌해 $x=4d$까지 나아간다. 두 구간의 거리와 속력이 같으므로 걸린 시간도 같다. 따라서 $t_0$은 $\dfrac{d}{v}$와 $\dfrac{3d}{v}$의 한가운데인 $\dfrac{2d}{v}$이다. ㄱ은 옳다.
+  why: 같은 거리를 같은 속력으로 움직이면 걸리는 시간이 같다.
+- title: 두 번째 A, B 충돌
+  body: $t_0$까지 A는 $v\times\dfrac{2d}{v}=2d$만큼 이동했으므로 충돌 위치는 $x=2d$이다. B는 $\dfrac{d}{v}$ 동안 $2d$를 움직였으므로 속력은 $2v$이다. 운동량 보존에서 $2mv-2mv=2mv_A+2mv$이므로 충돌 후 A의 속도는 $-v$이다. $t=\dfrac{5d}{2v}$일 때 속력은 A가 $v$, B가 $2v$이므로 ㄴ은 옳지 않다.
+  why: 충돌 전 A의 운동량 $2mv$와 B의 운동량 $-2mv$의 합은 0이다.
+- title: C의 운동량
+  body: B와 C의 충돌에서 $4mv=-2mv+p_C$이므로 C의 운동량은 $6mv$이다. $t=\dfrac{3d}{v}$일 때 A의 운동량의 크기는 $2mv$이므로 C가 A의 3배이다. ㄷ은 옳다. 답은 ④이다.
+  why: C는 B와 한 번 충돌한 뒤 운동량이 변하지 않는다.
+pitfalls:
+- 두 물체의 운동량의 합이 0이라고 속력까지 같은 것은 아니다. A와 B는 질량이 다르므로 운동량의 크기가 같으면 속력은 다르다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ④을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

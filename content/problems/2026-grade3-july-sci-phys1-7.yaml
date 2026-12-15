@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [0.095, 0.4776, 0.499, 0.6748]
+problem:
+  body: '표는 단색광 A, B, C를 각각 금속판 P, Q에 비출 때 방출되는 광전자의 최대 운동 에너지를 나타낸 것이다. (표: A는 P에서 $E_1$, Q에서는 방출되지 않음. B는 P에서 $E_2$, Q에서 $E_3$. C는 P에서 $2E_2$, Q에서 $E_4$.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]'
+  conditions:
+  - ㄱ. 문턱 진동수는 P가 Q보다 작다.
+  - ㄴ. $E_1 > E_2$이다.
+  - ㄷ. B, C를 Q에 동시에 비추면 방출되는 광전자의 최대 운동 에너지는 $E_4$보다 크다.
+  passage: 2026-grade3-july-sci-phys1-7
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+- label: 광전 효과
+  course2015: 물리학Ⅰ
+hint: 같은 단색광을 두 금속판에 비춘 결과를 비교하고, 광전자 하나가 광자 몇 개의 에너지를 받는지 생각해 보자.
+firstIdea: A가 P에서는 광전자를 내고 Q에서는 내지 못한다는 사실로 금속판과 단색광의 순서를 정한다.
+steps:
+- title: 문턱 진동수
+  body: 같은 빛 A를 비추었을 때 P에서만 광전자가 나오므로 문턱 진동수는 P가 Q보다 작다. ㄱ은 옳다.
+  why: 빛의 진동수가 금속의 문턱 진동수보다 커야 광전자가 나온다.
+- title: $E_1$과 $E_2$
+  body: Q에서 A는 광전자를 내지 못하고 B는 낸다. 광자 1개의 에너지는 B가 A보다 크므로 같은 금속판 P에서 $E_1 < E_2$이다. ㄴ은 옳지 않다.
+  why: 최대 운동 에너지는 광자의 에너지에서 금속의 일함수를 뺀 값이다.
+- title: 동시에 비출 때
+  body: P에서 C의 값 $2E_2$가 B의 값 $E_2$보다 크므로 광자의 에너지는 C가 더 크다. 전자 하나는 광자 하나와 에너지를 주고받으므로 B와 C를 함께 비추어도 최대 운동 에너지는 $E_4$이다. ㄷ은 옳지 않다. 답은 ①이다.
+  why: 두 빛을 함께 비추면 나오는 광전자의 수는 늘지만 한 전자가 얻는 최대 에너지는 그대로이다.
+pitfalls:
+- 두 빛을 동시에 비추면 에너지가 더해진다고 생각하기 쉽다. 광자와 전자는 하나씩 상호 작용한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

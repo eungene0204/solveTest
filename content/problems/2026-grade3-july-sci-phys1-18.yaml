@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.095, 0.612, 0.499, 0.9085]
+problem:
+  body: '그림 (가)와 같이 높이가 $2h$인 평면에서 용수철을 압축시킨 후 물체를 가만히 놓았더니, 물체가 마찰 구간을 지나 높이 $8h$인 지점에서 정지한다. 그림 (나)는 (가)에서 물체가 다시 마찰 구간을 지나 용수철을 최대로 압축시킨 모습을 나타낸 것이다. (가)에서 물체의 운동 에너지의 최댓값은 중력 퍼텐셜 에너지의 최댓값의 $\dfrac{4}{3}$배이다. 마찰 구간에서 손실된 물체의 역학적 에너지는 (가)와 (나)에서 $E_{\text{손실}}$로 같다. (나)에서 탄성력에 의한 퍼텐셜 에너지는 $E_{\text{탄성}}$이다. $\dfrac{E_{\text{손실}}}{E_{\text{탄성}}}$은? (단, 물체는 동일 연직면 상에서 운동하고, 수평면에서 중력 퍼텐셜 에너지는 0이며, 물체의 크기, 용수철의 질량, 공기 저항, 마찰 구간 외의 모든 마찰은 무시한다.) [3점] (그림: 평면과 빗면 사이에 높이가 0인 수평면이 있고, 마찰 구간은 빗면에 있다.)'
+  passage: 2026-grade3-july-sci-phys1-18
+  passageOnly: true
+  choices:
+  - $\dfrac{2}{5}$
+  - $\dfrac{4}{5}$
+  - $1$
+  - $\dfrac{6}{5}$
+  - $\dfrac{8}{5}$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{4}{5}$
+status: published
+difficulty: hard
+concepts:
+- label: 역학적 에너지와 마찰 구간
+  course2015: 물리학Ⅰ
+hint: 운동 에너지가 가장 큰 곳과 중력 퍼텐셜 에너지가 가장 큰 곳이 각각 어디인지 그림에서 찾아보자.
+firstIdea: 높이가 0인 수평면과 높이 $8h$인 지점의 에너지를 비교하면 마찰 구간의 손실이 바로 나온다.
+steps:
+- title: 에너지의 최댓값
+  body: 물체의 무게를 $mg$라 하면 중력 퍼텐셜 에너지의 최댓값은 높이 $8h$에서 $8mgh$이다. 운동 에너지는 수평면에서 가장 크고 그 값은 $\dfrac{4}{3}\times 8mgh=\dfrac{32}{3}mgh$이다.
+  why: 마찰 구간에 들어가기 전에는 가장 낮은 곳에서 운동 에너지가 가장 크다.
+- title: 손실 구하기
+  body: 높이 $8h$에서 물체가 정지하므로 $E_{\text{손실}}=\dfrac{32}{3}mgh-8mgh=\dfrac{8}{3}mgh$이다.
+  why: 수평면에서 높이 $8h$까지 가는 동안 마찰 구간을 한 번 지난다.
+- title: 탄성 퍼텐셜 에너지 구하기
+  body: 내려올 때 마찰 구간을 다시 지나고 높이 $2h$에서 용수철이 최대로 압축되므로 $E_{\text{탄성}}=8mgh-\dfrac{8}{3}mgh-2mgh=\dfrac{10}{3}mgh$이다. 따라서 $\dfrac{E_{\text{손실}}}{E_{\text{탄성}}}=\dfrac{8}{10}=\dfrac{4}{5}$이다. 답은 ②이다.
+  why: 용수철이 최대로 압축된 순간 물체의 속력은 0이다.
+pitfalls:
+- 용수철이 있는 평면의 높이 $2h$를 빠뜨리면 $E_{\text{탄성}}$을 $\dfrac{16}{3}mgh$로 잘못 구한다. 용수철이 압축된 곳에서도 중력 퍼텐셜 에너지가 남아 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개

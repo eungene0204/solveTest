@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys1
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [0.095, 0.4705, 0.499, 0.6396]
+problem:
+  body: 다음은 두 가지 핵반응이다. (가) ${}^{1}_{1}\mathrm{H} +$ ㉠ $\to {}^{12}_{6}\mathrm{C} + {}^{4}_{2}\mathrm{He} + 4.96\,\mathrm{MeV}$ (나) ${}^{1}_{1}\mathrm{H} +$ ㉡ $\to {}^{3}_{2}\mathrm{He} + 5.49\,\mathrm{MeV}$ 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. 질량수는 ㉠이 ㉡보다 크다.
+  - ㄴ. (나)는 핵분열 반응이다.
+  - ㄷ. 질량 결손은 (가)에서가 (나)에서보다 작다.
+  passage: 2026-grade3-july-sci-phys1-2
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: basic
+concepts:
+- label: 핵융합과 질량 결손
+  course2015: 물리학Ⅰ
+hint: 핵반응 전후에 보존되는 두 수로 ㉠과 ㉡을 구하고, 방출된 에너지가 어디에서 나오는지 생각해 보자.
+firstIdea: 질량수 보존과 전하량 보존으로 빈칸의 원자핵을 정하는 것에서 시작한다.
+steps:
+- title: ㉠, ㉡ 구하기
+  body: (가)에서 질량수는 $12+4-1=15$, (나)에서 질량수는 $3-1=2$이다. 양성자수는 ㉠이 $6+2-1=7$, ㉡이 $2-1=1$이다. ㉠은 질소 원자핵 ${}^{15}_{7}\mathrm{N}$, ㉡은 중수소 원자핵 ${}^{2}_{1}\mathrm{H}$이다. ㄱ은 옳다.
+  why: 핵반응 전후에 질량수의 합과 전하량의 합은 변하지 않는다.
+- title: 반응의 종류
+  body: (나)는 가벼운 두 원자핵이 합쳐져 더 무거운 헬륨 원자핵이 되는 핵융합이다. ㄴ은 옳지 않다.
+  why: 핵분열은 무거운 원자핵이 쪼개지는 반응이다.
+- title: 질량 결손 비교
+  body: 방출된 에너지는 (가)가 4.96 MeV, (나)가 5.49 MeV로 (가)가 작다. 따라서 질량 결손도 (가)가 작다. ㄷ은 옳다. 답은 ③이다.
+  why: $E=\Delta mc^2$에서 방출된 에너지는 질량 결손에 비례한다.
+pitfalls:
+- 에너지가 나온다고 해서 모두 핵분열인 것은 아니다. 반응 전후 원자핵의 질량수를 비교해 융합인지 분열인지 정한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-15'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-15'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 검수 의견에 따라 1단계 이유(전하량 보존)와 양성자수 계산을(를) 고침.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-15'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-15'
+  note: 최초 공개
