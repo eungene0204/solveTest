@@ -1,0 +1,84 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-geom
+  part: elective
+number: 30
+paperPage: 12
+paperCrop: [0.503, 0.134, 0.905, 0.563]
+problem:
+  passage: 2026-grade3-july-math-geom-30
+  passageOnly: true
+  body: 공간에 $\overline{\mathrm{AB}}=10\sqrt5$인 선분 AB를 지름으로 하는 구 $S$가 있다. 구 $S$ 위의 두 점 C, D에 대하여 네 점 A, B, C, D는 평면 $\alpha$ 위에 있고, $\overline{\mathrm{AD}}=\overline{\mathrm{BC}}=10$이다. 구 $S$ 위의 점 P가 다음 조건을 만족시킨다.
+  conditions:
+    - (가) 점 P의 평면 $\alpha$ 위로의 정사영은 선분 BD 위에 있다.
+    - (나) 평면 PAD와 평면 $\alpha$가 이루는 예각의 크기는 $\dfrac\pi4$이다.
+  after: 평면 PAB와 평면 PBC가 이루는 예각의 크기를 $\theta$라 할 때, $\cos^2\theta=\dfrac qp$이다. $p+q$의 값을 구하시오. (단, $\overline{\mathrm{CD}}<\overline{\mathrm{AB}}$이고, $p$와 $q$는 서로소인 자연수이다.) [4점] (그림은 구 S와 그 위의 점 A, B, C, D, P)
+format: short
+answer:
+  value: "52"
+concepts:
+  - { label: 삼수선의 정리, course2015: 기하, course2022: 기하 }
+  - { label: 두 평면이 이루는 각, course2015: 기하, course2022: 기하 }
+hint: |
+  AB가 지름이므로 $\angle\mathrm{ADB}=90^\circ$이다. P의 정사영 H가 BD 위에 있으면 삼수선의 정리로 (나)의 각이 $\angle\mathrm{PDH}$가 된다.
+firstIdea: |
+  $\overline{\mathrm{AD}}\perp\overline{\mathrm{BD}}$이므로 $\overline{\mathrm{PD}}\perp\overline{\mathrm{AD}}$이고 (나)에서 $\overline{\mathrm{PH}}=\overline{\mathrm{DH}}$이다. D를 원점으로 좌표를 잡아 P를 구 위에 올린다.
+steps:
+  - title: 평면 α 위의 사각형
+    body: |
+      평면 $\alpha$는 구의 중심을 지나므로 A, B, C, D는 지름이 $10\sqrt5$인 원 위에 있다. $\angle\mathrm{ADB}=\angle\mathrm{ACB}=90^\circ$이므로 $\overline{\mathrm{BD}}=\overline{\mathrm{AC}}=\sqrt{500-100}=20$이다.
+    why: |
+      지름에 대한 원주각은 직각이다.
+  - title: 좌표 잡기
+    body: |
+      D$(0,0,0)$, A$(10,0,0)$, B$(0,20,0)$으로 두면 구의 중심은 $(5,10,0)$이다. C는 $\overline{\mathrm{CB}}=10$, $\overline{\mathrm{CA}}=20$인 원 위의 점 중 $\overline{\mathrm{CD}}<\overline{\mathrm{AB}}$인 점이므로 D를 AB의 수직이등분선에 대하여 대칭이동한 C$(-6,12,0)$이다.
+    why: |
+      다른 후보 $(10,20,0)$은 D와 지름의 양 끝이라 $\overline{\mathrm{CD}}=\overline{\mathrm{AB}}$가 되어 제외된다.
+  - title: 점 P 구하기
+    body: |
+      P의 정사영 H$(0,t,0)$은 BD 위에 있고, $\overline{\mathrm{HD}}\perp\overline{\mathrm{AD}}$이므로 삼수선의 정리에 의해 $\overline{\mathrm{PD}}\perp\overline{\mathrm{AD}}$이다. 따라서 (나)의 각은 $\angle\mathrm{PDH}=\dfrac\pi4$이고 $\overline{\mathrm{PH}}=\overline{\mathrm{DH}}=t$, P$(0,t,t)$이다.
+      P가 구 위에 있으므로 $25+(t-10)^2+t^2=125$, $t(t-10)=0$에서 $t=10$, P$(0,10,10)$이다. 평면 $\alpha$ 아래쪽의 P$(0,10,-10)$도 대칭이라 같은 값이 나온다.
+    why: |
+      두 평면의 교선 AD에 각각 수직인 PD, HD가 이루는 각이 두 평면이 이루는 각이다.
+  - title: 두 평면의 법선벡터
+    body: |
+      평면 PAB: $\overrightarrow{\mathrm{AB}}=(-10,20,0)$, $\overrightarrow{\mathrm{AP}}=(-10,10,10)$의 외적에서 법선벡터 $(2,1,1)$
+      평면 PBC: $\overrightarrow{\mathrm{BC}}=(-6,-8,0)$, $\overrightarrow{\mathrm{BP}}=(0,-10,10)$의 외적에서 법선벡터 $(-4,3,3)$
+    why: |
+      두 평면이 이루는 예각의 코사인은 법선벡터가 이루는 각의 코사인의 절댓값이다.
+  - title: 답 구하기
+    body: |
+      $$
+      \cos\theta=\frac{|-8+3+3|}{\sqrt6\times\sqrt{34}}=\frac{2}{\sqrt{204}}
+      $$
+      이므로 $\cos^2\theta=\dfrac{4}{204}=\dfrac1{51}$이고 $p+q=51+1=52$이다.
+    why: |
+      $\sqrt6\times\sqrt{34}=\sqrt{204}$이다.
+pitfalls:
+  - |
+    C를 D와 지름의 양 끝인 점으로 잡는 실수. 그러면 ABCD가 직사각형이 되어 $\overline{\mathrm{CD}}<\overline{\mathrm{AB}}$에 어긋난다.
+  - |
+    (나)의 각을 $\angle\mathrm{PAH}$로 잡는 실수. 교선 AD에 수직인 두 선분 PD, HD가 이루는 각이어야 한다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 기하 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-15
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고, 작성 해설·정답표 없이 공식 정답과 같은 값이 나옴(파이썬 수치·전수 검산 포함).
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-geom
+  part: elective
+number: 25
+paperPage: 10
+paperCrop: [0.095, 0.134, 0.497, 0.240]
+problem:
+  passage: 2026-grade3-july-math-geom-25
+  passageOnly: true
+  body: 점 $(3\sqrt2,0)$을 지나고 방향벡터가 $\vec u=(1,2\sqrt2)$인 직선 위의 점 P에 대하여 $|\overrightarrow{\mathrm{OP}}|$의 최솟값은? (단, O는 원점이다.) [3점]
+  choices: ["$\\dfrac83$", "3", "$\\dfrac{10}{3}$", "$\\dfrac{11}{3}$", "4"]
+format: choice
+answer:
+  value: "4"
+  choice: 5
+concepts:
+  - { label: 벡터를 이용한 직선의 방정식, course2015: 기하, course2022: 기하 }
+hint: |
+  $|\overrightarrow{\mathrm{OP}}|$의 최솟값은 원점과 직선 사이의 거리이다.
+firstIdea: |
+  방향벡터가 $(1,2\sqrt2)$이므로 법선벡터는 $(2\sqrt2,-1)$이다. 직선의 방정식을 세워 원점과의 거리를 구한다.
+steps:
+  - title: 직선의 방정식
+    body: |
+      법선벡터 $(2\sqrt2,-1)$을 쓰면 직선은 $2\sqrt2(x-3\sqrt2)-y=0$, 즉 $2\sqrt2x-y-12=0$이다.
+    why: |
+      $(1,2\sqrt2)\cdot(2\sqrt2,-1)=0$이므로 $(2\sqrt2,-1)$은 직선에 수직이다.
+  - title: 원점과의 거리
+    body: |
+      $$
+      \frac{|-12|}{\sqrt{(2\sqrt2)^2+1^2}}=\frac{12}{3}=4
+      $$
+      정답은 ⑤.
+    why: |
+      원점에서 직선 위의 점까지의 거리는 수선의 발에서 가장 짧다.
+pitfalls:
+  - |
+    방향벡터와 법선벡터를 헷갈려 $x+2\sqrt2y=3\sqrt2$로 놓고 $\sqrt2$를 구하는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 기하 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

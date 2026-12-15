@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-calc
+  part: elective
+number: 23
+paperPage: 9
+paperCrop: [0.095, 0.233, 0.497, 0.306]
+problem:
+  passage: 2026-grade3-july-math-calc-23
+  passageOnly: true
+  body: $\displaystyle\lim_{x\to0}\frac{\tan6x}{e^{2x}-1}$의 값은? [2점]
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer:
+  value: "3"
+  choice: 3
+concepts:
+  - { label: 지수함수와 삼각함수의 극한, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $\displaystyle\lim_{t\to0}\frac{\tan t}{t}=1$, $\displaystyle\lim_{t\to0}\frac{e^t-1}{t}=1$의 꼴을 만들어 보자.
+firstIdea: |
+  분자와 분모를 각각 $6x$, $2x$로 나눈 꼴로 바꾸면 $\dfrac{6x}{2x}=3$만 남는다.
+steps:
+  - title: 기본 극한의 꼴로 바꾼다
+    body: |
+      $$
+      \begin{aligned}
+      &\lim_{x\to0}\frac{\tan6x}{6x}\times\frac{2x}{e^{2x}-1}\times\frac{6x}{2x}\\
+      &=1\times1\times3=3
+      \end{aligned}
+      $$
+      정답은 ③.
+    why: |
+      $x\to0$일 때 $6x\to0$, $2x\to0$이므로 두 기본 극한을 그대로 쓸 수 있다.
+pitfalls:
+  - |
+    분모의 $e^{2x}-1$을 $e^x-1$처럼 다뤄 $2$를 빠뜨리고 $6$으로 답하는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 미적분 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

@@ -1,0 +1,95 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-calc
+  part: elective
+number: 28
+paperPage: 11
+paperCrop: [0.503, 0.134, 0.905, 0.346]
+problem:
+  passage: 2026-grade3-july-math-calc-28
+  passageOnly: true
+  body: 함수 $f(x)=x-\dfrac{1}{e^x+1}$의 역함수 $f^{-1}(x)$와 $x>0$에서 정의된 연속함수 $g(x)$가 모든 실수 $x$에 대하여 $\displaystyle\int_1^{e^x}f^{-1}(g(t))\,dt=(x-1)e^x+k$ ($k$는 상수)를 만족시킨다. 함수 $g(x)$의 역함수 $g^{-1}(x)$에 대하여 $\displaystyle\int_{f(0)}^{f(k)}\left(f^{-1}(x)+g^{-1}(x)\right)dx$의 값은? [4점]
+  choices: ["$e$", "$\\dfrac32e$", "$2e$", "$\\dfrac52e$", "$3e$"]
+format: choice
+answer:
+  value: "$e$"
+  choice: 1
+concepts:
+  - { label: 정적분으로 정의된 함수, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 부분적분법, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  주어진 식을 미분하면 $g$와 $f$의 관계가 나온다. 구하는 적분은 $x=f(u)$로 치환해 보자.
+firstIdea: |
+  양변을 미분하면 $f^{-1}(g(e^x))=x$, 즉 $g(e^x)=f(x)$이다. 그러면 $g^{-1}(f(u))=e^u$이므로 $x=f(u)$로 치환한 적분은 $\displaystyle\int_0^1(u+e^u)f'(u)\,du$이다.
+steps:
+  - title: k 구하기
+    body: |
+      $x=0$을 대입하면 왼쪽은 $\displaystyle\int_1^1=0$이므로 $0=-1+k$, $k=1$이다.
+    why: |
+      적분 구간의 위끝과 아래끝이 같으면 정적분은 $0$이다.
+  - title: g와 f의 관계
+    body: |
+      양변을 $x$에 대하여 미분하면 $f^{-1}(g(e^x))\cdot e^x=xe^x$이므로 $f^{-1}(g(e^x))=x$, 즉 $g(e^x)=f(x)$이다.
+      따라서 $g^{-1}(f(x))=e^x$이다.
+    why: |
+      위끝이 $e^x$인 정적분을 미분하면 피적분함수에 $e^x$를 넣고 $(e^x)'$을 곱한다.
+  - title: x=f(u)로 치환한다
+    body: |
+      $x=f(u)$로 두면 $x$가 $f(0)$에서 $f(1)$까지 변할 때 $u$는 $0$에서 $1$까지 변하고, $f^{-1}(x)=u$, $g^{-1}(x)=e^u$이다.
+      $$
+      \begin{aligned}
+      &\int_{f(0)}^{f(1)}\left(f^{-1}(x)+g^{-1}(x)\right)dx\\
+      &=\int_0^1(u+e^u)f'(u)\,du
+      \end{aligned}
+      $$
+    why: |
+      $f'(x)=1+\dfrac{e^x}{(e^x+1)^2}>0$이라 $f$는 증가하는 일대일함수이다.
+  - title: 부분적분
+    body: |
+      $$
+      \begin{aligned}
+      &\int_0^1(u+e^u)f'(u)\,du\\
+      &=\Big[(u+e^u)f(u)\Big]_0^1\\
+      &\quad-\int_0^1(1+e^u)f(u)\,du
+      \end{aligned}
+      $$
+      $(1+e)f(1)=(1+e)-1=e$, $f(0)=-\dfrac12$이므로 앞부분은 $e+\dfrac12$이다.
+      $(1+e^u)f(u)=(1+e^u)u-1$이므로
+      $$
+      \begin{aligned}
+      &\int_0^1(1+e^u)f(u)\,du\\
+      &=\frac12+\Big[(u-1)e^u\Big]_0^1-1\\
+      &=\frac12
+      \end{aligned}
+      $$
+      따라서 값은 $e+\dfrac12-\dfrac12=e$이다. 정답은 ①.
+    why: |
+      $(1+e^u)\times\dfrac{1}{e^u+1}=1$이 되도록 $f(u)$에 $1+e^u$를 곱하는 부분적분을 고른다.
+pitfalls:
+  - |
+    $g^{-1}(x)$를 직접 식으로 구하려다 막히는 경우. $x=f(u)$로 치환하면 $g^{-1}(f(u))=e^u$만 있으면 된다.
+  - |
+    $k$를 구하지 않고 위끝을 $f(e)$ 등으로 잘못 두는 실수.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 미적분 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-15
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고, 작성 해설·정답표 없이 공식 정답과 같은 값이 나옴(파이썬 수치·전수 검산 포함).
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

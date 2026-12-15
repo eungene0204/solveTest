@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-geom
+  part: elective
+number: 27
+paperPage: 11
+paperCrop: [0.095, 0.134, 0.497, 0.421]
+problem:
+  passage: 2026-grade3-july-math-geom-27
+  passageOnly: true
+  body: 공간에 점 A에서 서로 수직으로 만나는 두 직선 $l$, $m$을 포함하는 평면 $\alpha$가 있다. 평면 $\alpha$ 위에 있지 않은 점 P에서 두 직선 $l$, $m$에 내린 수선의 발을 각각 B, C라 할 때, $\overline{\mathrm{AB}}=2\sqrt3$, $\overline{\mathrm{AC}}=2$이다. $\overline{\mathrm{PA}}=5$일 때, 삼각형 ABC의 평면 PBC 위로의 정사영의 넓이는? (단, 점 B는 점 A가 아니고, 점 C는 점 A가 아니다.) [3점] (그림은 평면 α 위의 두 직선 l, m과 점 P, B, C, A)
+  choices: ["$\\dfrac{\\sqrt3}{3}$", "$\\dfrac{\\sqrt6}{2}$", "$\\sqrt3$", "$2\\sqrt2$", "$\\dfrac{4\\sqrt6}{3}$"]
+format: choice
+answer:
+  value: "$\\sqrt3$"
+  choice: 3
+concepts:
+  - { label: 삼수선의 정리, course2015: 기하, course2022: 기하 }
+  - { label: 정사영의 넓이, course2015: 기하, course2022: 기하 }
+hint: |
+  점 P에서 평면 $\alpha$에 내린 수선의 발 H를 생각하면 삼수선의 정리로 ABHC가 직사각형이 된다.
+firstIdea: |
+  H는 $\overline{\mathrm{HB}}\perp l$, $\overline{\mathrm{HC}}\perp m$을 만족시키므로 A를 원점, $l$, $m$을 두 축으로 하는 좌표에서 H$(2\sqrt3,2,0)$이다. 높이를 구하면 두 평면이 이루는 각을 계산할 수 있다.
+steps:
+  - title: 점 P의 위치
+    body: |
+      P에서 $\alpha$에 내린 수선의 발을 H라 하면 $\overline{\mathrm{PB}}\perp l$, $\overline{\mathrm{PH}}\perp\alpha$이므로 삼수선의 정리에 의해 $\overline{\mathrm{HB}}\perp l$이다. 같은 이유로 $\overline{\mathrm{HC}}\perp m$이다.
+      A를 원점, $l$을 $x$축, $m$을 $y$축으로 두면 B$(2\sqrt3,0,0)$, C$(0,2,0)$, H$(2\sqrt3,2,0)$, P$(2\sqrt3,2,h)$이다.
+      $\overline{\mathrm{PA}}^2=12+4+h^2=25$에서 $h=3$이다.
+    why: |
+      $\overline{\mathrm{AH}}$는 직사각형 ABHC의 대각선이라 $\overline{\mathrm{AH}}=4$이다.
+  - title: 두 평면이 이루는 각
+    body: |
+      $\overrightarrow{\mathrm{BC}}=(-2\sqrt3,2,0)$, $\overrightarrow{\mathrm{BP}}=(0,2,3)$의 외적으로 평면 PBC의 법선벡터 $(6,6\sqrt3,-4\sqrt3)$을 얻는다. 크기는 $\sqrt{36+108+48}=8\sqrt3$이고 $\alpha$의 법선벡터 $(0,0,1)$과 이루는 각의 코사인은 $\dfrac{4\sqrt3}{8\sqrt3}=\dfrac12$이다.
+    why: |
+      두 평면이 이루는 각은 두 법선벡터가 이루는 각(예각)과 같다.
+  - title: 정사영의 넓이
+    body: |
+      삼각형 ABC의 넓이는 $\dfrac12\times2\sqrt3\times2=2\sqrt3$이므로 정사영의 넓이는 $2\sqrt3\times\dfrac12=\sqrt3$이다. 정답은 ③.
+    why: |
+      넓이가 $S$인 도형을 각 $\theta$를 이루는 평면에 정사영하면 넓이는 $S\cos\theta$이다.
+pitfalls:
+  - |
+    삼각형 PBC의 넓이를 구하고 정사영으로 착각하는 실수. 평면 PBC 위로 옮기는 것은 삼각형 ABC이다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 기하 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

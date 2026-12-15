@@ -1,0 +1,53 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-prob
+  part: elective
+number: 23
+paperPage: 9
+paperCrop: [0.095, 0.233, 0.497, 0.378]
+problem:
+  passage: 2026-grade3-july-math-prob-23
+  passageOnly: true
+  body: 두 사건 $A$, $B$는 서로 독립이고 $\mathrm P(A)=\dfrac23$, $\mathrm P(B)=\dfrac34$일 때, $\mathrm P(A\cap B)$의 값은? [2점]
+  choices: ["$\\dfrac14$", "$\\dfrac{5}{16}$", "$\\dfrac38$", "$\\dfrac{7}{16}$", "$\\dfrac12$"]
+format: choice
+answer:
+  value: "$\\dfrac12$"
+  choice: 5
+concepts:
+  - { label: 독립사건의 확률, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  두 사건이 서로 독립이면 둘 다 일어날 확률은 각 확률의 곱이다.
+firstIdea: |
+  독립이므로 $\mathrm P(A\cap B)=\mathrm P(A)\,\mathrm P(B)$를 바로 쓴다.
+steps:
+  - title: 독립사건의 곱셈정리를 쓴다
+    body: |
+      $$
+      \mathrm P(A\cap B)=\frac23\times\frac34=\frac12
+      $$
+      정답은 ⑤.
+    why: |
+      $A$, $B$가 서로 독립이라는 것은 $\mathrm P(A\cap B)=\mathrm P(A)\mathrm P(B)$가 성립한다는 뜻이다.
+pitfalls:
+  - |
+    독립과 배반을 헷갈려 $\mathrm P(A\cap B)=0$으로 두거나 두 확률을 더하는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 확률과 통계 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

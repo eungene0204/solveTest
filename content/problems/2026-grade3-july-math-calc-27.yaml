@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-calc
+  part: elective
+number: 27
+paperPage: 11
+paperCrop: [0.095, 0.134, 0.497, 0.377]
+problem:
+  passage: 2026-grade3-july-math-calc-27
+  passageOnly: true
+  body: 매개변수 $t\left(0<t<\dfrac\pi2\right)$로 나타내어진 곡선 $x=\cos t+t\sin t$, $y=\sin t-t\cos t$에 대하여 $t=k$일 때, 곡선 위의 점을 P$(a,b)$라 하자. 곡선 위의 점 P에서의 접선과 직선 $y=\dfrac12x$가 이루는 예각의 크기를 $\theta$라 하면 $\tan\theta=\dfrac12$이다. $3a+4b+\tan k$의 값은? (단, $k$는 $0<k<\dfrac\pi2$인 상수이다.) [3점]
+  choices: ["$\\dfrac{10}{3}$", "$\\dfrac{13}{3}$", "$\\dfrac{16}{3}$", "$\\dfrac{19}{3}$", "$\\dfrac{22}{3}$"]
+format: choice
+answer:
+  value: "$\\dfrac{19}{3}$"
+  choice: 4
+concepts:
+  - { label: 매개변수로 나타낸 함수의 미분, course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: 삼각함수의 덧셈정리, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $\dfrac{dy}{dx}$를 구하면 아주 간단해진다. 접선이 $x$축과 이루는 각을 생각해 보자.
+firstIdea: |
+  $\dfrac{dx}{dt}=t\cos t$, $\dfrac{dy}{dt}=t\sin t$이므로 접선의 기울기는 $\tan t$이다. 접선이 $x$축의 양의 방향과 이루는 각은 $k$이다.
+steps:
+  - title: 접선의 기울기
+    body: |
+      $\dfrac{dx}{dt}=-\sin t+\sin t+t\cos t=t\cos t$, $\dfrac{dy}{dt}=\cos t-\cos t+t\sin t=t\sin t$이므로 $\dfrac{dy}{dx}=\tan t$이다.
+    why: |
+      곱의 미분에서 $\sin t$, $\cos t$ 항이 서로 지워진다.
+  - title: k 구하기
+    body: |
+      직선 $y=\dfrac12x$가 $x$축의 양의 방향과 이루는 각을 $\alpha$라 하면 $\tan\alpha=\dfrac12$이다. 접선이 이루는 각은 $k$이고 $|k-\alpha|=\theta$, $\tan\theta=\tan\alpha$이므로 $k=2\alpha$이다.
+      $$
+      \tan k=\frac{2\times\frac12}{1-\frac14}=\frac43
+      $$
+    why: |
+      $k-\alpha=-\alpha$이면 $k=0$이 되어 조건 $0<k$에 어긋난다.
+  - title: a, b 구하기
+    body: |
+      $\tan k=\dfrac43$이고 $0<k<\dfrac\pi2$이므로 $\cos k=\dfrac35$, $\sin k=\dfrac45$이다.
+      $a=\dfrac35+\dfrac45k$, $b=\dfrac45-\dfrac35k$이므로 $3a+4b=\dfrac95+\dfrac{16}5=5$이다.
+    why: |
+      $3a+4b$에서 $k$가 들어 있는 항은 $\dfrac{12}5k-\dfrac{12}5k=0$으로 지워져 $k$의 값을 몰라도 된다.
+  - title: 답 구하기
+    body: |
+      $3a+4b+\tan k=5+\dfrac43=\dfrac{19}3$이다. 정답은 ④.
+    why: |
+      앞에서 구한 두 값을 더한다.
+pitfalls:
+  - |
+    두 직선이 이루는 각을 기울기의 차 $\tan k-\dfrac12=\dfrac12$로 두어 $\tan k=1$로 구하는 실수. 각의 차에는 탄젠트의 덧셈정리를 써야 한다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 미적분 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

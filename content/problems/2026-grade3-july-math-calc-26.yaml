@@ -1,0 +1,77 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-calc
+  part: elective
+number: 26
+paperPage: 10
+paperCrop: [0.503, 0.144, 0.905, 0.272]
+problem:
+  passage: 2026-grade3-july-math-calc-26
+  passageOnly: true
+  body: 양수 $t$에 대하여 곡선 $y=e^x$과 두 직선 $y=t$, $y=t+2$가 만나는 점을 각각 P, Q라 할 때, 두 점 P, Q의 $x$좌표의 차를 $f(t)$라 하자. $\displaystyle\int_{\frac23}^{2}\frac{f(t)}{t^2}\,dt$의 값은? [3점]
+  choices: ["$-1+3\\ln2$", "$-1+4\\ln2$", "$4\\ln2$", "$1+3\\ln2$", "$1+4\\ln2$"]
+format: choice
+answer:
+  value: "$-1+3\\ln2$"
+  choice: 1
+concepts:
+  - { label: 치환적분법, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  P, Q의 $x$좌표를 $t$로 나타낸 뒤, 피적분함수에 $\dfrac{1}{t^2}$이 곱해져 있다는 점을 살리는 치환을 생각해 보자.
+firstIdea: |
+  $u=\dfrac2t$로 치환하면 $\dfrac{dt}{t^2}=-\dfrac12du$이고 적분은 $\dfrac12\displaystyle\int_1^3\ln(1+u)\,du$가 된다.
+steps:
+  - title: f(t) 구하기
+    body: |
+      P의 $x$좌표는 $\ln t$, Q의 $x$좌표는 $\ln(t+2)$이므로
+      $$
+      f(t)=\ln(t+2)-\ln t=\ln\!\left(1+\frac2t\right)
+      $$
+    why: |
+      $e^x=t$의 해는 $x=\ln t$이다.
+  - title: 치환한다
+    body: |
+      $u=\dfrac2t$로 두면 $du=-\dfrac2{t^2}dt$이고, $t=\dfrac23$일 때 $u=3$, $t=2$일 때 $u=1$이다.
+      $$
+      \begin{aligned}
+      \int_{\frac23}^{2}\frac{f(t)}{t^2}dt&=-\frac12\int_3^1\ln(1+u)\,du\\
+      &=\frac12\int_1^3\ln(1+u)\,du
+      \end{aligned}
+      $$
+    why: |
+      적분 구간의 위아래가 바뀌면 부호가 바뀐다.
+  - title: 적분한다
+    body: |
+      $\displaystyle\int\ln(1+u)\,du=(1+u)\ln(1+u)-(1+u)+C$이므로
+      $$
+      \begin{aligned}
+      &\frac12\Big[(1+u)\ln(1+u)-(1+u)\Big]_1^3\\
+      &=\frac12\{(8\ln2-4)-(2\ln2-2)\}\\
+      &=3\ln2-1
+      \end{aligned}
+      $$
+      정답은 ①.
+    why: |
+      $\ln x$의 부정적분은 $x\ln x-x$이다. $4\ln4=8\ln2$로 바꾼다.
+pitfalls:
+  - |
+    치환 후 적분 구간을 $\dfrac23$, $2$ 그대로 두거나 위아래를 바꾸면서 부호를 놓치는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 미적분 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

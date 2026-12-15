@@ -1,0 +1,89 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-geom
+  part: elective
+number: 28
+paperPage: 11
+paperCrop: [0.503, 0.134, 0.905, 0.536]
+problem:
+  passage: 2026-grade3-july-math-geom-28
+  passageOnly: true
+  body: 좌표평면에 $\overline{\mathrm{AB}}=6$, $\overline{\mathrm{AD}}=8$인 직사각형 ABCD가 있다. 선분 CD 위의 한 점 P와 직사각형 ABCD 내부의 한 점 Q가 다음 조건을 만족시킨다.
+  conditions:
+    - (가) $\overrightarrow{\mathrm{PA}}\cdot\overrightarrow{\mathrm{PQ}}=|\overrightarrow{\mathrm{PQ}}|^2$
+    - (나) $10\overrightarrow{\mathrm{BQ}}=2\overrightarrow{\mathrm{BA}}+3\overrightarrow{\mathrm{AD}}$
+  after: $(\overrightarrow{\mathrm{AR}}+\overrightarrow{\mathrm{QR}})\cdot(\overrightarrow{\mathrm{PR}}+\overrightarrow{\mathrm{QR}})=0$을 만족시키는 점 R에 대하여 $\overrightarrow{\mathrm{BR}}\cdot\overrightarrow{\mathrm{QP}}$의 최댓값을 $M$, 최솟값을 $m$이라 할 때, $M+m$의 값은? [4점] (그림은 A가 왼쪽 위, B가 왼쪽 아래, C가 오른쪽 아래, D가 오른쪽 위인 직사각형)
+  choices: ["$\\dfrac{226}{5}$", "$\\dfrac{236}{5}$", "$\\dfrac{246}{5}$", "$\\dfrac{256}{5}$", "$\\dfrac{266}{5}$"]
+format: choice
+answer:
+  value: "$\\dfrac{266}{5}$"
+  choice: 5
+concepts:
+  - { label: 벡터의 내적, course2015: 기하, course2022: 기하 }
+  - { label: 원의 벡터방정식, course2015: 기하, course2022: 기하 }
+hint: |
+  B를 원점으로 하는 좌표를 잡자. (가)는 $\overrightarrow{\mathrm{PQ}}\cdot\overrightarrow{\mathrm{QA}}=0$으로 바꿀 수 있다.
+firstIdea: |
+  (나)에서 Q$\left(\dfrac{12}5,\dfrac65\right)$, (가)에서 $\angle\mathrm{PQA}=90^\circ$로 P를 정한다. R의 조건은 두 중점을 지름의 양 끝으로 하는 원이다.
+steps:
+  - title: 좌표와 점 Q
+    body: |
+      B$(0,0)$, A$(0,6)$, C$(8,0)$, D$(8,6)$으로 두면 $\overrightarrow{\mathrm{BA}}=(0,6)$, $\overrightarrow{\mathrm{AD}}=(8,0)$이다. (나)에서 $10\overrightarrow{\mathrm{BQ}}=(24,12)$이므로 Q$\left(\dfrac{12}5,\dfrac65\right)$이다.
+    why: |
+      B가 원점이므로 $\overrightarrow{\mathrm{BQ}}$가 곧 Q의 좌표이다.
+  - title: 점 P
+    body: |
+      (가)에서 $\overrightarrow{\mathrm{PQ}}\cdot(\overrightarrow{\mathrm{PA}}-\overrightarrow{\mathrm{PQ}})=\overrightarrow{\mathrm{PQ}}\cdot\overrightarrow{\mathrm{QA}}=0$이다.
+      P$(8,y)$라 하면 $\overrightarrow{\mathrm{PQ}}=\left(-\dfrac{28}5,\dfrac65-y\right)$, $\overrightarrow{\mathrm{QA}}=\left(-\dfrac{12}5,\dfrac{24}5\right)$이므로
+      $$
+      \frac{336}{25}+\frac{24}5\left(\frac65-y\right)=0
+      $$
+      에서 $y=4$, P$(8,4)$이다.
+    why: |
+      내적이 $0$이면 두 벡터는 수직이다. P가 Q와 같지 않으므로 $\overrightarrow{\mathrm{PQ}}\ne\vec0$이다.
+  - title: 점 R의 자취
+    body: |
+      $\overrightarrow{\mathrm{AR}}+\overrightarrow{\mathrm{QR}}=2\overrightarrow{\mathrm{M_1R}}$, $\overrightarrow{\mathrm{PR}}+\overrightarrow{\mathrm{QR}}=2\overrightarrow{\mathrm{M_2R}}$이다. 여기서 $\mathrm M_1\!\left(\dfrac65,\dfrac{18}5\right)$은 AQ의 중점, $\mathrm M_2\!\left(\dfrac{26}5,\dfrac{13}5\right)$는 PQ의 중점이다.
+      따라서 R은 선분 $\mathrm M_1\mathrm M_2$를 지름으로 하는 원 위에 있고, 중심은 $\left(\dfrac{16}5,\dfrac{31}{10}\right)$, 반지름은 $\dfrac{\sqrt{17}}2$이다.
+    why: |
+      $\overrightarrow{\mathrm{M_1R}}\cdot\overrightarrow{\mathrm{M_2R}}=0$이면 $\angle\mathrm M_1\mathrm R\mathrm M_2=90^\circ$이다(R이 두 점과 같을 때 포함).
+  - title: 최댓값과 최솟값의 합
+    body: |
+      $\overrightarrow{\mathrm{QP}}=\left(\dfrac{28}5,\dfrac{14}5\right)$이고 $\overrightarrow{\mathrm{BR}}$는 R의 좌표이다. R$=$(중심)$+$(반지름 벡터)로 쓰면 $\overrightarrow{\mathrm{BR}}\cdot\overrightarrow{\mathrm{QP}}$는 (중심)$\cdot\overrightarrow{\mathrm{QP}}$를 가운데 값으로 하여 같은 폭만큼 커지고 작아진다.
+      $$
+      \begin{aligned}
+      M+m&=2\left(\frac{16}5\times\frac{28}5+\frac{31}{10}\times\frac{14}5\right)\\
+      &=2\times\frac{133}{5}=\frac{266}5
+      \end{aligned}
+      $$
+      정답은 ⑤.
+    why: |
+      반지름 벡터와 $\overrightarrow{\mathrm{QP}}$의 내적은 $-r|\overrightarrow{\mathrm{QP}}|$부터 $r|\overrightarrow{\mathrm{QP}}|$까지 변하므로 최댓값과 최솟값을 더하면 상쇄된다.
+pitfalls:
+  - |
+    (가)를 $\overrightarrow{\mathrm{PA}}=\overrightarrow{\mathrm{PQ}}$로 착각하는 실수. 식을 정리하면 $\overrightarrow{\mathrm{PQ}}\perp\overrightarrow{\mathrm{QA}}$이다.
+  - |
+    $M$과 $m$을 따로 구하려다 반지름과 $|\overrightarrow{\mathrm{QP}}|$의 곱에서 근호 계산을 틀리는 경우. 합만 필요하므로 중심값의 두 배를 쓰면 된다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 기하 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-15
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고, 작성 해설·정답표 없이 공식 정답과 같은 값이 나옴(파이썬 수치·전수 검산 포함).
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

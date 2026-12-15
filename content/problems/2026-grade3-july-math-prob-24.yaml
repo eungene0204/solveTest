@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-prob
+  part: elective
+number: 24
+paperPage: 9
+paperCrop: [0.503, 0.189, 0.905, 0.265]
+problem:
+  passage: 2026-grade3-july-math-prob-24
+  passageOnly: true
+  body: 다항식 $(3x+1)^5$의 전개식에서 $x^2$의 계수를 $a$, $x^3$의 계수를 $b$라 할 때, $a+b$의 값은? [3점]
+  choices: ["315", "330", "345", "360", "375"]
+format: choice
+answer:
+  value: "360"
+  choice: 4
+concepts:
+  - { label: 이항정리, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  $(3x+1)^5$의 일반항은 ${}_5\mathrm C_r(3x)^r$이다.
+firstIdea: |
+  일반항 ${}_5\mathrm C_r\,3^r x^r$에서 $r=2$, $r=3$일 때의 계수를 구해 더한다.
+steps:
+  - title: 일반항을 쓴다
+    body: |
+      $(3x+1)^5$의 전개식의 일반항은 ${}_5\mathrm C_r(3x)^r\cdot1^{5-r}={}_5\mathrm C_r\,3^r x^r$이다.
+    why: |
+      이항정리 $(p+q)^n=\sum{}_n\mathrm C_r\,p^rq^{n-r}$에서 $p=3x$, $q=1$이다.
+  - title: 두 계수를 구한다
+    body: |
+      $a={}_5\mathrm C_2\times3^2=10\times9=90$, $b={}_5\mathrm C_3\times3^3=10\times27=270$이므로 $a+b=360$이다. 정답은 ④.
+    why: |
+      $x^2$은 $r=2$, $x^3$은 $r=3$인 항에서만 나온다.
+pitfalls:
+  - |
+    $3^r$을 빠뜨리고 이항계수 ${}_5\mathrm C_2+{}_5\mathrm C_3=20$만 더하는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 확률과 통계 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개

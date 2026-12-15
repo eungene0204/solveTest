@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: math-geom
+  part: elective
+number: 26
+paperPage: 10
+paperCrop: [0.503, 0.134, 0.905, 0.260]
+problem:
+  passage: 2026-grade3-july-math-geom-26
+  passageOnly: true
+  body: 두 점 F$(c,0)$, F$'(-c,0)$ $(c>0)$을 초점으로 하는 타원 $\dfrac{x^2}{48}+\dfrac{y^2}{4b^2}=1$ 위에 있는 제$1$사분면 위의 점 P$(6,b)$에서의 접선이 $x$축, $y$축과 만나는 점을 각각 A, B라 하자. $\overline{\mathrm{PF}}+\overline{\mathrm{PF'}}=\overline{\mathrm{AB}}$일 때, $b^2\times c$의 값은? [3점]
+  choices: ["20", "24", "28", "32", "36"]
+format: choice
+answer:
+  value: "32"
+  choice: 4
+concepts:
+  - { label: 타원의 접선의 방정식, course2015: 기하, course2022: 기하 }
+hint: |
+  $\overline{\mathrm{PF}}+\overline{\mathrm{PF'}}$은 타원의 장축의 길이이다.
+firstIdea: |
+  $\overline{\mathrm{PF}}+\overline{\mathrm{PF'}}=2\sqrt{48}=8\sqrt3$이다. 접선 $\dfrac{6x}{48}+\dfrac{by}{4b^2}=1$의 두 절편으로 $\overline{\mathrm{AB}}$를 구한다.
+steps:
+  - title: 접선과 두 절편
+    body: |
+      점 P$(6,b)$에서의 접선은 $\dfrac{6x}{48}+\dfrac{by}{4b^2}=1$, 즉 $\dfrac x8+\dfrac{y}{4b}=1$이므로 A$(8,0)$, B$(0,4b)$이다.
+    why: |
+      타원 $\dfrac{x^2}{m}+\dfrac{y^2}{n}=1$ 위의 점 $(x_1,y_1)$에서의 접선은 $\dfrac{x_1x}{m}+\dfrac{y_1y}{n}=1$이다.
+  - title: 조건으로 b² 구하기
+    body: |
+      초점이 $x$축 위에 있으므로 장축의 길이는 $2\sqrt{48}=8\sqrt3$이다.
+      $\overline{\mathrm{AB}}^2=64+16b^2=192$에서 $b^2=8$이다.
+    why: |
+      타원 위의 점에서 두 초점까지의 거리의 합은 장축의 길이와 같다.
+  - title: c 구하기
+    body: |
+      $c^2=48-4b^2=16$이므로 $c=4$이고 $b^2\times c=32$이다. 정답은 ④.
+    why: |
+      초점이 $x$축 위에 있는 타원 $\dfrac{x^2}{A}+\dfrac{y^2}{B}=1$에서 $c^2=A-B$이다.
+pitfalls:
+  - |
+    $\overline{\mathrm{PF}}+\overline{\mathrm{PF'}}$을 $2\times48$이나 $2\times2b$로 두는 실수. 장축의 길이는 $2\sqrt{48}$이다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-15
+    note: 인천시교육청 정답 및 해설 PDF(레전드스터디 게시 사본) 기하 정답표와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-15
+    note: 원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 값을 파이썬으로 다시 계산함(경우의 수 전수 검사·수치 적분 포함). 지적한 힌트·이유 문구를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-15
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤 0건을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭 24장은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-15
+    note: 최초 공개
