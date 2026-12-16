@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-earth1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.502, 0.5022, 0.906, 0.8014]
+problem:
+  body: |-
+    표는 우리은하에서 은하 A, B, C를 관측하였을 때와 C에서 A와 B를 관측하였을 때의 적색 편이량을 나타낸 것이다. 우리은하에서 관측할 때, A와 B의 시선 방향이 이루는 각도와 B와 C의 시선 방향이 이루는 각도는 각각 90°이다. 적색 편이량은 $\left(\dfrac{\text{관측 파장}-\text{기준 파장}}{\text{기준 파장}}\right)$이고, 은하들은 허블 법칙을 만족한다.
+
+    (표: 우리은하에서 관측한 적색 편이량은 A가 $7.0\times10^{-3}$, B가 ㉠, C가 $3.5\sqrt3\times10^{-3}$이다. 은하 C에서 관측한 적색 편이량은 A가 $3.5\times10^{-3}$, B가 $7.0\times10^{-3}$이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 빛의 속도는 $3\times10^5$ km/s이고, 허블 상수는 70 km/s/Mpc이다.) [3점]
+  conditions:
+  - ㄱ. 우리은하에서 A까지의 거리는 30 Mpc이다.
+  - ㄴ. ㉠은 $3.5\times10^{-3}$이다.
+  - ㄷ. 우리은하에서 관측할 때, A와 C의 시선 방향이 이루는 각도는 90°이다.
+  passage: 2026-grade3-july-sci-earth1-20
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+- label: 허블 법칙과 은하의 위치
+  course2015: 지구과학Ⅰ
+hint: 적색 편이량을 모두 거리로 바꾸고, 우리은하와 세 은하를 점으로 찍어 삼각형을 그려 보자.
+firstIdea: 허블 법칙에 따라 적색 편이량은 거리에 비례한다. 표의 값을 거리로 바꾸면 은하들의 위치 관계를 도형으로 풀 수 있다.
+steps:
+- title: A까지의 거리
+  body: 후퇴 속도는 $3\times10^5\times7.0\times10^{-3}=2100$ km/s이므로 거리는 $\dfrac{2100}{70}=30$ Mpc이다. ㄱ은 옳다.
+  why: 후퇴 속도는 빛의 속도와 적색 편이량의 곱이고, 거리는 이것을 허블 상수로 나눈 값이다.
+- title: B까지의 거리
+  body: 적색 편이량 $3.5\times10^{-3}$은 15 Mpc에 해당한다. 우리은하에서 C까지는 $15\sqrt3$ Mpc, C에서 B까지는 30 Mpc이다. B와 C의 시선 방향이 90°를 이루므로 우리은하에서 B까지는 $\sqrt{30^2-(15\sqrt3)^2}=15$ Mpc이고 ㉠은 $3.5\times10^{-3}$이다. ㄴ은 옳다.
+  why: 직각인 꼭짓점이 우리은하이므로 B와 C를 잇는 변이 빗변이다.
+- title: A와 C의 각도
+  body: 우리은하에서 A까지 30 Mpc, C까지 $15\sqrt3$ Mpc, A와 C 사이가 15 Mpc이다. $15^2+(15\sqrt3)^2=30^2$이므로 C에서 직각인 삼각형이고, 우리은하에서 본 A와 C의 각도는 30°이다. ㄷ은 옳지 않다. 옳은 것은 ㄱ, ㄴ이고 답은 ③이다.
+  why: 세 변의 비가 $1:\sqrt3:2$이면 길이 1인 변과 마주 보는 각이 30°이다.
+pitfalls:
+- A와 B, B와 C가 각각 90°라고 A와 C도 90°라고 정하면 안 된다. 90°라면 A와 C 사이의 거리가 30 Mpc보다 멀어야 하는데 표에서는 15 Mpc이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 지구과학Ⅰ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ③을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

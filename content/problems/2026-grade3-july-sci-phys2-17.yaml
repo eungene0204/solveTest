@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [0.095, 0.3886, 0.499, 0.626]
+problem:
+  body: |-
+    그림 (가)와 같이 $xy$평면에서 점전하 A는 $y$축상의 $y=\sqrt3d$에, B와 C는 $x$축상의 $x=-\sqrt3d$, $x=d$에 각각 고정되어 있다. A, B의 전하량의 크기는 같다. 원점 O에서 전기장의 방향이 $x$축과 이루는 각은 $45°$이다. 그림 (나)는 (가)에서 C를 $x$축상에서 $s$만큼 이동하여 고정시켰을 때, O에서 전기장의 방향이 $x$축과 이루는 각이 $\theta$인 것을 나타낸 것이다. $\tan\theta=2$이다.
+
+    (그림: O에서 전기장의 방향은 (가)에서 왼쪽 위, (나)에서 오른쪽 위이다. (나)에서 C의 위치는 $x=d+s$이다.)
+
+    $s$는? [3점]
+  passage: 2026-grade3-july-sci-phys2-17
+  passageOnly: true
+  choices:
+  - $\dfrac12d$
+  - $\dfrac{\sqrt3}3d$
+  - $d$
+  - $\sqrt3d$
+  - $2d$
+format: choice
+answer:
+  choice: 3
+  value: $d$
+status: published
+difficulty: hard
+concepts:
+- label: 점전하에 의한 전기장의 합성
+  course2015: 물리학Ⅱ
+hint: O에서 전기장의 $y$성분은 A만 만든다. 이 크기를 기준으로 (가)와 (나)의 $x$성분을 나타내 보자.
+firstIdea: A는 $y$축, B와 C는 $x$축 위에 있다. 성분을 나누면 C를 옮겨도 변하지 않는 부분을 알 수 있다.
+steps:
+- title: $x$성분 구하기
+  body: A와 B는 O에서 거리와 전하량의 크기가 같으므로 O에 만드는 전기장의 세기가 같다. 이를 $E$라 하자. $y$성분은 (가)와 (나)에서 모두 $+y$방향 $E$이다. 각도에서 $x$성분은 (가)에서 $-x$방향 $E$, (나)에서 $+x$방향 $\dfrac12E$이다.
+  why: (가)는 $\tan45°=1$, (나)는 $\tan\theta=2$이다.
+- title: B와 C의 전기장
+  body: B의 전기장이 $-x$방향이면 (가)에서 C의 전기장이 0이어야 하므로 맞지 않는다. B의 전기장은 $+x$방향 $E$이다. 따라서 C의 전기장은 (가)에서 $-x$방향 $2E$, (나)에서 $-x$방향 $\dfrac12E$이다.
+  why: C를 $x>0$에서 옮기는 동안 C가 만드는 전기장의 방향은 바뀌지 않는다.
+- title: $s$ 구하기
+  body: C의 전기장 세기가 $\dfrac14$배가 되었으므로 거리는 2배이다. $d+s=2d$에서 $s=d$이다. 답은 ③이다.
+  why: 점전하의 전기장 세기는 거리의 제곱에 반비례한다.
+pitfalls:
+- (나)의 $x$성분을 $2E$로 놓기 쉽다. $\tan\theta$는 $y$성분을 $x$성분으로 나눈 값이므로 $x$성분은 $\dfrac12E$이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ③을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

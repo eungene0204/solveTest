@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 11
+paperPage: 3
+paperCrop: [0.095, 0.1387, 0.499, 0.3119]
+problem:
+  body: |-
+    그림과 같이 무한히 긴 직선 도선 P가 $xy$평면에 수직으로 $x$축상에 고정되어 있고, 중심이 원점 O인 원형 도선 Q가 $xy$평면에 고정되어 있다. P에는 세기와 방향이 일정한 전류가 흐르고 O에서 P에 의한 자기장의 세기는 $B_0$이다. O에서 P, Q에 의한 자기장의 세기는 Q에 흐르는 전류의 세기가 $3I$일 때가 $I$일 때의 $\sqrt5$배이다.
+
+    Q에 흐르는 전류의 세기가 $2I$일 때, O에서 P, Q에 의한 자기장의 세기는? (단, 도선의 굵기는 무시한다.)
+  passage: 2026-grade3-july-sci-phys2-11
+  passageOnly: true
+  choices:
+  - $\sqrt3B_0$
+  - $2B_0$
+  - $\sqrt5B_0$
+  - $\sqrt7B_0$
+  - $3B_0$
+format: choice
+answer:
+  choice: 3
+  value: $\sqrt5B_0$
+status: published
+difficulty: standard
+concepts:
+- label: 전류에 의한 자기장의 합성
+  course2015: 물리학Ⅱ
+hint: O에서 P가 만드는 자기장과 Q가 만드는 자기장이 이루는 각을 먼저 정해 보자.
+firstIdea: 두 자기장의 방향이 서로 수직이면 합성 자기장의 세기를 피타고라스 정리로 구할 수 있다.
+steps:
+- title: 자기장의 방향
+  body: P는 평면에 수직인 직선 도선이므로 O에서 자기장이 $y$축과 나란하다. Q는 평면에 놓인 원형 도선이므로 O에서 자기장이 평면에 수직이다. 두 자기장은 서로 수직이다.
+  why: 직선 도선의 자기장은 도선을 중심으로 하는 원의 접선 방향이다.
+- title: Q의 자기장 구하기
+  body: Q의 전류가 $I$일 때 O에서 Q의 자기장 세기를 $B$라 하자. $\sqrt{B_0^2+(3B)^2}=\sqrt5\sqrt{B_0^2+B^2}$에서 $4B^2=4B_0^2$이므로 $B=B_0$이다.
+  why: 원형 도선 중심의 자기장은 전류의 세기에 비례한다.
+- title: 전류가 $2I$일 때
+  body: Q의 자기장은 $2B_0$이므로 합성 자기장은 $\sqrt{B_0^2+(2B_0)^2}=\sqrt5\,B_0$이다. 답은 ③이다.
+  why: P의 전류는 일정하므로 P의 자기장은 그대로 $B_0$이다.
+pitfalls:
+- $B=B_0$을 구한 뒤 마지막에 두 자기장의 세기를 그대로 더하면 ⑤의 $3B_0$이 나온다. 서로 수직인 자기장은 세기를 제곱해 더한 뒤 제곱근을 구해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: '문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 검수 의견에 따라 고침: 자주 틀리는 지점.'
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

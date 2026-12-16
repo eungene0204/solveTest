@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [0.095, 0.1387, 0.499, 0.3723]
+problem:
+  body: |-
+    그림과 같이 광축인 $x$축상의 $x=0$에 볼록 렌즈 A, B 중 하나를 고정하고, 크기가 $h$인 물체를 놓는다. 표는 렌즈와 물체의 위치에 따른 상의 위치를 나타낸 것이다.
+
+    (표: Ⅰ은 렌즈 A, 물체의 위치 $x=-d$, 상의 위치 $x=1.5d$이다. Ⅱ는 렌즈 B, 물체 $x=-d$, 상 $x=3d$이다. Ⅲ은 렌즈 B, 물체 $x=-0.5d$, 상 ㉠이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. 렌즈의 초점 거리는 A가 B보다 작다.
+  - ㄴ. Ⅱ에서 상의 크기는 $1.5h$이다.
+  - ㄷ. ㉠은 $x=2d$이다.
+  passage: 2026-grade3-july-sci-phys2-16
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+- label: 볼록 렌즈에 의한 상
+  course2015: 물리학Ⅱ
+hint: Ⅰ과 Ⅱ에 렌즈 방정식을 써서 두 렌즈의 초점 거리를 구한 뒤, Ⅲ의 물체 위치와 비교해 보자.
+firstIdea: 표에 물체와 상의 위치가 있으므로 $\dfrac1a+\dfrac1b=\dfrac1f$로 초점 거리를 구할 수 있다.
+steps:
+- title: 초점 거리
+  body: A는 $\dfrac1d+\dfrac1{1.5d}=\dfrac5{3d}$이므로 $f_\mathrm{A}=0.6d$이다. B는 $\dfrac1d+\dfrac1{3d}=\dfrac4{3d}$이므로 $f_\mathrm{B}=0.75d$이다. ㄱ은 옳다.
+  why: 물체의 위치가 같을 때 상이 가까이 생기는 렌즈의 초점 거리가 짧다.
+- title: 상의 크기
+  body: Ⅱ에서 배율은 $\dfrac{3d}{d}=3$이므로 상의 크기는 $3h$이다. ㄴ은 옳지 않다.
+  why: 배율은 렌즈에서 상까지의 거리를 렌즈에서 물체까지의 거리로 나눈 값이다.
+- title: Ⅲ의 상
+  body: $\dfrac1{0.5d}+\dfrac1b=\dfrac4{3d}$에서 $\dfrac1b=-\dfrac2{3d}$이므로 $b=-1.5d$이다. 상은 물체와 같은 쪽인 $x=-1.5d$에 생기는 허상이다. ㄷ은 옳지 않다. 답은 ①이다.
+  why: 물체가 초점 거리 $0.75d$보다 가까이 있으면 확대된 바로 선 허상이 생긴다.
+pitfalls:
+- Ⅲ에서 상이 늘 렌즈의 오른쪽에 생긴다고 생각하면 ㄷ을 판단할 수 없다. 물체가 초점 안쪽에 있는지 먼저 확인하자.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

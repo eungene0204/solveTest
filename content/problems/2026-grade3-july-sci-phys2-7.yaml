@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [0.095, 0.4233, 0.499, 0.6167]
+problem:
+  body: |-
+    그림과 같이 수평면에 정지해 있던 질량이 $m$인 물체가 길이가 $h$인 수평 구간에서 수평 방향으로 크기가 $F$인 일정한 힘을 받아 운동한 후, 곡면 트랙의 끝점 p를 지나 포물선 운동을 하여 점 q를 수평 방향으로 통과한다. p, q의 높이는 각각 $h$, $2h$이고, p와 q 사이의 거리는 $3h$이다.
+
+    $F$는? (단, 중력 가속도는 $g$이고, 물체는 동일 연직면상에서 운동하며, 물체의 크기, 모든 마찰과 공기 저항은 무시한다.) [3점]
+  passage: 2026-grade3-july-sci-phys2-7
+  passageOnly: true
+  choices:
+  - $3mg$
+  - $4mg$
+  - $5mg$
+  - $6mg$
+  - $7mg$
+format: choice
+answer:
+  choice: 2
+  value: $4mg$
+status: published
+difficulty: hard
+concepts:
+- label: 일과 에너지, 포물선 운동
+  course2015: 물리학Ⅱ
+hint: q에서 수평 방향으로 지나므로 q는 포물선의 최고점이다. p에서 q까지 걸린 시간부터 구해 보자.
+firstIdea: 힘이 한 일은 물체의 역학적 에너지가 된다. 포물선 운동에서 p의 속도를 구하면 역학적 에너지를 알 수 있다.
+steps:
+- title: p와 q 사이의 거리
+  body: p와 q의 높이 차는 $h$이고 두 점 사이의 거리는 $3h$이므로 수평 거리는 $\sqrt{(3h)^2-h^2}=2\sqrt2\,h$이다.
+  why: 두 점을 잇는 선분이 빗변인 직각삼각형을 그린다.
+- title: p의 속도
+  body: q는 최고점이므로 p에서 연직 성분은 $v_y^2=2gh$이고, 걸린 시간은 $t=\sqrt{\dfrac{2h}{g}}$이다. 수평 성분은 $v_x=\dfrac{2\sqrt2\,h}{t}=2\sqrt{gh}$이다.
+  why: 최고점까지 올라가는 시간은 같은 높이에서 자유 낙하 하는 시간과 같다.
+- title: 일과 에너지
+  body: p에서 운동 에너지는 $\dfrac12m(4gh+2gh)=3mgh$이고 중력 퍼텐셜 에너지는 $mgh$이다. $Fh=4mgh$이므로 $F=4mg$이다. 답은 ②이다.
+  why: 마찰이 없으므로 힘이 한 일이 모두 역학적 에너지가 된다.
+pitfalls:
+- p와 q 사이의 거리 $3h$를 수평 거리로 쓰면 $v_x$가 달라져 답이 나오지 않는다. 그림의 $3h$는 두 점을 잇는 선분의 길이이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.502, 0.481, 0.906, 0.8136]
+problem:
+  body: |-
+    그림 (가)와 같이 $xy$평면에서 물체가 시간 $t=0$일 때 원점 O를 $+y$방향으로 속력 $6\,\mathrm{m/s}$로 통과한 후, $t=3$초일 때 영역 Ⅰ, Ⅱ의 경계선상의 점 p를, $t=4$초일 때 $x$축상의 점 q를 지난다. 물체는 Ⅰ, Ⅱ에서 각각 등가속도 운동을 하며, p에서 q까지 직선 운동을 한다. 그림 (나)는 물체가 Ⅰ에서 운동하는 동안 물체의 가속도의 $x$성분 $a_x$와 가속도의 $y$성분 $a_y$를 $t$에 따라 나타낸 것이다.
+
+    (그래프 (나): 0초부터 3초까지 $a_x=\sqrt3\,\mathrm{m/s^2}$, $a_y=-3\,\mathrm{m/s^2}$으로 일정하다.)
+
+    물체의 운동에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체의 크기는 무시한다.) [3점]
+  conditions:
+  - ㄱ. 0~3초까지 변위의 크기는 9 m이다.
+  - ㄴ. Ⅱ에서 가속도의 크기는 $6\,\mathrm{m/s^2}$이다.
+  - ㄷ. q에서의 속력은 $12\,\mathrm{m/s}$이다.
+  passage: 2026-grade3-july-sci-phys2-20
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 평면에서의 등가속도 운동
+  course2015: 물리학Ⅱ
+hint: Ⅰ에서는 $x$성분과 $y$성분을 따로 계산하자. p의 위치와 속도를 구하면 p에서 q로 가는 방향도 알 수 있다.
+firstIdea: (나)에 가속도의 두 성분이 있으므로 각 방향을 등가속도 직선 운동으로 풀 수 있다.
+steps:
+- title: p의 위치
+  body: 3초 동안 $x=\dfrac12\times\sqrt3\times3^2=\dfrac{9\sqrt3}2$ m, $y=6\times3-\dfrac12\times3\times3^2=\dfrac92$ m이다. 변위의 크기는 $\sqrt{\left(\dfrac{9\sqrt3}2\right)^2+\left(\dfrac92\right)^2}=9$ m이다. ㄱ은 옳다.
+  why: 처음 속도는 $+y$방향 6 m/s이고 $x$성분은 0이다.
+- title: p의 속도와 q의 위치
+  body: p에서 속도의 성분은 $x$가 $3\sqrt3$ m/s, $y$가 $6-9=-3$ m/s이므로 속력은 6 m/s이고 $x$축 아래로 $30°$ 방향이다. 이 방향으로 곧게 움직여 $x$축에 닿으므로 p에서 q까지의 거리는 $\dfrac92\div\sin30°=9$ m이다.
+  why: p에서 q까지 직선 운동을 하므로 운동 방향은 p에서의 속도 방향과 같다.
+- title: Ⅱ의 운동
+  body: 1초 동안 9 m를 가므로 가속도를 $a$라 하면 $9=6\times1+\dfrac12a\times1^2$에서 $a=6\,\mathrm{m/s^2}$이다. q에서의 속력은 $6+6\times1=12$ m/s이다. ㄴ과 ㄷ은 옳다. 옳은 것은 ㄱ, ㄴ, ㄷ이고 답은 ⑤이다.
+  why: Ⅱ를 지나는 시간은 $4-3=1$초이다.
+pitfalls:
+- Ⅰ의 가속도를 Ⅱ에서도 그대로 쓰면 틀린다. (나)는 Ⅰ에서의 가속도만 나타낸 그래프이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ⑤을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

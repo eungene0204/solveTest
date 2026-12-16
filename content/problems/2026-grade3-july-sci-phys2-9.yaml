@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [0.502, 0.1387, 0.906, 0.4007]
+problem:
+  body: |-
+    그림과 같이 저항값이 각각 $2R$, $R$, $2R$인 저항 A, B, C와 스위치 S, 전류계를 전압이 $V$로 일정한 전원에 연결하여 회로를 구성하였다. S를 열었을 때 전류계에 흐르는 전류의 세기는 $I_0$이고, A에서의 소비 전력은 $P_0$이다.
+
+    (회로도: B와 전원이 있는 가운데 가지에, A와 전류계가 있는 위쪽 가지와 C와 S가 있는 아래쪽 가지가 각각 연결되어 있다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  conditions:
+  - ㄱ. S를 열었을 때, B의 양단에 걸리는 전압은 $\dfrac23V$이다.
+  - ㄴ. S를 닫았을 때, 전류계에 흐르는 전류의 세기는 $\dfrac34I_0$이다.
+  - ㄷ. S를 닫았을 때, C에서의 소비 전력은 $\dfrac9{16}P_0$이다.
+  passage: 2026-grade3-july-sci-phys2-9
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 저항의 연결과 소비 전력
+  course2015: 물리학Ⅱ
+hint: 스위치를 열었을 때와 닫았을 때의 회로를 각각 다시 그려, 어느 저항끼리 직렬이고 병렬인지 정해 보자.
+firstIdea: S를 닫으면 C가 A와 병렬로 이어진다. 두 경우의 합성 저항을 구하면 전류와 전압이 정해진다.
+steps:
+- title: S를 열었을 때
+  body: A와 B가 직렬이므로 합성 저항은 $3R$이고 $I_0=\dfrac{V}{3R}$이다. B의 전압은 $I_0R=\dfrac13V$이므로 ㄱ은 옳지 않다.
+  why: 직렬연결에서 전압은 저항값에 비례하여 나뉜다.
+- title: S를 닫았을 때의 전류
+  body: A와 C의 병렬 합성 저항은 $R$이고 전체 저항은 $2R$이다. 전체 전류 $\dfrac{V}{2R}$가 A와 C에 똑같이 나뉘므로 전류계에는 $\dfrac{V}{4R}=\dfrac34I_0$이 흐른다. ㄴ은 옳다.
+  why: 전류계는 A와 같은 가지에 있다.
+- title: C의 소비 전력
+  body: C에도 $\dfrac34I_0$이 흐르고 저항값은 A와 같은 $2R$이다. 소비 전력은 $\left(\dfrac34\right)^2P_0=\dfrac9{16}P_0$이다. ㄷ은 옳다. 옳은 것은 ㄴ, ㄷ이고 답은 ④이다.
+  why: $P_0=I_0^2\times2R$이고 저항이 같으면 소비 전력은 전류의 제곱에 비례한다.
+pitfalls:
+- 전류계가 전체 전류를 잰다고 보면 $\dfrac32I_0$이 되어 ㄴ에서 틀린다. 전류계의 위치를 회로도에서 확인하자.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

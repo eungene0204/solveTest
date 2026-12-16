@@ -1,0 +1,72 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [0.502, 0.1387, 0.906, 0.4605]
+problem:
+  body: |-
+    그림 (가)는 $xy$평면에서 원점 O를 중심으로 원 궤도를 따라 등속 원운동을 하는 물체 A, B가 시간 $t=0$일 때 $y$축을 각각 지나는 것을 나타낸 것이다. 그림 (나)는 $t$에 따른 A, B의 가속도의 $x$성분 $a_x$를 순서 없이 P, Q로 나타낸 것이다.
+
+    (그림 (가): A는 $+y$축 위에서 $-x$방향으로, B는 $-y$축 위에서 $+x$방향으로 지난다. 궤도의 반지름은 B가 크다.)
+
+    (그래프 (나): P는 진폭 $5a_0$, 주기 $t_0$이고 $t=0$ 직후 (+)이다. Q는 진폭 $2a_0$, 주기 $2t_0$이고 $t=0$ 직후 (−)이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체의 크기는 무시한다.) [3점]
+  conditions:
+  - ㄱ. Q는 A의 $a_x$이다.
+  - ㄴ. B의 궤도의 반지름은 $\dfrac{2a_0t_0^2}{\pi^2}$이다.
+  - ㄷ. 속력은 A가 B의 $\dfrac85$배이다.
+  passage: 2026-grade3-july-sci-phys2-14
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+- label: 등속 원운동의 가속도 성분
+  course2015: 물리학Ⅱ
+hint: 출발 직후 A와 B가 $x$축의 어느 쪽으로 가는지 보고, 그때 가속도의 $x$성분의 부호를 정해 보자.
+firstIdea: 구심 가속도는 늘 원의 중심을 향한다. $t=0$ 직후의 부호를 보면 어느 그래프가 어느 물체의 것인지 알 수 있다.
+steps:
+- title: 그래프 구별하기
+  body: A는 $t=0$ 직후 $-x$쪽으로 가므로 가속도의 $x$성분은 (+)이다. B는 $+x$쪽으로 가므로 (−)이다. 처음에 (+)인 P가 A, (−)인 Q가 B의 그래프이다. ㄱ은 옳지 않다.
+  why: 가속도는 중심을 향하므로 $x$성분의 부호는 $x$좌표의 부호와 반대이다.
+- title: B의 반지름
+  body: 구심 가속도의 크기는 그래프의 진폭이다. B는 크기가 $2a_0$, 주기가 $2t_0$이므로 $a=\dfrac{4\pi^2r}{T^2}$에서 $r=\dfrac{2a_0\times(2t_0)^2}{4\pi^2}=\dfrac{2a_0t_0^2}{\pi^2}$이다. ㄴ은 옳다.
+  why: A의 반지름은 $\dfrac{5a_0t_0^2}{4\pi^2}$이고 B보다 작아 그림과 맞는다.
+- title: 속력의 비
+  body: 속력은 $v=\dfrac{aT}{2\pi}$이다. A는 $5a_0\times t_0$, B는 $2a_0\times2t_0$에 비례하므로 A가 B의 $\dfrac54$배이다. ㄷ은 옳지 않다. 답은 ②이다.
+  why: $v=\dfrac{2\pi r}{T}$와 $a=\dfrac{4\pi^2r}{T^2}$에서 $r$를 없앤 식이다.
+pitfalls:
+- 가속도의 부호를 이동 방향과 같게 보면 P와 Q가 바뀐다. A는 왼쪽으로 가지만 가속도는 중심이 있는 오른쪽을 향한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

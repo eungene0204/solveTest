@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.095, 0.6497, 0.499, 0.9085]
+problem:
+  body: |-
+    그림과 같이 원점 O로부터 높이가 $4d$인 점 p에서 물체 A를 가만히 놓는 순간, $x$축상의 $x=3d$인 점과 $y$축상의 $y=4d$인 점에서 물체 B, C를 각각 $x$축, $y$축에 나란한 연직면상에서 $v_\mathrm{B}$, $v_\mathrm{C}$의 속력으로 동시에 던졌다. A는 자유낙하 운동을 하고 B, C는 각각 포물선 운동을 하여 세 물체는 점 q에서 동시에 만난다.
+
+    (그림: q는 p와 O를 잇는 연직선 위에 있다.)
+
+    $\dfrac{v_\mathrm{C}}{v_\mathrm{B}}$는? (단, 물체의 크기는 무시한다.) [3점]
+  passage: 2026-grade3-july-sci-phys2-18
+  passageOnly: true
+  choices:
+  - $1$
+  - $\dfrac{4\sqrt2}5$
+  - $\dfrac32$
+  - $\dfrac{6\sqrt2}5$
+  - $2$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{4\sqrt2}5$
+status: published
+difficulty: hard
+concepts:
+- label: 자유 낙하와 포물선 운동
+  course2015: 물리학Ⅱ
+hint: 세 물체가 중력 때문에 떨어지는 거리는 같은 시간 동안 모두 같다. 이것을 빼고 생각해 보자.
+firstIdea: A, B, C의 가속도는 모두 중력 가속도로 같다. A에서 본 B와 C는 등속 직선 운동을 한다.
+steps:
+- title: B의 속도
+  body: 만날 때까지의 시간을 $t$라 하자. 중력에 의한 낙하 거리는 세 물체가 같으므로 B의 처음 속도의 연직 성분은 $t$ 동안 A의 처음 높이 $4d$만큼 올라가게 한다. 수평 성분은 $3d$를 가게 하므로 $v_\mathrm{B}t=\sqrt{(3d)^2+(4d)^2}=5d$이다.
+  why: A에서 보면 B는 처음 위치에서 A의 처음 위치 p를 향해 곧게 다가온다.
+- title: C의 속도
+  body: C의 연직 성분도 $4d$에 해당하고 수평 성분은 $4d$에 해당하므로 $v_\mathrm{C}t=\sqrt{(4d)^2+(4d)^2}=4\sqrt2\,d$이다.
+  why: C는 O에서 $4d$ 떨어진 점에서 던져졌다.
+- title: 속력의 비
+  body: $\dfrac{v_\mathrm{C}}{v_\mathrm{B}}=\dfrac{4\sqrt2}5$이다. 답은 ②이다.
+  why: 세 물체는 동시에 출발해 동시에 만나므로 시간 $t$가 같다.
+pitfalls:
+- q의 높이를 모른다고 새 문자를 여러 개 두면 계산이 복잡해진다. 연직 성분은 q의 높이와 관계없이 $4d$에 해당한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

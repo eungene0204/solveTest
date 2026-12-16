@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [0.502, 0.1387, 0.906, 0.4246]
+problem:
+  body: |-
+    그림과 같이 물체가 중심이 점 O이고 반지름이 $R$인 원형 트랙상의 점 a를 속력 $v$로 지난 뒤 마찰 구간을 지나 점 b까지 트랙을 따라 원운동을 한 후, b에서부터 포물선 운동을 하여 포물선 궤도의 최고점 c를 지난다. O와 b를 이은 선이 연직선과 이루는 각은 $60°$이고 a, c의 높이는 각각 $2R$, $\dfrac32R$이며, 마찰 구간에서 손실된 물체의 역학적 에너지는 c에서 물체의 운동 에너지의 5배이다.
+
+    $v$는? (단, 중력 가속도는 $g$이고, 물체는 동일 연직면상에서 운동하며, 물체의 크기, 공기 저항, 마찰 구간 외 모든 마찰은 무시한다.)
+  passage: 2026-grade3-july-sci-phys2-19
+  passageOnly: true
+  choices:
+  - $\sqrt{2gR}$
+  - $\sqrt{3gR}$
+  - $2\sqrt{gR}$
+  - $\sqrt{5gR}$
+  - $\sqrt{6gR}$
+format: choice
+answer:
+  choice: 2
+  value: $\sqrt{3gR}$
+status: published
+difficulty: hard
+concepts:
+- label: 원운동과 포물선 운동의 에너지
+  course2015: 물리학Ⅱ
+hint: b에서 물체가 나가는 방향이 수평면과 이루는 각을 먼저 구하고, b와 c의 속력을 비교해 보자.
+firstIdea: c의 운동 에너지로 손실된 에너지를 알 수 있으므로, 먼저 b와 c 사이에서 c의 속력을 구한다.
+steps:
+- title: b와 c의 속력
+  body: b의 높이는 $R-R\cos60°=\dfrac12R$이다. b에서 속도는 원의 접선 방향이므로 수평면과 $60°$를 이룬다. c의 속력을 $v_c$라 하면 b의 수평 성분이 $v_c$이므로 b의 속력은 $2v_c$이다.
+  why: 포물선 운동에서 수평 성분은 변하지 않고 최고점에서는 수평 성분만 남는다.
+- title: c의 속력 구하기
+  body: b와 c의 높이 차는 $\dfrac32R-\dfrac12R=R$이다. $\dfrac12m(2v_c)^2=\dfrac12mv_c^2+mgR$에서 $v_c^2=\dfrac23gR$이다. c의 운동 에너지는 $\dfrac13mgR$이다.
+  why: b에서 c까지는 마찰이 없어 역학적 에너지가 보존된다.
+- title: a의 속력 구하기
+  body: 마찰로 손실된 에너지는 $5\times\dfrac13mgR=\dfrac53mgR$이다. $\dfrac12mv^2+2mgR=\dfrac13mgR+\dfrac32mgR+\dfrac53mgR$에서 $\dfrac12mv^2=\dfrac32mgR$이므로 $v=\sqrt{3gR}$이다. 답은 ②이다.
+  why: a의 역학적 에너지는 c의 역학적 에너지와 손실된 에너지를 더한 값이다.
+pitfalls:
+- b에서의 속도 방향을 O와 b를 이은 선의 방향으로 보면 속력의 비가 달라진다. 속도는 이 선에 수직인 접선 방향이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ②을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

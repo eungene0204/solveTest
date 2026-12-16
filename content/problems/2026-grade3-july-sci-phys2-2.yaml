@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [0.095, 0.4623, 0.499, 0.6541]
+problem:
+  body: |-
+    그림과 같이 전압이 일정한 전원, 극판의 면적이 $S$이고 극판 사이의 간격이 $d$로 같은 평행판 축전기 A, B로 구성된 회로에서 A, B가 완전히 충전되어 있다. A 내부는 유전율이 $\varepsilon_1$인 유전체로, B 내부는 유전율이 각각 $\varepsilon_1$, $\varepsilon_2$이고 면적이 $\dfrac S2$, 두께가 $d$인 두 유전체로 완전히 채워져 있다. 축전기에 저장된 전기 에너지는 B에서가 A에서의 $\dfrac43$배이다.
+
+    (그림: A와 B가 전원에 병렬로 연결되어 있다.)
+
+    $\dfrac{\varepsilon_2}{\varepsilon_1}$는? [3점]
+  passage: 2026-grade3-july-sci-phys2-2
+  passageOnly: true
+  choices:
+  - $\dfrac35$
+  - $\dfrac34$
+  - $\dfrac54$
+  - $\dfrac43$
+  - $\dfrac53$
+format: choice
+answer:
+  choice: 5
+  value: $\dfrac53$
+status: published
+difficulty: standard
+concepts:
+- label: 축전기의 전기 용량과 에너지
+  course2015: 물리학Ⅱ
+hint: B를 면적이 절반인 축전기 두 개로 나누어 생각하고, 두 축전기에 걸리는 전압을 비교해 보자.
+firstIdea: A와 B는 같은 전원에 병렬로 연결되어 전압이 같다. 그러면 저장된 에너지의 비는 전기 용량의 비와 같다.
+steps:
+- title: 전기 용량
+  body: A의 전기 용량은 $C_\mathrm{A}=\varepsilon_1\dfrac{S}{d}$이다. B는 면적이 $\dfrac S2$인 두 축전기의 병렬연결로 볼 수 있으므로 $C_\mathrm{B}=\dfrac{(\varepsilon_1+\varepsilon_2)S}{2d}$이다.
+  why: 두 유전체가 같은 두 극판 사이에 나란히 있어 걸리는 전압이 같다.
+- title: 에너지의 비
+  body: 전압 $V$가 같으므로 에너지 $\dfrac12CV^2$의 비는 $\dfrac{C_\mathrm{B}}{C_\mathrm{A}}=\dfrac{\varepsilon_1+\varepsilon_2}{2\varepsilon_1}=\dfrac43$이다.
+  why: 에너지 식에서 전압이 같으면 전기 용량에만 비례한다.
+- title: 유전율의 비
+  body: $1+\dfrac{\varepsilon_2}{\varepsilon_1}=\dfrac83$이므로 $\dfrac{\varepsilon_2}{\varepsilon_1}=\dfrac53$이다. 답은 ⑤이다.
+  why: 양변에 2를 곱해 정리하면 구하는 비만 남는다.
+pitfalls:
+- 전기 용량의 비 $\dfrac43$을 유전율의 비로 바로 쓰면 ④로 틀린다. B의 절반은 A와 같은 유전체로 채워져 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

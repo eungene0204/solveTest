@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [0.095, 0.1387, 0.499, 0.406]
+problem:
+  body: |-
+    그림과 같이 위성 A는 행성을 중심으로 반지름이 $r$인 원 궤도를, 위성 B는 행성을 한 초점으로 하는 타원 궤도를 따라 운동한다. B가 행성의 중심으로부터 가장 가까운 점 p에서 A와 B의 궤도는 접한다. 점 q는 B가 행성의 중심으로부터 가장 먼 지점으로 행성의 중심에서 q까지의 거리는 $3r$이다. A의 공전 주기는 $T$이고, A에 작용하는 중력의 크기와 B에 작용하는 중력의 크기의 최솟값은 같다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A, B에는 행성에 의한 중력만 작용한다.)
+  conditions:
+  - ㄱ. 질량은 A와 B가 같다.
+  - ㄴ. B의 속력은 p에서가 q에서보다 크다.
+  - ㄷ. B의 공전 주기는 $2\sqrt2\,T$이다.
+  passage: 2026-grade3-july-sci-phys2-6
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 케플러 법칙과 중력
+  course2015: 물리학Ⅱ
+hint: B에 작용하는 중력이 가장 작은 지점이 어디인지 찾고, 타원 궤도의 긴반지름도 구해 보자.
+firstIdea: 중력은 거리의 제곱에 반비례하므로 B의 중력이 최소인 곳은 q이다. 이곳의 중력을 A의 중력과 같게 놓는다.
+steps:
+- title: 질량 비교
+  body: A, B의 질량을 $m_\mathrm{A}$, $m_\mathrm{B}$라 하면 $\dfrac{m_\mathrm{A}}{r^2}=\dfrac{m_\mathrm{B}}{(3r)^2}$이므로 $m_\mathrm{B}=9m_\mathrm{A}$이다. ㄱ은 옳지 않다.
+  why: 행성의 질량과 중력 상수는 양쪽에 똑같이 있어 지워진다.
+- title: 속력 비교
+  body: B는 행성에 가까운 p에서 빠르고 먼 q에서 느리므로 ㄴ은 옳다.
+  why: 행성과 위성을 잇는 선이 같은 시간에 쓸고 지나가는 넓이는 일정하다.
+- title: 주기 비교
+  body: B의 긴반지름은 $\dfrac{r+3r}{2}=2r$이다. 주기의 제곱은 긴반지름의 세제곱에 비례하므로 B의 주기는 $\sqrt{2^3}\,T=2\sqrt2\,T$이다. ㄷ은 옳다. 옳은 것은 ㄴ, ㄷ이고 답은 ④이다.
+  why: 원 궤도에서는 반지름이 긴반지름과 같다.
+pitfalls:
+- 긴반지름을 $3r$로 놓으면 주기가 $3\sqrt3\,T$가 되어 ㄷ에서 틀린다. $3r$는 초점에서 가장 먼 점까지의 거리이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [0.095, 0.3504, 0.499, 0.6081]
+problem:
+  body: |-
+    그림과 같이 받침대에 놓인 막대가 수평으로 평형을 유지하고 있을 때, 막대 위에 물체 A가 놓여 있고, 물체 B, C는 막대와 실로 연결되어 수평면 위에 놓여 있다. A는 막대의 왼쪽 끝에서 $x$만큼 떨어진 위치에 놓여 있고, 막대, 받침대의 길이는 각각 $10L$, $L$이며, A, B, C, 막대의 질량은 각각 $4m$, $m$, $3m$, $2m$이다.
+
+    (그림: 막대 왼쪽 끝에서 B의 실까지 $3L$, 받침대의 왼쪽 끝까지 $5L$, 오른쪽 끝까지 $6L$이고, C의 실은 막대의 오른쪽 끝에 있다.)
+
+    막대가 수평으로 평형을 유지할 수 있는 $x$의 최솟값을 $x_1$, 최댓값을 $x_2$라고 할 때, $x_2-x_1$은? (단, 막대의 밀도는 균일하며, 막대의 두께와 폭, 실의 질량, 물체의 크기는 무시한다.) [3점]
+  passage: 2026-grade3-july-sci-phys2-12
+  passageOnly: true
+  choices:
+  - $\dfrac72L$
+  - $4L$
+  - $\dfrac92L$
+  - $5L$
+  - $6L$
+format: choice
+answer:
+  choice: 5
+  value: $6L$
+status: published
+difficulty: hard
+concepts:
+- label: 돌림힘의 평형
+  course2015: 물리학Ⅱ
+hint: 막대가 왼쪽으로 기울려는 순간과 오른쪽으로 기울려는 순간을 따로 그리고, 그때 느슨해지는 실을 찾아보자.
+firstIdea: $x$가 최소이면 받침대의 왼쪽 끝을 축으로, 최대이면 오른쪽 끝을 축으로 막대가 기울기 직전이 된다.
+steps:
+- title: $x$가 최소일 때
+  body: 받침대의 왼쪽 끝(막대 왼쪽 끝에서 $5L$)이 회전축이 된다. B의 실은 느슨해지고 C의 실은 C를 들어 올리기 직전까지 당겨 장력이 $3mg$이다. 막대의 무게중심은 축 위에 있으므로 $4mg(5L-x_1)=3mg\times5L$에서 $x_1=\dfrac54L$이다.
+  why: 실의 장력은 수평면에 놓인 물체의 무게보다 커질 수 없다.
+- title: $x$가 최대일 때
+  body: 받침대의 오른쪽 끝($6L$)이 회전축이 된다. C의 실은 느슨해지고 B의 실의 장력은 $mg$이다. $4mg(x_2-6L)=2mg\times L+mg\times3L$에서 $x_2=\dfrac{29}4L$이다.
+  why: 막대의 무게중심은 축에서 왼쪽으로 $L$, B의 실은 $3L$ 떨어져 있다.
+- title: 차 구하기
+  body: $x_2-x_1=\dfrac{29}4L-\dfrac54L=6L$이다. 답은 ⑤이다.
+  why: 두 극단의 사이에서는 실의 장력과 받침대의 힘이 알맞게 변해 평형이 유지된다.
+pitfalls:
+- B와 C가 늘 자기 무게만큼 막대를 당긴다고 보면 값이 달라진다. 두 물체는 수평면에 놓여 있어 장력이 0일 수도 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+- step: independent-resolve
+  by: Claude(새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 작성 해설·정답표를 보지 않은 새 맥락의 에이전트가 문항 크롭 이미지만 보고 재풀이해 ⑤을(를) 골라 정답표와 일치.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

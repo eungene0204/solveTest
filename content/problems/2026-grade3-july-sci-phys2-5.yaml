@@ -1,0 +1,76 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [0.502, 0.5253, 0.906, 0.9085]
+problem:
+  body: |-
+    다음은 열의 일당량에 대한 실험이다.
+
+    [실험 과정]
+
+    (가) 그림과 같이 단열된 열량계에 액체 A를 채운다.
+
+    (나) 질량이 $M$인 추가 일정한 속력으로 거리 $h$만큼 낙하한 구간에서 액체의 온도 변화 $\Delta T$를 측정한다.
+
+    (다) 열량계에 채워진 A를 비우고 액체 B를 열량계에 채워 (나)를 반복한다.
+
+    [실험 결과]
+
+    (표: 액체, 비열(cal/kg·℃), 질량(kg), $h$(m), $\Delta T$(℃)의 순서로 A, 600, 0.10, 0.42, 0.5 / A, 600, 0.10, 0.84, ㉠ / B, ㉡, 0.15, 0.42, 0.2이다.)
+
+    이 실험에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $10\,\mathrm{m/s^2}$, 열의 일당량은 $4.2\,\mathrm{J/cal}$이고, 실의 질량은 무시하며, 추의 중력 퍼텐셜 에너지 변화량은 모두 액체의 온도 변화에만 사용된다.) [3점]
+  conditions:
+  - ㄱ. $M=30\,\mathrm{kg}$이다.
+  - ㄴ. ㉠은 1.0이다.
+  - ㄷ. ㉡은 1000이다.
+  passage: 2026-grade3-july-sci-phys2-5
+  passageOnly: true
+  choices:
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 열의 일당량 실험
+  course2015: 물리학Ⅱ
+hint: 추가 한 일(J)과 액체가 얻은 열량(cal)을 같은 단위로 맞추어 식을 세워 보자.
+firstIdea: 추의 중력 퍼텐셜 에너지 감소량이 모두 액체의 온도를 높이는 데 쓰인다는 단서로 식을 세운다.
+steps:
+- title: 추의 질량
+  body: 열의 일당량을 $J$라 하면 $Mgh=J\times cm\Delta T$이다. 첫째 줄에서 $M\times10\times0.42=4.2\times600\times0.10\times0.5=126$이므로 $M=30$ kg이다. ㄱ은 옳다.
+  why: 열량의 단위가 cal이므로 4.2 J/cal를 곱해 J로 바꾼다.
+- title: ㉠ 구하기
+  body: 둘째 줄은 첫째 줄과 액체가 같고 $h$만 2배이다. 일이 2배이므로 온도 변화도 2배인 1.0℃이다. ㄴ은 옳다.
+  why: 액체의 비열과 질량이 같으면 온도 변화는 받은 열량에 비례한다.
+- title: ㉡ 구하기
+  body: 셋째 줄에서 추가 한 일은 첫째 줄과 같은 126 J이다. $126=4.2\times㉡\times0.15\times0.2$에서 ㉡은 1000이다. ㄷ은 옳다. 옳은 것은 ㄱ, ㄴ, ㄷ이고 답은 ⑤이다.
+  why: $h$와 추의 질량이 같으면 한 일도 같다.
+pitfalls:
+- 셋째 줄에서 액체의 질량이 0.15 kg으로 달라진 것을 놓치면 ㉡을 1500으로 구하게 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

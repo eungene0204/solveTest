@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [0.095, 0.634, 0.499, 0.9085]
+problem:
+  body: |-
+    그림과 같이 스크린으로부터 $L$만큼 충분히 멀리 떨어진 이중 슬릿에 파장이 $\lambda$인 단색광을 비추었더니 스크린에 간섭무늬가 나타났다. O와 P는 스크린상의 두 점이고, 두 점 사이의 거리는 $x$이다. O는 두 슬릿으로부터 같은 거리에 있고, O에는 가장 밝은 무늬의 중심이, P에는 O로부터 세 번째 어두운 무늬의 중심이 생겼다. 이중 슬릿의 간격은 $d$이다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. P에서는 상쇄 간섭이 일어난다.
+  - ㄴ. $x=\dfrac{3L\lambda}{2d}$이다.
+  - ㄷ. 단색광의 파장만 $\dfrac54\lambda$로 바꾸면 P에서는 보강 간섭이 일어난다.
+  passage: 2026-grade3-july-sci-phys2-8
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 이중 슬릿에 의한 빛의 간섭
+  course2015: 물리학Ⅱ
+hint: 첫 번째, 두 번째, 세 번째 어두운 무늬의 경로차를 차례로 써 보자.
+firstIdea: P가 O로부터 세 번째 어두운 무늬라는 조건에서 두 슬릿까지의 경로차를 파장으로 나타낼 수 있다.
+steps:
+- title: P의 간섭
+  body: P에는 어두운 무늬의 중심이 생겼으므로 상쇄 간섭이 일어난다. ㄱ은 옳다.
+  why: 두 빛이 반대 위상으로 만나 서로 약해진다.
+- title: $x$ 구하기
+  body: 어두운 무늬의 경로차는 차례로 $\dfrac12\lambda$, $\dfrac32\lambda$, $\dfrac52\lambda$이다. $\dfrac{dx}{L}=\dfrac52\lambda$이므로 $x=\dfrac{5L\lambda}{2d}$이다. ㄴ은 옳지 않다.
+  why: 슬릿과 스크린 사이가 충분히 멀면 경로차는 $\dfrac{dx}{L}$이다.
+- title: 파장을 바꿀 때
+  body: P에서의 경로차 $\dfrac52\lambda$는 새 파장 $\dfrac54\lambda$의 2배이다. 파장의 정수배이므로 보강 간섭이 일어난다. ㄷ은 옳다. 옳은 것은 ㄱ, ㄷ이고 답은 ③이다.
+  why: P의 위치와 슬릿은 그대로이므로 경로차는 변하지 않는다.
+pitfalls:
+- 세 번째라는 말 때문에 경로차를 $\dfrac32\lambda$로 놓기 쉽다. 첫 번째 어두운 무늬가 $\dfrac12\lambda$부터 시작한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개

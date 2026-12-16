@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-phys2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [0.095, 0.6566, 0.499, 0.9085]
+problem:
+  body: |-
+    그림 (가), (나)와 같이 수평면에서 음파 측정기가 정지해 있고 음원은 진동수가 $f_0$인 음파를 발생시키며 등속도 운동을 하고 있다. (가)에서 음원은 음파 측정기에 대해 가까워지는 방향으로 속력 $4v$로 운동하고, (나)에서 음원은 음파 측정기에 대해 멀어지는 방향으로 속력 $v$로 운동한다. (가), (나)에서 음파 측정기가 측정한 음파의 진동수는 각각 $f_{(가)}$, $f_{(나)}$이다.
+
+    $\dfrac{f_{(가)}}{f_{(나)}}=2$일 때, $v$는? (단, 음속은 $V$이고, 음원은 음파 측정기와 음원을 잇는 직선상에서 운동한다.)
+  passage: 2026-grade3-july-sci-phys2-13
+  passageOnly: true
+  choices:
+  - $\dfrac19V$
+  - $\dfrac18V$
+  - $\dfrac17V$
+  - $\dfrac16V$
+  - $\dfrac15V$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac19V$
+status: published
+difficulty: basic
+concepts:
+- label: 도플러 효과
+  course2015: 물리학Ⅱ
+hint: 음원이 가까워질 때와 멀어질 때 측정되는 진동수의 식을 각각 쓰고 나누어 보자.
+firstIdea: 측정기는 정지해 있고 음원만 움직인다. 이때는 음원의 속력이 분모에 들어간다.
+steps:
+- title: 두 진동수의 식
+  body: (가)에서는 $f_{(가)}=\dfrac{V}{V-4v}f_0$, (나)에서는 $f_{(나)}=\dfrac{V}{V+v}f_0$이다.
+  why: 음원이 다가오면 파장이 짧아져 진동수가 커지고, 멀어지면 반대이다.
+- title: $v$ 구하기
+  body: $\dfrac{f_{(가)}}{f_{(나)}}=\dfrac{V+v}{V-4v}=2$에서 $V+v=2V-8v$이다. $9v=V$이므로 $v=\dfrac19V$이다. 답은 ①이다.
+  why: $f_0$과 분자의 $V$는 나눌 때 지워진다.
+pitfalls:
+- 가까워질 때와 멀어질 때의 부호를 바꾸면 비가 1보다 작아져 조건에 맞지 않는다. 다가올 때 진동수가 커지는지 확인하자.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-16'
+  note: 2026년 7월 고3 전국연합학력평가 물리학Ⅱ 정답(EBSi 게시 공식 정답표 이미지와 정답 및 해설 PDF)과 번호별 정답을 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 에이전트)
+  date: '2026-12-16'
+  note: 문항 크롭과 YAML을 열어 직접 풀고 숨은 본문·선택지, 단계별 풀이, 오답 설명, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 고칠 점 없음.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-16'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-16'
+  note: 최초 공개
