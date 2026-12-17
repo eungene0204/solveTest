@@ -10,7 +10,8 @@ export const metadata = pageMeta({ title: '수능·국가직 9급·한능검 기
 const visibleExamLimit = 5;
 const examGroupPriority = new Map([
   ['수능', 0],
-  ['고1·고2·고3 모의고사', 1],
+  ['평가원 모의평가', 1],
+  ['고1·고2·고3 모의고사', 2],
 ]);
 
 function ExamLinks({ links }: { links: { href: string; label: string }[] }) {
