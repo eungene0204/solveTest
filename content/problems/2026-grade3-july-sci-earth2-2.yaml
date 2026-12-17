@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-earth2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [0.092, 0.4074, 0.497, 0.6545]
+problem:
+  body: |-
+    그림은 T1과 T2 시기의 자북극 위치와 두 지점 A와 B를 나타낸 것이다. 이에 대한 설명으로 옳은 것만 을 <보기>에서 있는 대로 고른 것은?
+
+    (그림: 지리상 북극과 자북극 T₁, T₂의 위치(T₁은 지리상 북극의 왼쪽, T₂는 오른쪽), 지점 A와 B가 표시된 지구 그림. 보기: ㄱ T₁일 때 A의 편각은 (+). ㄴ T₂일 때 복각은 A가 B보다 크다. ㄷ T₂일 때 연직 자기력/수평 자기력은 B가 A보다 크다.)
+  passage: 2026-grade3-july-sci-earth2-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 지구 자기장 요소
+    course2015: 지구과학Ⅱ
+hint: 자북극 위치가 바뀌면 각 지점에서 자북 방향과 자북극까지의 거리가 어떻게 바뀌는지 그림에서 따져 보자.
+firstIdea: 편각은 진북과 자북이 이루는 각이고, 복각은 자북극에 가까울수록 크다. 연직 자기력과 수평 자기력의 비는 복각의 탄젠트이다. 각 시기마다 자북극에 대한 A, B의 위치를 비교한다.
+steps:
+  - title: ㄱ 판단
+    body: T₁일 때 A에서 자북극 T₁은 지리상 북극보다 왼쪽(서쪽)에 있어 나침반 바늘이 진북에서 서쪽으로 치우친다. 따라서 A의 편각은 (−)이다.
+    why: 자북이 진북보다 동쪽이면 편각이 (+), 서쪽이면 (−)이다.
+  - title: ㄴ·ㄷ 판단
+    body: T₂일 때 A는 B보다 자북극에서 멀다. 복각은 자북극에 가까울수록 크므로 복각은 B가 A보다 크다(ㄴ ×). 연직 자기력/수평 자기력은 복각의 탄젠트이므로 복각이 큰 B가 A보다 크다(ㄷ ○). 답은 ②이다.
+    why: 복각이 클수록 자기장이 연직 쪽으로 기울어 연직 자기력 대 수평 자기력의 비가 커진다.
+pitfalls:
+  - 복각은 지리상 북극이 아니라 그 시기의 자북극에서 얼마나 가까운지로 비교해야 한다. T₁ 시기의 자북극 위치를 기준으로 비교하면 결과가 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 지구과학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-17
+    note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px 폭에서 `npm run overflow -- --changed`로 문항 페이지 가로 넘침 없음 확인.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개
