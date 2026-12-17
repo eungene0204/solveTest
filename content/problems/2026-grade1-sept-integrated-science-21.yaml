@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: integrated-science
+  part: common
+number: 21
+paperPage: 5
+paperCrop: [0.502, 0.6298, 0.906, 0.9089]
+problem:
+  body: 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않는다.) [2.5점]
+  conditions:
+    - ㄱ. (가)는 번역이다.
+    - ㄴ. Ⅰ에서 아데닌(A)의 개수와 Ⅱ에서 유라실(U)의 개수는 서로 같다.
+    - ㄷ. ㉠은 ⓑ이다.
+  passage: 2026-grade1-sept-integrated-science-21
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 유전정보의 흐름과 코돈
+    course2015: 통합과학
+hint: (가)가 전사인지 번역인지 화살표의 방향과 물질의 종류로 정해 보자.
+firstIdea: (가)를 번역으로 확정하고, DNA와 RNA의 염기 서열을 상보적으로 읽어 A와 U의 개수, 코돈이 지정하는 아미노산을 비교한다.
+steps:
+  - title: (가)와 개수 비교
+    body: (가)는 RNA로부터 단백질을 합성하는 번역이므로 ㄱ은 옳다. DNA 두 가닥의 염기는 상보적으로 결합하므로 Ⅰ에서 아데닌(A)은 2개이고, Ⅱ의 염기가 CGUGAA이므로 유라실(U)은 1개이다. 개수가 다르므로 ㄴ은 옳지 않다.
+    why: 염기 상보성은 A–T(DNA), A–U(RNA), G–C이다.
+  - title: ㉠ 판단
+    body: DNA의 유전정보 CTT가 RNA의 GAA로 전사되고, 코돈 GAA가 지정하는 아미노산은 ⓒ이므로 ㉠은 ⓑ가 아니다. ㄷ은 옳지 않다. 옳은 것은 ㄱ뿐이므로 답은 ①이다.
+    why: 전사에서는 주형 가닥과 상보적인 RNA가 만들어진다.
+pitfalls:
+  - DNA에는 유라실이 없고 RNA에는 타이민이 없다. A와 U의 개수를 가닥에 맞게 세어야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: '2026-12-17'
+    note: 'EBSi에 게시된 2026학년도 9월 고1 전국연합학력평가 통합과학 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 25/25 기계 대조해 일치 확인. YAML 정답과도 25/25 기계 대조함.'
+  - step: solution-review
+    by: Claude
+    date: '2026-12-17'
+    note: '해설 전체를 정답 선택지와 나란히 다시 읽어 결론 일치를 확인하고, 크롭 이미지(문항 번호부터 마지막 선택지까지)를 줄인 사본으로 눈으로 확인해 옆 문항·안내 상자가 섞이지 않았음을 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 대조함(첨자 깨짐은 고침). 작성과 같은 Claude 맥락에서 한 검토임.'
+  - step: mobile-preview
+    by: Claude
+    date: '2026-12-17'
+    note: '375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.'
+  - step: independent-resolve
+    by: Claude
+    date: '2026-12-17'
+    note: '해설·정답표를 보지 않은 새 맥락의 에이전트가 문제 이미지만으로 다시 풀어 ①을 얻음. 정답표와 일치. 주형 가닥 판별과 A·U 개수 비교까지 같은 경로.'
+changelog:
+  - date: '2026-12-17'
+    note: 최초 공개
