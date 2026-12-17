@@ -1,0 +1,51 @@
+exam:
+  year: 2026
+  kind: grade1-sept
+  subject: english
+  part: common
+number: 10
+paperPage: 1
+paperCrop: [0.502, 0.5096, 0.906, 0.6605]
+problem:
+  body: 다음 표를 보면서 대화를 듣고, 남자가 주문할 스마트 사진 액자를 고르시오.
+  passage: 2026-grade1-sept-english-10
+  passageOnly: true
+  choices:
+  - ① 모델 A
+  - ② 모델 B
+  - ③ 모델 C
+  - ④ 모델 D
+  - ⑤ 모델 E
+format: choice
+answer:
+  choice: 3
+  value: ③ 모델 C
+status: published
+difficulty: standard
+concepts:
+- label: 듣기 · 표 보고 선택
+  course2015: 영어
+hint: 조건(가격·용량·화면 크기·기능)을 하나씩 들을 때마다 표에서 탈락시켜 가자.
+firstIdea: 남자가 제시하는 조건을 모두 만족하는 모델만 남기고, 마지막 조건으로 하나로 좁힌다.
+steps:
+- title: 근거 확인
+  body: 예산 $100 이하로 A·B·C·D가 남고, 32GB 이상으로 A가 빠진다. 16인치는 원하지 않아 D가 빠지고 B·C가 남는다. 수면 모드가 있는 모델이어야 하므로 C이다.
+  why: B는 수면 모드가 없어 마지막 조건에서 탈락한다. E는 가격이 예산을 넘는다.
+pitfalls:
+- 조건을 한꺼번에 기억하려다 중간 조건을 놓치기 쉽다. 들을 때마다 표에서 지워 가는 것이 안전하다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: '2026-12-17'
+  note: EBSi에 게시된 2026학년도 9월 고1 전국연합학력평가 영어 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 45/45 기계 대조해 일치 확인.
+- step: solution-review
+  by: Claude
+  date: '2026-12-17'
+  note: 작성을 마친 뒤 해설 전체를 정답 선택지와 나란히 다시 읽어 결론 일치를 확인하고, 크롭 이미지(문항 번호부터 마지막 선택지까지)를 줄인 사본으로 눈으로 확인해 옆 문항·안내 상자·듣기 종료 상자가 섞이지 않았음을 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 기계 대조함(표·그림에서 옮긴 항목은 크롭과 대조). 듣기는 공식 대본 PDF로 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+- step: mobile-preview
+  by: Claude
+  date: '2026-12-17'
+  note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+- date: '2026-12-17'
+  note: 최초 공개
