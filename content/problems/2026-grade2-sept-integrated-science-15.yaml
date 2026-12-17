@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: integrated-science
+  part: common
+number: 15
+paperPage: 4
+paperCrop: [0.095, 0.5649, 0.499, 0.9088]
+problem:
+  body: 다음은 유전정보의 흐름에 대한 자료이다. 그림은 세포에서 일어나는 단백질합성 과정을 나타낸 것이다. Ⅰ과 Ⅱ는 각각 번역과 전사 중 하나이다. DNA에서 Ⅰ을 거쳐 RNA(CUC UCU CUC UUC UCU CCU)가 만들어지고, Ⅱ를 거쳐 단백질이 만들어진다. 표는 (가)와 (나)를 구성하는 모든 아미노산의 종류를 순서 없이 나타낸 것이다. (가) △, □ (나) ○, ☆, △. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않는다.) [2.5점]
+  conditions:
+    - ㄱ. ㉠에 해당하는 염기는 타이민(T)이다.
+    - ㄴ. Ⅱ는 리보솜에서 일어난다.
+    - ㄷ. 코돈 CUC는 아미노산 ‘△’를 지정한다.
+  passage: 2026-grade2-sept-integrated-science-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 유전 정보의 흐름
+    course2015: 통합과학
+hint: RNA의 염기를 보고 DNA와 짝이 되는 염기를 정하고, 코돈이 겹치는 아미노산으로 △의 코돈을 찾아 보자.
+firstIdea: ㉠은 RNA의 U와 짝을 이루는 염기임을 확인하고, (가)와 (나)에서 공통으로 쓰인 코돈 UCU가 두 표에서 공통인 아미노산을 지정한다는 점으로 CUC가 지정하는 아미노산을 찾는다.
+steps:
+  - title: ㄱ, ㄴ
+    body: RNA의 U와 짝을 이루는 DNA 염기는 아데닌(A)이고, 그림에서 G와 함께 쓰인 ㉠은 A이다. 타이민(T)이라는 ㄱ은 틀리다. Ⅱ는 RNA에서 단백질이 만들어지는 번역이므로 리보솜에서 일어난다. ㄴ은 옳다.
+    why: DNA의 A는 RNA에서 U와, G는 C와 짝을 이룬다.
+  - title: ㄷ 판단
+    body: (가)는 CUC, UCU, CUC로 아미노산이 2종류이고, (나)는 UUC, UCU, CCU로 3종류이다. 두 표에 공통으로 들어 있는 아미노산은 △뿐이고 UCU는 (가)와 (나)에 모두 있으므로 UCU가 △이다. 그러면 CUC는 □이다. ㄷ은 틀리므로 답은 ②이다.
+    why: 같은 코돈은 항상 같은 아미노산을 지정한다.
+pitfalls:
+  - ㄷ (가)의 CUC가 △라고 단정하지 않는다. 두 표에 모두 들어 있는 코돈 UCU가 공통 아미노산 △를 지정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: EBSi에 게시된 2026학년도 9월 고2 전국연합학력평가 통합과학 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 25/25 기계 대조해 일치 확인. YAML 정답과도 25/25 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-17
+    note: 문항 이미지를 눈으로 읽고 직접 풀어 정답표와 일치함을 확인했고, 해설 전체를 정답 선택지와 나란히 다시 읽어 마지막 단계의 결론이 정답과 같음을 25/25 기계 대조함. 크롭 경계는 PDF 글줄 좌표로 전 문항 기계 검사(잘린 줄·옆 문항 번호 이상 없음)하고 대표 문항은 줄인 합본으로 눈으로 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 기계 대조하고 수식·기호·표 문항은 크롭 이미지와 눈으로 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-17
+    note: 해설·정답표를 보지 않은 새 맥락의 에이전트가 문제 이미지만으로 다시 풀어 ②을 얻음. 정답표와 일치함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

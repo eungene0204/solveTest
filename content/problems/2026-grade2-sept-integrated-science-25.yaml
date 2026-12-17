@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: integrated-science
+  part: common
+number: 25
+paperPage: 6
+paperCrop: [0.502, 0.3836, 0.906, 0.7933]
+problem:
+  body: 그림 (가), (나)는 질량이 각각 m, 2m인 물체 A, B를 수평면으로부터 높이가 각각 2h, h인 점에서 수평 방향으로 던졌을 때, A, B의 운동 경로를 나타낸 것이다. 던진 순간 A의 속력은 v_A, B의 속력은 v_B이다. A, B가 수평면에 닿을 때까지 수평 방향으로 이동한 거리는 d로 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 일정하고, 물체의 크기와 공기 저항은 무시한다.) [2.5점]
+  conditions:
+    - ㄱ. 운동하는 동안 B에 작용하는 힘의 크기는 A에 작용하는 힘의 크기의 2배이다.
+    - ㄴ. 운동을 시작한 순간부터 수평면에 도달할 때까지 걸린 시간은 A가 B의 2배이다.
+    - ㄷ. v_B는 v_A의 2배이다.
+  passage: 2026-grade2-sept-integrated-science-25
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 수평으로 던진 물체의 운동
+    course2015: 통합과학
+hint: 수평 방향으로 던진 물체의 낙하 시간은 연직 방향 운동으로 결정된다. 높이가 2h와 h일 때 시간은 어떤 관계일까?
+firstIdea: 힘은 중력 mg, 낙하 시간은 높이의 제곱근에 비례, 수평 속력은 거리를 시간으로 나눈 값임을 각각 보기에 적용한다.
+steps:
+  - title: 힘과 시간
+    body: 공기 저항을 무시하면 작용하는 힘은 중력 mg뿐이다. B의 질량이 A의 2배이므로 힘도 2배이다. 연직 방향은 자유 낙하이므로 낙하 시간은 높이의 제곱근에 비례한다. A(높이 2h)는 B(높이 h)의 √2배이므로 ㄴ은 틀리다.
+    why: 수평 방향으로는 힘이 없어 등속 운동을 한다.
+  - title: 속력 비교
+    body: 수평 이동 거리는 d로 같으므로 v = d/t이고 v_B는 v_A의 √2배이다. 2배가 아니므로 ㄷ은 틀리다. 옳은 것은 ㄱ뿐이므로 ①이다.
+    why: 수평 속력은 시간에 반비례한다.
+pitfalls:
+  - ㄴ 높이가 2배이면 시간은 2배가 아니라 √2배이다. h = ½gt²에서 t ∝ √h이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: EBSi에 게시된 2026학년도 9월 고2 전국연합학력평가 통합과학 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 25/25 기계 대조해 일치 확인. YAML 정답과도 25/25 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-17
+    note: 문항 이미지를 눈으로 읽고 직접 풀어 정답표와 일치함을 확인했고, 해설 전체를 정답 선택지와 나란히 다시 읽어 마지막 단계의 결론이 정답과 같음을 25/25 기계 대조함. 크롭 경계는 PDF 글줄 좌표로 전 문항 기계 검사(잘린 줄·옆 문항 번호 이상 없음)하고 대표 문항은 줄인 합본으로 눈으로 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 기계 대조하고 수식·기호·표 문항은 크롭 이미지와 눈으로 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: integrated-science
+  part: common
+number: 2
+paperPage: 1
+paperCrop: [0.095, 0.3995, 0.499, 0.6173]
+problem:
+  body: 다음은 구간 단속 시스템에 대한 설명이다. 구간 단속 시스템은 차량이 지정된 구간을 통과하는 데 걸린 시간을 측정하여 제한 속력을 초과하면 과속으로 판정한다. 예를 들어 제한 속력이 60 km/h이고 길이가 10 km인 구간을 ㉠분 만에 통과한 차량은 과속으로 판정된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [1.5점]
+  conditions:
+    - ㄱ. 구간 단속 시스템은 측정 표준을 활용한 예이다.
+    - ㄴ. 속력은 기본량이다.
+    - ㄷ. ㉠은 10보다 크다.
+  passage: 2026-grade2-sept-integrated-science-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: basic
+concepts:
+  - label: 측정 표준과 기본량
+    course2015: 통합과학
+hint: 제한 속력 60 km/h로 10 km를 가는 데 걸리는 시간이 기준이다. 과속이면 이보다 시간이 길까, 짧을까?
+firstIdea: 60 km/h로 10 km를 가는 시간(10분)을 구해 ㉠과 비교하고, 속력이 기본량인지도 따진다.
+steps:
+  - title: 보기 ㄱ
+    body: 구간 단속은 거리와 시간을 정해진 표준으로 측정해 속력을 판정하므로 측정 표준을 활용한 예이다.
+    why: 측정 표준은 같은 기준으로 측정해 비교할 수 있게 하는 약속이다.
+  - title: 보기 ㄴ, ㄷ
+    body: 속력은 길이를 시간으로 나눈 유도량이다. 60 km/h로 10 km를 가면 10분이 걸리므로 과속은 10분보다 짧게 통과한 경우이고 ㉠은 10보다 작다. 옳은 것은 ㄱ뿐이므로 ①이다.
+    why: 기본량은 길이·질량·시간처럼 다른 양으로 나타낼 수 없는 양이다.
+pitfalls:
+  - ㄷ 제한 속력을 초과하면 같은 거리를 더 짧은 시간에 지난다. 시간이 10분보다 크면 속력은 제한 속력보다 작다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: EBSi에 게시된 2026학년도 9월 고2 전국연합학력평가 통합과학 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 25/25 기계 대조해 일치 확인. YAML 정답과도 25/25 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-17
+    note: 문항 이미지를 눈으로 읽고 직접 풀어 정답표와 일치함을 확인했고, 해설 전체를 정답 선택지와 나란히 다시 읽어 마지막 단계의 결론이 정답과 같음을 25/25 기계 대조함. 크롭 경계는 PDF 글줄 좌표로 전 문항 기계 검사(잘린 줄·옆 문항 번호 이상 없음)하고 대표 문항은 줄인 합본으로 눈으로 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 기계 대조하고 수식·기호·표 문항은 크롭 이미지와 눈으로 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

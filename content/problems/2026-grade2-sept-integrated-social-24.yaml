@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: integrated-social
+  part: common
+number: 24
+paperPage: 6
+paperCrop: [0.502, 0.1368, 0.906, 0.4841]
+problem:
+  body: 다음 자료에 대한 분석으로 옳은 것은? [2.5점]
+  passage: 2026-grade2-sept-integrated-social-24
+  passageOnly: true
+  choices:
+    - 갑국은 X재 생산에 절대 우위와 비교 우위를 모두 가진다.
+    - 갑국의 Y재 1개 생산의 기회비용은 X재 0.75개이다.
+    - 을국의 X재 1개 생산의 기회비용은 Y재 2.5개이다.
+    - 교역 후 양국의 X재 소비량 합계는 40개이다.
+    - 교역 후 갑국은 Y재 5개, 을국은 Y재 2개를 추가로 소비할 수 있다.
+format: choice
+answer:
+  choice: 5
+  value: 교역 후 갑국은 Y재 5개, 을국은 Y재 2개를 추가로 소비할 수 있다.
+status: published
+difficulty: hard
+concepts:
+  - label: 비교 우위와 교역의 이익
+    course2015: 통합사회
+hint: 생산 가능 곡선의 절편으로 두 나라의 기회비용을 구하고, 비교 우위 재화를 정한 뒤 교역 결과를 계산하자.
+firstIdea: 각국의 X재 1개 생산 기회비용을 구해 비교 우위를 정하고, 교환 비율 X 2:Y 1과 X 20개 수출 조건으로 교역 후 소비량을 계산한다.
+steps:
+  - title: 기회비용과 특화
+    body: 갑국은 Y 30개·X 40개, 을국은 Y 20개·X 50개이다. 기회비용은 X 1개당 갑국 Y 0.75개, 을국 Y 0.4개이므로 X는 을국, Y는 갑국이 비교 우위이다.
+    why: 갑국의 Y 1개는 X 4/3개, 을국의 Y 1개는 X 2.5개이다.
+  - title: 교역 후 소비
+    body: 을국은 X 50개를 생산해 20개를 수출하고 Y 10개를 받아 X 30개, Y 10개를 소비한다. 갑국은 Y 30개를 생산해 10개를 수출하고 X 20개를 받아 X 20개, Y 20개를 소비한다. 교역 전보다 갑국은 Y 5개, 을국은 Y 2개 더 소비한다. 답은 ⑤이다.
+    why: 교역 후 X 소비량 합계는 50개이다.
+pitfalls:
+  - ② 0.75는 갑국 X 1개의 기회비용이다. Y 1개의 기회비용은 X 4/3개이다. 기회비용은 포기한 재화의 양으로 읽는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: EBSi에 게시된 2026학년도 9월 고2 전국연합학력평가 통합사회 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 25/25 기계 대조해 일치 확인. YAML 정답과도 25/25 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-17
+    note: 문항 이미지를 눈으로 읽고 직접 풀어 정답표와 일치함을 확인했고, 해설 전체를 정답 선택지와 나란히 다시 읽어 마지막 단계의 결론이 정답과 같음을 25/25 기계 대조함. 크롭 경계는 PDF 글줄 좌표로 전 문항 기계 검사(잘린 줄·옆 문항 번호 이상 없음)하고 대표 문항은 줄인 합본으로 눈으로 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 기계 대조하고 수식·기호·표 문항은 크롭 이미지와 눈으로 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-17
+    note: 해설·정답표를 보지 않은 새 맥락의 에이전트가 문제 이미지만으로 다시 풀어 ⑤을 얻음. 정답표와 일치함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

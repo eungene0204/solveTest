@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: integrated-science
+  part: common
+number: 16
+paperPage: 4
+paperCrop: [0.502, 0.1368, 0.906, 0.44]
+problem:
+  body: 그림 (가)는 일반적인 화력 발전에서의 에너지 흐름을, (나)는 전기와 난방용 열 등을 함께 공급하는 열병합 발전에서의 에너지 흐름을 나타낸 것이다. 공급된 연료 에너지는 100E이다. (가)는 손실 51E이고, (나)는 전기 이용 43E, 열 이용 38E이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [1.5점]
+  conditions:
+    - ㄱ. (가)에서 전기로 이용되는 에너지는 49E이다.
+    - ㄴ. 손실되는 에너지는 (가)가 (나)보다 크다.
+    - ㄷ. (나)에서 공급된 에너지에 대해 유용하게 사용된 에너지의 비율은 81%이다.
+  passage: 2026-grade2-sept-integrated-science-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 발전과 에너지 효율
+    course2015: 통합과학
+hint: 공급된 에너지 100E에서 전기, 열, 손실 에너지를 각각 구해 보자.
+firstIdea: (가)의 전기 이용량은 100E−51E, (나)의 손실은 100E−43E−38E로 구해 보기를 차례로 계산한다.
+steps:
+  - title: 에너지 계산
+    body: (가)의 전기 이용 에너지는 100E−51E=49E이다. (나)의 손실 에너지는 100E−43E−38E=19E이다.
+    why: 에너지는 보존되므로 공급량은 이용량과 손실량의 합이다.
+  - title: 보기 판단
+    body: 손실은 (가) 51E가 (나) 19E보다 크다. (나)의 유용한 비율은 (43E+38E)÷100E=81%이다. ㄱ, ㄴ, ㄷ 모두 옳으므로 답은 ⑤이다.
+    why: 열병합 발전은 버려지던 열까지 이용해 에너지 효율이 높다.
+pitfalls:
+  - ㄷ 유용한 에너지에는 전기뿐 아니라 난방용 열도 포함한다. 전기만 쓰면 43%가 되어 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: EBSi에 게시된 2026학년도 9월 고2 전국연합학력평가 통합과학 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 25/25 기계 대조해 일치 확인. YAML 정답과도 25/25 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-17
+    note: 문항 이미지를 눈으로 읽고 직접 풀어 정답표와 일치함을 확인했고, 해설 전체를 정답 선택지와 나란히 다시 읽어 마지막 단계의 결론이 정답과 같음을 25/25 기계 대조함. 크롭 경계는 PDF 글줄 좌표로 전 문항 기계 검사(잘린 줄·옆 문항 번호 이상 없음)하고 대표 문항은 줄인 합본으로 눈으로 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 기계 대조하고 수식·기호·표 문항은 크롭 이미지와 눈으로 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

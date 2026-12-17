@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: integrated-science
+  part: common
+number: 4
+paperPage: 1
+paperCrop: [0.502, 0.1879, 0.906, 0.4187]
+problem:
+  body: 그림은 판의 경계에 위치한 지역 A, B, C를 나타낸 것이다. 판이 생성되는 지역과 판이 소멸되는 지역으로 옳은 것은? [1.5점]
+  passage: 2026-grade2-sept-integrated-science-4
+  passageOnly: true
+  choices:
+    - 생성 A, 소멸 B
+    - 생성 A, 소멸 C
+    - 생성 B, 소멸 A
+    - 생성 C, 소멸 A
+    - 생성 C, 소멸 B
+format: choice
+answer:
+  choice: 4
+  value: 생성 C, 소멸 A
+status: published
+difficulty: basic
+concepts:
+  - label: 판의 경계
+    course2015: 통합과학
+hint: 화살표가 서로 멀어지면 판이 생성되고, 서로 가까워지면 소멸하며, 어긋나면 생성도 소멸도 없다.
+firstIdea: 지도의 화살표 방향으로 A~C가 발산·수렴·보존 경계 중 무엇인지 정한다.
+steps:
+  - title: 경계 유형
+    body: A는 두 판이 서로 가까워지는 수렴 경계, B는 판이 어긋나게 움직이는 보존 경계, C는 두 판이 서로 멀어지는 발산 경계이다.
+    why: 발산 경계에서는 해령에서 새 해양 지각이 만들어진다.
+  - title: 선택지 판단
+    body: 판이 생성되는 곳은 C, 소멸되는 곳은 A이다. 답은 ④이다.
+    why: B는 판이 생성되거나 소멸되지 않고 변환 단층을 이룬다.
+pitfalls:
+  - 보존 경계(B)는 판이 생성도 소멸도 되지 않는다. 화살표가 어긋나게 그려진 곳을 소멸로 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: EBSi에 게시된 2026학년도 9월 고2 전국연합학력평가 통합과학 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 25/25 기계 대조해 일치 확인. YAML 정답과도 25/25 기계 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-17
+    note: 문항 이미지를 눈으로 읽고 직접 풀어 정답표와 일치함을 확인했고, 해설 전체를 정답 선택지와 나란히 다시 읽어 마지막 단계의 결론이 정답과 같음을 25/25 기계 대조함. 크롭 경계는 PDF 글줄 좌표로 전 문항 기계 검사(잘린 줄·옆 문항 번호 이상 없음)하고 대표 문항은 줄인 합본으로 눈으로 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 기계 대조하고 수식·기호·표 문항은 크롭 이미지와 눈으로 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개
