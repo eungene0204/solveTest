@@ -1,0 +1,73 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop:
+  - 0.092
+  - 0.2913
+  - 0.497
+  - 0.627
+problem:
+  body: |-
+    다음은 $\mathrm{A_2}(g)$ 또는 $\mathrm{B_2}(g)$가 $\mathrm{C_2}(g)$와 반응할 때의 화학 반응식과 온도 $T$에서 농도로 정의되는 평형 상수($K$)이다.
+
+    $\mathrm{A_2}(g)+\mathrm{C_2}(g)\rightleftarrows2\mathrm{AC}(g)$ $K_1$
+    $\mathrm{B_2}(g)+\mathrm{C_2}(g)\rightleftarrows2\mathrm{BC}(g)$ $K_2$
+
+    표는 강철 용기에 기체 $\mathrm{A_2}(g)$, $\mathrm{B_2}(g)$, $\mathrm{C_2}(g)$가 들어 있는 초기 상태, 초기 상태에서 반응이 일어나 도달한 평형 (가)와, (가)에서 온도를 $T$로 유지하며 $\mathrm{AC}(g)$를 추가한 후 도달한 평형 (나)에 대한 자료이다. (표: 전체 기체의 압력은 초기 $P_1$, (가) $P_2$이고, $\mathrm{B_2}(g)$의 양(mol)은 (가) $x$, (나) $y$이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 $T$로 일정하고, 제시된 반응 이외의 반응은 고려하지 않는다.)
+  conditions:
+    - ㄱ. $P_1=P_2$이다.
+    - ㄴ. $x>y$이다.
+    - ㄷ. $\dfrac{(\text{나})\text{에서의 }K_2}{(\text{가})\text{에서의 }K_2}>1$이다.
+  passage: 2026-grade3-july-sci-chem2-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 평형 상수와 평형 이동
+    course2015: 화학Ⅱ
+hint: 반응 전후 기체의 몰수가 변하는지, 그리고 한 반응의 생성물이 다른 반응에 주는 영향을 보자.
+firstIdea: 두 반응 모두 반응 전후 기체의 총 몰수가 같고, $\mathrm{C_2}$가 두 반응에 공통이다.
+steps:
+  - title: ㄱ
+    body: 두 반응 모두 반응 전후 기체의 몰수가 같다. 부피와 온도가 일정하므로 압력이 변하지 않아 $P_1=P_2$이다. ㄱ은 옳다.
+    why: $\mathrm{PV}=nRT$에서 $n$이 같으면 $P$도 같다.
+  - title: ㄴ
+    body: (가)에서 $\mathrm{AC}$를 추가하면 첫째 반응이 역반응으로 진행하여 $\mathrm{A_2}$와 $\mathrm{C_2}$가 늘어난다. $\mathrm{C_2}$가 늘면 둘째 반응이 정반응으로 진행하여 $\mathrm{B_2}$가 줄어든다. $x>y$이므로 ㄴ은 옳다.
+    why: $\mathrm{C_2}$의 농도 증가가 두 번째 평형을 이동시킨다.
+  - title: ㄷ
+    body: 평형 상수는 온도에만 의존한다. 온도가 $T$로 같으므로 비는 1이다. ㄷ은 틀리다. 답은 ③이다.
+    why: 농도가 변해도 같은 온도에서는 $K$가 같다.
+pitfalls:
+  - $\mathrm{AC}$를 넣었다고 $K_2$가 바뀌는 것이 아니다. 평형 상수는 농도·압력이 아니라 온도에 의해서만 변한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

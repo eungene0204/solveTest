@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 11
+paperPage: 2
+paperCrop:
+  - 0.502
+  - 0.6562
+  - 0.9064
+  - 0.9093
+problem:
+  body: |-
+    다음은 $t\,℃$, 1 atm에서 열화학 반응식과 이와 관련된 자료이다.
+
+    [열화학 반응식]
+    $\mathrm{C}(s$, 흑연$)\to\mathrm{C}(g)$ $\Delta H=a$ kJ
+    $\mathrm{O_2}(g)\to2\mathrm{O}(g)$ $\Delta H=b$ kJ
+    $\mathrm{CO}(g)+2\mathrm{H_2}(g)\to\mathrm{CH_3OH}(g)$ $\Delta H=-90$ kJ
+
+    [자료] CO의 구조식 $\mathrm{C{\equiv}O}$. 생성 엔탈피(kJ/mol): $\mathrm{CH_3OH}(g)$ $c$, $\mathrm{C}(s$, 흑연$)$ 0, $\mathrm{H_2}(g)$ 0, $\mathrm{O_2}(g)$ 0. $\mathrm{C{\equiv}O}$의 결합 에너지는 $x$ kJ/mol이다.
+
+    이 자료로부터 구한 $x$는?
+  passage: 2026-grade3-july-sci-chem2-11
+  passageOnly: true
+  choices:
+    - $a+\dfrac12b-c-90$
+    - $-a-\dfrac12b+c-90$
+    - $a+\dfrac12b-c+90$
+    - $-a-\dfrac12b+c+90$
+    - $a+b-c-90$
+format: choice
+answer:
+  choice: 1
+  value: $a+\dfrac12b-c-90$
+status: published
+difficulty: standard
+concepts:
+  - label: 결합 에너지와 생성 엔탈피
+    course2015: 화학Ⅱ
+hint: CO의 생성 엔탈피를 두 가지 방법(주어진 반응, 원자화 과정)으로 나타내고 같다고 놓자.
+firstIdea: $\mathrm{CO}(g)$의 생성 엔탈피를 $c$와 $-90$으로 나타낸다.
+steps:
+  - title: CO의 생성 엔탈피
+    body: $\mathrm{CO}+2\mathrm{H_2}\to\mathrm{CH_3OH}$의 $\Delta H=c-\Delta H_f(\mathrm{CO})=-90$이므로 $\Delta H_f(\mathrm{CO})=c+90$이다.
+    why: 반응 엔탈피 = 생성물의 생성 엔탈피 합 − 반응물의 생성 엔탈피 합이다.
+  - title: 결합 에너지로
+    body: $\mathrm{C}(s)+\dfrac12\mathrm{O_2}(g)\to\mathrm{CO}(g)$를 $\mathrm{C}(s)\to\mathrm{C}(g)$, $\dfrac12\mathrm{O_2}\to\mathrm{O}(g)$, $\mathrm{C}(g)+\mathrm{O}(g)\to\mathrm{CO}(g)$로 나누면 $\Delta H=a+\dfrac12b-x$이다.
+    why: 결합이 생성되면 결합 에너지만큼 에너지가 방출된다.
+  - title: 정리
+    body: $a+\dfrac12b-x=c+90$에서 $x=a+\dfrac12b-c-90$이다. 답은 ①이다.
+    why: 같은 반응의 엔탈피는 경로와 관계없이 같다.
+pitfalls:
+  - $\mathrm{O_2}\to2\mathrm{O}$의 $b$를 그대로 쓰면 안 된다. CO 1 mol에는 O 원자 1 mol이므로 $\dfrac12b$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

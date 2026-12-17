@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop:
+  - 0.502
+  - 0.1348
+  - 0.9086
+  - 0.2961
+problem:
+  body: |-
+    다음은 일반 식초와 2배 식초의 식품 표시 정보와 이 정보로부터 구한 각 식초 속 아세트산($\mathrm{CH_3COOH}$)의 농도에 대한 자료이다.
+
+    (일반 식초: 밀도 1.0 g/mL, 내용량 900 mL, 아세트산의 질량 백분율 6%. 2배 식초: 밀도 1.1 g/mL, 내용량 900 mL, 아세트산의 질량 백분율 12%. 아세트산의 ppm 농도는 일반 식초 $a$, 2배 식초 $b$이고 몰 농도(M)는 일반 식초 $c$, 2배 식초 $d$이다.)
+
+    $\dfrac{b}{a}\times\dfrac{d}{c}$는? (단, $\mathrm{CH_3COOH}$의 분자량은 60이다.)
+  passage: 2026-grade3-july-sci-chem2-9
+  passageOnly: true
+  choices:
+    - $\dfrac{11}{2}$
+    - $\dfrac{22}{5}$
+    - "4"
+    - $\dfrac{33}{10}$
+    - $\dfrac{11}{5}$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{22}{5}$
+status: published
+difficulty: standard
+concepts:
+  - label: 용액의 농도
+    course2015: 화학Ⅱ
+hint: ppm 농도는 질량 비율이고, 몰 농도는 용액 1 L 속 용질의 몰수이다. 밀도가 다르다는 점이 몰 농도에서 중요하다.
+firstIdea: ppm은 질량 백분율에 $10^4$를 곱한 값이고, 몰 농도는 밀도로 용액 1 L의 질량을 구해 계산한다.
+steps:
+  - title: ppm 농도
+    body: $a=6\times10^4$, $b=12\times10^4$이므로 $\dfrac{b}{a}=2$이다.
+    why: 1%는 $10^4$ ppm이다.
+  - title: 몰 농도
+    body: 일반 식초 1 L(1000 mL)의 질량은 1000 g이고 아세트산은 60 g이므로 $c=\dfrac{60}{60}=1$ M이다. 2배 식초 1 L의 질량은 1100 g이고 아세트산은 132 g이므로 $d=\dfrac{132}{60}=2.2$ M이다. $\dfrac{d}{c}=2.2$이다.
+    why: 몰 농도 = 용질의 몰수 ÷ 용액의 부피(L)이다.
+  - title: 곱
+    body: $\dfrac{b}{a}\times\dfrac{d}{c}=2\times2.2=\dfrac{22}{5}$이다. 답은 ②이다.
+    why: 내용량은 두 식초가 같아서 비에 영향을 주지 않는다.
+pitfalls:
+  - 2배 식초의 밀도 1.1 g/mL를 빼고 몰 농도를 2배로 계산하면 d/c를 2로 구해 4를 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

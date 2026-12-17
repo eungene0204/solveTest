@@ -1,0 +1,80 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop:
+  - 0.092
+  - 0.1348
+  - 0.497
+  - 0.4988
+problem:
+  body: |-
+    다음은 평형의 이동과 관련된 실험이다.
+
+    [화학 반응식과 농도로 정의되는 평형 상수($K$)] $\mathrm{A}(g)+\mathrm{B}(g)\rightleftarrows a\mathrm{C}(g)$ $K$ ($a$는 반응 계수)
+
+    [실험 과정 및 결과]
+    (가) 온도 $T$에서 그림과 같이 꼭지로 분리된 강철 용기와 실린더에 $\mathrm{A}(g)$와 $\mathrm{C}(g)$를 각각 넣었다. (그림: 실린더에는 피스톤 아래 1 atm, $\mathrm{C}(g)$ 1 mol, 1 L가 있고, 강철 용기에는 $\mathrm{A}(g)$ $\dfrac15$ atm, 1 L가 있다.)
+    (나) 반응이 진행되어 평형 상태에 도달하였을 때 실린더 속 기체의 부피는 $\dfrac54$ L가 되었다.
+    (다) (나)의 평형 상태에서 피스톤을 고정하고 꼭지를 열었다.
+    (라) 반응이 진행되어 새로운 평형 상태에 도달하였다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도와 외부 압력은 각각 $T$와 1 atm으로 일정하고, 연결관의 부피와 피스톤의 질량 및 마찰은 무시한다.)
+  conditions:
+    - ㄱ. $a=1$이다.
+    - ㄴ. (나)에서 $K=12$이다.
+    - ㄷ. (다) 과정 후 초기 상태에서 반응 지수($Q$)는 (라)에서 $K$와 같다.
+  passage: 2026-grade3-july-sci-chem2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 화학 평형과 반응 지수
+    course2015: 화학Ⅱ
+hint: (나)는 꼭지가 닫힌 실린더 속의 반응이다. 부피가 커졌으므로 기체의 몰수가 늘어난 반응(역반응)이다.
+firstIdea: 실린더 속에서는 $\mathrm{C}$ 1 mol이 $\mathrm{A}$와 $\mathrm{B}$로 분해되며 몰수가 $\dfrac54$배로 늘어났다.
+steps:
+  - title: (나)
+    body: 실린더 속 $\mathrm{C}$가 $a\mathrm{C}\to\mathrm{A}+\mathrm{B}$로 분해되어 부피가 $\dfrac54$ L가 되었다(압력이 1 atm이므로 몰수는 $\dfrac54$ mol). 몰수 증가가 $\dfrac14$ mol인데 가능한 계수는 $a=1$이다. 이때 $\mathrm{A}$, $\mathrm{B}$는 각각 $\dfrac14$ mol, $\mathrm{C}$는 $\dfrac34$ mol이다. ㄱ은 옳다.
+    why: $a=1$일 때 $\mathrm{C}\to\mathrm{A}+\mathrm{B}$는 몰수가 1 mol당 1 mol 증가한다.
+  - title: (나)에서 K
+    body: 농도는 $[\mathrm{C}]=\dfrac{3/4}{5/4}=\dfrac35$, $[\mathrm{A}]=[\mathrm{B}]=\dfrac{1/4}{5/4}=\dfrac15$이므로 $K=\dfrac{3/5}{(1/5)^2}=15$이다. ㄴ은 틀리다.
+    why: 평형 상수는 농도로 계산한다.
+  - title: (다)
+    body: 꼭지를 연 직후 부피는 $\dfrac54+1=\dfrac94$ L이고 $\mathrm{A}$는 $\dfrac14+\dfrac15=\dfrac9{20}$ mol이다. $Q=\dfrac{n_\mathrm{C}V}{n_\mathrm{A}n_\mathrm{B}}=\dfrac{\frac34\times\frac94}{\frac9{20}\times\frac14}=15=K$이므로 평형이 이동하지 않는다. ㄷ은 옳다. 답은 ③이다.
+    why: $Q=K$이면 반응이 더 진행되지 않는다.
+pitfalls:
+  - 꼭지를 연 뒤 부피가 $\dfrac94$ L로 커짐을 반영하지 않고 $Q$를 계산하면 15가 나오지 않는다. $a=1$일 때도 농도 계산에 부피가 필요하다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ③가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

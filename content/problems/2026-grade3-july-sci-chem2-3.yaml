@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop:
+  - 0.092
+  - 0.6744
+  - 0.497
+  - 0.9089
+problem:
+  body: |-
+    그림은 물질 X의 상평형 그림을, 표는 온도와 압력에 따른 X의 안정한 상을 나타낸 것이다. A~C는 고체, 액체, 기체를 순서 없이 나타낸 것이고, $t_2>t_1$이다.
+
+    (상평형 그림: 압력-온도 평면에서 삼중점을 지나는 고체-액체 경계는 위로 갈수록 왼쪽으로 기울고, 고체-기체와 액체-기체 곡선이 있다. 표: $(t_1, P_1)$에서 A, C, $(t_1, P_2)$에서 A, $(t_2, P_2)$에서 B, $(t_2, P_1)$에서 B, C이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+    - ㄱ. $P_2>P_1$이다.
+    - ㄴ. A는 고체이다.
+    - ㄷ. $t_2\,℃$, $P_1$ atm에서 X의 밀도는 B에서가 C에서보다 작다.
+  passage: 2026-grade3-july-sci-chem2-3
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 상평형 그림
+    course2015: 화학Ⅱ
+hint: 표에서 두 상이 함께 안정한 점은 상평형선 위이다. $P_1$에서 온도를 올릴 때 만나는 경계 순서를 보자.
+firstIdea: $P_1$에서 $t_1$과 $t_2$ 모두 두 상이 공존하므로 같은 압력선이 경계 두 개를 지난다.
+steps:
+  - title: 상 정하기
+    body: $P_1$에서 $t_1$일 때 A, C가 공존하고 $t_2$일 때 B, C가 공존한다. 압력이 일정할 때 온도를 올리면 고체-액체 경계, 액체-기체 경계를 차례로 지나므로 공통인 C는 액체, A는 고체, B는 기체이다.
+    why: 가운데 상인 액체가 두 경계에 모두 접한다.
+  - title: 압력 비교
+    body: $t_2$에서 $P_2$일 때 B(기체)이고 $P_1$일 때는 B와 C가 공존하는 액체-기체 경계이다. 같은 온도에서 압력이 더 낮은 쪽이 기체이므로 $P_2<P_1$이다. ㄱ은 틀리다.
+    why: 같은 온도에서 압력이 높을수록 액체가 안정하다.
+  - title: 보기 판단
+    body: A는 고체이므로 ㄴ은 옳다. $t_2\,℃$, $P_1$ atm에서 B(기체)의 밀도는 C(액체)보다 작으므로 ㄷ도 옳다. 답은 ④이다.
+    why: 기체는 같은 질량이 훨씬 큰 부피를 차지하므로 밀도가 작다.
+pitfalls:
+  - 압력이 높은 쪽을 위쪽으로 읽어야 한다. $P_2>P_1$으로 착각하면 B가 기체일 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

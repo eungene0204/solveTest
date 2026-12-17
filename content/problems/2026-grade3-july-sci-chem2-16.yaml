@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop:
+  - 0.502
+  - 0.7028
+  - 0.9086
+  - 0.9091
+problem:
+  body: |-
+    다음은 수용액에서 약산 $\mathrm{HA}$의 이온화 반응식과 25 ℃에서의 이온화 상수($K_a$)이다.
+
+    $\mathrm{HA}(aq)+\mathrm{H_2O}(l)\rightleftarrows\mathrm{A^-}(aq)+\mathrm{H_3O^+}(aq)$ $K_a$
+
+    표는 0.8 M $\mathrm{HA}(aq)$ 500 mL에 $\mathrm{HCl}(aq)$ 500 mL 또는 $\mathrm{NaOH}(aq)$ 500 mL를 각각 넣어 만든 수용액 (가), (나)에 대한 자료이다. (표: pH는 (가) 1, (나) 6이고, $\dfrac{[\mathrm{A^-}]}{[\mathrm{OH^-}]}$는 (가) $1.2\times10^8$, (나) $x\times10^8$이다.)
+
+    $x$는? (단, 수용액의 온도는 25 ℃로 일정하고, 25 ℃에서 물의 이온화 상수($K_w$)는 $1\times10^{-14}$이며, 혼합 수용액의 부피는 혼합 전 각 수용액의 부피의 합과 같다.) [3점]
+  passage: 2026-grade3-july-sci-chem2-16
+  passageOnly: true
+  choices:
+    - "0.2"
+    - "0.3"
+    - "0.4"
+    - "0.6"
+    - "1.2"
+format: choice
+answer:
+  choice: 2
+  value: "0.3"
+status: published
+difficulty: standard
+concepts:
+  - label: 약산의 이온화 평형
+    course2015: 화학Ⅱ
+hint: (가)에서 $K_a$를 구한 뒤, (나)에서 $[\mathrm{A^-}]/[\mathrm{HA}]$를 $K_a$와 $[\mathrm{H_3O^+}]$로 나타내자.
+firstIdea: (가)는 pH 1이므로 $[\mathrm{OH^-}]=10^{-13}$이다.
+steps:
+  - title: (가)에서 $K_a$
+    body: $[\mathrm{OH^-}]=10^{-13}$ M이므로 $[\mathrm{A^-}]=1.2\times10^{-5}$ M이다. $\mathrm{HA}$는 0.4 mol이 1 L에 있고 거의 이온화하지 않아 $[\mathrm{HA}]\approx0.4$ M이다. $K_a=\dfrac{1.2\times10^{-5}\times0.1}{0.4}=3\times10^{-6}$이다.
+    why: 강산 HCl이 있어 $\mathrm{H_3O^+}$의 대부분은 HCl에서 온다.
+  - title: (나)
+    body: pH 6이므로 $[\mathrm{H_3O^+}]=10^{-6}$ M이고 $\dfrac{[\mathrm{A^-}]}{[\mathrm{HA}]}=\dfrac{K_a}{[\mathrm{H_3O^+}]}=3$이다. HA와 $\mathrm{A^-}$의 합은 0.4 M이므로 $[\mathrm{A^-}]=0.3$ M이다. $[\mathrm{OH^-}]=10^{-8}$ M이므로 $\dfrac{[\mathrm{A^-}]}{[\mathrm{OH^-}]}=3\times10^7=0.3\times10^8$이다. $x=0.3$이고 답은 ②이다.
+    why: 혼합 수용액의 부피가 1 L이므로 몰수가 곧 몰 농도이다.
+pitfalls:
+  - (나)에서 $[\mathrm{HA}]$를 0.4 M로 두면 안 된다. 일부가 $\mathrm{A^-}$로 변하므로 둘의 합이 0.4 M이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

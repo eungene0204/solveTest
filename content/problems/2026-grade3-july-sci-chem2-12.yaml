@@ -1,0 +1,74 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop:
+  - 0.092
+  - 0.1348
+  - 0.497
+  - 0.5057
+problem:
+  body: |-
+    다음은 $\mathrm{A}(g)$로부터 $\mathrm{B}(g)$가 생성되는 반응의 열화학 반응식과 농도로 정의되는 평형 상수($K$)이다.
+
+    $2\mathrm{A}(g)\rightleftarrows\mathrm{B}(g)$ $\Delta H<0$, $K$
+
+    표는 강철 용기에 $\mathrm{A}(g)$와 $\mathrm{B}(g)$가 들어 있는 초기 상태, 초기 상태에서 반응이 일어나 도달한 평형 (가)와, (가)에서 온도를 변화시켜 도달한 평형 (나)에 대한 자료이다.
+
+    (표: 초기 상태는 온도 $T_1$, 전체 기체의 양 9 mol, $\dfrac{\mathrm{A}(g)\text{의 질량}}{\text{전체 기체의 질량}}=\dfrac15$이다. (가)는 온도 $T_1$, 전체 기체의 양 8 mol이다. (나)는 온도 $T_2$, $\dfrac{\mathrm{A}(g)\text{의 질량}}{\text{전체 기체의 질량}}=\dfrac23$이다.)
+
+    다음 중 $\dfrac{\text{초기 상태에서 반응 지수}(Q)}{(\text{가})\text{에서의 }K}$(㉠)와, $T_1$과 $T_2$의 크기 비교(㉡)로 가장 적절한 것은? (단, 온도는 각각 $T_1$과 $T_2$로 일정하다.) [3점]
+  passage: 2026-grade3-july-sci-chem2-12
+  passageOnly: true
+  choices:
+    - $\dfrac27$, $T_1=T_2$
+    - $\dfrac27$, $T_1<T_2$
+    - $\dfrac2{21}$, $T_1>T_2$
+    - $\dfrac2{21}$, $T_1<T_2$
+    - $\dfrac{21}2$, $T_1>T_2$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac2{21}$, $T_1<T_2$
+status: published
+difficulty: hard
+concepts:
+  - label: 화학 평형과 평형 이동
+    course2015: 화학Ⅱ
+hint: B의 분자량이 A의 2배임을 이용해 질량비를 몰수로 바꾸자. 부피가 일정하므로 농도 대신 몰수에 $V$를 곱해 쓰면 된다.
+firstIdea: $2\mathrm{A}\to\mathrm{B}$에서 질량 보존으로 $M_\mathrm{B}=2M_\mathrm{A}$이다.
+steps:
+  - title: 초기 상태
+    body: $n_\mathrm{A}+n_\mathrm{B}=9$, $\dfrac{n_\mathrm{A}}{n_\mathrm{A}+2n_\mathrm{B}}=\dfrac15$에서 $n_\mathrm{B}=2n_\mathrm{A}$이므로 A 3 mol, B 6 mol이다.
+    why: A로 환산한 총량 $n_\mathrm{A}+2n_\mathrm{B}$는 반응 중 변하지 않는다(15).
+  - title: (가)와 Q, K
+    body: $2\mathrm{A}\to\mathrm{B}$는 반응 1 mol(진행도)당 기체가 1 mol 줄어든다. 9 mol에서 8 mol이 되었으므로 A 1 mol, B 7 mol이다. 부피를 $V$라 하면 $Q=\dfrac{6/V}{(3/V)^2}=\dfrac{2V}{3}$, $K=\dfrac{7/V}{(1/V)^2}=7V$이다. $\dfrac{Q}{K}=\dfrac{2}{21}$이다.
+    why: 농도로 정의된 평형 상수이므로 몰수를 부피로 나누어 쓴다.
+  - title: (나)
+    body: (나)에서는 A의 질량 분율이 $\dfrac23$이므로 $n_\mathrm{A}=4n_\mathrm{B}$이다. $n_\mathrm{A}+2n_\mathrm{B}=15$에서 A 10 mol, B 2.5 mol이다. $K=\dfrac{2.5V}{10^2}=0.025V$로 (가)의 $7V$보다 작아졌다. 정반응이 발열이므로 온도를 높이면 K가 작아진다. 따라서 $T_1<T_2$이고 답은 ④이다.
+    why: 발열 반응에서 온도가 올라가면 평형이 역반응 쪽으로 이동하여 K가 감소한다.
+pitfalls:
+  - 질량비를 그대로 몰수의 비로 쓰면 틀린다. B의 분자량이 A의 2배이므로 B의 몰수에 2를 곱해 질량을 비교해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ④가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

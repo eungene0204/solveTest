@@ -1,0 +1,81 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop:
+  - 0.092
+  - 0.5353
+  - 0.497
+  - 0.9088
+problem:
+  body: |-
+    다음은 $\mathrm{A}(g)$로부터 $\mathrm{B}(g)$와 $\mathrm{C}(g)$가 생성되는 반응의 화학 반응식과 반응 속도식이다.
+
+    $2\mathrm{A}(g)\to4\mathrm{B}(g)+\mathrm{C}(g)$ $v=k[\mathrm{A}]$ ($k$는 반응 속도 상수)
+
+    그림은 부피가 같은 강철 용기 I과 II의 초기 상태를, 표는 반응이 진행될 때 반응 시간에 따른 $\dfrac{\mathrm{B}(g)\text{의 양(mol)}}{\mathrm{A}(g)\text{의 양(mol)}}$을 나타낸 자료이다. (I: $\mathrm{A}(g)$ $w$ g, $P_1$ atm, $T$ K. II: $\mathrm{A}(g)$ $2w$ g, $\mathrm{B}(g)$ $x$ g, $P_2$ atm, $2T$ K. 표: I의 비는 $t$일 때 2, II의 비는 $\dfrac32t$일 때 10.)
+
+    I에서 반응 시간이 $t$일 때 $\dfrac{\mathrm{C}(g)\text{의 질량(g)}}{\mathrm{B}(g)\text{의 질량(g)}}=\dfrac4{23}$이고, II에서 $\dfrac32t$일 때 $\mathrm{C}(g)$의 질량은 $\dfrac6{23}x$ g이다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 각각 $T$ K와 $2T$ K로 일정하고, 역반응은 일어나지 않는다.) [3점]
+  conditions:
+    - ㄱ. $P_2=8P_1$이다.
+    - ㄴ. 반감기는 II에서가 I에서의 $\dfrac34$배이다.
+    - ㄷ. $w=\dfrac{27}{23}x$이다.
+  passage: 2026-grade3-july-sci-chem2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 반응 속도와 반감기
+    course2015: 화학Ⅱ
+hint: 질량비로 분자량의 비를 구한 뒤, 표의 몰수 비를 이용해 반응한 비율(반감기의 횟수)을 구하자.
+firstIdea: $\mathrm{B}$ 4 mol당 $\mathrm{C}$ 1 mol이 생기므로 질량비 $\dfrac4{23}$에서 $M_\mathrm{C}:M_\mathrm{B}=16:23$이다.
+steps:
+  - title: 분자량
+    body: $\dfrac{n_\mathrm{C}M_\mathrm{C}}{n_\mathrm{B}M_\mathrm{B}}=\dfrac14\cdot\dfrac{M_\mathrm{C}}{M_\mathrm{B}}=\dfrac4{23}$에서 $M_\mathrm{C}:M_\mathrm{B}=16:23$이다. 질량 보존으로 $2M_\mathrm{A}=4\times23+16=108$이므로 $M_\mathrm{A}=54$(비)이다.
+    why: $2\mathrm{A}\to4\mathrm{B}+\mathrm{C}$에서 질량이 보존된다.
+  - title: I
+    body: I의 처음 A를 $n_0$, 반응한 A를 $2y$라 하면 $\dfrac{4y}{n_0-2y}=2$에서 $y=\dfrac{n_0}4$이다. 즉 $t$ 시간에 A가 $\dfrac12$로 줄었으므로 I의 반감기는 $t$이다. I의 전체 몰수는 $n_0$이다.
+    why: 1차 반응에서 절반이 반응하는 시간이 반감기이다.
+  - title: II
+    body: II의 처음 A는 $\dfrac{2w}{54}=2n_0$($n_0=\dfrac{w}{54}$는 I의 처음 A의 몰수)이고 B는 $b_0=\dfrac{x}{23}$(질량비 단위)이다. $\dfrac32t$일 때 C의 몰수는 $\dfrac{6x/23}{16}=\dfrac38b_0$이므로 B는 $b_0+4\cdot\dfrac38b_0=2.5b_0$, 반응한 A는 $\dfrac34b_0$이다. 비가 $\dfrac{2.5b_0}{A}=10$이므로 $A=0.25b_0$이고 처음 A는 $b_0=2n_0$이다. $\dfrac32t$ 동안 A가 $\dfrac14$로 줄었으므로 II의 반감기는 $\dfrac34t$이다. ㄴ은 옳다.
+    why: 반감기 2번이 $\dfrac32t$이므로 반감기는 $\dfrac34t$이다.
+  - title: ㄱ, ㄷ
+    body: II의 전체 몰수는 $2n_0+2n_0=4n_0$이고 온도는 $2T$이므로 부피가 같을 때 $\dfrac{P_2}{P_1}=\dfrac{4n_0\cdot2T}{n_0\cdot T}=8$이다. ㄱ은 옳다. $b_0=2n_0$에서 $\dfrac{x}{23}=\dfrac{2w}{54}$이므로 $w=\dfrac{27}{23}x$이다. ㄷ도 옳다. 답은 ⑤이다.
+    why: 부피가 같으면 $P\propto nT$이다.
+pitfalls:
+  - 질량 단위와 몰수 단위를 섞어 쓰면 풀이가 꼬인다. 분자량의 비를 먼저 정하고 모든 양을 몰수로 바꿔 계산한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ⑤가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

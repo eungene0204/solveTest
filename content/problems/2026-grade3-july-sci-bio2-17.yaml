@@ -1,0 +1,78 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-bio2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop:
+  - 0.092
+  - 0.1348
+  - 0.497
+  - 0.6662
+problem:
+  body: |-
+    다음은 어떤 진핵생물의 유전자 x와 돌연변이 유전자 y, z의 발현에 대한 자료이다.
+
+    ◦ x, y, z로부터 각각 폴리펩타이드 X, Y, Z가 합성된다.
+    ◦ X는 6개의 아미노산으로 구성되고, X의 아미노산 서열은 메싸이오닌-히스티딘-프롤린-아이소류신-알라닌-아르지닌이다.
+    ◦ y는 x의 DNA 이중 가닥 중 전사 주형 가닥에서 5′-㉠㉡-3′이 1회 결실된 것이고, ㉠과 ㉡은 피리미딘 계열에 속하는 서로 다른 염기이다. y의 DNA 이중 가닥 중 전사 주형 가닥의 염기 서열은 5′-CTCAAATTACCGTGATTGGATGCATTG-3′이다.
+    ◦ z는 x의 DNA 이중 가닥 중 전사 주형 가닥에서 ㉠과 ㉡이 각각 서로 다른 위치에 1회 삽입되고, 다른 위치에서 1개의 염기 ㉢이 타이민(T)으로 치환된 것이다. Z의 아미노산 서열은 메싸이오닌-히스티딘-아르지닌-아스파라진-세린-트레오닌-세린-아스파라진이다.
+    ◦ X, Y, Z의 합성은 개시 코돈 AUG에서 시작하여 종결 코돈에서 끝나며, 표는 유전부호를 나타낸 것이다. (유전부호표 제시)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 핵산 염기 서열 변화는 고려하지 않는다.) [3점]
+  conditions:
+    - ㄱ. ㉢은 아데닌(A)이다.
+    - ㄴ. X와 Y가 합성될 때 사용된 종결 코돈의 염기 서열은 같다.
+    - ㄷ. Z의 트레오닌을 암호화하는 코돈의 3′ 말단 염기는 사이토신(C)이다.
+  passage: 2026-grade3-july-sci-bio2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 유전자 발현과 돌연변이(결실, 삽입, 치환)
+    course2015: 생명과학Ⅱ
+hint: 주형 가닥의 상보 서열을 mRNA로 바꿔 보고, X의 서열이 되려면 어디에 무엇이 삽입되어야 하는지 찾자.
+firstIdea: x의 주형 가닥은 y의 주형 가닥에 ㉠㉡(피리미딘 두 개)을 되돌려 넣으면 얻어지고, 그 결과로 X가 합성되어야 한다.
+steps:
+  - title: x의 주형 가닥 복원
+    body: y의 주형 가닥 5′-CTCAAATTACCGTGATTGGATGCATTG-3′의 상보 가닥(mRNA)은 5′-CAAUGCAUCCAAUCACGGUAAUUUGAG-3′이다. X(Met-His-Pro-Ile-Ala-Arg)가 되려면 피리미딘(C 또는 T) 두 개를 주형 가닥의 5′-…ACCGTG와 ATTGG…사이에 넣어야 하고 가능한 경우는 5′-CT-3′(㉠=C, ㉡=T)뿐이다. 이때 x의 주형은 5′-CTCAAATTACCGTG㉠㉡ATTGGATGCATTG-3′이고 mRNA는 AUG CAU CCA AUA GCA CGG UAA로 X의 서열과 같다. Y는 결실 때문에 AUG CAU CCA AUC ACG GUA AUU UGA로 읽혀 종결 코돈이 UGA이다.
+    why: 결실이나 삽입이 일어나면 그 뒤의 읽기틀이 모두 바뀐다.
+  - title: ㄴ 판단
+    body: X의 종결 코돈은 UAA, Y의 종결 코돈은 UGA로 서로 다르다. ㄴ은 틀리다.
+    why: 프레임이 달라지면 같은 서열이라도 종결 코돈이 다른 자리에서 나온다.
+  - title: z와 ㉢ 정하기
+    body: z의 mRNA가 AUG CAU CGC AAU AGC ACG AGU AAU UAG(Z와 일치)가 되려면 x의 주형에서 5′ 쪽 4번째 염기 A가 T로 치환되고(mRNA의 U가 A로), 5′-…TTAC-3′ 뒤에 T가, 5′-…ATTG-3′ 뒤에 C가 삽입되어야 한다. 따라서 ㉢은 아데닌(A)이다. ㄱ은 옳다. Z의 트레오닌 코돈은 ACG이므로 3′ 말단 염기는 G이다. ㄷ은 틀리다. 답은 ①이다.
+    why: 주형 가닥의 A가 T로 바뀌면 mRNA에서는 U가 A로 바뀐다.
+pitfalls:
+  - 주형 가닥과 mRNA는 상보적이고 방향이 반대이다. 주형 가닥 서열을 그대로 코돈으로 읽으면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 생명과학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ①가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 6
+paperPage: 2
+paperCrop:
+  - 0.092
+  - 0.1348
+  - 0.4935
+  - 0.2728
+problem:
+  body: |-
+    표는 실린더 (가)와 (나)에 들어 있는 기체에 대한 자료이다.
+
+    (표: (가)는 $\mathrm{A}(g)$, 온도 $T$ K, 압력 $2P$ atm, 기체 1 g의 부피 $a$ L이다. (나)는 $\mathrm{B}(g)$, 온도 $2T$ K, 압력 $3P$ atm, 기체 1 g의 부피 $b$ L이다.)
+
+    $\dfrac{\mathrm{A}\text{의 분자량}}{\mathrm{B}\text{의 분자량}}$은?
+  passage: 2026-grade3-july-sci-chem2-6
+  passageOnly: true
+  choices:
+    - $\dfrac{3b}{4a}$
+    - $\dfrac{3b}{2a}$
+    - $\dfrac{2b}{a}$
+    - $\dfrac{3a}{4b}$
+    - $\dfrac{3a}{2b}$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{3b}{4a}$
+status: published
+difficulty: standard
+concepts:
+  - label: 기체의 분자량과 이상 기체 방정식
+    course2015: 화학Ⅱ
+hint: $PV=\dfrac{w}{M}RT$에서 분자량 $M$을 $P$, $V$, $T$로 나타내자.
+firstIdea: 같은 질량(1 g)이므로 $M=\dfrac{RT}{PV}$로 비교한다.
+steps:
+  - title: 분자량 식
+    body: $PV=\dfrac{w}{M}RT$에서 $w=1$ g이면 $M=\dfrac{RT}{PV}$이다.
+    why: 이상 기체 방정식에서 몰수 $n=w/M$이다.
+  - title: 비 구하기
+    body: $M_\mathrm{A}=\dfrac{RT}{2P\cdot a}$, $M_\mathrm{B}=\dfrac{R\cdot2T}{3P\cdot b}$이므로 $\dfrac{M_\mathrm{A}}{M_\mathrm{B}}=\dfrac{T}{2Pa}\cdot\dfrac{3Pb}{2T}=\dfrac{3b}{4a}$이다. 답은 ①이다.
+    why: $R$은 상수라 약분된다.
+pitfalls:
+  - 온도를 바꾸면 분자량이 달라지는 것이 아니다. $M=\dfrac{RT}{PV}$에서 온도가 분자에 있음을 놓치면 분수를 거꾸로 쓰게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

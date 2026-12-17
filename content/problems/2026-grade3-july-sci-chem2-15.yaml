@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop:
+  - 0.502
+  - 0.4804
+  - 0.9085
+  - 0.6775
+problem:
+  body: |-
+    그림 (가)는 $\mathrm{A}(g)$와 $\mathrm{B}(g)$의 혼합 기체가 강철 용기에 들어 있는 상태를, (나)는 (가)에 $\mathrm{C}(g)$를 추가로 넣은 상태를 나타낸다. (가)에서 $\mathrm{A}(g)$의 몰 분율과 (나)에서 $\mathrm{B}(g)$의 몰 분율은 같다.
+
+    (그림: (가)는 $\mathrm{A}(g)$ $w$ g, $\mathrm{B}(g)$ $6w$ g, $T$ K, $P$ atm, 밀도 $d=a$ g/L이다. (나)는 $\mathrm{A}(g)$, $\mathrm{B}(g)$, $\mathrm{C}(g)$가 들어 있고 $T$ K, $3P$ atm, 밀도 $d=17a$ g/L이다.)
+
+    $\dfrac{\mathrm{A}\text{의 분자량}+\mathrm{B}\text{의 분자량}}{\mathrm{C}\text{의 분자량}}$은? (단, 모든 기체는 반응하지 않는다.)
+  passage: 2026-grade3-july-sci-chem2-15
+  passageOnly: true
+  choices:
+    - "7"
+    - $\dfrac67$
+    - $\dfrac12$
+    - $\dfrac{3}{14}$
+    - $\dfrac17$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{3}{14}$
+status: published
+difficulty: hard
+concepts:
+  - label: 기체의 밀도와 몰 분율
+    course2015: 화학Ⅱ
+hint: 같은 용기에서 온도가 같으면 압력의 비가 몰수의 비이다. 밀도의 비로 추가한 C의 질량을 구하자.
+firstIdea: 같은 용기이므로 (나)의 질량은 밀도의 비로 구한다.
+steps:
+  - title: 질량과 몰수
+    body: (가)의 질량은 $7w$ g이고 (나)의 밀도는 17배이므로 (나)의 질량은 $119w$ g이다. 추가한 C는 $112w$ g이다. (가)의 전체 몰수를 $n$이라 하면 압력이 3배이므로 (나)는 $3n$이고 C는 $2n$ mol이다.
+    why: 부피와 온도가 같으면 압력은 몰수에 비례하고 밀도는 질량에 비례한다.
+  - title: A, B의 몰수
+    body: (나)에서 B의 몰 분율은 $\dfrac{n_\mathrm{B}}{3n}$이고 (가)에서 A의 몰 분율은 $\dfrac{n_\mathrm{A}}{n}$로 서로 같으므로 $n_\mathrm{B}=3n_\mathrm{A}$이다. $n_\mathrm{A}+n_\mathrm{B}=n$에서 $n_\mathrm{A}=\dfrac n4$, $n_\mathrm{B}=\dfrac{3n}4$이다.
+    why: (가)에서 A와 B의 몰 분율 합이 1이다.
+  - title: 분자량 비
+    body: $M_\mathrm{A}=\dfrac{w}{n/4}=\dfrac{4w}{n}$, $M_\mathrm{B}=\dfrac{6w}{3n/4}=\dfrac{8w}{n}$, $M_\mathrm{C}=\dfrac{112w}{2n}=\dfrac{56w}{n}$이다. $\dfrac{M_\mathrm{A}+M_\mathrm{B}}{M_\mathrm{C}}=\dfrac{12}{56}=\dfrac3{14}$이다. 답은 ④이다.
+    why: 분자량 = 질량 ÷ 몰수이다.
+pitfalls:
+  - (나)의 전체 질량(119w)에서 (가)의 질량을 빼지 않고 C의 질량으로 쓰면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ④가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

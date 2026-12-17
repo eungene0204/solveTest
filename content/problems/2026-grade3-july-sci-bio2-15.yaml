@@ -1,0 +1,70 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-bio2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop:
+  - 0.502
+  - 0.1348
+  - 0.9085
+  - 0.465
+problem:
+  body: |-
+    그림 (가)는 광합성이 활발하게 일어나는 어떤 녹조류의 캘빈 회로에서 물질 전환 과정의 일부를, (나)는 이 녹조류에 빛 조건을 달리했을 때 시간에 따른 물질 X와 Y의 농도를 나타낸 것이다. ㉠과 ㉡은 3PG와 RuBP를 순서 없이 나타낸 것이고, X와 Y는 각각 ㉠과 ㉡ 중 하나이다. 1분자당 (인산기 수)÷(탄소 수)는 ㉠이 ㉡보다 크다.
+
+    (가) 캘빈 회로에서 ㉠과 ㉡ 사이를 잇는 화살표 ⓐ, ⓑ와, ㉡에서 PGAL로 가는 과정 Ⅰ이 있다. (나) 빛이 있을 때 X는 Y보다 높고 일정하며, 빛이 없을 때 X는 증가하고 Y는 감소한다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X와 Y는 이 녹조류의 엽록체 내에 존재하며, 빛 이외의 조건은 일정하다.) [3점]
+  conditions:
+    - ㄱ. X는 ㉠이다.
+    - ㄴ. 회로 반응의 방향은 ⓐ이다.
+    - ㄷ. 과정 Ⅰ에서 NADPH가 산화된다.
+  passage: 2026-grade3-july-sci-bio2-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 광합성의 탄소 고정(캘빈 회로)
+    course2015: 생명과학Ⅱ
+hint: 3PG와 RuBP의 (인산기 수)÷(탄소 수)를 각각 구해 ㉠, ㉡을 정하자.
+firstIdea: 3PG는 인산기 1개와 탄소 3개, RuBP는 인산기 2개와 탄소 5개이다.
+steps:
+  - title: ㉠, ㉡ 정하기
+    body: 3PG는 1÷3, RuBP는 2÷5=0.4이므로 값이 큰 ㉠은 RuBP이고 ㉡은 3PG이다. 회로는 RuBP(㉠) → 3PG(㉡) → PGAL(과정 Ⅰ) → RuBP 방향으로 돈다.
+    why: 탄소 고정에서 RuBP가 CO₂와 결합해 3PG를 만든다.
+  - title: X, Y 정하기
+    body: 빛이 없으면 명반응에서 ATP와 NADPH가 공급되지 않아 3PG가 PGAL로 전환되지 못한다. 그러면 3PG(㉡)는 쌓여 늘고 RuBP(㉠)는 줄어든다. 따라서 증가하는 X는 3PG(㉡), 감소하는 Y는 RuBP(㉠)이다. ㄱ은 틀리다.
+    why: 3PG의 소비가 막히면 3PG가 쌓이고 RuBP의 재생이 멈춘다.
+  - title: ㄴ, ㄷ 판단
+    body: 회로 반응의 방향은 ㉠(RuBP) → ㉡(3PG)인 ⓐ이므로 ㄴ은 옳다. 과정 Ⅰ(3PG → PGAL)은 ATP와 NADPH를 사용하는 환원 과정이므로 NADPH가 산화되어 ㄷ도 옳다. 답은 ④이다.
+    why: NADPH는 환원제로 쓰이므로 사용될 때 NADP⁺로 산화된다.
+pitfalls:
+  - 빛이 없을 때 변화를 보면 X와 Y를 바꿔 읽기 쉽다. 반응이 멈추는 지점(3PG → PGAL)에서 쌓이는 물질이 어느 것인지 판단해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 생명과학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

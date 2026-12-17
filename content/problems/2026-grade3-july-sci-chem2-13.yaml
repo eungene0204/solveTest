@@ -1,0 +1,78 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop:
+  - 0.092
+  - 0.5488
+  - 0.497
+  - 0.9088
+problem:
+  body: |-
+    다음은 $\mathrm{A}(g)$로부터 $\mathrm{B}(g)$가 생성되는 반응의 화학 반응식과 반응 속도식이다.
+
+    $\mathrm{A}(g)\to2\mathrm{B}(g)$ $v=k[\mathrm{A}]$ ($k$는 반응 속도 상수)
+
+    표는 온도 $T_1$, $T_2$에서 부피가 같은 진공 강철 용기 I~III에 $\mathrm{A}(g)$를 각각 넣고 반응시킬 때, 반응 시간($t$)에 따른 $\mathrm{A}(g)$의 양(mol)을 나타낸 자료이다. (표: I은 온도 $T_1$, II는 $T_2$에서 $t=0$일 때 4 mol, III은 $T_2$에서 $t=0$일 때 6 mol이고 $t=10$ min일 때 3 mol이다.)
+
+    $t=10$ min에서 $\dfrac{\text{II에 들어있는 A}(g)\text{의 양(mol)}}{\text{I에 들어있는 A}(g)\text{의 양(mol)}}=4$이고, $\dfrac{\text{III에 들어있는 B}(g)\text{의 양(mol)}}{\text{I에 들어있는 B}(g)\text{의 양(mol)}}=2$이다.
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 각각 $T_1$과 $T_2$로 일정하고, 역반응은 일어나지 않는다.) [3점]
+  conditions:
+    - ㄱ. $T_1>T_2$이다.
+    - ㄴ. $t=10$ min일 때 $\mathrm{B}(g)$의 몰 분율은 II에서가 I에서의 $\dfrac74$배이다.
+    - ㄷ. $0\sim10$ min 동안 $\dfrac{\text{II에서 A}(g)\text{의 평균 반응 속도}}{\text{III에서 A}(g)\text{의 평균 반응 속도}}=\dfrac23$이다.
+  passage: 2026-grade3-july-sci-chem2-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 반응 속도와 반감기
+    course2015: 화학Ⅱ
+hint: III에서 6 mol이 10분 만에 3 mol이 되었으므로 $T_2$에서의 반감기를 알 수 있다.
+firstIdea: 1차 반응의 반감기는 초기 농도와 관계없이 온도에서만 정해진다. $T_2$의 반감기는 10분이다.
+steps:
+  - title: 값 구하기
+    body: III에서 A가 6→3 mol로 3 mol 줄었으므로 B는 6 mol 생겼다. III의 B가 I의 2배이므로 I의 B는 3 mol이고 반응한 A는 1.5 mol이다. II는 $T_2$이므로 10분에 4→2 mol이 되고, 이것이 I의 A의 4배이므로 I의 A는 0.5 mol이다. 따라서 I의 처음 A는 $1.5+0.5=2$ mol이다.
+    why: $\mathrm{A}\to2\mathrm{B}$에서 B는 반응한 A의 2배가 생긴다.
+  - title: ㄱ
+    body: I은 2 mol이 10분에 0.5 mol이 되었으므로 반감기가 5분이고, $T_2$에서는 반감기가 10분이다. 반감기가 짧은 I의 반응이 더 빠르므로 $T_1>T_2$이다. ㄱ은 옳다.
+    why: 온도가 높을수록 반응 속도가 빠르고 반감기가 짧다.
+  - title: ㄴ, ㄷ
+    body: 10분에 II는 A 2 mol, B 4 mol이므로 B의 몰 분율은 $\dfrac46=\dfrac23$이고, I은 A 0.5 mol, B 3 mol이므로 $\dfrac{3}{3.5}=\dfrac67$이다. 비는 $\dfrac79$이므로 ㄴ은 틀리다. II와 III의 평균 속도는 부피와 시간이 같으므로 A의 감소량의 비 $\dfrac23$이다. ㄷ은 옳다. 답은 ③이다.
+    why: 같은 시간·같은 부피에서 평균 반응 속도의 비는 반응한 A의 몰수의 비이다.
+pitfalls:
+  - 몰 분율은 B의 몰수 ÷ (A의 몰수 + B의 몰수)이다. B의 몰수의 비만으로 판단하면 ㄴ을 옳게 보기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ③가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

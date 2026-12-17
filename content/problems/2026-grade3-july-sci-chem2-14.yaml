@@ -1,0 +1,74 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop:
+  - 0.502
+  - 0.1348
+  - 0.9086
+  - 0.4564
+problem:
+  body: |-
+    표는 100 g의 각 용매 $\mathrm{A}(l)$, $\mathrm{B}(l)$에 용질 $\mathrm{X}(s)$ 또는 $\mathrm{Y}(s)$를 녹여 만든 용액 (가)~(다)에 대한 자료이고, 그림은 녹인 용질의 질량에 따른 각 용액의 끓는점을 나타낸 것이다. I~III은 각각 (가)~(다) 중 하나이고, 분자량은 X가 Y보다 크다.
+
+    (표: (가) 용매 $\mathrm{A}(l)$, 용질 $\mathrm{X}(s)$. (나) 용매 $\mathrm{B}(l)$, 용질 $\mathrm{X}(s)$. (다) 용매 $\mathrm{A}(l)$, 용질 $\mathrm{Y}(s)$. 그래프: 용질의 질량이 $w$일 때 I은 80.00 ℃, II는 81.50 ℃, III은 80.75 ℃이고, $2w$일 때 I과 II는 83.00 ℃, III은 81.50 ℃이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 외부 압력은 1 atm으로 일정하고, X와 Y는 비휘발성, 비전해질이며, 용액은 라울 법칙을 따른다.) [3점]
+  conditions:
+    - ㄱ. I은 (나)이다.
+    - ㄴ. 몰랄 오름 상수는 $\mathrm{B}(l)$가 $\mathrm{A}(l)$의 4배이다.
+    - ㄷ. 1 atm에서 100 g의 $\mathrm{B}(l)$에 $\mathrm{Y}(s)$ $w$ g을 녹인 용액의 끓는점은 86 ℃이다.
+  passage: 2026-grade3-july-sci-chem2-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 끓는점 오름
+    course2015: 화학Ⅱ
+hint: 기울기가 용질 $w$ g당 끓는점 오름이다. 각 직선을 용질이 0 g일 때로 연장해 용매의 끓는점을 구해 보자.
+firstIdea: 직선을 용질 0 g으로 연장하면 I은 77.00 ℃, II와 III은 모두 80.00 ℃이다.
+steps:
+  - title: 용매 구분
+    body: I은 $w$에서 $2w$로 3.00 ℃ 올라가므로 0 g에서는 77.00 ℃이다. II는 1.50 ℃씩 올라 0 g에서 80.00 ℃, III은 0.75 ℃씩 올라 0 g에서 80.00 ℃이다. II와 III은 같은 용매 A이고 I은 다른 용매 B이므로 I은 (나)이다. ㄱ은 옳다.
+    why: 용질이 없는 용액의 끓는점은 용매의 끓는점이다.
+  - title: ㄴ
+    body: 같은 용매 A에서 분자량이 큰 X는 끓는점 오름이 작으므로 III이 (가), II가 (다)이다. $\Delta T_b=K_b\dfrac{w/M}{0.1}$이므로 같은 용질 X에서 $K_b$의 비는 기울기의 비이다. $\dfrac{K_b(\mathrm{B})}{K_b(\mathrm{A})}=\dfrac{3.00}{0.75}=4$이다. ㄴ은 옳다.
+    why: 용질이 같고 질량이 같으면 오름 폭은 $K_b$에 비례한다.
+  - title: ㄷ
+    body: B에 Y $w$ g을 녹이면 오름은 $K_b(\mathrm{B})/M_\mathrm{Y}$에 비례한다. A에서 Y의 오름이 1.50이므로 B에서는 $4\times1.50=6.00$이다. 끓는점은 $77.00+6.00=83.00$ ℃이다. ㄷ은 틀리다. 답은 ④이다.
+    why: 용매만 A에서 B로 바뀌므로 $K_b$의 비 4를 곱한다.
+pitfalls:
+  - 그래프가 $w$에서 시작한다고 이 값을 용매의 끓는점으로 읽으면 안 된다. 용질 0 g으로 연장한 값이 용매의 끓는점이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ④가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

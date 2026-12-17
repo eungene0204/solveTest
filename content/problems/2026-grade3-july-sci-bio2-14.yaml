@@ -1,0 +1,76 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-bio2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop:
+  - 0.092
+  - 0.613
+  - 0.497
+  - 0.9087
+problem:
+  body: |-
+    다음은 이중 가닥 DNA X와 mRNA Y에 대한 자료이다.
+
+    ◦ X는 서로 상보적인 단일 가닥 X₁과 X₂로 구성되어 있다. ◦ X₁과 X₂ 중 하나로부터 Y가 전사되었고, 염기 개수는 X가 Y의 2배이다. ◦ X에서 (C+G)/(A+T)=3/7이고, X₁에서 A/(G+T)=13/15이다. ◦ 표는 X₁, X₂, Y를 구성하는 염기 수를 나타낸 것이다. ㉠~㉤은 아데닌(A), 사이토신(C), 구아닌(G), 타이민(T), 유라실(U)을 순서 없이 나타낸 것이다.
+
+    (표) X₁: ㉣ 31, ㉤ 14 (나머지 ?) / X₂: ㉠ 31, ⓐ(㉣의 칸) (나머지 ?) / Y: ㉡ 31, ㉢ 16 (나머지 ?).
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않는다.) [3점]
+  conditions:
+    - ㄱ. ⓐ는 39이다.
+    - ㄴ. ㉢은 퓨린 계열 염기이다.
+    - ㄷ. Y는 X₁로부터 전사되었다.
+  passage: 2026-grade3-july-sci-bio2-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 핵산의 염기 조성과 전사
+    course2015: 생명과학Ⅱ
+hint: Y의 염기 수가 X의 절반이므로 단일 가닥 하나의 염기 수를 n으로 두고 X₁의 A, C, G, T 수를 식으로 나타내 보자.
+firstIdea: X₁의 A, T, G, C 수와 X₂의 염기 수는 서로 상보적으로 대응한다.
+steps:
+  - title: X₁의 염기 수 구하기
+    body: 단일 가닥 하나의 염기 수를 $n$이라 하면 $(\mathrm{C}+\mathrm{G})=0.3n$, $(\mathrm{A}+\mathrm{T})=0.7n$이다. X₁에서 A=13k, G+T=15k라 하면 $n=28k+\mathrm{C}$이다. 표의 값(X₁의 ㉣=31, ㉤=14, X₂의 ㉠=31, Y의 ㉡=31, ㉢=16)을 모두 만족하는 경우를 따져 보면 $n=100$, $k=3$뿐이다. 이때 X₁은 A=39, T=31, G=14, C=16이므로 ㉣=T(31), ㉤=G(14)이다.
+    why: 염기쌍 규칙으로 X₁의 A 수는 X₂의 T 수와 같고, X₁의 C 수는 X₂의 G 수와 같다.
+  - title: ㉠~㉢ 정하기
+    body: X₂는 A=31(X₁의 T), T=39, C=14, G=16이다. X₂의 ㉠이 31이므로 ㉠=A이다. X₂를 주형으로 하면 Y는 A 39, U 31, G 14, C 16이고, X₁을 주형으로 하면 Y는 A 31, U 39, G 16, C 14이다. Y의 ㉡이 31인데 ㉠이 이미 A이므로 X₁이 주형이면 ㉡=A가 되어 모순이다. 따라서 X₂가 주형이고 ㉡=U, ㉢=C(16)이다.
+    why: 주형 가닥의 T는 mRNA의 A로, A는 U로 전사된다.
+  - title: 보기 판단
+    body: ⓐ는 X₂의 T 수인 39이므로 ㄱ은 옳다. ㉢은 사이토신으로 피리미딘 계열이므로 ㄴ은 틀리다. Y는 X₂로부터 전사되었으므로 ㄷ은 틀리다. 답은 ①이다.
+    why: 퓨린 계열은 A, G이고 피리미딘 계열은 C, T, U이다.
+pitfalls:
+  - mRNA는 주형 가닥과 상보적이므로 주형이 아닌 가닥과 염기 서열이 같다(T는 U로). 주형 가닥을 혼동하면 Y의 염기 수가 뒤바뀐다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 생명과학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ①가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

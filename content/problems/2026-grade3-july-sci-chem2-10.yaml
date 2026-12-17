@@ -1,0 +1,74 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop:
+  - 0.502
+  - 0.3112
+  - 0.9086
+  - 0.6396
+problem:
+  body: |-
+    다음은 $\mathrm{A}(g)$로부터 $\mathrm{B}(g)$와 $\mathrm{C}(g)$가 생성되는 반응의 화학 반응식과 반응 속도식이다.
+
+    $\mathrm{A}(g)\to\mathrm{B}(g)+\mathrm{C}(g)$ $v=k[\mathrm{A}]$ ($k$는 반응 속도 상수)
+
+    표는 2개의 강철 용기에 온도와 물질의 양을 달리하여 반응시킨 실험 (가)와 (나)에 대한 자료이다. 실험 (나)에서 촉매 X를 첨가하였다.
+
+    (표: 실험 (가)는 온도 $3T$ K, 반응 전 $\mathrm{A}(g)$ $3x$ mol, $\mathrm{Ne}(g)$ 1 mol이고 $\mathrm{Ne}(g)$의 몰 분율은 $t=0$일 때 $\dfrac12$, $t=2a$ min일 때 $\dfrac25$이다. 실험 (나)는 온도 $2T$ K, $\mathrm{A}(g)$ $x$ mol, $\mathrm{Ne}(g)$ 2 mol이고 $\mathrm{Ne}(g)$의 몰 분율은 $t=2a$ min일 때 $y$, $t=3a$ min일 때 $\dfrac{16}{21}$이다.)
+
+    다음 중 $x\times y$의 값(㉠)과 실험 (나)에서 첨가한 촉매 X의 종류(㉡)로 가장 적절한 것은? (단, 온도는 각각 $3T$ K와 $2T$ K로 일정하고, 역반응은 일어나지 않는다.) [3점]
+  passage: 2026-grade3-july-sci-chem2-10
+  passageOnly: true
+  choices:
+    - $\dfrac{24}{31}$, 정촉매
+    - $\dfrac{8}{31}$, 정촉매
+    - $\dfrac{7}{24}$, 정촉매
+    - $\dfrac{8}{31}$, 부촉매
+    - $\dfrac{7}{24}$, 부촉매
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{8}{31}$, 정촉매
+status: published
+difficulty: hard
+concepts:
+  - label: 반응 속도와 반감기
+    course2015: 화학Ⅱ
+hint: 1차 반응은 반감기가 일정하다. 몰 분율 변화로 반응한 A의 양을 구해 반감기를 비교하자.
+firstIdea: $\mathrm{A}\to\mathrm{B}+\mathrm{C}$에서 반응한 A의 몰수만큼 전체 기체의 몰수가 늘어난다.
+steps:
+  - title: (가)
+    body: $t=0$에서 $\dfrac{1}{3x+1}=\dfrac12$이므로 $x=\dfrac13$이다. 즉 $\mathrm{A}$는 1 mol이고 전체 2 mol이다. $2a$ min에서 $\mathrm{Ne}$의 몰 분율이 $\dfrac25$이면 전체 기체는 2.5 mol이므로 A가 0.5 mol 반응하였다. 반감기는 $2a$ min이다.
+    why: 반응한 A의 몰수만큼 기체의 몰수가 증가한다.
+  - title: (나)
+    body: 초기 전체는 $\dfrac13+2=\dfrac73$ mol이다. $3a$ min에서 전체 기체는 $2\div\dfrac{16}{21}=\dfrac{21}{8}$ mol이므로 반응한 A는 $\dfrac{21}{8}-\dfrac73=\dfrac7{24}$ mol이다. 남은 A는 $\dfrac1{24}$ mol로 처음의 $\dfrac18$이다. $3a$ min이 반감기 3번이므로 (나)의 반감기는 $a$ min이다.
+    why: $\left(\dfrac12\right)^3=\dfrac18$이다.
+  - title: 촉매와 y
+    body: (나)의 온도가 (가)보다 낮은데 반감기는 더 짧으므로 X는 정촉매이다. $2a$ min은 반감기 2번이므로 남은 A는 $\dfrac1{12}$ mol, 반응한 A는 $\dfrac14$ mol이다. 전체 기체는 $\dfrac73+\dfrac14=\dfrac{31}{12}$ mol이므로 $y=2\div\dfrac{31}{12}=\dfrac{24}{31}$이다. $x\times y=\dfrac13\times\dfrac{24}{31}=\dfrac8{31}$이므로 답은 ②이다.
+    why: 반응 온도가 낮은데 속도가 빨라졌으면 활성화 에너지를 낮추는 촉매의 효과이다.
+pitfalls:
+  - (나)의 $y$를 $3a$ min의 값과 헷갈리지 않도록 한다. $y$는 $2a$ min에서 $\mathrm{Ne}$의 몰 분율이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ②가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

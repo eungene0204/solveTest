@@ -1,0 +1,74 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 5
+paperPage: 1
+paperCrop:
+  - 0.502
+  - 0.4687
+  - 0.91
+  - 0.9089
+problem:
+  body: |-
+    다음은 학생 A가 수행한 탐구 활동이다.
+
+    [가설] $\mathrm{NaOH}(s)$과 $\mathrm{HCl}(aq)$이 반응하여 $\mathrm{NaCl}(aq)$과 $\mathrm{H_2O}(l)$이 생성되는 반응의 반응 엔탈피($\Delta H$)는 반응 경로와 관계없이 일정하다.
+
+    [탐구 과정 및 결과] $t\,℃$, 1 atm에서 위 반응에 대한 두 가지 경로를 조사하여 그림과 같이 나타내었다. (그림: $\mathrm{NaOH}(s)+\mathrm{HCl}(aq)$에서 $\mathrm{NaCl}(aq)+\mathrm{H_2O}(l)$로 가는 경로 I은 $\Delta H_1=-100$ kJ/mol이다. 경로 II는 $\mathrm{NaOH}(s)+\mathrm{HCl}(aq)$에서 $\mathrm{NaOH}(aq)+\mathrm{HCl}(aq)$로 가는 $\Delta H_2=-44$ kJ/mol과, 거기서 $\mathrm{NaCl}(aq)+\mathrm{H_2O}(l)$로 가는 $\Delta H_3=㉠$ kJ/mol이다.)
+
+    [결론] $\Delta H_1=\Delta H_2+\Delta H_3$이므로 가설은 옳다.
+
+    학생 A의 탐구 과정 및 결과와 결론이 타당할 때, 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, NaOH의 화학식량은 40이다.) [3점]
+  conditions:
+    - ㄱ. ㉠은 ‘−56’이다.
+    - ㄴ. 1 mol의 $\mathrm{NaOH}(s)$이 $\mathrm{NaOH}(aq)$으로 되는 반응의 반응 엔탈피는 $\Delta H_2$이다.
+    - ㄷ. $t\,℃$, 1 atm에서 $\mathrm{NaOH}(s)$ 0.8 g과 0.2 M $\mathrm{HCl}(aq)$ 100 mL가 모두 반응했을 때 방출하는 열은 2 kJ이다.
+  passage: 2026-grade3-july-sci-chem2-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 헤스 법칙
+    course2015: 화학Ⅱ
+hint: 헤스 법칙에서 $\Delta H_1=\Delta H_2+\Delta H_3$이다. 반응 엔탈피는 1 mol 기준임에 주의하자.
+firstIdea: $\Delta H_3$을 구한 뒤 각 반응의 몰수에 곱해 열을 구한다.
+steps:
+  - title: ㉠ 구하기
+    body: $\Delta H_3=\Delta H_1-\Delta H_2=-100-(-44)=-56$ kJ/mol이다. ㄱ은 옳다.
+    why: 경로가 달라도 처음과 끝이 같으면 반응 엔탈피의 합이 같다.
+  - title: ㄴ 판단
+    body: $\mathrm{NaOH}(s)+\mathrm{HCl}(aq)\to\mathrm{NaOH}(aq)+\mathrm{HCl}(aq)$에서 $\mathrm{HCl}(aq)$은 그대로이므로 $\Delta H_2$는 $\mathrm{NaOH}(s)$이 물에 녹는 반응의 엔탈피이다. ㄴ은 옳다.
+    why: 양쪽에 모두 있는 $\mathrm{HCl}(aq)$은 반응에 참여하지 않았다.
+  - title: ㄷ 판단
+    body: $\mathrm{NaOH}$ 0.8 g은 0.02 mol이고 $\mathrm{HCl}$은 $0.2\times0.1=0.02$ mol이다. 둘이 모두 반응하므로 방출하는 열은 $0.02\times100=2$ kJ이다. ㄷ도 옳다. 답은 ⑤이다.
+    why: 경로 I의 $\Delta H_1$이 $\mathrm{NaOH}(s)$ 1 mol과 $\mathrm{HCl}(aq)$의 반응 엔탈피이다.
+pitfalls:
+  - 0.8 g을 mol로 바꾸지 않고 100 kJ에 곱하면 값이 크게 달라진다. 반응 엔탈피는 1 mol 기준이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개

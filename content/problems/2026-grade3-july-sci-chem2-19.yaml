@@ -1,0 +1,76 @@
+exam:
+  year: 2026
+  kind: grade3-july
+  subject: sci-chem2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop:
+  - 0.502
+  - 0.1348
+  - 0.9085
+  - 0.4291
+problem:
+  body: |-
+    다음은 약염기 B의 이온화 반응식과 25 ℃에서의 이온화 상수($K_b$)이다.
+
+    $\mathrm{B}(aq)+\mathrm{H_2O}(aq)\rightleftarrows\mathrm{BH^+}(aq)+\mathrm{OH^-}(aq)$ $K_b=4.0\times10^{-10}$
+
+    표는 혼합 수용액 (가)와 (나)에 대한 자료이다. (표: 혼합 전 수용액의 부피는 (가)에서 $x$ M $\mathrm{B}(aq)$ 60 mL, $y$ M $\mathrm{NaOH}(aq)$ 100 mL, $z$ M $\mathrm{HCl}(aq)$ 70 mL이고, (나)에서 $x$ M $\mathrm{B}(aq)$ 90 mL, $y$ M $\mathrm{NaOH}(aq)$ 240 mL, $z$ M $\mathrm{HCl}(aq)$ 240 mL이다. $\dfrac{[\mathrm{BH^+}]}{[\mathrm{B}]+[\mathrm{BH^+}]}$는 (가) $\dfrac14$, (나) $\dfrac23$이다.)
+
+    이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 수용액의 온도는 25 ℃로 일정하고, 25 ℃에서 물의 이온화 상수($K_w$)는 $1\times10^{-14}$이며, 혼합한 수용액의 부피는 혼합 전 각 수용액의 부피의 합과 같다.) [3점]
+  conditions:
+    - ㄱ. $x:z=3:1$이다.
+    - ㄴ. (나)의 pH는 4보다 작다.
+    - ㄷ. (가)와 (나)를 혼합한 수용액의 $\dfrac{[\mathrm{B}]}{[\mathrm{BH^+}]}=2$이다.
+  passage: 2026-grade3-july-sci-chem2-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 약염기의 이온화 평형
+    course2015: 화학Ⅱ
+hint: HCl이 NaOH를 먼저 중화한 뒤 남은 HCl이 B를 $\mathrm{BH^+}$로 바꾼다. 몰수를 이용해 식을 세우자.
+firstIdea: $\mathrm{BH^+}$의 몰수는 (HCl의 몰수 − NaOH의 몰수)이다.
+steps:
+  - title: 몰수 식
+    body: "(나): $\\mathrm{BH^+}=0.24(z-y)=\\dfrac23\\times0.09x=0.06x$이므로 $4(z-y)=x$이다. (가): $0.07z-0.1y=\\dfrac14\\times0.06x=0.015x$이다. 두 식에서 $z=4y$, $x=12y$이다."
+    why: (가), (나) 모두 B의 전체 몰수는 부피×$x$이다.
+  - title: ㄱ
+    body: $x:z=12y:4y=3:1$이므로 ㄱ은 옳다.
+    why: 식 두 개로 $x$, $z$를 $y$로 나타낼 수 있다.
+  - title: ㄴ, ㄷ
+    body: (나)에서 $\dfrac{[\mathrm{BH^+}]}{[\mathrm{B}]}=2$이므로 $[\mathrm{OH^-}]=K_b\dfrac{[\mathrm{B}]}{[\mathrm{BH^+}]}=2\times10^{-10}$ M이고 pH는 약 4.3으로 4보다 크다. ㄴ은 틀리다. $y=1$로 두면 (가)는 B 0.54 mol, $\mathrm{BH^+}$ 0.18 mol이고, (나)는 B 0.36 mol, $\mathrm{BH^+}$ 0.72 mol이다. 혼합하면 B와 $\mathrm{BH^+}$가 각각 0.9 mol로 비는 1이다. ㄷ은 틀리다. 답은 ①이다.
+    why: 같은 용액의 몰수 비는 농도 비와 같다.
+pitfalls:
+  - pH가 4보다 작다고 느끼기 쉽다. $[\mathrm{OH^-}]=2\times10^{-10}$이면 pOH는 9.7이고 pH는 4.3이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-17
+    note: 2026년 7월 고3 전국연합학력평가 화학Ⅱ 정답(EBSi 게시 공식 정답표 이미지)과 번호별 정답을 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭을 직접 보고 풀어 숨은 본문·선택지, 정답, 단계별 풀이, 함정, 힌트를 대조함. 크롭에 번호부터 마지막 선택지까지 있고 다른 문항이 섞이지 않음을 확인함. 지적된 사항은 해설에 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 새 맥락 에이전트)
+    date: 2026-12-17
+    note: 문항 크롭만 보고 독립 재풀이해 정답 ①가 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-17
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 이미지는 줄인 사본으로 눈으로 확인함.
+changelog:
+  - date: 2026-12-17
+    note: 최초 공개
