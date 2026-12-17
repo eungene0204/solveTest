@@ -1,0 +1,51 @@
+exam:
+  year: 2026
+  kind: grade2-sept
+  subject: english
+  part: common
+number: 6
+paperPage: 1
+paperCrop: [0.095, 0.8684, 0.499, 0.905]
+problem:
+  body: 대화를 듣고, 여자가 지불할 금액을 고르시오.
+  passage: 2026-grade2-sept-english-6
+  passageOnly: true
+  choices:
+    - $55
+    - $63
+    - $70
+    - $81
+    - $90
+format: choice
+answer:
+  choice: 2
+  value: $63
+status: published
+difficulty: standard
+concepts:
+  - label: 듣기 · 지불 금액 계산
+    course2015: 영어
+hint: 표를 만들 듯 입장권 가격, 추가 서비스 선택 여부, 할인율을 순서대로 적자.
+firstIdea: 수량 × 단가를 먼저 합한 뒤, 선택하지 않은 항목은 빼고 할인은 마지막에 적용한다.
+steps:
+  - title: 계산
+    body: 성인 2장은 $20×2=$40, 어린이 2장은 $15×2=$30이라 합이 $70이다. 가이드 투어($5/인)는 거절했으므로 더하지 않는다. 지역 주민 10% 할인을 받으면 $70×0.9=$63이다. 따라서 ②이다.
+    why: 투어($5×4명=$20)를 더하면 $90에서 할인한 $81이 되고, 할인을 빼먹으면 $70이 되어 오답이다.
+pitfalls:
+  - 가이드 투어를 거절한 것을 놓치면 ④($81)나 ⑤($90)로 간다. 거절한 항목은 계산에서 뺀다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: '2026-12-17'
+    note: 'EBSi에 게시된 2026학년도 9월 고2 전국연합학력평가 영어 정답표 이미지를 눈으로 읽고, 같은 회차 정답 및 해설지 PDF의 번호별 정답 텍스트와 45/45 기계 대조해 일치 확인. YAML 정답과도 45/45 기계 대조함.'
+  - step: solution-review
+    by: Claude
+    date: '2026-12-17'
+    note: '작성을 마친 뒤 해설 전체를 정답 선택지와 나란히 다시 읽어 결론 일치를 확인함. 문항 크롭은 PDF 텍스트 좌표로 전 문항 기계 검사(잘린 줄·다른 문항 번호 혼입 0건)를 하고, 그림·표·두 단 이음·공통 지문의 대표 문항은 줄인 사본으로 눈으로 확인함. 숨은 발문·선택지는 PDF 텍스트 레이어와 공백 무시 기계 대조함(표·그림·점선 목록에서 옮긴 항목은 크롭과 대조). 듣기는 해설지 PDF에 실린 공식 대본으로 확인함. 작성과 같은 Claude 맥락에서 한 검토임.'
+  - step: mobile-preview
+    by: Claude
+    date: '2026-12-17'
+    note: '375px Chrome 자동 검사(npm run overflow --changed)에서 90쪽 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항·지문 이미지는 줄인 사본과 좌표 검사로 확인함.'
+changelog:
+  - date: '2026-12-17'
+    note: 최초 공개

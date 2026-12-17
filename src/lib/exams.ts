@@ -1053,6 +1053,28 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/mobile/h2_m_math_ans_7AR91IGE.png',
     rights: UNCHECKED,
   },
+  {
+    year: 2026,
+    kind: 'grade2-sept',
+    subject: 'korean',
+    part: 'common',
+    count: 45,
+    curriculum: '2022',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/go2/kor_mun_PD1RK63O.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/mobile/h2_m_kor_ans_AFZKBK68.png',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade2-sept',
+    subject: 'english',
+    part: 'common',
+    count: 45,
+    curriculum: '2022',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/go2/eng_1_mun_TC3GGF8A.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/mobile/h2_m_eng_1_ans_SPN18U61.png',
+    rights: UNCHECKED,
+  },
   // 국사편찬위원회 한국사능력검정시험 시험자료실의 회차별 심화 문제지·정답표
   ...HIST_SESSIONS.map((n): Exam => ({
     year: HIST_SESSION_YEAR[n],

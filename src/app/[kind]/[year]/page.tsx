@@ -26,6 +26,9 @@ const JUNE_2026_GRADE2_SUBJECTS = ['korean', 'math', 'english', 'history', 'inte
 // 2026년 9월 고1 학력평가 영역. 문항이 없는 과목은 '준비 중'으로 표시한다.
 const SEPT_2026_GRADE1_SUBJECTS = ['korean', 'math', 'english', 'history', 'integrated-social', 'integrated-science'] as const;
 
+// 2026년 9월 고2 학력평가 영역. 문항이 없는 과목은 '준비 중'으로 표시한다.
+const SEPT_2026_GRADE2_SUBJECTS = ['korean', 'math', 'english', 'history', 'integrated-social', 'integrated-science'] as const;
+
 const MIDDLE_GED_PENDING_SUBJECTS = ['영어', '사회', '과학', '도덕', '기술·가정', '체육', '음악', '미술', '정보'];
 
 const HIGH_GED_SUBJECT_SECTIONS = [
@@ -116,7 +119,9 @@ export default async function Page({ params }: { params: Promise<Params> }) {
           ? [...JUNE_2026_GRADE2_SUBJECTS]
           : examYear.kind === 'grade1-sept' && examYear.year === 2026
             ? [...SEPT_2026_GRADE1_SUBJECTS]
-            : [];
+            : examYear.kind === 'grade2-sept' && examYear.year === 2026
+              ? [...SEPT_2026_GRADE2_SUBJECTS]
+              : [];
   const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
   const showHighGedSubjects = examYear.kind === 'ged-high-1' && examYear.year === 2026;
   const subjectSections = showHighGedSubjects ? HIGH_GED_SUBJECT_SECTIONS : SUBJECT_SECTIONS;

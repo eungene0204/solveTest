@@ -51,7 +51,9 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     continue;
   }
   const [, year, kind, subject] = id.match(/^(\d{4})-(\w+?)-([a-z0-9-]+)-\d+$/);
-  const local = `${cacheDir}/${year}-${subject}.pdf`;
+  // 회차 종류까지 붙은 사본(<년도>-<종류>-<과목>.pdf)이 있으면 우선한다. 같은 과목명을 쓰는 다른 회차의 사본과 겹치지 않게 한다.
+  const kindLocal = `${cacheDir}/${year}-${kind}-${subject}.pdf`;
+  const local = existsSync(kindLocal) ? kindLocal : `${cacheDir}/${year}-${subject}.pdf`;
   const url = existsSync(local) ? local : paperUrl(year, kind, subject);
   if (!url) {
     console.log(`건너뜀 ${id}: exams.ts에 paperUrl 없음`);
