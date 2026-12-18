@@ -11,7 +11,7 @@ const visibleExamLimit = 5;
 const examGroupPriority = new Map([
   ['수능', 0],
   ['평가원 모의평가', 1],
-  ['고1·고2·고3 모의고사', 2],
+  ['전국연합학력평가', 2],
 ]);
 
 function ExamLinks({ links }: { links: { href: string; label: string }[] }) {
@@ -47,7 +47,7 @@ export default function Home() {
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
     },
     {
-      title: '고1·고2·고3 모의고사',
+      title: '전국연합학력평가',
       links: years
         .filter((exam) => exam.kind === 'grade1-sept' || exam.kind === 'grade2-sept' || exam.kind === 'grade2-june' || exam.kind === 'grade3-july')
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),

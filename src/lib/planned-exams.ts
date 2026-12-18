@@ -22,7 +22,7 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
     ],
   },
   {
-    title: '고1·고2·고3 모의고사',
+    title: '전국연합학력평가',
     exams: [
       { slug: '2026-09-grade2', kind: 'grade2-sept', year: 2026, title: '2026년 9월 고2 전국연합학력평가' },
       { slug: '2026-09-grade1', kind: 'grade1-sept', year: 2026, title: '2026년 9월 고1 전국연합학력평가' },
