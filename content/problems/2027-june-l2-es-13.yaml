@@ -1,0 +1,72 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 13
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.614, 0.497, 0.9015]
+problem:
+  body: B의 일정을 <보기>에서 찾아 순서대로 바르게 배열한 것은?
+  conditions:
+  - "A: Rosa, ¿qué vas a hacer por la mañana?"
+  - "B: Tengo que ir a la peluquería, pero después de comer un bocadillo. Es que todavía no he desayunado."
+  - "A: Pues, ¿quedamos esta tarde? Estoy libre."
+  - "B: Vale, a las tres. ¿Qué hacemos? A ver... ¿Por qué no vamos al centro comercial? Necesito un bolso."
+  - "A: Estupendo. Y yo quiero una falda."
+  - <보기> a. 샌드위치를 먹는 그림, b. 미용실에서 머리를 손질받는 그림, c. 가게에서 가방을 고르는 그림
+  passage: 2027-june-l2-es-13
+  passageOnly: true
+  choices:
+  - a-b-c
+  - a-c-b
+  - b-a-c
+  - c-a-b
+  - c-b-a
+format: choice
+answer:
+  choice: 1
+  value: a-b-c
+status: published
+difficulty: standard
+concepts:
+- label: 일정의 순서
+  course2015: 스페인어Ⅰ
+hint: B의 첫 대답에 나오는 después de의 뜻을 확인하고, 그 뒤에 어떤 일이 오는지 보자.
+translation: |-
+  A: 로사, 오전에 뭐 할 거야?
+
+  B: 미용실에 가야 하는데, 샌드위치를 먹고 나서 갈 거야. 아직 아침을 안 먹었거든.
+
+  A: 그럼 오늘 오후에 만날까? 나 시간 있어.
+
+  B: 좋아, 3시에. 뭐 할까? 어디 보자... 쇼핑몰에 가는 게 어때? 나 가방이 필요해.
+
+  A: 아주 좋아. 나는 치마를 사고 싶어.
+firstIdea: 대화에 나온 차례가 아니라 실제로 하는 차례를 물었다. 시간을 나타내는 말을 표시하며 읽는다.
+steps:
+- title: 오전의 일
+  body: B는 미용실에 가야 하지만 ‘샌드위치를 먹은 뒤에(después de comer un bocadillo)’ 간다고 했다. 따라서 a가 b보다 먼저이다.
+  why: 아직 아침을 먹지 않았다는 말이 이유를 알려 준다.
+- title: 오후의 일
+  body: 3시에 A를 만나 가방을 사러 쇼핑몰에 간다. c가 마지막이다. 순서는 a-b-c이므로 답은 ①이다.
+  why: esta tarde(오늘 오후)와 a las tres(3시에)가 시간을 나타낸다.
+pitfalls:
+- 미용실을 먼저 말했기 때문에 b를 맨 앞에 두어 ③을 고르기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 힌트의 순서 암시 삭제."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

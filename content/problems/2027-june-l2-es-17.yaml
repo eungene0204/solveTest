@@ -1,0 +1,74 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 17
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.7207, 0.908, 0.9021]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "A: ¡Cuánto tiempo sin verte, Luis! Dicen que has estado en el hospital. ¿\\_\\_\\_\\_?"
+  - "B: Ahora estoy mucho mejor. Gracias por preguntar."
+  - "A: ¡Qué bien! Entonces, ¿vuelves a la escuela esta semana?"
+  - "B: Sí, ya estoy listo para volver."
+  - <보기> a. Cómo te sientes, b. Qué plan tienes, c. Cómo te encuentras, d. Cuándo vas a hacerlo
+  passage: 2027-june-l2-es-17
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: standard
+concepts:
+- label: 안부 묻기
+  course2015: 스페인어Ⅰ
+hint: B의 대답 Ahora estoy mucho mejor가 무엇에 대한 대답인지 생각하고 <보기>를 하나씩 넣어 보자.
+translation: |-
+  A: 정말 오랜만이야, 루이스! 네가 병원에 있었다고 하던데. \_\_\_\_?
+
+  B: 지금은 훨씬 나아졌어. 물어봐 줘서 고마워.
+
+  A: 잘됐다! 그럼 이번 주에 학교에 돌아와?
+
+  B: 응, 이제 돌아갈 준비가 됐어.
+
+  보기: a. 몸이 어때, b. 무슨 계획이 있어, c. 상태가 어때, d. 언제 그것을 할 거야
+firstIdea: 대답을 보면 질문을 알 수 있다. B는 지금의 상태를 말했다.
+steps:
+- title: 대답에서 질문 찾기
+  body: B는 ‘지금은 훨씬 나아졌어’라고 했다. A는 병원에 있었던 B의 몸 상태를 물은 것이다.
+  why: 여기서 mejor는 bien의 비교급이다. estar mejor는 ‘(몸 상태가) 더 좋다’라는 뜻이다.
+- title: 보기 확인
+  body: a. Cómo te sientes와 c. Cómo te encuentras는 모두 몸이나 기분의 상태를 묻는다. 답은 ②이다.
+  why: encontrarse는 ‘(어떤 상태에) 있다’라는 뜻으로도 쓴다.
+- title: 나머지 확인
+  body: b는 계획을, d는 할 시기를 묻는다.
+  why: ‘훨씬 나아졌다’는 대답과 이어지지 않는다.
+pitfalls:
+- encontrar를 ‘찾다, 만나다’로만 알고 있으면 c를 지우기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: mejor의 설명 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

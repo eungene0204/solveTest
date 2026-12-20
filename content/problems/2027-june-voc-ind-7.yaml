@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: june
+  subject: voc-ind
+  part: elective
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.6526, 0.497, 0.9018]
+problem:
+  body: "다음 제품 설명서의 (가)~(다)에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] (자료: 얼굴 인식 디지털 도어락의 제품 설명서. (가) 200만 화소 고화질 독일산 카메라 채택. (나) 고내구성 스테인리스 재질의 손잡이(ASTM A370 시험 기준 준수). (다) 제품 인증: KC 마크와 인증 번호 △-R-iRY-IFP-7xxx.)"
+  conditions:
+  - ㄱ. (가)에서 카메라를 생산한 나라의 국가 표준은 NF이다.
+  - ㄴ. (나)에서 손잡이 재질은 미국 기계 학회의 시험 기준을 준수하였다.
+  - ㄷ. (다)의 제품 인증은 우리나라의 보건, 환경, 안전, 품질 등 분야별 인증을 단일화한 국가 통합 인증이다.
+  passage: 2027-june-voc-ind-7
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 표준과 제품 인증
+  course2015: 공업 일반
+hint: 나라 이름, 시험 기준의 영문 약자, 인증 마크를 차례로 확인하자. 영문 약자는 어느 나라, 어느 기관의 것인지 떠올려 보자.
+firstIdea: 자료의 (가)는 생산국, (나)는 시험 기준, (다)는 인증 마크를 보여 준다. 각 약자의 주인을 정확히 짝짓는다.
+steps:
+- title: 카메라의 생산국
+  body: 카메라는 독일산이고 독일의 국가 표준은 DIN이다. NF는 프랑스의 국가 표준이므로 ㄱ은 틀리다.
+  why: 국가 표준에는 한국 KS, 일본 JIS, 미국 ANSI, 영국 BS 등이 있다.
+- title: 손잡이의 시험 기준
+  body: ASTM은 미국 재료 시험 협회의 표준이다. 미국 기계 학회의 표준은 ASME이므로 ㄴ은 틀리다.
+  why: 둘 다 단체가 정한 단체 표준이지만 정한 곳이 다르다.
+- title: 인증 마크
+  body: (다)는 KC 마크로, 분야별로 나뉘어 있던 법정 강제 인증을 하나로 합친 국가 통합 인증이다. ㄷ만 옳으므로 답은 ②이다.
+  why: KC는 하나의 마크로 안전, 보건, 환경, 품질 등의 인증을 나타내도록 만들었다.
+pitfalls:
+- ASTM과 ASME는 모두 AS로 시작하는 미국 단체 표준이라 헷갈린다. 손잡이의 ‘재질’에 관한 시험이므로 재료(Materials)를 떠올리자.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 공업 일반 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

@@ -1,0 +1,74 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.3348, 0.908, 0.5314]
+problem:
+  body: 밑줄 친 부분과 유사한 의미로 바꾸어 쓸 수 있는 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "A: Oficina del abogado García. ¿Diga?"
+  - "B: Buenos días, ¿puedo hablar con el señor García, por favor?"
+  - "A: ¿⟪De parte de quién⟫?"
+  - "B: Soy Pablo Gómez Rodríguez, un viejo amigo suyo."
+  - <보기> a. Quién llama, b. De quién es, c. Con quién hablo, d. Con quién está
+  passage: 2027-june-l2-es-15
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: standard
+concepts:
+- label: 전화 표현
+  course2015: 스페인어Ⅰ
+hint: B가 밑줄 친 질문에 무엇을 알려 주었는지 보자. <보기> 가운데 같은 대답을 들을 수 있는 질문을 고르면 된다.
+translation: |-
+  A: 가르시아 변호사 사무실입니다. 여보세요?
+
+  B: 안녕하세요, 가르시아 씨와 통화할 수 있을까요?
+
+  A: ⟪De parte de quién⟫?
+
+  B: 저는 파블로 고메스 로드리게스이고 그의 오랜 친구입니다.
+
+  보기: a. 누가 전화하시나요, b. 누구의 것인가요, c. 제가 누구와 통화하고 있나요, d. 그는 누구와 함께 있나요
+firstIdea: 밑줄 친 말의 뜻은 바로 뒤의 대답에서 드러난다. B는 자기 이름을 말했다.
+steps:
+- title: 밑줄 친 말의 뜻
+  body: ¿De parte de quién?은 전화를 건 사람이 누구인지 묻는 말이다. B가 이름으로 답한 것이 근거이다.
+  why: 글자 그대로는 ‘누구의 편에서 온 전화인가요?’라는 뜻이다.
+- title: 보기 확인
+  body: a. Quién llama는 ‘누가 전화하시나요’, c. Con quién hablo는 ‘제가 누구와 통화하고 있나요’로 둘 다 전화한 사람의 이름을 묻는다. 답은 ②이다.
+  why: hablo의 주어는 전화를 받은 A이다.
+- title: 나머지 확인
+  body: b. De quién es는 물건의 주인을, d. Con quién está는 함께 있는 사람을 묻는다.
+  why: 전화한 사람의 이름을 묻는 말이 아니다.
+pitfalls:
+- 밑줄 친 말과 똑같이 De와 quién이 들어 있는 b를 고르기 쉽다. 모양이 아니라 쓰임을 비교한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

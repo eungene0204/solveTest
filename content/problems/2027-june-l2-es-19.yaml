@@ -1,0 +1,83 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 19
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.3575, 0.497, 0.6115]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?
+  conditions:
+  - (En el hotel)
+  - "A: Disculpe, en mi habitación se oye mucho ruido."
+  - "B: \\_\\_\\_\\_. Hay obras en la calle."
+  - "A: Ya veo. Pues, ¿qué puedo hacer?"
+  - "B: ¿Quiere cambiar de habitación?"
+  - "A: \\_\\_\\_\\_, si es posible."
+  - "B: \\_\\_\\_\\_. Voy a buscarle otra habitación más tranquila."
+  - <보기> a. Por supuesto, b. Sí, por favor, c. Lo siento mucho
+  passage: 2027-june-l2-es-19
+  passageOnly: true
+  choices:
+  - a-c-b
+  - b-a-c
+  - b-c-a
+  - c-a-b
+  - c-b-a
+format: choice
+answer:
+  choice: 5
+  value: c-b-a
+status: published
+difficulty: standard
+concepts:
+- label: 호텔에서의 대화
+  course2015: 스페인어Ⅰ
+hint: 빈칸마다 말하는 사람이 손님인지 직원인지 적어 보자. 그다음 바로 앞 문장이 불평인지, 질문인지, 부탁인지 확인하자.
+translation: |-
+  (호텔에서)
+
+  A: 실례합니다, 제 방에서 시끄러운 소리가 많이 들려요.
+
+  B: \_\_\_\_. 거리에서 공사를 하고 있습니다.
+
+  A: 그렇군요. 그럼 어떻게 하면 될까요?
+
+  B: 방을 바꾸시겠어요?
+
+  A: \_\_\_\_, 가능하다면요.
+
+  B: \_\_\_\_. 더 조용한 다른 방을 찾아 드리겠습니다.
+
+  보기: a. 물론입니다, b. 네, 부탁합니다, c. 정말 죄송합니다
+firstIdea: 세 빈칸은 각각 불평, 제안, 부탁에 대한 대답이다. 앞말의 종류에 맞는 대답을 고른다.
+steps:
+- title: 첫째 빈칸
+  body: 손님이 시끄럽다고 불편을 말했다. 직원은 먼저 사과하고 까닭을 설명하므로 c이다.
+  why: 뒤에 거리 공사 때문이라는 설명이 이어진다.
+- title: 둘째 빈칸
+  body: 방을 바꾸겠냐는 물음에 ‘가능하다면요’가 이어진다. 손님이 받아들이는 말인 b가 알맞다.
+  why: por favor는 부탁할 때 덧붙이는 말이다.
+- title: 셋째 빈칸
+  body: 직원이 부탁을 들어주며 다른 방을 찾아보겠다고 한다. a가 알맞다. 순서는 c-b-a이므로 답은 ⑤이다.
+  why: por supuesto는 ‘물론입니다’라는 뜻이다.
+pitfalls:
+- Por supuesto는 둘째 빈칸에도 어울려 보여 ④를 고르기 쉽다. 그러면 마지막 빈칸에 직원이 ‘네, 부탁합니다’라고 말하게 되어 어색하다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 해석의 조사 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

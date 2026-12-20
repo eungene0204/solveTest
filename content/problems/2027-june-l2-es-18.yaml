@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 18
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.1285, 0.497, 0.3136]
+problem:
+  body: 대화의 내용으로 보아 B의 아픈 부위가 아닌 곳은? [1점]
+  conditions:
+  - "A: Buenas tardes. ¿Qué le pasa?"
+  - "B: Doctor, me he caído de la bicicleta. Me duelen mucho el brazo derecho, la espalda y el cuello."
+  - "A: ¿No le duelen las piernas?"
+  - "B: Sí, me duele un poco la izquierda."
+  passage: 2027-june-l2-es-18
+  passageOnly: true
+  choices:
+  - 팔을 만지는 그림
+  - 뺨을 만지는 그림
+  - 다리를 만지는 그림
+  - 등을 만지는 그림
+  - 목을 만지는 그림
+format: choice
+answer:
+  choice: 2
+  value: 뺨을 만지는 그림
+status: published
+difficulty: basic
+concepts:
+- label: 신체 부위
+  course2015: 스페인어Ⅰ
+hint: B의 말에서 신체 부위를 나타내는 낱말을 모두 찾아 적고, 그림을 하나씩 지워 보자. 두 번째 대답에는 부위의 이름이 생략되어 있다.
+translation: |-
+  A: 안녕하세요. 어디가 불편하세요?
+
+  B: 선생님, 자전거에서 넘어졌어요. 오른팔과 등, 목이 많이 아파요.
+
+  A: 다리는 아프지 않으세요?
+
+  B: 아니요, 왼쪽이 조금 아파요.
+firstIdea: 아픈 곳이 아닌 것을 묻는다. 대화에 나온 부위를 빠짐없이 모은 뒤 남는 그림을 찾는다.
+steps:
+- title: 첫 번째 대답
+  body: el brazo derecho(오른팔), la espalda(등), el cuello(목)가 아프다. ①, ④, ⑤를 지운다.
+  why: doler는 아픈 부위가 주어이므로 여러 곳이면 duelen을 쓴다.
+- title: 두 번째 대답
+  body: 다리(piernas)를 묻자 la izquierda가 아프다고 했다. 앞에 나온 pierna가 생략된 ‘왼쪽 다리’이므로 ③도 지운다.
+  why: 부정 의문문에 Sí로 답하면 아프다는 뜻이다.
+- title: 답 고르기
+  body: 남은 그림은 ②의 얼굴(뺨)이다. 대화에 나오지 않으므로 답은 ②이다.
+  why: 얼굴은 cara, 뺨은 mejilla라고 한다.
+pitfalls:
+- la izquierda 뒤에 명사가 없어 다리를 빠뜨리고 ③을 고르기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

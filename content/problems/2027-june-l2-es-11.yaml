@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.2927, 0.497, 0.4264]
+problem:
+  body: 달력과 대화의 내용으로 보아 밑줄 친 부분에 해당하는 요일은?
+  conditions:
+  - 6월 달력. 1일, 8일, 15일은 L(월요일) 줄에 있고 7일, 14일, 21일은 D(일요일) 줄에 있다.
+  - "A: ¿Qué fecha es hoy?"
+  - "B: Estamos a ocho de junio."
+  - "A: Ayer fuiste al teatro, ¿no?"
+  - "B: No, ¡hombre! Fui ⟪anteayer⟫."
+  passage: 2027-june-l2-es-11
+  passageOnly: true
+  choices:
+  - lunes
+  - jueves
+  - viernes
+  - sábado
+  - domingo
+format: choice
+answer:
+  choice: 4
+  value: sábado
+status: published
+difficulty: standard
+concepts:
+- label: 날짜와 요일
+  course2015: 스페인어Ⅰ
+hint: 달력에서 오늘 날짜를 먼저 찾자. 그다음 ayer와 anteayer가 각각 며칠 전인지 세어 보자.
+translation: |-
+  A: 오늘 며칠이야?
+
+  B: 6월 8일이야.
+
+  A: 너 어제 극장에 갔지?
+
+  B: 아니야! ⟪anteayer⟫에 갔어.
+firstIdea: 요일을 묻고 있으므로 오늘의 날짜를 달력에서 짚고 거기서 거꾸로 세면 된다.
+steps:
+- title: 오늘 찾기
+  body: 오늘은 6월 8일이고 달력에서 L, 곧 월요일(lunes)이다.
+  why: 달력의 머리글자는 L 월, M 화, X 수, J 목, V 금, S 토, D 일이다.
+- title: 거꾸로 세기
+  body: ayer는 어제, anteayer는 그저께이다. 8일의 이틀 전은 6일이고 토요일(sábado)이므로 답은 ④이다.
+  why: ante-는 ‘앞’이라는 뜻이어서 ‘어제의 앞날’이 된다.
+pitfalls:
+- ayer만 보고 어제인 일요일을 고르기 쉽다. B는 어제가 아니라고 했다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

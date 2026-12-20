@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 8
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.5528, 0.908, 0.6948]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "A: ¿Qué quiere tomar, señor?"
+  - "B: Un café con leche."
+  - "A: ¿\\_\\_\\_\\_?"
+  - "B: Sí, un flan, por favor."
+  passage: 2027-june-l2-es-8
+  passageOnly: true
+  choices:
+  - Me ayuda
+  - Cómo está
+  - Desea algo más
+  - Cuánto es en total
+  - Puede traerme la cuenta
+format: choice
+answer:
+  choice: 3
+  value: Desea algo más
+status: published
+difficulty: basic
+concepts:
+- label: 식당에서 쓰는 표현
+  course2015: 스페인어Ⅰ
+hint: B의 마지막 대답을 먼저 읽자. ‘네’라고 한 뒤 디저트 이름을 말했다. 어떤 질문에 이렇게 답할까?
+translation: |-
+  A: 무엇을 드시겠습니까, 손님?
+
+  B: 카페라테 한 잔이요.
+
+  A: ¿\_\_\_\_?
+
+  B: 네, 플란 하나 주세요.
+firstIdea: A는 종업원, B는 손님이다. 마지막 대답이 새로운 주문이라는 점에서 앞의 질문을 거꾸로 찾는다.
+steps:
+- title: 상황 파악
+  body: B는 커피를 주문한 뒤 Sí라고 답하며 플란을 더 시켰다.
+  why: flan은 달걀과 우유로 만든 디저트이다.
+- title: 답 고르기
+  body: ¿Desea algo más?는 ‘더 필요한 것이 있으세요?’라는 뜻이므로 답은 ③이다.
+  why: algo más는 ‘그 밖의 무엇, 더’라는 뜻이다.
+- title: 다른 선택지
+  body: ① 저를 도와주시겠어요, ② 어떻게 지내세요, ④ 모두 얼마예요, ⑤ 계산서를 가져다주시겠어요라는 뜻이다.
+  why: ④와 ⑤는 손님이 할 말이다.
+pitfalls:
+- 계산과 관련된 ④, ⑤는 식당에서 자주 쓰는 말이라 고르기 쉽다. 누가 하는 말인지 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

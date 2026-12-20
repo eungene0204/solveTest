@@ -1,0 +1,77 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 14
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1285, 0.908, 0.3112]
+problem:
+  body: 상품 광고에서 언급되지 않은 것은? [1점]
+  conditions:
+  - Camisetas de talla grande
+  - ¡Perfectas para ti!
+  - "Precio: 20 euros"
+  - "Origen: Corea del Sur"
+  - "Color: gris, negro, marrón"
+  - "Cómo cuidar: lavar a mano o en lavadora con agua fría"
+  - Quedan muy bien con pantalones cortos y chaquetas.
+  passage: 2027-june-l2-es-14
+  passageOnly: true
+  choices:
+  - 가격
+  - 색상
+  - 소재
+  - 원산지
+  - 세탁 방법
+format: choice
+answer:
+  choice: 3
+  value: 소재
+status: published
+difficulty: basic
+concepts:
+- label: 광고문 읽기
+  course2015: 스페인어Ⅰ
+hint: 광고의 각 줄 앞에 있는 제목(Precio, Origen, Color, Cómo cuidar)의 뜻을 옆에 적고 선택지를 하나씩 지워 보자.
+translation: |-
+  큰 사이즈 티셔츠
+
+  당신에게 딱 맞아요!
+
+  가격: 20유로
+
+  원산지: 대한민국
+
+  색상: 회색, 검은색, 갈색
+
+  관리 방법: 손세탁 또는 찬물로 세탁기 세탁
+
+  반바지나 재킷과 아주 잘 어울립니다.
+firstIdea: 언급되지 않은 것을 찾는 문제이므로 광고에 있는 항목을 선택지에서 지워 나간다.
+steps:
+- title: 항목 확인
+  body: Precio는 가격, Origen은 원산지, Color는 색상, Cómo cuidar는 관리 방법이며 세탁하는 법이 적혀 있다. ①, ②, ④, ⑤는 모두 나온다.
+  why: lavar a mano는 손세탁, lavadora는 세탁기이다.
+- title: 답 고르기
+  body: 면이나 양모 같은 소재를 알려 주는 말은 없으므로 답은 ③이다.
+  why: 소재는 de algodón(면), de lana(양모)처럼 나타낸다.
+pitfalls:
+- Origen이나 talla의 뜻을 모르면 소재를 설명한 줄로 넘겨짚기 쉽다. talla는 옷의 치수이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

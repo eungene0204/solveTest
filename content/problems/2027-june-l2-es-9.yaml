@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 9
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.7202, 0.908, 0.9011]
+problem:
+  body: 시계와 대화의 내용으로 보아 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - 시침이 3과 4 사이(4에 가까움), 분침이 9를 가리키는 시계
+  - "A: ¿Me puedes decir la hora?"
+  - "B: Claro, \\_\\_\\_\\_."
+  - "A: ¡Uy! Ya me voy. Tengo prisa."
+  passage: 2027-june-l2-es-9
+  passageOnly: true
+  choices:
+  - es mediodía
+  - son las tres y nueve
+  - son las tres y cuarenta
+  - son las cuatro y quince
+  - son las cuatro menos cuarto
+format: choice
+answer:
+  choice: 5
+  value: son las cuatro menos cuarto
+status: published
+difficulty: basic
+concepts:
+- label: 시각 표현
+  course2015: 스페인어Ⅰ
+hint: 긴바늘이 9에 있으면 몇 분일까? 그리고 짧은바늘은 어느 숫자를 향해 가고 있는지 보자.
+translation: |-
+  A: 몇 시인지 알려 줄래?
+
+  B: 물론이지, \_\_\_\_.
+
+  A: 어머! 이제 가야겠다. 급해.
+firstIdea: 시계의 시각을 숫자로 먼저 읽고, 스페인어에서 30분이 넘은 시각을 말하는 방법으로 바꾼다.
+steps:
+- title: 시계 읽기
+  body: 짧은바늘은 3과 4 사이, 긴바늘은 9에 있으므로 3시 45분이다.
+  why: 긴바늘이 9에 있으면 45분이다.
+- title: 스페인어로 바꾸기
+  body: 30분이 넘으면 다음 시에서 남은 분을 뺀다. 4시가 되기 15분 전이므로 son las cuatro menos cuarto이고 답은 ⑤이다.
+  why: menos는 ‘빼기’, cuarto는 ‘4분의 1’, 곧 15분이다.
+- title: 다른 선택지
+  body: ① 정오이다, ② 3시 9분, ③ 3시 40분, ④ 4시 15분이다.
+  why: y는 지난 분을 더할 때 쓴다.
+pitfalls:
+- 긴바늘이 가리키는 숫자 9를 그대로 읽으면 ②가 되고, menos를 놓치면 ④를 고르기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

@@ -1,0 +1,67 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-es
+  part: elective
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.6547, 0.497, 0.9011]
+problem:
+  body: Pilar의 여행 경로로 보아 밑줄 친 부분에 해당하는 곳은?
+  conditions:
+  - "여행 경로 그림: 길을 따라 Fromista, Sahagún, León, Villavante, Astorga가 차례로 있다."
+  - "Querido Alex: ¿Qué tal? Hace seis días que hago el Camino de Santiago desde Fromista. Ayer por la noche llegué a León. Ya he pasado Sahagún y mañana voy a seguir hacia Villavante. Hoy he visitado la Casa Botines, un edificio construido por Gaudí. ¡Me encanta! Ahora estoy en un hotel que está en el centro de ⟪la ciudad⟫. Te voy a escribir en Astorga. Un besito, Pilar"
+  passage: 2027-june-l2-es-20
+  passageOnly: true
+  choices:
+  - Fromista
+  - Sahagún
+  - León
+  - Villavante
+  - Astorga
+format: choice
+answer:
+  choice: 3
+  value: León
+status: published
+difficulty: standard
+concepts:
+- label: 여행 편지 읽기
+  course2015: 스페인어Ⅰ
+hint: 편지에서 때를 나타내는 말(ayer, mañana, hoy, ahora)에 표시하고 그때 어디에 있는지 적어 보자.
+translation: |-
+  사랑하는 알렉스에게
+
+  어떻게 지내? 나는 프로미스타에서 시작해 산티아고 순례길을 걸은 지 엿새가 됐어. 어젯밤에 레온에 도착했어. 사아군은 이미 지났고, 내일은 비야반테 쪽으로 계속 갈 거야. 오늘은 가우디가 지은 건물인 카사 보티네스에 가 봤어. 정말 마음에 들어! 지금은 그 도시의 중심에 있는 호텔에 있어. 아스토르가에서 너에게 편지를 쓸게.
+
+  키스를 보내며, 필라르
+firstIdea: 밑줄 친 도시는 Pilar가 지금 있는 곳이다. 때를 나타내는 말을 따라가며 지금 머무는 곳을 찾는다.
+steps:
+- title: 때와 장소 정리
+  body: 어젯밤에 레온에 도착했고, 사아군은 이미 지났으며, 내일 비야반테 쪽으로 간다.
+  why: seguir hacia는 ‘~ 쪽으로 계속 가다’라는 뜻이다.
+- title: 답 고르기
+  body: 어젯밤 도착한 뒤 내일 떠날 예정이므로 지금 있는 도시는 레온이다. 답은 ③이다.
+  why: 오늘 들른 카사 보티네스도 레온에 있는 건물이다.
+- title: 다른 선택지
+  body: ①은 출발한 곳, ②는 지나온 곳, ④는 내일 향할 곳, ⑤는 나중에 편지를 쓸 곳이다.
+  why: 경로 그림의 차례와도 맞는다.
+pitfalls:
+- 밑줄 바로 뒤에 Astorga가 나와 ⑤를 고르기 쉽다. voy a escribir는 앞으로 할 일이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 스페인어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 첫 발상의 오해할 표현 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
