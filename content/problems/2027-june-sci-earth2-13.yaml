@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [0.092, 0.4427, 0.497, 0.6622]
+problem:
+  body: "표는 해역 A, B, C의 수심과 각 해역을 지나는 서로 다른 해파의 파장과 속도를 나타낸 것이다. A, B, C를 지나는 해파는 각각 심해파와 천해파 중 하나이다. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $10\\,\\mathrm{m/s^2}$이다.) (표: A는 수심 500 m, 파장 800 m, 속도 빈칸이다. B는 수심 15 m, 파장 500 m, 속도 ㉠ m/s이다. C는 수심 10 m, 파장 600 m, 속도 ㉡ m/s이다.)"
+  conditions:
+  - ㄱ. A의 해저면에서 물 입자는 수평 방향으로 왕복 운동을 한다.
+  - ㄴ. B를 지나는 해파의 속도는 수심의 영향을 받는다.
+  - ㄷ. ㉠은 ㉡보다 크다.
+  passage: 2027-june-sci-earth2-13
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 심해파와 천해파
+  course2015: 지구과학Ⅱ
+hint: 해역마다 수심이 파장의 몇 배인지 계산해 해파의 종류를 정하자. 종류에 따라 속도를 정하는 양이 다르다.
+firstIdea: 심해파와 천해파는 수심과 파장의 비로 구분한다. 표에 두 값이 모두 있으므로 이것부터 계산한다.
+steps:
+- title: 해파의 종류
+  body: A는 수심 500 m가 파장의 $\frac12$인 400 m보다 깊으므로 심해파이다. B는 수심 15 m가 파장의 $\frac1{20}$인 25 m보다 얕고, C는 수심 10 m가 파장의 $\frac1{20}$인 30 m보다 얕으므로 모두 천해파이다.
+  why: 수심이 파장의 $\frac12$보다 깊으면 심해파, $\frac1{20}$보다 얕으면 천해파이다.
+- title: 물 입자의 운동
+  body: 심해파의 물 입자 운동은 깊어질수록 작아져 해저면까지 닿지 않는다. 해저면에서 물 입자가 수평으로 왕복하는 것은 천해파이다. ㄱ은 틀리다.
+  why: 심해파에서는 파장의 $\frac12$보다 깊은 곳의 물이 거의 움직이지 않는다.
+- title: 속도와 답
+  body: 천해파의 속도는 수심으로 정해지므로 ㄴ은 옳다. ㉠은 $\sqrt{10\times15}\approx12.2$, ㉡은 $\sqrt{10\times10}=10$이므로 ㄷ도 옳다. 답은 ④이다.
+  why: 천해파의 속도는 $v=\sqrt{gh}$이다.
+pitfalls:
+- 파장이 긴 해파가 더 빠르다고 여겨 C가 B보다 빠르다고 보기 쉽다. 이는 심해파의 성질이고, 천해파의 속도는 파장이 아니라 수심으로 정해진다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 지구과학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·그림 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

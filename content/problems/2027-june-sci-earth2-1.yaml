@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [0.092, 0.2116, 0.497, 0.4071]
+problem:
+  body: "다음은 지진 해일에 대하여 학생 A, B, C가 나눈 대화를 나타낸 것이다. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은? (그림: 학생 A는 “지진 해일은 해저 지진에 의해 일어날 수 있어.”, 학생 B는 “지진 해일은 해안가에 피해를 줄 수 있어.”, 학생 C는 “지진 해일 경보가 발령되면 안전한 곳으로 대피해야 돼.”라고 말한다.)"
+  passage: 2027-june-sci-earth2-1
+  passageOnly: true
+  choices:
+  - A
+  - B
+  - A, C
+  - B, C
+  - A, B, C
+format: choice
+answer:
+  choice: 5
+  value: A, B, C
+status: published
+difficulty: basic
+concepts:
+- label: 지진 해일
+  course2015: 지구과학Ⅱ
+hint: 세 학생은 지진 해일의 원인, 피해, 대처를 차례로 말한다. 해저의 지형이 갑자기 바뀌면 그 위의 바닷물은 어떻게 될지부터 생각해 보자.
+firstIdea: 세 학생의 말은 서로 독립된 내용이다. 원인, 피해, 대처를 하나씩 따로 확인한다.
+steps:
+- title: 원인과 피해
+  body: 해저 지진으로 해저 지형이 갑자기 솟거나 꺼지면 그 위의 물이 움직여 지진 해일이 생긴다. 해안에 가까워지면 수심이 얕아져 파고가 높아지고 큰 피해를 줄 수 있다. A와 B는 옳다.
+  why: 지진 해일은 파장이 매우 길어 천해파로 움직이므로 수심이 얕아지면 속도가 느려지고 파고가 높아진다.
+- title: 대처와 답
+  body: 경보가 발령되면 해안에서 벗어나 높은 곳으로 대피해야 하므로 C도 옳다. 답은 ⑤이다.
+  why: 지진 해일은 여러 차례 밀려올 수 있어 경보가 풀릴 때까지 안전한 곳에 있어야 한다.
+pitfalls:
+- 지진 해일을 바람이 일으키는 폭풍 해일과 혼동해 A를 틀리다고 하기 쉽다. 폭풍 해일은 태풍처럼 강한 바람과 낮은 기압 때문에 생긴다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 지구과학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·그림 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

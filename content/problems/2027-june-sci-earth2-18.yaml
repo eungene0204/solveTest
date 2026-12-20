@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.092, 0.5508, 0.497, 0.9025]
+problem:
+  body: "그림은 위도가 다른 두 지역에서 단위 면적 위의 공기 기둥 A와 B를 나타낸 것이다. A에서 $P_1$ hPa 등압면의 고도(m)는 $z_1$이고, A와 B에서 $P_2$ hPa 등압면의 고도는 각각 $z_2$와 $z_3$이다. A와 B의 평균 온도(℃)는 각각 $T_1$과 $T_2$이고, $T_1>T_2$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 대기는 정역학 평형 상태에 있으며, 중력 가속도는 $10\\,\\mathrm{m/s^2}$, $1\\,\\mathrm{hPa}=100\\,\\mathrm{N/m^2}$이다.) [3점] (그림: 두 공기 기둥은 고도 0 m인 1000 hPa 등압면 위에 서 있다. 그 위로 $P_1$ hPa, $P_2$ hPa 등압면이 차례로 있고, 두 등압면은 A에서 B 쪽으로 갈수록 낮아진다.)"
+  conditions:
+  - ㄱ. $z_1$에서 $z_2$로 갈수록 단위 높이에 따른 기압 변화량이 크다.
+  - ㄴ. A에서 $P_1=300$이고 $z_1=10^4$이라면, 고도 0 m와 $z_1$ 사이의 공기 평균 밀도는 $0.5\,\mathrm{kg/m^3}$보다 작다.
+  - ㄷ. $(T_1-T_2)$가 작아지면, $(z_2-z_3)$는 작아진다.
+  passage: 2027-june-sci-earth2-18
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 정역학 평형과 층후
+  course2015: 지구과학Ⅱ
+hint: 높이에 따른 기압 변화량은 공기의 무엇에 비례하는지 정역학 방정식에서 찾아보자. 두 기둥의 높이 차가 생긴 까닭도 생각해 본다.
+firstIdea: 정역학 평형에서는 두 높이 사이의 기압 차이가 그 사이에 있는 공기의 무게와 같다. 보기 모두 이 관계에서 출발한다.
+steps:
+- title: 기압 변화량
+  body: 정역학 방정식 $\Delta P=-\rho g\Delta z$에서 단위 높이에 따른 기압 변화량의 크기는 $\rho g$이다. 위로 갈수록 공기의 밀도가 작아지므로 변화량도 작아진다. ㄱ은 틀리다.
+  why: 위쪽에 있는 공기일수록 누르는 공기가 적어 밀도가 작다.
+- title: 평균 밀도
+  body: 기압 차이는 $1000-300=700$ hPa $=70000\,\mathrm{N/m^2}$이다. 평균 밀도는 $\dfrac{70000}{10\times10^4}=0.7\,\mathrm{kg/m^3}$이므로 $0.5\,\mathrm{kg/m^3}$보다 크다. ㄴ은 틀리다.
+  why: 평균 밀도는 $\dfrac{\Delta P}{g\Delta z}$의 크기로 구한다.
+- title: 높이 차와 답
+  body: 두 기둥은 1000 hPa에서 $P_2$ hPa까지의 기압 차이가 같으므로 공기의 양이 같다. 기둥의 높이는 평균 온도가 높을수록 높다. 온도 차가 줄면 두 기둥의 높이 차 $z_2-z_3$도 줄어든다. ㄷ은 옳고 답은 ②이다.
+  why: 공기는 따뜻할수록 팽창하여 같은 양이라도 더 두꺼운 층을 이룬다.
+pitfalls:
+- hPa을 $\mathrm{N/m^2}$로 바꾸지 않으면 밀도가 0.007로 나와 ㄴ을 옳다고 하게 된다. 1 hPa은 100 $\mathrm{N/m^2}$이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 지구과학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·그림 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 문항 이미지만 보고 재풀이해 답 ② 일치. 평균 밀도 0.7 kg/m³ 확인.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
