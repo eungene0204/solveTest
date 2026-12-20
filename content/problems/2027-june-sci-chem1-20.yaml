@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.503, 0.5143, 0.908, 0.7721]
+problem:
+  body: "다음은 A(g)와 B(g)가 반응하여 C(g)를 생성하는 반응의 화학 반응식이다. A(g) + bB(g) → 2C(g) (b는 반응 계수) 표는 실린더에 A(g)와 B(g)를 넣고 반응을 완결시킨 실험 Ⅰ~Ⅲ에 대한 자료이다. 표: 반응 전 A(g)의 질량/B(g)의 양(mol) — Ⅰ 8 g/n, Ⅱ 4 g/2n, Ⅲ 12 g/4n. 반응 후 C(g)의 질량 — Ⅰ 9 g, Ⅱ 9 g. 반응 후 (남은 반응물의 질량(g))/(전체 기체의 부피(L))(상댓값) — Ⅰ 32, Ⅲ 15. b × [Ⅱ에서 반응 후 전체 기체의 부피(L) / Ⅲ에서 반응 후 전체 기체의 부피(L)]는? (단, 실린더 속 기체의 온도와 압력은 일정하다.)"
+  passage: 2027-june-sci-chem1-20
+  passageOnly: true
+  choices:
+  - 3/4
+  - "1"
+  - 9/8
+  - 3/2
+  - "2"
+format: choice
+answer:
+  choice: 2
+  value: "1"
+status: published
+difficulty: standard
+concepts:
+- label: "화학 반응의 양적 관계: 질량과 기체 부피"
+  course2015: 화학Ⅰ
+hint: Ⅰ과 Ⅱ에서 생성된 C가 같은 9 g이다. 한쪽에서 한 반응물이 한계 반응물이라면 다른 쪽의 한계 반응물이 무엇인지 따져 보자.
+firstIdea: Ⅱ에서 A 4 g이 한계 반응물이라고 가정하면 Ⅰ에서는 A가 8 g인데도 C가 9 g뿐이므로 B가 한계 반응물이다. 이 관계로 반응한 A와 B의 질량을 구한다.
+steps:
+- title: 한계 반응물 판단
+  body: Ⅱ에서 A가 한계 반응물이면 A 4 g이 반응하여 C 9 g이 생성된다. Ⅰ은 A가 8 g이므로 A가 한계 반응물이면 C가 18 g이어야 하는데 9 g이므로 B가 한계 반응물이다. 즉 Ⅰ에서 B n mol과 A 4 g이 반응하여 C 9 g이 생성되고 A 4 g이 남는다. 질량 보존으로 반응한 B는 9 − 4 = 5 g이다.
+  why: "질량 보존: 반응한 A와 B의 질량 합은 생성된 C의 질량과 같다."
+- title: b 구하기
+  body: A 4 g의 몰 수를 x라 하면 Ⅰ에서 B n mol이 모두 반응하므로 n = bx이고 C는 2x mol이다. Ⅰ의 반응 후 기체는 남은 A(4 g = x mol)와 C(2x mol)로 3x mol이며 남은 반응물은 4 g이다. 부피를 V = k × (몰 수)로 두면 4 / (3kx) = 32에서 kx = 1/24이다. Ⅲ에서는 A 12 g(3x mol)과 B 4n = 4bx mol이 있고, A가 한계 반응물이라 B가 bx mol(= n mol, 5 g) 남으며 C는 6x mol이다. 따라서 5 / (k(b + 6)x) = 15에서 kx(b + 6) = 1/3이므로 b + 6 = 8, b = 2이다.
+  why: 상댓값이므로 비례 상수 k는 두 식을 연립하면서 소거된다.
+- title: 답 구하기
+  body: b = 2이다. Ⅱ에서는 A 4 g(x mol)이 모두 반응하고 B는 2n = 4x mol 중 2x mol이 반응하여 2x mol이 남으며 C는 2x mol이 생성되어 전체 기체는 4x mol이다. Ⅲ에서는 B 2x mol과 C 6x mol로 전체 기체가 8x mol이다. 따라서 b × (Ⅱ / Ⅲ) = 2 × 4x/8x = 1이고 답은 ②이다.
+  why: 같은 온도와 압력에서 부피는 기체의 몰 수에 비례한다.
+pitfalls:
+- Ⅱ에서 반응 후 전체 기체의 부피를 C만으로 세기 쉽다. 남은 B 2x mol도 기체이므로 포함해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(해설 작성 후 같은 세션에서 재검토)
+  date: 2026-12-20
+  note: 해설을 쓴 같은 세션에서 크롭 이미지와 본문·조건·선택지를 다시 대조하고(텍스트 층은 첨자가 빠져 이미지로 직접 읽음), 풀이 결론이 정답표와 일치하는지 확인함. 작성과 분리된 새 맥락 검수는 아님.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

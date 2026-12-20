@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-bio1
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [0.503, 0.6625, 0.908, 0.9028]
+problem:
+  body: "표 (가)는 사람의 체세포 세포 주기에서 나타나는 3가지 특징을, (나)는 (가)의 특징 중 사람의 체세포 세포 주기의 G₂기, Ⅰ, Ⅱ에서 나타나는 특징의 개수를 나타낸 것이다. Ⅰ과 Ⅱ는 M기(분열기)와 S기를 순서 없이 나타낸 것이다. (가) 특징: ◦ 간기에 속한다. ◦ 염색 분체의 분리가 일어난다. ◦ ㉠핵에서 DNA 복제가 일어난다. (나) G₂기 ⓐ, Ⅰ 1, Ⅱ 2. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - ㄱ. ⓐ는 0이다.
+  - ㄴ. Ⅰ 시기의 세포에는 뉴클레오솜이 있다.
+  - ㄷ. Ⅱ 시기에 특징 ㉠이 나타난다.
+  passage: 2027-june-sci-bio1-6
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: "세포 주기: 간기와 분열기의 특징"
+  course2015: 생명과학Ⅰ
+hint: M기와 S기 각각에 세 특징 중 몇 개가 해당하는지 세어, 1개와 2개로 Ⅰ과 Ⅱ를 정해 보자.
+firstIdea: M기는 간기가 아니고 염색 분체 분리가 일어나므로 1개이다. S기는 간기이고 DNA 복제가 일어나므로 2개이다.
+steps:
+- title: Ⅰ, Ⅱ 정하기
+  body: M기는 염색 분체의 분리만 해당하여 1개, S기는 간기에 속하고 DNA 복제가 일어나 2개이다. 따라서 Ⅰ은 M기, Ⅱ는 S기이다.
+  why: DNA 복제는 S기, 염색 분체 분리는 M기에 일어난다.
+- title: ⓐ와 ㄱ
+  body: G₂기는 간기에 속하므로 해당하는 특징이 1개이다. ⓐ = 1이므로 ㄱ은 틀리다.
+  why: G₁기, S기, G₂기가 간기이다.
+- title: ㄴ, ㄷ과 답
+  body: "ㄴ: 모든 시기의 세포에 DNA와 히스톤이 있어 뉴클레오솜이 있다(옳음). ㄷ: Ⅱ는 S기이므로 핵에서 DNA 복제(㉠)가 일어난다(옳음). 답은 ④이다."
+  why: 뉴클레오솜은 DNA가 히스톤 단백질을 감은 구조이다.
+pitfalls:
+- G₂기를 간기가 아니라 분열 준비 단계로 보아 ⓐ를 0으로 읽기 쉽다. G₂기는 간기에 속한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 생명과학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(해설 작성 후 같은 세션에서 재검토)
+  date: 2026-12-20
+  note: 해설을 쓴 같은 세션에서 크롭 이미지(그래프·표·그림은 확대해서)와 본문·조건·선택지를 다시 대조하고, 풀이 결론이 정답표와 일치하는지 확인함. 작성과 분리된 새 맥락 검수는 아님.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

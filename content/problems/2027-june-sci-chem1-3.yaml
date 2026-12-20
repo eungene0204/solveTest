@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [0.092, 0.7427, 0.497, 0.903]
+problem:
+  body: "표는 실린더에 C₅H₄(g)와 O₂(g)를 넣고 반응을 완결시켰을 때, 반응 전과 후 실린더에 존재하는 물질에 대한 자료이다. 반응 전과 후 실린더 속 기체의 부피(L)는 각각 V₁과 V₂이다. 표: 물질의 양(mol) 반응 전 — C₅H₄(g) 1, O₂(g) n, CO₂(g) 0, H₂O(g) 0 / 반응 후 — O₂(g) 4, CO₂(g) 5. n × (V₂/V₁)는? (단, 실린더 속 기체의 온도와 압력은 일정하다.) [3점]"
+  passage: 2027-june-sci-chem1-3
+  passageOnly: true
+  choices:
+  - "6"
+  - "8"
+  - "9"
+  - "10"
+  - "12"
+format: choice
+answer:
+  choice: 4
+  value: "10"
+status: published
+difficulty: standard
+concepts:
+- label: 화학 반응의 양적 관계
+  course2015: 화학Ⅰ
+hint: C₅H₄(g)의 연소 반응식을 완성하고, 반응 후 CO₂의 양으로 반응한 C₅H₄과 O₂의 양을 구해 보자.
+firstIdea: 반응식 C₅H₄ + 6O₂ → 5CO₂ + 2H₂O를 쓰고, 표의 CO₂ 5 mol로 C₅H₄이 모두 반응했음을 확인한다.
+steps:
+- title: 반응식과 양 구하기
+  body: C₅H₄ + 6O₂ → 5CO₂ + 2H₂O이다. 반응 후 CO₂가 5 mol이므로 C₅H₄ 1 mol이 모두 반응하고 O₂ 6 mol이 소모되었다. 반응 후 O₂가 4 mol 남았으므로 n = 6 + 4 = 10이다.
+  why: 계수비는 물질의 몰비와 같다.
+- title: 부피비 구하기
+  body: 반응 전 기체는 1 + 10 = 11 mol이고, 반응 후는 O₂ 4 mol, CO₂ 5 mol, H₂O 2 mol로 모두 11 mol이다. 온도와 압력이 일정하면 부피는 몰수에 비례하므로 V₂/V₁ = 1이다.
+  why: 이 반응은 반응 전후 기체의 전체 몰수가 같다.
+- title: 답 구하기
+  body: n × V₂/V₁ = 10 × 1 = 10이므로 ④이다.
+  why: 기체의 부피는 온도와 압력이 같으면 몰수에 비례한다.
+pitfalls:
+- H₂O(g)의 양을 빠뜨리면 반응 후 몰수가 9가 되어 부피비를 잘못 구한다. 반응 후에 생성된 H₂O 2 mol도 세어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(해설 작성 후 같은 세션에서 재검토)
+  date: 2026-12-20
+  note: 해설을 쓴 같은 세션에서 크롭 이미지와 본문·조건·선택지를 다시 대조하고(텍스트 층은 첨자가 빠져 이미지로 직접 읽음), 풀이 결론이 정답표와 일치하는지 확인함. 작성과 분리된 새 맥락 검수는 아님.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.092, 0.5898, 0.497, 0.9031]
+problem:
+  body: "다음은 t ℃, 1기압에서 실린더 (가)와 (나)에 들어 있는 X(g)~Z(g)에 대한 자료이다. X~Z는 CH₄, C₂H₂, C₃H₆을 순서 없이 나타낸 것이다. (가)에는 X(g) a mol, (나)에는 Y(g) b mol과 Z(g) c mol이 들어 있다. ◦ (가)와 (나)에 들어 있는 전체 기체의 밀도는 같다. ◦ 분자량은 Y > Z이다. ◦ 전체 원자 수 비는 (가) : (나) = 12 : 17이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, H, C의 원자량은 각각 1, 12이다.) [3점]"
+  conditions:
+  - ㄱ. X는 CH₄이다.
+  - ㄴ. a = 3b이다.
+  - "ㄷ. 전체 기체의 부피비는 (가) : (나) = 9 : 8이다."
+  passage: 2027-june-sci-chem1-18
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 아보가드로 법칙과 기체의 밀도·원자 수
+  course2015: 화학Ⅰ
+hint: 같은 온도와 압력에서 밀도가 같으면 평균 분자량이 같다. CH₄, C₂H₂, C₃H₆의 분자량을 구해 X가 Y와 Z 사이에 있어야 함을 이용해 보자.
+firstIdea: (나)의 평균 분자량이 X의 분자량과 같아야 하므로 X의 분자량은 Y와 Z 사이이다. 분자량은 CH₄ 16, C₂H₂ 26, C₃H₆ 42이다.
+steps:
+- title: X, Y, Z 정하기
+  body: 밀도가 같으므로 (가)의 분자량과 (나)의 평균 분자량이 같다. 평균은 Y와 Z 사이의 값이므로 X는 분자량이 중간인 C₂H₂(26)이다. Y > Z이므로 Y는 C₃H₆(42), Z는 CH₄(16)이다.
+  why: 같은 T, P에서 기체의 밀도는 분자량에 비례한다.
+- title: "b : c 구하기"
+  body: "(나)의 평균 분자량이 26이므로 (42b + 16c) / (b + c) = 26이다. 정리하면 16b = 10c, 즉 b : c = 5 : 8이다."
+  why: 분자량의 평균은 몰 수로 가중하여 구한다.
+- title: a 구하기
+  body: "전체 원자 수는 (가)에서 4a(C₂H₂ 분자당 4개), (나)에서 9b + 5c이다. b = 5k, c = 8k라 하면 (나)는 85k이다. 4a : 85k = 12 : 17에서 a = 15k = 3b이다."
+  why: C₃H₆은 원자 9개, CH₄은 원자 5개이다.
+- title: 보기 판단
+  body: "ㄱ: X는 C₂H₂이므로 틀리다. ㄴ: a = 15k = 3 × 5k = 3b이므로 옳다. ㄷ: 같은 T, P에서 부피비는 전체 몰 수의 비이므로 (가) : (나) = 15k : 13k = 15 : 13이다(틀림). 답은 ②이다."
+  why: 부피비는 몰 수의 비와 같다.
+pitfalls:
+- X를 CH₄(가장 간단한 분자)로 먼저 놓고 시작하면 평균 분자량 조건을 만족하는 Y, Z를 찾을 수 없다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(해설 작성 후 같은 세션에서 재검토)
+  date: 2026-12-20
+  note: 해설을 쓴 같은 세션에서 크롭 이미지와 본문·조건·선택지를 다시 대조하고(텍스트 층은 첨자가 빠져 이미지로 직접 읽음), 풀이 결론이 정답표와 일치하는지 확인함. 작성과 분리된 새 맥락 검수는 아님.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

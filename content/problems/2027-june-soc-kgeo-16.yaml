@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: soc-kgeo
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [0.092, 0.1285, 0.497, 0.3474]
+problem:
+  body: 다음 <조건>만을 고려하여 데이터 센터 입지를 선정하고자 할 때, 가장 적합한 후보지를 고른 것은?
+  passage: 2027-june-soc-kgeo-16
+  passageOnly: true
+  choices:
+  - A
+  - B
+  - C
+  - D
+  - E
+format: choice
+answer:
+  choice: 2
+  value: B
+status: published
+difficulty: standard
+concepts:
+- label: "자료 분석: 데이터 센터 입지 선정"
+  course2015: 한국지리
+hint: 조건1은 세 기준을 모두 만족해야 한다. 표에서 후보지를 하나씩 세 기준으로 걸러 낸 뒤, 남은 후보 중 조건2를 적용하자.
+firstIdea: 후보 A~E를 신·재생 에너지 발전량 400 GWh 초과, 재해 위험 지구 수 10개 미만, 폭염 일수 200일 미만으로 걸러 남은 후보 중 인구 밀도가 가장 낮은 곳을 고른다.
+steps:
+- title: 조건1 적용
+  body: A는 폭염 일수가 208일로 200일 이상이어서 탈락한다. C는 발전량이 285 GWh로 400 GWh 이하여서 탈락한다. D는 재해 위험 지구 수가 14개로 10개 이상이어서 탈락한다. B(830, 8, 178)와 E(481, 1, 148)는 세 기준을 모두 만족한다.
+  why: AND 조건은 하나라도 어기면 탈락한다.
+- title: 조건2 적용
+  body: 남은 B와 E의 인구 밀도는 각각 64명/km²와 306명/km²이다. 인구 밀도가 가장 낮은 B가 선택된다. 답은 ②이다.
+  why: 지도의 지역 위치는 조건과 관계가 없다.
+- title: 검산
+  body: C의 인구 밀도(65)는 B보다 높고 조건1을 만족하지 못하므로 선택 대상이 아니다.
+  why: 인구 밀도가 가장 낮은 후보를 바로 고르면 안 된다. 조건1을 먼저 걸러야 한다.
+pitfalls:
+- 인구 밀도가 가장 낮은 후보를 먼저 찾으면 B(64)와 C(65)가 헷갈린다. C는 조건1에서 탈락하므로 조건1을 먼저 적용해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 한국지리 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(해설 작성 후 같은 세션에서 재검토)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
