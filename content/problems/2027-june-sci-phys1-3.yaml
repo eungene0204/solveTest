@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [0.092, 0.7044, 0.497, 0.9023]
+problem:
+  body: 다음은 두 가지 핵반응이다. (가) $^{2}_{1}\mathrm{H}+{}^{2}_{1}\mathrm{H}\to{}^{3}_{2}\mathrm{He}+{}^{1}_{0}\mathrm{n}+3.27\,\mathrm{MeV}$ (나) $^{3}_{1}\mathrm{H}+{}^{3}_{2}\mathrm{He}\to\boxed{㉠}+{}^{1}_{1}\mathrm{H}+{}^{1}_{0}\mathrm{n}+12.1\,\mathrm{MeV}$ 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. (가)에서 질량수가 작은 원자핵이 결합하여 질량수가 큰 원자핵이 생성된다.
+  - ㄴ. ㉠의 중성자수는 2이다.
+  - ㄷ. 질량 결손은 (가)에서가 (나)에서보다 크다.
+  passage: 2027-june-sci-phys1-3
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 핵반응과 질량 결손
+  course2015: 물리학Ⅰ
+hint: 핵반응식 양변에서 질량수의 합과 원자 번호의 합이 각각 같다는 보존 법칙으로 ㉠을 정하고, 방출 에너지와 질량 결손의 관계를 보자.
+firstIdea: 질량수와 전하량(원자 번호) 보존으로 ㉠의 원소를 정한 뒤, 방출된 에너지의 크기를 질량 결손과 연결한다.
+steps:
+- title: ㉠ 구하기
+  body: (나)에서 질량수의 합은 3+3=6이므로 ㉠의 질량수는 6−1−1=4이고, 원자 번호의 합은 1+2=3이므로 ㉠의 원자 번호는 3−1−0=2이다. ㉠은 $^{4}_{2}\mathrm{He}$이고 중성자수는 4−2=2이다. ㄴ은 옳다.
+  why: 질량수와 원자 번호는 핵반응 전후에 보존된다.
+- title: ㄱ, ㄷ 판단
+  body: (가)는 질량수 2인 두 원자핵이 합쳐져 질량수 3인 원자핵이 되는 핵융합 반응이다. ㄱ은 옳다. 질량 결손에 의해 에너지가 방출되므로 방출 에너지가 클수록 질량 결손이 크다. (가)는 3.27 MeV, (나)는 12.1 MeV이므로 질량 결손은 (나)에서가 더 크다. ㄷ은 옳지 않다.
+  why: 방출 에너지는 $E=\Delta m c^2$이다.
+- title: 결론
+  body: ㄱ, ㄴ이 옳으므로 답은 ④이다.
+  why: 옳은 보기의 조합이 ④이다.
+pitfalls:
+- 질량 결손을 방출 에너지로 비교하지 않고 (가)가 더 크다고 보면 ㄷ을 옳게 판단해 ⑤를 고르게 된다. 질량 결손은 방출 에너지(3.27 MeV, 12.1 MeV)로 비교한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

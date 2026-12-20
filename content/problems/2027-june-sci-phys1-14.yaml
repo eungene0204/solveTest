@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [0.092, 0.6551, 0.497, 0.9025]
+problem:
+  body: 그림 (가)는 시간 $t=0$일 때, 마찰이 없는 수평면에서 물체 A, C가 정지해 있는 물체 B를 향해 각각 등속도 운동을 하는 모습을 나타낸 것이다. 이때 A는 $x=0$에서 속력 $v$로 $+x$방향으로, C는 $x=6d$에서 $-x$방향으로 운동하고, B는 $x=4d$에 정지해 있다. 그림 (나)는 A의 속도를 $t$에 따라 나타낸 것으로, A의 속도는 $3t_0$까지 $v$이고 이후 $-\dfrac{v}{3}$이다. $t=t_0$일 때, $x=4d$에서 B와 C는 충돌하여 한 덩어리가 되어 등속도 운동을 한다. 한 덩어리가 된 B, C는 $x=3d$에서 A와 충돌하여 한 덩어리가 되어 등속도 운동을 한다. A, B의 질량은 각각 $m_\mathrm{A}$, $m_\mathrm{B}$이다. $\dfrac{m_\mathrm{B}}{m_\mathrm{A}}$는? (단, 물체는 동일 직선상에서 운동하고, 물체의 크기는 무시한다.) [3점]
+  passage: 2027-june-sci-phys1-14
+  passageOnly: true
+  choices:
+  - "3"
+  - "4"
+  - "5"
+  - "6"
+  - "7"
+format: choice
+answer:
+  choice: 4
+  value: "6"
+status: published
+difficulty: hard
+concepts:
+- label: 운동량 보존과 충돌
+  course2015: 물리학Ⅰ
+hint: 그래프에서 A의 속력 $v$를 길이와 시간($d$, $t_0$)으로 나타내고, 같은 방법으로 충돌 전후의 위치와 시간에서 C와 합쳐진 물체의 속도를 구한 뒤 충돌마다 운동량 보존을 쓰자.
+firstIdea: 위치-시간 정보로 각 물체의 속도를 $d$, $t_0$로 구한 뒤, 두 번의 충돌에서 운동량 보존식을 세워 질량비를 구한다.
+steps:
+- title: 속도 구하기
+  body: A는 $t=0$에 $x=0$, $t=3t_0$에 $x=3d$이므로 $v=\dfrac{d}{t_0}$이다. C는 $t=0$에 $x=6d$, $t=t_0$에 $x=4d$이므로 속력은 $\dfrac{2d}{t_0}=2v$이고 $-x$방향이다. B와 C가 합쳐진 물체는 $t=t_0$에 $x=4d$, $t=3t_0$에 $x=3d$이므로 속도는 $-\dfrac{d}{2t_0}=-\dfrac{v}{2}$이다.
+  why: 속도는 변위를 걸린 시간으로 나눈 값이다.
+- title: B와 C의 충돌
+  body: 운동량 보존에서 $m_\mathrm{C}(-2v)=(m_\mathrm{B}+m_\mathrm{C})\left(-\dfrac v2\right)$이다. 정리하면 $4m_\mathrm{C}=m_\mathrm{B}+m_\mathrm{C}$이므로 $m_\mathrm{B}=3m_\mathrm{C}$이다.
+  why: 충돌 전후 운동량의 합은 같다.
+- title: A와의 충돌
+  body: 운동량 보존에서 $m_\mathrm{A}v+4m_\mathrm{C}\left(-\dfrac v2\right)=(m_\mathrm{A}+4m_\mathrm{C})\left(-\dfrac v3\right)$이다. 정리하면 $3m_\mathrm{A}-6m_\mathrm{C}=-m_\mathrm{A}-4m_\mathrm{C}$이므로 $m_\mathrm{C}=2m_\mathrm{A}$이다. 따라서 $m_\mathrm{B}=6m_\mathrm{A}$이고 $\dfrac{m_\mathrm{B}}{m_\mathrm{A}}=6$이다. 답은 ④이다.
+  why: 두 번째 충돌의 질량은 $m_\mathrm{B}+m_\mathrm{C}=4m_\mathrm{C}$이다.
+pitfalls:
+- 두 번째 충돌에서 한 덩어리의 질량을 $m_\mathrm{B}$로만 쓰면 $m_\mathrm{B}=8m_\mathrm{A}$로 보기에 없는 값이 나온다. 한 덩어리의 질량은 $m_\mathrm{B}+m_\mathrm{C}$이므로 C의 질량도 포함해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭만 보고 새 맥락에서 풀이: v=d/t₀, C 속력 2v, 합쳐진 B·C 속력 v/2, 운동량 보존 두 번으로 m_B/m_A=6, ④. 해설과 일치."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

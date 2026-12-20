@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [0.503, 0.565, 0.908, 0.9023]
+problem:
+  body: 그림 (가)는 질량이 각각 $m$인 안전모 A 또는 B가 충격기를 향해 $v_0$의 속력으로 등속도 운동을 하는 모습을 나타낸 것이다. 그림 (나)는 안전모가 충격기와 충돌하는 동안 A, B의 속력을 시간 $t$에 따라 나타낸 것이다. $t=0$일 때 A, B가 충격기와 충돌을 시작하였다. (나)에서 A는 $t_0$에서 속력이 0이 되고, B는 $t_0$에서 $\dfrac14 v_0$, $2t_0$에서 0이 된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  conditions:
+  - ㄱ. $0\sim t_0$ 동안 안전모가 받은 충격량의 크기는 A가 B보다 크다.
+  - ㄴ. $t_0\sim2t_0$ 동안 B의 운동량 변화량의 크기는 $\dfrac14 mv_0$이다.
+  - ㄷ. 충돌하는 동안 안전모가 받은 평균 힘의 크기는 B가 A의 2배이다.
+  passage: 2027-june-sci-phys1-11
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 운동량과 충격량
+  course2015: 물리학Ⅰ
+hint: 충격량은 운동량 변화량과 같다. 속력-시간 그래프에서 각 구간의 처음과 나중 속력을 읽어 운동량의 변화를 구하고, 평균 힘은 충격량을 힘이 작용한 시간으로 나누어 비교하자.
+firstIdea: 구간마다 처음·나중 속력을 그래프에서 읽고, $I=\Delta p=m\Delta v$와 $\bar F=\dfrac{I}{\Delta t}$를 보기에 적용한다.
+steps:
+- title: 충격량
+  body: "ㄱ: $0\\sim t_0$ 동안 A의 속력은 $v_0$에서 0으로 변해 충격량의 크기는 $mv_0$이다. B는 $v_0$에서 $\\dfrac14v_0$으로 변해 $\\dfrac34mv_0$이다. A가 더 크다. 옳다."
+  why: 충격량의 크기는 운동량 변화량의 크기와 같다.
+- title: B의 두 번째 구간
+  body: "ㄴ: $t_0\\sim2t_0$ 동안 B의 속력은 $\\dfrac14v_0$에서 0으로 변하므로 운동량 변화량의 크기는 $\\dfrac14mv_0$이다. 옳다."
+  why: 운동량은 질량과 속력의 곱이다.
+- title: 평균 힘
+  body: "ㄷ: 충돌하는 동안 두 안전모 모두 속력이 $v_0$에서 0으로 변하므로 받은 충격량은 $mv_0$로 같다. 충돌 시간은 A가 $t_0$, B가 $2t_0$이므로 평균 힘은 A가 $\\dfrac{mv_0}{t_0}$, B가 $\\dfrac{mv_0}{2t_0}$이다. B는 A의 $\\dfrac12$배이다. 옳지 않다. 답은 ③이다."
+  why: 충돌 시간이 길수록 같은 충격량을 받을 때 평균 힘이 작다.
+pitfalls:
+- B의 충돌 시간이 A의 2배라는 점을 보고 평균 힘도 2배라고 거꾸로 생각하면 ㄷ을 옳게 보고 ⑤를 고르기 쉽다. 같은 충격량이면 시간이 긴 쪽이 평균 힘이 작다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

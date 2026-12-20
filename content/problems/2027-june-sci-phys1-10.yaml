@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [0.503, 0.1295, 0.908, 0.566]
+problem:
+  body: 그림 (가), (나)는 물체 A, B, C가 용수철 S, 실로 연결되어 정지해 있는 모습을 나타낸 것이다. A, B, C의 질량은 각각 $3m$, $m_\mathrm{B}$, $m_\mathrm{C}$이고, (가)에서 수평면이 C에 작용하는 힘의 크기는 $mg$이다. (가)에서 S의 늘어난 길이와 (나)에서 S의 줄어든 길이는 각각 $d$로 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g$이고, 용수철과 실의 질량, 모든 마찰은 무시한다.) [3점]
+  conditions:
+  - ㄱ. (가)에서 A가 실에 작용하는 힘과 실이 A에 작용하는 힘은 작용 반작용 관계이다.
+  - ㄴ. $m_\mathrm{B}=m_\mathrm{C}$이다.
+  - ㄷ. (나)에서 S가 B에 작용하는 힘의 크기는 $mg$이다.
+  passage: 2027-june-sci-phys1-10
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 힘의 평형과 작용 반작용
+  course2015: 물리학Ⅰ
+hint: 용수철이 늘어났을 때와 줄어들었을 때 양 끝의 물체에 작용하는 힘의 방향을 구분하고, 정지한 물체마다 힘의 평형식을 세워 보자.
+firstIdea: 용수철의 탄성력을 $kd$로 두고, (가)의 B와 C, (나)의 A와 C에 대해 각각 힘의 평형식을 쓴 뒤 연립한다.
+steps:
+- title: ㄱ 판단
+  body: A가 실을 당기는 힘과 실이 A를 당기는 힘은 서로 다른 두 물체가 상대에게 작용하는 한 쌍의 힘이므로 작용 반작용 관계이다. ㄱ은 옳다.
+  why: 작용 반작용은 서로 다른 물체가 주고받는 힘의 쌍이다.
+- title: 평형식 세우기
+  body: 용수철의 탄성력을 $kd$라 하자. (가)에서 A가 정지하므로 실의 장력은 $3mg$이고, B에서 $3mg=m_\mathrm{B}g+kd$이다. C에서 늘어난 용수철이 C를 위로 당기므로 $mg+kd=m_\mathrm{C}g$이다. (나)에서 C가 정지하므로 실의 장력은 $m_\mathrm{C}g$이고, A에서 줄어든 용수철이 A를 위로 밀므로 $m_\mathrm{C}g+kd=3mg$이다.
+  why: 정지한 물체에 작용하는 알짜힘은 0이다.
+- title: ㄴ, ㄷ 판단
+  body: (가)의 B 식과 (나)의 A 식에서 $m_\mathrm{B}g+kd=3mg=m_\mathrm{C}g+kd$이므로 $m_\mathrm{B}=m_\mathrm{C}$이다. ㄴ은 옳다. C 식을 (나)의 A 식에 넣으면 $mg+2kd=3mg$이므로 $kd=mg$이다. (나)에서 S가 B에 작용하는 힘의 크기는 $kd=mg$이다. ㄷ은 옳다. 답은 ⑤이다.
+  why: 용수철의 늘어난 길이와 줄어든 길이가 같으므로 탄성력의 크기가 같다.
+pitfalls:
+- (나)에서 줄어든 용수철이 A를 아래로 당긴다고 잡으면 두 식을 연립할 때 $mg=3mg$이 되어 모순이 생긴다. 줄어든 용수철은 양 끝을 밀어낸다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

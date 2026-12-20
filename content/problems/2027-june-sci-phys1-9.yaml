@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [0.092, 0.7108, 0.497, 0.9024]
+problem:
+  body: 그림과 같이 단색광 P가 매질 A에서 매질 B에 수직으로 입사한다. P는 B와 매질 C의 경계면에서 전반사한 후 B와 A의 경계면에 임계각 $\theta_\mathrm{c}$로 입사한다. A, B의 경계면과 B, C의 경계면이 이루는 각은 $\theta_0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. P의 속력은 A에서가 B에서보다 크다.
+  - ㄴ. B와 C 사이의 임계각은 $\theta_0$보다 크다.
+  - ㄷ. 굴절률은 A가 C보다 작다.
+  passage: 2027-june-sci-phys1-9
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+- label: 빛의 굴절과 전반사
+  course2015: 물리학Ⅰ
+hint: 임계각으로 입사하는 경계에서 어느 쪽 매질의 굴절률이 큰지, 전반사가 일어날 조건이 입사각과 임계각 사이에 어떤 관계인지 먼저 정리하자.
+firstIdea: 두 경계면에서 입사각을 기하학으로 구한 뒤, 임계각 조건 $\sin\theta_\mathrm{c}=\dfrac{n_\text{작은}}{n_\text{큰}}$으로 굴절률을 비교한다.
+steps:
+- title: 입사각 구하기
+  body: A에서 B로 수직 입사하면 굴절하지 않고 직진한다. B와 C의 경계면에서 입사각은 $\theta_0$이고, 반사된 빛이 B와 A의 경계면에 입사하는 각은 $2\theta_0$이다. 이 각이 임계각 $\theta_\mathrm{c}$이므로 $\theta_\mathrm{c}=2\theta_0$이다.
+  why: 반사된 빛은 입사한 빛의 방향에서 경계면의 기울기의 두 배만큼 꺾인다.
+- title: ㄱ, ㄴ 판단
+  body: B에서 A로 임계각으로 입사한다는 것은 B의 굴절률이 A보다 크다는 뜻이다. 빛의 속력은 굴절률에 반비례하므로 속력은 A에서가 B에서보다 크다. ㄱ은 옳다. B와 C의 경계에서 전반사가 일어났으므로 입사각 $\theta_0$는 B, C 사이의 임계각보다 크거나 같다. 임계각은 $\theta_0$보다 작거나 같다. ㄴ은 옳지 않다.
+  why: 전반사는 입사각이 임계각보다 클 때 일어난다.
+- title: ㄷ 판단
+  body: $n_\mathrm{A}=n_\mathrm{B}\sin2\theta_0$이고 $2\theta_0<90^\circ$이다. B, C 사이에서 $n_\mathrm{C}<n_\mathrm{B}\sin\theta_0$이다. $\sin2\theta_0>\sin\theta_0$이므로 $n_\mathrm{A}>n_\mathrm{C}$이다. ㄷ은 옳지 않다. 답은 ①이다.
+  why: $2\theta_0$가 90° 미만인 범위에서는 각이 클수록 $\sin$ 값도 크다.
+pitfalls:
+- 전반사의 조건을 거꾸로 알아 입사각이 임계각보다 작을 때 전반사가 일어난다고 보면 ㄴ을 옳게 판단하게 된다. 전반사는 입사각이 임계각 이상일 때 일어나므로 B, C 사이의 임계각은 $\theta_0$ 이하이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

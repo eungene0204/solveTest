@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.092, 0.5236, 0.497, 0.9031]
+problem:
+  body: 그림 (가)는 각 빗면과 나란한 실 p, q로 연결된 질량이 각각 $2m$, $2m$, $3m$인 물체 A, B, C 중 B를 잡아 정지시킨 모습을, (나)는 (가)에서 B를 가만히 놓은 후 B의 속력을 시간 $t$에 따라 나타낸 것이다. $t=t_0$일 때 p가 끊어지고, $t=2t_0$일 때 q가 끊어진다. B의 속력은 $t_0$에서 $v_0$, $2t_0$에서 $8v_0$이다. $t=\dfrac32t_0$일 때 A에 작용하는 알짜힘의 크기는 $t=\dfrac52t_0$일 때 B에 작용하는 알짜힘의 크기의 4배이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g$이고, 실의 질량, 공기 저항, 모든 마찰은 무시한다.) [3점]
+  conditions:
+  - ㄱ. $v_0=\dfrac{1}{14}gt_0$이다.
+  - ㄴ. $t=\dfrac12t_0$일 때, q가 C를 당기는 힘의 크기는 $\dfrac{25}{14}mg$이다.
+  - ㄷ. B의 가속도 크기는 $t=\dfrac32t_0$일 때가 $t=\dfrac52t_0$일 때의 2배이다.
+  passage: 2027-june-sci-phys1-18
+  passageOnly: true
+  choices:
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 실로 연결된 물체의 운동
+  course2015: 물리학Ⅰ
+hint: (나)에서 세 구간(p, q가 모두 연결, p만 끊어짐, 둘 다 끊어짐)의 기울기로 가속도를 구하고, 구간마다 운동하는 물체 묶음을 정해 알짜힘으로 운동 방정식을 세우자.
+firstIdea: (나)의 두 구간 기울기를 각각 $v_0$, $t_0$로 읽어 가속도로 쓰고, 각 구간에서 함께 움직이는 물체의 질량과 알짜힘으로 식을 세운 뒤 빗면 각도를 정한다.
+steps:
+- title: 구간별 식
+  body: 처음 구간에서 A, B, C(질량 합 $7m$)는 함께 운동하며 A는 올라가고 B, C는 내려간다. 빗면 B가 놓인 쪽을 $\alpha$, C가 놓인 쪽을 $\beta$라 하면 $2mg\sin\alpha+3mg\sin\beta-2mg=7m\cdot\dfrac{v_0}{t_0}$이다. p가 끊어진 구간에서는 B, C(질량 합 $5m$)만 운동하므로 $2mg\sin\alpha+3mg\sin\beta=5m\cdot\dfrac{7v_0}{t_0}$이다.
+  why: 실로 연결된 물체는 같은 크기의 가속도로 움직이고, 구간마다 연결된 물체가 바뀐다.
+- title: ㄱ 판단
+  body: 두 식을 빼면 $-2mg=7m\dfrac{v_0}{t_0}-35m\dfrac{v_0}{t_0}$이므로 $28\dfrac{v_0}{t_0}=2g$이다. $v_0=\dfrac{1}{14}gt_0$이다. ㄱ은 옳다.
+  why: 두 구간의 식의 차이가 A의 중력 $2mg$이다.
+- title: 빗면의 각과 ㄴ, ㄷ
+  body: "$t=\\dfrac32t_0$일 때 p는 이미 끊어져 A는 자유 낙하하므로 알짜힘은 $2mg$이다. $t=\\dfrac52t_0$일 때 B만 운동하므로 알짜힘은 $2mg\\sin\\alpha$이다. 조건에서 $2mg=4\\times2mg\\sin\\alpha$이므로 $\\sin\\alpha=\\dfrac14$이다. 둘째 식에서 $\\dfrac{mg}{2}+3mg\\sin\\beta=\\dfrac{5}{2}mg$이므로 $\\sin\\beta=\\dfrac23$이다. ㄴ: $t=\\dfrac12t_0$에서 C에 대해 $3mg\\sin\\beta-T=3m\\dfrac{v_0}{t_0}$이므로 $T=2mg-\\dfrac{3}{14}mg=\\dfrac{25}{14}mg$이다. 옳다. ㄷ: B의 가속도는 $t=\\dfrac32t_0$에서 $\\dfrac{7v_0}{t_0}=\\dfrac12g$, $t=\\dfrac52t_0$에서 $g\\sin\\alpha=\\dfrac14g$이므로 2배이다. 옳다. 답은 ⑤이다."
+  why: 자유 낙하하는 물체의 알짜힘은 중력과 같다.
+pitfalls:
+- p가 끊어진 뒤에도 A가 연결되어 있다고 보면 A의 알짜힘이 mg가 되어 $\sin\alpha=\dfrac18$로 나오고, 그러면 ㄴ·ㄷ이 성립하지 않아 보기 어디와도 맞지 않는다. p가 끊어지면 A에는 중력만 작용해 알짜힘이 $2mg$이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭만 보고 새 맥락에서 풀이: 구간 가속도 a₂=7a₁로 S=5/2, v₀=gt₀/14, sinα=1/4·sinβ=2/3, 보기 ㄱㄴㄷ 모두 참, ⑤. 해설과 일치."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

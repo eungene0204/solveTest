@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [0.503, 0.2116, 0.908, 0.436]
+problem:
+  body: 그림은 물결파가 매질 Ⅰ에서 매질 Ⅱ를 거쳐 매질 Ⅲ으로 진행하는 모습을 나타낸 것이다. 실선은 물결파의 마루이다. 실선이 Ⅰ, Ⅱ, Ⅲ의 경계면과 이루는 각은 각각 $\theta_1$, $\theta_2$, $\theta_3$이고, $\theta_2>\theta_3>\theta_1$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
+  conditions:
+  - ㄱ. 물결파의 파장은 Ⅰ에서가 Ⅱ에서보다 작다.
+  - ㄴ. 물결파의 진동수는 Ⅰ에서가 Ⅲ에서보다 크다.
+  - ㄷ. 물결파가 Ⅱ에서 Ⅲ으로 진행할 때, 입사각은 굴절각보다 작다.
+  passage: 2027-june-sci-phys1-4
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+- label: 물결파의 굴절
+  course2015: 물리학Ⅰ
+hint: 마루가 경계면과 이루는 각이 입사각(굴절각)과 어떤 관계인지 먼저 정하고, 굴절할 때 변하는 물리량과 변하지 않는 물리량을 구분하자.
+firstIdea: 마루와 경계면 사이의 각을 입사각·굴절각으로 바꾼 뒤, 각이 클수록 속력이 크다는 관계로 세 매질의 속력을 비교한다.
+steps:
+- title: 각과 속력
+  body: 마루는 진행 방향에 수직이고 경계면은 법선에 수직이므로, 마루와 경계면이 이루는 각은 진행 방향과 법선이 이루는 각과 같다. 각이 $\theta_1,\theta_2,\theta_3$이므로 $\sin\theta$에 비례하는 속력은 $v_\mathrm{Ⅰ}<v_\mathrm{Ⅲ}<v_\mathrm{Ⅱ}$이다.
+  why: 굴절의 법칙 $\dfrac{\sin i}{\sin r}=\dfrac{v_1}{v_2}$에서 각이 큰 쪽의 속력이 크다.
+- title: 보기 판단
+  body: "ㄱ: 진동수는 일정하고 $v=f\\lambda$이므로 속력이 작은 Ⅰ에서 파장이 더 짧다. ㄱ은 옳다. ㄴ: 물결파의 진동수는 매질이 달라져도 같다. ㄴ은 옳지 않다. ㄷ: Ⅱ→Ⅲ에서 입사각은 $\\theta_2$, 굴절각은 $\\theta_3$이고 $\\theta_2>\\theta_3$이므로 입사각이 더 크다. ㄷ은 옳지 않다."
+  why: 파동이 매질을 건너도 진동수는 바뀌지 않는다.
+- title: 결론
+  body: ㄱ만 옳으므로 답은 ①이다.
+  why: 나머지는 모두 틀린 설명이다.
+pitfalls:
+- 마루와 경계면의 각을 입사각과 같다고 보지 않고 90°에서 뺀 각으로 읽으면 속력의 대소가 반대가 되어 ㄷ을 옳게 보기 쉽다. 이때 ②를 고르게 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

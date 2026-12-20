@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.503, 0.5238, 0.908, 0.8177]
+problem:
+  body: 그림 (가)는 점전하 A, B, C를 각각 $x=-d$, $x=0$, $x=x_0$에 고정했을 때, B에 크기가 $F_0$인 전기력이 $+x$방향으로 작용하는 것을 나타낸 것이다. 그림 (나)는 (가)에서 C를 $x$축상에서 옮기며 고정할 때, $x>0$인 구간에서 C에 작용하는 전기력을 나타낸 것이다. (나)에서 전기력은 $x_0$에서 $F_0$이고 $x=d$에서 최댓값 $2F_0$이며, $x$가 0에 가까워지면 $-x$방향으로 커진다. 전기력의 방향은 $+x$방향이 양(+)이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. A와 C 사이에는 서로 당기는 전기력이 작용한다.
+  - ㄴ. 전하량의 크기는 B가 C보다 작다.
+  - ㄷ. C가 $x=d$에 있을 때, B에 작용하는 전기력의 방향은 $+x$방향이다.
+  passage: 2027-june-sci-phys1-20
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+- label: 쿨롱 법칙
+  course2015: 물리학Ⅰ
+hint: (나)의 그래프에서 $x$가 0에 가까울 때와 매우 클 때 C에 작용하는 힘의 방향을 읽어 전하의 부호 관계를 정하고, 최댓값이 되는 위치($x=d$)에서 기울기가 0이라는 조건을 쿨롱 법칙으로 쓰자.
+firstIdea: A, B가 C에 주는 힘을 쿨롱 법칙으로 각각 쓰고 부호를 정한 뒤, 그래프의 세 조건(부호, 극댓값, 한 점의 값)으로 전하량의 비를 구한다.
+steps:
+- title: 전하의 부호
+  body: $x$가 0에 가까우면 C가 $-x$방향의 큰 힘을 받으므로 B는 C를 끌어당긴다. B와 C는 서로 다른 부호이다. $x$가 매우 크면 C에는 $+x$방향의 힘이 작용하므로 A, B의 전하가 C를 밀어낸다. 그 합이 척력이므로 A는 C와 같은 부호이고 $|q_\mathrm{A}|>|q_\mathrm{B}|$이다. 따라서 A와 C 사이에는 밀어내는 전기력이 작용한다. ㄱ은 옳지 않다.
+  why: 같은 부호의 전하는 서로 밀어내고 다른 부호의 전하는 서로 당긴다.
+- title: 전하량의 비
+  body: $x=d$에서 힘이 최대이므로 $\dfrac{dF}{dx}=0$이다. $-\dfrac{2|q_\mathrm{A}|}{(2d)^3}+\dfrac{2|q_\mathrm{B}|}{d^3}=0$에서 $|q_\mathrm{B}|=\dfrac{|q_\mathrm{A}|}{8}$이다. $|q_\mathrm{A}|=a$로 두면 $F_\mathrm{C}(d)=kq_\mathrm{C}\dfrac{a}{8d^2}=2F_0$이다. $F_\mathrm{C}(x_0)=F_0$에서 $x_0\approx0.63d$를 얻는다. (가)에서 B가 받는 힘은 A가 당기는 $-x$방향의 $\dfrac{ka^2}{8d^2}$과 C가 당기는 $+x$방향의 $\dfrac{k(a/8)|q_\mathrm{C}|}{x_0^2}$의 합이 $+F_0$이므로 $|q_\mathrm{C}|\approx\dfrac{a}{2}$이다. 전하량의 크기는 B가 C보다 작다. ㄴ은 옳다.
+  why: 극댓값에서는 기울기가 0이므로 두 힘의 크기를 거리에 따라 비교할 수 있다.
+- title: ㄷ 판단
+  body: C가 $x=d$에 있을 때 B는 A가 당기는 $-x$방향의 힘 $\dfrac{ka^2}{8d^2}$과 C가 당기는 $+x$방향의 힘 $\dfrac{ka^2}{16d^2}$을 받는다. 알짜힘은 $-x$방향이다. ㄷ은 옳지 않다. 답은 ②이다.
+  why: B와 A는 서로 다른 부호이고 B와 C도 서로 다른 부호이므로 두 힘이 모두 인력이다.
+pitfalls:
+- (나)에서 x가 매우 클 때 C의 힘이 +x방향인 것을 A가 C를 당기는 것으로 읽으면 ㄱ을 옳게 판단해 ㄱ, ㄴ인 ④를 고르게 된다. A가 왼쪽(−d)에 있으므로 +x방향 힘은 밀어내는 힘이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭만 보고 새 맥락에서 풀이: 부호 관계, 극대 조건으로 a=8b, u≈0.63, |q_C|≈4|q_B|, ㄱ 거짓·ㄴ 참·ㄷ 거짓, ②. 해설과 일치."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

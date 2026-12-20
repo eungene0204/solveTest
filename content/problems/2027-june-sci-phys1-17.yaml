@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [0.092, 0.1295, 0.497, 0.5246]
+problem:
+  body: 그림과 같이 높이가 $4h$인 평면에서 질량이 각각 $m$, $2m$인 물체 A, B로 용수철 P를 압축시킨 후 가만히 놓았더니, A는 높이 차가 $H$인 마찰 구간 Ⅰ을 등속도로 내려가 점 r를 지나고, B는 점 s와 마찰 구간 Ⅱ를 지나 용수철 Q를 압축시킨 후 다시 Ⅱ를 지나 s에서 속력이 0이 된다. B가 Ⅱ를 한 번 지날 때마다 손실되는 역학적 에너지는 A가 Ⅰ을 지날 때 손실되는 역학적 에너지의 2배이다. r에서 A의 운동 에너지는 P와 분리된 직후 B의 운동 에너지의 4배이다. r, s의 높이는 각각 $h$로 같다. $H$는? (단, 물체는 동일 연직면상에서 운동하고, 용수철의 질량, 물체의 크기, 공기 저항, 마찰 구간 외의 모든 마찰은 무시한다.)
+  passage: 2027-june-sci-phys1-17
+  passageOnly: true
+  choices:
+  - $\dfrac{3}{2}h$
+  - $\dfrac{5}{3}h$
+  - $\dfrac{7}{4}h$
+  - $\dfrac{9}{5}h$
+  - $\dfrac{11}{6}h$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{5}{3}h$
+status: published
+difficulty: hard
+concepts:
+- label: 역학적 에너지 보존과 마찰
+  course2015: 물리학Ⅰ
+hint: 용수철이 두 물체를 밀어낼 때 두 물체가 받는 충격량 사이에 어떤 관계가 있는지 먼저 찾고, A와 B가 각각 지나는 구간의 역학적 에너지 손실을 식으로 세워 두 식을 연립하자.
+firstIdea: 분리 직후 B의 운동 에너지를 $E$로 두고 A의 운동 에너지를 $E$로 나타낸 뒤, A는 r까지, B는 s까지 에너지의 변화를 식으로 쓴다.
+steps:
+- title: 분리 직후
+  body: A, B의 운동량의 크기는 같으므로 $E_k=\dfrac{p^2}{2m}$에서 운동 에너지는 질량에 반비례한다. B의 운동 에너지를 $E$로 두면 A의 운동 에너지는 $2E$이다.
+  why: 용수철이 두 물체에 주는 충격량의 크기가 같아 운동량의 크기가 같다.
+- title: A의 식
+  body: A는 마찰 구간 Ⅰ에서 등속도로 내려오므로 손실되는 역학적 에너지는 감소한 위치 에너지 $mgH$와 같다. 높이가 $4h$에서 $h$까지 $3h$ 내려오고 Ⅰ에서 $mgH$를 잃는다. r에서 운동 에너지는 $2E+3mgh-mgH=4E$이다. 따라서 $2E=3mgh-mgH$이다.
+  why: 등속도로 내려오는 구간에서는 운동 에너지가 변하지 않고 위치 에너지 감소분이 모두 손실된다.
+- title: B의 식과 결론
+  body: B는 s까지 $3h$ 내려오므로 s에서의 운동 에너지는 $E+2mg\cdot3h$이다. Ⅱ를 두 번 지나므로 손실되는 에너지는 $2\times2mgH=4mgH$이고, s에서 속력이 0이므로 $E+6mgh-4mgH=0$이다. 따라서 $E=4mgH-6mgh$이다. 이를 앞의 식 $E=\dfrac{3mgh-mgH}{2}$에 넣으면 $8H-12h=3h-H$이므로 $H=\dfrac53h$이다. 답은 ②이다.
+  why: B가 Ⅱ를 지나는 횟수는 두 번이다.
+pitfalls:
+- 분리 직후 A, B의 속력이 같다고 보고 운동 에너지를 비교하면 안 된다. 용수철이 두 물체에 준 충격량의 크기가 같아 운동량의 크기가 같으므로 운동 에너지는 질량에 반비례한다. 속력이 같다고 두면 $H=\dfrac85h$로 보기에 없는 값이 나온다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭만 보고 새 맥락에서 풀이: 운동량 보존으로 E_A=2E_B, A의 Ⅰ 손실 mgH, B의 Ⅱ 두 번 통과 손실 4mgH, 연립해 H=5h/3, ②. 해설과 일치."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

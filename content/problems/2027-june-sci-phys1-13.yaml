@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [0.092, 0.4418, 0.497, 0.6561]
+problem:
+  body: 그림은 입자 A, B의 물질파 파장을 운동 에너지에 따라 나타낸 것이다. 그래프에서 B의 물질파 파장은 운동 에너지 $E_0$에서 ㉠, $4E_0$에서 $\lambda_0$이고, A의 물질파 파장은 $4E_0$에서 ㉠이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - ㄱ. ㉠은 $2\lambda_0$이다.
+  - ㄴ. 질량은 A가 B보다 작다.
+  - ㄷ. A와 B의 운동 에너지가 $4E_0$으로 같을 때, 속력은 A가 B보다 작다.
+  passage: 2027-june-sci-phys1-13
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 물질파
+  course2015: 물리학Ⅰ
+hint: 물질파 파장을 운동 에너지와 질량으로 나타낸 식을 쓰고, 같은 입자의 두 점에서 파장이 어떻게 변하는지 비교하자.
+firstIdea: $\lambda=\dfrac{h}{\sqrt{2mE}}$에서 운동 에너지가 4배가 되면 파장이 몇 배가 되는지 구하고, 같은 에너지에서 A와 B의 파장비로 질량비를 구한다.
+steps:
+- title: ㉠ 구하기
+  body: 물질파 파장은 $\lambda=\dfrac{h}{\sqrt{2mE}}$이므로 운동 에너지가 4배가 되면 파장은 $\dfrac12$배가 된다. B의 파장이 $E_0$에서 ㉠, $4E_0$에서 $\lambda_0$이므로 ㉠$=2\lambda_0$이다. ㄱ은 옳다.
+  why: 파장은 운동 에너지의 제곱근에 반비례한다.
+- title: 질량 비교
+  body: 같은 운동 에너지 $4E_0$에서 A의 파장은 ㉠$=2\lambda_0$이고 B의 파장은 $\lambda_0$이다. 파장이 질량의 제곱근에 반비례하므로 $m_\mathrm{A}=\dfrac14m_\mathrm{B}$이다. 질량은 A가 B보다 작다. ㄴ은 옳다.
+  why: 같은 운동 에너지에서는 파장이 긴 입자의 질량이 작다.
+- title: 속력 비교
+  body: 운동 에너지가 같으면 $E=\dfrac12mv^2$이므로 질량이 작은 A의 속력이 더 크다. ㄷ은 옳지 않다. 답은 ④이다.
+  why: 같은 에너지에서는 질량이 작을수록 속력이 크다.
+pitfalls:
+- 파장이 긴 A가 속력도 작다고 생각하기 쉽다. 물질파 파장은 운동량에 반비례하므로 같은 에너지에서 파장이 긴 A가 운동량이 작고, 질량이 작아 속력은 더 크다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "해설을 보지 않고 크롭 원문과 대조: 본문·선택지 일치, 풀이 단계·오답 설명의 사실 여부, 힌트·첫 발상의 정답 노출 여부, 실수 예시 점검. 지적 사항은 반영."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
