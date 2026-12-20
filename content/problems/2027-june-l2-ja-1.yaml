@@ -1,0 +1,58 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.2111, 0.497, 0.354]
+problem:
+  body: 낱말 카드의 □에 공통으로 들어갈 글자는? [1점]
+  conditions:
+  - "낱말 카드 1: 아이스크림 그림, アイスク□ーム"
+  - "낱말 카드 2: 빈 병과 캔 둘레에 화살표가 도는 재활용 그림, □サイクル"
+  passage: 2027-june-l2-ja-1
+  passageOnly: true
+  choices:
+  - ウ
+  - オ
+  - リ
+  - ロ
+  - ワ
+format: choice
+answer:
+  choice: 3
+  value: リ
+status: published
+difficulty: basic
+concepts:
+- label: 가타카나 낱말
+  course2015: 일본어Ⅰ
+hint: 그림의 물건과 일을 일본어로 뭐라고 하는지 소리 내어 말해 보고, 빠진 소리를 가타카나로 적어 보자.
+firstIdea: 카드마다 그림이 있으므로 낱말을 먼저 정한 뒤 빠진 글자를 찾는다.
+steps:
+- title: 낱말 완성
+  body: 첫째 카드는 アイスクリーム(아이스크림), 둘째 카드는 リサイクル(재활용)이다.
+  why: 두 카드의 □에 같은 글자가 들어가야 한다.
+- title: 답 고르기
+  body: 공통으로 들어갈 글자는 リ이므로 답은 ③이다.
+  why: クリーム은 cream, リサイクル는 recycle에서 온 말이다.
+pitfalls:
+- 영어 발음을 떠올려 ロ나 ウ를 넣기 쉽다. 두 낱말에 모두 넣어 확인하면 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 일본어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

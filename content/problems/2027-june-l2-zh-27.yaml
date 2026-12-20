@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 27
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1285, 0.908, 0.3232]
+problem:
+  body: 빈칸에 들어갈 말을 <보기>의 카드로 완성할 때 순서대로 바르게 배열한 것은? [1점]
+  conditions:
+  - "A: 他多大?"
+  - "B: \\_\\_\\_\\_。"
+  - 보기 카드 a. 比 b. 一岁 c. 你 d. 大
+  passage: 2027-june-l2-zh-27
+  passageOnly: true
+  choices:
+  - a-c-b-d
+  - a-c-d-b
+  - b-a-c-d
+  - b-d-a-c
+  - d-b-a-c
+format: choice
+answer:
+  choice: 2
+  value: a-c-d-b
+status: published
+difficulty: basic
+concepts:
+- label: 比를 쓴 비교문
+  course2015: 중국어Ⅰ
+hint: 比 바로 뒤에는 무엇이 오고, 얼마나 차이 나는지를 나타내는 말은 문장의 어디에 놓이는지 떠올려 보자.
+translation: |-
+  A: 그는 몇 살이니?
+
+  B: \_\_\_\_.
+
+  보기 a. ~보다 / b. 한 살 / c. 너 / d. (나이가) 많다
+firstIdea: 카드에 比가 있으므로 비교문이다. 나머지 카드가 각각 차이, 비교 대상, 형용사 가운데 무엇인지 가려낸 뒤 놓을 자리를 생각한다.
+steps:
+- title: 어순 떠올리기
+  body: 비교문은 ‘比+비교 대상+형용사+차이’의 순서로 쓴다.
+  why: 차이를 나타내는 말은 형용사 뒤에 온다.
+- title: 카드 놓기
+  body: 比(a) 你(c) 大(d) 一岁(b), 곧 比你大一岁가 된다. 답은 ②이다.
+  why: ‘너보다 한 살 많다’라는 뜻으로, 나이를 묻는 말의 대답이 된다.
+pitfalls:
+- 우리말 ‘한 살 많다’의 순서대로 一岁大라고 놓기 쉽다. 중국어에서는 大一岁이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 중국어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 힌트·첫 발상의 정답 노출 제거."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

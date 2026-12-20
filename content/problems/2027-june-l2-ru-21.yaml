@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 21
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.4814, 0.908, 0.6183]
+problem:
+  body: 대화의 내용으로 보아 연극이 끝나는 시각은?
+  conditions:
+  - "А: Во сколько закончится этот спектакль?"
+  - "Б: Без двадцати десять."
+  - "А: Хорошо!"
+  - "그림: 시각이 표시된 디지털시계 다섯 개"
+  passage: 2027-june-l2-ru-21
+  passageOnly: true
+  choices:
+  - 09:20
+  - 09:40
+  - 10:00
+  - 10:20
+  - 10:40
+format: choice
+answer:
+  choice: 2
+  value: 09:40
+status: published
+difficulty: standard
+concepts:
+- label: 시각 말하기
+  course2015: 러시아어Ⅰ
+hint: 전치사 без의 뜻을 떠올리고, 두 숫자 가운데 어느 것이 시이고 어느 것이 분인지 나누어 보자.
+translation: |-
+  A: 이 연극은 몇 시에 끝나?
+
+  B: Без двадцати десять. (시각은 풀이에서 확인)
+
+  A: 좋아!
+firstIdea: без는 ‘~없이, ~을 뺀’이라는 뜻이다. 생격으로 바뀐 숫자와 바뀌지 않은 숫자를 구별한다.
+steps:
+- title: 숫자 나누기
+  body: двадцати는 двадцать(20)의 생격으로 без에 걸리고, десять(10)는 시를 나타낸다.
+  why: без 뒤에는 생격이 온다.
+- title: 시각 계산
+  body: 10시에서 20분을 뺀 시각이므로 9시 40분이다. 답은 ②이다.
+  why: 우리말의 ‘10시 20분 전’과 같은 방식이다.
+pitfalls:
+- без를 놓치고 숫자 10과 20만 보아 10시 20분으로 읽기 쉽다. без가 있으면 정각에서 빼야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 러시아어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 실수 예시 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

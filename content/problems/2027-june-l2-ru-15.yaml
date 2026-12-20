@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.2754, 0.497, 0.4311]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "А: Сколько часов нам ехать на машине до Казани?"
+  - "Б: Точно не знаю. \\_\\_\\_\\_, больше трёх часов."
+  - 보기 a. Наверное b. Кроме того c. Мне кажется d. Будьте добры
+  passage: 2027-june-l2-ru-15
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: standard
+concepts:
+- label: 문장을 이끄는 표현
+  course2015: 러시아어Ⅰ
+hint: 빈칸 앞의 Точно не знаю와 이어질 때 말하는 사람의 확신이 어느 정도인지 생각해 보자.
+translation: |-
+  A: 카잔까지 자동차로 몇 시간 가야 해?
+
+  B: 정확히는 몰라. \_\_\_\_, 세 시간 넘게.
+
+  보기 a. 아마 / b. 그 밖에 / c. 내 생각에는 / d. 부탁합니다
+firstIdea: B는 정확히 모른다고 한 뒤 시간을 말한다. 확실하지 않은 말 앞에 붙는 표현을 찾는다.
+steps:
+- title: 흐름 파악
+  body: 정확히 모르면서 짐작으로 세 시간이 넘는다고 말한다.
+  why: Точно는 ‘정확히’이다.
+- title: 보기 확인
+  body: Наверное(아마)와 Мне кажется(내 생각에는)는 짐작을 나타낸다.
+  why: 둘 다 쉼표로 구분해 문장 앞에 쓸 수 있다.
+- title: 답 고르기
+  body: a와 c이므로 답은 ②이다. Кроме того는 내용을 덧붙일 때, Будьте добры는 정중히 부탁할 때 쓴다.
+  why: 앞에 덧붙일 내용이나 부탁이 없다.
+pitfalls:
+- Кроме того도 문장 앞에 쉼표와 함께 쓰여 맞아 보인다. 앞 문장과의 관계를 확인해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 러시아어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 개념 라벨의 정답 노출 제거."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

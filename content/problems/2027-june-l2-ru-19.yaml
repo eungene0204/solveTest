@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 19
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1285, 0.908, 0.2763]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "А: Извините, могу я взять эту книгу домой?"
+  - "Б: \\_\\_\\_\\_ Её можно читать только в библиотеке."
+  - "А: Понятно. Тогда я останусь здесь."
+  passage: 2027-june-l2-ru-19
+  passageOnly: true
+  choices:
+  - Нельзя!
+  - Мне тоже.
+  - До связи.
+  - Хорошая идея!
+  - Будьте счастливы!
+format: choice
+answer:
+  choice: 1
+  value: Нельзя!
+status: published
+difficulty: standard
+concepts:
+- label: 허락 구하기
+  course2015: 러시아어Ⅰ
+hint: 빈칸 바로 뒤의 только가 무엇을 제한하는지 보고, A의 요청에 어떤 답이 되는지 생각해 보자.
+translation: |-
+  A: 실례합니다, 이 책을 집에 가져가도 되나요?
+
+  B: \_\_\_\_ 그 책은 도서관에서만 읽을 수 있습니다.
+
+  A: 알겠습니다. 그럼 여기 있을게요.
+firstIdea: A는 책을 집에 가져가도 되는지 물었고, B는 도서관에서만 읽을 수 있다고 설명한다.
+steps:
+- title: 대답의 방향
+  body: только в библиотеке는 ‘도서관에서만’이므로 집에 가져갈 수 없다.
+  why: A도 여기 남겠다고 한다.
+- title: 답 고르기
+  body: ‘안 됩니다’라는 ① Нельзя!가 맞다.
+  why: можно(해도 된다)의 반대말이다.
+- title: 다른 선택지
+  body: ② 저도요, ③ 또 연락해요, ④ 좋은 생각이에요, ⑤ 행복하세요이다.
+  why: ④는 요청을 받아들이는 말처럼 들려 뒤의 설명과 어긋난다.
+pitfalls:
+- 뒤 문장의 можно만 보고 허락했다고 읽기 쉽다. только까지 함께 읽어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 러시아어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

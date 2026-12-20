@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.4194, 0.497, 0.5469]
+problem:
+  body: 밑줄 친 부분과 성조 배열이 같은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - ⟪菜单⟫给我看一下。
+  - 보기 a. 经济 b. 面包 c. 动物 d. 录音
+  passage: 2027-june-l2-zh-2
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+- label: 두 글자 낱말의 성조
+  course2015: 중국어Ⅰ
+hint: 밑줄 친 낱말을 소리 내어 읽고 두 글자의 성조를 숫자로 적어 보자. 보기의 낱말도 같은 방법으로 적는다.
+translation: 메뉴판 좀 보여 주세요.
+firstIdea: 菜单의 한어병음은 càidān이다. 성조를 숫자로 바꾸어 보기의 낱말과 비교한다.
+steps:
+- title: 기준 정하기
+  body: 菜는 제4성, 单은 제1성이므로 ‘4성+1성’이다.
+  why: 성조 배열을 묻는 문항은 숫자로 적어 두면 비교하기 쉽다.
+- title: 보기 확인
+  body: a. 经济 jīngjì는 1성+4성, b. 面包 miànbāo는 4성+1성, c. 动物 dòngwù는 4성+4성, d. 录音 lùyīn은 4성+1성이다.
+  why: 첫 글자와 둘째 글자를 모두 비교해야 한다.
+- title: 답 고르기
+  body: 4성+1성인 것은 b와 d이므로 답은 ④이다.
+  why: 经济는 두 성조의 순서가 반대이다.
+pitfalls:
+- 经济는 1성과 4성이 모두 들어 있어 같다고 여기기 쉽다. 배열은 순서까지 같아야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 중국어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

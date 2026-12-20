@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.4937, 0.497, 0.6347]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "A: 这是我们初中毕业以后第一次见面吧, 差不多快三年了!"
+  - "B: \\_\\_\\_\\_, 时间过得真快!"
+  - 보기 a. 好的 b. 对啊 c. 没问题 d. 可不是嘛
+  passage: 2027-june-l2-zh-11
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+- label: 상대의 말에 반응하는 표현
+  course2015: 중국어Ⅰ
+hint: A의 말이 부탁인지, 제안인지, 사실을 확인하는 말인지 먼저 정하자. 그에 어울리는 반응을 고르면 된다.
+translation: |-
+  A: 우리 중학교 졸업하고 처음 만나는 거지? 거의 3년이 다 되어 가네!
+
+  B: \_\_\_\_, 시간 정말 빨리 간다!
+firstIdea: A는 吧를 붙여 함께 아는 사실을 확인한다. B는 이어서 시간이 빠르다고 공감한다.
+steps:
+- title: 상황 파악
+  body: A의 말은 부탁이나 제안이 아니다. B는 그 말이 맞다고 받아야 자연스럽다.
+  why: 뒤의 时间过得真快도 A의 말에 공감하는 내용이다.
+- title: 보기 확인
+  body: b. 对啊는 ‘맞아’, d. 可不是嘛는 ‘그러게 말이야’라는 뜻으로 상대의 말에 동의한다.
+  why: 可不是는 글자에 不가 있지만 강하게 동의하는 말이다.
+- title: 답 고르기
+  body: b와 d가 알맞으므로 답은 ④이다. a. 好的와 c. 没问题는 부탁이나 제안을 받아들일 때 쓴다.
+  why: 받아들이는 말과 동의하는 말은 쓰는 상황이 다르다.
+pitfalls:
+- 可不是嘛의 不 때문에 ‘그렇지 않다’로 이해하기 쉽다. 동의를 나타내는 굳은 표현이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 중국어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 개념 라벨의 정답 노출 제거."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

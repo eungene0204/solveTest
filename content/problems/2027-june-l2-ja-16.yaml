@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 16
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.3148, 0.497, 0.4873]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "A: 何か おこまりですか。"
+  - "B: 浅草に 行きたいんですが、\\_\\_\\_\\_。"
+  - "A: ここからなら、バスに 乗って 行くのが 便利ですよ。"
+  - 보기 a. どの バスが いいですか b. どう やって 行きますか c. どう 行ったら いいですか d. どんな バスが ありますか
+  passage: 2027-june-l2-ja-16
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+- label: 길 묻기
+  course2015: 일본어Ⅰ
+hint: A의 마지막 대답이 무엇을 알려 주는지 보고, 그 대답을 끌어내는 물음을 모두 찾자.
+translation: |-
+  A: 무슨 곤란한 일이 있으신가요?
+
+  B: 아사쿠사에 가고 싶은데요, \_\_\_\_.
+
+  A: 여기서라면 버스를 타고 가는 것이 편리해요.
+
+  보기 a. 어느 버스가 좋은가요 / b. 어떻게 갑니까 / c. 어떻게 가면 좋을까요 / d. 어떤 버스가 있나요
+firstIdea: A는 교통수단을 처음으로 알려 준다. B가 묻기 전에 버스라는 말이 나왔는지 확인한다.
+steps:
+- title: 대답의 내용
+  body: A는 여러 방법 가운데 버스가 편리하다고 알려 준다.
+  why: 교통수단 자체를 묻는 말에 대한 대답이다.
+- title: 보기 확인
+  body: b와 c는 가는 방법을 묻는 말이어서 알맞다. a와 d는 이미 버스를 타기로 하고 버스의 종류를 묻는 말이다.
+  why: 버스 종류를 물었다면 몇 번 버스인지 답해야 한다.
+- title: 답 고르기
+  body: b와 c이므로 답은 ③이다.
+  why: どう やって와 どう 行ったら는 모두 방법을 묻는다.
+pitfalls:
+- 대답에 バス가 나온다고 해서 バス가 든 보기를 고르기 쉽다. 대답이 아니라 물음의 내용을 맞추어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 일본어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

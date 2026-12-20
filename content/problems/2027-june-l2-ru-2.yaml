@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.3455, 0.497, 0.5012]
+problem:
+  body: 밑줄 친 부분의 발음이 나머지 넷과 다른 것은?
+  conditions:
+  - "А: Какая сегодня пог⟪о⟫да(a) на улице?"
+  - "Б: Сегодня немного х⟪о⟫лодно(b)."
+  - "А: А в субб⟪о⟫ту(c)?"
+  - "Б: В субботу будет тепл⟪о⟫(d), даже жарк⟪о⟫(e)."
+  passage: 2027-june-l2-ru-2
+  passageOnly: true
+  choices:
+  - (a)
+  - (b)
+  - (c)
+  - (d)
+  - (e)
+format: choice
+answer:
+  choice: 5
+  value: (e)
+status: published
+difficulty: standard
+concepts:
+- label: 모음 о의 발음
+  course2015: 러시아어Ⅰ
+hint: 낱말마다 강세가 어디에 있는지 표시해 보자. 모음 о는 강세가 있을 때와 없을 때 소리가 다르다.
+translation: |-
+  A: 오늘 바깥 날씨 어때?
+
+  B: 오늘은 조금 추워.
+
+  A: 토요일에는?
+
+  B: 토요일에는 따뜻하고, 덥기까지 할 거야.
+firstIdea: 다섯 곳 모두 글자는 о이다. 소리를 가르는 것은 강세이므로 강세의 자리부터 찾는다.
+steps:
+- title: 강세 찾기
+  body: пого́да, хо́лодно, суббо́ту, тепло́, жа́рко이다.
+  why: 러시아어는 강세의 자리를 낱말마다 익혀야 한다.
+- title: 답 고르기
+  body: жарко의 о만 강세가 없어 약한 [а]처럼 소리 난다. 나머지 넷은 강세가 있어 [о]이다. 답은 ⑤이다.
+  why: 강세가 없는 о는 о로 소리 나지 않는다.
+pitfalls:
+- тепло와 жарко는 모두 о로 끝나는 말이어서 소리도 같다고 여기기 쉽다. тепло는 끝에 강세가 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 러시아어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

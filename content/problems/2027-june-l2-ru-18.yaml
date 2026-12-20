@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 18
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.7546, 0.497, 0.9011]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "А: Дайте мне чёрные брюки. У меня 50 размер."
+  - "Б: Вот ваши брюки."
+  - "А: \\_\\_\\_\\_?"
+  - "Б: Две тысячи рублей."
+  passage: 2027-june-l2-ru-18
+  passageOnly: true
+  choices:
+  - Можно выбрать
+  - Какой вам размер
+  - Сколько они стоят
+  - Это место свободно
+  - Какие у вас ещё есть брюки
+format: choice
+answer:
+  choice: 3
+  value: Сколько они стоят
+status: published
+difficulty: standard
+concepts:
+- label: 물건 사기
+  course2015: 러시아어Ⅰ
+hint: B의 마지막 대답에 나온 단위가 무엇인지 보고, 무엇을 물었는지 거꾸로 생각해 보자.
+translation: |-
+  A: 검은색 바지를 주세요. 제 치수는 50이에요.
+
+  B: 여기 있습니다.
+
+  A: \_\_\_\_?
+
+  B: 2천 루블입니다.
+firstIdea: 대답이 Две тысячи рублей이다. 루블은 돈의 단위이다.
+steps:
+- title: 대답 확인
+  body: 2천 루블이라고 했으므로 값을 물은 것이다.
+  why: рубль은 러시아의 화폐 단위이다.
+- title: 답 고르기
+  body: ‘그것은 얼마인가요’라는 ③ Сколько они стоят가 맞다.
+  why: брюки(바지)는 늘 복수로 쓰므로 они로 받는다.
+- title: 다른 선택지
+  body: ① 골라도 되나요, ② 치수가 어떻게 되세요, ④ 이 자리 비었나요, ⑤ 바지가 또 어떤 것이 있나요이다.
+  why: ②는 점원이 하는 말이고 이미 치수를 말했다.
+pitfalls:
+- 바지 한 벌인데 они로 받아 어색해 보인다. брюки는 복수로만 쓰는 명사이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 러시아어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

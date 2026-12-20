@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.2105, 0.908, 0.3429]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "А: Какой \\_\\_\\_\\_ тебе нравится?"
+  - "Б: Мне нравится хоккей. А тебе?"
+  - "А: Я люблю футбол."
+  - "Б: А я не люблю. Для меня он слишком скучный."
+  passage: 2027-june-l2-ru-5
+  passageOnly: true
+  choices:
+  - свет
+  - спорт
+  - артист
+  - сувенир
+  - транспорт
+format: choice
+answer:
+  choice: 2
+  value: спорт
+status: published
+difficulty: basic
+concepts:
+- label: 좋아하는 것 묻기
+  course2015: 러시아어Ⅰ
+hint: 대답에 나온 хоккей와 футбол을 한데 묶는 말이 무엇인지 생각해 보자.
+translation: |-
+  A: 너는 어떤 \_\_\_\_ 좋아해?
+
+  B: 나는 하키를 좋아해. 너는?
+
+  A: 나는 축구를 좋아해.
+
+  B: 나는 안 좋아해. 나한테는 너무 지루해.
+firstIdea: Какой는 ‘어떤’이라는 뜻으로 뒤에 종류의 이름이 온다. 대답에서 그 종류를 알 수 있다.
+steps:
+- title: 대답 확인
+  body: хоккей(하키)와 футбол(축구)이 대답으로 나왔다.
+  why: 둘 다 운동 종목이다.
+- title: 답 고르기
+  body: 운동을 뜻하는 ② спорт가 맞다.
+  why: спорт는 남성 명사여서 какой와 어울린다.
+- title: 다른 선택지
+  body: ① 빛, ③ 배우·예술가, ④ 기념품, ⑤ 교통수단이다.
+  why: 모두 남성 명사이므로 문법이 아니라 뜻으로 가려야 한다.
+pitfalls:
+- транспорт는 спорт와 글자가 비슷해 잘못 고르기 쉽다. 앞부분까지 정확히 읽어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 러시아어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

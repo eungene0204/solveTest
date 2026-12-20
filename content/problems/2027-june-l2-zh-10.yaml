@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.2662, 0.497, 0.4712]
+problem:
+  body: 园园의 SNS에서 대답을 찾을 수 없는 질문은? [1점]
+  conditions:
+  - 园园
+  - 我跟丽丽到上海旅游了一个星期。我们在很多地方用拍立得拍了照片, 每天晚上回到饭店, 我们就把那天拍出来的照片分一下。
+  - "#拍立得 #好吃的点心"
+  - "拍立得: 폴라로이드 카메라"
+  passage: 2027-june-l2-zh-10
+  passageOnly: true
+  choices:
+  - 去哪儿旅游了?
+  - 旅游了多长时间?
+  - 什么时候分照片?
+  - 跟谁一起去旅游的?
+  - 一共拍了多少张照片?
+format: choice
+answer:
+  choice: 5
+  value: 一共拍了多少张照片?
+status: published
+difficulty: basic
+concepts:
+- label: SNS 글 읽기
+  course2015: 중국어Ⅰ
+hint: 질문마다 묻는 것이 장소, 기간, 때, 사람, 수 가운데 무엇인지 정하고 글에서 하나씩 찾아보자.
+translation: |-
+  위안위안
+
+  나는 리리와 상하이에 가서 일주일 동안 여행했다. 우리는 여러 곳에서 폴라로이드 카메라로 사진을 찍었고, 매일 저녁 호텔에 돌아와 그날 찍은 사진을 나누었다.
+
+  #폴라로이드 #맛있는 간식
+firstIdea: 첫 문장에 여행의 사람, 장소, 기간이 한꺼번에 나온다. 여기서 답할 수 있는 질문부터 지운다.
+steps:
+- title: 첫 문장
+  body: 장소는 상하이, 기간은 일주일, 함께 간 사람은 리리이다.
+  why: ①, ②, ④의 답을 찾을 수 있다.
+- title: 둘째 문장
+  body: 사진은 매일 저녁 호텔에 돌아와 나누었다고 했으므로 ③의 답도 있다.
+  why: 分은 ‘나누다’라는 뜻이다.
+- title: 답 고르기
+  body: 사진을 여러 곳에서 찍었다고만 하고 모두 몇 장인지는 말하지 않았다. 답은 ⑤이다.
+  why: 很多는 장소를 꾸미는 말이지 사진의 수가 아니다.
+pitfalls:
+- 很多를 사진의 수로 잘못 읽으면 ⑤에도 답이 있다고 여기기 쉽다. 很多地方은 ‘많은 곳’이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 중국어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

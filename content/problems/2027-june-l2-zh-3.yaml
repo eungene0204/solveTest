@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 3
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.5575, 0.497, 0.6734]
+problem:
+  body: 밑줄 친 부분의 한자 표기가 옳은 것만을 고른 것은?
+  conditions:
+  - a. 我很喜欢⟪熊猫⟫。
+  - b. 我新买了一把⟪骑子⟫。
+  - c. 这是我的错, 我很⟪抱歉⟫。
+  - d. 老师很了解我的学习⟪清况⟫。
+  passage: 2027-june-l2-zh-3
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: standard
+concepts:
+- label: 모양이 비슷한 한자
+  course2015: 중국어Ⅰ
+hint: 문장의 뜻으로 어떤 낱말을 쓰려고 했는지 먼저 정하고, 글자의 부수를 하나씩 살펴보자.
+translation: |-
+  a. 나는 판다를 매우 좋아한다.
+
+  b. 나는 의자를 하나 새로 샀다.
+
+  c. 이것은 제 잘못입니다. 정말 죄송합니다.
+
+  d. 선생님은 나의 학습 상황을 잘 아신다.
+firstIdea: 소리 부분이 같고 부수만 다른 한자는 바꾸어 쓰기 쉽다. 낱말마다 부수가 뜻과 맞는지 본다.
+steps:
+- title: b 확인
+  body: 一把로 세는 물건인 의자는 椅子(yǐzi)이다. 骑(qí)는 말이나 자전거를 ‘타다’라는 뜻이다.
+  why: 나무로 만든 물건이므로 木이 들어간 椅를 쓴다.
+- title: d 확인
+  body: ‘상황’은 情况(qíngkuàng)이다. 清(qīng)은 ‘맑다’라는 뜻이다.
+  why: 물과 관련된 氵가 아니라 忄이 들어간 情을 쓴다.
+- title: 답 고르기
+  body: a. 熊猫(판다)와 c. 抱歉(미안해하다)은 옳다. 답은 ②이다.
+  why: 두 낱말은 모두 문장의 뜻과 글자가 맞는다.
+pitfalls:
+- 清과 情은 오른쪽이 같아서 눈으로만 훑으면 지나치기 쉽다. 왼쪽의 부수를 확인해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 중국어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
