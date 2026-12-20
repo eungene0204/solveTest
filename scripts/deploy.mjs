@@ -26,8 +26,11 @@ if (!dryRun && !git('ls-remote', 'origin', `refs/heads/${branch}`).startsWith(he
 
 const dir = mkdtempSync(join(tmpdir(), 'solvetest-deploy-'));
 try {
-  const archive = execFileSync('git', ['archive', head], { cwd: root, maxBuffer: 2 ** 30 });
-  execFileSync('tar', ['-x', '-C', dir], { input: archive });
+  // 내보낸 크기가 1GiB를 넘어 메모리 버퍼로 받을 수 없다. 파일로 쓰고 풀자마자 지운다.
+  const archive = join(dir, '.source.tar');
+  execFileSync('git', ['archive', '-o', archive, head], { cwd: root, stdio: 'inherit' });
+  execFileSync('tar', ['-x', '-f', archive, '-C', dir], { stdio: 'inherit' });
+  rmSync(archive);
   mkdirSync(join(dir, '.vercel'));
   cpSync(join(root, '.vercel/project.json'), join(dir, '.vercel/project.json'));
   if (dryRun) console.log(`확인만 함: ${branch} ${head.slice(0, 7)} 내보내기 성공, 배포하지 않음`);
