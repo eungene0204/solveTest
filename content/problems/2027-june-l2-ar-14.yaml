@@ -1,0 +1,72 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 14
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.7169, 0.497, 0.9003]
+problem:
+  body: 중고 거래 사이트에 언급되지 않은 것은? [1점]
+  conditions:
+  - 운동복 그림이 있는 중고 거래 사이트 화면
+  - "제목: مَلَابِسُ رِيَاضِيَّةٌ لِلْبَيْعِ"
+  - "اَلْحَالَةُ: جَدِيدَةٌ"
+  - "اَلثَّمَنُ: 50 دِينَارًا"
+  - "اَلْمَقَاسُ: مُتَوَسِّطٌ"
+  - "اَلِاتِّصَالُ: 268로 시작하는 번호"
+  passage: 2027-june-l2-ar-14
+  passageOnly: true
+  choices:
+  - 가격
+  - 상태
+  - 치수
+  - 연락처
+  - 구입 시기
+format: choice
+answer:
+  choice: 5
+  value: 구입 시기
+status: published
+difficulty: basic
+concepts:
+- label: 광고문 읽기
+  course2015: 아랍어Ⅰ
+hint: 화면에 있는 네 항목의 이름을 우리말로 옮겨 선택지와 하나씩 짝지어 보자.
+translation: |-
+  운동복 팝니다
+
+  상태: 새것
+
+  가격: 50디나르
+
+  치수: 중간
+
+  연락: 268로 시작하는 번호
+firstIdea: 언급되지 않은 것을 찾는 문제이므로 화면의 항목을 차례로 지워 나간다.
+steps:
+- title: 항목 읽기
+  body: اَلْحَالَةُ는 상태, اَلثَّمَنُ은 가격, اَلْمَقَاسُ는 치수, اَلِاتِّصَالُ은 연락이다.
+  why: 항목 뒤에 새것, 50디나르, 중간, 번호가 차례로 적혀 있다.
+- title: 답 고르기
+  body: 구입 시기는 어디에도 없으므로 답은 ⑤이다.
+  why: جَدِيدَةٌ는 물건의 상태를 나타낼 뿐 언제 샀는지를 알려 주지는 않는다.
+pitfalls:
+- جَدِيدَةٌ(새것인)를 보고 최근에 샀다고 짐작하여 구입 시기가 나왔다고 여기기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 아랍어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

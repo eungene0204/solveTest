@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 26
+paperType: shared
+paperPage: 4
+paperCrop: [0.092, 0.1298, 0.497, 0.26]
+problem:
+  body: 글의 내용이 가리키는 지명은?
+  conditions:
+  - Nằm ở miền Bắc của Việt Nam.
+  - Có cảng biển lớn và nhiều khu công nghiệp.
+  - Có nhiều nơi du lịch nổi tiếng như Cát Bà, biển Đồ Sơn,...
+  - "* khu công nghiệp: 산업 공단"
+  passage: 2027-june-l2-vi-26
+  passageOnly: true
+  choices:
+  - Sa Pa
+  - Quy Nhơn
+  - Hải Phòng
+  - Nha Trang
+  - Phan Thiết
+format: choice
+answer:
+  choice: 3
+  value: Hải Phòng
+status: published
+difficulty: standard
+concepts:
+- label: 베트남의 도시
+  course2015: 베트남어Ⅰ
+hint: 위치, 항구, 관광지의 세 가지 단서를 모두 만족하는 도시를 찾아보자.
+translation: |-
+  베트남 북부에 있다.
+
+  큰 항구와 많은 산업 공단이 있다.
+
+  깟바, 도선 바다 등 유명한 관광지가 많다.
+firstIdea: 첫 줄의 위치로 후보를 줄이고, 나머지 두 줄로 확인한다.
+steps:
+- title: 위치로 줄이기
+  body: miền Bắc(북부)에 있는 곳은 Sa Pa와 Hải Phòng이다.
+  why: Quy Nhơn, Nha Trang, Phan Thiết은 중부 해안에 있다.
+- title: 나머지 단서 확인하기
+  body: 큰 항구와 산업 공단이 있고 깟바섬과 도선 해변이 있는 곳은 Hải Phòng이므로 답은 ③이다.
+  why: Sa Pa는 북부의 산악 지역으로 바다가 없다.
+pitfalls:
+- 바다와 관광지만 보고 휴양지로 이름난 Nha Trang을 고르기 쉽다. 첫 줄의 북부라는 단서와 맞지 않는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

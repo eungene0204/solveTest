@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 22
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.6781, 0.497, 0.9014]
+problem:
+  body: 베트남 우체국 챗봇 화면이다. 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "챗봇: Xin chào, tôi có thể giúp gì cho bạn?"
+  - "사용자: Ở Hội An, gửi bưu kiện đi Seoul mất bao lâu?"
+  - "챗봇: \\_\\_\\_\\_."
+  passage: 2027-june-l2-vi-22
+  passageOnly: true
+  choices:
+  - Thư đã tới sớm
+  - Tôi gần bưu điện
+  - Tôi thường đi Seoul
+  - Xe lửa khởi hành khá lâu rồi
+  - Nếu gửi thường thì mất 5 ngày
+format: choice
+answer:
+  choice: 5
+  value: Nếu gửi thường thì mất 5 ngày
+status: published
+difficulty: standard
+concepts:
+- label: 우체국에서 쓰는 말
+  course2015: 베트남어Ⅰ
+hint: 사용자의 질문 끝에 있는 mất bao lâu가 무엇을 묻는 말인지 떠올려 보자.
+translation: |-
+  챗봇: 안녕하세요, 무엇을 도와드릴까요?
+
+  사용자: 호이안에서 서울로 소포를 보내면 얼마나 걸리나요?
+
+  챗봇: \_\_\_\_.
+firstIdea: 챗봇은 바로 앞의 질문에 답해야 한다. 질문이 묻는 것이 때인지, 장소인지, 기간인지 정한다.
+steps:
+- title: 질문 이해하기
+  body: mất bao lâu는 ‘얼마나 걸리나요’라는 뜻이다.
+  why: mất은 여기서 ‘시간이 걸리다’로 쓰였다.
+- title: 답 고르기
+  body: 걸리는 기간을 알려 주는 Nếu gửi thường thì mất 5 ngày(보통 우편으로 보내면 5일 걸립니다)가 알맞으므로 답은 ⑤이다.
+  why: ①은 ‘편지가 일찍 도착했다’, ②는 ‘나는 우체국 가까이에 있다’, ③은 ‘나는 자주 서울에 간다’, ④는 ‘기차가 떠난 지 꽤 오래되었다’이다.
+pitfalls:
+- ④의 lâu(오래)와 ③의 Seoul처럼 질문과 같은 낱말이 나오는 선택지를 고르기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 겹친 표현 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

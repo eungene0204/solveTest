@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.3548, 0.497, 0.4493]
+problem:
+  body: 밑줄 친 낱말과 동일한 모음 배열을 가진 것은? [1점]
+  conditions:
+  - "A: هَلِ الْحِذَاءُ ⟪صَغِيرٌ⟫؟"
+  - "B: لَا، هُوَ مُنَاسِبٌ."
+  passage: 2027-june-l2-ar-2
+  passageOnly: true
+  choices:
+  - عِنَبٌ
+  - أَسْوَدُ
+  - سَاخِنٌ
+  - كَبِيرٌ
+  - عَطْشَانُ
+format: choice
+answer:
+  choice: 4
+  value: كَبِيرٌ
+status: published
+difficulty: standard
+concepts:
+- label: 모음 부호
+  course2015: 아랍어Ⅰ
+hint: 낱말의 뜻은 몰라도 된다. 글자마다 붙은 모음 부호를 차례로 적어 비교해 보자.
+translation: |-
+  A: 그 신발은 작니?
+
+  B: 아니, 딱 맞아.
+firstIdea: 모음의 배열만 묻고 있으므로 자음은 지우고 단모음, 장모음, 탄윈의 순서만 남긴다.
+steps:
+- title: 밑줄 친 낱말의 모음
+  body: صَغِيرٌ는 ‘아–이––운’, 곧 파트하, 장모음 이(ي), 담마 탄윈의 순서이다.
+  why: غ에 카스라가 붙고 뒤에 ي가 와서 길게 읽는다.
+- title: 선택지와 비교
+  body: كَبِيرٌ도 ‘아–이––운’이므로 답은 ④이다.
+  why: عِنَبٌ는 ‘이–아–운’, أَسْوَدُ는 ‘아–(수쿤)–아–우’, سَاخِنٌ은 ‘아––이–운’, عَطْشَانُ은 ‘아–(수쿤)–아––우’로 배열이 다르다.
+pitfalls:
+- سَاخِنٌ도 ‘아, 이, 운’이 차례로 나오지만 긴 모음의 자리가 다르다. 장모음이 어디에 있는지까지 맞추어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 아랍어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

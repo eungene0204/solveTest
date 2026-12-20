@@ -1,0 +1,58 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.2106, 0.497, 0.3335]
+problem:
+  body: 밑줄 친 부분에 사용된 자음은? [1점]
+  conditions:
+  - "건물 그림과 문장: هَذَا ⟪مَتْحَفُ⟫ الْمُسْتَقْبَلِ."
+  passage: 2027-june-l2-ar-1
+  passageOnly: true
+  choices:
+  - ت
+  - ر
+  - ط
+  - ع
+  - ك
+format: choice
+answer:
+  choice: 1
+  value: ت
+status: published
+difficulty: basic
+concepts:
+- label: 아랍 문자와 자음
+  course2015: 아랍어Ⅰ
+hint: 이어 쓴 글자를 하나씩 떼어 독립형으로 적어 보자. 점의 개수와 위치가 실마리이다.
+translation: 이것은 미래 박물관입니다.
+firstIdea: 아랍 문자는 낱말 안에서 모양이 바뀐다. 밑줄 친 낱말을 자음 단위로 나눈 뒤 선택지의 독립형과 비교한다.
+steps:
+- title: 자음 나누기
+  body: مَتْحَفُ는 م, ت, ح, ف의 네 자음으로 이루어져 있다.
+  why: 둘째 글자는 위에 점이 두 개 있으므로 ت이다.
+- title: 답 고르기
+  body: 선택지 가운데 이 낱말에 들어 있는 자음은 ت이므로 답은 ①이다.
+  why: ر, ط, ع, ك는 네 자음에 들어 있지 않다.
+pitfalls:
+- 이어 쓴 ح를 ع의 중간형과 헷갈리기 쉽다. 중간형 ع는 위쪽이 막힌 작은 고리 모양이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 아랍어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

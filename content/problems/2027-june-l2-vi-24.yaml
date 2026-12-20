@@ -1,0 +1,82 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 24
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.3555, 0.908, 0.5977]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?
+  conditions:
+  - "A: Em ơi! \\_\\_\\_\\_?"
+  - "B: Vâng. Chị thử đi ạ."
+  - "A: Rất vừa. \\_\\_\\_\\_?"
+  - "B: 550.000 đồng ạ."
+  - "A: \\_\\_\\_\\_?"
+  - "B: Em sẽ giảm cho chị 50.000 đồng."
+  - 보기 a. Đôi này bao nhiêu tiền
+  - b. Em có thể giảm giá không
+  - c. Chị đi thử đôi giày này được không
+  passage: 2027-june-l2-vi-24
+  passageOnly: true
+  choices:
+  - a-b-c
+  - a-c-b
+  - b-a-c
+  - c-a-b
+  - c-b-a
+format: choice
+answer:
+  choice: 4
+  value: c-a-b
+status: published
+difficulty: standard
+concepts:
+- label: 물건 사기 대화
+  course2015: 베트남어Ⅰ
+hint: 빈칸마다 바로 다음에 오는 B의 대답을 먼저 읽어 보자.
+translation: |-
+  A: 저기요! \_\_\_\_?
+
+  B: 네. 신어 보세요.
+
+  A: 딱 맞네요. \_\_\_\_?
+
+  B: 550,000동입니다.
+
+  A: \_\_\_\_?
+
+  B: 50,000동 깎아 드릴게요.
+
+  보기 a. 이 신발은 얼마예요 / b. 값을 깎아 줄 수 있나요 / c. 이 신발을 신어 봐도 될까요
+firstIdea: 빈칸은 모두 A의 질문이다. B의 세 대답에서 열쇠가 되는 낱말을 하나씩 찾아 보기와 짝짓는다.
+steps:
+- title: 첫째 빈칸
+  body: B가 ‘신어 보세요(thử đi)’라고 답하므로 신어 봐도 되는지 묻는 c가 들어간다.
+  why: thử는 ‘시험 삼아 해 보다’라는 뜻이다.
+- title: 둘째 빈칸
+  body: B가 550.000 đồng이라고 값을 말하므로 얼마인지 묻는 a가 들어간다.
+  why: bao nhiêu tiền은 ‘얼마’이다.
+- title: 셋째 빈칸
+  body: B가 50.000동을 깎아 주겠다고 하므로 깎아 줄 수 있는지 묻는 b가 들어간다. 순서는 c-a-b이고 답은 ④이다.
+  why: giảm은 ‘줄이다, 깎다’라는 뜻이다.
+pitfalls:
+- 값을 먼저 묻는다고 생각해 a부터 놓기 쉽다. 첫 대답이 값이 아니라 thử đi인 점을 본다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 해석 표현 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

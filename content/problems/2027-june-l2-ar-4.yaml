@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.6155, 0.497, 0.7425]
+problem:
+  body: 밑줄 친 부분을 아랍 숫자로 바르게 표기한 것은? [1점]
+  conditions:
+  - 생일 케이크 그림. 위에 밑줄 친 숫자 17이 꽂혀 있다.
+  passage: 2027-june-l2-ar-4
+  passageOnly: true
+  choices:
+  - ١٠
+  - ١٧
+  - ٤٣
+  - ٤٥
+  - ٩٠
+format: choice
+answer:
+  choice: 2
+  value: ١٧
+status: published
+difficulty: basic
+concepts:
+- label: 아랍 숫자
+  course2015: 아랍어Ⅰ
+hint: 아랍 숫자 0부터 9까지를 순서대로 적어 보고, 십의 자리를 어느 쪽에 쓰는지 떠올려 보자.
+firstIdea: 두 자리 수이므로 십의 자리와 일의 자리 숫자를 각각 아랍 숫자로 바꾼다.
+steps:
+- title: 숫자 바꾸기
+  body: 1은 ١, 7은 ٧이다.
+  why: 글자는 오른쪽에서 왼쪽으로 쓰지만 숫자는 큰 자리를 왼쪽에 쓴다.
+- title: 답 고르기
+  body: 17은 ١٧이므로 답은 ②이다.
+  why: ①은 10, ③은 43, ④는 45, ⑤는 90이다.
+pitfalls:
+- ٧(7)과 ٨(8)은 위아래가 뒤집힌 모양이다. 위로 벌어진 것이 7이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 아랍어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

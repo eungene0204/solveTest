@@ -1,0 +1,74 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 19
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.1298, 0.497, 0.3377]
+problem:
+  body: 안내문에 언급되지 않은 것은?
+  conditions:
+  - Giá vé thuyền Tràng An
+  - "Người lớn (\\>1,3m): 300.000đ/vé"
+  - "Trẻ em (1-1,3m): 150.000đ/vé"
+  - "Trẻ em (\\<1m): Không cần vé"
+  - "Giờ mở cửa: 07 giờ-16 giờ 30"
+  - "Liên hệ: 0901234567"
+  passage: 2027-june-l2-vi-19
+  passageOnly: true
+  choices:
+  - 연락처
+  - 영업시간
+  - 승선 정원
+  - 승선 요금
+  - 무임 승선 조건
+format: choice
+answer:
+  choice: 3
+  value: 승선 정원
+status: published
+difficulty: basic
+concepts:
+- label: 안내문 읽기
+  course2015: 베트남어Ⅰ
+hint: 안내문의 줄마다 어떤 정보인지 이름을 붙이고 선택지와 짝지어 보자.
+translation: |-
+  짱안 배표 가격
+
+  어른(키 1.3m 초과): 한 장에 300,000동
+
+  어린이(키 1~1.3m): 한 장에 150,000동
+
+  어린이(키 1m 미만): 표가 필요 없음
+
+  여는 시간: 07시~16시 30분
+
+  연락: 0901234567
+firstIdea: 언급되지 않은 것을 찾는 문제이므로 안내문에 있는 정보를 선택지에서 지워 나간다.
+steps:
+- title: 정보 확인하기
+  body: giá vé는 요금, không cần vé는 표가 필요 없는 조건, giờ mở cửa는 영업시간, liên hệ는 연락처이다.
+  why: 숫자만 보지 말고 앞의 낱말을 읽어야 한다.
+- title: 답 고르기
+  body: 배에 몇 명이 탈 수 있는지는 나오지 않으므로 답은 ③이다.
+  why: 괄호 안의 1,3m는 사람 수가 아니라 키이다.
+pitfalls:
+- người lớn(어른)과 trẻ em(어린이)이 나와서 인원이 적혀 있다고 여기기 쉽다. 요금을 나누는 기준일 뿐이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

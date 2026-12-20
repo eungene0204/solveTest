@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1298, 0.908, 0.2989]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - 진료실에서 의사와 환자가 마주 앉은 그림
+  - "A: Em bị làm sao?"
+  - "B: Em \\_\\_\\_\\_."
+  - "A: Thế à? Tôi sẽ kiểm tra."
+  - 보기 a. nghe nhạc b. bị đau đầu c. bị đau bụng d. đừng lo quá
+  passage: 2027-june-l2-vi-15
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: basic
+concepts:
+- label: 병원에서 쓰는 말
+  course2015: 베트남어Ⅰ
+hint: 그림의 장소와 A의 질문을 보고 B가 무엇을 말해야 하는지 생각해 보자.
+translation: |-
+  A: 어디가 아픈가요?
+
+  B: 저는 \_\_\_\_.
+
+  A: 그래요? 검사해 보겠습니다.
+
+  보기 a. 음악을 듣다 / b. 머리가 아프다 / c. 배가 아프다 / d. 너무 걱정하지 마라
+firstIdea: A의 질문 bị làm sao는 좋지 않은 일이 있는지 묻는 말이다. 그에 대한 대답을 보기에서 찾는다.
+steps:
+- title: 상황 이해하기
+  body: A는 의사로, 환자에게 어디가 아픈지 묻고 검사하겠다고 말한다.
+  why: kiểm tra는 ‘검사하다’이다.
+- title: 보기 나누기
+  body: 증상을 말하는 b(머리가 아프다)와 c(배가 아프다)가 맞으므로 답은 ③이다.
+  why: a는 ‘음악을 듣는다’, d는 ‘너무 걱정하지 마세요’로 환자의 대답이 아니다.
+pitfalls:
+- d도 병원에서 들을 수 있는 말이라 고르기 쉽지만, 환자를 위로하는 쪽이 하는 말이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

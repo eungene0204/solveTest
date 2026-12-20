@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.2785, 0.497, 0.4129]
+problem:
+  body: 대화의 내용으로 보아 B가 텔레비전을 꺼야 할 시간은? [1점]
+  conditions:
+  - "A: Bây giờ là 9 giờ. 30 phút nữa con phải tắt ti vi."
+  - "B: Vâng ạ. Chúc bố ngủ ngon."
+  passage: 2027-june-l2-vi-11
+  passageOnly: true
+  choices:
+  - 9시 30분
+  - 10시
+  - 10시 30분
+  - 11시
+  - 11시 30분
+format: choice
+answer:
+  choice: 1
+  value: 9시 30분
+status: published
+difficulty: basic
+concepts:
+- label: 시각 표현
+  course2015: 베트남어Ⅰ
+hint: 30 phút 뒤에 붙은 nữa가 어떤 뜻인지 떠올려 보자.
+translation: |-
+  A: 지금은 9시란다. 너는 \_\_\_\_ 텔레비전을 꺼야 해.
+
+  B: 네. 아버지, 안녕히 주무세요.
+firstIdea: 지금 시각과 그 뒤에 나오는 시간을 함께 써서 계산해야 한다.
+steps:
+- title: 시간 계산하기
+  body: 지금은 9시이고 30 phút nữa는 ‘30분 뒤’이므로 9시 30분이다.
+  why: nữa는 시간 뒤에서 ‘더 지나서’라는 뜻을 나타낸다.
+- title: 시계 고르기
+  body: 9시 30분을 가리키는 ①이 답이다.
+  why: ②는 10시, ③은 10시 30분, ④는 11시, ⑤는 11시 30분이다.
+pitfalls:
+- 9시 30분에 짧은바늘은 9와 10의 사이에 있다. 짧은바늘이 10과 11 사이에 있으면 10시 30분이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

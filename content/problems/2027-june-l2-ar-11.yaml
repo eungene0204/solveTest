@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.126, 0.497, 0.3562]
+problem:
+  body: 일기 예보로 보아 اَلْأُقْصُرُ의 현재 날씨는? [1점]
+  conditions:
+  - 이집트 지도와 기상 캐스터 그림
+  - "اَلْإِسْكَنْدَرِيَّةُ: مُمْطِرٌ 15℃"
+  - "اَلْقَاهِرَةُ: غَائِمٌ 20℃"
+  - "اَلْأُقْصُرُ: مُشْمِسٌ 30℃"
+  - "기상 캐스터: اَلْجَوُّ مُشْمِسٌ فِي الْأُقْصُرِ الْآنَ."
+  passage: 2027-june-l2-ar-11
+  passageOnly: true
+  choices:
+  - 흐림(구름)
+  - 비(우산)
+  - 눈과 비
+  - 눈(눈사람)
+  - 맑음(해)
+format: choice
+answer:
+  choice: 5
+  value: 맑음(해)
+status: published
+difficulty: basic
+concepts:
+- label: 날씨 표현
+  course2015: 아랍어Ⅰ
+hint: 지도에는 도시가 세 곳 있다. 발문에 나온 도시의 칸을 먼저 찾아보자.
+firstIdea: 발문의 도시 이름과 같은 글자를 지도와 말풍선에서 찾고, 그 옆의 날씨 낱말을 읽는다.
+steps:
+- title: 도시 찾기
+  body: اَلْأُقْصُرُ(룩소르)의 칸에는 مُشْمِسٌ 30℃라고 적혀 있고, 캐스터도 같은 낱말로 말한다.
+  why: اَلْآنَ은 ‘지금’이라는 뜻이므로 현재 날씨이다.
+- title: 답 고르기
+  body: مُشْمِسٌ은 شَمْس(해)에서 온 말로 ‘맑은’이라는 뜻이다. 답은 ⑤이다.
+  why: 알렉산드리아의 مُمْطِرٌ는 ‘비가 오는’, 카이로의 غَائِمٌ은 ‘흐린’이다.
+pitfalls:
+- 다른 도시의 날씨를 읽으면 ①이나 ②를 고르게 된다. 도시 이름부터 확인해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 아랍어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

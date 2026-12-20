@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-han
+  part: elective
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.3628, 0.908, 0.5448]
+problem:
+  body: 그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? [1점]
+  conditions:
+  - 교실에서 학생 네 명이 한자 카드 ㉠을 설명하는 그림
+  - 이 한자의 음은 ‘己’와/과 같아.
+  - 총획은 ‘校’와 같지.
+  - 부수는 ‘話’와 같아.
+  - 이 글자 앞에 ‘日’을 결합하면 ‘날마다 겪은 일이나 생각의 기록’을 뜻하는 말로 쓰여.
+  passage: 2027-june-l2-han-4
+  passageOnly: true
+  choices:
+  - 記
+  - 哲
+  - 常
+  - 詩
+  - 期
+format: choice
+answer:
+  choice: 1
+  value: 記
+status: published
+difficulty: basic
+concepts:
+- label: 한자의 음·부수·총획
+  course2015: 한문Ⅰ
+hint: 설명에 나온 한자 己, 校, 話의 음, 획수, 부수를 차례로 적어 보자.
+firstIdea: 네 가지 조건이 주어져 있다. 선택지를 좁히기 쉬운 조건부터 하나씩 맞추어 본다.
+steps:
+- title: 음과 부수
+  body: 己의 음은 ‘기’이고 話의 부수는 言이다. 두 조건을 만족하는 글자는 記이다.
+  why: 期도 음이 ‘기’이지만 부수는 月이고, 詩는 부수가 言이지만 음이 ‘시’이다.
+- title: 획수와 단어
+  body: 記는 言(7획)과 己(3획)를 합쳐 10획으로 校와 같고, 日記(일기)라는 단어를 만든다. 답은 ①이다.
+  why: 校는 木(4획)과 交(6획)를 합쳐 10획이다.
+pitfalls:
+- 음만 보고 期를, 부수만 보고 詩를 고르기 쉽다. 네 조건을 모두 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 한문Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

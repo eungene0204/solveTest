@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 21
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.4948, 0.497, 0.654]
+problem:
+  body: 대화의 내용으로 보아 Đà Nẵng의 오늘 날씨는? [1점]
+  conditions:
+  - 해변에 있는 남자와 집에 있는 여자가 전화하는 그림
+  - "A: Hôm nay thời tiết Đà Nẵng thế nào?"
+  - "B: Hôm nay trời nắng."
+  passage: 2027-june-l2-vi-21
+  passageOnly: true
+  choices:
+  - 비(우산)
+  - 맑음(해)
+  - 눈(눈사람)
+  - 흐림(구름)
+  - 바람(흔들리는 나무)
+format: choice
+answer:
+  choice: 2
+  value: 맑음(해)
+status: published
+difficulty: basic
+concepts:
+- label: 날씨 표현
+  course2015: 베트남어Ⅰ
+hint: B의 말에서 trời 뒤에 오는 낱말이 날씨를 나타낸다.
+translation: |-
+  A: 오늘 다낭 날씨는 어때?
+
+  B: 오늘은 \_\_\_\_.
+firstIdea: A는 다낭에 있는 B에게 날씨를 묻는다. B의 대답에서 날씨 낱말을 찾는다.
+steps:
+- title: 날씨 읽기
+  body: trời nắng은 ‘햇볕이 나다, 맑다’라는 뜻이다.
+  why: nắng은 ‘햇볕’이다.
+- title: 그림 고르기
+  body: 해를 그린 ②가 답이다.
+  why: ①은 비(mưa), ③은 눈(tuyết), ④는 구름(mây), ⑤는 바람(gió)이다.
+pitfalls:
+- 도시 이름 Đà Nẵng의 Nẵng과 날씨 낱말 nắng은 성조가 다른 말이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

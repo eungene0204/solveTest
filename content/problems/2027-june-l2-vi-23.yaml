@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 23
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1298, 0.908, 0.3073]
+problem:
+  body: 대화의 내용으로 보아 B의 취미에 해당하는 것은? [1점]
+  conditions:
+  - "A: Sở thích của bạn là leo núi à?"
+  - "B: Không, tớ thích đọc sách."
+  passage: 2027-june-l2-vi-23
+  passageOnly: true
+  choices:
+  - 수영하는 그림
+  - 책을 읽는 그림
+  - 등산하는 그림
+  - 농구하는 그림
+  - 공연을 보는 그림
+format: choice
+answer:
+  choice: 2
+  value: 책을 읽는 그림
+status: published
+difficulty: basic
+concepts:
+- label: 취미 표현
+  course2015: 베트남어Ⅰ
+hint: 대화에는 활동이 두 가지 나온다. 어느 것이 B의 취미인지 대답의 첫마디를 확인해 보자.
+translation: |-
+  A: 네 취미는 \_\_\_\_이니?
+
+  B: 아니, 나는 \_\_\_\_을 좋아해.
+firstIdea: 발문은 B의 취미를 묻는다. A의 추측에 B가 어떻게 답하는지 본다.
+steps:
+- title: 대화 이해하기
+  body: A가 leo núi(등산)인지 묻자 B는 아니라고 하고 đọc sách(책 읽기)을 좋아한다고 말한다.
+  why: Không은 A의 추측을 부정하는 말이다.
+- title: 그림 고르기
+  body: 책을 읽는 그림 ②가 답이다.
+  why: ①은 수영, ③은 등산, ④는 농구, ⑤는 공연 관람이다.
+pitfalls:
+- A의 질문에 나온 등산을 그대로 고르기 쉽다. 그것은 B의 취미가 아니다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

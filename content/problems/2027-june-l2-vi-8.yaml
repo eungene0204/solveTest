@@ -1,0 +1,78 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 8
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.5472, 0.908, 0.661]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은?
+  conditions:
+  - a. Vì tốt nghiệp loại giỏi nên tôi đã xin được việc tốt.
+  - b. Mọi ngày chúng tôi đều tập hát sau làm xong bài tập.
+  - c. Nghe nói không phải món ăn Hàn Quốc nào cũng cay.
+  - d. Trở nên luật sư là mong muốn của Nguyên khi còn nhỏ.
+  passage: 2027-june-l2-vi-8
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: hard
+concepts:
+- label: 올바른 문장 표현
+  course2015: 베트남어Ⅰ
+hint: 문장마다 두 낱말 이상으로 짝을 이루는 표현과 ‘~한 뒤에’, ‘~이 되다’에 해당하는 말을 확인해 보자.
+translation: |-
+  a. 우수한 성적으로 졸업해서 나는 좋은 일자리를 얻었다.
+
+  b. 매일 우리는 숙제를 다 한 뒤에 노래를 연습한다.
+
+  c. 한국 음식이 모두 매운 것은 아니라고 한다.
+
+  d. 변호사가 되는 것은 응우옌이 어렸을 때의 소망이었다.
+firstIdea: 뜻은 네 문장 모두 짐작할 수 있다. 접속 표현과 동사 뒤에 오는 말의 품사를 문법으로 따져야 한다.
+steps:
+- title: a와 c 확인하기
+  body: a의 vì ~ nên ~은 ‘~해서 ~하다’, c의 không phải ~ nào cũng ~은 ‘모든 ~이 ~한 것은 아니다’로 바르게 쓰였다.
+  why: xin được việc은 ‘일자리를 얻다’라는 뜻이다.
+- title: b 확인하기
+  body: ‘~한 뒤에’는 절 앞에서 sau khi를 써야 하므로 sau khi làm xong bài tập이라고 해야 한다.
+  why: sau만 쓸 때는 뒤에 명사나 시간을 나타내는 말이 온다.
+- title: d 확인하기
+  body: luật sư(변호사)는 명사이므로 trở thành을 써야 한다.
+  why: trở nên 뒤에는 주로 형용사처럼 상태를 나타내는 말이 온다.
+- title: 답 고르기
+  body: 옳은 것은 a, c이므로 답은 ②이다.
+  why: b와 d는 각각 khi가 빠지고 동사가 잘못 쓰였다.
+pitfalls:
+- trở nên과 trở thành은 우리말로 모두 ‘~이 되다’여서 d를 옳다고 보기 쉽다. 뒤에 오는 말이 명사인지 형용사인지 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 베트남어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설을 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 해설과 정답표를 보지 않은 새 맥락에서 문제 본문과 원문 이미지만으로 다시 풀어 답 ② 일치. 선택지 다섯 개를 모두 따졌고 다른 답이 가능한 경우는 없었음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

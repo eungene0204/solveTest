@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 13
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.5255, 0.497, 0.6998]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "A: هَلْ نَلْعَبُ كُرَةَ الْقَدَمِ الْيَوْمَ؟"
+  - "B: نَعَمْ، \\_\\_\\_\\_."
+  - 보기 (a) أَنَا مَعَكَ (b) غَيْرُ مُمْكِنٍ (c) فِكْرَةٌ جَمِيلَةٌ (d) لَا أَظُنُّ ذَلِكَ
+  passage: 2027-june-l2-ar-13
+  passageOnly: true
+  choices:
+  - (a), (b)
+  - (a), (c)
+  - (b), (c)
+  - (b), (d)
+  - (c), (d)
+format: choice
+answer:
+  choice: 2
+  value: (a), (c)
+status: published
+difficulty: standard
+concepts:
+- label: 제안에 답하기
+  course2015: 아랍어Ⅰ
+hint: 빈칸 바로 앞의 말이 대답의 방향을 정해 준다. 보기를 하나씩 그 뒤에 이어 읽어 보자.
+translation: |-
+  A: 우리 오늘 축구할까?
+
+  B: 응, \_\_\_\_.
+
+  보기 (a) 나도 너와 함께할게 / (b) 불가능해 / (c) 좋은 생각이야 / (d) 나는 그렇게 생각하지 않아
+firstIdea: B의 대답은 이미 첫 낱말이 주어져 있다. 그 말과 뜻이 이어지는 보기를 고른다.
+steps:
+- title: 대답의 방향
+  body: نَعَمْ(응)으로 시작하므로 제안을 받아들이는 말이 이어져야 한다.
+  why: 거절이라면 لَا로 시작했을 것이다.
+- title: 보기 나누기
+  body: (a)와 (c)는 받아들이는 말이고, (b)와 (d)는 받아들이지 않는 말이다. 답은 ②이다.
+  why: غَيْرُ는 ‘~이 아닌’, لَا أَظُنُّ은 ‘생각하지 않는다’라는 뜻이다.
+pitfalls:
+- (b)를 مُمْكِن(가능한)만 보고 받아들이는 말로 읽기 쉽다. 앞의 غَيْرُ가 뜻을 뒤집는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 아랍어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
