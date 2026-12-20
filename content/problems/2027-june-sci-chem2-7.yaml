@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [0.092, 0.1295, 0.497, 0.2366]
+problem:
+  body: "그림은 실린더에 같은 질량의 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$가 들어 있는 상태를 나타낸 것이다. $P_\\mathrm{B}$는 B의 부분 압력이고, 분자량은 A가 B의 4배이다. $x$는? (단, 피스톤의 질량과 마찰은 무시한다.) (그림: 외부 압력은 1atm이고, $P_\\mathrm{B}=\\dfrac{x}{5}$ atm이다.)"
+  passage: 2027-june-sci-chem2-7
+  passageOnly: true
+  choices:
+  - "1"
+  - "2"
+  - "3"
+  - "4"
+  - "5"
+format: choice
+answer:
+  choice: 4
+  value: "4"
+status: published
+difficulty: basic
+concepts:
+- label: 부분 압력과 몰 분율
+  course2015: 화학Ⅱ
+hint: 질량이 같을 때 분자량이 4배이면 몰수는 어떻게 될까? 실린더 속 전체 압력도 확인하자.
+firstIdea: 부분 압력은 전체 압력에 몰 분율을 곱한 값이다. 질량과 분자량의 조건으로 두 기체의 몰비를 구한다.
+steps:
+- title: 몰비 구하기
+  body: "질량이 같으면 몰수는 분자량에 반비례한다. 분자량의 비가 A : B＝4 : 1이므로 몰비는 1 : 4이다."
+  why: 몰수는 $\dfrac{\text{질량}}{\text{분자량}}$이다.
+- title: 답
+  body: 실린더 속 전체 압력은 외부 압력과 같은 1atm이다. $P_\mathrm{B}=1\times\dfrac{4}{1+4}=\dfrac45$ (atm)이므로 $x=4$이고 답은 ④이다.
+  why: 피스톤이 정지해 있으면 안과 밖의 압력이 같다.
+pitfalls:
+- 분자량이 큰 A의 몰수가 4배라고 거꾸로 생각하면 $x=1$이 되어 ①을 고르게 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

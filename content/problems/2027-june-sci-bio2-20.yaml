@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.503, 0.6425, 0.908, 0.8151]
+problem:
+  body: "그림은 폴리펩타이드 합성 과정 중 형성되는 복합체를 나타낸 것이다. tRNA ㉠과 ㉡은 각각 리보솜의 A 자리와 P 자리 중 하나에 위치한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그림: mRNA의 왼쪽이 5′, 오른쪽이 3′이다. 왼쪽의 tRNA ㉠에는 여러 개의 아미노산이 이어진 사슬이, 오른쪽의 tRNA ㉡에는 아미노산 ⓐ 1개가 붙어 있다.)"
+  conditions:
+  - ㄱ. ㉠을 구성하는 당은 리보스이다.
+  - ㄴ. ㉠은 리보솜의 A 자리에 위치한다.
+  - ㄷ. ⓐ는 ㉡의 5′ 말단에 결합되어 있다.
+  passage: 2027-june-sci-bio2-20
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+- label: 번역과 리보솜
+  course2015: 생명과학Ⅱ
+hint: 합성 중인 폴리펩타이드가 붙은 tRNA와 새 아미노산을 가져온 tRNA를 구별해 보자.
+firstIdea: mRNA의 5′에서 3′으로 번역이 진행된다. 두 tRNA에 무엇이 붙어 있는지와 mRNA의 방향으로 자리를 정한다.
+steps:
+- title: ㄱ 판단
+  body: tRNA는 RNA이므로 구성하는 당은 리보스이다. ㄱ은 옳다.
+  why: DNA를 구성하는 당은 디옥시리보스이다.
+- title: ㄴ 판단
+  body: 합성 중인 폴리펩타이드가 붙어 있고 mRNA의 5′ 쪽에 있는 ㉠은 P 자리에 있다. 새 아미노산을 가져온 ㉡이 A 자리에 있다. ㄴ은 틀리다.
+  why: 리보솜은 mRNA의 3′ 쪽으로 이동하므로 5′ 쪽부터 E, P, A 자리가 놓인다.
+- title: ㄷ 판단과 답
+  body: 아미노산은 tRNA의 3′ 말단에 결합한다. ㄷ은 틀리다. 답은 ①이다.
+  why: 3′ 말단의 CCA 서열이 아미노산이 붙는 자리이다.
+pitfalls:
+- A 자리에 폴리펩타이드가 붙은 tRNA가 있다고 생각하기 쉽다. 펩타이드 결합이 만들어지기 전에는 사슬이 P 자리의 tRNA에 붙어 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 생명과학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

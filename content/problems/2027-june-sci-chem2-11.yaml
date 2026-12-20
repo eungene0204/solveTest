@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [0.503, 0.5513, 0.908, 0.6287]
+problem:
+  body: 25% $\mathrm{A}(aq)$의 몰랄 농도($m$)는 $3a$이다. 이 수용액 100g에 물 $w$ g을 추가한 $\mathrm{A}(aq)$의 몰랄 농도($m$)는 $a$이다. $w$는? (단, A의 화학식량은 100이다.)
+  passage: 2027-june-sci-chem2-11
+  passageOnly: true
+  choices:
+  - "100"
+  - "125"
+  - "150"
+  - "175"
+  - "200"
+format: choice
+answer:
+  choice: 3
+  value: "150"
+status: published
+difficulty: basic
+concepts:
+- label: 퍼센트 농도와 몰랄 농도
+  course2015: 화학Ⅱ
+hint: 몰랄 농도의 분모는 용액이 아니라 용매의 질량이다. 물을 넣어도 변하지 않는 양은 무엇일까?
+firstIdea: 물을 추가해도 용질의 양은 그대로이다. 몰랄 농도가 몇 분의 1이 되었는지를 용매의 질량 변화로 바꾸어 생각한다.
+steps:
+- title: 처음 용매의 질량
+  body: 25% 수용액 100g에는 A 25g과 물 75g이 들어 있다.
+  why: 퍼센트 농도는 용액 100g에 녹아 있는 용질의 질량이다.
+- title: 추가한 물의 질량
+  body: 용질의 양이 같을 때 몰랄 농도는 용매의 질량에 반비례한다. 농도가 $\dfrac13$이 되려면 물은 3배인 225g이어야 한다. $w=225-75=150$이므로 답은 ③이다.
+  why: 몰랄 농도는 $\dfrac{\text{용질의 양(mol)}}{\text{용매의 질량(kg)}}$이다.
+pitfalls:
+- 용액의 질량을 3배로 만든다고 생각하면 $300-100=200$이 되어 ⑤를 고르게 된다. 3배가 되어야 하는 것은 용매인 물의 질량이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.503, 0.1295, 0.908, 0.4626]
+problem:
+  body: "다음은 기체 반응에 대한 실험이다. [화학 반응식] $4\\mathrm{A}(g)+3\\mathrm{B}(g)\\to2\\mathrm{C}(g)+6\\mathrm{D}(g)$. [실험 과정] (가) 온도 $T$에서 꼭지로 분리된 강철 용기와 실린더 Ⅰ, Ⅱ에 $\\mathrm{A}(g)$, $\\mathrm{B}(g)$, $\\mathrm{He}(g)$을 그림과 같이 넣는다. (나) 꼭지를 열어 반응을 완결시키고 충분한 시간이 흐른 후 꼭지를 닫는다. (다) 고정 장치를 제거하고 충분한 시간 동안 놓아둔다. [실험 결과] 각 과정 후 Ⅰ에서 $\\mathrm{A}(g)$의 부분 압력($P_\\mathrm{A}$)은 (나) 과정 후 $\\dfrac12$ atm, (다) 과정 후 $\\dfrac14$ atm이다. $P_2$는? (단, 온도는 $T$로 일정하고, 연결관의 부피와 피스톤의 질량 및 마찰은 무시한다.) (그림: 실린더 Ⅱ에는 $\\mathrm{He}(g)$이 $P_2$ atm, 6L, 실린더 Ⅰ에는 $\\mathrm{A}(g)$가 $P_1$ atm, 4L 들어 있고, 꼭지로 Ⅰ과 연결된 강철 용기에는 $\\mathrm{B}(g)$가 3atm, 4L 들어 있다. Ⅰ과 Ⅱ 사이의 피스톤은 고정 장치로 고정되어 있다.)"
+  passage: 2027-june-sci-chem2-20
+  passageOnly: true
+  choices:
+  - $\dfrac25$
+  - $\dfrac12$
+  - $\dfrac35$
+  - $\dfrac23$
+  - $\dfrac34$
+format: choice
+answer:
+  choice: 5
+  value: $\dfrac34$
+status: published
+difficulty: hard
+concepts:
+- label: 기체 반응과 부분 압력
+  course2015: 화학Ⅱ
+hint: 온도가 일정하므로 기체의 양을 ‘압력×부피’로 나타낼 수 있다. (다)에서 A의 부분 압력이 절반이 되었다면 Ⅰ의 부피는 어떻게 변했을까?
+firstIdea: 반응 후 A가 남았으므로 B는 모두 반응했다. 기체의 양을 $PV$(atm·L)로 나타내면 (나) 과정 후 Ⅰ의 전체 압력을 구할 수 있다.
+steps:
+- title: (나)의 반응
+  body: B의 양은 $3\times4=12$(atm·L)이고 모두 반응한다. 생성된 C는 8, D는 24이다. 남은 A는 $\dfrac12\times8=4$이다.
+  why: "계수의 비 4 : 3 : 2 : 6을 쓰고, 꼭지를 열었을 때 기체가 차지하는 부피는 $4+4=8$(L)이다."
+- title: Ⅰ의 전체 압력
+  body: 전체 기체는 $4+8+24=36$이므로 (나) 과정 후 압력은 $\dfrac{36}8=\dfrac92$ (atm)이다.
+  why: 꼭지를 닫아도 Ⅰ과 강철 용기의 압력은 각각 그대로 유지된다.
+- title: (다)의 부피와 압력
+  body: Ⅰ에서 A의 부분 압력이 절반이 되었으므로 Ⅰ의 부피는 4L에서 8L로 늘었다. 전체 압력도 절반인 $\dfrac94$ atm이 된다. Ⅱ의 부피는 $6-4=2$(L)이다.
+  why: 꼭지를 닫은 뒤에는 Ⅰ에 있는 기체의 양이 변하지 않으므로 압력과 부피가 반비례한다.
+- title: 답
+  body: 피스톤 양쪽의 압력이 같으므로 He에 대해 $6P_2=\dfrac94\times2$이다. $P_2=\dfrac34$이고 답은 ⑤이다.
+  why: 고정 장치를 제거하면 피스톤은 양쪽 압력이 같아질 때까지 움직인다.
+pitfalls:
+- (다)에서 강철 용기의 4L까지 이어진 것으로 계산하기 쉽다. (나)의 마지막에 꼭지를 닫았으므로 (다)에서는 Ⅰ에 있던 기체만 팽창한다.
+- Ⅰ의 압력을 A의 부분 압력으로만 두면 안 된다. 생성된 C와 D도 피스톤을 민다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 그림 요약에 용기 연결 관계 보완."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 문항 이미지만 보고 재풀이해 답 ⑤ 일치. (나) 후 4.5atm, (다) 후 2.25atm.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

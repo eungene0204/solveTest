@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [0.092, 0.6532, 0.497, 0.9029]
+problem:
+  body: "그림 (가)는 70℃, $P_1$ atm에서 피스톤으로 분리된 실린더에 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$가 각각 들어 있는 평형 상태를, (나)는 (가)에서 온도와 외부 압력을 변화시킨 후 80℃, $P_2$ atm에서 도달한 새로운 평형 상태를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 피스톤의 마찰은 무시한다.) [3점] (그림: (가)에는 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$만 있고, (나)에는 $\\mathrm{A}(g)$와 $\\mathrm{A}(l)$가 함께 있으며 $\\mathrm{B}(g)$가 있다.)"
+  conditions:
+  - ㄱ. 70℃에서 $\mathrm{A}(l)$의 증기 압력은 $P_1$ atm보다 작다.
+  - ㄴ. $P_2>P_1$이다.
+  - ㄷ. $P_2$ atm에서 끓는점은 B > A이다.
+  passage: 2027-june-sci-chem2-9
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 증기 압력과 끓는점
+  course2015: 화학Ⅱ
+hint: 액체와 기체가 함께 있을 때와 기체만 있을 때, 기체의 압력과 증기 압력의 관계가 어떻게 다른지 생각해 보자.
+firstIdea: 피스톤이 자유롭게 움직이므로 각 칸의 압력은 외부 압력과 같다. A가 (가)에서는 기체로만, (나)에서는 액체와 함께 있다는 차이를 증기 압력으로 바꾸어 쓴다.
+steps:
+- title: ㄱ 판단
+  body: 70℃, $P_1$ atm에서 A는 모두 기체이다. 70℃의 증기 압력이 $P_1$보다 작다면 A는 액체가 되어야 하므로, 증기 압력은 $P_1$ 이상이다. ㄱ은 틀리다.
+  why: 압력이 증기 압력보다 커지면 기체는 액체로 변한다.
+- title: ㄴ 판단
+  body: 80℃에서 A는 액체와 기체가 평형을 이루므로 80℃의 증기 압력이 $P_2$이다. 증기 압력은 온도가 높을수록 크므로 $P_2>$(70℃의 증기 압력)$\ge P_1$이다. ㄴ은 옳다.
+  why: 온도가 올랐는데도 액체가 생긴 것은 외부 압력이 커졌기 때문이다.
+- title: ㄷ 판단과 답
+  body: $P_2$ atm에서 A의 끓는점은 80℃이다. B는 80℃, $P_2$ atm에서 기체로만 있으므로 B의 끓는점은 80℃보다 높을 수 없다. ㄷ은 틀리다. 답은 ②이다.
+  why: 끓는점은 증기 압력이 외부 압력과 같아지는 온도이다.
+pitfalls:
+- 기체 A의 압력이 $P_1$이므로 증기 압력도 $P_1$이라거나 그보다 작다고 생각하기 쉽다. 액체가 없으면 기체의 압력은 증기 압력보다 작거나 같다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

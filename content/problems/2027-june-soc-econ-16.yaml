@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [0.092, 0.1285, 0.497, 0.4215]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은? (자료: 그림은 갑국의 연도별 경제 성장률과 전년 대비 물가 상승률을 나타낸다. 단, 기준 연도는 t년이고, 물가 수준은 GDP 디플레이터로 측정한다. 경제 성장률과 물가 상승률은 t+1년 3%, 5%, t+2년 -5%, 3%, t+3년 -5%, -1%, t+4년 5%, -5%이다.)"
+  passage: 2027-june-soc-econ-16
+  passageOnly: true
+  choices:
+  - t+1년의 GDP 디플레이터는 100보다 크다.
+  - 실질 GDP는 t+2년이 t+1년보다 크다.
+  - 명목 GDP는 t+3년이 t+2년보다 크다.
+  - 전년 대비 명목 GDP 증가율은 t+4년이 t+3년보다 낮다.
+  - 물가 수준은 t+1년부터 t+4년까지 지속적으로 상승하였다.
+format: choice
+answer:
+  choice: 1
+  value: t+1년의 GDP 디플레이터는 100보다 크다.
+status: published
+difficulty: standard
+concepts:
+- label: 경제 성장률과 물가 상승률
+  course2015: 경제
+hint: 세로축의 부호는 실질 GDP가 전년보다 늘었는지 줄었는지를, 가로축의 부호는 물가가 올랐는지 내렸는지를 알려 준다.
+firstIdea: 경제 성장률은 실질 GDP의 증가율이고 물가 상승률은 GDP 디플레이터의 증가율이다. 연도별로 두 값의 부호부터 읽는다.
+steps:
+- title: 물가 판단
+  body: 기준 연도인 t년의 GDP 디플레이터는 100이다. t+1년에 물가가 5% 올랐으므로 t+1년의 GDP 디플레이터는 105이다. 답은 ①이다.
+  why: 기준 연도에는 명목 GDP와 실질 GDP가 같아 GDP 디플레이터가 100이다.
+- title: 실질 GDP와 물가의 변화
+  body: t+2년의 경제 성장률은 －5%이므로 실질 GDP가 줄었다. ②는 틀리다. t+3년과 t+4년은 물가 상승률이 음(－)이므로 물가가 내렸다. ⑤도 틀리다.
+  why: 상승률이 음의 값이면 수준 자체가 전년보다 낮아진다.
+- title: 명목 GDP 판단
+  body: t+3년에는 실질 GDP와 물가가 모두 내려 명목 GDP가 약 6% 줄었다. ③은 틀리다. t+4년의 명목 GDP는 1.05×0.95＝0.9975(배)로 약 0.25% 줄었다. t+4년의 증가율이 더 높으므로 ④도 틀리다.
+  why: 명목 GDP는 실질 GDP와 물가 수준의 곱으로 정해진다.
+pitfalls:
+- 물가 상승률이 낮아졌는지와 물가가 내렸는지를 혼동하기 쉽다. t+2년은 상승률이 5%에서 3%로 낮아졌지만 물가는 올랐고, 물가가 내린 해는 t+3년과 t+4년이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 경제 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 힌트 표현 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

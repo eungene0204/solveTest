@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [0.503, 0.1295, 0.908, 0.3822]
+problem:
+  body: "그림은 전자 전달이 활발하게 일어나고 있는 미토콘드리아 내막의 전자 전달계를 나타낸 것이다. Ⅰ과 Ⅱ는 미토콘드리아 기질과 막 사이 공간을 순서 없이 나타낸 것이고, ㉠과 ㉡은 $\\mathrm{FADH_2}$와 NADH를 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그림: $\\mathrm{H^+}$은 막 단백질 세 곳을 통해 Ⅰ에서 Ⅱ로 이동한다. ㉠은 첫 번째 $\\mathrm{H^+}$ 펌프에 전자를 주고, ㉡은 첫 번째 $\\mathrm{H^+}$ 펌프 다음의 전자 운반체에 전자를 준다.)"
+  conditions:
+  - ㄱ. ㉡은 NADH이다.
+  - ㄴ. pH는 Ⅰ에서가 Ⅱ에서보다 높다.
+  - ㄷ. 이 전자 전달계에서 전자의 최종 수용체는 $\mathrm{H_2O}$이다.
+  passage: 2027-june-sci-bio2-10
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 미토콘드리아의 전자 전달계
+  course2015: 생명과학Ⅱ
+hint: $\mathrm{H^+}$이 움직이는 화살표의 방향을 보자. $\mathrm{H^+}$이 쌓이는 쪽의 pH는 어떻게 될까?
+firstIdea: 전자를 주는 위치로 ㉠과 ㉡을, $\mathrm{H^+}$이 이동하는 방향으로 Ⅰ과 Ⅱ를 정할 수 있다.
+steps:
+- title: ㄱ 판단
+  body: ㉠은 첫 번째 $\mathrm{H^+}$ 펌프에 전자를 주므로 NADH이고, 그다음 위치에 전자를 주는 ㉡은 $\mathrm{FADH_2}$이다. ㄱ은 틀리다.
+  why: $\mathrm{FADH_2}$의 전자는 첫 번째 펌프를 지나지 않아 퍼내는 $\mathrm{H^+}$의 수가 더 적다.
+- title: ㄴ 판단
+  body: $\mathrm{H^+}$은 기질에서 막 사이 공간으로 능동 수송되므로 Ⅰ은 기질, Ⅱ는 막 사이 공간이다. $\mathrm{H^+}$ 농도가 낮은 Ⅰ의 pH가 더 높다. ㄴ은 옳다.
+  why: pH는 $\mathrm{H^+}$ 농도가 높을수록 낮다.
+- title: ㄷ 판단과 답
+  body: 전자의 최종 수용체는 $\mathrm{O_2}$이고, $\mathrm{O_2}$가 전자와 $\mathrm{H^+}$을 받아 $\mathrm{H_2O}$이 된다. ㄷ은 틀리다. 답은 ②이다.
+  why: $\mathrm{O_2}$는 전자를 끌어당기는 힘이 커서 전자 전달계의 마지막에서 전자를 받는다.
+pitfalls:
+- $\mathrm{H^+}$이 많은 쪽의 pH가 높다고 생각하기 쉽다. $\mathrm{H^+}$ 농도와 pH는 반대로 움직인다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 생명과학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 단계 3 이유와 맞춤법 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

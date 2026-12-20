@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [0.503, 0.1295, 0.908, 0.4955]
+problem:
+  body: "다음은 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$가 반응하여 $\\mathrm{C}(g)$가 생성되는 반응의 화학 반응식이다. $\\mathrm{A}(g)+\\mathrm{B}(g)\\rightleftarrows2\\mathrm{C}(g)$. 그림 (가)는 실린더에 $\\mathrm{A}(g)$~$\\mathrm{C}(g)$가 들어 있는 평형 상태를, (나)는 (가)의 실린더에 $\\mathrm{X}(g)$를 추가한 후 도달한 평형 상태를, (다)는 (나)의 실린더에 $\\mathrm{Y}(g)$를 추가한 후 도달한 평형 상태를 나타낸 것이다. X와 Y는 각각 A~C 중 하나이고, (다)에서 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$의 몰 분율은 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도와 외부 압력은 일정하고, 피스톤의 질량과 마찰은 무시한다.) [3점] (그림: (가)는 $\\mathrm{A}(g)$ 2mol, $\\mathrm{B}(g)$ 2mol, $\\mathrm{C}(g)$ 1mol, $2V$ L이고, (나)는 $2.4V$ L, (다)는 $3.2V$ L이다.)"
+  conditions:
+  - ㄱ. 추가한 $\mathrm{X}(g)$와 $\mathrm{Y}(g)$의 양(mol)은 같다.
+  - ㄴ. $\mathrm{B}(g)$의 양(mol)은 (가)>(나)이다.
+  - ㄷ. $\mathrm{C}(g)$의 몰 분율은 (나)=(다)이다.
+  passage: 2027-june-sci-chem2-10
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 평형 이동과 평형 상수
+  course2015: 화학Ⅱ
+hint: 반응 전후 계수의 합이 같다. 반응이 어느 쪽으로 진행되어도 전체 몰수가 어떻게 되는지 생각하며 부피를 몰수로 바꾸어 보자.
+firstIdea: 계수의 합이 같아 전체 몰수는 반응이 아니라 추가한 기체 때문에만 변한다. 부피에서 추가한 양을 구한 다음, (다)에서 A와 B의 양이 같아지는 경우를 찾는다.
+steps:
+- title: 추가한 양
+  body: 온도와 압력이 일정하므로 부피는 전체 몰수에 비례한다. 5mol이 $2V$ L이므로 (나)는 6mol, (다)는 8mol이다. 추가한 X는 1mol, Y는 2mol이다. ㄱ은 틀리다.
+  why: 2mol의 반응물이 2mol의 생성물이 되므로 반응이 진행되어도 전체 몰수는 그대로이다.
+- title: X와 Y 정하기
+  body: 반응에서 A와 B는 같은 양만큼 변하므로 A와 B의 몰수 차는 추가한 기체로만 달라진다. (가)에서 차가 0이고 (다)에서도 0이다. A나 B를 1mol 또는 2mol 추가하면 차가 0이 될 수 없으므로 X와 Y는 모두 C이다.
+  why: X가 A이고 Y가 B여도 추가한 양이 1mol과 2mol로 달라 차가 1mol 남는다. 한쪽만 C인 경우에도 차가 남는다.
+- title: ㄴ 판단
+  body: (나)는 C를 추가한 뒤의 평형이므로 역반응 쪽으로 진행되어 B의 양이 늘어난다. ㄴ은 틀리다.
+  why: 생성물을 넣으면 그 양을 줄이는 쪽으로 평형이 이동한다.
+- title: ㄷ 판단과 답
+  body: "평형 상수는 $K=\\dfrac{1^2}{2\\times2}=\\dfrac14$이다. 항상 A와 B의 양이 같으므로 $n_\\mathrm{C}=\\dfrac12n_\\mathrm{A}$이고, 몰비는 늘 2 : 2 : 1이다. C의 몰 분율은 (나)와 (다)에서 모두 $\\dfrac15$이다. ㄷ은 옳다. 답은 ②이다."
+  why: 계수의 합이 같아 $K$ 식에서 부피가 지워지므로 몰수만으로 비를 정할 수 있다.
+pitfalls:
+- X와 Y가 서로 다른 기체여야 한다고 생각하기 쉽다. ‘각각 A~C 중 하나’라는 조건은 둘이 같은 경우도 허용한다.
+- C를 추가했으니 (나)와 (다)에서 C의 몰 분율이 점점 커진다고 생각하기 쉽다. 평형이 이동하면서 원래의 비로 돌아간다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 문항 이미지만 보고 재풀이해 답 ② 일치. X와 Y가 모두 C, C의 몰 분율 0.2로 일정.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

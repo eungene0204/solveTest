@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [0.503, 0.7311, 0.908, 0.9028]
+problem:
+  body: 다음은 25℃, 1atm에서 열화학 반응식과 이에 대한 학생들의 대화이다. $2\mathrm{C}(s,\,\text{흑연})+\mathrm{O_2}(g)\to2\mathrm{CO}(g)$, $\Delta H=-221$ kJ. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은? [3점]
+  conditions:
+  - "학생 A: 이 반응은 흡열 반응이야."
+  - "학생 B: $\\mathrm{CO}(g)$의 생성 엔탈피는 −221kJ/mol이야."
+  - "학생 C: $\\mathrm{C}(s,\\,\\text{흑연})$ 2mol이 $\\mathrm{O_2}(g)$ 1mol과 반응하여 $\\mathrm{CO}(g)$ 2mol이 생성될 때, 반응 엔탈피($\\Delta H$)는 −221kJ이야."
+  passage: 2027-june-sci-chem2-6
+  passageOnly: true
+  choices:
+  - A
+  - C
+  - A, B
+  - B, C
+  - A, B, C
+format: choice
+answer:
+  choice: 2
+  value: C
+status: published
+difficulty: basic
+concepts:
+- label: 반응 엔탈피와 생성 엔탈피
+  course2015: 화학Ⅱ
+hint: $\Delta H$의 부호가 뜻하는 것과, 생성 엔탈피가 물질 몇 mol을 기준으로 한 값인지 확인해 보자.
+firstIdea: 열화학 반응식의 엔탈피 변화는 계수만큼의 양이 반응할 때의 값이다. 생성 엔탈피의 정의와 비교해 기준이 되는 양을 확인한다.
+steps:
+- title: 학생 A 판단
+  body: $\Delta H<0$이면 반응할 때 열을 내놓는 발열 반응이다. A는 틀리다.
+  why: 생성물의 엔탈피가 반응물보다 작으므로 그 차이만큼 열로 나온다.
+- title: 학생 B 판단
+  body: 생성 엔탈피는 가장 안정한 원소로부터 물질 1mol이 생성될 때의 값이다. 반응식에서는 $\mathrm{CO}$ 2mol이 생성되므로 생성 엔탈피는 $-221\div2=-110.5$(kJ/mol)이다. B는 틀리다.
+  why: 단위의 ‘/mol’은 생성물 1mol마다의 값이라는 뜻이다.
+- title: 학생 C 판단과 답
+  body: 반응식의 계수대로 흑연 2mol과 산소 1mol이 반응하는 경우이므로 $\Delta H=-221$ kJ이다. C만 옳으므로 답은 ②이다.
+  why: 반응 엔탈피는 반응한 물질의 양에 비례한다. 양이 계수의 절반이면 값도 절반인 −110.5kJ이 된다.
+pitfalls:
+- 반응물이 모두 원소라는 점만 보고 B를 옳다고 하기 쉽다. 생성물의 계수가 2이므로 −221kJ을 2로 나누어 1mol의 값을 구해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 단계 3 이유와 실수 문장 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

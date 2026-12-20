@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [0.092, 0.55, 0.497, 0.9031]
+problem:
+  body: "다음은 $\\mathrm{A}(s)$로부터 $\\mathrm{B}(g)$와 $\\mathrm{C}(g)$가 생성되는 반응의 화학 반응식과 온도 $T$에서 농도로 정의되는 평형 상수($K$)이다. $\\mathrm{A}(s)\\rightleftarrows\\mathrm{B}(g)+\\mathrm{C}(g)$, $K=a$. 그림은 진공 강철 용기에 $\\mathrm{A}(s)$ 0.3mol을 넣고 반응이 진행되어 도달한 평형 상태 Ⅰ을 나타낸 것이고, 이때 용기 속 전체 기체의 양은 0.2mol이다. 꼭지를 열고 고정 장치를 제거한 후 도달한 새로운 평형 상태 Ⅱ에서 전체 기체의 부피는 20L이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도와 외부 압력은 각각 $T$와 1atm으로 일정하고, 고체의 부피와 증기 압력 및 연결관의 부피와 피스톤의 마찰은 무시한다.) [3점] (그림: 강철 용기의 부피는 10L이고, 꼭지로 연결된 실린더는 처음에 진공이며 피스톤이 고정되어 있다. 피스톤 밖의 압력은 1atm이다.)"
+  conditions:
+  - ㄱ. $a=1\times10^{-4}$이다.
+  - ㄴ. $\mathrm{A}(s)$의 양(mol)은 Ⅰ에서가 Ⅱ에서의 2배이다.
+  - ㄷ. Ⅱ에서 $\mathrm{C}(g)$의 부분 압력은 $\dfrac12$ atm이다.
+  passage: 2027-june-sci-chem2-14
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 불균일 평형
+  course2015: 화학Ⅱ
+hint: 고체는 평형 상수 식에 들어가지 않는다. 반응식의 계수를 보고 전체 기체의 양을 B와 C로 나누어 보자.
+firstIdea: 고체를 빼고 평형 상수 식을 세우고, 반응식의 계수로 B와 C의 양을 비교한다. 그다음 온도가 같은 Ⅰ과 Ⅱ에서 무엇이 같은지 살펴본다.
+steps:
+- title: ㄱ 판단
+  body: Ⅰ에서 B와 C는 각각 0.1mol이고 부피가 10L이므로 농도는 각각 0.01M이다. $a=0.01\times0.01=1\times10^{-4}$이므로 ㄱ은 옳다.
+  why: A 1mol이 분해되면 B와 C가 1mol씩 생긴다.
+- title: ㄴ 판단
+  body: Ⅱ에서도 $[\mathrm{B}]=[\mathrm{C}]=0.01$M이므로 20L에는 각각 0.2mol이 있다. 남은 A는 Ⅰ에서 $0.3-0.1=0.2$(mol), Ⅱ에서 $0.3-0.2=0.1$(mol)이다. 2배이므로 ㄴ은 옳다.
+  why: 고체 A가 남아 있는 동안에는 부피가 커져도 A가 더 분해되어 기체의 농도가 유지된다.
+- title: ㄷ 판단과 답
+  body: Ⅱ에서 전체 기체의 압력은 외부 압력과 같은 1atm이고 B와 C의 양이 같다. C의 부분 압력은 $\dfrac12$ atm이므로 ㄷ은 옳다. 답은 ⑤이다.
+  why: 고정 장치를 제거했으므로 피스톤 안과 밖의 압력이 같다.
+pitfalls:
+- 부피가 2배가 되었으니 기체의 농도가 절반이 된다고 생각하기 쉽다. 고체가 남아 있으면 평형이 이동해 농도가 처음과 같아진다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 힌트·첫 발상의 핵심 식 노출 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

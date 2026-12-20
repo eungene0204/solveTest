@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [0.503, 0.1295, 0.908, 0.4195]
+problem:
+  body: "다음은 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$가 반응하여 $\\mathrm{C}(g)$가 생성되는 반응의 화학 반응식이다. $\\mathrm{A}(g)+3\\mathrm{B}(g)\\to2\\mathrm{C}(g)$. 그림은 진공 강철 용기에 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$의 양(mol)을 달리하여 넣고 반응을 완결시켰을 때, 반응 후 남은 $\\mathrm{B}(g)$의 질량을 $\\mathrm{C}(g)$의 몰 분율에 따라 나타낸 것이다. 반응 전 넣어 준 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$의 양의 합은 $n$ mol로 일정하다. $x$는? (단, 온도는 일정하다.) (그림: C의 몰 분율이 $\\dfrac14$일 때 남은 $\\mathrm{B}(g)$의 질량은 $3w$ g이고, $x$일 때 $w$ g이다.)"
+  passage: 2027-june-sci-chem2-15
+  passageOnly: true
+  choices:
+  - $\dfrac37$
+  - $\dfrac47$
+  - $\dfrac35$
+  - $\dfrac23$
+  - $\dfrac57$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac23$
+status: published
+difficulty: standard
+concepts:
+- label: 기체 반응의 양적 관계
+  course2015: 화학Ⅱ
+hint: 반응 후 B가 남았으므로 A는 모두 반응했다. 처음 넣은 A의 양을 문자로 놓고 반응 후의 양을 나타내 보자.
+firstIdea: 처음 A의 양을 $p$ mol로 놓으면 B의 양은 $(n-p)$ mol이다. 남은 B와 생성된 C를 모두 $p$로 나타내면 그래프의 두 점을 식으로 바꿀 수 있다.
+steps:
+- title: 반응 후의 양
+  body: A $p$ mol이 모두 반응하면 B는 $(n-4p)$ mol 남고 C는 $2p$ mol 생긴다. 전체는 $(n-2p)$ mol이므로 C의 몰 분율은 $\dfrac{2p}{n-2p}$이다.
+  why: B는 $3p$ mol 반응하므로 $(n-p)-3p=n-4p$이다.
+- title: 첫째 점
+  body: $\dfrac{2p}{n-2p}=\dfrac14$에서 $p=0.1n$이다. 남은 B는 $0.6n$ mol이고 이것이 $3w$ g이다.
+  why: 따라서 $w$ g은 B $0.2n$ mol에 해당한다.
+- title: 둘째 점과 답
+  body: $n-4p=0.2n$에서 $p=0.2n$이다. $x=\dfrac{0.4n}{n-0.4n}=\dfrac23$이므로 답은 ④이다.
+  why: "B의 질량은 몰수에 비례하므로 질량의 비 3 : 1을 몰수의 비로 쓸 수 있다."
+pitfalls:
+- 몰 분율을 구할 때 전체 양을 처음의 $n$ mol로 두기 쉽다. 반응하면 전체 몰수가 $2p$ mol만큼 줄어든다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

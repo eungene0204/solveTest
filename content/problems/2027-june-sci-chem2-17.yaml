@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [0.503, 0.7561, 0.908, 0.9028]
+problem:
+  body: "그림은 $\\mathrm{A}(aq)$의 퍼센트 농도에 따른 증기 압력 내림($\\Delta P$)을 나타낸 것이다. (가)와 (나)의 온도는 각각 $t_1$℃와 $t_2$℃이다. $t_1$℃와 $t_2$℃에서 물의 증기 압력(mmHg)은 각각 81과 193이다. $x$는? (단, A는 비휘발성, 비전해질이고, 용액은 라울 법칙을 따른다. 물과 A의 화학식량은 각각 18, 60이다.) (그림: (가)는 퍼센트 농도 4%, $\\Delta P$의 상댓값 4이고, (나)는 퍼센트 농도 5%, $\\Delta P$의 상댓값 $x$이다.)"
+  passage: 2027-june-sci-chem2-17
+  passageOnly: true
+  choices:
+  - "6"
+  - "8"
+  - "9"
+  - "10"
+  - "12"
+format: choice
+answer:
+  choice: 5
+  value: "12"
+status: published
+difficulty: standard
+concepts:
+- label: 증기 압력 내림
+  course2015: 화학Ⅱ
+hint: 용액 100g을 기준으로 물과 A의 몰수를 구해 보자. 증기 압력 내림에는 어느 쪽의 몰 분율이 쓰일까?
+firstIdea: 증기 압력 내림을 구하려면 퍼센트 농도를 몰 분율로 바꾸어야 한다. 두 용액은 온도가 달라 물의 증기 압력도 다르다는 점을 함께 본다.
+steps:
+- title: (가)의 증기 압력 내림
+  body: 용액 100g에 A 4g, 물 96g이 있다. 몰비는 $\dfrac{4}{60}:\dfrac{96}{18}=1:80$이므로 A의 몰 분율은 $\dfrac1{81}$이다. $\Delta P=81\times\dfrac1{81}=1$(mmHg)이다.
+  why: 라울 법칙에서 $\Delta P=P_{\text{물}}\times X_\mathrm{A}$이다.
+- title: (나)의 증기 압력 내림
+  body: A 5g, 물 95g의 몰비는 $\dfrac{5}{60}:\dfrac{95}{18}=3:190$이므로 A의 몰 분율은 $\dfrac3{193}$이다. $\Delta P=193\times\dfrac3{193}=3$(mmHg)이다.
+  why: 물의 증기 압력 193이 몰 분율의 분모 193과 같아 약분된다.
+- title: 답
+  body: 1mmHg의 상댓값이 4이므로 3mmHg의 상댓값은 12이다. $x=12$이고 답은 ⑤이다.
+  why: 상댓값은 실제 값에 같은 수를 곱한 것이므로 비가 유지된다.
+pitfalls:
+- 증기 압력 내림이 퍼센트 농도에 비례한다고 보고 온도 차이를 빠뜨리기 쉽다. 온도가 다르면 물의 증기 압력도 달라 함께 곱해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 첫 발상과 단계 2 이유 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

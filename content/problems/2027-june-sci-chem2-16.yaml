@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [0.503, 0.4909, 0.908, 0.6857]
+problem:
+  body: "표는 25℃에서 1M 약산 $\\mathrm{HA}(aq)$ 200mL에 1M $\\mathrm{KOH}(aq)$의 부피를 달리하여 혼합한 수용액 (가)와 (나)에 대한 자료이다. $x\\times y$는? (단, 수용액의 온도는 25℃로 일정하고, 혼합 수용액의 부피는 혼합 전 각 수용액의 부피의 합과 같다.) [3점] (자료: 혼합한 1M $\\mathrm{KOH}(aq)$의 부피(mL)는 (가)에서 빈칸, (나)에서 $x$이다. $[\\mathrm{K^+}]$(M)은 (가) $\\dfrac16$, (나) $y$이다. $\\dfrac{[\\mathrm{A^-}]}{[\\mathrm{HA}]+[\\mathrm{A^-}]}$는 (가) $\\dfrac45a$, (나) $a$이다.)"
+  passage: 2027-june-sci-chem2-16
+  passageOnly: true
+  choices:
+  - "6"
+  - "8"
+  - "10"
+  - "12"
+  - "14"
+format: choice
+answer:
+  choice: 3
+  value: "10"
+status: published
+difficulty: standard
+concepts:
+- label: 약산의 중화 적정
+  course2015: 화학Ⅱ
+hint: $\mathrm{K^+}$은 반응하지 않는 이온이다. (가)의 $[\mathrm{K^+}]$로 넣은 KOH의 부피부터 구해 보자.
+firstIdea: (가)에서는 $[\mathrm{K^+}]$를 알고 있으므로 넣은 KOH의 부피가 정해진다. 또 $[\mathrm{A^-}]$의 비율은 HA 중에서 중화된 비율과 같다고 볼 수 있다.
+steps:
+- title: (가)의 부피
+  body: KOH의 부피를 $V$ mL라 하면 $\dfrac{V}{200+V}=\dfrac16$이므로 $V=40$이다.
+  why: $\mathrm{K^+}$의 양은 그대로이고 부피만 $(200+V)$ mL로 늘어난다.
+- title: $a$와 $x$
+  body: HA의 처음 양은 200mmol이고 (가)에서 40mmol이 중화되었으므로 비율은 $\dfrac{40}{200}=\dfrac15$이다. $\dfrac45a=\dfrac15$에서 $a=\dfrac14$이다. (나)에서는 $\dfrac{x}{200}=\dfrac14$이므로 $x=50$이다.
+  why: 중화로 생긴 $\mathrm{A^-}$에 비해 HA가 스스로 이온화해 생기는 $\mathrm{A^-}$은 매우 적어 무시할 수 있다.
+- title: 답
+  body: (나)의 $[\mathrm{K^+}]$는 $y=\dfrac{50}{250}=\dfrac15$이다. $x\times y=50\times\dfrac15=10$이므로 답은 ③이다.
+  why: 혼합 수용액의 부피는 200＋50＝250(mL)이다.
+pitfalls:
+- $[\mathrm{K^+}]$를 구할 때 부피를 처음의 200mL로 두기 쉽다. 혼합 후 부피로 나누어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

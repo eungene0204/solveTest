@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.092, 0.1295, 0.497, 0.4301]
+problem:
+  body: 다음은 25℃, 1atm에서 2가지 열화학 반응식과 생성 엔탈피에 대한 자료이다. $\mathrm{C_4H_{10}}(g)$, $\mathrm{C_2H_6}(g)$, $\mathrm{C_2H_4}(g)$은 구조식으로 나타낸 것이고, 제시된 모든 분자에서 C－C과 C－H의 결합 에너지는 각각 일정하다. [열화학 반응식] $\mathrm{C}(s,\,\text{흑연})\to\mathrm{C}(g)$, $\Delta H=a$ kJ. $\mathrm{C_4H_{10}}(g)\to\mathrm{C_2H_6}(g)+\mathrm{C_2H_4}(g)$, $\Delta H=b$ kJ. [생성 엔탈피] $\mathrm{CH_4}(g)$ $c$ kJ/mol, $\mathrm{C_2H_4}(g)$ $d$ kJ/mol. 이 자료로부터 구한 C－C의 결합 에너지(kJ/mol)는? (단, 25℃, 1atm에서 $\mathrm{C}(s,\,\text{흑연})$과 $\mathrm{H_2}(g)$의 생성 엔탈피는 0이다.) [3점]
+  passage: 2027-june-sci-chem2-18
+  passageOnly: true
+  choices:
+  - $\dfrac{a+b+c}{2}$
+  - $a+b+c$
+  - $\dfrac{b+c-d}{2}$
+  - $\dfrac{a+b+c-d}{2}$
+  - $a+b+c-d$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{a+b+c-d}{2}$
+status: published
+difficulty: hard
+concepts:
+- label: 결합 에너지와 반응 엔탈피
+  course2015: 화학Ⅱ
+hint: 둘째 반응식에서 끊어진 결합과 생긴 결합을 세어 보자. 남는 미지수를 없애려면 두 생성 엔탈피를 어떻게 쓰면 될까?
+firstIdea: 둘째 반응식에서 C－H 결합의 수는 반응 전후에 같다. 따라서 $b$는 C－C와 C＝C의 결합 에너지만으로 나타난다. C＝C의 결합 에너지를 나머지 자료로 구한다.
+steps:
+- title: 둘째 반응식
+  body: C－C, C＝C의 결합 에너지를 각각 $s$, $q$라 하자. 반응물에는 C－C 3개, C－H 10개가 있고, 생성물에는 C－C 1개, C＝C 1개, C－H 10개가 있다. 따라서 $b=3s-(s+q)=2s-q$이다.
+  why: 반응 엔탈피는 끊어지는 결합의 에너지 합에서 생기는 결합의 에너지 합을 뺀 값이다.
+- title: 두 생성 엔탈피
+  body: H－H와 C－H의 결합 에너지를 각각 $h$, $e$라 하면 $\mathrm{CH_4}$에서 $c=a+2h-4e$이고, $\mathrm{C_2H_4}$에서 $d=2a+2h-q-4e$이다.
+  why: 흑연을 기체 원자로 만드는 데 탄소 1mol마다 $a$ kJ이 들고, 두 물질 모두 $\mathrm{H_2}$ 2mol이 쓰이며 C－H 결합이 4mol 생긴다.
+- title: C＝C의 결합 에너지
+  body: 둘째 식에서 첫째 식을 빼면 $d-c=a-q$이므로 $q=a+c-d$이다.
+  why: 두 물질의 C－H 결합 수와 필요한 $\mathrm{H_2}$의 양이 같아 $h$와 $e$가 함께 지워진다.
+- title: 답
+  body: $s=\dfrac{b+q}{2}=\dfrac{a+b+c-d}{2}$이므로 답은 ④이다.
+  why: $b=2s-q$를 $s$에 대해 정리한 것이다.
+pitfalls:
+- 흑연이 기체 원자가 되는 데 드는 에너지 $a$를 빠뜨리면 ③이 나온다. 생성 엔탈피의 기준은 기체 원자가 아니라 흑연이다.
+- $\mathrm{C_2H_6}$에도 C－C 결합이 1개 남아 있다. 이를 빠뜨리면 $b=3s-q$로 잘못 쓰게 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 문항 이미지만 보고 재풀이해 답 ④ 일치. C＝C＝a＋c－d.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [0.092, 0.1295, 0.497, 0.4144]
+problem:
+  body: "다음은 $\\mathrm{A}(g)$로부터 $\\mathrm{B}(g)$가 생성되는 반응의 열화학 반응식이다. $2\\mathrm{A}(g)\\rightleftarrows\\mathrm{B}(g)$, $\\Delta H<0$. 표는 부피가 같은 2개의 진공 강철 용기에 각각 $\\mathrm{B}(g)$ 1mol을 넣고, 서로 다른 온도에서 반응이 진행되어 도달한 평형 상태 Ⅰ과 Ⅱ에 대한 자료이다. 다음 중 $T_1$과 $T_2$의 크기 비교(㉠)와 $\\dfrac{x}{y}$(㉡)로 옳은 것은? (자료: 평형 Ⅰ은 온도 $T_1$ K, $\\mathrm{A}(g)$의 양 $\\dfrac23$ mol, $\\mathrm{B}(g)$의 질량 백분율 $x$%이고, 평형 Ⅱ는 온도 $T_2$ K, $\\mathrm{A}(g)$의 양 1mol, $\\mathrm{B}(g)$의 질량 백분율 $y$%이다.)"
+  passage: 2027-june-sci-chem2-13
+  passageOnly: true
+  choices:
+  - ㉠ $T_1<T_2$, ㉡ $\dfrac34$
+  - ㉠ $T_1>T_2$, ㉡ $\dfrac43$
+  - ㉠ $T_1<T_2$, ㉡ $\dfrac43$
+  - ㉠ $T_1>T_2$, ㉡ $\dfrac32$
+  - ㉠ $T_1<T_2$, ㉡ $\dfrac32$
+format: choice
+answer:
+  choice: 3
+  value: ㉠ $T_1<T_2$, ㉡ $\dfrac43$
+status: published
+difficulty: standard
+concepts:
+- label: 온도와 화학 평형
+  course2015: 화학Ⅱ
+hint: 두 용기의 전체 질량은 같다. 남은 B의 양을 구하고, 온도를 높이면 평형이 어느 쪽으로 이동하는지 생각해 보자.
+firstIdea: 처음에 B만 1mol 있었으므로 A의 양에서 분해된 B의 양을 알 수 있다. 전체 질량은 처음 B 1mol의 질량과 같다.
+steps:
+- title: 질량 백분율의 비
+  body: A $\dfrac23$ mol이 생기려면 B $\dfrac13$ mol이 분해되어야 하므로 Ⅰ에서 B는 $\dfrac23$ mol 남는다. Ⅱ에서는 $\dfrac12$ mol 남는다. 전체 질량이 같으므로 $\dfrac xy=\dfrac23\div\dfrac12=\dfrac43$이다.
+  why: B 1mol이 분해되면 A 2mol이 생긴다.
+- title: 온도 비교와 답
+  body: 정반응이 발열 반응이므로 온도를 높이면 역반응 쪽으로 평형이 이동해 A가 많아진다. A가 더 많은 Ⅱ의 온도가 더 높으므로 $T_1<T_2$이다. 답은 ③이다.
+  why: 온도를 높이면 열을 흡수하는 방향으로 평형이 이동한다.
+pitfalls:
+- 질량 백분율을 몰 분율로 계산하면 다른 값이 나온다. Ⅰ의 B의 몰 분율은 1/2, Ⅱ는 1/3이어서 비가 3/2이 되어 ⑤를 고르게 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

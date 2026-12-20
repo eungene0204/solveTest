@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.092, 0.7317, 0.497, 0.9029]
+problem:
+  body: "그림은 캘빈 회로에서 물질 전환 과정의 일부를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] (그림: 과정 Ⅰ은 RuBP → 3PG, 과정 Ⅱ는 3PG → PGAL, 과정 Ⅲ은 PGAL → RuBP이다.)"
+  conditions:
+  - ㄱ. 과정 Ⅰ에서 $\mathrm{CO_2}$가 고정된다.
+  - ㄴ. 과정 Ⅱ와 Ⅲ에서 모두 ATP가 사용된다.
+  - ㄷ. 1분자당 $\dfrac{\text{3PG의 탄소 수}+\text{PGAL의 탄소 수}}{\text{RuBP의 인산기 수}}=3$이다.
+  passage: 2027-june-sci-bio2-18
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: basic
+concepts:
+- label: 캘빈 회로
+  course2015: 생명과학Ⅱ
+hint: 캘빈 회로를 탄소 고정, 3PG의 환원, RuBP의 재생으로 나누고, 명반응 산물이 쓰이는 단계를 떠올려 보자.
+firstIdea: 세 물질의 순서로 과정 Ⅰ~Ⅲ이 캘빈 회로의 어느 단계인지 정한다. 물질마다 탄소 수와 인산기 수도 적어 둔다.
+steps:
+- title: ㄱ 판단
+  body: RuBP가 $\mathrm{CO_2}$와 결합해 3PG가 되는 과정 Ⅰ은 탄소 고정 단계이다. ㄱ은 옳다.
+  why: 이 반응은 루비스코가 촉매한다.
+- title: ㄴ 판단
+  body: 3PG가 PGAL로 환원되는 과정 Ⅱ에서는 ATP와 NADPH가, RuBP가 재생되는 과정 Ⅲ에서는 ATP가 쓰인다. ㄴ은 옳다.
+  why: 과정 Ⅱ에서는 3PG에, 과정 Ⅲ에서는 RuBP가 되기 직전의 물질에 ATP의 인산기가 붙는다.
+- title: ㄷ 판단과 답
+  body: 3PG와 PGAL은 탄소 수가 각각 3이고 RuBP의 인산기 수는 2이다. $\dfrac{3+3}{2}=3$이므로 ㄷ은 옳다. 답은 ⑤이다.
+  why: RuBP(리불로스 2인산)는 이름처럼 5탄당에 인산기 2개가 붙은 물질이다.
+pitfalls:
+- RuBP의 재생에는 ATP가 쓰이지 않는다고 생각해 ㄴ을 빼기 쉽다. PGAL에는 인산기가 1개인데 RuBP에는 2개이므로 인산기를 더 붙이는 데 ATP가 필요하다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 생명과학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 단계 2·3 이유 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

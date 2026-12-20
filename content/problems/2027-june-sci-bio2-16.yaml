@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [0.503, 0.6363, 0.908, 0.9031]
+problem:
+  body: "그림은 광합성이 활발한 어떤 식물의 틸라코이드 막에 존재하는 광계에서 일어나는 명반응 과정의 일부와 ATP 합성 효소를 나타낸 것이다. (가)와 (나)는 각각 틸라코이드 내부와 스트로마 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (그림: 막의 위쪽이 (가), 아래쪽이 (나)이다. (나) 쪽에서 $\\mathrm{H_2O}$이 $\\dfrac12\\mathrm{O_2}$와 $2\\mathrm{H^+}$으로 분해되며 나온 전자 2개가 광계의 반응 중심 색소로 들어간다. ATP 합성 효소의 둥근 머리 부분은 (가) 쪽으로 나와 있다.)"
+  conditions:
+  - ㄱ. (가)는 틸라코이드 내부이다.
+  - ㄴ. 이 광계는 비순환적 광인산화(비순환적 전자 흐름)에 관여한다.
+  - ㄷ. 엽록체에서 화학 삼투에 의한 인산화가 일어날 때 $\mathrm{H^+}$은 ATP 합성 효소를 통해 (나)에서 (가)로 이동한다.
+  passage: 2027-june-sci-bio2-16
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+- label: 명반응과 화학 삼투
+  course2015: 생명과학Ⅱ
+hint: 물의 광분해가 막의 어느 쪽에서 일어나는지 떠올려 보자. ATP 합성 효소의 머리 부분이 향한 쪽도 단서가 된다.
+firstIdea: $\mathrm{H_2O}$이 분해되어 나온 전자를 받는 광계가 무엇인지, 그 분해가 틸라코이드 막의 어느 쪽에서 일어나는지를 확인한다.
+steps:
+- title: ㄱ 판단
+  body: 물의 광분해는 틸라코이드 내부에서 일어나므로 (나)가 틸라코이드 내부이고 (가)는 스트로마이다. ㄱ은 틀리다.
+  why: ATP 합성 효소의 머리 부분이 스트로마 쪽에 있는 것과도 맞는다.
+- title: ㄴ 판단
+  body: $\mathrm{H_2O}$의 전자를 받는 광계는 광계 Ⅱ이다. 광계 Ⅱ는 비순환적 전자 흐름에 관여하므로 ㄴ은 옳다.
+  why: 순환적 전자 흐름에는 광계 Ⅰ만 관여한다.
+- title: ㄷ 판단과 답
+  body: $\mathrm{H^+}$ 농도는 틸라코이드 내부가 스트로마보다 높다. $\mathrm{H^+}$은 ATP 합성 효소를 통해 틸라코이드 내부인 (나)에서 스트로마인 (가)로 확산하므로 ㄷ은 옳다. 답은 ⑤이다.
+  why: 농도 기울기를 따라 $\mathrm{H^+}$이 이동할 때 ATP가 합성된다.
+pitfalls:
+- 전자 전달로 $\mathrm{H^+}$이 운반되는 방향과 ATP 합성 효소를 지나는 방향을 같게 생각하기 쉽다. 두 방향은 서로 반대이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 생명과학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

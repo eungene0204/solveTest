@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [0.092, 0.3054, 0.497, 0.5841]
+problem:
+  body: "다음은 약산 HA의 이온화 반응식이다. $\\mathrm{HA}(aq)+\\mathrm{H_2O}(l)\\rightleftarrows\\mathrm{A^-}(aq)+\\mathrm{H_3O^+}(aq)$. 그림 (가)는 0.1M $\\mathrm{HA}(aq)$을, (나)는 (가)에 $\\mathrm{NaOH}(s)$ $x$ g을 첨가하여 모두 녹인 것을 나타낸 것이다. (나)에 1M $\\mathrm{HCl}(aq)$ 2mL를 첨가하면 $\\dfrac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}=y$이다. 다음 중 $x$(㉠)와 $y$의 크기(㉡)로 옳은 것은? (단, 수용액의 온도는 25℃로 일정하고, NaOH의 화학식량은 40이다.) [3점] (그림: (가)의 부피는 500mL이고, (나)의 부피는 500mL이며 $\\dfrac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}=1$이다.)"
+  passage: 2027-june-sci-chem2-8
+  passageOnly: true
+  choices:
+  - ㉠ 0.5, ㉡ $y>1$
+  - ㉠ 0.5, ㉡ $y<1$
+  - ㉠ 1, ㉡ $y>1$
+  - ㉠ 1, ㉡ $y<1$
+  - ㉠ 2, ㉡ $y=1$
+format: choice
+answer:
+  choice: 4
+  value: ㉠ 1, ㉡ $y<1$
+status: published
+difficulty: standard
+concepts:
+- label: 약산의 중화와 완충 용액
+  course2015: 화학Ⅱ
+hint: (나)에서 HA의 얼마만큼이 $\mathrm{A^-}$으로 바뀌었는지 생각해 보자. HCl을 넣으면 $\mathrm{H_3O^+}$은 어느 입자와 반응할까?
+firstIdea: (나)에서 $\mathrm{A^-}$과 HA의 농도가 같다. 처음 HA의 절반이 NaOH과 반응한 상태라는 뜻이므로 NaOH의 몰수를 정할 수 있다.
+steps:
+- title: $x$ 구하기
+  body: 처음 HA의 양은 $0.1\times0.5=0.05$(mol)이다. (나)에서 $[\mathrm{A^-}]=[\mathrm{HA}]$이므로 절반인 0.025mol이 중화되었다. NaOH 0.025mol의 질량은 $0.025\times40=1$(g)이므로 $x=1$이다.
+  why: $\mathrm{HA}+\mathrm{OH^-}\to\mathrm{A^-}+\mathrm{H_2O}$에서 넣은 $\mathrm{OH^-}$만큼 $\mathrm{A^-}$이 생긴다. 약산 스스로 이온화하는 양은 매우 작다.
+- title: $y$의 크기와 답
+  body: HCl 0.002mol을 넣으면 $\mathrm{A^-}$이 $\mathrm{H_3O^+}$과 반응해 HA로 바뀐다. $\mathrm{A^-}$은 줄고 HA는 늘어 $y<1$이다. 답은 ④이다.
+  why: 대략 $\mathrm{A^-}$ 0.023mol, HA 0.027mol이 된다.
+pitfalls:
+- 완충 용액은 산을 넣어도 pH가 거의 변하지 않는다는 말에서 $y=1$로 생각하기 쉽다. pH 변화가 작은 까닭이 바로 $\mathrm{A^-}$이 HA로 바뀌며 산을 소비하기 때문이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 화학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
