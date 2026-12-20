@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [0.503, 0.1295, 0.908, 0.4747]
+problem:
+  body: "그림 (가)와 같이 $xy$평면에 전하량이 각각 $+q$, $-2q$인 점전하 A, B가 고정되어 있고, 점전하 C를 $x$축상에서 옮기며 고정한다. 원점 O에서 A와 B에 의한 전기장의 $y$성분은 $E_0$이다. 그림 (나)는 O에서 A, B, C에 의한 전기장의 $x$성분 $E_x$를 C의 위치 $x$에 따라 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] (그림: A의 위치는 $(-d, \\sqrt3d)$, B의 위치는 $(d, \\sqrt3d)$이다. C가 $x=d$에 있을 때 $E_x=0$이고, $x=-d$에 있을 때 $E_x=E_1$이다.)"
+  conditions:
+  - ㄱ. O에서 A와 B에 의한 전기장의 $x$성분은 $\sqrt3E_0$이다.
+  - ㄴ. C의 전하량은 $+\dfrac38q$이다.
+  - ㄷ. $E_1=2\sqrt3E_0$이다.
+  passage: 2027-june-sci-phys2-19
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+- label: 점전하에 의한 전기장
+  course2015: 물리학Ⅱ
+hint: O에서 A와 B까지의 거리를 구하고, 두 전기장을 성분으로 나누어 보자. 그래프가 0이 되는 위치가 C의 전하량을 알려 준다.
+firstIdea: A와 B는 O에서 모두 $2d$만큼 떨어져 있고 $x$축과 60°를 이룬다. C는 $x$축 위에 있으므로 $x$성분만 바꾼다.
+steps:
+- title: A와 B의 전기장
+  body: $e=\dfrac{kq}{4d^2}$라 하자. O에서 A에 의한 전기장은 A에서 멀어지는 방향으로 $e\left(\dfrac12, -\dfrac{\sqrt3}{2}\right)$, B에 의한 전기장은 B를 향해 $2e\left(\dfrac12, \dfrac{\sqrt3}{2}\right)$이다.
+  why: 양(＋)전하의 전기장은 밀어내는 방향, 음(－)전하의 전기장은 끌어당기는 방향이다.
+- title: ㄱ 판단
+  body: 합의 $x$성분은 $\dfrac32e$, $y$성분은 $\dfrac{\sqrt3}{2}e=E_0$이다. $x$성분은 $y$성분의 $\sqrt3$배이므로 ㄱ은 옳다.
+  why: A와 B의 전기장은 $x$성분이 둘 다 $+x$방향이라 더해지고, $y$성분은 방향이 반대라 빼진다.
+- title: ㄴ 판단
+  body: C가 $x=d$에 있을 때 합이 0이므로 C에 의한 전기장은 $-x$방향으로 $\dfrac32e$이다. C는 O를 밀어내는 방향의 전기장을 만드는 양(＋)전하이다. $\dfrac{kq_C}{d^2}=\dfrac32·\dfrac{kq}{4d^2}$에서 $q_C=\dfrac38q$이다. ㄴ은 옳다.
+  why: O에서 C까지의 거리는 $d$이고 A까지의 거리는 $2d$이다.
+- title: ㄷ 판단과 답
+  body: C가 $x=-d$에 있으면 C에 의한 전기장은 크기가 같고 $+x$방향이다. $E_1=\dfrac32e+\dfrac32e=2\sqrt3E_0$이므로 ㄷ도 옳다. 모두 옳아 ⑤이다.
+  why: 거리가 같으므로 크기는 그대로이고 방향만 바뀐다.
+pitfalls:
+- O에서 A까지의 거리를 $\sqrt3d$로 잘못 두기 쉽다. $\sqrt{d^2+3d^2}=2d$이다.
+- B의 전기장 방향을 A와 같이 밀어내는 쪽으로 그리면 성분의 부호가 모두 틀어진다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 2단계 이유 수정."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 문항 이미지만 보고 재풀이해 답 ⑤ 일치.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

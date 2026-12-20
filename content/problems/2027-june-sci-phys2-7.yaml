@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [0.092, 0.1295, 0.497, 0.2291]
+problem:
+  body: "그림과 같이 저항값이 $R$인 저항 5개, 전류계, 전압이 $V$인 전원으로 회로를 구성하였다. 전류계에 흐르는 전류의 세기는? [3점] (그림: 전원의 양 끝에서 저항이 하나씩 이어져 두 점에 닿는다. 이 두 점 사이에 저항 1개와 전류계가 직렬로 연결된 길과, 저항 2개가 직렬로 연결된 길이 나란히 있다.)"
+  passage: 2027-june-sci-phys2-7
+  passageOnly: true
+  choices:
+  - $\dfrac{V}{R}$
+  - $\dfrac{V}{2R}$
+  - $\dfrac{V}{3R}$
+  - $\dfrac{V}{4R}$
+  - $\dfrac{V}{5R}$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{V}{4R}$
+status: published
+difficulty: standard
+concepts:
+- label: 저항의 연결
+  course2015: 물리학Ⅱ
+hint: 삼각형의 꼭대기 쪽 저항 2개와 가운데 저항이 어떻게 연결되어 있는지 펼쳐서 그려 보자.
+firstIdea: 가운데 가로줄의 양 끝에서 길이 둘로 나뉜다. 위쪽 길의 $2R$와 가운데 길의 $R$가 병렬이다.
+steps:
+- title: 합성 저항
+  body: 위쪽 $2R$와 가운데 $R$의 병렬 합성 저항은 $\dfrac{2R·R}{2R+R}=\dfrac23R$이다. 아래쪽 저항 2개가 직렬이므로 전체는 $2R+\dfrac23R=\dfrac83R$이다.
+  why: 아래쪽 저항 2개에는 전원에서 나온 전체 전류가 흐른다.
+- title: 전류계의 전류
+  body: 전체 전류는 $\dfrac{3V}{8R}$이다. 병렬 부분에서 전류는 저항에 반비례하므로 저항 $R$인 길에는 $\dfrac23$이 흐른다. $\dfrac{3V}{8R}×\dfrac23=\dfrac{V}{4R}$이므로 ④이다.
+  why: 병렬로 연결된 두 길에는 같은 전압이 걸리므로 $I=\dfrac VR$에서 전류가 저항에 반비례한다.
+pitfalls:
+- 전체 전류 $\dfrac{3V}{8R}$를 나눌 때 저항이 작은 쪽에 $\dfrac13$을 주면 $\dfrac{V}{8R}$가 된다. 저항이 작은 길에 더 큰 전류가 흐른다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 이유의 동어반복 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

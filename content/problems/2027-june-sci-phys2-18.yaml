@@ -1,0 +1,58 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [0.092, 0.6881, 0.497, 0.9018]
+problem:
+  body: "그림과 같이 수평면과 30°의 각을 이루는 빗면상의 점 p에서 물체가 속력 $v$로 발사되었다. 물체는 빗면을 따라 등가속도 직선 운동을 하고 점 q에서부터 포물선 운동을 하여 수평면과 30°의 각을 이루는 빗면상의 점 r에 도달한다. p와 q 사이의 거리는 $5d$이고, q와 r 사이의 거리는 $8d$이다. $v$는? (단, 중력 가속도는 $g$이고, 물체의 크기, 모든 마찰은 무시한다.) (그림: q는 두 빗면이 만나는 꼭대기이고, 물체는 q를 지나 반대쪽 내리막 빗면의 r에 떨어진다.)"
+  passage: 2027-june-sci-phys2-18
+  passageOnly: true
+  choices:
+  - $2\sqrt{2gd}$
+  - $3\sqrt{gd}$
+  - $2\sqrt{3gd}$
+  - $4\sqrt{gd}$
+  - $2\sqrt{5gd}$
+format: choice
+answer:
+  choice: 2
+  value: $3\sqrt{gd}$
+status: published
+difficulty: standard
+concepts:
+- label: 포물선 운동
+  course2015: 물리학Ⅱ
+hint: q에서의 속력을 먼저 구하자. q에서 r까지의 수평 거리와 떨어진 높이를 각각 식으로 써 본다.
+firstIdea: q에서 물체는 오르막 빗면 방향, 즉 수평면과 30° 위쪽으로 날아간다. q와 r의 위치 차이도 30°와 $8d$로 정해진다.
+steps:
+- title: 수평 방향
+  body: q에서의 속력을 $u$, q에서 r까지 걸린 시간을 $t$라 하자. $u\cos30°·t=8d\cos30°$이므로 $ut=8d$이다.
+  why: 발사각과 빗면의 각이 모두 30°라서 cos30°가 지워진다.
+- title: 연직 방향
+  body: r는 q보다 $8d\sin30°=4d$ 낮다. $-4d=u\sin30°·t-\dfrac12gt^2=4d-\dfrac12gt^2$에서 $gt^2=16d$이다. $u^2=\dfrac{64d^2}{t^2}=4gd$이다.
+  why: $ut=8d$이므로 $u\sin30°·t=4d$이다.
+- title: p에서의 속력
+  body: p에서 q까지 높이는 $5d\sin30°=\dfrac52d$만큼 높아진다. $v^2=u^2+2g·\dfrac52d=4gd+5gd=9gd$이므로 $v=3\sqrt{gd}$이다. 답은 ②이다.
+  why: 마찰이 없으므로 역학적 에너지가 보존된다.
+pitfalls:
+- q에서의 속력 $2\sqrt{gd}$를 구한 뒤 p에서 q까지 올라가며 느려진 것을 반영하지 않기 쉽다.
+- r가 q보다 낮으므로 연직 변위를 음(-)으로 두어야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

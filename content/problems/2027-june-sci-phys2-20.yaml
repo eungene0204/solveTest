@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [0.503, 0.5068, 0.908, 0.7547]
+problem:
+  body: "그림과 같이 중심이 O이고 반지름이 $l$인 원형 트랙 위의 점 P에서 가만히 놓은 물체 A가 수평면상의 점 Q를 통과하여 점 R까지 원운동을 한 후 포물선 운동을 시작하는 순간, 물체 B가 수평면상의 점 S에서 수평면에 대해 60°의 각으로 발사된다. 점 T는 A의 포물선 경로에서 최고점이고, A, B는 T에 동시에 도달한다. A, B의 질량은 $m$으로 같다. B가 T에 도달할 때, B의 운동 에너지는? (단, 중력 가속도는 $g$이고, 물체의 크기, 모든 마찰은 무시한다.) [3점] (그림: P는 O와 같은 높이이고, Q는 O의 바로 아래이다. 선분 OQ와 OR가 이루는 각은 60°이다.)"
+  passage: 2027-june-sci-phys2-20
+  passageOnly: true
+  choices:
+  - $\dfrac{37}{72}mgl$
+  - $\dfrac{13}{24}mgl$
+  - $\dfrac{9}{16}mgl$
+  - $\dfrac{7}{12}mgl$
+  - $\dfrac{5}{6}mgl$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{37}{72}mgl$
+status: published
+difficulty: hard
+concepts:
+- label: 포물선 운동과 역학적 에너지 보존
+  course2015: 물리학Ⅱ
+hint: R에서 A의 속력과 방향을 구하면 T의 높이와 도달 시간을 알 수 있다. B는 같은 시간에 그 높이까지 올라간다.
+firstIdea: A와 B는 같은 순간에 출발해 T에 동시에 도달한다. A의 운동에서 T의 높이와 시간을 구해 B에 넘긴다.
+steps:
+- title: R에서 A의 속도
+  body: R의 높이는 $l-l\cos60°=\dfrac l2$이다. P에서 $\dfrac l2$만큼 내려왔으므로 $v_R^2=gl$이다. 속도는 원의 접선 방향이라 수평면과 60°를 이루고, 연직 성분은 $\dfrac{\sqrt3}{2}\sqrt{gl}$이다.
+  why: 접선은 반지름 OR와 수직이고, OR는 연직선과 60°를 이룬다.
+- title: T의 높이와 시간
+  body: R에서 T까지 $\dfrac{1}{2g}·\dfrac34gl=\dfrac38l$만큼 올라가므로 T의 높이는 $\dfrac l2+\dfrac38l=\dfrac78l$이다. 걸린 시간은 $t=\dfrac{\sqrt3}{2}\sqrt{\dfrac lg}$이다.
+  why: 최고점에서는 속도의 연직 성분이 0이다.
+- title: B의 발사 속력
+  body: B의 발사 속력을 $w$라 하면 $w\sin60°·t-\dfrac12gt^2=\dfrac78l$이다. $\dfrac12gt^2=\dfrac38l$이므로 $\dfrac34w\sqrt{\dfrac lg}=\dfrac54l$이고, $w=\dfrac53\sqrt{gl}$이다.
+  why: $\dfrac12gt^2$은 A가 R에서 T까지 올라간 높이와 같다.
+- title: 답
+  body: T에서 B의 운동 에너지는 $\dfrac12m·\dfrac{25}{9}gl-\dfrac78mgl=\left(\dfrac{25}{18}-\dfrac78\right)mgl=\dfrac{37}{72}mgl$이다. 답은 ①이다.
+  why: B는 수평면에서 발사되었으므로 높이 $\frac78l$만큼 퍼텐셜 에너지가 늘어난다.
+pitfalls:
+- T를 B의 경로에서도 최고점으로 보기 쉽다. T는 A의 최고점이고, B는 이때 아직 올라가는 중이다.
+- R의 높이 $\dfrac l2$을 빠뜨리고 T의 높이를 $\dfrac38l$로 두기 쉽다. $\dfrac38l$은 R에서 T까지 올라간 높이이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 실수 예시 수정."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 문항 이미지만 보고 재풀이해 답 ① 일치. T의 높이 7l/8.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

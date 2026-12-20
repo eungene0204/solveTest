@@ -1,0 +1,58 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [0.503, 0.2116, 0.908, 0.4124]
+problem:
+  body: "그림은 $xy$평면에서 질량 1kg인 물체가 원점 O를 중심으로 반지름 3m인 원 궤도를 따라 각속도 2rad/s로 등속 원운동을 하는 모습을 나타낸 것이다. 점 p, q는 궤도상의 점이다. 물체의 운동에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체의 크기는 무시한다.) (그림: p는 $+y$축 위, q는 $-x$축 위의 점이다.)"
+  conditions:
+  - ㄱ. p와 q에서 가속도의 방향은 서로 같다.
+  - ㄴ. 속력은 6m/s이다.
+  - ㄷ. 구심력의 크기는 12N이다.
+  passage: 2027-june-sci-phys2-4
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: basic
+concepts:
+- label: 등속 원운동
+  course2015: 물리학Ⅱ
+hint: 등속 원운동에서 가속도가 항상 어디를 향하는지 떠올리고, 속력과 구심력은 반지름과 각속도로 나타내 보자.
+firstIdea: 반지름, 각속도, 질량이 모두 주어졌다. $v=rω$와 $F=mrω^2$에 바로 넣을 수 있다.
+steps:
+- title: ㄱ 판단
+  body: 가속도는 원의 중심 O를 향한다. p에서는 $-y$방향, q에서는 $+x$방향이므로 서로 다르다. ㄱ은 틀리다.
+  why: 등속 원운동은 크기가 일정해도 가속도의 방향이 계속 변한다.
+- title: ㄴ, ㄷ 판단과 답
+  body: 속력은 $3×2=6$m/s, 구심력은 $1×3×2^2=12$N이다. 둘 다 옳으므로 ④이다.
+  why: 구심력은 $\dfrac{mv^2}{r}=\dfrac{36}{3}=12$N으로 구해도 같다.
+pitfalls:
+- 가속도의 크기가 같다는 사실을 방향까지 같다는 뜻으로 받아들이기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

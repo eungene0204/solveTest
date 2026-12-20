@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [0.503, 0.4787, 0.908, 0.7259]
+problem:
+  body: "그림과 같이 길이가 $4L$, 질량이 각각 $m$, $2m$인 막대 A, B가 실에 연결되어 수평을 이루며 정지해 있다. 실 q에는 힘 $F$가 작용한다. A, B가 수평을 유지하기 위한 $F$의 크기가 최소일 때와 최대일 때 실 p가 A를 당기는 힘의 크기는 각각 $T_{\\text{최소}}$, $T_{\\text{최대}}$이다. $\\dfrac{T_{\\text{최소}}}{T_{\\text{최대}}}$는? (단, 막대의 밀도는 각각 균일하며, 막대의 두께와 폭, 실의 질량, 모든 마찰은 무시한다.) [3점] (그림: A의 왼쪽 끝은 실 p로, 오른쪽 끝은 다른 실로 천장에 매달려 있다. B는 A의 왼쪽 끝에서 $2L$, $3L$인 지점에 연결된 두 실에 매달려 있고, 두 실은 B의 왼쪽 끝과 그곳에서 $L$인 지점에 연결되어 있다. B의 오른쪽 끝은 도르래를 지나는 실 q가 $F$로 당긴다.)"
+  passage: 2027-june-sci-phys2-15
+  passageOnly: true
+  choices:
+  - $\dfrac{7}{12}$
+  - $\dfrac{2}{3}$
+  - $\dfrac{3}{4}$
+  - $\dfrac{5}{6}$
+  - $\dfrac{11}{12}$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{5}{6}$
+status: published
+difficulty: hard
+concepts:
+- label: 돌림힘과 평형
+  course2015: 물리학Ⅱ
+hint: 실은 당길 수만 있다. $F$가 너무 작거나 크면 막대 B를 매단 두 실 중 어느 것이 느슨해질지 생각해 보자.
+firstIdea: 수평을 유지하는 $F$에 최소와 최대가 있는 까닭은 B를 매단 실의 장력이 0보다 작아질 수 없기 때문이다. 한 실의 장력이 0이 되는 순간이 경계이다.
+steps:
+- title: B의 평형
+  body: B의 왼쪽 끝에 연결된 실의 장력을 $T_1$, 그곳에서 $L$인 지점의 실의 장력을 $T_2$라 하자. 힘의 평형에서 $T_1+T_2+F=2mg$이고, 왼쪽 끝을 축으로 한 돌림힘의 평형에서 $T_2+4F=4mg$이다.
+  why: B의 무게 $2mg$는 막대의 중심, 즉 왼쪽 끝에서 $2L$인 지점에 작용한다.
+- title: 최소와 최대 조건
+  body: $T_2=4mg-4F$, $T_1=3F-2mg$이다. $T_1≥0$에서 $F≥\dfrac23mg$, $T_2≥0$에서 $F≤mg$이다. 최소일 때 $T_1=0$, $T_2=\dfrac43mg$이고, 최대일 때 $T_1=mg$, $T_2=0$이다.
+  why: $F$가 작으면 B의 오른쪽이 내려가려 하면서 왼쪽 끝이 들려 왼쪽 실이 느슨해진다.
+- title: A의 평형
+  body: A의 오른쪽 끝을 축으로 하면 $4T=2mg+2T_1+T_2$이다.
+  why: 오른쪽 끝에서 A의 중심까지 $2L$, 두 실까지 각각 $2L$, $L$이다.
+- title: 답
+  body: $T_{\text{최소}}=\dfrac14\left(2+\dfrac43\right)mg=\dfrac56mg$, $T_{\text{최대}}=\dfrac14(2+2)mg=mg$이다. 비는 $\dfrac56$이므로 ④이다.
+  why: 단계 2에서 구한 $T_1$, $T_2$를 $4T=2mg+2T_1+T_2$에 넣은 값이다. $F$가 커지면 $T$도 커진다.
+pitfalls:
+- $F$의 최솟값을 0으로 두기 쉽다. B의 무게중심이 두 실의 바깥쪽에 있어 $F$가 없으면 B는 수평을 유지할 수 없다.
+- A에 작용하는 힘으로 A의 무게 $mg$를 빠뜨리기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 4단계 이유 수정."
+- step: independent-resolve
+  by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 문항 이미지만 보고 재풀이해 답 ④ 일치. F의 범위 2mg/3~mg.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [0.092, 0.2432, 0.497, 0.5407]
+problem:
+  body: "그림 (가)는 추 A, B가 길이가 각각 $l_1$, $l_2$인 실에 연결되어 단진동하는 모습을, (나)는 A의 최저점으로부터 A의 높이 $h$를 시간 $t$에 따라 나타낸 것이다. A와 B의 최고점에서 실이 연직 방향과 이루는 각은 $θ$로 같고, B의 단진동의 주기는 $t_0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g$이고, 추의 크기와 실의 질량은 무시한다.) (그래프: $h$는 $t=0$, $t_0$, $2t_0$, $3t_0$일 때 최댓값 $h_0$이고, 그 사이 가운데에서 0이다.)"
+  conditions:
+  - ㄱ. A의 단진동의 주기는 $t_0$이다.
+  - ㄴ. $l_1=4l_2$이다.
+  - ㄷ. B의 최대 속력은 $\sqrt{2gh_0}$이다.
+  passage: 2027-june-sci-phys2-8
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+- label: 단진자의 주기와 역학적 에너지
+  course2015: 물리학Ⅱ
+hint: 추가 한 번 왕복하는 동안 높이는 최댓값에 몇 번 이르는지 세어 보자.
+firstIdea: (나)는 변위가 아니라 높이의 그래프이다. 추는 왼쪽 끝과 오른쪽 끝에서 모두 가장 높다.
+steps:
+- title: ㄱ 판단
+  body: 높이는 양쪽 끝에서 각각 최대이므로 한 번 왕복하는 동안 높이 변화가 두 번 되풀이된다. A의 주기는 $2t_0$이므로 ㄱ은 틀리다.
+  why: $h$가 최대에서 다음 최대가 될 때까지는 한쪽 끝에서 반대쪽 끝까지 간 시간이다.
+- title: ㄴ 판단
+  body: 단진자의 주기는 $2π\sqrt{\dfrac lg}$로 $\sqrt l$에 비례한다. 주기가 A는 $2t_0$, B는 $t_0$이므로 $l_1=4l_2$이다. ㄴ은 옳다.
+  why: 길이의 비는 주기의 비의 제곱이다.
+- title: ㄷ 판단과 답
+  body: 최고점의 높이는 $l(1-\cosθ)$이므로 B의 최고점 높이는 $\dfrac{h_0}{4}$이다. 최대 속력은 $\sqrt{2g·\dfrac{h_0}{4}}=\sqrt{\dfrac{gh_0}{2}}$이므로 ㄷ은 틀리다. 옳은 것은 ㄴ뿐이므로 ②이다.
+  why: $θ$가 같으면 높이는 실의 길이에 비례한다.
+pitfalls:
+- (나)의 간격 $t_0$을 그대로 A의 주기로 읽기 쉽다. 세로축이 높이임을 확인해야 한다.
+- $h_0$은 A의 높이이다. ㄷ에서 B의 최고점 높이로 쓰면 안 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

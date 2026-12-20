@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [0.092, 0.553, 0.497, 0.9022]
+problem:
+  body: "다음은 줄의 실험 장치를 이용한 열의 일당량에 대한 실험이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 열의 일당량은 4.2J/cal이고, 실을 당기는 힘이 한 일은 모두 액체의 온도 변화에만 사용된다.) [3점] (과정: 액체 0.4kg을 단열된 열량계에 채우고, 실을 수평 방향으로 크기가 42N인 힘으로 일정한 속력 0.2m/s로 시간 $t$ 동안 잡아당긴 뒤 액체의 온도 변화 $ΔT$를 측정한다. 결과: 실험 Ⅰ은 $t=100$s일 때 $ΔT=0.50$℃, 실험 Ⅱ는 $t=20$s일 때 $ΔT=$㉠이다.)"
+  conditions:
+  - ㄱ. Ⅰ에서 액체가 얻은 열량은 200cal이다.
+  - ㄴ. 액체의 비열은 1000cal/kg·℃이다.
+  - ㄷ. ㉠은 0.25이다.
+  passage: 2027-june-sci-phys2-9
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄷ
+  - ㄱ, ㄴ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: basic
+concepts:
+- label: 열의 일당량
+  course2015: 물리학Ⅱ
+hint: 실을 당긴 거리는 속력과 시간으로 구할 수 있다. 힘이 한 일을 cal로 바꿔 보자.
+firstIdea: 힘, 속력, 시간이 주어졌으므로 힘이 한 일을 구할 수 있다. 이 일이 모두 액체의 온도를 높이는 데 쓰인다.
+steps:
+- title: ㄱ 판단
+  body: Ⅰ에서 실을 당긴 거리는 $0.2×100=20$m이고, 한 일은 $42×20=840$J이다. $\dfrac{840}{4.2}=200$cal이므로 ㄱ은 옳다.
+  why: 1cal의 열은 4.2J의 일에 해당한다.
+- title: ㄴ 판단
+  body: $Q=mcΔT$에서 $200=0.4×c×0.50$이므로 $c=1000$cal/kg·℃이다. ㄴ은 옳다.
+  why: 힘이 한 일이 모두 액체의 온도 변화에 쓰이므로, 액체가 얻은 열량 $Q$는 ㄱ에서 구한 200cal이다.
+- title: ㄷ 판단과 답
+  body: $ΔT$는 시간에 비례한다. Ⅱ의 시간은 Ⅰ의 $\dfrac15$이므로 ㉠은 $0.50×\dfrac15=0.10$이다. ㄷ은 틀리다. 옳은 것은 ㄱ, ㄴ이므로 ③이다.
+  why: 힘과 속력이 같으면 한 일은 시간에 비례한다.
+pitfalls:
+- 시간이 줄었으니 온도 변화가 절반이라고 어림하기 쉽다. 100초에서 20초로 1/5이 되었다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 비열 계산의 이유 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

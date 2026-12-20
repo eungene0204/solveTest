@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [0.503, 0.7438, 0.908, 0.9015]
+problem:
+  body: "그림과 같이 물체 A와 B를 속력 $v$로 동시에 발사하였더니 A, B가 $xy$평면상에서 같은 가속도로 각각 등가속도 운동을 하여 점 q에 동시에 도달한다. A는 원점 O에서 $+y$방향으로, B는 점 p에서 $-x$방향으로 발사되었다. 가속도의 크기는? (단, 물체의 크기는 무시한다.) (그림: p의 좌표는 $(4L, 4L)$, q의 좌표는 $(2L, 3L)$이다.)"
+  passage: 2027-june-sci-phys2-16
+  passageOnly: true
+  choices:
+  - $\dfrac{\sqrt3v^2}{8L}$
+  - $\dfrac{\sqrt5v^2}{8L}$
+  - $\dfrac{\sqrt{10}v^2}{8L}$
+  - $\dfrac{\sqrt5v^2}{4L}$
+  - $\dfrac{\sqrt{10}v^2}{4L}$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{\sqrt5v^2}{8L}$
+status: published
+difficulty: standard
+concepts:
+- label: 평면에서의 등가속도 운동
+  course2015: 물리학Ⅱ
+hint: 두 물체의 가속도와 걸린 시간이 같다. 운동을 $x$방향과 $y$방향으로 나누고, 각 물체의 처음 속도가 0인 방향을 찾아보자.
+firstIdea: A는 $x$방향, B는 $y$방향의 처음 속도가 0이다. 각 물체의 그 성분에서 가속도 성분을 바로 얻는다.
+steps:
+- title: 가속도 성분
+  body: 걸린 시간을 $t$라 하자. A의 $x$방향 변위는 $2L=\dfrac12a_xt^2$, B의 $y$방향 변위는 $-L=\dfrac12a_yt^2$이다. 따라서 $a_x=\dfrac{4L}{t^2}$, $a_y=-\dfrac{2L}{t^2}$이다.
+  why: 처음 속도가 0인 방향을 고르면 시간과 가속도만 남는다.
+- title: 시간 구하기
+  body: A의 $y$방향에서 $3L=vt+\dfrac12a_yt^2=vt-L$이므로 $vt=4L$이다.
+  why: B의 $x$방향 $-2L=-vt+2L$에서도 $vt=4L$로 같다.
+- title: 답
+  body: $a=\dfrac{\sqrt{4^2+2^2}L}{t^2}=\dfrac{2\sqrt5L}{t^2}$이고 $t=\dfrac{4L}{v}$이다. $a=2\sqrt5L×\dfrac{v^2}{16L^2}=\dfrac{\sqrt5v^2}{8L}$이므로 ②이다.
+  why: 가속도의 크기는 두 성분의 제곱의 합에 제곱근을 씌운 값이다.
+pitfalls:
+- 중력장에서의 포물선 운동으로 생각해 가속도가 $-y$방향뿐이라고 두기 쉽다. A가 $+x$방향으로 휘었으므로 $x$성분도 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 힌트를 풀이 순서에 맞춤."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

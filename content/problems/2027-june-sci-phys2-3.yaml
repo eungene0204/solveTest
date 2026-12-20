@@ -1,0 +1,58 @@
+exam:
+  year: 2027
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [0.092, 0.6323, 0.497, 0.903]
+problem:
+  body: 그림 (가)는 천체 A의 표면에서 속력 $v$로 발사된 물체 P가 A의 표면으로 돌아오는 모습을 나타낸 것이다. 그림 (나)는 천체 B의 표면에서 속력 $v$로 발사된 P가 B의 중력을 벗어나는 모습을 나타낸 것으로 P는 무한히 먼 곳까지 운동한다. A와 B의 크기와 모양은 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 천체의 운동은 무시하고, P에는 천체에 의한 중력만 작용한다.)
+  conditions:
+  - ㄱ. 질량은 A가 B보다 크다.
+  - ㄴ. A에서 탈출 속력은 $v$보다 작다.
+  - ㄷ. B는 블랙홀이다.
+  passage: 2027-june-sci-phys2-3
+  passageOnly: true
+  choices:
+  - ㄱ
+  - ㄴ
+  - ㄱ, ㄷ
+  - ㄴ, ㄷ
+  - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: basic
+concepts:
+- label: 탈출 속력
+  course2015: 물리학Ⅱ
+hint: 같은 속력으로 쏘았는데 한쪽은 돌아오고 한쪽은 벗어났다. 각 천체의 탈출 속력을 $v$와 비교해 보자.
+firstIdea: P의 속력은 $v$로 같은데 결과가 다르다. 물체가 돌아오는지 벗어나는지는 발사 속력과 탈출 속력의 크기 관계로 정해진다.
+steps:
+- title: ㄱ, ㄴ 판단
+  body: A에서는 P가 돌아오므로 탈출 속력이 $v$보다 크다. ㄴ은 틀리다. 탈출 속력은 $\sqrt{\dfrac{2GM}{R}}$이고 반지름 $R$가 같으므로 탈출 속력이 큰 A의 질량이 더 크다. ㄱ은 옳다.
+  why: 탈출 속력은 표면에서의 역학적 에너지가 0이 되는 속력이다.
+- title: ㄷ 판단과 답
+  body: 블랙홀은 빛도 빠져나오지 못하는 천체인데 P가 B를 벗어났다. ㄷ은 틀리다. 옳은 것은 ㄱ뿐이므로 ①이다.
+  why: 블랙홀의 탈출 속력은 빛의 속력보다 크다.
+pitfalls:
+- ‘돌아왔다’를 탈출 속력이 작다는 뜻으로 거꾸로 읽기 쉽다. 돌아왔다면 $v$가 탈출 속력에 못 미친 것이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 물리학Ⅱ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 20문항 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 요약을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 첫 발상의 정답 노출 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
