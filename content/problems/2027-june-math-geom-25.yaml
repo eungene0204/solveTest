@@ -1,0 +1,55 @@
+exam: { year: 2027, kind: june, subject: math-geom, part: elective }
+number: 25
+paperType: odd
+paperPage: 18
+paperCrop: [0.095, 0.135, 0.497, 0.243]
+problem:
+  passage: 2027-june-math-geom-25
+  passageOnly: true
+  body: |-
+    좌표평면에 방향벡터가 $(1,5)$인 직선 $l_1$과 직선 $l_2:\dfrac{x-5}{3}=\dfrac{y+1}{2}$이 있다. 두 직선 $l_1$, $l_2$가 이루는 예각의 크기를 $\theta$라 할 때, $\cos\theta$의 값은? [3점]
+  choices: ["$\\dfrac{\\sqrt2}{3}$", "$\\dfrac{5\\sqrt2}{12}$", "$\\dfrac{\\sqrt2}{2}$", "$\\dfrac{7\\sqrt2}{12}$", "$\\dfrac{2\\sqrt2}{3}$"]
+format: choice
+answer:
+  value: "$\\dfrac{\\sqrt2}{2}$"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - { label: "두 직선이 이루는 각", course2015: 기하, course2022: 기하 }
+hint: |-
+  두 직선의 방향벡터가 이루는 각의 코사인을 구하자.
+firstIdea: |-
+  $l_2$의 방향벡터는 $(3,2)$이다. 예각이므로 내적에 절댓값을 취한다.
+steps:
+  - title: "방향벡터의 내적"
+    body: |-
+      $$
+      \begin{aligned}
+      \cos\theta&=\frac{|(1,5)\cdot(3,2)|}{\sqrt{26}\,\sqrt{13}}\\
+      &=\frac{13}{13\sqrt2}=\frac{\sqrt2}2
+      \end{aligned}
+      $$
+      정답은 ③.
+    why: |-
+      두 직선이 이루는 예각의 코사인은 방향벡터 사이 코사인의 절댓값이다. $\sqrt{26}\sqrt{13}=13\sqrt2$이다.
+pitfalls:
+  - |-
+    $l_2$의 방향벡터를 $(2,3)$으로 거꾸로 읽는 실수. 분모가 $x$의 분모 $3$, $y$의 분모 $2$이므로 $(3,2)$이다.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

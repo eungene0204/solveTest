@@ -1,0 +1,83 @@
+exam: { year: 2027, kind: june, subject: math-calc, part: elective }
+number: 29
+paperType: odd
+paperPage: 16
+paperCrop: [0.095, 0.165, 0.497, 0.338]
+problem:
+  passage: 2027-june-math-calc-29
+  passageOnly: true
+  body: |-
+    모든 항이 정수인 등차수열 $\{a_n\}$과 모든 항이 양수인 등비수열 $\{b_n\}$이 다음 조건을 만족시킨다.
+  conditions:
+    - "(가) $a_1=b_1,\\ a_4=b_2$"
+    - "(나) 어떤 자연수 $k$에 대하여 $a_k=b_3$이다."
+  after: |-
+    급수 $\displaystyle\sum_{n=1}^{\infty}b_n$이 수렴할 때, $\displaystyle\left|\sum_{n=1}^{\infty}\left(b_n\cos(a_n\pi)\right)\right|$의 최솟값을 $m$이라 하자. $10\times m$의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "54"
+status: published
+difficulty: hard
+concepts:
+  - { label: "등비급수", course2015: 미적분, course2022: 미적분Ⅱ }
+  - { label: "수열의 극한", course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |-
+  $\cos(a_n\pi)$는 정수 $a_n$이 짝수면 $1$, 홀수면 $-1$이다. 공차의 부호와 홀짝이 급수의 모양을 정한다.
+firstIdea: |-
+  공차 $-e$, 첫째항 $a$, 공비 $r$로 놓고 (나)에서 가능한 $(a,e)$의 관계를 먼저 좁힌다.
+steps:
+  - title: "공비와 공차의 범위"
+    body: |-
+      $a_n=a+(n-1)d$, $b_n=ar^{n-1}$이라 하자. (가)에서 $b_1=a_1=a$는 양의 정수이고 $ar=a+3d$이다. $\sum b_n$이 수렴하고 $b_n>0$이므로 $0<r<1$이고, 따라서 $0<a+3d<a$이다. $e=-d$로 두면 $e$는 양의 정수이고 $a>3e$, $r=1-\dfrac{3e}a$이다.
+    why: |-
+      $r>0$이어야 모든 항이 양수이고, 수렴하려면 $r<1$이다. $a+3d<a$이므로 공차는 음수이다.
+  - title: "조건 (나) 해석"
+    body: |-
+      $a_k=b_3$에서 $a-(k-1)e=ar^2$이다. $a-ar^2=a(1-r)(1+r)=3e\left(2-\dfrac{3e}a\right)$이므로
+      $$
+      k-1=6-\frac{9e}{a}
+      $$
+      이다. 따라서 $j=\dfrac{9e}a$는 정수이고, $a>3e$에서 $j<3$이므로 $j=1$ 또는 $2$이다.
+    why: |-
+      $k-1$이 음이 아닌 정수여야 하므로 $\dfrac{9e}a$가 정수이다. $\dfrac{9e}a=\dfrac{3\cdot3e}a<3$이다.
+  - title: "가능한 경우"
+    body: |-
+      $j=1$: $a=9e$, $r=\dfrac23$.
+      $j=2$: $a=\dfrac{9e}2$, $r=\dfrac13$이며 $a$가 정수이려면 $e$는 짝수이다.
+    why: |-
+      $r=1-\dfrac{3e}a=1-\dfrac j3$이다.
+  - title: "$\\cos(a_n\\pi)$의 부호와 합"
+    body: |-
+      $\cos(a_n\pi)=(-1)^{a_n}$이다. $e$가 짝수이면 모든 $a_n$의 홀짝이 같아 $\left|\sum\right|=\sum b_n=\dfrac a{1-r}$이고, $e$가 홀수이면 $a_n$의 홀짝이 번갈아 바뀌어 $\left|\sum\right|=\dfrac a{1+r}$이다.
+      - $j=1$, $e$ 짝수: $3a=27e\ge54$
+      - $j=1$, $e$ 홀수: $\dfrac{3a}5=\dfrac{27e}5\ge\dfrac{27}5$ ($e=1$일 때 $a=9$, 등차 $9,8,7,\dots$, 등비 $9,6,4,\dots$)
+      - $j=2$, $e=2f$: $\dfrac{3a}2=\dfrac{27f}2\ge\dfrac{27}2$
+      최솟값은 $m=\dfrac{27}5$이고 $10m=54$이다.
+    why: |-
+      공비가 양수이므로 부호가 번갈아 바뀌는 경우는 공차가 홀수일 때뿐이며, 이때 급수는 $b_1-b_2+b_3-\cdots=\dfrac a{1+r}$의 부호만 바뀐 꼴이다.
+pitfalls:
+  - |-
+    공차가 홀수일 때 $a_n$의 홀짝이 번갈아 바뀐다는 점을 놓치고 모든 경우를 $\sum b_n$으로 계산하는 실수.
+  - |-
+    $j=2$에서 $a$가 정수가 되기 위한 조건($e$ 짝수)을 확인하지 않는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: independent-resolve
+    by: "Claude(해설을 보지 않은 별도 맥락 에이전트)"
+    date: 2026-12-20
+    note: "문항 크롭 이미지만 받은 새 맥락 에이전트가 풀어 54가 나옴(p<400 범위 전수 탐색으로 최솟값 27/5 확인)."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

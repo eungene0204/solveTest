@@ -1,0 +1,57 @@
+exam: { year: 2027, kind: june, subject: math-calc, part: elective }
+number: 26
+paperType: odd
+paperPage: 14
+paperCrop: [0.505, 0.135, 0.91, 0.248]
+problem:
+  passage: 2027-june-math-calc-26
+  passageOnly: true
+  body: |-
+    곡선 $y=\sin x\ (0<x<\pi)$와 직선 $y=\dfrac{\sqrt3}{2}$이 만나는 서로 다른 두 점을 A, B라 하자. 곡선 $y=\sin x$ 위의 점 A에서의 접선과 곡선 $y=\sin x$ 위의 점 B에서의 접선이 이루는 예각의 크기를 $\theta$라 할 때, $\tan\theta$의 값은? [3점]
+  choices: ["$\\dfrac{2}{3}$", "$\\dfrac{5}{6}$", "$1$", "$\\dfrac{7}{6}$", "$\\dfrac{4}{3}$"]
+format: choice
+answer:
+  value: "$\\dfrac{4}{3}$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "삼각함수의 미분", course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |-
+  두 점의 $x$좌표를 구하고, 각 점에서의 접선의 기울기를 비교하자.
+firstIdea: |-
+  기울기가 $m_1$, $m_2$인 두 직선이 이루는 예각은 $\tan\theta=\left|\dfrac{m_1-m_2}{1+m_1m_2}\right|$이다.
+steps:
+  - title: "두 점과 접선의 기울기"
+    body: |-
+      $\sin x=\dfrac{\sqrt3}2$에서 $x=\dfrac\pi3,\ \dfrac{2\pi}3$이다. $y'=\cos x$이므로 기울기는 각각 $\dfrac12$, $-\dfrac12$이다.
+    why: |-
+      $0<x<\pi$에서 $\sin x=\dfrac{\sqrt3}2$의 해는 두 개이고 서로 $\dfrac\pi2$를 중심으로 대칭이다.
+  - title: "이루는 각의 탄젠트"
+    body: |-
+      $$
+      \tan\theta=\left|\frac{\frac12-\left(-\frac12\right)}{1+\frac12\cdot\left(-\frac12\right)}\right|=\frac{1}{\frac34}=\frac43
+      $$
+      정답은 ⑤.
+    why: |-
+      기울기가 $\tan\alpha$, $\tan\beta$인 두 직선의 사잇각은 $\tan(\alpha-\beta)$의 절댓값이다. 분모가 양수($\frac34$)라 이 각이 예각이다.
+pitfalls:
+  - |-
+    분모 $1+m_1m_2$에서 $m_1m_2=-\dfrac14$의 부호를 놓쳐 분모를 $\dfrac54$로 계산하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

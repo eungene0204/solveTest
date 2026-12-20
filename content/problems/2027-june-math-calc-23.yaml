@@ -1,0 +1,56 @@
+exam: { year: 2027, kind: june, subject: math-calc, part: elective }
+number: 23
+paperType: odd
+paperPage: 13
+paperCrop: [0.095, 0.228, 0.497, 0.292]
+problem:
+  passage: 2027-june-math-calc-23
+  passageOnly: true
+  body: |-
+    $\displaystyle\lim_{n\to\infty}\frac{4\times5^n-2^{n+1}}{5^n+2^n}$의 값은? [2점]
+  choices: ["$1$", "$2$", "$3$", "$4$", "$5$"]
+format: choice
+answer:
+  value: "$4$"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - { label: "수열의 극한", course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |-
+  분모와 분자에서 가장 빨리 커지는 항으로 나누어 보자.
+firstIdea: |-
+  $5^n$이 가장 크므로 분자와 분모를 모두 $5^n$으로 나눈다.
+steps:
+  - title: "$5^n$으로 나눈다"
+    body: |-
+      $$
+      \frac{4\times5^n-2^{n+1}}{5^n+2^n}=\frac{4-2\left(\frac25\right)^n}{1+\left(\frac25\right)^n}
+      $$
+    why: |-
+      $2^{n+1}=2\cdot2^n$이므로 분자의 둘째 항도 $\left(\frac25\right)^n$ 꼴로 묶인다.
+  - title: "극한값 구하기"
+    body: |-
+      $\left|\dfrac25\right|<1$이므로 $\left(\dfrac25\right)^n\to0$이고, 극한값은 $\dfrac{4-0}{1+0}=4$이다. 정답은 ④.
+    why: |-
+      공비의 절댓값이 $1$보다 작은 등비수열은 $0$으로 수렴한다.
+pitfalls:
+  - |-
+    $2^{n+1}$의 $2$를 빠뜨려 분자를 $4-\left(\frac25\right)^n$으로 두는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

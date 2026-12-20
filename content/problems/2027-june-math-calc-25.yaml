@@ -1,0 +1,61 @@
+exam: { year: 2027, kind: june, subject: math-calc, part: elective }
+number: 25
+paperType: odd
+paperPage: 14
+paperCrop: [0.095, 0.135, 0.497, 0.222]
+problem:
+  passage: 2027-june-math-calc-25
+  passageOnly: true
+  body: |-
+    공차가 $3$인 두 등차수열 $\{a_n\}$, $\{b_n\}$의 첫째항이 각각 $4$, $7$일 때, $\displaystyle\sum_{n=1}^{\infty}\frac{1}{a_nb_n}$의 값은? [3점]
+  choices: ["$\\dfrac{1}{24}$", "$\\dfrac{1}{12}$", "$\\dfrac{1}{8}$", "$\\dfrac{1}{6}$", "$\\dfrac{5}{24}$"]
+format: choice
+answer:
+  value: "$\\dfrac{1}{12}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - { label: "급수의 합(부분분수)", course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |-
+  $a_n$과 $b_n$의 관계를 먼저 살펴보자.
+firstIdea: |-
+  $b_n=a_{n+1}$이므로 $\dfrac{1}{a_na_{n+1}}$을 부분분수로 쪼개 앞뒤를 지운다.
+steps:
+  - title: "일반항을 구한다"
+    body: |-
+      $a_n=4+3(n-1)=3n+1$, $b_n=7+3(n-1)=3n+4$이므로 $b_n=a_{n+1}$이다.
+    why: |-
+      공차가 같고 $b_1=a_1+3=a_2$이다.
+  - title: "부분분수로 쪼갠다"
+    body: |-
+      $$
+      \frac1{a_na_{n+1}}=\frac13\left(\frac1{a_n}-\frac1{a_{n+1}}\right)
+      $$
+    why: |-
+      $a_{n+1}-a_n=3$이므로 $\dfrac1{a_n}-\dfrac1{a_{n+1}}=\dfrac3{a_na_{n+1}}$이다.
+  - title: "급수의 합"
+    body: |-
+      부분합은 $S_N=\dfrac13\left(\dfrac1{a_1}-\dfrac1{a_{N+1}}\right)$이고 $N\to\infty$이면 $a_{N+1}\to\infty$이다. 따라서 합은 $\dfrac13\cdot\dfrac14=\dfrac1{12}$이다. 정답은 ②.
+    why: |-
+      가운데 항이 모두 약분되고 처음 항 $\dfrac1{a_1}$만 남는다.
+pitfalls:
+  - |-
+    앞의 $\dfrac13$을 빠뜨려 답을 $\dfrac14$로 하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

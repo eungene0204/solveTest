@@ -1,0 +1,83 @@
+exam: { year: 2027, kind: june, subject: math-geom, part: elective }
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [0.505, 0.13, 0.91, 0.492]
+problem:
+  passage: 2027-june-math-geom-28
+  passageOnly: true
+  body: |-
+    두 초점이 F$(c,0)$, F'$(-c,0)$ $(c>0)$인 타원 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$이 있다. 이 타원 위에 있는 제1사분면 위의 점 P와 이 타원 위에 있는 제4사분면 위의 점 Q에 대하여 점 F가 선분 PQ 위에 있고
+  conditions:
+    - "$\\dfrac{\\overline{PF}}{\\overline{QF}}=\\dfrac12,\\quad \\dfrac{\\overline{PF}}{\\overline{FF'}}=\\dfrac{\\sqrt6}{16}$"
+  after: |-
+    이다. 삼각형 FF'Q의 넓이가 $4\sqrt5$일 때, $b^2$의 값은? (단, $a$와 $b$는 양수이다.) [4점] (그림: 타원 위의 P는 제1사분면, Q는 제4사분면에 있고, 선분 PQ가 초점 F를 지나며 삼각형 FF'Q가 그려져 있다.)
+  choices: ["$\\dfrac{13}{2}$", "$7$", "$\\dfrac{15}{2}$", "$8$", "$\\dfrac{17}{2}$"]
+format: choice
+answer:
+  value: "$8$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - { label: "타원의 정의와 코사인법칙", course2015: 기하, course2022: 기하 }
+hint: |-
+  $\overline{PF}=k$로 두면 길이 비로 $\overline{QF}$와 $\overline{FF'}$가 모두 $k$로 표현된다. 타원의 정의 $\overline{PF}+\overline{PF'}=2a$를 두 삼각형에 쓰자.
+firstIdea: |-
+  $\angle PFF'$과 $\angle QFF'$이 서로 보각이므로 두 삼각형에 코사인법칙을 쓰고 $\cos$ 항을 소거한다.
+steps:
+  - title: "길이를 $k$로 나타내기"
+    body: |-
+      $\overline{PF}=k$라 하면 $\overline{QF}=2k$, $\overline{FF'}=\dfrac{16}{\sqrt6}k=2c$이므로 $c^2=\dfrac{32}3k^2$이다. 타원의 정의에서 $\overline{PF'}=2a-k$, $\overline{QF'}=2a-2k$이다.
+    why: |-
+      타원 위의 점에서 두 초점까지의 거리의 합은 $2a$이다.
+  - title: "코사인법칙으로 $a$와 $k$의 관계"
+    body: |-
+      $\varphi=\angle QFF'$이라 하면 $\angle PFF'=\pi-\varphi$이다.
+      $$
+      \begin{aligned}
+      (2a-2k)^2&=4c^2+4k^2-8ck\cos\varphi\\
+      (2a-k)^2&=4c^2+k^2+4ck\cos\varphi
+      \end{aligned}
+      $$
+      둘째 식에 $2$를 곱해 더하면 $12a^2-16ak=12c^2$이므로 $3b^2=4ak$이다. $a=\lambda k$로 놓으면 $3\left(\lambda^2-\dfrac{32}3\right)=4\lambda$에서 $3\lambda^2-4\lambda-32=0$이고 $\lambda=4$이다. 따라서 $a=4k$, $b^2=\dfrac{16}3k^2$이다.
+    why: |-
+      점 F가 선분 PQ 위에 있어 두 각이 보각을 이루므로 $\cos$의 부호만 반대이다. $\cos\varphi$ 항을 소거하는 것이 핵심이다.
+  - title: "넓이로 $k$ 결정"
+    body: |-
+      첫째 식에서 $8ck\cos\varphi=4c^2+8ak-4a^2=-4b^2+8ak=2b^2$이므로 $ck\cos\varphi=\dfrac{b^2}4$이고 $\cos\varphi=\dfrac1{\sqrt6}$, $\sin\varphi=\dfrac{\sqrt5}{\sqrt6}$이다. 삼각형 FF'Q의 넓이는
+      $$
+      \begin{aligned}
+      \frac12\cdot\frac{8\sqrt6}3k\cdot2k\cdot\frac{\sqrt5}{\sqrt6}&=\frac{8\sqrt5}3k^2\\
+      &=4\sqrt5
+      \end{aligned}
+      $$
+      에서 $k^2=\dfrac32$이다. 따라서 $b^2=\dfrac{16}3\cdot\dfrac32=8$이다. 정답은 ④.
+    why: |-
+      $\overline{FF'}=\dfrac{8\sqrt6}3k$, $\overline{FQ}=2k$이고 넓이는 $\dfrac12\cdot\overline{FF'}\cdot\overline{FQ}\sin\varphi$이다. 확인: $a^2=24$, $c^2=16$이므로 $b^2=8$이다.
+pitfalls:
+  - |-
+    $\overline{PF}:\overline{QF}=1:2$를 반대로 읽어 $\overline{QF}=\dfrac k2$로 두는 실수.
+  - |-
+    두 각이 보각임을 놓쳐 두 코사인법칙에서 $\cos$ 항의 부호를 같게 두는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: independent-resolve
+    by: "Claude(해설을 보지 않은 별도 맥락 에이전트)"
+    date: 2026-12-20
+    note: "문항 크롭 이미지만 받은 새 맥락 에이전트가 풀어 ④ 8이 나옴(a=4k, k²=3/2, a²=24·c²=16 대입 확인)."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

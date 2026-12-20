@@ -1,0 +1,64 @@
+exam: { year: 2027, kind: june, subject: math-calc, part: elective }
+number: 27
+paperType: odd
+paperPage: 15
+paperCrop: [0.095, 0.13, 0.497, 0.292]
+problem:
+  passage: 2027-june-math-calc-27
+  passageOnly: true
+  body: |-
+    좌표평면 위를 움직이는 점 P가 있다. 시각이 $t\left(\dfrac\pi2<t<\dfrac{3\pi}2\right)$일 때 점 P의 위치 $(x,y)$가
+  conditions:
+    - "$x=at+\\tan t,\\quad y=1+\\sec t$"
+  after: |-
+    이다. 점 P의 시각 $t=\dfrac{3\pi}4$에서의 속력이 $t=\pi$에서의 속력과 같을 때, 실수 $a$의 값은? [3점]
+  choices: ["$-\\dfrac{5}{2}$", "$-\\dfrac{3}{2}$", "$-\\dfrac{1}{2}$", "$\\dfrac{1}{2}$", "$\\dfrac{3}{2}$"]
+format: choice
+answer:
+  value: "$-\\dfrac{5}{2}$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - { label: "매개변수로 나타낸 점의 속도", course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |-
+  속도는 $\left(\dfrac{dx}{dt},\dfrac{dy}{dt}\right)$이고 속력은 그 크기이다.
+firstIdea: |-
+  속도벡터를 구해 두 시각에서의 속력의 제곱을 비교한다.
+steps:
+  - title: "속도벡터"
+    body: |-
+      $\dfrac{dx}{dt}=a+\sec^2t,\quad \dfrac{dy}{dt}=\sec t\tan t$이다.
+    why: |-
+      $(\tan t)'=\sec^2t$, $(\sec t)'=\sec t\tan t$이다.
+  - title: "두 시각의 속력"
+    body: |-
+      $t=\dfrac{3\pi}4$에서 $\sec^2t=2$, $\sec t\tan t=(-\sqrt2)(-1)=\sqrt2$이므로 (속력)$^2=(a+2)^2+2$이다.
+      $t=\pi$에서 $\sec^2t=1$, $\tan t=0$이므로 (속력)$^2=(a+1)^2$이다.
+    why: |-
+      $\dfrac\pi2<t<\dfrac{3\pi}2$에서 $\sec t<0$이다. $\sec\dfrac{3\pi}4=-\sqrt2$, $\tan\dfrac{3\pi}4=-1$, $\sec\pi=-1$이다.
+  - title: "방정식 풀이"
+    body: |-
+      $(a+2)^2+2=(a+1)^2$에서 $a^2+4a+6=a^2+2a+1$, 즉 $2a=-5$이므로 $a=-\dfrac52$이다. 정답은 ①.
+    why: |-
+      두 속력이 같으면 제곱도 같다. $a^2$항이 소거되어 일차방정식이 된다.
+pitfalls:
+  - |-
+    $\sec t\tan t$의 부호를 놓치는 실수. 제곱하면 부호가 사라지지만 $\sec^2t$ 값($2$와 $1$)은 정확히 써야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

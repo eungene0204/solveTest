@@ -1,0 +1,49 @@
+exam: { year: 2027, kind: june, subject: math-geom, part: elective }
+number: 24
+paperType: odd
+paperPage: 17
+paperCrop: [0.505, 0.186, 0.91, 0.252]
+problem:
+  passage: 2027-june-math-geom-24
+  passageOnly: true
+  body: |-
+    포물선 $y^2=-12x$의 초점의 좌표가 $(p,0)$일 때, $p$의 값은? [3점]
+  choices: ["$-5$", "$-4$", "$-3$", "$-2$", "$-1$"]
+format: choice
+answer:
+  value: "$-3$"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - { label: "포물선의 방정식", course2015: 기하, course2022: 기하 }
+hint: |-
+  $y^2=4px$ 꼴로 비교하자.
+firstIdea: |-
+  $y^2=4px$의 초점은 $(p,0)$이다.
+steps:
+  - title: "초점 구하기"
+    body: |-
+      $y^2=-12x=4\cdot(-3)x$이므로 초점은 $(-3,0)$이고 $p=-3$이다. 정답은 ③.
+    why: |-
+      $y^2=4px$의 초점은 $(p,0)$, 준선은 $x=-p$이다.
+pitfalls:
+  - |-
+    $4p=-12$에서 부호를 놓쳐 $p=3$으로 두는 실수. 포물선이 왼쪽으로 열려 있다.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개

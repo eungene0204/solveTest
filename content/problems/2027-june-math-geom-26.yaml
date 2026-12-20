@@ -1,0 +1,54 @@
+exam: { year: 2027, kind: june, subject: math-geom, part: elective }
+number: 26
+paperType: odd
+paperPage: 18
+paperCrop: [0.505, 0.135, 0.91, 0.203]
+problem:
+  passage: 2027-june-math-geom-26
+  passageOnly: true
+  body: |-
+    타원 $\dfrac{x^2}{18}+\dfrac{y^2}{8}=1$ 위의 점 $(a,2)$에서의 접선의 $x$절편은? (단, $a$는 양수이다.) [3점]
+  choices: ["$6$", "$7$", "$8$", "$9$", "$10$"]
+format: choice
+answer:
+  value: "$6$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - { label: "타원의 접선", course2015: 기하, course2022: 기하 }
+hint: |-
+  먼저 $a$를 구한 뒤 접선의 방정식 공식을 쓰자.
+firstIdea: |-
+  타원 $\dfrac{x^2}{p}+\dfrac{y^2}{q}=1$ 위의 점 $(x_1,y_1)$에서의 접선은 $\dfrac{x_1x}{p}+\dfrac{y_1y}{q}=1$이다.
+steps:
+  - title: "$a$ 구하기"
+    body: |-
+      $\dfrac{a^2}{18}+\dfrac48=1$에서 $a^2=9$이고 $a>0$이므로 $a=3$이다.
+    why: |-
+      점 $(a,2)$가 타원 위에 있어야 한다.
+  - title: "접선과 $x$절편"
+    body: |-
+      접선은 $\dfrac{3x}{18}+\dfrac{2y}8=1$, 즉 $\dfrac x6+\dfrac y4=1$이다. $y=0$이면 $x=6$이다. 정답은 ①.
+    why: |-
+      $x$절편은 $y=0$일 때의 $x$값이다.
+pitfalls:
+  - |-
+    접선의 방정식에서 분모를 서로 바꿔 쓰는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-20
+    note: "평가원이 게시한 2027학년도 6월 모의평가 수학 정답표 PDF(문제지와 같은 날 게시)의 텍스트 레이어에서 미적분·기하 열을 읽어 번호별로 YAML 정답과 기계 대조해 16/16 일치 확인. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-20
+    note: "원문 크롭 이미지와 숨은 발문·조건·선택지·배점·정답을 대조하고, 풀이 단계의 식과 값을 파이썬(sympy·전수 탐색)으로 다시 계산함. 지적 3건(미적분 28 그림 설명 오류, 미적분 30 근 0인 경우 문구, 미적분 25 힌트가 핵심 발상 노출)을 고침."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-20
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-20
+    note: 최초 공개
