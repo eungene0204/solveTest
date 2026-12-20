@@ -1,0 +1,64 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 28
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.3926, 0.908, 0.513]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "A: Tu peux me dire \\_\\_\\_\\_ sert cette pièce-là? B: Oui, c’est une salle de jeux. On l’utilise aussi comme chambre d’amis."
+  passage: 2027-june-l2-fr-28
+  passageOnly: true
+  choices:
+  - qui
+  - à quoi
+  - de qui
+  - sur quoi
+  - pourquoi
+format: choice
+answer:
+  choice: 2
+  value: à quoi
+status: published
+difficulty: standard
+concepts:
+- label: 간접 의문문의 의문사
+  course2015: 프랑스어Ⅰ
+hint: B는 방의 쓰임새를 설명했다. 동사 sert의 원형이 어떤 전치사와 함께 쓰이는지 떠올려 보자.
+translation: |-
+  A: 저 방은 \_\_\_\_ 쓰이는지 말해 줄 수 있어?
+
+  B: 응, 놀이방이야. 손님방으로도 써.
+firstIdea: 빈칸 뒤의 sert는 servir의 현재형이다. 이 동사가 요구하는 전치사가 의문사 앞으로 나온다.
+steps:
+- title: 동사의 구조
+  body: servir à는 ‘~에 쓰이다’라는 뜻이다. 쓰임새를 모르므로 à 뒤에 quoi를 쓴다.
+  why: 전치사 뒤에서 사물을 물을 때는 que가 아니라 quoi를 쓴다.
+- title: 답 고르기
+  body: à quoi sert cette pièce-là는 ‘저 방은 무엇에 쓰이는지’가 되므로 답은 ②이다.
+  why: 의문사 뒤에서 주어 명사와 동사의 순서가 바뀐 형태이다.
+- title: 다른 선택지
+  body: ① qui는 사람, ③ de qui는 ‘누구의, 누구에 대해’, ④ sur quoi는 ‘무엇 위에’, ⑤ pourquoi는 ‘왜’를 묻는다.
+  why: 놀이방으로 쓴다는 대답과 짝이 맞지 않는다.
+pitfalls:
+- 한국어의 ‘왜 있는 방이야?’처럼 생각해 ⑤ pourquoi를 고르기 쉽다. 쓰임새는 servir à로 묻는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 해석의 빈칸 처리."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

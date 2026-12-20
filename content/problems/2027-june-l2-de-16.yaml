@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-de
+  part: elective
+number: 16
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6442, 0.908, 0.902]
+problem:
+  body: 글의 내용으로 보아 Paul이 한 일을 <보기>에서 찾아 순서대로 바르게 배열한 것은? [1점]
+  conditions:
+  - Heute ist Paul spät aufgestanden. Nach dem Frühstück hat er sein Zimmer sauber gemacht. Dann hat er kurz am Computer gespielt. Am Nachmittag hat er seine Freundin im Café getroffen, und sie haben danach zusammen einen Film gesehen.
+  - <보기>
+  - a. 방을 청소하는 그림
+  - b. 컴퓨터를 하는 그림
+  - c. 극장에서 영화를 보는 그림
+  - d. 카페에서 여자와 이야기하는 그림
+  passage: 2027-june-l2-de-16
+  passageOnly: true
+  choices:
+  - a-b-d-c
+  - a-d-b-c
+  - b-d-c-a
+  - c-a-b-d
+  - c-b-a-d
+format: choice
+answer:
+  choice: 1
+  value: a-b-d-c
+status: published
+difficulty: basic
+concepts:
+- label: 하루 일과 이해
+  course2015: 독일어Ⅰ
+hint: nach, dann, am Nachmittag, danach처럼 순서를 알려 주는 말에 표시하고 그 뒤의 행동을 그림과 짝지어 보자.
+translation: 오늘 파울은 늦게 일어났다. 아침을 먹은 뒤 자기 방을 청소했다. 그러고 나서 잠깐 컴퓨터 게임을 했다. 오후에는 카페에서 여자 친구를 만났고, 그다음 두 사람은 함께 영화를 보았다.
+firstIdea: 글이 시간 순서대로 쓰여 있다. 순서를 나타내는 말마다 행동을 하나씩 뽑으면 된다.
+steps:
+- title: 오전
+  body: 아침 식사 뒤 방을 청소했고(a), 이어서 컴퓨터 게임을 했다(b).
+  why: sauber machen은 ‘깨끗하게 하다’, dann은 ‘그러고 나서’라는 뜻이다.
+- title: 오후
+  body: 카페에서 여자 친구를 만났고(d), 그 뒤에 영화를 보았다(c). 순서는 a-b-d-c이므로 답은 ①이다.
+  why: danach는 ‘그 뒤에’이므로 영화가 카페보다 나중이다.
+pitfalls:
+- 그림 c와 d에 모두 두 사람이 나와 순서를 바꾸기 쉽다. 만난 곳은 카페이고 영화는 danach 뒤에 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 독일어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-de
+  part: elective
+number: 5
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.7432, 0.497, 0.9005]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은?
+  conditions:
+  - "A: Ich habe schon wieder meinen Ausweis vergessen. Bin ich nicht ganz \\_\\_\\_\\_ im Kopf? B: So etwas kann jedem passieren."
+  - "A: Wie findest du das Bild? B: Es ist \\_\\_\\_\\_ interessant."
+  passage: 2027-june-l2-de-5
+  passageOnly: true
+  choices:
+  - heiß
+  - leer
+  - selten
+  - richtig
+  - wirklich
+format: choice
+answer:
+  choice: 4
+  value: richtig
+status: published
+difficulty: standard
+concepts:
+- label: 한 낱말의 여러 쓰임
+  course2015: 독일어Ⅰ
+hint: 두 번째 빈칸에는 ‘정말, 꽤’처럼 형용사를 강조하는 말이 필요하다. 후보를 남긴 뒤 첫 번째 빈칸에 넣어 보자.
+translation: |-
+  A: 나 또 신분증을 잊고 왔어. 나 정신이 좀 이상한 걸까?
+
+  B: 그런 일은 누구에게나 일어날 수 있어.
+
+  A: 그 그림 어떻게 생각해?
+
+  B: 정말 흥미로워.
+firstIdea: 빈칸이 두 곳이므로 한쪽에만 맞는 말은 답이 될 수 없다. 강조하는 말로 후보를 줄이고 im Kopf와의 결합으로 확정한다.
+steps:
+- title: 둘째 대화
+  body: interessant를 강조하는 자리이므로 ‘정말’이라는 뜻의 richtig와 wirklich가 가장 자연스럽다.
+  why: heiß(뜨거운), leer(빈)는 강조하는 뜻으로 쓰이지 않고, selten은 주로 ‘드물게’라는 뜻이다. 형용사 앞에서 ‘유난히’로 쓰이기도 하지만 첫째 빈칸의 im Kopf와는 어울리지 않는다.
+- title: 첫째 대화
+  body: nicht ganz richtig im Kopf는 ‘정신이 좀 이상한’이라는 굳은 표현이다. 따라서 공통으로 들어갈 말은 richtig, 답은 ④이다.
+  why: richtig는 ‘올바른’이라는 형용사이자 ‘정말’이라는 강조 부사로도 쓰인다.
+pitfalls:
+- 둘째 빈칸만 보면 wirklich가 가장 익숙하다. 첫째 빈칸의 im Kopf와는 함께 쓰이지 않는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 독일어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: selten의 용법 설명 정정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

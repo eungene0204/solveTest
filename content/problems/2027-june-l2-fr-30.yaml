@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 30
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.6589, 0.908, 0.8042]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 있는 대로 고른 것은?
+  conditions:
+  - "A: Tu t’es bien amusé à la fête des voisins hier? B: Oui, c’était sympa. J’ai rencontré \\_\\_\\_\\_ personnes."
+  - <보기>
+  - a. quelques
+  - b. plusieurs
+  - c. différentes
+  passage: 2027-june-l2-fr-30
+  passageOnly: true
+  choices:
+  - a
+  - c
+  - a, b
+  - b, c
+  - a, b, c
+format: choice
+answer:
+  choice: 5
+  value: a, b, c
+status: published
+difficulty: hard
+concepts:
+- label: 부정 형용사
+  course2015: 프랑스어Ⅰ
+hint: 빈칸은 여성 복수 명사 personnes 바로 앞이고 관사가 없다. 보기마다 관사 없이 쓸 수 있는지 확인하자.
+translation: |-
+  A: 어제 이웃 축제에서 재미있게 놀았어?
+
+  B: 응, 좋았어. \_\_\_\_ 사람들을 만났어.
+firstIdea: 세 보기를 하나씩 넣어 뜻과 형태를 모두 확인한다. ‘있는 대로’ 고르는 문항이므로 하나를 찾았다고 멈추지 않는다.
+steps:
+- title: quelques와 plusieurs
+  body: quelques personnes는 ‘몇몇 사람’, plusieurs personnes는 ‘여러 사람’이다. 둘 다 관사 없이 복수 명사 앞에 쓰므로 a, b가 알맞다.
+  why: 두 말은 성에 따라 모양이 바뀌지 않는다.
+- title: différentes
+  body: différents/différentes가 명사 앞에 오면 ‘여러, 갖가지의’라는 뜻의 부정 형용사가 되어 관사 없이 쓸 수 있다. personnes가 여성 복수이므로 différentes가 맞다. 답은 a, b, c인 ⑤이다.
+  why: 명사 뒤에 오면 ‘서로 다른’이라는 일반 형용사가 된다.
+pitfalls:
+- différentes를 ‘다른’이라는 일반 형용사로만 알면 앞에 관사 de가 필요하다고 생각해 ③을 고르기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설을 보지 않은 새 맥락 에이전트)
+  date: 2026-12-20
+  note: 해설과 정답을 보지 않은 새 맥락에서 문항 본문만으로 다시 풀어 답 ⑤ 일치. 선택지별 판단 근거도 해설과 같음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

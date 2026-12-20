@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-de
+  part: elective
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.5491, 0.497, 0.7209]
+problem:
+  body: 약도와 대화의 내용으로 보아 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "약도: A는 맨 위 가로 도로의 왼쪽 끝에서 오른쪽으로 출발한다. 세로 도로가 두 개, 가로 도로가 세 개 있다. 둘째 세로 도로의 왼쪽에는 위에서부터 Post, Bäckerei, Apotheke가, 오른쪽에는 Bank, Polizei가 있다."
+  - "A: Wie komme ich zur \\_\\_\\_\\_? B: Gehen Sie bis zur zweiten Kreuzung und dann nach rechts. Danach weiter über die nächste Kreuzung. Dann sehen Sie sie links."
+  passage: 2027-june-l2-de-12
+  passageOnly: true
+  choices:
+  - Bank
+  - Post
+  - Polizei
+  - Apotheke
+  - Bäckerei
+format: choice
+answer:
+  choice: 3
+  value: Polizei
+status: published
+difficulty: standard
+concepts:
+- label: 길 안내
+  course2015: 독일어Ⅰ
+hint: 손가락으로 A의 화살표를 따라 움직여 보자. 방향을 바꾼 뒤에는 ‘왼쪽’이 지도의 어느 쪽인지 다시 생각해야 한다.
+translation: |-
+  A: \_\_\_\_에 어떻게 가나요?
+
+  B: 두 번째 교차로까지 가서 오른쪽으로 가세요. 그다음 교차로를 건너 계속 가세요. 그러면 왼쪽에 보일 거예요.
+firstIdea: 길 안내는 걷는 사람의 방향을 기준으로 한다. 출발점의 화살표 방향을 확인한 뒤 한 문장씩 옮긴다.
+steps:
+- title: 둘째 교차로에서 오른쪽
+  body: A는 오른쪽(동쪽)으로 걷는다. 둘째 세로 도로에서 오른쪽으로 돌면 지도의 아래쪽(남쪽)으로 가게 된다.
+  why: 동쪽을 보고 있을 때 오른손 쪽은 남쪽이다.
+- title: 다음 교차로를 건너기
+  body: 아래로 가다 다음 가로 도로를 건너면 왼쪽 블록에 Bäckerei, 오른쪽 블록에 Polizei가 있는 구간이다.
+  why: über die nächste Kreuzung은 교차로에서 꺾지 않고 건너라는 뜻이다.
+- title: 왼쪽 찾기
+  body: 남쪽을 보고 걸으므로 걷는 사람의 왼쪽은 지도의 오른쪽(동쪽)이다. 그곳에는 Polizei(경찰서)가 있으므로 답은 ③이다.
+  why: 걷는 방향이 지도 아래쪽이면 좌우가 지도를 보는 사람과 반대가 된다.
+pitfalls:
+- 지도를 보는 방향 그대로 왼쪽을 고르면 ⑤ Bäckerei가 된다. 남쪽으로 걸을 때는 좌우가 뒤바뀐다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 독일어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

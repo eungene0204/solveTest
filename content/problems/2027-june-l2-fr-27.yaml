@@ -1,0 +1,58 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 27
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1285, 0.908, 0.3792]
+problem:
+  body: 밑줄 친 부분의 쓰임이 옳지 않은 것은? [1점]
+  conditions:
+  - Voici ma famille. Ma grand-mère met de (a)⟪gros⟫ lunettes. Mon père porte un chapeau (b)⟪neuf⟫. Ma mère a de (c)⟪beaux⟫ yeux. Mon petit chat a une (d)⟪longue⟫ queue. Et moi, j’ai les cheveux (e)⟪bruns⟫.
+  passage: 2027-june-l2-fr-27
+  passageOnly: true
+  choices:
+  - (a)
+  - (b)
+  - (c)
+  - (d)
+  - (e)
+format: choice
+answer:
+  choice: 1
+  value: (a)
+status: published
+difficulty: standard
+concepts:
+- label: 형용사의 성·수 일치
+  course2015: 프랑스어Ⅰ
+hint: 밑줄 친 형용사마다 꾸미는 명사를 찾아 남성인지 여성인지, 단수인지 복수인지 적어 보자.
+translation: 우리 가족이에요. 할머니는 큰 안경을 쓰세요. 아버지는 새 모자를 쓰고 계세요. 어머니는 눈이 아름다우세요. 제 작은 고양이는 꼬리가 길어요. 그리고 저는 머리카락이 갈색이에요.
+firstIdea: 형용사는 꾸미는 명사의 성과 수에 맞추어야 한다. 명사의 성·수를 먼저 정하면 형태를 확인할 수 있다.
+steps:
+- title: 틀린 형태 찾기
+  body: (a)가 꾸미는 lunettes(안경)는 여성 복수이다. gros의 여성 복수형인 grosses를 써야 하므로 답은 ①이다.
+  why: gros의 여성형은 s를 하나 더 쓴 grosse이다.
+- title: 나머지 확인
+  body: (b) chapeau는 남성 단수이므로 neuf, (c) yeux는 남성 복수이므로 beaux, (d) queue는 여성 단수이므로 longue, (e) cheveux는 남성 복수이므로 bruns이 맞다.
+  why: 복수 명사 앞에 형용사가 오면 des 대신 de를 쓰므로 de beaux yeux도 바른 표현이다.
+pitfalls:
+- gros는 끝에 s가 있어 이미 복수형처럼 보인다. 남성형은 단수와 복수가 같으므로 성까지 확인해야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

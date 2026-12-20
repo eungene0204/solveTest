@@ -1,0 +1,84 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 17
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6486, 0.908, 0.9019]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?
+  conditions:
+  - "A: Tu as vu cette annonce? B: Non. \\_\\_\\_\\_? A: Un café de fruits ouvre ses portes près de chez nous. B: Ah bon? \\_\\_\\_\\_? A: Des fruits frais et des gâteaux aux fruits aussi. B: Ça m’intéresse. \\_\\_\\_\\_? A: C’est dans trois jours."
+  - <보기>
+  - a. Il ouvre quand
+  - b. De quoi s’agit-il
+  - c. Qu’est-ce qu’on y vend
+  passage: 2027-june-l2-fr-17
+  passageOnly: true
+  choices:
+  - a-b-c
+  - a-c-b
+  - b-a-c
+  - b-c-a
+  - c-a-b
+format: choice
+answer:
+  choice: 4
+  value: b-c-a
+status: published
+difficulty: basic
+concepts:
+- label: 대화 순서 찾기
+  course2015: 프랑스어Ⅰ
+hint: 빈칸마다 바로 뒤에 A의 대답이 있다. 대답이 내용, 물건, 때 가운데 무엇인지 표시해 보자.
+translation: |-
+  A: 이 광고 봤어?
+
+  B: 아니. \_\_\_\_?
+
+  A: 우리 집 근처에 과일 카페가 문을 연대.
+
+  B: 그래? \_\_\_\_?
+
+  A: 신선한 과일이랑 과일 케이크도 판대.
+
+  B: 관심이 가네. \_\_\_\_?
+
+  A: 사흘 뒤야.
+
+  a. 언제 문을 열어
+
+  b. 무엇에 관한 것이야
+
+  c. 거기에서 무엇을 팔아
+firstIdea: 세 빈칸이 모두 질문이고 대답이 이어진다. 대답에서 거꾸로 질문을 정하면 된다.
+steps:
+- title: 첫째 빈칸
+  body: A가 광고의 내용(과일 카페가 문을 연다)을 설명하므로 b ‘무엇에 관한 것인데?’가 온다.
+  why: Il s’agit de는 ‘~에 관한 것이다’라는 뜻이다.
+- title: 둘째 빈칸
+  body: 과일과 케이크라는 대답이 이어지므로 c ‘거기에서 무엇을 팔아?’가 온다.
+  why: y는 앞에 나온 카페를 받는다.
+- title: 셋째 빈칸
+  body: ‘사흘 뒤’라는 대답이 이어지므로 a ‘언제 열어?’가 온다. 순서는 b-c-a이므로 답은 ④이다.
+  why: dans + 기간은 ‘~ 뒤에’라는 뜻이다.
+pitfalls:
+- 둘째 빈칸 앞에 ‘문을 연다’는 말이 있어 a를 먼저 넣기 쉽다. 뒤의 대답이 때가 아니라 물건이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 해석의 빈칸 처리와 보기 해석 분리."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

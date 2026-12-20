@@ -1,0 +1,67 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 16
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.4547, 0.908, 0.6216]
+problem:
+  body: 그림과 대화의 내용으로 보아 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "표지: BIENVENUE AUX ANIMAUX, 개와 고양이 그림."
+  - "A: Tu crois qu’on peut manger ici avec le chien? B: Oui, regarde! \\_\\_\\_\\_ d’y entrer avec les animaux."
+  passage: 2027-june-l2-fr-16
+  passageOnly: true
+  choices:
+  - Il est permis
+  - Il est interdit
+  - Il est mauvais
+  - Il est difficile
+  - Il est impossible
+format: choice
+answer:
+  choice: 1
+  value: Il est permis
+status: published
+difficulty: basic
+concepts:
+- label: 허가와 금지
+  course2015: 프랑스어Ⅰ
+hint: 표지에 적힌 BIENVENUE의 뜻과 B의 Oui를 함께 보자.
+translation: |-
+  표지: 동물 환영
+
+  A: 개와 함께 여기에서 먹어도 될 것 같아?
+
+  B: 응, 봐! 동물을 데리고 들어가는 것이 \_\_\_\_.
+firstIdea: 표지와 Oui가 모두 같은 방향을 가리킨다. 동물을 데리고 들어가도 되는지부터 정한다.
+steps:
+- title: 표지 읽기
+  body: Bienvenue aux animaux는 ‘동물을 환영합니다’라는 뜻이다.
+  why: 금지를 나타내는 사선도 그려져 있지 않다.
+- title: 답 고르기
+  body: Il est permis de는 ‘~하는 것이 허용된다’이므로 답은 ①이다.
+  why: permis는 permettre(허락하다)의 과거 분사이다.
+- title: 다른 선택지
+  body: ② 금지된다, ③ 나쁘다, ④ 어렵다, ⑤ 불가능하다라는 뜻이다.
+  why: 모두 B의 ‘응’과 어긋난다.
+pitfalls:
+- 둥근 표지판의 모양만 보고 금지 표지로 생각하면 ②를 고르기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

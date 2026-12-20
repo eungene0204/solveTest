@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 7
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.3442, 0.908, 0.5028]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "Serveur: Alors, vous avez choisi? Cliente: Pas encore. Je regarde le menu. Serveur: O.K., \\_\\_\\_\\_ Je reviens tout à l’heure."
+  passage: 2027-june-l2-fr-7
+  passageOnly: true
+  choices:
+  - c’est promis.
+  - voici l’addition.
+  - vous avez l’heure?
+  - vous payez comment?
+  - je vous laisse réfléchir.
+format: choice
+answer:
+  choice: 5
+  value: je vous laisse réfléchir.
+status: published
+difficulty: standard
+concepts:
+- label: 식당에서의 대화
+  course2015: 프랑스어Ⅰ
+hint: 손님은 아직 고르지 못했고 종업원은 잠시 뒤에 온다고 한다. 그 사이에 할 말을 생각해 보자.
+translation: |-
+  종업원: 자, 고르셨나요?
+
+  손님: 아직이요. 메뉴를 보고 있어요.
+
+  종업원: 알겠습니다, \_\_\_\_ 잠시 뒤에 다시 올게요.
+firstIdea: 앞의 Pas encore(아직)와 뒤의 Je reviens(다시 올게요) 사이를 잇는 말이 필요하다.
+steps:
+- title: 답 고르기
+  body: je vous laisse réfléchir는 ‘생각하실 시간을 드리겠습니다’라는 뜻이다. 자리를 비웠다 다시 온다는 말과 이어지므로 답은 ⑤이다.
+  why: laisser + 사람 + 동사 원형은 ‘~가 …하게 두다’라는 뜻이다.
+- title: 다른 선택지
+  body: ① 약속할게요, ② 계산서 여기 있습니다, ③ 지금 몇 시인가요, ④ 어떻게 지불하시겠어요라는 뜻이다.
+  why: ②, ④는 식사를 마친 뒤에 할 말이다.
+pitfalls:
+- ③의 l’heure와 뒤의 tout à l’heure를 연결해 고르기 쉽다. vous avez l’heure?는 시각을 묻는 말이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

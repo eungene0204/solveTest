@@ -1,0 +1,70 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-de
+  part: elective
+number: 17
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.1285, 0.497, 0.3158]
+problem:
+  body: 날씨 정보를 이해한 내용으로 알맞은 것은? [1점]
+  conditions:
+  - "날씨 정보. Freitag: 해, 12/24℃. Samstag: 구름, 9/19℃. Sonntag: 우산과 비, 7/18℃. Montag: 바람 자루, 10/20℃."
+  passage: 2027-june-l2-de-17
+  passageOnly: true
+  choices:
+  - Am Freitag regnet es.
+  - Am Sonntag ist es windig.
+  - Am Samstag ist es bedeckt.
+  - Am Montag scheint die Sonne.
+  - Am Sonntag sind es über 20°C.
+format: choice
+answer:
+  choice: 3
+  value: Am Samstag ist es bedeckt.
+status: published
+difficulty: basic
+concepts:
+- label: 날씨 정보 이해
+  course2015: 독일어Ⅰ
+hint: 요일마다 그림 하나를 독일어 날씨 표현 하나로 바꾸어 적어 보자.
+translation: |-
+  ① 금요일에 비가 온다.
+
+  ② 일요일에 바람이 분다.
+
+  ③ 토요일에 흐리다.
+
+  ④ 월요일에 해가 난다.
+
+  ⑤ 일요일에 20℃가 넘는다.
+firstIdea: 선택지가 모두 ‘요일+날씨’ 형식이다. 요일을 찾은 뒤 그림과 표현이 맞는지만 확인한다.
+steps:
+- title: 그림 읽기
+  body: 금요일은 해, 토요일은 구름, 일요일은 비, 월요일은 바람이다.
+  why: 월요일의 그림은 바람의 방향과 세기를 보여 주는 바람 자루이다.
+- title: 답 고르기
+  body: bedeckt는 ‘구름에 덮인, 흐린’이라는 뜻이므로 토요일과 맞는다. 답은 ③이다.
+  why: 하늘이 구름으로 덮여(bedecken) 있다는 표현이다.
+- title: 나머지 확인
+  body: ① regnet은 일요일, ② windig는 월요일, ④ 해는 금요일의 날씨이다. ⑤ 일요일의 최고 기온은 18℃이다.
+  why: über 20℃는 20℃를 넘는다는 뜻이다.
+pitfalls:
+- bedeckt라는 낱말을 모르면 지나치기 쉽다. 나머지 네 개를 그림과 비교해 지워도 답을 확인할 수 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 독일어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

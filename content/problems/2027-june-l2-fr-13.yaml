@@ -1,0 +1,74 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 13
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.6886, 0.497, 0.9017]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "A: Cette robe rouge me plaît. \\_\\_\\_\\_? B: Elle n’est pas mal, mais moi, je préfère la blanche."
+  - <보기>
+  - a. Quelle est ma robe
+  - b. Comment tu la trouves
+  - c. De quelle couleur est-elle
+  - d. Qu’est-ce que tu en penses
+  passage: 2027-june-l2-fr-13
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - a, d
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+- label: 대화에 맞는 질문 찾기
+  course2015: 프랑스어Ⅰ
+hint: B의 대답이 사실을 알려 주는지, 자신의 의견을 말하는지 살펴보자.
+translation: |-
+  A: 이 빨간 원피스가 마음에 들어. \_\_\_\_?
+
+  B: 나쁘지 않네. 그런데 나는 흰 것이 더 좋아.
+
+  a. 내 원피스는 어느 것이야
+
+  b. 네가 보기에 어때
+
+  c. 그것은 무슨 색이야
+
+  d. 그것에 대해 어떻게 생각해
+firstIdea: B는 ‘나쁘지 않다’, ‘흰 것이 더 좋다’고 평가했다. 이런 대답을 이끄는 질문만 남긴다.
+steps:
+- title: 알맞은 보기
+  body: b와 d는 모두 원피스에 대한 의견을 묻는 말이다. 답은 b, d인 ④이다.
+  why: trouver는 ‘~라고 생각하다’라는 뜻이 있고, penser de의 de + 명사를 en으로 받는다.
+- title: 알맞지 않은 보기
+  body: a는 내 원피스가 어느 것인지, c는 색깔을 묻는다. A가 이미 빨간 원피스라고 말했으므로 색을 물을 까닭이 없다.
+  why: 질문의 답이 앞 문장에 나와 있으면 그 질문은 어색하다.
+pitfalls:
+- B의 대답에 la blanche(흰 것)가 있어 색을 묻는 c가 맞아 보인다. 이는 색에 대한 대답이 아니라 더 좋아하는 옷을 밝힌 말이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 개념 라벨을 중립적으로 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

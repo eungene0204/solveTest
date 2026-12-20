@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.6783, 0.497, 0.7678]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - Voici une bonne \_\_\_\_ de crêpe au chocolat.
+  - Chacun a sa \_\_\_\_ pour être heureux.
+  passage: 2027-june-l2-fr-4
+  passageOnly: true
+  choices:
+  - faim
+  - santé
+  - raison
+  - recette
+  - réponse
+format: choice
+answer:
+  choice: 4
+  value: recette
+status: published
+difficulty: basic
+concepts:
+- label: 한 낱말의 여러 쓰임
+  course2015: 프랑스어Ⅰ
+hint: 첫 문장에서 크레프 앞에 올 수 있는 말을 먼저 고르자. 요리와 관련된 낱말이다.
+translation: |-
+  여기 초콜릿 크레프의 좋은 \_\_\_\_이/가 있다.
+
+  누구에게나 행복해지기 위한 자기만의 \_\_\_\_이/가 있다.
+firstIdea: de crêpe au chocolat라는 구체적인 단서가 있는 첫 문장에서 후보를 정하고 둘째 문장에서 확인한다.
+steps:
+- title: 첫 문장
+  body: 초콜릿 크레프의 ‘요리법’이라는 뜻이 되어야 하므로 recette가 알맞다.
+  why: recette de + 음식 이름은 그 음식의 조리법을 나타낸다.
+- title: 둘째 문장
+  body: recette는 ‘비법, 방법’이라는 뜻으로도 쓰이므로 ‘행복해지는 자기만의 비법’이 된다. 답은 ④이다.
+  why: 요리법처럼 어떤 결과를 얻는 방법이라는 뜻으로 넓어진 표현이다.
+- title: 다른 선택지
+  body: ① faim은 배고픔, ② santé는 건강, ③ raison은 이유, ⑤ réponse는 대답이라는 뜻이다.
+  why: 모두 크레프의 조리법을 뜻할 수 없다.
+pitfalls:
+- 둘째 문장만 보면 raison(이유)도 그럴듯하다. 두 문장에 모두 맞아야 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 프랑스어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 해석의 빈칸 처리."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

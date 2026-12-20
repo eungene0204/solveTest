@@ -1,0 +1,65 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-de
+  part: elective
+number: 27
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1285, 0.908, 0.2586]
+problem:
+  body: 빈칸 (a), (b)에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "A: \\_\\_(a)\\_\\_ Schlüssel hast du in der Hand? B: Autoschlüssel. Den lege ich gleich auf \\_\\_(b)\\_\\_ Regal."
+  passage: 2027-june-l2-de-27
+  passageOnly: true
+  choices:
+  - (a) Welchen, (b) meinen
+  - (a) Welcher, (b) meinem
+  - (a) Was für ein, (b) mein
+  - (a) Was für einen, (b) mein
+  - (a) Was für einen, (b) meinen
+format: choice
+answer:
+  choice: 4
+  value: (a) Was für einen, (b) mein
+status: published
+difficulty: standard
+concepts:
+- label: 의문사와 소유 관사의 격
+  course2015: 독일어Ⅰ
+hint: Schlüssel과 Regal의 성을 확인하자. 그다음 auf 뒤의 명사가 ‘움직여 가는 방향’인지 ‘놓여 있는 위치’인지 생각한다.
+translation: |-
+  A: 손에 어떤 열쇠를 들고 있어?
+
+  B: 자동차 열쇠야. 곧 내 선반 위에 둘 거야.
+firstIdea: 선택지가 격 어미만 다르므로 명사의 성과 문장에서의 역할을 정하면 형태가 하나로 좁혀진다.
+steps:
+- title: (a) 정하기
+  body: Schlüssel은 남성 명사이고 hast의 목적어이므로 4격이다. was für ein은 einen이 되어 Was für einen이 맞는다. welch-도 4격인 Welchen은 가능하다.
+  why: B의 대답에 이어진 den이 남성 4격이라는 점도 Schlüssel이 남성 단수임을 보여 준다.
+- title: (b) 정하기
+  body: legen은 물건을 옮겨 놓는 동작이므로 auf 뒤에 4격이 온다. Regal은 중성이어서 4격은 mein이다. 두 조건을 모두 만족하는 것은 ④이다.
+  why: 중성 명사 앞의 소유 관사는 1격과 4격에서 어미가 붙지 않는다.
+- title: 나머지 확인
+  body: ①과 ⑤는 meinen이 남성 4격이라 맞지 않는다. ②는 Welcher가 1격, meinem이 3격이고, ③은 Was für ein이 남성 4격이 아니다.
+  why: ①과 ⑤는 (a)가 맞지만 (b)에서 틀린다.
+pitfalls:
+- ①은 (a)의 Welchen이 자연스러워 고르기 쉽다. (b)까지 확인해야 한다.
+- auf를 항상 3격과 쓰는 것으로 기억하면 ②를 고르게 된다. 이동의 방향이면 4격이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 독일어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: ⑤의 (a) 설명 보강과 gleich 번역 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개

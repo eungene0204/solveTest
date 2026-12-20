@@ -1,0 +1,67 @@
+exam:
+  year: 2027
+  kind: june
+  subject: l2-de
+  part: elective
+number: 14
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1285, 0.908, 0.3287]
+problem:
+  body: Mia의 수업 시간표를 이해한 내용으로 알맞은 것은?
+  conditions:
+  - "Mia의 수업 시간표. Montag: 1 Englisch, 2 Deutsch, 3 Sport, 4 Kunst. Dienstag: 1 Mathematik, 2 Spanisch, 3 Geschichte, 4 Englisch. Mittwoch: 1 Deutsch, 2 Chemie, 3 Englisch. Donnerstag: 1 Geschichte, 2 Mathematik, 3 Chemie, 4 Sport. Freitag: 1 Deutsch, 2 Spanisch, 3 Mathematik, 4 Kunst."
+  passage: 2027-june-l2-de-14
+  passageOnly: true
+  choices:
+  - Sie hat einmal Chemie pro Woche.
+  - Am Freitag lernt sie drei Sprachen.
+  - Sie hat jeden Tag Deutschunterricht.
+  - Am Dienstag hat sie in der ersten Stunde Geschichte.
+  - Sie hat so viele Stunden Kunst wie Sport in der Woche.
+format: choice
+answer:
+  choice: 5
+  value: Sie hat so viele Stunden Kunst wie Sport in der Woche.
+status: published
+difficulty: basic
+concepts:
+- label: 시간표 이해
+  course2015: 독일어Ⅰ
+hint: 선택지마다 필요한 과목만 시간표에서 세어 보자. 요일과 교시를 함께 확인해야 한다.
+translation: |-
+  ① 그녀는 일주일에 화학이 한 번 있다.
+
+  ② 금요일에 그녀는 세 개의 언어를 배운다.
+
+  ③ 그녀는 매일 독일어 수업이 있다.
+
+  ④ 화요일 첫 시간에 그녀는 역사 수업이 있다.
+
+  ⑤ 그녀는 일주일에 미술 수업이 체육 수업만큼 있다.
+firstIdea: 선택지의 einmal, drei, jeden Tag, so viele … wie는 모두 개수를 묻는 말이다. 과목별로 개수를 센다.
+steps:
+- title: 답 고르기
+  body: Kunst는 월·금요일에 한 번씩 두 번, Sport는 월·목요일에 한 번씩 두 번이다. 시간 수가 같으므로 답은 ⑤이다.
+  why: so viele … wie는 ‘~만큼 많은’이라는 뜻으로 두 수가 같음을 나타낸다.
+- title: 나머지 확인
+  body: ① Chemie는 수·목요일에 두 번, ② 금요일의 언어는 Deutsch와 Spanisch 두 개, ③ Deutsch는 월·수·금요일에만, ④ 화요일 첫 시간은 Mathematik이다.
+  why: ④의 Geschichte는 화요일 셋째 시간에 있다.
+pitfalls:
+- ④에서 요일은 맞게 찾고 교시를 확인하지 않거나, 목요일 첫 시간의 Geschichte와 바꾸어 보기 쉽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-20
+  note: 2027학년도 6월 모의평가 독일어Ⅰ 공식 정답표(평가원 수능 모의평가 자료실 PDF 텍스트)와 전 문항의 번호별 정답을 스크립트로 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-20
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-20
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인하고, 힌트·풀이를 모두 펼친 상태의 이미지 로드를 스크립트로 검사함.
+changelog:
+- date: 2026-12-20
+  note: 최초 공개
