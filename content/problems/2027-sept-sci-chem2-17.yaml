@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.491 ]
+problem:
+  body: 그림은 25℃에서 0.1 M 약산 HA(aq) 60 mL와 x M 약산 HB(aq) 40 mL에 y M NaOH(aq)을 각각 넣을 때, 넣어 준 NaOH(aq)의 부피에 따른 평형 상태의 [A⁻]/([HA]+[A⁻]) 또는 [B⁻]/([HB]+[B⁻])를 나타낸 것이다. HA는 60 mL에서, HB는 120 mL에서 값이 1이 되어 일정해진다. ㉠은 HA에 40 mL를 넣은 점으로 값이 2/3이고, ㉡은 HB에 20 mL를 넣은 점으로 값이 1/6이며, ㉢은 HA에 60 mL를 넣은 점이다. ㉠과 ㉡에서 pH는 각각 5.0과 3.0이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 수용액의 온도는 25℃로 일정하고, 25℃에서 물의 이온화 상수(Kw)는 1×10⁻¹⁴이며, 혼합 수용액의 부피는 혼합 전 각 수용액의 부피의 합과 같다.) [3점] <보기> ㄱ. x=3y이다. ㄴ. 25℃에서 (HB의 이온화 상수(Ka))/(HA의 이온화 상수(Ka)) = 10이다. ㄷ. ㉢에서 [H₃O⁺] = 2×10⁻⁹ M이다.
+  passage: 2027-sept-sci-chem2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 산 염기 중화와 이온화 상수
+    course2015: 화학Ⅱ
+hint: 그래프 값이 1이 되는 지점이 중화점이다. 중화점에서 넣어 준 NaOH의 양과 약산의 양이 같다는 식부터 세우자.
+firstIdea: 중화점으로 농도 관계를 구하고, 중간 지점에서는 $[\mathrm{H_3O^+}]=K_a\dfrac{[\mathrm{HA}]}{[\mathrm{A^-}]}$로 $K_a$를 구한다. 중화점에서는 짝염기의 가수 분해로 pH가 정해진다.
+steps:
+  - title: ㄱ
+    body: HA 6 mmol이 NaOH 60 mL에서 중화되므로 $y=0.1$이다. HB는 120 mL에서 중화되므로 $40x=120\times0.1$, $x=0.3=3y$이다. ㄱ은 옳다.
+    why: 중화점에서 산과 염기의 몰수가 같다.
+  - title: ㄴ
+    body: ㉠에서 $\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}=2$, $[\mathrm{H_3O^+}]=10^{-5}$이므로 $K_{a,\mathrm{HA}}=2\times10^{-5}$이다. ㉡에서 $\frac{[\mathrm{B^-}]}{[\mathrm{HB}]}=\frac15$, $[\mathrm{H_3O^+}]=10^{-3}$이므로 $K_{a,\mathrm{HB}}=2\times10^{-4}$이다. 비는 10이다. ㄴ은 옳다.
+    why: $K_a=\dfrac{[\mathrm{H_3O^+}][\mathrm{A^-}]}{[\mathrm{HA}]}$이다.
+  - title: ㄷ과 결론
+    body: ㉢은 중화점으로 A⁻ 6 mmol이 120 mL에 있어 0.05 M이다. $K_b=\frac{10^{-14}}{2\times10^{-5}}=5\times10^{-10}$, $[\mathrm{OH^-}]=\sqrt{0.05\times5\times10^{-10}}=5\times10^{-6}$ M이므로 $[\mathrm{H_3O^+}]=2\times10^{-9}$ M이다. ㄷ은 옳다. 답은 ㄱ, ㄴ, ㄷ, ⑤이다.
+    why: 중화점에는 약산의 짝염기가 남아 물과 반응해 OH⁻를 만든다.
+pitfalls:
+  - ㉢의 부피를 HA 60 mL만으로 잡아 [A⁻]=0.1 M으로 계산하면 [H₃O⁺]가 다르게 나온다. 넣어 준 NaOH 60 mL까지 더해 120 mL이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: x=3y, Ka비 10, [H₃O⁺]=2×10⁻⁹ → ⑤. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(3번 그래프 확대)과 대조: 크롭 범위, 숨은 본문의 수치·첨자·상태 기호·표 값, 정답(20/20 직접 풀이), 식·수치, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(3·12·16번 단계 문장, 9·11·12·13·15·19번 함정)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

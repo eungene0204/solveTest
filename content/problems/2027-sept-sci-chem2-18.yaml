@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.603, 0.497, 0.9024 ]
+problem:
+  body: 다음은 A(g)로부터 B(g)가 생성되는 반응의 화학 반응식과 T K에서 농도로 정의되는 평형 상수(K)이다. 2A(g) ⇌ B(g) K = 2. 표는 T K에서 2개의 실린더에 A(g)와 B(g)의 양을 달리하여 각각 넣은 초기 상태 Ⅰ과 Ⅱ에 대한 자료이다. Ⅰ은 B(g) 3/10 mol, 반응 지수(Q) 5/4이고, Ⅱ는 B(g) 2/5 mol, 반응 지수 a이다. Ⅰ에서 실린더 속 A(g)와 B(g)의 질량은 같고, 실린더 속 기체의 전체 질량은 Ⅰ에서와 Ⅱ에서가 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도와 실린더 속 기체의 전체 압력은 각각 T K와 P atm으로 일정하다.) [3점] <보기> ㄱ. Ⅰ에서는 정반응이 우세하게 진행되어 평형 상태에 도달한다. ㄴ. Ⅰ에서 실린더 속 기체의 부피는 5/2 L이다. ㄷ. a=10/3이다.
+  passage: 2027-sept-sci-chem2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 반응 지수와 평형
+    course2015: 화학Ⅱ
+hint: 2A → B이므로 B의 분자량은 A의 2배이다. 질량이 같다는 조건으로 Ⅰ의 A 몰수를 구하자.
+firstIdea: 질량 조건으로 A의 몰수를 구하고 Q 값으로 부피를 구한다. 온도·압력이 같으므로 부피는 전체 몰수에 비례한다.
+steps:
+  - title: Ⅰ의 조성과 부피
+    body: B의 분자량이 A의 2배이므로 B 0.3 mol과 질량이 같은 A는 0.6 mol이다. $Q=\dfrac{0.3/V}{(0.6/V)^2}=\dfrac{V}{1.2}=\dfrac54$에서 $V=\dfrac32$ L이다. ㄴ은 틀렸다.
+    why: 질량 보존에 따라 A 2 mol이 B 1 mol이 된다.
+  - title: ㄱ
+    body: $Q=\frac54<K=2$이므로 정반응이 우세하게 진행되어 평형에 도달한다. ㄱ은 옳다.
+    why: Q가 K보다 작으면 생성물이 늘어나는 쪽으로 반응한다.
+  - title: ㄷ과 결론
+    body: 전체 질량이 같으므로 A로 환산한 양이 $0.6+2\times0.3=1.2$ mol로 같다. Ⅱ는 B 0.4 mol이므로 A는 0.4 mol이다. Ⅰ에서 0.9 mol이 1.5 L이므로 Ⅱ의 0.8 mol은 $\frac43$ L이다. $a=\dfrac{0.4/\frac43}{(0.4/\frac43)^2}=\dfrac{10}{3}$이다. ㄷ은 옳다. 답은 ㄱ, ㄷ, ④이다.
+    why: 온도와 압력이 같으면 기체의 부피는 몰수에 비례한다.
+pitfalls:
+  - 질량이 같다는 조건을 몰수가 같다는 뜻으로 읽어 A를 0.3 mol로 잡으면 부피와 a가 모두 틀어진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: V=3/2 L, Q<K, a=10/3 → ④. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(3번 그래프 확대)과 대조: 크롭 범위, 숨은 본문의 수치·첨자·상태 기호·표 값, 정답(20/20 직접 풀이), 식·수치, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(3·12·16번 단계 문장, 9·11·12·13·15·19번 함정)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

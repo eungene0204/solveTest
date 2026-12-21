@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.7142, 0.497, 0.9005 ]
+problem:
+  body: 그림과 같이 xy평면에서 점전하 A, C가 x축상의 x=d, x=−d에, 점전하 B, D가 y축상의 y=d, y=−d에 각각 고정되어 있다. A~D의 전하량은 각각 +q, −q, +q, −2q이다. 점 p는 원점 O로부터 2d만큼 떨어져 있고, p와 O를 잇는 선분은 xy평면에 수직이다. p에서 A에 의한 전기장의 세기는 $E_0$이다. p에서 A~D에 의한 전기장의 세기는? [3점]
+  passage: 2027-sept-sci-phys2-8
+  passageOnly: true
+  choices:
+    - $\frac{1}{2}E_0$
+    - $\frac{\sqrt{2}}{2}E_0$
+    - $\frac{\sqrt{3}}{2}E_0$
+    - $E_0$
+    - $\frac{\sqrt{5}}{2}E_0$
+format: choice
+answer:
+  choice: 4
+  value: $E_0$
+status: published
+difficulty: standard
+concepts:
+  - label: 점전하에 의한 전기장의 합성
+    course2015: 물리학Ⅱ
+hint: 네 전하는 모두 p에서 같은 거리에 있다. D의 −2q를 −q 두 개로 나누어 생각하면 서로 상쇄되는 짝이 보인다.
+firstIdea: p에서 각 전하까지 거리가 모두 $\sqrt{5}d$로 같으므로 전하량이 q인 전하는 모두 세기 $E_0$의 전기장을 만든다. 대칭인 짝끼리 묶어 성분별로 더한다.
+steps:
+  - title: 짝 지어 더하기
+    body: D(−2q)를 −q와 −q로 나눈다. A(+q)와 C(+q)는 x성분이 상쇄되고 xy평면에 수직인 성분만 p에서 멀어지는 쪽으로 더해진다. B(−q)와 D의 −q는 y성분이 상쇄되고 수직 성분은 p에서 평면 쪽으로 더해진다. 크기가 같아 두 짝의 수직 성분이 서로 상쇄된다.
+    why: 각 짝의 수직 성분 크기는 $2E_0\cdot\dfrac{2}{\sqrt{5}}$로 같고 방향만 반대이다.
+  - title: 결론
+    body: 남는 것은 D의 나머지 −q가 만드는 전기장뿐이고, 세기는 $E_0$이다. 답은 ④이다.
+    why: 전기장은 벡터이므로 성분별로 더한다.
+pitfalls:
+  - 수직 성분만 더하면 $\frac{2\sqrt5}{5}E_0$처럼 선택지에 없는 값이 나온다. xy평면 안의 성분도 함께 더해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(4·7·17번 그림 확대)과 대조: 크롭 범위, 숨은 본문의 수치·부호·그림 설명, 정답(20/20 직접 풀이, 11·17번 스크립트 재계산), 식 변형, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(2·6·8·11·19번 함정, 5번 수식 표기, 17번 영역 설명·문장, 1번 첫 발상)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

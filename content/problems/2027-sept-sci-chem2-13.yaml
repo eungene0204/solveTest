@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.4693, 0.497, 0.654 ]
+problem:
+  body: 그림 (가)는 20% A(aq) 100 g을 나타낸 것이다. 그림 (나)는 (가)에 H₂O(l) x g을 추가한 수용액(2 m A(aq))을, (다)는 (가)에 1.6 m A(aq) y g을 추가한 수용액(2 m A(aq))을 나타낸 것이다. A의 화학식량은 100이다. x+y는? [3점]
+  passage: 2027-sept-sci-chem2-13
+  passageOnly: true
+  choices:
+    - "128"
+    - "136"
+    - "144"
+    - "152"
+    - "160"
+format: choice
+answer:
+  choice: 2
+  value: "136"
+status: published
+difficulty: standard
+concepts:
+  - label: 용액의 농도(퍼센트·몰랄 농도)
+    course2015: 화학Ⅱ
+hint: (가)에 들어 있는 A와 물의 양을 먼저 구하고, 몰랄 농도는 용매 1 kg에 녹은 용질의 mol이라는 정의로 식을 세우자.
+firstIdea: (가)는 A 20 g(0.2 mol)과 물 80 g이다. 1.6 m 용액은 물 1000 g에 A 160 g이 녹아 있으므로 용액 1160 g 기준으로 나눌 수 있다.
+steps:
+  - title: x
+    body: (나)에서 A 0.2 mol이 2 m가 되려면 물이 0.1 kg이어야 한다. 물을 80 g에서 100 g으로 만들어야 하므로 $x=20$이다.
+    why: 물을 넣어도 용질의 양은 그대로이다.
+  - title: y
+    body: 1.6 m 용액 y g에는 A $\dfrac{1.6y}{1160}$ mol, 물 $\dfrac{y}{1160}$ kg이 있다. $\dfrac{0.2+1.6y/1160}{0.08+y/1160}=2$에서 $0.04=\dfrac{0.4y}{1160}$, $y=116$이다.
+    why: 섞은 용액의 몰랄 농도는 전체 용질 mol을 전체 용매 kg으로 나눈다.
+  - title: 결론
+    body: $x+y=20+116=136$이다. 답은 ②이다.
+    why: 두 경우 모두 최종 농도가 2 m이다.
+pitfalls:
+  - 1.6 m 용액 y g 전체를 용매로 보아 A의 양을 $\frac{1.6y}{1000}$ mol로 계산하면 y=100, x+y=120이 되어 선택지에 없다. 용액의 질량에는 용질 질량도 들어 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: x=20, y=116 → 136 ②. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(3번 그래프 확대)과 대조: 크롭 범위, 숨은 본문의 수치·첨자·상태 기호·표 값, 정답(20/20 직접 풀이), 식·수치, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(3·12·16번 단계 문장, 9·11·12·13·15·19번 함정)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

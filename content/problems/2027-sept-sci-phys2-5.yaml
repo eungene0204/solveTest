@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.6114, 0.908, 0.9017 ]
+problem:
+  body: 그림 (가)는 xy평면에서 원점 O를 중심으로 반지름이 각각 2d, 3d인 원 궤도를 따라 등속 원운동을 하는 물체 A, B가 시간 t=0일 때 x축을 지나는 모습을 나타낸 것이다. A는 (−2d, 0)에서 −y방향으로, B는 (3d, 0)에서 +y방향으로 운동한다. 그림 (나)는 t에 따른 A, B에 작용하는 구심력의 x성분 F_x를 순서 없이 P, Q로 나타낸 것이다. P는 t=0일 때 3F_0이고 주기가 4t_0, Q는 t=0일 때 −2F_0이고 주기가 6t_0이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체의 크기는 무시한다.) [3점] <보기> ㄱ. P는 A의 F_x이다. ㄴ. 속력은 A가 B보다 작다. ㄷ. 질량은 A가 B보다 크다.
+  passage: 2027-sept-sci-phys2-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 등속 원운동과 구심력
+    course2015: 물리학Ⅱ
+hint: 구심력은 항상 원의 중심을 향한다. $t=0$일 때 A, B가 x축의 어느 쪽에 있는지 보고 $F_x$의 부호를 정하자. 그래프에서 주기도 읽어 둔다.
+firstIdea: t=0에 원의 왼쪽 끝에 있는 물체는 구심력이 +x방향, 오른쪽 끝에 있는 물체는 −x방향이다. 주기와 반지름으로 속력, 구심력 최댓값으로 질량을 구한다.
+steps:
+  - title: ㄱ
+    body: t=0일 때 A는 x=−2d에 있으므로 구심력이 +x방향, B는 x=3d에 있으므로 −x방향이다. $t=0$에 양수($3F_0$)인 P가 A이고 Q가 B이다. ㄱ은 옳다.
+    why: 구심력은 물체에서 원의 중심을 향한다.
+  - title: ㄴ
+    body: 그래프에서 A(P)의 주기는 $4t_0$, B(Q)의 주기는 $6t_0$이다. $v_A=\dfrac{2\pi(2d)}{4t_0}=\dfrac{\pi d}{t_0}$, $v_B=\dfrac{2\pi(3d)}{6t_0}=\dfrac{\pi d}{t_0}$로 속력이 같다. ㄴ은 틀렸다.
+    why: 등속 원운동의 속력은 둘레를 주기로 나눈 값이다.
+  - title: ㄷ과 결론
+    body: 구심력의 크기는 $F=\dfrac{mv^2}{r}$이고 x성분의 최댓값이 구심력의 크기이다. $3F_0=\dfrac{m_A v^2}{2d}$, $2F_0=\dfrac{m_B v^2}{3d}$에서 $m_A=m_B=\dfrac{6F_0d}{v^2}$로 질량이 같다. ㄷ은 틀렸다. 답은 ㄱ, ①이다.
+    why: 속력이 같으므로 질량은 $F\times r$에 비례한다.
+pitfalls:
+  - 구심력의 최댓값이 A가 더 크다는 것만 보고 질량도 A가 크다고 판단하기 쉽다. 반지름이 다르므로 $F\times r$로 비교해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: P=A, 주기 4t0·6t0으로 속력·질량 같음 → ①. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(4·7·17번 그림 확대)과 대조: 크롭 범위, 숨은 본문의 수치·부호·그림 설명, 정답(20/20 직접 풀이, 11·17번 스크립트 재계산), 식 변형, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(2·6·8·11·19번 함정, 5번 수식 표기, 17번 영역 설명·문장, 1번 첫 발상)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

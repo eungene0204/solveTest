@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4848, 0.908, 0.6964 ]
+problem:
+  body: 그림과 같이 xy평면에서 물체 A와 B가 같은 가속도로 등가속도 운동을 한다. 원점 O를 v의 속력으로 지난 A가 (d, 2d)인 점을 +y방향으로 지나는 순간, B가 $(x_0, 0)$인 점에서 v의 속력으로 발사된다. A, B는 y축을 지나 (−3d, 0)인 점에서 만난다. $x_0$은? (단, 물체의 크기는 무시한다.)
+  passage: 2027-sept-sci-phys2-20
+  passageOnly: true
+  choices:
+    - $\frac{13}{2}d$
+    - 7d
+    - $\frac{15}{2}d$
+    - 8d
+    - $\frac{17}{2}d$
+format: choice
+answer:
+  choice: 2
+  value: 7d
+status: published
+difficulty: hard
+concepts:
+  - label: 평면에서의 등가속도 운동
+    course2015: 물리학Ⅱ
+hint: A가 (d, 2d)를 +y방향으로 지난다는 것은 그 순간 x방향 속도가 0이라는 뜻이다. x방향과 y방향 운동을 나누어 식을 세우자.
+firstIdea: 가속도를 $(-a_x, -a_y)$로 두고, A의 운동에서 $a_x$, $a_y$를 시간으로 나타낸다. B도 같은 가속도이므로 만나는 시각과 위치로 B의 처음 속도를 구한다.
+steps:
+  - title: A의 x방향
+    body: O에서 (d, 2d)까지 걸린 시간을 τ라 하자. 그 순간 x방향 속도가 0이므로 $d=\frac{1}{2}a_x\tau^2$이다. 이후 정지 상태(x방향)에서 (−3d, 0)까지 4d를 가는 시간 s는 $4d=\frac{1}{2}a_xs^2$에서 $s=2\tau$이다.
+    why: x방향만 보면 꼭짓점에서 속도가 0인 등가속도 운동이다.
+  - title: A의 y방향
+    body: (d, 2d)에서의 y방향 속력을 $V_1$이라 하면 $0=2d+V_1(2\tau)-\frac{1}{2}a_y(2\tau)^2$, O에서는 $2d=(V_1+a_y\tau)\tau-\frac{1}{2}a_y\tau^2$이다. 풀면 $a_y\tau^2=2d$, $V_1=\frac{d}{\tau}$이다. $k=\frac{d}{\tau}$라 하면 A가 O를 지날 때 속도는 $(2k, 3k)$이므로 $v=\sqrt{13}k$이다.
+    why: O에서의 x방향 속도는 $a_x\tau=2k$, y방향은 $V_1+a_y\tau=3k$이다.
+  - title: B와 결론
+    body: B는 2τ 뒤 y=0으로 돌아오므로 처음 y방향 속도는 $a_y\tau=2k$이다. 속력이 $\sqrt{13}k$이므로 x방향 속도는 $-3k$이다. x방향에서 $x_0-3k(2\tau)-\frac{1}{2}a_x(2\tau)^2=-3d$, 곧 $x_0-6d-4d=-3d$이므로 $x_0=7d$이다. 답은 ②이다.
+    why: 두 물체의 가속도가 같으므로 A에서 구한 $a_x$, $a_y$를 B에 그대로 쓴다.
+pitfalls:
+  - B의 처음 속도를 −x방향으로만 잡으면 y=0으로 돌아오는 조건을 만족하지 못한다. B는 위로 비스듬히 발사된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: aτ²=2d 성분, B 속도 (−3k,2k) → x0=7d ②. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(4·7·17번 그림 확대)과 대조: 크롭 범위, 숨은 본문의 수치·부호·그림 설명, 정답(20/20 직접 풀이, 11·17번 스크립트 재계산), 식 변형, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(2·6·8·11·19번 함정, 5번 수식 표기, 17번 영역 설명·문장, 1번 첫 발상)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

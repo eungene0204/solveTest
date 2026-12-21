@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4473, 0.497, 0.9014 ]
+problem:
+  body: 다음은 빛의 간섭 실험이다. [실험 과정] (가) 그림과 같이 스크린을 레이저 A의 진행 방향과 수직이 되도록 설치한 후, 이중 슬릿을 스크린으로부터 거리가 2 m인 위치에 스크린과 나란하게 고정한다. (나) 레이저를 이중 슬릿에 비추고 스크린에 나타난 가장 밝은 무늬의 중심 O로부터 이웃한 밝은 무늬의 중심까지의 거리 $\Delta x$를 측정한다. (다) (가)에서 A를 레이저 B로 바꾸어 (나)를 반복한다. [실험 결과] 레이저 A는 파장 600 nm, $\Delta x$ 12 mm이고, 레이저 B는 파장 ㉠, $\Delta x$ 8 mm이다. (1 nm = $10^{-9}$ m, 1 mm = $10^{-3}$ m) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. O에 나타난 밝은 무늬는 상쇄 간섭의 결과이다. ㄴ. ㉠은 600보다 작다. ㄷ. 이중 슬릿의 슬릿 간격은 0.2 mm이다.
+  passage: 2027-sept-sci-phys2-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 빛의 간섭(이중 슬릿)
+    course2015: 물리학Ⅱ
+hint: 이웃한 밝은 무늬 사이의 간격이 파장, 슬릿 간격, 스크린까지의 거리와 어떤 관계인지 식으로 적어 보자.
+firstIdea: 이중 슬릿에서 밝은 무늬 간격은 $\Delta x = \dfrac{L\lambda}{d}$이다. 같은 장치에서는 $\Delta x$가 파장에 비례한다.
+steps:
+  - title: ㄱ
+    body: O는 두 슬릿에서 같은 거리에 있어 두 빛이 같은 위상으로 만나 밝아진다. 보강 간섭의 결과이므로 ㄱ은 틀렸다.
+    why: 경로차가 0이면 보강 간섭이 일어난다.
+  - title: ㄴ
+    body: 슬릿과 스크린 거리가 같으므로 $\Delta x \propto \lambda$이다. B의 $\Delta x$(8 mm)가 A(12 mm)보다 작으므로 ㉠ $=600\times\frac{8}{12}=400$ nm이다. ㄴ은 옳다.
+    why: 파장이 짧을수록 무늬 간격이 좁다.
+  - title: ㄷ과 결론
+    body: A로 계산하면 $d=\dfrac{L\lambda}{\Delta x}=\dfrac{2\times 600\times10^{-9}}{12\times10^{-3}}=1\times10^{-4}$ m $=0.1$ mm이다. ㄷ은 틀렸다. 답은 ㄴ, ②이다.
+    why: 단위를 모두 m로 바꾼 뒤 계산한다.
+pitfalls:
+  - nm($10^{-9}$)와 mm($10^{-3}$)의 지수를 섞어 쓰면 자릿수가 틀린다. 모두 m로 바꿔 $d=\dfrac{L\lambda}{\Delta x}$를 계산하면 0.1 mm이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(4·7·17번 그림 확대)과 대조: 크롭 범위, 숨은 본문의 수치·부호·그림 설명, 정답(20/20 직접 풀이, 11·17번 스크립트 재계산), 식 변형, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(2·6·8·11·19번 함정, 5번 수식 표기, 17번 영역 설명·문장, 1번 첫 발상)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

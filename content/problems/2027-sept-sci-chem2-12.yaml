@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4365 ]
+problem:
+  body: 다음은 약산 HA의 이온화 반응식과 25℃에서의 이온화 상수(Ka)이다. HA(aq) + H₂O(l) ⇌ A⁻(aq) + H₃O⁺(aq) Ka = 1.8×10⁻⁵. 표는 25℃에서 1 M HA(aq) 100 mL에 2가지 수용액을 각각 혼합하여 만든 수용액 (가)와 (나)에 대한 자료이다. (가)는 1 M HA(aq) 100 mL + 1 M NaA(aq) 100 mL, (나)는 1 M HA(aq) 100 mL + 1 M NaOH(aq) 100 mL이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 수용액의 온도는 25℃로 일정하다.) <보기> ㄱ. (가)에 NaOH(s) 0.01 mol을 첨가하여 모두 녹였을 때 [A⁻]는 [HA]보다 크다. ㄴ. (가)와 (나)에 각각 NaOH(s) 0.01 mol을 넣어 모두 녹였을 때 pH 변화는 (나)가 (가)보다 크다. ㄷ. (나)에 1 M HCl(aq) 10 mL를 첨가하면 HA의 양(mol)은 증가한다.
+  passage: 2027-sept-sci-chem2-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 완충 용액
+    course2015: 화학Ⅱ
+hint: (가)와 (나)에 각각 HA와 A⁻가 몇 mol씩 들어 있는지부터 계산하자.
+firstIdea: 약산과 그 짝염기가 함께 많이 있는 용액은 완충 용액이다. 약산을 강염기로 모두 중화하면 짝염기만 남는다.
+steps:
+  - title: 용액의 조성
+    body: (가)는 HA 0.1 mol과 A⁻ 0.1 mol이 들어 있는 완충 용액이다. (나)에서는 HA 0.1 mol이 NaOH 0.1 mol과 모두 반응해 A⁻ 0.1 mol만 남는다.
+    why: $\mathrm{HA}+\mathrm{OH^-}\to\mathrm{A^-}+\mathrm{H_2O}$이다.
+  - title: ㄱ, ㄴ
+    body: (가)에 NaOH 0.01 mol을 넣으면 HA 0.09 mol, A⁻ 0.11 mol이 되어 [A⁻] > [HA]이다. ㄱ은 옳다. (가)는 완충 작용으로 pH가 조금만 변하지만, (나)는 OH⁻를 받아 줄 HA가 없어 pH가 크게 변한다. ㄴ은 옳다.
+    why: 완충 용액에서는 넣어 준 OH⁻를 HA가 중화한다.
+  - title: ㄷ과 결론
+    body: (나)에 HCl 0.01 mol을 넣으면 $\mathrm{A^-}+\mathrm{H_3O^+}\to\mathrm{HA}+\mathrm{H_2O}$로 HA가 생긴다. ㄷ은 옳다. 답은 ㄱ, ㄴ, ㄷ, ⑤이다.
+    why: 약산의 짝염기는 강산의 H₃O⁺와 반응한다.
+pitfalls:
+  - (나)도 HA와 NaOH를 섞었으니 완충 용액이라고 보기 쉽다. 같은 몰수의 NaOH로 HA가 모두 중화되어 A⁻만 남았으므로, 넣어 준 OH⁻를 받아 줄 HA가 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(3번 그래프 확대)과 대조: 크롭 범위, 숨은 본문의 수치·첨자·상태 기호·표 값, 정답(20/20 직접 풀이), 식·수치, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(3·12·16번 단계 문장, 9·11·12·13·15·19번 함정)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4685 ]
+problem:
+  body: 다음은 A(g)로부터 B(g)와 C(g)가 생성되는 반응의 화학 반응식과 반응 속도식이다. k는 반응 속도 상수이다. 2A(g) → 4B(g) + C(g) v = k[A]. 표는 T K에서 강철 용기 (가)와 (나)에 A(g)와 B(g)의 양을 달리하여 각각 넣고 반응시킨 실험에 대한 자료이다. (가)는 용기의 부피 1 L, 반응 전 기체의 전체 양 5 mol, [A]가 t=a min일 때 1/2 M, t=2a min일 때 1/16 M, 초기 반응 속도(상댓값) 2이다. (나)는 부피 1/2 L, 반응 전 기체의 전체 양 5 mol, t=a min일 때 [A]는 x M, 초기 반응 속도(상댓값) 3이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 T K로 일정하고, 역반응은 일어나지 않는다.) <보기> ㄱ. (가)에서 (t=2a min일 때 C(g)의 양(mol))/(t=a min일 때 C(g)의 양(mol)) = 9/8이다. ㄴ. x=3/4이다. ㄷ. t=a/2 min일 때, [B]는 (가)에서가 (나)에서보다 크다.
+  passage: 2027-sept-sci-chem2-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 1차 반응과 반감기
+    course2015: 화학Ⅱ
+hint: (가)에서 a분 동안 [A]가 $\frac12$에서 $\frac1{16}$로 줄었다. 같은 시간 동안 같은 비율로 줄어드는 1차 반응의 성질로 처음 [A]를 구하자.
+firstIdea: 1차 반응에서는 같은 시간 동안 [A]가 같은 비율로 줄어든다. a분마다 $\frac18$이 되므로 처음 [A]를 구하고, 초기 속도 비로 (나)의 처음 [A]를 구한다.
+steps:
+  - title: 처음 조성
+    body: (가)에서 a분마다 [A]가 $\frac18$이 되므로 처음 [A]는 4 M(4 mol), B는 1 mol이다. 초기 속도는 [A]에 비례하므로 (나)의 처음 [A]는 $4\times\frac32=6$ M, 곧 A 3 mol, B 2 mol이다.
+    why: 같은 온도이므로 k가 같다.
+  - title: ㄱ, ㄴ
+    body: (가)에서 반응한 A는 a분에 3.5 mol, 2a분에 $\frac{63}{16}$ mol이고, C는 그 절반이므로 비는 $\frac{63/16}{3.5}=\frac98$이다. ㄱ은 옳다. (나)의 [A]도 a분에 $\frac18$이 되어 $x=\frac34$이다. ㄴ은 옳다.
+    why: 2A가 반응할 때 C 1이 생긴다.
+  - title: ㄷ과 결론
+    body: $\frac{a}{2}$분에는 [A]가 $\frac{1}{2\sqrt2}$배가 된다. (가)의 [B]는 $1+2(4-\sqrt2)\approx6.2$ M, (나)의 [B]는 $4+2\left(6-\frac{3}{\sqrt2}\right)\approx11.8$ M로 (나)가 크다. ㄷ은 틀렸다. 답은 ㄱ, ㄴ, ③이다.
+    why: 반응한 A 1 M당 B가 2 M 생긴다.
+pitfalls:
+  - 초기 반응 속도 비 3:2를 몰수 비로 읽어 (나)의 A를 6 mol로 잡기 쉽다. 그러면 전체 5 mol을 넘어 모순이다. 속도는 농도에 비례하므로 [A]가 6 M, 부피 $\frac12$ L이므로 A는 3 mol이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: C비 9/8, x=3/4, [B]는 (나)가 큼 → ③. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(3번 그래프 확대)과 대조: 크롭 범위, 숨은 본문의 수치·첨자·상태 기호·표 값, 정답(20/20 직접 풀이), 식·수치, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(3·12·16번 단계 문장, 9·11·12·13·15·19번 함정)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

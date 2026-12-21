@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3855, 0.497, 0.6313 ]
+problem:
+  body: 그림 (가)는 T₁ K에서 한쪽 끝이 막히고 눈금이 표시된 J자관에 A(g) n mol이 들어 있는 상태를, (나)는 (가)의 J자관에 A(g)를 추가하고 온도를 T₂ K로 변화시켜 충분한 시간이 흐른 후의 상태를 나타낸 것이다. (가)에서 기체 기둥의 길이는 380 mm이고 막힌 쪽 수은면이 열린 쪽 수은면보다 380 mm 높다. (나)에서 A(g)는 2.5n mol이고 기체 기둥의 길이는 570 mm이며 양쪽 수은면의 높이가 같다. T₂/T₁는? (단, 대기압은 760 mmHg이고, J자관 내부의 단면적은 일정하다. 수은의 밀도 변화와 증기 압력은 무시한다.)
+  passage: 2027-sept-sci-chem2-7
+  passageOnly: true
+  choices:
+    - "2"
+    - $\frac{8}{5}$
+    - $\frac{3}{2}$
+    - $\frac{6}{5}$
+    - $\frac{9}{8}$
+format: choice
+answer:
+  choice: 4
+  value: $\frac{6}{5}$
+status: published
+difficulty: standard
+concepts:
+  - label: 기체의 압력·부피·온도 관계
+    course2015: 화학Ⅱ
+hint: 막힌 쪽 수은면이 열린 쪽보다 높으면 기체의 압력은 대기압보다 그 높이 차만큼 작다. 두 상태의 기체 압력과 부피를 먼저 구하자.
+firstIdea: 이상 기체 방정식에서 $T\propto\dfrac{PV}{n}$이다. J자관의 수은면 차이로 기체 압력을, 기둥 길이로 부피를 정한다.
+steps:
+  - title: 압력과 부피
+    body: (가)에서 기체 압력은 $760-380=380$ mmHg, 부피는 380에 비례한다. (나)에서 수은면이 같으므로 기체 압력은 760 mmHg, 부피는 570에 비례한다.
+    why: 같은 높이의 수은면에서는 압력이 같다.
+  - title: 결론
+    body: $\dfrac{T_2}{T_1}=\dfrac{760\times570/2.5n}{380\times380/n}=\dfrac{6}{5}$이다. 답은 ④이다.
+    why: 단면적이 일정하므로 부피는 기체 기둥의 길이에 비례한다.
+pitfalls:
+  - 기체의 양이 2.5배로 늘어난 것을 빠뜨리면 $\frac{760\times570}{380\times380}=3$이 나와 선택지에 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(3번 그래프 확대)과 대조: 크롭 범위, 숨은 본문의 수치·첨자·상태 기호·표 값, 정답(20/20 직접 풀이), 식·수치, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(3·12·16번 단계 문장, 9·11·12·13·15·19번 함정)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

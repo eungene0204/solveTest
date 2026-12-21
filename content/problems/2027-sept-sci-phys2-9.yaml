@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.2847 ]
+problem:
+  body: 그림은 정지해 있는 음파 측정기 A, B 사이에서 음원 S가 B를 향해 일정한 속력 v로 운동하는 모습을 나타낸 것이다. S는 진동수가 일정한 음파를 발생시킨다. A, B가 측정한 음파의 진동수는 각각 $f_A$, $f_B$이고, $f_A:f_B=3:4$이다. v는? (단, 음속은 V이고, S, A, B는 동일 직선상에 있다.)
+  passage: 2027-sept-sci-phys2-9
+  passageOnly: true
+  choices:
+    - $\frac{1}{8}V$
+    - $\frac{1}{7}V$
+    - $\frac{1}{6}V$
+    - $\frac{1}{5}V$
+    - $\frac{1}{4}V$
+format: choice
+answer:
+  choice: 2
+  value: $\frac{1}{7}V$
+status: published
+difficulty: basic
+concepts:
+  - label: 도플러 효과
+    course2015: 물리학Ⅱ
+hint: 음원이 다가가는 쪽(B)과 멀어지는 쪽(A)에서 측정하는 진동수를 음원의 진동수로 각각 나타내 보자.
+firstIdea: 음원이 움직이면 앞쪽 파장은 짧아지고 뒤쪽 파장은 길어진다. 관측자가 정지해 있으므로 $f=\dfrac{V}{V\mp v}f_0$이다.
+steps:
+  - title: 식 세우기
+    body: 음원 진동수를 $f_0$이라 하면 B는 다가오는 음원을 들으므로 $f_B=\dfrac{V}{V-v}f_0$, A는 멀어지는 음원을 들으므로 $f_A=\dfrac{V}{V+v}f_0$이다.
+    why: 정지한 관측자에게 파장은 $\dfrac{V\mp v}{f_0}$이다.
+  - title: 결론
+    body: $\dfrac{f_A}{f_B}=\dfrac{V-v}{V+v}=\dfrac{3}{4}$에서 $4V-4v=3V+3v$, $v=\dfrac{1}{7}V$이다. 답은 ②이다.
+    why: 비를 쓰면 모르는 $f_0$이 지워진다.
+pitfalls:
+  - 다가올 때와 멀어질 때의 부호를 바꾸어 쓰면 $f_A>f_B$가 되어 주어진 비와 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(4·7·17번 그림 확대)과 대조: 크롭 범위, 숨은 본문의 수치·부호·그림 설명, 정답(20/20 직접 풀이, 11·17번 스크립트 재계산), 식 변형, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(2·6·8·11·19번 함정, 5번 수식 표기, 17번 영역 설명·문장, 1번 첫 발상)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

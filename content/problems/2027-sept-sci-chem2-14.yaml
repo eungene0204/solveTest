@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6874, 0.497, 0.9003 ]
+problem:
+  body: 다음은 A(g)로부터 B(g)가 생성되는 반응의 화학 반응식과 반응 속도식이다. k는 반응 속도 상수이다. A(g) → 2B(g) v = k[A]. 표는 1 M B(g)가 각각 들어 있는 강철 용기 (가)와 (나)에 A(g)의 양을 달리하여 넣고 반응시킬 때, 반응 시간에 따른 [B]/[A]에 대한 자료이다. (가)는 0일 때 1, 3t일 때 4, 12t일 때 a이고, (나)는 0일 때 4, 12t일 때 a이다. (가)와 (나)의 온도는 각각 T₁ K와 T₂ K로 일정하다. a × (T₁ K에서 A(g)의 반감기)/(T₂ K에서 A(g)의 반감기)는? (단, 역반응은 일어나지 않는다.)
+  passage: 2027-sept-sci-chem2-14
+  passageOnly: true
+  choices:
+    - $\frac{92}{3}$
+    - "32"
+    - "33"
+    - $\frac{69}{2}$
+    - "36"
+format: choice
+answer:
+  choice: 4
+  value: $\frac{69}{2}$
+status: published
+difficulty: hard
+concepts:
+  - label: 1차 반응과 반감기
+    course2015: 화학Ⅱ
+hint: 처음 [B]가 1 M이므로 처음 [B]/[A]로 처음 [A]를 구할 수 있다. A가 남은 비율을 f로 두고 [B]/[A]를 f의 식으로 나타내자.
+firstIdea: 1차 반응에서 반감기는 농도와 무관하므로 남은 비율 f가 $\frac12$의 몇 제곱인지로 반감기 수를 센다. A가 1 M 반응하면 B는 2 M 생긴다.
+steps:
+  - title: (가)의 반감기와 a
+    body: (가)에서 처음 [A]는 1 M이다. 남은 비율이 f이면 $\dfrac{[\mathrm{B}]}{[\mathrm{A}]}=\dfrac{1+2(1-f)}{f}$이다. 3t에서 이 값이 4이므로 $f=\frac12$, 반감기는 3t이다. 12t는 반감기 4번이므로 $f=\frac{1}{16}$, $a=\dfrac{1+\frac{30}{16}}{\frac{1}{16}}=46$이다.
+    why: 1차 반응은 반감기마다 남은 양이 절반이 된다.
+  - title: (나)의 반감기
+    body: (나)에서 처음 [A]는 $\frac14$ M이다. $\dfrac{1+\frac12(1-f)}{\frac14 f}=46$에서 $f=\frac18$이므로 12t 동안 반감기 3번, 반감기는 4t이다.
+    why: (나)에서 A가 $\frac14 (1-f)$ M 반응하면 B는 그 2배가 생긴다.
+  - title: 결론
+    body: $a\times\dfrac{3t}{4t}=46\times\dfrac34=\dfrac{69}{2}$이다. 답은 ④이다.
+    why: 온도가 다르면 반응 속도 상수가 달라 반감기도 다르다.
+pitfalls:
+  - $[\mathrm{B}]/[\mathrm{A}]$를 반응한 A와 남은 A의 비로 착각해 처음부터 들어 있던 B 1 M을 빠뜨리기 쉽다. 그러면 3t에서 반감기를 잘못 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: 반감기 3t·4t, a=46 → 69/2 ④. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문(3번 그래프 확대)과 대조: 크롭 범위, 숨은 본문의 수치·첨자·상태 기호·표 값, 정답(20/20 직접 풀이), 식·수치, 힌트·첫 발상 노출, 함정 재현 점검. 지적 9건(3·12·16번 단계 문장, 9·11·12·13·15·19번 함정)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(80쪽 실패 0). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개
