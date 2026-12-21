@@ -1039,6 +1039,28 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   {
+    year: 2027,
+    kind: 'sept',
+    subject: 'soc-wgeo',
+    part: 'elective',
+    count: 20,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/go3/s_saeji_mun_1KWEW9OJ.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/mobile/h3_m_s_saeji_ans_A274JUCC.png',
+    rights: UNCHECKED,
+  },
+  {
+    year: 2027,
+    kind: 'sept',
+    subject: 'sci-earth1',
+    part: 'elective',
+    count: 20,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/go3/g_ear1_mun_WXEYX265.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260902/mobile/h3_m_g_ear1_ans_UEQ86INN.png',
+    rights: UNCHECKED,
+  },
+  {
     // 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개한다(사용자 결정 2026-12-01). 정답표는 EBSi 정답·해설 PDF.
     year: 2026,
     kind: 'sept',
