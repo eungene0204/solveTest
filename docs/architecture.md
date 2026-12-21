@@ -85,7 +85,7 @@ src/lib/exams.ts ─────────┼──▶  zod 스키마 검사  
 | `DATABASE_URL`, `BOARD_RATE_SECRET` | 문의·오류 신고 DB 연결과 등록 횟수 제한 | Vercel 환경변수로 설정 |
 | `PUBLIC_ADSENSE_CLIENT`, `PUBLIC_ADSENSE_SLOT` | 광고 | 미설정 → 광고 없음 |
 
-분석 도구는 아직 없다. `track.ts`는 `window.dataLayer`에 이벤트를 쌓기만 한다.
+공개 빌드의 공통 `<head>`에 Google 태그 관리자(`GTM-WLKWHH3N`)를 설치한다. `track.ts`는 `window.dataLayer`에 이벤트를 전달하며, 실제 분석 수집은 컨테이너에서 태그와 트리거를 설정해야 시작된다.
 
 게시판 글과 답변은 모두 공개되며, 새 글과 답변의 삭제 비밀번호는 개별 salt를 적용한 scrypt 해시로 저장한다. 비밀번호 기능 도입 전의 글은 작성자가 직접 삭제할 수 없다. 운영자는 Neon 콘솔에서 `board_posts` 또는 `board_replies`의 해당 행을 삭제할 수 있다. 글을 삭제하면 답변도 삭제된다. 미리보기와 운영 배포는 현재 같은 데이터베이스를 사용한다. 스키마 변경 시 `scripts/board/schema.sql`을 DB에 적용한다.
 

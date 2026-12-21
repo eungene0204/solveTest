@@ -1,6 +1,6 @@
 /**
  * 핵심 지표(두 번째 문항 열람률) 측정용 최소 이벤트 계층.
- * 분석 도구가 정해지면 send()만 바꾸면 된다. 학생 식별정보는 만들지 않고,
+ * Google 태그 관리자의 dataLayer에 이벤트를 전달한다. 학생 식별정보는 만들지 않고,
  * 세션 안에서 열어본 문항 id만 sessionStorage에 둔다(탭을 닫으면 사라짐).
  */
 
@@ -17,7 +17,6 @@ export function track(name: EventName, params: Record<string, string | number> =
 }
 
 function send(name: string, params: Record<string, string | number>) {
-  // TODO: 분석 도구 확정 후 연결. 지금은 dataLayer에 쌓기만 한다.
   (window.dataLayer ??= []).push({ event: name, ...params });
 }
 

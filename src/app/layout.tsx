@@ -16,6 +16,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ko">
       {!PREVIEW && (
         <head>
+          <script dangerouslySetInnerHTML={{ __html: `
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          ` }} />
+          <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLKWHH3N" />
           <script
             async
             src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8335444243080631"
