@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.1295, 0.908, 0.5115 ]
+problem:
+  body: 다음은 중화 적정 실험이다. (가) 25 ℃에서 밀도(g/mL)가 각각 $d_\mathrm{A}$, $d_\mathrm{B}$인 아세트산($\mathrm{CH_3COOH}$) 수용액 A, B를 준비한다. (나) (가)의 A, B 각 2 mL에 물을 넣어 각각 20 mL 수용액 Ⅰ, Ⅱ를 만든다. (다) (가)의 A, B 각 2 g에 물을 넣어 각각 20 g 수용액 Ⅲ, Ⅳ를 만든다. (라) Ⅰ~Ⅳ에 각각 페놀프탈레인 용액을 2~3방울 넣고, 0.1 M NaOH($aq$)으로 적정하였을 때, 수용액 전체가 붉게 변하는 순간까지 넣어 준 NaOH($aq$)의 부피($V$)는 Ⅰ 20 mL, Ⅱ 30 mL, Ⅲ $x$ mL, Ⅳ $y$ mL이다. 다음 중 (가)에서 B의 몰 농도(㉠)와 $\dfrac{y}{x}$(㉡)로 가장 적절한 것은? (단, 온도는 25 ℃로 일정하다.)
+  passage: 2027-sept-sci-chem1-16
+  passageOnly: true
+  choices:
+    - ㉠ 0.15 M, ㉡ $\dfrac{2d_\mathrm{A}}{3d_\mathrm{B}}$
+    - ㉠ 0.15 M, ㉡ $\dfrac{2d_\mathrm{B}}{3d_\mathrm{A}}$
+    - ㉠ 1 M, ㉡ $\dfrac{2d_\mathrm{A}}{3d_\mathrm{B}}$
+    - ㉠ 1.5 M, ㉡ $\dfrac{3d_\mathrm{B}}{2d_\mathrm{A}}$
+    - ㉠ 1.5 M, ㉡ $\dfrac{3d_\mathrm{A}}{2d_\mathrm{B}}$
+format: choice
+answer:
+  choice: 5
+  value: ㉠ 1.5 M, ㉡ $\dfrac{3d_\mathrm{A}}{2d_\mathrm{B}}$
+status: published
+difficulty: standard
+concepts:
+  - label: 중화 적정
+    course2015: 화학Ⅰ
+hint: 중화점에서 아세트산의 양(mol)과 NaOH의 양(mol)이 같다. Ⅰ, Ⅱ로 A, B의 몰 농도를 먼저 구하고, 2 g이 몇 mL인지 밀도로 바꾸자.
+firstIdea: 물을 넣어 희석해도 용질의 양은 그대로이므로, Ⅰ과 Ⅱ의 적정 결과는 A, B 2 mL 속 아세트산의 양을 알려 준다.
+steps:
+  - title: A, B의 몰 농도
+    body: "Ⅰ: $0.1\\times20=2$ mmol이 A 2 mL에 있으므로 A는 1 M이다. Ⅱ: $0.1\\times30=3$ mmol이 B 2 mL에 있으므로 B는 1.5 M이다. ㉠은 1.5 M이다."
+    why: 아세트산과 NaOH는 1:1로 반응한다.
+  - title: $x$, $y$
+    body: A 2 g의 부피는 $\dfrac{2}{d_\mathrm{A}}$ mL이므로 아세트산은 $\dfrac{2}{d_\mathrm{A}}$ mmol, $x=\dfrac{20}{d_\mathrm{A}}$이다. 같은 방법으로 $y=\dfrac{1.5\times2/d_\mathrm{B}}{0.1}=\dfrac{30}{d_\mathrm{B}}$이다.
+    why: 부피=질량÷밀도이다.
+  - title: 결론
+    body: $\dfrac yx=\dfrac{30/d_\mathrm{B}}{20/d_\mathrm{A}}=\dfrac{3d_\mathrm{A}}{2d_\mathrm{B}}$이다. 답은 ⑤이다.
+    why: 몰 농도가 클수록, 같은 질량의 부피가 클수록(밀도가 작을수록) 아세트산이 많다.
+pitfalls:
+  - 희석 후 20 mL 기준으로 몰 농도를 구하면 0.15 M이 나온다. 묻는 것은 (가)에서, 즉 희석 전 B의 몰 농도이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.503, 0.6348, 0.908, 0.9006 ]
+problem:
+  body: "다음은 $t$ ℃, 1기압에서 실린더 (가)와 (나)에 들어 있는 기체에 대한 자료이다. (가): $\\mathrm{XY_2Z}(g)$ $2a$ mol, $\\mathrm{X_2Y_4Z_2}(g)$ $b$ mol, 부피 $5V$ L / (나): $\\mathrm{XY_2Z}(g)$ $2a$ mol, $\\mathrm{X_2Y_4Z_2}(g)$ $a$ mol, $\\mathrm{X}_m\\mathrm{Y_4}(g)$ $b$ mol, 부피 $6V$ L. 실린더 속 기체의 $\\dfrac{\\text{X 원자 수}}{\\text{Z 원자 수}}$ 비는 (가):(나)$=4:13$이다. 실린더 속 기체의 질량은 (가)와 (나)가 같다. $m\\times\\dfrac{\\mathrm{X}_m\\mathrm{Y_4}\\text{의 분자량}}{\\mathrm{X_2Y_4Z_2}\\text{의 분자량}}$은? (단, X~Z는 임의의 원소 기호이다.) [3점]"
+  passage: 2027-sept-sci-chem1-17
+  passageOnly: true
+  choices:
+    - $\dfrac23$
+    - $\dfrac43$
+    - "2"
+    - "4"
+    - $\dfrac92$
+format: choice
+answer:
+  choice: 3
+  value: "2"
+status: published
+difficulty: hard
+concepts:
+  - label: 기체의 양과 부피
+    course2015: 화학Ⅰ
+  - label: 화학식량
+    course2015: 화학Ⅰ
+hint: 같은 온도·압력에서 부피비는 몰비이다. 부피 조건으로 $b$를 $a$로 나타낸 뒤 원자 수 비와 질량 조건을 차례로 쓰자.
+firstIdea: (가)는 $2a+b$ mol, (나)는 $3a+b$ mol이고 부피비가 5:6이다.
+steps:
+  - title: $b$ 구하기
+    body: $\dfrac{3a+b}{2a+b}=\dfrac65$에서 $b=3a$이다.
+    why: 아보가드로 법칙이다.
+  - title: $m$ 구하기
+    body: (가)의 X 원자는 $2a+2\times3a=8a$, Z 원자도 $2a+2\times3a=8a$이므로 비는 1이다. (나)의 X는 $2a+2a+3ma$, Z는 $2a+2a=4a$이므로 비는 $\dfrac{4+3m}{4}$이다. $1:\dfrac{4+3m}{4}=4:13$에서 $m=3$이다.
+    why: 분자 수×분자당 원자 수로 원자 수를 센다.
+  - title: 질량 조건과 결론
+    body: 두 실린더의 질량이 같으므로 $2aM_1+3aM_2=2aM_1+aM_2+3aM_3$이고, $2M_2=3M_3$이다($M_1$, $M_2$, $M_3$는 $\mathrm{XY_2Z}$, $\mathrm{X_2Y_4Z_2}$, $\mathrm{X_3Y_4}$의 분자량). $\dfrac{M_3}{M_2}=\dfrac23$이므로 $m\times\dfrac23=2$, 답은 ③이다.
+    why: 공통으로 들어 있는 기체는 양변에서 지워진다.
+pitfalls:
+  - 원자 수 비 4:13을 X 원자 수의 비로 바로 쓰기 쉽다. 비는 X/Z 값의 비이므로 각 실린더에서 X/Z를 먼저 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: b=3a, m=3, 질량 조건에서 분자량 비 2/3 → 2(③). 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

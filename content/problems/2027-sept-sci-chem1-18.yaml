@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.1295, 0.497, 0.5564 ]
+problem:
+  body: 다음은 금속 X, Y와 관련된 산화 환원 반응 실험이다. X와 Y의 산화물에서 산소(O)의 산화수는 $-2$이다. [화학 반응식] $a\mathrm{X}^{m+}+b\mathrm{YO_4^-}+c\mathrm{H^+}\to a\mathrm{XO_2^{2+}}+b\mathrm{Y}^{n+}+d\mathrm{H_2O}$ ($a$~$d$는 반응 계수) [실험 과정] (가) 0.1 M $\mathrm{X}^{m+}(aq)$ $V$ L를 비커 Ⅰ과 Ⅱ에 각각 넣는다. (나) (가)의 Ⅰ과 Ⅱ에 충분한 양의 $\mathrm{H^+}(aq)$을 각각 넣는다. (다) (나)의 Ⅰ과 Ⅱ에 0.1 M $\mathrm{YO_4^-}(aq)$의 부피를 달리하여 각각 넣고 반응을 완결시킨다. [실험 결과] (다) 과정에서 반응한 $\mathrm{X}^{m+}$은 $\mathrm{XO_2^{2+}}$이 되었고, 반응한 $\mathrm{YO_4^-}$은 $\mathrm{Y}^{n+}$으로 환원되었다. (다) 과정에서 반응한 $\mathrm{H^+}$의 양(mol)은 Ⅱ에서가 Ⅰ에서의 2배이다. (다) 과정 후 $\mathrm{X}^{m+}$, $\mathrm{YO_4^-}$, $\mathrm{XO_2^{2+}}$, $\mathrm{Y}^{n+}$ 중 혼합 용액에 존재하는 이온 수의 비율은 Ⅰ에서 $\dfrac{5}{13}$, $\dfrac{3}{13}$, $\dfrac{5}{13}$(3종류), Ⅱ에서 $\dfrac58$, $\dfrac38$(2종류)이다. $\dfrac{b}{a}\times\dfrac{n}{m}$은? (단, X와 Y는 임의의 원소 기호이고, $m$과 $n$은 자연수이다.) [3점]
+  passage: 2027-sept-sci-chem1-18
+  passageOnly: true
+  choices:
+    - $\dfrac{20}{3}$
+    - $\dfrac{10}{3}$
+    - $\dfrac65$
+    - $\dfrac25$
+    - $\dfrac13$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac25$
+status: published
+difficulty: hard
+concepts:
+  - label: 산화 환원 반응식
+    course2015: 화학Ⅰ
+  - label: 산화수 변화
+    course2015: 화학Ⅰ
+hint: Ⅱ에서 이온이 2종류뿐이라는 것은 두 반응물이 모두 남지 않았다는 뜻이다. Ⅰ은 Ⅱ의 절반만큼 반응했다.
+firstIdea: 반응한 $\mathrm{H^+}$가 2배이므로 반응 정도도 Ⅱ가 Ⅰ의 2배이다. Ⅱ에서 $\mathrm{X}^{m+}$이 모두 반응했으므로 Ⅰ에서는 $\mathrm{X}^{m+}$이 절반 남는다.
+steps:
+  - title: $b/a$ 구하기
+    body: Ⅱ에는 생성물 $\mathrm{XO_2^{2+}}$와 $\mathrm{Y}^{n+}$만 남는다. Ⅰ에서는 $\mathrm{YO_4^-}$이 모두 반응하고 $\mathrm{X}^{m+}$이 반응한 양만큼 남으므로, 남은 $\mathrm{X}^{m+}$과 생성된 $\mathrm{XO_2^{2+}}$의 수가 같다. 이 둘이 $\dfrac5{13}$씩이고 $\mathrm{Y}^{n+}$이 $\dfrac3{13}$이므로 $a:b=5:3$이다. Ⅱ의 5:3과도 맞다.
+    why: 같은 비율 두 개가 남은 반응물과 생성물에 해당한다.
+  - title: 산화수 변화
+    body: $\mathrm{XO_2^{2+}}$에서 X의 산화수는 $+6$, $\mathrm{YO_4^-}$에서 Y는 $+7$이다. 잃은 전자=얻은 전자이므로 $a(6-m)=b(7-n)$, $5(6-m)=3(7-n)$, $5m-3n=9$이다.
+    why: 산화 환원 반응에서 전자 수는 보존된다.
+  - title: $m$, $n$과 결론
+    body: X는 산화되므로 $m<6$인 자연수이고, $5m-3n=9$를 만족하는 것은 $m=3$, $n=2$이다. $\dfrac ba\times\dfrac nm=\dfrac35\times\dfrac23=\dfrac25$로 답은 ④이다.
+    why: "검산: $c=4$, $d=2$이면 전하와 원자 수가 모두 맞는다."
+pitfalls:
+  - Ⅰ의 세 비율 중 같은 두 값(5/13)을 $\mathrm{XO_2^{2+}}$와 $\mathrm{Y}^{n+}$으로 잘못 배정하면 $b/a$가 틀린다. 생성물 두 이온의 비는 계수비 $a:b$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: a:b=5:3, 5(6−m)=3(7−n)에서 m=3, n=2 → 2/5(④). 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

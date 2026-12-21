@@ -1,0 +1,63 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: soc-kgeo
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4199 ]
+problem:
+  body: 그래프는 지도에 표시된 네 지역의 인구 특성을 나타낸 것이다. (가)～(라) 지역을 지도의 A～D에서 고른 것은? [3점]
+  passage: 2027-sept-soc-kgeo-8
+  passageOnly: true
+  choices:
+    - A C B D
+    - A C D B
+    - A D C B
+    - C A B D
+    - C D A B
+format: choice
+answer:
+  choice: 2
+  value: A C D B
+status: published
+difficulty: hard
+concepts:
+  - label: 수도권의 인구 변화
+    course2015: 한국지리
+  - label: 노령화 지수
+    course2015: 한국지리
+hint: 1990년 이후 인구가 줄어든 두 곳과 늘어난 두 곳으로 먼저 나누고, 노령화 지수 증가 폭으로 각 쌍을 구분하자.
+firstIdea: 지도의 A는 연천, B는 고양, C는 서울, D는 평택이다. 농촌인 연천은 인구가 줄고 노령화가 가장 빠르다.
+steps:
+  - title: 인구 변화로 나누기
+    body: 1990년 대비 인구가 감소한 (가), (나)는 연천과 서울, 증가한 (다), (라)는 고양과 평택이다.
+    why: 서울은 인구가 경기·인천으로 분산되었고, 고양은 일산 신도시, 평택은 산업 단지로 성장했다.
+  - title: 노령화 지수로 구분
+    body: 노령화 지수가 가장 크게 오른 (가)는 연천(A), (나)는 서울(C)이다. 노령화 지수가 가장 낮게 유지된 (다)는 최근 청장년층이 유입된 평택(D), (라)는 고양(B)이다.
+    why: 젊은 인구가 많이 들어올수록 노령화 지수가 낮다.
+  - title: 결론
+    body: (가) A, (나) C, (다) D, (라) B이므로 답은 ②이다.
+    why: 인구 증감과 노령화 정도를 함께 보아야 넷이 모두 구분된다.
+pitfalls:
+  - 인구 증가 폭이 큰 (라)를 평택으로 보기 쉽다. 1990년 값이 매우 낮은 (라)는 1990년대 신도시 개발로 인구가 급증한 고양이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 한국지리 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: (가) 연천 A·(나) 서울 C·(다) 평택 D·(라) 고양 B → ②. 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조: 크롭 범위, 발문·조건·선택지·정답, 지도·그래프 판독과 오답 설명, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 21건(숨은 본문의 (단, …) 조건 누락 11건, 2·10번 힌트·첫 발상의 정답 노출, 12번 C 지형, 18번 지질 시대, 20번 근거 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.092, 0.6715, 0.497, 0.8998 ]
+problem:
+  body: "표는 25 ℃에서 HCl($aq$) (가)~(다)에 대한 자료이다. 100 mL의 (가)와 10 mL의 (나)를 혼합하여 만든 수용액의 pH는 (다)의 pH와 같다. (가): 용질의 질량 $w$ g, 부피 $100V$ mL, pOH−pH $b$, $\\dfrac{[\\mathrm{H_3O^+}]}{[\\mathrm{OH^-}]}$(상댓값) 1 / (나): 용질의 질량 $w$ g, 부피 $V$ mL, pOH−pH $2b$ / (다): 용질의 질량 $aw$ g, 부피 $5V$ mL, $\\dfrac{[\\mathrm{H_3O^+}]}{[\\mathrm{OH^-}]}$(상댓값) $x$. $\\dfrac{a\\times x}{b}$는? (단, 온도는 25 ℃로 일정하고, 25 ℃에서 물의 이온화 상수($K_\\mathrm{w}$)는 $1\\times10^{-14}$이며, 혼합 용액의 부피는 혼합 전 각 수용액의 부피의 합과 같다.) [3점]"
+  passage: 2027-sept-sci-chem1-15
+  passageOnly: true
+  choices:
+    - $\dfrac12$
+    - "5"
+    - "10"
+    - $\dfrac{25}{2}$
+    - "25"
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{25}{2}$
+status: published
+difficulty: hard
+concepts:
+  - label: pH와 물의 이온화 상수
+    course2015: 화학Ⅰ
+hint: pOH−pH를 pH 하나로 나타내자(pH+pOH=14). (가)와 (나)는 같은 질량의 HCl이 부피만 100배 다르다.
+firstIdea: (나)는 (가)보다 $[\mathrm{H_3O^+}]$가 100배이므로 pH가 2 작다. pOH−pH$=14-2\,\mathrm{pH}$를 두 용액에 적용하면 $b$가 정해진다.
+steps:
+  - title: $b$와 pH
+    body: (가)의 pH를 $p$라 하면 $b=14-2p$, (나)는 pH가 $p-2$이므로 $2b=14-2(p-2)=b+4$이다. $b=4$, (가)의 pH는 5, (나)의 pH는 3이다.
+    why: pOH−pH$=14-2\,$pH이다.
+  - title: 혼합 용액과 $a$
+    body: (가) 100 mL에는 $10^{-5}\times0.1=10^{-6}$ mol, (나) 10 mL에는 $10^{-3}\times0.01=10^{-5}$ mol의 $\mathrm{H_3O^+}$가 있다. 합 $1.1\times10^{-5}$ mol이 110 mL에 있으므로 $[\mathrm{H_3O^+}]=10^{-4}$ M, pH 4이다. (다)도 pH 4이고, 농도는 $\dfrac{\text{질량}}{\text{부피}}$에 비례하므로 $\dfrac{aw/5V}{w/100V}=20a=\dfrac{10^{-4}}{10^{-5}}=10$, $a=\dfrac12$이다.
+    why: HCl은 모두 이온화하므로 농도는 용질 질량에 비례한다.
+  - title: $x$와 결론
+    body: $\dfrac{[\mathrm{H_3O^+}]}{[\mathrm{OH^-}]}$는 (가)가 $\dfrac{10^{-5}}{10^{-9}}=10^4$, (다)가 $\dfrac{10^{-4}}{10^{-10}}=10^6$이므로 $x=100$이다. $\dfrac{a\times x}{b}=\dfrac{\frac12\times100}{4}=\dfrac{25}{2}$로 답은 ④이다.
+    why: $[\mathrm{H_3O^+}]$가 10배가 되면 $[\mathrm{OH^-}]$는 $\dfrac1{10}$배가 되어 비는 100배가 된다.
+pitfalls:
+  - 혼합 용액의 농도를 두 용액 pH의 평균으로 구하면 틀린다. 반드시 $\mathrm{H_3O^+}$의 양(mol)을 더한 뒤 전체 부피로 나눈다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: b=4, (가) pH 5·(나) pH 3, 혼합 pH 4에서 a=1/2, x=100 → 25/2(④). 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

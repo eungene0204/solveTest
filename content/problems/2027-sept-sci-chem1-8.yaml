@@ -1,0 +1,59 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.4372, 0.497, 0.6697 ]
+problem:
+  body: 그림은 분자 (가)~(라)의 $\dfrac{\text{비공유 전자쌍 수}}{\text{공유 전자쌍 수}}$와 결합각을 나타낸 것이다. (가)~(라)는 $\mathrm{H_2O}$, HCN, $\mathrm{CO_2}$, $\mathrm{CF_4}$를 순서 없이 나타낸 것이고, C, N, O, F은 분자 내에서 옥텟 규칙을 만족한다. 그림에서 (가)는 가로축 값이 0보다 조금 크고 결합각이 $b$, (나)는 가로축 값이 $a$이고 결합각이 $b$, (다)는 가로축 값이 $a$이고 결합각이 (라)보다 조금 작으며, (라)는 가로축 값이 가장 크다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. $\dfrac{b}{a}=90$이다. ㄴ. (가)와 (다)는 모두 극성 분자이다. ㄷ. (라)의 분자 모양은 정사면체형이다.
+  passage: 2027-sept-sci-chem1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 분자의 구조와 결합각
+    course2015: 화학Ⅰ
+  - label: 분자의 극성
+    course2015: 화학Ⅰ
+hint: 네 분자의 공유 전자쌍 수와 비공유 전자쌍 수를 각각 세어 가로축 값을 구하고, 결합각과 함께 그림의 점에 대응시키자.
+firstIdea: 비공유/공유 값은 HCN $\dfrac14$, $\mathrm{H_2O}$ 1, $\mathrm{CO_2}$ 1, $\mathrm{CF_4}$ 3이다. 결합각은 HCN·$\mathrm{CO_2}$ 180°, $\mathrm{CF_4}$ 109.5°, $\mathrm{H_2O}$ 104.5°이다.
+steps:
+  - title: 전자쌍 세기
+    body: HCN은 공유 4쌍, 비공유 1쌍, $\mathrm{H_2O}$는 공유 2쌍, 비공유 2쌍, $\mathrm{CO_2}$는 공유 4쌍, 비공유 4쌍, $\mathrm{CF_4}$는 공유 4쌍, 비공유 12쌍이다.
+    why: 다중 결합의 전자쌍도 모두 공유 전자쌍으로 센다.
+  - title: 대응
+    body: 가로축이 가장 작은 (가)는 HCN이고 결합각 $b=180$이다. 같은 결합각의 (나)는 $\mathrm{CO_2}$이므로 $a=1$이다. 가로축이 $a$이고 결합각이 작은 (다)는 $\mathrm{H_2O}$, 가로축이 가장 큰 (라)는 $\mathrm{CF_4}$이다.
+    why: (다)의 결합각(104.5°)이 (라)(109.5°)보다 조금 작은 것과도 맞다.
+  - title: 보기 판단
+    body: "ㄱ: $\\dfrac ba=180$이다. 틀렸다. ㄴ: HCN과 $\\mathrm{H_2O}$는 모두 극성 분자이다. 옳다. ㄷ: $\\mathrm{CF_4}$는 정사면체형이다. 옳다. 답은 ⑤이다."
+    why: HCN은 직선형이지만 양 끝 원자가 달라 극성이다.
+pitfalls:
+  - HCN은 직선형이라 무극성이라고 착각하기 쉽다. 결합의 쌍극자가 상쇄되지 않으므로 극성 분자이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

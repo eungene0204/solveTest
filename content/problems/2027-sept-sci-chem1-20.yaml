@@ -1,0 +1,64 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.1295, 0.908, 0.4686 ]
+problem:
+  body: 다음은 $a$ M HX($aq$) 100 mL에 $a$ M $\mathrm{Y(OH)_2}(aq)$의 부피를 달리하여 혼합한 용액 (가)~(다)에 대한 자료이다. 수용액에서 HX는 $\mathrm{H^+}$과 $\mathrm{X^-}$으로, $\mathrm{Y(OH)_2}$는 $\mathrm{Y^{2+}}$과 $\mathrm{OH^-}$으로 모두 이온화된다. 혼합 전 $a$ M $\mathrm{Y(OH)_2}(aq)$의 부피는 (가) $V_1$, (나) $V_2$, (다) $V_3$ mL이고, 액성은 (가) 산성, (나) 산성, (다) 염기성이다. 혼합 용액에 존재하는 이온 중 $\dfrac{\text{이온 수가 가장 큰 이온의 양(mol)}}{\text{이온 수가 가장 작은 이온의 양(mol)}}$은 (가)~(다)에서 모두 같다. (다)에서 이온 수가 가장 작은 이온은 $\mathrm{OH^-}$이다. $V_1<V_2<V_3$이고, $V_3=\dfrac52V_1$이다. $\dfrac{V_3}{V_2}\times\dfrac{\text{(다)에서 모든 양이온의 양(mol)}}{\text{(나)에서 모든 양이온의 양(mol)}}$은? (단, 물의 자동 이온화는 무시하고, $\mathrm{X^-}$과 $\mathrm{Y^{2+}}$은 반응하지 않는다.)
+  passage: 2027-sept-sci-chem1-20
+  passageOnly: true
+  choices:
+    - "2"
+    - $\dfrac53$
+    - $\dfrac43$
+    - $\dfrac54$
+    - $\dfrac34$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac53$
+status: published
+difficulty: hard
+concepts:
+  - label: 중화 반응과 이온 수
+    course2015: 화학Ⅰ
+hint: 농도가 같으므로 부피(mL)를 그대로 이온의 양으로 쓰자. HX 100 mL는 $\mathrm{H^+}$ 100, $\mathrm{X^-}$ 100이고, $\mathrm{Y(OH)_2}$ $V$ mL는 $\mathrm{Y^{2+}}$ $V$, $\mathrm{OH^-}$ $2V$이다.
+firstIdea: 산성 용액에는 $\mathrm{H^+}$ $(100-2V)$, $\mathrm{X^-}$ 100, $\mathrm{Y^{2+}}$ $V$가 있고, 염기성 용액에는 $\mathrm{X^-}$ 100, $\mathrm{Y^{2+}}$ $V$, $\mathrm{OH^-}$ $(2V-100)$이 있다.
+steps:
+  - title: (다)의 비
+    body: (다)는 염기성이고 가장 적은 이온이 $\mathrm{OH^-}$이다. $V_3\le100$이면 가장 많은 이온은 $\mathrm{X^-}$이므로 비는 $\dfrac{100}{2V_3-100}$이다. ($V_3>100$이면 $V_1>40$이라 (가)의 가장 적은 이온이 $\mathrm{H^+}$이고, 비를 같게 놓으면 $V_1^2+50V_1-2000=0$, $V_1\approx26$이 되어 모순이다.)
+    why: 양은 $a\times$부피에 비례하므로 공통 인수 $a$는 생략한다.
+  - title: (가)에서 $V_1$
+    body: (가)에서 가장 적은 이온이 $\mathrm{Y^{2+}}$($V_1$)이면 $\dfrac{100}{V_1}=\dfrac{100}{2V_3-100}$이고 $V_3=\dfrac52V_1$을 넣으면 $V_1=25$, $V_3=62.5$이다. 이때 $\mathrm{H^+}$는 50으로 $V_1$보다 커서 조건과 맞고, 비는 4이다. 가장 적은 이온을 $\mathrm{H^+}$로 두면 $V_1=\dfrac{200}{7}$인데 이때 $\mathrm{H^+}$가 $\mathrm{Y^{2+}}$보다 많아 모순이다.
+    why: 경우를 나눠 가정과 결과가 맞는지 확인한다.
+  - title: (나)에서 $V_2$
+    body: (나)도 비가 4이고 가장 많은 이온이 $\mathrm{X^-}$(100)이므로 가장 적은 이온은 25이다. $V_2\neq V_1$이므로 $\mathrm{H^+}=100-2V_2=25$, $V_2=37.5$이다. $25<37.5<62.5$로 조건을 만족한다.
+    why: (나)에서 Y²⁺이 25이면 $V_2=V_1$이 되어 조건에 어긋난다.
+  - title: 결론
+    body: (다)의 양이온은 $\mathrm{Y^{2+}}$ 62.5, (나)의 양이온은 $\mathrm{H^+}$ 25+$\mathrm{Y^{2+}}$ 37.5=62.5이다. $\dfrac{62.5}{37.5}\times1=\dfrac53$이므로 답은 ②이다.
+    why: 중화로 H⁺가 사라져도 양이온 전체의 양은 이렇게 직접 세어 비교한다.
+pitfalls:
+  - $\mathrm{Y(OH)_2}$ 1 mol이 $\mathrm{OH^-}$ 2 mol을 내놓는다는 점을 놓치면 중화되는 $\mathrm{H^+}$의 양을 절반으로 계산하게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: V1=25, V2=37.5, V3=62.5, 양이온 양 같음 → 5/3(②). 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

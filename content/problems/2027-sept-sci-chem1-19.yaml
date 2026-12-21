@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.092, 0.588, 0.497, 0.9006 ]
+problem:
+  body: 다음은 기체 반응에 대한 실험이다. [화학 반응식] $2\mathrm{A}(g)+b\mathrm{B}(g)\to c\mathrm{C}(g)+2\mathrm{D}(g)$ ($b$, $c$는 반응 계수) [실험 과정 및 결과] A($g$) $x$ mol이 각각 들어 있는 용기 Ⅰ, Ⅱ에 B($g$)의 질량을 달리하여 넣고 반응을 완결시켰다. 넣어 준 B($g$)의 질량은 Ⅰ $5w$ g, Ⅱ $14w$ g이다. 반응 후 $\dfrac{\text{C(}g\text{)의 양(mol)}}{\text{전체 기체의 양(mol)}}$은 Ⅰ, Ⅱ 모두 $\dfrac12$이고, 반응 후 전체 기체의 질량은 Ⅰ $\dfrac{33}{4}w$ g이다. Ⅰ에서 반응 후 용기 속 $\dfrac{\text{D(}g\text{)의 질량(g)}}{\text{A(}g\text{)의 질량(g)}}=\dfrac{9}{13}$이다. Ⅱ에서 반응 후 남은 반응물의 질량은 $4w$ g이다. $\dfrac{b}{c}\times\dfrac{\text{B의 분자량}}{\text{D의 분자량}}$은? [3점]
+  passage: 2027-sept-sci-chem1-19
+  passageOnly: true
+  choices:
+    - $\dfrac{20}{9}$
+    - $\dfrac{20}{11}$
+    - $\dfrac{16}{9}$
+    - $\dfrac{10}{9}$
+    - $\dfrac{10}{11}$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{20}{9}$
+status: published
+difficulty: hard
+concepts:
+  - label: 화학 반응의 양적 관계
+    course2015: 화학Ⅰ
+  - label: 한계 반응물
+    course2015: 화학Ⅰ
+hint: Ⅰ에는 A가 남아 있으므로 B가 모두 반응했다. Ⅱ에서도 B가 모두 반응했다고 가정하면 C의 몰 분율 조건이 맞는지 확인하자.
+firstIdea: 질량 보존으로 A $x$ mol의 질량은 $\dfrac{33}{4}w-5w=\dfrac{13}{4}w$이다. C가 전체의 절반이라는 조건은 "C의 양=나머지 기체의 양"이라는 뜻이다.
+steps:
+  - title: Ⅰ 분석
+    body: Ⅰ에서 B가 모두 반응한 반응 정도를 $\xi$라 하면 남은 A는 $x-2\xi$, C는 $c\xi$, D는 $2\xi$이다. C가 나머지와 같으므로 $c\xi=x-2\xi+2\xi=x$이다.
+    why: 반응 정도는 계수 1에 해당하는 반응량이다.
+  - title: Ⅱ에서 한계 반응물
+    body: Ⅱ에서도 B가 모두 반응했다면 반응 정도가 $2.8\xi$가 되어 C가 $2.8x$인데, 같은 논리로 C는 $x$여야 하므로 모순이다. 따라서 Ⅱ에서는 A가 모두 반응하고 B가 남는다. 반응한 B의 질량은 $14w-4w=10w$로 Ⅰ의 2배이므로 Ⅱ의 반응 정도는 $2\xi=\dfrac x2$이고, $\xi=\dfrac x4$, $c=4$이다.
+    why: 남은 반응물의 질량 4w는 B의 질량이다.
+  - title: 분자량과 $b$
+    body: Ⅱ에서 C는 $2x$, D는 $x$이므로 남은 B는 $2x-x=x$ mol이고 B의 분자량은 $\dfrac{4w}{x}$이다. 반응한 B $\dfrac{bx}2$ mol의 질량이 $10w$이므로 $b=5$이다. Ⅰ에서 남은 A는 $\dfrac x2$ mol(질량 $\dfrac{13}{8}w$), D도 $\dfrac x2$ mol이고 질량은 $\dfrac9{13}\times\dfrac{13}8w=\dfrac98w$이므로 D의 분자량은 $\dfrac{9w}{4x}$이다.
+    why: 분자량=질량÷몰 수이다.
+  - title: 결론
+    body: $\dfrac bc\times\dfrac{M_\mathrm{B}}{M_\mathrm{D}}=\dfrac54\times\dfrac{4w/x}{9w/4x}=\dfrac54\times\dfrac{16}9=\dfrac{20}9$이다. 답은 ①이다.
+    why: 질량 보존으로 C의 분자량도 확인할 수 있다.
+pitfalls:
+  - Ⅱ에서도 B가 한계 반응물이라고 가정하고 계산을 이어 가면 조건이 맞지 않는다. 몰 분율 조건으로 한계 반응물부터 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: Ⅰ은 B, Ⅱ는 A가 한계 반응물, c=4, b=5, 분자량 비 16/9 → 20/9(①). 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

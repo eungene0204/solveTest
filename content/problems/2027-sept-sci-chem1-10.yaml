@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.1295, 0.908, 0.3242 ]
+problem:
+  body: 표는 2~3주기 바닥상태 원자 W~Z에 대한 자료이다. W~Z의 홀전자 수는 각각 2 또는 3이고, 원자가 전자 수는 Y>W이다. $p$ 오비탈에 들어 있는 전자 수는 W $a$, X $2a$, Y $b$, Z $3b$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, W~Z는 임의의 원소 기호이다.) [3점] <보기> ㄱ. $a=4$이다. ㄴ. X와 Y는 같은 주기 원소이다. ㄷ. $s$ 오비탈에 들어 있는 전자 수는 W와 Z가 같다.
+  passage: 2027-sept-sci-chem1-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 전자 배치와 주기율
+    course2015: 화학Ⅰ
+hint: 홀전자 수가 2 또는 3인 2~3주기 원소를 모두 적고, 각각의 $p$ 전자 수를 구해 두 배·세 배 관계를 찾자.
+firstIdea: 후보는 C, N, O, Si, P, S이고 $p$ 전자 수는 각각 2, 3, 4, 8, 9, 10이다.
+steps:
+  - title: 배·관계 찾기
+    body: 세 배 관계는 3과 9뿐이므로 Y는 N($b=3$), Z는 P이다. 두 배 관계는 2와 4(C, O) 또는 4와 8(O, Si)이다.
+    why: 후보 목록에서 가능한 쌍만 고른다.
+  - title: W 정하기
+    body: 원자가 전자 수가 N(5)보다 작아야 하므로 W는 C(4)이다. O(6)는 안 된다. 따라서 $a=2$, X는 O이다.
+    why: 원자가 전자 수는 C 4, N 5, O 6이다.
+  - title: 보기 판단
+    body: "ㄱ: $a=2$이므로 틀렸다. ㄴ: O와 N는 모두 2주기이다. 옳다. ㄷ: $s$ 전자 수는 C 4, P 6이므로 틀렸다. 답은 ②이다."
+    why: 3주기 원소는 1s, 2s, 3s에 전자가 있다.
+pitfalls:
+  - $a=4$(O→Si)도 두 배 관계를 만족해 고르기 쉽다. 원자가 전자 수 조건 Y>W까지 적용해야 하나로 정해진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

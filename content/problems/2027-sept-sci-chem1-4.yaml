@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.7899, 0.497, 0.9015 ]
+problem:
+  body: 다음은 $\mathrm{C_3H_4}(g)$ 연소 반응의 화학 반응식이다. $\mathrm{C_3H_4}(g)+a\mathrm{O_2}(g)\to b\mathrm{CO_2}(g)+c\mathrm{H_2O}(g)$ ($a$~$c$는 반응 계수) $\mathrm{C_3H_4}(g)$가 들어 있는 용기에 $\mathrm{O_2}(g)$ 2 mol을 넣고 반응을 완결시켜 $\mathrm{CO_2}(g)$ 33 g이 생성되었을 때, 남아 있는 $\mathrm{O_2}(g)$의 질량(g)은? (단, C와 O의 원자량은 각각 12, 16이다.) [3점]
+  passage: 2027-sept-sci-chem1-4
+  passageOnly: true
+  choices:
+    - "16"
+    - "24"
+    - "28"
+    - "32"
+    - "36"
+format: choice
+answer:
+  choice: 4
+  value: "32"
+status: published
+difficulty: standard
+concepts:
+  - label: 화학 반응의 양적 관계
+    course2015: 화학Ⅰ
+hint: 먼저 반응식의 계수를 맞추고, 생성된 이산화 탄소의 양(mol)에서 반응한 산소의 양을 구하자.
+firstIdea: 계수를 맞추면 $\mathrm{C_3H_4}+4\mathrm{O_2}\to3\mathrm{CO_2}+2\mathrm{H_2O}$이다. $\mathrm{CO_2}$와 $\mathrm{O_2}$의 계수비는 $3:4$이다.
+steps:
+  - title: 계수 맞추기
+    body: C 3개 → $b=3$, H 4개 → $c=2$, O는 $2a=3\times2+2=8$이므로 $a=4$이다.
+    why: 원자의 종류와 수는 반응 전후에 같다.
+  - title: 반응한 산소
+    body: $\mathrm{CO_2}$ 33 g은 $\dfrac{33}{44}=\dfrac34$ mol이다. 계수비 $\mathrm{O_2}:\mathrm{CO_2}=4:3$이므로 반응한 $\mathrm{O_2}$는 $\dfrac34\times\dfrac43=1$ mol이다.
+    why: 반응한 양의 비는 계수비와 같다.
+  - title: 남은 산소
+    body: 남은 $\mathrm{O_2}$는 $2-1=1$ mol이므로 질량은 32 g이다. 답은 ④이다.
+    why: $\mathrm{O_2}$의 분자량은 32이다.
+pitfalls:
+  - $\mathrm{CO_2}$의 몰 수(3/4 mol)를 그대로 반응한 $\mathrm{O_2}$로 쓰면 남은 양을 잘못 구한다. 반드시 계수비를 곱한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 전 문항 수치를 다시 계산: 크롭 범위, 숨은 본문·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 수식 표기 점검. 지적 1건(20번 V3>100 경우 배제 보완)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개
