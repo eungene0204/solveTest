@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.6285, 0.908, 0.9024 ]
+problem:
+  body: 그림은 열기관에서 일정량의 이상 기체가 상태 A→B→C→D→A를 따라 순환하는 동안 기체의 압력과 절대 온도를 나타낸 것이다. A→B와 C→D는 각각 압력이 일정한 과정이고, B→C와 D→A는 각각 등온 과정이다. A와 D의 온도가 같고 B와 C의 온도가 같으며, B·C의 온도가 A·D보다 높고, A·B의 압력이 C·D의 압력보다 크다. 기체가 흡수 또는 방출하는 열량은 A→B 과정과 C→D 과정에서 $5E_0$으로 같고, 기체가 외부에 한 일 또는 외부로부터 받은 일은 B→C 과정과 D→A 과정에서 각각 $4E_0$, $2E_0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 기체가 외부에 한 일 또는 외부로부터 받은 일은 A→B 과정에서와 C→D 과정에서가 서로 같다. ㄴ. B→C 과정에서 기체는 외부에 열을 방출한다. ㄷ. 열기관의 열효율은 $\dfrac29$이다.
+  passage: 2027-sept-sci-phys1-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 열역학 제1법칙과 열효율
+    course2015: 물리학Ⅰ
+hint: 각 과정에서 온도·압력·부피가 어떻게 변하는지 먼저 정하고, 열역학 제1법칙 $Q=\Delta U+W$로 열의 출입을 판단하자.
+firstIdea: 등압 과정의 일은 $P\Delta V=nR\Delta T$이고, 등온 과정에서는 내부 에너지가 변하지 않아 흡수한 열과 한 일이 같다.
+steps:
+  - title: ㄱ
+    body: A→B와 C→D는 등압 과정이고 온도 변화의 크기가 같다($T_\mathrm{A}=T_\mathrm{D}$, $T_\mathrm{B}=T_\mathrm{C}$). 일의 크기 $nR|\Delta T|$가 같으므로 ㄱ은 옳다.
+    why: 이상 기체의 등압 과정에서 $P\Delta V=nR\Delta T$이다.
+  - title: ㄴ
+    body: B→C는 온도가 일정하고 압력이 줄어드므로 부피가 늘어나는 등온 팽창이다. 기체는 외부에 $4E_0$의 일을 하고 같은 양의 열을 흡수한다. ㄴ은 틀렸다.
+    why: 등온 과정에서는 $Q=W$이다.
+  - title: ㄷ과 결론
+    body: 흡수한 열은 A→B의 $5E_0$과 B→C의 $4E_0$을 더한 $9E_0$이다. 등압 과정의 일은 서로 상쇄되므로 한 순환에서 한 일은 $4E_0-2E_0=2E_0$이다. 열효율은 $\dfrac{2E_0}{9E_0}=\dfrac29$이므로 ㄷ은 옳다. 답은 ㄱ, ㄷ, ④이다.
+    why: 열효율은 한 일을 흡수한 열로 나눈 값이다.
+pitfalls:
+  - 흡수한 열을 A→B의 $5E_0$만으로 보면 열효율이 $\dfrac25$가 된다. 등온 팽창(B→C)에서 흡수한 열도 포함해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.4059 ]
+problem:
+  body: 그림은 물결파가 매질 A에서 매질 B로 굴절하여 진행하는 모습을 나타낸 것이다. 실선은 물결파의 마루이고, A와 B에서 실선과 경계면이 이루는 각은 각각 $\theta_1$, $\theta_2$이며, $\theta_1<\theta_2$이다. A에서 물결파의 진동수는 $f_0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 물결파의 굴절각은 $\theta_2$이다. ㄴ. B에서 물결파의 진동수는 $f_0$보다 크다. ㄷ. 물결파의 진행 속력은 B에서가 A에서보다 크다.
+  passage: 2027-sept-sci-phys1-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 파동의 굴절
+    course2015: 물리학Ⅰ
+hint: 파면(마루)과 경계면이 이루는 각이 진행 방향과 법선이 이루는 각과 같은지 확인하고, 굴절 법칙으로 속력을 비교하자.
+firstIdea: 파면은 진행 방향에 수직이고 경계면은 법선에 수직이므로, 파면과 경계면 사이의 각은 진행 방향과 법선 사이의 각과 같다.
+steps:
+  - title: ㄱ
+    body: B에서 마루와 경계면이 이루는 각 $\theta_2$는 B에서 진행 방향과 법선이 이루는 각, 곧 굴절각과 같다. ㄱ은 옳다.
+    why: 두 각은 각각 서로 수직인 두 직선 쌍이 이루는 각이다.
+  - title: ㄴ
+    body: 파동이 굴절해도 진동수는 변하지 않으므로 B에서도 $f_0$이다. ㄴ은 틀렸다.
+    why: 진동수는 파원에 의해 정해진다.
+  - title: ㄷ과 결론
+    body: 입사각 $\theta_1$보다 굴절각 $\theta_2$가 크므로 $\dfrac{\sin\theta_1}{\sin\theta_2}=\dfrac{v_\mathrm{A}}{v_\mathrm{B}}<1$에서 속력은 B에서가 더 크다. 답은 ㄱ, ㄷ, ③이다.
+    why: 속력이 큰 매질 쪽에서 진행 방향이 법선에서 더 멀어진다.
+pitfalls:
+  - 마루와 경계면 사이의 각을 진행 방향과 경계면 사이의 각으로 착각하면 굴절각을 $90^\circ-\theta_2$로 잘못 잡는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

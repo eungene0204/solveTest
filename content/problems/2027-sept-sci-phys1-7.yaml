@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3924 ]
+problem:
+  body: 그림은 주사 전자 현미경(SEM)의 구조를 나타낸 것이고, 표는 주사 전자 현미경의 전자총에서 방출되는 전자 P, Q의 물질파 파장과 운동 에너지를 나타낸 것이다. P의 물질파 파장은 $\lambda_0$, 운동 에너지는 $E_0$이고, Q의 물질파 파장은 ㉠, 운동 에너지는 $3E_0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 운동량의 크기는 P가 Q보다 작다. ㄴ. ㉠은 $9\lambda_0$이다. ㄷ. Q를 이용할 때가 P를 이용할 때보다 시료의 더 작은 구조를 구분하여 관찰할 수 있다.
+  passage: 2027-sept-sci-phys1-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 물질파와 전자 현미경
+    course2015: 물리학Ⅰ
+hint: 운동 에너지와 운동량의 관계 $E_k=\dfrac{p^2}{2m}$와 드브로이 파장 $\lambda=\dfrac hp$를 이어서 쓰자.
+firstIdea: 같은 전자이므로 질량이 같고, 운동량은 운동 에너지의 제곱근에 비례한다. 파장은 운동량에 반비례한다.
+steps:
+  - title: ㄱ
+    body: $p=\sqrt{2mE_k}$이므로 Q의 운동량은 P의 $\sqrt3$배이다. P가 Q보다 작으므로 ㄱ은 옳다.
+    why: 질량이 같으면 운동량은 운동 에너지의 제곱근에 비례한다.
+  - title: ㄴ
+    body: $\lambda=\dfrac hp$이므로 Q의 파장은 $\dfrac{\lambda_0}{\sqrt3}$이다. ㄴ은 틀렸다.
+    why: 파장은 운동량에 반비례한다.
+  - title: ㄷ과 결론
+    body: 물질파 파장이 짧을수록 분해능이 좋아 더 작은 구조를 구분할 수 있다. Q의 파장이 더 짧으므로 ㄷ은 옳다. 답은 ㄱ, ㄷ, ③이다.
+    why: 회절이 덜 일어나 상이 선명해진다.
+pitfalls:
+  - 파장이 운동 에너지에 반비례한다고 보면 $\dfrac{\lambda_0}{3}$이 나온다. 파장은 운동량에 반비례하고, 운동량은 운동 에너지의 제곱근에 비례하므로 $\dfrac{\lambda_0}{\sqrt3}$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

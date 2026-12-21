@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.092, 0.6452, 0.497, 0.9029 ]
+problem:
+  body: 그림과 같이 마찰이 없는 동일한 수평면에서 각각 $3v$, $v$의 속력으로 등속도 운동을 하던 물체 A, B가 각각 벽과 충돌한 후, 반대 방향으로 등속도 운동을 하여 수평면상의 점 p, q를 지난다. 충돌 후, A의 속력은 $v$이고 p와 q 사이를 지나는 데 걸린 시간은 B가 A의 2배이다. 벽과 충돌하는 동안 A와 B가 각각 벽으로부터 받은 평균 힘의 크기는 $F_\mathrm{A}$, $F_\mathrm{B}$이고, 벽과의 충돌 시간은 B가 A의 3배이다. A, B의 질량은 각각 $m$, $2m$이다. $\dfrac{F_\mathrm{B}}{F_\mathrm{A}}$는? (단, 물체의 크기는 무시한다.)
+  passage: 2027-sept-sci-phys1-9
+  passageOnly: true
+  choices:
+    - $\dfrac23$
+    - $\dfrac12$
+    - $\dfrac13$
+    - $\dfrac14$
+    - $\dfrac15$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac14$
+status: published
+difficulty: standard
+concepts:
+  - label: 충격량과 운동량
+    course2015: 물리학Ⅰ
+hint: 충돌 뒤 B의 속력을 p, q 사이를 지나는 시간으로 구하고, 충격량 = 운동량 변화량 = 평균 힘 × 충돌 시간을 쓰자.
+firstIdea: 같은 거리를 지나는 시간이 2배이면 속력은 $\dfrac12$배이다. 방향이 바뀌므로 운동량 변화량은 충돌 전후 속력의 합에 질량을 곱한 값이다.
+steps:
+  - title: 충돌 후 B의 속력
+    body: p와 q 사이를 지나는 시간이 B가 A의 2배이므로 B의 속력은 $\dfrac v2$이다.
+    why: 같은 거리에서 속력과 시간은 반비례한다.
+  - title: 충격량
+    body: A의 운동량 변화량 크기는 $m(3v+v)=4mv$, B는 $2m\left(v+\dfrac v2\right)=3mv$이다.
+    why: 운동 방향이 반대로 바뀌면 속도 변화량의 크기는 두 속력의 합이다.
+  - title: 평균 힘의 비
+    body: A의 충돌 시간을 $t$라 하면 $F_\mathrm{A}=\dfrac{4mv}{t}$, $F_\mathrm{B}=\dfrac{3mv}{3t}=\dfrac{mv}{t}$이다. 따라서 $\dfrac{F_\mathrm{B}}{F_\mathrm{A}}=\dfrac14$, ④이다.
+    why: 평균 힘은 충격량을 충돌 시간으로 나눈 값이다.
+pitfalls:
+  - 운동 방향이 바뀌는 것을 빼먹고 속력의 차로 운동량 변화량을 구하면 A는 $2mv$, B는 $mv$가 되어 $\dfrac16$이라는 틀린 값이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

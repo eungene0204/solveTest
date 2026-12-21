@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4158 ]
+problem:
+  body: 그림 (가)는 질량이 각각 $m_\mathrm{A}$, $m_\mathrm{B}$, $m_\mathrm{C}$인 물체 A, B, C를 실로 연결하고, 빗면 위의 A를 가만히 놓아 물체가 등가속도 운동을 하는 모습을 나타낸 것이다. A는 빗면을 따라 올라가고, B는 수평면에서, C는 반대쪽 빗면을 따라 내려간다. 그림 (나)는 (가)에서 A를 가만히 놓은 순간부터 A의 운동 에너지를 A의 이동 거리에 따라 나타낸 것으로, A의 이동 거리가 $4d$일 때 운동 에너지가 $3E_0$으로 최대이고 이때 B와 C를 연결한 실 p가 끊어지며, 이동 거리가 $5d$일 때 $2E_0$이다. A를 가만히 놓은 순간부터 p가 끊어질 때까지 A, C의 중력 퍼텐셜 에너지 변화량의 크기는 각각 $5E_0$, $14E_0$이다. $\dfrac{m_\mathrm{C}}{m_\mathrm{A}}$는? (단, 물체의 크기, 실의 질량, 공기 저항, 모든 마찰은 무시한다.)
+  passage: 2027-sept-sci-phys1-19
+  passageOnly: true
+  choices:
+    - $2$
+    - $\dfrac74$
+    - $\dfrac85$
+    - $\dfrac32$
+    - $\dfrac{10}7$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac74$
+status: published
+difficulty: hard
+concepts:
+  - label: 역학적 에너지 보존
+    course2015: 물리학Ⅰ
+hint: 실이 끊어지기 전 세 물체 전체의 에너지 보존으로 운동 에너지의 합을 구하고, 끊어진 뒤 A와 B만의 에너지 보존을 따로 쓰자.
+firstIdea: 실로 연결된 물체들은 속력이 같으므로 운동 에너지는 질량에 비례한다. A의 운동 에너지로 전체 질량과 A의 질량의 비를 구할 수 있다.
+steps:
+  - title: 끊어지기 전
+    body: C가 잃은 퍼텐셜 에너지 $14E_0$은 A가 얻은 퍼텐셜 에너지 $5E_0$과 세 물체의 운동 에너지 합이 된다. 운동 에너지 합은 $9E_0$이고 A의 것은 $3E_0$이므로 $m_\mathrm{A}+m_\mathrm{B}+m_\mathrm{C}=3m_\mathrm{A}$이다.
+    why: 속력이 같으면 운동 에너지는 질량에 비례한다.
+  - title: 끊어진 뒤
+    body: A가 $d$를 더 올라가는 동안 A의 퍼텐셜 에너지는 $\dfrac{5E_0}{4}$ 늘고, 이는 A와 B의 운동 에너지 감소량과 같다. A의 운동 에너지 감소량이 $E_0$이므로 $\dfrac{m_\mathrm{A}+m_\mathrm{B}}{m_\mathrm{A}}E_0=\dfrac54E_0$, 곧 $m_\mathrm{B}=\dfrac14m_\mathrm{A}$이다.
+    why: 빗면을 따라 같은 거리를 오르면 퍼텐셜 에너지 증가량도 같은 비율이다.
+  - title: 결론
+    body: $m_\mathrm{C}=3m_\mathrm{A}-m_\mathrm{A}-\dfrac14m_\mathrm{A}=\dfrac74m_\mathrm{A}$이므로 $\dfrac{m_\mathrm{C}}{m_\mathrm{A}}=\dfrac74$, ②이다.
+    why: 앞의 두 식을 연립한다.
+pitfalls:
+  - 끊어진 뒤 A의 운동 에너지 감소($E_0$)를 퍼텐셜 에너지 증가($\dfrac54E_0$)와 같다고 두면 모순이 생긴다. B도 함께 움직이므로 B의 운동 에너지 감소도 포함해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: 끊기 전 KE 9E₀, A 3E₀ → m_B+m_C=2m_A, 끊긴 뒤 m_B=m_A/4 → 7/4 ②. 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

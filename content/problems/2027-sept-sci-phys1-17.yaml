@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4857 ]
+problem:
+  body: 그림 (가)와 같이 $xy$평면에 가늘고 무한히 긴 직선 도선 P, Q가 고정되어 있고, P에는 세기가 $I_0$인 전류가 흐른다. P는 $x=d$에서 $x$축과 $60^\circ$를 이루고, Q는 $x=-3d$에서 $x$축과 $30^\circ$를 이루며, P와 Q는 서로 수직이다. Q의 전류 방향은 ㉠(왼쪽 아래 방향) 또는 ㉡(오른쪽 위 방향) 중 하나이다. 그림 (나)는 (가)의 $x$축상의 $-3d<x<d$인 구간에서 P, Q의 전류에 의한 자기장을 나타낸 것으로, $x=-d$와 $x=0$에서 자기장의 세기는 각각 $B_0$, 0이다. 자기장은 $x=-3d$ 근처에서 양(+)으로 크고, $x=d$ 근처에서 음(−)으로 크다. 자기장의 방향은 $xy$평면에서 수직으로 나오는 방향이 양(+)이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. Q에 흐르는 전류의 방향은 ㉠이다. ㄴ. Q에 흐르는 전류의 세기는 $\sqrt3I_0$이다. ㄷ. P에 흐르는 전류의 방향만 반대로 할 때, $x$축상의 $x=-d$에서 P, Q의 전류에 의한 자기장의 세기는 $2B_0$이다.
+  passage: 2027-sept-sci-phys1-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 직선 전류에 의한 자기장
+    course2015: 물리학Ⅰ
+hint: $x$축 위의 점에서 각 도선까지의 수직 거리를 각도로 구하고, $x=0$에서 두 자기장이 상쇄된다는 조건부터 쓰자.
+firstIdea: 직선 전류의 자기장은 $B=k\dfrac Ir$이고, $r$은 도선까지의 수직 거리이다. $x$축 위의 점에서 Q까지는 $(x+3d)\sin30^\circ$, P까지는 $(d-x)\sin60^\circ$이다.
+steps:
+  - title: ㄱ
+    body: (나)에서 Q에 가까운 $x=-3d$ 근처의 자기장은 양(+), 곧 종이면에서 나오는 방향이다. $x$축 위의 점은 Q의 아래쪽에 있으므로, 이 점에서 나오는 방향의 자기장을 만들려면 Q의 전류는 왼쪽 아래(㉠) 방향이어야 한다. ㄱ은 옳다.
+    why: 오른손 법칙에서 오른쪽 위로 흐르는 전류는 아래쪽에 들어가는 자기장을 만든다.
+  - title: ㄴ
+    body: $x=0$에서 Q까지 거리는 $3d\sin30^\circ=\dfrac32d$, P까지는 $d\sin60^\circ=\dfrac{\sqrt3}2d$이다. 자기장이 상쇄되므로 $\dfrac{I_\mathrm{Q}}{\frac32d}=\dfrac{I_0}{\frac{\sqrt3}2d}$에서 $I_\mathrm{Q}=\sqrt3I_0$이다. ㄴ은 옳다.
+    why: 두 자기장의 방향이 반대이고 세기가 같아야 0이 된다.
+  - title: ㄷ과 결론
+    body: $x=-d$에서 Q까지 거리는 $d$, P까지는 $\sqrt3d$이다. Q에 의한 자기장 $k\dfrac{\sqrt3I_0}{d}$, P에 의한 자기장 $k\dfrac{I_0}{\sqrt3d}$이므로 $B_0=k\dfrac{I_0}d\left(\sqrt3-\dfrac1{\sqrt3}\right)=\dfrac{2}{\sqrt3}k\dfrac{I_0}d$이다. P의 전류만 반대로 하면 두 자기장이 더해져 $\dfrac{4}{\sqrt3}k\dfrac{I_0}d=2B_0$이다. ㄷ은 옳다. 답은 ㄱ, ㄴ, ㄷ, ⑤이다.
+    why: P의 방향을 바꾸면 P에 의한 자기장의 부호만 바뀐다.
+pitfalls:
+  - $x$축 위의 거리 차($3d$, $d$)를 그대로 도선까지의 거리로 쓰면 틀린다. 도선이 기울어 있으므로 수직 거리를 써야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: 거리 (√3/2)|x−d|, |x+3d|/2, x=0 상쇄로 I_Q=√3I₀, Q 아래 +이므로 ㉠, x=−d 2/√3→4/√3 → ⑤. 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

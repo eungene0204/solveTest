@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.6945, 0.497, 0.9036 ]
+problem:
+  body: "다음은 두 가지 핵반응을, 표는 원자핵 A~D의 질량수와 양성자수를 나타낸 것이다. (가) $\\mathrm{A}+\\mathrm{A}\\to\\mathrm{B}+{}^1_0\\mathrm{n}+3.3\\,\\mathrm{MeV}$ (나) $\\mathrm{B}+\\mathrm{B}\\to\\mathrm{C}+\\mathrm{D}+\\mathrm{D}+12.9\\,\\mathrm{MeV}$ 표: A의 질량수 2, 양성자수 ㉠ / B의 질량수 3, 양성자수 2 / C의 질량수 ㉡, 양성자수 2 / D의 질량수 1, 양성자수 1. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 질량 결손은 (가)에서가 (나)에서보다 작다. ㄴ. 중성자수는 B가 C보다 작다. ㄷ. ㉡은 ㉠의 4배이다."
+  passage: 2027-sept-sci-phys1-3
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 핵반응과 질량 결손
+    course2015: 물리학Ⅰ
+hint: 핵반응 전후에 질량수의 합과 양성자수(전하량)의 합이 각각 보존된다는 것을 이용해 ㉠과 ㉡부터 구하자.
+firstIdea: 질량수 보존과 전하량 보존으로 표의 빈칸을 채우고, 방출 에너지의 크기로 질량 결손을 비교한다.
+steps:
+  - title: 빈칸 구하기
+    body: (가)에서 양성자수 보존으로 2×㉠ = 2 + 0이므로 ㉠ = 1이다. (나)에서 질량수 보존으로 3 + 3 = ㉡ + 1 + 1이므로 ㉡ = 4이다.
+    why: 중성자는 질량수 1, 양성자수 0이다.
+  - title: ㄱ, ㄴ
+    body: 방출 에너지는 (가) 3.3 MeV가 (나) 12.9 MeV보다 작으므로 질량 결손도 (가)가 작다. 중성자수는 B가 $3-2=1$, C가 $4-2=2$이므로 B가 C보다 작다. ㄱ, ㄴ은 옳다.
+    why: 방출 에너지는 질량 결손에 비례한다($E=\Delta mc^2$).
+  - title: ㄷ과 결론
+    body: ㉡$=4$, ㉠$=1$이므로 ㉡은 ㉠의 4배이다. ㄷ도 옳다. 답은 ㄱ, ㄴ, ㄷ, ⑤이다.
+    why: 앞에서 구한 값을 그대로 비교한다.
+pitfalls:
+  - (나)에서 D가 두 개라는 점을 빠뜨리면 ㉡을 5로 잘못 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

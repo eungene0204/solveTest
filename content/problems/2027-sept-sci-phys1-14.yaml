@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6437, 0.497, 0.9025 ]
+problem:
+  body: 그림 (가)와 같이 시간 $t=0$일 때, 마찰이 없는 수평면에서 운동량의 크기가 각각 $4p$, $3p$, $4p$인 물체 A, B, C가 $+x$방향으로 등속도 운동을 하고 있다(왼쪽부터 A, B, C). A, B, C의 질량은 각각 $2m$, $3m$, $4m$이다. 그림 (나)는 A와 C 사이의 거리를 $t$에 따라 나타낸 것으로, $t=0$에 $4d$에서 $2t_0$까지 $2d$로 일정하게 줄고, $5t_0$까지 $2d$로 일정하다가, $7t_0$에 $3d$가 된다. $t=7t_0$일 때, A와 B의 속력은 각각 $v_\mathrm{A}$, $v_\mathrm{B}$이다. $\dfrac{v_\mathrm{B}}{v_\mathrm{A}}$는? (단, 물체는 동일 직선상에서 운동하고, 물체의 크기는 무시한다.) [3점]
+  passage: 2027-sept-sci-phys1-14
+  passageOnly: true
+  choices:
+    - $1$
+    - $\dfrac65$
+    - $\dfrac54$
+    - $\dfrac43$
+    - $2$
+format: choice
+answer:
+  choice: 1
+  value: $1$
+status: published
+difficulty: hard
+concepts:
+  - label: 운동량 보존과 충돌
+    course2015: 물리학Ⅰ
+hint: 운동량과 질량으로 처음 속력을 구하고, (나)의 기울기가 바뀌는 $2t_0$, $5t_0$이 각각 어떤 충돌인지 정한 뒤 충돌마다 운동량 보존을 쓰자.
+firstIdea: A와 C 사이 거리가 변하는 빠르기는 두 물체의 상대 속력이다. 거리가 일정한 구간에서는 A와 C의 속력이 같다.
+steps:
+  - title: 처음 속력과 단위
+    body: $v=\dfrac pm$이라 하면 A는 $2v$, B는 $v$, C는 $v$이다. 처음 $2t_0$ 동안 거리가 $2d$ 줄었으므로 상대 속력 $2v-v=v=\dfrac{d}{t_0}$이다.
+    why: 속력은 운동량을 질량으로 나눈 값이다.
+  - title: A와 B의 충돌($2t_0$)
+    body: 충돌 뒤 A와 C의 거리가 일정하므로 A의 속력은 C와 같은 $v$이다. 운동량 보존 $4mv+3mv=2m(v)+3mv_\mathrm{B}'$에서 $v_\mathrm{B}'=\dfrac53v$이다.
+    why: 충돌 전후 운동량의 합은 같다.
+  - title: B와 C의 충돌($5t_0$)과 결론
+    body: 이후 $2t_0$ 동안 거리가 $d$ 늘었으므로 C의 속력은 A보다 $\dfrac v2$ 커서 $\dfrac32v$이다. 운동량 보존 $3m\cdot\dfrac53v+4mv=3mv_\mathrm{B}+4m\cdot\dfrac32v$에서 $v_\mathrm{B}=v$이다. A는 $v$이므로 $\dfrac{v_\mathrm{B}}{v_\mathrm{A}}=1$, ①이다.
+    why: A는 $2t_0$ 이후 충돌하지 않아 속력 $v$를 유지한다.
+pitfalls:
+  - (나)의 거리 변화를 C의 속력 자체로 읽으면 안 된다. 거리의 변화율은 A에 대한 C의 상대 속력이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: 초기 2u,u,u, u=d/t0, A·B 충돌 후 A u·B 5u/3, C 1.5u, 운동량 보존으로 B u → 1, ①. 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

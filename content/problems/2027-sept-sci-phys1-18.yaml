@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.601, 0.497, 0.902 ]
+problem:
+  body: 그림 (가)와 같이 빗면에서 물체 A가 점 p를 속력 $v$로 지나는 순간 물체 B는 마찰 구간의 시작점 q를 속력 $v$로 지난다. 그림 (나)는 (가)에서 A가 q를 속력 $5v$로 지나는 순간 B가 마찰 구간의 점 r를 지난 후, A와 B가 각각 속력 $v_\mathrm{A}$와 $v_\mathrm{B}$로 만나는 순간의 모습을 나타낸 것이다. p와 q, q와 r 사이의 거리는 각각 $2L$, $L$이다. A, B의 질량은 같고, 마찰 구간에서 A, B에 작용하는 알짜힘의 크기는 같다. $\dfrac{v_\mathrm{B}}{v_\mathrm{A}}$는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기, 공기 저항, 마찰 구간 외의 모든 마찰은 무시한다.) [3점]
+  passage: 2027-sept-sci-phys1-18
+  passageOnly: true
+  choices:
+    - $\dfrac5{11}$
+    - $\dfrac12$
+    - $\dfrac7{13}$
+    - $\dfrac47$
+    - $\dfrac35$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac5{11}$
+status: published
+difficulty: hard
+concepts:
+  - label: 등가속도 운동
+    course2015: 물리학Ⅰ
+hint: A가 p에서 q까지 가는 시간을 평균 속력으로 구하고, 그동안 B가 마찰 구간에서 q에서 r까지 간 거리로 마찰 구간의 가속도를 구하자.
+firstIdea: 등가속도 운동에서 이동 거리는 평균 속력 × 시간이다. A가 q를 지나는 순간 B는 r에 있으므로 두 물체의 운동을 같은 시간으로 묶을 수 있다.
+steps:
+  - title: 마찰 구간의 가속도
+    body: A가 p에서 q까지 가는 시간은 $t_1=\dfrac{2L}{\frac{v+5v}2}=\dfrac{2L}{3v}$이다. 같은 시간 동안 B는 q에서 r까지 $L$을 갔으므로 $L=vt_1+\dfrac12at_1^2$에서 $a=\dfrac{3v^2}{2L}$이다. 이때 B의 속력은 $v+at_1=2v$이다.
+    why: (나)의 순간 A는 q, B는 r에 있다.
+  - title: 만날 때까지
+    body: 이후 두 물체는 모두 마찰 구간에서 같은 가속도 $a$로 운동하므로 상대 속력 $5v-2v=3v$가 일정하다. 거리 $L$을 좁히는 데 $\tau=\dfrac{L}{3v}$가 걸리고, 그동안 속력은 $a\tau=\dfrac v2$씩 늘어난다.
+    why: 질량과 알짜힘이 같으면 가속도가 같다.
+  - title: 결론
+    body: $v_\mathrm{A}=5v+\dfrac v2=\dfrac{11}2v$, $v_\mathrm{B}=2v+\dfrac v2=\dfrac52v$이므로 $\dfrac{v_\mathrm{B}}{v_\mathrm{A}}=\dfrac5{11}$, ①이다.
+    why: 같은 시간 동안 같은 가속도로 속력이 같은 만큼 증가한다.
+pitfalls:
+  - 마찰 구간에서는 감속한다고 단정하면 식이 맞지 않는다. B가 $t_1$ 동안 $L$을 간 조건에서 구한 가속도는 아래 방향이다(빗면의 중력 성분이 마찰력보다 크다).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 대조하고, 20문항 번호별 정답을 작성자 풀이와 스크립트로 대조해 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: t₁=2L/3v, B가 r 도달 조건으로 a′=3v²/2L, B 2v, τ=L/3v → 5.5v·2.5v, 5/11 ①. 해설과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "해설을 보지 않은 새 맥락에서 크롭 원문과 대조하고 9·10·14·15·17~20번 수치를 코드로 재계산: 크롭 범위, 숨은 텍스트·선택지·정답, 식 변형, 힌트·첫 발상의 정답 노출, 실수 예시 점검. 지적 6건(20번 경우 누락, 16번 근거, 6번 사실, 11번 숨은 텍스트 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함(60쪽 통과). 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개
