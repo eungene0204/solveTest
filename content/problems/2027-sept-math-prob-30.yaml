@@ -1,0 +1,72 @@
+exam: { year: 2027, kind: sept, subject: math-prob, part: elective }
+number: 30
+paperType: odd
+paperPage: 12
+paperCrop: [0.503, 0.1288, 0.908, 0.3577]
+problem:
+  passage: 2027-sept-math-prob-30
+  passageOnly: true
+  body: |-
+    숫자 $0$, $1$, $2$가 각각 하나씩 적혀 있는 세 개의 공이 들어 있는 주머니가 있다. 이 주머니에서 임의로 한 개의 공을 꺼내어 공에 적혀 있는 수를 확인한 후 다시 넣는 시행을 한다. 이 시행을 $5$번 반복하여 확인한 $5$개의 수의 평균을 $\overline{X}$라 할 때, $\displaystyle\sum_{k=1}^{10}\left(k^2\times\mathrm{P}\left(\overline{X}=\frac k5\right)\right)=a$이다. $6\times a$의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "170"
+status: published
+difficulty: hard
+concepts:
+  - { label: "표본평균의 평균과 분산", course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  $\overline{X}$가 가질 수 있는 값을 모두 적어 보자. $k=0$인 항을 더해도 값이 변하지 않는다.
+firstIdea: |-
+  $\overline{X}=\dfrac k5$일 때 $k^2=25\overline{X}^2$이므로 주어진 합은 $25\,\mathrm{E}\left(\overline{X}^2\right)$이다.
+steps:
+  - title: "합을 기댓값으로 바꾸기"
+    body: |-
+      $\overline{X}$는 $0,\ \dfrac15,\ \cdots,\ 2$의 값을 가진다. $k=0$인 항은 $0$이므로
+      $$
+      \begin{aligned}a&=\sum_{k=0}^{10}(5\cdot\tfrac k5)^2\,\mathrm{P}\left(\overline{X}=\tfrac k5\right)\\&=25\,\mathrm{E}\left(\overline{X}^2\right)\end{aligned}
+      $$
+    why: |-
+      $5$개의 수의 합은 $0$부터 $10$까지의 정수이므로 $\overline{X}$의 값은 $\dfrac k5$ $(k=0,1,\cdots,10)$로 빠짐없이 나타난다.
+  - title: "모집단의 평균과 분산"
+    body: |-
+      꺼낸 수 $X$는 $0,1,2$를 각각 $\dfrac13$의 확률로 가지므로 $\mathrm{E}(X)=1$, $\mathrm{V}(X)=\dfrac{0+1+4}3-1=\dfrac23$.
+    why: |-
+      $\mathrm{V}(X)=\mathrm{E}(X^2)-\{\mathrm{E}(X)\}^2$.
+  - title: "표본평균"
+    body: |-
+      $\mathrm{E}(\overline{X})=1$, $\mathrm{V}(\overline{X})=\dfrac{2/3}5=\dfrac2{15}$이므로
+      $$
+      \mathrm{E}\left(\overline{X}^2\right)=\frac2{15}+1^2=\frac{17}{15}
+      $$
+    why: |-
+      복원추출이므로 크기 $5$인 표본평균의 분산은 모분산을 $5$로 나눈 값이다.
+  - title: "답"
+    body: |-
+      $a=25\times\dfrac{17}{15}=\dfrac{85}3$이므로 $6a=170$.
+    why: |-
+      구한 값을 문제에서 묻는 $6\times a$로 바꾼다.
+pitfalls:
+  - |-
+    합을 $\mathrm{E}(\overline{X}^2)$로 착각해 $25$를 빠뜨리는 실수. $k$는 $\overline{X}$가 아니라 $5\overline{X}$이다.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-21
+    note: "평가원이 게시한 2027학년도 9월 모의평가 수학 정답표 PDF의 텍스트 레이어에서 확률과 통계 열의 정답·배점을 읽어 번호별로 YAML과 기계 대조해 24/24 일치 확인(세 선택과목 합계). 작성자가 전 문항을 정답표와 별개로 다시 계산(4점 문항은 파이썬 전수 탐색·수치 계산)해 같은 값을 얻음. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-21
+    note: "확률과 통계 8문항의 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 정답과 풀이 단계를 파이썬으로 다시 계산함. 지적(상자 밖 질문 문장을 after로 이동, KaTeX 프라임 이스케이프·\\beta 제어문자 오류, 단계 정의 문구·근거 보강)을 고친 뒤 24문항 수식을 KaTeX strict로 파싱해 오류 0건 확인."
+  - step: independent-resolve
+    by: "Claude(해설을 보지 않은 별도 맥락 에이전트)"
+    date: 2026-12-21
+    note: "문항 크롭 이미지만 받은 새 맥락 에이전트가 해설·정답표 없이 풀어 공식 정답과 같은 값을 얻음."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-21
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

@@ -1,0 +1,81 @@
+exam: { year: 2027, kind: sept, subject: math-geom, part: elective }
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [0.503, 0.1283, 0.908, 0.4736]
+problem:
+  passage: 2027-sept-math-geom-28
+  passageOnly: true
+  body: |-
+    좌표공간에 점 O를 중심으로 하고 반지름의 길이가 $3$인 구 $S$ 위의 서로 다른 네 점 A, B, C, D가 다음 조건을 만족시킨다.
+  conditions:
+    - |-
+      (가) 직선 OD와 평면 ABC는 서로 평행하다.
+    - |-
+      (나) $\overline{\mathrm{AB}}=\overline{\mathrm{AC}}=\overline{\mathrm{BC}}=\overline{\mathrm{BD}}=\overline{\mathrm{CD}}$
+  after: |-
+    삼각형 OAB의 평면 OAC 위로의 정사영의 넓이는? [4점]
+  choices: ["$\\frac{\\sqrt2}2$", "$\\frac{3\\sqrt2}4$", "$\\sqrt2$", "$\\frac{5\\sqrt2}4$", "$\\frac{3\\sqrt2}2$"]
+format: choice
+answer:
+  value: "$\\frac{3\\sqrt2}4$"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - { label: "정사영의 넓이와 이면각", course2015: 기하, course2022: 기하 }
+hint: |-
+  A, D, O는 모두 B, C에서 같은 거리에 있다. 선분 BC의 수직이등분면 위에서 생각해 보자.
+firstIdea: |-
+  선분 BC의 중점을 M이라 하면 O, A, D, M은 BC의 수직이등분면 위에 있고, (가)는 이 평면에서 OD$\parallel$MA가 된다. 이로부터 한 변의 길이를 구한 뒤 평면 OAB와 OAC가 이루는 각을 구한다.
+steps:
+  - title: "한 평면으로 옮기기"
+    body: |-
+      BC의 중점을 M이라 하자. O, A, D는 B, C에서 같은 거리에 있으므로 BC의 수직이등분면 $\beta$ 위에 있다. 평면 ABC와 $\beta$의 교선은 직선 MA이므로 (가)는 OD$\parallel$MA와 같다.
+    why: |-
+      평면 ABC는 BC를 포함하고 BC$\perp\beta$이므로 $\beta$와 직선 AM에서 만난다. $\beta$ 위의 직선 OD가 평면 ABC와 평행하면 교선과 평행하다.
+  - title: "한 변의 길이"
+    body: |-
+      $\beta$ 위에서 A, D는 O 중심 반지름 $3$인 원과 M 중심 반지름 $\overline{\mathrm{MA}}=\overline{\mathrm{MD}}$인 원의 두 교점이므로 직선 OM에 대해 대칭이다. 따라서 $\angle\mathrm{DOM}=\angle\mathrm{AOM}$이고, OD$\parallel$MA에서 $\angle\mathrm{AMO}=\angle\mathrm{DOM}=\angle\mathrm{AOM}$이므로 $\overline{\mathrm{AM}}=\overline{\mathrm{AO}}=3$.
+      한 변의 길이를 $s$라 하면 $\dfrac{\sqrt3}2s=3$, $s=2\sqrt3$.
+    why: |-
+      A와 D가 서로 다른 점이므로 두 교점이 A, D다. 평행선과 직선 OM이 만드는 엇각이 같다.
+  - title: "평면 OAB와 OAC의 이면각"
+    body: |-
+      삼각형 OAB, OAC는 세 변이 $3,3,2\sqrt3$인 합동인 이등변삼각형이다. $\cos\angle\mathrm{AOB}=\dfrac{9+9-12}{18}=\dfrac13$이므로 B, C에서 OA에 내린 수선의 발은 같은 점 H이고 $\overline{\mathrm{BH}}=\overline{\mathrm{CH}}=3\cdot\dfrac{2\sqrt2}3=2\sqrt2$.
+      $$
+      \cos\angle\mathrm{BHC}=\frac{8+8-12}{2\cdot8}=\frac14
+      $$
+    why: |-
+      두 삼각형이 OA를 공유하고 합동이므로 수선의 발이 일치한다. $\angle\mathrm{BHC}$가 두 평면이 이루는 각이다.
+  - title: "정사영의 넓이"
+    body: |-
+      삼각형 OAB의 넓이는 $\dfrac12\times3\times2\sqrt2=3\sqrt2$이므로 정사영의 넓이는 $3\sqrt2\times\dfrac14=\dfrac{3\sqrt2}4$. 정답은 ②.
+    why: |-
+      정사영의 넓이는 원래 넓이에 두 평면이 이루는 각의 코사인을 곱한 값이다.
+pitfalls:
+  - |-
+    (가)를 OD$\perp$평면 ABC로 잘못 읽는 실수.
+  - |-
+    두 평면이 이루는 각을 $\angle\mathrm{BOC}$로 잡는 실수. 교선 OA에 수직인 선분끼리의 각이어야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-21
+    note: "평가원이 게시한 2027학년도 9월 모의평가 수학 정답표 PDF의 텍스트 레이어에서 기하 열의 정답·배점을 읽어 번호별로 YAML과 기계 대조해 24/24 일치 확인(세 선택과목 합계). 작성자가 전 문항을 정답표와 별개로 다시 계산(4점 문항은 파이썬 전수 탐색·수치 계산)해 같은 값을 얻음. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-21
+    note: "기하 8문항의 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 정답과 풀이 단계를 파이썬으로 다시 계산함. 지적(상자 밖 질문 문장을 after로 이동, KaTeX 프라임 이스케이프·\\beta 제어문자 오류, 단계 정의 문구·근거 보강)을 고친 뒤 24문항 수식을 KaTeX strict로 파싱해 오류 0건 확인."
+  - step: independent-resolve
+    by: "Claude(해설을 보지 않은 별도 맥락 에이전트)"
+    date: 2026-12-21
+    note: "문항 크롭 이미지만 받은 새 맥락 에이전트가 해설·정답표 없이 풀어 공식 정답과 같은 값을 얻음."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-21
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

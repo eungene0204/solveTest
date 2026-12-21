@@ -1,0 +1,55 @@
+exam: { year: 2027, kind: sept, subject: math-prob, part: elective }
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.092, 0.1288, 0.497, 0.1923]
+problem:
+  passage: 2027-sept-math-prob-25
+  passageOnly: true
+  body: |-
+    $\left(2x^3+\dfrac1{x^2}\right)^4$의 전개식에서 $x^2$의 계수는? [3점]
+  choices: ["$8$", "$12$", "$16$", "$20$", "$24$"]
+format: choice
+answer:
+  value: "$24$"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - { label: "이항정리", course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |-
+  일반항을 쓰고 $x$의 지수가 $2$가 되는 조건을 찾자.
+firstIdea: |-
+  일반항 ${}_4\mathrm{C}_r(2x^3)^r\left(\dfrac1{x^2}\right)^{4-r}$의 지수를 $r$로 나타낸다.
+steps:
+  - title: "일반항의 지수"
+    body: |-
+      일반항은 ${}_4\mathrm{C}_r\,2^r x^{3r}x^{-2(4-r)}={}_4\mathrm{C}_r\,2^r x^{5r-8}$이다.
+      $5r-8=2$에서 $r=2$.
+    why: |-
+      $\dfrac1{x^2}=x^{-2}$로 바꾸면 지수끼리 더할 수 있다.
+  - title: "계수 계산"
+    body: |-
+      ${}_4\mathrm{C}_2\times2^2=6\times4=24$. 정답은 ⑤.
+    why: |-
+      $r=2$일 때 $\left(\dfrac1{x^2}\right)^2$의 계수는 $1$이므로 $2^2$만 곱한다.
+pitfalls:
+  - |-
+    $(2x^3)^2$의 계수 $2^2$를 빠뜨리고 ${}_4\mathrm{C}_2=6$만 답하는 실수.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-21
+    note: "평가원이 게시한 2027학년도 9월 모의평가 수학 정답표 PDF의 텍스트 레이어에서 확률과 통계 열의 정답·배점을 읽어 번호별로 YAML과 기계 대조해 24/24 일치 확인(세 선택과목 합계). 작성자가 전 문항을 정답표와 별개로 다시 계산(4점 문항은 파이썬 전수 탐색·수치 계산)해 같은 값을 얻음. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-21
+    note: "확률과 통계 8문항의 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 정답과 풀이 단계를 파이썬으로 다시 계산함. 지적(상자 밖 질문 문장을 after로 이동, KaTeX 프라임 이스케이프·\\beta 제어문자 오류, 단계 정의 문구·근거 보강)을 고친 뒤 24문항 수식을 KaTeX strict로 파싱해 오류 0건 확인."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-21
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

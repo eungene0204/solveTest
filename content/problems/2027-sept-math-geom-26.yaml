@@ -1,0 +1,67 @@
+exam: { year: 2027, kind: sept, subject: math-geom, part: elective }
+number: 26
+paperType: odd
+paperPage: 18
+paperCrop: [0.503, 0.1288, 0.908, 0.4039]
+problem:
+  passage: 2027-sept-math-geom-26
+  passageOnly: true
+  body: |-
+    그림과 같이 밑면의 지름의 길이가 $6$, 높이가 $3$인 원기둥이 있다. 선분 AB는 이 원기둥의 한 밑면의 지름이고, C, D는 다른 밑면의 둘레 위의 서로 다른 두 점이다. $\overline{\mathrm{BC}}=3$, $\overline{\mathrm{CD}}=2\sqrt6$일 때, 삼각형 ABD의 넓이는? [3점]
+  choices: ["$3\\sqrt{13}$", "$3\\sqrt{14}$", "$3\\sqrt{15}$", "$12$", "$3\\sqrt{17}$"]
+format: choice
+answer:
+  value: "$3\\sqrt{17}$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - { label: "삼수선의 정리", course2015: 기하, course2022: 기하 }
+hint: |-
+  $\overline{\mathrm{BC}}$가 원기둥의 높이와 같다. C는 어디에 있을까?
+firstIdea: |-
+  C는 B 바로 위의 점이다. D에서 윗면 위의 지름(AB 바로 위의 선분)까지의 거리를 구하고 삼수선의 정리로 D에서 AB까지의 거리를 구한다.
+steps:
+  - title: "C의 위치"
+    body: |-
+      두 밑면 사이의 거리가 $3$이고 $\overline{\mathrm{BC}}=3$이므로 C는 B에서 밑면에 수직으로 올린 점이다. 윗면에서 A, B 바로 위의 점을 각각 A$'$, C로 보면 A$'$C는 윗면의 지름이다.
+    why: |-
+      두 밑면 위의 점 사이 거리는 높이 $3$ 이상이고, 같을 때는 수직인 경우뿐이다.
+  - title: "D에서 지름까지의 거리"
+    body: |-
+      $\angle\mathrm{A'DC}=\dfrac\pi2$이므로 $\overline{\mathrm{A'D}}=\sqrt{36-24}=2\sqrt3$이고, D에서 A$'$C까지의 거리를 $h$라 하면
+      $$
+      h=\frac{2\sqrt3\times2\sqrt6}6=2\sqrt2
+      $$
+    why: |-
+      지름에 대한 원주각은 직각이다. 직각삼각형의 넓이를 두 가지로 나타낸다.
+  - title: "D에서 AB까지의 거리"
+    body: |-
+      D에서 A$'$C에 내린 수선의 발을 H, H에서 AB에 내린 수선의 발을 K라 하면 $\overline{\mathrm{HK}}=3$이고 삼수선의 정리에 의해 DK$\perp$AB. $\overline{\mathrm{DK}}=\sqrt{8+9}=\sqrt{17}$.
+    why: |-
+      DH는 윗면 위에서 A$'$C와 수직이고, HK는 윗면과 수직이므로 DK는 AB와 수직이다.
+  - title: "넓이"
+    body: |-
+      $\dfrac12\times6\times\sqrt{17}=3\sqrt{17}$. 정답은 ⑤.
+    why: |-
+      밑변 AB$=6$, 높이 DK$=\sqrt{17}$.
+pitfalls:
+  - |-
+    D에서 AB까지의 거리를 윗면 위의 거리 $2\sqrt2$로 두어 $6\sqrt2$로 계산하는 실수. 높이 $3$을 함께 고려해야 한다.
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-21
+    note: "평가원이 게시한 2027학년도 9월 모의평가 수학 정답표 PDF의 텍스트 레이어에서 기하 열의 정답·배점을 읽어 번호별로 YAML과 기계 대조해 24/24 일치 확인(세 선택과목 합계). 작성자가 전 문항을 정답표와 별개로 다시 계산(4점 문항은 파이썬 전수 탐색·수치 계산)해 같은 값을 얻음. 가채점 정답표 기준이며 확정 정답 발표 후 재대조가 필요하다."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-21
+    note: "기하 8문항의 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 정답과 풀이 단계를 파이썬으로 다시 계산함. 지적(상자 밖 질문 문장을 after로 이동, KaTeX 프라임 이스케이프·\\beta 제어문자 오류, 단계 정의 문구·근거 보강)을 고친 뒤 24문항 수식을 KaTeX strict로 파싱해 오류 0건 확인."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-21
+    note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개
