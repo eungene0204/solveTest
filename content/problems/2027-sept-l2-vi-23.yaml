@@ -1,0 +1,78 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 23
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.267, 0.908, 0.5084]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?
+  conditions:
+  - "A: Tuấn ơi! \\_\\_\\_\\_?"
+  - "B: Tớ sẽ đi vào cuối tháng 10."
+  - "A: \\_\\_\\_\\_?"
+  - "B: Khoảng một tuần."
+  - "A: \\_\\_\\_\\_?"
+  - "B: Tớ sẽ đi bằng máy bay."
+  - <보기> a. Cậu sẽ đi bằng gì  b. Cậu định đi trong bao lâu  c. Bao giờ cậu đi Nha Trang
+  passage: 2027-sept-l2-vi-23
+  passageOnly: true
+  choices:
+  - a-b-c
+  - a-c-b
+  - b-a-c
+  - c-a-b
+  - c-b-a
+format: choice
+answer:
+  choice: 5
+  value: c-b-a
+status: published
+difficulty: basic
+concepts:
+- label: 여행 계획 묻기
+  course2015: 베트남어Ⅰ
+hint: 대답 세 개가 각각 시점, 기간, 수단 중 무엇인지 먼저 표시해 보자.
+translation: |-
+  A: 뚜언! \_\_\_\_?
+
+  B: 10월 말에 갈 거야.
+
+  A: \_\_\_\_?
+
+  B: 일주일쯤.
+
+  A: \_\_\_\_?
+
+  B: 비행기로 갈 거야.
+firstIdea: B의 대답을 기준으로 거꾸로 질문을 고른다.
+steps:
+- title: 첫 빈칸
+  body: cuối tháng 10(10월 말)은 시점이므로 c. Bao giờ(언제)가 맞는다.
+  why: Bao giờ는 때를 묻는다.
+- title: 둘째·셋째
+  body: một tuần(일주일)은 기간이므로 b, máy bay(비행기)는 수단이므로 a이다.
+  why: bao lâu는 ‘얼마 동안’, bằng gì는 ‘무엇으로’이다.
+- title: 답 고르기
+  body: c-b-a이므로 답은 ⑤이다.
+  why: 대답과 질문의 종류가 하나씩 대응한다.
+pitfalls:
+- bao lâu(얼마 동안)와 bao giờ(언제)가 비슷하다. 뒤 낱말 lâu(오래)와 giờ(때)를 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 베트남어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표(아랍어는 글자 순서가 뒤집혀 눈 대조)를 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

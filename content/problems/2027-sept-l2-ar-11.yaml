@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.1319, 0.497, 0.2621]
+problem:
+  body: 대화의 내용으로 보아 B가 이용할 교통수단은? [1점]
+  conditions:
+  - "A: كَيْفَ سَتُسَافِرُ إِلَى بُوسَانَ؟"
+  - "B: سَأُسَافِرُ إِلَيْهَا بِالطَّائِرَةِ."
+  passage: 2027-sept-l2-ar-11
+  passageOnly: true
+  choices:
+  - 배 그림
+  - 택시 그림
+  - 버스 그림
+  - 기차 그림
+  - 비행기 그림
+format: choice
+answer:
+  choice: 5
+  value: 비행기 그림
+status: published
+difficulty: basic
+concepts:
+- label: 교통수단
+  course2015: 아랍어Ⅰ
+hint: B의 대답에서 전치사 بِ 뒤에 붙은 낱말이 수단을 나타낸다. 그 낱말의 어근이 어떤 동작인지 떠올려 보자.
+translation: |-
+  A: 부산에 어떻게 갈 거야?
+
+  B: \_\_\_\_(으)로 갈 거야.
+firstIdea: بِالطَّائِرَةِ에서 전치사와 관사를 떼면 낱말이 드러난다. 어근 ط-ي-ر의 뜻을 생각한다.
+steps:
+- title: 낱말 분석
+  body: بِالطَّائِرَةِ는 بِ(~으로) + الطَّائِرَةِ(비행기)이다.
+  why: طَارَ는 ‘날다’이고 طَائِرَةٌ은 ‘나는 것’, 곧 비행기이다.
+- title: 답 고르기
+  body: 비행기 그림인 ⑤가 답이다.
+  why: 배는 سَفِينَةٌ, 버스는 حَافِلَةٌ, 기차는 قِطَارٌ이다.
+pitfalls:
+- قِطَارٌ(기차)과 طَائِرَةٌ(비행기)은 둘 다 ط가 있어 헷갈릴 수 있다. 첫 글자를 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 아랍어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표(아랍어는 글자 순서가 뒤집혀 눈 대조)를 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

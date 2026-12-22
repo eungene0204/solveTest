@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.2866, 0.497, 0.4294]
+problem:
+  body: 대화의 내용으로 보아 이집트 대박물관의 개관 시각은?
+  conditions:
+  - "A: مَتَى يَفْتَحُ الْمَتْحَفُ الْمِصْرِيُّ الْكَبِيرُ أَبْوَابَهُ؟"
+  - "B: فِي السَّاعَةِ التَّاسِعَةِ صَبَاحًا."
+  passage: 2027-sept-l2-ar-12
+  passageOnly: true
+  choices:
+  - 시계 8시 30분
+  - 시계 9시 정각
+  - 시계 9시 30분
+  - 시계 10시 정각
+  - 시계 10시 30분
+format: choice
+answer:
+  choice: 2
+  value: 시계 9시 정각
+status: published
+difficulty: standard
+concepts:
+- label: 시각 표현
+  course2015: 아랍어Ⅰ
+hint: 시각은 서수로 말한다. التَّاسِعَةِ가 몇 번째를 뜻하는지 어근의 수를 찾아보자.
+translation: |-
+  A: 이집트 대박물관은 언제 문을 여니?
+
+  B: 아침 \_\_\_\_ 시에.
+firstIdea: 서수는 기수의 어근에서 만든다. ت-س-ع가 어떤 수인지 확인하고, 분을 나타내는 말이 덧붙었는지 본다.
+steps:
+- title: 서수 읽기
+  body: التَّاسِعَةِ는 تِسْعَةٌ(9)에서 온 서수 ‘아홉 번째’이다.
+  why: 시각에서는 السَّاعَةُ에 맞춰 여성형 서수를 쓴다.
+- title: 답 고르기
+  body: 30분을 뜻하는 وَالنِّصْفُ 같은 말이 없으므로 9시 정각이다. 답은 ②이다.
+  why: صَبَاحًا는 ‘아침에’이다.
+pitfalls:
+- السَّابِعَةُ(7시), التَّاسِعَةُ(9시)는 글자가 비슷하다. ت와 س, ع의 순서를 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 아랍어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표(아랍어는 글자 순서가 뒤집혀 눈 대조)를 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,72 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 18
+paperType: shared
+paperPage: 2
+paperCrop: [0.508, 0.6078, 0.908, 0.9028]
+problem:
+  body: 일정표의 내용으로 보아 فَرِيدٌ이 할 일을 <보기>에서 찾아 순서대로 바르게 배열한 것은?
+  conditions:
+  - 일정표 جَدْوَلُ فَرِيدٍ
+  - ١٠:٠٠ اَلدِّرَاسَةُ فِي الْبَيْتِ
+  - ١٦:٠٠ كُرَةُ الْقَدَمِ مَعَ الْأَصْدِقَاءِ
+  - ٢٠:٠٠ اَلْعَشَاءُ مَعَ الْأُسْرَةِ
+  - <보기> (a) 축구하는 그림  (b) 공부하는 그림  (c) 가족이 식사하는 그림
+  passage: 2027-sept-l2-ar-18
+  passageOnly: true
+  choices:
+  - (a)-(b)-(c)
+  - (a)-(c)-(b)
+  - (b)-(a)-(c)
+  - (b)-(c)-(a)
+  - (c)-(a)-(b)
+format: choice
+answer:
+  choice: 3
+  value: (b)-(a)-(c)
+status: published
+difficulty: standard
+concepts:
+- label: 하루 일과
+  course2015: 아랍어Ⅰ
+hint: 시각 순서대로 일정의 낱말을 읽고 각각 어떤 그림인지 짝지어 보자.
+translation: |-
+  파리드의 일정표
+
+  10:00 \_\_\_\_
+
+  16:00 \_\_\_\_
+
+  20:00 \_\_\_\_
+firstIdea: 아랍 숫자로 된 시각을 먼저 읽어 순서를 확인한 뒤, 일정 낱말을 그림과 맞춘다.
+steps:
+- title: 10시와 16시
+  body: 10시의 اَلدِّرَاسَةُ(공부)는 (b), 16시의 كُرَةُ الْقَدَمِ(축구)는 (a)이다.
+  why: كُرَةٌ는 공, قَدَمٌ은 발이다.
+- title: 20시
+  body: اَلْعَشَاءُ(저녁 식사)는 (c)이다.
+  why: مَعَ الْأُسْرَةِ는 ‘가족과 함께’이다.
+- title: 답 고르기
+  body: (b)-(a)-(c)이므로 답은 ③이다.
+  why: 일정표는 위에서 아래로 시각이 늦어진다.
+pitfalls:
+- ١٦(16시)을 ٦(6시)로 읽으면 순서가 바뀐다. 왼쪽의 ١까지 읽는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 아랍어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표(아랍어는 글자 순서가 뒤집혀 눈 대조)를 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

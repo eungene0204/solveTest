@@ -1,0 +1,67 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 19
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.2862, 0.497, 0.5571]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - 어머니와 아들이 식사하는 그림
+  - Con thấy món này thế nào?
+  - \_\_\_\_, mẹ ạ.
+  - <보기> a. Túi cà phê đó to  b. Món này hơi ngọt  c. Con thấy rất ngon  d. Đũa của mẹ khá tốt
+  passage: 2027-sept-l2-vi-19
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: basic
+concepts:
+- label: 음식 감상 말하기
+  course2015: 베트남어Ⅰ
+hint: 엄마가 묻는 것은 món(음식)이다. 음식의 평가가 아닌 것을 골라내 보자.
+translation: |-
+  이 음식 어떠니?
+
+  \_\_\_\_, 엄마.
+firstIdea: thế nào?(어때?)에 맞는 대답은 그 음식에 대한 의견이다.
+steps:
+- title: 질문 확인
+  body: Con thấy món này thế nào는 ‘이 요리 어떠니?’이다.
+  why: thấy는 ‘~라고 느끼다’이다.
+- title: 보기 판단
+  body: b(좀 달아요)와 c(아주 맛있어요)는 음식 평가이고, a(그 커피 봉지는 커요), d(젓가락이 좋아요)는 아니다.
+  why: ngọt은 단맛, ngon은 맛있음이다.
+- title: 답 고르기
+  body: b, c인 ③이 답이다.
+  why: 두 평가는 서로 다르지만 모두 가능한 대답이다.
+pitfalls:
+- hơi ngọt(좀 달다)를 부정적인 말로 보고 b를 빼기 쉽다. 아쉬운 점을 말해도 thế nào?(어때?)에 대한 대답이 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 베트남어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표(아랍어는 글자 순서가 뒤집혀 눈 대조)를 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 실수 설명 교체."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.6295, 0.497, 0.7422]
+problem:
+  body: 밑줄 친 부분을 아라비아 숫자로 바르게 표기한 것은? [1점]
+  conditions:
+  - "토마토 상자 위의 가격표: طماطم ⟪٣٠⟫ جنيها"
+  passage: 2027-sept-l2-ar-4
+  passageOnly: true
+  choices:
+  - "30"
+  - "41"
+  - "52"
+  - "69"
+  - "75"
+format: choice
+answer:
+  choice: 1
+  value: "30"
+status: published
+difficulty: basic
+concepts:
+- label: 아랍 숫자
+  course2015: 아랍어Ⅰ
+hint: 아랍 문자에서 쓰는 숫자 모양을 떠올려 보자. 점처럼 생긴 숫자가 무엇인지가 핵심이다.
+translation: 토마토 \_\_\_\_ 파운드.
+firstIdea: 아랍 숫자는 글자와 달리 왼쪽에서 오른쪽으로 읽는다. 두 숫자를 하나씩 바꾼다.
+steps:
+- title: 숫자 읽기
+  body: 왼쪽의 ٣은 3, 오른쪽의 ٠(점)은 0이다.
+  why: ٠은 점 모양이어서 마침표와 헷갈리기 쉽지만 숫자 0이다.
+- title: 답 고르기
+  body: 두 자리를 왼쪽부터 이으면 30이므로 답은 ①이다.
+  why: 숫자는 글의 방향과 상관없이 큰 자리가 왼쪽에 온다.
+pitfalls:
+- ٣(3)과 ٢(2)는 위쪽 톱니 수가 다르다. 톱니가 두 번 꺾이면 3이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 아랍어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표(아랍어는 글자 순서가 뒤집혀 눈 대조)를 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

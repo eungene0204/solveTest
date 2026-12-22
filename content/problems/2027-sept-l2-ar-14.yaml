@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 14
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.6505, 0.497, 0.9028]
+problem:
+  body: 일기 예보로 보아 صَنْعَاءُ의 현재 날씨는? [1점]
+  conditions:
+  - "진행자: اَلْجَوُّ مُمْطِرٌ فِي صَنْعَاءَ الْآنَ."
+  - "예보판: صَنْعَاءُ مُمْطِرٌ 26℃ / اَلرِّيَاضُ غَائِمٌ 39℃ / اَلدَّوْحَةُ مُشْمِسٌ 42℃"
+  passage: 2027-sept-l2-ar-14
+  passageOnly: true
+  choices:
+  - 비 그림
+  - 해 그림
+  - 구름 그림
+  - 눈사람 그림
+  - 해와 구름 그림
+format: choice
+answer:
+  choice: 1
+  value: 비 그림
+status: published
+difficulty: basic
+concepts:
+- label: 날씨
+  course2015: 아랍어Ⅰ
+hint: 세 도시 가운데 문제에서 묻는 도시의 날씨 낱말만 찾아, 그 어근이 무엇을 뜻하는지 생각해 보자.
+translation: |-
+  진행자: 지금 사나의 날씨는 \_\_\_\_.
+
+  예보판: 사나 26℃ / 리야드 39℃ / 도하 42℃
+firstIdea: صَنْعَاءُ 옆의 형용사는 مُمْطِرٌ이다. 어근 م-ط-ر의 뜻을 떠올린다.
+steps:
+- title: 도시 찾기
+  body: صَنْعَاءُ(사나) 줄과 진행자의 말에 모두 مُمْطِرٌ이 적혀 있다.
+  why: 리야드와 도하의 날씨는 묻지 않았다.
+- title: 답 고르기
+  body: مَطَرٌ는 ‘비’이므로 مُمْطِرٌ은 ‘비가 오는’이다. 비 그림인 ①이 답이다.
+  why: مُشْمِسٌ은 맑음, غَائِمٌ은 흐림이다.
+pitfalls:
+- 기온이 가장 낮다고 눈 그림을 고르면 안 된다. 26℃는 눈이 올 기온이 아니고 날씨 낱말이 따로 있다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 아랍어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표(아랍어는 글자 순서가 뒤집혀 눈 대조)를 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개
