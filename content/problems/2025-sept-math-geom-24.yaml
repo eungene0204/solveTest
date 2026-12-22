@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-geom
+  part: elective
+number: 24
+paperType: odd
+paperPage: 17
+paperCrop: [ 0.515, 0.189, 0.915, 0.2707 ]
+problem:
+  passage: 2025-sept-math-geom-24
+  passageOnly: true
+  body: 타원 $\dfrac{x^2}{4^2}+\dfrac{y^2}{b^2}=1$의 두 초점 사이의 거리가 $6$일 때, $b^2$의 값은? (단, $0<b<4$) [3점]
+  choices:
+    - $4$
+    - $5$
+    - $6$
+    - $7$
+    - $8$
+format: choice
+answer:
+  value: $7$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 타원의 초점
+    course2015: 기하
+    course2022: 기하
+hint: 초점 사이의 거리에서 초점의 좌표를 먼저 정하자.
+firstIdea: 장축이 $x$축이므로 $c^2=4^2-b^2$을 쓴다.
+steps:
+  - title: 초점을 구한다
+    body: 두 초점 사이의 거리 $2c=6$이므로 $c=3$이다.
+    why: 초점은 $(\pm c,0)$이다.
+  - title: 관계식을 쓴다
+    body: $b^2=16-9=7$이다.
+    why: 타원에서 $c^2=a^2-b^2$이다.
+pitfalls:
+  - $c=6$으로 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

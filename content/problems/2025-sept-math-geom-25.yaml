@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-geom
+  part: elective
+number: 25
+paperType: odd
+paperPage: 18
+paperCrop: [ 0.095, 0.1224, 0.49, 0.2277 ]
+problem:
+  passage: 2025-sept-math-geom-25
+  passageOnly: true
+  body: 좌표공간의 서로 다른 두 점 $\mathrm{A}(a,b,-5)$, $\mathrm{B}(-8,6,c)$에 대하여 선분 $\mathrm{AB}$의 중점이 $zx$평면 위에 있고, 선분 $\mathrm{AB}$를 $1:2$로 내분하는 점이 $y$축 위에 있을 때, $a+b+c$의 값은? [3점]
+  choices:
+    - $-8$
+    - $-4$
+    - $0$
+    - $4$
+    - $8$
+format: choice
+answer:
+  value: $8$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 공간좌표와 내분점
+    course2015: 기하
+    course2022: 기하
+hint: $zx$평면과 $y$축 위의 점은 어떤 좌표가 $0$인지 정리하자.
+firstIdea: 중점의 $y$좌표, 내분점의 $x$좌표와 $z$좌표가 각각 $0$이다.
+steps:
+  - title: 중점 조건
+    body: $\dfrac{b+6}{2}=0$에서 $b=-6$이다.
+    why: $zx$평면에서는 $y=0$이다.
+  - title: 내분점 조건
+    body: 내분점의 $x$좌표 $\dfrac{-8+2a}{3}=0$, $z$좌표 $\dfrac{c-10}{3}=0$에서 $a=4$, $c=10$이다. 따라서 $a+b+c=8$이다.
+    why: $y$축 위의 점은 $x=z=0$이다.
+pitfalls:
+  - $1:2$ 내분에서 $\mathrm{A}$에 곱하는 수는 $2$이다. 비를 거꾸로 곱하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

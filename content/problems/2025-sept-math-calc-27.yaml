@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-calc
+  part: elective
+number: 27
+paperType: odd
+paperPage: 15
+paperCrop: [ 0.095, 0.1226, 0.49, 0.2698 ]
+problem:
+  passage: 2025-sept-math-calc-27
+  passageOnly: true
+  body: 실수 전체의 집합에서 미분가능한 함수 $f(x)$가 모든 실수 $x$에 대하여 $f(x)+f\left(\dfrac12\sin x\right)=\sin x$를 만족시킬 때, $f'(\pi)$의 값은? [3점]
+  choices:
+    - $-\frac56$
+    - $-\frac23$
+    - $-\frac12$
+    - $-\frac13$
+    - $-\frac16$
+format: choice
+answer:
+  value: $-\frac23$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 합성함수의 미분법
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 양변을 미분한 식에서 $x=\pi$를 넣으면 무엇이 더 필요해지는지 보자.
+firstIdea: $\sin\pi=0$이므로 $f'(0)$이 필요하다. $x=0$을 먼저 대입한다.
+steps:
+  - title: 미분한다
+    body: $f'(x)+f'\left(\dfrac12\sin x\right)\cdot\dfrac12\cos x=\cos x$이다.
+    why: 합성함수의 미분법을 쓴다.
+  - title: x=0에서 구한다
+    body: $f'(0)+\dfrac12f'(0)=1$에서 $f'(0)=\dfrac23$이다.
+    why: $\dfrac12\sin0=0$이다.
+  - title: x=π에서 구한다
+    body: $f'(\pi)-\dfrac12f'(0)=-1$이므로 $f'(\pi)=-\dfrac23$이다.
+    why: $\sin\pi=0$, $\cos\pi=-1$이다.
+pitfalls:
+  - 합성함수 안의 $\dfrac12\cos x$를 곱하는 것을 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

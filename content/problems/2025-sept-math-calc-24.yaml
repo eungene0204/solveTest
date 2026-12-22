@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-calc
+  part: elective
+number: 24
+paperType: odd
+paperPage: 13
+paperCrop: [ 0.515, 0.1821, 0.915, 0.321 ]
+problem:
+  passage: 2025-sept-math-calc-24
+  passageOnly: true
+  body: 양의 실수 전체의 집합에서 정의된 미분가능한 함수 $f(x)$가 있다. 양수 $t$에 대하여 곡선 $y=f(x)$ 위의 점 $(t,f(t))$에서의 접선의 기울기는 $\dfrac1t+4e^{2t}$이다. $f(1)=2e^2+1$일 때, $f(e)$의 값은? [3점]
+  choices:
+    - $2e^{2e}-1$
+    - $2e^{2e}$
+    - $2e^{2e}+1$
+    - $2e^{2e}+2$
+    - $2e^{2e}+3$
+format: choice
+answer:
+  value: $2e^{2e}+2$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 부정적분
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 접선의 기울기가 무엇을 나타내는지 생각해 보자.
+firstIdea: 기울기는 $f'(t)$이므로 적분해서 $f$를 구하고 주어진 함숫값으로 적분상수를 정한다.
+steps:
+  - title: 적분한다
+    body: $f(x)=\ln x+2e^{2x}+C$이다.
+    why: $x>0$이므로 $\dfrac1x$의 부정적분은 $\ln x$이다.
+  - title: 상수를 정한다
+    body: $f(1)=2e^2+C=2e^2+1$에서 $C=1$이다. 따라서 $f(e)=2e^{2e}+2$이다.
+    why: $\ln e=1$이다.
+pitfalls:
+  - $4e^{2x}$의 적분에서 $\dfrac12$을 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

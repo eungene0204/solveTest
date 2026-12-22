@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-prob
+  part: elective
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [ 0.095, 0.1229, 0.49, 0.2228 ]
+problem:
+  passage: 2025-sept-math-prob-25
+  passageOnly: true
+  body: $1$부터 $11$까지의 자연수 중에서 임의로 서로 다른 $2$개의 수를 선택한다. 선택한 $2$개의 수 중 적어도 하나가 $7$ 이상의 홀수일 확률은? [3점]
+  choices:
+    - $\frac{23}{55}$
+    - $\frac{24}{55}$
+    - $\frac5{11}$
+    - $\frac{26}{55}$
+    - $\frac{27}{55}$
+format: choice
+answer:
+  value: $\frac{27}{55}$
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+  - label: 여사건의 확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "'적어도 하나'의 반대 경우가 무엇인지 적어 보자."
+firstIdea: $7$ 이상의 홀수를 하나도 고르지 않는 경우를 세어 전체에서 뺀다.
+steps:
+  - title: 여사건을 센다
+    body: $7$ 이상의 홀수는 $7,9,11$의 $3$개이므로 나머지 $8$개에서 $2$개를 고르는 ${}_8\mathrm{C}_2=28$가지가 여사건이다.
+    why: "'하나도 없다'가 '적어도 하나'의 여사건이다."
+  - title: 전체에서 뺀다
+    body: $1-\dfrac{28}{{}_{11}\mathrm{C}_2}=1-\dfrac{28}{55}=\dfrac{27}{55}$이다.
+    why: 모든 두 수의 선택은 같은 정도로 일어난다.
+pitfalls:
+  - "'$7$ 이상의 수'와 '$7$ 이상의 홀수'를 혼동해 $8,10$까지 넣지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

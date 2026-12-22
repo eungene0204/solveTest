@@ -1,0 +1,36 @@
+# 2025학년도 9월 모의평가 남은 과목 작업 진행
+
+사용자 요청(2026-12-23): 이 회차에서 올리지 못한 문제를 올린다. `/clear` 시점을 알려 준다. 배포는 요청받지 않았다.
+
+이미 공개(2026-12-02~04): 수학 공통 22, 국어 공통 34, 영어 45.
+
+## 남은 묶음(한 묶음이 끝나면 커밋하고 `/clear`를 알린다)
+
+- [ ] 수학 선택 24
+- [ ] 국어 선택 22(화법과 작문 35~45, 언어와 매체 35~45)
+- [ ] 한국사 20
+- [ ] 사탐 180
+- [ ] 과탐 160
+- [ ] 직탐 120
+- [ ] 제2외국어/한문 270
+
+## 원자료
+
+평가원 게시판(`boardID=1500236`) 공식 파일. `https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=<값>`
+
+| 영역 | 문제지 | 정답표 |
+| --- | --- | --- |
+| 국어 | 19d62f3be60c1dd89286e2dc67583aa3 | ea80b7dc05e6b3b418a6334c35f1c8a9 |
+| 수학 | 5405c74ad20839ea1325618e3aabc11e | 4e53fae88f6adce63d741bf9f7281889 |
+| 한국사 | 65d611ad56d611e1a61a3518bd837df5 | 3e1d1cc7e8c3b29e8515277b12d436bd |
+| 사탐(zip) | 9ca38b28485d480bdab7594004a70cc1 | 4fb597bfddc301fa639d7e8607f870cd |
+| 과탐(zip) | f15b06890789d50d943dc0aed98678b0 | c8e13bc92cdd95520a67d71f738e1d48 |
+| 직탐(zip) | f2edd3aeecc0ccd652fd1bdbfaada068 | 6dc0aea838fc0c094204e4b1d72bd698 |
+| 제2외국어(zip) | 0e9338c019edf2eb3d797c6764d3427f | b918182bb85698fe790c1833db4c6f38 |
+
+받은 파일은 `.cache/papers/2025-sept-<과목>.pdf`, `-ans.pdf`에 둔다.
+
+## 작업 방법
+
+- 6월 작업 절차 `.cache/june25r/README.md`와 같다. 수학 선택의 스크립트는 `.cache/sept25m/`(`skel`·`trim`·`parse`·`gen`·`tile`).
+- 같은 저장소에서 다른 세션이 2025학년도 6월 사탐 등을 작업 중이다. `git add`는 `2025-sept` 파일만 하고 `src/lib/exams.ts`는 내 블록만 스테이징한다. 빌드 검증은 `git write-tree` → 임시 `git worktree`(node_modules는 `cp -Rc`)에서 한다(`docs/june2025-progress.md` 주의 절).

@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-prob
+  part: elective
+number: 30
+paperType: odd
+paperPage: 12
+paperCrop: [ 0.515, 0.1224, 0.915, 0.264 ]
+problem:
+  passage: 2025-sept-math-prob-30
+  passageOnly: true
+  body: 흰 공 $4$개와 검은 공 $4$개를 세 명의 학생 $\mathrm{A},\mathrm{B},\mathrm{C}$에게 다음 규칙에 따라 남김없이 나누어 주는 경우의 수를 구하시오. (단, 같은 색 공끼리는 서로 구별하지 않고, 공을 받지 못하는 학생이 있을 수 있다.) (가) 학생 $\mathrm{A}$가 받는 공의 개수는 $0$ 이상 $2$ 이하이다. (나) 학생 $\mathrm{B}$가 받는 공의 개수는 $2$ 이상이다. [4점]
+format: short
+answer:
+  value: "93"
+status: published
+difficulty: hard
+concepts:
+  - label: 중복조합
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 먼저 $\mathrm{A}$가 받는 흰 공과 검은 공의 수를 고정하자.
+firstIdea: $\mathrm{A}$의 몫을 정하면 남은 공을 $\mathrm{B}$, $\mathrm{C}$가 나눈다. 이때 $\mathrm{B}$가 $1$개 이하로 받는 경우만 빼면 된다.
+steps:
+  - title: A를 고정한 경우를 센다
+    body: $\mathrm{A}$가 흰 공 $i$개, 검은 공 $j$개를 받으면 $\mathrm{B}$가 받는 방법은 $(5-i)(5-j)$가지이고, 총 $1$개 이하인 $3$가지를 빼면 $(5-i)(5-j)-3$이다.
+    why: 남는 것은 모두 $\mathrm{C}$가 받으므로 $\mathrm{B}$의 몫만 정하면 된다.
+  - title: 가능한 (i, j)를 모은다
+    body: $i+j\le2$인 경우는 $(0,0)$이 $22$, $(1,0),(0,1)$이 각각 $17$, $(2,0),(0,2)$가 각각 $12$, $(1,1)$이 $13$이다.
+    why: $\mathrm{A}$의 공은 합해서 $2$개 이하이다.
+  - title: 더한다
+    body: $22+34+24+13=93$이다.
+    why: 경우가 서로 겹치지 않는다.
+pitfalls:
+  - 공의 색을 무시하고 개수만 세면 안 된다. 색마다 따로 나눈다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설과 정답표를 보지 않고 문항 크롭만으로 재풀이. 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

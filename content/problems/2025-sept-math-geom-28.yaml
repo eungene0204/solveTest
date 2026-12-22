@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-geom
+  part: elective
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [ 0.515, 0.1201, 0.915, 0.5598 ]
+problem:
+  passage: 2025-sept-math-geom-28
+  passageOnly: true
+  body: 좌표공간에 두 점 $\mathrm{A}(a,0,0)$, $\mathrm{B}(0,10\sqrt2,0)$과 구 $S:x^2+y^2+z^2=100$이 있다. $\angle\mathrm{APO}=\dfrac{\pi}{2}$인 구 $S$ 위의 모든 점 $\mathrm{P}$가 나타내는 도형을 $C_1$, $\angle\mathrm{BQO}=\dfrac{\pi}{2}$인 구 $S$ 위의 모든 점 $\mathrm{Q}$가 나타내는 도형을 $C_2$라 하자. $C_1$과 $C_2$가 서로 다른 두 점 $\mathrm{N_1}$, $\mathrm{N_2}$에서 만나고 $\cos(\angle\mathrm{N_1ON_2})=\dfrac35$일 때, $a$의 값은? (단, $a>10\sqrt2$이고, $\mathrm{O}$는 원점이다.) [4점]
+  choices:
+    - $\frac{10}{3}\sqrt{30}$
+    - $\frac{15}{4}\sqrt{30}$
+    - $\frac{25}{6}\sqrt{30}$
+    - $\frac{55}{12}\sqrt{30}$
+    - $5\sqrt{30}$
+format: choice
+answer:
+  value: $\frac{10}{3}\sqrt{30}$
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: 구와 평면의 교선, 벡터의 내적
+    course2015: 기하
+    course2022: 기하
+hint: 직각 조건을 내적으로 써서 점 $\mathrm{P}$의 좌표에 대한 식을 만들어 보자.
+firstIdea: 두 도형은 각각 좌표평면에 평행한 평면 위의 원이다. 교점의 좌표를 문자로 두고 내적을 계산한다.
+steps:
+  - title: 두 평면을 찾는다
+    body: $\overrightarrow{\mathrm{PA}}\cdot\overrightarrow{\mathrm{PO}}=0$에서 $|\mathrm{P}|^2=ax$이므로 $C_1$은 평면 $x=\dfrac{100}{a}$ 위에 있다. 같은 방법으로 $C_2$는 평면 $y=5\sqrt2$ 위에 있다.
+    why: 구 위의 점은 $x^2+y^2+z^2=100$이다.
+  - title: 교점을 나타낸다
+    body: $t=\dfrac{100}{a}$라 하면 교점은 $(t,5\sqrt2,\pm z)$이고 $z^2=50-t^2$이다.
+    why: 두 평면과 구를 동시에 만족시킨다.
+  - title: 코사인을 계산한다
+    body: $\cos\theta=\dfrac{t^2+50-z^2}{100}=\dfrac{t^2}{50}=\dfrac35$에서 $t=\sqrt{30}$이다. 따라서 $a=\dfrac{100}{\sqrt{30}}=\dfrac{10}{3}\sqrt{30}$이다.
+    why: $|\overrightarrow{\mathrm{ON_1}}|=|\overrightarrow{\mathrm{ON_2}}|=10$이다.
+pitfalls:
+  - 두 교점은 $z$좌표의 부호만 다르므로 내적에서 $z^2$ 항이 음수가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설과 정답표를 보지 않고 문항 크롭만으로 재풀이. 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

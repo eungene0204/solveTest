@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-geom
+  part: elective
+number: 27
+paperType: odd
+paperPage: 19
+paperCrop: [ 0.095, 0.1229, 0.49, 0.4947 ]
+problem:
+  passage: 2025-sept-math-geom-27
+  passageOnly: true
+  body: 그림과 같이 한 변의 길이가 각각 $4$, $6$인 두 정사각형 $\mathrm{ABCD}$, $\mathrm{EFGH}$를 밑면으로 하고 $\overline{\mathrm{AE}}=\overline{\mathrm{BF}}=\overline{\mathrm{CG}}=\overline{\mathrm{DH}}$인 사각뿔대 $\mathrm{ABCD}-\mathrm{EFGH}$가 있다. 사각뿔대 $\mathrm{ABCD}-\mathrm{EFGH}$의 높이가 $\sqrt{14}$일 때, 사각형 $\mathrm{AEHD}$의 평면 $\mathrm{BFGC}$ 위로의 정사영의 넓이는? [3점]
+  choices:
+    - $\frac{10}{3}\sqrt{15}$
+    - $\frac{11}{3}\sqrt{15}$
+    - $4\sqrt{15}$
+    - $\frac{13}{3}\sqrt{15}$
+    - $\frac{14}{3}\sqrt{15}$
+format: choice
+answer:
+  value: $\frac{13}{3}\sqrt{15}$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 정사영의 넓이
+    course2015: 기하
+    course2022: 기하
+hint: 마주 보는 두 옆면에 수직인 단면을 그려 보자.
+firstIdea: 옆면의 넓이를 구하고, 두 옆면이 이루는 각의 코사인을 단면 사다리꼴에서 구한다.
+steps:
+  - title: 옆면의 넓이
+    body: 단면에서 옆면의 높이는 $\sqrt{(\sqrt{14})^2+1^2}=\sqrt{15}$이므로 사다리꼴 $\mathrm{AEHD}$의 넓이는 $\dfrac{4+6}{2}\sqrt{15}=5\sqrt{15}$이다.
+    why: 두 밑면의 한 변의 차의 절반이 $1$이다.
+  - title: 두 평면이 이루는 각
+    body: 옆면이 연직선과 이루는 각을 $\alpha$라 하면 $\sin\alpha=\dfrac1{\sqrt{15}}$이고 두 옆면이 이루는 예각의 코사인은 $\cos2\alpha=1-\dfrac{2}{15}=\dfrac{13}{15}$이다.
+    why: 마주 보는 옆면은 연직선에 대해 대칭으로 기울어 있다.
+  - title: 정사영
+    body: $5\sqrt{15}\times\dfrac{13}{15}=\dfrac{13}{3}\sqrt{15}$이다.
+    why: 정사영의 넓이는 원래 넓이에 코사인을 곱한다.
+pitfalls:
+  - 옆면이 밑면과 이루는 각의 코사인을 그대로 곱하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

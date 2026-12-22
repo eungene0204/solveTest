@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-prob
+  part: elective
+number: 24
+paperType: odd
+paperPage: 9
+paperCrop: [ 0.515, 0.1824, 0.915, 0.3135 ]
+problem:
+  passage: 2025-sept-math-prob-24
+  passageOnly: true
+  body: 두 사건 $A$, $B$는 서로 독립이고 $\mathrm{P}(A)=\dfrac23$, $\mathrm{P}(A\cap B)=\dfrac16$일 때, $\mathrm{P}(A\cup B)$의 값은? [3점]
+  choices:
+    - $\frac34$
+    - $\frac{19}{24}$
+    - $\frac56$
+    - $\frac78$
+    - $\frac{11}{12}$
+format: choice
+answer:
+  value: $\frac34$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 독립사건의 확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 독립이라는 조건으로 모르는 $\mathrm{P}(B)$를 먼저 구하자.
+firstIdea: 독립이면 교사건의 확률이 두 확률의 곱이다. 그다음 확률의 덧셈정리를 쓴다.
+steps:
+  - title: 확률 B를 구한다
+    body: $\mathrm{P}(A\cap B)=\mathrm{P}(A)\mathrm{P}(B)$에서 $\mathrm{P}(B)=\dfrac14$이다.
+    why: $A$와 $B$가 독립이므로 곱셈으로 연결된다.
+  - title: 덧셈정리를 적용한다
+    body: $\mathrm{P}(A\cup B)=\dfrac23+\dfrac14-\dfrac16=\dfrac34$이다.
+    why: 두 사건이 겹치는 부분은 한 번만 세어야 한다.
+pitfalls:
+  - 독립사건을 배반사건으로 착각해 교사건의 확률을 빼지 않으면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

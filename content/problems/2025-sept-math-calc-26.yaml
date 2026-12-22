@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: math-calc
+  part: elective
+number: 26
+paperType: odd
+paperPage: 14
+paperCrop: [ 0.515, 0.1201, 0.915, 0.4671 ]
+problem:
+  passage: 2025-sept-math-calc-26
+  passageOnly: true
+  body: 그림과 같이 곡선 $y=2x\sqrt{x\sin x^2}$ $(0\le x\le\sqrt{\pi})$와 $x$축 및 두 직선 $x=\sqrt{\dfrac{\pi}{6}}$, $x=\sqrt{\dfrac{\pi}{2}}$로 둘러싸인 부분을 밑면으로 하는 입체도형이 있다. 이 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 반원일 때, 이 입체도형의 부피는? [3점]
+  choices:
+    - $\frac{\pi^2+6\pi}{48}$
+    - $\frac{\sqrt2\pi^2+6\pi}{48}$
+    - $\frac{\sqrt3\pi^2+6\pi}{48}$
+    - $\frac{\sqrt2\pi^2+12\pi}{48}$
+    - $\frac{\sqrt3\pi^2+12\pi}{48}$
+format: choice
+answer:
+  value: $\frac{\sqrt3\pi^2+6\pi}{48}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 정적분과 입체도형의 부피
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 단면인 반원의 지름이 무엇인지 확인하자.
+firstIdea: 반원의 넓이를 $x$의 식으로 쓰고 적분한 뒤 $x^2$을 치환한다.
+steps:
+  - title: 단면의 넓이를 구한다
+    body: 지름이 $y$이므로 넓이는 $\dfrac{\pi}{8}y^2=\dfrac{\pi}{2}x^3\sin x^2$이다.
+    why: 반지름은 $\dfrac{y}{2}$이다.
+  - title: 치환한다
+    body: $u=x^2$이라 하면 부피는 $\dfrac{\pi}{4}\displaystyle\int_{\pi/6}^{\pi/2}u\sin u\,du$이다.
+    why: $du=2x\,dx$이다.
+  - title: 부분적분한다
+    body: $\dfrac{\pi}{4}\big[-u\cos u+\sin u\big]_{\pi/6}^{\pi/2}=\dfrac{\pi}{4}\left(\dfrac12+\dfrac{\sqrt3\pi}{12}\right)=\dfrac{\sqrt3\pi^2+6\pi}{48}$이다.
+    why: 다항식과 삼각함수의 곱은 부분적분한다.
+pitfalls:
+  - $y$를 반원의 반지름으로 보면 넓이가 네 배가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 평가원 공식 수학 정답표의 해당 선택과목 열과 정답을 대조함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭과 숨은 발문·선택지를 대조하고 풀이의 계산·논리, 힌트 노출을 점검함. 지적 3건(calc-30·geom-27 발문, geom-29 함정)을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
