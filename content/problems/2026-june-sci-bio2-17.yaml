@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.6632 ]
+problem:
+  body: 다음은 어떤 진핵생물의 유전자 x와, x에서 돌연변이가 일어난 유전자 y의 발현에 대한 자료이다. ◦x와 y로부터 각각 폴리펩타이드 X와 Y가 합성된다. ◦x의 DNA 이중 가닥 중 한 가닥의 염기 서열은 ⓐ-AGCT㉠㉡CTCTCT㉡CTGC㉠AC㉡AGACTC㉠㉡TCT-ⓑ이다. ㉠과 ㉡은 각각 A, C, G, T 중 하나이고, ⓐ와 ⓑ는 각각 5′ 말단과 3′ 말단 중 하나이다. ◦X는 8개의 아미노산으로 구성된다. ◦y는 x의 전사 주형 가닥에서 연속된 2개의 동일한 염기가 1회 결실된 것이다. ◦Y는 6개의 아미노산으로 구성되고, 1개의 페닐알라닌을 가진다. ◦X와 Y의 합성은 개시 코돈 AUG에서 시작하여 종결 코돈에서 끝나며, 표는 유전 부호를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 핵산 염기 서열 변화는 고려하지 않는다.) [3점] <보기> ㄱ. ⓑ는 5′ 말단이다. ㄴ. Y는 발린을 가진다. ㄷ. X와 Y가 합성될 때 사용된 종결 코돈의 염기 서열은 같다.
+  passage: 2026-june-sci-bio2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 유전자 돌연변이와 번역
+    course2015: 생명과학Ⅱ
+hint: 개시 코돈 AUG가 만들어질 수 있는 방향·가닥과 ㉠, ㉡의 조합을 먼저 좁히고, X의 길이 8을 확인하자.
+firstIdea: AUG에 대응하는 서열은 주형이면 3′-TAC-5′, 비주형이면 5′-ATG-3′이므로, 이 세 글자를 만들 자리를 찾는 데서 시작한다.
+steps:
+  - title: 가닥과 방향
+    body: 제시된 서열을 ⓐ를 3′로 하는 주형 가닥으로 보면 3′-AGCT㉠㉡…-5′이다. ㉠=A, ㉡=C이면 3′-AGCTACCTC…에서 TAC(개시)가 생긴다. 다른 방향·가닥·염기 조합에서는 AUG에서 시작해 아미노산 8개 뒤 종결되고 Y 조건까지 만족하는 경우가 없다. 따라서 ⓐ는 3′, ⓑ는 5′이다. ㄱ은 옳다.
+    why: 전사 주형 가닥의 TAC가 mRNA의 AUG가 된다.
+  - title: X의 mRNA
+    body: 주형 3′-AGCTACCTCTCTCCTGCAACCAGACTCACTCT-5′에서 mRNA는 5′-UCG AUG GAG AGA GGA CGU UGG UCU GAG UGA GA-3′이다. 개시 코돈부터 읽으면 AUG GAG AGA GGA CGU UGG UCU GAG UGA이므로 X는 메싸이오닌-글루탐산-아르지닌-글리신-아르지닌-트립토판-세린-글루탐산(8개)이고 종결 코돈은 UGA이다.
+    why: 상보 염기로 옮기되 A는 U와 짝짓는다.
+  - title: 결실 위치
+    body: Y는 6개이고 페닐알라닌이 1개이다. 주형의 CC(mRNA의 GG)가 UGG에서 빠지면 AUG GAG AGA GGA CGU UUC UGA가 된다. Y는 메싸이오닌-글루탐산-아르지닌-글리신-아르지닌-페닐알라닌(6개)이다.
+    why: 2개가 빠지면 뒤의 해독틀이 바뀐다.
+  - title: 보기 판단
+    body: Y에는 발린이 없어 ㄴ은 틀리다. X와 Y 모두 종결 코돈이 UGA이므로 ㄷ은 옳다. 옳은 것은 ㄱ, ㄷ이다.
+    why: 두 mRNA의 마지막 코돈을 비교한다.
+pitfalls:
+  - 제시된 가닥이 항상 비주형 가닥이라고 가정하면 개시 코돈을 찾지 못한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 풂(염기·방향·가닥·2염기 결실 조합은 자작 스크립트로 전수 탐색, 해 1개). 답 ③(ㄱ, ㄷ). 이후 대조에서 등록 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일(축소본)과 대조해 크롭 범위·선택지·배점·정답을 확인하고, 해설의 사실·계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 검토. ㉠·㉡·방향·가닥·결실 위치 전수 탐색으로 해가 하나임을 확인하고 mRNA 번역을 대조. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

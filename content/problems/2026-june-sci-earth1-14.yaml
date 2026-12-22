@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6756, 0.497, 0.905 ]
+problem:
+  body: 표는 별 (가), (나), (다)의 물리량을 나타낸 것이다. 복사 에너지를 최대로 방출하는 파장(태양=1)은 (가) ㉠, (나) 1, (다) 1.2이고, 반지름(태양=1)은 (가) 10, (나) 10, (다) 12이다. (가)의 광도 계급은 Ⅴ이고 (나), (다)는 주어지지 않았다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠은 1보다 크다. ㄴ. 중심핵에서의 $\dfrac{\text{p-p 반응에 의한 에너지 생성량}}{\text{CNO 순환 반응에 의한 에너지 생성량}}$은 (가)가 태양보다 작다. ㄷ. 광도는 (가), (나), (다) 중 (다)가 가장 작다.
+  passage: 2026-june-sci-earth1-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 별의 물리량
+    course2015: 지구과학Ⅰ
+hint: 광도 계급과 반지름으로 (가)의 종류를 정하고, 최대 방출 파장은 표면 온도에 반비례한다는 것으로 광도를 비교해 보자.
+firstIdea: 광도는 $L \propto R^2T^4$이고, 빈의 변위 법칙에서 $T \propto 1/\lambda_{\max}$이다. 반지름과 파장만으로 광도를 계산할 수 있다.
+steps:
+  - title: (가)의 표면 온도
+    body: 광도 계급 Ⅴ는 주계열성이다. 주계열성은 반지름이 클수록 질량과 표면 온도가 크므로, 반지름이 태양의 10배인 (가)는 태양보다 뜨겁다. 따라서 ㉠은 1보다 작아 ㄱ은 거짓이다.
+    why: 뜨거울수록 최대 방출 파장은 짧아진다.
+  - title: 핵융합 반응
+    body: (가)는 질량이 큰 주계열성이라 중심핵 온도가 높아 CNO 순환 반응이 우세하다. 태양은 p-p 반응이 우세하므로 $\dfrac{\text{p-p}}{\text{CNO}}$ 비는 (가)가 태양보다 작다(ㄴ 참).
+    why: CNO 순환 반응은 온도에 훨씬 민감하다.
+  - title: 광도 비교
+    body: (나)는 $10^2 \times 1^4 = 100$, (다)는 $\dfrac{12^2}{1.2^4} \approx 69$배이고, (가)는 ㉠이 1보다 작으므로 100배보다 크다. (다)가 가장 작으므로 ㄷ은 참이다. 답은 ⑤이다.
+    why: 파장이 1.2배이면 온도는 $1/1.2$배이다.
+pitfalls:
+  - (다)의 반지름이 가장 크다고 광도도 가장 크다고 판단하지 않는다. 온도의 네제곱이 함께 작용한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일과 YAML의 발문 요약·선택지·정답(keys.json)을 대조하고 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

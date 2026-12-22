@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-bio1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.564, 0.908, 0.905 ]
+problem:
+  body: "사람의 유전 형질 ㉮는 1쌍의 대립유전자 A와 a에 의해, ㉯는 2쌍의 대립유전자 B와 b, D와 d에 의해 결정된다. ㉮의 유전자는 상염색체에, ㉯의 유전자는 X염색체에 있다. 표 (가)는 남자 P와 여자 Q의 세포 Ⅰ～Ⅳ의 A, B, D 유무이다. Ⅰ: ?, ×, ×. Ⅱ: ○, ○, ×. Ⅲ: ⓐ, ×, ○. Ⅳ: ×, ○, ○. (나)는 b, d의 DNA 상대량이다. Q(여): 1, ?. 자녀 1(남): 0, 1. 자녀 2(여): 1, 1. Ⅰ～Ⅳ 중 2개는 P의 세포, 2개는 Q의 세포이고, 2개는 핵상이 $2n$, 2개는 $n$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이와 교차는 고려하지 않으며, A, a, B, b, D, d 각각의 1개당 DNA 상대량은 1이다.) [3점] <보기> ㄱ. ⓐ는 ‘×’이다. ㄴ. Ⅲ은 P의 세포이다. ㄷ. Q의 ㉯의 유전자형은 BbDd이다."
+  passage: 2026-june-sci-bio1-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 상염색체와 X염색체 유전
+    course2015: 생명과학Ⅰ
+hint: 자녀 1의 b와 d의 DNA 상대량으로 X 염색체의 대립유전자 조합부터 읽고, 표 (가)의 B, D 유무가 어느 조합에서 나올 수 있는지 견줘 보자.
+firstIdea: 아들의 X 염색체는 어머니에게서 온다. 여기서 Q의 X 조합 하나가 정해지고, 딸의 값으로 P의 X 조합 후보가 좁혀진다.
+steps:
+  - title: X 조합 후보
+    body: 자녀 1(남)은 b 0, d 1이므로 Q에게서 $X^{Bd}$를 받았다. Q는 b가 1개라 다른 X는 $X^{bD}$ 또는 $X^{bd}$이다. 자녀 2(여)는 b 1, d 1이다. 가능한 경우는 (P $X^{BD}$, Q $X^{Bd}X^{bd}$), (P $X^{Bd}$, Q $X^{Bd}X^{bD}$), (P $X^{bD}$, Q는 $X^{Bd}$를 자녀 2에게 줌)이다.
+    why: 딸은 아버지의 X와 어머니의 X를 하나씩 받는다.
+  - title: 표 (가)와 맞추기
+    body: P가 $X^{BD}$인 경우 Q가 $X^{Bd}X^{bd}$라 Ⅲ(B 없음, D 있음)을 낼 사람이 없다. 나머지 두 경우 Ⅳ(B, D 있음)는 P에게서 나올 수 없어 Q의 2n 세포($X^{Bd}X^{bD}$)이며, A가 없으므로 Q는 aa이다.
+    why: 교차가 없으므로 n 세포에는 X 하나의 조합만 있다.
+  - title: 경우 확정
+    body: P가 $X^{bD}$이면 Ⅱ(B 있음, D 없음)는 Q의 n 세포인데 A가 있어 Q가 aa라는 것과 모순이다. 따라서 P는 $X^{Bd}Y$, Q는 $X^{Bd}X^{bD}$이다. Ⅱ는 P의 2n 세포, Ⅰ은 P의 Y를 가진 n 세포, Ⅲ은 Q의 n 세포이다.
+    why: 2n 세포와 n 세포가 2개씩이므로 Ⅳ와 Ⅱ가 2n이다.
+  - title: 보기 판정
+    body: Q는 aa이므로 Ⅲ의 ⓐ는 ‘×’이다. ㄱ은 옳다. Ⅲ은 Q의 세포이므로 ㄴ은 옳지 않다. Q의 ㉯ 유전자형은 BbDd이므로 ㄷ은 옳다. 답은 ③이다.
+    why: Q의 두 X에서 B, b, D, d가 하나씩 나온다.
+pitfalls:
+  - B와 D가 모두 ‘×’인 세포를 무조건 여자의 세포로 두지 않는다. X 염색체 없이 Y를 가진 남자의 n 세포도 그렇게 보인다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·해설 원고를 보기 전에 public/passages 축소본만 보고 처음부터 풀어 ③ ㄱ, ㄷ를 얻었고, 이후 정답표와 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(4문항 합본)과 크롭 범위·발문·선택지·정답을 대조하고, 보기별 사실·계산을 다시 확인했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

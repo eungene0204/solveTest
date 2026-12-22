@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2106, 0.497, 0.4129 ]
+problem:
+  body: 그림은 플룸 구조론을 나타낸 모식도이다. A와 B는 뜨거운 플룸과 차가운 플룸을 순서 없이 나타낸 것으로, A에는 지구 중심 쪽을 향하는 화살표, B에는 바깥쪽을 향하는 화살표가 있고 B는 태평양 쪽에 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. A는 차가운 플룸이다. ㄴ. B는 태평양에 화산섬을 형성한다. ㄷ. B는 지각과 맨틀의 경계에서 생성된다.
+  passage: 2026-june-sci-earth1-1
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: basic
+concepts:
+  - label: 플룸 구조론
+    course2015: 지구과학Ⅰ
+hint: 모식도에서 A와 B의 화살표가 지구 중심 쪽을 향하는지 바깥쪽을 향하는지 먼저 확인해 보자.
+firstIdea: 플룸은 주변 맨틀과의 온도 차이로 가라앉거나 솟아오른다. 화살표의 방향으로 A와 B의 종류를 정한 뒤 생성 위치를 따진다.
+steps:
+  - title: 플룸의 종류 판정
+    body: A는 맨틀에서 핵 쪽으로 내려가므로 차가운 플룸이고, B는 핵 쪽에서 지표 쪽으로 올라오므로 뜨거운 플룸이다. 따라서 ㄱ은 옳다.
+    why: 온도가 낮은 물질은 밀도가 커서 가라앉고, 온도가 높은 물질은 밀도가 작아 상승한다.
+  - title: 화산섬과 생성 위치
+    body: 뜨거운 플룸 B가 상승해 지표 근처에서 마그마가 생기면 태평양에 하와이 같은 화산섬을 만든다(ㄴ 옳음). 뜨거운 플룸은 맨틀과 외핵의 경계 부근에서 생성되므로 ㄷ은 옳지 않다. 답은 ③이다.
+    why: 뜨거운 플룸은 외핵의 열을 받는 맨틀 최하부에서 시작된다.
+pitfalls:
+  - 플룸의 생성 위치를 지각과 맨틀의 경계(모호면)로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일과 YAML의 발문 요약·선택지·정답(keys.json)을 대조하고 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

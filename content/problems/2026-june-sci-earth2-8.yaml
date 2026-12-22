@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3621 ]
+problem:
+  body: 그림은 우리나라 지질 계통의 일부이다. A, B, C는 각각 경상 누층군, 대동 누층군, 조선 누층군 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. A에서 삼엽충 화석이 발견된다. ㄴ. B는 대동 누층군이다. ㄷ. C는 해성층이다.
+  passage: 2026-june-sci-earth2-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 우리나라의 지질 계통
+    course2015: 지구과학Ⅱ
+hint: 각 누층군이 그림의 어느 시대에 놓이는지, 그리고 바다와 육지 중 어디에서 쌓였는지 짝지어 보자.
+firstIdea: 평안 누층군과 고생대·중생대 경계를 기준으로 세 누층군의 순서를 정한다.
+steps:
+  - title: 누층군 배치
+    body: 조선 누층군은 고생대 전기, 대동 누층군은 중생대 트라이아스기 후기~쥐라기, 경상 누층군은 중생대 백악기에 쌓였다. 따라서 A는 조선, B는 대동, C는 경상 누층군이다. ㄴ은 옳다.
+    why: 고생대 구간에서 평안 누층군보다 앞선 A가 조선 누층군이고, 중생대의 두 지층은 대동이 경상보다 먼저이다.
+  - title: A의 화석
+    body: 조선 누층군은 해성층으로 삼엽충 화석이 산출된다. ㄱ은 옳다.
+    why: 삼엽충은 고생대의 바다에 살았다.
+  - title: C의 환경
+    body: 경상 누층군은 호수와 하천에서 쌓인 육성층으로 공룡 발자국 화석 등이 나온다. ㄷ은 옳지 않다. 답은 ③(ㄱ, ㄴ)이다.
+    why: 우리나라 중생대 지층은 해성층이 아니라 육성층이다.
+pitfalls:
+  - 조선 누층군(해성층)과 경상 누층군(육성층)의 퇴적 환경을 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답(keys.json 일치), 사실·계산, 힌트 노출, 함정 서술을 확인. 대동·경상 누층군의 퇴적 시기 서술을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

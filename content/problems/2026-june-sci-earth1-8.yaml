@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6738, 0.497, 0.905 ]
+problem:
+  body: 그림은 주계열성 S가 중심별인 어느 외계 행성계의 생명 가능 지대와 행성 ㉠의 위치를 나타낸 것이다. 가로축은 중심별로부터의 거리(AU, 로그 눈금)이고, 생명 가능 지대는 약 0.08~0.23 AU, ㉠은 약 0.04 AU에 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 절대 등급은 S가 태양보다 크다. ㄴ. 생명 가능 지대의 폭은 S가 태양보다 넓다. ㄷ. 중심별로부터 단위 면적당 단위 시간 동안 받는 복사 에너지양은 ㉠이 지구보다 적다.
+  passage: 2026-june-sci-earth1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 생명 가능 지대
+    course2015: 지구과학Ⅰ
+hint: 로그 눈금 거리축에서 S의 생명 가능 지대 위치를 읽고, 태양계의 생명 가능 지대와 견주어 보자.
+firstIdea: 생명 가능 지대의 거리와 폭은 중심별의 광도가 정한다. 태양의 지대는 약 1 AU 부근이다.
+steps:
+  - title: 광도 비교
+    body: S의 생명 가능 지대는 약 0.1 AU 부근이어서 태양(약 1 AU)보다 중심별에 훨씬 가깝다. S의 광도가 태양보다 작으므로 절대 등급은 S가 더 크다(ㄱ 참).
+    why: 절대 등급은 광도가 작을수록 큰 값이다.
+  - title: 폭과 복사량
+    body: 광도가 작을수록 생명 가능 지대의 폭은 좁다(ㄴ 거짓). ㉠은 S의 생명 가능 지대보다 안쪽에 있어, 물이 액체로 있을 수 있는 거리보다 가깝다. 지구는 지대 안에 있으므로 ㉠이 받는 단위 면적당 복사 에너지는 지구보다 많다(ㄷ 거짓). 답은 ①이다.
+    why: 지대 안쪽은 별이 주는 에너지가 지대보다 많은 곳이다.
+pitfalls:
+  - ㉠이 지구보다 별에 가까운 수치만 비교하지 말고, 광도가 다른 별임을 고려해 생명 가능 지대를 기준으로 비교한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일과 YAML의 발문 요약·선택지·정답(keys.json)을 대조하고 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

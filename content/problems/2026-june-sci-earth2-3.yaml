@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.7201, 0.497, 0.905 ]
+problem:
+  body: 그림은 해양 에너지를 이용한 발전 방식에 대해 학생 A, B, C가 대화하는 모습이다. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?
+  passage: 2026-june-sci-earth2-3
+  passageOnly: true
+  choices:
+    - A
+    - C
+    - A, B
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 5
+  value: A, B, C
+status: published
+difficulty: basic
+concepts:
+  - label: 해양 에너지
+    course2015: 지구과학Ⅱ
+hint: 각 발전 방식이 바닷물의 어떤 움직임이나 상태를 이용하는지 이름과 연결해 보자.
+firstIdea: 조석, 흐름, 파도 중 어느 것을 쓰는지 따져 세 학생의 말을 하나씩 확인한다.
+steps:
+  - title: 조력 발전
+    body: 조력 발전은 방조제를 막아 만조와 간조 때의 해수면 높이 차로 터빈을 돌린다. A의 말은 옳다.
+    why: 해수면 높이 차는 조석에 의한 위치 에너지이다.
+  - title: 조류 발전
+    body: 조류 발전은 조석에 따른 빠른 바닷물의 흐름으로 터빈을 돌린다. 조석은 계속 반복되므로 고갈되지 않는 재생 가능한 에너지이다. B의 말은 옳다.
+    why: 원천이 달과 태양의 기조력이어서 써도 줄어들지 않는다.
+  - title: 파력 발전
+    body: 파력 발전은 파도에 의한 물의 운동 에너지 등을 이용한다. C의 말은 옳다. 답은 ⑤(A, B, C)이다.
+    why: 파도의 상하·수평 운동이 발전 장치를 움직인다.
+pitfalls:
+  - 조력(높이 차)과 조류(흐름)는 둘 다 조석이 원인이지만 이용하는 형태가 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답(keys.json 일치), 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

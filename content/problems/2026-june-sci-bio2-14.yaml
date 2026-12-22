@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6227, 0.497, 0.905 ]
+problem:
+  body: "그림은 세포 호흡이 일어나고 있는 미토콘드리아의 TCA 회로에서 물질 전환 과정 Ⅰ～Ⅲ을, 표는 Ⅰ～Ⅲ에서 물질 ㉠～㉢의 생성 여부를 나타낸 것이다. Ⅰ은 A → B, Ⅱ는 시트르산 → A, Ⅲ은 B → 옥살아세트산이다. A와 B는 4탄소 화합물과 5탄소 화합물을 순서 없이 나타낸 것이고, ㉠～㉢은 ATP, FADH₂, NADH를 순서 없이 나타낸 것이다. Ⅰ: ㉠ ⓐ, ㉡ ×, ㉢ ○. Ⅱ: ㉠ ○, ㉡ ×, ㉢ ×. Ⅲ: ㉠ ○, ㉡ ○, ㉢ ×. (○: 생성됨, ×: 생성 안 됨) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. ㉢은 ATP이다. ㄴ. ⓐ는 ‘×’이다. ㄷ. Ⅰ과 Ⅱ에서 모두 CO₂가 생성된다."
+  passage: 2026-june-sci-bio2-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: TCA 회로
+    course2015: 생명과학Ⅱ
+hint: 시트르산에서 시작해 탄소 수가 줄어드는 순서를 먼저 정하고, 한 가지 물질만 생기는 과정부터 표에 맞춰 보자.
+firstIdea: Ⅱ처럼 한 물질만 생기는 과정이 있으면 그 물질의 정체가 곧 정해진다.
+steps:
+  - title: A, B 결정
+    body: 시트르산(6C)에서 생긴 A는 5탄소 화합물이고, B는 4탄소 화합물이다.
+    why: TCA 회로는 탈탄산을 거치며 탄소 수가 6 → 5 → 4로 준다.
+  - title: ㉠ 결정
+    body: Ⅱ(시트르산 → 5C)에서는 $\mathrm{CO_2}$와 NADH만 생긴다. 따라서 ㉠은 NADH이다.
+    why: ATP와 FADH₂는 4C 구간의 단계에서 생긴다.
+  - title: ㉡, ㉢ 결정
+    body: Ⅲ에서 ㉡이 생기고 ㉢은 생기지 않는다. 4C에서 옥살아세트산까지 ATP만 생기고 FADH₂가 없는 구간은 없으므로, ㉡은 FADH₂이고 ㉢은 ATP이다. ㄱ은 옳다.
+    why: ATP가 생기는 단계(숙신닐 CoA → 숙신산)가 FADH₂가 생기는 단계(숙신산 → 푸마르산)보다 앞이다.
+  - title: ⓐ 결정
+    body: Ⅰ은 5C → B로, B에서 옥살아세트산까지 FADH₂가 생기고 ATP는 더 생기지 않는다. Ⅰ에서 NADH가 생기므로 ⓐ는 ○이다. ㄴ은 틀리다.
+    why: 5C → 4C의 첫 단계에서 탈탄산과 함께 NADH가 생긴다.
+  - title: CO₂ 확인
+    body: Ⅰ(5C → 4C)과 Ⅱ(6C → 5C)에서 탄소가 하나씩 줄어 $\mathrm{CO_2}$가 생긴다. ㄷ은 옳다. 옳은 것은 ㄱ, ㄷ이다.
+    why: 줄어든 탄소는 CO₂로 방출된다.
+pitfalls:
+  - ㉡과 ㉢을 정하지 않은 채 Ⅰ에서 NADH가 안 생긴다고 추측하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일(축소본)과 대조해 크롭 범위·선택지·배점·정답을 확인하고, 해설의 사실·계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 검토. 표의 생성 여부를 A·B의 두 배치와 대조해 유일성을 확인. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

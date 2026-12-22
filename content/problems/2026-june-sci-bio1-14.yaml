@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-bio1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.5877, 0.497, 0.905 ]
+problem:
+  body: 다음은 사람의 유전 형질 (가)와 (나)에 대한 자료이다. (가)는 서로 다른 3개의 상염색체에 있는 3쌍의 대립유전자 A와 a, B와 b, D와 d에 의해 결정되고, 표현형은 대문자로 표시되는 대립유전자의 수에 의해서만 결정된다. (나)는 1쌍의 대립유전자에 의해 결정되고 대립유전자에는 E, F, G가 있으며, 표현형은 3가지이고 우열 관계는 분명하다. (나)의 유전자는 (가)의 유전자와 서로 다른 상염색체에 있다. P의 유전자형은 AaBbDdEF, Q의 유전자형은 A㉠㉡bDdFG이다. ㉠은 A와 a 중 하나, ㉡은 B와 b 중 하나이다. P와 Q 사이에서 태어나는 ⓐ의 (가)와 (나)의 표현형은 최대 10가지이고, ⓐ가 유전자형이 aaBBddEE인 사람과 표현형이 모두 같을 확률은 $\dfrac{1}{16}$이다. ⓐ의 (가)와 (나)의 표현형이 모두 Q와 같을 확률은? (단, 돌연변이는 고려하지 않는다.)
+  passage: 2026-june-sci-bio1-14
+  passageOnly: true
+  choices:
+    - $\dfrac{1}{8}$
+    - $\dfrac{3}{16}$
+    - $\dfrac{1}{4}$
+    - $\dfrac{9}{32}$
+    - $\dfrac{5}{16}$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{9}{32}$
+status: published
+difficulty: hard
+concepts:
+  - label: 다인자 유전과 복대립 유전
+    course2015: 생명과학Ⅰ
+hint: 표현형 최대 가짓수를 (가)와 (나)의 가짓수의 곱으로 나눠 보고, Q의 빈칸에 가능한 유전자형별로 (가)의 가짓수를 세어 보자.
+firstIdea: (가)와 (나)는 서로 다른 염색체에 있어 독립이다. 가짓수로 Q의 유전자형을, 확률 조건으로 (나)의 우열 관계를 차례로 정한다.
+steps:
+  - title: (가)의 가짓수로 Q 정하기
+    body: 10은 $5\times2$로만 가능하다. (나)는 EF와 FG 사이의 자손이므로 많아야 3가지라 (가) 5가지, (나) 2가지이다. P는 대문자 0~3개의 생식세포를 만든다. Q가 AaBbDd이면 7가지, AABbDd 또는 AabbDd이면 6가지, AAbbDd이면 5가지이므로 ㉠은 A, ㉡은 b이다.
+    why: (가)의 표현형 수는 자손이 가질 수 있는 대문자 수의 범위로 정해진다.
+  - title: (나)의 우열 관계
+    body: aaBBddEE는 대문자 2개이고 E 표현형이다. Q의 생식세포는 대문자 1개 또는 2개가 각각 $\frac12$, P의 생식세포는 0, 1, 2, 3개가 $\frac18, \frac38, \frac38, \frac18$이다. 합이 2일 확률은 $\frac12\cdot\frac38+\frac12\cdot\frac18=\frac14$이다. 전체가 $\frac1{16}$이므로 E 표현형일 확률은 $\frac14$이다. 자손 EF, EG, FF, FG 중 2가지 표현형이면서 E 표현형이 하나뿐인 우열은 F > E > G이다.
+    why: EF는 F, EG는 E, FF와 FG는 F 표현형이 된다.
+  - title: Q와 같을 확률
+    body: Q는 AAbbDd(대문자 3개), FG(F 표현형)이다. 대문자 3개일 확률은 $\frac12\cdot\frac38+\frac12\cdot\frac38=\frac38$, F 표현형일 확률은 $\frac34$이다. $\frac38\times\frac34=\frac9{32}$이므로 답은 ④이다.
+    why: (가)와 (나)는 독립이므로 확률을 곱한다.
+pitfalls:
+  - ‘우열 관계가 분명하다’는 것은 E, F, G 사이에 순서가 있다는 뜻이다. 순서를 E > F > G로 먼저 가정하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·해설 원고를 보기 전에 public/passages 축소본만 보고 처음부터 풀어 ④ 9/32를 얻었고, 이후 정답표와 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(4문항 합본)과 크롭 범위·발문·선택지·정답을 대조하고, 보기별 사실·계산을 다시 확인했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4539, 0.908, 0.83 ]
+problem:
+  body: 그림은 방사성 원소 X와 Y의 $\dfrac{\text{X의 자원소 함량}}{\text{X의 처음 함량}}$에 따른 $\dfrac{\text{Y의 자원소 함량}}{\text{Y의 처음 함량}}$을 나타낸 것이다. 그래프는 원점에서 시작해 점 (0.5, 0.25)를 지나는 아래로 볼록한 곡선이다. 현재 화성암 P와 Q에 포함된 방사성 원소의 함량은 각각 처음 양의 50 %와 12.5 %이고, 절대 연령은 P가 Q의 $\dfrac{2}{3}$배보다 크다. P와 Q는 X와 Y 중 서로 다른 한 종류만 포함한다. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X의 자원소와 Y의 자원소는 모두 각각 X와 Y가 붕괴하여 생성되었고, 자원소 함량은 붕괴한 방사성 원소 함량과 같다.) [3점] <보기> ㄱ. 반감기는 Y가 X의 2배보다 길다. ㄴ. P는 X를 포함하고 있다. ㄷ. 현재로부터 X의 반감기가 1회 지났을 때, Y를 포함한 암석에 존재하는 $\dfrac{\text{Y의 자원소 함량}}{\text{Y의 처음 함량}}$은 0.625이다.
+  passage: 2026-june-sci-earth1-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 방사성 동위 원소와 절대 연령
+    course2015: 지구과학Ⅰ
+hint: 그래프의 한 점에서 X의 반감기와 Y의 남은 비율을 연결해 두 반감기의 관계를 구해 보자.
+firstIdea: X의 자원소 비율이 0.5인 점은 X의 반감기 1번에 해당한다. 같은 시간 동안 Y가 얼마나 붕괴했는지를 읽으면 반감기를 비교할 수 있다.
+steps:
+  - title: 반감기 비교
+    body: X의 반감기 $T_X$ 동안 Y의 자원소 비율은 0.25이므로 Y는 0.75가 남는다. $(1/2)^{T_X/T_Y}=0.75$에서 $T_Y \approx 2.4T_X$이다. ㄱ은 참이다.
+    why: $2T_X$라면 남는 비율이 $1/\sqrt2 \approx 0.71$이어야 하는데 0.75로 더 많이 남으므로 반감기는 더 길다.
+  - title: 어느 암석이 무엇을 포함하나
+    body: "P는 50 %가 남아 반감기 1번, Q는 12.5 %가 남아 3번이 지났다. P가 X라면 나이 비는 $T_X : 3T_Y \\approx 0.14$로 $2/3$보다 작다. P가 Y라면 $T_Y : 3T_X \\approx 0.8$로 조건에 맞는다. P는 Y, Q는 X를 포함하므로 ㄴ은 거짓이다."
+    why: 절대 연령은 반감기에 경과 횟수를 곱한 값이다.
+  - title: 미래의 함량
+    body: P의 Y는 현재 0.5가 남아 있다. $T_X$ 뒤에는 $0.5\times0.75=0.375$가 남으므로 자원소 비율은 $1-0.375=0.625$이다. ㄷ은 참이다. 답은 ⑤이다.
+    why: 같은 시간 동안 남는 비율은 곱해진다.
+pitfalls:
+  - X의 반감기가 지난 뒤 Y의 자원소 비율에 0.25를 그대로 더하지 않는다. 남은 양에 비율이 곱해진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답키·해설을 보기 전에 public/passages 축소본만 보고 풀어 ⑤을 얻었고, 이후 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일과 YAML의 발문 요약·선택지·정답(keys.json)을 대조하고 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

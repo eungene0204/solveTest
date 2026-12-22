@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.3631, 0.908, 0.6356 ]
+problem:
+  body: 그림은 북반구 어느 해역의 중력 이상 분포를 나타낸 것이다. 지점 A, B, C에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 중력 이상의 크기는 A가 B보다 크다. ㄴ. 실측 중력은 B가 C보다 크다. ㄷ. 해수면 아래 물질의 평균 밀도는 A가 C보다 크다.
+  passage: 2026-june-sci-earth2-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 중력 이상
+    course2015: 지구과학Ⅱ
+hint: 세 지점이 놓인 등치선의 값(부호 포함)과 남북 위치를 함께 읽어 보자.
+firstIdea: 실측 중력은 표준 중력에 중력 이상을 더한 값이므로, 위도와 중력 이상을 따로 비교한다.
+steps:
+  - title: 값 읽기
+    body: A는 $+4$ mGal 선, B와 C는 $-12$ mGal 선 위에 있다.
+    why: 점이 놓인 선을 따라가 적힌 숫자를 확인한다.
+  - title: 크기 비교
+    body: 중력 이상의 크기는 부호를 뺀 값이므로 A는 4 mGal, B는 12 mGal로 A가 B보다 작다. ㄱ은 옳지 않다.
+    why: ‘크기’를 물었으므로 절댓값을 비교한다.
+  - title: 실측 중력
+    body: 중력 이상 = 실측 중력 − 표준 중력이다. B와 C는 중력 이상이 같고, 북반구에서 B가 C보다 북쪽(고위도)이라 표준 중력이 크다. 따라서 실측 중력은 B가 C보다 크다. ㄴ은 옳다.
+    why: 표준 중력은 고위도로 갈수록 커진다. 지도 왼쪽 위의 방위표로 북쪽을 확인한다.
+  - title: 밀도
+    body: A는 중력 이상이 양(+), C는 음(−)이므로 해수면 아래 물질의 평균 밀도는 A가 C보다 크다. ㄷ은 옳다. 답은 ⑤(ㄴ, ㄷ)이다.
+    why: 주변보다 밀도가 큰 물질이 있으면 중력이 표준보다 크게 측정된다.
+pitfalls:
+  - 중력 이상이 같다고 실측 중력까지 같은 것은 아니다. 위도에 따른 표준 중력 차이를 더해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답(keys.json 일치), 사실·계산, 힌트 노출, 함정 서술을 확인. −12 mGal 등치선을 연결 성분으로 추적해 B·C가 같은 선 위(라벨로 끊긴 양쪽)이고 A는 +4 선 위임을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

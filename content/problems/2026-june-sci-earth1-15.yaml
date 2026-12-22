@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.5415 ]
+problem:
+  body: 표는 우리은하에서 동일한 시선 방향에 놓여 있는 외부 은하 A, B, C를 관측한 물리량을 나타낸 것이다. 세 은하는 허블 법칙을 만족하고, 적색 편이량은 (관측 파장−기준 파장)/기준 파장이다. Ia형 초신성의 겉보기 밝기 최댓값(A=1)은 A 1, B ㉠, C 16이다. 적색 편이량은 B가 $5.6\times10^{-3}$이고, 은하까지의 거리는 A가 12 Mpc이며 나머지는 비어 있다. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 허블 상수는 70 km/s/Mpc이고, 빛의 속도는 $3\times10^5$ km/s이다.) [3점] <보기> ㄱ. 우리은하에서 관측한 A의 후퇴 속도는 840 km/s이다. ㄴ. ㉠은 $\dfrac{1}{2}$이다. ㄷ. B에서 관측한 C의 적색 편이량은 $5.0\times10^{-3}$보다 크다.
+  passage: 2026-june-sci-earth1-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 허블 법칙
+    course2015: 지구과학Ⅰ
+hint: 거리, 겉보기 밝기, 적색 편이량을 서로 바꾸어 주는 관계를 각 은하에 적용해 빈칸을 채워 보자.
+firstIdea: Ia형 초신성은 최대 광도가 같아 겉보기 밝기로 거리를 알 수 있고, 허블 법칙 $v=Hr$과 $v=cz$로 속도와 적색 편이량이 연결된다.
+steps:
+  - title: A의 후퇴 속도
+    body: $v = 70 \times 12 = 840$ km/s이므로 ㄱ은 참이다.
+    why: 허블 법칙으로 거리에서 속도를 구한다.
+  - title: B의 거리와 밝기
+    body: $v_B = cz = 3\times10^5 \times 5.6\times10^{-3} = 1680$ km/s이므로 거리는 24 Mpc이다. 밝기는 거리의 제곱에 반비례하므로 ㉠ $= (12/24)^2 = 1/4$이다. ㄴ은 거짓이다.
+    why: A보다 2배 멀면 밝기는 4분의 1이다.
+  - title: B에서 본 C
+    body: C의 밝기 16은 거리가 12의 $1/4$인 3 Mpc임을 뜻한다. 세 은하는 한 시선 방향에 있으므로 B와 C의 거리는 $24-3=21$ Mpc이고 $z = \dfrac{70\times21}{3\times10^5} = 4.9\times10^{-3}$이다. $5.0\times10^{-3}$보다 작으므로 ㄷ은 거짓이다. 답은 ①이다.
+    why: 같은 방향에 있으면 두 은하 사이의 거리는 거리의 차이다.
+pitfalls:
+  - 밝기 비를 거리 비의 제곱이 아닌 거리 비로 계산하면 ㉠을 1/2로 잘못 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일과 YAML의 발문 요약·선택지·정답(keys.json)을 대조하고 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4139, 0.497, 0.6179 ]
+problem:
+  body: 그림은 판 경계 주변에서 마그마가 생성되는 모습을 나타낸 것이다. A와 B는 유문암질 마그마와 현무암질 마그마를 순서 없이 나타낸 것으로, 섭입하는 해양판 위쪽 맨틀에서 B가 생겨 상승하고 그 위 대륙 지각 하부에 A가 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. $\mathrm{SiO_2}$ 함량(%)은 A가 B보다 낮다. ㄴ. A는 B에 의한 열의 공급으로 생성될 수 있다. ㄷ. B는 같은 깊이의 주변 맨틀 물질보다 밀도가 낮다.
+  passage: 2026-june-sci-earth1-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 마그마의 생성
+    course2015: 지구과학Ⅰ
+hint: 두 마그마가 각각 어느 깊이의 어떤 물질이 녹아 생겼는지, 생성 위치를 비교해 보자.
+firstIdea: 섭입대에서는 맨틀이 먼저 녹고, 그 마그마가 위로 올라가 다른 암석에 열을 준다. 생성 위치에서 마그마의 성질이 정해진다.
+steps:
+  - title: 마그마의 종류 판정
+    body: B는 섭입하는 해양판 위쪽 맨틀에서 생기므로 현무암질 마그마이다. A는 올라온 B가 대륙 지각 하부에 머물며 지각을 녹여 생긴 유문암질 마그마이다.
+    why: 섭입대의 맨틀은 물의 공급으로 용융점이 낮아져 녹고, 맨틀이 녹으면 현무암질 마그마가 된다. 대륙 지각이 녹으면 SiO₂가 많은 마그마가 된다.
+  - title: 보기 판정
+    body: 유문암질인 A의 $\mathrm{SiO_2}$ 함량이 B보다 높으므로 ㄱ은 옳지 않다. A는 B가 공급한 열로 대륙 지각이 녹아 생길 수 있으므로 ㄴ은 옳다. B는 주변 맨틀 물질보다 밀도가 작아 상승하므로 ㄷ도 옳다. 답은 ④이다.
+    why: 마그마가 위로 올라가는 것은 주변보다 가볍기 때문이다.
+pitfalls:
+  - 대륙 지각 쪽에 있는 A를 현무암질로 보면 ㄱ을 거꾸로 판정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 문항 타일과 YAML의 발문 요약·선택지·정답(keys.json)을 대조하고 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

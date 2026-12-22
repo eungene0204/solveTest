@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.6498 ]
+problem:
+  body: 그림은 위도가 같은 지점 A와 B에서 지상풍이 불 때 공기에 작용하는 마찰력을 나타낸 것이다. A에서 마찰력과 등압선이 이루는 각은 30°이고, 마찰력의 크기는 B가 A의 √3배이다. 등압선은 남북 방향이며 서쪽부터 1012, 1010, 1008, 1006, 1004 hPa이고, A는 1010 hPa 선, B는 1006 hPa 선 위에 있으며 두 마찰력은 남서쪽을 향한다. 지도 위쪽이 북쪽이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A와 B에서 공기의 밀도는 서로 같고, 등압선 사이의 간격은 d로 일정하다.) <보기> ㄱ. A와 B는 북반구에 위치한다. ㄴ. 지상풍에 작용하는 전향력의 크기는 A가 B의 2배이다. ㄷ. 지상풍과 등압선이 이루는 각(경각)은 A가 B의 1/2이다.
+  passage: 2026-june-sci-earth2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 지상풍의 힘의 평형
+    course2015: 지구과학Ⅱ
+hint: 마찰력은 바람과 반대 방향이라는 점에서 바람의 방향을 정하고, 두 지점의 기압 경도력이 서로 어떠한지 견주어 보자.
+firstIdea: 마찰력의 반대 방향이 풍향이다. 지상풍에서는 기압 경도력이 전향력과 마찰력의 합과 평형을 이루므로 직각 분해로 크기를 구한다.
+steps:
+  - title: 반구 판정
+    body: A의 마찰력은 남남서쪽이므로 바람은 북북동쪽으로 분다. 기압 경도력은 동쪽(1012→1004 hPa)이므로 전향력은 서쪽 성분을 가져야 한다. 바람의 직각 방향 중 서쪽 성분이 있는 것은 왼쪽(서북서)이므로 A와 B는 남반구에 있다. ㄱ은 옳지 않다.
+    why: 남반구에서 전향력은 운동 방향의 왼쪽으로 작용한다. B는 위도가 같으므로 같은 반구이다.
+  - title: 힘의 분해
+    body: 경각(바람과 등압선이 이루는 각)을 $\theta$, 기압 경도력을 $P$라 하면, 기압 경도력은 서로 수직인 마찰력과 전향력의 합과 크기가 같고 방향이 반대이다. 따라서 마찰력은 $P\sin\theta$, 전향력은 $P\cos\theta$이다.
+    why: 바람이 등압선과 $\theta$를 이루면 바람의 반대 방향(마찰력)과 직각 방향(전향력)으로 $P$를 나눌 수 있다.
+  - title: 두 지점의 경각
+    body: 등압선 간격과 밀도가 같아 $P$는 A와 B에서 같다. A의 $\theta_A=30^\circ$이므로 마찰력은 $\frac{P}{2}$이고, B의 마찰력은 $\frac{\sqrt3}{2}P=P\sin\theta_B$에서 $\theta_B=60^\circ$이다. 경각은 A가 B의 $\frac12$이므로 ㄷ은 옳다.
+    why: 단위 질량당 기압 경도력 $\frac{1}{\rho}\frac{\Delta P}{\Delta x}$는 밀도와 등압선 간격으로 정해진다.
+  - title: 전향력 비교
+    body: 전향력은 A가 $P\cos30^\circ=\frac{\sqrt3}{2}P$, B가 $P\cos60^\circ=\frac{P}{2}$이므로 A가 B의 $\sqrt3$배이다. ㄴ은 옳지 않다. 답은 ③(ㄷ)이다.
+    why: 경각이 작을수록 기압 경도력 중 전향력이 맡는 몫이 크다.
+pitfalls:
+  - 마찰력 비가 $\sqrt3$배라고 경각 비를 $\sqrt3$배로 보지 않는다. 마찰력은 $\sin\theta$에 비례한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 풀어 ③(ㄷ). 이후 대조해 정답 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답(keys.json 일치), 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

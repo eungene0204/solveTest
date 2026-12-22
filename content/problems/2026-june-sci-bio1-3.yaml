@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-bio1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.6875, 0.497, 0.905 ]
+problem:
+  body: 그림 (가)는 동물 P($2n$)의 체세포를 배양한 후 세포당 DNA 양에 따른 세포 수를, (나)는 P의 체세포 분열 과정에서 관찰되는 세포 ⓐ와 ⓑ를 나타낸 것이다. ⓐ와 ⓑ는 분열기의 중기 세포와 후기 세포를 순서 없이 나타낸 것이다. (가)에서 구간 Ⅰ은 세포당 DNA 상대량 1 부근, 구간 Ⅱ는 2 부근이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 구간 Ⅰ에는 히스톤 단백질을 갖는 세포가 있다. ㄴ. ⓑ에서 상동 염색체의 접합이 일어났다. ㄷ. 구간 Ⅱ에는 ⓐ와 ⓑ가 모두 있다.
+  passage: 2026-june-sci-bio1-3
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 체세포 분열과 세포 주기
+    course2015: 생명과학Ⅰ
+hint: 그래프의 두 구간이 세포 주기의 어느 시기에 해당하는지 DNA 양으로 나눠 보자.
+firstIdea: 세포당 DNA 양 1은 DNA 복제 전, 2는 복제 후부터 세포가 나뉘기 전까지이다. 이 기준으로 (나)의 세포를 어느 구간에 둘지 정한다.
+steps:
+  - title: 구간 Ⅰ
+    body: 구간 Ⅰ은 DNA 상대량이 1인 $G_1$기 세포이다. 핵 속 DNA는 히스톤 단백질과 함께 염색질을 이루므로 ㄱ은 옳다.
+    why: 히스톤 단백질은 시기와 관계없이 DNA를 감고 있다.
+  - title: 접합 여부
+    body: P의 세포는 체세포 분열 중이다. 상동 염색체의 접합은 감수 1분열에서만 일어나므로 ㄴ은 옳지 않다.
+    why: 체세포 분열에서는 상동 염색체가 짝을 이루지 않는다.
+  - title: 구간 Ⅱ
+    body: 구간 Ⅱ는 DNA 상대량이 2인 세포로, $G_2$기와 분열기 세포가 포함된다. 중기 세포와 후기 세포는 아직 세포질이 나뉘기 전이므로 모두 DNA 양이 2이다. ㄷ은 옳다. 답은 ④이다.
+    why: 후기에는 염색 분체가 분리되지만 한 세포 안에 있으므로 DNA 양은 그대로이다.
+pitfalls:
+  - 후기 세포의 DNA 양이 1로 줄었다고 생각하기 쉽다. 세포질 분열이 끝나야 세포당 DNA 양이 절반이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(4문항 합본)과 크롭 범위·발문·선택지·정답을 대조하고, 보기별 사실·계산을 다시 확인했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

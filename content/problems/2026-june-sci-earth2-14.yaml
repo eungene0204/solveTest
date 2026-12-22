@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3724 ]
+problem:
+  body: 그림은 지층 A, B, C가 분포하는 어느 지역의 지질도이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. B의 주향은 NS이다. ㄴ. 단층이 나타난다. ㄷ. A가 C보다 먼저 생성되었다.
+  passage: 2026-june-sci-earth2-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 지질도 해석
+    course2015: 지구과학Ⅱ
+hint: 한 지층 경계선이 같은 등고선과 만나는 두 점을 이어 보고, 높이가 다른 두 선의 위치를 견주어 보자.
+firstIdea: 주향선(같은 높이의 점을 이은 선)을 두 높이에서 그으면 주향과 경사 방향이 정해지고, 경사 방향으로 지층의 순서를 알 수 있다.
+steps:
+  - title: 주향
+    body: 단층 남쪽의 A와 B 경계가 700 m 등고선과 만나는 두 점을 이으면 거의 동서 방향이다. 600 m에서도 같다. 따라서 B의 주향은 NS가 아니라 대체로 EW이다. ㄱ은 옳지 않다.
+    why: 주향은 지층면과 수평면의 교선 방향이며, 같은 등고선과의 교점을 이으면 된다.
+  - title: 단층
+    body: 지도 가운데를 가로지르는 선을 경계로 지층 경계선이 끊기고 어긋나 있으므로 단층이 있다. ㄴ은 옳다.
+    why: 연속하던 지층이 선 하나를 따라 끊겨 이동한 것은 단층의 증거이다.
+  - title: 경사와 순서
+    body: 600 m 주향선이 700 m 주향선보다 북쪽에 있어 경계면은 북쪽으로 갈수록 낮아진다. 즉 북쪽으로 기울어 있다. 남쪽에서 북쪽으로 C, B, A가 놓이므로 C 위에 B, A가 차례로 쌓여 A가 C보다 나중에 생성되었다(지층의 역전은 없다고 본다). ㄷ은 옳지 않다. 답은 ②(ㄴ)이다.
+    why: 역전되지 않은 지층은 경사 방향으로 갈수록 새 지층이 나타난다.
+pitfalls:
+  - 지도에서 경계선이 휘어 보이는 것은 지형 때문이다. 경계선 모양이 아니라 주향선으로 주향을 정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답(keys.json 일치), 사실·계산, 힌트 노출, 함정 서술을 확인. 확대 크롭으로 주향선·경사 방향 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

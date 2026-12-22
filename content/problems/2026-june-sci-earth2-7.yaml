@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.6443, 0.497, 0.905 ]
+problem:
+  body: 그림은 광물 A, B, C의 (O 원자 수)/(Si 원자 수)와 모스 굳기를 나타낸 것이다. A, B, C는 각각 감람석, 석영, 흑운모 중 하나이다. 세로축 값과 굳기는 A가 2.5와 2.5~3, B가 4와 6.5~7, C가 2와 7이다. A, B, C에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. A는 흑운모이다. ㄴ. B는 A에 긁힌다. ㄷ. 모두 규산염 광물이다.
+  passage: 2026-june-sci-earth2-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 규산염 광물의 성질
+    course2015: 지구과학Ⅱ
+hint: 세 광물의 규산염 결합 구조에서 규소와 산소의 개수비를 떠올려 그래프의 세로축 값과 견주어 보자.
+firstIdea: 결합 구조마다 O와 Si의 비가 정해져 있으므로 세로축 값으로 광물을 먼저 정하고, 가로축으로 굳기를 비교한다.
+steps:
+  - title: 광물 판별
+    body: 감람석은 독립형 구조($\mathrm{SiO_4}$)라 비가 4, 흑운모는 판상 구조($\mathrm{Si_4O_{10}}$)라 2.5, 석영은 망상 구조($\mathrm{SiO_2}$)라 2이다. 따라서 A는 흑운모, B는 감람석, C는 석영이다. ㄱ은 옳다.
+    why: 사면체끼리 공유하는 산소가 많을수록 Si에 대한 O의 비가 작아진다.
+  - title: 긁힘 비교
+    body: 모스 굳기는 A가 약 2.5~3, B가 약 6.5~7이다. 단단한 B가 A를 긁으므로 B는 A에 긁히지 않는다. ㄴ은 옳지 않다.
+    why: 굳기가 작은 광물이 긁힌다.
+  - title: 광물의 분류
+    body: 감람석, 흑운모, 석영은 모두 $\mathrm{SiO_4}$ 사면체를 기본 구조로 하는 규산염 광물이다. ㄷ은 옳다. 답은 ④(ㄱ, ㄷ)이다.
+    why: 석영은 산소와 규소만으로 되어 있지만 규산염 광물에 속한다.
+pitfalls:
+  - ‘B는 A에 긁힌다’는 긁히는 쪽이 B라는 뜻이다. 주어와 대상을 바꾸어 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답(keys.json 일치), 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
