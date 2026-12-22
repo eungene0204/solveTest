@@ -6,7 +6,10 @@ exam:
 number: 12
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.7584, 0.9878, 0.9706]
 problem:
+  passage: 2026-grade9-cs-database-12
+  passageOnly: true
   body: DBMS의 오류 복구를 위해 주기적으로 덤프를 수행할 경우, 덤프의 수행 단계를 순서대로 바르게 나열한 것은?
   conditions:
     - (가) 변경된 버퍼 블록을 디스크에 기록한다.
@@ -22,7 +25,7 @@ format: choice
 answer:
   value: (라) → (가) → (다) → (나)
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 데이터베이스 덤프(체크포인트)와 로그 기록 순서
@@ -52,4 +55,10 @@ reviews:
     note: 전체20개 원문PNG4쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SVG7개 Chrome렌더를 원문의 값·키밑줄·연결방향과 대조.11 GROUP BY/HAVING·13 LEFT
       JOIN·17 CASCADE를SQLite로실행해결과확인,16 충돌그래프4간선 코드검산.12 힌트의 단계순서노출축약,15 T1세차례읽기 명시. 기존 검수의 PNG미확인 해소. 독립·모바일
       아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

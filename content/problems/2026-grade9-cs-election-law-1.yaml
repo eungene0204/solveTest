@@ -6,7 +6,10 @@ exam:
 number: 1
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.1443, 0.5021, 0.5346]
 problem:
+  passage: 2026-grade9-cs-election-law-1
+  passageOnly: true
   body: 선거 관련 위원회에 대한 설명으로 옳은 것은?
   choices:
   - 선거방송심의위원회는 선거방송의 공정여부를 조사하여야 하고, 조사결과 선거방송의 내용이 공정하지 아니하다고 인정되는 경우에는 제재조치 등을 정하여 중앙선거관리위원회에 통보하여야 하며, 중앙선거관리위원회는 불공정한 선거방송을 한 방송사에 대하여 통보받은 제재조치 등을 지체없이 명하여야 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 구ㆍ시ㆍ군선거방송토론위원회에 위원장 1인을 두되 위원장은 해당 구ㆍ시ㆍ군선거관리위원회 위원장이 겸한다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 선거 관련 위원회의 구성
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 방송·신문·인터넷 심의기구와 제재기관을 각각 구분하자.
 firstIdea: 위원회 명칭이 비슷하므로 통보 상대방·위원 임기·위원장 겸직 규정을 따로 본다.
 steps:

@@ -6,7 +6,10 @@ exam:
 number: 16
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.0471, 0.9883, 0.5258]
 problem:
+  passage: 2026-grade9-cs-electronics-16
+  passageOnly: true
   body: 다음 (가) D－래치 2개를 연결한 마스터－슬레이브 회로에서 $CLK$와 $IN$의 파형이 (나)와 같을 때, $OUT$의 파형으로 옳은 것은? (단, $t_0$ 이전에 $OUT$＝‘HIGH’ 였으며 D－래치와 인버터의 지연은 없다)
   figure: 2026-grade9-cs-electronics-16
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: 그림 ③
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 마스터 슬레이브 래치
@@ -45,4 +48,10 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. 마스터는 CLK=0에서 투명, 슬레이브는 CLK=1에서 투명이므로 상승에지 플립플롭이다. t1에서 IN=0을 저장하고 t4에서1을 저장하며 t5·t6 변화는 출력에 전달되지 않는다. 초기HIGH→t1 LOW→t4 HIGH이므로③.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

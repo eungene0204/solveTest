@@ -6,7 +6,10 @@ exam:
 number: 15
 paperType: ga
 paperPage: 3
+paperCrop: [ 0.0165, 0.0485, 0.5013, 0.2626 ]
 problem:
+  passage: 2026-grade9-cs-statistics-15
+  passageOnly: true
   body: 다음과 같은 일원배치 분산분석표에 대한 설명으로 옳지 않은 것은?
   choices:
     - 처리의 수가 3일 경우 (가)의 값은 2이다.
@@ -18,7 +21,7 @@ format: choice
 answer:
   choice: 4
   value: 확률변수 $X$가 분자와 분모의 자유도가 각각 (가), (나)인 $F$분포를 따를 때, (라)는 $P(X<\text{(다)})$이다.
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 분산분석 F검정
@@ -32,5 +35,7 @@ steps:
 pitfalls:
   - 누적확률 P(X<F)를 p값으로 쓰지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

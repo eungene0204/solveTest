@@ -6,7 +6,10 @@ exam:
 number: 6
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.3607, 0.9883, 0.5268]
 problem:
+  passage: 2026-grade9-cs-civil-design-6
+  passageOnly: true
   body: 폭 200 mm, 높이 300 mm인 직사각형 단면 철근콘크리트 보에서 휨부재의 최소철근량 산정을 위한 설계휨강도($\phi M_n$)의 최솟값[kNㆍm]은? (단, $\phi
     M_n<\frac43M_u$이고, $M_u$는 단면의 계수휨모멘트이며, 콘크리트 파괴계수 $f_r$은 3 MPa이다)
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: "10.8"
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 최소 휨강도
@@ -42,4 +45,10 @@ reviews:
     date: 2026-11-30
     note: 원문3쪽과 전체20개 풀이·힌트·첫발상·why·함정을 직접 검토. 응력·최소휨강도·유효율·유효세장비·이음·전단강도7개 코드검산, 압축철근 위치SVG Chrome 대조. KCSC
       볼트연단가공과 공공자료 압축이음/PSC등급/균열모멘트 규정 확인. 15번 d 사설영역문자를 정상 수식으로 교정. 독립 재풀이 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

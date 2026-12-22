@@ -6,7 +6,10 @@ exam:
 number: 10
 paperType: ga
 paperPage: 2
+paperCrop: [ 0.5029, 0.4129, 0.9878, 0.6135 ]
 problem:
+  passage: 2026-grade9-cs-algorithm-10
+  passageOnly: true
   body: 다음 방향 그래프에서 2개 이상의 정점이 포함되어 있는 강한 연결  요소(strongly connected component)의 개수는?
   choices:
     - "1"
@@ -18,7 +21,7 @@ format: choice
 answer:
   choice: 2
   value: "2"
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 강한 연결 요소
@@ -32,5 +35,7 @@ steps:
 pitfalls:
   - 간선 하나로 이어졌다는 사실만으로 강한 연결이라 판단하지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

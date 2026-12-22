@@ -6,7 +6,10 @@ exam:
 number: 2
 paperType: ga
 paperPage: 1
+paperCrop: [ 0.0246, 0.3627, 0.4911, 0.5967 ]
 problem:
+  passage: 2026-grade9-cs-statistics-2
+  passageOnly: true
   body: 다음 히스토그램에 대한 설명으로 옳지 않은 것은?
   choices:
     - 평균은 중앙값보다 크다.
@@ -18,7 +21,7 @@ format: choice
 answer:
   choice: 4
   value: 중앙값은 제1사분위수보다 제3사분위수에 더 가깝다.
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 히스토그램
@@ -32,5 +35,7 @@ steps:
 pitfalls:
   - 오른쪽 꼬리라는 이유로 중앙값도 오른쪽에 있다고 생각하지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

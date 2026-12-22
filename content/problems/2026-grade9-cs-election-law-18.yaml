@@ -6,7 +6,10 @@ exam:
 number: 18
 paperType: ga
 paperPage: 4
+paperCrop: [0.0165, 0.4534, 0.5019, 0.6981]
 problem:
+  passage: 2026-grade9-cs-election-law-18
+  passageOnly: true
   body: 선거별 선거비용제한액의 산정기준으로 옳은 것만을 모두 고르면? (단, 100만원 미만의 단수는 100만원으로 하며, 제한액산정비율, 총 수당 인상액, 총 산재보험료 등의 다른 요소는 고려하지 않음)
   choices:
   - ㄱ, ㄹ
@@ -22,7 +25,7 @@ format: choice
 answer:
   value: ㄱ, ㄹ
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 선거비용제한액 산정식
@@ -41,7 +44,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 4쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 선거 종류별 기본액과 인구당 가산액을 함께 확인하자.
 firstIdea: 각 보기의 계산식은 기본액·인구계수·읍면동 가산 등 구성요소를 나누어 대조한다.
 steps:

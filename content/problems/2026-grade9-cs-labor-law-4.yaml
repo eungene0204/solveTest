@@ -6,7 +6,10 @@ exam:
 number: 4
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.0468, 0.9878, 0.3206]
 problem:
+  passage: 2026-grade9-cs-labor-law-4
+  passageOnly: true
   body: 근로기준법상 임금 지급에 대한 설명으로 옳지 않은 것은?
   choices:
   - 근로자가 임금채권을 제3자에게 양도한 경우에도 사용자는 근로자에게 직접 임금을 지급하여야 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 사용자가 근로자의 동의를 얻어 근로자의 임금채권에 대하여 상계하는 경우에 그 동의가 근로자의 자유로운 의사에 터잡아 이루어진 것이라고 인정할 만한 합리적인 이유가 객관적으로 존재하더라도 근로기준법 제43조제1항 임금 전액지급의 원칙에 위반한다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 임금 전액지급과 상계 동의
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 근로자의 자유로운 동의가 객관적으로 확인되는 경우를 구분하자.
 firstIdea: 임금 상계의 원칙적 제한과 근로자의 자유의사에 따른 동의 상계를 나눈다.
 steps:

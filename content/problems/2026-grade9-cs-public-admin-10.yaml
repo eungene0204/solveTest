@@ -6,7 +6,10 @@ exam:
 number: 10
 paperType: ga
 paperPage: 1
+paperCrop: [0.5029, 0.8063, 0.9812, 0.9799]
 problem:
+  passage: 2026-grade9-cs-public-admin-10
+  passageOnly: true
   body: 페로(Perrow)의 기술유형 중 다음 설명에 해당하는 것은? 이 기술유형은 과업의 다양성과 문제의 분석가능성이 높은 특성을 가진다. 이 때문에 조직구조는 신축적이지만 의사결정은 집권적 으로 이루어진다.
   choices:
   - 기능(craft)
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 공학(engineering)
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 페로의 기술유형
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 과업 다양성과 분석가능성 두 축을 동시에 적용하자.
 firstIdea: 한 축만 보면 유형을 확정할 수 없으므로 ‘높음·높음’의 조합을 찾는다.
 steps:

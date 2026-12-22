@@ -6,7 +6,10 @@ exam:
 number: 10
 paperType: ga
 paperPage: 1
+paperCrop: [0.5029, 0.6217, 0.9878, 0.7754]
 problem:
+  passage: 2026-grade9-cs-mech-design-10
+  passageOnly: true
   body: 동일한 재료를 사용한 동일 길이의 중실축과 중공축이 있다. 중실축의 지름은 $d$, 중공축의 안지름은 $d_1$, 바깥지름은
     $d_2$이다. 이때 중량비(중공축의 무게/중실축의 무게)가 0.8이고, $d_1/d_2=0.6$이라면 $(d/d_2)^2$은?
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: "0.80"
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 축 중량비
@@ -42,4 +45,10 @@ reviews:
     date: 2026-11-30
     note: 원문2쪽의 조건·기호·선지와 모든 풀이·힌트·첫발상·why·함정을 직접 대조. 기계도면2개 렌더와 원문 비교,
       응력·속도·키·스프링·유량 및 연신율·리드 계산을 코드로 검증.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 5
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.4019, 0.9883, 0.6915]
 problem:
+  passage: 2026-grade9-cs-crim-procedure-5
+  passageOnly: true
   body: 소송조건에 대한 설명으로 옳지 않은 것은?
   choices:
     - 소송조건의 존부에 관한 사항은 법원의 직권조사사항이지만, 법원은 피고인의 신청이 없으면 토지관할에 관하여 관할위반의 선고를 할 수 없다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 재심대상판결 확정 후 형 선고의 효력을 상실케 하는 특별사면이 있었던 경우, 재심개시결정이 확정되어 재심심판절차를 진행하는 법원은 그 심급에 따라 다시 심판하여 면소판결을 하여야 한다.
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 재심과 특별사면
@@ -40,7 +43,13 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 앞선 root의 본문·모든 선지·풀이 전수 논리 대조에 원문 PNG 1~4쪽 시각 대조를 완료. 형법총론6/형법6은 국가법령정보센터 2016도10912 판결(precSeq=206264)의 구성요건해당성 조각사유 명시와 교차 확인. 고난도 독립재풀이 기록과 구별.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 일반사면과 특별사면이 재판과 형의 효력에 미치는 영향을 나누어 보자.
 firstIdea: 특별사면이 확정 유죄판결 자체까지 없애는지부터 확인한다.
 steps:

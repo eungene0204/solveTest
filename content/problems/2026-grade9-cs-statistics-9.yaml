@@ -6,7 +6,10 @@ exam:
 number: 9
 paperType: ga
 paperPage: 2
+paperCrop: [ 0.0246, 0.3764, 0.5015, 0.5613 ]
 problem:
+  passage: 2026-grade9-cs-statistics-9
+  passageOnly: true
   body: 어느 단체에서 고등학생의 평균 인터넷 사용 시간이 10년 전보다 증가했는지를 검정하기 위해 고등학생 64명을 임의추출하여 하루 인터넷 사용 시간을 조사한 결과 표본평균이 5.2시간, 표본표준편차는 1시간으로 나타났다. 10년 전 고등학생의 하루 평균 인터넷 사용 시간이 5시간이었을 때, 이 검정의 유의확률과 같은 것은? (단, $Z$는 표준정규분포를 따르는 확률변수이다)
   choices:
     - $P(Z\ge1)$
@@ -17,7 +20,7 @@ format: choice
 answer:
   choice: 2
   value: $P(Z\ge1.6)$
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 단측 모평균 검정
@@ -31,5 +34,7 @@ steps:
 pitfalls:
   - 관측 차이를 표본표준편차1로만 나누거나 양측 확률로 두 배 하지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 8
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.2941, 0.9878, 0.4543]
 problem:
+  passage: 2026-grade9-cs-infosec-8
+  passageOnly: true
   body: CAPTCHA에 대한 설명으로 옳지 않은 것은?
   choices:
     - 컴퓨터와 사람을 구분하기 위한 자동화된 공개 튜링 테스트라 할 수 있다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 기밀성을 보장하기 위한 암호의 한 형태이다.
   choice: 2
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: CAPTCHA
@@ -44,4 +47,10 @@ reviews:
     date: 2026-12-01
     note: 전체20개의 원문PNG2쪽·모든풀이/힌트/첫발상/why/함정 직접 읽고 대조. RFC4251 SSH3계층, 대검찰청 증거규정, 개인정보위원5년요건, 보안관제15명/20억원/70점 공식자료
       확인. 법26 역원4개 전수코드검산.14번 CBC SVG를 원문과 대조하고 n bits/n 라벨 누락 보완. 독립 재풀이·모바일 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

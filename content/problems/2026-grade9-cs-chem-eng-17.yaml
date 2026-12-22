@@ -6,7 +6,10 @@ exam:
 number: 17
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.7574, 0.5021, 0.9599]
 problem:
+  passage: 2026-grade9-cs-chem-eng-17
+  passageOnly: true
   body: 정상상태로 운전되고 있는 등온 플러그흐름반응기(PFR)에서 밀도 변화가 없는 액상 연속반응 ($\mathrm{A\xrightarrow{k_1}B\xrightarrow{k_2}C}$)이 진행된다. 각 단계는 비가역 1차 반응이며, A만 부피유속 10 L min⁻¹으로 반응기 안으로 유입된다. B의 농도가 반응기 출구에서 최대일 때, PFR의 부피[L]는? (단, $k_1=0.54$ min⁻¹, $k_2=0.20$ min⁻¹이며 $e$(자연상수)는 2.7이고, 결괏값은 소수점 둘째 자리에서 반올림한다)
   choices:
     - "15.5"
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: "29.4"
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 연속반응 최적 체류시간
@@ -47,4 +50,10 @@ reviews:
     by: Codex (독립 작업자 1)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 1가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. 연속1차반응 B최대조건 k1 exp(-k1τ)=k2 exp(-k2τ). τ=ln(0.54/0.20)/(0.54-0.20)=ln2.7/0.34=1/0.34. V=10τ=29.4L.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

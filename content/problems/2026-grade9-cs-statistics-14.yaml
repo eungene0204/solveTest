@@ -6,7 +6,10 @@ exam:
 number: 14
 paperType: ga
 paperPage: 2
+paperCrop: [ 0.5029, 0.8721, 0.9878, 0.9834 ]
 problem:
+  passage: 2026-grade9-cs-statistics-14
+  passageOnly: true
   body: 단순선형회귀모형에서 기울기에 대한 $100(1-\alpha)\%$ 신뢰구간을 설명한 것으로 옳은 것은?
   choices:
     - 기울기의 추정값이 커지면 신뢰구간의 폭이 넓어진다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   choice: 3
   value: 평균제곱오차($MSE$)의 값이 커지면 신뢰구간의 폭이 넓어진다.
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 회귀기울기 신뢰구간
@@ -31,5 +34,7 @@ steps:
 pitfalls:
   - 기울기 추정값의 크기를 표준오차 크기와 혼동하지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

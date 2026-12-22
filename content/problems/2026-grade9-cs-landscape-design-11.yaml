@@ -6,7 +6,10 @@ exam:
 number: 11
 paperType: ga
 paperPage: 1
+paperCrop: [0.5029, 0.7654, 0.9878, 0.9431]
 problem:
+  passage: 2026-grade9-cs-landscape-design-11
+  passageOnly: true
   body: 「국토의 계획 및 이용에 관한 법률」상 다음 설명에 해당하는 용도지역은?
   choices:
   - 녹지지역
@@ -19,7 +22,7 @@ format: choice
 answer:
   value: 계획관리지역
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 계획관리지역의 정의
@@ -38,7 +41,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 도시지역 편입 예상이라는 단서와 관리지역의 세분을 연결하자.
 firstIdea: 관리지역은 보전·생산·계획관리지역으로 나뉜다. 제한적 이용·개발을 계획적으로 관리할 곳인지 확인한다.
 steps:

@@ -6,7 +6,10 @@ exam:
 number: 17
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.2182, 0.9878, 0.4075]
 problem:
+  passage: 2026-grade9-cs-network-sec-17
+  passageOnly: true
   body: 『OWASP Top 10 for LLM Applications 2025』에서 정의한 「LLM03:2025 공급망」에 대한 항목에 해당하지 않는 것은?
   choices:
     - 타사 모델을 선택할 때는 포괄적인 AI 레드팀 및 평가를 수행한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 모델이 의도하지 않은 데이터 소스에 접근하는 것을 방지하기 위해 인프라를 충분히 제어해야 한다.
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: LLM 애플리케이션 보안(OWASP LLM Top 10)
@@ -47,4 +50,10 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. OWASP LLM03 공식 예방목록에 타사모델 레드팀·평가, 협업개발환경 모니터링·감사, 패치정책이 각각 포함된다. 모델의 의도치 않은 데이터소스 접근을 막는 인프라 통제③은 해당 목록에 포함되지 않는다.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

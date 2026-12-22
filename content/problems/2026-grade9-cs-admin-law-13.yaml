@@ -6,7 +6,10 @@ exam:
 number: 13
 paperType: ga
 paperPage: 3
+paperCrop: [0.0165, 0.0486, 0.5021, 0.3233]
 problem:
+  passage: 2026-grade9-cs-admin-law-13
+  passageOnly: true
   body: 공무원의 직무상 위법행위로 인한 손해배상에 대한 설명으로 옳은 것은?
   choices:
   - 공무를 위탁받은 사인은 국가배상법상 ‘공무원’에 포함되나, 공무의 위탁이 일시적이고 한정적인 사항에 관한 활동을 위한 경우에는 그러하지 아니하다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 공법인이 국가로부터 위탁받은 공행정사무를 집행하는 과정에서 공법인의 임직원이 고의 또는 과실로 법령을 위반하여 타인에게 손해를 입힌 경우에는, 공법인은 위탁받은 공행정사무에 관한 행정주체의 지위에서 배상책임을 부담하여야 한다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 공행정 위탁 법인의 배상책임
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 3쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 위탁받은 공법인의 행정주체 지위와 임직원의 위법행위를 연결하자.
 firstIdea: 국가배상법상 공무원·직무는 형식적 공무원 신분이나 권력작용에만 한정되지 않는다.
 steps:

@@ -6,7 +6,10 @@ exam:
 number: 17
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.0485, 0.9878, 0.2326]
 problem:
+  passage: 2026-grade9-cs-mech-design-17
+  passageOnly: true
   body: 벨트전동장치에서 구동풀리의 지름이 300 mm, 종동풀리의 지름이 600 mm이고, 축간 중심거리가 2 m일 때, 바로(평행)걸기 벨트 길이와 엇(십자)걸기 벨트 길이의 차이[mm]는? (단, 벨트와 풀리 사이에 미끄럼이 없고, 벨트의 두께는 무시한다)
   choices:
     - "60"
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: "90"
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 벨트 길이 차
@@ -44,4 +47,10 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. 바로걸기 근사길이=2C+π(D+d)/2+(D-d)²/(4C), 엇걸기에서는 마지막 항이(D+d)²/(4C)이다. 차이는 Dd/C=600*300/2000=90mm. 코드를 통해 두 보정항 차이90을 확인했다.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 14
 paperType: ga
 paperPage: 3
+paperCrop: [0.0165, 0.7045, 0.5019, 0.8517]
 problem:
+  passage: 2026-grade9-cs-applied-mech-14
+  passageOnly: true
   body: 직교좌표계 x, y, z축 방향으로 각각 150 MPa, 200 MPa, 250 MPa의 압축응력을 받고 있는 선형 탄성체의 체적변형률의 크기는? (단, 변형은 미소변형이고 재료는 균질의
     등방성이며, 탄성계수 E ＝ $2.0\times10^5$ MPa, 포아송비 $\nu=0.25$이다)
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: "0.0015"
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 체적변형률
@@ -42,4 +45,10 @@ reviews:
     date: 2026-11-30
     note: 전체20개 원문4쪽과 모든 풀이·힌트·첫발상·why·함정을 직접 검토. SVG15개 Chrome 렌더 대조, 반력·응력·처짐·좌굴11개 수치 코드검산. 17번 원주율 사설영역글자를
       수식π로 교정. 독립 재풀이 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

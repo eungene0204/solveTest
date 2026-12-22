@@ -6,7 +6,10 @@ exam:
 number: 17
 paperType: ga
 paperPage: 4
+paperCrop: [0.0165, 0.0485, 0.5015, 0.1956]
 problem:
+  passage: 2026-grade9-cs-applied-mech-17
+  passageOnly: true
   body: 양단이 힌지로 지지된 길이가 9 m인 원형단면의 기둥이 300 kN의 축하중을 받을 때, 좌굴에 대한 안전율 2.0을 만족하기 위한 원형단면의 최소지름[mm]은? (단, 재료의 탄성계수
     E ＝72.0 GPa, 원주율 $\pi=3.0$으로 가정하고, 기둥의 자중은 무시한다)
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: "200"
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: Euler 좌굴
@@ -42,4 +45,10 @@ reviews:
     date: 2026-11-30
     note: 전체20개 원문4쪽과 모든 풀이·힌트·첫발상·why·함정을 직접 검토. SVG15개 Chrome 렌더 대조, 반력·응력·처짐·좌굴11개 수치 코드검산. 17번 원주율 사설영역글자를
       수식π로 교정. 독립 재풀이 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

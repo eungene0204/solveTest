@@ -6,7 +6,10 @@ exam:
 number: 7
 paperType: ga
 paperPage: 2
+paperCrop: [0.0246, 0.3511, 0.5021, 0.5847]
 problem:
+  passage: 2026-grade9-cs-accounting-7
+  passageOnly: true
   body: '본 과목 풀이 시 기업의 보고기간(회계기간)은 매년 1월 1일부터 12월 31일까지이고 기업은 계속해서 ｢한국채택국제회계기준｣을 적용해 오고 있다고 가정하며, 자료에서 제시하지 않은 사항(예: 법인세 효과 등)은 고려하지 않음
 
 
@@ -22,7 +25,7 @@ format: choice
 answer:
   value: 2,500개
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 계단식 고정원가와 목표이익
@@ -41,7 +44,13 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. 단위당 공헌이익은 200원. 2000개 초과 구간에서 (440000+60000)/200=2500개이며 해당 구간에 속한다. 네 선택지의 구간별 이익을 코드로 계산해 2500개에서만 60000원임을 확인했다.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 가정한 판매량이 적용한 고정원가 구간에 실제로 들어가는지 확인하자.
 firstIdea: 판매량에 따라 고정원가가 바뀌므로 각 구간의 목표판매량을 구하고 구간의 일관성을 검증한다.
 steps:

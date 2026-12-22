@@ -6,7 +6,10 @@ exam:
 number: 19
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.6847, 0.9812, 0.7895]
 problem:
+  passage: 2026-grade9-cs-network-sec-19
+  passageOnly: true
   body: CIDR 방식으로 표현한 203.237.10.0/25에 대한 설명으로 옳은 것은?
   choices:
     - 203.237.10.128은 브로드캐스트 주소이다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 서브넷 마스크는 255.255.255.128이다.
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: CIDR와 서브넷 계산
@@ -47,4 +50,10 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 문제지 PNG 1·2쪽의 본문·조건·선지 전항목 대조, 4번 ESP SVG 범위 대조. 힌트·첫 발상·각 단계와 이유·함정 검토. RFC 4303·6101·5280, Nmap 문서와 OWASP LLM03 원문 교차확인. 11번 폐기된 메시지의 역사적 의미와 15번 OS별 옵션 차이 보강.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 20
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.6, 0.9883, 0.98]
 problem:
+  passage: 2026-grade9-cs-labor-law-20
+  passageOnly: true
   body: 최저임금법령상 최저임금에 대한 설명으로 옳지 않은 것은?
   choices:
   - 사용자는 근로자에게 주지시켜야 할 최저임금의 내용을 최저임금의 효력발생일 전날까지 근로자에게 주지시켜야 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 사용자가 최저임금 산입을 위하여 1개월을 초과하는 주기로 지급하는 임금을 총액의 변동 없이 매월 지급하는 것으로 취업규칙을 변경하려는 경우에는 해당 사업 또는 사업장에 근로자의 과반수로 조직된 노동조합이 있는 경우에는 그 노동조합, 근로자의 과반수로 조직된 노동조합이 없는 경우에는 근로자의 과반수의 동의를 받아야 한다.
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 최저임금 산입주기 변경
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 3쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 총액을 유지한 월 지급주기 변경에 동의가 필요한지 의견청취인지 확인하자.
 firstIdea: 최저임금 산입을 위한 특례가 일반 취업규칙 불이익변경 절차와 다른지 본다.
 steps:

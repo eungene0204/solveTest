@@ -6,7 +6,10 @@ exam:
 number: 12
 paperType: ga
 paperPage: 3
+paperCrop: [0.0165, 0.0485, 0.5015, 0.4813]
 problem:
+  passage: 2026-grade9-cs-crim-procedure-intro-12
+  passageOnly: true
   body: 상고심과 상고이유에 대한 설명으로 옳지 않은 것은?
   choices:
     - 상고심은 직권조사 기타 법령에 특정한 경우를 제외하고는 새로운 증거조사를 할 수 없을뿐더러, 항소심판결 후에 나타난 사실이나 증거의 경우 비록 그것이 상고이유서 등에 첨부되어 있다 하더라도 사용할 수 없다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 피고인이 유죄가 인정된 제1심판결에 대하여 항소하지 않거나 양형부당만을 이유로 항소하고 검사는 양형부당만을 이유로 항소하였는데, 항소심이 검사의 항소를 받아들여 제1심판결을 파기하고 그보다 높은 형을 선고한 경우, 피고인은 항소심의 심판대상이 되지 않았던 법령위반 등 새로운 사항을 상고이유로 삼아 상고할 수 있다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 상고심의 사후심 구조
@@ -40,7 +43,13 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 앞선 root의 본문·모든 선지·풀이 전수 논리 대조에 원문 PNG 1~4쪽 시각 대조를 완료. 형법총론6/형법6은 국가법령정보센터 2016도10912 판결(precSeq=206264)의 구성요건해당성 조각사유 명시와 교차 확인. 고난도 독립재풀이 기록과 구별.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 항소심에서 심판받지 않은 새 주장을 상고심에 처음 제기할 수 있는지 보자.
 firstIdea: 상고심은 항소심판결의 위법을 사후 심사하는 법률심이라는 구조에서 출발한다.
 steps:

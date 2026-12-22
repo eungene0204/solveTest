@@ -6,7 +6,10 @@ exam:
 number: 3
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.3542, 0.5019, 0.4994]
 problem:
+  passage: 2026-grade9-cs-chem-eng-3
+  passageOnly: true
   body: $N$가지 분자들의 혼합물에 포함된 성분 $i$의 몰분율을 구하는 식은? (단, $w_i$와 $M_i$는 각각 성분 $i$의
     질량분율과 분자량이다)
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: $\frac{w_i/M_i}{\sum_{i=1}^N(w_i/M_i)}$
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 몰분율 변환
@@ -45,4 +48,10 @@ reviews:
     date: 2026-11-30
     note: 원문2쪽과 풀이20개·힌트·첫발상·why·함정을 모두 읽고 수지·평형·반응속도·열역학·단위 검토.
       용액평형/등온일/Hess/유량/습도/CSTR/PFR/Bernoulli수치를 코드검산. 10번반응식줄바꿈. 물탱크SVG렌더 대조.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

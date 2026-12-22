@@ -6,7 +6,10 @@ exam:
 number: 4
 paperType: ga
 paperPage: 1
+paperCrop: [ 0.0246, 0.8141, 0.5013, 0.9551 ]
 problem:
+  passage: 2026-grade9-cs-statistics-4
+  passageOnly: true
   body: |-
     확률변수 $X$, $Y$와 $Z$, $W$ 간의 관계가 다음과 같다. $X$와 $Y$의 분산이 각각 $9$, $25$이고 $Z$와 $W$의 상관계수가 $0.4$일 때, $X$와 $Y$의 공분산은?
 
@@ -20,7 +23,7 @@ format: choice
 answer:
   choice: 2
   value: "6"
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 상관계수와 공분산
@@ -35,5 +38,7 @@ pitfalls:
   - 분산 9와25를 그대로 곱하지 않는다.
 related:
   - 2026-grade9-cs-statistics-12
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 18
 paperType: ga
 paperPage: 4
+paperCrop: [ 0.5029, 0.0485, 0.9878, 0.2907 ]
 problem:
+  passage: 2026-grade9-cs-algorithm-18
+  passageOnly: true
   body: 다음 배열에 대해 아래 알고리즘을 적용하여 정렬하고자 한다. 3번째 for 루프를 수행할 때, 배열 내에서 교환되는 두 값은?
   choices:
     - 3, 54
@@ -25,7 +28,7 @@ format: choice
 answer:
   choice: 1
   value: 3, 54
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 선택 정렬
@@ -39,5 +42,7 @@ steps:
 pitfalls:
   - 3번째 for 루프를 코드 안 세 번째 문장으로 해석하지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

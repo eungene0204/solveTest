@@ -6,7 +6,10 @@ exam:
 number: 4
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.4183, 0.5015, 0.5769]
 problem:
+  passage: 2026-grade9-cs-social-welfare-4
+  passageOnly: true
   body: 「장애인차별금지 및 권리구제 등에 관한 법률」의 내용으로 옳지 않은 것은?
   choices:
   - 교육책임자는 장애인의 입학 지원 및 입학을 거부할 수 없다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 사용자는 채용 이전에 장애인 여부를 조사하기 위한 의학적 검사를 실시하여야 한다.
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 장애인 채용 전 의학적 검사
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 장애를 이유로 한 차별을 예방하는 법의 취지에서 의무·금지 표현을 비교하자.
 firstIdea: 채용 전에 장애 여부를 조사하도록 의무화하면 장애를 이유로 지원자를 배제할 수 있다. 검사 실시를 원칙으로 삼는지 금지하는지 확인한다.
 steps:

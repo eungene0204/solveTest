@@ -6,7 +6,10 @@ exam:
 number: 11
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.0485, 0.9812, 0.7283]
 problem:
+  passage: 2026-grade9-cs-database-11
+  passageOnly: true
   body: 다음 ‘주문’ 릴레이션에서 아래 SQL문을 실행한 결과는?
   conditions: []
   boxFigure: 2026-grade9-cs-database-11
@@ -29,7 +32,7 @@ format: choice
 answer:
   value: (고객번호 1, 총금액 35000), (고객번호 4, 총금액 57000)
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: "SQL 실행 순서: WHERE → GROUP BY → HAVING"
@@ -64,4 +67,10 @@ reviews:
     note: 전체20개 원문PNG4쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SVG7개 Chrome렌더를 원문의 값·키밑줄·연결방향과 대조.11 GROUP BY/HAVING·13 LEFT
       JOIN·17 CASCADE를SQLite로실행해결과확인,16 충돌그래프4간선 코드검산.12 힌트의 단계순서노출축약,15 T1세차례읽기 명시. 기존 검수의 PNG미확인 해소. 독립·모바일
       아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

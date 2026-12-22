@@ -6,7 +6,10 @@ exam:
 number: 2
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.2814, 0.5021, 0.4004]
 problem:
+  passage: 2026-grade9-cs-elec-machines-2
+  passageOnly: true
   body: "권수비 100 : 20인 변압기의 1차측 전원이 100 [V], 60 [Hz]이다. 2차측 부하가 $Z_L = 1 + j$ [Ω]이면 2차측 전류[A]는?"
   choices:
     - $10$
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: $10\sqrt{2}$
   choice: 2
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: 변압기의 전압비와 부하 전류
@@ -46,4 +49,10 @@ reviews:
     date: 2026-11-30
     note: 전체20개 원문3쪽·모든풀이·힌트·첫발상·why·함정 검토. SVG4개 Chrome 대조. 변압기 전압/전류/자속·전동기저항 수치검산, 동기기 복소전압·슬립·권선·컨버터 경로 확인. 1번
       단락환/슬립링 혼동 제거,11번 자화전류근사 명시,20번 동일극수 정렬토크 설명 교정. 독립 재풀이 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

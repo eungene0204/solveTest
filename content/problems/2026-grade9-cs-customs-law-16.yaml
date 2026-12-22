@@ -6,7 +6,10 @@ exam:
 number: 16
 paperType: ga
 paperPage: 3
+paperCrop: [0.0165, 0.6568, 0.5021, 0.9805]
 problem:
+  passage: 2026-grade9-cs-customs-law-16
+  passageOnly: true
   body: 관세법령상 관세환급금의 환급 등에 대한 설명으로 옳지 않은 것은?
   choices:
   - 세관장은 관세환급금의 과다환급액을 징수할 때에는 과다환급을 한 날부터 징수결정을 하는 날까지의 기간에 대하여 대통령령으로 정하는 이율에 따라 계산한 금액을 과다환급액에 더하여야 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 세관장은 관세환급금의 과다환급액을 징수할 때에는 과다환급을 한 날부터 징수결정을 하는 날까지의 기간에 대하여 대통령령으로 정하는 이율에 따라 계산한 금액을 과다환급액에 더하여야 한다.
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 과다환급관세의 가산액
@@ -32,7 +35,13 @@ reviews:
   by: Codex
   date: '2026-11-30'
   note: 작성과 분리해 원문 본문·선지·조건의 전사 대조 및 힌트·첫발상·풀이·오답근거를 문항별 검토. 세법10번 업무추진비 한도 4300만원·불산입700만원 산술 재계산. 국가법령정보센터·국세청·관세청 1차자료로 장기할부,관세신고,위원회정족수,재심의재량 등 주요숫자·기관·의무표현 교차확인. 원문 문자정규화 비교 불일치0.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 이자 성격 가산액의 계산을 어느 날부터 시작하는지 확인하자.
 firstIdea: 환급일을 포함하는지 그 다음 날부터인지가 선지의 차이이다.
 steps:

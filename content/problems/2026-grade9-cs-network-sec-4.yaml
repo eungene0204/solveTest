@@ -6,7 +6,10 @@ exam:
 number: 4
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.5435, 0.5013, 0.8175]
 problem:
+  passage: 2026-grade9-cs-network-sec-4
+  passageOnly: true
   body: 다음 IPSec ESP(Encapsulating Security Payload)에서 터널모드의 암호화 및 인증 범위를 바르게 연결한 것은?
   figure: 2026-grade9-cs-network-sec-4
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: "암호화 범위: (다), 인증 범위: (나)"
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: IPSec ESP 터널 모드
@@ -49,4 +52,10 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 문제지 PNG 1·2쪽의 본문·조건·선지 전항목 대조, 4번 ESP SVG 범위 대조. 힌트·첫 발상·각 단계와 이유·함정 검토. RFC 4303·6101·5280, Nmap 문서와 OWASP LLM03 원문 교차확인. 11번 폐기된 메시지의 역사적 의미와 15번 OS별 옵션 차이 보강.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 3
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.6185, 0.4946, 0.7972]
 problem:
+  passage: 2026-grade9-cs-statistics-3
+  passageOnly: true
   body: 두 사건 $A$, $B$가 서로 독립이고 $P(A)=\frac12$, $P(B)=\frac13$일 때, $P(A\cup B^C)$은?
   choices:
     - $\frac{13}{18}$
@@ -17,7 +20,7 @@ format: choice
 answer:
   choice: 3
   value: $\frac56$
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 독립사건과 여사건
@@ -31,5 +34,7 @@ steps:
 pitfalls:
   - 독립을 배반으로 오해해 교집합을 0으로 놓지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

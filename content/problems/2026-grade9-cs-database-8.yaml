@@ -6,7 +6,10 @@ exam:
 number: 8
 paperType: ga
 paperPage: 2
+paperCrop: [0.0246, 0.0468, 0.5013, 0.3975]
 problem:
+  passage: 2026-grade9-cs-database-8
+  passageOnly: true
   body: 다음 <조건>을 고려한 개체－관계 다이어그램(ERD, E-R Diagram)의 관계형 데이터베이스 스키마는?
   figure: 2026-grade9-cs-database-8
   conditions:
@@ -24,7 +27,7 @@ format: choice
 answer:
   value: 사원(⟪사번⟫, 이름), 연락처(⟪사번⟫, ⟪전화번호⟫)
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: "ER 다이어그램의 관계 스키마 변환: 다중값 속성"
@@ -55,4 +58,10 @@ reviews:
     note: 전체20개 원문PNG4쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SVG7개 Chrome렌더를 원문의 값·키밑줄·연결방향과 대조.11 GROUP BY/HAVING·13 LEFT
       JOIN·17 CASCADE를SQLite로실행해결과확인,16 충돌그래프4간선 코드검산.12 힌트의 단계순서노출축약,15 T1세차례읽기 명시. 기존 검수의 PNG미확인 해소. 독립·모바일
       아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

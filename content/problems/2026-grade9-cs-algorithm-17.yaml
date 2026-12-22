@@ -6,7 +6,10 @@ exam:
 number: 17
 paperType: ga
 paperPage: 4
+paperCrop: [ 0.0165, 0.7705, 0.5013, 0.9284 ]
 problem:
+  passage: 2026-grade9-cs-algorithm-17
+  passageOnly: true
   body: '다음 두 문자열 A와 B의 편집 거리(edit distance)는? (단, 허용하는  문자열 연산은 삽입, 삭제, 교체 연산이다)
 
 
@@ -23,7 +26,7 @@ format: choice
 answer:
   choice: 2
   value: '6'
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 편집 거리
@@ -42,4 +45,18 @@ reviews:
     by: Codex (독립 작업자 3)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 3가 문제 전용 입력과 원문으로 재풀이. 선택지 2 일치. 삽입·삭제·교체 비용 1의 동적계획법으로 전체 접두사 쌍을 계산한 결과 편집거리 6.
-changelog: []
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-22
+    note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

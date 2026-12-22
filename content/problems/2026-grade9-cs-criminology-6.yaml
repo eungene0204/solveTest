@@ -6,7 +6,10 @@ exam:
 number: 6
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.4035, 0.9878, 0.67]
 problem:
+  passage: 2026-grade9-cs-criminology-6
+  passageOnly: true
   body: 「치료감호 등에 관한 법률」의 내용으로 옳지 않은 것은? (다툼이 있는 경우 판례에 의함)
   choices:
   - 치료감호와 형이 병과된 경우에는 치료감호를 먼저 집행하며, 이 경우 치료감호의 집행기간은 형 집행기간에 포함한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 치료감호가 가종료된 피치료감호자의 보호관찰 기간이 끝나더라도 피치료감호자에게 재범의 위험성이 있으면 치료감호는 종료되지 않는다.
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: 치료감호 가종료와 종료
@@ -40,7 +43,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 가종료 뒤 보호관찰의 종료가 치료감호에 어떤 효과를 주는지 보자.
 firstIdea: 가종료는 치료감호가 즉시 확정적으로 끝나는 것과 다르지만 보호관찰 기간이 끝났을 때의 법정 효과는 별도로 확인해야 한다.
 steps:

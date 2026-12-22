@@ -6,7 +6,10 @@ exam:
 number: 6
 paperType: ga
 paperPage: 1
+paperCrop: [ 0.511, 0.3965, 0.9883, 0.6493 ]
 problem:
+  passage: 2026-grade9-cs-statistics-6
+  passageOnly: true
   body: 어느 기관에서 성인 60명을 임의추출한 후, 네 종류의 마스크 $A$, $B$, $C$, $D$에 대한 선호도를 조사하여 다음과 같은 분할표를 얻었다. “마스크 종류에 따라 성인들의 선호도에 차이가 없다.”라는 귀무가설을 검정하기 위한 카이제곱 검정통계량의 값은?
   choices:
     - $\frac73$
@@ -18,7 +21,7 @@ format: choice
 answer:
   choice: 3
   value: $\frac{10}3$
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 카이제곱 적합도
@@ -33,5 +36,7 @@ pitfalls:
   - 전체 표본수60으로 각 항을 나누지 않는다.
 related:
   - 2026-grade9-cs-statistics-11
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

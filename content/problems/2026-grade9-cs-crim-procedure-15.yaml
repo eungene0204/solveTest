@@ -6,7 +6,10 @@ exam:
 number: 15
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.2716, 0.9878, 0.5345]
 problem:
+  passage: 2026-grade9-cs-crim-procedure-15
+  passageOnly: true
   body: 검찰항고와 재정신청에 대한 설명으로 옳지 않은 것은?
   choices:
     - 제260조에 따른 재정신청이 있으면 재정결정이 확정될 때까지 공소시효의 진행이 정지된다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 검사의 불기소처분에 불복하는 고소인이나 고발인은 서면으로 그 검사가 속한 지방검찰청 검사장에게 항고할 수 있다.
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 검찰항고와 재정신청 통지
@@ -40,7 +43,13 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 앞선 root의 본문·모든 선지·풀이 전수 논리 대조에 원문 PNG 1~4쪽 시각 대조를 완료. 형법총론6/형법6은 국가법령정보센터 2016도10912 판결(precSeq=206264)의 구성요건해당성 조각사유 명시와 교차 확인. 고난도 독립재풀이 기록과 구별.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 불기소처분을 한 검사의 소속 기관과 항고를 심사하는 상급 기관을 구분하자.
 firstIdea: 검찰항고는 상급 검찰청의 장에게 제기하는 불복절차다.
 steps:

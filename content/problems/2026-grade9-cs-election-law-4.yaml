@@ -6,7 +6,10 @@ exam:
 number: 4
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.3905, 0.9878, 0.6571]
 problem:
+  passage: 2026-grade9-cs-election-law-4
+  passageOnly: true
   body: 정당의 후보자 추천을 위한 당내경선에 대한 설명으로 옳은 것은?
   choices:
   - 소속 당원만을 대상으로 하는 당내경선에서 한국자유총연맹의 상근 임원은 경선운동을 할 수 없다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 당원과 당원이 아닌 자에게 투표권을 부여하여 실시하는 당내 경선에서 정당이 경선후보자가 작성한 1종의 홍보물을 1회에 한하여 발송하는 방법으로 경선홍보물을 발송하는 때에는 당해 선거의 관할선거구선거관리위원회에 신고하여야 한다.
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 당내경선의 홍보물 발송
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 당원 아닌 사람에게도 투표권을 주는 경선의 운동방법을 확인하자.
 firstIdea: 당원만의 경선과 국민참여형 경선은 적용 규제가 다르다.
 steps:

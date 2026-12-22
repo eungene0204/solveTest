@@ -6,7 +6,10 @@ exam:
 number: 13
 paperType: ga
 paperPage: 2
+paperCrop: [ 0.5029, 0.6846, 0.9883, 0.8375 ]
 problem:
+  passage: 2026-grade9-cs-statistics-13
+  passageOnly: true
   body: 어느 제품의 무게는 표준편차가 2인 정규분포를 따른다고 한다. 임의추출한 $n$개 제품 무게의 표본평균을 $\overline X$, 모집단의 평균을 $\mu$라고 할 때, $P(|\overline X-\mu|\le0.2)\ge0.9544$를 만족하는 $n$의 최솟값은? (단, 확률변수 $Z$가 표준정규분포를 따를 때 $P(|Z|\le2)=0.9544$이다)
   choices:
     - "64"
@@ -17,7 +20,7 @@ format: choice
 answer:
   choice: 4
   value: "400"
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 표본크기와 오차한계
@@ -31,5 +34,7 @@ steps:
 pitfalls:
   - 양쪽 경계의 전체 폭0.4를 오차한계로 사용하지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

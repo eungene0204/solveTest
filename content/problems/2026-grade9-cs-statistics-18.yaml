@@ -6,7 +6,10 @@ exam:
 number: 18
 paperType: ga
 paperPage: 3
+paperCrop: [ 0.5029, 0.0486, 0.9835, 0.3126 ]
 problem:
+  passage: 2026-grade9-cs-statistics-18
+  passageOnly: true
   body: 각 수준조합에서의 반복수가 일정한 이원배치법으로부터 얻은 분산분석표의 일부가 다음과 같을 때, 옳은 것은?
   choices:
     - 인자 $A$의 수준수는 3이다.
@@ -18,7 +21,7 @@ format: choice
 answer:
   choice: 4
   value: 교호작용 $A\times B$는 유의수준 5%에서 유의하지 않다.
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 이원배치 분산분석
@@ -37,4 +40,18 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. 원문 표에서 A자유도310.08/310.08=1이므로 A수준2, B자유도42/21=2이므로 B수준3. 전체자유도11이므로N=12, 반복수12/(2*3)=2이다. 교호작용p=0.215>0.05이므로④. 숫자를 코드로 검산했다.
-changelog: []
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-22
+    note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

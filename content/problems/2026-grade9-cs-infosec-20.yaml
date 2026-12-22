@@ -6,7 +6,10 @@ exam:
 number: 20
 paperType: ga
 paperPage: 2
+paperCrop: [ 0.5029, 0.8199, 0.9878, 0.9802 ]
 problem:
+  passage: 2026-grade9-cs-infosec-20
+  passageOnly: true
   body: 「보안관제 전문기업 지정 등에 관한 공고」상 보안관제 전문기업 지정기준으로 옳지 않은 것은?
   choices:
     - 법인 설립 이후 5년 이상일 것
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 법인 설립 이후 5년 이상일 것
   choice: 1
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 보안관제 전문기업 지정기준
@@ -42,6 +45,15 @@ reviews:
   - step: solution-review
     by: Codex
     date: 2026-12-01
-    note: 전체20개의 원문PNG2쪽·모든풀이/힌트/첫발상/why/함정 직접 읽고 대조. RFC4251 SSH3계층, 대검찰청 증거규정, 개인정보위원5년요건, 보안관제15명/20억원/70점 공식자료
-      확인. 법26 역원4개 전수코드검산.14번 CBC SVG를 원문과 대조하고 n bits/n 라벨 누락 보완. 독립 재풀이·모바일 아님.
-changelog: []
+    note: 전체20개의 원문PNG2쪽·모든풀이/힌트/첫발상/why/함정 직접 읽고 대조. RFC4251 SSH3계층, 대검찰청 증거규정, 개인정보위원5년요건, 보안관제15명/20억원/70점 공식자료 확인. 법26 역원4개 전수코드검산.14번 CBC SVG를 원문과 대조하고 n bits/n 라벨 누락 보완. 독립 재풀이·모바일 아님.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-22
+    note: 해설·정답표를 주지 않은 새 맥락 Claude 에이전트가 원문 크롭만 보고 재풀이해 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

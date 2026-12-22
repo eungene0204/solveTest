@@ -6,7 +6,10 @@ exam:
 number: 1
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.1443, 0.5015, 0.4051]
 problem:
+  passage: 2026-grade9-cs-criminal-law-1
+  passageOnly: true
   body: 고의와 과실에 대한 설명으로 옳지 않은 것은?
   choices:
     - 의료과오사건에 있어서 의사의 과실을 인정하려면 결과 발생을 예견ㆍ회피할 수 있었는데도 이를 하지 못한 점을 인정할 수 있어야 하고, 과실의 유무는 같은 업무에 종사하는 일반적인 의사의 주의 정도를 표준으로 판단하여야 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 미필적 고의는 범죄사실의 발생 가능성에 대한 인식이 있는 것으로 족하고 범죄사실이 발생할 위험을 용인하는 내심의 의사까지 있어야 하는 것은 아니다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 미필적 고의와 인식 있는 과실
@@ -40,7 +43,13 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 앞선 root의 본문·모든 선지·풀이 전수 논리 대조에 원문 PNG 1~4쪽 시각 대조를 완료. 형법총론6/형법6은 국가법령정보센터 2016도10912 판결(precSeq=206264)의 구성요건해당성 조각사유 명시와 교차 확인. 고난도 독립재풀이 기록과 구별.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 결과 발생 가능성을 아는 것과 그 결과를 받아들이는 태도가 같은지 구별하자.
 firstIdea: 의료과실의 기준, 방법의 착오, 고의범 원칙과 미필적 고의의 요건을 각각 나누어 판단한다.
 steps:

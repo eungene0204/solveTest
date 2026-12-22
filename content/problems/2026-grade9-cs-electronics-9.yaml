@@ -6,7 +6,10 @@ exam:
 number: 9
 paperType: ga
 paperPage: 2
+paperCrop: [0.0246, 0.2667, 0.5015, 0.6678]
 problem:
+  passage: 2026-grade9-cs-electronics-9
+  passageOnly: true
   body: 다음 증폭기 회로의 전압이득 $|V_{out}/V_{in}|$에 비례하는 것으로 옳은 것만을 모두 고르면? (단, $I_B$는
     이상적인 정전류원이고 $C=\infty$, BJT $Q_1$은 활성영역에서 동작한다)
   conditions:
@@ -24,7 +27,7 @@ format: choice
 answer:
   value: ㄱ, ㄷ
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: BJT 소신호 이득
@@ -48,4 +51,10 @@ reviews:
     date: 2026-11-30
     note: 원문4쪽과 모든 풀이·힌트·why·함정을 직접 대조. 누락 회로/파형 SVG13개를 재작성·렌더 확인. 11번 단락도선/KCL,
       14번 귀환비 오류 수정. 2의보수·MUX8행·회로 KCL 코드검증.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

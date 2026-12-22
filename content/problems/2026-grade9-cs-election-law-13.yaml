@@ -6,7 +6,10 @@ exam:
 number: 13
 paperType: ga
 paperPage: 3
+paperCrop: [0.0165, 0.5734, 0.5015, 0.9824]
 problem:
+  passage: 2026-grade9-cs-election-law-13
+  passageOnly: true
   body: 당선인의 결정과 의석배분에 대한 설명으로 옳지 않은 것은?
   choices:
   - 선거일의 투표개시시각부터 투표마감시각까지 지역구국회의원 후보자가 사퇴ㆍ사망하거나 등록이 무효로 되어 지역구국회의원 후보자수가 1인이 된 때에는 나머지 투표는 실시하지 아니하고 그 후보자를 당선인으로 결정한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 후보자등록마감시각에 지역구국회의원후보자가 1인인 경우에는 지역구국회의원후보자에 대한 투표를 실시하지 아니하고 후보자 등록마감시각에 그 후보자를 당선인으로 결정한다.
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 무투표 당선과 저지조항 위헌
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 3쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 단독후보가 된 시점과 당선인 결정 시점을 구분하자.
 firstIdea: 후보 등록마감 때 투표하지 않기로 정하는 것과 당선 확정은 같은 시각이 아니다.
 steps:

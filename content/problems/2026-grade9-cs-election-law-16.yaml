@@ -6,7 +6,10 @@ exam:
 number: 16
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.6428, 0.9878, 0.9812]
 problem:
+  passage: 2026-grade9-cs-election-law-16
+  passageOnly: true
   body: 선거쟁송과 당선인에 대한 설명으로 옳은 것은?
   choices:
   - 지역구국회의원선거에 있어서 선거의 효력에 관하여 이의가 있는 국민, 등록정당 또는 후보자는 선거일부터 30일 이내에 중앙선거 관리위원회위원장을 피고로 하여 대법원에 소를 제기할 수 있다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 지방자치단체의 장 선거에 있어서는 선거구선거관리위원회가 유효투표의 다수를 얻은 자를 당선인으로 결정하고, 이를 당해 지방의회의장에게 통지하여야 하지만, 최고 득표자가 2인 이상인 때에는 연장자를 당선인으로 결정한다.
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 지방자치단체장 동수득표
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 3쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 대통령과 지방자치단체장 선거의 동수득표 처리방식을 구분하자.
 firstIdea: 최고득표자가 여럿일 때 국회 의결인지 연장자 우선인지 선거별로 확인한다.
 steps:

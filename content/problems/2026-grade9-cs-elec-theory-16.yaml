@@ -6,7 +6,10 @@ exam:
 number: 16
 paperType: ga
 paperPage: 3
+paperCrop: [0.0165, 0.3633, 0.5015, 0.615]
 problem:
+  passage: 2026-grade9-cs-elec-theory-16
+  passageOnly: true
   body: 그림의 회로에서 전류 $i(t)$의 실횻값 $I$[A]와 저항의 평균전력 $P$[W]는? (단, 각주파수 $\omega$는 50 [rad/s]이다)
   figure: 2026-grade9-cs-elec-theory-16
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: $I=20$, $P=1{,}200$
   choice: 1
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: RL 직렬회로의 전류와 전력
@@ -53,4 +56,10 @@ reviews:
     date: 2026-12-01
     note: 375px 실캡처에서 전원 100√2 cosωt 라벨이 viewBox 왼쪽 밖으로 잘린 것을 발견. SVG viewBox를 −65부터 확장해 전압값을 원문대로 모두 표시하도록 교정. 기존
       축소그림 검수의 경계누락 해소. 정답① 유지.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 20
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.4114, 0.9878, 0.7014]
 problem:
+  passage: 2026-grade9-cs-criminology-20
+  passageOnly: true
   body: 「스토킹범죄의 처벌 등에 관한 법률」의 내용으로 옳지 않은 것은?
   choices:
   - 검사는 긴급응급조치에 대한 결정이 해당 결정에 영향을 미친 법령의 위반이 있거나 중대한 사실의 오인이 있는 경우에 해당하는 경우에는 항고할 수 있다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 스토킹피해자는 형사절차상 입을 수 있는 피해를 방어하고 법률적 조력을 보장받기 위하여 변호사를 선임할 수 있으며, 선임된 변호사는 검사 또는 사법경찰관의 피해자에 대한 조사 도중에 승인 없이 의견을 진술할 수 있다.
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: 스토킹 피해자 변호사의 조사 참여
@@ -40,7 +43,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 3쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 조사 참여 권한과 조사 중 의견 진술의 승인 요건을 구분하자.
 firstIdea: 법률 조력의 보장과 조사 진행을 위한 절차적 요건은 함께 적용된다.
 steps:

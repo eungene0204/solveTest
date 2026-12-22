@@ -6,7 +6,10 @@ exam:
 number: 16
 paperType: ga
 paperPage: 3
+paperCrop: [ 0.0165, 0.2974, 0.5019, 0.615 ]
 problem:
+  passage: 2026-grade9-cs-statistics-16
+  passageOnly: true
   body: 다음 그림은 모평균 $\mu$에 대한 가설 $H_0:\mu=\mu_0$ 대 $H_1:\mu<\mu_0$의 검정에서, 모평균이 $\mu$일 때 귀무가설을 기각할 확률($\gamma(\mu)$)을 나타낸다. 제1종 오류를 범할 확률과 $\mu=\mu_1$에서 제2종 오류를 범할 확률을 바르게 연결한 것은? (단, $\mu_1<\mu_0$이다)
   choices:
     - 제1종 0.1, 제2종 0.2
@@ -18,7 +21,7 @@ format: choice
 answer:
   choice: 1
   value: 제1종 0.1, 제2종 0.2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 검정력과 오류확률
@@ -32,5 +35,7 @@ steps:
 pitfalls:
   - μ₁의 세로값0.8을 제2종 오류로 그대로 읽지 않는다.
 related: []
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

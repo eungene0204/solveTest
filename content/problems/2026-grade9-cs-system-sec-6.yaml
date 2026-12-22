@@ -6,7 +6,10 @@ exam:
 number: 6
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.0485, 0.9812, 0.2066]
 problem:
+  passage: 2026-grade9-cs-system-sec-6
+  passageOnly: true
   body: 다음에서 설명하는 도구는?
   conditions:
     - 웹 브라우저와 웹 서버가 통신할 때, 중간에 위치하여 웹 브라우저의 요청 메시지를 받아 웹 서버로 전송하고, 웹 서버에서 받은 응답 메시지도 웹 브라우저로 전달하는 역할을 한다. 이것을
@@ -20,7 +23,7 @@ format: choice
 answer:
   value: 웹 프록시(web proxy)
   choice: 2
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: 웹 프록시 도구
@@ -48,4 +51,10 @@ reviews:
     note: 전체20개 원문2쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SQLite로7번 주입문이 두사용자 모두 반환함 재현, 권한4755/655 비트계산 검산. Linux/GNU
       shadow·chown·realpath 문서와 Google 연산자·S/MIME RFC/원저자교재의 로컬신뢰 비교 확인.9번 스레드문맥교환을 부정한 함정 교정,18번 인증서형식과 신뢰모델
       구분. 독립·모바일 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

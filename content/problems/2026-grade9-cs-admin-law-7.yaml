@@ -6,7 +6,10 @@ exam:
 number: 7
 paperType: ga
 paperPage: 2
+paperCrop: [0.0246, 0.0485, 0.5021, 0.3431]
 problem:
+  passage: 2026-grade9-cs-admin-law-7
+  passageOnly: true
   body: 다음 사례에 대한 설명으로 옳지 않은 것은? A행정청은 甲에게 3천만원의 과징금을 부과하는 처분을 하였다가 그 처분의 하자를 이유로 1천만원을 감액하였다. 그 후 과징금 부과권한은 B행정청으로 승계되었고, 甲은 취소소송으로 과징금 부과처분을 다투려고 한다.
   choices:
   - 甲이 제기하는 취소소송의 피고는 A행정청으로 하여야 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 甲이 제기하는 취소소송의 피고는 A행정청으로 하여야 한다.
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 감액처분과 권한승계 후 피고
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 2쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 처분권한이 다른 행정청으로 넘어간 뒤 누구를 상대로 다툴지 보자.
 firstIdea: 감액은 당초 처분 일부를 취소하는 것이고 권한승계는 소송 피고를 정하는 별도 문제이다.
 steps:

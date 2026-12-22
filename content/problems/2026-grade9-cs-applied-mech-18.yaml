@@ -6,7 +6,10 @@ exam:
 number: 18
 paperType: ga
 paperPage: 4
+paperCrop: [0.0165, 0.4117, 0.5015, 0.7351]
 problem:
+  passage: 2026-grade9-cs-applied-mech-18
+  passageOnly: true
   body: 그림과 같은 분포하중이 작용하는 보의 지점 A는 힌지이고 지점 B는 모멘트 반력이 있는 롤러일 때, 지점 B에 발생하는 휨모멘트의 크기는? (단, 구조물의 자중은 무시한다)
   figure: 2026-grade9-cs-applied-mech-18
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: $2qL^2/3$
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 모멘트 반력 롤러
@@ -45,4 +48,10 @@ reviews:
     by: Codex (독립 작업자 3)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 3가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. 원문 그림 B의 롤러는 수직방향 이동을 허용하므로 수직반력은 A에만 존재한다. A에 대한 하중 모멘트 ∫₀ᴸq(2-x/L)x dx=2qL²/3을 B의 모멘트반력이 평형시킨다.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

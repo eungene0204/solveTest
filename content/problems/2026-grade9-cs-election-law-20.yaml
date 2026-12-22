@@ -6,7 +6,10 @@ exam:
 number: 20
 paperType: ga
 paperPage: 4
+paperCrop: [0.5029, 0.0496, 1.0, 0.3793]
 problem:
+  passage: 2026-grade9-cs-election-law-20
+  passageOnly: true
   body: 신문ㆍ방송ㆍ인터넷 등을 이용한 선거운동에 대한 설명으로 옳지 않은 것은?
   choices:
   - 대통령선거의 후보자는 선거일 전 90일부터 선거일까지 선거운동을 위하여 인공지능 기술 등을 이용하여 만든 가상의 정보라는 사실을 표시한 딥페이크영상등을 제작ㆍ편집ㆍ유포ㆍ상영 또는 게시하는 행위를 할 수 있다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 대통령선거의 후보자는 선거일 전 90일부터 선거일까지 선거운동을 위하여 인공지능 기술 등을 이용하여 만든 가상의 정보라는 사실을 표시한 딥페이크영상등을 제작ㆍ편집ㆍ유포ㆍ상영 또는 게시하는 행위를 할 수 있다.
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 선거기간 전후 딥페이크 제한
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 4쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 표시 의무와 일정 기간의 전면적 금지를 구별하자.
 firstIdea: ‘가상정보 표시’를 했다는 사실이 선거일 전 90일 금지의 예외인지 확인한다.
 steps:

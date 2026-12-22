@@ -6,7 +6,10 @@ exam:
 number: 4
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.6601, 0.5021, 0.939]
 problem:
+  passage: 2026-grade9-cs-applied-mech-4
+  passageOnly: true
   body: 그림과 같은 단면의 균질한 콘크리트 옹벽에 수평하중 P를 작용시킬 때, A점을 기준으로 옹벽이 전도되기 직전의 최대힘 P[kN/m]는? (단, 콘크리트의 단위중량은 20 kN/m3이고,
     콘크리트 옹벽과 바닥면 사이의 부착력은 무시한다)
   figure: 2026-grade9-cs-applied-mech-4
@@ -19,7 +22,7 @@ format: choice
 answer:
   value: "500"
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 옹벽 전도 평형
@@ -44,4 +47,10 @@ reviews:
     date: 2026-11-30
     note: 전체20개 원문4쪽과 모든 풀이·힌트·첫발상·why·함정을 직접 검토. SVG15개 Chrome 렌더 대조, 반력·응력·처짐·좌굴11개 수치 코드검산. 17번 원주율 사설영역글자를
       수식π로 교정. 독립 재풀이 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

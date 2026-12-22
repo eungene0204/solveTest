@@ -6,7 +6,10 @@ exam:
 number: 19
 paperType: ga
 paperPage: 4
+paperCrop: [0.5029, 0.0485, 0.9878, 0.3275]
 problem:
+  passage: 2026-grade9-cs-database-19
+  passageOnly: true
   body: 다음 <상황>에서 교착상태 예방 방법별 동작에 대한 설명으로 옳지 않은 것은?
   conditions:
     - 트랜잭션 $T$에 대한 타임스탬프 TS($T$)는 트랜잭션의 시작 시각을 표현하며, TS($T_j$) < TS($T_i$)는 $T_j$가 $T_i$보다 먼저 작업을 시작했다는 의미이다.
@@ -21,7 +24,7 @@ format: choice
 answer:
   value: TS($T_j$) < TS($T_i$)일 때, wound-wait 기법에서 $T_j$는 대기한다.
   choice: 2
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: "교착상태 예방: wait-die와 wound-wait"
@@ -59,4 +62,10 @@ reviews:
     note: 전체20개 원문PNG4쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SVG7개 Chrome렌더를 원문의 값·키밑줄·연결방향과 대조.11 GROUP BY/HAVING·13 LEFT
       JOIN·17 CASCADE를SQLite로실행해결과확인,16 충돌그래프4간선 코드검산.12 힌트의 단계순서노출축약,15 T1세차례읽기 명시. 기존 검수의 PNG미확인 해소. 독립·모바일
       아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

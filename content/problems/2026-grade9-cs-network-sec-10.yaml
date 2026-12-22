@@ -6,7 +6,10 @@ exam:
 number: 10
 paperType: ga
 paperPage: 1
+paperCrop: [0.5029, 0.9009, 0.9878, 0.9818]
 problem:
+  passage: 2026-grade9-cs-network-sec-10
+  passageOnly: true
   body: 암호화 단계에서 현재의 평문 블록을 바로 직전의 암호 블록과 XOR한 것을 암호 알고리즘 입력으로 사용하는 블록 암호 운영 모드는?
   choices:
     - CFB
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: CBC
   choice: 2
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: 블록 암호 운영 모드
@@ -44,4 +47,10 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 문제지 PNG 1·2쪽의 본문·조건·선지 전항목 대조, 4번 ESP SVG 범위 대조. 힌트·첫 발상·각 단계와 이유·함정 검토. RFC 4303·6101·5280, Nmap 문서와 OWASP LLM03 원문 교차확인. 11번 폐기된 메시지의 역사적 의미와 15번 OS별 옵션 차이 보강.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

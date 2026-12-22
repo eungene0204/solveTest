@@ -1,0 +1,52 @@
+exam:
+  year: 2025
+  kind: june
+  subject: english
+  part: common
+number: 6
+paperType: shared
+paperPage: 1
+paperCrop: [0.505, 0.1855, 0.925, 0.23]
+format: choice
+problem:
+  body: "대화를 듣고, 여자가 지불할 금액을 고르시오."
+  passage: 2025-june-english-6
+  passageOnly: true
+  choices:
+    - "$54"
+    - "$60"
+    - "$72"
+    - "$80"
+    - "$90"
+answer:
+  choice: 3
+  value: "$72"
+status: published
+difficulty: basic
+concepts:
+  - label: "금액"
+    course2015: 영어
+hint: "표 종류별 값, 사진 서비스, 할인율을 적으며 듣자."
+firstIdea: "할인은 전체 금액에 적용된다."
+steps:
+  - title: "근거 확인"
+    body: "성인 2명 40달러, 어린이 1명 10달러, 가족 사진 서비스 30달러로 모두 80달러다. 평일이라 전체의 10%를 할인받는다."
+    why: "80 × 0.9 = 72이므로 72달러를 낸다."
+pitfalls:
+  - "80달러는 할인 전 금액이다. 할인은 입장권이 아니라 합계에 적용된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: '2026-12-22'
+    note: '평가원 2025학년도 6월 모의평가 영어 정답표 PDF의 45문항 정답을 YAML과 기계 대조함(번호가 깨진 33·44·45번은 표의 열 위치로 판독).'
+  - step: solution-review
+    by: Claude
+    date: '2026-12-22'
+    note: '크롭 전 문항을 눈으로 보고 번호·선택지·그림·지문을 확인했으며 풀이를 듣기평가 대본에 대조함. 작성과 같은 Claude 맥락의 검토임.'
+  - step: mobile-preview
+    by: Claude
+    date: '2026-12-22'
+    note: '375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함.'
+changelog:
+  - date: '2026-12-22'
+    note: 최초 공개

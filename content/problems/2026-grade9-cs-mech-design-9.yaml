@@ -6,7 +6,10 @@ exam:
 number: 9
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.4285, 0.9883, 0.5991]
 problem:
+  passage: 2026-grade9-cs-mech-design-9
+  passageOnly: true
   body: 평면응력 상태에 있는 물체의 한 점에서 측정된 응력값이 각각 $\sigma_x=90$ MPa, $\sigma_y=30$ MPa, $\tau_{xy}=40$ MPa이다. 최대 주응력 이론(maximum normal stress theory)에 의한 안전계수는? (단, 재료의 기준강도는 인장 극한강도로 330 MPa이다)
   choices:
     - "1.5"
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: "3.0"
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 최대 주응력 안전계수
@@ -44,4 +47,10 @@ reviews:
     by: Codex (독립 작업자 1)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 1가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. 주응력=60±√(30²+40²)=110,10MPa, 평면응력의세번째주응력0. 최대주응력110을 사용해 안전계수330/110=3.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

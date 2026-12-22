@@ -6,7 +6,10 @@ exam:
 number: 1
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.1425, 0.5015, 0.363]
 problem:
+  passage: 2026-grade9-cs-labor-law-1
+  passageOnly: true
   body: 근로기준법상 여성의 근로에 대한 설명으로 옳지 않은 것은?
   choices:
   - 사용자는 여성 근로자가 청구하면 월 1일의 생리휴가를 주어야 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 사용자는 한 번에 둘 이상 자녀를 임신한 여성에게 출산 전과 출산 후를 통하여 100일의 출산전후휴가를 주어야 한다.
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 출산전후휴가
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 단태아·다태아의 휴가 일수를 구분하자.
 firstIdea: ③은 다태아 임신에 적용할 특별한 휴가기간을 묻는다.
 steps:

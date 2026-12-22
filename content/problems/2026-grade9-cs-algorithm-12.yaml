@@ -6,7 +6,10 @@ exam:
 number: 12
 paperType: ga
 paperPage: 3
+paperCrop: [ 0.0165, 0.0485, 0.5015, 0.9707 ]
 problem:
+  passage: 2026-grade9-cs-algorithm-12
+  passageOnly: true
   body: 다음 표와 같이 분말이 있을 때, 40 kg 무게까지 허용가능한 배낭에 최대 이익을 얻을 수 있도록 분말을 넣는 알고리즘의 C 프로그램이 아래와 같다. (가), (나)에 들어갈 코드와 출력값을 바르게 연결한 것은? (단, 배낭에 각 분말 일부만 넣을 수도 있다)
   choices:
     - (가) val[i] / wgt[i], (나) W / wgt[max_i], 출력값 255.0
@@ -87,7 +90,7 @@ format: choice
 answer:
   choice: 1
   value: (가) val[i] / wgt[i], (나) W / wgt[max_i], 출력값 255.0
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 분할가능 배낭
@@ -106,4 +109,18 @@ reviews:
     by: Codex (독립 작업자 1)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 1가 문제 전용 입력과 원문으로 재풀이. 선택지 1 일치. 이익/무게 비율 6,5,4,8의 내림차순. 15kg 120, 10kg 60, 18kg 중15kg 75를 넣어255.0. 부분비율 W/wgt[max_i].
-changelog: []
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-22
+    note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

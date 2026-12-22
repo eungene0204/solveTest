@@ -6,7 +6,10 @@ exam:
 number: 19
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.3026, 0.9878, 0.4313]
 problem:
+  passage: 2026-grade9-cs-elec-machines-19
+  passageOnly: true
   body: 역률 1의 상태로 부하 운전 중인 동기전동기가 있다. 이 동기전동기의 부하가 증가하면 발생하는 현상으로 옳지 않은 것은? (단, 단자전압과 계자전류는 일정하며, 고정자저항은 무시한다)
   choices:
     - 지상전류가 흐른다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 상전압이 유도전압보다 크다.
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 동기전동기의 부하 변동과 위상각
@@ -50,4 +53,10 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. 무저항 동기전동기는 V=E+jXsI. 처음 역률1일 때 |E|=√(V²+(XsI)²)>V이다. 계자전류와 단자전압이 일정하면 이 크기 관계는 유지되므로 상전압이 유도전압보다 크다는 ③이 거짓이다. 부하증가는 부하각·유효전류와 지상 무효전류를 증가시킨다.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

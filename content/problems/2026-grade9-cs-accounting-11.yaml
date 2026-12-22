@@ -6,7 +6,10 @@ exam:
 number: 11
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.6894, 0.9883, 0.8743]
 problem:
+  passage: 2026-grade9-cs-accounting-11
+  passageOnly: true
   body: |-
     본 과목 풀이 시 기업의 보고기간(회계기간)은 매년 1월 1일부터 12월 31일까지이고 기업은 계속해서 ｢한국채택국제회계기준｣을 적용해 오고 있다고 가정하며, 자료에서 제시하지 않은 사항(예: 법인세 효과 등)은 고려하지 않음
 
@@ -20,7 +23,7 @@ format: choice
 answer:
   value: ￦0
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 손상 후 감가상각과 처분손익
@@ -35,7 +38,13 @@ reviews:
     by: Codex
     date: 2026-11-30
     note: "작성 후 원문 PNG와 풀이를 별도로 대조하여 조건·오답 원인·힌트·첫 발상·why 확인. 숫자 계산은 별도 코드로 교차검증. "
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 손상차손이 발생한 연도와 처분한 연도의 손익을 분리하자.
 firstIdea: 20×2년의 감가상각은 최초 원가가 아니라 전기 말 손상 후 장부금액과 남은 내용연수로 계산한다.
 steps:

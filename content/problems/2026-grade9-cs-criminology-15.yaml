@@ -6,7 +6,10 @@ exam:
 number: 15
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.7428, 0.9878, 0.9815]
 problem:
+  passage: 2026-grade9-cs-criminology-15
+  passageOnly: true
   body: 「소년법」의 내용으로 옳지 않은 것은?
   choices:
   - 소년 보호사건의 관할은 소년의 행위지, 거주지 또는 현재지로 하며, 심리와 처분 결정은 소년부 단독판사가 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 소년 보호사건의 보조인이 심리 개시 결정 후에 소년 보호사건의 기록과 증거물을 열람하는 경우에는 소년부 판사의 허가를 받아야 한다.
   choice: 2
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: 소년보호사건 보조인의 기록 열람
@@ -40,7 +43,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 2쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 심리 개시 전후의 허가 요건을 구분하자.
 firstIdea: 보조인의 기록 열람은 절차 단계에 따라 요건이 달라진다. 심리 개시 후에도 별도 허가가 필요한지 확인한다.
 steps:

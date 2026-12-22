@@ -6,7 +6,10 @@ exam:
 number: 7
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.6934, 0.9878, 0.9821]
 problem:
+  passage: 2026-grade9-cs-criminology-7
+  passageOnly: true
   body: 「전자장치 부착 등에 관한 법률」의 내용으로 옳지 않은 것은?
   choices:
   - 검사는 신체적 또는 정신적 장애가 있는 사람에 대하여 성폭력 범죄를 저지르고 성폭력범죄를 다시 범할 위험성이 있다고 인정되는 사람에 대하여 전자장치 부착명령을 법원에 청구할 수 있다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 보호관찰소의 장은 피부착자의 전자장치로부터 발신되는 전자파를 수신하여 그 자료를 보존하여야 하며, 어떠한 경우라도 열람ㆍ 조회ㆍ제공 또는 공개할 수 없다.
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: 전자장치 수신자료의 이용
@@ -40,7 +43,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 자료 보존 의무와 법정 사유에 따른 열람·제공 가능성을 나누자.
 firstIdea: 개인정보 보호를 위해 제한된 자료라도 법률이 정한 예외적 이용까지 전면 금지되는 것은 아니다.
 steps:

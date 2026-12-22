@@ -6,7 +6,10 @@ exam:
 number: 10
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.6738, 0.5015, 0.9794]
 problem:
+  passage: 2026-grade9-cs-tax-law-10
+  passageOnly: true
   body: 제조업을 영위하는 영리내국법인 (주)한국(중소기업 아님)의 법인세 세무조정을 위한 자료는 다음과 같다. 기업업무추진비와 관련된 (주)한국의 제25기 사업연도(2025.1.1. ～12.31.)에 대한 세무조정시 손금불산입되는 금액의 합계는?
   choices:
   - 5백만 원
@@ -22,7 +25,7 @@ format: choice
 answer:
   value: 7백만 원
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 기업업무추진비 한도
@@ -37,7 +40,13 @@ reviews:
   by: Codex
   date: '2026-11-30'
   note: 작성과 분리해 원문 본문·선지·조건의 전사 대조 및 힌트·첫발상·풀이·오답근거를 문항별 검토. 세법10번 업무추진비 한도 4300만원·불산입700만원 산술 재계산. 국가법령정보센터·국세청·관세청 1차자료로 장기할부,관세신고,위원회정족수,재심의재량 등 주요숫자·기관·의무표현 교차확인. 원문 문자정규화 비교 불일치0.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 증빙불비로 빠지는 금액을 먼저 구한 뒤 한도초과액을 계산하자.
 firstIdea: 총액 5천만원을 한도와 바로 비교하면 증빙 요건과 한도 요건을 중복 처리하기 쉽다.
 steps:

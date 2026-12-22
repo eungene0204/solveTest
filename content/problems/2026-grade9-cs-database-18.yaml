@@ -6,7 +6,10 @@ exam:
 number: 18
 paperType: ga
 paperPage: 4
+paperCrop: [0.0165, 0.7308, 0.5015, 0.8955]
 problem:
+  passage: 2026-grade9-cs-database-18
+  passageOnly: true
   body: 데이터베이스 보안에 대한 설명으로 옳지 않은 것은?
   choices:
     - 역할에 부여된 권한에 변화가 생기면 그 역할을 허가받은 모든 사용자에게 영향을 미친다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 릴레이션의 생성자라 하더라도 자신이 생성한 릴레이션을 관리하기 위한 권한을 자동으로 부여받지 않는다.
   choice: 4
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: "데이터베이스 보안: 임의·강제 접근통제, 역할"
@@ -47,4 +50,10 @@ reviews:
     note: 전체20개 원문PNG4쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SVG7개 Chrome렌더를 원문의 값·키밑줄·연결방향과 대조.11 GROUP BY/HAVING·13 LEFT
       JOIN·17 CASCADE를SQLite로실행해결과확인,16 충돌그래프4간선 코드검산.12 힌트의 단계순서노출축약,15 T1세차례읽기 명시. 기존 검수의 PNG미확인 해소. 독립·모바일
       아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

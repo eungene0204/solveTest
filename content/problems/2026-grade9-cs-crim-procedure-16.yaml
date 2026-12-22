@@ -6,7 +6,10 @@ exam:
 number: 16
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.5555, 0.9878, 0.9805]
 problem:
+  passage: 2026-grade9-cs-crim-procedure-16
+  passageOnly: true
   body: 공판기일의 절차에 대한 설명으로 옳지 않은 것은?
   choices:
     - 어떤 소송절차가 진행된 내용이 공판조서에 기재되지 않았다고 하여 당연히 그 소송절차가 당해 공판기일에 행하여지지 않은 것으로 추정되는 것은 아니고, 공판조서에 기재되지 않은 소송절차의 존재가 공판조서에 기재된 다른 내용이나 공판조서 이외의 자료로 증명될 수 있으며, 이는 소송법적 사실이므로 자유로운 증명의 대상이 된다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 법원이 국민참여재판 대상사건을 피고인의 의사에 따라 국민참여 재판으로 진행함에 있어 별도의 국민참여재판 개시결정을 할 필요는 없고, 그에 관한 이의가 있어 법원이 국민참여재판으로 진행하기로 하는 결정에 이른 경우, 이는 판결 전의 소송절차에 관한 결정에 해당하며 그 결정에 대하여는 항고할 수 있다.
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 국민참여재판 진행결정의 불복
@@ -40,7 +43,13 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 앞선 root의 본문·모든 선지·풀이 전수 논리 대조에 원문 PNG 1~4쪽 시각 대조를 완료. 형법총론6/형법6은 국가법령정보센터 2016도10912 판결(precSeq=206264)의 구성요건해당성 조각사유 명시와 교차 확인. 고난도 독립재풀이 기록과 구별.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 판결 전 소송절차 결정이 독립적인 항고 대상인지 확인하자.
 firstIdea: 국민참여재판으로 진행할지를 정한 결정의 성격을 먼저 분류한다.
 steps:

@@ -6,7 +6,10 @@ exam:
 number: 19
 paperType: ga
 paperPage: 4
+paperCrop: [0.5029, 0.0486, 0.9878, 0.5259]
 problem:
+  passage: 2026-grade9-cs-crim-procedure-19
+  passageOnly: true
   body: 공범 또는 공동피고인 진술의 증거능력에 대한 설명으로 옳지 않은 것은?
   choices:
     - 피고인과 공범관계가 있는 다른 피의자에 대한 검사 이외의 수사기관 작성의 피의자신문조서는 그 피의자의 법정진술에 의하여 그 성립의 진정이 인정되더라도 당해 피고인이 공판기일 에서 그 조서의 내용을 부인하면 증거능력이 부정된다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 피고인과 공범관계에 있는 공동피고인이 법정에서 경찰수사 도중 자신에 대한 피의자신문조서에 기재된 것과 같은 내용으로 진술하였다는 취지의 증언을 하였다면, 이러한 증언은 원진술자인 공동피고인의 그 자신에 대한 경찰작성 피의자신문조서와 분리하여 직접증거로서 피고인의 유죄인정을 위한 독자적인 증거가치가 인정된다.
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 공범 피의자신문조서의 우회 사용
@@ -40,7 +43,13 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 앞선 root의 본문·모든 선지·풀이 전수 논리 대조에 원문 PNG 1~4쪽 시각 대조를 완료. 형법총론6/형법6은 국가법령정보센터 2016도10912 판결(precSeq=206264)의 구성요건해당성 조각사유 명시와 교차 확인. 고난도 독립재풀이 기록과 구별.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 법정에서 경찰 조서 내용을 되풀이했다는 진술이 원래 사실에 대한 직접 진술인지 구별하자.
 firstIdea: 전문진술을 법정에서 다시 말했다는 형식만으로 직접증거가 되는 것은 아니다.
 steps:

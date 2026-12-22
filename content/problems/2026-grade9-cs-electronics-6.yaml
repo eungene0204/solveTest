@@ -6,7 +6,10 @@ exam:
 number: 6
 paperType: ga
 paperPage: 1
+paperCrop: [0.511, 0.0488, 0.9812, 0.4822]
 problem:
+  passage: 2026-grade9-cs-electronics-6
+  passageOnly: true
   body: 다음 진리표를 갖는 출력 $F$의 논리식은? (단, ×는 무관항이다)
   conditions:
     - A B C D → F
@@ -23,7 +26,7 @@ format: choice
 answer:
   value: $\overline A+B\cdot\overline C\cdot\overline D+B\cdot C\cdot D$
   choice: 1
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 논리 최소화
@@ -50,4 +53,10 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 1 일치. 정의된12행에 네 논리식을 코드로 전수 대입했다. ①만 모든0·1행을 만족했다. A=0인 모든 행은1로 묶고 A=1에서 출력1인1100·1111을 각각 B C바 D바와 BCD로 묶으면①이다.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

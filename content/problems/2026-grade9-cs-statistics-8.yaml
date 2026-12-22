@@ -6,7 +6,10 @@ exam:
 number: 8
 paperType: ga
 paperPage: 2
+paperCrop: [ 0.0246, 0.0485, 0.5019, 0.2868 ]
 problem:
+  passage: 2026-grade9-cs-statistics-8
+  passageOnly: true
   body: |-
     이산확률변수 $N$의 확률질량함수가 다음과 같을 때, $E(N)+Var(N)$은? (단, $c$는 상수이다)
 
@@ -20,7 +23,7 @@ format: choice
 answer:
   choice: 2
   value: $\frac{15}2$
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 이항분포
@@ -35,5 +38,7 @@ pitfalls:
   - c를 확률 자체라고 생각해1로 두지 않는다.
 related:
   - 2026-grade9-cs-statistics-10
-reviews: []
-changelog: []
+reviews: [ { step: answer-check, by: Claude, date: 2026-12-22, note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치. }, { step: solution-review, by: Claude, date: 2026-12-22, note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조." }, { step: mobile-preview, by: Claude, date: 2026-12-22, note: "375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인." } ]
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

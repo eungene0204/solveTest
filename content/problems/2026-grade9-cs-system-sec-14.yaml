@@ -6,7 +6,10 @@ exam:
 number: 14
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.5205, 0.5013, 0.6391]
 problem:
+  passage: 2026-grade9-cs-system-sec-14
+  passageOnly: true
   body: 버퍼 오버플로 공격에 대한 설명으로 옳지 않은 것은?
   choices:
     - realpath()는 버퍼 오버플로에 취약한 함수이다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 데이터 타입(data type)에 대한 불명확한 정의로 인해 발생한다.
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 버퍼 오버플로
@@ -46,4 +49,10 @@ reviews:
     note: 전체20개 원문2쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SQLite로7번 주입문이 두사용자 모두 반환함 재현, 권한4755/655 비트계산 검산. Linux/GNU
       shadow·chown·realpath 문서와 Google 연산자·S/MIME RFC/원저자교재의 로컬신뢰 비교 확인.9번 스레드문맥교환을 부정한 함정 교정,18번 인증서형식과 신뢰모델
       구분. 독립·모바일 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

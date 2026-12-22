@@ -6,7 +6,10 @@ exam:
 number: 20
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.6676, 0.9878, 0.9128]
 problem:
+  passage: 2026-grade9-cs-elec-theory-20
+  passageOnly: true
   body: 그림의 회로에서 $t=0$일 때 커패시터 전압 $v_C(0)$[V]와 $t=\infty$일 때 $v_C(\infty)$[V]는? (단, $u(t)$는 단위계단함수이다)
   figure: 2026-grade9-cs-elec-theory-20
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: $v_C(0)=50$, $v_C(\infty)=60$
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 커패시터 회로의 초기·최종 전압
@@ -50,4 +53,10 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. DC 정상상태에서 커패시터는 개방이다. t<0에는 양쪽100kΩ이 병렬이라1mA*50kΩ=50V, 전압연속으로 vC(0)=50V. t→∞에는 (V-20)/100k+V/100k=1mA에서60V. 코드로50·60을 확인했다.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

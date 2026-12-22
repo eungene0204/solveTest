@@ -6,7 +6,10 @@ exam:
 number: 20
 paperType: ga
 paperPage: 4
+paperCrop: [0.5029, 0.0485, 0.9878, 0.1954]
 problem:
+  passage: 2026-grade9-cs-accounting-principles-20
+  passageOnly: true
   body: |-
     본 과목 풀이 시 기업의 보고기간(회계기간)은 매년 1월 1일부터 12월 31일까지이고 기업은 계속해서 ｢한국채택국제회계기준｣을 적용해 오고 있다고 가정하며, 자료에서 제시하지 않은 사항(예: 법인세 효과 등)은 고려하지 않음
 
@@ -20,7 +23,7 @@ format: choice
 answer:
   value: 내부 프로젝트의 연구단계에 대한 지출은 모두 발생시점에 무형 자산으로 인식한다.
   choice: 1
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: 연구단계 지출과 무형자산
@@ -35,7 +38,13 @@ reviews:
     by: Codex
     date: 2026-11-30
     note: "작성 후 원문 PNG와 풀이를 별도로 대조하여 조건·오답 원인·힌트·첫 발상·why 확인. 숫자 계산은 별도 코드로 교차검증. "
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 연구단계와 개발단계를 같은 기준으로 자산화하는지 확인하자.
 firstIdea: 내부 프로젝트 지출은 단계에 따라 인식 기준이 다르므로 ①의 ‘연구단계’가 결정적이다.
 steps:

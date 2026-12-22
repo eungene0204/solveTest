@@ -6,7 +6,10 @@ exam:
 number: 7
 paperType: ga
 paperPage: 2
+paperCrop: [0.0246, 0.4562, 0.4964, 0.6934]
 problem:
+  passage: 2026-grade9-cs-election-law-7
+  passageOnly: true
   body: 공직선거법상 선거비용에 대한 설명으로 옳은 것만을 모두 고르면?
   choices:
   - ㄱ, ㄹ
@@ -22,7 +25,7 @@ format: choice
 answer:
   value: ㄴ, ㄹ
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 선거비용의 제외 범위
@@ -41,7 +44,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 2쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 사무소 설치·유지와 선거운동 자체의 지출을 구분하자.
 firstIdea: 비용 지출 시점만이 아니라 지출 원인이 언제·어떤 목적에서 생겼는지 본다.
 steps:

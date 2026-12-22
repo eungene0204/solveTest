@@ -6,7 +6,10 @@ exam:
 number: 11
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.0468, 0.5015, 0.208]
 problem:
+  passage: 2026-grade9-cs-public-admin-11
+  passageOnly: true
   body: 주인－대리인 문제의 해결 방안에 대한 설명으로 옳은 것은?
   choices:
   - '선별(screening): 다수의 대리인을 고용하여 상호경쟁과 통제를 유도한다.'
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: '신호발송(signaling): 대리인 스스로가 학력과 경력 등을 통해 자신의 능력과 지식에 관한 정보를 주인에게 드러낸다.'
   choice: 3
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 주인－대리인 정보비대칭
@@ -36,7 +39,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 2쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 누가 정보를 먼저 드러내는지에 주목하자.
 firstIdea: 주인의 선별과 대리인의 신호발송을 행위 주체로 구분한다.
 steps:

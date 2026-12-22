@@ -6,7 +6,10 @@ exam:
 number: 2
 paperType: ga
 paperPage: 1
+paperCrop: [0.0246, 0.32, 0.4948, 0.4571]
 problem:
+  passage: 2026-grade9-cs-system-sec-2
+  passageOnly: true
   body: 다음에서 설명하는 접근통제 모델은?
   conditions:
     - ○ 정보 소유자가 정보의 보안 수준을 결정하고 그에 대한 접근 통제까지 설정하는 모델이다.
@@ -20,7 +23,7 @@ format: choice
 answer:
   value: 임의적 접근통제(DAC)
   choice: 2
-status: draft
+status: published
 difficulty: basic
 concepts:
   - label: 접근통제 모델
@@ -48,4 +51,10 @@ reviews:
     note: 전체20개 원문2쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SQLite로7번 주입문이 두사용자 모두 반환함 재현, 권한4755/655 비트계산 검산. Linux/GNU
       shadow·chown·realpath 문서와 Google 연산자·S/MIME RFC/원저자교재의 로컬신뢰 비교 확인.9번 스레드문맥교환을 부정한 함정 교정,18번 인증서형식과 신뢰모델
       구분. 독립·모바일 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

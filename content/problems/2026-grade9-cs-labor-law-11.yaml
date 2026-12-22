@@ -6,7 +6,10 @@ exam:
 number: 11
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.7284, 0.5015, 0.9825]
 problem:
+  passage: 2026-grade9-cs-labor-law-11
+  passageOnly: true
   body: 근로기준법령상 평균임금의 계산에서 제외되는 기간에 해당하는 것만을 모두 고르면?
   choices:
   - ㄱ, ㄴ
@@ -22,7 +25,7 @@ format: choice
 answer:
   value: ㄱ, ㄷ
   choice: 2
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 평균임금 산정 제외기간
@@ -41,7 +44,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 2쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 제외기간 규정에 해당하는 휴업과 근로자 책임으로 빠진 기간을 구분하자.
 firstIdea: 평균임금은 원칙적으로 산정기간 전체를 기준으로 하되 법령이 특정 사유를 제외한다.
 steps:

@@ -6,7 +6,10 @@ exam:
 number: 10
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.7208, 0.5013, 0.9642]
 problem:
+  passage: 2026-grade9-cs-electronics-10
+  passageOnly: true
   body: 다음 4 × 1 멀티플렉서에서 출력 $Z$의 논리식은? (단, 데이터선택 입력의 순서는 다음과 같다)
   figure: 2026-grade9-cs-electronics-10
   choices:
@@ -18,7 +21,7 @@ format: choice
 answer:
   value: $A\cdot\overline B+\overline B\cdot C+\overline A\cdot B\cdot\overline C$
   choice: 2
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 멀티플렉서 논리
@@ -45,4 +48,10 @@ reviews:
     by: Codex (독립 작업자 3)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 3가 문제 전용 입력과 원문으로 재풀이. 선택지 2 일치. 원문 MUX에서 AB=00,01,10,11에 입력 C,C̄,1,0이 대응한다. Z=ĀB̄C+ĀBC̄+AB̄. 8개 입력의 진리표를 코드 비교해 ②만 일치함.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

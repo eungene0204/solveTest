@@ -6,7 +6,10 @@ exam:
 number: 19
 paperType: ga
 paperPage: 2
+paperCrop: [0.5029, 0.4263, 0.9878, 0.6103]
 problem:
+  passage: 2026-grade9-cs-mech-design-19
+  passageOnly: true
   body: 소선의 지름이 10 mm, 전단탄성계수는 80 GPa, 유효감김수가 10이고 평균지름이 50 mm인 원통형 코일스프링에 작용하는 축방향 하중이 3 kN일 때, 스프링의 처짐량[mm]은? (단, 스프링의 처짐은 소선의 비틀림에 의한 변형만 고려한다)
   choices:
     - "0.24"
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: "37.5"
   choice: 4
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 코일스프링 처짐
@@ -44,4 +47,10 @@ reviews:
     by: Codex (독립 작업자 3)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 3가 문제 전용 입력과 원문으로 재풀이. 선택지 4 일치. 비틀림에 의한 코일스프링 처짐 δ=8PD³n/(Gd⁴)=8×3000×50³×10/(80000×10⁴)=37.5mm. 코드 검산.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -6,7 +6,10 @@ exam:
 number: 15
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.6587, 0.4921, 0.7575]
 problem:
+  passage: 2026-grade9-cs-system-sec-15
+  passageOnly: true
   body: SET(Secure Electronic Transaction)에 대한 설명으로 옳지 않은 것은?
   choices:
     - RSA 암호 알고리즘을 사용한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 은행은 고객의 주문 정보를 알 수 있다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: SET 이중 서명
@@ -46,4 +49,10 @@ reviews:
     note: 전체20개 원문2쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SQLite로7번 주입문이 두사용자 모두 반환함 재현, 권한4755/655 비트계산 검산. Linux/GNU
       shadow·chown·realpath 문서와 Google 연산자·S/MIME RFC/원저자교재의 로컬신뢰 비교 확인.9번 스레드문맥교환을 부정한 함정 교정,18번 인증서형식과 신뢰모델
       구분. 독립·모바일 아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

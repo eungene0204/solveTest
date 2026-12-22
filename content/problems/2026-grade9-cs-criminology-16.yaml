@@ -6,7 +6,10 @@ exam:
 number: 16
 paperType: ga
 paperPage: 3
+paperCrop: [0.0165, 0.0468, 0.5021, 0.3342]
 problem:
+  passage: 2026-grade9-cs-criminology-16
+  passageOnly: true
   body: 「특정중대범죄 피의자 등 신상정보 공개에 관한 법률」의 내용으로 옳지 않은 것은?
   choices:
   - 신상정보공개심의위원회 위원 또는 위원이었던 사람은 심의 과정에서 알게 된 비밀을 외부에 공개하거나 누설하여서는 아니 된다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 검사는 공소제기 시까지 특정중대범죄사건이 아니었으나 재판 과정에서 특정중대범죄사건으로 공소사실이 변경된 사건의 피고인으로서 신상정보 공개의 요건을 모두 갖춘 피고인에 대하여 피고인의 현재지를 관할하는 법원에 신상공개를 청구할 수 있으며, 청구를 받은 법원은 청구의 허부에 관한 결정을 하여야 하고 법원의 결정에 대하여는 즉시항고를 할 수 없다.
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: 특정중대범죄 신상공개의 불복
@@ -40,7 +43,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 3쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 신상공개 청구의 허부 결정에 대한 불복 가능성을 보자.
 firstIdea: 피고인 신상공개는 법원 결정을 거치며 그 결정에 대한 불복 절차도 함께 확인해야 한다.
 steps:

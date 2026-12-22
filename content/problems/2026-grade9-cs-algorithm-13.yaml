@@ -6,7 +6,10 @@ exam:
 number: 13
 paperType: ga
 paperPage: 3
+paperCrop: [ 0.5029, 0.0485, 0.9812, 0.5329 ]
 problem:
+  passage: 2026-grade9-cs-algorithm-13
+  passageOnly: true
   body: "다음 C 프로그램의 실행 결과에 포함되지 않는 것은?
 
 
@@ -55,7 +58,7 @@ format: choice
 answer:
   choice: 3
   value: '5: 원판 1를(을) b에서 a로 이동'
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 재귀 호출 계수
@@ -74,4 +77,18 @@ reviews:
     by: Codex (독립 작업자 2)
     date: 2026-12-01
     note: 정답·해설·YAML·정답표를 읽지 않은 새 맥락 Codex 독립 작업자 2가 문제 전용 입력과 원문으로 재풀이. 선택지 3 일치. count는 출력 때가 아니라 함수 진입 때 증가한다. 재귀를 직접 구현한 코드의 출력 순서는 (3,1,a,c),(3,2,a,b),(4,1,c,b),(4,3,a,c),(6,1,b,a),(6,2,b,c),(7,1,a,c)이다. b에서 a로 원판1을 옮길 때는 5가 아닌 6이다.
-changelog: []
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 공식 최종정답표(2026 가책형) 직접 추출 번호와 YAML 정답 번호를 코드로 비교해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-22
+    note: "작성(Codex)과 분리한 검수: hint·첫 발상·풀이·why·함정의 계산과 논리를 확인. 그림·표 문항은 원문 크롭의 값과 직접 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

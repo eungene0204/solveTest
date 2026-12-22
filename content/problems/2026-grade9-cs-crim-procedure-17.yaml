@@ -6,7 +6,10 @@ exam:
 number: 17
 paperType: ga
 paperPage: 4
+paperCrop: [0.0165, 0.0485, 0.5021, 0.5031]
 problem:
+  passage: 2026-grade9-cs-crim-procedure-17
+  passageOnly: true
   body: 증인신문에 대한 설명으로 옳지 않은 것은?
   choices:
     - 법원이 해외체류 중인 증인의 진술을 별다른 법적 근거가 없음에도 선서 없이 인터넷 화상장치를 통해서 청취 후 통상의 교호신문 방식을 취한 증인신문은 원칙적으로 위법한 증거조사이지만, 피고인과 변호인이 그와 같은 절차진행에 동의하였고 사후에 이의를 제기하지 않았다면 그 위법성이 치유될 수 있다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 법원이 해외체류 중인 증인의 진술을 별다른 법적 근거가 없음에도 선서 없이 인터넷 화상장치를 통해서 청취 후 통상의 교호신문 방식을 취한 증인신문은 원칙적으로 위법한 증거조사이지만, 피고인과 변호인이 그와 같은 절차진행에 동의하였고 사후에 이의를 제기하지 않았다면 그 위법성이 치유될 수 있다.
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 위법한 증인신문과 하자 치유
@@ -40,7 +43,13 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 앞선 root의 본문·모든 선지·풀이 전수 논리 대조에 원문 PNG 1~4쪽 시각 대조를 완료. 형법총론6/형법6은 국가법령정보센터 2016도10912 판결(precSeq=206264)의 구성요건해당성 조각사유 명시와 교차 확인. 고난도 독립재풀이 기록과 구별.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 증인 선서는 진술의 신뢰성을 보장하는 절차인지, 당사자가 임의로 생략할 수 있는지 보자.
 firstIdea: 법적 근거 없는 선서 생략을 피고인의 동의만으로 적법하게 만들 수 있는지 따진다.
 steps:

@@ -6,7 +6,10 @@ exam:
 number: 20
 paperType: ga
 paperPage: 3
+paperCrop: [0.5029, 0.7073, 0.9878, 0.9819]
 problem:
+  passage: 2026-grade9-cs-tax-law-20
+  passageOnly: true
   body: 소득세법령상 인적공제에 대한 설명으로 옳은 것은?
   choices:
   - 둘 이상의 거주자가 공제대상가족을 서로 자기의 공제대상가족으로 하여 신고서에 적은 경우 거주자의 공제대상배우자가 다른 거주자의 공제대상부양가족에 해당하는 때에는 공제대상배우자로 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 둘 이상의 거주자가 공제대상가족을 서로 자기의 공제대상가족으로 하여 신고서에 적은 경우 거주자의 공제대상배우자가 다른 거주자의 공제대상부양가족에 해당하는 때에는 공제대상배우자로 한다.
   choice: 1
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 인적공제의 중복과 추가공제
@@ -32,7 +35,13 @@ reviews:
   by: Codex
   date: '2026-11-30'
   note: 작성과 분리해 원문 본문·선지·조건의 전사 대조 및 힌트·첫발상·풀이·오답근거를 문항별 검토. 세법10번 업무추진비 한도 4300만원·불산입700만원 산술 재계산. 국가법령정보센터·국세청·관세청 1차자료로 장기할부,관세신고,위원회정족수,재심의재량 등 주요숫자·기관·의무표현 교차확인. 원문 문자정규화 비교 불일치0.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 배우자 공제와 부양가족 공제가 겹칠 때 우선순위를 확인하자.
 firstIdea: ①의 중복 공제대상 조정과 나머지 선지의 소득·금액 기준을 별도로 본다.
 steps:

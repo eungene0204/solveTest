@@ -6,7 +6,10 @@ exam:
 number: 13
 paperType: ga
 paperPage: 2
+paperCrop: [0.0165, 0.23, 0.5021, 0.3406]
 problem:
+  passage: 2026-grade9-cs-landscape-design-13
+  passageOnly: true
   body: 건축법령상 건축물에서 조경 등의 조치를 필요로 하는 경우는? (단, 조례는 고려하지 않는다)
   choices:
   - 면적 3천제곱미터 대지에 건축하는 공장
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: 주거지역 내 면적 250제곱미터 대지에 건축하는 주택
   choice: 3
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: 대지의 조경 의무와 예외
@@ -40,7 +43,13 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 2쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
 hint: 조경 의무의 기본 면적 요건과 공장·녹지지역 등의 예외를 각각 적용하자.
 firstIdea: 200제곱미터 이상 대지라는 기본요건을 충족해도 시행령의 예외에 해당하면 조경 의무가 면제될 수 있다.
 steps:

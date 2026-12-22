@@ -6,7 +6,10 @@ exam:
 number: 9
 paperType: ga
 paperPage: 2
+paperCrop: [0.0246, 0.5214, 0.5015, 0.6518]
 problem:
+  passage: 2026-grade9-cs-database-9
+  passageOnly: true
   body: 함수적 종속(functional dependency)을 표현한 $X \to Y$에 대한 설명으로 옳지 않은 것은? (단, $X$와 $Y$는 동일 릴레이션에 존재하는 속성들의 부분 집합이다)
   choices:
     - $X$는 결정자이고 $Y$는 종속자라 한다.
@@ -17,7 +20,7 @@ format: choice
 answer:
   value: $Y$가 $X$에 부분 함수 종속일 때, $X$는 단일 속성이다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
   - label: 함수적 종속과 부분 함수 종속
@@ -48,4 +51,10 @@ reviews:
     note: 전체20개 원문PNG4쪽과 모든풀이/힌트/첫발상/why/함정 직접 검토. SVG7개 Chrome렌더를 원문의 값·키밑줄·연결방향과 대조.11 GROUP BY/HAVING·13 LEFT
       JOIN·17 CASCADE를SQLite로실행해결과확인,16 충돌그래프4간선 코드검산.12 힌트의 단계순서노출축약,15 T1세차례읽기 명시. 기존 검수의 PNG미확인 해소. 독립·모바일
       아님.
-changelog: []
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 크롭 이미지는 모아찍기로 눈 확인.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
