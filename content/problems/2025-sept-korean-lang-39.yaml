@@ -1,0 +1,55 @@
+exam: { year: 2025, kind: sept, subject: korean-lang, part: elective }
+number: 39
+paperType: shared
+paperPage: 18
+paperCrop: [0.095, 0.657, 0.493, 0.87]
+problem:
+  body: "<보기>의 [조건]이 모두 실현된 문장으로 적절한 것은? [3점]"
+  passage: 2025-sept-korean-lang-39
+  passageOnly: true
+  choices:
+    - "그는 한동안 차갑지 않은 음식만 먹었었다."
+    - "그는 바쁜 업무들이 안 끝났다고 통보했다."
+    - "나는 결코 포기를 하지 않겠다고 결심했다."
+    - "나는 그 버스가 제때 못 올 것을 예상한다."
+    - "나는 그가 못 읽은 소설을 이미 다 읽었다."
+format: choice
+answer:
+  choice: 5
+  value: "나는 그가 못 읽은 소설을 이미 다 읽었다."
+status: published
+difficulty: hard
+concepts:
+  - { label: "문법 · 문장의 짜임", course2015: 국어 }
+hint: "세 조건을 표처럼 놓고 문장마다 하나씩 확인하자."
+firstIdea: "안긴절의 개수, 부정 표현의 길이, 안은문장의 시제를 차례로 점검한다."
+steps:
+  - title: "부정 표현 거르기"
+    body: "\"안\", \"못\"이 용언 앞에 오면 짧은 부정, \"-지 않다\"는 긴 부정이다. ①, ③은 긴 부정이라 제외된다."
+    why: "조건은 안긴절 안의 부정이 짧은 부정이어야 한다."
+  - title: "안긴절 수와 시제"
+    body: "②는 관형절 \"바쁜\"과 인용절이 있어 안긴절이 두 번이다. ④는 \"예상한다\"가 현재라 제외된다. ⑤는 관형절 \"그가 못 읽은\" 하나에 짧은 부정이 있고 \"읽었다\"가 과거이므로 조건을 모두 만족한다."
+    why: "관형사형 한 단어로 된 것도 안긴절이 될 수 있다."
+pitfalls:
+  - "②의 \"바쁜\"도 관형절로 세어야 한다."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-23
+    note: "평가원 2025학년도 9월 모의평가 국어 정답표의 번호·정답 대조 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 새 맥락 검수 에이전트)"
+    date: 2026-12-23
+    note: "공식 문제지 크롭·텍스트층·정답표와 발문·선택지·힌트·풀이를 대조. 힌트 노출·설명 지적을 반영."
+  - step: independent-resolve
+    by: "Claude(작성과 분리된 새 맥락 검수 에이전트)"
+    date: 2026-12-23
+    note: "해설·정답표 미참조, 문항·지문 크롭만 보고 재풀이해 정답 일치."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-23
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·JS 오류·실패 리소스 없음(풀이 펼침 포함). 문항·지문 크롭은 합본 축소본으로 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
