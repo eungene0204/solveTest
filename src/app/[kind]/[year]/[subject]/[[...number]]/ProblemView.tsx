@@ -124,7 +124,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
 
   const adClient = process.env.PUBLIC_ADSENSE_CLIENT;
   const adSlot = process.env.PUBLIC_ADSENSE_SLOT;
-  const showAd = published && !PREVIEW && adClient && adSlot;
+  const showAd = published && !d.answerOnly && !PREVIEW && adClient && adSlot;
 
   const modified = d.changelog.map(({ date }) => date).sort((a, b) => +b - +a)[0];
   const jsonLd = {
@@ -300,16 +300,19 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
               </details>
             )}
 
+            {!d.answerOnly && d.firstIdea && (
+              <section className="first-idea">
+                <h2>첫 발상</h2>
+                <div {...html(renderMarkdown(d.firstIdea))} />
+              </section>
+            )}
+
             {d.answerOnly ? <>{answer}{pitfalls}{tags}</> : (
               <details className="fold" id="solution" data-track="solution_open">
                 <summary>풀이 보기</summary>
                 <div className="body">
-                  {d.firstIdea && d.steps && (
+                  {d.steps && (
                     <>
-                      <div className="first-idea">
-                        <h2>첫 발상</h2>
-                        <div {...html(renderMarkdown(d.firstIdea))} />
-                      </div>
                       <h2 className="solution-heading">풀이</h2>
                       <ol className="steps">
                         {d.steps.map((s, i) => (

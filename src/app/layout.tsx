@@ -8,7 +8,7 @@ import { PREVIEW } from '../lib/problems';
 import { statisticsPages, statisticsPath } from '../lib/statistics';
 import { SITE_NAME } from '../site';
 
-export const metadata: Metadata = { metadataBase: new URL(SITE_URL), ...pageMeta({ title: SITE_NAME }), verification: { google: 'cOA8DP13fw3PpXDn9N9_fsSPMHXQ8r98E7iRKy4n4bo', other: { 'naver-site-verification': 'fb7c49032d8923f67231d5a996d3f010daef24db' } } };
+export const metadata: Metadata = { metadataBase: new URL(SITE_URL), ...pageMeta({ title: SITE_NAME }), other: PREVIEW ? undefined : { 'google-adsense-account': 'ca-pub-8335444243080631' }, verification: { google: 'cOA8DP13fw3PpXDn9N9_fsSPMHXQ8r98E7iRKy4n4bo', other: { 'naver-site-verification': 'fb7c49032d8923f67231d5a996d3f010daef24db' } } };
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -22,11 +22,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             gtag('js', new Date());
           ` }} />
           <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLKWHH3N" />
-          <script
-            async
-            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8335444243080631"
-            crossOrigin="anonymous"
-          />
         </head>
       )}
       <body>
@@ -50,6 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <nav className="footer-links" aria-label="사이트 안내">
               <a href="/contact/">문의하기</a>
               <a href="/terms/">이용약관</a>
+              <a href="/privacy/">개인정보처리방침</a>
             </nav>
           </div>
         </footer>
