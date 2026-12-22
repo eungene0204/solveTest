@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: voc-agri
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.6621, 0.497, 0.905 ]
+problem:
+  body: "다음은 과수 재배에 관한 인터넷 게시판의 질의응답 사례이다. (가)에 들어갈 재배 관리 방법으로 적절한 것은? 질문: 사과나무 100주를 모두 ‘감홍’ 품종으로 재배하는데 수세는 양호하지만 착과율이 매우 낮다. 답변: 단일 품종만 재배하여 착과율이 낮은 것으로 보인다. 사과나무는 자가 불화합성 과수이므로 (가)를 권장한다."
+  passage: 2026-sept-voc-agri-2
+  passageOnly: true
+  choices:
+    - 가지치기
+    - 엽면시비
+    - 환상 박피
+    - 수분수 식재
+    - 차광막 설치
+format: choice
+answer:
+  choice: 4
+  value: 수분수 식재
+status: published
+difficulty: basic
+concepts:
+  - label: 과수 재배 관리
+    course2015: 농업 기초 기술
+hint: 답변에서 착과율이 낮은 원인으로 무엇을 들었는지 찾고, 각 관리 방법이 그 원인을 해결하는지 견주어 보자.
+firstIdea: 질문의 수세는 양호하므로 답변이 짚은 원인에 직접 대응하는 방법을 고른다.
+steps:
+  - title: 원인 확인
+    body: 단일 품종만 재배하는데 사과는 자가 불화합성이어서 착과율이 낮다.
+    why: 같은 품종의 꽃가루로는 수정이 잘되지 않는다.
+  - title: 해결 방법 선택
+    body: 다른 품종의 꽃가루를 공급할 수분수를 심어야 한다. 답은 ④(수분수 식재)이다.
+    why: 가지치기, 엽면시비, 환상 박피, 차광막 설치는 다른 품종의 꽃가루를 공급하지 못한다.
+pitfalls:
+  - 착과율이라는 말만 보고 환상 박피를 고르지 않는다. 이 사례의 원인은 양분 이동이 아니라 수분·수정이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭(번호·자료·선택지 온전, 옆 문항 섞임 없음)과 YAML의 정답·해설·힌트 노출·함정 서술을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

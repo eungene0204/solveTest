@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: voc-sea
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.3812, 0.908, 0.6414 ]
+problem:
+  body: "다음은 컨테이너 해운 시장과 관련한 뉴스이다. 이 상황에서 해운 회사가 화주에게 부과하고자 하는 할증료로 옳은 것만을 <보기>에서 고른 것은? [3점] 뉴스: ○○지역의 정세 불안으로 원유 가격이 크게 올랐고, 컨테이너선이 기항하는 △△항에 선박이 많이 입항하면서 하역이 지체되어 선박 가동률이 저하되고 있다. 정기선 해운 회사들이 추가 비용을 보전하려고 화주에게 할증료를 부과한다. <보기> ㄱ. 유류 할증료(BAF) ㄴ. 중량 할증료(HLS) ㄷ. 체화 할증료(PCS) ㄹ. 통화 할증료(CAF)"
+  passage: 2026-sept-voc-sea-14
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 2
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 해상 운임의 할증료
+    course2015: 수산·해운 산업 기초
+hint: 뉴스에서 해운 회사의 비용을 늘리는 원인을 모두 찾아 각 할증료가 보전하는 비용과 짝지어 보자.
+firstIdea: 원인이 되는 사건을 하나씩 표시한 뒤 할증료 이름의 뜻과 연결한다.
+steps:
+  - title: 원인 찾기
+    body: 원유 가격이 크게 올랐고, 기항하는 항구에 선박이 몰려 하역이 지체되면서 선박 가동률이 떨어지고 있다.
+    why: 연료비 상승과 항만 혼잡이 두 원인이다.
+  - title: 할증료 짝짓기
+    body: 연료비 상승에는 유류 할증료(BAF), 항만 혼잡에는 체화 할증료(PCS)를 부과한다. 답은 ②이다.
+    why: 중량 할증료는 무거운 화물, 통화 할증료는 환율 변동 손실을 보전한다.
+pitfalls:
+  - ‘정세 불안’을 환율 변동으로 넓혀 통화 할증료를 고르지 않는다. 기사에 환율 이야기는 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설 초안을 보지 않고 public/passages 크롭 축소본만으로 풀어 유가 상승은 BAF, 항만 혼잡은 PCS로 ②(ㄱ, ㄷ). 이후 대조해 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지·정답, 해설의 사실·계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

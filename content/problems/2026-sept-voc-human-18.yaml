@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: voc-human
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6828, 0.497, 0.905 ]
+problem:
+  body: "다음은 임신 과정을 나타낸 카드이다. A～C에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? 카드 A: 수정란이 자궁 내막을 파고 들어가 자리를 잡음. 카드 B: 난소에서 성숙한 난자가 배출됨. 카드 C: 정자가 난자세포막을 뚫고 들어가 결합함. <보기> ㄱ. A는 착상에 해당한다. ㄴ. C는 배란에 해당한다. ㄷ. B는 C보다 먼저 일어난다. ㄹ. B와 C는 태내 발달 단계 중 태아기에 해당한다."
+  passage: 2026-sept-voc-human-18
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 2
+  value: ㄱ, ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 임신 과정과 태내 발달
+    course2015: 인간 발달
+hint: 카드의 설명에 용어를 하나씩 붙이고 일어나는 순서로 늘어놓은 뒤, 태내 발달의 단계 구분과 견주어 보자.
+firstIdea: 카드마다 설명이 가리키는 사건의 이름을 붙이고 일어나는 차례를 정한다.
+steps:
+  - title: 카드 판별
+    body: A는 착상, B는 배란, C는 수정이며 일어나는 순서는 B, C, A이다.
+    why: 난자가 배출되어야 정자와 만날 수 있다.
+  - title: 보기 판정
+    body: ㄱ과 ㄷ은 옳다. C는 수정이고, 태아기는 임신 약 9주부터이므로 배란과 수정은 태아기에 해당하지 않는다. 답은 ②이다.
+    why: 수정부터 착상까지는 배종기(발아기)에 속한다.
+pitfalls:
+  - 태내에서 일어나는 모든 과정을 태아기라고 부르지 않는다. 태내기는 배종기, 배아기, 태아기로 나뉜다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 인간 발달 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답, 해설의 사실·계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 첫 발상이 배란·수정·착상 순서를 말해 <보기> ㄷ의 판정을 드러내던 것을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

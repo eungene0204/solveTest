@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: voc-agri
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.6688, 0.908, 0.905 ]
+problem:
+  body: "다음 뉴스를 질병의 3대 조건에 근거하여 해석한 것으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? 뉴스: 주민 A씨가 들개에 물려 발열과 신경 마비 증상을 보였으며, 들개의 타액을 통해 인수 공통 감염병에 전염된 것으로 확인되었다. <보기> ㄱ. 전염원은 A씨이다. ㄴ. 숙주는 감수성이 있다. ㄷ. 감염 경로는 호흡 공기이다."
+  passage: 2026-sept-voc-agri-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: basic
+concepts:
+  - label: 질병의 3대 조건
+    course2015: 농업 기초 기술
+hint: 뉴스에서 병을 옮긴 쪽, 병에 걸린 쪽, 옮겨진 길을 각각 찾아 <보기>와 견주어 보자.
+firstIdea: 병원체를 가진 대상과 그것을 받아들인 대상을 구분하면 각 진술의 참·거짓이 정해진다.
+steps:
+  - title: 뉴스 분석
+    body: A씨는 들개에게 물린 뒤 발열과 신경 마비 증상을 보였고, 병원체는 들개의 타액을 통해 전염되었다.
+    why: 전염원은 병원체를 퍼뜨린 근원이고 숙주는 감염되어 발병한 대상이다.
+  - title: 보기 판정
+    body: 전염원은 A씨가 아니라 들개이다. A씨는 발병했으므로 감수성이 있다. 감염 경로는 호흡 공기가 아니라 물린 상처를 통한 타액 접촉이다. ㄴ만 옳으므로 답은 ②이다.
+    why: 감수성은 숙주가 병원체에 감염되기 쉬운 성질이다.
+pitfalls:
+  - 뉴스의 중심 인물이라고 A씨를 전염원으로 보지 않는다. A씨는 병원체를 받은 쪽이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭(번호·자료·선택지 온전, 옆 문항 섞임 없음)과 YAML의 정답·해설·힌트 노출·함정 서술을 대조함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

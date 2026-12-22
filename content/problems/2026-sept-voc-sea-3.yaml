@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: voc-sea
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.5802 ]
+problem:
+  body: "다음은 어구 전개 실습 과정이다. [절차 3]에서 사용하는 어업 기기로 옳은 것은? [3점] 실습 목표: 선망 어구의 전개 상태 파악. [절차 1] 선망 그물 준비. [절차 2] 어군을 찾은 후 투망. [절차 3] 그물의 발줄에 설치된 3개의 발신기 신호로 그물의 침강 상태를 파악. [절차 4] 모니터로 침강 완료 확인."
+  passage: 2026-sept-voc-sea-3
+  passageOnly: true
+  choices:
+    - 네트 존데
+    - 피시 펌프
+    - 네트 레코더
+    - 사이드 드럼
+    - 자동 조상기
+format: choice
+answer:
+  choice: 1
+  value: 네트 존데
+status: published
+difficulty: hard
+concepts:
+  - label: 어업 계측 기기
+    course2015: 수산·해운 산업 기초
+hint: 절차 3에서 신호를 보내는 장치가 그물의 어느 부분에 달리고, 무엇을 알아내려 하는지를 각 기기의 쓰임과 견주어 보자.
+firstIdea: 어업 방식(선망), 발신기 설치 위치, 파악 대상을 함께 본다.
+steps:
+  - title: 조건 정리
+    body: 선망 그물의 발줄에 발신기 3개를 달고, 그 신호로 투망 뒤 그물이 가라앉는 상태를 파악한다.
+    why: 선망은 어군을 둘러싼 그물이 충분히 내려가야 조임줄을 죌 수 있다.
+  - title: 기기 판별
+    body: 선망 그물의 침강 상태를 알려 주는 기기는 네트 존데이다. 답은 ①이다.
+    why: 네트 레코더는 주로 트롤 그물 입구의 전개 상태를 기록하고, 피시 펌프·사이드 드럼·자동 조상기는 어획물이나 줄을 다루는 장치이다.
+pitfalls:
+  - 그물의 상태를 본다는 점만 보고 네트 레코더를 고르지 않는다. 선망의 침강 상태라는 조건을 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설 초안을 보지 않고 public/passages 크롭 축소본만으로 풀어 선망 발줄의 발신기로 침강 상태를 파악하므로 네트 존데 ①. 이후 대조해 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지·정답, 해설의 사실·계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

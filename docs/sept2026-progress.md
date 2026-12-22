@@ -7,7 +7,7 @@
 - [x] 동아시아사·세계사·정치와 법·경제·사회·문화 100문항 공개·커밋
 - [x] 물리학Ⅱ·화학Ⅱ·생명과학Ⅱ·지구과학Ⅱ 80문항 공개·커밋
 - [ ] 제2외국어/한문 9과목 270문항: 미착수
-- [ ] 직업탐구 6과목 120문항: 미착수
+- [x] 직업탐구 6과목 120문항 공개·커밋
 
 ## 이어 하는 법 (`/clear` 뒤에는 "docs/sept2026-progress.md 보고 이어서 해"라고 요청)
 
@@ -19,6 +19,10 @@
 80문항 공개·커밋. 네 검사와 375px는 `.cache/sept26s/worktree.sh`(HEAD+내 파일만 얹은 worktree `.cache/wt-sept`)로 통과. 375px에는 `PLAYWRIGHT_MODULE=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs`가 필요하다.
 커밋은 임시 `GIT_INDEX_FILE`에 worktree의 `exams.ts`(HEAD+내 항목)를 넣어 한다.
 
-## 이후
+## 직업탐구 120 · 제2외국어/한문 270 (작업 폴더 `.cache/sept26r`, 절차는 그 README.md)
 
-제2외국어/한문 270, 직업탐구 120. 원자료 확보부터(과학 때처럼 EBSi 목록, `dl/`·`register.py` 참고).
+- [x] 평가원 원자료(`.cache/papers/2026-sept-*.pdf`)·정답 `keys.json`·줄 좌표·크롭 좌표 (l2-ar만 17/30, 나머지 좌표는 작성 에이전트가 수동 보정)
+- [x] 15과목 exams.ts 등록, 초안·크롭·타일(.cache/view/s26r, l2-ar 타일은 좌표 보정 뒤) 생성. register·skel은 다시 돌리지 않는다. 다음 할 일은 작성 에이전트 시작
+- [x] voc-life agri ind biz sea human 작성·검수·발행
+- [ ] l2-de fr es zh ja ru ar vi han
+- 발행: `.cache/sept26r/publish.sh <과목…>`(worktree 검사까지) → 임시 인덱스로 커밋. 검수 기록은 `reviews-<과목>.json`이다. 셸 변수 이름으로 `path`를 쓰지 않는다(zsh에서 PATH가 덮인다).
