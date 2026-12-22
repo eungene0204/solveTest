@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-calc, part: elective }
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.0938, 0.1346, 0.492, 0.2077]
+problem:
+  body: "두 실수 $a$, $b$에 대하여 $\\displaystyle\\lim_{n\\to\\infty}\\frac{an^b}{\\sqrt{n^4+4n}-\\sqrt{n^4+n}}=6$일 때, $a+b$의 값은? [3점]"
+  passage: 2026-sept-math-calc-25
+  passageOnly: true
+  choices:
+    - "$6$"
+    - "$8$"
+    - "$10$"
+    - "$12$"
+    - "$14$"
+format: choice
+answer:
+  choice: 2
+  value: "$8$"
+status: published
+difficulty: standard
+concepts:
+  - label: "수열의 극한"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "분모를 유리화해 $n$ 의 몇 제곱처럼 줄어드는지 보자."
+firstIdea: "분모의 차를 켤레식으로 바꾸면 최고차를 비교할 수 있다."
+steps:
+  - title: "분모 유리화"
+    body: "$$\n\\begin{aligned}\n&\\sqrt{n^4+4n}-\\sqrt{n^4+n}\\\\\n&=\\frac{3n}{\\sqrt{n^4+4n}+\\sqrt{n^4+n}}\n\\end{aligned}\n$$\n이므로 $n\\to\\infty$ 에서 $\\dfrac3{2n}$ 처럼 줄어든다."
+    why: "$\\infty-\\infty$ 꼴은 켤레식을 곱한다."
+  - title: "차수 맞추기"
+    body: "주어진 식은 $\\dfrac{2a}3n^{b+1}$ 처럼 움직인다. 극한이 $0$ 이 아닌 유한값이려면 $b=-1$ 이고, $\\dfrac{2a}3=6$ 에서 $a=9$.\n\n$a+b=8$. 정답은 ②."
+    why: "지수가 양수면 발산하고 음수면 $0$ 이 된다."
+pitfalls:
+  - "분모를 최고차항만 남겨 $n^2-n^2=0$ 으로 처리하는 실수. 낮은 차수의 항이 극한을 결정한다."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

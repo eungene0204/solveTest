@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-calc, part: elective }
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop: [0.508, 0.1282, 0.919, 0.2466]
+problem:
+  body: "곡선 $y=\\dfrac3{x-1}$ $(x>1)$이 두 직선 $y=1$, $y=3$과 만나는 점을 각각 A, B라 하자. 곡선 $y=\\dfrac3{x-1}$ $(x>1)$과 직선 AB로 둘러싸인 부분의 넓이는? [3점]"
+  passage: 2026-sept-math-calc-26
+  passageOnly: true
+  choices:
+    - "$4-3\\ln3$"
+    - "$3-3\\ln2$"
+    - "$4-2\\ln3$"
+    - "$3+3\\ln2$"
+    - "$3+3\\ln3$"
+format: choice
+answer:
+  choice: 1
+  value: "$4-3\\ln3$"
+status: published
+difficulty: standard
+concepts:
+  - label: "정적분과 넓이"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "A, B 좌표를 먼저 구하고 직선이 곡선보다 위에 있는지 확인하자."
+firstIdea: "직선 AB에서 곡선을 뺀 함수를 A, B의 $x$ 좌표 사이에서 적분한다."
+steps:
+  - title: "두 점"
+    body: "$y=1$ 에서 $x=4$, $y=3$ 에서 $x=2$ 이므로 A$(4,1)$, B$(2,3)$. 직선 AB는 $y=5-x$."
+    why: "곡선이 아래로 볼록해 선분 AB가 곡선 위에 있다."
+  - title: "넓이"
+    body: "$$\n\\begin{aligned}\n&\\int_2^4\\left(5-x-\\frac3{x-1}\\right)dx\\\\\n&=\\left[5x-\\frac{x^2}2-3\\ln(x-1)\\right]_2^4\\\\\n&=4-3\\ln3\n\\end{aligned}\n$$\n정답은 ①."
+    why: "$\\dfrac{1}{x-1}$ 의 부정적분은 $\\ln|x-1|$ 이다."
+pitfalls:
+  - "곡선에서 직선을 빼 부호를 반대로 구하는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-prob, part: elective }
+number: 27
+paperType: odd
+paperPage: 11
+paperCrop: [0.0938, 0.1289, 0.492, 0.235]
+problem:
+  body: "각 면에 숫자 $1$, $2$, $2$, $3$이 하나씩 적혀 있는 정사면체 모양의 서로 다른 상자 $2$개가 있다. 이 두 상자를 동시에 던져서 바닥에 닿은 면에 적혀 있는 두 수의 차를 확률변수 $X$라 할 때, $\\mathrm{V}(X)$의 값은? [3점]"
+  passage: 2026-sept-math-prob-27
+  passageOnly: true
+  choices:
+    - "$\\dfrac14$"
+    - "$\\dfrac5{16}$"
+    - "$\\dfrac38$"
+    - "$\\dfrac7{16}$"
+    - "$\\dfrac12$"
+format: choice
+answer:
+  choice: 4
+  value: "$\\dfrac7{16}$"
+status: published
+difficulty: standard
+concepts:
+  - label: "확률분포의 분산"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "눈 $1$, $2$, $3$ 이 나올 확률이 서로 다른 점에 주의해 차가 $0$, $1$, $2$ 일 확률을 각각 구하자."
+firstIdea: "한 상자의 눈은 $1,2,3$ 이 확률 $\\frac14,\\frac12,\\frac14$ 로 나온다. $X$ 의 확률분포를 구한다."
+steps:
+  - title: "확률분포"
+    body: "$\\mathrm{P}(X=2)=2\\times\\dfrac14\\times\\dfrac14=\\dfrac18$ 이고,\n\n$\\mathrm{P}(X=0)=\\dfrac1{16}+\\dfrac14+\\dfrac1{16}=\\dfrac38$, $\\mathrm{P}(X=1)=\\dfrac12$."
+    why: "두 눈이 $(1,3)$ 또는 $(3,1)$ 일 때만 차가 $2$이다."
+  - title: "분산"
+    body: "$\\mathrm{E}(X)=\\dfrac12+\\dfrac14=\\dfrac34$, $\\mathrm{E}(X^2)=\\dfrac12+\\dfrac12=1$ 이므로\n\n$\\mathrm{V}(X)=1-\\dfrac9{16}=\\dfrac7{16}$. 정답은 ④."
+    why: "$\\mathrm{V}(X)=\\mathrm{E}(X^2)-\\{\\mathrm{E}(X)\\}^2$ 을 쓴다."
+pitfalls:
+  - "$2$ 가 적힌 면이 두 개라는 것을 놓치고 눈을 $\\frac13$ 씩으로 두는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

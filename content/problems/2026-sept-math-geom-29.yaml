@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-geom, part: elective }
+number: 29
+paperType: odd
+paperPage: 12
+paperCrop: [0.0938, 0.1662, 0.492, 0.4931]
+problem:
+  body: "두 점 F$(0,6)$, F$'(0,-6)$을 초점으로 하는 타원 $C_1$에 대하여 점 F를 지나고 $x$축과 평행한 직선이 타원 $C_1$과 만나는 점 중 제$1$사분면 위에 있는 점을 P, 선분 PF$'$과 $x$축이 만나는 점을 Q라 하자. 두 점 P, F를 초점으로 하고 점 Q가 꼭짓점인 타원 $C_2$에 대하여 두 타원 $C_1$, $C_2$가 만나는 점 중 $x$축에 가까운 점을 R이라 하자. $\\overline{\\mathrm{F'R}}-\\overline{\\mathrm{PR}}=7\\sqrt2$일 때, 두 타원 $C_1$, $C_2$의 장축의 길이의 곱을 구하시오. [4점]"
+  passage: 2026-sept-math-geom-29
+  passageOnly: true
+format: short
+answer:
+  value: "396"
+status: published
+difficulty: hard
+concepts:
+  - label: "타원의 정의"
+    course2015: 기하
+    course2022: 기하
+hint: "R은 두 타원 위의 점이다. 각 타원에서 R까지의 거리의 합을 써서 빼 보자."
+firstIdea: "F는 두 타원의 공통 초점이다. $\\overline{\\mathrm{FR}}$ 가 소거된다."
+steps:
+  - title: "거리의 차"
+    body: "$2a_1=\\overline{\\mathrm{F'R}}+\\overline{\\mathrm{FR}}$, $2a_2=\\overline{\\mathrm{PR}}+\\overline{\\mathrm{FR}}$ 이므로 $2a_1-2a_2=7\\sqrt2$."
+    why: "공통 초점까지의 거리는 빼면 사라진다."
+  - title: "P의 $x$ 좌표"
+    body: "P$(d,6)$ 이라 하면 $2a_1=d+\\sqrt{d^2+144}$. Q$\\left(\\dfrac d2,0\\right)$ 은 $C_2$ 의 단축의 끝점이라 $2a_2=\\overline{\\mathrm{QP}}+\\overline{\\mathrm{QF}}=\\sqrt{d^2+144}$."
+    why: "$C_2$ 의 중심은 $\\left(\\frac d2,6\\right)$ 이고 초점은 P, F이다."
+  - title: "계산"
+    body: "$2a_1-2a_2=d=7\\sqrt2$. 따라서 $2a_2=\\sqrt{242}=11\\sqrt2$, $2a_1=18\\sqrt2$.\n\n곱은 $18\\sqrt2\\times11\\sqrt2=396$."
+    why: "$d$ 만 구하면 두 장축이 모두 정해진다."
+pitfalls:
+  - "Q를 $C_2$ 의 장축의 끝점으로 보는 실수. 초점이 가로로 놓여 있고 Q는 초점보다 아래에 있어 단축의 끝점이다."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: independent-resolve
+    by: "Claude(해설·정답표를 보지 않은 새 맥락 에이전트)"
+    date: 2026-12-22
+    note: "문제 원문 이미지만 보고 재풀이해 정답 일치."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

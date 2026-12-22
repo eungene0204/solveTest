@@ -1,0 +1,56 @@
+exam: { year: 2026, kind: sept, subject: math-geom, part: elective }
+number: 27
+paperType: odd
+paperPage: 11
+paperCrop: [0.0938, 0.1284, 0.492, 0.2798]
+problem:
+  body: "두 초점이 F$(0,c)$, F$'(0,-c)$ $(c>0)$인 쌍곡선 $\\dfrac{x^2}9-\\dfrac{y^2}{16}=-1$ 위의 점 P가 제$2$사분면에 있다. 삼각형 PF$'$F의 둘레의 길이가 $30$일 때, 이 쌍곡선 위의 점 P에서의 접선의 기울기는? [3점]"
+  passage: 2026-sept-math-geom-27
+  passageOnly: true
+  choices:
+    - "$-\\dfrac{7\\sqrt3}9$"
+    - "$-\\dfrac{2\\sqrt3}3$"
+    - "$-\\dfrac{5\\sqrt3}9$"
+    - "$-\\dfrac{4\\sqrt3}9$"
+    - "$-\\dfrac{\\sqrt3}3$"
+format: choice
+answer:
+  choice: 2
+  value: "$-\\dfrac{2\\sqrt3}3$"
+status: published
+difficulty: standard
+concepts:
+  - label: "쌍곡선의 접선"
+    course2015: 기하
+    course2022: 기하
+hint: "거리의 차(주축)와 거리의 합(둘레)을 함께 쓰자."
+firstIdea: "$y$ 축 방향 쌍곡선이고 $c=5$ 이다. P는 위쪽 가지에 있다."
+steps:
+  - title: "두 거리"
+    body: "$c^2=9+16=25$ 이므로 $\\overline{\\mathrm{FF'}}=10$. 위쪽 가지라 $\\overline{\\mathrm{PF'}}-\\overline{\\mathrm{PF}}=8$, 둘레에서 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=20$. 따라서 $\\overline{\\mathrm{PF}}=6$, $\\overline{\\mathrm{PF'}}=14$."
+    why: "주축의 길이는 $2\\times4=8$ 이다."
+  - title: "P의 좌표"
+    body: "$\\overline{\\mathrm{PF'}}^2-\\overline{\\mathrm{PF}}^2=20y$ 이므로 $y=8$. 쌍곡선 식에서 $x^2=27$, 2사분면이므로 $x=-3\\sqrt3$."
+    why: "두 거리 제곱의 차에서 $x$ 가 사라진다."
+  - title: "기울기"
+    body: "점 $(x_1,y_1)$ 에서의 접선은 $\\dfrac{x_1x}9-\\dfrac{y_1y}{16}=-1$ 이므로 기울기는 $\\dfrac{16x_1}{9y_1}$ 이다.\n\n$x_1=-3\\sqrt3$, $y_1=8$ 을 넣으면 $-\\dfrac{2\\sqrt3}3$. 정답은 ②."
+    why: "쌍곡선 위의 점에서의 접선 공식을 쓰면 기울기가 바로 나온다."
+pitfalls:
+  - "P가 위쪽 가지인지 놓쳐 $\\overline{\\mathrm{PF}}$, $\\overline{\\mathrm{PF'}}$ 를 바꾸어 두는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,50 @@
+exam: { year: 2026, kind: sept, subject: math-prob, part: elective }
+number: 23
+paperType: odd
+paperPage: 9
+paperCrop: [0.0938, 0.2263, 0.492, 0.2893]
+problem:
+  body: "세 문자 $a$, $b$, $c$ 중에서 중복을 허락하여 $4$개를 택해 일렬로 나열하는 경우의 수는? [2점]"
+  passage: 2026-sept-math-prob-23
+  passageOnly: true
+  choices:
+    - "$72$"
+    - "$75$"
+    - "$78$"
+    - "$81$"
+    - "$84$"
+format: choice
+answer:
+  choice: 4
+  value: "$81$"
+status: published
+difficulty: basic
+concepts:
+  - label: "중복순열"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "자리마다 고를 수 있는 문자가 몇 개인지 생각하자."
+firstIdea: "중복을 허락하여 택해 나열하므로 중복순열이다."
+steps:
+  - title: "중복순열"
+    body: "네 자리마다 $a$, $b$, $c$ 중 하나를 고르므로 $3^4=81$. 정답은 ④."
+    why: "앞자리에 쓴 문자를 뒤에서도 쓸 수 있어 자리마다 선택지가 3개로 같다."
+pitfalls:
+  - "$4^3=64$ 처럼 밑과 지수를 뒤바꾸는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

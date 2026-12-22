@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-prob, part: elective }
+number: 24
+paperType: odd
+paperPage: 9
+paperCrop: [0.508, 0.1884, 0.919, 0.3113]
+problem:
+  body: "두 사건 $A$, $B$에 대하여 $\\mathrm{P}(A\\cup B)=\\dfrac56$, $\\mathrm{P}(A^C\\cap B)=\\dfrac14$일 때, $\\mathrm{P}(A^C)$의 값은? [3점]"
+  passage: 2026-sept-math-prob-24
+  passageOnly: true
+  choices:
+    - "$\\dfrac13$"
+    - "$\\dfrac38$"
+    - "$\\dfrac5{12}$"
+    - "$\\dfrac{11}{24}$"
+    - "$\\dfrac12$"
+format: choice
+answer:
+  choice: 3
+  value: "$\\dfrac5{12}$"
+status: published
+difficulty: standard
+concepts:
+  - label: "확률의 덧셈정리"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "$A\\cup B$ 를 겹치지 않는 두 부분으로 나눠 보자."
+firstIdea: "$A\\cup B$ 는 $A$ 와 $A^C\\cap B$ 로 겹침 없이 나뉜다."
+steps:
+  - title: "분할해서 더하기"
+    body: "$A$ 와 $A^C\\cap B$ 는 서로 배반이므로\n$$\n\\mathrm{P}(A\\cup B)=\\mathrm{P}(A)+\\mathrm{P}(A^C\\cap B)\n$$\n에서 $\\mathrm{P}(A)=\\dfrac56-\\dfrac14=\\dfrac7{12}$ 이다."
+    why: "$B$ 중에서 $A$ 에 속하지 않는 부분만 더하면 합집합이 된다."
+  - title: "여사건"
+    body: "$\\mathrm{P}(A^C)=1-\\dfrac7{12}=\\dfrac5{12}$. 정답은 ③."
+    why: "$A$ 와 $A^C$ 의 확률의 합은 $1$ 이다."
+pitfalls:
+  - "$\\mathrm{P}(A)$ 를 구해 놓고 여사건을 취하지 않는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

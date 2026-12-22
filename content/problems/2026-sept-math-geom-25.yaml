@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-geom, part: elective }
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.0938, 0.1284, 0.492, 0.2082]
+problem:
+  body: "좌표공간의 점 A$(4,3,-9)$를 $xy$평면에 대하여 대칭이동한 점을 B, 점 A를 원점에 대하여 대칭이동한 점을 C라 할 때, 선분 BC의 길이는? [3점]"
+  passage: 2026-sept-math-geom-25
+  passageOnly: true
+  choices:
+    - "$10$"
+    - "$12$"
+    - "$14$"
+    - "$16$"
+    - "$18$"
+format: choice
+answer:
+  choice: 1
+  value: "$10$"
+status: published
+difficulty: standard
+concepts:
+  - label: "좌표공간의 대칭과 거리"
+    course2015: 기하
+    course2022: 기하
+hint: "두 대칭이 좌표의 부호를 어떻게 바꾸는지 따져 보자."
+firstIdea: "$xy$평면 대칭은 $z$ 만, 원점 대칭은 세 좌표 모두의 부호를 바꾼다."
+steps:
+  - title: "두 점"
+    body: "B$(4,3,9)$, C$(-4,-3,9)$ 이다."
+    why: "대칭 방식마다 바뀌는 좌표가 다르다."
+  - title: "길이"
+    body: "$\\overline{\\mathrm{BC}}=\\sqrt{8^2+6^2+0}=10$. 정답은 ①."
+    why: "두 점의 $z$ 좌표가 같아 평면의 거리와 같다."
+pitfalls:
+  - "$xy$평면 대칭에서 $x$, $y$ 의 부호를 바꾸는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

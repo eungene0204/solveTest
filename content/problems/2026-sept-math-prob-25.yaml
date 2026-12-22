@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-prob, part: elective }
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.0938, 0.1289, 0.492, 0.235]
+problem:
+  body: "$1$학년 학생 $1$명, $2$학년 학생 $3$명, $3$학년 학생 $4$명이 있다. 이 $8$명의 학생 중 임의로 $5$명의 학생을 선택할 때, 선택된 $2$학년 학생 수와 선택된 $3$학년 학생 수가 서로 같을 확률은? [3점]"
+  passage: 2026-sept-math-prob-25
+  passageOnly: true
+  choices:
+    - "$\\dfrac14$"
+    - "$\\dfrac{15}{56}$"
+    - "$\\dfrac27$"
+    - "$\\dfrac{17}{56}$"
+    - "$\\dfrac9{28}$"
+format: choice
+answer:
+  choice: 5
+  value: "$\\dfrac9{28}$"
+status: published
+difficulty: standard
+concepts:
+  - label: "조합을 이용한 확률"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "1학년은 0명 또는 1명이다. 나머지 인원이 같은 수 둘로 나뉘는지 보자."
+firstIdea: "2학년과 3학년에서 $k$명씩 뽑으면 1학년은 $5-2k$명이어야 한다."
+steps:
+  - title: "가능한 인원"
+    body: "1학년에서 뽑는 수는 $5-2k$ 이고 $0$ 또는 $1$ 이어야 하므로 $k=2$, 1학년은 $1$명이다."
+    why: "$5$가 홀수라 $2k$만으로 채울 수 없으므로 1학년이 반드시 1명 들어간다."
+  - title: "확률"
+    body: "$$\n\\begin{aligned}\n&\\frac{{}_1\\mathrm{C}_1\\times{}_3\\mathrm{C}_2\\times{}_4\\mathrm{C}_2}{{}_8\\mathrm{C}_5}\\\\\n&=\\frac{18}{56}=\\frac9{28}\n\\end{aligned}\n$$\n정답은 ⑤."
+    why: "모든 학생이 선택될 가능성이 같으므로 경우의 수의 비가 확률이다."
+pitfalls:
+  - "1학년이 $1$명뿐임을 잊고 $k=1$(1학년 $3$명)인 경우도 가능하다고 보는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

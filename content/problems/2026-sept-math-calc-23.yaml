@@ -1,0 +1,50 @@
+exam: { year: 2026, kind: sept, subject: math-calc, part: elective }
+number: 23
+paperType: odd
+paperPage: 9
+paperCrop: [0.0938, 0.2321, 0.492, 0.2873]
+problem:
+  body: "$\\displaystyle\\lim_{x\\to1}\\frac{e^x-e}{x-1}$의 값은? [2점]"
+  passage: 2026-sept-math-calc-23
+  passageOnly: true
+  choices:
+    - "$e$"
+    - "$2e$"
+    - "$3e$"
+    - "$4e$"
+    - "$5e$"
+format: choice
+answer:
+  choice: 1
+  value: "$e$"
+status: published
+difficulty: basic
+concepts:
+  - label: "지수함수의 미분계수"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "분자를 $e^x-e^1$ 로 보면 어떤 값의 정의가 보이는가?"
+firstIdea: "함수 $e^x$ 의 $x=1$ 에서의 미분계수이다."
+steps:
+  - title: "미분계수"
+    body: "$f(x)=e^x$ 라 하면 주어진 식은 $f'(1)$ 이다. $f'(x)=e^x$ 이므로 $e$. 정답은 ①."
+    why: "$\\dfrac{f(x)-f(1)}{x-1}$ 의 극한은 미분계수의 정의이다."
+pitfalls:
+  - "$x\\to1$ 인데 $\\dfrac{e^x-1}{x}\\to1$ 공식을 그대로 써서 $1$ 로 답하는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

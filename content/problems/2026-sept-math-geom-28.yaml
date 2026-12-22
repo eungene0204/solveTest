@@ -1,0 +1,62 @@
+exam: { year: 2026, kind: sept, subject: math-geom, part: elective }
+number: 28
+paperType: odd
+paperPage: 11
+paperCrop: [0.508, 0.1276, 0.919, 0.5423]
+problem:
+  body: "좌표공간의 구 $S:x^2+y^2+z^2=36$ 위의 점 A에 대하여 구 $S$ 위의 점 B가 다음 조건을 만족시킨다. 삼각형 OAB의 $xy$평면 위로의 정사영이 직각삼각형일 때, 평면 OAB와 $xy$평면이 이루는 예각의 크기를 $\\theta$라 하자. $\\cos\\theta$의 값은? (단, O는 원점이고, 점 A의 $z$좌표는 $6$이 아닌 양수이다.) [4점]"
+  passage: 2026-sept-math-geom-28
+  passageOnly: true
+  conditions:
+    - "(가) 선분 OA 위의 $\\overline{\\mathrm{OC}}=4$인 점 C에 대하여 직선 BC와 $xy$평면이 서로 평행하다.\n(나) 두 직선 OA, AB와 $xy$평면이 이루는 예각의 크기를 각각 $\\alpha$, $\\beta$라 하면 $\\sin\\alpha=3\\sin\\beta$이다."
+  choices:
+    - "$\\dfrac{\\sqrt2}6$"
+    - "$\\dfrac{\\sqrt2}5$"
+    - "$\\dfrac{\\sqrt2}4$"
+    - "$\\dfrac{\\sqrt2}3$"
+    - "$\\dfrac{\\sqrt2}2$"
+format: choice
+answer:
+  choice: 4
+  value: "$\\dfrac{\\sqrt2}3$"
+status: published
+difficulty: hard
+concepts:
+  - label: "정사영과 이면각"
+    course2015: 기하
+    course2022: 기하
+hint: "$\\sin\\alpha$ 와 $\\sin\\beta$ 를 A의 높이 $h$ 와 AB의 길이로 써 보자."
+firstIdea: "C가 OA를 $2:1$ 로 나누고 BC가 $xy$평면에 평행하므로 $z_{\\mathrm B}=z_{\\mathrm C}=\\dfrac23h$ 이다."
+steps:
+  - title: "AB의 길이"
+    body: "A의 $z$ 좌표를 $h$ 라 하면 $\\sin\\alpha=\\dfrac h6$, $\\sin\\beta=\\dfrac{h-\\frac23h}{\\overline{\\mathrm{AB}}}$. $\\sin\\alpha=3\\sin\\beta$ 에서 $\\overline{\\mathrm{AB}}=6$. 따라서 OAB는 한 변이 $6$ 인 정삼각형이다."
+    why: "직선이 평면과 이루는 각의 사인은 높이 차를 선분 길이로 나눈 값이다."
+  - title: "정사영의 직각"
+    body: "정사영 $\\mathrm O\\mathrm A'\\mathrm B'$ 의 변의 제곱은 $36-h^2$, $36-\\dfrac49h^2$, $36-\\dfrac19h^2$ 이다. O에서 직각이면 $72-\\dfrac{13}9h^2=36-\\dfrac19h^2$, 곧 $h^2=27$."
+    why: "A$'$ 에서 직각이면 $h^2=54$ 로 $h>6$, B$'$ 에서 직각이면 $h^2<0$ 이라 버린다."
+  - title: "넓이의 비"
+    body: "정사영 넓이는 $\\dfrac12\\sqrt{9}\\sqrt{24}=3\\sqrt6$, 원래 넓이는 $9\\sqrt3$.\n\n$\\cos\\theta=\\dfrac{3\\sqrt6}{9\\sqrt3}=\\dfrac{\\sqrt2}3$. 정답은 ④."
+    why: "정사영의 넓이는 원래 넓이에 $\\cos\\theta$ 를 곱한 값이다."
+pitfalls:
+  - "직각이 어느 꼭짓점인지 따지지 않고 한 경우만 가정하는 실수. 나머지 두 경우가 왜 안 되는지 확인해야 한다."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: independent-resolve
+    by: "Claude(해설·정답표를 보지 않은 새 맥락 에이전트)"
+    date: 2026-12-22
+    note: "문제 원문 이미지만 보고 재풀이해 정답 일치."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

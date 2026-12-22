@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-calc, part: elective }
+number: 24
+paperType: odd
+paperPage: 9
+paperCrop: [0.508, 0.1913, 0.919, 0.2951]
+problem:
+  body: "$\\displaystyle\\int_{\\frac\\pi4}^{\\frac{3\\pi}4}\\cos\\left(x-\\frac\\pi4\\right)e^{\\sin\\left(x-\\frac\\pi4\\right)}dx$의 값은? [3점]"
+  passage: 2026-sept-math-calc-24
+  passageOnly: true
+  choices:
+    - "$e-2$"
+    - "$\\dfrac{e-1}2$"
+    - "$\\dfrac e2$"
+    - "$e-1$"
+    - "$\\dfrac{e+1}2$"
+format: choice
+answer:
+  choice: 4
+  value: "$e-1$"
+status: published
+difficulty: standard
+concepts:
+  - label: "치환적분법"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "지수에 있는 $\\sin$ 을 미분한 식이 앞에 곱해져 있다."
+firstIdea: "$t=\\sin\\left(x-\\dfrac\\pi4\\right)$ 로 치환한다."
+steps:
+  - title: "치환"
+    body: "$dt=\\cos\\left(x-\\dfrac\\pi4\\right)dx$ 이고, $x=\\dfrac\\pi4$ 일 때 $t=0$, $x=\\dfrac{3\\pi}4$ 일 때 $t=1$ 이다."
+    why: "$g'(x)e^{g(x)}$ 꼴은 $t=g(x)$ 로 바꾸면 $e^t$ 의 적분이 된다."
+  - title: "적분"
+    body: "$\\displaystyle\\int_0^1e^t\\,dt=e-1$. 정답은 ④."
+    why: "치환하면 적분 구간도 $t$ 의 값으로 바꾼다."
+pitfalls:
+  - "구간을 바꾸지 않고 $x$ 의 값을 $t$ 에 대입하는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

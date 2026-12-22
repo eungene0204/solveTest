@@ -1,0 +1,53 @@
+exam: { year: 2026, kind: sept, subject: math-geom, part: elective }
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop: [0.508, 0.1265, 0.919, 0.3278]
+problem:
+  body: "그림과 같이 $\\overline{\\mathrm{AB}}=10$, $\\overline{\\mathrm{AD}}=5$, $\\overline{\\mathrm{AE}}=1$인 직육면체 ABCD$-$EFGH가 있다. 점 A와 직선 FH 사이의 거리는? [3점]"
+  passage: 2026-sept-math-geom-26
+  passageOnly: true
+  choices:
+    - "$\\sqrt{21}$"
+    - "$\\sqrt{22}$"
+    - "$\\sqrt{23}$"
+    - "$2\\sqrt6$"
+    - "$5$"
+format: choice
+answer:
+  choice: 1
+  value: "$\\sqrt{21}$"
+status: published
+difficulty: standard
+concepts:
+  - label: "삼수선의 정리"
+    course2015: 기하
+    course2022: 기하
+hint: "A에서 밑면에 내린 수선의 발은 E이다. E에서 FH까지의 거리를 먼저 구하자."
+firstIdea: "AE는 밑면에 수직이므로 삼수선의 정리를 쓴다."
+steps:
+  - title: "밑면에서의 거리"
+    body: "직각삼각형 EFH에서 $\\overline{\\mathrm{FH}}=\\sqrt{10^2+5^2}=5\\sqrt5$ 이고, E에서 FH까지의 거리는 $\\dfrac{10\\times5}{5\\sqrt5}=2\\sqrt5$."
+    why: "삼각형의 넓이를 두 가지로 쓴다."
+  - title: "A까지"
+    body: "AE$\\perp$밑면이므로 A와 FH 사이의 거리는 $\\sqrt{1^2+(2\\sqrt5)^2}=\\sqrt{21}$. 정답은 ①."
+    why: "삼수선의 정리로 A에서 내린 수선의 발이 E에서의 수선의 발과 같다."
+pitfalls:
+  - "$\\overline{\\mathrm{AF}}$ 나 $\\overline{\\mathrm{AH}}$ 를 거리로 착각하는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "EBSi 2026학년도 9월 모의평가 수학 정답 및 풀이의 선택과목 정답표와 대조 일치. 작성자가 정답표와 별개로 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2026-12-22
+    note: "원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 식을 다시 계산. 지적(풀이 접선 방식, 함정 서술, 힌트 표현)을 고쳐 반영. 문제지는 레전드스터디 게시 PDF 사본."
+  - step: mobile-preview
+    by: "Claude"
+    date: 2026-12-22
+    note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
