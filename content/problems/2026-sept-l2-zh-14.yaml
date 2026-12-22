@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.3691, 0.908, 0.6231 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: 这是我第一次看京剧, \\_\\_\\_\\_。 B: 是吧! 你觉得哪一部分最好呢? A: \\_\\_\\_\\_, 你呢? B: 我也这么认为。我一直喜欢看京剧, \\_\\_\\_\\_。 <보기> a. 没想到这么有意思 b. 每次听那部分都很好听 c. 最后唱的那一段真好听"
+  passage: 2026-sept-l2-zh-14
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 2
+  value: a-c-b
+status: published
+difficulty: hard
+concepts:
+  - label: 대화의 흐름과 배열
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 경극을 보는 건 이번이 처음인데, \_\_\_\_.
+
+  B: 그렇지! 너는 어느 부분이 가장 좋았어?
+
+  A: \_\_\_\_, 너는?
+
+  B: 나도 그렇게 생각해. 나는 늘 경극 보는 걸 좋아했어, \_\_\_\_.
+
+  <보기> a. 이렇게 재미있을 줄 몰랐어 b. 들을 때마다 그 부분은 듣기 좋아 c. 마지막에 부른 그 대목이 정말 듣기 좋았어
+hint: 각 빈칸 앞뒤의 말에서 말하는 사람의 처지와 무엇을 묻는지를 확인하고, <보기>의 말을 하나씩 넣어 흐름이 이어지는지 보자.
+firstIdea: A는 경극을 처음 봤고, B는 늘 봐 온 사람이다. 이 차이로 <보기>를 나눈다.
+steps:
+  - title: 첫 빈칸
+    body: 처음 봤다는 말 뒤에는 ‘이렇게 재미있을 줄 몰랐다’(a)가 온다.
+    why: B의 是吧! 가 감상에 동의한다.
+  - title: 둘째 빈칸
+    body: 어느 부분이 가장 좋았느냐는 질문에는 마지막에 부른 대목(c)이 답이다.
+    why: 부분을 하나 짚어 답해야 한다.
+  - title: 셋째 빈칸과 답
+    body: 늘 봐 온 B는 ‘들을 때마다 그 부분은 좋다’(b)고 한다. 순서는 a-c-b이므로 답은 ②이다.
+    why: 每次와 那部分이 앞의 대목을 받는다.
+pitfalls:
+  - b와 c는 모두 好听이 있어 바꾸기 쉽다. 每次는 여러 번 들은 사람의 말이고, 那部分은 앞에서 말한 대목을 가리킨다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·해설·정답표를 보지 않고 public/passages 크롭 축소본만 보고 풀어 ②(a-c-b), 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 힌트가 <보기> 분류를 그대로 알려 주어 완화.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

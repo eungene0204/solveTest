@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7571, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은? A: 宿題、ぜんぶ やった? B: うん。でも、3時間も \\_\\_\\_\\_よ。 / A: 先生から「バスケ部に 入らない?」って、声が \\_\\_\\_\\_んだ。 B: すごい! がんばってね。"
+  passage: 2026-sept-l2-ja-5
+  passageOnly: true
+  choices:
+    - した
+    - かけた
+    - ついた
+    - つけた
+    - かかった
+format: choice
+answer:
+  choice: 5
+  value: かかった
+status: published
+difficulty: standard
+concepts:
+  - label: 동사의 여러 뜻
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 숙제 전부 했어?
+
+  B: 응. 그런데 3시간이나 \_\_\_\_.
+
+  A: 선생님한테서 “농구부에 들어오지 않을래?”라고 말이 \_\_\_\_.
+
+  B: 대단하다! 열심히 해.
+hint: 앞의 대화에서는 시간과, 뒤의 대화에서는 声が와 어울리는 동사를 각각 따져 보자.
+firstIdea: 같은 동사가 ‘시간이 걸리다’와 ‘말을 걸어 오다’ 두 쓰임을 모두 가져야 한다. 형태의 자동사·타동사 구별에 주의한다.
+steps:
+  - title: 첫 대화
+    body: 숙제를 다 하는 데 3시간이 ‘걸렸다’는 뜻이다. 時間が かかる를 쓴다.
+    why: 시간이 주어이면 자동사 かかる이다.
+  - title: 둘째 대화
+    body: 선생님에게서 농구부에 들어오라는 권유를 받았으므로 声が かかった(권유를 받았다)이다.
+    why: 声が かかる는 ‘부름이나 권유를 받다’이다.
+  - title: 답 고르기
+    body: 두 자리에 공통인 것은 かかった이다. 답은 ⑤이다.
+    why: かけた는 声を かけた처럼 타동사로 써야 한다.
+pitfalls:
+  - 声を かける를 떠올려 かけた를 고르기 쉽다. 조사가 が이므로 자동사 かかる를 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

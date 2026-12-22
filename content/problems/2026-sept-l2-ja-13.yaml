@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.503, 0.3822, 0.908, 0.6111 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 けん: ねえ、今日は 部活も 休みだし、\\_\\_\\_\\_。 あき: そうだよね。天気も いいし、野球でも 見に 行きたいね。 けん: あ、それ いいね! いっしょに 野球 見るのも 初めてだし。 <보기> a. 何も したく ないね b. 家で ゆっくり 休みたいね c. 何か 楽しい こと しようよ d. ひさしぶりに どこか 行きたいね"
+  passage: 2026-sept-l2-ja-13
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+  - label: 권유 표현
+    course2015: 일본어Ⅰ
+translation: |-
+  겐: 있잖아, 오늘은 동아리 활동도 쉬니까 \_\_\_\_.
+
+  아키: 그러게. 날씨도 좋으니 야구라도 보러 가고 싶다.
+
+  겐: 아, 그거 좋다! 같이 야구 보는 것도 처음이고.
+hint: 빈칸 뒤에서 상대가 そうだよね로 맞장구치며 무엇을 하고 싶다고 하는지 보고, 보기 하나하나가 그 흐름에 이어지는지 따지자.
+firstIdea: 상대의 반응(날씨도 좋으니 야구라도 보러 가고 싶다)과 앞말(동아리 활동도 쉰다)에 모두 이어지는 말을 고른다.
+steps:
+  - title: 흐름 파악
+    body: 동아리 활동이 쉬는 날이고, 아키는 동의하며 야구라도 보러 가자고 한다. 빈칸은 밖에서 즐거운 일을 하자는 제안이다.
+    why: 天気も いいし의 も도 나들이 흐름이다.
+  - title: 보기 판정
+    body: c ‘뭔가 즐거운 거 하자’, d ‘오랜만에 어디 가고 싶네’는 이어진다. a ‘아무것도 하기 싫네’, b ‘집에서 푹 쉬고 싶네’는 반대 방향이다.
+    why: そうだよね는 앞말에 대한 동의이다.
+  - title: 답 고르기
+    body: c, d이므로 답은 ⑤이다.
+    why: 두 말 모두 동의를 받을 수 있다.
+pitfalls:
+  - 部活も 休み만 보고 쉬자는 b를 넣으면 뒤의 ‘보러 가고 싶다’와 어긋난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

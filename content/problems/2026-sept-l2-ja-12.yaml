@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3812 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? ドアが 閉まります。\\_\\_\\_\\_。 (그림: 지하철 승강장에서 전철 문 앞에 승객들이 있다.)"
+  passage: 2026-sept-l2-ja-12
+  passageOnly: true
+  choices:
+    - ご注意ください
+    - ご説明ください
+    - ご相談ください
+    - ご利用ください
+    - ご出発ください
+format: choice
+answer:
+  choice: 1
+  value: ご注意ください
+status: published
+difficulty: basic
+concepts:
+  - label: 안내 방송 표현
+    course2015: 일본어Ⅰ
+translation: 문이 닫힙니다. \_\_\_\_.
+hint: 문이 닫히는 상황에서 승객에게 무엇을 당부해야 하는지, 선택지의 한자어 뜻과 견주어 보자.
+firstIdea: ご~ください는 정중한 부탁이다. 가운데 한자어의 뜻을 상황에 맞춘다.
+steps:
+  - title: 상황 파악
+    body: 승강장에서 전철 문이 닫힌다고 알리는 방송이다.
+    why: ドアが 閉まります는 ‘문이 닫힙니다’이다.
+  - title: 답 고르기
+    body: 문에 끼이지 않게 조심하라는 ご注意ください(주의해 주세요)가 알맞다. 답은 ①이다.
+    why: ご説明(설명), ご相談(상담), ご利用(이용), ご出発(출발)은 승객에게 하는 당부로 맞지 않는다.
+pitfalls:
+  - 전철 그림만 보고 ご出発ください를 고르기 쉽다. 문이 닫힐 때 승객에게 당부하는 말인지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검. 함정 서술 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

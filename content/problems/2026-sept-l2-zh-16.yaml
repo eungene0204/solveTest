@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3168 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 你喜欢的那本小说拍成电影了, 你看过吗? B: 看过。还不错, 但是我觉得还是小说好。 A: 没错, \\_\\_\\_\\_。 (小说: 소설)"
+  passage: 2026-sept-l2-zh-16
+  passageOnly: true
+  choices:
+    - 两个都差不多
+    - 电影再好不过了
+    - 小说的内容更精彩
+    - 只看电影就可以了
+    - 小说没有电影那么好
+format: choice
+answer:
+  choice: 3
+  value: 小说的内容更精彩
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 네가 좋아하는 그 소설이 영화로 만들어졌던데, 봤어?
+
+  B: 봤어. 괜찮긴 한데 나는 역시 소설이 낫다고 생각해.
+
+  A: 맞아, \_\_\_\_.
+hint: A의 没错는 누구의 어떤 의견에 동의한다는 말인지 확인하고, 그 의견과 같은 뜻을 찾자.
+firstIdea: 没错는 ‘맞아’이다. 빈칸은 B의 의견을 다시 말해야 한다.
+steps:
+  - title: B의 의견
+    body: 还是小说好는 ‘역시 소설이 낫다’이다.
+    why: 还是는 비교한 뒤의 판단을 나타낸다.
+  - title: 동의하는 말
+    body: A는 동의했으므로 소설이 더 낫다는 뜻의 말이 와야 한다. 小说的内容更精彩이다.
+    why: 다른 선택지는 비슷하다거나 영화가 낫다는 쪽이다.
+  - title: 답 고르기
+    body: 답은 ③이다.
+    why: ⑤는 ‘소설이 영화만 못하다’는 뜻이라 반대이다.
+pitfalls:
+  - 小说没有电影那么好는 小说와 好가 있어 비슷해 보이지만, A 没有 B 那么 好는 A가 B만 못하다는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

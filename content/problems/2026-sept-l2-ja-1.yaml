@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2101, 0.497, 0.3795 ]
+problem:
+  body: "낱말 카드의 □에 공통으로 들어갈 글자는? 카드 1: 셔츠 그림 / シャ□ 카드 2: 운동하는 사람들 그림 / スポー□"
+  passage: 2026-sept-l2-ja-1
+  passageOnly: true
+  choices:
+    - ツ
+    - ヌ
+    - ン
+    - ソ
+    - ミ
+format: choice
+answer:
+  choice: 1
+  value: ツ
+status: published
+difficulty: basic
+concepts:
+  - label: 가타카나 표기
+    course2015: 일본어Ⅰ
+hint: 두 그림의 물건과 활동을 일본어로 무엇이라고 부르는지 떠올려, 마지막 글자를 견주어 보자.
+firstIdea: 외래어는 가타카나로 적는다. 두 낱말을 각각 완성한 뒤 같은 글자가 들어가는지 확인한다.
+steps:
+  - title: 낱말 완성
+    body: 왼쪽 그림은 셔츠이므로 シャツ, 오른쪽 그림은 여러 운동을 하는 모습이므로 スポーツ이다.
+    why: 그림이 낱말의 뜻을 알려 준다.
+  - title: 답 고르기
+    body: 두 낱말의 □에 공통으로 들어가는 글자는 ツ이다. 답은 ①이다.
+    why: シャヌ, スポーン처럼 다른 글자를 넣으면 그림에 맞는 낱말이 되지 않는다.
+pitfalls:
+  - ツ와 シ, ソ와 ン은 모양이 비슷하다. 점과 획의 방향을 구별해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

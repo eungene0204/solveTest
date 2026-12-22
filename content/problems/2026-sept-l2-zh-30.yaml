@@ -1,0 +1,69 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6093, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 표현이 옳지 않은 것은? A: 你⟪喜欢不喜欢跳舞⟫(a)? B: 当然喜欢, 我⟪一有空就去跳⟫(b), ⟪再没有比跳舞更快乐的了⟫(c)。 A: 我⟪从没学过跳舞⟫(d), 很想学。你可以教我吗? B: 我只是一年前⟪学学了跳舞的方法⟫(e), 以后我们一起去跳吧!"
+  passage: 2026-sept-l2-zh-30
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 5
+  value: (e)
+status: published
+difficulty: hard
+concepts:
+  - label: 대화 속 문법 표현
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 너 춤추는 거 좋아해?
+
+  B: 당연히 좋아하지. 틈만 나면 춤추러 가. 춤추는 것보다 더 즐거운 건 없어.
+
+  A: 나는 춤을 배운 적이 없는데 정말 배우고 싶어. 나를 가르쳐 줄 수 있어?
+
+  B: 나는 1년 전에 춤추는 법을 좀 배웠을 뿐이야. 앞으로 우리 같이 춤추러 가자!
+hint: 밑줄마다 어떤 문법 틀이 쓰였는지 이름을 붙이고, 그 틀의 조건을 지켰는지 확인하자.
+firstIdea: 정반의문문, 연결 구문, 비교, 경험, 동사의 반복을 하나씩 점검한다.
+steps:
+  - title: (a), (b), (c)
+    body: 喜欢不喜欢은 정반의문문, 一……就는 ‘~하기만 하면’, 再没有比……更……的了는 최상급의 뜻이다.
+    why: 모두 바른 틀이다.
+  - title: (d)
+    body: 从没 + 동사 + 过는 ‘~한 적이 없다’이다.
+    why: 过는 경험을 나타낸다.
+  - title: (e)와 답
+    body: 이미 한 동작을 가볍게 말할 때 중첩은 学了学처럼 了를 사이에 둔다. 学学了는 틀렸다. 답은 ⑤이다.
+    why: 동사 중첩에서 了의 위치는 첫 동사 뒤이다.
+pitfalls:
+  - 学学了를 ‘좀 배웠다’로 뜻만 읽고 넘기기 쉽다. 단음절 동사의 완료 중첩은 AA了가 아니라 A了A이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·해설·정답표를 보지 않고 public/passages 크롭 축소본만 보고 풀어 ⑤(学学了는 学了学), 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

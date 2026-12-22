@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.4862, 0.908, 0.6083 ]
+problem:
+  body: 문장 표현이 옳은 것은?
+  passage: 2026-sept-l2-zh-29
+  passageOnly: true
+  choices:
+    - 我请明天他回来。
+    - 他让我不收拾行李。
+    - 我想劝他休息休息。
+    - 妈妈叫弟弟没买东西。
+    - 老师要了我回答几个问题。
+format: choice
+answer:
+  choice: 3
+  value: 我想劝他休息休息。
+status: published
+difficulty: hard
+concepts:
+  - label: 겸어문
+    course2015: 중국어Ⅰ
+translation: |-
+  ① 나는 그에게 내일 돌아와 달라고 한다.
+
+  ② 그는 나에게 짐을 싸지 말라고 한다.
+
+  ③ 나는 그에게 좀 쉬라고 권하고 싶다.
+
+  ④ 엄마는 남동생에게 물건을 사지 말라고 한다.
+
+  ⑤ 선생님은 나에게 몇 가지 질문에 대답하라고 했다.
+hint: 다섯 문장 모두 ‘동사1 + 사람 + 동사2’ 구조이다. 시간어, 부정어, 了가 놓일 자리를 차례로 점검하자.
+firstIdea: 겸어문은 첫 동사에 걸리는 말의 위치가 정해져 있다.
+steps:
+  - title: 시간어와 了
+    body: ①은 시간어가 겸어 뒤에 와야 하므로 请他明天回来이다. ⑤는 첫 동사 뒤에 了를 붙이지 않는다.
+    why: 겸어문의 첫 동사는 시킴·요청을 나타낸다.
+  - title: 부정어
+    body: ②는 ‘짐을 싸지 못하게’라면 不让我收拾行李(또는 让我别收拾行李), ④는 사지 말라고 했으므로 叫弟弟别买东西처럼 쓴다.
+    why: 부정어는 보통 첫 동사 앞에 오고, 금지의 내용은 别·不要로 쓴다.
+  - title: 답 고르기
+    body: 我想劝他休息休息는 어순과 동사 중첩이 모두 맞다. 답은 ③이다.
+    why: 想은 첫 동사 앞에 온다.
+pitfalls:
+  - 한국어 어순대로 ‘내일 그가’를 옮기면 ①처럼 틀린다. 시간어는 겸어 뒤 동사 앞에 둔다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·해설·정답표를 보지 않고 public/passages 크롭 축소본만 보고 풀어 ③(我想劝他休息休息), 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 숨은 본문에 남은 ①~⑤ 문장을 빼고 발문만 남김.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

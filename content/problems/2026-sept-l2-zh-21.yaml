@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.503, 0.3249, 0.908, 0.4924 ]
+problem:
+  body: "대화의 내용으로 보아 밑줄 친 부분의 의미로 알맞은 것은? A: 王明在吗? 我找他有点儿事。 B: 你⟪来得真不是时候⟫。他有事刚出去, 今天下午才回来。"
+  passage: 2026-sept-l2-zh-21
+  passageOnly: true
+  choices:
+    - 没约好时间
+    - 时间很紧张
+    - 没有时间找他
+    - 别担心来晚了
+    - 来的时间很不合适
+format: choice
+answer:
+  choice: 5
+  value: 来的时间很不合适
+status: published
+difficulty: standard
+concepts:
+  - label: 밑줄 친 표현의 의미
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 왕밍 있어? 볼일이 좀 있어서.
+
+  B: 너 ⟪来得真不是时候⟫. 그는 일이 있어 방금 나갔고 오늘 오후에야 돌아와.
+hint: B가 뒤에서 王明의 상황을 어떻게 설명하는지 보고, 밑줄의 不是时候가 무엇을 두고 하는 말인지 생각해 보자.
+firstIdea: A가 찾아왔는데 王明은 방금 나갔다. 밑줄은 A의 방문에 대한 말이다.
+steps:
+  - title: 상황 파악
+    body: 王明은 방금 일이 있어 나갔고 오후에야 돌아온다.
+    why: 刚은 ‘방금’이다.
+  - title: 표현의 뜻
+    body: 来得真不是时候는 ‘때를 정말 잘못 맞춰 왔다’는 뜻이다.
+    why: 不是时候는 ‘적절한 때가 아니다’이다.
+  - title: 답 고르기
+    body: 来的时间很不合适가 알맞다. 답은 ⑤이다.
+    why: 나머지는 약속이나 시간의 여유를 말한다.
+pitfalls:
+  - 时候를 ‘시간’으로만 읽어 时间很紧张이나 没有时间找他를 고르면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

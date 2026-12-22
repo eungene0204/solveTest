@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.5489, 0.497, 0.678 ]
+problem:
+  body: 밑줄 친 부분의 한자 표기가 옳은 것만을 고른 것은? a. 他⟪姓格⟫很好, 朋友很多。 b. 他喜欢⟪历史⟫, 还喜欢数学。 c. 今天⟪汽温⟫很低, 得多穿衣服。 d. 我⟪负责⟫这件事, 你可以放心。
+  passage: 2026-sept-l2-zh-3
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+  - label: 한자 표기
+    course2015: 중국어Ⅰ
+translation: |-
+  a. 그는 성격이 좋아 친구가 많다.
+
+  b. 그는 역사를 좋아하고 수학도 좋아한다.
+
+  c. 오늘은 기온이 낮으니 옷을 많이 입어야 한다.
+
+  d. 내가 이 일을 책임지니 너는 안심해도 된다.
+hint: 밑줄 친 낱말을 글자 단위로 나누어, 각 글자의 부수가 낱말의 뜻과 어울리는지 살펴보자.
+firstIdea: 발음이 같고 모양이 비슷한 글자로 바꿔 쓴 곳이 있는지 본다. 부수가 단서이다.
+steps:
+  - title: 낱말의 뜻 확인
+    body: 네 낱말은 차례로 ‘성격, 역사, 기온, 책임지다’를 뜻하도록 쓰였다.
+    why: 문장의 뜻을 알아야 어떤 글자가 와야 하는지 정할 수 있다.
+  - title: 글자 대조
+    body: ‘성격’은 性格(xìnggé)이고 姓은 ‘성씨’이다. ‘기온’은 气温(qìwēn)이고 汽는 ‘수증기’이다. 历史와 负责는 바르게 썼다.
+    why: 性과 姓, 气와 汽는 발음이 같고 부수만 다르다.
+  - title: 답 고르기
+    body: 옳은 것은 b와 d이므로 답은 ④이다.
+    why: a와 c는 글자가 틀렸다.
+pitfalls:
+  - 姓과 性, 汽와 气는 소리가 같아 읽기만 하면 지나치기 쉽다. 부수(女·忄, 氵)를 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

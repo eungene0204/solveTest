@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.3929, 0.908, 0.5999 ]
+problem:
+  body: "포스터의 □에 들어갈 글자를 조합하여 만들 수 있는 낱말은? スマホの 正しい 使い方 / 포스터 1: 휴대전화를 보며 횡단보도를 걷는 그림 / スマホを 見ながら 歩□ない! / 포스터 2: 밤에 누워서 휴대전화를 보는 그림 / 夜 おそくまで 使□ない!"
+  passage: 2026-sept-l2-ja-29
+  passageOnly: true
+  choices:
+    - 金
+    - 紙
+    - 庭
+    - 川
+    - 顔
+format: choice
+answer:
+  choice: 4
+  value: 川
+status: published
+difficulty: standard
+concepts:
+  - label: 부정형과 한자
+    course2015: 일본어Ⅰ
+translation: |-
+  스마트폰의 올바른 사용법
+
+  스마트폰을 보면서 (歩□ない)!
+
+  밤 늦게까지 (使□ない)!
+hint: 두 포스터는 하지 말자는 당부이다. 歩く와 使う를 부정형으로 바꿔 □에 들어갈 글자를 각각 구해 보자.
+firstIdea: 동사의 ない형을 만들어 □의 글자를 구한 뒤, 두 글자를 합쳐 만든 낱말을 한자로 찾는다.
+steps:
+  - title: □ 구하기
+    body: 歩く의 부정형은 歩かない이므로 □는 か이다. 使う의 부정형은 使わない이므로 □는 わ이다.
+    why: 5단 동사는 끝 글자를 あ단으로 바꾸고 ない를 붙이며, う로 끝나면 わ가 된다.
+  - title: 낱말 만들기
+    body: か와 わ로 かわ를 만들 수 있다. かわ는 川이다.
+    why: 순서대로 조합한다.
+  - title: 답 고르기
+    body: 답은 ④이다. 金(かね), 紙(かみ), 庭(にわ), 顔(かお)는 か와 わ만으로 만들 수 없다.
+    why: 읽기를 하나씩 확인한다.
+pitfalls:
+  - 使う의 부정형을 使あない로 만들지 않는다. 使わない이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

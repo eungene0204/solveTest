@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.5057, 0.497, 0.6298 ]
+problem:
+  body: 밑줄 친 부분의 박(拍)의 수가 나머지 넷과 다른 것은?
+  passage: 2026-sept-l2-ja-3
+  passageOnly: true
+  choices:
+    - 毎日、⟪日記⟫を 書いて います。
+    - 週末 家族と ⟪旅行⟫に 行きました。
+    - ⟪空港⟫まで、どう やって 行きますか。
+    - この へんは ⟪散歩⟫するのに いいですね。
+    - 彼は 仕事を ⟪最後⟫まで やろうと しません。
+format: choice
+answer:
+  choice: 3
+  value: ⟪空港⟫まで、どう やって 行きますか。
+status: published
+difficulty: standard
+concepts:
+  - label: 일본어의 박
+    course2015: 일본어Ⅰ
+translation: |-
+  ① 매일 일기를 쓰고 있습니다.
+
+  ② 주말에 가족과 여행을 갔습니다.
+
+  ③ 공항까지 어떻게 갑니까?
+
+  ④ 이 근처는 산책하기에 좋네요.
+
+  ⑤ 그는 일을 마지막까지 하려고 하지 않습니다.
+hint: 밑줄 친 한자어를 히라가나로 적고, 요음·촉음·발음·장음을 각각 몇 박으로 세는지 적용해 비교하자.
+firstIdea: 다섯 낱말의 읽기를 적고 박을 센다. 작은 ゃ·ゅ·ょ는 앞 글자와 합쳐 한 박이고, っ·ん·장음은 각각 한 박이다.
+steps:
+  - title: 읽기 적기
+    body: 日記는 にっき, 旅行는 りょこう, 空港는 くうこう, 散歩는 さんぽ, 最後는 さいご이다.
+    why: 박은 읽기를 기준으로 센다.
+  - title: 박 세기
+    body: にっき는 3박, りょ·こ·う는 3박, く·う·こ·う는 4박, さん·ぽ는 さ·ん·ぽ 3박, さ·い·ご는 3박이다.
+    why: 장음과 촉음, ん도 한 박씩이다.
+  - title: 답 고르기
+    body: くうこう만 4박이므로 답은 ③이다.
+    why: 나머지는 모두 3박이다.
+pitfalls:
+  - りょ를 두 박으로 세면 旅行를 4박으로 잘못 센다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검. 박 수 다섯 낱말 재계산.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

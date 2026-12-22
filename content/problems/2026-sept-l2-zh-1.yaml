@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.4063 ]
+problem:
+  body: "그림의 발음 기호 중 두 개를 조합하여 만들 수 있는 발음에 해당하는 글자는? 그림: 탁구대 위의 탁구채 네 개에 j, iào, x, iù가 하나씩 적혀 있다."
+  passage: 2026-sept-l2-zh-1
+  passageOnly: true
+  choices:
+    - 见
+    - 笑
+    - 先
+    - 票
+    - 球
+format: choice
+answer:
+  choice: 2
+  value: 笑
+status: published
+difficulty: basic
+concepts:
+  - label: 한어병음의 조합
+    course2015: 중국어Ⅰ
+hint: 그림에서 성모와 운모를 나누어 짝을 지어 보고, 선택지 한자의 병음과 성조까지 맞춰 보자.
+firstIdea: j와 x는 성모, iào와 iù는 운모이다. 만들 수 있는 음절은 성모 하나에 운모 하나를 붙인 네 가지이다.
+steps:
+  - title: 조합 만들기
+    body: 가능한 음절은 jiào, jiù, xiào, xiù이다.
+    why: 병음의 음절은 ‘성모 + 운모’로 이루어지며 성조는 운모에 표시된 대로 따라간다.
+  - title: 한자의 병음 적기
+    body: 见 jiàn, 笑 xiào, 先 xiān, 票 piào, 球 qiú이다.
+    why: 운모와 성조까지 정확히 적어야 비교할 수 있다.
+  - title: 답 고르기
+    body: 네 음절 중 하나와 일치하는 것은 笑 xiào이므로 답은 ②이다.
+    why: 见 jiàn과 先 xiān은 운모가 ian이어서 만들 수 없다.
+pitfalls:
+  - 球 qiú는 iu가 들어 있지만 성모가 q이고 성조도 2성이다. 그림의 성모는 j와 x뿐이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2746 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 先週、見た あの 映画、おもしろかったですね。 B: ええ、また 見たいですね。\\_\\_\\_\\_、今日の 授業、何時に 終わりますか。 A: 4時ごろです。"
+  passage: 2026-sept-l2-ja-19
+  passageOnly: true
+  choices:
+    - 話は いいんですが
+    - 話は かわりますが
+    - それも いいんですが
+    - そうかも しれませんが
+    - それは ざんねんですが
+format: choice
+answer:
+  choice: 2
+  value: 話は かわりますが
+status: published
+difficulty: standard
+concepts:
+  - label: 대화를 잇는 표현
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 지난주에 본 그 영화 재미있었지요.
+
+  B: 네, 또 보고 싶네요. \_\_\_\_, 오늘 수업은 몇 시에 끝나요?
+
+  A: 4시쯤이에요.
+hint: 빈칸 앞의 영화 이야기와 뒤의 수업 질문이 어떤 관계인지 살펴보자.
+firstIdea: 앞뒤 화제가 다르다. 두 화제를 이어 주는 말을 고른다.
+steps:
+  - title: 흐름 파악
+    body: 영화를 또 보고 싶다고 한 뒤 갑자기 오늘 수업이 몇 시에 끝나는지 묻는다.
+    why: 화제가 완전히 바뀐다.
+  - title: 답 고르기
+    body: 話は かわりますが(다른 이야기인데요)가 알맞다. 답은 ②이다.
+    why: 새 화제를 꺼낼 때 쓰는 말이다.
+  - title: 다른 선택지
+    body: ①·③·④·⑤는 영화 이야기에 대한 평가나 반응이라 수업 시간 질문으로 이어지지 않는다.
+    why: 화제 전환의 기능이 없다.
+pitfalls:
+  - 話は いいんですが는 이야기 자체를 평가하는 말처럼 되어 화제를 바꾸는 정형 표현이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

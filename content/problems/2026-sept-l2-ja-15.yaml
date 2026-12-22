@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3292 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: すもうの チケットが あるんですが、よかったら \\_\\_\\_\\_。 B: 本当ですか。ぜひ 行きたいです。いつですか。 A: 来週の 土曜日なんですけど……。"
+  passage: 2026-sept-l2-ja-15
+  passageOnly: true
+  choices:
+    - だれと 行きますか
+    - さそって みませんか
+    - いっしょに 行きませんか
+    - 呼んで くださいませんか
+    - どんな 試合だったんですか
+format: choice
+answer:
+  choice: 3
+  value: いっしょに 行きませんか
+status: published
+difficulty: standard
+concepts:
+  - label: 메시지 대화 표현
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 스모 표가 있는데, 괜찮으면 \_\_\_\_.
+
+  B: 정말요? 꼭 가고 싶어요. 언제예요?
+
+  A: 다음 주 토요일인데요…….
+hint: 표가 있다는 말 뒤의 よかったら와, 상대의 ‘꼭 가고 싶다’는 대답에 이어지는 말을 찾자.
+firstIdea: 상대의 대답이 가겠다는 뜻이므로 빈칸은 누가 누구에게 무엇을 하자고 하는 말인지 따진다.
+steps:
+  - title: 흐름 파악
+    body: 스모 표가 있다며 よかったら(괜찮으면)라고 말을 꺼냈고, 상대는 꼭 가고 싶다고 답한다.
+    why: よかったら 뒤에는 권유가 온다.
+  - title: 답 고르기
+    body: 함께 가지 않겠느냐는 いっしょに 行きませんか가 알맞다. 답은 ③이다.
+    why: ~ませんか는 ‘~하지 않겠습니까’로 권유한다.
+  - title: 다른 선택지
+    body: さそって みませんか는 ‘(누군가를) 청해 보지 않겠습니까’, 呼んで くださいませんか는 ‘불러 주시겠습니까’, 나머지 둘은 질문이라 ぜひ 行きたいです와 맞지 않는다.
+    why: 대답과 짝이 맞아야 한다.
+pitfalls:
+  - さそう(권하다)라는 뜻에 끌려 ②를 고르기 쉽다. 그러면 상대에게 다른 사람을 청하라는 말이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

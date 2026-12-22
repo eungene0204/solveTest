@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.5098, 0.497, 0.7412 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 我给你打了好几次电话, 你怎么一直不接? B: 我早上起晚了, 急着出门, \\_\\_\\_\\_。 A: 原来是这样, 我还以为你出什么事了呢!"
+  passage: 2026-sept-l2-zh-11
+  passageOnly: true
+  choices:
+    - 别挂电话
+    - 打错电话了
+    - 离不开手机
+    - 忘带手机了
+    - 帮我接电话
+format: choice
+answer:
+  choice: 4
+  value: 忘带手机了
+status: published
+difficulty: standard
+concepts:
+  - label: 메시지 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 너한테 전화를 여러 번 했는데 왜 계속 안 받았어?
+
+  B: 아침에 늦게 일어나 급히 나가느라 \_\_\_\_.
+
+  A: 그랬구나, 나는 너한테 무슨 일이 생긴 줄 알았어!
+hint: A가 무엇을 따지고 있는지, B가 늦게 일어나 서두른 일이 그것과 어떻게 이어지는지 보자.
+firstIdea: 빈칸은 전화를 받지 못한 까닭이 되어야 하고, B가 한 행동의 결과여야 한다.
+steps:
+  - title: 상황 파악
+    body: A는 여러 번 전화했는데 왜 받지 않았느냐고 묻는다.
+    why: B의 말은 그 이유를 설명한다.
+  - title: 원인과 결과
+    body: 늦게 일어나 급히 나갔으므로 휴대전화를 챙기지 못했다는 말이 이어진다. 忘带手机了이다.
+    why: A의 原来是这样은 이유를 알게 되었을 때 하는 말이다.
+  - title: 답 고르기
+    body: 답은 ④이다.
+    why: 别挂电话, 打错电话了, 帮我接电话, 离不开手机는 받지 못한 이유가 되지 않는다.
+pitfalls:
+  - 电话라는 낱말만 보고 别挂电话나 打错电话了를 고르기 쉽다. 이유를 묻는 말에 대한 대답인지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

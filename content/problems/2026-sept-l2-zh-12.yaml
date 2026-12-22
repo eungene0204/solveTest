@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.7422, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? A: 别再试来试去了, \\_\\_\\_\\_, 就买这条裤子吧。 B: 可是这条太贵了, 我们还是去别的店看看吧。"
+  passage: 2026-sept-l2-zh-12
+  passageOnly: true
+  choices:
+    - 你都试了好几条了
+    - 只要穿着舒服就行
+    - 颜色和样子都挺合适的
+    - 你现在试的这条最漂亮
+    - 前边还有很多地方也卖呢
+format: choice
+answer:
+  choice: 5
+  value: 前边还有很多地方也卖呢
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 이제 그만 이것저것 입어 보고, \_\_\_\_, 그냥 이 바지를 사자.
+
+  B: 그런데 이건 너무 비싸. 다른 가게에 가 보자.
+hint: A가 뒤에서 하려는 말이 무엇인지 먼저 확인하고, 선택지를 하나씩 그 말 앞에 넣어 흐름이 이어지는지 보자.
+firstIdea: A는 그만 고르고 이 바지를 사자고 한다. 빈칸은 그 주장을 뒷받침해야 한다.
+steps:
+  - title: A의 의도
+    body: 别再试来试去了 ‘그만 입어 보고’, 就买这条裤子吧 ‘이 바지를 사자’이다.
+    why: 빈칸은 이 바지를 사야 할 이유이다.
+  - title: 이유가 되는 말
+    body: 이미 여러 벌 입어 봤다(①), 편하면 된다(②), 색과 모양이 어울린다(③), 지금 것이 가장 예쁘다(④)는 모두 사자는 쪽이다.
+    why: 네 말 모두 A의 주장을 돕는다.
+  - title: 답 고르기
+    body: 앞에도 파는 곳이 많다는 ⑤는 다른 곳을 더 보자는 쪽이므로 알맞지 않다. 답은 ⑤이다.
+    why: 바로 사자는 말과 어긋난다.
+pitfalls:
+  - 알맞지 ‘않은’ 것을 고르는 문제이다. B의 대답과 이어지는 말을 고르면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

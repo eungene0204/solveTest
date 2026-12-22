@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.2881, 0.497, 0.5088 ]
+problem:
+  body: "冬冬의 SNS에서 대답을 찾을 수 있는 질문은? 冬冬: 今天我跟小明一起去打乒乓球了, 玩儿得很开心。我决定从下个月开始每星期学三次, 快点儿提高打球水平。 #乒乓球 #锻炼身体"
+  passage: 2026-sept-l2-zh-10
+  passageOnly: true
+  choices:
+    - 今天谁赢了?
+    - 谁要教冬冬打球?
+    - 冬冬在哪儿打的球?
+    - 冬冬打了多长时间?
+    - 冬冬决定一个星期学几次?
+format: choice
+answer:
+  choice: 5
+  value: 冬冬决定一个星期学几次?
+status: published
+difficulty: basic
+concepts:
+  - label: SNS 글 이해
+    course2015: 중국어Ⅰ
+translation: |-
+  동동: 오늘 나는 샤오밍과 함께 탁구를 치러 갔는데 정말 즐겁게 놀았다. 다음 달부터 일주일에 세 번씩 배워서 얼른 탁구 실력을 높이기로 했다.
+
+  #탁구 #몸 단련
+hint: 질문마다 묻는 것(사람, 장소, 시간의 길이, 횟수)을 정하고, 글에 그 정보가 있는지 찾아보자.
+firstIdea: 글에 직접 나온 정보로 답할 수 있는 질문을 찾는다.
+steps:
+  - title: 글의 정보
+    body: 오늘 小明과 탁구를 쳤고 즐거웠으며, 다음 달부터 일주일에 세 번 배우기로 했다.
+    why: 每星期学三次가 횟수 정보이다.
+  - title: 질문 대조
+    body: 누가 이겼는지, 누가 가르치는지, 어디에서 쳤는지, 얼마 동안 쳤는지는 글에 없다.
+    why: 없는 정보는 답할 수 없다.
+  - title: 답 고르기
+    body: 일주일에 몇 번 배우기로 했는지 묻는 ⑤는 ‘三次’로 답할 수 있다. 답은 ⑤이다.
+    why: 决定 뒤에 계획이 나온다.
+pitfalls:
+  - 글의 소재(탁구)와 관련 있어 보이는 질문이라도 글에 답이 없으면 고를 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

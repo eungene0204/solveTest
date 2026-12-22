@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 23
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.408 ]
+problem:
+  body: "대화의 내용으로 보아 A가 찾고 있는 장소는? A: すみません。この 近くに コンビニ ありますか。 B: コンビニですか。あの ふたつ目の かどを ひだりに まがって ください。 A: ひとつ目の かどを ひだりですね。 B: いや、ひとつ目じゃ なくて、ふたつ目ですよ。ひだりに まがると すぐ 見えます。 A: あ、ふたつ目ですね。どうも ありがとうございます。 그림: A는 아래에서 위로 걷는다. 첫째 길목 왼쪽 (d), 오른쪽 (e) / 둘째 길목 왼쪽 (b), 오른쪽 (c) / 셋째 길목 왼쪽 (a)"
+  passage: 2026-sept-l2-ja-23
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 2
+  value: (b)
+status: published
+difficulty: basic
+concepts:
+  - label: 길 안내 표현
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 실례합니다. 이 근처에 편의점 있나요?
+
+  B: 편의점이요? 저 두 번째 모퉁이를 왼쪽으로 도세요.
+
+  A: 첫 번째 모퉁이를 왼쪽이지요.
+
+  B: 아니, 첫 번째가 아니라 두 번째예요. 왼쪽으로 돌면 바로 보여요.
+
+  A: 아, 두 번째군요. 정말 고맙습니다.
+hint: 몇 번째 모퉁이에서 어느 쪽으로 도는지 B가 바로잡은 말까지 반영해, 아래에서 올라가는 A의 위치에서 따라가 보자.
+firstIdea: A의 되묻는 말에는 틀린 내용이 있다. B의 수정(ひとつ目じゃ なくて、ふたつ目)을 기준으로 삼는다.
+steps:
+  - title: 길 파악
+    body: 두 번째 모퉁이를 왼쪽으로 돌면 바로 편의점이 보인다.
+    why: まがると는 ‘돌면’이다.
+  - title: 지도에 적용
+    body: A는 아래에서 위로 간다. 두 번째 길목에서 왼쪽에 있는 건물은 (b)이다.
+    why: 첫 길목의 (d)·(e)는 지나친다.
+  - title: 답 고르기
+    body: (b)이므로 답은 ②이다.
+    why: (c)는 같은 길목의 오른쪽이다.
+pitfalls:
+  - A가 처음 되물은 ひとつ目를 따라가면 (d)를 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

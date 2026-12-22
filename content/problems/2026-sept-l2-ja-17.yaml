@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.092, 0.4804, 0.497, 0.6817 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 A: あのう、写真 \\_\\_\\_\\_。 B: はい、だいじょうぶですよ。ここから とれば \\_\\_\\_\\_。 A: はい。後ろの 景色が 入るように おねがいします。 B: \\_\\_\\_\\_。じゃあ、とりますよ。 <보기> a. いいですか b. わかりました c. おねがいできますか"
+  passage: 2026-sept-l2-ja-17
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 4
+  value: c-a-b
+status: published
+difficulty: standard
+concepts:
+  - label: 부탁과 허락의 표현
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 저기, 사진 \_\_\_\_.
+
+  B: 네, 괜찮아요. 여기서 찍으면 \_\_\_\_.
+
+  A: 네. 뒤의 경치가 들어가게 부탁해요.
+
+  B: \_\_\_\_. 그럼 찍을게요.
+hint: 세 빈칸이 각각 부탁하는 말, 허락이나 적절한지를 묻는 말, 알겠다는 대답 가운데 무엇이 필요한 자리인지 앞뒤 말로 정하자.
+firstIdea: 빈칸 바로 뒤의 대답(はい、だいじょうぶですよ / はい / じゃあ、とりますよ)이 단서이다.
+steps:
+  - title: 첫 빈칸
+    body: A가 사진을 부탁한다. 형태만 보면 a와 c가 모두 가능하지만, 둘째 빈칸의 とれば 뒤에는 いいですか가 필요하므로 첫 빈칸은 写真 おねがいできますか(c)이다.
+    why: 뒤에서 B가 괜찮다고 승낙한다.
+  - title: 둘째·셋째 빈칸
+    body: 여기서 찍으면 되느냐고 확인하는 ここから とれば いいですか(a), 배경 요청을 듣고 알겠다는 わかりました(b)이다.
+    why: ~ば いいですか는 ‘~하면 됩니까’이다.
+  - title: 답 고르기
+    body: c－a－b이므로 답은 ④이다.
+    why: 부탁, 확인, 수락의 순서이다.
+pitfalls:
+  - 写真 いいですか도 말이 되어 a를 첫 빈칸에 넣기 쉽다. 그러면 ここから とれば 뒤에 넣을 말이 없어진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 YAML의 선택지·정답(keys.json)을 대조하고 힌트·첫 발상·개념 라벨·해석의 노출, 풀이의 문법·사실 설명을 점검. 첫 빈칸에 a도 가능함을 반영해 풀이·함정 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

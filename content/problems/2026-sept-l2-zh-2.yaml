@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4073, 0.497, 0.5479 ]
+problem:
+  body: 밑줄 친 부분과 성조 배열이 같은 것만을 <보기>에서 고른 것은? 那个⟪公园⟫很漂亮。 <보기> a. 地图 b. 将来 c. 生词 d. 热情
+  passage: 2026-sept-l2-zh-2
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 2음절 낱말의 성조
+    course2015: 중국어Ⅰ
+translation: 그 공원은 매우 예쁘다.
+hint: 밑줄 친 낱말의 두 글자 성조를 먼저 적고, <보기>의 낱말도 한 글자씩 같은 방식으로 적어 견주자.
+firstIdea: 公园 gōngyuán의 성조 배열을 먼저 정한 뒤 <보기> 네 낱말과 비교한다.
+steps:
+  - title: 기준 정하기
+    body: 公园은 gōngyuán으로 1성 + 2성이다.
+    why: 비교의 기준이 되는 배열이다.
+  - title: 보기의 성조
+    body: a 地图 dìtú(4+2), b 将来 jiānglái(1+2), c 生词 shēngcí(1+2), d 热情 rèqíng(4+2)이다.
+    why: 둘째 글자는 모두 2성이므로 첫 글자의 성조가 갈림길이다.
+  - title: 답 고르기
+    body: 1성 + 2성인 것은 b와 c이므로 답은 ③이다.
+    why: a와 d는 첫 글자가 4성이다.
+pitfalls:
+  - 둘째 글자만 2성인 것을 보고 고르면 안 된다. 첫 글자의 성조까지 같아야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 대조해 크롭 범위, 발문·선택지, 정답(keys.json), 해설의 문법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
