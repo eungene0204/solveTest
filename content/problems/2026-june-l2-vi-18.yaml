@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.2909 ]
+problem:
+  body: "대화의 내용으로 보아 영화가 시작되는 시각은? [1점] A: 10 giờ rồi. Phim bắt đầu lúc mấy giờ? B: 15 phút nữa, mẹ ạ."
+  passage: 2026-june-l2-vi-18
+  passageOnly: true
+  choices:
+    - 09:45
+    - 10:00
+    - 10:15
+    - 10:30
+    - 10:45
+format: choice
+answer:
+  choice: 3
+  value: 10:15
+status: published
+difficulty: basic
+concepts:
+  - label: 시각
+    course2015: 베트남어Ⅰ
+translation: "A: 10시네. 영화는 몇 시에 시작하니? B: 15분 뒤예요, 엄마."
+hint: 지금 시각을 확인하고, B가 말한 시간이 지난 뒤인지 전인지 nữa의 뜻으로 판단하자.
+firstIdea: 현재 시각에 남은 시간을 더하면 시작 시각이 된다.
+steps:
+  - title: 정보 확인
+    body: 지금은 10시이고 영화는 15 phút nữa, 곧 15분 뒤에 시작한다.
+    why: nữa는 ‘(지금부터) ~ 뒤에’이다.
+  - title: 계산
+    body: 10시에 15분을 더하면 10시 15분이므로 답은 ③이다.
+    why: 남은 시간은 더한다.
+pitfalls:
+  - kém(~분 전)과 혼동해 09:45를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

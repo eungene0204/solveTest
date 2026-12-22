@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.092, 0.7851, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Anh \\_\\_\\_\\_? B: Cách đây 2 năm."
+  passage: 2026-june-l2-vi-21
+  passageOnly: true
+  choices:
+    - cao bao nhiêu
+    - thích màu nào
+    - sẽ thuê nhà ở đâu
+    - đã đi Huế từ bao giờ
+    - đang chạy cùng với ai
+format: choice
+answer:
+  choice: 4
+  value: đã đi Huế từ bao giờ
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 완성
+    course2015: 베트남어Ⅰ
+translation: "A: \\_\\_\\_\\_? B: 2년 전에요."
+hint: B의 대답 Cách đây 2 năm이 무엇을 나타내는지 먼저 정하자.
+firstIdea: 대답의 종류가 질문의 의문사를 결정한다.
+steps:
+  - title: 대답 확인
+    body: Cách đây 2 năm은 ‘2년 전’이다.
+    why: cách đây는 ‘지금으로부터 ~ 전’이다.
+  - title: 질문 고르기
+    body: 과거의 때를 묻는 đã đi Huế từ bao giờ가 알맞다. 답은 ④이다.
+    why: bao giờ는 ‘언제’이고 đã는 과거를 나타낸다.
+pitfalls:
+  - cách를 거리의 뜻으로 읽어 높이나 거리를 묻는 말을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인). 정답을 드러내는 개념 라벨을 ‘대화 완성’으로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

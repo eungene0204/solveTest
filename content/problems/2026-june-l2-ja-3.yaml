@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.4909, 0.497, 0.6378 ]
+problem:
+  body: 밑줄 친 부분의 한자 읽기가 같은 것만을 고른 것은? a. お昼は 学生食⟪堂⟫で 食べます。 b. ⟪図⟫書館に 本を 借りに 行きます。 c. はなみを しながら お弁⟪当⟫を 食べました。 d. 教室で 先生と 生⟪徒⟫が 話を して います。
+  passage: 2026-june-l2-ja-3
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+  - label: 한자 읽기
+    course2015: 일본어Ⅰ
+hint: 밑줄 친 한자가 든 낱말 전체를 히라가나로 적고, 청음·탁음과 장음까지 맞추어 견주어 보자.
+firstIdea: 한자 하나의 음만 떠올리지 말고 食堂, 図書館, お弁当, 生徒를 낱말째 읽은 뒤 밑줄 부분을 떼어 비교한다.
+steps:
+  - title: 읽기 적기
+    body: 食堂은 しょくどう, 図書館은 としょかん, お弁当은 おべんとう, 生徒는 せいと이다.
+    why: 낱말 속에서 실제 읽기를 확인한다.
+  - title: 비교
+    body: 堂은 どう, 図는 と, 当은 とう, 徒는 と이다.
+    why: 탁음과 장음이 있으면 다른 읽기이다.
+  - title: 답 고르기
+    body: 읽기가 같은 것은 b와 d의 と이다. 답은 ④이다.
+    why: どう와 とう는 첫소리의 청탁이 다르다.
+pitfalls:
+  - どう, とう, と는 비슷하게 들리지만 서로 다른 읽기이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

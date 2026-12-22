@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.092, 0.7852, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: \\_\\_\\_\\_? B: Anh thích bơi và leo núi."
+  passage: 2026-june-l2-vi-13
+  passageOnly: true
+  choices:
+    - Tủ lạnh kia của ai
+    - Anh có uống gì không
+    - Sở thích của anh là gì
+    - Anh đã tốt nghiệp chưa
+    - Nhà anh có mấy phòng
+format: choice
+answer:
+  choice: 3
+  value: Sở thích của anh là gì
+status: published
+difficulty: basic
+concepts:
+  - label: 대화 완성
+    course2015: 베트남어Ⅰ
+translation: "A: \\_\\_\\_\\_? B: 나는 수영과 등산을 좋아해."
+hint: B의 대답에 나온 활동들이 무엇에 대한 답인지 생각해 보자.
+firstIdea: 대답의 thích과 활동 이름으로 질문의 주제를 정한다.
+steps:
+  - title: 대답 확인
+    body: B는 ‘수영과 등산을 좋아한다’고 말한다.
+    why: bơi는 수영, leo núi는 등산이다.
+  - title: 질문 고르기
+    body: 취미를 묻는 Sở thích của anh là gì가 알맞다. 답은 ③이다.
+    why: sở thích은 ‘취미, 좋아하는 것’이다.
+pitfalls:
+  - uống gì(무엇을 마실지)를 묻는 말은 활동을 답하는 것과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인). 정답을 드러내는 개념 라벨을 ‘대화 완성’으로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.603, 0.497, 0.905 ]
+problem:
+  body: "약도와 대화의 내용으로 보아 빈칸에 공통으로 들어갈 말로 알맞은 것은? 약도: 가로 길 세 줄과 세로 길 세 줄. A는 맨 아래 가로 길의 왼쪽 끝에서 오른쪽을 향한다. 위쪽 구역(위 가로 길과 가운데 가로 길 사이)에 Museum은 가운데 세로 길 왼쪽, Kino는 그 오른쪽, Kaufhaus는 오른쪽 세로 길 동쪽. 아래쪽 구역에 Rathaus는 가운데 세로 길 왼쪽, Theater는 그 오른쪽. A: Wie komme ich von hier zum \\_\\_\\_\\_? B: Das ist einfach. Gehen Sie geradeaus und an der zweiten Kreuzung nach links. Dann gehen Sie weiter geradeaus. Kurz vor der zweiten Kreuzung sehen Sie das \\_\\_\\_\\_ rechts. A: Vielen Dank!"
+  passage: 2026-june-l2-de-20
+  passageOnly: true
+  choices:
+    - Kino
+    - Museum
+    - Rathaus
+    - Theater
+    - Kaufhaus
+format: choice
+answer:
+  choice: 1
+  value: Kino
+status: published
+difficulty: standard
+concepts:
+  - label: 길 안내
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 여기에서 \_\_\_\_에 어떻게 가나요?
+
+  B: 간단해요. 곧장 가다가 두 번째 교차로에서 왼쪽으로 가세요. 그다음 계속 곧장 가세요. 두 번째 교차로 바로 앞에서 오른쪽에 \_\_\_\_이/가 보일 거예요.
+
+  A: 정말 고맙습니다!
+hint: 약도에서 A의 위치와 화살표 방향을 잡고, 교차로를 셀 때마다 좌우가 어떻게 바뀌는지 손으로 따라가 보자.
+firstIdea: 좌회전 뒤에는 진행 방향이 바뀌므로 rechts를 새 방향 기준으로 읽어야 한다.
+steps:
+  - title: 좌회전
+    body: A에서 오른쪽으로 직진해 두 번째 교차로에서 왼쪽으로 돌면 약도의 위쪽을 향해 가게 된다.
+    why: an der zweiten Kreuzung nach links.
+  - title: 건물 찾기
+    body: 위로 가면서 두 번째 교차로 직전의 오른쪽에 있는 건물은 Kino이다. 답은 ①이다.
+    why: 위를 향할 때 오른쪽은 약도의 오른쪽이다.
+pitfalls:
+  - 교차로는 방향을 바꾼 뒤 처음부터 다시 센다. Museum은 같은 위치의 왼쪽에 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

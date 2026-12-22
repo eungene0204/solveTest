@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.5327, 0.908, 0.7842 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 도서관에서 두 사람이 이야기한다. A: Bạn mượn sách gì thế? B: Mình mượn 2 \\_\\_\\_\\_ sách về lịch sử Việt Nam."
+  passage: 2026-june-l2-vi-8
+  passageOnly: true
+  choices:
+    - li
+    - bát
+    - quả
+    - chiếc
+    - quyển
+format: choice
+answer:
+  choice: 5
+  value: quyển
+status: published
+difficulty: basic
+concepts:
+  - label: 분류사
+    course2015: 베트남어Ⅰ
+translation: "A: 너는 무슨 책을 빌리니? B: 나는 베트남 역사에 관한 책 2\\_\\_\\_\\_(을)를 빌려."
+hint: 숫자와 sách 사이에는 사물의 종류에 맞는 말이 온다. 책에 쓰는 것을 골라 보자.
+firstIdea: 베트남어에서 명사를 셀 때는 ‘수 + 분류사 + 명사’ 순서를 쓴다.
+steps:
+  - title: 빈칸의 역할
+    body: 2 \_\_\_\_ sách은 ‘책 두 권’이므로 분류사가 필요하다.
+    why: 수와 명사 사이의 자리이다.
+  - title: 분류사 고르기
+    body: 책·공책에는 quyển을 쓰므로 답은 ⑤이다.
+    why: li는 잔, bát은 그릇, quả는 과일, chiếc은 옷·탈것 등의 낱개에 쓴다.
+pitfalls:
+  - chiếc은 여러 물건에 쓰이지만 책에는 quyển(또는 cuốn)을 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

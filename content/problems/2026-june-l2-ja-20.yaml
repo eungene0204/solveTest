@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.503, 0.4006, 0.908, 0.5305 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] たき: れん君も 明日 いっしょに やきゅう 見に 行かない？ れん: \\_\\_\\_\\_。明日は ちょっと……。 たき: そう。じゃ、また こんどね。"
+  passage: 2026-june-l2-ja-20
+  passageOnly: true
+  choices:
+    - ごめん
+    - じゃあね
+    - ただいま
+    - ありがとう
+    - よろこんで
+format: choice
+answer:
+  choice: 1
+  value: ごめん
+status: published
+difficulty: basic
+concepts:
+  - label: 권유와 대답
+    course2015: 일본어Ⅰ
+translation: |-
+  타키: 렌도 내일 같이 야구 보러 가지 않을래?
+
+  렌: \_\_\_\_. 내일은 좀……
+
+  타키: 그래. 그럼 다음에 가자.
+hint: 뒤에 이어지는 ちょっと……와 상대의 반응이 어떤 대답을 뜻하는지 살펴보자.
+firstIdea: ちょっと……처럼 말을 흐리는 뜻을 먼저 정하고, 그 앞에 자연스럽게 놓일 말을 고른다.
+steps:
+  - title: 뜻 파악
+    body: 야구를 보러 가자는 권유에 明日は ちょっと……라고 하고, 상대가 다음에 가자고 한다.
+    why: 말을 흐려 완곡하게 거절한 것이다.
+  - title: 답 고르기
+    body: 거절에 앞서 미안함을 전하는 ごめん이 알맞다. 답은 ①이다.
+    why: よろこんで는 수락, じゃあね는 헤어질 때, ただいま는 돌아왔을 때의 말, ありがとう는 감사의 말이다.
+pitfalls:
+  - ちょっと만 듣고 ‘조금’이라는 뜻으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

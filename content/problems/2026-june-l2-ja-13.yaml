@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.503, 0.3979, 0.908, 0.6247 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? 先生: 山下君は 卒業したら、どうしたいの？ 山下: うーん、まだ \\_\\_\\_\\_んですが。 先生: そうなの？ まだ 時間 あるから ゆっくり かんがえて みて。何か あったら いつでも 言ってね。 <보기> a. 知らない b. 決めてない c. やってない d. 考えた こと ない"
+  passage: 2026-june-l2-ja-13
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+  - label: 진로 대화
+    course2015: 일본어Ⅰ
+translation: |-
+  선생님: 야마시타는 졸업하면 어떻게 하고 싶어?
+
+  야마시타: 음, 아직 \_\_\_\_는데요.
+
+  선생님: 그래? 아직 시간이 있으니까 천천히 생각해 봐. 무슨 일 있으면 언제든 말해.
+hint: 질문이 무엇을 묻는지와 선생님의 반응을 보고, 학생이 아직 하지 못한 일을 보기에서 가려 보자.
+firstIdea: どうしたいの는 자기 뜻을 묻는다. 자기 뜻에 대해 まだ와 함께 답할 수 있는 말을 찾는다.
+steps:
+  - title: 질문과 반응
+    body: 졸업 후 어떻게 하고 싶은지 묻자 선생님이 시간이 있으니 천천히 생각해 보라고 한다.
+    why: 학생은 아직 정하지 못한 상태이다.
+  - title: 보기 판정
+    body: 아직 정하지 않았다(b), 아직 생각해 본 적이 없다(d)가 이어진다.
+    why: 자기 희망은 知らない라고 하기 어색하고, やってない는 질문의 답이 되지 않는다.
+  - title: 답 고르기
+    body: b와 d이다. 답은 ④이다.
+    why: 두 말 모두 선생님의 ゆっくり かんがえて みて와 이어진다.
+pitfalls:
+  - 知らない를 ‘아직 모르겠다’로 옮기기 쉽지만, 자기 생각에 대한 모르겠다는 わからない를 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

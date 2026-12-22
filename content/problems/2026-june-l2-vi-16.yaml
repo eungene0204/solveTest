@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.4917, 0.908, 0.7589 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: Hôm qua, tôi mua áo này ở đây nhưng không vừa. B: Thế ạ? \\_\\_\\_\\_? A: Tôi muốn đổi. \\_\\_\\_\\_? B: Màu này hết cỡ to rồi. Màu trắng thế nào ạ? A: \\_\\_\\_\\_. <보기> a. Màu trắng cũng được b. Chị muốn đổi hay trả lại c. Màu này có cỡ to hơn không"
+  passage: 2026-june-l2-vi-16
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - b-c-a
+    - c-b-a
+format: choice
+answer:
+  choice: 4
+  value: b-c-a
+status: published
+difficulty: standard
+concepts:
+  - label: 교환 대화
+    course2015: 베트남어Ⅰ
+translation: "A: 어제 여기서 이 옷을 샀는데 맞지 않아요. B: 그래요? \\_\\_\\_\\_? A: 바꾸고 싶어요. \\_\\_\\_\\_? B: 이 색은 큰 치수가 다 떨어졌어요. 흰색은 어떠세요? A: \\_\\_\\_\\_."
+hint: 빈칸마다 바로 뒤의 대답을 보고 어떤 말이 앞에 와야 하는지 정하자.
+firstIdea: 물음표가 있는 두 빈칸에는 질문이, 마지막 빈칸에는 결정하는 말이 들어간다.
+steps:
+  - title: 앞의 두 빈칸
+    body: 점원이 Thế ạ? 뒤에 ‘교환하시겠어요, 환불하시겠어요?’(b)를 묻고, 손님이 ‘바꾸고 싶다’고 한 뒤 ‘이 색으로 더 큰 치수 있어요?’(c)를 묻는다.
+    why: 대답 Tôi muốn đổi가 b의 선택 질문에 맞는다.
+  - title: 마지막 빈칸
+    body: 큰 치수가 다 팔려 흰색을 권하자 ‘흰색도 괜찮아요’(a)라고 한다. 순서는 b-c-a로 답은 ④이다.
+    why: cũng được는 대안을 받아들이는 말이다.
+pitfalls:
+  - Màu trắng thế nào ạ?의 답인 a를 앞에 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

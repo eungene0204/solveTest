@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3583 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Ôi, giày đẹp quá! B: Em \\_\\_\\_\\_ đi."
+  passage: 2026-june-l2-vi-6
+  passageOnly: true
+  choices:
+    - đi đôi thử này giày
+    - đi thử đôi giày này
+    - thử đôi đi giày này
+    - thử này đi giày đôi
+    - giày này đôi thử đi
+format: choice
+answer:
+  choice: 2
+  value: đi thử đôi giày này
+status: published
+difficulty: standard
+concepts:
+  - label: 어순
+    course2015: 베트남어Ⅰ
+translation: "A: 와, 신발 정말 예쁘다! B: 너 \\_\\_\\_\\_ 보렴(해라)."
+hint: 문장 끝의 đi가 어떤 말인지 확인하고, 동사·분류사·명사·지시어가 놓이는 순서를 하나씩 맞춰 보자.
+firstIdea: 끝의 đi는 권유를 나타내므로 그 앞에 동사구를 순서에 맞게 놓는다.
+steps:
+  - title: 문장 틀
+    body: Em … đi.는 ‘~해 보렴’ 하고 권하는 말이다.
+    why: 문장 끝의 đi는 권유·재촉의 말이다.
+  - title: 어순 맞추기
+    body: ‘신어 보다(đi thử, 여기의 đi는 신발을 ‘신다’) + 분류사(đôi) + 명사(giày) + 지시어(này)’ 순서이므로 đi thử đôi giày này이다. 답은 ②이다.
+    why: 지시어 này는 명사구의 맨 뒤에 온다.
+pitfalls:
+  - này를 명사 앞에 두거나 분류사 đôi를 명사 뒤에 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인). đi thử의 đi를 ‘가다’로 풀이한 오류를 ‘신다’로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2515 ]
+problem:
+  body: "밑줄 친 부분의 쓰임이 옳은 것만을 고른 것은? a. Sie hat das Kleid in den Schrank gelegen. b. Christian hat sein Handy im Bus gelassen. c. Die Flaschen haben aus der Hand gefallen. d. Am Nachmittag hat die Sonne wieder geschienen. (밑줄: a의 hat, gelegen / b의 hat, gelassen / c의 haben, gefallen / d의 hat, geschienen)"
+  passage: 2026-june-l2-de-27
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - a, d
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: hard
+concepts:
+  - label: 현재완료
+    course2015: 독일어Ⅰ
+hint: 문장마다 완료 조동사(haben/sein)와 과거분사의 원형이 타동사인지, 이동·변화를 나타내는지를 확인하자.
+firstIdea: in den Schrank와 im Bus처럼 방향(4격)과 위치(3격)의 차이, 그리고 조동사 선택이 판단 기준이다.
+steps:
+  - title: a와 c
+    body: a는 ‘옷장 안으로’ 넣는 동작이므로 타동사 legen의 gelegt를 써야 한다(gelegen은 liegen의 분사). c의 fallen은 이동을 나타내므로 sind gefallen이어야 한다.
+    why: liegen(놓여 있다)과 legen(놓다)을 구별한다.
+  - title: b와 d
+    body: b는 lassen(두고 오다)의 분사 gelassen에 haben이 맞고, d의 scheinen(해가 비치다)도 hat geschienen이 맞다. 답은 ④이다.
+    why: scheinen은 장소 이동이 없어 haben과 결합한다.
+pitfalls:
+  - gefallen은 ‘마음에 들다’라는 동사와 모양이 같지만, 여기서는 fallen(떨어지다)의 분사여서 sein이 필요하다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "YAML·정답·.src를 보기 전에 public/passages 축소본만 보고 풀이: ④(b, d). a는 gelegt, c는 sind gefallen. 이후 대조한 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 함정의 ‘현재형’ 서술 오류 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

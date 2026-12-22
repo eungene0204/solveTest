@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3623 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] 그림: 한 사람이 우산을 펴다가 옆 사람에게 물이 튄 뒤 서로 말을 한다. A: Ối! B: \\_\\_\\_\\_. A: Không sao."
+  passage: 2026-june-l2-vi-10
+  passageOnly: true
+  choices:
+    - Vui quá
+    - Hết vé rồi
+    - Xin lỗi chị
+    - Chúc ngủ ngon
+    - Hát một bài nhé
+format: choice
+answer:
+  choice: 3
+  value: Xin lỗi chị
+status: published
+difficulty: basic
+concepts:
+  - label: 상황에 맞는 표현
+    course2015: 베트남어Ⅰ
+translation: "A: 앗! B: \\_\\_\\_\\_. A: 괜찮아."
+hint: 첫 장면에서 누가 누구에게 무슨 일을 했는지 보고, Không sao가 어떤 말에 대한 대답인지 생각해 보자.
+firstIdea: 그림의 사건과 상대의 대답을 함께 보면 필요한 말의 기능이 정해진다.
+steps:
+  - title: 장면 확인
+    body: 우산을 펴다가 옆 사람에게 빗물이 튀었고, 상대는 Không sao(괜찮아)라고 답한다.
+    why: Ối!는 놀랐을 때 내는 소리이다.
+  - title: 말 고르기
+    body: 실수를 사과하는 Xin lỗi chị가 알맞다. 답은 ③이다.
+    why: Không sao는 사과를 받아 주는 말이다.
+pitfalls:
+  - Vui quá(정말 즐겁다)는 놀라 물러서는 장면과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

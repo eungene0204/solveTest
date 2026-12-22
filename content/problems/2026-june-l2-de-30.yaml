@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.5528, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 쓰임이 옳지 않은 것은? 그림: 성 앞에서 촬영하는 사람. Hallo! Heute ist der dreißigste(a) Tag meiner Reise durch Europa. Gerade bin ich hier vor dem Schloss Neuschwanstein. Es liegt auf einem höheren(b) Berg und man kann es schon von weitem(c) sehen. Ihr könnt hier die beste(d) Fotos machen und in leckeren(e) Restaurants in der Nähe essen."
+  passage: 2026-june-l2-de-30
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 4
+  value: (d)
+status: published
+difficulty: hard
+concepts:
+  - label: 형용사의 쓰임
+    course2015: 독일어Ⅰ
+hint: 밑줄 친 형용사마다 앞의 관사(또는 전치사)와 뒤 명사의 성·수·격을 적어 어미를 점검하자.
+firstIdea: 형용사 어미는 관사의 종류와 명사의 성·수·격으로 정해지며, 서수·비교급·최상급에도 똑같이 적용된다.
+steps:
+  - title: 어미 점검
+    body: der dreißigste Tag(1격 남성 약변화), auf einem höheren Berg(3격), von weitem(관용 표현), in leckeren Restaurants(복수 3격, 강변화)는 옳다.
+    why: 관사가 없으면 형용사가 격 표지를 가진다.
+  - title: 틀린 곳
+    body: (d)의 die beste Fotos는 정관사 뒤 복수 4격이므로 die besten Fotos여야 한다. 따라서 (d)가 틀렸고 답은 ④이다.
+    why: 정관사 뒤 복수형의 형용사 어미는 -en이다.
+pitfalls:
+  - höher는 hoch의 비교급이 불규칙한 형태이므로 틀렸다고 보기 쉽지만 옳다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "YAML·정답·.src를 보기 전에 public/passages 축소본만 보고 풀이: ④(d) die besten Fotos. 이후 대조한 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 풀이 문장·조사 다듬기.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

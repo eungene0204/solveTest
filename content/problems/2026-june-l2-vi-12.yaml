@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.493, 0.497, 0.7842 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? Su-ho: Chiều mai đi chơi bóng rổ được không? 상대: \\_\\_\\_\\_. Thế, mấy giờ chúng ta gặp nhau? Su-ho: 5 giờ chiều, ở công viên VN nhé. <보기> a. Được chứ b. Tất nhiên rồi c. Lần sau chơi nhé d. Tớ có hẹn khác rồi"
+  passage: 2026-june-l2-vi-12
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: standard
+concepts:
+  - label: 약속하기
+    course2015: 베트남어Ⅰ
+translation: "수호: 내일 오후에 농구하러 갈 수 있어? 상대: \\_\\_\\_\\_. 그럼 몇 시에 만날까? 수호: 오후 5시에 VN 공원에서 보자."
+hint: 빈칸 뒤에서 바로 만날 시각을 묻는다는 점을 기준으로 보기를 하나씩 따져 보자.
+firstIdea: 제안에 대한 대답과 이어지는 말이 서로 모순되지 않아야 한다.
+steps:
+  - title: 흐름 확인
+    body: 내일 오후 농구를 하자는 제안 뒤에, 답한 사람이 ‘그럼 몇 시에 만날까?’라고 묻는다.
+    why: 만날 시각을 묻는 것은 함께하기로 했다는 뜻이다.
+  - title: 보기 판정
+    body: a(좋지)와 b(당연하지)는 수락이고, c(다음에 놀자)와 d(다른 약속이 있어)는 거절이다. 답은 ①이다.
+    why: Thế는 ‘그러면’으로 수락 뒤에 이어진다.
+pitfalls:
+  - Được chứ의 chứ를 부정으로 읽지 않는다. 강한 긍정이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

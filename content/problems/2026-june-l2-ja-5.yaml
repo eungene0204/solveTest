@@ -1,0 +1,69 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7577, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은? みほ: まおちゃんは いつも 元気で \\_\\_\\_\\_ね。 ひろ: そうだね。それで、友だちが おおいのかな。 けん: トムさんは 韓国の 文化にも \\_\\_\\_\\_らしいね。 あき: 韓国に 長く りゅうがくしてたからね。"
+  passage: 2026-june-l2-ja-5
+  passageOnly: true
+  choices:
+    - ふかい
+    - あかるい
+    - おおきい
+    - かわいい
+    - やさしい
+format: choice
+answer:
+  choice: 2
+  value: あかるい
+status: published
+difficulty: hard
+concepts:
+  - label: 형용사의 여러 뜻
+    course2015: 일본어Ⅰ
+translation: |-
+  미호: 마오는 늘 활기차고 \_\_\_\_네.
+
+  히로: 그러게. 그래서 친구가 많은 걸까.
+
+  켄: 톰 씨는 한국 문화에도 \_\_\_\_다며.
+
+  아키: 한국에서 오래 유학했으니까.
+hint: 첫 대화에서는 사람의 성격을, 둘째 대화에서는 文化にも와 유학 이야기가 어떻게 이어지는지 따져 보자.
+firstIdea: 조사 にも 뒤에 올 수 있는 형용사의 용법을 확인하고, 두 대화에 모두 넣어 본다.
+steps:
+  - title: 성격 표현
+    body: いつも 元気で 뒤에는 사람의 성격을 나타내는 말이 온다.
+    why: 친구가 많은 까닭으로 이어진다.
+  - title: 둘째 대화의 용법
+    body: 〜に あかるい는 어떤 분야를 잘 안다는 뜻이다. 한국에서 오래 유학해서 한국 문화를 잘 안다는 말이 된다.
+    why: 둘째 대화의 にも가 이 용법을 가리킨다.
+  - title: 답 고르기
+    body: 두 대화에 모두 맞는 것은 あかるい이다. 답은 ②이다.
+    why: ふかい, おおきい, かわいい, やさしい는 韓国の 文化にも 뒤에서 ‘잘 안다’는 뜻이 되지 않는다.
+pitfalls:
+  - あかるい를 ‘밝다’로만 외우면 둘째 대화를 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 보기 전에 공개용 문제 크롭 축소본만 보고 풀어 ②를 얻었고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

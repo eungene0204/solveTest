@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3349, 0.497, 0.4156 ]
+problem:
+  body: "밑줄 친 부분과 발음이 같은 것은? [1점] 문장: Đây là cái ghế của tôi. (밑줄: ghế의 gh) 선택지의 밑줄은 각 낱말의 첫 자음이다."
+  passage: 2026-june-l2-vi-2
+  passageOnly: true
+  choices:
+    - cá
+    - vé
+    - gầy
+    - máy
+    - tim
+format: choice
+answer:
+  choice: 3
+  value: gầy
+status: published
+difficulty: basic
+concepts:
+  - label: 발음
+    course2015: 베트남어Ⅰ
+translation: 이것은 내 의자입니다.
+hint: 밑줄 친 글자가 내는 소리를 먼저 정한 뒤, 선택지의 밑줄 친 첫 자음을 하나씩 견주어 보자.
+firstIdea: 베트남어는 두 글자로 적는 자음이 한 글자 자음과 같은 소리일 수 있으므로 소리를 비교한다.
+steps:
+  - title: 밑줄 친 소리 확인
+    body: ghế의 gh는 [ɣ](부드러운 ㄱ 소리)이다.
+    why: i, e, ê 앞에서는 g 대신 gh로 적는다.
+  - title: 선택지의 소리
+    body: gầy의 g도 [ɣ]이므로 답은 ③이다. cá의 c는 [k], vé의 v는 [v], máy의 m은 [m], tim의 t는 [t]이다.
+    why: gh와 g는 뒤 모음에 따라 표기만 다르다.
+pitfalls:
+  - cá의 c를 ㄱ과 비슷하다고 고르지 않는다. c는 [k]이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

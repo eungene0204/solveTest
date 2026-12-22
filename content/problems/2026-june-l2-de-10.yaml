@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3068 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 침대에 누운 아이 곁에 어른이 서 있다. A: Bleibst du noch im Bett? B: Ja, mir geht’s schlecht. A: \\_\\_\\_\\_? B: Ich glaube, ich habe eine Erkältung."
+  passage: 2026-june-l2-de-10
+  passageOnly: true
+  choices:
+    - Wo stehst du
+    - Wohin gehen wir
+    - Was hast du denn
+    - Wo treffen wir uns
+    - Wann gehst du ins Bett
+format: choice
+answer:
+  choice: 3
+  value: Was hast du denn
+status: published
+difficulty: basic
+concepts:
+  - label: 건강 상태를 묻는 말
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 너 아직 침대에 있을 거니?
+
+  B: 네, 몸이 안 좋아요.
+
+  A: \_\_\_\_?
+
+  B: 감기에 걸린 것 같아요.
+hint: 빈칸 앞에서 B의 상태를 확인하고, 빈칸 뒤 대답이 무엇에 대한 말인지 살피자.
+firstIdea: 빈칸 뒤의 대답(감기에 걸린 것 같다)이 어떤 물음에 대한 말인지가 판단 기준이다.
+steps:
+  - title: 흐름 파악
+    body: B는 몸이 안 좋아 침대에 있고, 빈칸의 질문에 ‘감기에 걸린 것 같아’라고 답한다.
+    why: Erkältung은 감기이다.
+  - title: 질문 고르기
+    body: ‘대체 어디가 아프니(무슨 일이니)?’라는 Was hast du denn?이 알맞다. 답은 ③이다.
+    why: 나머지는 장소나 시각을 묻는 말이다.
+pitfalls:
+  - Bett라는 말 때문에 잠자리에 드는 시각을 묻는 ⑤를 고르지 않는다. 이미 침대에 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 첫 발상이 정답 뜻을 풀어 말한 것 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

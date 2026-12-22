@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.4228, 0.908, 0.5518 ]
+problem:
+  body: 문장 표현이 옳은 것만을 있는 대로 고른 것은? a. Er hat keine Meinung zu dieser Sache. b. Sie war gestern zu Besuch bei Herrn Meyer. c. Ich warte auf seine Antwort auf meine E-Mail.
+  passage: 2026-june-l2-de-29
+  passageOnly: true
+  choices:
+    - a
+    - c
+    - a, b
+    - b, c
+    - a, b, c
+format: choice
+answer:
+  choice: 5
+  value: a, b, c
+status: published
+difficulty: hard
+concepts:
+  - label: 전치사와 명사의 결합
+    course2015: 독일어Ⅰ
+hint: 문장마다 명사(Meinung, Besuch, Antwort)와 어울리는 전치사와 격을 하나씩 따로 점검하자.
+firstIdea: 명사·동사가 정해진 전치사를 요구하므로 관용 결합을 확인한다.
+steps:
+  - title: a와 b
+    body: a의 eine Meinung zu etwas(3격)와 b의 zu Besuch bei jemandem은 옳다. bei 뒤에 3격 Herrn Meyer도 맞다.
+    why: Herr는 3격에서 Herrn이 된다.
+  - title: c
+    body: warten auf(4격)의 seine Antwort, Antwort auf(4격)의 meine E-Mail 모두 옳다. 따라서 a, b, c가 모두 맞으며 답은 ⑤이다.
+    why: 같은 전치사 auf가 두 번 나와도 각각의 말에 딸린 것이다.
+pitfalls:
+  - auf가 두 번 나온다고 틀린 문장으로 보지 않는다. 앞은 warten, 뒤는 Antwort에 딸린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "YAML·정답·.src를 보기 전에 public/passages 축소본만 보고 풀이: ⑤(a, b, c 모두 옳음). 이후 대조한 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

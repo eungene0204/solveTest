@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.503, 0.7599, 0.908, 0.905 ]
+problem:
+  body: "대화의 내용으로 보아 B의 남동생이 하고 있는 행동은? A: Em trai của bạn đang làm gì? B: Nó đang làm bánh."
+  passage: 2026-june-l2-vi-17
+  passageOnly: true
+  choices:
+    - 사진 찍는 그림
+    - 케이크를 만드는 그림
+    - 낚시하는 그림
+    - 피아노 치는 그림
+    - 축구하는 그림
+format: choice
+answer:
+  choice: 2
+  value: 케이크를 만드는 그림
+status: published
+difficulty: basic
+concepts:
+  - label: 동작 표현
+    course2015: 베트남어Ⅰ
+translation: "A: 네 남동생은 뭘 하고 있니? B: 걔는 빵을 만들고 있어."
+hint: B의 말에서 đang 뒤에 오는 동작을 확인하고 그림과 견주어 보자.
+firstIdea: đang은 진행 중인 동작을 나타내므로 그 뒤의 동사가 핵심이다.
+steps:
+  - title: 동작 확인
+    body: Nó đang làm bánh은 ‘걔는 빵(케이크)을 만들고 있어’이다.
+    why: làm은 ‘만들다’, bánh은 빵·과자이다.
+  - title: 그림 고르기
+    body: 주방에서 케이크를 만드는 그림이므로 답은 ②이다.
+    why: 다른 그림은 사진 찍기, 낚시, 피아노, 축구이다.
+pitfalls:
+  - Nó는 남동생을 가리킨다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,72 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.4937, 0.908, 0.7538 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: Guten Tag. Ich suche einen Tee für meine Mutter. B: \\_\\_\\_\\_ A: Das weiß ich noch nicht. \\_\\_\\_\\_ B: Wie wäre es mit Blumentee? A: \\_\\_\\_\\_ <보기> a. Was für einen Tee möchten Sie? b. Ja, gut! Hoffentlich mag sie den gern. c. Können Sie vielleicht einen Tee vorschlagen?"
+  passage: 2026-june-l2-de-16
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 2
+  value: a-c-b
+status: published
+difficulty: standard
+concepts:
+  - label: 가게에서의 대화 배열
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 안녕하세요. 어머니께 드릴 차를 찾고 있어요.
+
+  B: \_\_\_\_
+
+  A: 그건 아직 잘 모르겠어요. \_\_\_\_
+
+  B: 꽃차는 어떠세요?
+
+  A: \_\_\_\_
+
+  <보기>
+
+  a. 어떤 차를 원하세요?
+
+  b. 네, 좋아요! 어머니가 그걸 좋아하시면 좋겠네요.
+
+  c. 차 하나를 추천해 주시겠어요?
+hint: 보기의 각 문장을 점원의 말인지 손님의 말인지 먼저 나누고, 빈칸 앞뒤의 대답과 이어지는지 따져 보자.
+firstIdea: 질문과 대답은 짝을 이루므로 빈칸 바로 뒤의 말이 순서의 단서다.
+steps:
+  - title: 화자 나누기
+    body: a(어떤 차를 원하세요?)는 점원, b(네, 좋아요! 어머니가 좋아하시면 좋겠네요)와 c(차를 추천해 주시겠어요?)는 손님의 말이다.
+    why: A는 손님, B는 점원이다.
+  - title: 순서 정하기
+    body: 점원이 a로 묻고 손님이 ‘아직 모르겠다’고 답한 뒤 c로 추천을 부탁한다. 점원이 꽃차를 권하면 손님이 b로 받는다. 답은 ②이다.
+    why: b는 제안을 받아들이는 말이라 맨 마지막에 온다.
+pitfalls:
+  - A의 둘째 차례는 두 줄로, 대답 뒤에 빈칸이 하나 더 이어진다. 화자가 바뀐다고 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.3856, 0.908, 0.6005 ]
+problem:
+  body: "그림의 □에 들어갈 글자를 조합하여 만들 수 있는 낱말은? [1점] 그림 1: 모자를 쓴 아이가 물을 마신다 / 水を たくさん 飲□ましょう！ 그림 2: 책자가 꽂힌 진열대 / ご自由に お持□ください"
+  passage: 2026-june-l2-ja-29
+  passageOnly: true
+  choices:
+    - いみ
+    - くち
+    - まち
+    - みぎ
+    - みち
+format: choice
+answer:
+  choice: 5
+  value: みち
+status: published
+difficulty: standard
+concepts:
+  - label: 가나 조합
+    course2015: 일본어Ⅰ
+hint: 두 문장의 동사 원형을 떠올리고, 각각의 어미 앞에서 어떤 형태가 되는지 따져 보자.
+firstIdea: ましょう 앞과 お〜ください 사이에는 동사의 ます형이 온다. 두 □를 차례대로 채워 낱말을 만든다.
+steps:
+  - title: 첫 □
+    body: 飲む의 ます형은 飲み이므로 飲みましょう가 된다.
+    why: 첫 □는 み이다.
+  - title: 둘째 □
+    body: 持つ의 ます형은 持ち이므로 お持ちください가 된다.
+    why: お+ます형+ください는 정중한 요청이다. 둘째 □는 ち이다.
+  - title: 답 고르기
+    body: 두 글자를 순서대로 놓으면 みち이다. 답은 ⑤이다.
+    why: みち는 길(道)이라는 낱말이다.
+pitfalls:
+  - 持つ의 ます형은 持ち이며 持って와 헷갈리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6015, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 표현이 옳은 것만을 고른 것은? A: おなか ⟪すいて きた⟫(a)ね。そろそろ おひるに しない？ B: そうだね。あそこに フランス料理の お店が ⟪いた⟫(b)よ。 A: ほんとうだ。でも けっこう 人が ⟪並べてる⟫(c)よ。 B: じゃあ、となりの そば屋は？ A: そばは 昨日 ⟪食べたばかりだから⟫(d)、ちょっと……。"
+  passage: 2026-june-l2-ja-30
+  passageOnly: true
+  choices:
+    - (a), (c)
+    - (a), (d)
+    - (b), (c)
+    - (b), (d)
+    - (c), (d)
+format: choice
+answer:
+  choice: 2
+  value: (a), (d)
+status: published
+difficulty: hard
+concepts:
+  - label: 동사 표현의 정오
+    course2015: 일본어Ⅰ
+hint: 밑줄마다 주어가 사람인지 사물인지, 동사가 자동사인지 타동사인지, 앞에 붙는 동사 형태가 맞는지 확인하자.
+firstIdea: 존재 동사의 구분, 자타동사의 짝, 〜ばかり 앞의 형태를 차례대로 점검한다.
+steps:
+  - title: (a)와 (d)
+    body: おなかが すいて きた는 배가 고파졌다는 바른 표현이고, た형 뒤의 ばかり는 ‘막 ~한 참’이라는 뜻이다.
+    why: 둘 다 옳다.
+  - title: (b)와 (c)
+    body: 가게는 생물이 아니므로 ある를 써야 하고, 사람이 줄을 서는 것은 자동사 並ぶ를 써 並んでる라고 한다. 並べる는 무엇을 늘어놓는 타동사이다.
+    why: 둘 다 틀렸다.
+  - title: 답 고르기
+    body: 옳은 것은 (a), (d)이다. 답은 ②이다.
+    why: 주어와 동사의 종류를 함께 본다.
+pitfalls:
+  - 가게가 있다고 할 때는 いる가 아니라 ある(あります)를 쓴다. 並ぶ와 並べる의 짝도 구별한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 보기 전에 공개용 문제 크롭 축소본만 보고 풀어 ②를 얻었고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.503, 0.2695, 0.908, 0.3996 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 店員: いらっしゃいませ。何名さまでしょうか。 客: \\_\\_\\_\\_。 店員: では、こちらへ どうぞ。"
+  passage: 2026-june-l2-ja-19
+  passageOnly: true
+  choices:
+    - 二人です
+    - 木村です
+    - 三人分です
+    - 四人目です
+    - 五名さまです
+format: choice
+answer:
+  choice: 1
+  value: 二人です
+status: published
+difficulty: basic
+concepts:
+  - label: 가게에서 인원 말하기
+    course2015: 일본어Ⅰ
+translation: |-
+  점원: 어서 오세요. 몇 분이십니까?
+
+  손님: \_\_\_\_.
+
+  점원: 그럼 이쪽으로 오세요.
+hint: 점원이 무엇을 묻는지 확인하고, 손님이 자기 일행을 말할 때 쓰는 말을 견주어 보자.
+firstIdea: 何名さま는 높임말 질문이다. 대답하는 쪽은 자신에게 높임을 붙이지 않는다.
+steps:
+  - title: 질문 확인
+    body: 점원이 몇 분인지 인원수를 묻는다.
+    why: 何名은 何人의 정중한 말이다.
+  - title: 답 고르기
+    body: 손님은 二人です라고 답한다. 답은 ①이다.
+    why: 木村です는 이름, 三人分은 분량, 四人目는 순서, 五名さま는 자신에게 높임을 쓴 말이다.
+pitfalls:
+  - 질문의 さま를 따라 자기 일행에게 さま를 붙이지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3495 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? A: 今度、あの 映画 見に 行こうって 言ってたよね。\\_\\_(a)\\_\\_？ B: そうだね。日曜だと \\_\\_(b)\\_\\_んだけど、どう？ A: いいよ。できれば 午後で。 B: わかった。じゃ、ネットで 予約するね。"
+  passage: 2026-june-l2-ja-15
+  passageOnly: true
+  choices:
+    - (a) どうする / (b) バイトが ある
+    - (a) いつが いい / (b) ぐあいが 悪い
+    - (a) いつに する / (b) つごうが いい
+    - (a) どれが いい / (b) いそがしく ない
+    - (a) なにに する / (b) ちょうど 間に合う
+format: choice
+answer:
+  choice: 3
+  value: (a) いつに する / (b) つごうが いい
+status: published
+difficulty: standard
+concepts:
+  - label: 약속 정하기
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 다음에 그 영화 보러 가자고 했었지. \_\_\_\_(a)?
+
+  B: 그렇지. 일요일이면 \_\_\_\_(b)는데, 어때?
+
+  A: 좋아. 가능하면 오후에.
+
+  B: 알았어. 그럼 인터넷으로 예약할게.
+hint: (a)는 다음 대답이 무엇을 알려 주는지, (b)는 뒤의 제안과 상대의 승낙에 어떻게 이어지는지 살펴보자.
+firstIdea: B가 요일로 답했고 どう？라고 제안했다. 두 빈칸을 따로 판단한 뒤 짝이 맞는 것을 고른다.
+steps:
+  - title: (a) 정하기
+    body: B가 日曜라고 답하므로 A는 언제로 할지 물었다.
+    why: 질문의 종류는 대답으로 알 수 있다.
+  - title: (b) 정하기
+    body: 일요일이면 사정이 좋은데 어떠냐는 제안이어야 하고, A가 좋다고 한다.
+    why: つごうが いい는 시간 사정이 맞는다는 뜻이다.
+  - title: 답 고르기
+    body: いつに する와 つごうが いい의 짝이다. 답은 ③이다.
+    why: ②의 ぐあいが 悪い는 몸 상태가 나쁘다는 말이라 제안이 되지 않는다.
+pitfalls:
+  - (a)만 맞는 짝을 보고 바로 고르지 말고 (b)까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

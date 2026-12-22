@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2402 ]
+problem:
+  body: 밑줄 친 부분의 쓰임이 옳지 않은 것은?
+  passage: 2026-june-l2-ja-27
+  passageOnly: true
+  choices:
+    - 兄は 銀行⟪で⟫ 働いて います。
+    - 今日の 授業は 4時⟪で⟫ 終わります。
+    - 昨日は かぜ⟪で⟫ 部活を 休みました。
+    - 部屋の 窓⟪で⟫ きれいな ほしが 見えます。
+    - 空港から 会社まで 3時間⟪で⟫ 着きました。
+format: choice
+answer:
+  choice: 4
+  value: 部屋の 窓⟪で⟫ きれいな ほしが 見えます。
+status: published
+difficulty: hard
+concepts:
+  - label: 조사 で의 쓰임
+    course2015: 일본어Ⅰ
+hint: 문장마다 で 앞의 명사가 서술어와 어떤 관계인지 이름을 붙여 보자.
+firstIdea: で의 대표 용법과 맞지 않는 문장을 찾는다. 앞 명사와 서술어의 관계를 본다.
+steps:
+  - title: 용법 분류
+    body: ①은 동작의 장소, ②는 끝나는 기한, ③은 원인, ⑤는 걸린 시간이다.
+    why: 모두 で의 쓰임이다.
+  - title: 창문 문장
+    body: 창을 통해 별이 보인다고 할 때는 窓から를 쓴다.
+    why: 見える에서 시선이 지나오는 곳은 から로 나타낸다.
+  - title: 답 고르기
+    body: 옳지 않은 것은 ④이다.
+    why: 部屋の 窓から きれいな ほしが 見えます가 자연스럽다.
+pitfalls:
+  - 우리말 ‘창에서’를 그대로 옮겨 で를 쓰기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 보기 전에 공개용 문제 크롭 축소본만 보고 풀어 ④를 얻었고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인. 힌트의 분류 목록(지나는 곳 등)이 정답을 드러내 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.7852, 0.908, 0.905 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. Mẹ nhắc tôi phải uống thuốc đúng giờ trước mẹ đi làm. b. Mỗi sáng nào Hà cũng tập thể dục nên ngày càng trẻ ra. c. Sắp tới giờ xe lửa khởi hành rồi mà chưa thấy em Lê đâu. d. Đừng quên việc này làm bằng tay chứ không làm bằng mắt.
+  passage: 2026-june-l2-vi-9
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: hard
+concepts:
+  - label: 문장 표현
+    course2015: 베트남어Ⅰ
+translation: a. 엄마는 출근하기 전에 내게 제시간에 약을 먹어야 한다고 일러 주셨다. b. 아침마다 Hà는 운동을 해서 갈수록 젊어 보인다. c. 기차가 출발할 시간이 다 되어 가는데 Lê가 아직 보이지 않는다. d. 이 일은 눈으로 하는 것이 아니라 손으로 한다는 것을 잊지 마라.
+hint: 시간 표현 뒤에 절이 이어지는 방식, ‘어느 ~이든’을 나타내는 틀, 때가 가까움을 말하는 말을 하나씩 점검하자.
+firstIdea: 각 문장의 접속 표현과 의문사 구문이 형식에 맞는지 따로 판정한 뒤 조합을 고른다.
+steps:
+  - title: a, b 점검
+    body: a는 ‘엄마가 출근하기 전에’가 절이므로 trước khi mẹ đi làm이어야 한다. b는 ‘아침마다’를 Mỗi sáng … 또는 Sáng nào … cũng으로 써야 하는데 mỗi와 nào를 겹쳐 썼다.
+    why: trước 뒤에 절이 오면 khi를 넣고, mỗi와 nào는 함께 쓰지 않는다.
+  - title: c, d 점검
+    body: c는 ‘기차 출발 시간이 다 되어 가는데 Lê가 아직 안 보인다’, d는 ‘눈으로 하지 말고 손으로 해야 한다’로 모두 옳다. 답은 ⑤이다.
+    why: sắp … rồi mà chưa …, làm bằng A chứ không làm bằng B 구문이 바르다.
+pitfalls:
+  - b는 뒤의 ngày càng 표현이 맞아서 옳아 보이기 쉽지만 앞부분 Mỗi sáng nào가 잘못이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·해설 원고를 보기 전에 public/passages 축소본만 보고 풀어 ⑤(c, d)를 얻음. a는 trước khi의 khi 누락, b는 mỗi와 nào 중복.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

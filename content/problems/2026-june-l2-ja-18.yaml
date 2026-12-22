@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2685 ]
+problem:
+  body: "포스터를 이해한 내용으로 알맞은 것은? [1점] 魚が うれしいのは どちらの 海？ 그림: 가운데 팔짱을 낀 아이, 한쪽에는 타이어·캔·페트병 같은 물건이 떠 있는 바다, 다른 쪽에는 여러 물고기와 고래, 해초가 있는 바다"
+  passage: 2026-june-l2-ja-18
+  passageOnly: true
+  choices:
+    - 海の 魚は うまい。
+    - 魚は 海が だいすき。
+    - 海に ごみを すてないで。
+    - 海に 行って あそばないで。
+    - 魚を 食べると 元気に なる。
+format: choice
+answer:
+  choice: 3
+  value: 海に ごみを すてないで。
+status: published
+difficulty: basic
+concepts:
+  - label: 포스터 읽기
+    course2015: 일본어Ⅰ
+translation: 물고기가 기뻐하는 것은 어느 쪽 바다?
+hint: 두 쪽 바다에서 다른 점을 그림에서 찾고, 포스터가 묻는 말과 이어 보자.
+firstIdea: 물고기가 기뻐하는 바다가 어느 쪽인지 묻는다. 두 바다를 가르는 것이 무엇인지 본다.
+steps:
+  - title: 그림 비교
+    body: 한쪽 바다에는 타이어, 캔, 페트병 같은 쓰레기가 떠 있고 다른 쪽에는 물고기와 해초가 어우러져 있다.
+    why: 대비가 포스터의 주장이다.
+  - title: 답 고르기
+    body: 바다에 쓰레기를 버리지 말라는 뜻이다. 답은 ③이다.
+    why: 맛, 놀이 금지, 건강에 관한 내용은 없다.
+pitfalls:
+  - 물고기 그림만 보고 생선의 맛이나 영양 이야기로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

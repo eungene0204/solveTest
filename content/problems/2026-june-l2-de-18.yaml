@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3974 ]
+problem:
+  body: "게시문에서 언급되지 않은 것은? Tandempartner für Koreanisch gesucht! Hallo! Ich bin Thomas und spreche Deutsch. Ich interessiere mich für Koreanisch. Lass uns zusammen lernen! Wann? 18:00 freitags. Wo? Im Café „Elise“, Bonn. Worüber? Autos, Fußball, K-Pop und andere. E-Mail: thomas.bauer@abc.de (* Tandempartner: 언어 교환 파트너)"
+  passage: 2026-june-l2-de-18
+  passageOnly: true
+  choices:
+    - 교재
+    - 시간
+    - 장소
+    - 주제
+    - 연락처
+format: choice
+answer:
+  choice: 1
+  value: 교재
+status: published
+difficulty: basic
+concepts:
+  - label: 게시문 이해
+    course2015: 독일어Ⅰ
+translation: |-
+  한국어 언어 교환 파트너를 찾습니다!
+
+  안녕하세요! 저는 Thomas이고 독일어를 합니다. 한국어에 관심이 있어요. 함께 배워요!
+
+  언제? 금요일마다 18시.
+  어디서? 본의 ‘Elise’ 카페.
+  무엇에 대해? 자동차, 축구, K팝 등.
+  이메일: thomas.bauer@abc.de
+hint: 선택지의 낱말마다 게시문에서 그에 해당하는 내용이 있는 줄을 하나씩 표시해 보자.
+firstIdea: 언급 여부를 묻는 문제는 항목 이름을 먼저 대응시키면 빠르다.
+steps:
+  - title: 항목 대응
+    body: Wann은 시간, Wo는 장소, Worüber는 주제, E-Mail은 연락처이다.
+    why: worüber는 ‘무엇에 대해’라는 뜻이다.
+  - title: 빠진 항목
+    body: 게시문에 교재 이야기는 없으므로 답은 ①이다.
+    why: 함께 배우자는 말만 있고 무엇으로 배우는지는 없다.
+pitfalls:
+  - lernen(배우다)이 나온다고 교재가 언급되었다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 힌트가 게시문 항목명을 나열해 답을 좁힌 것 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

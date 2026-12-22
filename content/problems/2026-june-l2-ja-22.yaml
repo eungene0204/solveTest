@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.503, 0.677, 0.908, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 기모노를 입은 두 사람이 마주 인사한다. 사람 1: おひさしぶりです。\\_\\_\\_\\_。 사람 2: ええ、おかげさまで。"
+  passage: 2026-june-l2-ja-22
+  passageOnly: true
+  choices:
+    - おかえりなさい
+    - おじゃまします
+    - どうしましたか
+    - つかれたでしょう
+    - おげんきでしたか
+format: choice
+answer:
+  choice: 5
+  value: おげんきでしたか
+status: published
+difficulty: basic
+concepts:
+  - label: 오랜만의 인사
+    course2015: 일본어Ⅰ
+translation: |-
+  사람 1: 오랜만입니다. \_\_\_\_.
+
+  사람 2: 네, 덕분에요.
+hint: 오랜만이라는 인사에 이어지는 말과, おかげさまで라는 대답이 어떤 물음에 어울리는지 생각해 보자.
+firstIdea: おかげさまで는 덕분에 잘 지냈다는 답이다. 그 답을 이끄는 물음을 찾는다.
+steps:
+  - title: 대답 확인
+    body: ええ、おかげさまで는 안부를 물었을 때 덕분에 잘 지낸다고 답하는 말이다.
+    why: 대답에서 물음을 거꾸로 찾을 수 있다.
+  - title: 답 고르기
+    body: 그동안 잘 지냈느냐는 おげんきでしたか가 알맞다. 답은 ⑤이다.
+    why: おかえりなさい는 귀가한 사람에게, おじゃまします는 남의 집에 들어갈 때 쓴다. どうしましたか·つかれたでしょう는 おかげさまで로 받기에 어색하다.
+pitfalls:
+  - 그림의 장소만 보고 방문 인사를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

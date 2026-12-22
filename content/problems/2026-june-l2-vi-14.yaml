@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2971 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Chào chị. Chị có khoẻ không? B: Chào em. \\_\\_\\_\\_. Còn em? A: Cảm ơn chị. Em khoẻ ạ."
+  passage: 2026-june-l2-vi-14
+  passageOnly: true
+  choices:
+    - Rất tiếc
+    - Chị vừa đi ra
+    - Đó là cây bút
+    - Không đồng ý
+    - Chị vẫn bình thường
+format: choice
+answer:
+  choice: 5
+  value: Chị vẫn bình thường
+status: published
+difficulty: standard
+concepts:
+  - label: 안부 인사
+    course2015: 베트남어Ⅰ
+translation: "A: 안녕하세요. 잘 지내세요? B: 안녕. \\_\\_\\_\\_. 너는? A: 감사합니다. 저는 잘 지내요."
+hint: 안부를 묻는 말에 답하고 Còn em?으로 되묻는 흐름에 맞는 말을 찾자.
+firstIdea: Còn em?은 자신에 대해 먼저 말한 뒤 상대에게 같은 것을 묻는 말이다.
+steps:
+  - title: 흐름 확인
+    body: ‘잘 지내세요?’라는 물음에 B가 자신의 상태를 말하고 ‘너는?’ 하고 되묻는다. 이어 A는 ‘저는 잘 지내요’라고 답한다.
+    why: khoẻ는 ‘건강하다’이다.
+  - title: 말 고르기
+    body: ‘나는 그럭저럭 여전해’인 Chị vẫn bình thường이 알맞다. 답은 ⑤이다.
+    why: bình thường은 안부에 대한 무난한 대답이다.
+pitfalls:
+  - Chị vừa đi ra(방금 나갔다)는 안부에 대한 대답이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

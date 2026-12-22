@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 24
+paperPage: 3
+paperCrop: [ 0.503, 0.568, 0.908, 0.7696 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (Tại ngân hàng) A: Tôi cần đổi đô la Mĩ sang tiền Việt. \\_\\_\\_\\_? B: Một đô la bằng 25.700 đồng."
+  passage: 2026-june-l2-vi-24
+  passageOnly: true
+  choices:
+    - Giặt váy này bằng gì
+    - Lớp có mấy học sinh
+    - Giảm giá được không
+    - Tỉ giá hôm nay bao nhiêu
+    - Khi nào triển lãm ảnh mở cửa
+format: choice
+answer:
+  choice: 4
+  value: Tỉ giá hôm nay bao nhiêu
+status: published
+difficulty: standard
+concepts:
+  - label: 은행 대화
+    course2015: 베트남어Ⅰ
+translation: "(은행에서) A: 미국 달러를 베트남 돈으로 바꾸려고 합니다. \\_\\_\\_\\_? B: 1달러는 25,700동입니다."
+hint: B의 대답에 담긴 두 단위와 숫자가 무엇을 말해 주는지 살펴보자.
+firstIdea: B의 대답을 먼저 해석한 뒤 그런 대답을 끌어내는 질문을 찾는다.
+steps:
+  - title: 대답 확인
+    body: B는 ‘1달러는 25,700동’이라고 답한다.
+    why: Một đô la bằng …는 교환 비율을 말한다.
+  - title: 질문 고르기
+    body: ‘오늘 환율이 얼마예요?’인 Tỉ giá hôm nay bao nhiêu가 알맞다. 답은 ④이다.
+    why: tỉ giá는 ‘환율’이다.
+pitfalls:
+  - 숫자 25.700을 물건 값으로 보고 할인을 묻는 ③을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인). 정답을 좁히는 힌트·첫 발상을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

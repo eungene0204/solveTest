@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-de
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.29 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: \\_\\_\\_\\_? B: Eine Eins. Ich bin gut in Deutsch."
+  passage: 2026-june-l2-de-14
+  passageOnly: true
+  choices:
+    - Hast du heute Deutsch
+    - In welcher Klasse bist du
+    - Welche Note hast du in Deutsch
+    - Was sind denn deine Hausaufgaben
+    - Wann fängt der Deutschunterricht an
+format: choice
+answer:
+  choice: 3
+  value: Welche Note hast du in Deutsch
+status: published
+difficulty: basic
+concepts:
+  - label: 학교생활 묻고 답하기
+    course2015: 독일어Ⅰ
+translation: |-
+  A: \_\_\_\_?
+
+  B: 1이야. 나는 독일어를 잘해.
+hint: 대답의 Eine Eins와 그 뒤 설명이 무엇을 말하는지 확인하고 그에 맞는 의문문을 찾자.
+firstIdea: 대답이 숫자이므로 학년·시각·성적 중 무엇인지 뒤 문장으로 가린다.
+steps:
+  - title: 대답 확인
+    body: ‘1이야. 나는 독일어를 잘해’에서 Eine Eins는 최고 성적을 뜻한다.
+    why: 독일 학교 성적은 1이 가장 좋다. 숫자를 명사로 쓰면 여성(die Eins)이라 eine Eins라고 한다.
+  - title: 질문 고르기
+    body: ‘독일어 성적이 어떻게 되니?’인 Welche Note hast du in Deutsch?가 알맞다. 답은 ③이다.
+    why: 학급이나 수업 시각을 묻는 말은 뒤 문장과 이어지지 않는다.
+pitfalls:
+  - Eins를 1학년 1반이나 1시로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 축소본과 YAML의 크롭 범위·숨은 본문·선택지·정답·풀이·힌트 노출·함정 서술 대조. 개념 라벨의 ‘성적’ 노출과 eine Eins 설명 오류 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

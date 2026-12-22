@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.2919, 0.497, 0.4974 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것은? A: Alô! Công ti ABC xin nghe. B: Làm ơn cho tôi nói chuyện với chị Lan. A: Chị Lan đang bận nghe điện thoại rồi ạ."
+  passage: 2026-june-l2-vi-19
+  passageOnly: true
+  choices:
+    - B đã gọi nhầm số.
+    - B vừa lập gia đình.
+    - A và B là bạn cùng lớp.
+    - A đang sống ở nước ngoài.
+    - B muốn nói chuyện với chị Lan.
+format: choice
+answer:
+  choice: 5
+  value: B muốn nói chuyện với chị Lan.
+status: published
+difficulty: basic
+concepts:
+  - label: 전화 대화
+    course2015: 베트남어Ⅰ
+translation: "A: 여보세요! ABC 회사입니다. B: Lan 씨 좀 바꿔 주세요. A: Lan 씨는 지금 다른 전화를 받고 있습니다."
+hint: B가 누구를 바꿔 달라고 하는지와 A의 대답을 선택지와 하나씩 맞춰 보자.
+firstIdea: 대화에 직접 나온 내용으로 확인되는 것만 고른다.
+steps:
+  - title: 대화 확인
+    body: A는 ABC 회사에서 전화를 받고, B는 Lan과 통화하고 싶다고 하며, A는 Lan이 통화 중이라고 답한다.
+    why: Làm ơn cho tôi nói chuyện với …는 전화를 바꿔 달라는 말이다.
+  - title: 선택지 판정
+    body: B가 Lan과 이야기하고 싶어 하므로 답은 ⑤이다.
+    why: 잘못 걸었다면 그런 사람이 없다고 답했을 것이다. 나머지는 대화에 근거가 없다.
+pitfalls:
+  - 통화 중이라는 대답을 잘못 건 전화로 해석하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

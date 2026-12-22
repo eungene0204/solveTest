@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.4984, 0.497, 0.7841 ]
+problem:
+  body: "날씨 정보로 보아 Hải Phòng의 오늘 날씨는? [1점] 그림: 베트남 지도의 Hải Phòng 옆에서 예보를 전하며 말한다. Nhiệt độ 27℃－32℃. Hôm nay, Hải Phòng trời có mưa. Dự báo thời tiết"
+  passage: 2026-june-l2-vi-20
+  passageOnly: true
+  choices:
+    - 구름
+    - 바람
+    - 비
+    - 눈
+    - 해
+format: choice
+answer:
+  choice: 3
+  value: 비
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨
+    course2015: 베트남어Ⅰ
+translation: 기온 27℃－32℃. 오늘 하이퐁에는 비가 옵니다. 일기 예보
+hint: 말풍선에서 trời có 뒤에 오는 날씨 낱말을 확인하자.
+firstIdea: 지도와 기온보다 말풍선의 문장이 날씨를 직접 알려 준다.
+steps:
+  - title: 문장 확인
+    body: Hải Phòng trời có mưa는 ‘하이퐁에 비가 온다’이다.
+    why: mưa는 ‘비’이다.
+  - title: 그림 고르기
+    body: 우산과 빗줄기 그림이므로 답은 ③이다.
+    why: 다른 그림은 구름, 바람, 눈, 해이다.
+pitfalls:
+  - 기온 27~32°C만 보고 맑은 날씨를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

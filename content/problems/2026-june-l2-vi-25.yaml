@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 25
+paperPage: 3
+paperCrop: [ 0.503, 0.7706, 0.908, 0.905 ]
+problem:
+  body: "Mai의 가족에 관한 글에 언급된 것은? Gia đình Mai có 5 người: ông, bố mẹ, em gái và Mai. Ông và bố của Mai đều là luật sư. Mẹ của Mai là diễn viên, Mai là y tá. Còn em gái của Mai là sinh viên."
+  passage: 2026-june-l2-vi-25
+  passageOnly: true
+  choices:
+    - 거주 지역
+    - 아버지의 직업
+    - 어머니의 취미
+    - 여동생의 성격
+    - 할아버지의 나이
+format: choice
+answer:
+  choice: 2
+  value: 아버지의 직업
+status: published
+difficulty: standard
+concepts:
+  - label: 가족 소개
+    course2015: 베트남어Ⅰ
+translation: Mai의 가족은 할아버지, 부모님, 여동생, Mai 이렇게 5명이다. 할아버지와 아버지는 모두 변호사이다. 어머니는 배우이고 Mai는 간호사이다. 여동생은 대학생이다.
+hint: 가족 구성원마다 글에 어떤 정보가 적혀 있는지 표시하고 선택지와 맞춰 보자.
+firstIdea: 글에 직접 나온 항목만 고른다.
+steps:
+  - title: 글 확인
+    body: 가족은 5명이며 할아버지와 아버지는 변호사, 어머니는 배우, Mai는 간호사, 여동생은 대학생이다.
+    why: đều는 ‘모두’라는 뜻으로 두 사람의 직업을 한 번에 말한다.
+  - title: 선택지 판정
+    body: 아버지의 직업(luật sư)이 나오므로 답은 ②이다. 거주 지역, 취미, 성격, 나이는 나오지 않는다.
+    why: Ông và bố của Mai đều là luật sư에 근거가 있다.
+pitfalls:
+  - sinh viên은 직업이 아닌 신분이며 여동생의 성격을 말하는 것도 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 점검하고, 본문·선택지 베트남어 낱말과 성조를 PDF 텍스트 층과 스크립트로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

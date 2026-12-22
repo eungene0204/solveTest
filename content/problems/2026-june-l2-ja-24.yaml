@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 24
+paperPage: 4
+paperCrop: [ 0.092, 0.2889, 0.497, 0.4493 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 次の 会議、来週の 水曜日は どうですか。 B: すみませんが、その 日は \\_\\_\\_\\_。木曜日か 金曜日なら いいんですが。 A: そうですか。では 金曜日の 10時に しましょう。"
+  passage: 2026-june-l2-ja-24
+  passageOnly: true
+  choices:
+    - 何も ないです
+    - ずっと ひまなんです
+    - 今の ところ かまいません
+    - とくに ようじが ないんです
+    - 他の よていが 入って います
+format: choice
+answer:
+  choice: 5
+  value: 他の よていが 入って います
+status: published
+difficulty: standard
+concepts:
+  - label: 일정 조율
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 다음 회의는 다음 주 수요일이 어떻습니까?
+
+  B: 죄송하지만 그날은 \_\_\_\_. 목요일이나 금요일이라면 괜찮습니다만.
+
+  A: 그렇습니까? 그럼 금요일 10시로 합시다.
+hint: すみませんが와 뒤의 다른 요일 제안이 수요일에 대해 무엇을 말하는지 살펴보자.
+firstIdea: 사과한 뒤 다른 날을 내놓는 흐름이다. 그날에 대한 이유가 될 말을 고른다.
+steps:
+  - title: 흐름 파악
+    body: 수요일 제안에 B가 양해를 구하고 목·금을 대신 제안해 금요일로 정해진다.
+    why: 수요일은 어렵다는 뜻이다.
+  - title: 답 고르기
+    body: 그날은 다른 일정이 잡혀 있다는 他の よていが 入って います가 알맞다. 답은 ⑤이다.
+    why: 나머지는 모두 시간이 있거나 괜찮다는 말이다.
+pitfalls:
+  - よていが 入る는 일정이 잡힌다는 뜻이다. ‘들어갈 수 있다’로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

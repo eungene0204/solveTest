@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.7027, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 母: 学校 終わった？ 雨 すごいけど 帰れる？ / 자녀: ううん、むり。\\_\\_\\_\\_。 / 母: じゃ、今 行くから 中で 待ってて。"
+  passage: 2026-june-l2-ja-11
+  passageOnly: true
+  choices:
+    - ついて 来い
+    - むかえに 来て
+    - 帰って いいよ
+    - つれて 行こう
+    - 行って ほしいな
+format: choice
+answer:
+  choice: 2
+  value: むかえに 来て
+status: published
+difficulty: standard
+concepts:
+  - label: 휴대 전화 메시지
+    course2015: 일본어Ⅰ
+translation: |-
+  어머니: 학교 끝났어? 비가 엄청 오는데 올 수 있겠어?
+
+  자녀: 아니, 안 되겠어. \_\_\_\_.
+
+  어머니: 그럼 지금 갈 테니까 안에서 기다리고 있어.
+hint: 어머니의 답에서 누가 어디로 움직이는지 확인하고, 그런 답이 나오려면 자녀가 무슨 말을 했을지 생각해 보자.
+firstIdea: 마지막 말 今 行くから와 待ってて에서 방향을 정한 뒤, 行く·来る·帰る의 주어를 따진다.
+steps:
+  - title: 상황 파악
+    body: 비가 심해 혼자 돌아갈 수 없고, 어머니가 지금 갈 테니 안에서 기다리라고 한다.
+    why: 이동하는 사람은 어머니이다.
+  - title: 답 고르기
+    body: 데리러 와 달라는 むかえに 来て가 알맞다. 답은 ②이다.
+    why: ついて 来い는 따라오라는 거친 명령, 帰って いいよ는 허락, つれて 行こう는 데려가겠다는 말이라 맞지 않는다.
+pitfalls:
+  - 상대가 나 있는 곳으로 오는 것은 내 쪽에서 来る로 표현한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

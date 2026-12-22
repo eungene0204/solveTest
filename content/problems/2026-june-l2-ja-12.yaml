@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3969 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 식탁에서 어른: えりちゃん、\\_\\_\\_\\_ 食べよう。 아이: いただきます。"
+  passage: 2026-june-l2-ja-12
+  passageOnly: true
+  choices:
+    - すずしい うちに
+    - やすい あいだに
+    - あたたかい うちに
+    - あつく なるまでに
+    - さむく なる まえに
+format: choice
+answer:
+  choice: 3
+  value: あたたかい うちに
+status: published
+difficulty: standard
+concepts:
+  - label: 식사 때의 표현
+    course2015: 일본어Ⅰ
+translation: |-
+  어른: 에리야, \_\_\_\_ 먹자.
+
+  아이: 잘 먹겠습니다.
+hint: 식탁의 음식을 두고 할 수 있는 말인지 앞부분을 살피고, 뒤에 붙은 시간 표현의 뜻을 따로 견주어 보자.
+firstIdea: 그림은 집 식탁에서 식사를 시작하는 장면이다. 음식의 온도를 말하는 표현과 うちに·あいだに·までに·まえに를 함께 따진다.
+steps:
+  - title: 문형 확인
+    body: 〜うちに는 그 상태가 변하기 전에라는 뜻이다.
+    why: 형용사 뒤에 붙어 지금 상태를 놓치지 말라고 권한다.
+  - title: 답 고르기
+    body: 음식이 따뜻할 때 먹자는 あたたかい うちに가 알맞다. 답은 ③이다.
+    why: 나머지는 음식을 권하는 상황의 뜻이 맞지 않는다.
+pitfalls:
+  - すずしい와 さむい는 날씨에 쓰며 음식의 온도에는 あたたかい, あつい, つめたい를 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 문자열 일치), 사실·어법, 힌트 노출, 함정 서술 확인. 힌트가 うちに를 지목해 선택지를 좁히던 것을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
