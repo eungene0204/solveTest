@@ -1,0 +1,46 @@
+exam: { year: 2025, kind: june, subject: math-prob, part: elective }
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop: [0.5105, 0.1269, 0.9150, 0.2368]
+problem:
+  passage: 2025-june-math-prob-26
+  passageOnly: true
+  body: "문자 $a,b,c,d$ 중에서 중복을 허락하여 $4$개를 택해 일렬로 나열하여 만들 수 있는 모든 문자열 중에서 임의로 하나를 선택할 때, 문자 $a$가 한 개만 포함되거나 문자 $b$가 한 개만 포함된 문자열이 선택될 확률은? [3점]"
+  choices: ["$\\frac58$", "$\\frac{41}{64}$", "$\\frac{21}{32}$", "$\\frac{43}{64}$", "$\\frac{11}{16}$"]
+format: choice
+answer: { value: "$\\frac{21}{32}$", choice: 3 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "확률의 덧셈정리와 중복순열", course2015: "확률과 통계", course2022: "확률과 통계" }
+hint: "두 조건이 동시에 성립하는 경우를 한 번 빼자."
+firstIdea: "$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$를 쓴다."
+steps:
+  - title: "한 문자 조건"
+    body: "$a$가 한 개인 문자열은 $4\\cdot3^3=108$개이고 $b$도 같다."
+    why: "자리를 고르고 나머지 세 자리에 다른 문자를 넣는다."
+  - title: "겹치는 경우"
+    body: "$a$, $b$가 모두 한 개인 문자열은 $4\\cdot3\\cdot2^2=48$개이다."
+    why: "$a$, $b$의 자리를 차례로 정하고 남은 두 자리는 $c$, $d$이다."
+  - title: "확률"
+    body: "$\\dfrac{108+108-48}{4^4}=\\dfrac{21}{32}$이다."
+    why: "전체는 $256$개이다."
+pitfalls:
+  - "겹치는 $48$개를 빼지 않으면 $\\frac{27}{32}$가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

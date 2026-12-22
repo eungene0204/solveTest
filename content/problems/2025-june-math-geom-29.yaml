@@ -1,0 +1,49 @@
+exam: { year: 2025, kind: june, subject: math-geom, part: elective }
+number: 29
+paperType: odd
+paperPage: 20
+paperCrop: [0.0964, 0.1693, 0.4930, 0.2880]
+problem:
+  passage: 2025-june-math-geom-29
+  passageOnly: true
+  body: "좌표평면에 곡선 $|y^2-1|=\\dfrac{x^2}{a^2}$과 네 점 $\\mathrm A(0,c+1)$, $\\mathrm B(0,-c-1)$, $\\mathrm C(c,0)$, $\\mathrm D(-c,0)$이 있다. 곡선 위의 점 중 $y$좌표의 절댓값이 $1$보다 작거나 같은 모든 점 P에 대하여 $\\overline{\\mathrm{PC}}+\\overline{\\mathrm{PD}}=\\sqrt5$이다. 곡선 위의 점 Q가 제1사분면에 있고 $\\overline{\\mathrm{AQ}}=10$일 때, 삼각형 ABQ의 둘레의 길이를 구하시오. (단, $a$와 $c$는 양수이다.) [4점]"
+format: short
+answer: { value: "25" }
+status: published
+difficulty: hard
+concepts:
+  - { label: "타원과 쌍곡선", course2015: "기하", course2022: "기하" }
+hint: "$|y|\\le1$과 $|y|>1$에서 곡선의 종류가 다르다."
+firstIdea: "$|y|\\le1$ 부분은 타원, 바깥은 쌍곡선이다."
+steps:
+  - title: "타원"
+    body: "$\\dfrac{x^2}{a^2}+y^2=1$의 거리의 합이 $\\sqrt5$이므로 $a=\\dfrac{\\sqrt5}2$, $c^2=a^2-1=\\dfrac14$, $c=\\dfrac12$이다."
+    why: "C, D가 초점이다."
+  - title: "쌍곡선"
+    body: "$y^2-\\dfrac{x^2}{a^2}=1$의 초점은 $\\left(0,\\pm\\dfrac32\\right)$이므로 A, B와 일치한다."
+    why: "$\\sqrt{1+a^2}=\\dfrac32=c+1$이다."
+  - title: "둘레"
+    body: "$\\overline{\\mathrm{AQ}}=10$인 Q는 $y>1$ 부분에 있고 $\\overline{\\mathrm{BQ}}-\\overline{\\mathrm{AQ}}=2$이므로 $\\overline{\\mathrm{BQ}}=12$이다. $\\overline{\\mathrm{AB}}=3$이므로 둘레는 $25$이다."
+    why: "타원 부분의 점은 A에서 $10$만큼 떨어질 수 없다."
+pitfalls:
+  - "거리의 차를 $2a$로 쓰면 안 된다. 쌍곡선의 주축 길이는 $2$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude 독립 검수
+    date: 2026-12-22
+    note: 해설과 정답표를 보지 않은 새 맥락에서 문항 크롭만으로 재풀이. 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

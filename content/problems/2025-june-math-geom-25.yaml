@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math-geom, part: elective }
+number: 25
+paperType: odd
+paperPage: 18
+paperCrop: [0.0964, 0.1334, 0.4930, 0.2666]
+problem:
+  passage: 2025-june-math-geom-25
+  passageOnly: true
+  body: "좌표평면에서 두 벡터 $\\vec a=(-3,3)$, $\\vec b=(1,-1)$에 대하여 벡터 $\\vec p$가 $|\\vec p-\\vec a|=|\\vec b|$를 만족시킬 때, $|\\vec p-\\vec b|$의 최솟값은? [3점]"
+  choices: ["$\\frac32\\sqrt2$", "$2\\sqrt2$", "$\\frac52\\sqrt2$", "$3\\sqrt2$", "$\\frac72\\sqrt2$"]
+format: choice
+answer: { value: "$3\\sqrt2$", choice: 4 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "벡터와 원", course2015: "기하", course2022: "기하" }
+hint: "$\\vec p$의 종점이 그리는 도형을 그려 보자."
+firstIdea: "$\\vec p$의 종점은 중심 $(-3,3)$, 반지름 $\\sqrt2$인 원 위에 있다."
+steps:
+  - title: "거리"
+    body: "중심과 점 $(1,-1)$의 거리는 $4\\sqrt2$이다."
+    why: "두 점 사이의 거리를 구한다."
+  - title: "최솟값"
+    body: "$4\\sqrt2-\\sqrt2=3\\sqrt2$이다."
+    why: "원 밖의 점에서 원까지의 최단 거리이다."
+pitfalls:
+  - "반지름을 더하면 최댓값이 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

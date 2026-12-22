@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.0964, 0.2293, 0.4930, 0.3065]
+problem:
+  passage: 2025-june-math-1
+  passageOnly: true
+  body: "$\\left(\\dfrac{5}{\\sqrt[3]{25}}\\right)^{\\frac32}$의 값은? [2점]"
+  choices: ["$\\frac15$", "$\\frac{\\sqrt5}{5}$", "$1$", "$\\sqrt5$", "$5$"]
+format: choice
+answer: { value: "$\\sqrt5$", choice: 4 }
+status: published
+difficulty: basic
+concepts:
+  - { label: "지수법칙", course2015: "수학Ⅰ", course2022: "대수" }
+hint: "밑을 $5$ 하나로 통일해 지수로 나타내자."
+firstIdea: "거듭제곱근을 유리수 지수로 바꾸면 $\\sqrt[3]{25}=5^{\\frac23}$이다."
+steps:
+  - title: "안쪽을 5의 거듭제곱으로 바꾼다"
+    body: "$\\dfrac{5}{\\sqrt[3]{25}}=5^{1-\\frac23}=5^{\\frac13}$이다."
+    why: "밑이 같으면 나눗셈은 지수의 뺄셈이 된다."
+  - title: "바깥 지수를 곱한다"
+    body: "$\\left(5^{\\frac13}\\right)^{\\frac32}=5^{\\frac12}=\\sqrt5$이다."
+    why: "거듭제곱의 거듭제곱은 지수를 곱한다."
+pitfalls:
+  - "$\\sqrt[3]{25}$를 $5^{\\frac32}$로 쓰면 지수의 분자와 분모가 뒤바뀐 것이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

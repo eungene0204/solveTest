@@ -1,0 +1,40 @@
+exam: { year: 2025, kind: june, subject: math-calc, part: elective }
+number: 23
+paperType: odd
+paperPage: 13
+paperCrop: [0.0964, 0.2150, 0.4930, 0.3136]
+problem:
+  passage: 2025-june-math-calc-23
+  passageOnly: true
+  body: "$\\displaystyle\\lim_{n\\to\\infty}\\frac{\\left(\\frac12\\right)^n+\\left(\\frac13\\right)^{n+1}}{\\left(\\frac12\\right)^{n+1}+\\left(\\frac13\\right)^n}$의 값은? [2점]"
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer: { value: "2", choice: 2 }
+status: published
+difficulty: basic
+concepts:
+  - { label: "수열의 극한", course2015: "미적분", course2022: "미적분Ⅱ" }
+hint: "절댓값이 가장 큰 밑으로 나누자."
+firstIdea: "분모와 분자를 $\\left(\\dfrac12\\right)^n$으로 나눈다."
+steps:
+  - title: "나누어 극한을 구한다"
+    body: "$\\left(\\dfrac23\\right)^n\\to0$이므로 극한값은 $\\dfrac{1}{\\frac12}=2$이다."
+    why: "작은 밑의 항은 $0$으로 간다."
+pitfalls:
+  - "분모의 $\\frac12$를 빠뜨리면 $1$이 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,46 @@
+exam: { year: 2025, kind: june, subject: math-calc, part: elective }
+number: 27
+paperType: odd
+paperPage: 15
+paperCrop: [0.0964, 0.1256, 0.4930, 0.2603]
+problem:
+  passage: 2025-june-math-calc-27
+  passageOnly: true
+  body: "상수 $a$ $(a>1)$과 실수 $t$ $(t>0)$에 대하여 곡선 $y=a^x$ 위의 점 $\\mathrm A(t,a^t)$에서의 접선을 $l$이라 하자. 점 A를 지나고 직선 $l$에 수직인 직선이 $x$축과 만나는 점을 B, $y$축과 만나는 점을 C라 하자. $\\dfrac{\\overline{\\mathrm{AC}}}{\\overline{\\mathrm{AB}}}$의 값이 $t=1$에서 최대일 때, $a$의 값은? [3점]"
+  choices: ["$\\sqrt2$", "$\\sqrt e$", "$2$", "$\\sqrt{2e}$", "$e$"]
+format: choice
+answer: { value: "$\\sqrt e$", choice: 2 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "지수함수의 접선과 최댓값", course2015: "미적분", course2022: "미적분Ⅱ" }
+hint: "한 직선 위의 길이의 비는 $x$좌표 차의 비와 같다."
+firstIdea: "B의 $x$좌표만 구하면 된다."
+steps:
+  - title: "B의 좌표"
+    body: "법선의 기울기는 $-\\dfrac{1}{a^t\\ln a}$이므로 B의 $x$좌표는 $t+a^{2t}\\ln a$이다."
+    why: "$y=0$을 대입한다."
+  - title: "비를 나타낸다"
+    body: "$\\dfrac{\\overline{\\mathrm{AC}}}{\\overline{\\mathrm{AB}}}=\\dfrac{t}{a^{2t}\\ln a}$이다."
+    why: "수평 거리의 비로 바꾼다."
+  - title: "최댓값"
+    body: "$ta^{-2t}$의 도함수는 $a^{-2t}(1-2t\\ln a)$이므로 $t=\\dfrac{1}{2\\ln a}=1$, $a=\\sqrt e$이다."
+    why: "도함수의 부호가 양에서 음으로 바뀌는 곳이 최대이다."
+pitfalls:
+  - "B의 $x$좌표 $t+a^{2t}\\ln a$ 전체를 $\\overline{\\mathrm{AB}}$의 수평 거리로 쓰면 틀린다. 수평 거리는 $a^{2t}\\ln a$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

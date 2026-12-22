@@ -1,0 +1,46 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 12
+paperType: odd
+paperPage: 4
+paperCrop: [0.5105, 0.1253, 0.9150, 0.5101]
+problem:
+  passage: 2025-june-math-12
+  passageOnly: true
+  body: "그림과 같이 곡선 $y=1-2^{-x}$ 위의 제1사분면에 있는 점 A를 지나고 $y$축에 평행한 직선이 곡선 $y=2^x$과 만나는 점을 B라 하자. 점 A를 지나고 $x$축에 평행한 직선이 곡선 $y=2^x$과 만나는 점을 C, 점 C를 지나고 $y$축에 평행한 직선이 곡선 $y=1-2^{-x}$과 만나는 점을 D라 하자. $\\overline{AB}=2\\overline{CD}$일 때, 사각형 ABCD의 넓이는? [4점]"
+  choices: ["$\\frac52\\log_23-\\frac54$", "$3\\log_23-\\frac32$", "$\\frac72\\log_23-\\frac74$", "$4\\log_23-2$", "$\\frac92\\log_23-\\frac94$"]
+format: choice
+answer: { value: "$\\frac72\\log_23-\\frac74$", choice: 3 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "지수함수의 그래프", course2015: "수학Ⅰ", course2022: "대수" }
+hint: "A의 $x$좌표를 $a$라 하고 $t=2^a$으로 두자."
+firstIdea: "AB와 CD는 서로 평행한 세로 선분이므로 사각형은 사다리꼴이다."
+steps:
+  - title: "점을 나타낸다"
+    body: "$t=2^a$, C의 $x$좌표를 $c$라 하면 $2^c=1-\\dfrac1t=\\dfrac{t-1}{t}$이다."
+    why: "A와 C의 $y$좌표가 같다."
+  - title: "길이 조건을 푼다"
+    body: "$\\overline{AB}=\\dfrac{t^2-t+1}{t}$, $\\overline{CD}=2^c-1+2^{-c}=\\dfrac{t^2-t+1}{t(t-1)}$이다. $\\overline{AB}=2\\overline{CD}$에서 $t-1=2$, $t=3$이다."
+    why: "두 길이에 공통 인수 $t^2-t+1>0$이 있어 약분된다."
+  - title: "사다리꼴의 넓이"
+    body: "$a=\\log_23$, $c=1-\\log_23$이다. 높이는 $a-c=2\\log_23-1$, 두 밑변은 $\\dfrac73$, $\\dfrac76$이므로 넓이는 $\\dfrac72\\log_23-\\dfrac74$이다."
+    why: "$\\overline{\\mathrm{AB}}$와 $\\overline{\\mathrm{CD}}$가 평행하므로 두 선분의 $x$좌표 차가 높이이다. $c<0$이므로 $a-c>a$이다."
+pitfalls:
+  - "$c$가 음수이므로 높이는 $a-c=a+|c|$이다. $a-|c|$로 계산하면 틀린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

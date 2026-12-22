@@ -1,0 +1,46 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 10
+paperType: odd
+paperPage: 3
+paperCrop: [0.5105, 0.1264, 0.9150, 0.2922]
+problem:
+  passage: 2025-june-math-10
+  passageOnly: true
+  body: "다음 조건을 만족시키는 삼각형 ABC의 외접원의 넓이가 $9\\pi$일 때, 삼각형 ABC의 넓이는? (가) $3\\sin A=2\\sin B$ (나) $\\cos B=\\cos C$ [4점]"
+  choices: ["$\\frac{32}{9}\\sqrt2$", "$\\frac{40}{9}\\sqrt2$", "$\\frac{16}{3}\\sqrt2$", "$\\frac{56}{9}\\sqrt2$", "$\\frac{64}{9}\\sqrt2$"]
+format: choice
+answer: { value: "$\\frac{64}{9}\\sqrt2$", choice: 5 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "사인법칙과 코사인법칙", course2015: "수학Ⅰ", course2022: "대수" }
+hint: "사인의 비는 변의 비이고, 코사인이 같은 두 각은 같다."
+firstIdea: "$b=c$이고 $a:b=2:3$인 이등변삼각형이다."
+steps:
+  - title: "변의 비를 정한다"
+    body: "(가)에서 $3a=2b$, (나)에서 $B=C$이므로 $a=2t$, $b=c=3t$이다."
+    why: "삼각형의 각 범위에서 코사인값이 같으면 각이 같다."
+  - title: "각 $A$를 구한다"
+    body: "$\\cos A=\\dfrac{9t^2+9t^2-4t^2}{18t^2}=\\dfrac79$, $\\sin A=\\dfrac{4\\sqrt2}{9}$이다."
+    why: "세 변의 비를 알면 코사인법칙을 쓸 수 있다."
+  - title: "외접원으로 길이를 정한다"
+    body: "외접원의 반지름은 $3$이므로 $a=6\\sin A=\\dfrac{8\\sqrt2}{3}$, $b=c=4\\sqrt2$이다. 넓이는 $\\dfrac12\\cdot(4\\sqrt2)^2\\cdot\\dfrac{4\\sqrt2}{9}=\\dfrac{64\\sqrt2}{9}$이다."
+    why: "사인법칙 $a=2R\\sin A$로 비를 실제 길이로 바꾼다."
+pitfalls:
+  - "$9\\pi$에서 반지름을 $9$로 두면 넓이가 크게 달라진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

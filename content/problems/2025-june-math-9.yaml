@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 9
+paperType: odd
+paperPage: 3
+paperCrop: [0.0964, 0.4945, 0.4930, 0.6629]
+problem:
+  passage: 2025-june-math-9
+  passageOnly: true
+  body: "함수 $f(x)=\\begin{cases}x-\\dfrac12&(x<0)\\\\-x^2+3&(x\\ge0)\\end{cases}$에 대하여 함수 $(f(x)+a)^2$이 실수 전체의 집합에서 연속일 때, 상수 $a$의 값은? [4점]"
+  choices: ["$-\\frac94$", "$-\\frac74$", "$-\\frac54$", "$-\\frac34$", "$-\\frac14$"]
+format: choice
+answer: { value: "$-\\frac54$", choice: 3 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "함수의 연속", course2015: "수학Ⅱ", course2022: "미적분Ⅰ" }
+hint: "끊어질 수 있는 곳은 $x=0$뿐이다."
+firstIdea: "$x=0$에서 좌우 극한의 제곱이 같아지는 $a$를 찾는다."
+steps:
+  - title: "좌우 값을 쓴다"
+    body: "좌극한은 $\\left(a-\\dfrac12\\right)^2$, 우극한과 함숫값은 $(a+3)^2$이다."
+    why: "제곱한 함수의 극한은 극한의 제곱이다."
+  - title: "같게 놓는다"
+    body: "$a-\\dfrac12\\neq a+3$이므로 $a-\\dfrac12=-(a+3)$이고 $a=-\\dfrac54$이다."
+    why: "제곱이 같으면 두 값이 같거나 부호만 반대이다."
+pitfalls:
+  - "$f$ 자체가 연속이어야 한다고 생각하면 해가 없다고 결론짓게 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

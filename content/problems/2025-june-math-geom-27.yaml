@@ -1,0 +1,46 @@
+exam: { year: 2025, kind: june, subject: math-geom, part: elective }
+number: 27
+paperType: odd
+paperPage: 19
+paperCrop: [0.0964, 0.1264, 0.4930, 0.4740]
+problem:
+  passage: 2025-june-math-geom-27
+  passageOnly: true
+  body: "그림과 같이 직사각형 ABCD의 네 변의 중점 P, Q, R, S를 꼭짓점으로 하는 타원의 두 초점을 F, F′이라 하자. 점 F를 초점, 직선 AB를 준선으로 하는 포물선이 세 점 F′, Q, S를 지난다. 직사각형 ABCD의 넓이가 $32\\sqrt2$일 때, 선분 FF′의 길이는? [3점]"
+  choices: ["$\\frac76\\sqrt3$", "$\\frac43\\sqrt3$", "$\\frac32\\sqrt3$", "$\\frac53\\sqrt3$", "$\\frac{11}6\\sqrt3$"]
+format: choice
+answer: { value: "$\\frac43\\sqrt3$", choice: 2 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "타원과 포물선", course2015: "기하", course2022: "기하" }
+hint: "F′이 포물선 위에 있다는 조건을 거리로 쓰자."
+firstIdea: "타원의 장반경을 $a$, 초점 거리를 $c$라 하면 준선은 $x=-a$이다."
+steps:
+  - title: "F′ 조건"
+    body: "$\\overline{\\mathrm{FF'}}=2c$가 F′에서 준선까지의 거리 $a-c$와 같으므로 $a=3c$이다."
+    why: "포물선 위의 점은 초점과 준선까지의 거리가 같다."
+  - title: "단반경"
+    body: "$b^2=a^2-c^2=8c^2$, $b=2\\sqrt2c$이다."
+    why: "타원의 관계식이다."
+  - title: "넓이"
+    body: "$4ab=32\\sqrt2$에서 $c^2=\\dfrac43$이므로 $\\overline{\\mathrm{FF'}}=2c=\\dfrac43\\sqrt3$이다."
+    why: "직사각형의 두 변은 $2a$, $2b$이다."
+pitfalls:
+  - "직사각형의 넓이를 $ab$로 두면 틀린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

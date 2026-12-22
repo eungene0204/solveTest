@@ -1,0 +1,52 @@
+exam: { year: 2025, kind: june, subject: math-calc, part: elective }
+number: 30
+paperType: odd
+paperPage: 16
+paperCrop: [0.5105, 0.1327, 0.9150, 0.2628]
+problem:
+  passage: 2025-june-math-calc-30
+  passageOnly: true
+  body: "함수 $y=\\dfrac{\\sqrt x}{10}$의 그래프와 함수 $y=\\tan x$의 그래프가 만나는 모든 점의 $x$좌표를 작은 수부터 크기순으로 나열할 때, $n$번째 수를 $a_n$이라 하자. $\\dfrac{1}{\\pi^2}\\times\\displaystyle\\lim_{n\\to\\infty}a_n^3\\tan^2(a_{n+1}-a_n)$의 값을 구하시오. [4점]"
+format: short
+answer: { value: "25" }
+status: published
+difficulty: hard
+concepts:
+  - { label: "삼각함수의 덧셈정리와 극한", course2015: "미적분", course2022: "미적분Ⅱ" }
+hint: "$\\tan a_n=\\dfrac{\\sqrt{a_n}}{10}$을 이용해 $\\tan(a_{n+1}-a_n)$을 전개하자."
+firstIdea: "$a_{n+1}-a_n\\to\\pi$이므로 차의 탄젠트는 $0$으로 간다."
+steps:
+  - title: "덧셈정리"
+    body: "$u=\\dfrac{\\sqrt{a_{n+1}}}{10}$, $v=\\dfrac{\\sqrt{a_n}}{10}$이라 하면 $\\tan(a_{n+1}-a_n)=\\dfrac{u-v}{1+uv}$이다."
+    why: "두 점 모두 곡선과의 교점이다."
+  - title: "간격의 극한"
+    body: "$x=0$과 $\\left(0,\\dfrac{\\pi}{2}\\right)$에 교점이 하나씩 있고 그 뒤로는 주기마다 하나씩 있으므로 $a_n-(n-2)\\pi\\to\\dfrac{\\pi}{2}$이다. 따라서 $a_{n+1}-a_n\\to\\pi$이고 $\\dfrac{a_{n+1}}{a_n}\\to1$이다."
+    why: "$\\tan a_n$이 한없이 커지므로 각 주기의 끝에 가까워진다."
+  - title: "크기를 구한다"
+    body: "$u-v=\\dfrac{a_{n+1}-a_n}{10(\\sqrt{a_{n+1}}+\\sqrt{a_n})}$이므로 $a_n\\sqrt{a_n}\\tan(a_{n+1}-a_n)\\to5\\pi$이다."
+    why: "분자를 유리화하고 분모의 $uv\\approx\\dfrac{a_n}{100}$을 쓴다."
+  - title: "결론"
+    body: "$a_n^3\\tan^2(a_{n+1}-a_n)\\to25\\pi^2$이므로 값은 $25$이다."
+    why: "제곱하면 $a_n^3$이 상쇄된다."
+pitfalls:
+  - "$\\tan(a_{n+1}-a_n)\\to0$만 보고 극한을 $0$으로 두면 안 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude 독립 검수
+    date: 2026-12-22
+    note: 해설과 정답표를 보지 않은 새 맥락에서 문항 크롭만으로 재풀이. 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

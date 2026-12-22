@@ -1,0 +1,40 @@
+exam: { year: 2025, kind: june, subject: math-prob, part: elective }
+number: 25
+paperType: odd
+paperPage: 10
+paperCrop: [0.0964, 0.1269, 0.4930, 0.1793]
+problem:
+  passage: 2025-june-math-prob-25
+  passageOnly: true
+  body: "다항식 $(x^2-2)^5$의 전개식에서 $x^6$의 계수는? [3점]"
+  choices: ["$-50$", "$-20$", "10", "40", "70"]
+format: choice
+answer: { value: "40", choice: 4 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "이항정리", course2015: "확률과 통계", course2022: "확률과 통계" }
+hint: "$x^2$을 몇 번 골라야 $x^6$이 되는지 보자."
+firstIdea: "$x^2$ 세 번, $-2$ 두 번이다."
+steps:
+  - title: "일반항에서 고른다"
+    body: "${}_5\\mathrm C_3(x^2)^3(-2)^2=40x^6$이다."
+    why: "$x^2$을 세 번 고르면 차수가 $6$이다."
+pitfalls:
+  - "$(-2)^2$의 부호를 음수로 두면 틀린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

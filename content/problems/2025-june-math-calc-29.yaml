@@ -1,0 +1,52 @@
+exam: { year: 2025, kind: june, subject: math-calc, part: elective }
+number: 29
+paperType: odd
+paperPage: 16
+paperCrop: [0.0964, 0.1693, 0.4930, 0.3279]
+problem:
+  passage: 2025-june-math-calc-29
+  passageOnly: true
+  body: "함수 $f(x)=\\dfrac13x^3-x^2+\\ln(1+x^2)+a$ ($a$는 상수)와 두 양수 $b$, $c$에 대하여 함수 $g(x)=\\begin{cases}f(x)&(x\\ge b)\\\\-f(x-c)&(x<b)\\end{cases}$는 실수 전체의 집합에서 미분가능하다. $a+b+c=p+q\\ln2$일 때, $30(p+q)$의 값을 구하시오. (단, $p$, $q$는 유리수이고, $\\ln2$는 무리수이다.) [4점]"
+format: short
+answer: { value: "55" }
+status: published
+difficulty: hard
+concepts:
+  - { label: "미분가능성", course2015: "미적분", course2022: "미적분Ⅱ" }
+hint: "$f'(x)$의 부호를 먼저 조사하자."
+firstIdea: "$f'(x)=\\dfrac{x^2(x-1)^2}{1+x^2}\\ge0$이다."
+steps:
+  - title: "도함수"
+    body: "$f'(x)=x^2-2x+\\dfrac{2x}{1+x^2}=\\dfrac{x^2(x-1)^2}{1+x^2}$이다."
+    why: "통분하면 완전제곱 꼴이 된다."
+  - title: "미분계수 조건"
+    body: "$f'(b)=-f'(b-c)$인데 $f'\\ge0$이므로 둘 다 $0$이다. $b>0$이므로 $b=1$, $c>0$이므로 $b-c=0$, $c=1$이다."
+    why: "음이 아닌 두 수의 합이 $0$이면 각각 $0$이다."
+  - title: "연속 조건"
+    body: "$f(1)=-f(0)$에서 $-\\dfrac23+\\ln2+a=-a$, $a=\\dfrac13-\\dfrac{\\ln2}{2}$이다."
+    why: "미분가능하려면 연속이어야 한다."
+  - title: "계산"
+    body: "$a+b+c=\\dfrac73-\\dfrac12\\ln2$이므로 $30(p+q)=30\\cdot\\dfrac{11}{6}=55$이다."
+    why: "$p=\\dfrac73$, $q=-\\dfrac12$이다."
+pitfalls:
+  - "$f'$의 부호를 확인하지 않으면 $b$, $c$를 정할 수 없다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude 독립 검수
+    date: 2026-12-22
+    note: 해설과 정답표를 보지 않은 새 맥락에서 문항 크롭만으로 재풀이. 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

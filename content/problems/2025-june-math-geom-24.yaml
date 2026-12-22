@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math-geom, part: elective }
+number: 24
+paperType: odd
+paperPage: 17
+paperCrop: [0.5105, 0.1930, 0.9150, 0.2779]
+problem:
+  passage: 2025-june-math-geom-24
+  passageOnly: true
+  body: "타원 $\\dfrac{x^2}{18}+\\dfrac{y^2}{b^2}=1$ 위의 점 $(3,\\sqrt5)$에서의 접선의 $y$절편은? (단, $b$는 양수이다.) [3점]"
+  choices: ["$\\frac32\\sqrt5$", "$2\\sqrt5$", "$\\frac52\\sqrt5$", "$3\\sqrt5$", "$\\frac72\\sqrt5$"]
+format: choice
+answer: { value: "$2\\sqrt5$", choice: 2 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "타원의 접선", course2015: "기하", course2022: "기하" }
+hint: "점을 대입해 $b^2$을 먼저 구하자."
+firstIdea: "접선은 $\\dfrac{x_1x}{18}+\\dfrac{y_1y}{b^2}=1$이다."
+steps:
+  - title: "$b^2$"
+    body: "$\\dfrac{9}{18}+\\dfrac{5}{b^2}=1$에서 $b^2=10$이다."
+    why: "점이 타원 위에 있다."
+  - title: "접선"
+    body: "$\\dfrac{3x}{18}+\\dfrac{\\sqrt5y}{10}=1$에 $x=0$을 넣으면 $y=2\\sqrt5$이다."
+    why: "접선 공식을 쓴다."
+pitfalls:
+  - "$b$와 $b^2$을 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

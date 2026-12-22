@@ -1,0 +1,49 @@
+exam: { year: 2025, kind: june, subject: math-prob, part: elective }
+number: 30
+paperType: odd
+paperPage: 12
+paperCrop: [0.5105, 0.1266, 0.9150, 0.2255]
+problem:
+  passage: 2025-june-math-prob-30
+  passageOnly: true
+  body: "집합 $X=\\{-2,-1,0,1,2\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$의 개수를 구하시오. (가) $X$의 모든 원소 $x$에 대하여 $x+f(x)\\in X$이다. (나) $x=-2,-1,0,1$일 때 $f(x)\\ge f(x+1)$이다. [4점]"
+format: short
+answer: { value: "108" }
+status: published
+difficulty: hard
+concepts:
+  - { label: "함수의 개수", course2015: "확률과 통계", course2022: "확률과 통계" }
+hint: "(가)로 각 $x$에서 가능한 함숫값의 범위를 먼저 적자."
+firstIdea: "범위 제한이 있는 감소하지 않는 배열을 $f(0)$의 값으로 나누어 센다."
+steps:
+  - title: "값의 범위"
+    body: "$f(-2)\\in\\{0,1,2\\}$, $f(-1)\\in\\{-1,0,1,2\\}$, $f(0)$은 모두 가능, $f(1)\\in\\{-2,-1,0,1\\}$, $f(2)\\in\\{-2,-1,0\\}$이다."
+    why: "$x+f(x)$가 $-2$ 이상 $2$ 이하여야 한다."
+  - title: "$f(0)=m$으로 나눈다"
+    body: "왼쪽 쌍 $f(-2)\\ge f(-1)\\ge m$의 수 $L$, 오른쪽 쌍 $m\\ge f(1)\\ge f(2)$의 수 $R$을 구한다. $m=-2,-1,0,1,2$에서 $(L,R)=(9,1),(9,3),(6,6),(3,9),(1,9)$이다."
+    why: "$f(0)$을 고정하면 양쪽이 독립이다."
+  - title: "합한다"
+    body: "$9+27+36+27+9=108$이다."
+    why: "각 $m$에서 $L\\times R$을 더한다."
+pitfalls:
+  - "$f(1)\\le 1$, $f(2)\\le0$ 제한을 빠뜨리면 개수가 늘어난다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude 독립 검수
+    date: 2026-12-22
+    note: 해설과 정답표를 보지 않은 새 맥락에서 문항 크롭만으로 재풀이. 공식 정답과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math-prob, part: elective }
+number: 24
+paperType: odd
+paperPage: 9
+paperCrop: [0.5105, 0.1864, 0.9150, 0.3124]
+problem:
+  passage: 2025-june-math-prob-24
+  passageOnly: true
+  body: "두 사건 $A$, $B$는 서로 배반사건이고 $\\mathrm P(A^C)=\\dfrac56$, $\\mathrm P(A\\cup B)=\\dfrac34$일 때, $\\mathrm P(B^C)$의 값은? [3점]"
+  choices: ["$\\frac38$", "$\\frac5{12}$", "$\\frac{11}{24}$", "$\\frac12$", "$\\frac{13}{24}$"]
+format: choice
+answer: { value: "$\\frac5{12}$", choice: 2 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "확률의 덧셈정리", course2015: "확률과 통계", course2022: "확률과 통계" }
+hint: "배반사건의 합의 확률은 각 확률의 합이다."
+firstIdea: "$\\mathrm P(A)$를 구한 뒤 $\\mathrm P(B)$를 구한다."
+steps:
+  - title: "확률을 구한다"
+    body: "$\\mathrm P(A)=\\dfrac16$, $\\mathrm P(B)=\\dfrac34-\\dfrac16=\\dfrac7{12}$이다."
+    why: "배반이면 $\\mathrm P(A\\cup B)=\\mathrm P(A)+\\mathrm P(B)$이다."
+  - title: "여사건"
+    body: "$\\mathrm P(B^C)=1-\\dfrac7{12}=\\dfrac5{12}$이다."
+    why: "여사건의 확률은 $1$에서 뺀다."
+pitfalls:
+  - "$\\mathrm P(B)$를 답으로 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

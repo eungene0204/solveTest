@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math-geom, part: elective }
+number: 26
+paperType: odd
+paperPage: 18
+paperCrop: [0.5105, 0.1335, 0.9150, 0.2423]
+problem:
+  passage: 2025-june-math-geom-26
+  passageOnly: true
+  body: "쌍곡선 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$의 한 초점 $\\mathrm F(c,0)$ $(c>0)$을 지나고 $y$축에 평행한 직선이 쌍곡선과 만나는 두 점을 각각 P, Q라 하자. 쌍곡선의 한 점근선의 방정식이 $y=x$이고 $\\overline{\\mathrm{PQ}}=8$일 때, $a^2+b^2+c^2$의 값은? (단, $a$와 $b$는 양수이다.) [3점]"
+  choices: ["56", "60", "64", "68", "72"]
+format: choice
+answer: { value: "64", choice: 3 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "쌍곡선", course2015: "기하", course2022: "기하" }
+hint: "점근선의 기울기에서 $a$와 $b$의 관계를 얻자."
+firstIdea: "$a=b$이고 $\\overline{\\mathrm{PQ}}=\\dfrac{2b^2}{a}$이다."
+steps:
+  - title: "길이"
+    body: "$x=c$를 대입하면 $y=\\pm\\dfrac{b^2}{a}$이므로 $2a=8$, $a=b=4$이다."
+    why: "$c^2-a^2=b^2$이다."
+  - title: "합"
+    body: "$c^2=32$이므로 $16+16+32=64$이다."
+    why: "쌍곡선에서 $c^2=a^2+b^2$이다."
+pitfalls:
+  - "타원의 관계 $c^2=a^2-b^2$을 쓰면 안 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

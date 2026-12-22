@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.5105, 0.1256, 0.9150, 0.1936]
+problem:
+  passage: 2025-june-math-7
+  passageOnly: true
+  body: "$x$에 대한 방정식 $x^3-3x^2-9x+k=0$의 서로 다른 실근의 개수가 $2$가 되도록 하는 모든 실수 $k$의 값의 합은? [3점]"
+  choices: ["13", "16", "19", "22", "25"]
+format: choice
+answer: { value: "22", choice: 4 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "방정식의 실근의 개수", course2015: "수학Ⅱ", course2022: "미적분Ⅰ" }
+hint: "삼차함수의 극값이 $x$축에 닿는 순간을 찾자."
+firstIdea: "$x^3-3x^2-9x=-k$로 옮겨 곡선과 수평선의 교점으로 본다."
+steps:
+  - title: "극값을 구한다"
+    body: "$g(x)=x^3-3x^2-9x$라 하면 $g'(x)=3(x+1)(x-3)$이므로 극댓값 $g(-1)=5$, 극솟값 $g(3)=-27$이다."
+    why: "서로 다른 실근이 두 개인 때는 수평선이 극점을 지날 때뿐이다."
+  - title: "$k$를 구한다"
+    body: "$-k=5$ 또는 $-k=-27$에서 $k=-5,\\ 27$이고 합은 $22$이다."
+    why: "두 극값 각각에서 접점 하나와 다른 교점 하나가 생긴다."
+pitfalls:
+  - "$-k$를 옮길 때 부호를 놓치면 합이 $-22$가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

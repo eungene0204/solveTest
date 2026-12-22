@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math-calc, part: elective }
+number: 26
+paperType: odd
+paperPage: 14
+paperCrop: [0.5105, 0.1287, 0.9150, 0.4690]
+problem:
+  passage: 2025-june-math-calc-26
+  passageOnly: true
+  body: "양수 $t$에 대하여 곡선 $y=e^{x^2}-1$ $(x\\ge0)$이 두 직선 $y=t$, $y=5t$와 만나는 점을 각각 A, B라 하고, 점 B에서 $x$축에 내린 수선의 발을 C라 하자. 삼각형 ABC의 넓이를 $S(t)$라 할 때, $\\displaystyle\\lim_{t\\to0+}\\frac{S(t)}{t\\sqrt t}$의 값은? [3점]"
+  choices: ["$\\frac54(\\sqrt5-1)$", "$\\frac52(\\sqrt5-1)$", "$5(\\sqrt5-1)$", "$\\frac54(\\sqrt5+1)$", "$\\frac52(\\sqrt5+1)$"]
+format: choice
+answer: { value: "$\\frac52(\\sqrt5-1)$", choice: 2 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "지수·로그함수의 극한", course2015: "미적분", course2022: "미적분Ⅱ" }
+hint: "BC를 밑변으로 잡으면 높이는 두 점의 $x$좌표 차이다."
+firstIdea: "$x_A=\\sqrt{\\ln(1+t)}$, $x_B=\\sqrt{\\ln(1+5t)}$이다."
+steps:
+  - title: "넓이"
+    body: "$S(t)=\\dfrac12\\cdot5t\\cdot\\left(\\sqrt{\\ln(1+5t)}-\\sqrt{\\ln(1+t)}\\right)$이다."
+    why: "BC는 $y$축에 평행하고 길이가 $5t$이다."
+  - title: "극한"
+    body: "$\\displaystyle\\lim_{t\\to0+}\\sqrt{\\frac{\\ln(1+ct)}{t}}=\\sqrt c$이므로 극한값은 $\\dfrac52(\\sqrt5-1)$이다."
+    why: "$\\dfrac{\\ln(1+x)}{x}\\to1$을 쓴다."
+pitfalls:
+  - "삼각형의 높이를 B의 $x$좌표로 두면 틀린다. 높이는 A에서 직선 BC까지의 거리 $x_B-x_A$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

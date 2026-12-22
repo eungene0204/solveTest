@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math-calc, part: elective }
+number: 24
+paperType: odd
+paperPage: 13
+paperCrop: [0.5105, 0.1848, 0.9150, 0.2750]
+problem:
+  passage: 2025-june-math-calc-24
+  passageOnly: true
+  body: "곡선 $x\\sin2y+3x=3$ 위의 점 $\\left(1,\\dfrac{\\pi}{2}\\right)$에서의 접선의 기울기는? [3점]"
+  choices: ["$\\frac12$", "$1$", "$\\frac32$", "$2$", "$\\frac52$"]
+format: choice
+answer: { value: "$\\frac32$", choice: 3 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "음함수의 미분법", course2015: "미적분", course2022: "미적분Ⅱ" }
+hint: "$y$를 $x$의 함수로 보고 양변을 미분하자."
+firstIdea: "$y$가 들어간 항에는 $y'$이 곱해진다."
+steps:
+  - title: "미분한다"
+    body: "$\\sin2y+2x\\cos2y\\cdot y'+3=0$이다."
+    why: "곱의 미분법과 합성함수의 미분법이다."
+  - title: "대입한다"
+    body: "$\\sin\\pi=0$, $\\cos\\pi=-1$이므로 $-2y'+3=0$, $y'=\\dfrac32$이다."
+    why: "접점의 좌표를 넣는다."
+pitfalls:
+  - "$\\sin2y$를 미분할 때 $2$를 빠뜨리면 $3$이 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

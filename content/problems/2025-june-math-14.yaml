@@ -1,0 +1,46 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 14
+paperType: odd
+paperPage: 5
+paperCrop: [0.5105, 0.1320, 0.9150, 0.2452]
+problem:
+  passage: 2025-june-math-14
+  passageOnly: true
+  body: "다음 조건을 만족시키는 모든 자연수 $k$의 값의 합은? $\\log_2\\sqrt{-n^2+10n+75}-\\log_4(75-kn)$의 값이 양수가 되도록 하는 자연수 $n$의 개수가 $12$이다. [4점]"
+  choices: ["6", "7", "8", "9", "10"]
+format: choice
+answer: { value: "9", choice: 4 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "로그부등식", course2015: "수학Ⅰ", course2022: "대수" }
+hint: "밑을 $4$로 통일하고 진수 조건을 함께 챙기자."
+firstIdea: "부등식은 $n(n-10-k)<0$으로 정리된다."
+steps:
+  - title: "부등식을 정리한다"
+    body: "$\\log_4(-n^2+10n+75)>\\log_4(75-kn)$에서 $-n^2+10n+75>75-kn$, 즉 $0<n<10+k$이다."
+    why: "$\\log_2\\sqrt{X}=\\log_4X$이다."
+  - title: "진수 조건을 더한다"
+    body: "$-n^2+10n+75>0$에서 $n<15$, 그리고 $kn<75$이어야 한다. 조건을 만족하는 $n$은 $1$부터 연속하므로 $1$부터 $12$까지여야 한다."
+    why: "진수는 모두 양수여야 한다."
+  - title: "$k$를 찾는다"
+    body: "$n=12$가 되려면 $12<10+k$, $12k<75$이므로 $3\\le k\\le6$이다. $n=13$은 안 되어야 하므로 $13\\ge10+k$ 또는 $13k\\ge75$, 즉 $k=3$ 또는 $k=6$이고 합은 $9$이다."
+    why: "$k=4,5$는 $n=13$도 가능해 개수가 $12$를 넘는다."
+pitfalls:
+  - "$75-kn>0$을 빠뜨리면 $k=6$을 놓친다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

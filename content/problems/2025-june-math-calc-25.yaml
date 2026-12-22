@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math-calc, part: elective }
+number: 25
+paperType: odd
+paperPage: 14
+paperCrop: [0.0964, 0.1265, 0.4930, 0.2637]
+problem:
+  passage: 2025-june-math-calc-25
+  passageOnly: true
+  body: "수열 $\\{a_n\\}$이 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(a_n-\\frac{3n^2-n}{2n^2+1}\\right)=2$를 만족시킬 때, $\\displaystyle\\lim_{n\\to\\infty}(a_n^2+2a_n)$의 값은? [3점]"
+  choices: ["$\\frac{17}4$", "$\\frac{19}4$", "$\\frac{21}4$", "$\\frac{23}4$", "$\\frac{25}4$"]
+format: choice
+answer: { value: "$\\frac{21}4$", choice: 3 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "급수와 수열의 극한", course2015: "미적분", course2022: "미적분Ⅱ" }
+hint: "수렴하는 급수의 일반항은 어디로 가는지 생각하자."
+firstIdea: "$a_n-\\dfrac{3n^2-n}{2n^2+1}\\to0$이다."
+steps:
+  - title: "$a_n$의 극한"
+    body: "$\\lim a_n=\\dfrac32$이다."
+    why: "급수가 수렴하면 일반항은 $0$으로 수렴한다."
+  - title: "대입"
+    body: "$\\dfrac94+3=\\dfrac{21}4$이다."
+    why: "극한의 성질을 쓴다."
+pitfalls:
+  - "급수의 합 $2$를 $a_n$의 극한으로 쓰면 틀린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

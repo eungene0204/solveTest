@@ -1,0 +1,42 @@
+exam: { year: 2025, kind: june, subject: math-prob, part: elective }
+number: 29
+paperType: odd
+paperPage: 12
+paperCrop: [0.0964, 0.1647, 0.4930, 0.2704]
+problem:
+  passage: 2025-june-math-prob-29
+  passageOnly: true
+  body: "$40$개의 공이 들어 있는 주머니가 있다. 각각의 공은 흰 공 또는 검은 공 중 하나이다. 이 주머니에서 임의로 $2$개의 공을 동시에 꺼낼 때, 흰 공 $2$개를 꺼낼 확률을 $p$, 흰 공 $1$개와 검은 공 $1$개를 꺼낼 확률을 $q$, 검은 공 $2$개를 꺼낼 확률을 $r$이라 하자. $p=q$일 때, $60r$의 값을 구하시오. (단, $p>0$) [4점]"
+format: short
+answer: { value: "6" }
+status: published
+difficulty: standard
+concepts:
+  - { label: "확률과 조합", course2015: "확률과 통계", course2022: "확률과 통계" }
+hint: "흰 공의 개수를 $w$로 두고 경우의 수를 같게 놓자."
+firstIdea: "${}_w\\mathrm C_2=w(40-w)$이다."
+steps:
+  - title: "방정식"
+    body: "$\\dfrac{w(w-1)}{2}=w(40-w)$에서 $p>0$이므로 $w\\ge2$이고 $w=27$이다."
+    why: "분모가 같으므로 경우의 수만 비교한다."
+  - title: "$r$을 구한다"
+    body: "검은 공은 $13$개이므로 $r=\\dfrac{78}{780}=\\dfrac1{10}$, $60r=6$이다."
+    why: "${}_{13}\\mathrm C_2=78$, ${}_{40}\\mathrm C_2=780$이다."
+pitfalls:
+  - "$q$의 경우의 수에 $2$를 곱하면 안 된다. 조합에서는 순서가 없다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

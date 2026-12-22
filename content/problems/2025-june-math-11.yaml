@@ -1,0 +1,46 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 11
+paperType: odd
+paperPage: 4
+paperCrop: [0.0964, 0.1266, 0.4930, 0.2574]
+problem:
+  passage: 2025-june-math-11
+  passageOnly: true
+  body: "최고차항의 계수가 $1$이고 $f(0)=0$인 삼차함수 $f(x)$가 $\\displaystyle\\lim_{x\\to a}\\frac{f(x)-1}{x-a}=3$을 만족시킨다. 곡선 $y=f(x)$ 위의 점 $(a,f(a))$에서의 접선의 $y$절편이 $4$일 때, $f(1)$의 값은? (단, $a$는 상수이다.) [4점]"
+  choices: ["$-1$", "$-2$", "$-3$", "$-4$", "$-5$"]
+format: choice
+answer: { value: "$-5$", choice: 5 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "접선의 방정식", course2015: "수학Ⅱ", course2022: "미적분Ⅰ" }
+hint: "극한이 존재하므로 분자도 $0$으로 가야 한다."
+firstIdea: "극한 조건은 $f(a)=1$, $f'(a)=3$을 한꺼번에 알려 준다."
+steps:
+  - title: "접선을 정한다"
+    body: "$f(a)=1$, $f'(a)=3$이므로 접선은 $y=3(x-a)+1$이다. $y$절편 $1-3a=4$에서 $a=-1$이다."
+    why: "분모가 $0$으로 가는데 극한이 유한하면 분자의 극한도 $0$이다."
+  - title: "삼차함수를 정한다"
+    body: "$f(x)=x^3+px^2+qx$라 하면 $f(-1)=-1+p-q=1$, $f'(-1)=3-2p+q=3$에서 $p=-2$, $q=-4$이다."
+    why: "$f(0)=0$이라 상수항이 없다."
+  - title: "값을 구한다"
+    body: "$f(1)=1-2-4=-5$이다."
+    why: "정해진 식에 대입한다."
+pitfalls:
+  - "접선의 $y$절편을 $f(0)$과 같다고 두면 틀린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,40 @@
+exam: { year: 2025, kind: june, subject: math-geom, part: elective }
+number: 23
+paperType: odd
+paperPage: 17
+paperCrop: [0.0964, 0.2249, 0.4930, 0.3296]
+problem:
+  passage: 2025-june-math-geom-23
+  passageOnly: true
+  body: "두 벡터 $\\vec a$와 $\\vec b$에 대하여 $\\vec a+3(\\vec a-\\vec b)=k\\vec a-3\\vec b$이다. 실수 $k$의 값은? (단, $\\vec a\\ne\\vec0$, $\\vec b\\ne\\vec0$) [2점]"
+  choices: ["1", "2", "3", "4", "5"]
+format: choice
+answer: { value: "4", choice: 4 }
+status: published
+difficulty: basic
+concepts:
+  - { label: "벡터의 연산", course2015: "기하", course2022: "기하" }
+hint: "좌변을 전개해 비교하자."
+firstIdea: "좌변은 $4\\vec a-3\\vec b$이다."
+steps:
+  - title: "비교한다"
+    body: "$4\\vec a-3\\vec b=k\\vec a-3\\vec b$이고 $\\vec a\\ne\\vec0$이므로 $k=4$이다."
+    why: "벡터의 분배법칙이다."
+pitfalls:
+  - "$\\vec a$의 계수를 $3$으로만 세지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

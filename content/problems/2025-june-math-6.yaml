@@ -1,0 +1,43 @@
+exam: { year: 2025, kind: june, subject: math, part: common }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.0964, 0.4871, 0.4930, 0.5714]
+problem:
+  passage: 2025-june-math-6
+  passageOnly: true
+  body: "$\\pi<\\theta<\\dfrac32\\pi$인 $\\theta$에 대하여 $\\sin\\left(\\theta-\\dfrac{\\pi}{2}\\right)=\\dfrac35$일 때, $\\sin\\theta$의 값은? [3점]"
+  choices: ["$-\\frac45$", "$-\\frac35$", "$\\frac35$", "$\\frac34$", "$\\frac45$"]
+format: choice
+answer: { value: "$-\\frac45$", choice: 1 }
+status: published
+difficulty: standard
+concepts:
+  - { label: "삼각함수의 성질", course2015: "수학Ⅰ", course2022: "대수" }
+hint: "$\\sin\\left(\\theta-\\dfrac{\\pi}{2}\\right)$을 $\\cos\\theta$로 바꿔 보자."
+firstIdea: "$\\cos\\theta$를 구한 뒤 제3사분면의 부호를 정한다."
+steps:
+  - title: "코사인을 구한다"
+    body: "$\\sin\\left(\\theta-\\dfrac{\\pi}{2}\\right)=-\\cos\\theta=\\dfrac35$이므로 $\\cos\\theta=-\\dfrac35$이다."
+    why: "$\\dfrac{\\pi}{2}$만큼의 이동은 사인과 코사인을 바꾼다."
+  - title: "사인을 구한다"
+    body: "$\\sin^2\\theta=1-\\dfrac{9}{25}=\\dfrac{16}{25}$이고 제3사분면이므로 $\\sin\\theta=-\\dfrac45$이다."
+    why: "제3사분면에서 사인은 음수이다."
+pitfalls:
+  - "제3사분면의 부호를 확인하지 않으면 $\\frac45$를 고르게 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 평가원 공식 수학 정답표의 해당 과목 열과 정답·배점을 46문항 일괄 대조함.
+  - step: solution-review
+    by: Claude 분리 검수
+    date: 2026-12-22
+    note: 작성과 분리한 맥락에서 문항 크롭과 숨은 발문·선택지를 대조하고 풀이를 검토함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
