@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 25
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.5184 ]
+problem:
+  body: "Erik Satie에 관한 대화를 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? A: Tu connais Erik Satie ? B: Non, c'est qui ? A: C'est un compositeur français. Il est né à Honfleur en 1866 et il a longtemps vécu à Paris. Il jouait du piano au Chat noir, à Montmartre. B: Tu aimes sa musique ? A: Oui, j'adore surtout les Gymnopédies. En 2025, on célèbre le 100e anniversaire de sa mort. B: Ça me donne envie d'écouter sa musique. <보기> a. Il n'a jamais habité à Paris. b. Il jouait du piano à Montmartre. c. Il est le compositeur des Gymnopédies. d. Il fête ses cent ans à Honfleur en 2025."
+  passage: 2026-june-l2-fr-25
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 인물에 관한 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 에릭 사티 알아?
+
+  B: 아니, 누구야?
+
+  A: 프랑스의 작곡가야. 1866년 옹플뢰르에서 태어났고 파리에서 오래 살았어. 몽마르트르의 ‘검은 고양이’에서 피아노를 쳤지.
+
+  B: 너는 그의 음악을 좋아해?
+
+  A: 응, 특히 『짐노페디』를 아주 좋아해. 2025년에는 그의 사망 100주년을 기념해.
+
+  B: 그의 음악을 듣고 싶어지네.
+hint: 보기마다 장소·작품·연도를 대화의 해당 문장과 하나씩 대조해 보자.
+firstIdea: 보기마다 근거가 되는 대화 문장을 찾아, 같은 내용을 말하는지 낱말 하나까지 따진다.
+steps:
+  - title: 사실 대조
+    body: 파리에 오래 살았으므로 a는 틀리고, 몽마르트르의 Chat noir에서 피아노를 쳤고 Gymnopédies를 작곡했으므로 b, c는 맞다.
+    why: a longtemps vécu는 ‘오래 살았다’이다.
+  - title: d 판정
+    body: 2025년은 사망 100주년이며 그가 살아서 100세를 맞는 것이 아니다. 답은 ③이다.
+    why: le 100e anniversaire de sa mort가 근거이다.
+pitfalls:
+  - cent와 2025만 보고 d를 맞다고 하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인. 첫 발상이 a·d를 지목해 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

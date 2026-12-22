@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.2743 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? [1점] A: J'ai bien aimé le film d'hier soir. Et toi ? B: \\_\\_\\_\\_. Je l'ai trouvé mauvais."
+  passage: 2026-june-l2-fr-18
+  passageOnly: true
+  choices:
+    - Pas mal
+    - Pas moi
+    - Pas trop
+    - Pas du tout
+    - Pas beaucoup
+format: choice
+answer:
+  choice: 1
+  value: Pas mal
+status: published
+difficulty: standard
+concepts:
+  - label: 감상에 대한 응답
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 나는 어젯밤 영화가 참 좋았어. 너는?
+
+  B: \_\_\_\_. 나는 별로라고 생각했어.
+hint: B가 영화를 좋게 보았는지부터 확인하고, 선택지 각각이 긍정인지 부정인지 나누어 보자.
+firstIdea: mauvais라고 평하므로 빈칸에는 A와 다른 생각을 나타내는 말이 와야 한다.
+steps:
+  - title: B의 평가
+    body: B는 영화가 별로였다고 말한다.
+    why: trouver + 목적어 + 형용사는 ‘~라고 여기다’이다.
+  - title: 선택지 분류
+    body: Pas moi, Pas trop, Pas du tout, Pas beaucoup은 ‘좋지 않았다’는 쪽이고, Pas mal은 ‘꽤 괜찮았다’는 긍정이므로 답은 ①이다.
+    why: Pas로 시작해도 pas mal은 칭찬의 뜻이다.
+pitfalls:
+  - pas mal을 ‘나쁘다(mal)’로 읽기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

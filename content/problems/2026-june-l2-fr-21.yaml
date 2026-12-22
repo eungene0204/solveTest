@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.092, 0.6853, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (휴대전화 메시지) A: On fait une promenade demain ? B: \\_\\_\\_\\_. Je suis libre. On va où ? A: Au jardin des Tuileries."
+  passage: 2026-june-l2-fr-21
+  passageOnly: true
+  choices:
+    - Je t'en veux
+    - Je suis contre
+    - Aucun problème
+    - C'est impossible
+    - Ça ne me dit rien
+format: choice
+answer:
+  choice: 3
+  value: Aucun problème
+status: published
+difficulty: standard
+concepts:
+  - label: 약속에 답하기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 내일 산책할까?
+
+  B: \_\_\_\_. 나 한가해. 어디로 갈까?
+
+  A: 튈르리 정원.
+hint: 뒤의 ‘나 한가해’와 ‘어디로 갈까?’로 보아 B가 제안을 어떻게 받아들였는지 정하자.
+firstIdea: 빈칸 뒤 두 문장이 제안에 대한 태도를 알려 준다.
+steps:
+  - title: 태도 파악
+    body: B는 시간이 있고 장소까지 묻는다.
+    why: 산책에 함께 갈 생각이다.
+  - title: 표현 고르기
+    body: Aucun problème(문제없어)가 알맞아 답은 ③이다.
+    why: 나머지는 반대, 불가능, 내키지 않음, 원망을 나타낸다.
+pitfalls:
+  - Ça ne me dit rien을 ‘아무 말 없이 좋다’처럼 읽지 않는다. ‘내키지 않아’라는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

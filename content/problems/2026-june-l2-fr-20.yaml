@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.4802, 0.497, 0.6843 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: Il y a une soirée chez Louis cette semaine. Tu viens avec moi ? B: Avec plaisir. \\_\\_\\_\\_ ? A: Ce jeudi. <보기> a. C'est quand b. C'est quel jour c. Quelle est la date d. On est le combien"
+  passage: 2026-june-l2-fr-20
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: hard
+concepts:
+  - label: 날짜와 요일 묻기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 이번 주에 루이네 집에서 저녁 파티가 있어. 나랑 갈래?
+
+  B: 기꺼이. \_\_\_\_?
+
+  A: 이번 목요일.
+hint: 대답 Ce jeudi가 알려 주는 것이 무엇인지 보고, 네 질문이 각각 무엇의 시점을 어떤 형식으로 묻는지 구분하자.
+firstIdea: 질문마다 어떤 형식의 대답(때, 요일, 날짜)이 어울리는지 하나씩 짝지어 본다.
+steps:
+  - title: 대답 확인
+    body: Ce jeudi는 ‘이번 목요일’로 모임이 열리는 요일이다.
+    why: 날짜 숫자가 아니라 요일로 답했다.
+  - title: 질문 고르기
+    body: C'est quand(언제야)와 C'est quel jour(무슨 요일이야)가 알맞아 답은 ①이다.
+    why: Quelle est la date는 날짜를, On est le combien은 오늘이 며칠인지를 묻는다.
+pitfalls:
+  - jour와 date를 같은 것으로 보면 c를 함께 고르게 된다. d는 모임이 아니라 오늘을 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src·data·해석을 보기 전에 public/passages 축소본만 보고 풀어 ① 도출. 이후 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인. 첫 발상이 d 소거를 유도해 중립 문구로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

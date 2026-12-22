@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.5187, 0.497, 0.7266 ]
+problem:
+  body: 빈칸에 들어갈 말로 알맞지 않은 것은? 不好意思, \_\_\_\_, 我可能晚到二十分钟左右。 没关系, 我在餐厅等你。你慢慢来吧。
+  passage: 2026-june-l2-zh-18
+  passageOnly: true
+  choices:
+    - 路上车堵得很
+    - 坐错了公交车
+    - 有事儿不能去了
+    - 地铁坐过了两站
+    - 出发得晚了一些
+format: choice
+answer:
+  choice: 3
+  value: 有事儿不能去了
+status: published
+difficulty: standard
+concepts:
+  - label: 약속 시간 메시지
+    course2015: 중국어Ⅰ
+translation: |-
+  미안해, \_\_\_\_, 20분쯤 늦을 것 같아.
+
+  괜찮아, 식당에서 기다릴게. 천천히 와.
+hint: 빈칸 뒤의 말과 상대의 답장을 보고, 선택지가 그 상황의 이유가 될 수 있는지 하나씩 확인하자.
+firstIdea: 뒤의 晚到와 답장의 我在餐厅等你에 주목한다.
+steps:
+  - title: 상황 파악
+    body: ‘미안해, ____, 20분쯤 늦을 것 같아’이고, 상대는 ‘식당에서 기다릴게, 천천히 와’라고 한다.
+    why: 늦게라도 온다는 상황이다.
+  - title: 선택지 대조
+    body: 길이 막힘, 버스를 잘못 탐, 지하철 두 정거장 지나침, 늦게 출발함은 모두 늦는 이유가 된다. 有事儿不能去了는 ‘일이 있어 못 가게 됐다’이다.
+    why: 못 간다면 늦게 도착한다는 말과 모순이다.
+  - title: 답 고르기
+    body: 답은 ③이다.
+    why: ‘않은 것’을 고른다.
+pitfalls:
+  - 坐过了两站은 ‘두 정거장을 지나쳤다’로 늦는 이유가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

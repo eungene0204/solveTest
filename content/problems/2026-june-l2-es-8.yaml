@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-es
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.4779, 0.908, 0.6919 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 대화가 이루어진 요일은? El tiempo en la Patagonia: lun 맑음, mar 맑음, mié 구름, jue 비, vie 바람, sáb 눈, dom 구름. A: ¿Cuándo llegas a la Patagonia? B: Pasado mañana. A: Tienes que llevar un paraguas, porque dicen que ese día va a llover mucho allí."
+  passage: 2026-june-l2-es-8
+  passageOnly: true
+  choices:
+    - lunes
+    - martes
+    - miércoles
+    - jueves
+    - viernes
+format: choice
+answer:
+  choice: 2
+  value: martes
+status: published
+difficulty: standard
+concepts:
+  - label: 날씨와 요일
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 파타고니아에는 언제 도착해?
+
+  B: 모레.
+
+  A: 우산을 챙겨야 해. 그날 거기 비가 많이 온대.
+hint: 비가 많이 오는 날을 날씨표에서 찾고, pasado mañana가 오늘에서 며칠 뒤인지 따져 보자.
+firstIdea: 도착하는 날의 요일을 먼저 정하고 거꾸로 대화한 날을 계산한다.
+steps:
+  - title: 도착일 찾기
+    body: 우산을 챙겨야 하는 비 오는 날은 표에서 jueves(목요일)이다.
+    why: 우산과 빗줄기 그림이 비를 뜻한다.
+  - title: 오늘 계산
+    body: pasado mañana는 ‘모레’이므로 대화한 날은 목요일의 이틀 전인 화요일이다. 답은 ② martes이다.
+    why: 묻는 것은 도착일이 아니라 대화한 요일이다.
+pitfalls:
+  - 비 오는 날인 jueves를 그대로 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본(타일·개별)과 YAML의 본문·선택지(겹글자 포함)·정답(keys)을 대조하고, 해설 사실·힌트·첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

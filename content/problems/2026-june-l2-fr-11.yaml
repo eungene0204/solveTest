@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.3079, 0.497, 0.4863 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? M. Leroy: Allô, bonjour. Je voudrais parler à Monsieur Dupont, s'il vous plaît. Secrétaire: \\_\\_\\_\\_ ? M. Leroy: C'est Jean Leroy."
+  passage: 2026-june-l2-fr-11
+  passageOnly: true
+  choices:
+    - Il est là
+    - C'est pour qui
+    - Qu'en dites-vous
+    - Qui est à l'appareil
+    - Vous pouvez répéter
+format: choice
+answer:
+  choice: 4
+  value: Qui est à l'appareil
+status: published
+difficulty: standard
+concepts:
+  - label: 전화 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  M. Leroy: 여보세요, 안녕하세요. Dupont 씨와 통화하고 싶습니다.
+
+  비서: \_\_\_\_?
+
+  M. Leroy: Jean Leroy입니다.
+hint: 비서의 질문에 Leroy 씨가 무엇을 알려 주었는지 보고, 거꾸로 질문을 만들어 보자.
+firstIdea: 대답 C'est Jean Leroy가 이름이므로 전화에서 그 이름을 끌어내는 질문을 찾는다.
+steps:
+  - title: 대답 확인
+    body: Leroy 씨는 자기 이름을 말한다.
+    why: C'est + 이름은 전화에서 자신을 밝히는 말이다.
+  - title: 질문 고르기
+    body: Qui est à l'appareil?(전화 거신 분은 누구세요?)가 알맞아 답은 ④이다.
+    why: appareil는 여기서 전화기를 가리킨다.
+pitfalls:
+  - C'est pour qui?는 ‘누구를 위한(찾는) 것이냐’라는 뜻이라 이미 Dupont 씨를 찾는다고 한 상황과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

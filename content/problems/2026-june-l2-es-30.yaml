@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-es
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.5993, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 쓰임이 옳은 것만을 있는 대로 고른 것은? a. Ellos juegan limpio. b. Ese caballo corre rápido. c. El profesor habla lenta y claramente. (밑줄: limpio, rápido, lenta y claramente)"
+  passage: 2026-june-l2-es-30
+  passageOnly: true
+  choices:
+    - a
+    - b
+    - a, c
+    - b, c
+    - a, b, c
+format: choice
+answer:
+  choice: 5
+  value: a, b, c
+status: published
+difficulty: hard
+concepts:
+  - label: 부사의 형태와 쓰임
+    course2015: 스페인어Ⅰ
+translation: |-
+  a. 그들은 \_\_\_\_ 경기한다.
+
+  b. 그 말은 \_\_\_\_ 달린다.
+
+  c. 선생님은 \_\_\_\_ 말한다.
+hint: 밑줄 친 말이 각각 주어를 꾸미는지 동사를 꾸미는지 보고, 동사를 꾸밀 때 가능한 형태를 따져 보자.
+firstIdea: 형용사 형태가 부사처럼 쓰이는 경우와 -mente 부사를 이어 쓰는 규칙을 각각 확인한다.
+steps:
+  - title: 형용사형 부사
+    body: juegan limpio(정정당당하게 경기하다)와 corre rápido(빠르게 달리다)는 남성 단수형 형용사가 부사로 쓰인 것이라 a, b가 옳다.
+    why: 주어가 복수여도 부사는 변하지 않는다.
+  - title: -mente 병렬
+    body: -mente 부사를 둘 이상 이으면 앞의 것은 -mente를 빼고 여성형만 남긴다. lenta y claramente가 옳다. 따라서 a, b, c 모두 옳아 답은 ⑤이다.
+    why: lentamente y claramente를 줄인 형태이다.
+pitfalls:
+  - Ellos에 맞춰 limpios여야 한다고 판단하지 않는다. 여기서는 경기 방식을 말하는 부사이다.
+  - lenta를 주어에 맞지 않는 여성형이라고 틀렸다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data·해석을 보기 전에 public/passages 축소본만 보고 풀어 ⑤. 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본(타일·개별)과 YAML의 본문·선택지(겹글자 포함)·정답(keys)을 대조하고, 해설 사실·힌트·첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

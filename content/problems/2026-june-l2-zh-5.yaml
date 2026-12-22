@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7813, 0.497, 0.905 ]
+problem:
+  body: 빈칸 (a), (b)에 들어갈 말로 알맞은 것은? ○ 他对京剧很有 (a) , 是一个京剧迷。 ○ 孩子一个人在外国, 父母都会 (b) 他担心。
+  passage: 2026-june-l2-zh-5
+  passageOnly: true
+  choices:
+    - 爱好, 为
+    - 爱好, 为了
+    - 喜欢, 为了
+    - 兴趣, 为
+    - 兴趣, 为了
+format: choice
+answer:
+  choice: 4
+  value: 兴趣, 为
+status: published
+difficulty: standard
+concepts:
+  - label: 어법에 맞는 어휘
+    course2015: 중국어Ⅰ
+translation: |-
+  ○ 그는 경극에 (a)이(가) 많아 경극 팬이다.
+
+  ○ 아이가 혼자 외국에 있으면 부모는 모두 (b) 아이를 걱정한다.
+hint: (a)는 앞의 很有와 함께 쓸 수 있는 품사를, (b)는 뒤의 他担心과 이어지는 전치사를 따져 보자.
+firstIdea: 很有 뒤에는 명사가 온다. 担心 앞에서 걱정의 대상을 이끄는 말이 무엇인지도 생각한다.
+steps:
+  - title: (a)
+    body: 对京剧很有兴趣는 ‘경극에 흥미가 많다’이다.
+    why: 对……有兴趣가 짝을 이루는 표현이다. 爱好는 주로 ‘취미’를 뜻해 ‘很有爱好’는 자연스럽지 않다.
+  - title: (b)
+    body: 为他担心은 ‘그 때문에 걱정하다’이다.
+    why: 担心의 대상·이유를 이끌 때는 为를 쓰며, 为了는 목적을 나타낸다.
+  - title: 답 고르기
+    body: (a) 兴趣, (b) 为이므로 답은 ④이다.
+    why: 두 칸이 모두 맞는 조합은 하나다.
+pitfalls:
+  - 为和为了를 ‘위해’로 똑같이 생각하기 쉽다. 为了는 뒤에 목적이 온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검. 爱好 설명을 다듬음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.7015, 0.908, 0.83 ]
+problem:
+  body: 문장 표현이 옳은 것만을 있는 대로 고른 것은? a. Aie un peu de courage. b. N'y va pas tout de suite. c. Achètes-en dans cette boulangerie.
+  passage: 2026-june-l2-fr-30
+  passageOnly: true
+  choices:
+    - a
+    - b
+    - a, c
+    - b, c
+    - a, b, c
+format: choice
+answer:
+  choice: 5
+  value: a, b, c
+status: published
+difficulty: hard
+concepts:
+  - label: 명령문
+    course2015: 프랑스어Ⅰ
+hint: tu에 대한 명령문에서 동사 어미의 s가 언제 빠지고 언제 살아나는지, avoir의 명령형은 무엇인지 점검하자.
+firstIdea: 긍정·부정, 뒤에 en이나 y가 붙는지에 따라 철자가 달라지므로 문장별로 따로 판단한다.
+steps:
+  - title: a, b
+    body: avoir의 tu 명령형은 aie이다. aller의 명령형은 va이며, 부정문에서 y는 동사 앞에 와 N'y va pas가 옳다.
+    why: s가 다시 붙는 것은 vas-y처럼 긍정문에서 y가 동사 뒤에 올 때이다.
+  - title: c
+    body: -er 동사의 tu 명령형 achète 뒤에 en이 붙으면 s를 살려 achètes-en이라 한다. 따라서 a, b, c 모두 옳아 답은 ⑤이다.
+    why: 모음이 이어지는 것을 막기 위한 연음이다.
+pitfalls:
+  - 명령문에서는 s를 무조건 뺀다고 생각해 c를 틀렸다고 하거나, b를 N'y vas pas로 고쳐야 한다고 생각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src·data·해석을 보기 전에 public/passages 축소본만 보고 풀어 ⑤ 도출. 이후 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

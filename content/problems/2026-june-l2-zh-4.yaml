@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6798, 0.497, 0.7803 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ○ 这次学生们去旅游, 学校\_\_\_\_了三辆汽车。 ○ 这些花要送人, 麻烦你帮我\_\_\_\_得好看一些。
+  passage: 2026-june-l2-zh-4
+  passageOnly: true
+  choices:
+    - 叫
+    - 停
+    - 到
+    - 包
+    - 掉
+format: choice
+answer:
+  choice: 4
+  value: 包
+status: published
+difficulty: standard
+concepts:
+  - label: 동사 어휘
+    course2015: 중국어Ⅰ
+translation: |-
+  ○ 이번에 학생들이 여행을 가는데 학교에서 차 세 대를 \_\_\_\_.
+
+  ○ 이 꽃들은 선물할 것이니, 좀 예쁘게 \_\_\_\_ 주세요.
+hint: 두 문장에서 빈칸의 목적어와 뒤에 붙는 말을 각각 확인하고, 두 곳에 모두 어울리는 동사를 찾자.
+firstIdea: 첫 문장은 학교와 차량 석 대의 관계, 둘째 문장은 선물할 꽃을 어떻게 해 달라는 부탁인지 본다.
+steps:
+  - title: 첫 문장
+    body: 学生们去旅游, 学校包了三辆汽车는 ‘학교가 차 세 대를 전세 냈다’이다.
+    why: 包车는 ‘차를 대절하다’이다.
+  - title: 둘째 문장
+    body: 这些花要送人, 麻烦你帮我包得好看一些는 ‘예쁘게 포장해 주세요’이다.
+    why: 包는 ‘싸다, 포장하다’의 뜻도 있다.
+  - title: 답 고르기
+    body: 두 곳에 모두 쓰이는 것은 包이므로 답은 ④이다.
+    why: 叫·停·到·掉는 두 문장을 함께 만족하지 못한다.
+pitfalls:
+  - 첫 문장만 보고 叫(부르다)를 고르면 둘째 문장의 得好看과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

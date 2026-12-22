@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3805, 0.497, 0.548 ]
+problem:
+  body: 밑줄 친 낱말의 철자가 옳지 않은 것은? [1점] (a) Elle lit ⟪lentement⟫. (b) Il écrit ⟪longuement⟫ une lettre. (c) Elle parle ⟪gentillement⟫ à ses amis. (d) Il raconte ⟪différemment⟫ les choses. (e) ⟪Heureusement⟫, il ne pleut pas encore.
+  passage: 2026-june-l2-fr-2
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 3
+  value: (c)
+status: published
+difficulty: basic
+concepts:
+  - label: 부사의 철자
+    course2015: 프랑스어Ⅰ
+hint: 각 부사가 어떤 형용사에서 나왔는지 적고, -ment을 붙일 때의 규칙에 맞는지 확인해 보자.
+firstIdea: 부사는 대개 형용사의 여성형에 -ment을 붙이지만 -ant, -ent로 끝나는 형용사나 일부 낱말은 따로 만든다.
+steps:
+  - title: 형용사로 되돌리기
+    body: lent→lentement, long→longuement, heureux→heureusement는 여성형(lente, longue, heureuse)에 -ment을 붙였다.
+    why: 여성형을 만드는 것이 기본 규칙이다.
+  - title: 예외 확인
+    body: différent→différemment는 -ent 규칙에 맞다. gentil의 부사는 gentiment이므로 gentillement은 틀렸다. 답은 ③이다.
+    why: gentil은 여성형 gentille에 -ment을 붙이지 않는 예외이다.
+pitfalls:
+  - différemment의 -emment을 낯설게 보고 틀렸다고 고르기 쉽다. -ent 형용사는 -emment이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

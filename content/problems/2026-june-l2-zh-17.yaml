@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.092, 0.2812, 0.497, 0.5177 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: 您好! 我想报下个月的游泳班。 B: 抱歉, \\_\\_\\_\\_。 A: 是吗? \\_\\_\\_\\_。 B: 报名时间是每月的第三个星期, \\_\\_\\_\\_。 <보기> a. 报名时间已经过了 b. 您以后别再弄错时间了 c. 我还以为今天也能报呢"
+  passage: 2026-june-l2-zh-17
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 2
+  value: a-c-b
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 순서 배열
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 안녕하세요! 다음 달 수영반에 등록하려고요.
+
+  B: 죄송합니다, \_\_\_\_.
+
+  A: 그래요? \_\_\_\_.
+
+  B: 신청 기간은 매달 셋째 주입니다, \_\_\_\_.
+hint: 抱歉 뒤, 是吗? 뒤, 신청 기간을 알려 준 뒤에 각각 어떤 말이 필요한지 앞말과의 연결을 따져 보자.
+firstIdea: 접수원은 왜 사과했는지, 신청하려던 사람은 그 말에 어떻게 반응하는지 순서대로 생각한다.
+steps:
+  - title: 첫 빈칸
+    body: 抱歉 뒤에는 a 报名时间已经过了(신청 기간이 이미 지났다)가 온다.
+    why: 사과의 이유를 말한다.
+  - title: 둘째 빈칸
+    body: 是吗? 뒤에는 c 我还以为今天也能报呢(오늘도 신청할 수 있는 줄 알았다)가 온다.
+    why: 以为는 사실과 다르게 생각했음을 나타낸다.
+  - title: 셋째 빈칸
+    body: 신청 기간을 알려 주며 b 您以后别再弄错时间了(앞으로 날짜를 착각하지 마세요)라고 한다. 순서는 a-c-b이므로 답은 ②이다.
+    why: 당부는 안내 뒤에 온다.
+pitfalls:
+  - c를 첫 빈칸에 두면 抱歉의 이유가 없어진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

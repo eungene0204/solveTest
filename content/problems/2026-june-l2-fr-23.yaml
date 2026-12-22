@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 23
+paperPage: 3
+paperCrop: [ 0.503, 0.3724, 0.908, 0.6001 ]
+problem:
+  body: "대화의 내용으로 보아 밑줄 친 부분의 의미로 알맞은 것은? [1점] Éva: Luc, tu penses à quoi ? Je te parle ! Luc: Oh, pardon. ⟪J'étais dans la lune.⟫ Éva: Ah, je vois. Tu avais la tête ailleurs. Luc: Désolé. Je t'écoute maintenant."
+  passage: 2026-june-l2-fr-23
+  passageOnly: true
+  choices:
+    - Je n'ai pas compris.
+    - Je regardais la lune.
+    - J'avais mal à la tête.
+    - Je pensais à autre chose.
+    - Je voulais voyager sur la lune.
+format: choice
+answer:
+  choice: 4
+  value: Je pensais à autre chose.
+status: published
+difficulty: standard
+concepts:
+  - label: 관용 표현의 의미
+    course2015: 프랑스어Ⅰ
+translation: |-
+  Éva: Luc, 무슨 생각 해? 너한테 말하고 있잖아!
+
+  Luc: 아, 미안. ⟪J'étais dans la lune.⟫
+
+  Éva: 아, 알겠다. 네 머리는 다른 곳에 있었구나.
+
+  Luc: 미안해. 이제 잘 들을게.
+hint: 밑줄 뒤에서 Éva가 Luc의 상태를 어떻게 바꾸어 말하는지 보자.
+firstIdea: 관용구는 낱말 뜻보다 앞뒤 대화가 풀어 주는 말을 단서로 삼는다.
+steps:
+  - title: 대화 단서
+    body: Éva가 말하는데 Luc은 듣지 않았고, Éva는 Tu avais la tête ailleurs(정신이 딴 데 가 있었구나)라고 한다.
+    why: ailleurs는 ‘다른 곳에’이다.
+  - title: 뜻 고르기
+    body: Je pensais à autre chose(다른 생각을 하고 있었어)가 같은 뜻이므로 답은 ④이다.
+    why: être dans la lune은 ‘멍하니 딴생각을 하다’이다.
+pitfalls:
+  - lune만 보고 달을 보았거나 달에 가고 싶다는 선택지를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인. 해석의 Éva 말이 정답을 풀어 주어 직역으로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

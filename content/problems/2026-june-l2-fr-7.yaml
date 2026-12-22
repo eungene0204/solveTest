@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 7
+paperPage: 1
+paperCrop: [ 0.503, 0.3441, 0.908, 0.4777 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Qu'est-ce que vous faites dans la vie ? B: \\_\\_\\_\\_. Je suis très content de mon travail."
+  passage: 2026-june-l2-fr-7
+  passageOnly: true
+  choices:
+    - Je suis belge
+    - Je suis à l'heure
+    - J'habite à Nantes
+    - Je conduis un taxi
+    - Je perds du temps
+format: choice
+answer:
+  choice: 4
+  value: Je conduis un taxi
+status: published
+difficulty: basic
+concepts:
+  - label: 직업에 관한 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 무슨 일을 하세요?
+
+  B: \_\_\_\_. 저는 제 일에 아주 만족해요.
+hint: A의 질문이 국적, 사는 곳, 시간, 직업 가운데 무엇을 묻는지 먼저 정하자.
+firstIdea: Qu'est-ce que vous faites dans la vie?는 굳어진 질문 표현이고, 뒤의 mon travail가 이를 확인해 준다.
+steps:
+  - title: 질문 해석
+    body: ‘무슨 일을 하세요?’, 곧 직업을 묻는다.
+    why: dans la vie가 붙으면 지금 하는 행동이 아니라 직업을 묻는다.
+  - title: 대답 고르기
+    body: 직업을 말하는 것은 Je conduis un taxi(택시를 운전해요)이므로 답은 ④이다.
+    why: 뒤에서 자기 일에 만족한다고 말한다.
+pitfalls:
+  - faites만 보고 ‘시간을 낭비한다’ 같은 행동 표현을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

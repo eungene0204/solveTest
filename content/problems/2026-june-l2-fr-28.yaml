@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.3228, 0.908, 0.477 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. Que la vie est belle ! b. Combien fois il répète ça ! c. Comme ce plat est délicieux ! d. Quelles de voitures dans la rue !
+  passage: 2026-june-l2-fr-28
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - a, d
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: hard
+concepts:
+  - label: 감탄문
+    course2015: 프랑스어Ⅰ
+hint: 감탄을 여는 말(que, combien, comme, quel)마다 뒤에 어떤 구조가 와야 하는지 확인하자.
+firstIdea: 문장마다 감탄을 여는 말 바로 뒤에 어떤 낱말이 이어지는지 보고 구조를 하나씩 판단한다.
+steps:
+  - title: a, c
+    body: Que + 주어 + 동사, Comme + 주어 + 동사는 모두 옳은 감탄문이다.
+    why: 둘 다 형용사의 정도를 감탄한다.
+  - title: b, d
+    body: 수량 감탄은 Combien de fois, Que de voitures라고 해야 한다. 옳은 것은 a, c이므로 답은 ②이다.
+    why: combien과 명사 사이에는 de가 필요하고, quelles 뒤에는 de를 두지 않는다.
+pitfalls:
+  - Quelles voitures!는 가능하지만 Quelles de voitures는 틀리다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src·data·해석을 보기 전에 public/passages 축소본만 보고 풀어 ② 도출. 이후 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인. 첫 발상이 b·d의 오류를 알려 줘 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

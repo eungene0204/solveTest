@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.8123, 0.497, 0.905 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ◦ La table est au \_\_\_\_ de la chambre. ◦ Mon père travaille dans le \_\_\_\_ du sport.
+  passage: 2026-june-l2-fr-5
+  passageOnly: true
+  choices:
+    - feu
+    - pied
+    - monde
+    - groupe
+    - milieu
+format: choice
+answer:
+  choice: 5
+  value: milieu
+status: published
+difficulty: standard
+concepts:
+  - label: 관용적 전치사구
+    course2015: 프랑스어Ⅰ
+hint: 첫 문장의 au … de는 위치, 둘째 문장의 dans le … du는 분야를 나타낸다. 두 뜻을 모두 가진 명사를 찾자.
+firstIdea: 한 명사가 장소 표현과 ‘~계’ 표현 두 가지로 쓰이는지 넣어 본다.
+steps:
+  - title: 첫 문장
+    body: au pied de, au milieu de 등이 가능하지만 방 안의 위치를 나타내야 한다.
+    why: 식탁이 방의 어디에 있는지 말하는 문장이다.
+  - title: 둘째 문장
+    body: au milieu de la chambre(방 한가운데), dans le milieu du sport(스포츠계)가 모두 성립한다. 답은 ⑤이다.
+    why: milieu는 ‘가운데’와 ‘~계, 환경’의 뜻이 있다.
+pitfalls:
+  - 둘째 문장만 보고 monde를 고르면 au monde de la chambre가 되어 위치 표현이 되지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

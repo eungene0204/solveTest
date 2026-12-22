@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-es
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.3335, 0.908, 0.4823 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Ya estamos de vacaciones. ¿____ vamos a Cancún esta vez? B: ¡Estupendo! De acuerdo."
+  passage: 2026-june-l2-es-15
+  passageOnly: true
+  choices:
+    - Cómo
+    - Cuál
+    - En qué
+    - Por qué no
+    - De parte de quién
+format: choice
+answer:
+  choice: 4
+  value: Por qué no
+status: published
+difficulty: standard
+concepts:
+  - label: 휴가 계획 대화
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 이제 방학이야. 이번에는 \_\_\_\_ 칸쿤에 가?
+
+  B: 멋지다! 좋아.
+hint: 상대의 대답 De acuerdo로 보아 A의 말이 어떤 종류의 말인지 정하자.
+firstIdea: B의 대답이 어떤 말에 대한 반응으로 자연스러운지부터 따진다.
+steps:
+  - title: 대답 분석
+    body: B는 ‘멋지다! 좋아’라고 답한다.
+    why: A의 말은 제안이다.
+  - title: 표현 고르기
+    body: ¿Por qué no + 동사?는 ‘~하지 않을래?’라는 제안이다. 답은 ④ Por qué no이다.
+    why: cómo, cuál, en qué로 물으면 De acuerdo로 답할 수 없다.
+pitfalls:
+  - por qué를 ‘왜’로만 읽으면 제안의 뜻을 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본(타일·개별)과 YAML의 본문·선택지(겹글자 포함)·정답(keys)을 대조하고, 해설 사실·힌트·첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 첫 발상이 정답 유형(권유)을 좁혀 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

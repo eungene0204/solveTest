@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.5493, 0.497, 0.6788 ]
+problem:
+  body: 밑줄 친 부분의 한자 표기가 옳은 것만을 고른 것은? a. 马上就要放⟪暑假⟫了。 b. 你就⟪原凉⟫他一次吧。 c. 他的学习⟪成绩⟫很不错。 d. 小李看上去非常⟪晴神⟫。
+  passage: 2026-june-l2-zh-3
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: standard
+concepts:
+  - label: 간체자 표기
+    course2015: 중국어Ⅰ
+hint: 밑줄 친 낱말마다 뜻을 떠올리고, 소리나 모양이 비슷한 다른 글자가 끼어 있지 않은지 한 글자씩 확인하자.
+firstIdea: a~d의 밑줄 낱말을 각각 방학·용서·성적·활력에 관한 말로 읽고, 그 뜻에 맞는 글자를 직접 써 본다.
+steps:
+  - title: a와 b
+    body: 暑假(shǔjià, 여름 방학)는 바르다. ‘용서하다’ yuánliàng은 原谅이므로 原凉은 틀렸다.
+    why: 谅은 말씀 언(讠) 부수이고, 凉(liáng)은 ‘서늘하다’이다.
+  - title: c와 d
+    body: 成绩(chéngjì, 성적)는 바르다. ‘생기, 활기’ jīngshen은 精神이므로 晴神은 틀렸다.
+    why: 精은 쌀 미(米), 晴(qíng)은 날 일(日) 부수로 ‘날이 개다’이다.
+  - title: 답 고르기
+    body: 바른 것은 a, c이므로 답은 ②이다.
+    why: b와 d는 부수가 다른 글자를 썼다.
+pitfalls:
+  - 原凉·晴神은 오른쪽 부분이 같아 바른 것처럼 보인다. 부수를 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3069 ]
+problem:
+  body: "대화의 내용으로 보아 Léa가 이용할 교통수단은? [1점] Léa: Je vais chez ma tante ce week-end. Guy: Qu'est-ce que tu prends pour y aller ? Léa: En général, j'y vais en voiture ou en train. Mais cette fois, je vais prendre l'avion."
+  passage: 2026-june-l2-fr-10
+  passageOnly: true
+  choices:
+    - 기차 그림
+    - 비행기 그림
+    - 배 그림
+    - 자동차 그림
+    - 버스 그림
+format: choice
+answer:
+  choice: 2
+  value: 비행기 그림
+status: published
+difficulty: basic
+concepts:
+  - label: 교통수단 표현
+    course2015: 프랑스어Ⅰ
+translation: |-
+  Léa: 이번 주말에 이모(고모) 댁에 가.
+
+  Guy: 거기 갈 때 뭘 타?
+
+  Léa: 보통은 자동차나 기차로 가. 하지만 이번에는 비행기를 탈 거야.
+hint: Léa가 평소에 타는 것과 이번에 타는 것을 구분해 읽어 보자.
+firstIdea: En général과 Mais cette fois가 평소와 이번을 나눈다.
+steps:
+  - title: 평소
+    body: 보통은 자동차나 기차로 간다.
+    why: En général 뒤의 내용이다.
+  - title: 이번
+    body: cette fois에는 비행기(l'avion)를 타겠다고 한다. 답은 ②이다.
+    why: 묻는 것은 이번에 이용할 수단이다.
+pitfalls:
+  - 먼저 나온 voiture, train을 바로 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

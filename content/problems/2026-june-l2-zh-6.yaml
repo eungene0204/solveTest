@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.4648 ]
+problem:
+  body: "대화의 상황을 표현한 그림으로 알맞은 것은? [1점] A: 这个有点儿重, 不过我觉得你能举起来。 B: 好吧, 我试一试。"
+  passage: 2026-june-l2-zh-6
+  passageOnly: true
+  choices:
+    - 누워서 역기를 드는 그림
+    - 러닝머신에서 운동하는 그림
+    - 다리를 살펴 주는 그림
+    - 윗몸 일으키기를 하는 그림
+    - 실내 자전거를 타는 그림
+format: choice
+answer:
+  choice: 1
+  value: 누워서 역기를 드는 그림
+status: published
+difficulty: basic
+concepts:
+  - label: 대화 상황과 그림
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 이건 좀 무겁지만 내 생각엔 네가 들어 올릴 수 있어.
+
+  B: 좋아, 한번 해 볼게.
+hint: A의 말에서 무게와 동작에 관한 낱말을 찾아, 각 그림 속 운동 모습과 견주어 보자.
+firstIdea: 重과 举起来가 어떤 동작을 가리키는지 먼저 확인한다.
+steps:
+  - title: 대화 파악
+    body: 这个有点儿重, 不过我觉得你能举起来는 ‘이건 좀 무겁지만 네가 들어 올릴 수 있을 것 같아’이다.
+    why: 举는 ‘들어 올리다’, 重은 ‘무겁다’이다.
+  - title: 그림 찾기
+    body: 무거운 것을 들어 올리는 그림은 누워서 역기를 드는 ①이다.
+    why: 달리기, 윗몸 일으키기, 자전거 타기는 무게를 들지 않는다.
+pitfalls:
+  - 트레이너가 있는 것은 모든 그림이 비슷하다. 동작 举를 기준으로 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

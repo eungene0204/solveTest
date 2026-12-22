@@ -1,0 +1,68 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-es
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.4099, 0.497, 0.6985 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: Disculpe. En mi habitación no hay toallas de baño. B: Lo siento mucho. ¿____, por favor? A: Mil doscientos cincuenta y cinco. B: Muy bien. Se las enviamos ahora. ¿____? A: Sí, por favor. Gracias. B: ¿____? A: No, nada más. <보기> a. Dos son suficientes b. Necesita algo más c. Su número de habitación"
+  passage: 2026-june-l2-es-19
+  passageOnly: true
+  choices:
+    - a-c-b
+    - b-a-c
+    - b-c-a
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 4
+  value: c-a-b
+status: published
+difficulty: standard
+concepts:
+  - label: 호텔에서의 대화
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 실례합니다. 제 방에 목욕 수건이 없어요.
+
+  B: 정말 죄송합니다. \_\_\_\_?
+
+  A: 1255호요.
+
+  B: 알겠습니다. 지금 보내 드리겠습니다. \_\_\_\_?
+
+  A: 네, 부탁해요. 감사합니다.
+
+  B: \_\_\_\_?
+
+  A: 아니요, 더는 없어요.
+hint: 빈칸마다 바로 뒤에 오는 A의 대답이 무엇에 대한 답인지 확인하자.
+firstIdea: 숫자 대답, Sí 대답, No 대답에 각각 맞는 질문을 찾는다.
+steps:
+  - title: 첫 빈칸
+    body: 뒤의 대답이 1255라는 숫자이므로 방 번호를 묻는 c이다.
+    why: por favor와 함께 정보를 요청한다.
+  - title: 나머지 빈칸
+    body: ‘지금 보내 드리겠습니다’ 뒤에는 수량을 확인하는 a(두 장이면 될까요)가 오고, No, nada más로 답하는 질문은 b(더 필요하신 것이 있나요)이다. 답은 ④ c-a-b이다.
+    why: nada más는 ‘더는 없어요’이다.
+pitfalls:
+  - 둘째와 셋째 빈칸은 대답의 Sí, por favor와 No, nada más로 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본(타일·개별)과 YAML의 본문·선택지(겹글자 포함)·정답(keys)을 대조하고, 해설 사실·힌트·첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

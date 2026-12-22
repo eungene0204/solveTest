@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4076, 0.497, 0.5483 ]
+problem:
+  body: 밑줄 친 부분과 성조 배열이 같은 것만을 <보기>에서 고른 것은? 祝你健康⟪平安⟫! <보기> a. 节目 b. 头疼 c. 熊猫 d. 年轻
+  passage: 2026-june-l2-zh-2
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+  - label: 성조
+    course2015: 중국어Ⅰ
+hint: 밑줄 친 두 글자의 성조 번호를 먼저 적고, <보기>의 낱말도 같은 방식으로 번호를 매겨 견주어 보자.
+firstIdea: 平安의 두 글자 성조를 차례대로 확인한 뒤 a~d를 하나씩 대조한다.
+steps:
+  - title: 기준 성조
+    body: 平安은 píng'ān으로 2성-1성이다.
+    why: 平은 2성, 安은 1성이다.
+  - title: <보기> 확인
+    body: 节目 jiémù(2-4), 头疼 tóuténg(2-2), 熊猫 xióngmāo(2-1), 年轻 niánqīng(2-1)이다.
+    why: 마지막 글자의 성조가 낱말마다 갈린다.
+  - title: 답 고르기
+    body: 2-1인 것은 c, d이므로 답은 ⑤이다.
+    why: 성조는 순서까지 같아야 한다.
+pitfalls:
+  - 年轻의 轻을 경성이나 4성으로 읽지 않는다. 여기서는 1성 qīng이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

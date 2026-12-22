@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3475 ]
+problem:
+  body: "빈칸에 들어갈 말을 <보기>의 낱말 카드로 완성할 때 순서대로 바르게 배열한 것은? [1점] A: 你现在就去图书馆吗? B: 不, \\_\\_\\_\\_教室, 然后再去。 <보기> a. 先 b. 去 c. 我 d. 一下"
+  passage: 2026-june-l2-zh-27
+  passageOnly: true
+  choices:
+    - a-b-c-d
+    - a-c-b-d
+    - a-d-c-b
+    - c-a-b-d
+    - c-a-d-b
+format: choice
+answer:
+  choice: 4
+  value: c-a-b-d
+status: published
+difficulty: basic
+concepts:
+  - label: 어순
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 너 지금 바로 도서관에 가니?
+
+  B: 아니, \_\_\_\_ 교실, 그런 다음에 갈 거야.
+hint: 주어, 부사, 동사, 동작의 양을 나타내는 말이 각각 어느 자리에 오는지 정해 보자.
+firstIdea: 빈칸 뒤에 教室가 있으므로 동사와 목적어 사이에 올 말을 생각한다.
+steps:
+  - title: 주어와 부사
+    body: 주어 我 다음에 부사 先이 온다.
+    why: 부사는 주어 뒤, 동사 앞에 둔다.
+  - title: 동사와 수량
+    body: 동사 去 뒤에 一下가 오고 목적어 教室가 이어진다. 我先去一下教室가 된다.
+    why: 一下는 동사 뒤에서 ‘잠깐’의 뜻을 더한다.
+  - title: 답 고르기
+    body: c-a-b-d이므로 답은 ④이다.
+    why: 뒤의 然后再去와 先이 호응한다.
+pitfalls:
+  - 一下를 先 앞이나 我 앞에 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3431 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: J'ai un examen d'anglais cet après-midi. B: \\_\\_\\_\\_ ! Tu peux le réussir."
+  passage: 2026-june-l2-fr-6
+  passageOnly: true
+  choices:
+    - Enchanté
+    - Bon voyage
+    - Volontiers
+    - Bonne chance
+    - Bonne fête
+format: choice
+answer:
+  choice: 4
+  value: Bonne chance
+status: published
+difficulty: basic
+concepts:
+  - label: 대화의 인사말
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 오늘 오후에 영어 시험이 있어.
+
+  B: \_\_\_\_! 너는 합격할 수 있어.
+hint: A에게 오후에 무슨 일이 있는지 보고, 그런 사람에게 건네는 인사말을 견주어 보자.
+firstIdea: 뒤의 Tu peux le réussir가 격려이므로 빈칸도 같은 방향의 인사여야 한다.
+steps:
+  - title: 상황 파악
+    body: A는 오후에 영어 시험이 있고 B는 합격할 수 있다고 격려한다.
+    why: réussir un examen은 ‘시험에 합격하다’이다.
+  - title: 인사말 고르기
+    body: 시험을 앞둔 사람에게는 Bonne chance(행운을 빌어)를 쓴다. 답은 ④이다.
+    why: Bon voyage는 여행, Bonne fête는 기념일, Enchanté는 첫 만남의 인사이다.
+pitfalls:
+  - Bon으로 시작하는 인사말을 상황 구분 없이 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.549, 0.497, 0.6797 ]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은? [1점] A: Dépêchons-nous ! Le bus \\_\\_\\_\\_ dans 10 minutes. B: Déjà ? Je n'ai pas vu l'heure. Le temps \\_\\_\\_\\_ si vite !"
+  passage: 2026-june-l2-fr-3
+  passageOnly: true
+  choices:
+    - passe
+    - tient
+    - compte
+    - descend
+    - devient
+format: choice
+answer:
+  choice: 1
+  value: passe
+status: published
+difficulty: basic
+concepts:
+  - label: 기본 동사의 쓰임
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 서두르자! 버스가 10분 뒤에 \_\_\_\_.
+
+  B: 벌써? 시간 가는 줄 몰랐네. 시간이 참 빨리 \_\_\_\_!
+hint: 첫 문장의 주어는 버스, 둘째 문장의 주어는 시간이다. 두 주어에 모두 자연스러운 동사를 찾아보자.
+firstIdea: 빈칸이 둘이므로 한쪽에만 어울리는 동사는 지우고 두 문장에 모두 넣어 본다.
+steps:
+  - title: 두 문맥 정리
+    body: 서두르자는 말 뒤이므로 첫 빈칸은 버스가 곧 온다는 뜻, 둘째 빈칸은 시간이 빨리 간다는 뜻이다.
+    why: Dépêchons-nous와 si vite가 단서이다.
+  - title: 동사 고르기
+    body: passer는 ‘버스가 지나가다’와 ‘시간이 흐르다’에 모두 쓴다. 답은 ①이다.
+    why: 다른 동사는 두 문장을 함께 만족하지 못한다.
+pitfalls:
+  - 버스만 보고 descend를 고르면 시간이 주어인 둘째 문장이 성립하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

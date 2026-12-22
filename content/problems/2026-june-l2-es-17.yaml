@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-es
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.503, 0.7055, 0.908, 0.905 ]
+problem:
+  body: "대화에서 언급된 Eva의 일정이 아닌 것은? Ana: Eva, ¿qué vas a hacer mañana por la mañana? Eva: Pues, voy a dar un paseo en bicicleta. Después, limpio la casa y preparo la comida. Ana: ¿Y por la tarde? Eva: Voy a la cafetería para charlar con mis amigos. Luego, tengo que ir a la zapatería por unos zapatos."
+  passage: 2026-june-l2-es-17
+  passageOnly: true
+  choices:
+    - 러닝머신에서 달리는 그림
+    - 자전거를 타는 그림
+    - 바닥을 쓰는 그림
+    - 음식을 만드는 그림
+    - 신발을 신어 보는 그림
+format: choice
+answer:
+  choice: 1
+  value: 러닝머신에서 달리는 그림
+status: published
+difficulty: basic
+concepts:
+  - label: 하루 일정 파악
+    course2015: 스페인어Ⅰ
+translation: |-
+  아나: 에바, 내일 오전에 뭐 할 거야?
+
+  에바: 자전거를 타고 한 바퀴 돌 거야. 그다음 집을 청소하고 식사를 준비해.
+
+  아나: 오후에는?
+
+  에바: 친구들과 이야기하러 카페에 가. 그다음 신발을 사러 신발 가게에 가야 해.
+hint: Eva의 말에 나오는 동작을 순서대로 그림 하나씩에 지워 가며 맞춰 보자.
+firstIdea: 동사와 장소 낱말을 표시해 그림과 짝짓는다.
+steps:
+  - title: 일정 정리
+    body: 오전에는 자전거 타기, 청소, 식사 준비를 하고 오후에는 카페에서 친구와 이야기한 뒤 신발 가게에 간다.
+    why: dar un paseo en bicicleta, limpiar, preparar la comida, zapatería가 단서이다.
+  - title: 그림 대조
+    body: 실내 러닝머신에서 달리는 일은 말하지 않았다. 답은 ①이다.
+    why: 나머지 그림은 자전거, 청소, 요리, 신발 가게이다.
+pitfalls:
+  - dar un paseo en bicicleta는 야외에서 자전거를 타는 것이며 운동 기구 이용이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본(타일·개별)과 YAML의 본문·선택지(겹글자 포함)·정답(keys)을 대조하고, 해설 사실·힌트·첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

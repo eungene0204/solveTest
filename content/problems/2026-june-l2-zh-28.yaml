@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.3485, 0.908, 0.4894 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. 昨天我向他借了几本杂志。 b. 小王看到我, 就往我跑过来了。 c. 在前边向左拐, 走不远就到了。 d. 我去办公室, 往老师表示了感谢。
+  passage: 2026-june-l2-zh-28
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: hard
+concepts:
+  - label: 전치사 쓰임
+    course2015: 중국어Ⅰ
+hint: 각 문장에서 사람이나 방향을 이끄는 말을 표시하고, 그 뒤의 대상이 사람인지 장소·방위인지 확인하자.
+firstIdea: 向, 往이 각각 무엇 앞에 올 수 있는지 떠올려 네 문장을 점검한다.
+steps:
+  - title: a와 c
+    body: 向他借了几本杂志(그에게서 잡지를 빌리다)와 在前边向左拐(앞에서 왼쪽으로 돌다)는 바르다.
+    why: 向은 사람에게도 방향에도 쓴다.
+  - title: b와 d
+    body: 往我跑过来, 往老师表示感谢는 틀렸다. 朝(向)我跑过来, 向老师表示感谢라고 해야 한다.
+    why: 往은 뒤에 장소·방위어가 와야 하며 사람을 가리키는 대명사·호칭은 바로 올 수 없다.
+  - title: 답 고르기
+    body: 바른 것은 a, c이므로 답은 ②이다.
+    why: 往我这儿처럼 장소로 바꾸면 쓸 수 있다.
+pitfalls:
+  - 向과 往을 ‘~쪽으로’로 같이 외우면 b·d를 맞다고 보기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보기 전에 문제 크롭 축소본만 보고 다시 풀어 ②(a·c)를 얻었고, 이후 정답표와 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검. 往 설명 문장을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

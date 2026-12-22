@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6159, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 표현이 옳지 않은 것은? A: ⟪我打乒乓球打了一年了⟫(a), 可是⟪一点儿进步都没有⟫(b)。 B: 别着急, ⟪我有一个朋友会打乒乓球⟫(c), 而且打得很不错, ⟪我让他教你打球⟫(d)吧。 A: 太好了! ⟪我把他认识以后⟫(e), 要好好练习。"
+  passage: 2026-june-l2-zh-30
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 5
+  value: (e)
+status: published
+difficulty: hard
+concepts:
+  - label: 어법에 맞는 문장
+    course2015: 중국어Ⅰ
+hint: 다섯 밑줄마다 문장 구조(보어, 강조, 겸어, 把자문)를 나누고, 동사의 성격이 그 구조에 맞는지 확인하자.
+firstIdea: 밑줄마다 동사를 찾고, 그 동사가 지금 놓인 문장 틀에 쓸 수 있는 것인지 따져 본다.
+steps:
+  - title: a~d
+    body: 打了一年了(시량), 一点儿进步都没有(강조), 我有一个朋友会打乒乓球(겸어), 我让他教你打球(사역)는 모두 바르다.
+    why: 一点儿……都没有는 ‘조금도 없다’이다.
+  - title: e
+    body: 我把他认识以后는 틀렸다. 认识他以后라고 해야 한다.
+    why: 认识는 대상에 변화를 주는 처치 동작이 아니어서 把자문에 쓰지 않는다.
+  - title: 답 고르기
+    body: 답은 ⑤이다.
+    why: (e)만 구조가 어긋난다.
+pitfalls:
+  - (a)의 打了一年了처럼 了가 두 번 쓰인 문장은 지금까지 계속됨을 나타내는 바른 표현이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보기 전에 문제 크롭 축소본만 보고 다시 풀어 ⑤((e))를 얻었고, 이후 정답표와 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검. 첫 발상이 정답 문장(把자문)만 짚어 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2728 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: On peut rendre ce devoir à temps ? B: Oui, \\_\\_\\_\\_. On a à peu près fini."
+  passage: 2026-june-l2-fr-14
+  passageOnly: true
+  choices:
+    - tu as tort
+    - j'en suis sûr
+    - c'est difficile
+    - on laisse tomber
+    - on vient de commencer
+format: choice
+answer:
+  choice: 2
+  value: j'en suis sûr
+status: published
+difficulty: standard
+concepts:
+  - label: 확신을 나타내는 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 우리 이 과제를 제때 낼 수 있을까?
+
+  B: 응, \_\_\_\_. 거의 다 끝냈어.
+hint: Oui와 ‘거의 끝냈다’는 말이 함께 있을 때 B의 태도가 어떤지 정하자.
+firstIdea: 앞뒤가 모두 긍정이므로 선택지 중 흐름을 뒤집는 말을 먼저 지운다.
+steps:
+  - title: 상황 파악
+    body: 과제를 제때 낼 수 있느냐는 물음에 B는 그렇다고 하고 거의 다 했다고 덧붙인다.
+    why: à peu près는 ‘거의’이다.
+  - title: 표현 고르기
+    body: j'en suis sûr(확실해)가 알맞아 답은 ②이다.
+    why: on vient de commencer(막 시작했어)는 거의 끝냈다는 말과 모순된다.
+pitfalls:
+  - à peu près fini를 놓치면 c'est difficile이나 막 시작했다는 말을 고를 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

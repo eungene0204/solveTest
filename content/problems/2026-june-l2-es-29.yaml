@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-es
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.405, 0.908, 0.5983 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? A: Luisa, ¿conoces a Alonso? B: Sí, claro. Tiene (a) ____ bienes (b) ____ no sabe cuánto tiene. A: ¡Vaya! ¿Y todavía sigue trabajando? B: Sí, dice que no trabaja por dinero, sino porque le gusta."
+  passage: 2026-june-l2-es-29
+  passageOnly: true
+  choices:
+    - (a) tan (b) que
+    - (a) tan (b) como
+    - (a) tanto (b) que
+    - (a) tanto (b) como
+    - (a) tantos (b) que
+format: choice
+answer:
+  choice: 5
+  value: (a) tantos (b) que
+status: published
+difficulty: hard
+concepts:
+  - label: 비교와 결과 표현
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 루이사, 알론소 알아?
+
+  B: 응, 물론. 재산이 \_\_\_\_ 얼마나 가졌는지 \_\_\_\_ 몰라.
+
+  A: 와! 그런데 아직도 일해?
+
+  B: 응, 돈 때문이 아니라 좋아서 일한대.
+hint: 빈칸 (a) 뒤 낱말의 품사·성·수와, (b) 뒤의 절이 앞 내용과 어떤 관계인지 보자.
+firstIdea: ‘재산이 많다’와 ‘얼마인지 모른다’의 관계가 같은 정도 비교인지 결과인지 먼저 정한다.
+steps:
+  - title: 관계 판단
+    body: ‘재산이 아주 많아서 얼마인지 모른다’는 정도와 결과의 관계이다.
+    why: 결과절은 que로 잇는다.
+  - title: 형태 맞추기
+    body: 명사 bienes는 남성 복수이므로 tantos를 쓴다. tantos bienes que가 되어 답은 ⑤이다.
+    why: tan은 형용사·부사 앞에 쓰고, tanto는 명사 앞에서 성·수를 일치시킨다.
+pitfalls:
+  - tanto … como는 ‘~만큼’이라는 동등 비교이다.
+  - 명사 앞의 tanto를 복수형으로 바꾸지 않으면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data·해석을 보기 전에 public/passages 축소본만 보고 풀어 ⑤. 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본(타일·개별)과 YAML의 본문·선택지(겹글자 포함)·정답(keys)을 대조하고, 해설 사실·힌트·첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

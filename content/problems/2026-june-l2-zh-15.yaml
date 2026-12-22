@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.6321, 0.908, 0.905 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 빈칸 (a), (b)에 들어갈 말로 알맞은 것은? A: 咱们坐哪儿喝好呢? B: (a) , 坐外边吧。 A: (b) , 真不错! B: 是的, 咱们以后再来吧。"
+  passage: 2026-june-l2-zh-15
+  passageOnly: true
+  choices:
+    - (a) 里边没地方坐, (b) 咖啡也太难喝了
+    - (a) 冷得不想出去, (b) 这里真的好美啊
+    - (a) 今天天气非常好, (b) 喝着咖啡看风景
+    - (a) 那儿更安静一些, (b) 还是去别的店吧
+    - (a) 坐哪儿都差不多, (b) 这个地方没那么好
+format: choice
+answer:
+  choice: 3
+  value: (a) 今天天气非常好, (b) 喝着咖啡看风景
+status: published
+difficulty: standard
+concepts:
+  - label: 그림과 대화
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 우리 어디에 앉아서 마시는 게 좋을까?
+
+  B: (a), 밖에 앉자.
+
+  A: (b), 정말 좋다!
+
+  B: 그래, 다음에 또 오자.
+hint: 두 그림의 장소와 표정을 보고, (a)는 바깥에 앉자는 말의 이유, (b)는 真不错와 어울리는 말인지 따져 보자.
+firstIdea: 왼쪽은 카페 안에서 자리를 정하는 장면, 오른쪽은 밖에서 커피를 마시는 장면이다.
+steps:
+  - title: (a)
+    body: 坐外边吧의 이유로 今天天气非常好(오늘 날씨가 아주 좋다)가 자연스럽다.
+    why: 날씨가 추워 나가기 싫다면 밖에 앉자고 하지 않는다.
+  - title: (b)
+    body: 喝着咖啡看风景, 真不错!(커피를 마시며 풍경을 보니 참 좋다!)가 되어야 한다.
+    why: 그림에서 커피를 앞에 두고 풍경 속에 앉아 있고 뒷말이 ‘다음에 또 오자’이다.
+  - title: 답 고르기
+    body: 답은 ③이다.
+    why: 두 칸이 모두 맞는 것을 고른다.
+pitfalls:
+  - ②의 (b)는 어울려 보여도 (a)의 ‘추워서 나가기 싫다’가 坐外边吧와 모순이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

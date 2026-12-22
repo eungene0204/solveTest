@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-es
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3434 ]
+problem:
+  body: 밑줄 친 부분의 발음이 나머지 넷과 다른 것은? Mi ve(c)ino toma (z)umo de man(z)ana dos ve(c)es al día para (c)uidar su salud. (a) vecino의 c (b) zumo의 z (c) manzana의 z (d) veces의 c (e) cuidar의 c
+  passage: 2026-june-l2-es-1
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 5
+  value: (e)
+status: published
+difficulty: basic
+concepts:
+  - label: 자음의 발음
+    course2015: 스페인어Ⅰ
+translation: 내 이웃은 건강을 돌보려고 하루에 두 번 사과주스를 마신다.
+hint: 밑줄 친 글자 뒤에 어떤 모음이 오는지 하나씩 살펴보자.
+firstIdea: c와 z의 소리는 뒤따르는 모음에 따라 정해지는지부터 따진다.
+steps:
+  - title: 규칙 떠올리기
+    body: c는 e, i 앞에서와 a, o, u 앞에서의 소리가 다르고, z는 늘 한 가지 소리이다.
+    why: 스페인어의 c는 뒤 모음에 따라 소리가 갈린다.
+  - title: 다섯 곳에 적용
+    body: vecino, veces의 c와 zumo, manzana의 z는 [θ](중남미는 [s]) 소리이다. cuidar의 c는 u 앞이므로 [k] 소리이다. 답은 ⑤ (e)이다.
+    why: cui는 ‘꾸이’로 읽는다.
+pitfalls:
+  - cuidar에 i가 있다고 ci처럼 읽지 않는다. c 바로 뒤의 글자는 u이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본(타일·개별)과 YAML의 본문·선택지(겹글자 포함)·정답(keys)을 대조하고, 해설 사실·힌트·첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

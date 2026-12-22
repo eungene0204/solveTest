@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.478, 0.908, 0.7005 ]
+problem:
+  body: 빈칸에 들어갈 말로 알맞지 않은 것은? [1점] (세계 여러 명소와 여행자 그림) Léo \_\_\_\_ de faire le tour du monde.
+  passage: 2026-june-l2-fr-29
+  passageOnly: true
+  choices:
+    - rêve
+    - décide
+    - essaie
+    - accepte
+    - réfléchit
+format: choice
+answer:
+  choice: 5
+  value: réfléchit
+status: published
+difficulty: hard
+concepts:
+  - label: 동사와 전치사
+    course2015: 프랑스어Ⅰ
+translation: Léo는 세계 일주를 하는 것을 \_\_\_\_.
+hint: 빈칸 뒤에 de + 동사원형이 온다. 각 동사가 원형 앞에 어떤 전치사를 요구하는지 확인하자.
+firstIdea: 뜻이 모두 그럴듯하므로 뜻이 아니라 동사의 보어 구조로 가려야 한다.
+steps:
+  - title: de를 쓰는 동사
+    body: rêver de, décider de, essayer de, accepter de는 모두 ‘de + 원형’을 쓴다.
+    why: 각각 꿈꾸다, 결정하다, 시도하다, 받아들이다이다.
+  - title: 남는 동사
+    body: réfléchir는 ‘à + 명사·원형’(깊이 생각하다)을 쓰므로 답은 ⑤이다.
+    why: réfléchir de faire는 성립하지 않는다.
+pitfalls:
+  - ‘생각해 보다’라는 우리말만 보고 전치사를 확인하지 않기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src·data·해석을 보기 전에 public/passages 축소본만 보고 풀어 ⑤ 도출. 이후 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

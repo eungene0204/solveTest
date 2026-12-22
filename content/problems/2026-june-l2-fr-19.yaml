@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.2753, 0.497, 0.4792 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (식당에서 주문받는 그림) A: Bonsoir, vous avez choisi ? B: Oui, je prends un steak frites. A: D'accord. Et \\_\\_\\_\\_ ? B: Je voudrais un verre de vin, s'il vous plaît."
+  passage: 2026-june-l2-fr-19
+  passageOnly: true
+  choices:
+    - l'addition
+    - c'est votre tour
+    - comme boisson
+    - c'était comment
+    - quel était le repas
+format: choice
+answer:
+  choice: 3
+  value: comme boisson
+status: published
+difficulty: standard
+concepts:
+  - label: 식당에서의 주문
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 안녕하세요, 고르셨나요?
+
+  B: 네, 스테이크와 감자튀김으로 할게요.
+
+  A: 알겠습니다. 그리고 \_\_\_\_?
+
+  B: 포도주 한 잔 주세요.
+hint: B가 마지막에 주문한 것이 음식의 어느 갈래인지 보고, 그것을 묻는 말을 찾자.
+firstIdea: 앞에서 요리를 주문했고 Et로 이어지므로 다음 주문 항목을 묻는 차례이다.
+steps:
+  - title: 대답 확인
+    body: B는 포도주 한 잔을 달라고 한다.
+    why: un verre de vin은 마실 것이다.
+  - title: 질문 고르기
+    body: Et comme boisson?(음료는요?)이 알맞아 답은 ③이다.
+    why: comme + 명사는 ‘~로는’의 뜻이다.
+pitfalls:
+  - c'était comment?은 다 먹은 뒤 맛이 어땠는지 묻는 말이라 주문 단계에 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.4307, 0.908, 0.6311 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? [1점] A: 你好! 这双鞋是昨天买的, 可以换吗? B: 有什么问题? A: 这是妈妈给我买的, \\_\\_\\_\\_, 所以想换一双。 B: 行, 我给你换。"
+  passage: 2026-june-l2-zh-14
+  passageOnly: true
+  choices:
+    - 鞋不大也不小
+    - 鞋不怎么合适
+    - 鞋的颜色不好看
+    - 鞋穿着很不舒服
+    - 鞋的样子不太漂亮
+format: choice
+answer:
+  choice: 1
+  value: 鞋不大也不小
+status: published
+difficulty: basic
+concepts:
+  - label: 물건 교환 대화
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 안녕하세요! 이 신발은 어제 산 건데 바꿀 수 있나요?
+
+  B: 무슨 문제가 있나요?
+
+  A: 엄마가 사 주신 건데 \_\_\_\_, 그래서 다른 것으로 바꾸고 싶어요.
+
+  B: 네, 바꿔 드릴게요.
+hint: 所以想换一双이라는 결론의 이유가 될 수 있는지 선택지를 하나씩 넣어 보자.
+firstIdea: 빈칸은 신발을 바꾸려는 까닭이다.
+steps:
+  - title: 상황 파악
+    body: 어제 산 신발을 다른 것으로 바꿔 달라고 하고 있다.
+    why: 所以想换一双이 결론이다.
+  - title: 선택지 대조
+    body: 不怎么合适(별로 안 맞다), 颜色不好看, 穿着很不舒服, 样子不太漂亮은 모두 바꿀 이유가 된다. 鞋不大也不小은 ‘크지도 작지도 않다’로 잘 맞는다는 말이다.
+    why: 不A也不B는 알맞다는 뜻이다.
+  - title: 답 고르기
+    body: 바꿀 이유가 되지 않는 ①이 답이다.
+    why: ‘않은 것’을 고르는 문제다.
+pitfalls:
+  - 不大也不小의 不 때문에 불만처럼 읽기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

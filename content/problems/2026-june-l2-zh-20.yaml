@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3014 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 我的手机怎么不见了呢? B: 你想想最后一次用手机是在哪儿。 A: 我想不起来了, 借我用一用你的手机, 好吗? B: 给, \\_\\_\\_\\_, 看看有没有人接。"
+  passage: 2026-june-l2-zh-20
+  passageOnly: true
+  choices:
+    - 你打错电话了
+    - 手机突然坏了
+    - 你赶快打个电话吧
+    - 可惜我忘带手机了
+    - 我的手机没办法借给你
+format: choice
+answer:
+  choice: 3
+  value: 你赶快打个电话吧
+status: published
+difficulty: basic
+concepts:
+  - label: 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 내 휴대전화가 왜 안 보이지?
+
+  B: 마지막으로 어디에서 썼는지 생각해 봐.
+
+  A: 생각이 안 나. 네 휴대전화 좀 빌려줄래?
+
+  B: 자, \_\_\_\_, 누가 받는지 보자.
+hint: B가 给라고 하며 무엇을 건네는지, 뒤의 看看有没有人接가 무엇을 확인하려는 말인지 살펴보자.
+firstIdea: 앞에서 A가 부탁한 것과 빈칸 뒤 接의 대상을 연결한다.
+steps:
+  - title: 상황 파악
+    body: A는 휴대전화를 잃어버려 B의 것을 빌려 달라고 한다.
+    why: 借我用一用은 ‘좀 쓰게 빌려줘’이다.
+  - title: 빈칸
+    body: 给는 건네줄 때 하는 말이고, 누가 받는지 보자는 뒷말로 보아 你赶快打个电话吧(얼른 전화해 봐)가 알맞다.
+    why: 接는 ‘(전화를) 받다’이다.
+  - title: 답 고르기
+    body: 답은 ③이다.
+    why: 빌려주지 못한다는 말은 给와 맞지 않는다.
+pitfalls:
+  - ④ 忘带手机了는 给와 함께 쓸 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 대조해 문항 범위·발문·선택지·정답을 확인하고, 해설의 사실·힌트 노출·함정 서술과 해석의 정답 노출을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

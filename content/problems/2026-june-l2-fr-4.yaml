@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6807, 0.497, 0.8113 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: J'ai fait une nuit \\_\\_\\_\\_ hier. J'ai étudié toute la nuit. B: Mon pauvre, tu dois être fatigué !"
+  passage: 2026-june-l2-fr-4
+  passageOnly: true
+  choices:
+    - grise
+    - polie
+    - rouge
+    - légère
+    - blanche
+format: choice
+answer:
+  choice: 5
+  value: blanche
+status: published
+difficulty: basic
+concepts:
+  - label: 색이 들어간 관용 표현
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 나 어제 \_\_\_\_ 밤을 보냈어. 밤새 공부했거든.
+
+  B: 저런, 피곤하겠다!
+hint: 뒤의 ‘밤새 공부했다’는 말이 어떤 밤을 보냈다는 뜻인지 생각하고, nuit와 함께 굳어진 표현을 떠올려 보자.
+firstIdea: 둘째 문장이 첫 문장을 풀어 말하므로 ‘잠을 자지 않은 밤’을 나타내는 형용사가 필요하다.
+steps:
+  - title: 문맥 파악
+    body: A는 밤새 공부했고 B는 피곤하겠다고 위로한다.
+    why: 빈칸은 잠을 못 잔 밤을 가리킨다.
+  - title: 관용 표현
+    body: une nuit blanche는 ‘뜬눈으로 새운 밤’이다. 답은 ⑤이다.
+    why: 프랑스어에서는 밤샘을 색으로 비유해 이렇게 말한다.
+pitfalls:
+  - grise나 rouge처럼 색을 뜻하는 다른 말은 nuit와 이런 뜻으로 굳어져 있지 않다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

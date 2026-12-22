@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.4873, 0.497, 0.635 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? A: Je crois qu'il y a trop de bruit dans ce quartier. B: \\_\\_\\_\\_. On n'est plus tranquille ici."
+  passage: 2026-june-l2-fr-12
+  passageOnly: true
+  choices:
+    - Tout à fait
+    - Tu as raison
+    - Je pense comme toi
+    - Ce n'est pas vrai
+    - C'est aussi mon avis
+format: choice
+answer:
+  choice: 4
+  value: Ce n'est pas vrai
+status: published
+difficulty: standard
+concepts:
+  - label: 의견에 대한 동의 표현
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 이 동네는 너무 시끄러운 것 같아.
+
+  B: \_\_\_\_. 여기는 이제 조용하지 않아.
+hint: 뒤 문장에서 B의 생각이 A와 같은 방향인지 먼저 정하고, 그 태도와 어긋나는 표현을 찾자.
+firstIdea: ‘알맞지 않은 것’이므로 선택지를 동의와 반대로 나누어 본다.
+steps:
+  - title: B의 태도
+    body: B는 여기는 이제 조용하지 않다고 하여 A의 말에 공감한다.
+    why: On n'est plus tranquille가 소음이 많다는 말과 같은 뜻이다.
+  - title: 선택지 분류
+    body: Tout à fait, Tu as raison, Je pense comme toi, C'est aussi mon avis는 동의이고 Ce n'est pas vrai만 반대이므로 답은 ④이다.
+    why: 뒤 문장과 모순된다.
+pitfalls:
+  - 발문의 ‘알맞지 않은’을 놓치면 동의 표현을 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

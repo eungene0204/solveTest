@@ -1,0 +1,79 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.503, 0.6014, 0.908, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? (Au magasin) A: Excusez-moi. \\_\\_\\_\\_ ? B: Oui, bien sûr. \\_\\_\\_\\_ ? A: Du 38. B: Attendez. Je vais vous en chercher une. (Un peu plus tard) A: Elle me plaît beaucoup. \\_\\_\\_\\_ ? B: 20 euros. A: O.K., je la prends. <보기> a. Ça coûte combien b. Vous faites du combien c. Je peux essayer cette jupe"
+  passage: 2026-june-l2-fr-17
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-c-a
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 5
+  value: c-b-a
+status: published
+difficulty: hard
+concepts:
+  - label: 가게에서의 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  (가게에서)
+
+  A: 실례합니다. \_\_\_\_?
+
+  B: 네, 물론이죠. \_\_\_\_?
+
+  A: 38이요.
+
+  B: 잠깐만요. 하나 찾아다 드릴게요.
+
+  (잠시 뒤)
+
+  A: 아주 마음에 들어요. \_\_\_\_?
+
+  B: 20유로입니다.
+
+  A: 좋아요, 그걸로 할게요.
+hint: 각 빈칸 바로 뒤의 대답(Oui, bien sûr / Du 38 / 20 euros)이 어떤 물음에 대한 것인지 하나씩 맞춰 보자.
+firstIdea: 빈칸의 대답이 허락, 치수, 가격으로 다르므로 대답부터 거꾸로 읽는다.
+steps:
+  - title: 첫 빈칸
+    body: Oui, bien sûr는 부탁을 허락하는 말이므로 입어 봐도 되느냐는 c가 온다.
+    why: 의문사 물음에는 oui로 답하지 않는다.
+  - title: 둘째·셋째 빈칸
+    body: Du 38은 치수를 묻는 b에, 20 euros는 값을 묻는 a에 대한 대답이다.
+    why: Vous faites du combien?은 옷·신발 치수를 묻는 말이다.
+  - title: 순서 정하기
+    body: c - b - a이므로 답은 ⑤이다.
+    why: 대화는 입어 보기 → 치수 → 가격의 순서이다.
+pitfalls:
+  - combien이 든 a와 b를 뒤바꾸기 쉽다. faire du + 숫자는 치수, coûter는 가격이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src·data·해석을 보기 전에 public/passages 축소본만 보고 풀어 ⑤ 도출. 이후 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지(겹글자 포함)·정답·해설 사실·힌트와 해석의 정답 노출·함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
