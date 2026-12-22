@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3912 ]
+problem:
+  body: 그림은 교사의 수업 장면이다. 이에 대한 옳은 설명만을 <보기>에서 고른 것은? (단, 물가 수준은 GDP 디플레이터로 측정함.) [3점] 갑국 t년~t+2년 명목 GDP는 계속 감소, 실질 GDP는 계속 증가하며 t+1년에 두 값이 같다. t년은 명목이 크고 t+2년은 실질이 크다. <보기> ㄱ. t년의 물가 수준은 기준 연도보다 낮다. ㄴ. t＋1년의 GDP 디플레이터는 100이다. ㄷ. t＋1년의 전년 대비 경제 성장률은 음(-)의 값을 갖는다. ㄹ. t＋2년의 전년 대비 물가 상승률은 음(-)의 값을 갖는다.
+  passage: 2026-june-soc-econ-16
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄹ
+status: published
+difficulty: standard
+concepts:
+  - label: GDP와 물가
+    course2015: 경제
+hint: 해마다 명목 GDP와 실질 GDP 중 어느 쪽이 큰지, 각각 어느 방향으로 바뀌는지 살펴보자.
+firstIdea: GDP 디플레이터 = (명목 GDP ÷ 실질 GDP) × 100이므로 두 선의 상하 관계로 100과의 크기를 정한다.
+steps:
+  - title: 디플레이터 비교
+    body: t년은 명목이 실질보다 커서 100보다 크고, t+1년은 두 값이 같아 100, t+2년은 명목이 작아 100보다 작다.
+    why: 기준 연도의 디플레이터는 100이다. 그래서 ㄱ은 틀리고 ㄴ은 옳다.
+  - title: 성장률과 상승률
+    body: 실질 GDP는 계속 늘어 경제 성장률은 양(+)이다. 디플레이터는 100에서 100 미만으로 내려 t+2년 물가 상승률은 음(-)이다. 답은 ④(ㄴ, ㄹ)이다.
+    why: 경제 성장률은 실질 GDP의 변화율로 잰다.
+pitfalls:
+  - 명목 GDP의 감소를 마이너스 성장으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(크롭 5장)과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 계산, 힌트·개념 라벨 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

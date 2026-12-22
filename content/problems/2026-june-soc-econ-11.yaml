@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 11
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3978 ]
+problem:
+  body: 다음 자료에 대한 분석으로 옳은 것은? [3점] X재 생산자에게 1개당 2달러의 조세 부과. A(40개, 6달러)는 수요 곡선과 S1, B(50개, 5달러)는 수요 곡선과 S2의 교점이며 S1이 S2보다 위에 있다.
+  passage: 2026-june-soc-econ-11
+  passageOnly: true
+  choices:
+    - 조세 부과 후의 균형점은 B이다.
+    - 조세 부과로 인해 시장 가격은 2달러 상승한다.
+    - 조세 부과로 인해 소비자 잉여는 증가한다.
+    - 조세 부과 전과 후의 생산자 잉여는 같다.
+    - 정부의 조세 수입은 80달러이다.
+format: choice
+answer:
+  choice: 5
+  value: 정부의 조세 수입은 80달러이다.
+status: published
+difficulty: standard
+concepts:
+  - label: 조세 부과의 효과
+    course2015: 경제
+hint: 생산자에게 세금을 매기면 공급 곡선이 어느 쪽으로 옮겨 가는지 확인하고, 전후의 가격과 거래량을 읽어 보자.
+firstIdea: 세금이 생산 비용에 미치는 영향으로 두 공급 곡선의 전후를 정한 뒤 각 균형점을 읽는다.
+steps:
+  - title: 전후 판별
+    body: 조세는 공급을 줄이므로 $S_2$가 부과 전, $S_1$이 부과 후이다. 균형은 B(50개, 5달러)에서 A(40개, 6달러)로 바뀐다.
+    why: 가격은 1달러만 올라 조세 2달러를 소비자와 생산자가 나누어 부담한다.
+  - title: 조세 수입
+    body: 세금은 1개당 2달러, 거래량은 40개이므로 $2\times40=80$달러이다. 답은 ⑤이다.
+    why: 조세 수입은 부과 후 거래량에 매겨진다. 가격이 오르고 거래량이 줄어 소비자 잉여는 감소하고, 생산자가 실제로 받는 가격도 5달러에서 4달러로 낮아져 생산자 잉여 역시 감소한다.
+pitfalls:
+  - 조세 수입을 부과 전 거래량 50개로 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(크롭 5장)과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 계산, 힌트·개념 라벨 노출, 함정 서술을 점검. 풀이에서 빠진 선택지 판정 근거 한 문장을 보강해 재생성.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-culture
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.4196, 0.497, 0.6807 ]
+problem:
+  body: 다음 자료에 대한 분석으로 옳은 것은? [3점] (A～C는 상층, 중층, 하층 중 하나. A에서 B, A에서 C로의 수직 이동 방향은 같고, 상승 이동으로 B에 진입할 수 없다. t년 A:B:C=1:6:3. t+50년 A 30%, B 50%, C 20%. t+100년 A 20%, B 30%, C 50%.)
+  passage: 2026-june-soc-culture-12
+  passageOnly: true
+  choices:
+    - t년에 중층 인구 비율은 하층 인구 비율의 2배이다.
+    - t+50년의 계층 구조는 피라미드형이다.
+    - 상층 인구 대비 하층 인구의 비는 t년보다 t+100년이 작다.
+    - t년은 폐쇄적 계층 구조, t+100년은 개방적 계층 구조이다.
+    - t+100년에 비해 t+50년의 계층 구조가 사회 안정에 유리하다.
+format: choice
+answer:
+  choice: 3
+  value: 상층 인구 대비 하층 인구의 비는 t년보다 t+100년이 작다.
+status: published
+difficulty: hard
+concepts:
+  - label: 계층 구조와 사회 이동
+    course2015: 사회·문화
+hint: 두 이동 조건에서 먼저 어느 기호가 맨 아래 계층인지 정하고, 남은 두 기호의 위치를 따져 보자.
+firstIdea: 상승 이동으로 들어갈 수 없는 계층과, 다른 두 계층으로의 이동 방향이 같은 계층을 찾아 기호를 정한 뒤 시점별 표를 만든다.
+steps:
+  - title: 계층 확정
+    body: 상승 이동으로 진입할 수 없는 B는 하층이다. A에서 B, C로 가는 방향이 같으므로 A는 상층이고 C는 중층이다.
+    why: A가 중층이면 두 이동 방향이 서로 반대가 된다.
+  - title: 비율 정리
+    body: 상층·중층·하층 순으로 t년 10·30·60%, t+50년 30·20·50%, t+100년 20·50·30%이다.
+    why: 기호를 계층 순서로 다시 배열한다.
+  - title: 선택지 판정
+    body: 상층 대비 하층의 비는 t년 6, t+100년 1.5이므로 t+100년이 작다. 답은 ③이다.
+    why: t+100년은 중층이 가장 많은 다이아몬드형이며, 비율만으로 개방·폐쇄 여부는 알 수 없다.
+pitfalls:
+  - 그래프의 위아래 순서 A·B·C를 그대로 상·중·하로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 사회·문화 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 축소본만 보고 풀어 ③. 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 풀이의 사실·계산, 힌트 노출, 함정 서술을 점검. 계층 확정과 시점별 비율, 상층 대비 하층 비(6, 1.5)를 다시 계산.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

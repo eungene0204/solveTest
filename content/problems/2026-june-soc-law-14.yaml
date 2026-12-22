@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-law
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3462 ]
+problem:
+  body: 다음 사례에 대한 법적 판단으로 옳은 것은? [3점]
+  passage: 2026-june-soc-law-14
+  passageOnly: true
+  choices:
+    - ㉠ 이후 갑에 대한 법관의 구속 전 피의자 심문은 갑의 신청을 전제로 한다.
+    - ㉡ 이후 갑의 범죄 사실에 대한 입증 책임은 법관에게 있다.
+    - ㉡ 이후 갑은 구속 상태를 벗어나기 위해 구속 적부 심사를 청구할 수 없다.
+    - ㉢은 교정 시설에 수용하나 정해진 노역을 부과하지 않는 형벌이다.
+    - ㉣ 이후 갑은 보석을 통해 형기 만료 전에 석방될 수 있다.
+format: choice
+answer:
+  choice: 3
+  value: ㉡ 이후 갑은 구속 상태를 벗어나기 위해 구속 적부 심사를 청구할 수 없다.
+status: published
+difficulty: standard
+concepts:
+  - label: 형사 절차
+    course2015: 정치와 법
+hint: ㉠∼㉣이 수사, 기소, 판결 중 어느 단계인지 순서대로 놓고 각 단계에서 가능한 제도를 확인해 보자.
+firstIdea: 피의자와 피고인의 지위가 바뀌는 시점과 판결이 확정되는 시점을 기준으로 삼는다.
+steps:
+  - title: 단계 구분
+    body: ㉠은 구속 영장 청구, ㉡은 공소 제기, ㉢은 징역형 선고, ㉣은 판결 확정이다.
+    why: 기소로 피의자는 피고인이 된다.
+  - title: 선택지 판정
+    body: 구속 적부 심사는 피의자 단계에서 청구하는 제도이므로 기소 이후에는 청구할 수 없다. 답은 ③이다.
+    why: 구속 전 피의자 심문은 신청이 필요 없고, 입증 책임은 검사에게 있다. 징역은 노역이 부과되며, 보석은 판결 확정 전 피고인이 대상이다.
+pitfalls:
+  - 구속 적부 심사(기소 전)와 보석(기소 후), 가석방(확정 후)을 시점으로 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 정치와 법 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 일치), 사실·계산, 힌트 노출, 함정 서술 확인. 선택지의 ㉠∼㉣ 뒤 띄어쓰기 복원.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

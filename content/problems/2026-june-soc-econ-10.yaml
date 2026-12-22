@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.5323, 0.908, 0.905 ]
+problem:
+  body: 다음 자료에 대한 분석으로 옳은 것은? 무역 전 국내 수요 곡선은 (0개, 200달러)와 (20개, 0달러)를, 국내 공급 곡선은 (0개, 0달러)와 (20개, 200달러)를 잇는 직선. t기 국제 가격 40달러로 수입. t+1기 국내 생산량을 두 배로 늘리기 위해 관세 부과. t+2기 관세 유지, 모든 가격에서 수요량 4개 증가.
+  passage: 2026-june-soc-econ-10
+  passageOnly: true
+  choices:
+    - t기 국내 소비량은 10개이다.
+    - t＋1기에 부과한 관세는 X재 1개당 20달러이다.
+    - t＋1기 수입량은 t기보다 8개 적다.
+    - t＋2기 관세 수입은 t＋1기와 같다.
+    - t＋2기 국내 생산자의 판매 수입은 t＋1기보다 크다.
+format: choice
+answer:
+  choice: 3
+  value: t＋1기 수입량은 t기보다 8개 적다.
+status: published
+difficulty: hard
+concepts:
+  - label: 무역과 관세
+    course2015: 경제
+hint: 시기마다 국내 가격을 먼저 정한 뒤 그 가격에서의 국내 생산량, 소비량, 수입량을 차례로 읽어 보자.
+firstIdea: 관세 목적이 ‘생산량 두 배’이므로 t기 생산량을 구하고, 두 배가 되는 공급 곡선 위의 가격에서 관세액을 역산한다.
+steps:
+  - title: t기
+    body: 가격 40달러에서 국내 생산 4개, 소비 16개, 수입 12개이다.
+    why: 자유 무역에서 국내 가격은 국제 가격과 같다.
+  - title: t+1기
+    body: 생산 8개가 되려면 가격이 80달러여야 하므로 관세는 40달러이다. 소비 12개, 수입 4개로 t기보다 8개 적다. 답은 ③이다.
+    why: 관세는 국내 가격을 관세액만큼 올린다.
+  - title: t+2기 확인
+    body: 수요가 4개 늘어도 가격은 80달러여서 생산은 8개, 수입은 8개이다. 관세 수입은 늘고 국내 생산자의 판매 수입은 같다.
+    why: 국제 가격과 관세가 그대로면 수요 증가는 수입량 증가로만 나타난다.
+pitfalls:
+  - 수요가 늘었다고 국내 가격과 국내 생산량까지 오른다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·data를 보기 전에 public/passages 크롭 축소본(긴 변 1000px)만 보고 계산해 풀었고, 이후 대조에서 저장된 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(크롭 5장)과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 계산, 힌트·개념 라벨 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

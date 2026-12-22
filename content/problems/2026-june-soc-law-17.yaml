@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-law
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3584 ]
+problem:
+  body: 다음 사례에 대한 법적 판단으로 옳은 것은?
+  passage: 2026-june-soc-law-17
+  passageOnly: true
+  choices:
+    - 갑과 을의 이혼은 행정 기관에 이혼 신고를 함으로써 효력이 발생하였다.
+    - 정의 사망으로 C는 정의 상속인이 된다.
+    - 정의 사망 당시 갑, 을과 A 사이에 친자 관계가 있다.
+    - B의 출생 당시 A와 B는 친족이 아니다.
+    - C의 출생 당시 병과 정은 친족이다.
+format: choice
+answer:
+  choice: 3
+  value: 정의 사망 당시 갑, 을과 A 사이에 친자 관계가 있다.
+status: published
+difficulty: hard
+concepts:
+  - label: 친족과 상속
+    course2015: 정치와 법
+hint: 혼인, 인지, 입양이 일어난 순서대로 가족 관계도를 그려 보자.
+firstIdea: 선택지마다 ‘언제를 기준으로 하는지’를 확인하고, 그 시점까지의 사건만 관계도에 반영한다.
+steps:
+  - title: 관계 정리
+    body: A는 갑과 을의 자녀, B는 갑과 병의 자녀이다. 병은 A를 일반 입양했고, 갑은 C를 친양자로 입양했다. C는 정이 인지하지 않아 정과 법률상 친자 관계가 없다.
+    why: 혼인 외의 자녀와 생부는 인지가 있어야 친자 관계가 생긴다.
+  - title: 선택지 판정
+    body: 일반 입양은 친생 부모와의 친자 관계를 유지하므로 정의 사망 당시에도 갑, 을과 A 사이에 친자 관계가 있다. 답은 ③이다.
+    why: 재판상 이혼은 판결 확정으로 효력이 생긴다. C는 정의 상속인이 아니고, A와 B는 아버지나 어머니 한쪽을 함께하는 혈족이며, 혼인 신고가 없는 병과 정은 친족이 아니다.
+pitfalls:
+  - 친양자 입양과 달리 일반 양자는 친생 부모와의 관계가 끊어지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 정치와 법 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "YAML·정답표·해설을 보기 전에 public/passages 축소본만 보고 풀이: ③. A는 일반 입양이라 친생 부모 갑·을과 친자 관계 유지. 이후 정답표 값과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 축소본과 YAML·.src를 대조해 크롭 범위, 발문·선택지·정답(정답표 일치), 사실·계산, 힌트 노출, 함정 서술 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

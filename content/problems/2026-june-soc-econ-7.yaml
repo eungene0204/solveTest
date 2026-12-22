@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3868, 0.497, 0.6424 ]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은? X재 균형 가격 3달러. ㉠가격 하한선 5달러 설정 후 ㉡수요량과 공급량 간 6만 개의 차이 발생. 가격(달러)별 시장 공급량(만 개): 1→1, 2→3, 3→5, 4→7, 5→9, 6→11. 수요와 공급 곡선은 직선이다."
+  passage: 2026-june-soc-econ-7
+  passageOnly: true
+  choices:
+    - ㉠은 최고 가격제이다.
+    - ㉡은 초과 수요에 해당한다.
+    - ㉠ 시행으로 인해 총잉여는 감소한다.
+    - ㉠ 시행으로 인해 시장 거래량은 4만 개 증가한다.
+    - ㉠ 시행으로 인해 판매 수입은 10만 달러 증가한다.
+format: choice
+answer:
+  choice: 3
+  value: ㉠ 시행으로 인해 총잉여는 감소한다.
+status: published
+difficulty: hard
+concepts:
+  - label: 가격 규제
+    course2015: 경제
+hint: 정책 가격에서의 공급량과 수량 차이로 그 가격의 수요량을 구하고, 정책 전 균형과 견주어 보자.
+firstIdea: 표에서 공급량을 읽고 ‘6만 개 차이’로 5달러의 수요량을 정하면, 균형점과 이어 직선 수요 곡선을 얻는다.
+steps:
+  - title: 수요량 구하기
+    body: 균형 가격 3달러의 거래량은 5만 개이다. 5달러에서 공급량은 9만 개이고 하한 가격이 균형보다 높아 초과 공급이므로 수요량은 $9-6=3$만 개이다.
+    why: 수요 법칙에 따라 가격이 오르면 수요량이 줄어든다.
+  - title: 정책 효과
+    body: 거래량은 5만 개에서 3만 개로 줄고, 판매 수입은 $3\times5=15$만 달러에서 $5\times3=15$만 달러로 같다.
+    why: 최저 가격제에서 거래량은 수요량이 정한다.
+  - title: 선택지 판정
+    body: 거래량이 균형 수준보다 줄어 총잉여가 감소하므로 답은 ③이다.
+    why: 균형 거래에서 총잉여가 가장 크다.
+pitfalls:
+  - 정책 후 거래량을 공급량 9만 개로 잡으면 거래량과 판매 수입이 늘었다고 잘못 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·data를 보기 전에 public/passages 크롭 축소본(긴 변 1000px)만 보고 계산해 풀었고, 이후 대조에서 저장된 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(크롭 5장)과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 계산, 힌트·개념 라벨 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

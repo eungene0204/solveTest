@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4849 ]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은? 갑국·을국은 직선인 생산 가능 곡선. 갑국은 교역 전 노동을 반씩 투입, 교역 후 X재에 특화. 갑국 소비량(X, Y): 교역 전 40, 80. 교역 후 60, 100."
+  passage: 2026-june-soc-econ-19
+  passageOnly: true
+  choices:
+    - 갑국의 X재 최대 생산 가능량은 160개이다.
+    - 갑국의 X재 1개 생산의 기회비용은 Y재 2개이다.
+    - 을국의 Y재 1개 생산의 기회비용은 X재 1/5개보다 크다.
+    - 양국 간 X재와 Y재의 교환 비율은 3:5이다.
+    - 교역 후 을국의 Y재 1개 소비의 기회비용은 교역 전에 비해 감소한다.
+format: choice
+answer:
+  choice: 2
+  value: 갑국의 X재 1개 생산의 기회비용은 Y재 2개이다.
+status: published
+difficulty: hard
+concepts:
+  - label: 비교 우위와 무역 이익
+    course2015: 경제
+hint: 갑국이 노동을 절반씩 쓸 때의 생산량에서 생산 가능 곡선을 구하고, 특화 뒤 소비량과 견주어 교환 비율을 찾아 보자.
+firstIdea: 직선 생산 가능 곡선에서 노동 절반의 생산량은 최대 생산량의 절반이므로 갑의 최대 생산량이 바로 나온다.
+steps:
+  - title: 갑국 생산 가능량
+    body: 교역 전 X 40, Y 80이므로 최대 생산량은 X 80개, Y 160개이다. X재 1개의 기회비용은 Y재 2개이다. 답은 ②이다.
+    why: 교역 전에는 생산량과 소비량이 같다.
+  - title: 교환 비율
+    body: X 80개를 생산해 60개 소비하면 20개를 수출하고 Y 100개를 수입한다. 교환 비율은 X:Y=1:5이다.
+    why: 특화국의 생산량에서 소비량을 빼면 수출량이다.
+  - title: 을국 확인
+    body: 을은 Y재에 특화하므로 Y재 1개의 기회비용은 X재 $\frac15$개보다 작다. 교역 후 Y재 1개 소비의 기회비용은 X재 $\frac15$개로 커진다.
+    why: 을이 이득을 보려면 교환 비율이 자국 기회비용보다 유리해야 한다.
+pitfalls:
+  - 갑의 교역 전 소비량을 최대 생산량으로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·data를 보기 전에 public/passages 크롭 축소본(긴 변 1000px)만 보고 계산해 풀었고, 이후 대조에서 저장된 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(크롭 5장)과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 계산, 힌트·개념 라벨 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

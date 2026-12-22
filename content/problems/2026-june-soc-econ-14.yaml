@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.5003 ]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은? [3점] 갑국: A기업(X재), B기업(Y재). 을국: C기업(Z재). X재는 노동만으로 생산되어 Y재·Z재의 중간재로 전량 사용. 판매 수입/임금/이윤(억 달러): A ㉠/50/㉡, B 100/60/20, C 80/30/10. 교역은 양국 간에만 이루어진다."
+  passage: 2026-june-soc-econ-14
+  passageOnly: true
+  choices:
+    - ㉠은 ‘90’이다.
+    - ㉡은 ‘30’이다.
+    - B기업의 중간재 구입 비용은 80억 달러이다.
+    - 을국의 순수출은 40억 달러이다.
+    - 갑국의 GDP는 을국보다 100억 달러 크다.
+format: choice
+answer:
+  choice: 5
+  value: 갑국의 GDP는 을국보다 100억 달러 크다.
+status: published
+difficulty: hard
+concepts:
+  - label: 국내 총생산
+    course2015: 경제
+hint: 각 기업의 판매 수입이 임금, 이윤, 중간재 구입비로 어떻게 나뉘는지 따져 보고, 국경을 넘는 거래가 무엇인지 확인하자.
+firstIdea: X재만 중간재이고 노동만으로 만들어지므로, B와 C의 판매 수입에서 임금과 이윤을 빼면 X재 구입액이 나온다.
+steps:
+  - title: 중간재 구입액
+    body: B기업은 $100-60-20=20$, C기업은 $80-30-10=40$억 달러의 X재를 산다.
+    why: 부가 가치는 임금과 이윤의 합이고 나머지가 중간재 비용이다.
+  - title: A기업 채우기
+    body: A의 판매 수입 ㉠은 $20+40=60$이고, ㉡은 $60-50=10$이다.
+    why: X재는 전량 Y재와 Z재의 중간재로 쓰인다.
+  - title: GDP와 순수출
+    body: 갑국 GDP는 $60+80=140$, 을국 GDP는 $40$억 달러로 차이가 100억 달러이다. 답은 ⑤이다. 을국은 X재 40억 달러를 수입하고 수출은 없어 순수출이 $-40$억 달러이다.
+    why: GDP는 국내에서 생긴 부가 가치의 합이다. Y재, Z재는 생산국에서 소비된다.
+pitfalls:
+  - 갑국이 수출한 X재를 을국의 GDP나 수출로 잘못 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·data를 보기 전에 public/passages 크롭 축소본(긴 변 1000px)만 보고 계산해 풀었고, 이후 대조에서 저장된 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(크롭 5장)과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 계산, 힌트·개념 라벨 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

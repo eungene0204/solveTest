@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4859, 0.908, 0.83 ]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은? (단, A～D는 각각 요구불 예금, 정기 예금, 주식, 채권 중 하나이고, 각 금융 상품의 일반적인 특징을 가짐.) [3점] 수익률은 모두 양(+)이며 채권, 주식, 정기 예금, 요구불 예금 순으로 높다. 구성 비율(%) t시점→t+1시점: A 40→45, B 30→25, C 20→23, D 10→7. 변화는 수익률 차이로만 나타났다."
+  passage: 2026-june-soc-econ-20
+  passageOnly: true
+  choices:
+    - A는 만기가 있는 금융 상품이다.
+    - B에 비해 A는 안전성이 높다.
+    - C와 D는 예금자 보호 제도의 적용을 받는다.
+    - 시세 차익을 기대할 수 있는 금융 상품의 구성 비율은 높아졌다.
+    - 주주로서의 지위를 부여하는 금융 상품의 구성 비율은 낮아졌다.
+format: choice
+answer:
+  choice: 4
+  value: 시세 차익을 기대할 수 있는 금융 상품의 구성 비율은 높아졌다.
+status: published
+difficulty: hard
+concepts:
+  - label: 금융 상품의 특징
+    course2015: 경제
+hint: 구성 비율이 처음에 비해 몇 배가 되었는지를 상품별로 구해, 수익률의 크기 순서와 맞춰 보자.
+firstIdea: 구성 비율의 변화는 수익률 차이로만 생겼으므로 (t+1 비율 ÷ t 비율)이 클수록 수익률이 높다.
+steps:
+  - title: 배수 비교
+    body: A $\frac{45}{40}=1.125$, B $\frac{25}{30}\approx0.83$, C $\frac{23}{20}=1.15$, D $\frac{7}{10}=0.7$이다. 순서는 C, A, B, D이므로 C는 채권, A는 주식, B는 정기 예금, D는 요구불 예금이다.
+    why: 비율의 증감폭이 아니라 처음 비율에 대한 배수를 비교한다.
+  - title: 선택지 판정
+    body: 시세 차익을 기대할 수 있는 상품은 주식(A)과 채권(C)이다. 비율 합이 60%에서 68%로 높아졌으므로 답은 ④이다.
+    why: 주식은 만기가 없고 안전성이 낮으며, 채권은 예금자 보호 대상이 아니다.
+pitfalls:
+  - 비율이 5%p 늘어난 A를 3%p 늘어난 C보다 수익률이 높다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·data를 보기 전에 public/passages 크롭 축소본(긴 변 1000px)만 보고 계산해 풀었고, 이후 대조에서 저장된 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일(크롭 5장)과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 계산, 힌트·개념 라벨 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

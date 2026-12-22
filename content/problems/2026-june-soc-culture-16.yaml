@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-culture
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4 ]
+problem:
+  body: "사회 변동 이론 A, B 중 하나의 입장에서 일관되게 응답한 학생은? (단, A, B는 각각 진화론, 순환론 중 하나임.) (A: 사회는 지속적으로 진보하지 않고 주기적으로 동일한 과정을 반복한다. B: 사회가 단계적으로 변동하며 모든 단계는 이전보다 복잡하고 분화된다. 질문 순서는 서구 중심적 사고라는 비판을 받는가, 운명론적 시각에서 설명하는가, 일정한 방향으로 변동한다고 보는가, 흥망성쇠를 거듭한 국가 사례 설명에 적합한가. 갑 ○×○×, 을 ○○×○, 병 ×○○×, 정 ×○××, 무 ○×○○.)"
+  passage: 2026-june-soc-culture-16
+  passageOnly: true
+  choices:
+    - 갑
+    - 을
+    - 병
+    - 정
+    - 무
+format: choice
+answer:
+  choice: 1
+  value: 갑
+status: published
+difficulty: basic
+concepts:
+  - label: 사회 변동 이론
+    course2015: 사회·문화
+hint: 네 질문에 두 이론이 각각 어떻게 답하는지 먼저 정리하고 학생의 응답과 맞춰 보자.
+firstIdea: 이론별 모범 응답 두 줄을 만든 뒤 어느 한 줄과 완전히 같은 학생을 찾는다.
+steps:
+  - title: 이론 판별
+    body: A는 순환론, B는 진화론이다.
+    why: 반복과 단계적 발전이 단서이다.
+  - title: 응답 비교
+    body: 진화론은 ○, ×, ○, ×이고 순환론은 ×, ○, ×, ○이다. 진화론과 일치하는 학생은 갑이다. 답은 ①이다.
+    why: 서구 중심 비판과 방향성은 진화론, 운명론과 흥망성쇠 설명은 순환론이다.
+pitfalls:
+  - 한두 칸만 맞춰 보지 말고 네 칸 모두 같은 이론의 답인지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 사회·문화 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 풀이의 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
