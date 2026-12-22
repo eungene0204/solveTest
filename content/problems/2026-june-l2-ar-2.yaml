@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3103, 0.497, 0.4128 ]
+problem:
+  body: "밑줄 친 낱말과 동일한 모음 배열을 가진 것은? A: مَا هَذَا؟ B: هَذَا ⟪حِمَارٌ⟫."
+  passage: 2026-june-l2-ar-2
+  passageOnly: true
+  choices:
+    - بَابٌ
+    - قَمَرٌ
+    - لَوْنٌ
+    - خِيَارٌ
+    - مَائِدَةٌ
+format: choice
+answer:
+  choice: 4
+  value: خِيَارٌ
+status: published
+difficulty: basic
+concepts:
+  - label: 모음 부호와 음절
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 이것은 뭐니?
+
+  B: 이것은 ⟪당나귀⟫야.
+hint: 밑줄 친 낱말의 모음 부호를 앞에서부터 차례로 적어 보자. 장모음의 자리와 종류, 끝의 부호까지 선택지와 견주어야 한다.
+firstIdea: 같은 모음 배열이란 자음이 달라도 모음과 장모음, 탄윈이 놓이는 순서가 같다는 뜻이다.
+steps:
+  - title: 밑줄 친 낱말 분석
+    body: حِمَارٌ(당나귀)은 카스라, 파트하+알리프(장모음), 담마 탄윈의 순서이다.
+    why: 첫 음절의 모음이 카스라라는 점이 구별의 열쇠이다.
+  - title: 선택지 견주기
+    body: خِيَارٌ(오이)은 카스라, 장모음 ‘아’, 담마 탄윈으로 같다. 답은 ④이다.
+    why: بَابٌ, قَمَرٌ 따위는 첫 모음이 파트하이고, 마이다(مَائِدَةٌ)는 음절 수가 다르다.
+pitfalls:
+  - 장모음과 끝소리만 보고 بَابٌ을 고르지 말고 첫 모음까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.508, 0.5785, 0.908, 0.6818 ]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은? A: هَلْ كُنْتَ \\_\\_\\_\\_ فِي السَّنَةِ الْمَاضِيَةِ؟ B: نَعَمْ، كُنْتُ \\_\\_\\_\\_."
+  passage: 2026-june-l2-ar-9
+  passageOnly: true
+  choices:
+    - طَالِبٌ
+    - طَالِبٍ
+    - طَالِبًا
+    - الطَّالِبُ
+    - الطَّالِبِ
+format: choice
+answer:
+  choice: 3
+  value: طَالِبًا
+status: published
+difficulty: standard
+concepts:
+  - label: كَانَ 동사 문장의 격
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너는 작년에 \_\_\_\_였니?
+
+  B: 응, 나는 \_\_\_\_였어.
+hint: 빈칸 앞의 동사가 술어에 어떤 격을 요구하는지 떠올리고, 관사가 필요한지도 함께 살펴보자.
+firstIdea: 두 문장 모두 كَانَ 동사의 활용형이 있으므로 빈칸은 그 술어 자리이다.
+steps:
+  - title: 문장 구조
+    body: كُنْتَ는 ‘너는 ~였다’, كُنْتُ는 ‘나는 ~였다’이다.
+    why: 주어는 동사의 접미어에 이미 들어 있다.
+  - title: 격 판단
+    body: كَانَ의 술어는 목적격이며, 직업·신분을 말하는 술어는 비한정형이므로 طَالِبًا가 들어간다. 답은 ③이다.
+    why: كَانَ 문장에서 술어는 목적격이 된다.
+pitfalls:
+  - 명사문처럼 주격 طَالِبٌ을 쓰기 쉽다. كَانَ가 들어가면 술어의 격이 바뀐다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

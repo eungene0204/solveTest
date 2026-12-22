@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-han
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.6618, 0.497, 0.905 ]
+problem:
+  body: "㉠~㉣ 중 옳은 것만을 있는 대로 고른 것은? (가운데 단어: 長足) 진행: 다음 단어에 대해 알아볼까요? ㉠ ‘장족’이라고 읽어요. ㉡ ‘사물의 발전이나 진행이 매우 빠름.’을 의미해요. ㉢ 유의어로 ‘後進’이 있어요. ㉣ “기술 개발로 長足의 발전을 이루다.”와 같이 쓸 수 있어요."
+  passage: 2026-june-l2-han-2
+  passageOnly: true
+  choices:
+    - ㉠, ㉢
+    - ㉠, ㉣
+    - ㉡, ㉢
+    - ㉠, ㉡, ㉣
+    - ㉡, ㉢, ㉣
+format: choice
+answer:
+  choice: 4
+  value: ㉠, ㉡, ㉣
+status: published
+difficulty: standard
+concepts:
+  - label: 한자 어휘의 뜻과 쓰임
+    course2015: 한문Ⅰ
+hint: ㉠~㉣을 음, 뜻, 유의어, 예문의 네 항목으로 나누어 長足에 하나씩 대어 본다.
+firstIdea: 네 항목은 서로 딸려 있지 않다. 하나가 맞았다고 넘겨짚지 말고 각각 따로 판단한다.
+steps:
+  - title: 음과 뜻
+    body: 長足은 장족이라 읽고, 사물의 발전이나 진행이 매우 빠름을 뜻한다. ㉠·㉡은 옳다.
+    why: 長은 길다, 足은 발이라는 뜻에서 성큼 나아감을 이른다.
+  - title: 유의어와 예문
+    body: 後進은 뒤처지거나 뒤에 나아감을 뜻해 유의어가 아니므로 ㉢은 틀리다. '장족의 발전을 이루다'는 바른 쓰임이라 ㉣은 옳다.
+    why: 빠르게 나아감과 뒤처짐은 뜻의 방향이 반대다.
+  - title: 조합
+    body: 옳은 것은 ㉠, ㉡, ㉣이다.
+    why: 세 항목만 옳다.
+pitfalls:
+  - 後進을 進(나아가다)만 보고 비슷한 말로 여기기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트·첫 발상 노출, 함정 서술을 확인. 첫 발상이 유의어 항목만 가리켜 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

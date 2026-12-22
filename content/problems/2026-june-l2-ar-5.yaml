@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.6704, 0.497, 0.905 ]
+problem:
+  body: "밑줄 친 부분에 해당하는 그림은? A: أَيَّ رِيَاضَةٍ تُحِبُّ؟ B: أُحِبُّ ⟪كُرَةَ الْقَدَمِ⟫."
+  passage: 2026-june-l2-ar-5
+  passageOnly: true
+  choices:
+    - 축구
+    - 농구
+    - 테니스
+    - 탁구
+    - 배구
+format: choice
+answer:
+  choice: 1
+  value: 축구
+status: published
+difficulty: basic
+concepts:
+  - label: 좋아하는 것 말하기
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너는 어떤 운동을 좋아하니?
+
+  B: 나는 ⟪\_\_\_\_⟫를 좋아해.
+hint: 밑줄 친 두 낱말의 뜻을 하나씩 확인하고, 그림 속 운동에서 무엇을 가지고 어떻게 하는지 견주어 보자.
+firstIdea: A의 질문이 운동의 종류를 묻고 있으므로, 밑줄 부분은 운동 이름이다.
+steps:
+  - title: 질문 해석
+    body: أَيَّ رِيَاضَةٍ تُحِبُّ؟는 ‘어떤 운동을 좋아하니?’라는 뜻이다.
+    why: رِيَاضَةٌ은 ‘운동’이다.
+  - title: 낱말 뜻
+    body: كُرَةُ الْقَدَمِ는 ‘발의 공’, 곧 축구이므로 답은 ①이다.
+    why: كُرَةٌ은 공, قَدَمٌ은 발이다.
+pitfalls:
+  - كُرَةٌ만 보고 농구나 배구 그림을 고르지 않는다. 뒤의 낱말이 종목을 정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 선택지 설명의 배드민턴을 테니스로 고치고, 해석의 밑줄 낱말을 빈칸으로 바꿨다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.127, 0.497, 0.3547 ]
+problem:
+  body: "대화의 내용으로 보아 اَلْخَرْطُومُ의 현재 날씨는? A: كَيْفَ الْجَوُّ فِي الْخَرْطُومِ الْآنَ؟ B: اَلْجَوُّ مُشْمِسٌ هُنَا."
+  passage: 2026-june-l2-ar-11
+  passageOnly: true
+  choices:
+    - 눈
+    - 해(맑음)
+    - 구름(흐림)
+    - 우산과 비
+    - 비구름
+format: choice
+answer:
+  choice: 2
+  value: 해(맑음)
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨 표현
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 지금 하르툼의 날씨는 어때?
+
+  B: 여기 날씨는 맑아.
+hint: 발문의 지명은 A의 질문 속에 있다. B의 대답에서 날씨를 나타내는 낱말의 뜻을 떠올려 보자.
+firstIdea: الْجَوُّ(날씨)를 설명하는 말이 그림을 고르는 근거이다.
+steps:
+  - title: 대화 해석
+    body: A는 ‘지금 하르툼의 날씨는 어때?’라고 묻고, B는 ‘여기 날씨는 맑아(해가 나)’라고 답한다.
+    why: مُشْمِسٌ은 شَمْسٌ(해)에서 나온 말이다.
+  - title: 답 고르기
+    body: 해가 그려진 그림이 알맞으므로 답은 ②이다.
+    why: 다른 그림은 눈, 흐림, 비를 나타낸다.
+pitfalls:
+  - مُشْمِسٌ과 مُمْطِرٌ(비 오는)를 낱말 모양으로 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

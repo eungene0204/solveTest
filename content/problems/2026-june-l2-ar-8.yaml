@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.508, 0.4765, 0.908, 0.5775 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? لَيْلَى: مَاذَا فَعَلْتِ أَمْسِ؟ سُو مِي: \\_\\_\\_\\_ اللُّغَةَ الْعَرَبِيَّةَ."
+  passage: 2026-june-l2-ar-8
+  passageOnly: true
+  choices:
+    - دَرَسَ
+    - دَرَسَتْ
+    - دَرَسْتَ
+    - دَرَسْتِ
+    - دَرَسْتُ
+format: choice
+answer:
+  choice: 5
+  value: دَرَسْتُ
+status: published
+difficulty: standard
+concepts:
+  - label: 완료형 동사의 활용
+    course2015: 아랍어Ⅰ
+translation: |-
+  라일라: 너는 어제 무엇을 했니?
+
+  수미: \_\_\_\_ 아랍어를.
+hint: A의 질문 속 동사가 누구를 향한 것인지 보고, 대답에서는 주어가 누가 되는지와 동사 끝을 견주어 보자.
+firstIdea: 완료형 동사는 끝의 접미어로 주어의 인칭과 성을 나타낸다.
+steps:
+  - title: 질문 해석
+    body: مَاذَا فَعَلْتِ أَمْسِ؟는 ‘너는 어제 무엇을 했니?’라는 뜻으로, 여성 상대에게 묻는 말이다.
+    why: 끝의 ـتِ가 2인칭 여성 단수를 나타낸다.
+  - title: 답 고르기
+    body: 대답하는 수미는 자신을 말하므로 1인칭 단수형 دَرَسْتُ가 알맞다. 답은 ⑤이다.
+    why: 1인칭 단수의 접미어는 ـتُ이다.
+pitfalls:
+  - 질문의 ـتِ에 맞춰 دَرَسْتِ를 고르면 안 된다. 대답에서는 1인칭이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 힌트의 1인칭 암시를 고쳤다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

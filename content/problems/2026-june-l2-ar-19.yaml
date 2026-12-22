@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.2824, 0.497, 0.4767 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: هَلْ نَذْهَبُ إِلَى مَعْرِضِ سِيوُل الدَّوْلِيِّ لِلْكِتَابِ الْيَوْمَ؟ B: نَعَمْ، \\_\\_\\_\\_. <보기> (a) أَنَا آسِفٌ (b) بِكُلِّ سُرُورٍ (c) فِكْرَةٌ جَمِيلَةٌ (d) لَا أَظُنُّ ذَلِكَ"
+  passage: 2026-june-l2-ar-19
+  passageOnly: true
+  choices:
+    - (a), (b)
+    - (a), (c)
+    - (b), (c)
+    - (b), (d)
+    - (c), (d)
+format: choice
+answer:
+  choice: 3
+  value: (b), (c)
+status: published
+difficulty: standard
+concepts:
+  - label: 제안에 응답하기
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 오늘 서울 국제 도서전에 갈까?
+
+  B: 응, \_\_\_\_.
+hint: B가 먼저 ‘네’라고 답한 점을 보고, <보기>의 각 표현이 그 뒤에 자연스럽게 이어지는지 따져 보자.
+firstIdea: B의 첫마디 نَعَمْ이 제안에 대한 태도를 정하므로, 뒤에 이어지는 말도 그 태도와 어울려야 한다.
+steps:
+  - title: 질문 해석
+    body: ‘오늘 서울 국제 도서전에 갈까?’라고 제안한다.
+    why: مَعْرِضٌ은 ‘전시회’이다.
+  - title: 표현 판별
+    body: (b) بِكُلِّ سُرُورٍ(기꺼이), (c) فِكْرَةٌ جَمِيلَةٌ(좋은 생각이야)은 수락의 말이고, (a)는 사과, (d)는 ‘그렇게 생각하지 않아’이다.
+    why: 뜻을 하나씩 확인하면 둘로 갈린다.
+  - title: 답 고르기
+    body: (b), (c)이므로 답은 ③이다.
+    why: 둘 다 نَعَمْ 뒤에 이어질 수 있다.
+pitfalls:
+  - لَا أَظُنُّ ذَلِكَ는 부정의 뜻이므로 نَعَمْ 뒤에 올 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 첫 발상의 선택지 소거 암시를 고쳤다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

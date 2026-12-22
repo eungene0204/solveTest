@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.1257, 0.497, 0.2814 ]
+problem:
+  body: "대화의 내용으로 보아 B에 해당하는 사람은? A: أَيْنَ تَعْمَلُ؟ B: أَعْمَلُ فِي مُسْتَشْفًى. أَنَا طَبِيبٌ."
+  passage: 2026-june-l2-ar-18
+  passageOnly: true
+  choices:
+    - 마이크를 든 기자
+    - 청진기를 든 의사
+    - 안전모를 쓴 기술자
+    - 쟁반을 든 종업원
+    - 바이올린 연주자
+format: choice
+answer:
+  choice: 2
+  value: 청진기를 든 의사
+status: published
+difficulty: basic
+concepts:
+  - label: 직업 말하기
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너는 어디에서 일하니?
+
+  B: 병원에서 일해. 나는 의사야.
+hint: B가 일하는 곳과 자신을 소개하는 말을 함께 확인해 보자.
+firstIdea: 장소와 직업 이름 두 단서가 같은 사람을 가리켜야 한다.
+steps:
+  - title: 대화 해석
+    body: ‘어디에서 일해?’라는 물음에 ‘병원에서 일해. 나는 의사야’라고 답한다.
+    why: مُسْتَشْفًى는 ‘병원’, طَبِيبٌ은 ‘의사’이다.
+  - title: 답 고르기
+    body: 청진기를 든 사람이 알맞으므로 답은 ②이다.
+    why: 나머지는 기자, 기술자, 웨이터, 연주자이다.
+pitfalls:
+  - 낱말을 놓치면 흰옷 모양만 보고 고르기 쉽다. طَبِيبٌ을 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

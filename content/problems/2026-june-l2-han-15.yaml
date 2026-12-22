@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-han
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3455 ]
+problem:
+  body: "글의 내용으로 보아 ㉠에 들어갈 것은? 성찰 일지. 옛글: 合抱之木, 生於( ㉠ ). -『도덕경』- 나의 다짐: “한 아름의 나무도 털끝만 한 것에서 자라난다.”라고 했으니 이제라도 나의 꿈을 이룰 수 있도록 매일 시간을 내어 열심히 공부해야지."
+  passage: 2026-june-l2-han-15
+  passageOnly: true
+  choices:
+    - 毫末
+    - 泰山
+    - 大地
+    - 親近
+    - 山林
+format: choice
+answer:
+  choice: 1
+  value: 毫末
+status: published
+difficulty: basic
+concepts:
+  - label: 문장의 빈칸 추론
+    course2015: 한문Ⅰ
+translation: 아름드리나무도 \_\_\_\_에서 자라난다.
+hint: "'나의 다짐'에 우리말로 옮긴 문장이 있으니, 빈칸에 해당하는 부분을 찾아 한자로 바꾼다."
+firstIdea: 원문과 번역을 앞뒤로 맞추면 빈칸의 뜻이 정해진다.
+steps:
+  - title: 대응 찾기
+    body: "'한 아름의 나무도 털끝만 한 것에서 자라난다'에서 合抱之木은 한 아름의 나무, 生於는 ~에서 자라난다이다."
+    why: 남는 부분이 빈칸이다.
+  - title: 한자어
+    body: 털끝은 毫末(호말)이다.
+    why: 毫는 가는 털, 末은 끝이다.
+pitfalls:
+  - 나무와 어울려 보이는 山林·大地를 고르지 않는다. 다짐의 번역이 기준이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트·첫 발상 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

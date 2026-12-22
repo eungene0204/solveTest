@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.092, 0.7579, 0.497, 0.905 ]
+problem:
+  body: "대화의 내용으로 보아 기차가 출발하는 시각은? A: مَتَى سَيُغَادِرُ هَذَا الْقِطَارُ؟ B: فِي السَّاعَةِ الرَّابِعَةِ."
+  passage: 2026-june-l2-ar-21
+  passageOnly: true
+  choices:
+    - 2시
+    - 2시 30분
+    - 3시
+    - 3시 30분
+    - 4시
+format: choice
+answer:
+  choice: 5
+  value: 4시
+status: published
+difficulty: basic
+concepts:
+  - label: 시각 말하기
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 이 기차는 언제 출발하나요?
+
+  B: 네 시에 출발해요.
+hint: 대답 속의 ‘시(時)’ 다음에 오는 서수가 몇 번째를 뜻하는지 확인하고 시곗바늘과 견주어 보자.
+firstIdea: 아랍어의 시각은 السَّاعَةُ 뒤에 서수를 붙여 말한다.
+steps:
+  - title: 대화 해석
+    body: ‘이 기차는 언제 출발하나요?’에 ‘네 시에요’라고 답한다.
+    why: الرَّابِعَةُ는 ‘네 번째’, 곧 4시이다.
+  - title: 답 고르기
+    body: 짧은바늘이 4를, 긴바늘이 12를 가리키는 시계이므로 답은 ⑤이다.
+    why: ‘반(النِّصْف)’이라는 말이 없으므로 정각이다.
+pitfalls:
+  - الرَّابِعَةُ(4)를 الثَّالِثَةُ(3)와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

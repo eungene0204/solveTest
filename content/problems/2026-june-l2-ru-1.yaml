@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3631 ]
+problem:
+  body: "밑줄 친 부분과 발음이 같은 것은? [1점] 사진: 항구 도시 풍경. Нахо⟪д⟫ка"
+  passage: 2026-june-l2-ru-1
+  passageOnly: true
+  choices:
+    - а⟪д⟫рес
+    - о⟪т⟫дых
+    - фу⟪т⟫бол
+    - студен⟪т⟫ка
+    - выхо⟪д⟫ной
+format: choice
+answer:
+  choice: 4
+  value: студен⟪т⟫ка
+status: published
+difficulty: standard
+concepts:
+  - label: 자음의 유성음화·무성음화
+    course2015: 러시아어Ⅰ
+hint: 밑줄 친 자음 바로 뒤에 어떤 소리의 자음이 오는지를 낱말마다 견주어 보자.
+firstIdea: 러시아어의 д와 т는 뒤에 오는 자음의 유성·무성에 따라 실제 소리가 달라진다. 뒤 글자부터 확인한다.
+steps:
+  - title: 제시어
+    body: Находка의 д는 무성 자음 к 앞이므로 [т]로 읽는다.
+    why: 유성 자음은 무성 자음 앞에서 무성음이 된다.
+  - title: 선택지의 뒤 자음
+    body: отдых와 футбол의 т는 각각 유성 자음 д, б 앞이라 [д]가 된다. адрес와 выходной의 д는 р, н 앞이라 그대로 [д]이다.
+    why: р, н 같은 공명음 앞에서는 д가 무성음이 되지 않는다.
+  - title: 답 고르기
+    body: студентка의 к 앞 т는 [т]이다. 답은 ④이다.
+    why: 나머지 넷은 [д]로 읽는다.
+pitfalls:
+  - 밑줄 친 글자가 д인지 т인지만 보고 고르면 안 된다. 뒤 자음에 따라 소리가 서로 바뀐다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·숨은 본문을 대조하고 정답·해설 사실·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

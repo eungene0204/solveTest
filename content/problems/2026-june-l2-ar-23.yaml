@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 23
+paperPage: 3
+paperCrop: [ 0.508, 0.3741, 0.908, 0.6045 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (학교 앞에서 두 사람이 대화하는 그림) A: مَا اسْمُكِ؟ B: \\_\\_\\_\\_."
+  passage: 2026-june-l2-ar-23
+  passageOnly: true
+  choices:
+    - هُوَ كَرِيمٌ
+    - هَذِهِ أُخْتِي
+    - هَذَا مُنَاسِبٌ
+    - اِسْمِي أَمِيرَةُ
+    - أَتَمَنَّى لَكِ النَّجَاحَ
+format: choice
+answer:
+  choice: 4
+  value: اِسْمِي أَمِيرَةُ
+status: published
+difficulty: basic
+concepts:
+  - label: 묻고 답하기
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너의 이름은 뭐니?
+
+  B: \_\_\_\_.
+hint: A의 질문에서 의문사 뒤의 낱말이 무엇을 묻는지 확인해 보자.
+firstIdea: 질문이 묻는 대상이 곧 대답의 내용이다.
+steps:
+  - title: 질문 해석
+    body: مَا اسْمُكِ؟는 ‘너의 이름은 뭐니?’라는 뜻이다.
+    why: اِسْمٌ은 ‘이름’이다.
+  - title: 답 고르기
+    body: ‘내 이름은 아미라야’라는 اِسْمِي أَمِيرَةُ가 알맞다. 답은 ④이다.
+    why: 나머지는 남의 소개, 평가, 기원의 말이다.
+pitfalls:
+  - 그림의 인사 장면만 보고 덕담(⑤)을 고르지 않는다. 질문은 이름을 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

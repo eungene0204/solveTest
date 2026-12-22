@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-han
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.503, 0.6284, 0.908, 0.7941 ]
+problem:
+  body: 글의 내용으로 보아 ㉠과 ㉡에 공통으로 들어갈 것은? ◦一人傳虛, 萬口傳( ㉠ ). -『율곡전서』- ◦聞人之言, 必審其( ㉡ ). -『지봉집』-
+  passage: 2026-june-l2-han-13
+  passageOnly: true
+  choices:
+    - 命
+    - 福
+    - 實
+    - 耳
+    - 孝
+format: choice
+answer:
+  choice: 3
+  value: 實
+status: published
+difficulty: standard
+concepts:
+  - label: 문장의 빈칸 추론
+    course2015: 한문Ⅰ
+translation: 한 사람이 헛된 것을 전하면 만 사람은 \_\_\_\_(으)로 전한다. / 남의 말을 들으면 반드시 그 \_\_\_\_을(를) 살펴라.
+hint: 첫 문장에서 헛것(虛)과 짝이 되는 말을 먼저 정하고, 그 글자가 둘째 문장에도 통하는지 본다.
+firstIdea: 첫 문장은 대구 구조다. 一人과 萬口가 맞서듯 虛와 맞서는 글자를 찾는다.
+steps:
+  - title: 대구 읽기
+    body: 한 사람이 헛된 것을 전하면 만 사람이 그것을 참(實)으로 전한다는 말이 된다.
+    why: 虛(헛됨)와 實(참)이 짝을 이룬다.
+  - title: 둘째 문장 확인
+    body: 남의 말을 들으면 반드시 그 참됨을 살핀다(必審其實)는 뜻도 자연스럽다.
+    why: 두 빈칸에 같은 글자가 들어가야 한다.
+pitfalls:
+  - 둘째 문장만 보면 여러 글자가 어색하지 않아 보이므로 첫 문장의 대구로 먼저 좁힌다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트·첫 발상 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

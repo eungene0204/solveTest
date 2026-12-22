@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-han
+  part: elective
+number: 26
+paperPage: 4
+paperCrop: [ 0.092, 0.6889, 0.497, 0.7978 ]
+problem:
+  body: ㉡에서 마지막으로 풀이되는 것은? 王者, 建極開治, 各有㉠⟪一代⟫之法制. 法制得其當, 則政簡而民安, 法制失其要, 則㉡⟪政煩而民怨⟫, 自古理亂, 恒必由之. -『고산유고』-
+  passage: 2026-june-l2-han-25
+  questionImage: true
+  choices:
+    - 政
+    - 煩
+    - 而
+    - 民
+    - 怨
+format: choice
+answer:
+  choice: 5
+  value: 怨
+status: published
+difficulty: hard
+concepts:
+  - label: 문장의 풀이 순서
+    course2015: 한문Ⅰ
+translation: 왕이 된 사람은 표준을 세우고 다스림을 열 때 각기 한 시대의 법제를 둔다. 법제가 마땅함을 얻으면 정사가 간편하고 백성이 편안하며, 법제가 그 요점을 잃으면 ⟪\_\_\_\_⟫, 예로부터 다스려짐과 어지러워짐은 늘 반드시 여기에서 비롯되었다.
+hint: ㉡을 而를 경계로 두 덩이로 나누고 각 덩이의 주어와 서술어를 정한다.
+firstIdea: 우리말은 서술어를 주어 뒤에 놓는다. 두 덩이를 차례로 우리말 어순으로 옮긴다.
+steps:
+  - title: 구조 나누기
+    body: 政煩(정사가 번거롭다) 而 民怨(백성이 원망한다)이다.
+    why: 각 덩이는 주어+서술어 짜임이다.
+  - title: 풀이 순서
+    body: 政 → 煩 → 而 → 民 → 怨 순서로, '정사가 번거로워 백성이 원망한다'가 된다. 마지막은 怨이다.
+    why: 而는 앞 절의 끝에서 연결 어미로 풀이한다.
+pitfalls:
+  - 而를 풀이하지 않는 글자로 보거나, 民이 서술어 뒤에 온다고 여기지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 풀어 ⑤를 얻었고 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트·첫 발상 노출, 함정 서술을 확인. 해석이 풀이 순서를 노출해 ㉡을 빈칸 처리.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

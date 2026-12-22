@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.4777, 0.497, 0.7569 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: أَيُّ خِدْمَةٍ؟ B: \\_\\_\\_\\_. A: \\_\\_\\_\\_؟ B: \\_\\_\\_\\_. <보기> (a) يُعْجِبُنِي كَثِيرًا (b) أُرِيدُ أَنْ أَشْتَرِيَ قَمِيصًا (c) مَا رَأْيُكَ فِي هَذَا الْقَمِيصِ"
+  passage: 2026-june-l2-ar-20
+  passageOnly: true
+  choices:
+    - (a)-(b)-(c)
+    - (a)-(c)-(b)
+    - (b)-(c)-(a)
+    - (c)-(a)-(b)
+    - (c)-(b)-(a)
+format: choice
+answer:
+  choice: 3
+  value: (b)-(c)-(a)
+status: published
+difficulty: standard
+concepts:
+  - label: 옷 가게 대화
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 무엇을 도와드릴까요?
+
+  B: \_\_\_\_.
+
+  A: \_\_\_\_?
+
+  B: \_\_\_\_.
+hint: <보기> 가운데 질문 형태인 것과 처음 질문에 대한 용건이 될 수 있는 것을 먼저 가려 보자.
+firstIdea: 빈칸 끝의 문장 부호를 보면 A의 빈칸은 질문이고, B의 첫 빈칸은 ‘어떤 도움’에 대한 대답이다.
+steps:
+  - title: 문장 해석
+    body: (a)는 ‘아주 마음에 들어요’, (b)는 ‘셔츠를 사고 싶어요’, (c)는 ‘이 셔츠는 어떠세요?’이다.
+    why: (c)만 의문문이다.
+  - title: 순서 정하기
+    body: ‘무엇을 도와드릴까요?’ 뒤에 용건 (b), 점원의 질문 (c), 손님의 평 (a)가 온다.
+    why: (a)는 셔츠를 보여 준 다음에야 할 수 있는 말이다.
+  - title: 답 고르기
+    body: (b)-(c)-(a)이므로 답은 ③이다.
+    why: 대화의 흐름이 자연스럽게 이어진다.
+pitfalls:
+  - (a)를 첫 대답으로 두면 ‘어떤 도움’이라는 질문과 이어지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

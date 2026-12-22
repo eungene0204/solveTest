@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7589, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? [1점] А: Анна, какое время года ты любишь больше всего? Б: Моё любимое время года – \\_\\_\\_\\_. <보기> a. лето b. март c. осень d. неделя"
+  passage: 2026-june-l2-ru-5
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: basic
+concepts:
+  - label: 어휘
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 안나, 너는 어느 계절을 가장 좋아해?
+
+  B: 내가 좋아하는 계절은 \_\_\_\_.
+hint: 질문의 время года가 어떤 단위를 묻는지 확인하고 보기의 뜻을 하나씩 분류해 보자.
+firstIdea: 질문의 время года가 무엇을 묻는지 먼저 확인하고, 보기 낱말이 거기에 속하는지 본다.
+steps:
+  - title: 질문
+    body: время года는 ‘계절’이다.
+    why: 달이나 주가 아니라 계절을 답해야 한다.
+  - title: 답 고르기
+    body: лето(여름)와 осень(가을)이 계절이다. 답은 ②이다.
+    why: март(3월)는 달, неделя(주)는 기간 단위이다.
+pitfalls:
+  - время года를 ‘시간’이나 ‘때’로 넓게 해석하면 달 이름까지 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·숨은 본문을 대조하고 정답·해설 사실·힌트 노출·함정 서술을 점검. 작성한 해석도 원문과 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

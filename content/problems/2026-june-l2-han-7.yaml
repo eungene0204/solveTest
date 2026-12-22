@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-han
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3267 ]
+problem:
+  body: 화살표 방향으로 성어를 채울 때, ㉠에 들어갈 것은? (㉠은 가로 네 칸과 세로 네 칸이 만나는 첫 칸) 【가로 열쇠】 천 번 생각에 한 번 실수. 【세로 열쇠】 천 가지 모습과 만 가지 형상.
+  passage: 2026-june-l2-han-7
+  passageOnly: true
+  choices:
+    - 千
+    - 慮
+    - 失
+    - 態
+    - 萬
+format: choice
+answer:
+  choice: 1
+  value: 千
+status: published
+difficulty: standard
+concepts:
+  - label: 성어 채우기
+    course2015: 한문Ⅰ
+hint: 가로 열쇠와 세로 열쇠를 각각 네 글자 성어로 바꾼 뒤 첫 글자를 견준다.
+firstIdea: ㉠은 두 성어가 함께 쓰는 첫 칸이므로 두 성어의 첫 글자가 같아야 한다.
+steps:
+  - title: 가로 성어
+    body: "'천 번 생각에 한 번 실수'는 千慮一失(천려일실)이다."
+    why: 뜻풀이의 순서대로 천, 생각, 하나, 실수가 놓인다.
+  - title: 세로 성어
+    body: "'천 가지 모습과 만 가지 형상'은 千態萬象(천태만상)이다."
+    why: 천 가지 모습, 만 가지 형상의 순서다.
+  - title: 공통 글자
+    body: 두 성어의 첫 글자는 千이다.
+    why: 첫 칸을 공유한다.
+pitfalls:
+  - 선택지의 慮, 態, 萬도 두 성어에 들어 있지만 첫 칸의 글자가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트·첫 발상 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 7
+paperPage: 1
+paperCrop: [ 0.508, 0.3124, 0.908, 0.4755 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: هَلِ \\_\\_\\_\\_ كَبِيرَةٌ؟ B: لَا، هِيَ صَغِيرَةٌ. <보기> (a) الْبَلَدُ (b) الْقَاعَةُ (c) الْمَحَلُّ (d) الْمَدِينَةُ"
+  passage: 2026-june-l2-ar-7
+  passageOnly: true
+  choices:
+    - (a), (b)
+    - (a), (d)
+    - (b), (c)
+    - (b), (d)
+    - (c), (d)
+format: choice
+answer:
+  choice: 4
+  value: (b), (d)
+status: published
+difficulty: hard
+concepts:
+  - label: 명사의 성과 일치
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: \_\_\_\_은(는) 크니?
+
+  B: 아니, 그것은 작아.
+hint: 질문의 형용사와 대답의 대명사가 어떤 성인지 먼저 확인하고, <보기> 명사의 성을 하나씩 따져 보자.
+firstIdea: 빈칸의 명사는 형용사와 대명사의 성에 맞아야 한다. 끝의 ة는 여성형을 알려 주는 대표 표지이다.
+steps:
+  - title: 단서 확인
+    body: كَبِيرَةٌ, هِيَ, صَغِيرَةٌ이 모두 여성형이다.
+    why: 따라서 빈칸에는 여성 명사가 들어간다.
+  - title: 성 판별
+    body: (b) الْقَاعَةُ(홀)와 (d) الْمَدِينَةُ(도시)는 여성 명사이고, (a) الْبَلَدُ(마을·고장)와 (c) الْمَحَلُّ(가게)은 남성 명사이다.
+    why: ة가 붙은 두 낱말이 여성이다.
+  - title: 답 고르기
+    body: (b), (d)이므로 답은 ④이다.
+    why: 두 낱말만 조건을 만족한다.
+pitfalls:
+  - 뜻이 ‘크거나 작을 수 있는 장소’인지만 보면 네 낱말이 모두 가능해 보인다. 성의 일치로 가려야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·해설 원고를 보기 전에 문항 크롭 축소본만 보고 풀어 ④를 얻었고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

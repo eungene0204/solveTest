@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.508, 0.7544, 0.908, 0.905 ]
+problem:
+  body: "대화의 내용으로 보아 B가 이용한 교통수단은? A: كَيْفَ وَصَلْتَ إِلَى الْمَدْرَسَةِ؟ B: وَصَلْتُ إِلَيْهَا بِالدَّرَّاجَةِ."
+  passage: 2026-june-l2-ar-17
+  passageOnly: true
+  choices:
+    - 자전거
+    - 비행기
+    - 버스
+    - 택시
+    - 지하철
+format: choice
+answer:
+  choice: 1
+  value: 자전거
+status: published
+difficulty: basic
+concepts:
+  - label: 교통수단
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너는 학교에 어떻게 왔니?
+
+  B: 자전거를 타고 왔어.
+hint: 대답에서 ‘무엇으로’에 해당하는 전치사 뒤의 낱말을 찾아보자.
+firstIdea: 전치사 بِ는 수단을 나타내므로 그 뒤 명사가 교통수단이다.
+steps:
+  - title: 대화 해석
+    body: A는 ‘학교에 어떻게 왔니?’라고 묻고, B는 ‘자전거로 왔어’라고 답한다.
+    why: دَرَّاجَةٌ은 ‘자전거’이다.
+  - title: 답 고르기
+    body: 자전거 그림이 알맞으므로 답은 ①이다.
+    why: 나머지는 비행기, 버스, 택시, 지하철이다.
+pitfalls:
+  - دَرَّاجَةٌ(자전거)을 سَيَّارَةٌ(자동차)와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

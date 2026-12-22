@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2081, 0.497, 0.3093 ]
+problem:
+  body: 밑줄 친 부분에 공통으로 사용된 자음은? هُنَا ⟪جَبَلٌ⟫. هُنَاكَ ⟪شَجَرَةٌ⟫.
+  passage: 2026-june-l2-ar-1
+  passageOnly: true
+  choices:
+    - ت
+    - ج
+    - ر
+    - ط
+    - م
+format: choice
+answer:
+  choice: 2
+  value: ج
+status: published
+difficulty: basic
+concepts:
+  - label: 아랍 문자와 자음
+    course2015: 아랍어Ⅰ
+translation: 여기에 ⟪산⟫이 있다. 저기에 ⟪나무⟫가 있다.
+hint: 두 밑줄 낱말을 각각 글자 단위로 나눈 뒤, 양쪽에 모두 들어 있는 글자를 찾아보자.
+firstIdea: 아랍 문자는 낱말 속 위치에 따라 모양이 달라지므로, 점의 위치와 뼈대를 기준으로 자음을 하나씩 확인한다.
+steps:
+  - title: 낱말 나누기
+    body: جَبَلٌ(산)은 ج, ب, ل이고 شَجَرَةٌ(나무)은 ش, ج, ر, ة이다.
+    why: 같은 글자라도 낱말 첫머리와 중간에서 모양이 조금 다르게 보인다.
+  - title: 공통 글자 찾기
+    body: 두 낱말에 함께 있는 자음은 ج이므로 답은 ②이다.
+    why: ر은 뒤 낱말에만 있고 ت, ط, م은 어느 쪽에도 없다.
+pitfalls:
+  - 밑줄 밖의 낱말 هُنَا, هُنَاكَ까지 섞어 글자를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-han
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.4035 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? (학생이 ㉠이 적힌 판을 들고 있다.) 학생 1: 이 한자의 음은 ‘高’와/과 같아. 학생 2: 총획은 ‘仙’과 같지. 학생 3: 부수는 ‘召’와 같아. 학생 4: 이 글자 뒤에 ‘宮’을 결합하면 ‘옛 궁궐’을 뜻하는 말로 쓰여."
+  passage: 2026-june-l2-han-3
+  passageOnly: true
+  choices:
+    - 甲
+    - 告
+    - 古
+    - 行
+    - 只
+format: choice
+answer:
+  choice: 3
+  value: 古
+status: published
+difficulty: basic
+concepts:
+  - label: 한자의 음·총획·부수
+    course2015: 한문Ⅰ
+hint: 학생들이 말한 음, 총획, 부수, 결합 단어의 네 조건을 선택지에 차례로 대어 본다.
+firstIdea: 총획과 부수처럼 글자 모양으로 바로 셀 수 있는 조건부터 걸러 낸다.
+steps:
+  - title: 조건 정리
+    body: 음은 高와 같은 '고', 총획은 仙과 같은 5획, 부수는 召와 같은 口다.
+    why: 네 사람의 말이 모두 한 글자를 가리킨다.
+  - title: 글자 확인
+    body: 古(옛 고)는 口 부수의 5획 글자이고, 뒤에 宮을 붙인 古宮(고궁)은 옛 궁궐이다.
+    why: 告는 음이 고이지만 7획이어서 총획 조건에 맞지 않는다.
+pitfalls:
+  - 告도 음이 같고 口가 들어 있으니 총획까지 세어야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트·첫 발상 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

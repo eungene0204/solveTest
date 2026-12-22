@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.4138, 0.497, 0.5475 ]
+problem:
+  body: 그림의 모든 글자를 순서대로 바르게 연결한 것은? (오른쪽에서 왼쪽 화살표 방향으로) سُ / كْ / كَ / رٌ
+  passage: 2026-june-l2-ar-3
+  passageOnly: true
+  choices:
+    - بَيْتٌ
+    - أَصْفَرُ
+    - سُكَّرٌ
+    - نَظِيفٌ
+    - مَسْرُورٌ
+format: choice
+answer:
+  choice: 3
+  value: سُكَّرٌ
+status: published
+difficulty: basic
+concepts:
+  - label: 글자의 연결
+    course2015: 아랍어Ⅰ
+hint: 화살표가 가리키는 읽기 방향을 먼저 확인하고, 그 순서대로 자음과 부호를 이어 읽어 보자.
+firstIdea: 아랍어는 오른쪽에서 왼쪽으로 쓰므로 오른쪽 칸의 글자와 부호부터 차례로 연결한다.
+steps:
+  - title: 순서 읽기
+    body: 오른쪽부터 سُ, كْ, كَ, رٌ이다.
+    why: 화살표가 오른쪽에서 왼쪽을 가리킨다.
+  - title: 연결하기
+    body: كْ과 كَ는 합쳐 كَّ로 적으므로 سُكَّرٌ(설탕)이 된다. 답은 ③이다.
+    why: 수쿤 뒤에 같은 자음이 이어지면 샷다로 표기한다.
+pitfalls:
+  - 글자 네 칸이 선택지에서는 세 글자처럼 보인다. 샷다가 두 글자를 나타낸다는 점을 놓치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 첫 발상에서 정답 선택지를 가리키는 겹자음 설명을 뺐다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.508, 0.1257, 0.908, 0.3731 ]
+problem:
+  body: "아파트 임대 광고문에 언급되지 않은 것은? لِلْإِيجَارِ / غُرْفَةٌ وَاحِدَةٌ بِحَمَّامٍ وَمَطْبَخٍ / ٢٠٠ دِينَارٍ فِي الشَّهْرِ / ١٢٧ شَارِعُ عَبْد الله / ☎ \\*\\*\\*\\*٤٥٦٧ (\\* لِلْإِيجَارِ: 임대(를 위한))"
+  passage: 2026-june-l2-ar-22
+  passageOnly: true
+  choices:
+    - 주소
+    - 건설사
+    - 연락처
+    - 임대료
+    - 방 개수
+format: choice
+answer:
+  choice: 2
+  value: 건설사
+status: published
+difficulty: basic
+concepts:
+  - label: 임대 광고 읽기
+    course2015: 아랍어Ⅰ
+translation: |-
+  임대
+
+  욕실과 부엌이 딸린 방 1개
+
+  월 200디나르
+
+  압둘라 거리 127번지
+
+  전화 \*\*\*\*4567
+hint: 광고의 항목을 한 줄씩 해석하고, 선택지의 정보와 하나씩 지워 가며 대조해 보자.
+firstIdea: ‘언급되지 않은 것’을 묻으므로 광고에서 확인되는 항목을 먼저 표시한다.
+steps:
+  - title: 광고 해석
+    body: 방 하나(욕실·부엌 포함), 월 200디나르, 압둘라 거리 127번지, 전화번호가 적혀 있다.
+    why: غُرْفَةٌ(방), دِينَارٌ(디나르), شَارِعٌ(거리)이 열쇠말이다.
+  - title: 답 고르기
+    body: 주소, 연락처, 임대료, 방 개수는 있고 건설사는 없으므로 답은 ②이다.
+    why: 남는 항목이 하나이다.
+pitfalls:
+  - 거리 이름의 عَبْد الله를 회사 이름으로 오해하지 않는다. 주소의 일부이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭(24·25번은 공통 지문 포함)과 YAML 원고를 대조해 크롭 범위, 발문·선택지·정답, 아랍 글자·모음 부호, 사실, 힌트·해석의 정답 노출, 함정 서술을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

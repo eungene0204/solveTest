@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: l2-han
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.4045, 0.908, 0.5633 ]
+problem:
+  body: 상반되는 뜻을 지닌 한자끼리 연결한 것만을 <보기>에서 고른 것은? <보기> ㄱ. 朝－夕 ㄴ. 繼－續 ㄷ. 思－考 ㄹ. 可－否
+  passage: 2026-june-l2-han-4
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄹ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 2
+  value: ㄱ, ㄹ
+status: published
+difficulty: basic
+concepts:
+  - label: 한자의 뜻 관계
+    course2015: 한문Ⅰ
+hint: 각 쌍의 두 글자를 우리말 뜻으로 바꾼 뒤 서로 반대인지, 비슷한지 견준다.
+firstIdea: 뜻이 맞서는 쌍과 뜻이 통하는 쌍을 나누면 된다.
+steps:
+  - title: 뜻 풀이
+    body: ㄱ은 아침과 저녁, ㄴ은 잇다와 잇다, ㄷ은 생각하다와 생각하다(살피다), ㄹ은 옳다와 그르다이다.
+    why: 각 글자의 대표 뜻을 적어 본다.
+  - title: 상반 관계 고르기
+    body: 뜻이 상반되는 것은 ㄱ(朝－夕), ㄹ(可－否)이다.
+    why: ㄴ과 ㄷ은 뜻이 비슷한 글자끼리의 연결이다.
+pitfalls:
+  - 발문의 상반되는 뜻을 놓치고 비슷한 뜻의 쌍을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2026학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 축소본과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트·첫 발상 노출, 함정 서술을 확인. 숨은 본문 <보기> 띄어쓰기를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
