@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 24
+paperPage: 4
+paperCrop: [ 0.092, 0.2343, 0.497, 0.3077 ]
+problem:
+  body: "[24～25 공통] 名不正, 則言不順, 言不順, 則事不成, (㉠)不成, 則禮樂不興, 禮樂不興, 則刑罰不中, 刑罰不中, 則㉡⟪民無所措手足⟫. * 措(조): 두다 -『논어』- 24. 글의 내용으로 보아 ㉠에 들어갈 것은?"
+  passage: 2026-sept-l2-han-24
+  questionImage: true
+  choices:
+    - 名
+    - 言
+    - 事
+    - 禮
+    - 刑
+format: choice
+answer:
+  choice: 3
+  value: 事
+status: published
+difficulty: standard
+concepts:
+  - label: 연쇄법의 이해
+    course2015: 한문Ⅰ
+translation: 이름이 바르지 않으면 말이 순조롭지 않고, 말이 순조롭지 않으면 ____이(가) 이루어지지 않으며, ____이(가) 이루어지지 않으면 예악이 일어나지 않고, 예악이 일어나지 않으면 형벌이 알맞지 않으며, 형벌이 알맞지 않으면 ⟪____⟫.
+hint: 앞 구절의 끝이 다음 구절의 처음으로 이어지는 흐름을 따라, ㉠의 바로 앞 구절을 살펴보자.
+firstIdea: ‘A不…, 則B不…, B不…, 則C不…’처럼 꼬리를 무는 구조이다.
+steps:
+  - title: 연결 고리
+    body: ‘名不正, 則言不順, 言不順, 則事不成’ 다음에 ‘(㉠)不成, 則禮樂不興’이 온다.
+    why: 앞 구절에서 이루어지지 않는다고 한 것이 다음 구절의 주어가 된다.
+  - title: 답 고르기
+    body: 바로 앞의 事가 이어지므로 ㉠은 事, 답은 ③이다.
+    why: 뒤의 禮樂不興, 刑罰不中도 같은 방식으로 이어진다.
+pitfalls:
+  - 言이 앞에 두 번 나온다고 言을 다시 넣지 않는다. 言不順의 결과로 새로 나온 것을 이어받는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭(문항·공통 지문)과 숨은 본문·선택지·정답을 대조하고, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 해설의 한자·문법·사실 설명을 점검. 해석의 조사 「이」를 「이(가)」로 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
+passageCrops:
+  - [ 4, 0.092, 0.13, 0.497, 0.228 ]

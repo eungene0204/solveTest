@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3999 ]
+problem:
+  body: 그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? [1점] 한 학생이 ㉠이 적힌 액자를 들고 있다. “이 한자의 음은 ‘大’와/과 같아.” “총획은 ‘石’과 같지.” “부수는 ‘他’와 같아.” “이 글자 앞에 ‘時’를 결합하면 ‘역사적으로 구분한 어떤 기간’을 뜻하는 말로 쓰여.”
+  passage: 2026-sept-l2-han-3
+  passageOnly: true
+  choices:
+    - 左
+    - 西
+    - 地
+    - 任
+    - 代
+format: choice
+answer:
+  choice: 5
+  value: 代
+status: published
+difficulty: standard
+concepts:
+  - label: 한자의 음·부수·총획
+    course2015: 한문Ⅰ
+hint: 음, 부수, 총획, 결합어라는 네 단서를 선택지 다섯 글자에 차례로 대어 보자.
+firstIdea: ‘大’와 같은 음, ‘他’와 같은 부수라는 조건부터 거르면 후보가 빠르게 줄어든다.
+steps:
+  - title: 음과 부수
+    body: ‘大’의 음은 ‘대’이고, ‘他’의 부수는 亻(사람인변)이다. 선택지의 음은 좌·서·지·임·대이며 음이 ‘대’인 것은 代이다.
+    why: 代는 亻과 弋이 합쳐진 글자이다.
+  - title: 총획과 결합
+    body: 代는 5획으로 石(5획)과 같고, 時를 앞에 붙이면 時代(시대)가 된다. 답은 ⑤이다.
+    why: 時代는 역사적으로 구분한 어떤 기간을 뜻한다.
+pitfalls:
+  - 부수만 보고 任(임)을 고르지 않는다. 任은 음이 다르고 6획이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭(문항·공통 지문)과 숨은 본문·선택지·정답을 대조하고, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 해설의 한자·문법·사실 설명을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

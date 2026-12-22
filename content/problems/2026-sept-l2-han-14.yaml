@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.2225 ]
+problem:
+  body: 글의 내용으로 보아 ㉠에 들어갈 것은? 二人(㉠)心, 其利斷金, 同心之言, 其臭如蘭. -『주역』-
+  passage: 2026-sept-l2-han-14
+  passageOnly: true
+  choices:
+    - 二
+    - 同
+    - 異
+    - 散
+    - 變
+format: choice
+answer:
+  choice: 2
+  value: 同
+status: published
+difficulty: basic
+concepts:
+  - label: 글의 대구와 문맥
+    course2015: 한문Ⅰ
+translation: 두 사람이 마음을 ____ 그 날카로움이 쇠를 끊고, ____ 마음에서 나온 말은 그 향기가 난초와 같다.
+hint: 뒤 구절에서 두 사람의 마음을 어떻게 가리키는지 찾아 앞 구절과 견주어 보자.
+firstIdea: 한 글 안에서 앞뒤가 같은 마음을 말하고 있다.
+steps:
+  - title: 뒤 구절 확인
+    body: ‘同心之言, 其臭如蘭’은 마음을 같이한 말은 그 향기가 난초와 같다는 뜻이다.
+    why: 뒤 구절이 앞 구절의 ‘두 사람의 마음’을 이어받는다.
+  - title: 답 고르기
+    body: ‘二人同心’이면 그 날카로움이 쇠를 끊는다. ㉠은 同, 답은 ②이다.
+    why: 이 구절에서 金蘭之交(금란지교)라는 말이 나왔다.
+pitfalls:
+  - 앞의 二人 때문에 二를 고르거나 斷(끊다) 때문에 散·異를 고르지 않는다. 뒤 구절의 반복이 단서이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭(문항·공통 지문)과 숨은 본문·선택지·정답을 대조하고, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 해설의 한자·문법·사실 설명을 점검. 해석의 「마음을 같이한」이 정답을 드러내 빈칸 처리.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
