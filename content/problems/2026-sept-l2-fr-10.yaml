@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.2752 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Tu as appelé un taxi ? B: Oui, \\_\\_\\_\\_ il y a 5 minutes. A: Très bien ! Tu penses à tout."
+  passage: 2026-sept-l2-fr-10
+  passageOnly: true
+  choices:
+    - je l'ai fait
+    - c'est grave
+    - j'en appelle un
+    - c'est amusant
+    - je n'en veux pas
+format: choice
+answer:
+  choice: 1
+  value: je l'ai fait
+status: published
+difficulty: standard
+concepts:
+  - label: 확인하는 말에 답하기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 택시 불렀어?
+
+  B: 응, 5분 전에 \_\_\_\_.
+
+  A: 아주 좋아! 너는 빈틈없이 챙기는구나.
+hint: 질문의 시제와 빈칸 뒤 il y a 5 minutes가 가리키는 때, 그리고 A의 마지막 반응을 함께 견주자.
+firstIdea: il y a + 시간이 어느 때를 가리키는지 먼저 정하고, 빈칸의 말이 그때와 어울리는지 살핀다.
+steps:
+  - title: 시제 확인
+    body: il y a 5 minutes는 ‘5분 전에’이다.
+    why: 과거의 일을 말하므로 현재형은 어울리지 않는다.
+  - title: 답 고르기
+    body: je l'ai fait(그거 했어)는 택시를 이미 불렀다는 뜻이다. 답은 ①이다.
+    why: l'은 ‘택시 부르는 일’ 전체를 받는 중성 대명사이다.
+  - title: 다른 선택지
+    body: c'est grave(심각해), j'en appelle un(한 대 부를게), c'est amusant(재미있네), je n'en veux pas(원하지 않아)는 때와 맞지 않거나 A의 칭찬으로 이어지지 않는다.
+    why: Tu penses à tout는 ‘빈틈없구나’라는 칭찬이다.
+pitfalls:
+  - 질문에 appelé가 있다고 j'en appelle un을 고르면 안 된다. 현재형이라 ‘5분 전에’와 함께 쓸 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조. 첫 발상이 시제를 알려 주어 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

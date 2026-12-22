@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.3235, 0.908, 0.5609 ]
+problem:
+  body: "대화의 내용으로 보아 Jules의 모습을 나타낸 그림은? [1점] A: Tu connais Jules, le nouveau avec des lunettes ? B: Celui avec toujours un livre à la main ? A: Oui. Tu sais où il est ? B: Je crois qu'il est en classe."
+  passage: 2026-sept-l2-fr-16
+  passageOnly: true
+  choices:
+    - 곱슬머리에 안경을 쓰고 책을 든 아이
+    - 안경 없이 가방을 든 아이
+    - 안경을 쓰고 축구공을 든 아이
+    - 안경 없이 책을 든 아이
+    - 안경을 쓰고 빈손인 아이
+format: choice
+answer:
+  choice: 1
+  value: 곱슬머리에 안경을 쓰고 책을 든 아이
+status: published
+difficulty: basic
+concepts:
+  - label: 인물의 모습 파악
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 안경 쓴 신입생 쥘 알아?
+
+  B: 늘 손에 책을 들고 있는 애?
+
+  A: 응. 걔 어디 있는지 알아?
+
+  B: 교실에 있는 것 같아.
+hint: 대화에서 Jules를 가리키며 말한 특징을 모두 적고, 그 특징을 하나라도 빠뜨린 그림을 지워 가자.
+firstIdea: avec 뒤에 오는 말이 인물의 특징이다. 두 사람이 말한 특징을 모두 만족해야 한다.
+steps:
+  - title: 특징 모으기
+    body: 안경을 쓴 신입생이고, 늘 손에 책을 들고 있다.
+    why: lunettes는 ‘안경’, un livre à la main은 ‘손에 든 책’이다.
+  - title: 그림 대조
+    body: 안경과 책을 모두 갖춘 그림은 ①이다. 답은 ①이다.
+    why: ②와 ④는 안경이 없고, ③은 공을, ⑤는 빈손이다.
+pitfalls:
+  - 안경만 보고 ③이나 ⑤를, 책만 보고 ④를 고르기 쉽다. 두 특징을 함께 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조. 그림 ①~⑤의 안경·소지품을 확대 크롭으로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

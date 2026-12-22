@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.8124, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은? A: Je ne(n') \\_\\_\\_\\_ pas à répondre à ces questions. B: Le professeur \\_\\_\\_\\_, il va t'aider."
+  passage: 2026-sept-l2-fr-5
+  passageOnly: true
+  choices:
+    - arrive
+    - envoie
+    - attrape
+    - termine
+    - explique
+format: choice
+answer:
+  choice: 1
+  value: arrive
+status: published
+difficulty: basic
+concepts:
+  - label: 동사의 쓰임
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 저는 이 질문들에 대답하는 것을 \_\_\_\_ 못해요.
+
+  B: 선생님이 \_\_\_\_, 너를 도와주실 거야.
+hint: 첫 문장의 ‘동사 + à + 동사원형’ 구조와, 뒤에 목적어가 없는 둘째 문장에 모두 쓸 수 있는 동사를 찾자.
+firstIdea: 한 동사가 두 가지 뜻으로 쓰이는 문제다. à와 함께 쓰는 관용 구조부터 확인한다.
+steps:
+  - title: A의 말
+    body: Je n'arrive pas à répondre는 ‘나는 대답을 못 하겠어’라는 뜻이다. arriver à + 동사원형은 ‘~해내다’이다.
+    why: 부정문으로 쓰면 ‘~할 수가 없다’가 된다.
+  - title: B의 말
+    body: Le professeur arrive는 ‘선생님이 오신다’이다. 도와주실 것이라는 말이 이어진다.
+    why: arriver는 ‘도착하다’라는 기본 뜻으로도 쓴다.
+  - title: 답 고르기
+    body: 두 빈칸에 모두 알맞은 arrive가 답이다. 답은 ①이다.
+    why: envoie, attrape, termine은 à + 동사원형과 이 뜻으로 쓰이지 않고, explique는 첫 문장에서 뜻이 되지 않는다.
+pitfalls:
+  - 둘째 문장만 보고 explique를 고르기 쉽다. 공통 낱말이므로 첫 문장 Je n'explique pas à répondre가 성립하는지도 확인해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

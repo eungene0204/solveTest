@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.3706, 0.497, 0.5294 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Pour aller à Montmartre, s'il vous plaît ? B: Tout droit. Et vous prenez la deuxième rue à droite. A: \\_\\_\\_\\_ ? B: Non, c'est près d'ici."
+  passage: 2026-sept-l2-fr-20
+  passageOnly: true
+  choices:
+    - C'est loin
+    - Vous êtes perdu
+    - C'est de ma part
+    - Vous y allez comment
+    - C'est bon marché
+format: choice
+answer:
+  choice: 1
+  value: C'est loin
+status: published
+difficulty: basic
+concepts:
+  - label: 길 묻고 답하기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 몽마르트르에 가려면 어떻게 가요?
+
+  B: 곧장 가세요. 그리고 두 번째 길에서 오른쪽으로 도세요.
+
+  A: \_\_\_\_?
+
+  B: 아니요, 여기서 가까워요.
+hint: 빈칸 뒤 B의 대답까지 읽고, A가 길 안내를 들은 뒤 무엇을 확인하려 했는지 생각해 보자.
+firstIdea: Non으로 답하는 질문이다. Non 뒤에 덧붙인 말이 질문의 주제를 알려 준다.
+steps:
+  - title: 대답에서 거꾸로 읽기
+    body: ‘아니요, 여기서 가까워요’라고 답했으므로 A는 거리를 물었다.
+    why: près d'ici는 ‘여기서 가까운’이다.
+  - title: 답 고르기
+    body: C'est loin ?(멀어요?)이 알맞다. 답은 ①이다.
+    why: loin(먼)과 près(가까운)는 반대말이다.
+  - title: 다른 선택지
+    body: 길을 잃었는지, 제가 주는 것인지, 어떻게 가는지, 값이 싼지를 말하는 표현은 Non, c'est près d'ici와 이어지지 않는다.
+    why: Vous y allez comment는 Non으로 답할 수 없는 의문문이다.
+pitfalls:
+  - 길을 묻는 상황이라고 Vous y allez comment을 고르지 않는다. 그 질문에는 교통수단을 답해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조. 오답 풀이의 C'est de ma part 뜻을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

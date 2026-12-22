@@ -1,0 +1,66 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2622 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. Heute ist Mittwoch. b. Freut mich, mit Ihnen zu arbeiten. c. In diesem Moment ist ziemlich heiß. d. Wie gefällt Ihnen in den Niederlanden?
+  passage: 2026-sept-l2-de-27
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: hard
+concepts:
+  - label: 문장 구성
+    course2015: 독일어Ⅰ
+translation: |-
+  a. 오늘은 수요일이다.
+
+  b. 당신과 함께 일하게 되어 기쁩니다.
+
+  c. 지금은 꽤 덥다.
+
+  d. 네덜란드는 지내기 어떠세요?
+hint: 문장마다 주어가 무엇인지 찾고, 동사가 어떤 주어를 필요로 하는지 견주어 보자.
+firstIdea: 부사구가 앞에 오거나 주어가 눈에 띄지 않는 문장은, 각 문장의 주어가 무엇인지부터 확인해야 한다.
+steps:
+  - title: a와 b 확인
+    body: a. Heute ist Mittwoch는 Mittwoch가 주어라 완전하다. b. Freut mich, mit Ihnen zu arbeiten은 (Es) freut mich에서 es를 생략한 인사말로 쓸 수 있다.
+    why: 문장 첫머리의 es는 굳은 인사 표현에서 생략된다.
+  - title: c와 d 확인
+    body: c는 In diesem Moment ist es ziemlich heiß, d는 Wie gefällt es Ihnen in den Niederlanden? 처럼 es가 있어야 한다. 옳은 것은 a, b이므로 답은 ①이다.
+    why: heiß sein의 날씨 표현과 gefallen의 ‘어디에서 지내기 어떤가’ 표현은 es가 주어이고, 문장 가운데서는 생략할 수 없다.
+pitfalls:
+  - 부사구가 문장 맨 앞에 오면 es가 사라진다고 생각하기 쉽지만, 비인칭 주어 es는 동사 뒤에 남는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·작성본을 보지 않고 문항 크롭 축소본만 보고 다시 풀어 ①을 얻었고, 이후 대조에서 등록 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 수정: 힌트의 생략 허용 언급 삭제. 해석을 원문과 대조하고 정답 노출이 없음을 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

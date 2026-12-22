@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.3388, 0.497, 0.5464 ]
+problem:
+  body: "달력과 대화의 내용으로 보아 밑줄 친 부분에 해당하는 요일은? 달력: 2025년 10월, 요일 순서 L M X J V S D, 1일은 X 칸이다. A: ¿A cuántos estamos hoy? B: Estamos a seis de octubre. A: ¿Y cuándo sales para Cancún? B: ⟪Pasado mañana⟫."
+  passage: 2026-sept-l2-es-11
+  passageOnly: true
+  choices:
+    - lunes
+    - martes
+    - miércoles
+    - jueves
+    - viernes
+format: choice
+answer:
+  choice: 3
+  value: miércoles
+status: published
+difficulty: standard
+concepts:
+  - label: 날짜와 요일
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 오늘 며칠이지?
+
+  B: 10월 6일이야.
+
+  A: 그럼 칸쿤에는 언제 떠나?
+
+  B: ⟪Pasado mañana⟫.
+hint: 대화에서 오늘의 날짜를 찾아 달력에 표시한 뒤, 밑줄 친 말이 오늘에서 며칠 뒤인지 세어 보자. 달력의 요일 약자 순서도 확인하자.
+firstIdea: 오늘 날짜를 기준점으로 잡고 밑줄 친 표현만큼 이동한 다음, 달력에서 그 칸의 요일을 읽는다.
+steps:
+  - title: 오늘 날짜
+    body: Estamos a seis de octubre이므로 오늘은 10월 6일이다.
+    why: 달력에서 6일은 L(월요일) 칸이다.
+  - title: 밑줄 친 표현
+    body: pasado mañana는 ‘모레’이므로 10월 8일이다.
+    why: mañana(내일) 다음 날이다.
+  - title: 요일 읽기
+    body: 8일은 X 칸, 곧 miércoles이므로 답은 ③이다.
+    why: 스페인어 달력은 L, M, X, J, V, S, D 순서이며 X는 수요일이다.
+pitfalls:
+  - pasado mañana를 ‘어제’나 ‘내일 아침’으로 오해하거나, 달력이 월요일부터 시작한다는 점을 놓치면 요일이 밀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 숨은 본문·선택지·정답, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 문법·사실 설명 대조. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

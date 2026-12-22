@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.092, 0.5304, 0.497, 0.905 ]
+problem:
+  body: "식당 메뉴를 이해한 내용으로 알맞지 않은 것은? Menu du jour à 15€ Entrée + Plat ou Plat + Dessert ENTRÉE: Salade aux fromages PLAT: Poulet avec du riz DESSERT: Gâteau au chocolat □ Dernière commande à 14 h"
+  passage: 2026-sept-l2-fr-21
+  passageOnly: true
+  choices:
+    - 후식은 초콜릿 케이크이다.
+    - 식전 요리는 치즈 샐러드이다.
+    - 식사 주문은 오전까지 해야 한다.
+    - 메인 요리는 밥을 곁들인 닭고기이다.
+    - 두 가지 세트 메뉴 중 하나를 선택할 수 있다.
+format: choice
+answer:
+  choice: 3
+  value: 식사 주문은 오전까지 해야 한다.
+status: published
+difficulty: basic
+concepts:
+  - label: 메뉴판 이해
+    course2015: 프랑스어Ⅰ
+translation: "오늘의 메뉴 15유로 / 전식 + 주요리 또는 주요리 + 후식 / 전식: 치즈 샐러드 / 주요리: 밥을 곁들인 닭고기 / 후식: 초콜릿 케이크 / 마지막 주문 14시"
+hint: 선택지마다 메뉴판에서 근거가 되는 줄을 찾아 하나씩 대조해 보자.
+firstIdea: entrée, plat, dessert의 구성과 메뉴판 아래 안내까지 모두 확인한다.
+steps:
+  - title: 메뉴 확인
+    body: 전식은 치즈 샐러드, 주요리는 밥을 곁들인 닭고기, 후식은 초콜릿 케이크이다.
+    why: ①, ②, ④는 메뉴판과 일치한다.
+  - title: 구성 확인
+    body: ‘전식 + 주요리’ 또는 ‘주요리 + 후식’ 중에서 고를 수 있다.
+    why: ou는 ‘또는’이므로 ⑤도 옳다.
+  - title: 답 고르기
+    body: Dernière commande à 14 h는 ‘마지막 주문 14시’이므로 ③이 틀렸다. 답은 ③이다.
+    why: 14시는 오후 2시이다.
+pitfalls:
+  - 14 h를 오전 시각으로 읽지 않는다. 24시간 표기의 14시는 오후 2시이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

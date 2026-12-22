@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.675, 0.497, 0.905 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? Bea: Du siehst nicht gut aus. Was ist passiert? Lisa: Heute Morgen bin ich vom Fahrrad gefallen. Mein Arm tut weh und mein Fahrrad ist kaputt. Bea: Oh, nein! Es wäre besser, wenn du zum Arzt gehst. Lisa: Das mache ich. <보기> a. Lisa geht es nicht gut. b. Bea sagt, Lisa soll zum Arzt. c. Bea hat sich am Arm verletzt. d. Das Fahrrad von Bea ist kaputt."
+  passage: 2026-sept-l2-de-20
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: basic
+concepts:
+  - label: 다친 일에 대한 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  Bea: 너 안 좋아 보여. 무슨 일 있었어?
+
+  Lisa: 오늘 아침에 자전거에서 넘어졌어. 팔이 아프고 내 자전거는 망가졌어.
+
+  Bea: 저런! 병원에 가 보는 게 좋겠어.
+
+  Lisa: 그렇게 할게.
+hint: 다친 사람과 조언하는 사람이 누구인지 먼저 나눠 적고, <보기>의 이름을 하나씩 대조하자.
+firstIdea: 대화 이해 문제는 누구에게 일어난 일인지를 가르는 것이 핵심이다.
+steps:
+  - title: 대화 정리
+    body: Lisa가 오늘 아침 자전거에서 넘어져 팔이 아프고 자전거가 망가졌다. Bea는 병원에 가는 것이 좋겠다고 말한다.
+    why: Es wäre besser, wenn du …는 조언 표현이다.
+  - title: 답 고르기
+    body: a(Lisa의 상태가 좋지 않다)와 b(Bea가 Lisa에게 병원에 가라고 한다)가 맞아 답은 ①이다. 팔을 다친 사람과 자전거 주인은 Lisa이므로 c, d는 틀리다.
+    why: 이름이 Bea로 바뀐 함정이다.
+pitfalls:
+  - c와 d는 내용은 대화에 있지만 주어가 Bea로 바뀌어 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 해석을 원문과 대조하고 정답 노출이 없음을 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

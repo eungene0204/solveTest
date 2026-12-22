@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.4295, 0.497, 0.5926 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Bonjour, vous désirez ? B: Oui, j'aimerais des chaussures noires. A: \\_\\_\\_\\_ ? B: Du 42."
+  passage: 2026-sept-l2-fr-12
+  passageOnly: true
+  choices:
+    - Quel numéro
+    - On est combien
+    - Quel âge avez-vous
+    - Vous faites du combien
+    - Vous en prenez combien
+format: choice
+answer:
+  choice: 4
+  value: Vous faites du combien
+status: published
+difficulty: standard
+concepts:
+  - label: 가게에서의 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 안녕하세요, 무엇을 찾으세요?
+
+  B: 네, 검은색 신발을 사고 싶어요.
+
+  A: \_\_\_\_?
+
+  B: 42요.
+hint: 무엇을 사는 자리인지와 B가 Du 42라고 관사를 붙여 답한 형식에 맞는 질문을 견주자.
+firstIdea: 대답 Du 42의 숫자가 무엇을 뜻하는지, 앞에 붙은 du가 어떤 질문 형식과 맞는지 함께 살핀다.
+steps:
+  - title: 상황 확인
+    body: 손님이 검은 신발을 찾고, 점원의 질문에 ‘42요’라고 답한다.
+    why: 프랑스의 신발 치수 42는 흔한 크기이다.
+  - title: 답 고르기
+    body: Vous faites du combien ?은 ‘치수가 어떻게 되세요?’이다. 답은 ④이다.
+    why: faire du + 숫자는 옷·신발 치수를 말할 때 쓰고, 대답 Du 42와 형식이 맞는다.
+  - title: 다른 선택지
+    body: Quel numéro는 번호를, On est combien은 인원을, Quel âge는 나이를, Vous en prenez combien은 수량을 묻는다.
+    why: 수량을 물었다면 Du 42가 아니라 개수를 답한다.
+pitfalls:
+  - Du 42를 42켤레나 42살로 읽지 않는다. Quel numéro만으로는 관사 du가 붙은 대답과 잘 이어지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조. 개념 라벨·첫 발상의 정답 노출(치수)을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

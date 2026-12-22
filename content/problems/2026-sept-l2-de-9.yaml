@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.7351, 0.908, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 모자 가게에서 점원이 손님에게 모자를 보여 준다. A: Ich suche einen Hut. B: \\_\\_\\_\\_? A: Die Farbe mag ich nicht."
+  passage: 2026-sept-l2-de-9
+  passageOnly: true
+  choices:
+    - Wer will den Hut tragen
+    - Wie finden Sie diesen Hut
+    - Wie viele Hüte wollen Sie
+    - Was für einen möchten Sie
+    - Wann schenken Sie den Hut
+format: choice
+answer:
+  choice: 2
+  value: Wie finden Sie diesen Hut
+status: published
+difficulty: basic
+concepts:
+  - label: 가게에서의 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 모자를 찾고 있어요.
+
+  B: \_\_\_\_?
+
+  A: 그 색은 마음에 들지 않아요.
+hint: 모자를 사러 온 사람의 마지막 말이 색에 대한 의견임을 보고, 점원이 앞에서 어떤 질문을 했을지 견주어 보자.
+firstIdea: 빈칸은 점원의 질문이고, 대답이 특정 물건의 색을 평가하고 있다.
+steps:
+  - title: 대답 읽기
+    body: Die Farbe mag ich nicht는 ‘색이 마음에 들지 않아요’이다. 손님이 보고 있는 특정 모자에 대한 평가다.
+    why: die Farbe는 앞에 거론된 모자의 색을 가리킨다.
+  - title: 답 고르기
+    body: Wie finden Sie diesen Hut?(이 모자 어때요?)이 들어가 답은 ②이다.
+    why: finden은 의견을 묻는 데 쓴다.
+pitfalls:
+  - ④ Was für einen möchten Sie(어떤 것을 원하세요?)는 원하는 종류를 묻는 말이라 ‘색이 싫다’는 평가로 답하기 어렵다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 해석을 원문과 대조하고 정답 노출이 없음을 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

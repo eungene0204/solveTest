@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.503, 0.601, 0.908, 0.905 ]
+problem:
+  body: "광고문을 이해한 내용으로 알맞은 것은? Curso de cocina fácil para estudiantes extranjeros. Martes, de 19:00 a 21:00. Del 3 al 24 de febrero. Cuatro semanas: una vez a la semana. semana 1: tortilla española, semana 2: gazpacho, semana 3: paella valenciana, semana 4: gambas al ajillo. Precio del curso: 80 €. Se puede pagar solo con tarjeta. INFORMACIÓN Y RESERVAS hola@cocinafacil.es"
+  passage: 2026-sept-l2-es-17
+  passageOnly: true
+  choices:
+    - Hay que pagar en efectivo.
+    - Cada clase cuesta ochenta euros.
+    - Es un curso especial para hombres.
+    - El curso es de ocho horas en total.
+    - Es necesario reservar una semana antes.
+format: choice
+answer:
+  choice: 4
+  value: El curso es de ocho horas en total.
+status: published
+difficulty: standard
+concepts:
+  - label: 광고문 이해
+    course2015: 스페인어Ⅰ
+translation: |-
+  쉬운 요리 강좌 — 외국인 학생 대상
+
+  화요일 19:00~21:00, 2월 3일~24일
+
+  4주 과정: 주 1회 (1주 스페인식 토르티야, 2주 가스파초, 3주 발렌시아식 파에야, 4주 마늘 새우)
+
+  수강료 80유로. 카드로만 결제할 수 있습니다.
+
+  안내 및 예약: hola@cocinafacil.es
+hint: 선택지마다 지불 방법, 가격, 대상, 시간, 예약 조건을 광고의 해당 줄과 하나씩 견주자.
+firstIdea: 선택지의 말이 광고에 그대로 적혀 있지 않을 수 있다. 근거가 되는 줄을 찾고, 필요하면 적힌 정보끼리 이어서 판단한다.
+steps:
+  - title: 직접 확인
+    body: solo con tarjeta이므로 현금 지불은 틀리고, 80€는 강좌 전체 가격이며, 대상은 외국인 학생이고, 일주일 전 예약 조건은 없다.
+    why: ①, ②, ③, ⑤는 광고와 맞지 않거나 근거가 없다.
+  - title: 총 시간 계산
+    body: 화요일 19:00부터 21:00까지 2시간씩, 4주 동안 주 1회이므로 2×4=8시간이다.
+    why: "Cuatro semanas: una vez a la semana라고 적혀 있다."
+  - title: 답 고르기
+    body: 답은 ④이다.
+    why: de ocho horas en total은 모두 8시간이라는 뜻이다.
+pitfalls:
+  - "Precio del curso: 80€는 강좌 전체의 값이다. 한 번 수업의 값(cada clase)으로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 숨은 본문·선택지·정답, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 문법·사실 설명 대조. 첫 발상이 총 시간 선택지를 가리켜 일반화.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

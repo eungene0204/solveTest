@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3343, 0.497, 0.5044 ]
+problem:
+  body: "□에 들어갈 글자를 모두 조합하여 만들 수 있는 낱말의 의미는? 그림: 손 HAN□, 잔 G□AS, 외투 MA□TEL, 병 FL□SCHE"
+  passage: 2026-sept-l2-de-2
+  passageOnly: true
+  choices:
+    - 돈
+    - 숲
+    - 공기
+    - 나라
+    - 숫자
+format: choice
+answer:
+  choice: 4
+  value: 나라
+status: published
+difficulty: basic
+concepts:
+  - label: 낱말 만들기
+    course2015: 독일어Ⅰ
+hint: 그림이 나타내는 낱말 네 개의 철자를 완성한 다음, 빈칸에 들어간 글자들의 순서를 바꿔 새 낱말을 만들어 보자.
+firstIdea: 각 칸의 낱말은 그림이 알려 주므로, 빠진 글자 하나씩을 모으는 것이 첫 단계다.
+steps:
+  - title: 빈칸 채우기
+    body: HAND(손), GLAS(잔), MANTEL(외투), FLASCHE(병)이므로 모은 글자는 D, L, N, A이다.
+    why: 그림과 남은 철자를 함께 보면 낱말이 하나로 정해진다.
+  - title: 낱말 조합
+    body: D, L, N, A를 배열하면 LAND가 된다. 뜻은 ‘나라’이므로 답은 ④이다.
+    why: 네 글자를 모두 한 번씩 써야 한다.
+pitfalls:
+  - 모은 글자의 순서 그대로 읽으려 하면 낱말이 안 보인다. 순서를 바꿔 조합해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

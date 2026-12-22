@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.8132, 0.908, 0.905 ]
+problem:
+  body: "대화의 내용으로 보아 기차가 출발하는 시각은? A: Le train part quand ? B: À sept heures moins le quart."
+  passage: 2026-sept-l2-fr-9
+  passageOnly: true
+  choices:
+    - 6h30
+    - 6h45
+    - 7h15
+    - 7h25
+    - 7h45
+format: choice
+answer:
+  choice: 2
+  value: 6h45
+status: published
+difficulty: standard
+concepts:
+  - label: 시각 표현
+    course2015: 프랑스어Ⅰ
+hint: 시각 표현에서 기준이 되는 시와, 거기에 붙은 moins le quart가 더하는지 빼는지를 확인하자.
+firstIdea: 프랑스어의 moins은 다음 정시에서 그만큼 모자란다는 뜻이다.
+steps:
+  - title: 표현 분석
+    body: sept heures는 7시, moins le quart는 ‘15분 전’이다.
+    why: quart는 4분의 1시간, 곧 15분이다.
+  - title: 계산
+    body: 7시에서 15분을 빼면 6시 45분이다. 답은 ②이다.
+    why: et quart였다면 7시 15분이 된다.
+pitfalls:
+  - sept만 보고 7시대의 시각을 고르기 쉽다. moins이 있으면 앞 시각으로 넘어간다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

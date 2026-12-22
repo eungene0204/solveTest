@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.5487, 0.908, 0.6736 ]
+problem:
+  body: 문장 표현이 옳은 것만을 있는 대로 고른 것은? [1점] a. On va rester depuis hier. b. Elle est en France à lundi. c. Il faut finir ce devoir jusqu'à demain.
+  passage: 2026-sept-l2-fr-29
+  passageOnly: true
+  choices:
+    - a
+    - c
+    - a, b
+    - b, c
+    - a, b, c
+format: choice
+answer:
+  choice: 2
+  value: c
+status: published
+difficulty: hard
+concepts:
+  - label: 시간을 나타내는 전치사
+    course2015: 프랑스어Ⅰ
+hint: 각 문장에서 시간 표현이 시작·시점·끝 중 무엇을 나타내는지 보고, 동사의 시제와 맞는지 견주자.
+firstIdea: 전치사마다 함께 쓰는 시제와 의미가 정해져 있다. 문장마다 시간의 방향을 따로 확인한다.
+steps:
+  - title: a 판정
+    body: depuis hier는 ‘어제부터 지금까지’인데 va rester는 앞으로의 일이라 맞지 않는다.
+    why: depuis는 과거에 시작해 이어지는 일에 쓴다.
+  - title: b 판정
+    body: à lundi는 ‘월요일에 보자’ 같은 인사말로, 상태가 이어지는 문장의 시간 표현으로는 맞지 않는다.
+    why: 특정 요일은 전치사 없이 lundi라고 하고, 기간의 시작은 depuis lundi라고 한다.
+  - title: c 판정과 답
+    body: c는 jusqu'à demain(내일까지)을 마감 기한의 뜻으로 쓴 문장이다. a, b는 분명히 틀렸고 선택지에 ‘옳은 것 없음’이 없으므로, 출제 의도상 옳은 문장은 c이다. 답은 ②이다.
+    why: jusqu'à는 rester jusqu'à demain처럼 어느 시점까지 이어지는 일에 쓰는 것이 기본이다. finir처럼 끝내야 하는 기한을 말할 때는 d'ici demain, avant demain, pour demain이 더 자연스럽다.
+pitfalls:
+  - a의 depuis hier를 ‘어제부터 있을 것’처럼 우리말 순서로 옮겨 옳다고 보지 않는다. 미래 표현과 함께 쓰지 않는다.
+  - 직접 쓸 때 ‘내일까지 끝내야 한다’를 c처럼만 외우지 않는다. 기한에는 Il faut finir ce devoir d'ici demain(또는 avant demain)이 더 자연스럽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "YAML·keys·.src·data를 보지 않고 public/passages 축소본만 보고 풀이. 답 ②(c): a·b가 틀려 선택지상 c만 가능. c의 jusqu'à demain 마감 용법은 표준적이지 않다고 판단. 정답표와 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. jusqu'à demain의 마감 용법을 OQLF(jusque, d'ici 항목) 등으로 확인: 기한에는 d'ici·avant이 자연스러움. a·b가 분명히 틀려 정답 ②는 유지하고 풀이·함정에 이 점을 명시."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

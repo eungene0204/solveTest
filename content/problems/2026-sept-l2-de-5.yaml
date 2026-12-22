@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7883, 0.497, 0.905 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ○ Der Appetit \_\_\_\_ sie ins Restaurant. ○ Sie \_\_\_\_ am Wochenende ab und zu Sport. ○ Die Katze \_\_\_\_ den fremden Mann aus dem Garten.
+  passage: 2026-sept-l2-de-5
+  passageOnly: true
+  choices:
+    - legt
+    - passt
+    - stört
+    - stellt
+    - treibt
+format: choice
+answer:
+  choice: 5
+  value: treibt
+status: published
+difficulty: standard
+concepts:
+  - label: 여러 문장에 공통인 동사
+    course2015: 독일어Ⅰ
+translation: |-
+  식욕이 그녀를 식당으로 \_\_\_\_.
+
+  그녀는 주말에 가끔 운동을 \_\_\_\_.
+
+  고양이가 낯선 남자를 정원에서 \_\_\_\_.
+hint: 각 문장의 목적어와 함께 오는 말(ab und zu, aus dem Garten)이 무슨 구실을 하는지 구별한 뒤, 세 문장 모두에서 뜻이 통하는 동사를 걸러 보자.
+firstIdea: 세 문장의 주어와 목적어가 서로 다르므로, 한 동사의 여러 뜻을 문장마다 대입해 확인해야 한다.
+steps:
+  - title: 문장별 확인
+    body: Der Appetit treibt sie ins Restaurant(식욕이 그녀를 식당으로 이끈다), Sie treibt ab und zu Sport(가끔 운동을 한다), Die Katze treibt den Mann aus dem Garten(고양이가 남자를 정원에서 몰아낸다).
+    why: treiben은 ‘몰다, 이끌다’와 ‘(운동을) 하다’의 뜻이 있다.
+  - title: 답 고르기
+    body: 세 문장에 모두 통하는 것은 treibt이므로 답은 ⑤이다. ab und zu는 ‘가끔’이라는 부사구다.
+    why: Sport treiben은 ‘운동하다’라는 굳은 표현이다.
+pitfalls:
+  - 둘째 문장의 ab과 zu를 분리 동사의 접두사로 오해하지 않는다. ab und zu는 ‘때때로’이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 수정: 힌트의 ab und zu·aus를 분리 요소로 부른 문법 오류 수정. 해석을 원문과 대조하고 정답 노출이 없음을 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3702 ]
+problem:
+  body: "밑줄 친 부분과 발음이 같은 것은? 그림: 물고기 모양 종이 세 개. Poi⟪ss⟫on d'avril"
+  passage: 2026-sept-l2-fr-1
+  passageOnly: true
+  choices:
+    - chose
+    - étage
+    - garçon
+    - saison
+    - surprise
+format: choice
+answer:
+  choice: 3
+  value: garçon
+status: published
+difficulty: basic
+concepts:
+  - label: 프랑스어 자음의 발음
+    course2015: 프랑스어Ⅰ
+hint: 제시어에서 밑줄 친 철자가 어떤 소리인지 먼저 정하고, 선택지의 밑줄 친 철자를 하나씩 읽어 견주자. 같은 철자 s도 자리에 따라 소리가 달라진다.
+firstIdea: 철자 모양이 아니라 실제 소리를 비교하는 문제다. 모음 사이의 s와 겹친 ss가 어떻게 다른지부터 떠올린다.
+steps:
+  - title: 제시어의 소리
+    body: poisson(물고기)의 ss는 [s]로 소리 난다. Poisson d'avril은 ‘만우절의 장난’을 뜻한다.
+    why: 모음 사이에 s가 하나면 [z], ss로 겹치면 [s]이다. poison(독)은 [z], poisson(물고기)은 [s]이다.
+  - title: 선택지의 소리
+    body: chose의 ch는 [ʃ], étage의 g는 [ʒ], garçon의 ç는 [s], saison의 둘째 s와 surprise의 se는 [z]이다.
+    why: ç는 a, o, u 앞에서 c를 [s]로 읽게 한다. g는 e, i, y 앞에서 [ʒ]가 된다.
+  - title: 답 고르기
+    body: "[s]로 소리 나는 것은 garçon의 ç이므로 답은 ③이다."
+    why: 철자가 달라도 소리가 같으면 된다.
+pitfalls:
+  - 철자 s가 들어 있다는 이유로 saison이나 surprise를 고르면 안 된다. 밑줄 친 s는 모음 사이에 있어 [z]로 소리 난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 밑줄 위치를 확대 크롭으로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

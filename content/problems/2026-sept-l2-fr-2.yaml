@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3712, 0.497, 0.5401 ]
+problem:
+  body: "□에 들어갈 글자를 모두 조합하여 만들 수 있는 낱말은? [1점] 그림: 나무 ar□re, 딸기 f□aise, 새 oi□eau, 여행 가방 v□lise"
+  passage: 2026-sept-l2-fr-2
+  passageOnly: true
+  choices:
+    - bain
+    - bras
+    - chat
+    - gare
+    - mars
+format: choice
+answer:
+  choice: 2
+  value: bras
+status: published
+difficulty: basic
+concepts:
+  - label: 낱말의 철자
+    course2015: 프랑스어Ⅰ
+hint: 네 그림의 이름을 프랑스어로 떠올려 빈 글자를 하나씩 채운 뒤, 모은 글자를 선택지의 철자와 견주자.
+firstIdea: 그림이 낱말을 알려 주므로 먼저 네 낱말을 완성하고, 그다음에 글자를 다시 배열한다.
+steps:
+  - title: 네 낱말 완성하기
+    body: arbre(나무)의 b, fraise(딸기)의 r, oiseau(새)의 s, valise(여행 가방)의 a가 빈칸에 들어간다.
+    why: 그림의 대상과 주어진 철자가 모두 맞아야 한다.
+  - title: 글자 조합하기
+    body: b, r, s, a를 모두 한 번씩 써서 만들 수 있는 낱말은 bras(팔)이다. 답은 ②이다.
+    why: ‘모두 조합’하므로 네 글자를 빠짐없이 쓰고 다른 글자는 넣지 않는다.
+pitfalls:
+  - bain, gare, mars처럼 모은 글자 일부만 겹치는 낱말을 고르면 안 된다. 네 글자가 정확히 일치해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3841 ]
+problem:
+  body: "밑줄 친 부분을 바르게 읽은 것만을 <보기>에서 있는 대로 고른 것은? 그림의 대화: ¿Es un jugo natural? Sí, es un producto ⟪100 %⟫ orgánico. <보기> a. cien por cien b. cien por ciento c. ciento por ciento"
+  passage: 2026-sept-l2-es-18
+  passageOnly: true
+  choices:
+    - a
+    - b
+    - a, c
+    - b, c
+    - a, b, c
+format: choice
+answer:
+  choice: 5
+  value: a, b, c
+status: published
+difficulty: hard
+concepts:
+  - label: 백분율 읽기
+    course2015: 스페인어Ⅰ
+translation: |-
+  천연 주스인가요?
+
+  네, ⟪100 %⟫ 유기농 제품입니다.
+hint: 스페인어에서 100을 cien과 ciento 중 어느 꼴로 읽는지, <보기> 세 표현의 앞뒤 자리에 각각 어느 꼴이 쓰였는지 하나씩 확인하자.
+firstIdea: 100%는 ‘100 + por + 100’의 짜임으로 읽는데, 앞뒤의 100에 cien과 ciento가 어떻게 쓰이는지가 관건이다.
+steps:
+  - title: 가장 흔한 읽기
+    body: cien por cien은 100%를 읽는 표현으로, 스페인에서 흔히 쓴다.
+    why: a는 바르다.
+  - title: 다른 읽기
+    body: cien por ciento와 ciento por ciento도 인정되는 표현이다. 중남미에서는 cien por ciento를 널리 쓴다.
+    why: b와 c도 바르다.
+  - title: 답 고르기
+    body: a, b, c가 모두 바르므로 답은 ⑤이다.
+    why: ‘있는 대로 고른 것’이므로 맞는 것을 모두 고른다.
+pitfalls:
+  - ‘100을 홀로 읽을 때는 cien’이라는 규칙만 떠올려 cien por cien 하나만 고르기 쉽다. 100%는 ciento를 쓴 읽기도 함께 인정된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·tr을 보지 않고 public/passages 축소본만 보고 재풀이해 ⑤, 이후 대조에서 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 숨은 본문·선택지·정답, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 문법·사실 설명 대조. "가장 흔한 표현" 단정과 함정의 cien/ciento 규칙 설명 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6593, 0.908, 0.83 ]
+problem:
+  body: 문장 표현이 옳은 것만을 있는 대로 고른 것은? a. Sie verlor die Lust am Lesen. b. Er hörte zum Wort seiner Eltern zu. c. Die Gäste passten nicht auf das Schild auf.
+  passage: 2026-sept-l2-de-30
+  passageOnly: true
+  choices:
+    - b
+    - c
+    - a, b
+    - a, c
+    - a, b, c
+format: choice
+answer:
+  choice: 4
+  value: a, c
+status: published
+difficulty: hard
+concepts:
+  - label: 동사와 전치사의 결합
+    course2015: 독일어Ⅰ
+translation: |-
+  a. 그녀는 독서에 흥미를 잃었다.
+
+  b. 그는 부모님의 말씀에 귀를 기울였다.
+
+  c. 손님들은 표지판에 주의하지 않았다.
+hint: 세 문장의 명사와 동사를 따로 떼어, 각 동사가 어떤 전치사나 격을 함께 쓰는지 확인하자.
+firstIdea: 전치사가 붙은 굳은 표현은 동사마다 정해져 있으므로 하나씩 검증한다.
+steps:
+  - title: a 확인
+    body: die Lust am Lesen verlieren은 ‘독서에 흥미를 잃다’로 옳다. Lust an(+3격)의 결합이다.
+    why: am은 an dem의 줄임꼴이다.
+  - title: b 확인
+    body: zuhören은 3격 목적어를 바로 취하므로 Er hörte den Worten seiner Eltern zu처럼 써야 한다. zum은 쓸 수 없다.
+    why: zuhören에는 전치사 zu가 따로 필요하지 않다.
+  - title: c 확인과 답
+    body: aufpassen auf(+4격)는 ‘~에 주의하다’이므로 옳다. 옳은 것은 a, c이므로 답은 ④이다.
+    why: 분리 전철 auf가 문장 끝에, 전치사 auf가 목적어 앞에 온다.
+pitfalls:
+  - c의 auf가 두 번 나와 틀려 보이지만, 하나는 전치사이고 하나는 분리 전철이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·작성본을 보지 않고 문항 크롭 축소본만 보고 다시 풀어 ④을 얻었고, 이후 대조에서 등록 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 수정: b 교정문을 den Worten seiner Eltern zu로 수정. 해석을 원문과 대조하고 정답 노출이 없음을 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

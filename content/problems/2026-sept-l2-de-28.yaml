@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.2632, 0.908, 0.5378 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? 그림: 탁자에서 공부하는 두 사람. A: Soll ich \\_\\_\\_\\_(a) ein Hähnchen bestellen? B: Ja, gern. Und wir brauchen zwei \\_\\_\\_\\_(b)."
+  passage: 2026-sept-l2-de-28
+  passageOnly: true
+  choices:
+    - dir Getränk
+    - dir Getränke
+    - dir Getränken
+    - dich Getränke
+    - dich Getränken
+format: choice
+answer:
+  choice: 2
+  value: dir Getränke
+status: published
+difficulty: standard
+concepts:
+  - label: 인칭대명사의 격과 명사 복수형
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 내가 \_\_\_\_(a) 치킨 한 마리 주문할까?
+
+  B: 응, 좋아. 그리고 우리는 \_\_\_\_(b) 두 개가 필요해.
+hint: (a)는 주문해 주는 대상이 어떤 격인지, (b)는 zwei 뒤의 명사가 어떤 수와 격인지를 따로 정하자.
+firstIdea: bestellen의 목적어가 ein Hähnchen이므로 남는 대명사는 ‘누구에게’를 나타낸다.
+steps:
+  - title: (a) 격 정하기
+    body: ‘너에게 치킨을 주문해 줄까?’이므로 3격 dir가 들어간다.
+    why: ein Hähnchen이 4격 목적어이고 받는 사람은 3격이다.
+  - title: (b) 복수형
+    body: zwei 뒤이며 brauchen의 4격 목적어이므로 Getränke(음료)가 들어간다. 답은 ②이다.
+    why: Getränk의 복수는 Getränke이고, -n이 붙는 것은 3격 복수일 때다.
+pitfalls:
+  - Getränken은 3격 복수형이다. brauchen은 4격 목적어를 취한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 해석을 원문과 대조하고 정답 노출이 없음을 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

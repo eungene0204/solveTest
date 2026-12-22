@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6746, 0.908, 0.83 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 있는 대로 고른 것은? A: Qu'est-ce qu'elle a ? B: Elle a \\_\\_\\_\\_ un chien s'amuser dans son jardin. <보기> a. vu b. fait c. laissé"
+  passage: 2026-sept-l2-fr-30
+  passageOnly: true
+  choices:
+    - a
+    - b
+    - a, c
+    - b, c
+    - a, b, c
+format: choice
+answer:
+  choice: 3
+  value: a, c
+status: published
+difficulty: hard
+concepts:
+  - label: 지각·사역 동사의 구문
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 그녀에게 무슨 일이 있어?
+
+  B: 그녀는 자기 정원에서 개 한 마리가 노는 것을 \_\_\_\_.
+hint: 보기의 동사마다 뒤에 ‘명사 + 동사원형’ 순서를 쓸 수 있는지, 어순이 달라져야 하는지 견주자.
+firstIdea: 빈칸 뒤는 un chien(명사) 다음에 s'amuser(원형)가 오는 순서이다. 이 어순을 허용하는 동사를 고른다.
+steps:
+  - title: 지각 동사 voir
+    body: voir + 명사 + 원형이 가능하다. Elle a vu un chien s'amuser는 ‘개가 노는 것을 보았다’이다.
+    why: 지각 동사는 목적어와 원형의 순서를 바꿔 쓸 수 있다.
+  - title: faire
+    body: 사역의 faire는 원형이 바로 뒤에 붙어 faire s'amuser un chien의 순서가 된다. 그래서 b는 맞지 않는다.
+    why: faire와 원형은 한 덩어리를 이루어 그 사이에 명사 목적어를 넣지 않는다.
+  - title: laisser와 답
+    body: laisser + 명사 + 원형은 ‘~하게 두다’로 가능하다. 알맞은 것은 a, c이므로 답은 ③이다.
+    why: laisser는 faire와 달리 명사 목적어를 원형 앞에 둘 수 있다.
+pitfalls:
+  - 뜻이 ‘놀게 했다’처럼 자연스럽다고 fait를 넣지 않는다. faire는 뜻보다 어순이 먼저 걸린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·data를 보지 않고 public/passages 축소본만 보고 풀이. 답 ③(a, c), 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

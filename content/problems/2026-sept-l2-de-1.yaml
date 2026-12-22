@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3333 ]
+problem:
+  body: "밑줄 친 부분과 같은 발음이 들어 있는 것은? A: Was ist das? B: Das ist ein Klavier. (밑줄: Klavier의 v)"
+  passage: 2026-sept-l2-de-1
+  passageOnly: true
+  choices:
+    - Fabrik
+    - Unfall
+    - Viertel
+    - Großvater
+    - Geschwister
+format: choice
+answer:
+  choice: 5
+  value: Geschwister
+status: published
+difficulty: basic
+concepts:
+  - label: 발음
+    course2015: 독일어Ⅰ
+hint: 밑줄 친 글자가 이 낱말에서 어떤 소리로 나는지 먼저 정하고, 선택지마다 철자가 아닌 소리로 견주어 보자.
+firstIdea: 독일어에는 같은 글자라도 낱말에 따라 소리가 달라지는 경우가 있으므로, 낱말별 실제 발음을 따져야 한다.
+steps:
+  - title: 밑줄 친 소리 확인
+    body: Klavier의 v는 [v]로 소리 난다.
+    why: 외래어에서 온 낱말의 v는 [v]로 읽는 경우가 많다.
+  - title: 선택지의 소리
+    body: Fabrik의 F, Unfall의 f, Viertel의 V, Großvater의 v는 모두 [f]이고, Geschwister의 w는 [v]이다. 답은 ⑤이다.
+    why: 독일어 고유어의 v는 대개 [f], w는 [v]로 발음한다.
+pitfalls:
+  - 같은 v 글자가 있다는 이유로 Viertel이나 Großvater를 고르면 안 된다. 두 낱말의 v는 [f]이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 수정: 첫 발상의 f·v·w 대응 설명 부정확 수정."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

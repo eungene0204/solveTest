@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.5639, 0.908, 0.7341 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Ich muss jetzt zur Bibliothek. B: \\_\\_\\_\\_. A: Das ist nicht nötig. Ich nehme den Bus."
+  passage: 2026-sept-l2-de-8
+  passageOnly: true
+  choices:
+    - Die Bibliothek ist zu
+    - Dann bringe ich dich dahin
+    - Dann fährst du mit dem Bus
+    - Die Busfahrt dauert sehr lange
+    - Die Bushaltestelle ist in der Nähe
+format: choice
+answer:
+  choice: 2
+  value: Dann bringe ich dich dahin
+status: published
+difficulty: standard
+concepts:
+  - label: 이동 수단에 대한 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 나 지금 도서관에 가야 해.
+
+  B: \_\_\_\_.
+
+  A: 그럴 필요 없어. 버스 탈게.
+hint: 선택지를 하나씩 빈칸에 넣고, 바로 뒤에 오는 A의 두 문장이 그 말에 대한 대답으로 이어지는지 견주어 보자.
+firstIdea: 빈칸 바로 뒤의 대답과 자연스럽게 이어지는지가 B의 말을 정하는 기준이다.
+steps:
+  - title: 뒤의 대답 읽기
+    body: Das ist nicht nötig. Ich nehme den Bus는 상대의 도움 제안을 사양하는 말이다.
+    why: nötig sein은 ‘필요하다’이다.
+  - title: 답 고르기
+    body: Dann bringe ich dich dahin(그럼 내가 거기까지 데려다줄게)이 들어가 답은 ②이다.
+    why: 버스를 타겠다는 말은 데려다주겠다는 제안을 사양하는 말이 된다.
+pitfalls:
+  - 버스라는 낱말에 끌려 버스 관련 선택지를 고르기 쉽다. Das ist nicht nötig가 무엇에 답하는지를 먼저 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지, 정답, 문법·사실 설명, 힌트 노출, 함정 서술 확인. 수정: 힌트·첫 발상의 제안·거절 노출 완화. 해석을 원문과 대조하고 정답 노출이 없음을 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

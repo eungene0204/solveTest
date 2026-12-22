@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.323 ]
+problem:
+  body: 밑줄 친 부분과 발음이 같은 것은? [1점] El profesor debe dar buen e⟪j⟫emplo a los estudiantes.
+  passage: 2026-sept-l2-es-1
+  passageOnly: true
+  choices:
+    - ⟪g⟫ato
+    - ami⟪g⟫o
+    - ⟪g⟫ente
+    - ⟪h⟫ospital
+    - e⟪x⟫tranjero
+format: choice
+answer:
+  choice: 3
+  value: ⟪g⟫ente
+status: published
+difficulty: basic
+concepts:
+  - label: 자음의 발음
+    course2015: 스페인어Ⅰ
+hint: 밑줄 친 글자가 무엇이고 그 뒤에 어떤 글자가 오는지 확인하고, 보기의 밑줄 글자도 같은 방식으로 하나씩 소리 내어 견주자.
+firstIdea: 스페인어 자음 가운데에는 뒤에 오는 모음에 따라 소리가 달라지는 것이 있다. 먼저 ejemplo의 j가 내는 소리를 정한다.
+steps:
+  - title: 제시 단어의 소리
+    body: ejemplo의 j는 목 안쪽을 마찰해 내는 [x] 소리(우리말 ㅎ에 가까움)이다.
+    why: j는 뒤의 모음과 상관없이 [x]로 읽는다.
+  - title: 보기의 소리
+    body: gato·amigo의 g는 [g] 계열, gente의 g는 [x], hospital의 h는 소리가 없고, extranjero의 밑줄 친 x(자음 앞)는 [ks] 또는 [s]이다.
+    why: g는 e, i 앞에서 [x]가 되고 a, o, u 앞에서는 [g] 계열이다.
+  - title: 답 고르기
+    body: "[x] 소리가 나는 것은 gente의 g이므로 답은 ③이다."
+    why: 글자가 달라도 소리가 같을 수 있다.
+pitfalls:
+  - hospital의 h를 우리말 ㅎ 소리로 생각해 고르기 쉽지만, 스페인어의 h는 묵음이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 축소본과 숨은 본문·선택지·정답, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 문법·사실 설명 대조. 선택지 밑줄 누락을 ⟪⟫로 복원, extranjero의 밑줄 글자를 t로 적은 풀이 오류를 x로 수정, 힌트의 "뒤 모음" 표현 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

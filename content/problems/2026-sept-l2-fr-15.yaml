@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3225 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: Trois croissants, s'il vous plaît. B: \\_\\_\\_\\_ ? A: Non, c'est tout. <보기> a. Pas encore b. Rien d'autre c. C'est interdit d. Et avec ceci"
+  passage: 2026-sept-l2-fr-15
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+  - label: 빵집에서의 주문
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 크루아상 세 개 주세요.
+
+  B: \_\_\_\_?
+
+  A: 아니요, 그게 다예요.
+hint: A가 Non, c'est tout라고 답하려면 점원이 무엇을 물었어야 하는지 생각하고, 보기를 하나씩 넣어 보자.
+firstIdea: 대답에서 질문을 거꾸로 추리한다. c'est tout는 ‘그게 전부’라는 뜻이다.
+steps:
+  - title: 대화의 흐름
+    body: 크루아상 세 개를 주문하자 점원이 묻고, 손님은 ‘아니요, 그게 다예요’라고 답한다.
+    why: 주문 뒤에는 더 필요한 것이 있는지 묻는다.
+  - title: 보기 판정
+    body: Rien d'autre ?(다른 건 없나요?)와 Et avec ceci ?(이것 말고 또요?)는 알맞다.
+    why: 둘 다 가게에서 추가 주문을 묻는 말이다.
+  - title: 답 고르기
+    body: Pas encore(아직 아니다), C'est interdit(금지다)는 맞지 않는다. 알맞은 것은 b, d이므로 답은 ④이다.
+    why: 의문문으로 만들어도 추가 주문을 묻는 뜻이 되지 않는다.
+pitfalls:
+  - Non이라는 대답 때문에 Rien d'autre를 빼기 쉽다. ‘다른 건 없나요?’에 ‘네, 없어요’라는 뜻으로 Non, c'est tout라고 답할 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지, 해설·힌트·첫 발상·개념 라벨을 대조. 정답이 keys.json과 일치. 해석을 원문과 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
