@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6741, 0.497, 0.9024 ]
+problem:
+  body: "표는 4종의 동물 A～D의 학명과 분류 단계를, 그림은 A～D의 유연관계를 계통수로 나타낸 것이다. A～D는 2개 목, 3개 과로 분류된다. (표: A — Canis lupus, 목 ?, 개과 / B — Canis latrans, 식육목, 과 ? / C — Gorilla gorilla, 영장목, 과 ? / D — Crocuta crocuta, 목 ?, 하이에나과. 계통수: C가 가장 먼저 갈라져 나가고, 그다음 ㉡이 갈라지며, ㉠과 B가 가장 나중에 갈라진다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠은 A이다. ㄴ. D는 식육목에 속한다. ㄷ. B와 D의 유연관계는 C와 D의 유연관계보다 가깝다."
+  passage: 2027-sept-sci-bio2-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 학명과 계통수
+    course2015: 생명과학Ⅱ
+hint: 학명의 첫 단어(속명)가 같은 종을 찾고, 2개 목·3개 과라는 조건으로 나머지를 채우자.
+firstIdea: A와 B는 속명이 Canis로 같아 가장 가깝다. 계통수에서 B와 가장 가까운 ㉠이 A, ㉡이 D이다.
+steps:
+  - title: 분류 단계 채우기
+    body: A와 B는 같은 속이므로 같은 과(개과)와 목(식육목)이다. 목이 2개이므로 D는 식육목, C는 영장목이다. 과는 개과, 하이에나과, C의 과로 3개이다.
+    why: 같은 속이면 상위 단계(과, 목)도 같다.
+  - title: 보기 검토
+    body: ㄱ ㉠은 A, ㄴ D는 식육목, ㄷ B와 D는 같은 목이라 다른 목인 C와 D보다 가깝다. 모두 옳다. 답은 ⑤이다.
+    why: 공통 분류 단계가 낮을수록 유연관계가 가깝다.
+pitfalls:
+  - 하이에나과를 고양이나 개와 다른 목으로 생각해 D를 C와 같은 목에 넣기 쉽다. 목이 2개뿐이고 C(고릴라)는 영장목이므로 D는 식육목이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 생명과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문과 대조: 크롭 범위, 숨은 본문의 수치·그림 설명, 정답(20/20 직접 풀이 일치), 풀이 논리, 힌트·첫 발상 노출, 함정 점검. 지적 4건(4번 함정·그림 설명, 14번 계통수 설명, 11번 함정)과 사소한 지적(6번 대립유전자, 18번 문장)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

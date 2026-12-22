@@ -1,0 +1,54 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4363, 0.497, 0.686 ]
+problem:
+  body: 그림은 광물 자원을 분류하는 과정을 나타낸 것이다. 고령토, 석영, 텅스텐 중 '금속 광물 자원인가?'에 예이면 A, 아니요이면 '도자기의 주원료로 사용되는가?'로 가서 예이면 B, 아니요이면 C이다. A, B, C에 해당하는 것으로 옳은 것은?
+  passage: 2027-sept-sci-earth2-2
+  passageOnly: true
+  choices:
+    - A 고령토, B 석영, C 텅스텐
+    - A 고령토, B 텅스텐, C 석영
+    - A 석영, B 고령토, C 텅스텐
+    - A 텅스텐, B 고령토, C 석영
+    - A 텅스텐, B 석영, C 고령토
+format: choice
+answer:
+  choice: 4
+  value: A 텅스텐, B 고령토, C 석영
+status: published
+difficulty: basic
+concepts:
+  - label: 광물 자원의 분류
+    course2015: 지구과학Ⅱ
+hint: 셋 중 금속은 하나뿐이다. 나머지 둘 중 도자기를 만드는 흙은 무엇일까?
+firstIdea: 텅스텐은 금속 광물 자원, 고령토와 석영은 비금속 광물 자원이다.
+steps:
+  - title: 금속 여부
+    body: 금속 광물 자원은 텅스텐이므로 A는 텅스텐이다.
+    why: 고령토와 석영은 비금속 광물 자원이다.
+  - title: 도자기 원료
+    body: 도자기의 주원료는 고령토이므로 B는 고령토, C는 석영이다. 답은 ④이다.
+    why: 석영은 주로 유리 원료로 쓰인다.
+pitfalls:
+  - 석영도 도자기 유약 등에 쓰이지만 주원료는 아니다. 도자기의 주원료는 고령토이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 지구과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문과 대조: 숨은 본문의 숫자·부호·첨자·[3점]·선택지 순서와 그림 설명, 정답(20/20 직접 풀이 일치, 16·18·19·20번 python 재계산), 식 변형, 힌트·첫 발상의 정답 노출, 함정 점검. 지적 22건(5번 조차 그래프 판독, 16번 태양 적경 시기, 10·11·15·18번 판단 근거와 그림 설명, 6번 오답 설명, 1·14·17·18·20번 힌트 노출, 8번 산 방향 통일 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개

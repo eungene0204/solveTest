@@ -1,0 +1,64 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.5207, 0.497, 0.9021 ]
+problem:
+  body: "그림 (가)는 가상의 나선 은하에서 은하 중심에 대해 별 P와 중성 수소 구름 A, B, C가 동일면상의 원 궤도를 따라 공전하는 모습을, (나)는 A, B, C에서 방출된 기준 파장이 21cm인 수소선을 P에서 관측한 결과이다. P, A, B, C는 모두 200km/s로 공전한다. ((가): P는 가장 바깥 원 꼭대기에 있다. P에서 은하 중심 방향과 왼쪽으로 45°를 이루는 시선은 B(궤도 반지름 $r_B$)에 접하고 바깥 원 위의 C를 지나며, C는 은하 중심과 같은 높이의 왼쪽 끝이다. 오른쪽으로 30°를 이루는 시선은 A(궤도 반지름 $r_A$)에 접한다. 공전 방향은 시계 방향이다. (나): 관측 파장 $\\lambda_1 < \\lambda_2 < \\lambda_3$에 세 봉우리가 있다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 빛의 속도는 $3 \\times 10^5$km/s이고, 궤도 반지름이 $r$인 천체에 작용하는 만유인력은 은하 중심으로부터 $r$까지 물질의 총질량이 은하 중심에 집중되어 있는 경우에 작용하는 만유인력과 같다.) <보기> ㄱ. $(\\lambda_3 - \\lambda_2)$는 0.005cm보다 작다. ㄴ. P에서 관측한 $\\dfrac{\\text{접선 속도 크기}}{\\text{거리}}$는 A가 C보다 작다. ㄷ. $\\dfrac{\\text{궤도 반지름 } r_B\\text{와 } r_C \\text{ 사이에 존재하는 물질의 총질량}}{\\text{궤도 반지름 } r_A\\text{와 } r_B \\text{ 사이에 존재하는 물질의 총질량}} < 2$이다."
+  passage: 2027-sept-sci-earth2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 은하 회전과 21cm 수소선
+    course2015: 지구과학Ⅱ
+hint: 접점에서 시선과 궤도 반지름은 직각이다. 회전 속도가 일정할 때 질량은 반지름과 어떤 관계일까?
+firstIdea: $r_A = \sin30° = 0.5$, $r_B = \sin45° \approx 0.71$, $r_C = 1$이다. C는 P와 같은 궤도라 시선 속도가 0이므로 $\lambda_2 = 21$cm이다.
+steps:
+  - title: 시선 속도
+    body: 시선 속도는 $v_r = \left(\dfrac{v}{r} - \dfrac{v}{R_0}\right)R_0\sin l$이다. A는 $(400 - 200) \times 0.5 = 100$km/s, B는 $(283 - 200) \times 0.71 \approx 59$km/s, C는 0이다. 공전이 시계 방향이므로 A는 P에서 멀어져 적색 편이($\lambda_3$), B는 가까워져 청색 편이($\lambda_1$)이고, C는 $\lambda_2 = 21$cm이다.
+    why: 안쪽 궤도일수록 각속도가 커서 P보다 앞서 나간다. 접점에서는 시선 속도의 크기가 그 시선에서 가장 크다.
+  - title: ㄱ 파장 차
+    body: $\lambda_3 - \lambda_2 = 21 \times \dfrac{100}{3 \times 10^5} = 0.007$cm로 0.005cm보다 크다. ㄱ은 틀렸다.
+    why: 도플러 효과 $\Delta\lambda = \lambda_0 \dfrac{v_r}{c}$이다.
+  - title: ㄴ 접선 속도/거리
+    body: P와 A의 거리는 $\cos30° \approx 0.87$, P에 대한 A의 접선 속도는 약 173km/s로 비는 약 200이다. P와 C의 거리는 $\sqrt{2}$, 접선 속도는 약 283km/s로 비도 약 200이다. 둘은 같다. ㄴ은 틀렸다.
+    why: P의 속도를 빼서 상대 속도를 구한 뒤 시선에 수직인 성분을 잡는다.
+  - title: ㄷ 질량 비
+    body: $M(r) = \dfrac{v^2 r}{G} \propto r$이므로 비는 $\dfrac{1 - 0.71}{0.71 - 0.5} = \dfrac{0.29}{0.21} \approx 1.4$로 2보다 작다. ㄷ은 옳다. 답은 ②이다.
+    why: 회전 속도가 일정하면 반지름에 비례해 질량이 늘어난다.
+pitfalls:
+  - 세 봉우리 중 세기가 가장 센 것을 가장 가까운 구름으로 짝짓기 쉽다. 봉우리 위치는 시선 속도로 정해지며, C는 시선 속도가 0이라 기준 파장 21cm에 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-21
+    note: 2027학년도 9월 모의평가 지구과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-21
+    note: "원문 크롭만 보고 새 맥락에서 풀이: r_A=0.5R, r_B=R/√2, λ3−λ2=0.007cm, 접선 속도/거리 같음, 질량비 약 1.41 → ②. 해설·정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-21
+    note: "작성과 분리된 새 맥락에서 크롭 원문과 대조: 숨은 본문의 숫자·부호·첨자·[3점]·선택지 순서와 그림 설명, 정답(20/20 직접 풀이 일치, 16·18·19·20번 python 재계산), 식 변형, 힌트·첫 발상의 정답 노출, 함정 점검. 지적 22건(5번 조차 그래프 판독, 16번 태양 적경 시기, 10·11·15·18번 판단 근거와 그림 설명, 6번 오답 설명, 1·14·17·18·20번 힌트 노출, 8번 산 방향 통일 등)은 반영."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-21
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음을 확인함.
+changelog:
+  - date: 2026-12-21
+    note: 최초 공개
