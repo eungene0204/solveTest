@@ -24,5 +24,6 @@
 - [x] 평가원 원자료(`.cache/papers/2026-sept-*.pdf`)·정답 `keys.json`·줄 좌표·크롭 좌표 (l2-ar만 17/30, 나머지 좌표는 작성 에이전트가 수동 보정)
 - [x] 15과목 exams.ts 등록, 초안·크롭·타일(.cache/view/s26r, l2-ar 타일은 좌표 보정 뒤) 생성. register·skel은 다시 돌리지 않는다. 다음 할 일은 작성 에이전트 시작
 - [x] voc-life agri ind biz sea human 작성·검수·발행
-- [ ] l2-de fr es zh ja ru ar vi han
+- [ ] 다음 할 일: l2-de fr es zh ja ru ar vi han 작성 → 검수 → 발행(직업탐구는 커밋 `03cf8b05`, `c78d070e`)
+- 커밋 직전 HEAD가 검사한 worktree의 HEAD와 같은지 확인한다(`docs/gotchas.md` 첫 줄). `publish.sh`는 검수 기록의 날짜가 2026-12-22로 고정돼 있다
 - 발행: `.cache/sept26r/publish.sh <과목…>`(worktree 검사까지) → 임시 인덱스로 커밋. 검수 기록은 `reviews-<과목>.json`이다. 셸 변수 이름으로 `path`를 쓰지 않는다(zsh에서 PATH가 덮인다).
