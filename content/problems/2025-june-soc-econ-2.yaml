@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4655, 0.497, 0.6679 ]
+problem:
+  body: 표는 계획 경제 체제의 특징을 파악하기 위한 질문과 학생의 답변을 나타낸다. 질문은 차례로 ‘기본적인 경제 문제가 발생하는가?’, ‘‘보이지 않는 손’의 기능을 중시하는가?’, ‘정부의 명령에 의한 자원 배분을 중시하는가?’이며 ○는 예, ×는 아니요이다. 갑은 ○, ×, ○, 을은 ×, ○, ×, 병은 ○, ○, ○, 정은 ○, ×, ×, 무는 ×, ×, ○로 답하였다. 모두 옳게 답변한 학생은?
+  passage: 2025-june-soc-econ-2
+  passageOnly: true
+  choices:
+    - 갑
+    - 을
+    - 병
+    - 정
+    - 무
+format: choice
+answer:
+  choice: 1
+  value: 갑
+status: published
+difficulty: basic
+concepts:
+  - label: 경제 체제
+    course2015: 경제
+hint: 세 질문에 대한 올바른 답을 먼저 스스로 적은 뒤 학생들의 답과 한 줄씩 비교해 보자.
+firstIdea: 모든 체제에 해당하는 질문과 특정 체제에만 해당하는 질문을 구분해 정답 패턴을 만든다.
+steps:
+  - title: 올바른 답 만들기
+    body: 희소성 때문에 기본적인 경제 문제는 어느 체제에서나 생기므로 첫 질문은 예이다. ‘보이지 않는 손’은 시장 가격 기구를 뜻하므로 아니요, 정부의 명령에 의한 배분은 예이다.
+    why: 계획 경제는 가격 기구 대신 정부의 계획과 명령으로 자원을 배분한다.
+  - title: 학생 대조
+    body: 예·아니요·예의 순서로 답한 학생은 갑이다. 답은 ①이다.
+    why: 세 문항이 모두 맞아야 한다.
+pitfalls:
+  - 계획 경제에서는 경제 문제가 생기지 않는다고 생각하기 쉽다. 희소성은 체제와 무관하다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 대조해 크롭 범위·번호·선택지·정답(keys.json)을 확인하고, 풀이의 계산·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

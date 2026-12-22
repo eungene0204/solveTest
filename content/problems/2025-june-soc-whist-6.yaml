@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-whist
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.5932 ]
+problem:
+  body: 교사의 질문에 대한 학생의 답변으로 가장 적절한 것은? [3점]
+  passage: 2025-june-soc-whist-6
+  passageOnly: true
+  choices:
+    - 양세법이 시행되었어요.
+    - 팔기제가 운영되었어요.
+    - 이갑제가 와해되었어요.
+    - 지정은제가 도입되었어요.
+    - 향거리선제가 실시되었어요.
+format: choice
+answer:
+  choice: 1
+  value: 양세법이 시행되었어요.
+status: published
+difficulty: hard
+concepts:
+  - label: 중국 왕조의 제도
+    course2015: 세계사
+hint: 황소의 반란에 가담했던 사람이 살던 때를 정하고, 각 제도가 시작되어 사라진 시기와 견주어 보자.
+firstIdea: 인물의 생애가 걸친 왕조를 먼저 정한 다음, 선택지의 제도가 그때 운영되었는지 하나씩 확인한다.
+steps:
+  - title: 시기 판별
+    body: 황소의 난에 가담했다가 관군에 투항해 ‘전충’이라는 이름을 받고, 애제의 선양으로 후량을 세운 주전충은 당 말~5대 초(9세기 후반~10세기 초)에 살았다.
+    why: 후량은 당을 이어 907년에 세워졌다.
+  - title: 선택지 판정
+    body: 양세법은 780년 당에서 시작되어 그 뒤에도 이어졌으므로 이 시기에 시행되고 있었다. 팔기제는 청(후금), 이갑제의 와해는 명 후기, 지정은제는 청, 향거리선제는 한의 제도이다. 답은 ①이다.
+    why: 제도가 처음 도입된 시기 뒤에도 한동안 계속 운영되었는지를 따진다.
+pitfalls:
+  - 양세법은 인물이 태어나기 전에 도입되었지만 그가 살던 때에도 시행되었다. 도입 연도만 보고 지우지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 세계사 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "YAML·정답표·해설을 보기 전에 문항 이미지만 보고 재풀이: ① (당 780년 시행 양세법이 주전충 생존기에 운영). 정답표와 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공식 문제지 크롭 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json), 사실 관계, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

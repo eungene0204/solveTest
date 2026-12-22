@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-kgeo
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.6446, 0.908, 0.905 ]
+problem:
+  body: "지도에 표시된 (가)～(다) 지역의 특징을 그림과 같이 표현할 때, A～D의 내용으로 옳은 것만을 <보기>에서 고른 것은? [3점] 지도는 충청 지방의 세 지역을 표시한다. A는 (가)에만, B는 (다)에만, C는 (가)와 (다)만, D는 세 지역 모두의 특징이다. <보기> ㄱ. A: 석탄 박물관이 있음. ㄴ. B: 국제공항이 있음. ㄷ. C: 도청이 입지하고 있음. ㄹ. D: 혁신도시가 조성되어 있음."
+  passage: 2025-june-soc-kgeo-5
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 3
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 우리나라의 지역 지리
+    course2015: 한국지리
+hint: 지도의 세 지역이 어디인지 정하고, 각 특징이 몇 곳에 해당하는지 표시해 보자.
+firstIdea: 벤 다이어그램은 ‘어느 지역에만’과 ‘어느 지역끼리 공통’을 묻는 것이므로, 특징마다 세 지역을 모두 점검한다.
+steps:
+  - title: 지역 판별
+    body: (가)는 충남 홍성, (나)는 충북 진천, (다)는 청주이다.
+    why: 위치와 모양으로 충남 서부, 충북 북서부, 충북 중심 도시를 가려낸다.
+  - title: 보기 판정
+    body: 석탄 박물관은 (가)에 없어 ㄱ은 틀리고, 청주에는 국제공항이 있어 ㄴ은 옳다. 홍성에는 충남도청, 청주에는 충북도청이 있어 ㄷ도 옳다. 혁신도시는 진천에는 있지만 청주에는 없어 ㄹ은 틀렸다. 답은 ③(ㄴ, ㄷ)이다.
+    why: D는 세 지역 모두에 해당해야 한다.
+pitfalls:
+  - 석탄 박물관은 충청에서는 보령이 떠오르지만 (가)는 홍성이다.
+  - 혁신도시는 진천·음성 일대에 있다. 청주와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한국지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 지도 위치와 도청·국제공항 조건으로 홍성·진천·청주 판별 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

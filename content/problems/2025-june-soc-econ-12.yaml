@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.3331, 0.497, 0.6948 ]
+problem:
+  body: 다음 자료에 대한 옳은 분석만을 <보기>에서 고른 것은? [3점] 형성 평가의 표에서 갑국의 t년, t+1년, t+2년 명목 GDP(억 달러)는 500, 660, A이고 실질 GDP는 500, 550, 550이다. 기준 연도는 t년이며 물가 수준은 GDP 디플레이터로 측정한다. (가)는 t+1년의 전년 대비 경제 성장률(%), (나)는 t+1년의 전년 대비 물가 상승률(%), (다)는 t+1년과 t+2년의 전년 대비 물가 상승률이 같은 경우의 A이다. 학생은 만점을 받았다. <보기> ㄱ. t+1년과 t+2년 모두 갑국 경제는 전년에 비해 성장하였다. ㄴ. GDP 디플레이터는 t년보다 t+1년이 크다. ㄷ. (가)와 (나)에 들어갈 값은 같다. ㄹ. (다)에 들어갈 값은 800보다 작다.
+  passage: 2025-june-soc-econ-12
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄹ
+status: published
+difficulty: standard
+concepts:
+  - label: 국내 총생산과 물가
+    course2015: 경제
+hint: 연도별 디플레이터를 먼저 구하고, 성장 여부는 어떤 GDP로 보는지 확인해 비교해 보자.
+firstIdea: 명목 GDP와 실질 GDP의 비가 물가 수준이므로 표 옆에 디플레이터를 적는다.
+steps:
+  - title: 성장률과 디플레이터
+    body: 실질 GDP는 500, 550, 550이므로 성장률은 t+1년 10%, t+2년 0%이다. 디플레이터는 t년 100, t+1년 120이다.
+    why: 경제 성장은 실질 GDP로 판단한다.
+  - title: (다) 계산
+    body: t+1년 물가 상승률 20%가 t+2년에도 같으면 디플레이터는 144이고 A=550×1.44=792이다.
+    why: A=실질 GDP×디플레이터÷100이다.
+  - title: 보기 판정
+    body: ㄱ은 t+2년 성장이 없어 틀렸고, ㄴ은 옳다. (가)=10, (나)=20이라 ㄷ은 틀렸고, ㄹ은 옳다. 답은 ④이다.
+    why: 값을 구해 두면 바로 판정된다.
+pitfalls:
+  - t+2년 물가 상승률 20%는 100 기준이 아니라 전년 디플레이터 120에 적용한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 대조해 크롭 범위·번호·선택지·정답(keys.json)을 확인하고, 풀이의 계산·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

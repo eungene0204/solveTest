@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.468 ]
+problem:
+  body: 다음 자료에 대한 옳은 분석만을 <보기>에서 고른 것은? 표는 A, B 기업만 존재하는 갑국의 2023년 부가 가치와 총생산 비용(억 달러)이다. A기업은 부가 가치 100, 중간재 구입 비용 20, 임금 10이고 B기업은 부가 가치 150, 중간재 구입 비용 60, 임금 20이다. A기업은 X재, B기업은 Y재만 생산하며 ㉠X재와 Y재를 생산하기 위한 원자재 전량은 수입된다. 두 기업은 갑국에서만 생산하고 생산물은 생산한 해에 모두 소비된다. <보기> ㄱ. ㉠의 가치는 갑국 GDP에 포함된다. ㄴ. 2023년 갑국의 GDP는 250억 달러이다. ㄷ. 이윤은 B기업이 A기업보다 크다. ㄹ. 2023년 갑국의 분배 국민 소득은 30억 달러이다.
+  passage: 2025-june-soc-econ-19
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 3
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 국내 총생산
+    course2015: 경제
+hint: 국내에서 새로 만든 가치와 그 가치가 누구에게 나누어지는지를 구분해 보자.
+firstIdea: 생산물 가치는 중간재 비용과 부가 가치의 합이므로 여기서 비용을 빼 이윤을 구한다.
+steps:
+  - title: GDP
+    body: GDP는 부가 가치의 합인 250억 달러이다. 수입한 원자재는 외국에서 생산된 것이라 포함되지 않는다.
+    why: GDP는 국경 안에서 새로 창출한 가치이다.
+  - title: 이윤과 분배
+    body: 이윤은 부가 가치에서 임금을 뺀 값으로 A 90억, B 130억 달러이다. 분배 국민 소득은 임금 30억과 이윤 220억을 합한 250억 달러이다.
+    why: 부가 가치는 생산에 참여한 사람에게 모두 분배된다.
+  - title: 보기 판정
+    body: ㄴ, ㄷ이 옳고 ㄱ, ㄹ은 틀렸다. 답은 ③이다.
+    why: 생산 국민 소득과 분배 국민 소득은 같다.
+pitfalls:
+  - 분배 국민 소득을 임금만으로 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 대조해 크롭 범위·번호·선택지·정답(keys.json)을 확인하고, 풀이의 계산·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

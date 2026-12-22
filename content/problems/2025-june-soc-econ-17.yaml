@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-econ
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.4017, 0.497, 0.6808 ]
+problem:
+  body: 다음 자료에 대한 분석으로 옳은 것은? [3점] X재의 국제 가격은 10달러로 일정하고, 갑국은 t기에 자유 무역으로 X재를 수입하다가 t+1기에 1개당 5달러의 관세를 부과하였다. 국내 소비량은 t기 40개, t+1기 30개이고 수입액(수입량×국제 가격)은 t기 300달러, t+1기 150달러이다. 국내 생산품은 전량 국내에서 판매되고 수요·공급 곡선은 직선이며 변동하지 않는다.
+  passage: 2025-june-soc-econ-17
+  passageOnly: true
+  choices:
+    - t기 수입량은 10개이다.
+    - t기 국내 생산자의 판매 수입은 400달러이다.
+    - t+1기 국내 생산량은 20개이다.
+    - t+1기 관세 수입은 50달러이다.
+    - t+1기 국내 소비자 잉여는 t기보다 175달러 작다.
+format: choice
+answer:
+  choice: 5
+  value: t+1기 국내 소비자 잉여는 t기보다 175달러 작다.
+status: published
+difficulty: hard
+concepts:
+  - label: 무역 정책과 관세
+    course2015: 경제
+hint: 수입액을 수량으로 바꾸고, 두 시기의 국내 가격과 소비량으로 수요 곡선의 모양을 확인해 비교해 보자.
+firstIdea: 수입액의 정의가 국제 가격 기준이므로 10달러로 나누면 수입량이 나온다.
+steps:
+  - title: 수량 정리
+    body: 수입량은 t기 30개, t+1기 15개이고 국내 생산량은 각각 10개, 15개이다. 국내 가격은 10달러, 15달러이다.
+    why: 생산량=소비량-수입량이다.
+  - title: 수요 곡선
+    body: 가격이 5달러 오를 때 소비량이 10개 줄므로 수요량이 0인 가격은 30달러이다.
+    why: 직선이므로 두 점이면 정해진다.
+  - title: 선택지 판정
+    body: 소비자 잉여는 t기 20×40÷2=400달러, t+1기 15×30÷2=225달러로 175달러 작다. t기 판매 수입은 100달러, 관세 수입은 75달러이다. 답은 ⑤이다.
+    why: 관세 수입은 수입량에 관세를 곱한다.
+pitfalls:
+  - 수입액을 국내 가격(15달러)으로 나누어 수입량을 구하지 않는다.
+  - t기 수입액 300달러를 수입량으로 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data·extract를 열기 전에 공개용 크롭 이미지(public/passages)만 보고 다시 풀어 ⑤를 얻었고, 이후 대조한 정답표 값과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 대조해 크롭 범위·번호·선택지·정답(keys.json)을 확인하고, 풀이의 계산·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-thought
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.5978, 0.497, 0.905 ]
+problem:
+  body: "(가)의 근대 서양 사상가 갑, 을의 입장을 (나) 그림으로 표현할 때, A∼C에 해당하는 적절한 진술만을 <보기>에서 고른 것은? <보기> ㄱ. A: 행복은 쾌락의 양의 증가를 통하여 증진될 수 있다. ㄴ. B: 좋은 목적을 위해서는 나쁜 수단도 정당화될 수 있다. ㄷ. B: 어떤 쾌락은 다른 쾌락보다 더 추구할 만한 가치가 있다. ㄹ. C: 저급한 쾌락은 어떤 경우에도 바랄 만한 쾌락이 아니다."
+  passage: 2025-june-soc-thought-7
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 3
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 근대 서양 윤리 사상
+    course2015: 윤리와 사상
+hint: 벤다이어그램의 세 자리마다 ‘누가 동의해야 하고 누가 동의하지 않아야 하는지’를 먼저 적어 보자.
+firstIdea: 두 제시문의 공통 바탕과 차이를 정리한 뒤, 각 진술에 갑과 을이 각각 동의하는지 따로 표시한다.
+steps:
+  - title: 사상가 판별
+    body: 갑은 쾌락과 고통의 총량을 따지는 벤담이고, 을은 쾌락의 질적 차이를 인정하는 밀이다.
+    why: 둘 다 공리주의자이지만 쾌락의 질을 보는 태도가 다르다.
+  - title: A와 C 검토
+    body: 쾌락의 양이 늘면 행복이 커질 수 있다는 것은 밀도 인정하므로 ㄱ은 갑만의 입장이 아니다. 밀은 질이 낮은 쾌락도 쾌락으로서 바랄 만하다고 보므로 ㄹ도 틀리다.
+    why: 질을 인정한다고 양을 버리거나 저급한 쾌락을 모두 거부하는 것은 아니다.
+  - title: B 검토
+    body: 두 사람 모두 결과로 옳고 그름을 판단하므로 좋은 결과를 낳는다면 일반적으로 나쁘다고 여기는 수단도 정당화될 수 있다(ㄴ). 벤담은 양이 큰 쾌락, 밀은 질과 양이 높은 쾌락이 더 추구할 만하다고 본다(ㄷ). 따라서 ㄴ, ㄷ이며 답은 ③이다.
+    why: 비교 기준은 달라도 쾌락 사이에 우열이 있다는 점은 같다.
+pitfalls:
+  - ‘더 추구할 만한 가치’를 밀의 질적 차이로만 읽어 ㄷ을 B에서 빼지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 윤리와 사상 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·YAML·정답을 열지 않고 공식 PDF 크롭 이미지만 보고 재풀이해 ③(ㄴ, ㄷ) 확정. 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공식 PDF 크롭과 YAML을 대조해 크롭 범위·발문·선택지·정답표 일치, 사실 판정, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

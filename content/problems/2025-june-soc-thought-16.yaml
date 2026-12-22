@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-thought
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4148 ]
+problem:
+  body: 갑, 을은 한국 유교 사상가들이다. 갑의 입장에 비해 을의 입장이 갖는 상대적 특징을 그림의 ㉠∼㉤ 중에서 고른 것은? [3점]
+  passage: 2025-june-soc-thought-16
+  passageOnly: true
+  choices:
+    - ㉠
+    - ㉡
+    - ㉢
+    - ㉣
+    - ㉤
+format: choice
+answer:
+  choice: 3
+  value: ㉢
+status: published
+difficulty: hard
+concepts:
+  - label: 한국 유교 사상
+    course2015: 윤리와 사상
+hint: 두 사람이 사단과 칠정이 생겨나는 방식을 각각 어떻게 설명하는지 세 축에 하나씩 대어 보자.
+firstIdea: 갑에 비해 을이 더 강조하는지(높음), 덜 강조하는지(낮음)를 X, Y, Z 순서로 정한 뒤 그 조합의 꼭짓점을 찾는다.
+steps:
+  - title: 사상가 판별
+    body: 갑은 사단은 이가 발하고 칠정은 기가 발한다고 나누는 이황이고, 을은 이통기국을 말하는 이이이다.
+    why: ‘이의 통함, 기의 국한’은 이이의 표현이다.
+  - title: 세 축 비교
+    body: 이이는 칠정이 사단을 포함한다고 보므로 X는 높다. 이의 능동적인 발동을 인정하지 않으므로 Y는 낮다. 사단도 기가 발한 것이라 보므로 수오지심을 기의 발현으로 보는 Z는 높다.
+    why: 이이는 발하는 것은 기이고 발하게 하는 까닭이 이라고 본다.
+  - title: 꼭짓점 찾기
+    body: X가 높고 Y가 낮고 Z가 높은 점은 앞면 오른쪽 위의 ㉢이다. 답은 ③이다.
+    why: ㉡은 뒤쪽에 있어 Y도 높은 점이다.
+pitfalls:
+  - 그림에서 ㉡과 ㉢은 가까워 보이지만 Y 값이 다르다. 뒤로 물러난 점일수록 Y가 높다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 윤리와 사상 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "해설·YAML·정답을 열지 않고 공식 PDF 크롭 이미지만 보고 재풀이해 ③(㉢: ㉤ 바로 위 앞면 꼭짓점, X 높음·Y 낮음·Z 높음) 확정. 이후 대조에서 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공식 PDF 크롭과 YAML을 대조해 크롭 범위·발문·선택지·정답표 일치, 사실 판정, 힌트 노출, 함정 서술을 점검. 원문 그림에서 ㉡(뒤)·㉢(앞)의 위치를 다시 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

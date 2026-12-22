@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: soc-kgeo
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.4146 ]
+problem:
+  body: "다음 <조건>만을 고려하여 공공 도서관을 추가로 건설하고자 할 때, 가장 적합한 후보지를 지도의 A～E에서 고른 것은? <조건 1> 유소년층 인구 10,000명 이상이고 초·중·고 학교 수 60개 이상이며 공공 도서관 수 8개 이하. <조건 2> 조건 1을 만족하는 지역 중 유소년층 인구 비율이 높은 곳. 표(유소년층 인구, 비율, 학교 수, 도서관 수): A 8,274명 8.1% 42 4 / B 49,118명 13.9% 69 7 / C 73,706명 13.4% 118 9 / D 42,247명 12.0% 92 8 / E 12,362명 11.3% 39 3."
+  passage: 2025-june-soc-kgeo-3
+  passageOnly: true
+  choices:
+    - A
+    - B
+    - C
+    - D
+    - E
+format: choice
+answer:
+  choice: 2
+  value: B
+status: published
+difficulty: basic
+concepts:
+  - label: 지리 정보의 중첩 분석
+    course2015: 한국지리
+hint: 조건 1의 세 항목을 모두 만족하는 곳을 먼저 추린 뒤, 남은 곳끼리 조건 2로 비교해 보자.
+firstIdea: ‘And’는 모두 만족해야 한다는 뜻이므로 하나라도 어긋나는 후보를 지우는 것이 빠르다.
+steps:
+  - title: 조건 1 적용
+    body: A는 인구와 학교 수가 부족하고, C는 도서관이 9개로 많으며, E는 학교가 39개로 부족하다. B와 D만 남는다.
+    why: 세 항목을 동시에 만족해야 한다.
+  - title: 조건 2 적용
+    body: 유소년층 인구 비율은 B가 13.9%, D가 12.0%이므로 B가 더 높다. 답은 ②이다.
+    why: 조건 2는 인구수가 아니라 비율을 비교한다.
+pitfalls:
+  - 유소년층 인구가 가장 많은 C를 먼저 고르면 도서관 수 조건에 걸린다.
+  - 도서관 8개는 ‘8개 이하’에 포함되므로 D를 1단계에서 지우지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한국지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 이미지와 해설 원고를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
