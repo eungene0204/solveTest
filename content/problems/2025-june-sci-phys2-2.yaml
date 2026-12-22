@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4425, 0.497, 0.6495 ]
+problem:
+  body: "그림은 일정한 각속도로 회전하는 팽이에 대해 학생 A, B, C가 대화하는 모습을 나타낸 것이다. 점 P, Q는 팽이에 고정된 점이며, 회전축에서의 거리는 Q가 P보다 크다. 학생 A: P의 속력은 일정해. 학생 B: 속력은 Q가 P보다 커. 학생 C: Q의 구심 가속도 방향은 운동 방향과 같아. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은? [3점]"
+  passage: 2025-june-sci-phys2-2
+  passageOnly: true
+  choices:
+    - A
+    - C
+    - A, B
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 3
+  value: A, B
+status: published
+difficulty: basic
+concepts:
+  - label: 원운동
+    course2015: 물리학Ⅱ
+hint: 팽이에 고정된 두 점이 같은 각속도로 돌 때, 회전축까지의 거리와 속도·가속도의 방향을 차례로 따집니다.
+firstIdea: 각속도가 일정하다는 조건에서 각 점은 등속 원운동을 합니다.
+steps:
+  - title: 속력
+    body: P, Q는 각각 등속 원운동을 하므로 P의 속력은 일정합니다. 속력은 $v=r\omega$이고 회전축에서의 거리는 Q가 P보다 크므로 Q가 더 빠릅니다.
+    why: 팽이의 모든 점은 각속도 $\omega$가 같습니다.
+  - title: 가속도 방향
+    body: 구심 가속도는 회전축을 향하고 운동 방향은 원의 접선 방향이므로 서로 수직입니다. 옳은 학생은 A, B이므로 답은 ③입니다.
+    why: 속력이 일정하므로 가속도에는 운동 방향 성분이 없습니다.
+pitfalls:
+  - 속력이 일정하다고 속도까지 일정한 것은 아닙니다. 방향이 계속 바뀌므로 구심 가속도가 있습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.092, 0.6431, 0.497, 0.905 ]
+problem:
+  body: 다음은 $\mathrm{A}(g)$의 분해 반응에 대한 화학 반응식과 반응 속도식이다. $2\mathrm{A}(g)\rightarrow 4\mathrm{B}(g)+\mathrm{C}(g)$, $v=k[\mathrm{A}]$ ($k$는 반응 속도 상수). 그림은 온도 $T$에서 강철 용기에 $\mathrm{A}(g)$와 He(g)을 넣은 초기 상태를 나타낸 것이고, 표는 반응 시간에 따른 용기 속 기체에 대한 자료이다. $2t$일 때 (전체 압력)/(초기 압력)은 2, He(g)의 몰 분율은 $\frac1{18}$이다. $4t$일 때 (전체 압력)/(초기 압력)은 $\frac94$, (B(g)의 양)/(A(g)의 양)은 $x$이다. $x\times$($3t$∼$4t$ 동안 B(g)의 평균 반응 속도)/($t$∼$3t$ 동안 B(g)의 평균 반응 속도)는? (단, 온도는 $T$로 일정하다.)
+  passage: 2025-june-sci-chem2-19
+  passageOnly: true
+  choices:
+    - "2"
+    - "4"
+    - "6"
+    - "8"
+    - "10"
+format: choice
+answer:
+  choice: 5
+  value: "10"
+status: published
+difficulty: hard
+concepts:
+  - label: 반응 속도식
+    course2015: 화학Ⅱ
+hint: $2t$의 두 값에서 He와 처음 A의 비를 먼저 정하고, $2t$까지 A가 얼마나 남는지 견주어 보자.
+firstIdea: He는 변하지 않고 2 mol의 A가 반응할 때 기체가 3 mol 늘어나므로, 압력비를 몰수비로 바꿔 반응량을 구한다.
+steps:
+  - title: 초기 조성
+    body: 초기 전체를 9 mol로 두면 $2t$의 전체는 18 mol이고 He는 1 mol이므로 처음 A는 8 mol이다.
+    why: 부피와 온도가 일정해 압력은 몰수에 비례한다.
+  - title: 반감기
+    body: $2t$까지 반응한 A는 $(18-9)\times\frac23=6$ mol이므로 남은 A는 2 mol이다. $\frac14$이 남았으므로 반감기는 $t$이다.
+    why: 1차 반응은 반감기가 일정하다.
+  - title: x 구하기
+    body: $4t$에 A는 0.5 mol, B는 $2\times7.5=15$ mol이므로 $x=30$이다. 전체는 $20.25$ mol로 표의 $\frac94$와 맞는다.
+    why: 생성된 B는 반응한 A의 2배이다.
+  - title: 평균 속도비
+    body: B의 양은 $t$, $3t$, $4t$에 8, 14, 15 mol이다. 평균 속도는 $\frac{1}{t}$과 $\frac{6}{2t}=\frac3t$이므로 비는 $\frac13$이다. $30\times\frac13=10$이고 답은 ⑤이다.
+    why: 평균 속도는 양의 변화를 걸린 시간으로 나눈 것에 비례한다.
+pitfalls:
+  - $t$∼$3t$ 구간의 시간이 $2t$인 것을 놓치면 속도비가 $\frac16$이 되어 5가 나오는데 선택지에 없다.
+  - He를 반응하는 기체의 몰수에 넣어 A의 처음 양을 9 mol로 두면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 풀이·정답 자료를 열기 전에 public/passages 크롭 축소본만 보고 다시 풀어 ⑤를 얻었고, 이후 keys.json 정답과 대조해 일치함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1284, 0.497, 0.3911 ]
+problem:
+  body: 그림은 전압이 200 V인 교류 전원과 저항값이 40 Ω인 저항이 연결된 변압기를 나타낸 것이다. 1차 코일과 2차 코일의 감은 수는 각각 $N_1$, $N_2$이고 $N_1:N_2=2:1$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 변압기에서의 에너지 손실은 무시한다.) [3점] <보기> ㄱ. 2차 코일에 유도된 전압은 100 V이다. ㄴ. 저항에 흐르는 전류의 세기는 2.5 A이다. ㄷ. 1차 코일에 공급되는 전력은 500 W이다.
+  passage: 2025-june-sci-phys2-12
+  passageOnly: true
+  choices:
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 변압기
+    course2015: 물리학Ⅱ
+hint: 감은 수의 비로 2차 코일의 전압을 정하고, 저항의 전류와 전력을 차례로 구한 뒤 1차 쪽과 잇습니다.
+firstIdea: 에너지 손실이 없으므로 1차 코일에 공급되는 전력과 2차 쪽에서 소비되는 전력이 같습니다.
+steps:
+  - title: 전압과 전류
+    body: $V_1:V_2=N_1:N_2=2:1$이므로 $V_2=100\,\mathrm{V}$이고, 저항의 전류는 $\dfrac{100}{40}=2.5\,\mathrm{A}$입니다.
+    why: 전압은 감은 수에 비례합니다.
+  - title: 전력
+    body: 저항의 소비 전력은 $100\times2.5=250\,\mathrm{W}$이고 1차 코일에 공급되는 전력도 같습니다. ㄱ, ㄴ만 옳으므로 답은 ③입니다.
+    why: 이상적인 변압기에서는 $V_1I_1=V_2I_2$입니다.
+pitfalls:
+  - 1차 전압 $200\,\mathrm{V}$에 2차 전류 $2.5\,\mathrm{A}$를 곱하면 $500\,\mathrm{W}$가 됩니다. 1차 코일의 전류는 $1.25\,\mathrm{A}$입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

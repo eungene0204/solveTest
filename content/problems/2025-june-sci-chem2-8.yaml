@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6346, 0.497, 0.905 ]
+problem:
+  body: 표는 외부 압력에 따른 물질 A∼C의 끓는점에 대한 자료이다. 75 mmHg에서 끓는점은 A $-18$℃, B 15℃, C 56℃이고, 760 mmHg에서 끓는점은 B 64℃, C 118℃이다(A는 빈칸). 그림은 진공 상태의 두 용기에 X(l)와 Y(l)를 각각 넣은 후 50℃에서 평형에 도달한 것을 나타낸 것이다. 수은이 든 U자관 3개가 있다. 첫째는 진공과 X 용기를 연결하며 진공 쪽 수은면이 400 mm 높다. 둘째는 X 용기와 Y 용기를 연결하며 X 쪽 수은면이 $h_1$ mm 높다. 셋째는 Y 용기와 대기를 연결하며 대기 쪽 수은면이 $h_2$ mm 높다. X와 Y는 각각 A∼C 중 하나이다. 다음 중 X(㉠)와 $h_1-h_2$(㉡)로 옳은 것은? (단, 대기압은 760 mmHg이고, 수은의 증기압은 무시한다.)
+  passage: 2025-june-sci-chem2-8
+  passageOnly: true
+  choices:
+    - ㉠ A, ㉡ 360
+    - ㉠ B, ㉡ 360
+    - ㉠ C, ㉡ 360
+    - ㉠ A, ㉡ 400
+    - ㉠ B, ㉡ 400
+format: choice
+answer:
+  choice: 2
+  value: ㉠ B, ㉡ 360
+status: published
+difficulty: standard
+concepts:
+  - label: 증기 압력과 끓는점
+    course2015: 화학Ⅱ
+hint: 진공과 연결된 U자관에서 X의 증기 압력을 읽고, 50℃를 표의 끓는점들과 견주어 보자.
+firstIdea: 끓는점은 증기 압력이 외부 압력과 같아지는 온도이므로, 읽은 압력이 75 mmHg와 760 mmHg 중 어디에 있는지로 물질을 가른다.
+steps:
+  - title: X 정하기
+    body: X의 증기 압력은 400 mmHg이다. 50℃에서 C는 75 mmHg에서의 끓는점 56℃보다 낮아 증기 압력이 75 mmHg보다 작다. B는 15℃와 64℃ 사이이므로 75 mmHg와 760 mmHg 사이이다.
+    why: 같은 물질의 증기 압력은 온도가 높을수록 크다.
+  - title: Y 압력 읽기
+    body: 수은면의 높이에서 $P_\mathrm{Y}=400+h_1$이고, $P_\mathrm{Y}=760+h_2$이다.
+    why: 수은면이 낮은 쪽의 기체 압력이 더 크다.
+  - title: 계산
+    body: $400+h_1=760+h_2$이므로 $h_1-h_2=360$이다. $P_\mathrm{Y}>760$ mmHg이므로 Y는 A이고 X는 B이다. 답은 ②이다.
+    why: 50℃에서 증기 압력이 760 mmHg보다 큰 것은 75 mmHg에서 끓는점이 가장 낮은 A뿐이다.
+pitfalls:
+  - 셋째 U자관에서 대기 쪽이 높은 것을 놓치고 $P_\mathrm{Y}=760-h_2$로 두면 $h_1-h_2$가 정해지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함. U자관 3개의 수은면 방향을 개별 크롭으로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

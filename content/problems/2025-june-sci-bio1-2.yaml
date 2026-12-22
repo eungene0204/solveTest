@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio1
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4486, 0.497, 0.6222 ]
+problem:
+  body: 그림은 사람에서 일어나는 물질대사 과정 Ⅰ과 Ⅱ를 나타낸 것이다. Ⅰ은 포도당이 물과 ㉠으로, Ⅱ는 아미노산이 물, ㉠, ㉡으로 되는 과정이다. ㉠과 ㉡은 암모니아와 이산화 탄소를 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠은 이산화 탄소이다. ㄴ. 간에서 ㉡이 요소로 전환된다. ㄷ. Ⅰ과 Ⅱ에서 모두 이화 작용이 일어난다.
+  passage: 2025-june-sci-bio1-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 물질대사와 노폐물
+    course2015: 생명과학Ⅰ
+hint: 두 과정의 생성물을 비교해, 영양소의 구성 원소 차이가 어떤 노폐물 차이를 만드는지 살펴보자.
+firstIdea: 포도당과 아미노산에 공통으로 있는 원소와 한쪽에만 있는 원소를 견주면 ㉠과 ㉡이 정해진다.
+steps:
+  - title: 노폐물 정하기
+    body: 포도당은 C, H, O로 이루어져 물과 이산화 탄소가 생기고, 아미노산은 N도 있어 암모니아가 더 생긴다. 따라서 ㉠은 이산화 탄소, ㉡은 암모니아이다.
+    why: 두 과정에 공통인 ㉠은 탄소에서, Ⅱ에만 있는 ㉡은 질소에서 나온다.
+  - title: 보기 판정
+    body: 암모니아는 간에서 독성이 적은 요소로 전환된다. 큰 분자를 작은 분자로 분해하는 Ⅰ, Ⅱ는 모두 이화 작용이다. ㄱ, ㄴ, ㄷ이 모두 옳아 답은 ⑤이다.
+    why: 분해 반응은 이화 작용, 합성 반응은 동화 작용이다.
+pitfalls:
+  - 요소가 만들어지는 곳은 콩팥이 아니라 간이다. 콩팥은 요소를 걸러 오줌으로 내보낸다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "크롭 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지·정답, 과학 내용·계산, 힌트·첫 발상·개념 라벨 노출, 함정 서술 확인. 수정 없음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

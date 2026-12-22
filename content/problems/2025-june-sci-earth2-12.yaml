@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.401, 0.497, 0.5889 ]
+problem:
+  body: 그림은 해저 지진에 의해 발생한 해파가 지점 A와 B를 통과하여 해안에서 지진 해일을 일으킨 모습을 모식적으로 나타낸 것이다. A의 수심은 4000 m, B의 수심은 100 m이다. 이 해파에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 파장은 B가 A보다 길다. ㄴ. 전파 속도는 B가 A보다 느리다. ㄷ. 파고는 B가 A보다 높다.
+  passage: 2025-june-sci-earth2-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 지진 해일
+    course2015: 지구과학Ⅱ
+hint: 파장이 수심보다 훨씬 긴 파는 속도가 무엇에 좌우되는지 떠올리고, 주기가 그대로일 때 다른 양이 어떻게 바뀌는지 따라가 보자.
+firstIdea: 지진 해일은 천해파이므로 수심의 변화에서 속도를 먼저 정하고, 파장과 파고를 이어서 판단한다.
+steps:
+  - title: 속도와 파장
+    body: 천해파의 속도는 $v=\sqrt{gh}$이므로 수심이 얕은 B에서 느리다. 주기는 거의 일정하므로 파장 $\lambda=vT$도 B에서 짧다. ㄱ은 틀리고 ㄴ은 옳다.
+    why: 지진 해일은 파장이 수심보다 훨씬 길어 천해파에 해당한다.
+  - title: 파고 변화
+    body: 해안으로 올수록 느려지고 파장이 짧아지면서 에너지가 좁은 구간에 모여 파고가 높아진다. ㄷ은 옳다. 답은 ④이다.
+    why: 뒤에서 오는 파가 앞의 파를 따라붙는 셈이다.
+pitfalls:
+  - 해안에서 피해가 크다고 속도도 빨라진다고 생각하지 않는다. 느려지면서 파고가 커진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨, 함정 서술 대조. 크롭 가장자리 잘림은 여백 픽셀 검사로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

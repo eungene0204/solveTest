@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.3443, 0.908, 0.5331 ]
+problem:
+  body: 표는 기체 (가)와 (나)의 구조식과 $t$℃, 1 atm에서 생성 엔탈피(kJ/mol)에 대한 자료이다. (가)는 $\mathrm{CH_3OCH_3}$이고 생성 엔탈피가 $x$, (나)는 $\mathrm{CH_3CH_2OH}$이고 생성 엔탈피가 $x-50$이다. 그림은 결합 에너지(kJ/mol)를 나타낸 것으로 C-C는 343, C-O는 351, C-H는 $b$, O-H는 $a$이다. 이 자료와 그림으로부터 구한 $a-b$는?
+  passage: 2025-june-sci-chem2-10
+  passageOnly: true
+  choices:
+    - "58"
+    - "62"
+    - "66"
+    - "70"
+    - "74"
+format: choice
+answer:
+  choice: 1
+  value: "58"
+status: published
+difficulty: standard
+concepts:
+  - label: 결합 에너지와 생성 엔탈피
+    course2015: 화학Ⅱ
+hint: 두 물질을 이루는 원자의 종류와 수를 견주고, 결합의 종류와 수는 어떻게 다른지 세어 보자.
+firstIdea: 두 물질은 분자식이 같아 생성에 쓰는 원소 물질이 같으므로, 생성 엔탈피의 차이는 생성물의 결합 에너지 합의 차이만 남는다.
+steps:
+  - title: 결합 수 세기
+    body: (가)는 C-H 6개, C-O 2개이고, (나)는 C-C 1개, C-H 5개, C-O 1개, O-H 1개이다.
+    why: 구조식에서 결합을 빠짐없이 센다.
+  - title: 차이 식 세우기
+    body: $\Delta H_\mathrm{f}$(나)$-\Delta H_\mathrm{f}$(가)는 (가)의 결합 에너지 합에서 (나)의 결합 에너지 합을 뺀 값이다. 즉 $(b+351)-(343+a)=-50$이다.
+    why: 원자화에 필요한 에너지가 같아 서로 지워진다.
+  - title: 계산
+    body: $a-b=351-343+50=58$이다. 답은 ①이다.
+    why: 막대 높이에서 C-O가 C-C보다 크다.
+pitfalls:
+  - C-C와 C-O의 값을 바꿔 읽으면 $a-b=42$가 되어 선택지에 없다. 막대 높이와 화살표를 함께 확인한다.
+  - 결합 에너지 합을 빼는 순서를 뒤집으면 $a-b=-42$가 되어 선택지에 없다. 생성 엔탈피가 낮은 (나)의 결합 에너지 합이 더 크다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함. 단계 제목과 함정 서술을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

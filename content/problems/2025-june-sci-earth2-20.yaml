@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4731, 0.908, 0.7913 ]
+problem:
+  body: 그림은 위도에 따른 500 hPa과 700 hPa 등압면의 고도 변화를 남북 단면으로 나타낸 것이다. 500 hPa 등압면은 30°N의 A에서 5600 m, 45°N의 B에서 5525 m이고, 거리 $L$당 고도 변화는 A 부근에서 100 m, B 부근에서 50 m이다. 700 hPa 등압면은 45°N의 C에서 3025 m이며 C 부근에서 거리 $L$당 50 m 변하고, 30°N에서는 3000 m이다. 등압면상의 지점 A, B, C에서는 지균풍이 불고 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 대기는 정역학 평형 상태에 있으며, 중력 가속도는 일정하다.) <보기> ㄱ. 두 등압면 사이의 평균 기온은 30°N이 45°N보다 높다. ㄴ. 기압 경도력의 크기는 B와 C가 같다. ㄷ. $\dfrac{\text{A에서의 풍속}}{\text{B에서의 풍속}}=2\sqrt{2}$이다.
+  passage: 2025-june-sci-earth2-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 층후와 지균풍
+    course2015: 지구과학Ⅱ
+hint: 평균 기온은 두 면 사이의 두께로, 힘의 크기는 등압면의 기울기로 견주고, 풍속에는 위도의 영향을 함께 넣자.
+firstIdea: 정역학 평형에서 두 등압면의 고도 차는 평균 기온에 비례하고, 등압면에서의 기압 경도력은 기울기에 비례한다.
+steps:
+  - title: 층후 비교
+    body: 30°N의 두께는 $5600-3000=2600$ m, 45°N은 $5525-3025=2500$ m이다. 두꺼운 30°N의 평균 기온이 높으므로 ㄱ은 옳다.
+    why: 따뜻한 공기층은 팽창해 두껍다.
+  - title: 기압 경도력
+    body: 등압면에서 기압 경도력은 $g\dfrac{\Delta z}{\Delta x}$이다. B와 C는 모두 $L$당 50 m이므로 크기가 같고 ㄴ은 옳다. 기울기의 방향은 반대이다.
+    why: 크기만 묻고 있으므로 방향은 따지지 않는다.
+  - title: 풍속비
+    body: 지균풍 속력은 $\dfrac{g}{2\Omega\sin\varphi}\dfrac{\Delta z}{\Delta x}$이다. 비는 $\dfrac{100}{50}\times\dfrac{\sin45^\circ}{\sin30^\circ}=2\sqrt{2}$이므로 ㄷ도 옳다. 답은 ⑤이다.
+    why: 위도가 낮으면 전향 인자가 작아 풍속이 커진다.
+pitfalls:
+  - 기울기의 비 2만 쓰고 끝내면 위도에 따른 전향력 차이가 빠진다. $\sin\varphi$의 비를 곱해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표를 보지 않고 공개 크롭 이미지만으로 재풀이, 답 ⑤. 이후 YAML·keys 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨, 함정 서술 대조. 크롭 가장자리 잘림은 여백 픽셀 검사로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

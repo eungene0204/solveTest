@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.4352 ]
+problem:
+  body: "그림은 원소 W∼Z로 구성된 분자를 화학 결합 모형으로 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, W∼Z는 임의의 원소 기호이다.) [3점] 자료: $\\mathrm{W_2X}$는 전자 껍질이 2개인 X(비공유 전자 4개)가 전자 껍질이 1개인 W 2개와 각각 전자쌍 1개를 공유한다. $\\mathrm{WYX}$는 Y가 W와 전자쌍 1개, X와 전자쌍 2개를 공유하며, Y에 비공유 전자 2개, X에 비공유 전자 4개가 있다. $\\mathrm{ZX_2}$는 가운데 Z가 양쪽 X와 각각 전자쌍 2개를 공유하고 Z에는 비공유 전자가 없으며, X마다 비공유 전자 4개가 있다. <보기> ㄱ. $\\mathrm{W_2X}$는 무극성 분자이다. ㄴ. $\\mathrm{WYX}$에서 X는 부분적인 음전하($\\delta^-$)를 띤다. ㄷ. 결합각은 $\\mathrm{WYX}$가 $\\mathrm{ZX_2}$보다 크다."
+  passage: 2025-june-sci-chem1-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 분자의 구조와 극성
+    course2015: 화학Ⅰ
+hint: 전자 모형에서 원자마다 원자가 전자 수를 세어 원소를 정한 뒤, 중심 원자의 비공유 전자쌍 유무로 분자 모양을 견줍니다.
+firstIdea: 각 원자의 전자 껍질 수와 최외각 전자 수를 읽으면 W∼Z가 무엇인지 정해집니다.
+steps:
+  - title: 원소 판별
+    body: W는 H, X는 O, Y는 N, Z는 C입니다. 분자는 $\mathrm{H_2O}$, $\mathrm{HNO}$, $\mathrm{CO_2}$입니다.
+    why: 공유한 전자를 절반씩 나누어 세고 비공유 전자를 더하면 원자가 전자 수가 됩니다.
+  - title: ㄱ, ㄴ 판정
+    body: $\mathrm{H_2O}$는 굽은형의 극성 분자이므로 ㄱ은 틀립니다. 전기 음성도는 O가 N보다 크므로 $\mathrm{HNO}$에서 X는 $\delta^-$를 띠어 ㄴ은 옳습니다.
+    why: 공유 전자쌍은 전기 음성도가 큰 원자 쪽으로 치우칩니다.
+  - title: ㄷ 판정
+    body: $\mathrm{HNO}$의 N에는 비공유 전자쌍이 있어 굽은형이고, $\mathrm{CO_2}$는 180°의 직선형입니다. ㄷ은 틀리므로 답은 ②입니다.
+    why: 중심 원자의 비공유 전자쌍은 결합각을 줄입니다.
+pitfalls:
+  - 분자식에 원자가 3개라고 해서 직선형으로 보면 안 됩니다. Y에 남은 비공유 전자쌍 때문에 WYX는 굽은형입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·작성 원본을 대조해 크롭 범위, 발문·선택지·정답, 화학 내용과 계산(손계산), 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 확인. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

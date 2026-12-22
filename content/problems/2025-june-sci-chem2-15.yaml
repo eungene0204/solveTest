@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3131 ]
+problem:
+  body: 그림 (가)와 (나)는 온도 $T$ K에서 실린더와 강철 용기에 He(g)과 A(g)가 들어 있는 것을 나타낸 것이다. (가)는 외부 압력 1 atm인 실린더로 He 0.8 g, A 9.6 g, 부피 $V$ L이고, (나)는 강철 용기로 He $x$ g, A $2x$ g, 부피 $2V$ L이다. He(g)의 부분 압력은 (가)와 (나)에서 각각 0.4 atm과 2 atm이다. ((가)에서 [A])/((나)에서 [A])는? (단, He의 원자량은 4이고, 피스톤의 질량과 마찰은 무시한다.) [3점]
+  passage: 2025-june-sci-chem2-15
+  passageOnly: true
+  choices:
+    - $\frac{4}{5}$
+    - $\frac{5}{6}$
+    - $\frac{6}{5}$
+    - $\frac{5}{4}$
+    - $\frac{4}{3}$
+format: choice
+answer:
+  choice: 3
+  value: $\frac{6}{5}$
+status: published
+difficulty: standard
+concepts:
+  - label: 이상 기체 방정식
+    course2015: 화학Ⅱ
+hint: (가)의 전체 압력과 He의 부분 압력에서 몰 분율을 읽고, 두 용기의 He는 압력과 부피의 곱으로 견주어 보자.
+firstIdea: (가)의 전체 압력은 1 atm이므로 He의 몰수에서 A의 몰수와 분자량이 정해지고, (나)의 He 몰수에서 $x$가 정해진다.
+steps:
+  - title: (가) 분석
+    body: He는 0.2 mol이고 부분 압력 0.4 atm이므로 전체 0.5 mol, A는 0.3 mol이다. 따라서 A의 분자량은 32이다.
+    why: 실린더의 전체 압력은 외부 압력 1 atm이다.
+  - title: (나) 분석
+    body: $n=PV/RT$에서 (나)의 He 몰수는 (가)의 $\frac{2\times 2V}{0.4\times V}=10$배인 2 mol이다. $x=8$이고 A는 $16/32=0.5$ mol이다.
+    why: 온도가 같으므로 몰수는 부분 압력과 부피의 곱에 비례한다.
+  - title: 농도비
+    body: $[\mathrm{A}]$는 (가) $0.3/V$, (나) $0.5/(2V)=0.25/V$이므로 비는 $\frac65$이다. 답은 ③이다.
+    why: 농도는 몰수를 부피로 나눈 값이다.
+pitfalls:
+  - (나)의 부피가 $2V$인 것을 빠뜨리고 몰수비만 구하면 $\frac35$이 되어 선택지에 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.2524 ]
+problem:
+  body: 그림은 입자 A, B, C의 운동 에너지와 속력을 나타낸 것이다. A는 운동 에너지 $2E_0$, 속력 $v_0$이고, B는 운동 에너지 $E_0$, 속력 $v_0$이며, C는 운동 에너지 $E_0$, 속력 $2v_0$이다. A, B, C의 물질파 파장을 각각 $\lambda_A$, $\lambda_B$, $\lambda_C$라고 할 때, $\lambda_A$, $\lambda_B$, $\lambda_C$를 비교한 것으로 옳은 것은?
+  passage: 2025-june-sci-phys1-13
+  passageOnly: true
+  choices:
+    - $\lambda_A>\lambda_B>\lambda_C$
+    - $\lambda_A>\lambda_B=\lambda_C$
+    - $\lambda_B>\lambda_A>\lambda_C$
+    - $\lambda_B>\lambda_A=\lambda_C$
+    - $\lambda_C>\lambda_B>\lambda_A$
+format: choice
+answer:
+  choice: 5
+  value: $\lambda_C>\lambda_B>\lambda_A$
+status: published
+difficulty: standard
+concepts:
+  - label: 물질파
+    course2015: 물리학Ⅰ
+hint: 물질파 파장을 정하는 양이 무엇인지 확인하고, 그래프에서 읽은 두 값으로 그 양을 나타내 보자.
+firstIdea: 파장은 운동량으로 정해진다. 질량은 주어지지 않았으니 운동 에너지와 속력만으로 운동량을 나타낸다.
+steps:
+  - title: 운동량 표현
+    body: $E_k=\dfrac12pv$이므로 $p=\dfrac{2E_k}{v}$이다.
+    why: $E_k=\tfrac12mv^2$에서 $mv=p$를 묶어 쓴다.
+  - title: 값 비교
+    body: $p_A=\dfrac{4E_0}{v_0}$, $p_B=\dfrac{2E_0}{v_0}$, $p_C=\dfrac{E_0}{v_0}$이다. $\lambda=\dfrac{h}{p}$이므로 $\lambda_C>\lambda_B>\lambda_A$이다.
+    why: 운동량이 작을수록 파장이 길다.
+pitfalls:
+  - 파장과 운동량의 관계를 거꾸로 두어 운동량이 클수록 파장이 길다고 하면 $\lambda_A>\lambda_B>\lambda_C$인 ①을 고른다. $\lambda=\dfrac{h}{p}$이므로 운동량이 가장 작은 C의 파장이 가장 길다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 함정이 선택지에 없는 결과를 말해 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

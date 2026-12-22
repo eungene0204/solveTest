@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.3515 ]
+problem:
+  body: 대장균과 장미에서 광합성이 일어나는 세포에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 대장균은 미토콘드리아를 갖는다. ㄴ. 장미에서 광합성이 일어나는 세포는 진핵세포이다. ㄷ. 대장균과 장미에서 광합성이 일어나는 세포는 모두 세포벽을 갖는다.
+  passage: 2025-june-sci-bio2-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 원핵세포와 진핵세포
+    course2015: 생명과학Ⅱ
+hint: 대장균과 장미의 세포를 핵과 막성 소기관의 유무, 세포벽의 유무로 나누어 비교해 보자.
+firstIdea: 두 생물이 원핵생물인지 진핵생물인지 먼저 정하면 보기 세 개가 차례로 판단된다.
+steps:
+  - title: 대장균 확인
+    body: 대장균은 원핵생물이므로 미토콘드리아 같은 막성 세포 소기관이 없다. ㄱ은 틀리다.
+    why: 원핵세포에는 핵과 막성 소기관이 없다.
+  - title: 장미의 세포
+    body: 장미는 식물이므로 광합성이 일어나는 세포는 진핵세포이다. ㄴ은 옳다.
+    why: 광합성은 엽록체에서 일어나며 엽록체는 진핵세포의 소기관이다.
+  - title: 세포벽 비교
+    body: 대장균은 펩티도글리칸 세포벽을, 식물 세포는 셀룰로스 세포벽을 갖는다. ㄷ은 옳고 답은 ④이다.
+    why: 성분은 다르지만 둘 다 세포벽이 있다.
+pitfalls:
+  - 발문을 대장균도 광합성을 한다는 뜻으로 읽고 혼란스러워하기 쉽다. 대장균의 세포와 장미의 광합성 세포를 각각 말하는 것이다.
+  - 세포벽의 성분이 다르다는 이유로 ㄷ을 틀렸다고 하지 않는다. ㄷ은 세포벽의 유무만 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

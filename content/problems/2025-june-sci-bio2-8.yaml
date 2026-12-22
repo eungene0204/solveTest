@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.3315, 0.497, 0.5754 ]
+problem:
+  body: "표는 광합성이 활발하게 일어나는 어떤 식물의 순환적 광인산화(순환적 전자 흐름)와 비순환적 광인산화(비순환적 전자 흐름)에서 특징의 유무를 나타낸 것이다. A와 B는 순환적 광인산화와 비순환적 광인산화를 순서 없이 나타낸 것이다. 'P₆₈₀에서 전자가 방출된다.'는 A가 ×, B가 ○이고, 'H₂O의 광분해가 일어난다.'는 A가 물음표, B가 ⓐ이다(○: 있음, ×: 없음). 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. A는 순환적 광인산화이다. ㄴ. ⓐ는 '○'이다. ㄷ. B에서 NADPH가 생성된다."
+  passage: 2025-june-sci-bio2-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 광합성의 명반응
+    course2015: 생명과학Ⅱ
+hint: 두 광인산화 가운데 어느 쪽이 광계 Ⅱ를 거치는지 떠올려 표의 첫 행과 맞춰 보자.
+firstIdea: P680은 광계 Ⅱ의 반응 중심 색소이므로, 첫 행의 ○·×만으로 A와 B가 정해진다.
+steps:
+  - title: A, B 확정
+    body: P680에서 전자가 방출되는 B는 비순환적 광인산화, A는 순환적 광인산화이다. ㄱ은 옳다.
+    why: 순환적 전자 흐름에는 광계 Ⅰ만 관여한다.
+  - title: 물의 광분해
+    body: 비순환적 광인산화에서는 광계 Ⅱ가 잃은 전자를 H₂O의 광분해로 보충하므로 ⓐ는 ○이다. ㄴ은 옳다.
+    why: 광분해는 광계 Ⅱ에서 일어난다.
+  - title: 생성물
+    body: 비순환적 광인산화의 최종 전자 수용체는 NADP⁺이므로 NADPH가 생성된다. ㄷ은 옳고 답은 ⑤이다.
+    why: 순환적 경로에서는 전자가 광계 Ⅰ로 되돌아온다.
+pitfalls:
+  - P700(광계 Ⅰ)과 P680(광계 Ⅱ)을 바꾸어 기억하면 A와 B가 뒤집힌다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

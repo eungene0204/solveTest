@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3526 ]
+problem:
+  body: "표는 사람의 질병 A~C의 병원체에서 특징의 유무를 나타낸 것이다. A~C는 결핵, 독감, 말라리아를 순서 없이 나타낸 것이다. 유전 물질을 갖는다: A ㉠, B ?, C 있음. 스스로 물질대사를 한다: A 있음, B ?, C 없음. 원생생물에 속한다: A 없음, B 있음, C 없음. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠은 ‘×’이다. ㄴ. B는 비감염성 질병이다. ㄷ. C의 병원체는 바이러스이다."
+  passage: 2025-june-sci-bio1-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 질병과 병원체
+    course2015: 생명과학Ⅰ
+hint: 세 병원체가 세균, 바이러스, 원생생물 중 어느 것인지 정하고 표의 특징과 하나씩 대응해 보자.
+firstIdea: 한 병원체에만 해당하는 특징과 스스로 물질대사를 하지 못하는 특징부터 찾아 A~C를 정한다.
+steps:
+  - title: 질병 정하기
+    body: 원생생물인 B는 말라리아, 스스로 물질대사를 못 하는 C는 바이러스로 생기는 독감, A는 세균으로 생기는 결핵이다.
+    why: 바이러스는 숙주 없이 물질대사를 하지 못한다.
+  - title: 보기 판정
+    body: 세균도 유전 물질을 가지므로 ㉠은 ○이다. 말라리아는 감염성 질병이다. 독감의 병원체는 바이러스이므로 ㄷ만 옳고 답은 ②이다.
+    why: 병원체가 있는 질병은 감염성 질병이다.
+pitfalls:
+  - 말라리아는 모기를 거쳐 옮으므로 사람끼리 직접 옮지 않더라도 감염성 질병이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "크롭 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지·정답, 과학 내용·계산, 힌트·첫 발상·개념 라벨 노출, 함정 서술 확인. 수정 없음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

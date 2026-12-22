@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4639 ]
+problem:
+  body: 그림은 미토콘드리아에 4탄소 화합물, ADP와 Pᵢ, 물질 X, Y를 순차적으로 첨가하면서 소비된 O₂의 총량과 생성된 ATP의 총량을 시간에 따라 나타낸 것이다. X는 ATP 합성 효소를 통한 H⁺의 이동을 차단하고, Y는 미토콘드리아 내막에 있는 인지질을 통해 H⁺을 새어 나가게 한다. ⓐ와 ⓑ는 ATP와 O₂를 순서 없이 나타낸 것이다. 그래프에서 ADP와 Pᵢ 첨가 뒤 ⓐ와 ⓑ가 함께 증가하고, X 첨가 뒤에는 둘 다 거의 일정하며, Y 첨가 뒤에는 ⓐ만 증가한다. 구간 Ⅰ은 X 첨가 전의 증가 구간, Ⅱ는 X와 Y 첨가 사이, Ⅲ은 Y 첨가 뒤이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 4탄소 화합물, ADP, Pᵢ는 충분히 첨가되었다.) [3점] <보기> ㄱ. ⓐ는 O₂이다. ㄴ. 단위 시간당 세포 호흡에 의해 생성되는 H₂O 분자 수는 구간 Ⅰ에서가 구간 Ⅱ에서보다 많다. ㄷ. 미토콘드리아 기질의 pH는 구간 Ⅱ에서가 구간 Ⅲ에서보다 낮다.
+  passage: 2025-june-sci-bio2-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 산화적 인산화
+    course2015: 생명과학Ⅱ
+hint: 물질 X, Y를 넣은 뒤 두 곡선이 각각 어떻게 달라지는지 비교해 보자.
+firstIdea: ATP 합성이 막혀도, H⁺이 새는 상황에서도 어느 양이 계속 늘 수 있는지를 보면 ⓐ와 ⓑ가 구별된다.
+steps:
+  - title: 곡선 판별
+    body: Y를 넣으면 H⁺이 ATP 합성 효소를 거치지 않고 새어 전자 전달과 O₂ 소비는 빨라지지만 ATP는 생성되지 않는다. Y 이후 증가하는 ⓐ가 O₂, 증가하지 않는 ⓑ가 ATP이다. ㄱ은 옳다.
+    why: 내막의 H⁺ 누출은 전자 전달과 ATP 합성의 짝을 푼다.
+  - title: H₂O 생성량
+    body: O₂가 소비될 때 H₂O가 생성된다. 구간 Ⅰ은 O₂ 소비가 활발하고 구간 Ⅱ는 X 때문에 거의 멈춰 있으므로 ㄴ은 옳다.
+    why: X로 H⁺ 이동이 막히면 H⁺ 농도 기울기가 커져 전자 전달도 억제된다.
+  - title: 기질의 pH
+    body: Ⅱ에서는 H⁺이 기질로 돌아오지 못해 기질의 H⁺ 농도가 낮고, Ⅲ에서는 Y를 통해 기질로 새어 들어와 H⁺ 농도가 높다. 기질 pH는 Ⅱ가 더 높으므로 ㄷ은 틀리고 답은 ③이다.
+    why: pH가 높다는 것은 H⁺ 농도가 낮다는 뜻이다.
+pitfalls:
+  - pH와 H⁺ 농도의 관계를 거꾸로 읽으면 Ⅱ의 pH가 더 낮다고 보게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6399, 0.497, 0.905 ]
+problem:
+  body: "표는 별 ㉠, ㉡, ㉢의 물리량을 나타낸 것이다. 태양의 절대 등급은 +4.8 등급이다. 표(별: 반지름(태양=1), 거리(pc), 광도(태양=1), 분광형): ㉠은 10, 빈칸, 100, 빈칸. ㉡은 0.4, 20, 0.04, 빈칸. ㉢은 빈칸, 100, 100, M1. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 단위 시간당 단위 면적에서 방출하는 복사 에너지양은 ㉠이 ㉡의 4배이다. ㄴ. 별의 반지름은 ㉠이 ㉢보다 크다. ㄷ. (㉡의 겉보기 등급 + ㉢의 겉보기 등급) 값은 15보다 크다."
+  passage: 2025-june-sci-earth1-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 별의 물리량
+    course2015: 지구과학Ⅰ
+hint: 광도와 반지름에서 표면 온도를 비교하고, 광도와 거리에서 절대 등급과 겉보기 등급을 차례로 구해 견주어 보자.
+firstIdea: 광도는 반지름의 제곱과 표면 온도의 네제곱의 곱에 비례하므로, 빈칸은 이 관계로 채울 수 있다.
+steps:
+  - title: 단위 면적의 에너지
+    body: 단위 면적의 방출 에너지는 $L/R^2$에 비례한다. ㉠은 $100/10^2=1$, ㉡은 $0.04/0.4^2=0.25$이므로 4배이다. ㄱ은 옳다.
+    why: $L \propto R^2T^4$이므로 $T^4 \propto L/R^2$이다.
+  - title: ㉢의 반지름
+    body: ㉢은 M1형으로 태양보다 표면 온도가 낮은데 광도는 ㉠과 같으므로 반지름은 ㉠보다 크다. ㄴ은 틀렸다.
+    why: ㉠의 표면 온도는 태양과 같고, 온도가 낮은 별이 같은 광도를 내려면 더 커야 한다.
+  - title: 겉보기 등급
+    body: ㉡의 절대 등급은 약 8.3, 20pc이므로 겉보기 등급은 약 9.8이다. ㉢의 절대 등급은 −0.2, 100pc이므로 겉보기 등급은 4.8이다. 합은 약 14.6으로 15보다 작아 ㄷ은 틀렸고 답은 ① ㄱ이다.
+    why: 광도 100배는 5등급 차이이고, $m-M=5\log d-5$이다.
+pitfalls:
+  - 겉보기 등급을 구할 때 거리 기준은 1pc가 아니라 10pc이다. $m-M$은 20pc에서 약 1.5, 100pc에서 5이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·src를 보기 전에 public/passages 크롭만으로 재풀이, 답 ①. 이후 keys.json과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "크롭과 YAML 대조: 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술 확인. 수정 없음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

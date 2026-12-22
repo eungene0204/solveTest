@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6, 0.497, 0.905 ]
+problem:
+  body: 다음은 사람의 유전 형질 (가)와 (나)에 대한 자료이다. ○ (가)의 유전자는 6번 염색체에, (나)의 유전자는 7번 염색체에 있다. ○ (가)는 1쌍의 대립유전자에 의해 결정되며, 대립유전자에는 A, B, D가 있다. (가)의 표현형은 4가지이며, 유전자형이 AA인 사람과 AB인 사람의 표현형은 같고, BD인 사람과 DD인 사람의 표현형은 같다. ○ (나)는 2쌍의 대립유전자 E와 e, F와 f에 의해 결정된다. ○ (나)의 표현형은 유전자형에서 대문자로 표시되는 대립유전자의 수에 의해서만 결정되며, 이 수가 다르면 표현형이 다르다. ○ P의 유전자형은 ABEeFf이고, P와 Q는 (나)의 표현형이 서로 같다. ○ P와 Q 사이에서 ⓐ가 태어날 때, ⓐ에게서 나타날 수 있는 (가)와 (나)의 표현형은 최대 12가지이다. ⓐ의 (가)와 (나)의 표현형이 모두 Q와 같을 확률은? (단, 돌연변이와 교차는 고려하지 않는다.)
+  passage: 2025-june-sci-bio1-14
+  passageOnly: true
+  choices:
+    - $\frac{3}{8}$
+    - $\frac{1}{4}$
+    - $\frac{3}{16}$
+    - $\frac{1}{8}$
+    - $\frac{1}{16}$
+format: choice
+answer:
+  choice: 4
+  value: $\frac{1}{8}$
+status: published
+difficulty: hard
+concepts:
+  - label: 다인자 유전과 단일 인자 유전
+    course2015: 생명과학Ⅰ
+hint: (가)의 우열 관계를 먼저 정하고, 12가지가 (가)와 (나)의 표현형 수의 곱으로 어떻게 나올 수 있는지 살펴보자.
+firstIdea: (가)와 (나)는 서로 다른 염색체에 있으므로 표현형 가짓수는 곱해지고, 각각의 최댓값을 만족하는 Q를 찾는다.
+steps:
+  - title: (가)의 우열 정하기
+    body: AA=AB이므로 A는 B에 우성, BD=DD이므로 D는 B에 우성이다. 표현형이 4가지이려면 A와 D는 우열이 없어 AD가 따로 나타난다.
+    why: 표현형은 A, B, D, AD이다.
+  - title: 곱 분해
+    body: (가)는 최대 4가지, (나)는 같은 염색체의 두 쌍이므로 최대 3가지이다. 12=4×3이 되어야 한다.
+    why: 교차가 없으면 배우자의 대문자 수는 2와 0 또는 1과 1이다.
+  - title: Q 정하기
+    body: AB×Q에서 4가지가 나오려면 Q는 BD이다. (나)가 3가지이려면 P와 Q 모두 EF/ef 배열이다.
+    why: AD 등 다른 유전자형은 (가)가 4가지가 되지 않는다.
+  - title: 확률 곱하기
+    body: Q의 (가) 표현형(D)인 BD가 될 확률은 1/4, 대문자 2개일 확률은 1/2이므로 $\frac14\times\frac12=\frac18$. 답은 ④이다.
+    why: DD는 나올 수 없고 (나)는 4, 2, 0개가 1:2:1이다.
+pitfalls:
+  - Q의 (나) 유전자 배열을 Ef/eF로 두면 자손의 대문자 수가 2가지뿐이라 12가지가 되지 않는다. 배열은 가짓수 조건으로 정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답 파일을 보지 않고 public/passages 크롭(필요한 그림은 확대)만 보고 재풀이, 답 ④ 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "크롭 타일과 YAML 대조: 크롭 범위, 숨은 본문·선택지·정답, 과학 내용·계산, 힌트·첫 발상·개념 라벨 노출, 함정 서술 확인. 수정 없음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

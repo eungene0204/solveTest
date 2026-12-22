@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.7237, 0.497, 0.905 ]
+problem:
+  body: 그림과 같이 45°의 각으로 수평면에서 각각 $2v$, $v$의 속력으로 발사된 물체 A, B가 포물선 운동을 한다. A, B가 발사된 순간부터 수평면에 도달할 때까지 걸린 시간은 각각 $t_A$, $t_B$이다. $\dfrac{t_A}{t_B}$는? (단, A와 B의 크기는 무시한다.)
+  passage: 2025-june-sci-phys2-3
+  passageOnly: true
+  choices:
+    - $1$
+    - $2$
+    - $3$
+    - $4$
+    - $5$
+format: choice
+answer:
+  choice: 2
+  value: $2$
+status: published
+difficulty: basic
+concepts:
+  - label: 포물선 운동
+    course2015: 물리학Ⅱ
+hint: 두 물체의 체공 시간을 결정하는 것이 처음 속도의 어느 성분인지 먼저 정합니다.
+firstIdea: 같은 수평면에서 발사되어 수평면에 떨어지므로 연직 방향 운동만으로 시간이 정해집니다.
+steps:
+  - title: 체공 시간
+    body: 처음 속력이 $u$이면 연직 성분은 $u\sin45^\circ$이고, 도달 시간은 $t=\dfrac{2u\sin45^\circ}{g}$입니다.
+    why: 연직 방향은 가속도 $-g$인 등가속도 운동이며 변위가 0입니다.
+  - title: 비 구하기
+    body: 각이 같으므로 $t$는 $u$에 비례하여 $\dfrac{t_A}{t_B}=2$입니다. 답은 ②입니다.
+    why: $g$와 $\sin45^\circ$는 두 물체에 공통입니다.
+pitfalls:
+  - 수평 도달 거리는 $u^2$에 비례하므로 4배이지만, 시간은 2배입니다. 둘을 바꾸면 ④를 고르게 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

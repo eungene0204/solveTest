@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3661 ]
+problem:
+  body: 그림은 지층 A~D가 분포하는 어느 지역의 지질도이다. 등고선은 가운데로 갈수록 200 m, 300 m, 400 m로 높아진다. 지층은 남북 양끝에 A, 그 안쪽에 B, 동서로 뻗은 가운데 띠에 C가 분포하며, C에는 동서 방향의 축과 바깥쪽을 향한 화살표 기호가 있다. D는 중앙의 타원 모양 지역에서 B와 C의 경계를 덮고 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 습곡 구조가 나타난다. ㄴ. B와 D는 부정합 관계이다. ㄷ. 지층의 생성 순서는 A → B → C → D이다.
+  passage: 2025-june-sci-earth2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 지질도 해석
+    course2015: 지구과학Ⅱ
+hint: 지질 구조 기호의 의미를 먼저 확인하고, 가운데 타원의 경계가 다른 지층 경계를 어떻게 가로지르는지 보자.
+firstIdea: 습곡 축의 종류를 알면 중심부와 바깥쪽 지층의 선후가 정해지고, 다른 경계를 끊는 지층은 따로 판단한다.
+steps:
+  - title: 습곡 구조
+    body: 바깥으로 향하는 화살표 기호는 배사축이다. 축을 중심으로 C, B, A가 대칭으로 반복되므로 ㄱ은 옳다.
+    why: 지층의 대칭 반복은 습곡의 증거이다.
+  - title: 부정합
+    body: D의 경계는 B와 C의 경계선을 끊고 그 위를 덮는다. 습곡된 지층 위에 D가 쌓였으므로 B와 D는 부정합 관계이고 ㄴ은 옳다.
+    why: 아래 지층의 구조를 무시하고 덮는 경계는 부정합면이다.
+  - title: 생성 순서
+    body: 배사에서는 축에 가까운 지층이 오래되었으므로 C → B → A 순서이고 D가 마지막이다. ㄷ은 틀리다. 답은 ③이다.
+    why: 배사 중심부에는 오래된 지층이 드러난다.
+pitfalls:
+  - 바깥에서 안쪽으로 A, B, C라는 글자 순서를 생성 순서로 읽지 않는다. 순서는 습곡의 종류가 정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨, 함정 서술 대조. 크롭 가장자리 잘림은 여백 픽셀 검사로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

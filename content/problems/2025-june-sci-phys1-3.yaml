@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.6247, 0.497, 0.905 ]
+problem:
+  body: 그림 (가)는 보어의 수소 원자 모형에서 양자수 $n$에 따른 에너지 준위의 일부와 전자의 전이 a～d를 나타낸 것이다. a, b, c, d는 각각 $n=3, 4, 5, 6$에서 $n=2$로의 전이이다. 그림 (나)는 (가)의 a～d에서 방출되는 빛의 스펙트럼을 파장에 따라 나타낸 것으로, 파장이 증가하는 방향으로 ㉠, ㉡, ㉢, ㉣의 선이 있다. (나)의 ㉠～㉣에 해당하는 전자의 전이로 옳은 것은?
+  passage: 2025-june-sci-phys1-3
+  passageOnly: true
+  choices:
+    - ㉠ a, ㉡ b, ㉢ c, ㉣ d
+    - ㉠ a, ㉡ c, ㉢ b, ㉣ d
+    - ㉠ d, ㉡ a, ㉢ b, ㉣ c
+    - ㉠ d, ㉡ b, ㉢ c, ㉣ a
+    - ㉠ d, ㉡ c, ㉢ b, ㉣ a
+format: choice
+answer:
+  choice: 5
+  value: ㉠ d, ㉡ c, ㉢ b, ㉣ a
+status: published
+difficulty: standard
+concepts:
+  - label: 보어 원자 모형과 선 스펙트럼
+    course2015: 물리학Ⅰ
+hint: 각 전이에서 나오는 광자 에너지의 크기 순서와 스펙트럼의 파장 방향이 어떻게 연결되는지 생각해 보자.
+firstIdea: 도착 준위가 모두 같으므로 출발 준위의 높이가 방출 에너지의 크기를 정한다. 그림 (나)는 파장 순서이므로 에너지 순서를 뒤집어야 한다.
+steps:
+  - title: 에너지 비교
+    body: 도착 준위가 모두 $n=2$이므로 방출되는 광자 에너지는 $E_d>E_c>E_b>E_a$이다.
+    why: 광자 에너지는 두 준위의 에너지 차이와 같다.
+  - title: 파장 순서로 바꾸기
+    body: $\lambda=\dfrac{hc}{E}$이므로 파장은 $\lambda_d<\lambda_c<\lambda_b<\lambda_a$이다. 파장이 짧은 쪽부터 ㉠은 d, ㉡은 c, ㉢은 b, ㉣은 a이다.
+    why: (나)의 화살표는 오른쪽으로 갈수록 파장이 길다는 뜻이다.
+pitfalls:
+  - 에너지가 큰 빛을 파장이 긴 쪽에 놓으면 ㉠부터 a, b, c, d가 되어 ①을 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

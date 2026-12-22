@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6923, 0.497, 0.905 ]
+problem:
+  body: "그림은 해수면 부근의 평년 바람 분포를 나타낸 것이다. A, B, C는 주요 표층 해류가 흐르는 해역이다. 대서양 지도: A는 북위 약 45°로 서풍이 불고, B는 적도 부근으로 남동쪽에서 북서쪽으로 향하는 바람이 불며, C는 남위 약 45°로 서풍이 강하게 분다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. A에서는 북대서양 해류가 흐른다. ㄴ. B에서는 해들리 순환에 의한 하강 기류가 우세하다. ㄷ. C의 표층 해류는 편서풍에 의해 형성된다."
+  passage: 2025-june-sci-earth1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 대기 대순환과 표층 해류
+    course2015: 지구과학Ⅰ
+hint: 각 해역의 위도와 바람 화살표의 방향을 읽고, 그 위도에서 작동하는 대기 순환 세포를 견주어 보자.
+firstIdea: 표층 해류는 주로 그 위도의 탁월풍이 만들므로 위도와 풍향을 먼저 짝짓는다.
+steps:
+  - title: A의 해류
+    body: A는 북위 약 45°에서 서풍이 부는 편서풍대의 대서양 해역이므로 북대서양 해류가 흐른다. ㄱ은 옳다.
+    why: 편서풍이 해수를 동쪽으로 흐르게 한다.
+  - title: 적도의 기류
+    body: B는 적도 부근으로, 남북의 해들리 순환이 만나 공기가 올라가는 곳이다. ㄴ은 틀렸다.
+    why: 해들리 순환은 적도에서 상승하고 위도 30° 부근에서 하강한다.
+  - title: C의 해류
+    body: C는 남위 약 45°의 편서풍대이므로 표층 해류는 편서풍으로 형성된다. ㄷ은 옳아 답은 ③ ㄱ, ㄷ이다.
+    why: 남극 순환 해류가 흐르는 위도대다.
+pitfalls:
+  - 해들리 순환의 하강 기류는 적도가 아니라 아열대 고압대(위도 30° 부근)에서 나타난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "크롭과 YAML 대조: 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술 확인. 수정 없음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

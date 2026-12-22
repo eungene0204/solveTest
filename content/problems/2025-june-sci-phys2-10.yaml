@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.3826, 0.908, 0.6265 ]
+problem:
+  body: 그림은 크기가 같고 질량이 다른 항성 A, B 주변의 시공간이 휘어진 모습을 모식적으로 나타낸 것이다. 휘어진 정도는 B 주변이 A 주변보다 크다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 항성 주변의 시공간은 항성의 질량에 의해 휘어진다. ㄴ. 질량은 A가 B보다 작다. ㄷ. 항성 표면에서의 탈출 속력은 A에서가 B에서보다 작다.
+  passage: 2025-june-sci-phys2-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 일반 상대성 이론
+    course2015: 물리학Ⅱ
+hint: 그림에서 두 항성 주변이 휜 정도를 비교한 뒤, 크기가 같다는 조건과 함께 각 보기를 따집니다.
+firstIdea: 시공간이 깊게 휜 정도는 항성의 무엇을 반영하는지부터 정합니다.
+steps:
+  - title: 휘어짐과 질량
+    body: 시공간은 질량에 의해 휘어지며, 질량이 클수록 많이 휩니다. B 주변이 더 많이 휘었으므로 질량은 A가 B보다 작습니다. ㄱ, ㄴ은 옳습니다.
+    why: 일반 상대성 이론은 중력을 시공간의 휘어짐으로 설명합니다.
+  - title: 탈출 속력
+    body: $v=\sqrt{\dfrac{2GM}{R}}$에서 반지름이 같으면 질량이 작은 A의 탈출 속력이 작습니다. 답은 ⑤ ㄱ, ㄴ, ㄷ입니다.
+    why: 크기가 같다는 조건이 있어 질량만 비교하면 됩니다.
+pitfalls:
+  - 탈출 속력을 비교할 때 탈출하는 물체의 질량은 필요 없습니다. 항성의 질량과 반지름만 봅니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

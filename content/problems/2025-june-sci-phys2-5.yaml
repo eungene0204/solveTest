@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.4912, 0.908, 0.6072 ]
+problem:
+  body: 그림과 같이 저항 A와 B를 전압이 $V$인 전원에 병렬로 연결하여 회로를 구성하였다. A의 저항값은 $R$이고, 전류의 세기는 B에서가 A에서의 3배이다. A와 B의 소비 전력의 합은?
+  passage: 2025-june-sci-phys2-5
+  passageOnly: true
+  choices:
+    - $\dfrac{V^2}{R}$
+    - $\dfrac{2V^2}{R}$
+    - $\dfrac{3V^2}{R}$
+    - $\dfrac{4V^2}{R}$
+    - $\dfrac{5V^2}{R}$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{4V^2}{R}$
+status: published
+difficulty: basic
+concepts:
+  - label: 전기 회로
+    course2015: 물리학Ⅱ
+hint: 두 저항이 전원에 어떻게 연결되어 있는지 보고, 같은 물리량이 무엇인지 정한 뒤 전류의 비를 씁니다.
+firstIdea: 병렬연결이므로 두 저항에 걸리는 전압이 모두 $V$입니다.
+steps:
+  - title: 전력의 비
+    body: 전압이 같으면 $P=VI$에서 소비 전력은 전류에 비례합니다. B의 전류가 A의 3배이므로 B의 전력도 A의 3배입니다.
+    why: A와 B는 전원의 양 끝에 나란히 연결되어 있습니다.
+  - title: 합 구하기
+    body: A의 전력은 $\dfrac{V^2}{R}$이므로 합은 $\dfrac{V^2}{R}+\dfrac{3V^2}{R}=\dfrac{4V^2}{R}$입니다. 답은 ④입니다.
+    why: B의 저항값은 $\dfrac{R}{3}$입니다.
+pitfalls:
+  - B의 저항값을 $3R$로 두면 합이 $\dfrac{4V^2}{3R}$이 되어 선택지에 없습니다. 전압이 같을 때 전류가 크면 저항은 작습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

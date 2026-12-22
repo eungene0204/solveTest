@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4356 ]
+problem:
+  body: 그림은 세포 호흡이 일어나고 있는 진핵세포에서 아세틸 CoA가 TCA 회로를 거쳐 분해되는 과정을 나타낸 것이다. (가)와 (나)는 각각 시트르산과 옥살아세트산 중 하나이고, ㉠과 ㉡은 ATP와 NADH를 순서 없이 나타낸 것이다. 그림에서 아세틸 CoA가 들어가며 (가)가 (나)로 되고, (나)가 5탄소 화합물이 될 때 ㉠과 CO₂, 5탄소 화합물이 4탄소 화합물이 될 때 ㉠, ㉡, CO₂, 4탄소 화합물이 (가)가 될 때 ㉠과 FADH₂가 생성된다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. (가)는 시트르산이다. ㄴ. ㉡은 ATP이다. ㄷ. 1분자당 $\frac{\text{(나)의 탄소 수}}{\text{(가)의 탄소 수}}=\frac{2}{3}$이다.
+  passage: 2025-june-sci-bio2-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: TCA 회로
+    course2015: 생명과학Ⅱ
+hint: 아세틸 CoA가 들어가는 위치와 화살표 방향을 보고, 그 전후의 물질을 정해 보자.
+firstIdea: 아세틸 CoA와 결합하는 물질과 그 결과 생기는 물질의 순서로 (가)와 (나)를 정한다.
+steps:
+  - title: (가), (나) 확정
+    body: 아세틸 CoA는 옥살아세트산과 결합해 시트르산이 된다. 화살표가 (가)에서 (나)로 향하므로 (가)는 옥살아세트산, (나)는 시트르산이다. ㄱ은 틀리다.
+    why: 회로의 첫 반응이 이 결합이다.
+  - title: ㉠, ㉡ 확정
+    body: ㉠은 세 곳에서 모두 나오므로 NADH이고, 5탄소에서 4탄소 화합물로 갈 때만 나오는 ㉡은 ATP이다. ㄴ은 옳다.
+    why: TCA 회로 1회전에서 NADH는 여러 번, ATP는 기질 수준 인산화로 한 번 생성된다.
+  - title: 탄소 수
+    body: 시트르산은 6탄소, 옥살아세트산은 4탄소이므로 $\frac{6}{4}=\frac{3}{2}$이다. ㄷ은 틀리고 답은 ②이다.
+    why: 아세틸기 2탄소가 4탄소 화합물에 더해진다.
+pitfalls:
+  - (가)와 (나)를 바꾸어 잡으면 $\frac{4}{6}=\frac{2}{3}$가 되어 ㄱ과 ㄷ을 옳다고 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

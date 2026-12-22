@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4046 ]
+problem:
+  body: 표는 25℃ 평형 상태의 수용액 (가)∼(다)에 대한 자료이다. (가)는 약염기 A의 수용액에 HCl(aq)을 넣어 만든 수용액이고, (나)와 (다)는 약염기 B의 수용액에 각각 HCl(aq)을 넣어 만든 수용액이다. $x=\frac{[\mathrm{A}]}{[\mathrm{A}]+[\mathrm{AH^+}]}$이고, $y=\frac{[\mathrm{B}]}{[\mathrm{B}]+[\mathrm{BH^+}]}$이다. $[\mathrm{H_3O^+}]$(M)와 $x$ 또는 $y$는 (가)(염기 A) $240a$, $\frac{3}{13}b$; (나)(염기 B) $a$, $\frac{24}{5}b$; (다)(염기 B) $8a$, $2b$이다. $b\times$(25℃에서 $\mathrm{AH^+}$의 이온화 상수 $K_a$)/(25℃에서 $\mathrm{BH^+}$의 이온화 상수 $K_a$)는? (단, 25℃에서 물의 이온화 상수($K_w$)는 $1\times10^{-14}$이다.) [3점]
+  passage: 2025-june-sci-chem2-20
+  passageOnly: true
+  choices:
+    - $\frac{1}{5}$
+    - $\frac{3}{10}$
+    - $\frac{2}{5}$
+    - $\frac{1}{2}$
+    - $\frac{3}{5}$
+format: choice
+answer:
+  choice: 3
+  value: $\frac{2}{5}$
+status: published
+difficulty: hard
+concepts:
+  - label: 약염기의 이온화 평형
+    course2015: 화학Ⅱ
+hint: $x$, $y$를 짝산의 이온화 상수와 $[\mathrm{H_3O^+}]$만으로 나타낸 뒤, 같은 염기를 쓴 두 수용액부터 견주어 보자.
+firstIdea: $K_a$의 식에서 염기와 짝산의 농도비가 $K_a/[\mathrm{H_3O^+}]$이므로 비율 $x$, $y$가 한 문자식이 된다.
+steps:
+  - title: 비율 식 세우기
+    body: $K_a$를 $K$, $[\mathrm{H_3O^+}]$를 $h$라 하면 $\dfrac{[\mathrm{B}]}{[\mathrm{B}]+[\mathrm{BH^+}]}=\dfrac{K}{K+h}$이다.
+    why: $[\mathrm{B}]/[\mathrm{BH^+}]=K/h$이다.
+  - title: B의 상수
+    body: $\mathrm{BH^+}$의 $K_a$를 $K_\mathrm{B}$라 하면 (나)와 (다)의 비에서 $\dfrac{K_\mathrm{B}+8a}{K_\mathrm{B}+a}=\dfrac{12}{5}$이므로 $K_\mathrm{B}=4a$이다. 따라서 (나)에서 $y=\frac45$이고 $b=\frac16$이다.
+    why: $b$는 (나)와 (다)를 나누면 지워진다.
+  - title: A의 상수
+    body: (가)에서 $x=\frac{3}{13}b=\frac1{26}$이므로 $\dfrac{K_\mathrm{A}}{K_\mathrm{A}+240a}=\dfrac1{26}$에서 $K_\mathrm{A}=\frac{48}{5}a$이다.
+    why: 같은 식을 A에도 적용한다.
+  - title: 계산
+    body: $b\times\dfrac{K_\mathrm{A}}{K_\mathrm{B}}=\dfrac16\times\dfrac{12}{5}=\dfrac25$이므로 답은 ③이다.
+    why: $a$는 비에서 지워진다.
+pitfalls:
+  - $x$, $y$를 $h/(K+h)$로 두면 짝산의 비율이 되어 값이 뒤바뀐다. 분자가 염기 [A], [B]인 것을 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 풀이·정답 자료를 열기 전에 public/passages 크롭 축소본만 보고 다시 풀어 ③를 얻었고, 이후 keys.json 정답과 대조해 일치함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함. 기호 K_B의 정의를 풀이에 보탬.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

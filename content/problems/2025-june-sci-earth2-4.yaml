@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.4621 ]
+problem:
+  body: 그림은 광물의 성질을 이용하여 금강석, 방해석, 정장석을 구분하는 과정을 나타낸 것이다. 묽은 염산을 떨어뜨려 이산화 탄소 기포가 발생하면 A이고, 아니면 석영에 의해 긁히는지 확인하여 긁히면 B, 긁히지 않으면 C이다. A, B, C에 해당하는 광물로 옳은 것은?
+  passage: 2025-june-sci-earth2-4
+  passageOnly: true
+  choices:
+    - A 방해석, B 정장석, C 금강석
+    - A 방해석, B 금강석, C 정장석
+    - A 정장석, B 방해석, C 금강석
+    - A 금강석, B 정장석, C 방해석
+    - A 금강석, B 방해석, C 정장석
+format: choice
+answer:
+  choice: 1
+  value: A 방해석, B 정장석, C 금강석
+status: published
+difficulty: basic
+concepts:
+  - label: 광물의 물리적·화학적 성질
+    course2015: 지구과학Ⅱ
+hint: 세 광물 가운데 염산과 반응하는 화학 성분을 가진 것을 먼저 찾고, 남은 둘은 석영의 굳기와 견주어 보자.
+firstIdea: 순서도의 첫 질문은 탄산염 광물인지를, 둘째 질문은 굳기가 석영보다 작은지를 묻는다.
+steps:
+  - title: 염산 반응
+    body: 탄산 칼슘인 방해석은 묽은 염산과 반응해 이산화 탄소를 낸다. 따라서 A는 방해석이다.
+    why: 염산 반응은 탄산염 광물을 가려낸다.
+  - title: 굳기 비교
+    body: 모스 굳기는 정장석 6, 석영 7, 금강석 10이다. 석영에 긁히는 B는 정장석, 긁히지 않는 C는 금강석이다. 답은 ①이다.
+    why: 굳기가 큰 광물이 작은 광물을 긁는다.
+pitfalls:
+  - ‘석영에 의해 긁힌다’는 석영보다 무르다는 뜻이다. 긁고 긁히는 관계를 거꾸로 읽으면 B와 C가 뒤바뀐다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨, 함정 서술 대조. 크롭 가장자리 잘림은 여백 픽셀 검사로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

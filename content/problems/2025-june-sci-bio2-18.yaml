@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6665, 0.497, 0.905 ]
+problem:
+  body: "그림은 세포 호흡에서 일어나는 과정 Ⅰ~Ⅲ을, 표는 Ⅰ~Ⅲ에서 물질 ㉠~㉢의 생성 여부를 나타낸 것이다. ㉠~㉢은 ADP, CO₂, NADH를 순서 없이 나타낸 것이다. Ⅰ은 포도당이 과당 2인산이 되는 과정, Ⅱ는 과당 2인산이 2분자의 피루브산이 되는 과정, Ⅲ은 피루브산이 아세틸 CoA가 되는 과정이다. 표에서 Ⅰ은 ㉠ ×, ㉡ ×, ㉢ ○이고, Ⅱ는 ㉠ ○, ㉡ ×, ㉢ ×이며, Ⅲ은 ㉠ ⓐ, ㉡ ○, ㉢ ×이다(○: 생성됨, ×: 생성 안 됨). 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠은 NADH이다. ㄴ. ⓐ는 '×'이다. ㄷ. Ⅱ에서 기질 수준 인산화가 일어난다."
+  passage: 2025-june-sci-bio2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 세포 호흡
+    course2015: 생명과학Ⅱ
+hint: 각 과정에서 반드시 생기는 물질을 떠올려, 한 과정에서만 ○인 것부터 정해 보자.
+firstIdea: Ⅰ, Ⅱ, Ⅲ은 각각 해당 과정의 ATP 소비, ATP 생성, 피루브산 산화이므로 생성물을 먼저 정리한다.
+steps:
+  - title: ㉢ 확정
+    body: Ⅰ에서는 ATP가 쓰여 ADP만 생기므로 Ⅰ에서 ○인 ㉢은 ADP이다.
+    why: 포도당의 인산화에는 ATP 2분자가 쓰인다.
+  - title: ㉠, ㉡ 확정
+    body: Ⅱ에서 ○인 ㉠은 NADH이다. Ⅲ에서 ○인 ㉡은 CO₂이다. ㄱ은 옳다.
+    why: Ⅱ에서는 CO₂가 생기지 않고, Ⅲ에서는 CO₂와 NADH가 생긴다.
+  - title: ⓐ와 인산화
+    body: Ⅲ에서 NADH가 생기므로 ⓐ는 ○이다(ㄴ 틀림). Ⅱ에서는 기질 수준 인산화로 ATP가 생긴다(ㄷ 옳음). 답은 ③이다.
+    why: 해당 과정의 ATP 생성은 모두 기질 수준 인산화이다.
+pitfalls:
+  - Ⅱ에서 ADP가 ○가 아닌 것은 ADP가 소비되어 ATP가 되기 때문이다. ADP와 ATP의 방향을 거꾸로 잡지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

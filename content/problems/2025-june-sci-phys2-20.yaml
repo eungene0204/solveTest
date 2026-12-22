@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.3865, 0.908, 0.8055 ]
+problem:
+  body: 그림 (가)는 균일한 자기장 영역 I, II를 포함한 $xy$평면에서 저항값이 $R$이고 반지름이 $2d$인 사분원 모양의 금속 고리가 원점 O를 중심으로 일정한 각속도로 시계 반대 방향으로 회전할 때 시간 $t=0$인 순간의 모습(1사분면)을 나타낸 것이고, (나)는 고리에 흐르는 유도 전류를 $t$에 따라 나타낸 것이다. I은 2사분면에서 반지름이 $d$인 사분원 영역이고, II는 3사분면에서 반지름이 $d$인 사분원을 제외한 나머지 영역이다. 고리의 회전 주기는 $T$이고, I, II의 자기장 방향은 $xy$평면에 수직이다. 유도 전류는 0부터 $\dfrac T4$까지 $I_0$, $\dfrac T4$부터 $\dfrac T2$까지 $-3I_0$, $\dfrac T2$부터 $\dfrac{3T}{4}$까지 $2I_0$, 그 뒤 $T$까지 0이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 금속 고리의 굵기는 무시한다.) <보기> ㄱ. I과 II에서 자기장의 방향은 서로 반대이다. ㄴ. 자기장의 세기는 II가 I의 $\dfrac23$배이다. ㄷ. $t=\dfrac38T$일 때, I과 II의 자기장이 고리면을 통과하는 자기 선속의 크기는 $\dfrac18I_0RT$이다.
+  passage: 2025-june-sci-phys2-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 전자기 유도
+    course2015: 물리학Ⅱ
+hint: 각 시간 구간에서 고리가 어느 영역에 들어가고 나오는지 정한 뒤, 단위 시간당 선속 변화를 전류와 견줍니다.
+firstIdea: 0부터 $\dfrac T4$까지는 고리가 I에만 들어가므로 I의 자기장을 전류 $I_0$으로 나타낼 수 있습니다.
+steps:
+  - title: I의 자기장
+    body: 각속도를 $\omega$라 하면 I에 들어갈 때 $I_0R=\dfrac12B_1d^2\omega$입니다. $\omega=\dfrac{2\pi}{T}$이므로 $\pi B_1d^2=I_0RT$입니다.
+    why: 그림의 회전 방향에 따라 고리는 2사분면, 3사분면 순으로 들어갑니다.
+  - title: II의 자기장
+    body: $\dfrac T4$부터 $\dfrac T2$까지는 I에서 나오며 II에 들어갑니다. II에 겹치는 넓이의 변화율은 I의 3배이고 전류가 $-3I_0$이므로, $B_1$과 같은 방향을 양으로 할 때 $3B_2-B_1=-3B_1$, 즉 $B_2=-\dfrac23B_1$입니다.
+    why: II의 단위 각도당 넓이는 $\dfrac12(4d^2-d^2)$입니다.
+  - title: 자기 선속
+    body: $t=\dfrac38T$에는 고리가 2사분면과 3사분면에 $\dfrac\pi4$씩 걸칩니다. 선속의 크기는 $\dfrac{\pi d^2}{8}\lvert B_1+3B_2\rvert=\dfrac{\pi d^2}{8}B_1=\dfrac18I_0RT$이므로 답은 ⑤ ㄱ, ㄴ, ㄷ입니다.
+    why: 두 영역의 선속은 방향이 반대라 상쇄됩니다.
+pitfalls:
+  - $\dfrac38T$에서 두 선속의 크기를 더하면 $\dfrac38I_0RT$가 됩니다. 자기장 방향이 반대이므로 빼야 합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 보기 전에 public/passages 크롭 축소본만 보고 풀어 ⑤를 얻었고, 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 회전 방향을 전류에서 읽는 것처럼 쓴 풀이 근거를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.646, 0.908, 0.905 ]
+problem:
+  body: "그림은 진행 방향이 서로 반대인 동일한 두 파동 X, Y의 중첩에 대해 학생 A, B, C가 대화하는 모습을 나타낸 것이다. 점 P, Q, R는 $x$축상의 고정된 점이다. 그림의 순간에 중첩이 일어난 구간의 진폭은 X의 2배이며, P는 변위가 음으로 최대인 곳, Q는 변위가 양으로 최대인 곳, R는 변위가 0인 곳에 있다. 학생 A: P에서는 X와 Y가 중첩된 파동의 변위가 변하지 않아. 학생 B: Q는 X와 Y가 보강 간섭하는 지점이야. 학생 C: R는 X와 Y가 상쇄 간섭하는 지점이야. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은? [3점]"
+  passage: 2025-june-sci-phys1-6
+  passageOnly: true
+  choices:
+    - A
+    - B
+    - A, C
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 4
+  value: B, C
+status: published
+difficulty: standard
+concepts:
+  - label: 파동의 중첩과 간섭
+    course2015: 물리학Ⅰ
+hint: 그림은 한 순간의 모습이다. 시간이 지나도 점마다 진동의 크기가 어떻게 정해지는지 생각해 보자.
+firstIdea: 같은 파동이 마주 보고 겹치면 마디와 배의 위치가 고정된다. 그림의 순간은 겹친 파동의 진폭이 가장 크게 나타난 때이므로 세 점의 역할을 읽을 수 있다.
+steps:
+  - title: 그림 읽기
+    body: 중첩 구간의 진폭이 원래 파동의 2배이므로 이 순간 배의 변위는 최대이고, 변위가 0인 점은 마디이다. P와 Q는 배, R는 마디이다.
+    why: 진행 방향이 반대인 동일한 두 파동은 정상파를 만든다.
+  - title: 학생 판단
+    body: P는 배이므로 시간에 따라 변위가 크게 진동한다. A는 틀렸다. Q는 보강 간섭, R는 상쇄 간섭 지점이므로 B와 C는 옳다.
+    why: 마디는 항상 변위가 0이고 배는 진폭이 가장 크게 진동한다.
+pitfalls:
+  - 그림 한 장만 보고 P의 변위를 그대로 고정된 값으로 생각하면 A를 옳다고 판단해 A, B, C(⑤)를 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

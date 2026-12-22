@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.2961 ]
+problem:
+  body: "다음은 ㉠에 대한 설명과 2주기 바닥상태 원자 X∼Z에 대한 자료이다. $n$은 주 양자수이고, $l$은 방위(부) 양자수이다. 자료: ㉠은 각 원자의 바닥상태 전자 배치에서 전자가 들어 있는 오비탈 중 $n+l$가 가장 큰 오비탈이다. ㉠에 들어 있는 전자 수는 X $a$, Y $2a$, Z 5이고, 전자가 들어 있는 오비탈 수는 X $2a$, Y $b$, Z $b$이다. $a+b$는? (단, X∼Z는 임의의 원소 기호이다.) [3점]"
+  passage: 2025-june-sci-chem1-14
+  passageOnly: true
+  choices:
+    - $4$
+    - $5$
+    - $6$
+    - $7$
+    - $8$
+format: choice
+answer:
+  choice: 4
+  value: $7$
+status: published
+difficulty: standard
+concepts:
+  - label: 전자 배치와 오비탈
+    course2015: 화학Ⅰ
+hint: 전자 5개를 담은 ㉠이 무엇인지부터 정하면 $b$를 알 수 있고, 그 뒤 $a$를 2주기 원소에 대입해 확인합니다.
+firstIdea: $s$ 오비탈에는 전자가 2개까지만 들어가므로 Z의 ㉠은 종류가 한정됩니다.
+steps:
+  - title: Z와 b
+    body: Z의 ㉠에 전자가 5개이므로 ㉠은 $2p$이고 Z는 F입니다. 전자가 들어 있는 오비탈은 $1s$, $2s$와 $2p$ 오비탈 3개를 합해 $b=5$입니다.
+    why: 2주기에서 $n+l$가 가장 큰 오비탈은 $p$ 전자가 있으면 $2p$, 없으면 $2s$입니다.
+  - title: Y와 X
+    body: Y의 오비탈 수도 5이고 ㉠의 전자 수 $2a$가 짝수이므로 4(O) 또는 6(Ne)입니다. $2a=6$이면 X의 오비탈 수가 6이 되어 불가능하므로 $a=2$입니다. X는 C로 오비탈 수 4, ㉠의 전자 2개가 맞습니다.
+    why: 2주기 원자의 오비탈은 최대 5개입니다.
+  - title: 합 구하기
+    body: $a+b = 2+5 = 7$이므로 답은 ④입니다.
+    why: O는 $2p^4$로 ㉠의 전자가 4개입니다.
+pitfalls:
+  - $2p$를 오비탈 1개로 세면 Z의 $b$가 3이 되어 틀립니다. $2p_x$, $2p_y$, $2p_z$를 각각 셉니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·작성 원본을 대조해 크롭 범위, 발문·선택지·정답, 화학 내용과 계산(손계산), 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 확인. 풀이의 오비탈 개수 표현(b=5)을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

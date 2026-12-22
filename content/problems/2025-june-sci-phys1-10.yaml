@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3401 ]
+problem:
+  body: 그림은 열효율이 0.2인 열기관에서 일정량의 이상 기체가 상태 A → B → C → D → A를 따라 변할 때 기체의 압력과 부피를 나타낸 것이다. A → B와 C → D는 각각 압력이 일정한 과정, B → C는 온도가 일정한 과정, D → A는 단열 과정이다. 표는 각 과정에서 기체가 외부에 한 일 또는 외부로부터 받은 일을 나타낸 것이다. A → B는 140 J, B → C는 400 J, C → D는 240 J, D → A는 150 J이다. C → D 과정에서 기체의 내부 에너지 감소량은? [3점]
+  passage: 2025-june-sci-phys1-10
+  passageOnly: true
+  choices:
+    - 240 J
+    - 280 J
+    - 320 J
+    - 360 J
+    - 400 J
+format: choice
+answer:
+  choice: 4
+  value: 360 J
+status: published
+difficulty: standard
+concepts:
+  - label: 열역학 법칙과 열효율
+    course2015: 물리학Ⅰ
+hint: 열효율로 흡수한 열량의 합을 구한 다음, 한 바퀴 돌면 내부 에너지가 제자리라는 점을 써 보자.
+firstIdea: 일은 과정별로 모두 주어졌으므로 열효율이 흡수 열량을 정해 준다. 내부 에너지 변화를 모르는 과정은 한 순환의 합이 0이라는 조건으로 구한다.
+steps:
+  - title: 흡수 열량
+    body: 알짜일은 $140+400-240-150=150\,\mathrm{J}$이고, 흡수 열량은 $150\div0.2=750\,\mathrm{J}$이다.
+    why: 부피가 늘어나는 A→B, B→C가 열을 흡수하는 과정이다.
+  - title: A→B의 내부 에너지
+    body: B→C는 등온이라 $Q=W=400\,\mathrm{J}$이다. 따라서 $Q_{AB}=350\,\mathrm{J}$이고 $\Delta U_{AB}=350-140=210\,\mathrm{J}$이다.
+    why: $Q=\Delta U+W$를 쓴다.
+  - title: 순환 조건
+    body: D→A는 단열 압축이므로 $\Delta U_{DA}=+150\,\mathrm{J}$이다. $210+0+\Delta U_{CD}+150=0$에서 감소량은 $360\,\mathrm{J}$이다.
+    why: 처음 상태로 돌아오면 내부 에너지 변화의 합은 0이다.
+pitfalls:
+  - C→D에서 받은 일 240 J을 그대로 내부 에너지 감소량이라 하면 ①을 고른다. 등압 압축에서는 일뿐 아니라 방출한 열도 따로 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

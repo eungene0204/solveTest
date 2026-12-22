@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.2519 ]
+problem:
+  body: 다음은 X와 관련된 산화 환원 반응의 화학 반응식이다. X의 산화물에서 산소(O)의 산화수는 $-2$이다. $a\mathrm{X^{2-}} + b\mathrm{NO_3^-} + c\mathrm{H^+} \rightarrow a\mathrm{XO_4^{2-}} + b\mathrm{NO} + d\mathrm{H_2O}$ ($a \sim d$는 반응 계수) $\frac{b+d}{a}$는? (단, X는 임의의 원소 기호이다.)
+  passage: 2025-june-sci-chem1-9
+  passageOnly: true
+  choices:
+    - $3$
+    - $4$
+    - $5$
+    - $6$
+    - $7$
+format: choice
+answer:
+  choice: 2
+  value: $4$
+status: published
+difficulty: standard
+concepts:
+  - label: 산화수와 산화 환원 반응식
+    course2015: 화학Ⅰ
+hint: 반응 전후에 산화수가 바뀌는 두 원소를 찾고, 잃은 전자 수와 얻은 전자 수를 같게 맞춥니다.
+firstIdea: 산화수 변화량을 먼저 맞추면 $a$와 $b$의 비가 정해지고, 나머지는 원자 수로 구합니다.
+steps:
+  - title: 산화수 변화
+    body: X는 $-2$에서 $+6$으로 8만큼 증가하고, N은 $+5$에서 $+2$로 3만큼 감소합니다.
+    why: $\mathrm{XO_4^{2-}}$에서 X의 산화수는 $x + 4(-2) = -2$로 구합니다.
+  - title: 계수 맞추기
+    body: $8a = 3b$이므로 $a=3$, $b=8$입니다. O 원자 수 $3b = 4a + b + d$에서 $d=4$, H 원자 수에서 $c=8$입니다.
+    why: O는 왼쪽에 24개, 오른쪽에 $12+8+d$개입니다.
+  - title: 값 계산
+    body: $\frac{8+4}{3}=4$이므로 답은 ②입니다.
+    why: 전하도 양쪽이 $-6$으로 같아 확인됩니다.
+pitfalls:
+  - X의 산화수 변화를 6으로 두면 $a:b=1:2$가 되어 O 원자 수에서 $d=0$이 나와 식이 성립하지 않습니다. $\mathrm{X^{2-}}$의 산화수는 $-2$입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·작성 원본을 대조해 크롭 범위, 발문·선택지·정답, 화학 내용과 계산(손계산), 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 확인. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3603, 0.497, 0.6014 ]
+problem:
+  body: 다음은 약산 HA의 이온화 반응식과 25℃에서의 이온화 상수($K_a$)이다. $\mathrm{HA}(aq)+\mathrm{H_2O}(l)\rightleftharpoons \mathrm{A^-}(aq)+\mathrm{H_3O^+}(aq)$, $K_a=a$. 그림은 25℃에서 HA(aq)과 NaA(aq)을 혼합하여 만든 수용액에서 단위 부피당 들어 있는 HA와 $\mathrm{A^-}$을 모형으로 나타낸 것이다. 1개의 ■와 ●는 각각 0.1 mol의 HA와 $\mathrm{A^-}$이며, 모형에는 ■ 4개와 ● 4개가 있다. 25℃의 혼합 수용액에서 $[\mathrm{H_3O^+}]$는 ㉠ M이고, 이 수용액에 소량의 NaOH(s)을 넣으면 $\mathrm{A^-}$의 양(mol)은 ㉡ 한다. 다음 중 ㉠과 ㉡으로 가장 적절한 것은? (단, 수용액의 온도는 25℃로 일정하다.) [3점]
+  passage: 2025-june-sci-chem2-7
+  passageOnly: true
+  choices:
+    - ㉠ $0.1a$, ㉡ 감소
+    - ㉠ $a$, ㉡ 감소
+    - ㉠ $10a$, ㉡ 증가
+    - ㉠ $0.1a$, ㉡ 증가
+    - ㉠ $a$, ㉡ 증가
+format: choice
+answer:
+  choice: 5
+  value: ㉠ $a$, ㉡ 증가
+status: published
+difficulty: standard
+concepts:
+  - label: 약산의 이온화 평형
+    course2015: 화학Ⅱ
+hint: 모형에서 HA와 $\mathrm{A^-}$의 수를 견주고, 넣어 준 $\mathrm{OH^-}$이 둘 중 무엇과 반응하는지 살펴보자.
+firstIdea: 이온화 상수식에 평형 농도의 비를 넣으면 $[\mathrm{H_3O^+}]$가 바로 정해지고, 염기를 넣을 때의 변화는 중화 반응으로 판단한다.
+steps:
+  - title: 하이드로늄 이온 농도
+    body: ■와 ●가 각각 4개로 $[\mathrm{HA}]=[\mathrm{A^-}]$이다. $K_a=\dfrac{[\mathrm{A^-}][\mathrm{H_3O^+}]}{[\mathrm{HA}]}$에서 $[\mathrm{H_3O^+}]=a$이다.
+    why: 같은 수용액 안이므로 농도비는 양(mol)의 비와 같다.
+  - title: 염기를 넣을 때
+    body: $\mathrm{OH^-}$은 HA와 반응해 $\mathrm{HA}+\mathrm{OH^-}\rightarrow \mathrm{A^-}+\mathrm{H_2O}$가 일어나므로 $\mathrm{A^-}$의 양은 증가한다. 답은 ⑤이다.
+    why: 완충 용액은 넣어 준 염기를 약산이 소모한다.
+pitfalls:
+  - 모형의 입자 1개가 0.1 mol이라는 말에 $[\mathrm{H_3O^+}]$를 $0.1a$로 고르지 않는다. 필요한 것은 HA와 $\mathrm{A^-}$의 비이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함. 모형의 ■ 4개, ● 4개를 개별 크롭으로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

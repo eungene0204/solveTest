@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.4293, 0.908, 0.6214 ]
+problem:
+  body: 표는 A(aq) (가)∼(다)에 대한 자료이다. (나)와 (다)는 (가)에 각각 물을 추가하여 만든 수용액이다. (가)는 추가한 물 0 g, 몰랄 농도 $a$ m, 퍼센트 농도 $x$%이고, (나)는 추가한 물 $2w$ g, 몰랄 농도 $\frac56a$ m, 퍼센트 농도 4%이며, (다)는 추가한 물 $\frac92w$ g, 퍼센트 농도 $y$%이다. $\frac{y}{x}$는?
+  passage: 2025-june-sci-chem2-16
+  passageOnly: true
+  choices:
+    - $\frac{2}{5}$
+    - $\frac{1}{2}$
+    - $\frac{3}{5}$
+    - $\frac{7}{10}$
+    - $\frac{4}{5}$
+format: choice
+answer:
+  choice: 4
+  value: $\frac{7}{10}$
+status: published
+difficulty: standard
+concepts:
+  - label: 몰랄 농도와 퍼센트 농도
+    course2015: 화학Ⅱ
+hint: 물을 넣어도 변하지 않는 것이 무엇인지 찾고, 몰랄 농도의 비를 용매 질량의 비와 견주어 보자.
+firstIdea: 용질의 양이 같으면 몰랄 농도는 용매 질량에 반비례하므로 (가)의 물 질량부터 $w$로 나타낸다.
+steps:
+  - title: (가)의 물 질량
+    body: (가)의 물을 $W$ g이라 하면 $\dfrac{W}{W+2w}=\dfrac56$에서 $W=10w$이다.
+    why: 몰랄 농도의 분모는 용매의 질량이다.
+  - title: 용질 질량
+    body: A의 질량을 $s$ g이라 하면 (나)에서 $\dfrac{s}{s+12w}=0.04$이므로 $s=0.5w$이다.
+    why: 퍼센트 농도의 분모는 용액의 질량이다.
+  - title: 비 구하기
+    body: 용액의 질량은 (가) $10.5w$, (다) $15w$이다. 용질이 같으므로 $\dfrac{y}{x}=\dfrac{10.5w}{15w}=\dfrac{7}{10}$이다. 답은 ④이다.
+    why: 퍼센트 농도는 용액 질량에 반비례한다.
+pitfalls:
+  - 퍼센트 농도가 용매 질량에 반비례한다고 보면 $\frac{20}{29}$가 되어 선택지에 없다. 용질 질량을 포함한 용액 질량으로 비교한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

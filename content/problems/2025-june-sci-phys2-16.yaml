@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.5535, 0.908, 0.905 ]
+problem:
+  body: 그림 (가)는 높이 $h_1$인 점 p에서 가만히 놓은 물체가 수평면에서 구간 I, II를 지나 높이 $h_2$인 점 q에 도달하여 정지한 순간을, (나)는 (가)에서 q에 정지한 물체가 내려와 II를 지나 점 r에 정지한 것을 나타낸 것이다. r은 II의 I 쪽 끝점이다. 물체에 크기가 $F$인 일정한 힘이 I에서는 운동 방향과 같은 방향으로, II에서는 운동 방향과 반대 방향으로 작용한다. I, II의 길이는 각각 $s$, $2s$이다. $\dfrac{h_1}{h_2}$은? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기, 모든 마찰과 공기 저항은 무시한다.) [3점]
+  passage: 2025-june-sci-phys2-16
+  passageOnly: true
+  choices:
+    - $\dfrac{17}{12}$
+    - $\dfrac32$
+    - $\dfrac{19}{12}$
+    - $\dfrac53$
+    - $\dfrac74$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac32$
+status: published
+difficulty: hard
+concepts:
+  - label: 일과 역학적 에너지
+    course2015: 물리학Ⅱ
+hint: 두 그림 각각에서 출발점과 정지점을 정하고, 그 사이에 지난 구간에서 힘이 한 일의 부호를 따집니다.
+firstIdea: 처음과 끝에서 물체가 정지해 있으므로 중력 퍼텐셜 에너지의 변화와 F가 한 일만 견주면 됩니다.
+steps:
+  - title: (가)의 식
+    body: p에서 q까지 I에서 $+Fs$, II에서 $-2Fs$의 일을 받으므로 $mgh_1+Fs-2Fs=mgh_2$입니다.
+    why: 수평면과 빗면의 마찰은 없습니다.
+  - title: (나)의 식
+    body: q에서 내려와 II를 지나 r에 정지하기까지 힘은 운동 방향과 반대이므로 $mgh_2-2Fs=0$입니다.
+    why: r은 II의 왼쪽 끝이므로 II 전체를 지납니다.
+  - title: 비 구하기
+    body: $mgh_2=2Fs$, $mgh_1=mgh_2+Fs=3Fs$이므로 $\dfrac{h_1}{h_2}=\dfrac32$입니다. 답은 ②입니다.
+    why: 두 식에서 $Fs$를 소거합니다.
+pitfalls:
+  - 힘의 방향만 보고 II에서 한 일을 양으로 두지 않습니다. II에서는 (가), (나) 모두 힘이 운동 방향과 반대이므로 음의 일을 합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 보기 전에 public/passages 크롭 축소본만 보고 풀어 ②를 얻었고, 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 선택지에 없는 결과를 가리키던 함정을 힘이 한 일의 부호 서술로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

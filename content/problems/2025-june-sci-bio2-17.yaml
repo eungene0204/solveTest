@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.6391 ]
+problem:
+  body: 다음은 어떤 진핵생물의 유전자 x와, x에서 돌연변이가 일어난 유전자 y의 발현에 대한 자료이다. ∘x와 y로부터 각각 폴리펩타이드 X와 Y가 합성된다. ∘x의 DNA 이중 가닥 중 전사 주형 가닥의 염기 서열은 다음과 같다. (가)와 (나)는 각각 5개의 염기로 구성되고, 피리미딘 계열 염기의 개수를 퓨린 계열 염기의 개수로 나눈 값은 (가)와 (나)에서 모두 2/3이다. 5′-ACTTAGTCTA (가) ATCGA (나) CATACATGAC-3′ ∘X는 9개의 아미노산으로 구성되고, 2개의 발린, ㉠ 2개의 트레오닌, ㉡ 1개의 아이소류신을 가진다. ∘y는 x의 전사 주형 가닥에서 ⓐ 피리미딘 계열에 속하는 연속된 2개의 동일한 염기가 1회 결실되고, 다른 위치에 ⓐ가 1회 삽입된 것이다. ∘Y는 6개의 아미노산으로 구성되고, 1개의 류신, 1개의 타이로신을 가진다. ∘X와 Y의 합성은 개시 코돈 AUG에서 시작하여 종결 코돈에서 끝나며, 표는 유전부호를 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 핵산 염기 서열 변화는 고려하지 않는다.) [3점] <보기> ㄱ. (나)에는 타이민(T)이 2개 있다. ㄴ. ㉠을 암호화하는 각 코돈의 3′ 말단 염기는 서로 같다. ㄷ. ㉡을 암호화하는 코돈의 3′ 말단 염기는 사이토신(C)이다.
+  passage: 2025-june-sci-bio2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 유전자 발현과 돌연변이
+    course2015: 생명과학Ⅱ
+hint: 주형 가닥에서 mRNA를 만든 뒤 AUG부터 끊어 읽고, 정해진 아미노산 수와 개수 조건이 빈칸 자리의 코돈을 어떻게 제한하는지 보자.
+firstIdea: "고정된 염기가 만드는 코돈을 먼저 확정하면, 빈칸은 발린·트레오닌·아이소류신의 개수와 피리미딘 : 퓨린 비로 채워진다."
+steps:
+  - title: mRNA 틀 잡기
+    body: mRNA는 5′-GUC AUG UAU G □□ □□□ UCG AU□ □□□ □UA GAC UAA GU-3′ 꼴이다. AUG부터 9번째 코돈이 GAC, 10번째가 종결 코돈 UAA이다.
+    why: 빈칸 두 곳은 mRNA에서 (나), (가)의 상보 서열 순으로 놓인다.
+  - title: X의 빈칸
+    body: 남은 다섯 코돈에 발린 2, 트레오닌 2, 아이소류신 1이 와야 한다. 이를 맞추면 (나)에 상보적인 서열은 U□AC□, (가)에 상보적인 서열은 □AC□G이다.
+    why: 5번째 코돈 UCG는 세린이고, 6번째 AU□는 아이소류신이 된다.
+  - title: 돌연변이로 결정
+    body: ⓐ는 주형의 TT 또는 CC이므로 mRNA에서는 AA 또는 GG가 빠지고 들어간다. Y가 류신·타이로신을 1개씩 가진 6개 아미노산이 되려면 AA가 (나) 상보 서열에서 빠지고 뒤쪽에 삽입되어야 한다. 이로써 X의 mRNA는 AUG UAU GUA ACC UCG AUC ACU GUA GAC UAA이다. 빠진 AA는 (가)에 상보적인 서열 CACUG의 U 바로 뒤에 들어가, CAC 다음에 종결 코돈 UAA를 만든다.
+    why: Y는 AUG UAU GUC CUC GAU CAC UAA로 읽히며, 류신은 CUC, 타이로신은 UAU 하나씩이다.
+  - title: 보기 판정
+    body: (나)는 5′-GGTTA-3′이어서 T가 2개이다(ㄱ 옳음). 트레오닌 코돈은 ACC와 ACU로 3′ 말단 염기가 다르다(ㄴ 틀림). 아이소류신 코돈은 AUC이다(ㄷ 옳음). 답은 ④이다.
+    why: DNA 주형 서열은 mRNA의 상보 서열을 5′→3′ 방향으로 뒤집어 쓴다.
+pitfalls:
+  - mRNA 빈칸 서열을 그대로 (나)라고 보면 T의 개수를 잘못 센다. 상보 서열로 바꾸고 방향도 뒤집어야 한다.
+  - "빈칸의 피리미딘 : 퓨린 2 : 3은 DNA 주형 기준이다. mRNA 상보 서열에서는 3 : 2가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답 열람 전 문항 크롭만 보고 재풀이, 답 4번으로 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검. 염기 서열·코돈 계산 확인, 3단계에 삽입 위치와 류신·타이로신 근거 보강.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

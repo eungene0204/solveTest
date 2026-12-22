@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.7155, 0.497, 0.905 ]
+problem:
+  body: 다음은 $\mathrm{A}(g)$의 분해 반응에 대한 화학 반응식과 반응 속도식이다. $2\mathrm{A}(g)\rightarrow 2\mathrm{B}(g)+\mathrm{C}(g)$, $v=k[\mathrm{A}]$ ($k$는 반응 속도 상수). 그림은 온도 $T$에서 강철 용기에 $\mathrm{A}(g)$를 넣고 반응이 진행될 때 반응 시간에 따른 순간 반응 속도($v$, 상댓값)를 나타낸 것으로, $v$는 시간 0에서 8, $3t$에서 1이다. ($2t$일 때 [B])/($t$일 때 [C]) $=x$이다. $x\times$($2t$일 때 A(g)의 순간 반응 속도)/($5t$일 때 A(g)의 순간 반응 속도)는? (단, 온도는 $T$로 일정하다.)
+  passage: 2025-june-sci-chem2-14
+  passageOnly: true
+  choices:
+    - "20"
+    - "24"
+    - "28"
+    - "32"
+    - "36"
+format: choice
+answer:
+  choice: 2
+  value: "24"
+status: published
+difficulty: standard
+concepts:
+  - label: 반응 속도식
+    course2015: 화학Ⅱ
+hint: 속도가 8에서 1이 되기까지 [A]가 몇 번 절반이 되는지 견주어 보자.
+firstIdea: $v=k[\mathrm{A}]$이면 1차 반응이라 반감기가 일정하고, 속도의 비가 곧 [A]의 비이다.
+steps:
+  - title: 반감기
+    body: $3t$ 동안 속도가 $\frac18$배가 되었으므로 [A]의 반감기는 $t$이다.
+    why: $\frac18=(\frac12)^3$이다.
+  - title: x 구하기
+    body: 처음 [A]를 $c$라 하면 $2t$일 때 반응한 A는 $\frac34c$이므로 $[\mathrm{B}]=\frac34c$이다. $t$일 때 반응한 A는 $\frac12c$이므로 $[\mathrm{C}]=\frac14c$이다. $x=3$이다.
+    why: A, B, C의 계수비는 2:2:1이다.
+  - title: 속도비
+    body: $5t$는 $2t$보다 반감기 3번이 더 지난 때이므로 속도비는 8이다. $3\times8=24$이고 답은 ②이다.
+    why: 1차 반응의 속도는 [A]에 비례한다.
+pitfalls:
+  - C의 농도를 반응한 A의 양과 같다고 두면 $x=1.5$가 되어 결과가 12가 된다. C는 A의 절반만 생긴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

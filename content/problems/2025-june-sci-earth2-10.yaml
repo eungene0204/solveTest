@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.7002, 0.908, 0.905 ]
+problem:
+  body: 그림은 지구 타원체상에 작용하는 힘 A, B, C의 크기를 위도에 따라 나타낸 것이다. A, B, C는 만유인력, 원심력, 중력을 순서 없이 나타낸 것이다. A와 B는 극에서 크기가 같고 적도로 갈수록 작아지며 A가 B보다 크고, C는 극에서 0이고 적도로 갈수록 커진다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 지구 내부는 밀도가 균질하다고 가정한다.) <보기> ㄱ. C는 원심력이다. ㄴ. 적도에서 B와 C의 합력은 A이다. ㄷ. A와 B의 방향이 이루는 각은 극에서 가장 크다.
+  passage: 2025-june-sci-earth2-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 지구 타원체에 작용하는 힘
+    course2015: 지구과학Ⅱ
+hint: 극과 적도에서의 크기 변화로 세 힘을 먼저 정하고, 세 힘 사이의 벡터 합 관계가 어느 것을 합력으로 하는지 정리해 보자.
+firstIdea: 중력은 만유인력과 원심력의 합력이므로, 크기 변화로 세 힘을 정한 뒤 벡터 관계를 확인한다.
+steps:
+  - title: 힘 판별
+    body: 극에서 0이고 적도에서 최대인 C가 원심력이다. 원심력이 있는 곳에서는 중력이 만유인력보다 작으므로 A는 만유인력, B는 중력이다. ㄱ은 옳다.
+    why: 원심력의 크기는 자전축까지의 거리에 비례한다.
+  - title: 합력 관계
+    body: 중력 B가 만유인력 A와 원심력 C의 합력이다. B와 C의 합력이 A가 되지는 않으므로 ㄴ은 틀리다.
+    why: 적도에서 원심력은 만유인력과 반대 방향이라 중력과도 반대이다.
+  - title: 각도 확인
+    body: 극에서는 원심력이 0이어서 만유인력과 중력의 방향이 같고, 각은 0이다. 중위도에서 커지므로 ㄷ은 틀리다. 답은 ①이다.
+    why: 적도에서도 세 힘이 한 직선에 놓여 각은 0이다.
+pitfalls:
+  - 크기가 A = B + C라고 해서 벡터의 합 B + C가 A라고 하면 안 된다. 적도에서 B와 C는 서로 반대 방향이라 합력의 크기는 두 크기의 차이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨, 함정 서술 대조. 크롭 가장자리 잘림은 여백 픽셀 검사로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

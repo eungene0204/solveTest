@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3527 ]
+problem:
+  body: 그림은 발효에서 피루브산이 물질 ㉠과 ㉡으로 전환되는 과정 Ⅰ과 Ⅱ를 나타낸 것이다. ㉠과 ㉡은 젖산과 에탄올을 순서 없이 나타낸 것이고, ⓐ와 ⓑ는 CO₂와 NAD⁺를 순서 없이 나타낸 것이다. 그림에서 Ⅰ은 피루브산이 ㉠으로 되면서 ⓐ와 ⓑ가 생기고, Ⅱ는 피루브산이 ㉡으로 되면서 ⓐ가 생긴다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ⓐ는 NAD⁺이다. ㄴ. 1분자당 탄소 수는 ㉠과 ㉡이 같다. ㄷ. Ⅱ에서 아세트알데하이드가 환원된다.
+  passage: 2025-june-sci-bio2-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: basic
+concepts:
+  - label: 발효
+    course2015: 생명과학Ⅱ
+hint: 두 과정에서 떨어져 나오는 물질의 가짓수를 비교해 보자.
+firstIdea: 두 발효에 공통으로 만들어지는 것과 한쪽에만 만들어지는 것을 가르면 ⓐ, ⓑ와 ㉠, ㉡이 정해진다.
+steps:
+  - title: ⓐ, ⓑ 확정
+    body: Ⅰ과 Ⅱ 모두에서 생기는 ⓐ는 NAD⁺, Ⅰ에서만 생기는 ⓑ는 CO₂이다. ㄱ은 옳다.
+    why: 두 발효 모두 NADH를 산화시켜 NAD⁺를 재생한다.
+  - title: 최종 산물
+    body: CO₂가 나오는 Ⅰ은 알코올 발효로 ㉠은 에탄올(2탄소), Ⅱ는 젖산 발효로 ㉡은 젖산(3탄소)이다. ㄴ은 틀리다.
+    why: 피루브산은 3탄소이다.
+  - title: Ⅱ의 환원 대상
+    body: 젖산 발효에서는 피루브산이 직접 환원된다. 아세트알데하이드는 알코올 발효의 중간 산물이므로 ㄷ은 틀리고 답은 ①이다.
+    why: 젖산 발효에는 탈탄산 과정이 없다.
+pitfalls:
+  - 그림의 ⓐ, ⓑ가 적힌 순서를 CO₂, NAD⁺ 순으로 받아들이면 ⓐ를 CO₂로 잘못 정한다. 양쪽에 공통인 것을 먼저 찾는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

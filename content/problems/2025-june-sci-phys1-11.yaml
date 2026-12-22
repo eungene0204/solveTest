@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.3411, 0.908, 0.6569 ]
+problem:
+  body: 다음은 충돌하는 두 물체의 운동량에 대한 실험이다. [실험 과정] (가) 수평한 직선 레일 위에서 수레 A를 정지한 수레 B에 충돌시킨다. A, B의 질량은 각각 2 kg, 1 kg이다. (나) (가)에서 시간에 따른 A와 B의 위치를 측정한다. [실험 결과] 0.1초부터 0.8초까지 0.1초마다 A의 위치는 6, 12, 18, 24, 28, 31, 34, 37 cm이고, B의 위치는 26, 26, 26, 26, 30, 36, 42, 48 cm이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 0.2초일 때, A의 속력은 0.4 m/s이다. ㄴ. 0.5초일 때, A와 B의 운동량의 합은 크기가 1.2 kg·m/s이다. ㄷ. 0.7초일 때, A와 B의 운동량은 크기가 같다.
+  passage: 2025-june-sci-phys1-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 운동량 보존
+    course2015: 물리학Ⅰ
+hint: 표에서 위치 변화가 일정한 시간대를 찾아 충돌 전과 후의 속력을 각각 구해 보자.
+firstIdea: 충돌 중에는 속력이 바뀌지만 두 수레의 운동량 합은 보존되므로, 충돌 전후의 일정한 속력만 구하면 모든 시각을 판단할 수 있다.
+steps:
+  - title: 충돌 전
+    body: A는 0.1초마다 6 cm씩 이동하므로 0.6 m/s이고, B는 정지해 있다. ㄱ은 틀렸다.
+    why: 단위를 m로 바꾸면 $0.06\div0.1=0.6$이다.
+  - title: 운동량의 합
+    body: 충돌 전 합은 $2\times0.6=1.2\,\mathrm{kg\cdot m/s}$이다. 외력이 없으므로 0.5초에도 같다. ㄴ은 옳다.
+    why: 두 수레가 주고받는 힘은 합을 바꾸지 않는다.
+  - title: 충돌 후
+    body: 0.7초에 A는 0.3 m/s, B는 0.6 m/s이므로 운동량이 각각 0.6 kg·m/s로 같다. ㄷ은 옳다. 옳은 것은 ㄴ, ㄷ이다.
+    why: 질량이 2배인 A가 속력은 절반이다.
+pitfalls:
+  - 0.4초와 0.5초의 위치 차 4 cm로 A의 속력을 0.4 m/s라 하면 ㄱ까지 옳다고 보아 ㄱ, ㄴ, ㄷ(⑤)을 고른다. 그 구간은 충돌 중이며, 0.2초의 속력은 충돌 전 구간에서 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

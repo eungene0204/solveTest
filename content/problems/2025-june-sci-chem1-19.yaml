@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3801 ]
+problem:
+  body: "표는 $x$ M $\\mathrm{NaOH}(aq)$, 0.1 M $\\mathrm{H_2A}(aq)$, 0.1 M $\\mathrm{HB}(aq)$의 부피를 달리하여 혼합한 용액 (가)와 (나)에 대한 자료이다. (가)의 액성은 염기성이다. 자료: 혼합 전 $\\mathrm{NaOH}$, $\\mathrm{H_2A}$, $\\mathrm{HB}$의 부피(mL)는 (가) $V_1$, 40, $V_2$이고 (나) $2V_1$, 20, 0이다. 모든 이온의 수는 (가) $8N$, (나) $19N$이고, 모든 음이온의 몰 농도(M) 합은 (가) $\\frac{3}{50}$, (나) $\\frac{3}{20}$이다. $x \\times \\frac{V_2}{V_1}$는? (단, 혼합 용액의 부피는 혼합 전 각 용액의 부피의 합과 같고, 수용액에서 $\\mathrm{H_2A}$는 $\\mathrm{H^+}$과 $\\mathrm{A^{2-}}$으로, HB는 $\\mathrm{H^+}$과 $\\mathrm{B^-}$으로 모두 이온화되며, 물의 자동 이온화는 무시한다.)"
+  passage: 2025-june-sci-chem1-19
+  passageOnly: true
+  choices:
+    - $\frac{1}{25}$
+    - $\frac{1}{10}$
+    - $\frac{1}{5}$
+    - $\frac{1}{3}$
+    - $\frac{1}{2}$
+format: choice
+answer:
+  choice: 1
+  value: $\frac{1}{25}$
+status: published
+difficulty: hard
+concepts:
+  - label: 중화 반응의 양적 관계
+    course2015: 화학Ⅰ
+hint: $\mathrm{Na^+}$의 양을 하나의 문자로 두고, 두 용액의 이온 수와 음이온 양을 각각 그 문자로 나타내 견줍니다.
+firstIdea: 염기성 용액에서는 $\mathrm{H^+}$이 남지 않고 $\mathrm{Na^+}$, 남은 $\mathrm{OH^-}$, 산의 음이온만 있습니다. (나)의 액성은 (가)의 $\mathrm{Na^+}$ 양의 2배를 산의 양과 견주어 확인합니다.
+steps:
+  - title: 이온 수 표현
+    body: $s = xV_1$(mmol)이라 두면 (가)는 $\mathrm{Na^+}$ $s$, $\mathrm{OH^-}$ $s-8-0.1V_2$, $\mathrm{A^{2-}}$ 4, $\mathrm{B^-}$ $0.1V_2$이므로 전체는 $2s-4$, 음이온은 $s-4$입니다. (나)는 염기성이면 전체 $4s-2$, 음이온 $2s-2$입니다.
+    why: $\mathrm{H_2A}$ 1 mmol은 $\mathrm{H^+}$ 2 mmol을 내고 $\mathrm{A^{2-}}$ 1 mmol을 남깁니다.
+  - title: s 구하기
+    body: $(2s-4):(4s-2)=8:19$에서 $s=10$입니다. (나)는 $\mathrm{Na^+}$ 20 mmol이 산의 $\mathrm{H^+}$ 4 mmol보다 많아 염기성이 맞습니다.
+    why: 모든 이온의 수는 $8N$, $19N$의 비를 이룹니다.
+  - title: 부피와 농도
+    body: (나)에서 $\frac{18}{2V_1+20}=\frac{3}{20}$이므로 $V_1=50$, $x=0.2$입니다. (가)에서 $\frac{6}{90+V_2}=\frac{3}{50}$이므로 $V_2=10$입니다.
+    why: (가)의 음이온은 $s-4=6$ mmol입니다.
+  - title: 값 계산
+    body: $0.2 \times \frac{10}{50} = \frac{1}{25}$이므로 답은 ①입니다.
+    why: (가)의 $\mathrm{OH^-}$ $10-8-1=1$ mmol로 염기성 조건에도 맞습니다.
+pitfalls:
+  - $\frac{V_2}{V_1}=\frac15$만 답으로 고르면 ③이 됩니다. $x=0.2$를 곱해야 합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·YAML·정답 파일을 열기 전에 public/passages 축소본만 보고 다시 풀었고, 이후 대조한 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·작성 원본을 대조해 크롭 범위, 발문·선택지·정답, 화학 내용과 계산(손계산), 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 확인. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

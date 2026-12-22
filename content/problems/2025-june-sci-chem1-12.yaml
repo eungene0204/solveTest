@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.5071 ]
+problem:
+  body: 다음은 금속 A와 B의 산화 환원 반응 실험이다. [실험 과정] (가) $\mathrm{A^+}$이 들어 있는 수용액 $V$ mL를 준비한다. (나) (가)의 수용액에 $\mathrm{B}(s)$ $w$ g을 넣어 반응을 완결시킨다. (다) (나)의 수용액에 $\mathrm{B}(s)$ $\frac{1}{2}w$ g을 넣어 반응을 완결시킨다. [실험 결과] (나), (다) 과정에서 $\mathrm{A^+}$은 ㉠로 작용하였다. (나), (다) 과정 후 B는 모두 $\mathrm{B}^{n+}$이 되었다. 각 과정 후 수용액에 존재하는 금속 양이온은 $\mathrm{A^+}$, $\mathrm{B}^{n+}$이며, 양이온 수 비율은 (나) $\frac{1}{4}$과 $\frac{3}{4}$, (다) $\frac{1}{2}$과 $\frac{1}{2}$이다. 다음 중 ㉠과 $n$으로 가장 적절한 것은? (단, A와 B는 임의의 원소 기호이고, 물과 반응하지 않으며, 음이온은 반응에 참여하지 않는다.)
+  passage: 2025-june-sci-chem1-12
+  passageOnly: true
+  choices:
+    - ㉠ 산화제, $n$ 2
+    - ㉠ 산화제, $n$ 3
+    - ㉠ 환원제, $n$ 1
+    - ㉠ 환원제, $n$ 2
+    - ㉠ 환원제, $n$ 3
+format: choice
+answer:
+  choice: 2
+  value: ㉠ 산화제, $n$ 3
+status: published
+difficulty: hard
+concepts:
+  - label: 산화 환원 반응의 양적 관계
+    course2015: 화학Ⅰ
+hint: A 이온이 어떻게 변하는지로 ㉠을 정하고, B를 넣은 양에 따라 두 이온 수가 어떻게 바뀌는지 식으로 세워 봅니다.
+firstIdea: B를 더 넣을수록 $\mathrm{B}^{n+}$의 비율은 커지므로, (나)의 두 비율 중 어느 것이 $\mathrm{B}^{n+}$인지 (다)와 견주어 정할 수 있습니다.
+steps:
+  - title: ㉠ 정하기
+    body: $\mathrm{A^+}$은 전자를 얻어 A로 환원되면서 B를 산화시키므로 산화제입니다.
+    why: 자신이 환원되는 물질이 산화제입니다.
+  - title: 비율 배치
+    body: $\mathrm{B}^{n+}$의 비율은 (다)에서 $\frac12$이고 (나)는 그보다 작으므로 (나)에서 $\mathrm{B}^{n+}$은 $\frac14$, $\mathrm{A^+}$은 $\frac34$입니다.
+    why: B를 추가하면 $\mathrm{B}^{n+}$은 늘고 $\mathrm{A^+}$은 줄어듭니다.
+  - title: n 구하기
+    body: (나)에서 넣은 B를 $y$ mol, 처음 $\mathrm{A^+}$을 $N$ mol이라 하면 $N - ny = 3y$입니다. (다)에서는 $N - 1.5ny = 1.5y$입니다. 두 식에서 $n+3 = 1.5n+1.5$이므로 $n=3$, 답은 ②입니다.
+    why: 반응한 $\mathrm{A^+}$은 B의 $n$배입니다.
+pitfalls:
+  - (나)에서 $\mathrm{B}^{n+}$을 $\frac34$로 놓으면 $N = y(n+\frac13)$와 $N=1.5y(n+1)$이 되어 $n$이 음수가 됩니다. 비율 배치를 먼저 확인합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·YAML·정답 파일을 열기 전에 public/passages 축소본만 보고 다시 풀었고, 이후 대조한 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·작성 원본을 대조해 크롭 범위, 발문·선택지·정답, 화학 내용과 계산(손계산), 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 확인. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

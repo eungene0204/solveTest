@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.6039, 0.497, 0.905 ]
+problem:
+  body: 그림은 지진 관측소 A, B, C의 위치와 어느 지진이 발생한 후 세 관측소에서 구한 관측 결과의 일부를 나타낸 것이다. A는 P파 최초 도달 시간 16초, PS시 8초이고, B는 진원 거리 36 km, 진원 깊이 10 km이며, C는 P파 최초 도달 시각 4시 8분 27초, S파 최초 도달 시각 4시 8분 29초이다. S파의 속도는 4 km/s이다. 이 지진에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 지진파의 속도는 일정하다.) <보기> ㄱ. P파의 속도는 6 km/s이다. ㄴ. 관측소 B에서 PS시는 3초이다. ㄷ. 관측소 C에서 진앙 거리는 24 km보다 멀다.
+  passage: 2025-june-sci-earth2-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 지진파와 진원 거리
+    course2015: 지구과학Ⅱ
+hint: A의 두 시간 값으로 무엇을 먼저 구할 수 있는지 보고, PS시로 구한 거리가 어디에서 어디까지 잰 것인지도 확인하자.
+firstIdea: PS시는 S파와 P파의 도달 시간 차이므로, A에서 S파가 걸린 시간을 먼저 구하면 거리와 P파 속도가 나온다.
+steps:
+  - title: P파 속도 구하기
+    body: A에서 S파는 $16+8=24$초가 걸려 진원 거리는 $4\times24=96$ km이다. P파 속도는 $96\div16=6$ km/s이므로 ㄱ은 옳다.
+    why: 같은 거리를 두 파가 지나는 시간을 비교한다.
+  - title: B의 PS시
+    body: $\dfrac{36}{4}-\dfrac{36}{6}=9-6=3$초이므로 ㄴ은 옳다.
+    why: PS시는 진원 거리에 비례한다.
+  - title: C의 진앙 거리
+    body: PS시가 2초이면 $\dfrac{d}{4}-\dfrac{d}{6}=2$에서 진원 거리 $d=24$ km이다. 진앙 거리는 $\sqrt{24^2-10^2}$ km로 24 km보다 짧다. ㄷ은 틀리므로 답은 ③이다.
+    why: 진원, 진앙, 관측소는 직각삼각형을 이룬다.
+pitfalls:
+  - PS시로 구한 값은 진원 거리이다. 진원 깊이가 있으므로 진앙 거리는 그보다 짧다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표를 보지 않고 공개 크롭 이미지만으로 재풀이, 답 ③. 이후 YAML·keys 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨, 함정 서술 대조. 크롭 가장자리 잘림은 여백 픽셀 검사로 확인. 힌트에서 ㄷ의 판정 지점을 가리키는 표현 완화.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

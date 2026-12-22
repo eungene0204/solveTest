@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.503, 0.6579, 0.908, 0.905 ]
+problem:
+  body: 그림 (가)는 점전하 A, B, C를 $x$축상에 고정시킨 모습을, (나)는 (가)에서 A의 위치만 $x=2d$로 옮겨 고정시킨 모습을 나타낸 것이다. (가)에서 A, B, C의 위치는 각각 $x=-d$, $x=0$, $x=d$이다. 양(+)전하인 C에 작용하는 전기력의 크기는 (가), (나)에서 각각 $F$, $5F$이고, 방향은 $+x$방향으로 같다. (나)에서 B에 작용하는 전기력의 크기는 $4F$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. A와 C 사이에는 서로 밀어내는 전기력이 작용한다. ㄴ. (가)에서 A와 C 사이에 작용하는 전기력의 크기는 $2F$보다 작다. ㄷ. (나)에서 B에 작용하는 전기력의 방향은 $-x$방향이다.
+  passage: 2025-june-sci-phys1-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 전기력
+    course2015: 물리학Ⅰ
+hint: C에 작용하는 힘을 A가 주는 것과 B가 주는 것으로 나누고, A를 옮기면 어느 쪽이 어떻게 달라지는지 식 두 개로 써 보자.
+firstIdea: B와 C는 그대로이므로 B가 C에 주는 힘은 두 상황에서 같다. A가 주는 힘만 거리와 방향이 바뀌므로 두 식을 빼면 정해진다.
+steps:
+  - title: C에 대한 두 식
+    body: (가)에서 A가 C에 주는 힘을 $f$, B가 주는 힘을 $g$라 하면 $g+f=F$이다. (나)에서는 거리가 절반이 되고 반대쪽에서 작용하므로 $g-4f=5F$이다.
+    why: 쿨롱 힘은 거리의 제곱에 반비례한다.
+  - title: 부호와 크기
+    body: 두 식에서 $f=-\dfrac45F$, $g=\dfrac95F$이다. (가)에서 A는 C를 $-x$쪽으로 당기므로 음전하이고 ㄱ은 틀렸다. 크기 $\dfrac45F$는 $2F$보다 작아 ㄴ은 옳다. B는 C를 $+x$쪽으로 밀므로 양전하이다.
+    why: A는 C의 왼쪽에 있으므로 $-x$ 방향의 힘은 인력이다.
+  - title: (나)의 B
+    body: B에는 C가 $-x$로 $\dfrac95F$, 음전하 A가 $+x$로 $a$만큼 작용한다. 크기가 $4F$이려면 $a-\dfrac95F=+4F$여야 한다($-4F$라면 $a<0$). 방향은 $+x$이므로 ㄷ은 틀렸다. 옳은 것은 ㄴ뿐이다.
+    why: $a$는 크기이므로 음수가 될 수 없다.
+pitfalls:
+  - (나)에서 A의 힘을 방향만 뒤집고 크기를 그대로 두면 $g+f=F$, $g-f=5F$에서 $f=-2F$가 되어 ㄴ을 틀리다고 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답 키를 보지 않고 문항 크롭만으로 재풀이해 ②를 얻었고 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

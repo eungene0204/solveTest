@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.329 ]
+problem:
+  body: 다음은 $\mathrm{A}(g)$와 $\mathrm{B}(g)$가 반응하여 $\mathrm{C}(g)$가 생성되는 반응의 열화학 반응식과 농도로 정의되는 평형 상수($K$)이다. $\mathrm{A}(g)+\mathrm{B}(g)\rightleftharpoons \mathrm{C}(g)$, $\Delta H<0$, $K$. 그림은 초기 조건이 서로 다른 3개의 강철 용기에서 도달한 평형 (가)∼(다)에서의 [B]와 [C]를 나타낸 것이다. ([B], [C])는 (가) (0.1 M, 0.1 M), (나) (0.3 M, 0.3 M), (다) (0.5 M, 0.5 M)이다. (가)와 (나)에서 온도는 $T_1$이고, (다)에서 온도는 $T_2$이며, $T_1<T_2$이다. (가)∼(다)에서 [A]를 비교한 것으로 옳은 것은?
+  passage: 2025-june-sci-chem2-6
+  passageOnly: true
+  choices:
+    - (가)<(나)<(다)
+    - (가)=(나)<(다)
+    - (가)=(다)<(나)
+    - (가)=(나)>(다)
+    - (가)=(나)=(다)
+format: choice
+answer:
+  choice: 2
+  value: (가)=(나)<(다)
+status: published
+difficulty: standard
+concepts:
+  - label: 평형 상수
+    course2015: 화학Ⅱ
+hint: 평형 상수식을 [A]에 대해 정리한 뒤, 세 점의 [C]/[B] 값과 온도에 따른 평형 상수를 각각 견주어 보자.
+firstIdea: "[A]는 직접 주어지지 않으므로 $K$의 식을 이용해 그림에서 읽을 수 있는 [B], [C]로 나타낸다."
+steps:
+  - title: "[A] 나타내기"
+    body: $K=\dfrac{[\mathrm{C}]}{[\mathrm{A}][\mathrm{B}]}$이므로 $[\mathrm{A}]=\dfrac{[\mathrm{C}]}{K[\mathrm{B}]}$이다. 세 점 모두 $[\mathrm{C}]/[\mathrm{B}]=1$이므로 $[\mathrm{A}]=1/K$이다.
+    why: 그림의 세 점은 원점을 지나는 한 직선 위에 있다.
+  - title: 온도 비교
+    body: (가), (나)는 온도가 같아 $K$가 같고, 정반응이 발열이므로 온도가 높은 (다)는 $K$가 더 작다.
+    why: 발열 반응은 온도를 높이면 역반응 쪽으로 평형이 이동한다.
+  - title: 대소 판정
+    body: 따라서 [A]는 (가)=(나)<(다)이다. 답은 ②이다.
+    why: "[A]는 $K$에 반비례한다."
+pitfalls:
+  - "[B]와 [C]가 커지니 [A]도 (가)<(나)<(다)라고 판단하지 않는다. 같은 온도에서는 $[\\mathrm{C}]/[\\mathrm{B}]$가 같으면 [A]도 같다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3508 ]
+problem:
+  body: 그림 (가)와 같이 줄의 실험 장치에 연결된 전동기가 실을 수평 방향으로 힘 $F$를 작용하여 4 m만큼 잡아당겼더니, $F$가 한 일이 모두 액체의 온도 변화에 사용되어 액체의 온도가 0.4℃만큼 증가하였다. 그림 (나)는 (가)에서 실을 당긴 거리 $x$에 따른 $F$를 나타낸 것이다. $F$는 $x$가 0에서 2 m까지 300 N, 2 m에서 4 m까지 100 N이다. 액체의 비열은 4000 J/kg·℃이다. 액체의 질량은? [3점]
+  passage: 2025-june-sci-phys2-9
+  passageOnly: true
+  choices:
+    - 0.5 kg
+    - 0.6 kg
+    - 0.7 kg
+    - 0.8 kg
+    - 0.9 kg
+format: choice
+answer:
+  choice: 1
+  value: 0.5 kg
+status: published
+difficulty: standard
+concepts:
+  - label: 일과 열
+    course2015: 물리학Ⅱ
+hint: 힘-거리 그래프에서 한 일을 구한 뒤, 그 일이 액체의 온도 변화에 쓰인 열량과 어떤 관계인지 씁니다.
+firstIdea: F가 한 일이 모두 액체의 온도 변화에 사용되었다고 했으므로 $W=Q$입니다.
+steps:
+  - title: 일 구하기
+    body: 그래프 아래 넓이는 $300\times2+100\times2=800\,\mathrm{J}$입니다.
+    why: 힘의 방향으로 실이 당겨지므로 넓이가 곧 일입니다.
+  - title: 질량 구하기
+    body: $800=m\times4000\times0.4$에서 $m=0.5\,\mathrm{kg}$입니다. 답은 ①입니다.
+    why: $Q=cm\Delta T$를 씁니다.
+pitfalls:
+  - 처음 힘 $300\,\mathrm{N}$이 $4\,\mathrm{m}$ 내내 작용한다고 계산하면 $1200\,\mathrm{J}$, $0.75\,\mathrm{kg}$이 되어 맞지 않습니다. 구간을 나누어 더합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 물리와 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

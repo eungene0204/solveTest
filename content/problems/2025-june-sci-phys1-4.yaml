@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.3891 ]
+problem:
+  body: 다음은 핵반응식을 나타낸 것이다. $E_0$은 핵반응에서 방출되는 에너지이다. ${}^{235}_{92}\mathrm{U}+{}^{1}_{0}\mathrm{n} \rightarrow {}^{141}_{56}\mathrm{Ba}+{}^{92}_{36}\mathrm{Kr}+$ ㉠ ${}^{1}_{0}\mathrm{n}+E_0$. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠은 3이다. ㄴ. 핵융합 반응이다. ㄷ. $E_0$은 질량 결손에 의해 발생한다.
+  passage: 2025-june-sci-phys1-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 핵반응과 질량 결손
+    course2015: 물리학Ⅰ
+hint: 반응 전후의 질량수 합을 맞춰 보고, 원자핵이 합쳐지는지 쪼개지는지 확인해 보자.
+firstIdea: 핵반응에서는 질량수와 전하량이 보존되므로 빈칸의 수는 질량수 식 하나로 정해진다.
+steps:
+  - title: 질량수 보존
+    body: ㉠의 개수를 $x$라 하면 $235+1=141+92+x$에서 $x=3$이다. ㄱ은 옳다.
+    why: 중성자 하나의 질량수는 1이다.
+  - title: 반응의 종류와 에너지
+    body: 무거운 우라늄 원자핵이 두 원자핵으로 나뉘므로 핵분열이다. 방출 에너지는 줄어든 질량에서 나온다. 따라서 ㄴ은 틀리고 ㄷ은 옳다. 옳은 것은 ㄱ, ㄷ이다.
+    why: 질량 결손 $\Delta m$은 $E=\Delta mc^2$의 에너지로 바뀐다.
+pitfalls:
+  - 중성자가 들어가며 반응하는 것을 결합으로 보면 핵융합이라고 착각해 ㄴ을 고르게 된다. 반응 뒤의 원자핵 크기를 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

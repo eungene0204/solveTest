@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-bio2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.6382, 0.908, 0.905 ]
+problem:
+  body: "그림은 캘빈 회로에서 물질 전환 과정의 일부를, 표는 과정 Ⅰ~Ⅲ에서 물질 ㉠과 ㉡의 생성 여부를 나타낸 것이다. X~Z는 3PG, PGAL, RuBP를 순서 없이 나타낸 것이고, ㉠과 ㉡은 각각 ADP와 NADP⁺ 중 하나이다. 그림에서 Ⅰ은 X → Y, Ⅱ는 Y → Z, Ⅲ은 Z → X이다. 표에서 Ⅰ은 ㉠ ○, ㉡ ×이고, Ⅱ는 ㉠ ×, ㉡ ×이며, Ⅲ은 둘 다 물음표이다(○: 생성됨, ×: 생성 안 됨). 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. X는 PGAL이다. ㄴ. Ⅱ에서 포도당이 합성된다. ㄷ. Ⅲ에서 ATP가 사용된다."
+  passage: 2025-june-sci-bio2-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 캘빈 회로
+    course2015: 생명과학Ⅱ
+hint: 세 과정 가운데 ADP나 NADP⁺가 전혀 생기지 않는 과정이 캘빈 회로의 어느 단계인지 생각해 보자.
+firstIdea: ATP나 NADPH를 쓰지 않는 단계를 먼저 찾으면 X~Z의 위치가 한 번에 정해진다.
+steps:
+  - title: 고정 단계 찾기
+    body: Ⅱ에서는 ㉠, ㉡ 모두 생기지 않으므로 Ⅱ는 CO₂ 고정(RuBP → 3PG)이다. 따라서 Y는 RuBP, Z는 3PG, X는 PGAL이다. ㄱ은 옳다.
+    why: CO₂ 고정에는 ATP와 NADPH가 쓰이지 않는다.
+  - title: ㉠ 확인
+    body: Ⅰ(PGAL → RuBP)은 ATP를 쓰므로 ㉠은 ADP, ㉡은 NADP⁺이다.
+    why: RuBP 재생에는 NADPH가 쓰이지 않는다.
+  - title: 보기 판정
+    body: Ⅱ는 CO₂ 고정 단계이므로 포도당이 합성되지 않는다(ㄴ 틀림). Ⅲ(3PG → PGAL)에서는 ATP가 쓰인다(ㄷ 옳음). 답은 ③이다.
+    why: 3PG의 환원에는 ATP와 NADPH가 모두 쓰인다.
+pitfalls:
+  - 포도당이 캘빈 회로의 Ⅱ 단계에서 바로 만들어진다고 보지 않는다. 포도당은 회로를 빠져나간 PGAL로부터 합성된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·src를 대조해 크롭 범위·선택지·정답, 숨은 본문, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.348, 0.908, 0.5975 ]
+problem:
+  body: "다음은 25℃에서 수용액 (가)와 (나)에 대한 자료이다. 자료: (가)와 (나)의 pH 합은 14.0이다. $\\mathrm{H_3O^+}$의 양(mol)은 (가)가 (나)의 10배이다. 수용액의 부피는 (가)가 (나)의 100배이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 25℃에서 물의 이온화 상수($K_w$)는 $1 \\times 10^{-14}$이다.) [3점] <보기> ㄱ. (가)의 액성은 염기성이다. ㄴ. (가)의 pH를 (나)의 pH로 나눈 값은 $\\frac{4}{3}$이다. ㄷ. (가)의 $\\mathrm{H_3O^+}$의 양(mol)을 (나)의 $\\mathrm{OH^-}$의 양(mol)으로 나눈 값은 100이다."
+  passage: 2025-june-sci-chem1-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 물의 자동 이온화와 pH
+    course2015: 화학Ⅰ
+hint: 양(mol)의 비를 부피 비로 나누어 농도 비를 구한 뒤, pH 합 조건과 연립합니다.
+firstIdea: pH는 농도로 정해지므로 $\mathrm{H_3O^+}$의 양 자체가 아니라 양을 부피로 나눈 값을 비교해야 합니다.
+steps:
+  - title: pH 구하기
+    body: 농도 비는 $10 \div 100 = \frac{1}{10}$이므로 (가)의 pH는 (나)보다 1 큽니다. 합이 14이므로 (가) 7.5, (나) 6.5입니다.
+    why: 농도가 $\frac{1}{10}$배가 되면 pH는 1 커집니다.
+  - title: ㄱ, ㄴ 판정
+    body: (가)는 pH 7.5로 염기성이어서 ㄱ은 옳습니다. $\frac{7.5}{6.5}=\frac{15}{13}$이므로 ㄴ은 틀립니다.
+    why: 25℃에서 pH 7보다 크면 염기성입니다.
+  - title: ㄷ 판정
+    body: (나)의 $[\mathrm{OH^-}]=10^{-7.5}$ M이고 (가)의 $[\mathrm{H_3O^+}]$도 $10^{-7.5}$ M이므로 두 양의 비는 부피 비 100입니다. 답은 ④입니다.
+    why: (나)의 pOH는 $14-6.5=7.5$입니다.
+pitfalls:
+  - $\mathrm{H_3O^+}$ 양의 10배를 농도 10배로 읽으면 (가)의 pH가 6.5가 되어 산성으로 잘못 판단합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·작성 원본을 대조해 크롭 범위, 발문·선택지·정답, 화학 내용과 계산(손계산), 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 확인. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

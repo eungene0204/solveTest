@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-earth2
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.4785, 0.908, 0.6953 ]
+problem:
+  body: 그림은 어느 해파가 진행하는 모습을 모식적으로 나타낸 것이다. 평균 해수면을 따라 0 m에서 100 m까지 두 파가 반복되며 50 m 지점이 표시되어 있고, 가장 높은 곳과 낮은 곳의 높이 차는 2 m, 수심은 1000 m이다. 이 해파에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 해저면은 편평하다.) [3점] <보기> ㄱ. 파장은 100 m이다. ㄴ. 파고는 2 m이다. ㄷ. 심해파이다.
+  passage: 2025-june-sci-earth2-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 해파의 요소와 분류
+    course2015: 지구과학Ⅱ
+hint: 한 번의 파형이 되풀이되는 구간의 길이를 그림에서 먼저 재고, 그 값을 수심과 견주어 보자.
+firstIdea: 파장은 모양이 한 번 반복되는 거리이고, 심해파인지는 수심과 파장의 비로 정해지므로 파장부터 읽는다.
+steps:
+  - title: 파장과 파고 읽기
+    body: 0 m에서 100 m 사이에 마루와 골이 두 번씩 나타나므로 파장은 50 m이다. 마루와 골의 높이 차 2 m가 파고이다. ㄱ은 틀리고 ㄴ은 옳다.
+    why: 눈금 100 m를 곧바로 파장으로 읽으면 안 된다.
+  - title: 해파 분류
+    body: 수심 1000 m는 파장의 절반인 25 m보다 훨씬 깊으므로 심해파이다. ㄷ은 옳다. 답은 ⑤이다.
+    why: 수심이 파장의 절반보다 깊으면 심해파이다.
+pitfalls:
+  - 가로축 끝의 100 m를 파장으로 읽으면 두 파장을 한 파장으로 센 것이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨, 함정 서술 대조. 크롭 가장자리 잘림은 여백 픽셀 검사로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

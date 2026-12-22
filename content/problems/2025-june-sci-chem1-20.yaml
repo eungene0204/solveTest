@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4966, 0.908, 0.7252 ]
+problem:
+  body: "다음은 $\\mathrm{A}(g)$와 $\\mathrm{B}(g)$가 반응하여 $\\mathrm{C}(g)$를 생성하는 반응의 화학 반응식이다. $a\\mathrm{A}(g) + \\mathrm{B}(g) \\rightarrow 2\\mathrm{C}(g)$ ($a$는 반응 계수) 표는 $\\mathrm{A}(g)$ $5w$ g이 들어 있는 용기에 $\\mathrm{B}(g)$의 질량을 달리하여 넣고 반응을 완결시킨 실험 Ⅰ∼Ⅲ에 대한 자료이다. 자료: 넣어 준 B의 질량(g)과 반응 후 전체 기체의 양(mol)을 C의 양(mol)으로 나눈 값은 Ⅰ $w$, 4 / Ⅱ $4w$, 1 / Ⅲ $6w$, $x$이다. $x$에 $\\frac{\\text{C의 분자량}}{\\text{A의 분자량}}$을 곱한 값은? [3점]"
+  passage: 2025-june-sci-chem1-20
+  passageOnly: true
+  choices:
+    - $\frac{7}{8}$
+    - $\frac{9}{8}$
+    - $\frac{5}{4}$
+    - $\frac{7}{4}$
+    - $\frac{9}{4}$
+format: choice
+answer:
+  choice: 5
+  value: $\frac{9}{4}$
+status: published
+difficulty: hard
+concepts:
+  - label: 화학 반응의 양적 관계
+    course2015: 화학Ⅰ
+hint: 값이 1인 실험에서 반응 후에 무엇이 남아 있는지 읽은 뒤, 그 결과를 기준으로 다른 실험의 한계 반응물을 정합니다.
+firstIdea: 전체 기체의 양이 C의 양과 같으면 반응물이 하나도 남지 않은 것입니다.
+steps:
+  - title: Ⅱ 해석
+    body: Ⅱ에서 A $5w$ g과 B $4w$ g이 모두 반응합니다. A $5w$ g을 $p$ mol이라 하면 B $4w$ g은 $\frac{p}{a}$ mol입니다.
+    why: 남은 반응물이 없으므로 계수비가 그대로 적용됩니다.
+  - title: a 구하기
+    body: Ⅰ에서는 B $\frac{p}{4a}$ mol이 모두 반응해 C는 $\frac{p}{2a}$ mol, A는 $\frac{3p}{4}$ mol이 남습니다. $1+\frac{3a}{2}=4$이므로 $a=2$입니다.
+    why: B의 질량이 $4w$의 $\frac14$이므로 반응하는 A도 $\frac14$입니다.
+  - title: Ⅲ과 분자량
+    body: Ⅲ에서는 B $2w$ g, 즉 $\frac{p}{4}$ mol이 남고 C는 $p$ mol이므로 $x=\frac54$입니다. 질량 보존으로 C $p$ mol은 $9w$ g이고 A $p$ mol은 $5w$ g이므로 분자량 비는 $\frac95$입니다.
+    why: $a=2$일 때 A $p$ mol에서 C $p$ mol이 생깁니다.
+  - title: 값 계산
+    body: $\frac54 \times \frac95 = \frac94$이므로 답은 ⑤입니다.
+    why: x와 분자량 비를 곱합니다.
+pitfalls:
+  - $x=\frac54$만 고르면 ③이 됩니다. 분자량 비 $\frac95$를 곱해야 합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·YAML·정답 파일을 열기 전에 public/passages 축소본만 보고 다시 풀었고, 이후 대조한 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML·작성 원본을 대조해 크롭 범위, 발문·선택지·정답, 화학 내용과 계산(손계산), 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 확인. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.4134, 0.497, 0.5836 ]
+problem:
+  body: 표는 강철 용기 (가)와 (나)에 들어 있는 기체에 대한 자료이다. 분자량은 Y가 X의 $\frac52$배이다. (가)는 X(g) $w$ g, Y(g) 0 g, 압력 $P$ atm, 온도 $T$ K, 기체의 밀도(상댓값) 4이다. (나)는 X(g) $w$ g, Y(g) $5w$ g, 압력 $3P$ atm, 온도 $\frac43T$ K, 기체의 밀도(상댓값) $x$이다. $x$는? (단, X와 Y는 반응하지 않는다.)
+  passage: 2025-june-sci-chem2-13
+  passageOnly: true
+  choices:
+    - "3"
+    - "6"
+    - "12"
+    - "18"
+    - "21"
+format: choice
+answer:
+  choice: 4
+  value: "18"
+status: published
+difficulty: standard
+concepts:
+  - label: 기체의 밀도
+    course2015: 화학Ⅱ
+hint: 두 용기의 전체 질량과 부피를 각각 비교해 보자. 부피는 몰수, 온도, 압력에서 정해진다.
+firstIdea: 밀도는 질량을 부피로 나눈 값이므로, 이상 기체 방정식으로 두 용기의 부피비를 먼저 구한다.
+steps:
+  - title: 몰수 비교
+    body: X의 분자량을 $M$이라 하면 (가)는 $w/M$ mol, (나)는 $w/M+5w/(2.5M)=3w/M$ mol이다.
+    why: Y의 분자량은 $2.5M$이다.
+  - title: 부피비
+    body: $V=nRT/P$이므로 (나)의 부피는 (가)의 $3\times\frac43\times\frac13=\frac43$배이다.
+    why: 몰수 3배, 온도 $\frac43$배, 압력 3배이다.
+  - title: 밀도
+    body: 질량은 $w$에서 $6w$로 6배이므로 밀도는 $6\times\frac34=4.5$배이다. $x=4\times4.5=18$이고 답은 ④이다.
+    why: 밀도비는 질량비를 부피비로 나눈 것이다.
+pitfalls:
+  - (나)의 질량을 Y의 $5w$만 세면 $x=15$가 되어 선택지에 없다. X의 $w$를 포함한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 원고를 대조해 크롭 범위, 숨은 본문·선택지·정답, 화학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

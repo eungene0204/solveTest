@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.092, 0.5729, 0.497, 0.905 ]
+problem:
+  body: 그림은 물체 A, C를 수평면에 놓인 물체 B의 양쪽에 실로 연결하여 서로 다른 빗면에 놓고, A를 손으로 잡아 점 p에 정지시킨 모습을 나타낸 것이다. A를 가만히 놓으면 A는 빗면을 따라 등가속도 운동한다. A가 p에서 $d$만큼 떨어진 점 q까지 운동하는 동안 A, C의 중력 퍼텐셜 에너지 변화량의 크기는 각각 $E_0$, $7E_0$이다. A, B, C의 질량은 각각 $m$, $2m$, $3m$이다. A는 빗면을 올라가고 C는 빗면을 내려간다. A가 p에서 q까지 운동하는 동안, 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체의 크기, 실의 질량, 모든 마찰은 무시한다.) <보기> ㄱ. A의 운동 에너지 변화량과 중력 퍼텐셜 에너지 변화량은 크기가 같다. ㄴ. B의 가속도의 크기는 $\dfrac{2E_0}{md}$이다. ㄷ. 역학적 에너지 변화량의 크기는 B가 C보다 크다.
+  passage: 2025-june-sci-phys1-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 역학적 에너지 보존
+    course2015: 물리학Ⅰ
+hint: 세 물체를 한 계로 보고, 줄어드는 에너지와 늘어나는 에너지를 먼저 나눠 보자.
+firstIdea: 마찰이 없으므로 계 전체의 역학적 에너지는 보존된다. 속력은 세 물체가 같으므로 운동 에너지는 질량 비로 나뉜다.
+steps:
+  - title: 계의 에너지
+    body: C는 $7E_0$을 잃고 A는 $E_0$을 얻으므로 운동 에너지 합은 $6E_0$이다. 질량 비 $1:2:3$이므로 A, B, C의 운동 에너지는 $E_0$, $2E_0$, $3E_0$이다. ㄱ은 옳다.
+    why: 실로 연결된 물체는 속력이 같다.
+  - title: 가속도
+    body: A에서 $\tfrac12mv^2=E_0$이고 $v^2=2ad$이므로 $a=\dfrac{E_0}{md}$이다. ㄴ은 틀렸다.
+    why: 등가속도 운동의 속력과 이동 거리의 관계를 쓴다.
+  - title: 역학적 에너지
+    body: B의 변화량은 $2E_0$이고, C는 $-7E_0+3E_0=-4E_0$이다. 크기는 C가 더 커서 ㄷ은 틀렸다. 옳은 것은 ㄱ뿐이다.
+    why: B는 수평면에 있어 퍼텐셜 에너지가 변하지 않는다.
+pitfalls:
+  - A의 퍼텐셜 에너지가 늘어난다는 것을 놓치고 $7E_0$과 $E_0$을 더하면 운동 에너지 합이 $8E_0$이 되어 A의 운동 에너지가 $\dfrac43E_0$이 되고 ㄱ을 틀리다고 보게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답 키를 보지 않고 문항 크롭만으로 재풀이해 ①를 얻었고 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 과학 내용과 계산, 힌트·첫 발상·개념 라벨의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
