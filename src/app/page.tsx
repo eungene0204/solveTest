@@ -1,3 +1,4 @@
+import ExamDirectory from '../components/ExamDirectory';
 import SearchForm from '../components/SearchForm';
 import JsonLd from '../components/JsonLd';
 import { examYearPath, examYears, examYearTitle, isGedExam, isHistExam, yearLabel } from '../lib/exams';
@@ -100,11 +101,29 @@ export default function Home() {
     <div className="home">
       <JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: new URL('/', SITE_URL).href, inLanguage: 'ko' }} />
       <section className="home-hero" aria-labelledby="home-heading">
-        <h1 id="home-heading">기출문제와 해설</h1>
+        <svg className="study-art" viewBox="0 0 260 220" aria-hidden="true" fill="none" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round">
+          <g transform="rotate(10 130 110)">
+            <rect x="55" y="22" width="146" height="176" rx="14" fill="#8ce0be" stroke="#103f39" />
+            <rect x="46" y="16" width="146" height="174" rx="14" fill="white" stroke="#103f39" />
+            <path d="M70 10v17m30-17v17m30-17v17m30-17v17" stroke="#103f39" strokeWidth="6" />
+            {[60, 100, 140].map(y => (
+              <g key={y} transform={`translate(68 ${y})`}>
+                <circle r="10" stroke="#81cbb6" />
+                <path d="M24 -4h70M24 6h42" stroke="#bbcfcf" strokeWidth="5" />
+              </g>
+            ))}
+            <path d="M60 57l8 8 17-21M60 97l8 8 17-21" stroke="#008362" strokeWidth="5" />
+          </g>
+          <g transform="translate(223 63) rotate(39)" stroke="#103f39">
+            <path d="M0 0h23v125l-11 25L0 125Z" fill="#ffcf59" />
+            <path d="M0 125h23l-11 25Z" fill="#fff2d9" />
+            <path d="M0 17V4Q0 -4 8 -4h7q8 0 8 8v13Z" fill="#ff967d" />
+            <path d="M8 25v90" stroke="white" />
+          </g>
+        </svg>
+        <h1 id="home-heading">어떤 문제에서 막혔나요?</h1>
         <p>
-          시험별 기출문제를 풀고, 막히면 힌트부터 확인하세요.
-          <br />
-          회원가입 없이 모든 풀이를 볼 수 있습니다.
+          기출문제를 검색하고 힌트부터 단계별 풀이까지 무료로 확인하세요.
         </p>
         <SearchForm />
         <div className="home-examples">
@@ -116,28 +135,23 @@ export default function Home() {
       </section>
 
       <nav id="exam-menu" className="home-browse" aria-labelledby="home-browse-heading">
-        <h2 id="home-browse-heading">시험별 기출문제</h2>
-        <div className="home-exams">
+        <ExamDirectory titles={examGroups.map(({ title }) => title)}>
           {examGroups.map(({ title, links }) => (
             <section className="home-exam" key={title}>
               <h3>{title}</h3>
               <ExamLinks links={links.slice(0, visibleExamLimit)} />
-              {(links.length > visibleExamLimit || title === '국가직 9급') && (
+              {links.length > visibleExamLimit && (
                 <details className="home-exam-more">
                   <summary>
                     <span className="home-exam-expand">더 보기</span>
                     <span className="home-exam-collapse">접기</span>
                   </summary>
-                  {links.length > visibleExamLimit ? (
-                    <ExamLinks links={links.slice(visibleExamLimit)} />
-                  ) : (
-                    <p className="home-exam-empty">추가 회차가 없습니다.</p>
-                  )}
+                  <ExamLinks links={links.slice(visibleExamLimit)} />
                 </details>
               )}
             </section>
           ))}
-        </div>
+        </ExamDirectory>
       </nav>
     </div>
   );
