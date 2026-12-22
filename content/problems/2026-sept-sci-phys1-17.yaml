@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.5003 ]
+problem:
+  body: 용수철을 d₀ 압축해 놓은 물체가 빗면의 점 p(4h)에서 멈추고, 내려와 최대 d₁ 압축한 뒤 점 q(3h)에서 멈춘다. 마찰 구간 rs(s의 높이 h)를 내려갈 때는 등속이고 지날 때 손실은 오르내릴 때 같다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. r의 높이는 $\frac43h$이다. ㄴ. 용수철 상수는 $\frac{9mgh}{d_0^2}$이다. ㄷ. $d_1=\frac{\sqrt7}{3}d_0$이다.
+  passage: 2026-sept-sci-phys1-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 역학적 에너지 보존과 마찰
+    course2015: 물리학Ⅰ
+hint: 마찰 구간을 지날 때마다 잃는 에너지를 E로 두고 세 번의 운동에 식을 세우자.
+firstIdea: 올라갈 때와 내려갈 때 손실이 같으므로 p, q 높이 식을 연립한다.
+steps:
+  - title: 에너지 식
+    body: $\tfrac12kd_0^2=4mgh+E$, $\tfrac12kd_1^2=4mgh-E$, $\tfrac12kd_1^2-E=3mgh$이다. 뒤 두 식에서 $E=\tfrac12mgh$이다.
+    why: 마찰 구간을 지날 때마다 E가 줄어든다.
+  - title: ㄴ, ㄷ
+    body: $k=\dfrac{9mgh}{d_0^2}$, $\tfrac12kd_1^2=\tfrac72mgh$이므로 $d_1=\dfrac{\sqrt7}{3}d_0$이다.
+    why: 두 값이 모두 식에서 바로 나온다.
+  - title: ㄱ
+    body: 내려갈 때 마찰 구간에서 등속이므로 $E=mg(h_r-h)$, $h_r=\tfrac32h$이다. 답은 ⑤(ㄴ, ㄷ)이다.
+    why: 속력이 일정하면 위치 에너지 감소가 모두 손실이 된다.
+pitfalls:
+  - p에서 q까지 가는 동안 마찰 구간을 내려갈 때와 올라갈 때 두 번 지나므로 $mgh=2E$이다. 한 번만 세어 $E=mgh$로 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ⑤. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(pitfalls[0])을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

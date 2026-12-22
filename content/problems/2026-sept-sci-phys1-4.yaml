@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.446 ]
+problem:
+  body: "원자 X, Y의 선 스펙트럼(400~700 nm)에 대한 학생 A, B, C의 설명 중 옳은 것만을 있는 대로 고른 것은? A: X, Y 모두 600 nm 빛을 흡수할 수 있다. B: 진동수는 ㉠에서가 ㉡에서보다 크다. C: 광자 1개의 에너지는 ㉡에서가 ㉢에서보다 작다."
+  passage: 2026-sept-sci-phys1-4
+  passageOnly: true
+  choices:
+    - A
+    - B
+    - A, C
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 2
+  value: B
+status: published
+difficulty: standard
+concepts:
+  - label: 원자의 선 스펙트럼
+    course2015: 물리학Ⅰ
+hint: 스펙트럼에서 선의 위치를 파장으로 읽고, 진동수·에너지와의 관계를 확인하자.
+firstIdea: 파장이 길수록 진동수와 광자 에너지는 작다.
+steps:
+  - title: 선 위치 읽기
+    body: X, Y 모두 600 nm 위치에는 선이 없고, ㉠은 ㉡보다, ㉡은 ㉢보다 파장이 짧다.
+    why: 스펙트럼의 가로축이 파장이다.
+  - title: 대화 판정
+    body: A 방출하지 않는 파장은 흡수하지도 않으므로 틀리다. B 진동수는 파장이 짧은 ㉠이 크다. C 광자 에너지는 파장이 짧은 ㉡이 크다. 답은 ②(B)이다.
+    why: $E=hf=\dfrac{hc}{\lambda}$이다.
+pitfalls:
+  - 파장과 에너지의 대소를 같은 방향으로 놓지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

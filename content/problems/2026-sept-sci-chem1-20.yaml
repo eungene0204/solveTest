@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4367, 0.908, 0.7485 ]
+problem:
+  body: x M NaOH 10 mL에 y M H₂A 5 mL와 z M HB 5 mL를 넣은 Ⅰ, 여기에 HB 10 mL를 더한 Ⅱ, 다시 5 mL를 더한 Ⅲ의 양이온 몰 농도 합이 $\frac32k$, $\frac76k$, $\frac87k$ M이다. Ⅰ의 음이온 몰 농도 합(M)은? [3점]
+  passage: 2026-sept-sci-chem1-20
+  passageOnly: true
+  choices:
+    - $\frac23k$
+    - $\frac34k$
+    - $k$
+    - $\frac43k$
+    - $\frac32k$
+format: choice
+answer:
+  choice: 3
+  value: $k$
+status: published
+difficulty: hard
+concepts:
+  - label: 중화 반응과 이온의 몰 농도
+    course2015: 화학Ⅰ
+hint: 혼합 부피를 곱해 양이온의 몰수로 바꾸고, Ⅱ에서 Ⅲ의 증가량부터 보자.
+firstIdea: Ⅱ 이후 산을 더 넣어 양이온이 늘었다면 이미 산성이다.
+steps:
+  - title: 몰수 비교
+    body: 양이온의 몰수(mmol)는 Ⅰ $30k$, Ⅱ $35k$, Ⅲ $40k$이다. Ⅱ→Ⅲ에서 HB 5 mL로 $5k$ 늘었으므로 $z=k$이다.
+    why: 산성에서는 넣은 H⁺만큼 증가한다.
+  - title: x, y
+    body: Ⅰ은 $\mathrm{Na^+}$만 있으므로 $10x=30k$, $x=3k$이다. Ⅱ의 $\mathrm{H^+}$는 $5k$이므로 $10y+15k-30k=5k$, $y=2k$이다.
+    why: Ⅰ→Ⅱ의 증가가 넣은 산보다 작아 Ⅰ은 염기성이다.
+  - title: 음이온
+    body: Ⅰ에는 $\mathrm{A^{2-}}$ $10k$, $\mathrm{B^-}$ $5k$, $\mathrm{OH^-}$ $5k$ mmol이 있고 부피 20 mL이므로 합은 $k$ M이다. 답은 ③이다.
+    why: $\mathrm{OH^-}$는 $30k-25k=5k$이다.
+pitfalls:
+  - 음이온에서 남은 OH⁻를 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ③. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

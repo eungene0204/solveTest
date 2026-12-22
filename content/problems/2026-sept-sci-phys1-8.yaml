@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6553, 0.497, 0.9014 ]
+problem:
+  body: 수평면의 쌓인 두 물체가 벽과 실 p로, 도르래 실로 매달린 물체와 연결되어 정지해 있다. (가)는 B 위에 A, C가 매달리고, (나)는 C 위에 B, A가 매달린다. p의 힘은 30 N, 10 N이고 수평면이 받치는 힘은 F₀, 2F₀이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. (가)에서 A가 B를 누르는 힘과 수평면이 B를 떠받치는 힘은 작용 반작용이다. ㄴ. $F_0=20$ N이다. ㄷ. 질량은 C가 B의 2배이다.
+  passage: 2026-sept-sci-phys1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 힘의 평형과 작용 반작용
+    course2015: 물리학Ⅰ
+hint: 실 p의 장력과 매달린 물체의 무게가 같은지 먼저 확인하자.
+firstIdea: 쌓은 두 물체를 한 덩어리로 보고 수평·연직 방향 평형을 쓴다.
+steps:
+  - title: 매달린 물체의 질량
+    body: p와 도르래 실이 수평으로 같은 덩어리를 당겨 평형이므로 매달린 물체의 무게가 p의 힘과 같다. 따라서 $m_C=3\,\mathrm{kg}$, $m_A=1\,\mathrm{kg}$이다($g=10\,\mathrm{m/s^2}$).
+    why: 마찰이 없어 수평 방향의 힘은 두 실뿐이다.
+  - title: 받치는 힘
+    body: (가) $F_0=10(1+m_B)$, (나) $2F_0=10(m_B+3)$이므로 $m_B=1\,\mathrm{kg}$, $F_0=20\,\mathrm{N}$이다. ㄴ은 옳다.
+    why: 수평면은 쌓인 두 물체의 무게를 받친다.
+  - title: 나머지 보기
+    body: ㄱ A가 B를 누르는 힘의 반작용은 B가 A를 떠받치는 힘이다. ㄷ C의 질량은 B의 3배이다. 답은 ②(ㄴ)이다.
+    why: 작용 반작용은 두 물체 사이에서 서로 주고받는 힘이다.
+pitfalls:
+  - 한 물체에 작용하는 평형 관계의 힘을 작용 반작용으로 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ②. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

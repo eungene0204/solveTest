@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.6869, 0.908, 0.9005 ]
+problem:
+  body: A(g)+3B(g)→xC(g)+xD(g)를 일정한 온도·압력에서 완결시켰다. 반응 전 A, B, 반응 후 B, C, D가 있고 부피는 전후 모두 V L이다. C가 2 mol일 때 반응 전 A의 양(mol)은? [3점]
+  passage: 2026-sept-sci-chem1-5
+  passageOnly: true
+  choices:
+    - $\frac25$
+    - $\frac12$
+    - $\frac23$
+    - $1$
+    - $2$
+format: choice
+answer:
+  choice: 4
+  value: $1$
+status: published
+difficulty: standard
+concepts:
+  - label: 화학 반응식과 기체의 부피
+    course2015: 화학Ⅰ
+hint: 온도·압력이 일정하고 부피가 변하지 않았다는 조건을 계수에 적용하자.
+firstIdea: 반응 전후 부피가 같으면 기체 몰수의 합이 같다. 남은 B로 반응 완결 상태를 확인한다.
+steps:
+  - title: 계수
+    body: 부피가 같으므로 $1+3=x+x$, $x=2$이다.
+    why: 반응으로 줄어든 몰수만큼 늘어난 몰수가 같다.
+  - title: A의 양
+    body: A는 모두 반응했고 A와 C의 반응 몰비는 1 대 2이다. C가 2 mol이므로 A는 1 mol이다. 답은 ④이다.
+    why: 반응 후에 A가 남지 않았다.
+pitfalls:
+  - 반응 전 A의 양을 C의 양과 같게 놓지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

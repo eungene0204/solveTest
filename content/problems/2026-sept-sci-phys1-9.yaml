@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4052 ]
+problem:
+  body: 단색광 P를 입사각 θ₀으로 매질 A, B에 입사시키면, A와 C의 경계면에서는 반사각 θ₁로 전반사하고 B와 C의 경계면에서는 일부 굴절, 일부 반사각 θ₂로 반사한다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 굴절률은 A가 B보다 크다. ㄴ. θ₁<θ₂이다. ㄷ. (나)에서 전반사하려면 θ₀을 증가시켜야 한다.
+  passage: 2026-sept-sci-phys1-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 빛의 굴절과 전반사
+    course2015: 물리학Ⅰ
+hint: 같은 입사각에서 한쪽만 전반사한다. 매질 안 굴절각이 어느 쪽이 작은지 생각하자.
+firstIdea: 경계면에서의 입사각은 90°에서 공기→매질의 굴절각을 뺀 값이다.
+steps:
+  - title: 굴절률 비교
+    body: A의 굴절률이 B 이하라고 하자. 그러면 공기에서의 굴절각은 $r_A\ge r_B$이므로 경계면 입사각은 $\theta_1\le\theta_2$이고, A–C의 임계각은 B–C의 임계각 이상이다. 이 경우 (가)가 전반사하면 (나)도 전반사해야 하는데 (나)는 일부가 굴절한다. 따라서 A의 굴절률이 B보다 크다. ㄱ은 옳다.
+    why: 굴절률 차가 클수록 임계각이 작다.
+  - title: 반사각 비교
+    body: A의 굴절률이 크면 공기에서 들어갈 때 굴절각 $r_A<r_B$이고, $\theta_1=90°-r_A$, $\theta_2=90°-r_B$이므로 $\theta_1>\theta_2$이다. ㄴ은 틀리다.
+    why: 반사 법칙에 의해 반사각은 경계면 입사각과 같다.
+  - title: 전반사 조건
+    body: (나)에서 전반사하려면 $\theta_2$를 키워야 하므로 $r_B$를 줄여야 하고, $\theta_0$를 감소시켜야 한다. 답은 ①(ㄱ)이다.
+    why: $\theta_0$가 커지면 굴절각도 커진다.
+pitfalls:
+  - 입사각 $\theta_0$를 키우면 경계면 입사각도 커진다고 생각하기 쉽다. 반대로 작아진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ①. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[0].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

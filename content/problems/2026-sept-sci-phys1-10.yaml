@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.4145, 0.908, 0.6094 ]
+problem:
+  body: 질량 M, m, 2m인 A, B, C가 운동량 크기 3p, p, 4p로 등속 운동하며(A는 +x, C는 -x), A와 B가 먼저 충돌해 한 덩어리가 된 뒤 C와 충돌해 셋이 한 덩어리가 된다. C의 속력은 충돌 후가 전의 $\frac15$배이다. M은? [3점]
+  passage: 2026-sept-sci-phys1-10
+  passageOnly: true
+  choices:
+    - $\frac{2}{3}m$
+    - $m$
+    - $\frac{4}{3}m$
+    - $2m$
+    - $\frac{8}{3}m$
+format: choice
+answer:
+  choice: 4
+  value: $2m$
+status: published
+difficulty: hard
+concepts:
+  - label: 운동량 보존
+    course2015: 물리학Ⅰ
+hint: B의 운동 방향은 주어지지 않았다. C의 충돌 후 속력 조건으로 방향을 정하자.
+firstIdea: 처음 전체 운동량을 B의 방향 두 경우로 나누어 적는다.
+steps:
+  - title: B의 방향
+    body: B가 +x이면 전체 운동량이 0이라 C의 속력이 0이 되어 조건에 맞지 않는다. 따라서 B는 -x 방향이고 전체 운동량은 $-2p$이다.
+    why: C의 속력은 0이 아닌 $\tfrac15$배이다.
+  - title: 속력 조건
+    body: C의 처음 속력은 $\dfrac{2p}{m}$, 나중 속력은 $\dfrac{2p}{M+3m}$이다. $\dfrac{2p}{M+3m}=\dfrac{2p}{5m}$에서 $M=2m$이다. 답은 ④이다.
+    why: 셋이 한 덩어리가 되어 같은 속력을 가진다.
+pitfalls:
+  - B에는 화살표가 없다. B가 +x 방향이라고 정해 버리면 전체 운동량이 0이 되어 C의 속력 조건과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ④. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(pitfalls[0])을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

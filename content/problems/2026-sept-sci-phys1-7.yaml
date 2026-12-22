@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3667, 0.497, 0.6392 ]
+problem:
+  body: 질량 20 kg인 스톤 A의 속력은 구간 Ⅰ(0.2초)에서 0.8→1 m/s, B와의 충돌 구간 Ⅱ(0.05초)에서 1→0.1 m/s이다. B의 질량은 20 kg이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. Ⅰ에서 A의 충격량 크기는 4 N·s이다. ㄴ. 충돌 직후 B의 속력은 0.7 m/s이다. ㄷ. 평균 힘의 크기는 Ⅱ에서가 Ⅰ에서의 8배이다.
+  passage: 2026-sept-sci-phys1-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 충격량과 운동량 보존
+    course2015: 물리학Ⅰ
+hint: 그래프에서 A의 속력 변화와 걸린 시간을 읽고 운동량 변화를 구하자.
+firstIdea: 충격량은 운동량 변화량이고 평균 힘은 충격량 나누기 시간이다.
+steps:
+  - title: 구간 Ⅰ
+    body: A의 속력이 0.8에서 1 m/s로 늘므로 충격량은 $20\times0.2=4\,\mathrm{N\cdot s}$이다. ㄱ은 옳다.
+    why: $I=m\Delta v$이다.
+  - title: 구간 Ⅱ
+    body: A가 1에서 0.1 m/s가 되므로 A가 준 운동량 18 kg·m/s를 B가 받아 B의 속력은 0.9 m/s이다. ㄴ은 틀리다.
+    why: 충돌에서 운동량이 보존된다.
+  - title: 평균 힘
+    body: Ⅰ은 $4/0.2=20\,\mathrm{N}$, Ⅱ는 $18/0.05=360\,\mathrm{N}$이므로 18배이다. 답은 ①(ㄱ)이다.
+    why: 시간 간격이 다르면 힘의 비와 충격량의 비가 다르다.
+pitfalls:
+  - 충격량의 비 4.5배를 힘의 비로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

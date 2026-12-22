@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.6205, 0.908, 0.8954 ]
+problem:
+  body: 두 파원 S₁, S₂의 진동수와 진폭이 같은 물결파의 t=0 모습(격자 1 m)에 고정점 P, Q, R이 있고, (나)는 한 점의 변위-시간(주기 2초)이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 속력은 2 m/s이다. ㄴ. t=1초일 때 수면 높이는 P가 R보다 높다. ㄷ. (나)는 Q의 변위이다.
+  passage: 2026-sept-sci-phys1-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 물결파의 간섭
+    course2015: 물리학Ⅰ
+hint: 각 점에 두 파원에서 온 마루와 골이 어떻게 겹치는지 확인하자.
+firstIdea: (나)의 주기와 (가)의 파장에서 속력을 구하고 점마다 보강·상쇄를 정한다.
+steps:
+  - title: 속력
+    body: 이웃한 마루 사이 파장은 4 m, 주기는 2초이므로 속력은 2 m/s이다. ㄱ은 옳다.
+    why: $v=\lambda/T$이다.
+  - title: 점별 판정
+    body: 파장은 4 m이다. P는 두 파원에서 4 m, 6 m 떨어져 골과 마루가 겹치므로 상쇄 간섭이다. R은 8 m, 4 m 떨어져 골끼리 겹치므로 보강 간섭이다. Q는 두 파원에서 모두 5 m 떨어져 있어 보강 간섭이며, $t=0$에는 변위가 0이고 4 m 위치의 골이 다가오므로 곧 음(−)으로 변한다.
+    why: 실선은 마루, 점선은 골이다.
+  - title: t=1초
+    body: 반 주기 뒤 R은 마루끼리 겹쳐 P보다 높다. ㄴ은 틀리다. (나)는 $t=0$ 직후 음으로 가는 보강 점의 변위여서 $t=0$에 골이 겹치는 R이 아닌 Q이다. 답은 ③(ㄱ, ㄷ)이다.
+    why: (나)는 $t=0$에 변위가 0이다.
+pitfalls:
+  - (나)의 진폭이 0이 아니므로 상쇄 점 P의 변위일 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ③. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

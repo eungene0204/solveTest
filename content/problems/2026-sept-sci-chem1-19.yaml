@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3438 ]
+problem:
+  body: "A(g)+2B(g)→C(g). A w g에 B 8, 22, 24 g을 넣은 실험 Ⅰ~Ⅲ의 반응 후 부피와 밀도는 Ⅰ: V, 7d, Ⅱ: 밀도 xd, Ⅲ: 2V, 4d이고 Ⅲ에 남은 반응물은 8 g이다. x는? [3점]"
+  passage: 2026-sept-sci-chem1-19
+  passageOnly: true
+  choices:
+    - $\frac92$
+    - $5$
+    - $\frac{11}{2}$
+    - $6$
+    - $\frac{13}{2}$
+format: choice
+answer:
+  choice: 1
+  value: $\frac92$
+status: published
+difficulty: hard
+concepts:
+  - label: 기체 반응의 한계 반응물
+    course2015: 화학Ⅰ
+hint: Ⅰ과 Ⅲ의 질량 차이와 밀도·부피를 비교하자.
+firstIdea: 질량 보존에서 실린더 전체 질량은 A와 넣은 B의 합이다.
+steps:
+  - title: 질량 식
+    body: $w+8=7dV$, $w+24=8dV$이므로 $dV=16$, $w=104$이다.
+    why: Ⅲ의 부피는 $2V$, 밀도는 $4d$이다.
+  - title: 몰수
+    body: Ⅲ에서 A가 남는다면 B를 더 적게 넣은 Ⅰ에서도 A가 남는다. A가 남을 때 전체 기체의 양은 처음 A의 양과 같으므로 Ⅰ, Ⅲ의 부피가 같아야 하는데 $V$와 $2V$라 모순이다. 따라서 Ⅲ에는 B 8 g이 남고 16 g이 반응했다. B 8 g을 $2m$ mol이라 하면 A는 $2m$ mol이고, Ⅲ의 전체 양은 C $2m$ mol과 B $2m$ mol로 $4m$ mol($2V$)이다. 따라서 $V$ L는 $2m$ mol이다.
+    why: 남은 물질이 무엇인지는 Ⅰ과 Ⅲ의 부피 차이로 정해진다.
+  - title: Ⅱ
+    body: B 22 g 중 16 g이 반응해 C $2m$ mol, B $1.5m$ mol이 남아 $3.5m$ mol($1.75V$)이다. 밀도는 $126/1.75V=4.5d$, 답은 ①이다.
+    why: $x=\tfrac92$이다.
+pitfalls:
+  - Ⅲ에서 남은 8 g을 A로 두면 몰수 조건과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ①. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 2건(steps[1].body, steps[1].why)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

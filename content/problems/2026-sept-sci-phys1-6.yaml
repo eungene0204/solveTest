@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3506 ]
+problem:
+  body: 속력이 같고 +x 방향으로 진행하는 파동 A(파장 4 m, 진폭 1.5 m), B(파장 2 m, 진폭 1 m)의 t=0 모습에서, x=1 m의 A 변위가 처음 1.5 m가 되는 때는 t=1초이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 주기는 A가 B의 2배이다. ㄴ. B의 진동수는 0.5 Hz이다. ㄷ. t=1.5초일 때 x=1 m에서 B의 변위는 1 m이다.
+  passage: 2026-sept-sci-phys1-6
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 파동의 진행
+    course2015: 물리학Ⅰ
+hint: A의 마루가 x=1m에 도달하는 시간으로 속력부터 구하자.
+firstIdea: 속력이 같으면 주기는 파장에 비례한다.
+steps:
+  - title: 속력 구하기
+    body: A의 $x=0$에 있는 마루가 +x 방향으로 진행해 1초 뒤 $x=1\,\mathrm{m}$에 도달하므로 속력은 1 m/s이다.
+    why: 처음으로 1.5 m가 되는 때가 마루가 도착하는 때이다.
+  - title: 주기와 진동수
+    body: 파장은 A 4 m, B 2 m이므로 주기는 4초와 2초, B의 진동수는 0.5 Hz이다. ㄱ, ㄴ은 옳다.
+    why: $T=\lambda/v$이다.
+  - title: ㄷ 판정
+    body: $t=1.5$초일 때 $x=1\,\mathrm{m}$의 B 변위는 $t=0$일 때 $x=-0.5\,\mathrm{m}$의 값이고, 이는 $x=1.5\,\mathrm{m}$의 값과 같은 -1 m이다. 답은 ③(ㄱ, ㄴ)이다.
+    why: 파동은 1.5초 동안 1.5 m 이동한다.
+pitfalls:
+  - +x 방향으로 진행하므로 1.5초 뒤 $x=1\,\mathrm{m}$에는 왼쪽 $x=-0.5\,\mathrm{m}$의 모양이 온다. 오른쪽 $x=2.5\,\mathrm{m}$의 값(+1 m)을 가져오면 ㄷ을 옳다고 잘못 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(pitfalls[0])을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

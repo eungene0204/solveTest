@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6028, 0.497, 0.9016 ]
+problem:
+  body: (가)는 CH₄ a mol, C₂H₅OH b mol, (나)는 여기에 C₂H₆ c mol이 있고 부피는 V₁, V₂이다. X~Z(H, C, O) 질량은 (가) w₁, 80, 150 g, (나) 55, 80, w₂ g이다. $\frac{w_2}{w_1}\times\frac{V_2}{V_1}$는?
+  passage: 2026-sept-sci-chem1-18
+  passageOnly: true
+  choices:
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+    - "10"
+format: choice
+answer:
+  choice: 2
+  value: "7"
+status: published
+difficulty: hard
+concepts:
+  - label: 화학식량과 몰
+    course2015: 화학Ⅰ
+hint: (가)와 (나)에서 값이 같은 막대가 어떤 원소일지 생각하자.
+firstIdea: 에테인에는 산소가 없으므로 산소의 질량은 두 실린더에서 같다.
+steps:
+  - title: Y와 b
+    body: 산소는 에탄올에만 있어 두 실린더에서 같다. Y가 O이고 $16b=80$, $b=5$이다.
+    why: 80 g이 공통이다.
+  - title: 원소 확정
+    body: Z가 C이면 $12(a+10)=150$, $a=2.5$이고 X는 H이므로 $w_1=4a+6b=40$이다. (나)의 H $=40+6c=55$에서 $c=2.5$, $w_2=12(a+2b+2c)=210$이다.
+    why: Z를 H로 두면 $4a+30=150$에서 $a=30$이고, X(C)의 질량이 $480$ g이 되어 그래프의 $w_1<80$과 맞지 않는다.
+  - title: 계산
+    body: $V_2/V_1=10/7.5=\tfrac43$이므로 $\dfrac{210}{40}\times\tfrac43=7$, 답은 ②이다.
+    why: 부피비는 전체 몰수 비이다.
+pitfalls:
+  - $V$의 비에 질량비를 쓰지 않는다. 몰수의 합으로 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ②. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].why)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

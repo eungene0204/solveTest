@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4328 ]
+problem:
+  body: 한 변 2d인 정사각형 고리가 +x 방향 등속도로 균일한 자기장 영역 Ⅰ(높이 2d), Ⅱ·Ⅲ(높이 d)를 지난다. 점 p의 유도 전류는 x=d에서 I₀, -y 방향, x=5d에서 I₀, +y 방향이다. x=3d의 세기 ㉠, 방향 ㉡. 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. Ⅰ과 Ⅱ의 자기장 세기는 같다. ㄴ. ㉠은 $\frac12I_0$이다. ㄷ. ㉡은 +y이다.
+  passage: 2026-sept-sci-phys1-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 전자기 유도
+    course2015: 물리학Ⅰ
+hint: 고리의 두 세로변이 각각 어느 영역에서 자속을 바꾸는지 위치별로 표시하자.
+firstIdea: 유도 전류의 세기는 자속 변화율에 비례한다. 고리가 영역과 겹치는 높이는 Ⅰ에서 $2d$, Ⅱ·Ⅲ에서 $d$이다.
+steps:
+  - title: x=d와 x=5d
+    body: $x=d$에서는 Ⅰ로 들어가므로 변화율이 $2B_1dv$이다. $x=5d$에서는 Ⅱ에서 나오며 Ⅲ으로 들어가고, 전류가 $I_0$가 되려면 두 변화가 더해져 $2B_2dv$여야 한다. 따라서 $B_1=B_2$이다. ㄱ은 옳다.
+    why: Ⅱ와 Ⅲ의 자기장 세기가 같다.
+  - title: 방향 정리
+    body: 두 위치의 전류 방향이 반대인 조건에서 Ⅱ의 자기장 방향은 Ⅰ과 같고 Ⅲ은 반대이다.
+    why: 렌츠 법칙으로 각 변화의 방향을 비교한다.
+  - title: x=3d
+    body: Ⅰ에서 나오는 변화 $2Bdv$와 Ⅱ로 들어가는 $Bdv$가 반대여서 크기가 $Bdv$, 방향은 $x=d$와 반대인 $+y$이다. 답은 ⑤(ㄱ, ㄴ, ㄷ)이다.
+    why: 세기는 $I_0$의 절반이다.
+pitfalls:
+  - Ⅱ, Ⅲ은 고리 높이의 절반만 걸친다는 점을 놓치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ⑤. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(firstIdea)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

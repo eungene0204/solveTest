@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.6831, 0.908, 0.9017 ]
+problem:
+  body: 원자 번호 a인 X는 $^{2a}$X 20%, $^{b}$X 80%로 평균 원자량 0.8b+2.0, 원자 번호 4a+b인 Y는 $^{12a+b}$Y 40%, $^{16a-b}$Y 60%로 평균 14.4a-2.2이다. $^{b}$X와 $^{16a-b}$Y 각 1 mol의 중성자 양(mol) 합은? [3점]
+  passage: 2026-sept-sci-chem1-11
+  passageOnly: true
+  choices:
+    - "43"
+    - "44"
+    - "45"
+    - "46"
+    - "47"
+format: choice
+answer:
+  choice: 2
+  value: "44"
+status: published
+difficulty: hard
+concepts:
+  - label: 동위 원소와 평균 원자량
+    course2015: 화학Ⅰ
+hint: 평균 원자량 두 식을 세워 a와 b를 먼저 구하자.
+firstIdea: 존재 비율을 가중치로 원자량의 평균을 쓴다.
+steps:
+  - title: X의 식
+    body: $0.2\times2a+0.8b=0.8b+2.0$이므로 $a=5$이다.
+    why: 평균 원자량은 비율의 가중 평균이다.
+  - title: Y의 식
+    body: $0.4(12a+b)+0.6(16a-b)=14.4a-0.2b$이므로 $b=11$이다.
+    why: 주어진 식 $14.4a-2.2$와 비교한다.
+  - title: 중성자
+    body: $^{11}\mathrm{X}$는 원자 번호 5이므로 중성자 6, $^{69}\mathrm{Y}$는 원자 번호 31이므로 중성자 38이다. 합 44, 답은 ②이다.
+    why: 중성자 수는 질량수에서 원자 번호를 뺀 값이다.
+pitfalls:
+  - Y의 원자 번호 $4a+b$를 질량수와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ②. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

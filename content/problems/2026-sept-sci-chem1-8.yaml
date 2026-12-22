@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6033, 0.497, 0.9024 ]
+problem:
+  body: 물의 전기 분해에서 t₁에 전극 A의 기체 4w g, B의 기체 x g, t₂에 A y g, B w g이다(A는 (+)극, B는 (-)극). 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. $\frac yx=64$이다. ㄴ. B의 기체는 O₂이다. ㄷ. 물의 H와 O 사이 결합에는 전자가 관여한다.
+  passage: 2026-sept-sci-chem1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 물의 전기 분해
+    course2015: 화학Ⅰ
+hint: 전원 장치의 극에 어느 전극이 연결되었는지 보고 생성 기체를 정하자.
+firstIdea: (+)극에서 산소, (−)극에서 수소가 질량비 8:1로 나온다.
+steps:
+  - title: 전극 판별
+    body: A는 (+)극에서 $\mathrm{O_2}$, B는 (−)극에서 $\mathrm{H_2}$가 생긴다.
+    why: (+)극에서는 물이 전자를 잃어 $\mathrm{O_2}$가, (−)극에서는 물이 전자를 얻어 $\mathrm{H_2}$가 생긴다.
+  - title: 질량 계산
+    body: $t_1$에서 $x=4w/8=\tfrac{w}{2}$, $t_2$에서 $y=8w$이므로 $\dfrac yx=16$이다.
+    why: 같은 시간 동안 O₂ 질량은 H₂의 8배이다.
+  - title: 보기 판정
+    body: ㄱ $\dfrac yx=16$이다. ㄴ B는 수소이다. ㄷ 전기로 분해된다는 것은 결합에 전자가 관여한다는 뜻이다. 답은 ②(ㄷ)이다.
+    why: 공유 결합은 전자쌍으로 이루어진다.
+pitfalls:
+  - 부피비 2:1을 질량비로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[0].why)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

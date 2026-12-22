@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4015 ]
+problem:
+  body: 원자 X~Z(N, O, F)의 순차 이온화 에너지 비 Ea/Eb(X 약 2.6, Y 2, Z 2)와 Ec/Eb(X 4, Y 3.6, Z 3.3)가 주어지고 Ea는 Y>Z이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. Ec는 E₃이다. ㄴ. X는 F이다. ㄷ. Eb는 Y>Z이다.
+  passage: 2026-sept-sci-chem1-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 순차 이온화 에너지
+    course2015: 화학Ⅰ
+hint: 비 값의 크기로 어느 차수의 에너지가 분자·분모인지 먼저 정하자.
+firstIdea: 순차 이온화 에너지는 차수가 클수록 크다. N, O, F의 1·2·3차 순서를 적는다.
+steps:
+  - title: 차수 정하기
+    body: 두 비가 모두 1보다 크고 $E_c/E_b$가 더 크므로 $E_b=E_1$, $E_a=E_2$, $E_c=E_3$이다.
+    why: 같은 분모에서 큰 차수가 큰 비를 만든다.
+  - title: 원소 대응
+    body: $E_1$은 F>N>O, $E_2$는 O>F>N이다. $E_a$의 Y>Z와 비 값을 모두 만족하는 것은 X=O, Y=F, Z=N이다.
+    why: O는 $E_2$가 가장 크고 $E_1$이 가장 작아 $E_2/E_1$이 가장 크므로 X이고, 남은 F, N은 $E_2$가 F>N이므로 Y=F, Z=N이다.
+  - title: 보기 판정
+    body: ㄱ $E_c=E_3$이다. ㄴ X는 O이다. ㄷ $E_1$은 F>N이다. 답은 ③(ㄱ, ㄷ)이다.
+    why: Y는 F, Z는 N이다.
+pitfalls:
+  - 제1 이온화 에너지에서 N과 O의 순서가 뒤바뀌는 것을 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ③. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].why)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

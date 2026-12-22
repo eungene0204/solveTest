@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.7305, 0.497, 0.8998 ]
+problem:
+  body: 이상 기체가 A→B→C→D→A로 순환한다. 압력-절대 온도는 A(T₀, P₀), B(2T₀, 2P₀), C(3T₀, 2P₀), D(압력 P₀, 선분 OC 위)이고 A→B, C→D는 등적 과정이다. A의 부피는 V₀, A→B의 흡수열은 $\frac32P_0V_0$이다. 열효율은? [3점]
+  passage: 2026-sept-sci-phys1-14
+  passageOnly: true
+  choices:
+    - $\frac18$
+    - $\frac17$
+    - $\frac16$
+    - $\frac15$
+    - $\frac14$
+format: choice
+answer:
+  choice: 1
+  value: $\frac18$
+status: published
+difficulty: hard
+concepts:
+  - label: 열기관과 열효율
+    course2015: 물리학Ⅰ
+hint: 각 상태의 부피를 이상 기체 상태 방정식으로 먼저 구하자.
+firstIdea: A→B에서 흡수한 열로 기체의 몰비열을 확인하고 B→C의 열을 구한다.
+steps:
+  - title: 상태 정리
+    body: A $(P_0,V_0)$, B $(2P_0,V_0)$, C $(2P_0,\tfrac32V_0)$, D $(P_0,\tfrac32V_0)$이다.
+    why: $PV/T$가 일정하다.
+  - title: 열량
+    body: A→B의 $\tfrac32P_0V_0$는 $\Delta U$이므로 $\Delta U=\tfrac32 nR\Delta T$인 단원자 기체이다. B→C의 열은 $\tfrac52(2P_0)(\tfrac12V_0)=\tfrac52P_0V_0$이다.
+    why: 정압 과정의 열은 $\tfrac52P\Delta V$이다.
+  - title: 효율
+    body: 알짜일은 B→C에서 한 일 $P_0V_0$에서 D→A에서 받은 일 $\tfrac12P_0V_0$를 뺀 $\tfrac12P_0V_0$이다. 흡수한 열은 $\tfrac32P_0V_0+\tfrac52P_0V_0=4P_0V_0$이므로 효율은 $\tfrac18$이다. 답은 ①이다.
+    why: 효율은 한 일을 흡수한 열로 나눈 값이다.
+pitfalls:
+  - C→D, D→A에서 방출한 열을 흡수한 열에 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ①. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[2].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6823, 0.497, 0.9017 ]
+problem:
+  body: 0.04 M A(aq) 60 mL에 ㉠ 30 mL를 넣은 뒤 ㉡을 넣으면 몰 농도가 0.16 M에서 점차 감소한다(50 mL에서 약 0.14 M). ㉠, ㉡은 H₂O, x M, 4x M A(aq) 중 하나이다. x는? [3점]
+  passage: 2026-sept-sci-chem1-14
+  passageOnly: true
+  choices:
+    - "0.1"
+    - "0.2"
+    - "0.4"
+    - "0.6"
+    - "0.8"
+format: choice
+answer:
+  choice: 1
+  value: "0.1"
+status: published
+difficulty: hard
+concepts:
+  - label: 몰 농도와 희석·혼합
+    course2015: 화학Ⅰ
+hint: 넣어 준 부피가 0일 때의 농도가 (가) 용액의 농도이다.
+firstIdea: (가)에서 ㉠의 농도를 정한 뒤 (나)의 그래프로 ㉡을 정한다.
+steps:
+  - title: ㉠
+    body: (가) 용액 농도가 0.16 M이므로 $0.04\times60+30c=0.16\times90$, $c=0.4$이다. 0.4 M은 $4x$ 또는 $x$ 후보이다.
+    why: 용질의 양이 더해진다.
+  - title: ㉡ 확인
+    body: ㉡이 물이면 50 mL를 넣었을 때 $14.4/140\approx0.10$ M이 되어 그래프(약 0.14 M)와 다르다. 따라서 ㉡은 A(aq)이고, 농도가 감소하므로 0.16 M보다 묽다. ㉠이 $x$ M($x=0.4$)이면 ㉡은 1.6 M이 되어 모순이다. 그러므로 ㉠은 $4x$ M, ㉡은 $x$ M이고 $x=0.1$이다.
+    why: ㉡의 농도는 0.16 M보다 작아야 한다.
+  - title: 검산
+    body: 0.1 M을 50 mL 넣으면 $19.4/140\approx0.139$ M로 그래프와 맞다. 답은 ①이다.
+    why: 물이라면 약 0.10 M이 된다.
+pitfalls:
+  - ㉡을 물로 단정하면 그래프 끝값과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ①. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
