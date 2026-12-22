@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4323 ]
+problem:
+  body: 그림 (가)는 동일 경도를 따라 일정한 방향으로 이동한 지괴의 현재 위치와 시기별(310, 280, 250, 220Ma) 고지자기극의 위치를, (나)는 복각과 위도의 관계를 나타낸 것이다. 이 지괴에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 고지자기극은 고지자기 방향으로 추정한 지리상 북극이고, 지리상 북극은 변하지 않았다.) [3점] <보기> ㄱ. 220Ma부터 현재까지의 이동 방향은 북쪽이다. ㄴ. 고지자기 복각은 220Ma일 때가 310Ma일 때보다 작다. ㄷ. 고지자기 복각 변화량은 250Ma~220Ma가 310Ma~280Ma보다 크다.
+  passage: 2026-sept-sci-earth1-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 고지자기와 대륙 이동
+    course2015: 지구과학Ⅰ
+hint: 지괴의 고지자기 위도는 지괴에서 그 시기의 고지자기극까지의 각거리를 90°에서 뺀 값이다.
+firstIdea: 각 시기의 극 위치로 지괴의 당시 위도를 구한 뒤 복각 곡선을 읽는다.
+steps:
+  - title: 당시 위도
+    body: 극과 지괴가 멀수록 당시 위도는 낮다. 310, 280, 250, 220 Ma의 위도는 75°N, 60°N, 45°N, 30°N이고 현재는 15°N이다. 지괴는 남쪽으로 이동했다(ㄱ 틀림).
+    why: 지리상 북극은 고정되어 있다.
+  - title: 복각 비교
+    body: 220 Ma(30°N)의 복각은 310 Ma(75°N)보다 작다(ㄴ). 곡선에서 30°~45°의 복각 차가 60°~75°의 차보다 크다(ㄷ). 답은 ④이다.
+    why: 저위도일수록 위도 1°에 대한 복각 변화가 크다.
+pitfalls:
+  - 지도의 점을 지괴의 위치로 읽지 않는다. 점은 고지자기극이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ④. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

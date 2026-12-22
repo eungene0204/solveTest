@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4669 ]
+problem:
+  body: 그림은 현재와 A, B, C 시기의 지구의 공전 궤도 이심률, 자전축 경사 방향, 자전축 경사각을 나타낸 것이다. A, B, C에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 원일점에서 지구에 도달하는 태양 복사 에너지양은 B가 C보다 많다. ㄴ. 30°N에서 기온의 연교차가 현재보다 큰 시기는 A와 C이다. ㄷ. 근일점에서 30°S의 평균 기온이 현재보다 높은 시기는 A와 B이다.
+  passage: 2026-sept-sci-earth1-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 기후 변화의 천문학적 요인
+    course2015: 지구과학Ⅰ
+hint: 그림에서 A, B, C가 현재와 어느 축에서 다른지 하나씩 적자.
+firstIdea: A는 경사각, B는 이심률, C는 경사 방향이 현재와 다르다는 점을 확인한 뒤 북반구와 남반구를 나눠 따진다.
+steps:
+  - title: 원일점 거리
+    body: C의 이심률은 현재와 같아 B보다 작다. 따라서 원일점이 B보다 태양에 가까워 받는 에너지가 더 많다(ㄱ 틀림).
+    why: 이심률이 클수록 원일점은 멀어진다.
+  - title: 연교차와 30°S
+    body: 30°N의 연교차는 A(경사각 증가)와 C(경사 방향 반대)에서 커진다(ㄴ). 30°S는 현재 근일점에서 여름이므로 근일점 기온은 A(남중 고도 증가)와 B(거리 감소)에서 높고 C(겨울)에서 낮다(ㄷ). 답은 ⑤이다.
+    why: 현재 근일점일 때 북반구는 겨울이다.
+pitfalls:
+  - C에서는 근일점이 북반구의 여름이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ⑤. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 2건(firstIdea, steps[0].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

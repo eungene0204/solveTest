@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.475 ]
+problem:
+  body: 그림은 외계 행성계에서 식 현상을 일으키는 행성에 의한 중심별의 상대 밝기 변화를 일정한 시간 간격 Δt로 나타낸 것이다(t2에 감소 시작, t3에 0.990으로 일정). 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 중심별의 반지름은 행성의 10배이다. ㄴ. t1→t3 동안 중심별 흡수선의 파장은 점차 길어진다. ㄷ. 중심별의 시선 속도의 크기는 t3+4Δt일 때가 t3+6Δt일 때보다 크다.
+  passage: 2026-sept-sci-earth1-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 식 현상과 시선 속도
+    course2015: 지구과학Ⅰ
+hint: 밝기가 1%만 줄었다면 행성과 별의 반지름비는 얼마인지 먼저 구하자.
+firstIdea: 식이 시작해 완전히 들어갈 때까지의 시간 Δt가 행성 지름만큼의 이동임을 이용해 중앙 시각을 찾는다.
+steps:
+  - title: 반지름비
+    body: 가려진 면적 비가 0.01이므로 별의 반지름은 행성의 10배이다(ㄱ).
+    why: 면적 비는 반지름 비의 제곱이다.
+  - title: 식의 중앙
+    body: 행성은 Δt 동안 지름만큼 가므로 식이 시작(t₂)한 뒤 중앙까지 (10+1)r=5.5 지름, 즉 t₂+5.5Δt=t₃+4.5Δt이다. 이때 중심별의 시선 속도는 0이다.
+    why: 행성이 별 중심과 일직선이면 접선 방향으로만 움직인다.
+  - title: 보기 판정
+    body: 식 직전~중앙에서 중심별은 멀어지며 속도가 줄어 파장은 짧아진다(ㄴ 틀림). 시선 속도 크기는 t₃+4Δt(중앙에서 0.5Δt)가 t₃+6Δt(1.5Δt)보다 작아 ㄷ도 틀렸다. 답은 ①이다.
+    why: 중앙에 가까울수록 시선 속도가 작다.
+pitfalls:
+  - t₃를 식의 중앙으로 착각하지 않는다. t₃는 행성이 별 안으로 다 들어간 때이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ①. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

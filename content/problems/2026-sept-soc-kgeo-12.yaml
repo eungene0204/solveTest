@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-kgeo
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.3478, 0.497, 0.6378 ]
+problem:
+  body: 그래프는 두 지역의 월 평균 기온 차이와 월 강수량 차이를 나타낸 것이다. A, B 지역에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? (단, A, B는 각각 울릉도, 홍천 중 하나임.) <보기> ㄱ. A는 B보다 기온의 연교차가 크다. ㄴ. A는 B보다 여름 강수 집중률이 낮다. ㄷ. B는 A보다 한파 일수가 많다. ㄹ. B는 A보다 겨울 강수량이 많다.
+  passage: 2026-sept-soc-kgeo-12
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 3
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 울릉도와 내륙의 기후 비교
+    course2015: 한국지리
+hint: 기온 차이와 강수량 차이의 부호가 계절에 따라 어떻게 바뀌는지 보자.
+firstIdea: 그래프 값이 ‘A−B’임을 확인하고, 부호가 겨울과 여름에 어떻게 달라지는지로 섬과 내륙을 가려낸다.
+steps:
+  - title: 지역 판별
+    body: 겨울에는 A가 기온도 강수량도 높고, 여름에는 B가 높다. A는 바다의 영향을 받는 다설지 울릉도, B는 내륙의 홍천이다.
+    why: 그래프 값은 A에서 B를 뺀 값이다.
+  - title: 보기 판정
+    body: 울릉도는 강수가 계절에 고르므로 여름 강수 집중률이 낮고(ㄴ), 겨울이 추운 홍천은 한파 일수가 많다(ㄷ). 연교차는 홍천이 크고, 겨울 강수량은 울릉도가 많다. 답은 ③이다.
+    why: 연교차는 내륙이 섬보다 크다.
+pitfalls:
+  - 차이 그래프의 음수를 ‘B가 작다’로 읽지 않는다. 음수는 B가 더 크다는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 한국지리 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(firstIdea)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

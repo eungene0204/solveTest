@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-kgeo
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.641, 0.497, 0.9002 ]
+problem:
+  body: 다음은 한국지리 수업 장면이다. 발표 내용이 옳은 학생만을 있는 대로 고른 것은? [3점]
+  passage: 2026-sept-soc-kgeo-18
+  passageOnly: true
+  choices:
+    - 갑, 을
+    - 갑, 병
+    - 병, 정
+    - 갑, 을, 정
+    - 을, 병, 정
+format: choice
+answer:
+  choice: 1
+  value: 갑, 을
+status: published
+difficulty: hard
+concepts:
+  - label: 농촌의 변화
+    course2015: 한국지리
+hint: 그래프의 단위를 확인하고, ‘총부양비’와 ‘농가당 경지 면적’은 비율 계산으로 판단하자.
+firstIdea: 각 학생의 말을 분자와 분모가 무엇인지 적고 그래프 값으로 확인한다.
+steps:
+  - title: 농가 수와 부양비
+    body: 농가 수는 1980년 약 22(십만 가구)에서 2024년 약 10으로 절반 이하가 되었다(갑). 15~64세 비중이 줄어 2024년의 총부양비는 1990년보다 높다(을).
+    why: 총부양비는 유소년·노년 인구를 청장년 인구로 나눈 값이다.
+  - title: 면적과 겸업
+    body: 경지 면적보다 농가 수가 훨씬 크게 줄어 농가당 경지 면적은 늘었다(병 틀림). 겸업 농가 비율은 1980년 이후 계속 감소한 것이 아니라 늘기도 하고 줄기도 했다(정 틀림). 답은 ①이다.
+    why: 분모가 더 크게 줄면 비율은 커진다.
+pitfalls:
+  - 겸업 농가의 ‘수’ 감소와 ‘비율’ 감소를 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 한국지리 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ①. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

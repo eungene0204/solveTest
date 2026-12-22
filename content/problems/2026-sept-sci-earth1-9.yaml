@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3984 ]
+problem:
+  body: 그림은 어느 수렴형 경계 주변의 음향 측심 자료로, 초음파 왕복 시간(초)이 같은 지점을 이은 것이다. 지점 A, B(8초 부근), C가 서에서 동으로 있고 서쪽에 해산이 있다. 두 판의 이동 방향은 동쪽과 서쪽 중 서로 다른 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 해수에서 초음파의 속력은 1500m/s이다.) [3점] <보기> ㄱ. B 지점의 수심은 5km보다 깊다. ㄴ. A 지점이 속한 판의 이동 방향은 동쪽이다. ㄷ. 판의 밀도는 A 지점이 속한 판이 C 지점이 속한 판보다 작다.
+  passage: 2026-sept-sci-earth1-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 판 경계와 음향 측심
+    course2015: 지구과학Ⅰ
+hint: 왕복 시간의 절반으로 수심을 구하고, 가장 깊은 곳이 어디인지 찾자.
+firstIdea: 등시간선에서 해구의 위치를 정한 뒤 해산의 위치로 위에 놓인 판을 고른다.
+steps:
+  - title: 수심
+    body: B의 왕복 시간 8초이므로 수심은 1500×4=6000m로 5km보다 깊다(ㄱ).
+    why: 수심 = 속력 × 왕복 시간 ÷ 2.
+  - title: 판의 운동
+    body: 가장 깊은 B와 C 사이가 해구이므로 A의 판은 동쪽으로 움직여 만난다(ㄴ). 해산(화산)은 해구의 서쪽에 있으므로 A의 판이 위, C의 판이 아래로 섭입한다. 따라서 A의 판이 밀도가 작다(ㄷ). 답은 ⑤이다.
+    why: 화산섬과 호상 열도는 섭입하는 판이 아니라 해구 건너편의 위에 놓인 판에 생긴다.
+pitfalls:
+  - 화산은 섭입하는 판이 아니라 위에 남는 판에 생긴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅰ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ⑤. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].why)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
