@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-wgeo
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4067 ]
+problem:
+  body: "다음은 세계지리 수업 장면이다. 교사의 질문에 옳게 답한 학생만을 고른 것은? ((가) 생산 상위 5개국: 미국, 브라질, 아르헨티나, 우크라이나, 중국 / (나): 방글라데시, 베트남, 인도, 인도네시아, 중국. (가)·(나)는 밀, 쌀, 옥수수 중 하나. 갑: (가)는 옥수수, (나)는 쌀 / 을: 세계 생산량은 (가)가 (나)보다 많다 / 병: 두 작물의 기원지는 같은 대륙 / 정: (나) 생산량은 베트남이 중국보다 많다)"
+  passage: 2026-june-soc-wgeo-13
+  passageOnly: true
+  choices:
+    - 갑, 을
+    - 갑, 병
+    - 을, 병
+    - 을, 정
+    - 병, 정
+format: choice
+answer:
+  choice: 1
+  value: 갑, 을
+status: published
+difficulty: basic
+concepts:
+  - label: 주요 식량 작물
+    course2015: 세계지리
+hint: 두 목록에 나타난 나라들의 대륙과 기후를 비교해 작물을 정해 보자.
+firstIdea: 생산국 목록으로 작물을 확정한 뒤 학생의 말을 하나씩 판정한다.
+steps:
+  - title: 작물 판별
+    body: 아메리카 국가와 우크라이나가 있는 (가)는 옥수수, 아시아의 몬순 지역 국가가 모인 (나)는 쌀이다(갑 옳음).
+    why: 인도·중국이 함께 있어도 아메리카 국가가 많으면 옥수수이다.
+  - title: 학생 판정
+    body: 세계 생산량은 옥수수가 쌀보다 많다(을 옳음). 옥수수는 아메리카, 쌀은 아시아가 기원지이고, 쌀은 중국이 베트남보다 훨씬 많이 생산한다. 답은 ①이다.
+    why: 쌀의 최대 생산국은 중국·인도이다.
+pitfalls:
+  - 쌀 수출로 유명한 나라가 생산량 1위라고 생각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 세계지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML(.src)을 대조해 크롭 범위, 발문·선택지·정답, 지도·그래프 판독, 사실 관계, 힌트·개념 라벨의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

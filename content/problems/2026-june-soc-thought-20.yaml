@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-thought
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.5696, 0.908, 0.83 ]
+problem:
+  body: "갑, 을은 고대 동양 사상가들이다. 갑의 입장에 비해 을의 입장이 갖는 상대적 특징을 그림의 ㉠~㉤ 중에서 고른 것은? 갑: 차마 어찌하지 못하는 마음을 하는 것에까지 이르게 하는 것이 인이고, 하지 않는 것을 하는 데까지 도달하게 하는 것이 의이다. 을: 스승과 법도에 교화되어 예의를 따르면 군자가 되고, 성정을 방종하게 풀어놓고 예의를 어기면 소인이 된다. 그림: X는 사단의 확충, Y는 교육을 통한 본성 변화, Z는 하늘과 인간의 구분을 중시하는 정도. ㉠은 X 낮음·Y 높음·Z 높음, ㉡은 셋 다 높음, ㉢은 Y만 높음, ㉣은 X와 Y 높음·Z 낮음, ㉤은 셋 다 낮음."
+  passage: 2026-june-soc-thought-20
+  passageOnly: true
+  choices:
+    - ㉠
+    - ㉡
+    - ㉢
+    - ㉣
+    - ㉤
+format: choice
+answer:
+  choice: 1
+  value: ㉠
+status: published
+difficulty: standard
+concepts:
+  - label: 본성과 수양의 비교
+    course2015: 윤리와 사상
+hint: 세 축 하나하나에서 을이 갑보다 높은지 낮은지 따로 판단한 뒤 입체의 점을 찾자.
+firstIdea: 을의 관점을 X, Y, Z 순서로 평가하고, 그림에서 원점과 각 축 방향을 확인해 좌표를 읽는다.
+steps:
+  - title: 사상가 판별
+    body: 갑은 차마 어찌하지 못하는 마음을 말한 맹자, 을은 스승과 예의를 통한 교화를 말한 순자이다.
+    why: 성선과 성악의 대비이다.
+  - title: 축별 비교
+    body: 을은 갑에 비해 사단 확충은 낮고(X 낮음), 본성을 바꾸는 화성기위는 높으며(Y 높음), 천인지분은 높다(Z 높음).
+    why: 순자는 하늘을 도덕과 무관한 자연으로 보았다.
+  - title: 점 찾기
+    body: X가 낮고 Y와 Z가 높은 점은 Y축의 ㉢에서 Z 방향으로 올라간 ㉠이다. 답은 ①이다.
+    why: ㉡은 X까지 높은 점이다.
+pitfalls:
+  - ㉠과 ㉡을 혼동하지 않는다. 두 점은 X 값만 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 윤리와 사상 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트의 정답 노출·함정 서술을 확인. 개념 라벨 수정, 숨은 본문의 그림 ㉣ 좌표와 점 찾기 설명 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

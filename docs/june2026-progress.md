@@ -10,7 +10,7 @@
 
 - [x] 한국사 20 (공개·커밋)
 - [x] 수학 선택 24 (공개·커밋)
-- [ ] 사탐 180: soc-ethics thought kgeo wgeo ~~east~~(완료) whist econ law culture
+- [ ] 사탐 180: soc-ethics thought kgeo wgeo ~~east~~(완료)·ethics·thought·kgeo·wgeo(공개) / 남음: whist econ law culture
 - [ ] 과탐 160: sci-{phys,chem,bio,earth}{1,2}
 - [ ] 직탐 120: voc-life agri ind biz sea human
 - [ ] 제2외국어/한문 270: l2-de fr es zh ja ru ar vi han (l2-ar 좌표 28/30 — 2문항 수동)

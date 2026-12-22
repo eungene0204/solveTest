@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-wgeo
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.4077, 0.908, 0.6606 ]
+problem:
+  body: "그래프는 세 국가의 인구 특성을 나타낸 것이다. (가)～(다)에 대한 설명으로 옳은 것은? (단, (가)～(다)는 각각 독일, 브라질, 앙골라 중 하나임.) (노년 부양비/총부양비: (가) 약 5/90, (나) 약 15/44, (다) 약 36/58)"
+  passage: 2026-june-soc-wgeo-14
+  passageOnly: true
+  choices:
+    - (가)는 북반구에 위치한다.
+    - (나)는 노령화 지수가 100 이하이다.
+    - (가)는 (나)보다 합계 출산율이 낮다.
+    - (나)는 (다)보다 유소년 부양비가 낮다.
+    - (다)는 (가)보다 중위 연령이 낮다.
+format: choice
+answer:
+  choice: 2
+  value: (나)는 노령화 지수가 100 이하이다.
+status: published
+difficulty: standard
+concepts:
+  - label: 국가별 인구 구조
+    course2015: 세계지리
+hint: 총부양비에서 노년 부양비를 뺀 값이 무엇을 뜻하는지 생각해 보자.
+firstIdea: 유소년 부양비를 계산하면 세 나라의 인구 단계가 드러난다.
+steps:
+  - title: 국가 판별
+    body: 유소년 부양비(총부양비-노년 부양비)는 (가) 약 85, (나) 약 29, (다) 약 22이다. (가)는 앙골라, (다)는 독일, (나)는 브라질이다.
+    why: 노년 부양비가 높고 유소년 부양비가 낮으면 선진국이다.
+  - title: 선택지 판정
+    body: (나)의 노령화 지수는 약 15÷29×100≈52로 100 이하이다. 앙골라는 남반구에 있고 합계 출산율이 높으며 중위 연령이 낮고, (나)의 유소년 부양비는 (다)보다 높다. 답은 ②이다.
+    why: 노령화 지수는 노년 인구÷유소년 인구×100이다.
+pitfalls:
+  - 노령화 지수를 노년 부양비와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 세계지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML(.src)을 대조해 크롭 범위, 발문·선택지·정답, 지도·그래프 판독, 사실 관계, 힌트·개념 라벨의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

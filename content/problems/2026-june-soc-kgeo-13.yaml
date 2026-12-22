@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-kgeo
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4455 ]
+problem:
+  body: 대동여지도를 활용하여 새로운 창고의 입지를 선정하고자 할 때, 주어진 <조건>만을 고려하여 지도에 표시된 후보지 A～E 중 가장 적합한 곳을 고른 것은? (단, 지도에 제시된 정보만 고려함.)
+  passage: 2026-june-soc-kgeo-13
+  passageOnly: true
+  choices:
+    - A
+    - B
+    - C
+    - D
+    - E
+format: choice
+answer:
+  choice: 3
+  value: C
+status: published
+difficulty: basic
+concepts:
+  - label: 대동여지도의 읽기와 입지 선정
+    course2015: 한국지리
+hint: 조건 1의 ‘OR’와 조건 2의 ‘AND’를 순서대로 적용해 후보지를 하나씩 지워 보자. 도로의 눈금 한 칸은 10리이다.
+firstIdea: 대동여지도는 도로 위 방점 간격으로 거리를 알 수 있고, 배가 다니는 하천은 쌍선으로 그린다.
+steps:
+  - title: 조건 1 적용
+    body: A~C는 쌍선 하천이나 읍치까지 도로로 10리 이내이다. D와 E는 읍치에서 도로의 첫 방점을 지나 10리보다 멀고, 10리 안에 닿는 쌍선 하천도 없어 빠진다.
+    why: 조건 1은 둘 중 하나만 만족하면 된다.
+  - title: 조건 2 적용
+    body: A는 역참이 가깝지만 쌍선 하천의 북쪽이고, B는 하천 남쪽이지만 10리 안에 역참이 없다. C는 하천 남쪽이면서 가까운 역참까지 도로로 10리 이내이므로 답은 ③이다.
+    why: 조건 2는 두 가지를 모두 만족해야 한다.
+pitfalls:
+  - 직선 거리가 아니라 도로를 따라 방점 수로 거리를 센다. 단선 하천은 수운 가능 하천이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 한국지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설 원고를 보지 않고 문항 크롭 이미지만으로 풀어 3번으로 답을 고정. 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문·선택지·정답, 사실 판단, 힌트·개념 라벨의 정답 노출, 함정 서술을 점검. 대동여지도를 확대해 방점·쌍선 하천·역참을 확인하고 후보지별 탈락 사유를 명시하도록 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

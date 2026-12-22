@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: soc-wgeo
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.4672 ]
+problem:
+  body: "지도의 A～C 지역에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? <보기> ㄱ. A는 연중 얼음으로 덮여있다. ㄴ. B는 A보다 1월의 태양 고도가 높다. ㄷ. B는 C보다 여름 강수 집중률이 높다. ㄹ. C는 B보다 기온의 연교차가 크다. (지도: 북극 중심 투영. A는 알래스카 북쪽 해안, B는 서부 유럽, C는 중국 동부 해안)"
+  passage: 2026-june-soc-wgeo-3
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 위도와 수륙 분포에 따른 기후
+    course2015: 세계지리
+hint: 경선과 위선으로 세 지점의 위도와 대륙 내 위치(서안인지 동안인지)를 읽어 보자.
+firstIdea: 위도는 태양 고도, 대륙의 서안·동안 위치는 강수 계절성과 연교차를 가른다.
+steps:
+  - title: 위치 읽기
+    body: A는 북위 70° 부근의 알래스카 북쪽 해안, B는 본초 자오선 부근의 서부 유럽, C는 동경 120° 부근 중위도의 중국 동부 해안이다.
+    why: 0° 경선이 아래를 향하는 북극 중심 지도이다.
+  - title: 보기 판정
+    body: B는 A보다 저위도라 1월 태양 고도가 높다(ㄴ). 대륙 동안인 C는 서안인 B보다 연교차가 크다(ㄹ). A는 여름에 얼음이 녹는 툰드라 지역이고, 여름 강수 집중률은 계절풍의 영향을 받는 C가 더 높다. 답은 ④이다.
+    why: 서안은 편서풍, 동안은 계절풍의 영향이 크다.
+pitfalls:
+  - 북극해 연안이라고 모두 빙설 기후로 보지 않는다. 여름이 있는 툰드라 지역이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 세계지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 열기 전에 문항 크롭 이미지만 보고 풀어 ④로 고정, 이후 YAML 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML(.src)을 대조해 크롭 범위, 발문·선택지·정답, 지도·그래프 판독, 사실 관계, 힌트·개념 라벨의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
