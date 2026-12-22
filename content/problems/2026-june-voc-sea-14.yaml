@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.6081 ]
+problem:
+  body: "다음 일기에서 형제가 체험한 해양 레저 활동으로 옳은 것은? 일기: 글쓴이는 호흡용 고압 압축 공기통을 착용하고 잠수하였다. 동생은 공기를 채운 바나나 모양의 무동력 고무보트를 타고 모터보트에 견인되어 물 위를 빠르게 달렸다."
+  passage: 2026-june-voc-sea-14
+  passageOnly: true
+  choices:
+    - 글쓴이 스노클 다이빙, 동생 워터 슬래드
+    - 글쓴이 스노클 다이빙, 동생 웨이크 보드
+    - 글쓴이 스쿠버 다이빙, 동생 워터 슬래드
+    - 글쓴이 스쿠버 다이빙, 동생 웨이크 보드
+    - 글쓴이 스쿠버 다이빙, 동생 수상 오토바이
+format: choice
+answer:
+  choice: 3
+  value: 글쓴이 스쿠버 다이빙, 동생 워터 슬래드
+status: published
+difficulty: basic
+concepts:
+  - label: 해양 레저 활동
+    course2015: 수산·해운 산업 기초
+hint: 글쓴이가 착용한 장비와 동생이 탄 기구의 모양·동력을 선택지의 활동들과 견주어 보자.
+firstIdea: 두 사람의 활동을 따로 판정한 뒤 짝을 찾는다.
+steps:
+  - title: 글쓴이의 활동
+    body: 압축 공기통을 메고 잠수했으므로 스쿠버 다이빙이다.
+    why: 스노클 다이빙은 공기통 없이 숨대롱을 쓴다.
+  - title: 동생의 활동
+    body: 무동력 고무보트를 타고 모터보트에 끌려가는 것은 워터 슬래드이다. 답은 ③이다.
+    why: 웨이크 보드는 판을 타고, 수상 오토바이는 자체 동력이 있다.
+pitfalls:
+  - 견인된다는 점만 보고 웨이크 보드를 고르지 않는다. 타는 기구가 판인지 튜브형 보트인지 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "원문 축소 타일(8·9, 16·17번은 공통 자료 지문 포함)과 YAML 대조: 크롭 범위, 발문·선택지, 정답(평가원 정답표 텍스트 층과 일치), 사실·계산, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

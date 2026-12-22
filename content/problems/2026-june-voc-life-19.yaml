@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-life
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.5066, 0.908, 0.6009 ]
+problem:
+  body: "위 [구직급여일액 계산 사례]의 (가), (나)에 해당하는 것으로 옳은 것은? 사례(평균임금은 통상임금보다 크다): A씨의 이직 당시 산정된 (가)는 108,000원, 구직급여일액 상한액은 66,000원, 하한액(A씨의 최저구직급여일액)은 64,192원이며, A씨의 구직급여일액은 (나)이다."
+  passage: 2026-june-voc-life-18
+  questionImage: true
+  choices:
+    - 통상임금 64,192원
+    - 통상임금 64,800원
+    - 평균임금 64,192원
+    - 평균임금 64,800원
+    - 평균임금 66,000원
+format: choice
+answer:
+  choice: 4
+  value: 평균임금 64,800원
+status: published
+difficulty: standard
+concepts:
+  - label: 구직급여 계산
+    course2015: 성공적인 직업생활
+hint: 구직급여의 산정 기초가 되는 임금을 정하고, 계산값이 상한과 하한 사이에 드는지 견주어 보자.
+firstIdea: 기초일액에 지급률을 곱한 뒤 상한액, 하한액과 비교한다.
+steps:
+  - title: 산정 기초
+    body: 구직급여의 기초일액은 원칙적으로 이직 당시 산정된 평균임금이다. 통상임금이 평균임금보다 클 때만 통상임금을 쓰는데, 여기서는 평균임금이 더 크다.
+    why: 문항의 단서가 (가)를 정해 준다.
+  - title: 일액 계산
+    body: $108{,}000 \times 0.6 = 64{,}800$원이며, 64,192원 이상 66,000원 이하이므로 그대로 적용한다. 답은 ④이다.
+    why: 구직급여일액은 기초일액의 60%이다.
+pitfalls:
+  - 계산값을 확인하지 않고 상한액이나 하한액을 바로 적용하지 않는다. 범위를 벗어날 때만 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 성공적인 직업생활 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일·지문 이미지와 YAML·.src를 대조해 크롭 범위, 선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

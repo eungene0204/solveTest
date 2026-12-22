@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-ind
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.6838, 0.908, 0.83 ]
+problem:
+  body: "위 ○○기업 제조 현장 관리 보고서의 공정 분석에서 공정 기호 D 모양(반원형)과 ◇에 해당하는 각 공정의 총 소요 시간(분)으로 옳은 것은? [3점] 자료(분): 1: 저장소로 이동(6)→보관(15). 2: 밀링 머신으로 이동(2)→밀링 가공(10)→지체(6). 3: 연삭기로 이동(2)→연삭 가공(15)→지체(6). 4: 품질부로 이동(10)→보관(15)→품질 검사(20)→수량 검사(5)."
+  passage: 2026-june-voc-ind-19
+  questionImage: true
+  choices:
+    - D 모양 12, ◇ 5
+    - D 모양 12, ◇ 20
+    - D 모양 12, ◇ 30
+    - D 모양 20, ◇ 5
+    - D 모양 20, ◇ 20
+format: choice
+answer:
+  choice: 2
+  value: D 모양 12, ◇ 20
+status: published
+difficulty: standard
+concepts:
+  - label: 공정 분석 기호
+    course2015: 공업 일반
+hint: 공정 분석 기호표에서 두 모양이 뜻하는 공정을 먼저 정하고, 표에서 같은 공정의 시간을 모두 더해 보자.
+firstIdea: 저장·지체, 수량 검사·품질 검사처럼 비슷한 공정은 기호가 다르다. 기호의 뜻부터 확정한다.
+steps:
+  - title: 기호 뜻
+    body: D 모양은 지체(대기), ◇는 품질 검사이다.
+    why: ▽는 저장(보관), □는 수량 검사이다.
+  - title: 시간 합산
+    body: 지체는 순서 2와 3에서 6+6=12분, 품질 검사는 순서 4의 20분이다. 답은 ②이다.
+    why: 같은 공정이 여러 번 나오면 모두 더한다.
+pitfalls:
+  - 보관(저장)을 지체로 세거나 □(수량 검사)와 ◇(품질 검사)를 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일·공통 자료 지문과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

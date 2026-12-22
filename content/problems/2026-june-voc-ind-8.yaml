@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-ind
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4243 ]
+problem:
+  body: "다음 ○○기업 신제품 출시 계획에 대한 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] 자료: 제품은 심박수·체온 실시간 모니터링 스마트링. 티타늄 금속 프레임, IEC 표준 준수에 따른 방수 등급 획득. 한국산업표준(KS)에 규정된 제품의 형상·치수·품질 표준을 적용해 프레임 설계. 해외 진출을 위해 UL 인증 획득 추진. <보기> ㄱ. 프레임 재질은 한국산업표준의 KS D에 분류되어 있다. ㄴ. 해외 시장 진출을 위해 미국 인증 획득을 추진할 계획이다. ㄷ. 프레임 설계에 적용된 표준의 예로 ‘가정용 이동로봇의 성능평가방법’ 표준이 있다. ㄹ. 방수 등급 획득을 위해 준수한 표준은 적용 범위에 따라 분류하면 국가 표준에 해당한다."
+  passage: 2026-june-voc-ind-8
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+    - ㄱ, ㄴ, ㄷ
+    - ㄱ, ㄷ, ㄹ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 산업 표준
+    course2015: 공업 일반
+hint: KS의 분야 기호, 인증 마크의 국가, 표준의 두 가지 분류 기준(내용과 적용 범위)을 자료의 각 항목에 맞춰 보자.
+firstIdea: 한 표준을 ‘무엇을 정했는가’와 ‘어디까지 적용되는가’의 두 기준으로 따로 본다.
+steps:
+  - title: 재질과 인증
+    body: 티타늄은 금속이므로 KS D(금속)에 분류되고, UL은 미국의 안전 인증이다. ㄱ, ㄴ은 참이다.
+    why: KS는 분야별 영문 기호를 쓴다.
+  - title: 내용에 따른 분류
+    body: 프레임 설계에는 형상·치수·품질을 정한 제품 표준을 적용했다. ‘성능평가방법’은 시험·평가 방법을 정한 방법 표준이다. ㄷ은 거짓이다.
+    why: 표준 이름의 끝말이 규정 대상을 알려 준다.
+  - title: 적용 범위에 따른 분류
+    body: IEC는 국제 전기 기술 위원회가 정한 국제 표준이다. ㄹ은 거짓이다. 답은 ①(ㄱ, ㄴ)이다.
+    why: KS는 국가 표준, IEC·ISO는 국제 표준이다.
+pitfalls:
+  - ‘방법’ 표준과 ‘제품’ 표준을 같은 것으로 보지 않는다.
+  - IEC를 한 나라의 표준으로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 풀어 ①를 얻었고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

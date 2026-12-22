@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.4435, 0.497, 0.6732 ]
+problem:
+  body: "다음 인터뷰에 나타난 ○○호를 추진 동력에 따라 분류했을 때 해당하는 선박의 종류로 가장 적절한 것은? 인터뷰: 쇄빙 연구선 ○○호는 3,400kW급 엔진 4대로 생산한 에너지로 5,000kW급 전동기 2대를 가동해 추진 동력을 얻는다. 전진, 정지, 역전 등의 조작성이 뛰어나다."
+  passage: 2026-june-voc-sea-12
+  passageOnly: true
+  choices:
+    - 원자력선
+    - 가스 터빈선
+    - 왕복동 기선
+    - 전기 추진선
+    - 증기 터빈선
+format: choice
+answer:
+  choice: 4
+  value: 전기 추진선
+status: published
+difficulty: basic
+concepts:
+  - label: 선박의 추진 동력
+    course2015: 수산·해운 산업 기초
+hint: 엔진이 만든 에너지가 어떤 장치를 거쳐 추진에 쓰이는지 순서를 따라가 보자.
+firstIdea: 추진기를 직접 돌리는 장치가 무엇인지 확인한다.
+steps:
+  - title: 동력 전달 확인
+    body: 엔진은 전기를 만들고, 그 전기로 전동기를 돌려 추진한다.
+    why: 추진 동력에 따른 분류는 추진기를 돌리는 방식이 기준이다.
+  - title: 종류 판정
+    body: 전동기로 추진하므로 전기 추진선이다. 답은 ④이다.
+    why: 전동기는 회전 방향과 속도를 바꾸기 쉬워 조작성이 좋다.
+pitfalls:
+  - 엔진이 있다는 말만 보고 왕복동 기선이나 터빈선을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "원문 축소 타일(8·9, 16·17번은 공통 자료 지문 포함)과 YAML 대조: 크롭 범위, 발문·선택지, 정답(평가원 정답표 텍스트 층과 일치), 사실·계산, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

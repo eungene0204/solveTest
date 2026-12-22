@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4591 ]
+problem:
+  body: "다음은 농업 기계에 관한 낱말 퍼즐이다. (가)에 들어갈 내용으로 적절한 것은? [3점] 낱말 퍼즐. 가로 열쇠 A: 1점 핀으로 동력 기계에 연결하는 운반용 농작업 기계. 가로 열쇠 B: 날을 회전시켜 경운·쇄토하는 기계로 ‘로터베이터’라고도 한다. 세로 열쇠 A: (가). 세로 열쇠 C: 건초를 압축·성형·포장하는 기계로 ‘헤이○○○’라고도 한다. 격자에는 세로 A의 둘째 글자 ‘랙’, 가로 A의 끝 글자 ‘러’ 등이 제시되어 있다."
+  passage: 2026-june-voc-agri-16
+  passageOnly: true
+  choices:
+    - 수확용 자주식 농작업 기계이다.
+    - 농산물 가공을 위한 농산 가공 기계이다.
+    - 예초한 목초를 뒤집는 축산용 농작업 기계이다.
+    - 농작업 기계에 동력을 제공하는 농업 동력 기계이다.
+    - 분무 노즐을 통해 약액을 살포하는 농작업 기계이다.
+format: choice
+answer:
+  choice: 4
+  value: 농작업 기계에 동력을 제공하는 농업 동력 기계이다.
+status: published
+difficulty: hard
+concepts:
+  - label: 농업 기계
+    course2015: 농업 기초 기술
+hint: 뜻풀이가 분명한 가로 열쇠와 다른 세로 열쇠부터 칸에 채워, 세로 A에 들어갈 말의 글자를 좁혀 보자.
+firstIdea: 가로 A의 첫 글자가 세로 A의 첫 글자이므로 칸의 교차를 이용한다.
+steps:
+  - title: 낱말 채우기
+    body: 가로 A는 트레일러이고, B는 로터리, C는 베일러이다. 세로 A는 ‘트’로 시작하고 둘째 글자가 ‘랙’이므로 트랙터이다.
+    why: 퍼즐에서는 겹치는 칸의 글자가 같아야 한다.
+  - title: 설명 고르기
+    body: 트랙터는 작업기를 연결해 끌거나 구동하는 농업 동력 기계이다. 답은 ④이다.
+    why: 자주식 수확기, 건초를 뒤집는 기계, 분무기는 트랙터 자체의 설명이 아니다.
+pitfalls:
+  - (가)는 기계 이름이 아니라 그 기계의 설명을 고르는 자리이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 풀어 ④(트레일러·로터리·베일러를 채워 세로 A=트랙터)을 얻음. 이후 확인한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위(번호·그림·마지막 선택지), 선택지·정답, 풀이 사실, 힌트 노출, 함정 서술 점검. 퍼즐 격자 교차 글자 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

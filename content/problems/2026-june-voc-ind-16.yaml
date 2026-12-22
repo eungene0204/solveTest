@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-ind
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.6861, 0.908, 0.905 ]
+problem:
+  body: "다음 화재 발생 사례를 분석한 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] 자료: 전자 부품 공장에서 납땜 작업 중 불꽃이 근처에 적재된 마그네슘 분말에 옮겨붙어 화재가 발생했고, 소화전으로 물을 뿌리자 오히려 폭발적으로 번졌다. <보기> ㄱ. 화재 유형의 구분색은 ‘황색’이다. ㄴ. 올바른 소화 방법으로 ‘건조사(마른 모래)로 덮는다.’가 있다. ㄷ. 납땜 작업 장소 근처에 적재되어 있던 것은 연소의 3요소 중 ‘가연물’에 해당한다."
+  passage: 2026-june-voc-ind-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 화재와 소화
+    course2015: 공업 일반
+hint: 불이 붙은 물질의 종류로 화재 등급을 정하고, 등급별 표시색·소화 방법과 견주어 보자.
+firstIdea: 물을 뿌리자 번졌다는 단서는 타는 물질이 물과 반응한다는 뜻이다.
+steps:
+  - title: 화재 분류
+    body: 마그네슘 분말 화재는 금속 화재(D급)이다. 황색은 유류 화재(B급)의 구분색이므로 ㄱ은 거짓이다.
+    why: A급 백색, B급 황색, C급 청색, D급은 무색이다.
+  - title: 소화 방법
+    body: 금속 화재에는 물을 쓰지 않고 건조사로 덮어 산소를 차단한다. ㄴ은 참이다.
+    why: 마그네슘은 물과 반응해 수소를 낸다.
+  - title: 연소 요소
+    body: 불이 옮겨붙어 탄 마그네슘 분말은 가연물이다. ㄷ은 참이다. 답은 ④이다.
+    why: 연소의 3요소는 가연물, 산소 공급원, 점화원이다.
+pitfalls:
+  - 화재 장소가 전자 부품 공장이라고 해서 전기 화재로 보지 않는다. 타는 물질을 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

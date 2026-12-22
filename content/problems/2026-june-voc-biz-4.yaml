@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-biz
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.5633 ]
+problem:
+  body: 다음은 ○○국의 연도별 생산 관련 자료이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, GDP 기준 연도는 2020년이고, 책상과 의자만 생산한다.) [3점] 2020년 실질 GDP 100달러, 책상·의자 개당 2달러. (생산량, 개당 가격) 2021년 책상(25, 2)·의자(30, 2), 2022년 책상(30, 3)·의자(25, 4), 2023년 책상(30, 3)·의자(30, 3). <보기> ㄱ. 2021년 명목 GDP는 2020년의 명목 GDP보다 크다. ㄴ. 2021년 경제 성장률은 2022년의 경제 성장률보다 낮다. ㄷ. 2021년～2023년 중 실질 GDP가 가장 큰 연도는 2023년이다.
+  passage: 2026-june-voc-biz-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 국내 총생산(GDP)
+    course2015: 상업 경제
+hint: 명목 GDP에는 그해 가격을, 실질 GDP에는 기준 연도 가격을 곱한다는 점을 두고 연도별 값을 나란히 구해 보자.
+firstIdea: 기준 연도 가격이 두 상품 모두 2달러이므로 실질 GDP는 연도별 총생산량에 2를 곱해 바로 구할 수 있다.
+steps:
+  - title: 값 구하기
+    body: 실질 GDP는 2020년 100, 2021년 $55\times2=110$, 2022년 $55\times2=110$, 2023년 $60\times2=120$달러이다. 2021년 명목 GDP는 110달러이다.
+    why: 실질 GDP는 가격을 기준 연도에 고정한다.
+  - title: <보기> 판정
+    body: ㄱ. 2020년은 기준 연도라 명목 GDP가 100달러이므로 2021년의 110달러가 더 크다(참). ㄴ. 경제 성장률은 2021년 10%, 2022년 0%이므로 거짓이다. ㄷ. 실질 GDP는 2023년이 120달러로 가장 크다(참). 답은 ③이다.
+    why: 경제 성장률은 실질 GDP의 증가율이다.
+pitfalls:
+  - 2022년의 명목 GDP(190달러)를 보고 성장률이 높다고 판단하지 않는다. 가격 상승분은 성장률에 들어가지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 문항 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

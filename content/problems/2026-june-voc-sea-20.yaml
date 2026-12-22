@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4771, 0.908, 0.83 ]
+problem:
+  body: "다음 기사에 나타난 해상 운송 방식에 대한 설명으로 적절한 것만을 <보기>에서 있는 대로 고른 것은? [3점] 기사: A·B·C 선사가 글로벌 해운 동맹의 공동 운항 서비스 협정을 맺고 미주·유럽·지중해·중동의 정기 노선을 제공하며, 약 360만 TEU 이상의 선복량을 확보한다. 항로와 선박을 공유한다. <보기> ㄱ. 화물 운임표(tariff)를 작성하여 사전에 공시한다. ㄴ. 일정한 항로를 공표된 일정에 따라 반복적으로 운항한다. ㄷ. 곡물, 광물 등 대량의 단일 산적 화물 운송을 주목적으로 한다."
+  passage: 2026-june-voc-sea-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 해상 운송
+    course2015: 수산·해운 산업 기초
+hint: 기사 속 노선과 선복량의 단위를 보고 어떤 운항 형태인지 정한 뒤 보기의 특징과 견주어 보자.
+firstIdea: 해상 운송을 운항 형태에 따라 나누고 기사가 어느 쪽인지 먼저 정한다.
+steps:
+  - title: 방식 판별
+    body: 정해진 노선을 선사들이 공동 운항하고 선복량을 TEU로 나타내므로 컨테이너 정기선 운송이다.
+    why: TEU는 컨테이너 단위이고 해운 동맹은 정기선 선사들의 협력이다.
+  - title: 보기 판정
+    body: 정기선은 운임표를 미리 공시하고 공표된 일정대로 같은 항로를 반복 운항하므로 ㄱ, ㄴ이 맞다. 대량 산적 화물은 부정기선의 대상이다. 답은 ③(ㄱ, ㄴ)이다.
+    why: 부정기선은 화주와의 용선 계약에 따라 운임과 항로가 정해진다.
+pitfalls:
+  - 선복량이 크다는 말을 곡물·광물 같은 산적 화물 운송과 연결하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "원문 축소 타일(8·9, 16·17번은 공통 자료 지문 포함)과 YAML 대조: 크롭 범위, 발문·선택지, 정답(평가원 정답표 텍스트 층과 일치), 사실·계산, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 5
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3911 ]
+problem:
+  body: "다음 게임 상황에서 A군이 완성한 도감에 속한 해양 생물들의 공통점으로 적절한 것만을 <보기>에서 고른 것은? [3점] 상황: A군은 게임에서 가오리와 상어를 잡아 도감을 완성하였다. <보기> ㄱ. 턱이 없다. ㄴ. 허파로 호흡한다. ㄷ. 뼈가 연골로 되어 있다. ㄹ. 체온이 서식 수온에 따라 변화하는 동물이다."
+  passage: 2026-june-voc-sea-5
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 5
+  value: ㄷ, ㄹ
+status: published
+difficulty: basic
+concepts:
+  - label: 해양 생물
+    course2015: 수산·해운 산업 기초
+hint: 도감의 두 생물이 어느 무리에 속하는지 정하고 골격, 턱, 호흡 기관, 체온을 차례로 확인하자.
+firstIdea: 두 생물의 분류를 먼저 정한 뒤 그 무리의 특징과 보기를 비교한다.
+steps:
+  - title: 분류하기
+    body: 가오리와 상어는 연골 어류이다.
+    why: 둘 다 물렁뼈로 된 골격을 가진 어류이다.
+  - title: 특징 판정
+    body: 연골 어류는 턱이 있고 아가미로 호흡한다. 골격이 연골이고 수온에 따라 체온이 변하므로 ㄷ, ㄹ이 맞다. 답은 ⑤이다.
+    why: 턱이 없는 무리는 먹장어·칠성장어 같은 원구류이다.
+pitfalls:
+  - 상어를 덩치와 겉모습 때문에 포유류처럼 생각해 허파 호흡을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "원문 축소 타일(8·9, 16·17번은 공통 자료 지문 포함)과 YAML 대조: 크롭 범위, 발문·선택지, 정답(평가원 정답표 텍스트 층과 일치), 사실·계산, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

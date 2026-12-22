@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-biz
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.5062 ]
+problem:
+  body: "다음은 A, B기업 간 무역 계약 체결 과정이다. 구매 청약서 대비 매매 계약서에 따라 나타날 수 있는 현상으로 적절하지 않은 것은? (단, 가격 조건은 인코텀스 2010에 의하고, 해상 적하 보험은 체결된 것으로 전제한다.) [3점] A기업(우리나라, 구매자)의 청약: 사과 50kg, 품질 FAQ, 가격 FOB 뉴욕항, 결제 T/T, 분쟁 해결 소송. B기업(미국)의 반대 청약: 가격은 부산항 도착 운임·보험료 포함 조건(CIF), 분쟁 해결은 중재. A기업이 모두 수용해 계약함."
+  passage: 2026-june-voc-biz-19
+  passageOnly: true
+  choices:
+    - A기업의 비용 이전 분기점은 변경될 것이다.
+    - 수출 통관 업무를 수행하는 주체는 B기업으로 동일할 것이다.
+    - B기업에서 수출하는 사과의 품질 결정 시기는 선적 시점으로 동일할 것이다.
+    - 해상 적하 보험에서 피보험자는 B기업에서 A기업으로 변경될 것이다.
+    - A, B기업의 분쟁 해결 조건은 제3자 개입에 의한 해결 방법으로 동일할 것이다.
+format: choice
+answer:
+  choice: 4
+  value: 해상 적하 보험에서 피보험자는 B기업에서 A기업으로 변경될 것이다.
+status: published
+difficulty: hard
+concepts:
+  - label: 무역 계약 조건
+    course2015: 상업 경제
+hint: 누가 파는 쪽인지 정하고, 가격 조건이 바뀌면 비용·위험·보험에서 무엇이 달라지고 무엇이 그대로인지 나눠 보자.
+firstIdea: 바뀐 것은 가격 조건과 분쟁 해결 조건뿐이므로 두 가격 조건의 차이를 비교한다.
+steps:
+  - title: 조건 변화
+    body: FOB 뉴욕항에서 CIF 부산항으로 바뀌면 매도인 B가 도착항까지의 운임과 보험료를 부담하지만, 위험은 두 조건 모두 선적 때 이전된다. 수출 통관도 모두 B가 한다.
+    why: C 조건은 비용과 위험의 분기점이 다르다.
+  - title: 보험의 당사자
+    body: FOB에서는 A가 자신을 위해 보험에 들고, CIF에서는 B가 보험에 들지만 보험의 이익은 매수인 A에게 있다. 피보험자가 B에서 A로 바뀐다는 설명은 옳지 않다. 답은 ④이다.
+    why: 바뀌는 것은 보험료를 내는 계약자이다.
+pitfalls:
+  - CIF에서 B가 보험에 든다고 B를 피보험자로 보지 않는다. 보험 계약자와 피보험자를 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "YAML·정답표·작성 원고를 보기 전에 public/passages 축소본만 보고 풀이. ④: CIF에서 B가 보험 계약자여도 피보험자는 A. 이후 대조에서 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 문항 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

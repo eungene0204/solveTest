@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-ind
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.3664, 0.497, 0.6129 ]
+problem:
+  body: "다음 ○○기업 공장 설립 계획서를 통해 알 수 있는 내용으로 적절한 것만을 <보기>에서 있는 대로 고른 것은? 자료: 설립 유형 이전, 생산품 시멘트, 추진 배경은 원료 수급지였던 석회석 광산 폐쇄, 입지 선정 요인은 석회석 매장량이 풍부한 국내 산간 지역. <보기> ㄱ. 생산품은 원료를 높은 온도에서 가공하여 생산된다. ㄴ. 신규 공장의 입지 유형은 적환지 지향형 입지에 해당한다. ㄷ. 생산품은 호프만(Hoffman, W.)의 산업 분류 방식에 따르면 생산재 산업의 생산품에 해당한다."
+  passage: 2026-june-voc-ind-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 공업 입지
+    course2015: 공업 일반
+hint: 생산품의 제조 과정과 용도, 그리고 새 입지를 고른 이유를 각각의 정의와 견주어 보자.
+firstIdea: 입지 유형은 ‘무엇이 가까워서 골랐는가’로, 호프만 분류는 ‘최종 소비재인가 다른 생산에 쓰는가’로 판단한다.
+steps:
+  - title: 제조 방법
+    body: 시멘트는 석회석 등 원료를 고온에서 소성해 만든다. ㄱ은 참이다.
+    why: 요업 제품의 특징이다.
+  - title: 입지 유형
+    body: 석회석 매장량이 풍부한 곳을 골랐으므로 원료 지향형 입지이다. ㄴ은 거짓이다.
+    why: 적환지 지향형은 운송 수단이 바뀌는 항구 같은 곳에 입지한다.
+  - title: 산업 분류
+    body: 시멘트는 건설 등 다른 생산에 쓰이는 생산재이다. ㄷ은 참이다. 답은 ③이다.
+    why: 호프만은 소비재 산업과 생산재(투자재) 산업으로 나눈다.
+pitfalls:
+  - 공장 ‘이전’이라는 말에 끌려 입지 유형을 정하지 않는다. 선정 요인을 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

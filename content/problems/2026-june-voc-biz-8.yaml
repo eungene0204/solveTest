@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-biz
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.69, 0.497, 0.905 ]
+problem:
+  body: "다음 A, B기관의 경제 활동 사례에 나타난 유가 증권이 갖는 공통점으로 적절한 것은? [3점] A기관의 투자 사례: ○○기업이 단기 자금을 조달하려고 자기신용을 바탕으로 발행한 어음을 투자 목적으로 종합 금융 회사를 통해 매입함. B기관의 결제 사례: 컴퓨터 부품을 구매하고 추후 대금 지급을 약정하는 어음을 발행해 결제함."
+  passage: 2026-june-voc-biz-8
+  passageOnly: true
+  choices:
+    - 만기(滿期)가 있다.
+    - 상업 어음에 속한다.
+    - 배서 양도가 불가능하다.
+    - 지급 위탁의 성격을 가진 증권이다.
+    - 지급인의 인수 거절 시 부도가 난다.
+format: choice
+answer:
+  choice: 1
+  value: 만기(滿期)가 있다.
+status: published
+difficulty: standard
+concepts:
+  - label: 유가 증권
+    course2015: 상업 경제
+hint: 두 어음이 각각 왜 발행되었고, 누가 지급하기로 했는지 견주어 보자.
+firstIdea: 발행 목적은 서로 다르므로, 두 증권에 함께 적용되는 성질만 남긴다.
+steps:
+  - title: 어음 판별
+    body: A의 것은 자금 조달용 기업 어음(융통 어음), B의 것은 물품 대금을 위해 발행한 약속 어음(상업 어음)이다.
+    why: 상거래가 있었는지에 따라 융통 어음과 상업 어음이 나뉜다.
+  - title: 공통점 고르기
+    body: 두 어음 모두 약속한 지급일인 만기가 있다. 답은 ①이다.
+    why: A의 어음은 상업 어음이 아니고, 어음은 배서 양도가 가능하며, 지급 위탁과 인수는 환어음의 특징이다.
+pitfalls:
+  - 둘 다 ‘어음’이라는 이유로 상업 어음이라고 묶지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 문항 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

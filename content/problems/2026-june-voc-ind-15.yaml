@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-ind
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.3935, 0.908, 0.6851 ]
+problem:
+  body: "다음 물류 자동화 시스템 구축 사례에 대한 A씨와 생성형 인공 지능과의 대화를 통해 알 수 있는 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? 자료: ○○기업은 플레이백 로봇으로 생산 공정 투입 과정의 원자재·부품 물류를 자동 분류하고, 경로를 스스로 운행하는 차량으로 물류 이동을 자동화하며, FMS로 생산 리드 타임을 줄인다. <보기> ㄱ. 물류 이동 자동화에 활용한 차량은 무인반송차(AGV)이다. ㄴ. FMS를 통해 줄이는 것은 제품 생산 시작 시점부터 종료 시점까지 소요되는 시간이다. ㄷ. 물류의 자동 분류를 위해 사용한 로봇은 작업자가 로봇을 직접 조작하여 작업 순서, 위치, 조건 등의 정보를 학습시켜 저장한 후 필요시 재생할 수 있는 로봇에 해당한다."
+  passage: 2026-june-voc-ind-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 물류 자동화
+    course2015: 공업 일반
+hint: 대화에 나온 로봇·차량·시스템·시간 용어의 뜻을 <보기>의 설명과 하나씩 맞춰 보자.
+firstIdea: <보기>는 용어를 풀어 쓴 정의이므로, 대화에 나온 이름과 정의를 짝짓는다.
+steps:
+  - title: 운반 차량
+    body: 정해진 경로를 스스로 운행하며 운반하는 차량은 AGV이다. ㄱ은 참이다.
+    why: 사람이 운전하지 않는 반송 장비이다.
+  - title: 리드 타임
+    body: 생산 리드 타임은 생산 시작부터 완료까지 걸리는 시간이다. ㄴ은 참이다.
+    why: FMS는 이 시간을 줄인다.
+  - title: 로봇 종류
+    body: 작업을 직접 가르쳐 저장했다가 재생하는 로봇이 플레이백 로봇이다. ㄷ은 참이다. 답은 ⑤이다.
+    why: 수치를 입력해 움직이는 수치 제어 로봇과 구분한다.
+pitfalls:
+  - ‘시간을 줄인다’를 가공 시간만 줄이는 것으로 좁게 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 YAML·.src를 대조해 크롭 범위, 선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

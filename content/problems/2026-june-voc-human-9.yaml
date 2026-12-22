@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-human
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.594 ]
+problem:
+  body: "다음 [실험 결과]를 통해 알 수 있는 아동 A～C의 성역할 발달 특성에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 콜버그의 성역할 발달 단계에 근거한다.) [3점] [자료] 남자 아이 동우의 여장 전 사진으로 1단계 성별, 2단계 어른이 되면 될 성별을 묻고, 3단계로 여장 후 사진의 성별을 묻는다. 결과(1·2·3단계 순): 아동 A 남자, 모르겠어요, 여자. 아동 B 남자, 남자, 남자. 아동 C 남자, 남자, 여자. <보기> ㄱ. 아동 A는 성 안정성을 획득하였다. ㄴ. 아동 B는 성 안정성과 성 항상성을 획득하였다. ㄷ. 아동 C는 성 항상성을 획득하였다."
+  passage: 2026-june-voc-human-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 성역할 발달
+    course2015: 인간 발달
+hint: 2단계 질문은 시간이 지나도, 3단계 질문은 겉모습이 바뀌어도 성별이 같은지 묻는다. 아동별 답을 이 기준에 대어 보자.
+firstIdea: 콜버그는 성 정체성, 성 안정성, 성 항상성의 순서로 획득한다고 보므로 각 질문이 어느 능력을 확인하는지 먼저 정한다.
+steps:
+  - title: 질문의 뜻
+    body: 1단계는 성 정체성, 2단계는 성 안정성, 3단계는 성 항상성을 확인한다.
+    why: 앞 능력이 있어야 다음 능력을 획득한다.
+  - title: 아동별 판정
+    body: A는 2단계를 모르므로 성 정체성만 있다. B는 세 질문 모두 남자라고 답해 안정성과 항상성을 획득했다. C는 안정성은 있으나 옷이 바뀌면 여자라 하므로 항상성이 없다. ㄴ만 맞으므로 답은 ②이다.
+    why: 3단계의 ‘여자예요’는 겉모습에 따라 판단한 것이다.
+pitfalls:
+  - A가 3단계에서 답을 했다는 것과 상관없이 2단계를 통과하지 못하면 안정성은 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 인간 발달 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보기 전에 public/passages 크롭 축소본만 보고 풀어 ② (ㄴ). 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 타일 축소본과 src를 대조해 크롭 범위, 발문·선택지·정답, 사실 판단, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

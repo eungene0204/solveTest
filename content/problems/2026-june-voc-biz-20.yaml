@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-biz
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.5072, 0.908, 0.83 ]
+problem:
+  body: "다음은 경제 통합에 대해 사용자가 AI와 나눈 대화이다. (가)에 들어갈 수 있는 내용으로 적절한 것만을 <보기>에서 고른 것은? (단, 경제 통합 단계는 B. Balassa의 분류에 의한다.) 대화: 2024년 A국은 경제 협정이 없고 B국과 C국은 FTA 발효. 2025년 A국은 공동 시장 협정을 발효한 B, C국과 관세 동맹 협정을 발효함. 2024년과 2025년에 A~C국 간 나타날 수 있는 경제 현상은 (가)이다. <보기> ㄱ. 2024년에 B, C국은 A국에 대해 공동 관세율을 부과 ㄴ. 2025년에 A국은 B, C국과 공동 금융 정책을 수립 ㄷ. 2024년 대비 2025년에 A국은 B, C국과 역내 관세를 철폐 ㄹ. 2024년 대비 2025년에 B국과 C국 간 생산 요소가 자유롭게 이동"
+  passage: 2026-june-voc-biz-20
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 5
+  value: ㄷ, ㄹ
+status: published
+difficulty: standard
+concepts:
+  - label: 경제 통합
+    course2015: 상업 경제
+hint: 2024년과 2025년에 각 나라 사이의 통합 단계를 쌍으로 나눠 적어 보자.
+firstIdea: A국이 낀 관계와 B·C국 사이의 관계는 단계가 다르므로 따로 판정한다.
+steps:
+  - title: 단계 정리
+    body: 2024년 B–C는 자유 무역 협정, A는 무관계이다. 2025년 B–C는 공동 시장, A와 B·C는 관세 동맹이다.
+    why: 상위 단계는 하위 단계의 내용을 포함한다.
+  - title: <보기> 판정
+    body: ㄱ. 공동 관세는 관세 동맹부터여서 거짓. ㄴ. 공동 금융 정책은 경제 동맹부터여서 거짓. ㄷ. A는 B, C와 역내 관세를 없애므로 참. ㄹ. B와 C는 공동 시장이 되어 생산 요소가 자유롭게 이동하므로 참. 답은 ⑤이다.
+    why: 단계별로 새로 더해지는 내용이 판정 기준이다.
+pitfalls:
+  - 2025년의 공동 시장을 A국에까지 적용하지 않는다. A국은 관세 동맹 단계이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 문항 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

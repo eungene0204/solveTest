@@ -12,7 +12,7 @@
 - [x] 수학 선택 24 (공개·커밋)
 - [x] 사탐 180 (동아시아사·생윤·윤사·한지·세지·세계사·경제·정치와 법·사회문화 공개·커밋)
 - [x] 과탐 160 (물·화·생·지 Ⅰ·Ⅱ 공개·커밋)
-- [ ] 직탐 120: voc-life agri ind biz sea human
+- [x] 직탐 120 (6과목 공개·커밋)
 - [ ] 제2외국어/한문 270: l2-de fr es zh ja ru ar vi han (l2-ar 좌표 28/30 — 2문항 수동)
 
 검증: 다른 세션의 미완성 파일 때문에 `bash .cache/june26r/verify-wt.sh <과목…>`로 만든 `.cache/june26r/wt`(HEAD+내 파일)에서 네 검사·overflow를 돌린 뒤, overflow 통과 후 `node publish.mjs <과목…>`(작업 폴더에서, zsh는 과목 목록을 배열 `S=(…)`로).

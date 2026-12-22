@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.6091, 0.908, 0.905 ]
+problem:
+  body: "다음 수업 장면에 나타난 컨테이너 하역 설비 ㉮, ㉯에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] 수업: 트랜스퍼 크레인 방식은 컨테이너 장치장 내에서 ㉮ 트랜스퍼 크레인으로 컨테이너를 이동시키거나 쌓아 올린다. 섀시 방식은 컨테이너를 ㉯ 섀시(chassis) 위에 실은 상태로 에이프런과 장치장 사이를 이동한다. <보기> ㄱ. ㉮는 에이프런에 설치된 레일을 따라 움직인다. ㄴ. ㉯는 이동을 위한 야드 트랙터가 필요하다. ㄷ. ㉮, ㉯는 모두 컨테이너를 3단 이상으로 다단 적재할 수 있다."
+  passage: 2026-june-voc-sea-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 컨테이너 하역
+    course2015: 수산·해운 산업 기초
+hint: 두 설비가 터미널의 어느 구역에서 일하고 스스로 움직이거나 쌓을 수 있는지 각각 확인하자.
+firstIdea: 보기마다 ㉮와 ㉯를 따로 검토한다.
+steps:
+  - title: ㉮ 확인
+    body: 트랜스퍼 크레인은 장치장에서 일한다. 에이프런의 레일을 따라 움직이는 것은 안벽의 컨테이너(갠트리) 크레인이므로 ㄱ은 틀리다.
+    why: 에이프런은 안벽에 접한 하역 공간이다.
+  - title: ㉯ 확인
+    body: 섀시는 동력이 없는 받침 차대라 야드 트랙터가 끌어야 하므로 ㄴ은 맞다. 컨테이너를 실은 채 두므로 다단으로 쌓지 못해 ㄷ은 틀리다. 답은 ②(ㄴ)이다.
+    why: 섀시 방식은 넓은 장치장이 필요한 대신 재취급이 적다.
+pitfalls:
+  - ㄷ은 ㉮에만 해당한다. ‘모두’라는 말이 있으면 두 설비를 각각 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "YAML·정답 자료를 보지 않고 public/passages 축소본만으로 풀이: 에이프런 레일은 갠트리 크레인, 섀시는 야드 트랙터 필요·다단 적재 불가 → ②. 이후 정답표와 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "원문 축소 타일(8·9, 16·17번은 공통 자료 지문 포함)과 YAML 대조: 크롭 범위, 발문·선택지, 정답(평가원 정답표 텍스트 층과 일치), 사실·계산, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

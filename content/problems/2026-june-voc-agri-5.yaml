@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.661, 0.908, 0.905 ]
+problem:
+  body: "다음 홍보지에서 알 수 있는 작물에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] 홍보지: 칠갑산의 매운맛. 비타민 A와 비타민 C를 함유하고 캡사이신이 많으며, 매운맛과 감칠맛을 지닌 ‘신청향’ 품종을 청정 재배한다. <보기> ㄱ. 저온성 작물에 해당한다. ㄴ. 중일성 작물에 해당한다. ㄷ. 포복형 작물에 해당한다."
+  passage: 2026-june-voc-agri-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 원예 작물의 특성
+    course2015: 농업 기초 기술
+hint: 홍보지의 성분과 맛으로 작물을 정한 뒤 생육 온도, 일장 반응, 자라는 모양을 각각 확인해 보자.
+firstIdea: 캡사이신이 작물을 특정하는 단서이므로 여기서 출발한다.
+steps:
+  - title: 작물 판별
+    body: 캡사이신이 많고 매운맛을 지닌 작물은 고추이다.
+    why: 캡사이신은 고추의 매운맛 성분이다.
+  - title: 보기 판정
+    body: 고추는 고온성 작물이고, 일장의 영향을 크게 받지 않는 중일성 작물이며, 줄기가 곧게 서는 직립형이다. ㄴ만 옳으므로 답은 ②이다.
+    why: 포복형은 줄기가 땅을 기며 자라는 형태이다.
+pitfalls:
+  - 비타민이 많고 감기 예방에 좋다는 설명을 저온성의 근거로 삼지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 풀어 ②(고추: ㄴ)을 얻음. 이후 확인한 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위(번호·그림·마지막 선택지), 선택지·정답, 풀이 사실, 힌트 노출, 함정 서술 점검. 고추의 고온성·중일성·직립형 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

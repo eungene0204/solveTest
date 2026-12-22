@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-biz
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.7885, 0.908, 0.905 ]
+problem:
+  body: 위 A기업이 필요한 자금을 조달하기 위해 선택할 수 있는 자금 조달 방안으로 적절한 것은? A기업은 경영 전략 수행에 필요한 자금을 당사 주식이 거래되는 KOSDAQ 시장을 통해 조달하기로 함.
+  passage: 2026-june-voc-biz-10
+  questionImage: true
+  choices:
+    - 보유 중인 자사주를 장내 매도한다.
+    - 주주에게 현금 대신 주식을 배당한다.
+    - 제3자 배정으로 주식을 유상 증자한다.
+    - 투자자를 대상으로 수익 증권을 발행한다.
+    - 기업 공개(IPO)를 실행하여 투자자를 모집한다.
+format: choice
+answer:
+  choice: 1
+  value: 보유 중인 자사주를 장내 매도한다.
+status: published
+difficulty: hard
+concepts:
+  - label: 자금 조달
+    course2015: 상업 경제
+hint: 지문에서 자금을 어느 시장을 통해 조달하기로 했는지 확인하고, 각 방안이 그 조건에 맞는지 따져 보자.
+firstIdea: 돈이 들어오는지만이 아니라, 이미 상장한 기업이 정해진 시장을 통해 할 수 있는 일인지를 함께 본다.
+steps:
+  - title: 조건 확인
+    body: A기업의 주식은 이미 KOSDAQ에서 거래되며, 이 시장을 통해 자금을 조달하려 한다.
+    why: 조달 경로가 지문에 정해져 있다.
+  - title: 선택지 판정
+    body: 보유한 자사주를 장내에서 팔면 시장을 통해 현금이 들어온다. 답은 ①이다.
+    why: 주식 배당은 현금이 들어오지 않고, 제3자 배정은 시장이 아닌 특정인에게 발행하며, 수익 증권은 집합 투자 업자 등이 발행하고, 기업 공개는 비상장 기업이 하는 일이다.
+pitfalls:
+  - 유상 증자라는 말만 보고 고르지 않는다. 제3자 배정은 KOSDAQ 시장을 거치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "YAML·정답표·작성 원고를 보기 전에 public/passages 축소본만 보고 풀이. ①: KOSDAQ 시장을 통한 조달이므로 자사주 장내 매도. 이후 대조에서 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 문항 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

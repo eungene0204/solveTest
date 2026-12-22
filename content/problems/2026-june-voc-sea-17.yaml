@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.5349, 0.497, 0.6488 ]
+problem:
+  body: "[16~17] 조사 보고서의 설치 형식 (가): 트러스(truss)형 구조물의 다리가 해저면 아래까지 이어져 있고, 구조물 위에 해상 풍력 발전기가 있다. 17. 위 조사 보고서에서 (가)에 들어갈 해양 플랜트의 설치 형식으로 옳은 것은?"
+  passage: 2026-june-voc-sea-16
+  questionImage: true
+  choices:
+    - 중력식
+    - 반잠수식
+    - 인장각식
+    - 파일 고정식
+    - 바지․선박형
+format: choice
+answer:
+  choice: 4
+  value: 파일 고정식
+status: published
+difficulty: standard
+concepts:
+  - label: 해양 플랜트
+    course2015: 수산·해운 산업 기초
+hint: 그림에서 구조물의 아랫부분이 해저면과 어떻게 이어져 있는지 살펴보자.
+firstIdea: 구조물이 물에 떠 있는지, 바닥에 고정되어 있는지부터 가른 뒤 고정 방법을 본다.
+steps:
+  - title: 고정 여부
+    body: 트러스형 다리가 해저면에 닿아 그 속까지 박혀 있으므로 바닥에 고정된 형식이다.
+    why: 부유식이라면 구조물이 해저에서 떨어져 떠 있어야 한다.
+  - title: 형식 판정
+    body: 말뚝(파일)을 해저에 박아 고정하므로 파일 고정식이다. 답은 ④이다.
+    why: 중력식은 큰 자체 무게로 바닥에 얹고, 인장각식은 긴장시킨 줄로 부유체를 잡는다.
+pitfalls:
+  - 해저에 닿아 있다는 점만 보고 중력식을 고르지 않는다. 말뚝을 박았는지, 무게로 얹었는지 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "원문 축소 타일(8·9, 16·17번은 공통 자료 지문 포함)과 YAML 대조: 크롭 범위, 발문·선택지, 정답(평가원 정답표 텍스트 층과 일치), 사실·계산, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

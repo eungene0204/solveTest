@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.4601, 0.497, 0.6556 ]
+problem:
+  body: "다음 사례에서 농장주 A씨가 사육하는 가축의 품종으로 옳은 것은? 사례: 농장주 A씨는 원유를 생산한다. 사육하는 가축은 영국이 원산지이고 원유의 유지율이 5.0% 이상으로 높으며, 원유 대부분을 버터를 가공하는 유가공업체에 납품한다."
+  passage: 2026-june-voc-agri-17
+  passageOnly: true
+  choices:
+    - 건지
+    - 한우
+    - 브라만
+    - 헤리퍼드
+    - 애버딘 앵거스
+format: choice
+answer:
+  choice: 1
+  value: 건지
+status: published
+difficulty: standard
+concepts:
+  - label: 가축의 품종
+    course2015: 농업 기초 기술
+hint: 원산지와 유지율, 원유의 쓰임을 선택지 품종의 용도와 견주어 보자.
+firstIdea: 원유 생산, 원산지, 유지율, 가공 용도 조건을 선택지에 차례로 적용한다.
+steps:
+  - title: 용도 분류
+    body: 원유를 생산하는 젖소여야 한다. 한우·브라만·헤리퍼드·애버딘 앵거스는 고기를 얻는 품종이다.
+    why: 사육 목적이 품종을 가른다.
+  - title: 특징 확인
+    body: 건지종은 영국 해협의 건지섬이 원산지이고 유지율이 높아 버터 가공에 알맞다. 답은 ①이다.
+    why: 유지방이 많은 원유가 버터 원료로 유리하다.
+pitfalls:
+  - 영국 원산이라는 점만 보고 헤리퍼드나 애버딘 앵거스를 고르지 않는다. 둘은 육우이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위(번호·그림·마지막 선택지), 선택지·정답, 풀이 사실, 힌트 노출, 함정 서술 점검. 건지종 원산지·용도 확인. 개념 라벨이 정답(젖소)을 드러내 "가축의 품종"으로 수정, 원산지 표현 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

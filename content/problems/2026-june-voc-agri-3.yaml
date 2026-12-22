@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.4716 ]
+problem:
+  body: "다음 대화에서 (가)에 들어갈 가축 질병에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? [3점] 대화: 강아지 정기 예방 접종에서 수의사가 오늘은 (가)에 대한 예방 접종을 해야겠다고 말한다. 이 질병에 걸리면 동공이 확장되고 공격적인 성향이 나타나며, 어두운 곳으로 숨고 물을 무서워한다. <보기> ㄱ. 병원체는 진균이다. ㄴ. 항생제로 치료한다. ㄷ. 인수 공통 감염병이다. ㄹ. 제2종 가축 전염병이다."
+  passage: 2026-june-voc-agri-3
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 5
+  value: ㄷ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 가축 질병 관리
+    course2015: 농업 기초 기술
+hint: 증상을 근거로 질병을 정한 뒤 병원체의 종류, 치료 방법, 전염 범위, 법정 분류를 하나씩 확인해 보자.
+firstIdea: 접종 대상 동물과 증상을 함께 보고 질병을 특정한 다음 <보기>를 따진다.
+steps:
+  - title: 질병 판별
+    body: 개에게 예방 접종을 하고, 동공 확장·공격성·물을 무서워하는 증상이 나타나는 질병은 광견병이다.
+    why: 물을 무서워하는 증상 때문에 공수병이라고도 한다.
+  - title: 보기 판정
+    body: 광견병의 병원체는 바이러스라 항생제로 치료하지 못한다. 사람에게도 옮는 인수 공통 감염병이며 제2종 가축 전염병이다. ㄷ, ㄹ이 옳으므로 답은 ⑤이다.
+    why: 항생제는 세균에 작용하고 바이러스에는 효과가 없다.
+pitfalls:
+  - 감염병이라고 해서 항생제로 치료한다고 생각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 풀어 ⑤(광견병: ㄷ, ㄹ)을 얻음. 이후 확인한 정답과 일치."
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위(번호·그림·마지막 선택지), 선택지·정답, 풀이 사실, 힌트 노출, 함정 서술 점검. 광견병이 바이러스성·인수 공통·제2종 가축 전염병임을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

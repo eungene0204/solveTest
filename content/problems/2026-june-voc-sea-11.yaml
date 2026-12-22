@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 11
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4425 ]
+problem:
+  body: "다음 사례에서 (가)에 들어갈 선박에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] 사례: VLCC급인 (가)가 항구에서 화물을 양하하고 출항한다. 화물은 땅속에서 뽑아낸 후 정제하지 않은 흑갈색의 점성 있는 액체 혼합물로, 탄화수소가 주성분이다. 유출에 대비해 선박 주변에 오일펜스를 설치한다. <보기> ㄱ. 화물 선적 전 화물창을 불활성 상태로 유지한다. ㄴ. 화물 선적 후 래싱(lashing) 용구로 화물을 고정시킨다. ㄷ. 화물창의 형태에 따라 모스 방식과 멤브레인 방식으로 구분된다."
+  passage: 2026-june-voc-sea-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 선박의 종류
+    course2015: 수산·해운 산업 기초
+hint: 사례의 화물이 무엇이고 어떤 위험이 있는지 정한 뒤, 보기의 조치가 어떤 화물에 필요한지 견주어 보자.
+firstIdea: 화물의 성질로 선박 종류를 먼저 확정한다.
+steps:
+  - title: 선박 판별
+    body: 정제하지 않은 흑갈색 액체 화물을 싣는 VLCC급 선박 (가)는 원유 운반선(유조선)이다.
+    why: VLCC는 초대형 원유 운반선을 뜻한다.
+  - title: 보기 판정
+    body: 원유는 인화성 증기가 생겨 화물창을 불활성 가스로 채우므로 ㄱ은 맞다. 래싱은 컨테이너·차량 같은 화물의 고정, 모스·멤브레인 방식은 액화 가스 운반선의 화물창 구분이다. 답은 ①(ㄱ)이다.
+    why: 액체 산적 화물은 화물창에 그대로 실어 따로 묶지 않는다.
+pitfalls:
+  - 액체 화물이라는 점만 보고 LNG 운반선의 화물창 방식을 적용하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "원문 축소 타일(8·9, 16·17번은 공통 자료 지문 포함)과 YAML 대조: 크롭 범위, 발문·선택지, 정답(평가원 정답표 텍스트 층과 일치), 사실·계산, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
