@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.2974 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Em chào cô ạ. B: Chào em. Em \\_\\_\\_\\_? A: Cảm ơn cô. Em khoẻ ạ."
+  passage: 2026-sept-l2-vi-10
+  passageOnly: true
+  choices:
+    - gặp ai
+    - làm nghề gì
+    - có khoẻ không
+    - đến trường bằng gì
+    - thường dậy sớm không
+format: choice
+answer:
+  choice: 3
+  value: có khoẻ không
+status: published
+difficulty: basic
+concepts:
+  - label: 인사 대화
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 선생님, 안녕하세요.
+
+  B: 안녕. 너 \_\_\_\_?
+
+  A: 감사합니다, 선생님. 저는 건강해요.
+hint: 빈칸 다음에 A가 감사 인사를 하고 무엇에 대해 대답하는지 보자.
+firstIdea: 질문을 모를 때는 뒤의 대답에서 무엇을 물었는지 거꾸로 찾는다.
+steps:
+  - title: 대답 확인
+    body: A는 ‘고맙습니다. 저는 건강해요’라고 대답한다.
+    why: khoẻ는 ‘건강하다’이다.
+  - title: 답 고르기
+    body: 건강을 묻는 có khoẻ không이 알맞다. 답은 ③이다.
+    why: 만남, 직업, 등교 수단, 기상 습관을 묻는 말에는 ‘건강해요’로 답하지 않는다.
+pitfalls:
+  - thường dậy sớm không도 không으로 끝나는 질문이지만 대답의 내용과 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

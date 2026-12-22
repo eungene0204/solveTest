@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4142 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? 그림: 식당. 종업원: Anh chị \\_\\_\\_\\_ ạ? 손님: Cho chúng tôi 1 đĩa cơm hải sản và 1 đĩa tôm nướng. <보기> a. dùng gì b. gọi món gì c. nấu món gì d. ăn cơm với ai"
+  passage: 2026-sept-l2-vi-22
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: standard
+concepts:
+  - label: 식당 주문
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 손님, \_\_\_\_?
+
+  B: 저희에게 해산물 밥 한 접시와 새우구이 한 접시 주세요.
+hint: 말하는 사람이 누구이고 손님의 대답이 무엇인지 보고, 보기마다 주어가 Anh chị일 때의 뜻을 새겨 보자.
+firstIdea: 종업원이 손님에게 묻는 말이므로 손님이 하는 행동을 가리키는 표현을 모두 고른다.
+steps:
+  - title: 대답 확인
+    body: 손님은 해산물 밥과 새우구이를 주문한다.
+    why: Cho chúng tôi는 ‘저희에게 ~ 주세요’이다.
+  - title: 보기 확인
+    body: dùng gì는 ‘무엇을 드시겠어요’, gọi món gì는 ‘무슨 요리를 주문하시겠어요’이다.
+    why: dùng은 ‘먹다’의 높임 표현으로도 쓴다.
+  - title: 답 고르기
+    body: c는 요리를 만드는 것을, d는 함께 먹는 사람을 묻는다. 따라서 a, b, 답은 ①이다.
+    why: 대답과 맞지 않는 보기는 지운다.
+pitfalls:
+  - dùng을 ‘사용하다’로만 알면 a를 빠뜨리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치. 해설의 '해산물 볶음밥'을 '해산물 밥'으로 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

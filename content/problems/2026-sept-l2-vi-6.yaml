@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.351 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Hôm nay, trông con vui thế! B: Vâng. Vì ở trường con \\_\\_\\_\\_, mẹ ạ."
+  passage: 2026-sept-l2-vi-6
+  passageOnly: true
+  choices:
+    - cô khen được đã
+    - đã cô khen được
+    - đã được cô khen
+    - khen đã cô được
+    - khen được đã cô
+format: choice
+answer:
+  choice: 3
+  value: đã được cô khen
+status: published
+difficulty: standard
+concepts:
+  - label: 어순
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 오늘 너 정말 즐거워 보이는구나!
+
+  B: 네. 학교에서 제가 \_\_\_\_거든요, 엄마.
+hint: 시제를 나타내는 말, 혜택을 받는 뜻의 말, 행위자, 동사가 각각 어느 자리에 오는지 순서를 세워 보자.
+firstIdea: 주어 con이 좋은 일을 겪는 쪽이므로 피동 구문의 틀에 맞춰 배열한다.
+steps:
+  - title: 구문 틀
+    body: 좋은 일을 당하는 피동은 ‘주어 + được + 행위자 + 동사’로 쓴다.
+    why: 나쁜 일이면 được 대신 bị를 쓴다.
+  - title: 답 고르기
+    body: 과거를 나타내는 đã는 được 앞에 오므로 con đã được cô khen이 된다. 답은 ③이다.
+    why: ‘학교에서 선생님께 칭찬받았다’는 뜻이다.
+pitfalls:
+  - 동사 khen을 앞에 두거나 đã를 뒤에 두기 쉽다. đã는 서술어 앞, 행위자는 được과 동사 사이에 둔다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

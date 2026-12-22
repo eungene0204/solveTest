@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.092, 0.7516, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 진료실. A: Em thấy trong người thế nào? B: Em \\_\\_\\_\\_ ạ. A: Để tôi khám cho nhé."
+  passage: 2026-sept-l2-vi-21
+  passageOnly: true
+  choices:
+    - bị mất tiền
+    - đi khám rồi
+    - bị cảnh sát bắt
+    - thấy uống thuốc rồi
+    - thấy sốt cao và đau họng
+format: choice
+answer:
+  choice: 5
+  value: thấy sốt cao và đau họng
+status: published
+difficulty: basic
+concepts:
+  - label: 병원 대화
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 몸 상태가 어때요?
+
+  B: 저는 \_\_\_\_.
+
+  A: 진찰해 드릴게요.
+hint: 의사가 무엇을 묻고, 대답을 들은 뒤 무엇을 하려는지 함께 보자.
+firstIdea: trong người thế nào는 몸 상태를 묻는 말이므로 상태를 설명하는 말이 와야 한다.
+steps:
+  - title: 상황 파악
+    body: 의사가 몸이 어떤지 묻고, 진찰해 주겠다고 한다.
+    why: khám은 ‘진찰하다’이다.
+  - title: 답 고르기
+    body: thấy sốt cao và đau họng(고열이 나고 목이 아파요)이 알맞다. 답은 ⑤이다.
+    why: 돈을 잃음, 경찰에 잡힘은 증상이 아니고, 이미 진찰받았거나 약을 먹었다는 말은 몸 상태의 대답이 아니다.
+pitfalls:
+  - ‘thấy uống thuốc rồi’는 thấy가 있어 그럴듯해 보이지만 몸 상태를 말하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

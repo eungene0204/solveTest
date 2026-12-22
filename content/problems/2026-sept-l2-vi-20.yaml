@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.6083, 0.497, 0.7506 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Từ nhà anh đến trường \\_\\_\\_\\_? B: Không, rất gần. Anh đi bộ cũng được. A: Thích nhỉ."
+  passage: 2026-sept-l2-vi-20
+  passageOnly: true
+  choices:
+    - đi với ai
+    - có xa không
+    - lúc mấy giờ
+    - có siêu thị không
+    - đi bộ được không
+format: choice
+answer:
+  choice: 2
+  value: có xa không
+status: published
+difficulty: standard
+concepts:
+  - label: 거리 묻기
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 형(오빠) 집에서 학교까지 \_\_\_\_?
+
+  B: 아니, 아주 가까워. 걸어가도 돼.
+
+  A: 좋겠네요.
+hint: B가 Không 뒤에 덧붙인 말이 무엇을 부정하는 것인지 따져 보자.
+firstIdea: 대답이 Không, rất gần이므로 ‘không’으로 끝나는 질문 중 거리에 관한 것을 찾는다.
+steps:
+  - title: 대답 확인
+    body: ‘아니, 아주 가까워. 걸어가도 돼’라고 한다.
+    why: gần은 ‘가깝다’이다.
+  - title: 답 고르기
+    body: 그 반대 개념인 ‘머냐’를 묻는 có xa không이 알맞다. 답은 ②이다.
+    why: ‘Từ A đến B’는 두 곳 사이의 거리를 말할 때 쓴다.
+pitfalls:
+  - đi bộ được không(걸어갈 수 있어?)이라면 Không은 ‘못 걸어간다’가 되어 뒤의 말과 어긋난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

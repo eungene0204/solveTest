@@ -1,0 +1,69 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.7852, 0.908, 0.905 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. Mình chẳng biết cô Lan đã lập gia đình hay chưa. b. Ở Việt Nam, không phải nơi nào cũng nóng cả năm đâu. c. Mọi người hay hỏi chị tôi có là giáo viên tiếng Việt không. d. Tất cả chúng tôi cũng đều muốn đi xem phim hài để vui.
+  passage: 2026-sept-l2-vi-9
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: hard
+concepts:
+  - label: 문장 표현의 정확성
+    course2015: 베트남어Ⅰ
+translation: |-
+  a. 나는 란 선생님이 결혼했는지 안 했는지 전혀 몰라.
+
+  b. 베트남에서 모든 곳이 일 년 내내 더운 것은 아니야.
+
+  c. 사람들은 우리 언니(누나)가 베트남어 선생님인지 자주 물어.
+
+  d. 우리 모두 재미있게 코미디 영화를 보러 가고 싶어.
+hint: 완료 여부를 묻는 틀, 부분 부정, là가 있는 의문문, 목적·기분을 덧붙이는 말을 문장마다 하나씩 점검해 보자.
+firstIdea: 네 문장이 각각 다른 문법 틀을 쓰므로 틀의 모양이 온전한지를 하나씩 확인한다.
+steps:
+  - title: a와 b
+    body: a의 ‘đã ~ hay chưa’는 ‘~했는지 아직 안 했는지’, b의 ‘không phải ~ nào cũng’은 ‘모든 ~가 다 …한 것은 아니다’라는 바른 표현이다.
+    why: a는 간접 의문, b는 부분 부정이다.
+  - title: c
+    body: là가 서술어인 문장은 ‘có phải là ~ không’으로 물어야 한다. ‘có là’는 어색하다.
+    why: 명사 서술어의 의문문에는 phải가 필요하다.
+  - title: d
+    body: ‘재미 삼아 코미디 영화를 본다’는 보통 ‘xem phim hài cho vui’라고 한다. 이 문항은 ‘để vui’를 어색한 표현으로 보므로 옳은 것은 a, b, 답은 ①이다.
+    why: cho vui는 ‘재미 삼아, 즐기려고’라는 뜻으로 굳어 쓰는 말이다.
+pitfalls:
+  - để도 목적을 나타내지만, ‘재미 삼아’라고 덧붙일 때는 cho vui가 자연스럽다. 명사 앞의 là를 có ~ không으로 바로 감싸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·keys·.src·data·해석을 보기 전에 문항 크롭(축소본)만 보고 풂. a·b를 옳은 문장으로 판단해 ①. c는 명사 서술어에 phải가 빠진 것으로 판단, d의 ‘để vui’는 확신이 낮았으나 a·b가 옳아 ①로 확정됨. keys.json과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: "문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치. 오답 d 설명의 단정(‘để vui’는 어색)을 문항의 판정 기준으로 완화. 웹 확인: vi.wiktionary 'cho' 전치사 뜻(목적·도달 정도), 사전류의 'cho vui' 용례는 확인했으나 'để vui'를 틀렸다고 명시한 자료는 찾지 못함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

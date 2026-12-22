@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3675, 0.497, 0.4759 ]
+problem:
+  body: "밑줄 친 낱말과 동일한 모음 배열을 가진 것은? A: مَاذَا بِكَ؟ B: أَنَا ⟪تَعْبَانُ⟫."
+  passage: 2026-sept-l2-ar-2
+  passageOnly: true
+  choices:
+    - بَحْرٌ
+    - دَفْتَرٌ
+    - لَطِيفٌ
+    - عَطْشَانُ
+    - وَاجِبَةٌ
+format: choice
+answer:
+  choice: 4
+  value: عَطْشَانُ
+status: published
+difficulty: basic
+concepts:
+  - label: 모음 부호와 음절
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너 어디 안 좋니?
+
+  B: 나 ⟪피곤해⟫.
+hint: 밑줄 친 낱말의 모음 부호를 앞에서부터 차례로 적어 보자. 긴 모음과 수쿤의 자리, 마지막 격 모음까지 선택지와 견주어야 한다.
+firstIdea: 같은 모음 배열이란 자음이 달라도 모음과 수쿤, 장모음이 놓이는 순서가 같다는 뜻이다.
+steps:
+  - title: 밑줄 친 낱말 분석
+    body: تَعْبَانُ은 파트하, 수쿤, 파트하+알리프(장모음), 담마의 순서이다.
+    why: 끝이 탄윈이 아니라 담마 하나라는 점도 배열의 일부이다.
+  - title: 선택지 견주기
+    body: عَطْشَانُ(목마른)은 파트하, 수쿤, 장모음 ‘아’, 담마로 같다. 답은 ④이다.
+    why: 나머지는 장모음의 위치나 종류가 다르거나 끝이 탄윈이다.
+pitfalls:
+  - 첫 음절(파트하+수쿤)만 닮은 بَحْرٌ, دَفْتَرٌ를 고르지 않도록 장모음과 끝소리까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 아랍어Ⅰ 문항 크롭(긴 변 1200px 축소본)과 숨은 본문·선택지·발문을 눈으로 대조해 범위·자모·모음 부호를 확인하고, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 문법·사실 설명을 점검. 정답 풀이 일치. 독립 재풀이 아님(정답을 본 상태의 풀이 검수). 함정의 음절 비교 서술 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.5549, 0.908, 0.704 ]
+problem:
+  body: "대화의 내용으로 보아 B가 Đà Nẵng에 갈 날짜는? A: Hôm nay là ngày 25 tháng 9. Khi nào anh đi Đà Nẵng? B: Ngày mai. Anh đã đặt vé rồi."
+  passage: 2026-sept-l2-vi-16
+  passageOnly: true
+  choices:
+    - 9월 25일
+    - 9월 26일
+    - 9월 27일
+    - 9월 28일
+    - 9월 29일
+format: choice
+answer:
+  choice: 2
+  value: 9월 26일
+status: published
+difficulty: basic
+concepts:
+  - label: 날짜 말하기
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 오늘은 9월 25일이야. 언제 다낭에 가요?
+
+  B: 내일. 표는 이미 예매했어.
+hint: 대화에 나온 오늘 날짜와 B가 말한 때를 이어서 계산해 보자.
+firstIdea: 날짜가 직접 나오지 않으므로 오늘을 기준으로 B의 표현을 옮긴다.
+steps:
+  - title: 기준 날짜
+    body: 오늘은 9월 25일이다.
+    why: ngày 25 tháng 9는 ‘9월 25일’이다.
+  - title: 답 고르기
+    body: Ngày mai는 ‘내일’이므로 9월 26일, 답은 ②이다.
+    why: hôm nay(오늘)와 구별한다.
+pitfalls:
+  - A의 말에 나온 25일을 그대로 고르지 않는다. B는 내일 간다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치. 빠진 해석을 추가.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

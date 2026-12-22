@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.5853, 0.497, 0.7843 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것은? A: Alô! Tuấn đấy à? Lan đây. B: Tôi không phải là Tuấn. Chị đã gọi nhầm số rồi. A: Thế à? Xin lỗi anh."
+  passage: 2026-sept-l2-vi-12
+  passageOnly: true
+  choices:
+    - B là Tuấn.
+    - B là bạn của Lan.
+    - A đã gọi nhầm số.
+    - A muốn mua điện thoại.
+    - A và B làm cùng công ti.
+format: choice
+answer:
+  choice: 3
+  value: A đã gọi nhầm số.
+status: published
+difficulty: basic
+concepts:
+  - label: 전화 대화
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 여보세요! 뚜언이니? 나 란이야.
+
+  B: 저는 뚜언이 아니에요. 전화를 잘못 거셨어요.
+
+  A: 그래요? 죄송해요.
+hint: 전화를 건 사람과 받은 사람을 먼저 나누고, 부정문과 ‘실수’를 가리키는 말이 누구에 관한 것인지 확인해 보자.
+firstIdea: A가 자신을 Lan이라고 밝혔으므로 A가 건 사람이다. B의 말로 상황을 판단한다.
+steps:
+  - title: 대화 읽기
+    body: B는 자신이 뚜언이 아니라며 전화를 잘못 걸었다고 말한다.
+    why: gọi nhầm số는 ‘번호를 잘못 걸다’이다.
+  - title: 답 고르기
+    body: 번호를 잘못 건 사람은 A이므로 답은 ③이다.
+    why: B는 뚜언이 아니고, 친구 관계·구매·직장은 나오지 않는다.
+pitfalls:
+  - B의 말에 있는 Chị는 상대인 A를 부르는 말이다. 누가 잘못 걸었는지 뒤바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 타일과 숨은 본문·선택지(성조 부호 포함)를 대조하고 PDF 텍스트 층 낱말 대조를 함께 함. 해설·힌트·첫 발상·개념 라벨·해석의 정답 노출과 어휘·문법 설명을 점검. 정답이 keys.json과 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
