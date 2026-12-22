@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3239, 0.497, 0.488 ]
+problem:
+  body: 밑줄 친 부분과 발음이 같은 것만을 <보기>에서 고른 것은? Сегодня ⟪я⟫сная погода. <보기> a. Мой д⟪я⟫дя хорошо поёт. b. Мы гул⟪я⟫ем в Летнем саду. c. Там стоит пам⟪я⟫тник Пушкину. d. Отпуск начинается первого ⟪я⟫нваря.
+  passage: 2026-sept-l2-ru-2
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: standard
+concepts:
+  - label: 모음 я의 발음
+    course2015: 러시아어Ⅰ
+translation: |-
+  오늘은 날씨가 맑다.
+
+  a. 우리 삼촌은 노래를 잘해.
+
+  b. 우리는 여름 정원에서 산책한다.
+
+  c. 저기에 푸시킨 동상이 서 있다.
+
+  d. 휴가는 1월 1일에 시작된다.
+hint: 밑줄 친 я가 든 낱말마다 강세가 어디에 있는지 먼저 표시하고, 제시문의 낱말과 견주어 보자.
+firstIdea: я는 강세가 있으면 [а] 소리가 또렷하고, 강세가 없으면 약해져 [и]에 가깝게 난다. 강세 위치부터 확인한다.
+steps:
+  - title: 제시문
+    body: я́сная는 첫 음절의 я에 강세가 있어 [йа]로 또렷하게 난다.
+    why: 강세 있는 모음은 약화되지 않는다.
+  - title: 보기의 강세
+    body: дя́дя의 첫 я와 гуля́ем의 я에는 강세가 있다. па́мятник의 я와 января́의 첫 я에는 강세가 없다.
+    why: 강세 없는 я는 [и]에 가깝게 약화된다.
+  - title: 답 고르기
+    body: 모음이 [а]로 나는 것은 a, b이다. 답은 ①이다.
+    why: c, d는 약화된 소리이다.
+pitfalls:
+  - января의 첫 글자 я를 철자만 보고 [йа]로 읽기 쉽다. 강세는 마지막 음절에 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답을 대조하고 힌트·첫 발상·개념 라벨·해석의 정답 노출, 풀이·문법·발음 서술을 점검. 발음 표기 [я](йа)를 [йа]로 수정, 강세 위치 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

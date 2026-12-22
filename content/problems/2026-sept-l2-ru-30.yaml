@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6805, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 쓰임이 옳은 것만을 고른 것은? Я приехал в Самару (a)⟪в сентябре⟫. Это прекрасное время года: ранней (b)⟪осени⟫ ещё тепло, много солнечных (c)⟪дней⟫, деревья стоят в жёлтых и красных (d)⟪цветов⟫."
+  passage: 2026-sept-l2-ru-30
+  passageOnly: true
+  choices:
+    - (a), (b)
+    - (a), (c)
+    - (b), (c)
+    - (b), (d)
+    - (c), (d)
+format: choice
+answer:
+  choice: 2
+  value: (a), (c)
+status: published
+difficulty: hard
+concepts:
+  - label: 격과 시간 표현
+    course2015: 러시아어Ⅰ
+translation: 나는 9월에 사마라에 왔다. 연중 아름다운 때이다. 이른 가을에는 아직 따뜻하고 맑은 날이 많으며 나무들은 노랗고 붉은 색으로 서 있다.
+hint: 밑줄마다 앞의 전치사나 수량어, 문장 안에서의 구실을 보고 어떤 격이 필요한지 확인하자.
+firstIdea: 월 이름, 계절 표현, много 뒤, 전치사 в의 격을 각각 따로 판단한다.
+steps:
+  - title: (a), (b)
+    body: ‘9월에’는 в сентябре(전치격)이다. ‘이른 가을에’는 조격 ранней осенью로 써야 하는데 осени로 되어 있다.
+    why: 계절의 때는 조격으로 나타낸다.
+  - title: (c), (d)
+    body: много 뒤에는 복수 생격 дней가 맞다. ‘노랗고 붉은 색 속에(색으로 물들어)’는 в + 전치격 цветах여야 한다.
+    why: 생격 цветов는 틀렸다.
+  - title: 답 고르기
+    body: 옳은 것은 (a), (c)이므로 답은 ②이다.
+    why: (b), (d)는 격이 틀렸다.
+pitfalls:
+  - 형용사 ранней가 여성 생격·조격 등 여러 격에서 같은 모양이라 осени를 그대로 지나치기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·작성 파일을 보지 않고 public/passages 크롭 축소본만으로 재풀이. 답 ②((a) в сентябре, (c) дней가 옳음), 이후 정답표와 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답을 대조하고 힌트·첫 발상·개념 라벨·해석의 정답 노출, 풀이·문법·발음 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

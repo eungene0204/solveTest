@@ -4581,6 +4581,17 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=166edb6345e1a48d64cb8e9c452e0c36',
     rights: UNCHECKED,
   },
+  {
+    year: 2026,
+    kind: 'sept',
+    subject: 'l2-ru',
+    part: 'elective',
+    count: 30,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=9652ccfdcb261b0f35b68a02219c7665',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=166edb6345e1a48d64cb8e9c452e0c36',
+    rights: UNCHECKED,
+  },
 ];
 
 export const firstNumber = (e: { first?: number }) => e.first ?? 1;
