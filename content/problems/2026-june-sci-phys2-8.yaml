@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.5281, 0.497, 0.905 ]
+problem:
+  body: "다음은 단진자에 대한 실험이다. [실험 과정] (가) 그림과 같이 진자의 길이 $L$이 $L_0$이 되도록 추를 실에 연결하여 스탠드에 매단다. (나) 실이 연직 방향과 충분히 작은 각 $\\theta_0$을 이루도록 추를 당겼다 가만히 놓은 후, 추가 10번 왕복하는 데 걸린 시간을 측정하여 진자의 주기를 구한다. (다) (가)에서 $L$이 $2L_0$이 되도록 바꾸고 (나)를 반복한다. [실험 결과] (나): 길이 $L_0$, 10번 왕복 시간 $t_1$, 주기 $T_1$. (다): 길이 $2L_0$, 10번 왕복 시간 $t_2$, 주기 $T_2$. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. $T_1=\\dfrac{t_1}{10}$이다. ㄴ. $T_1>T_2$이다. ㄷ. 추의 최대 속력은 (나)에서가 (다)에서보다 크다."
+  passage: 2026-june-sci-phys2-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 단진자
+    course2015: 물리학Ⅱ
+hint: 주기와 최대 속력이 진자의 길이에 따라 각각 어떻게 변하는지 따로 견줘 보자.
+firstIdea: 주기는 $T=2\pi\sqrt{L/g}$, 최대 속력은 내려오는 높이 $L(1-\cos\theta_0)$에서 정해진다.
+steps:
+  - title: 주기
+    body: 10번 왕복 시간이 $t_1$이므로 $T_1=\dfrac{t_1}{10}$이고 ㄱ은 옳다. 주기는 $\sqrt{L}$에 비례하므로 $T_1<T_2$이고 ㄴ은 틀렸다.
+    why: 진폭 각이 작으면 주기는 길이와 중력 가속도로만 정해진다.
+  - title: 최대 속력
+    body: $\dfrac{1}{2}mv^2=mgL(1-\cos\theta_0)$에서 같은 각이면 $L$이 클수록 속력이 크다. (다)에서가 더 크므로 ㄷ은 틀렸다. 답은 ①이다.
+    why: 길이가 길면 같은 각에서 놓아도 추가 더 많이 내려온다.
+pitfalls:
+  - 주기가 길어진다고 최대 속력이 작아지는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

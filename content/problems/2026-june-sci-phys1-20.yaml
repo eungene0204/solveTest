@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4209, 0.908, 0.83 ]
+problem:
+  body: 그림과 같이 높이가 $h_1$인 평면에서 질량이 각각 $3m$, $2m$인 물체 A, B로 용수철 P를 원래 길이에서 $d$만큼 압축시킨 후 가만히 놓는다. A는 마찰 구간 Ⅰ을 지나 수평면에서 용수철 Q를 원래 길이에서 최대 $d$만큼 압축시킨다. B는 P와 분리된 직후의 속력이 $v_0$이고 마찰 구간 Ⅱ를 지나 높이가 $h_2$인 평면에서 $v_0$의 속력으로 운동한다. Ⅰ, Ⅱ를 한 번 지날 때 각각 손실되는 A, B의 역학적 에너지는 P와 분리된 직후 A의 운동 에너지와 같고, P와 Q의 용수철 상수는 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 물체는 동일 연직면상에서 운동하고, 용수철의 질량과 물체의 크기, 공기 저항, 마찰 구간 외의 모든 마찰은 무시한다.) <보기> ㄱ. P와 분리된 직후, A의 속력은 $\frac23v_0$이다. ㄴ. 용수철 상수는 $\frac{10mv_0^2}{d^2}$이다. ㄷ. $\frac{h_2}{h_1}=\frac13$이다.
+  passage: 2026-june-sci-phys1-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 역학적 에너지와 운동량 보존
+    course2015: 물리학Ⅰ
+hint: 분리 직후의 두 속력 관계를 먼저 정하고, A와 B가 각각 지나간 경로에서 에너지의 처음과 끝을 견줘 보자.
+firstIdea: 용수철이 두 물체를 밀어낼 때 운동량이 보존되고, 이후에는 마찰 구간에서 잃는 에너지만 빼서 에너지를 잇는다.
+steps:
+  - title: 분리 직후
+    body: $3mv_A=2mv_0$에서 $v_A=\frac23v_0$이다. ㄱ은 옳다.
+    why: 처음 운동량이 0이다.
+  - title: 용수철 상수
+    body: $\frac12kd^2=\frac12(3m)v_A^2+\frac12(2m)v_0^2=\frac23mv_0^2+mv_0^2=\frac53mv_0^2$이므로 $k=\frac{10mv_0^2}{3d^2}$이다. ㄴ은 틀렸다.
+    why: P의 탄성 에너지가 두 물체의 운동 에너지가 된다.
+  - title: A의 경로
+    body: A는 $\frac23mv_0^2$의 운동 에너지로 출발해 같은 양을 마찰로 잃는다. 따라서 Q를 압축한 에너지는 $3mgh_1=\frac12kd^2=\frac53mv_0^2$, $gh_1=\frac59v_0^2$이다.
+    why: P와 Q의 상수와 압축 길이가 같다.
+  - title: B의 경로
+    body: $mv_0^2+2mg(h_1-h_2)-\frac23mv_0^2=mv_0^2$에서 $g(h_1-h_2)=\frac13v_0^2$, $gh_2=\frac29v_0^2$이다. $\frac{h_2}{h_1}=\frac25$이므로 ㄷ은 틀렸다. 답은 ①이다.
+    why: B도 마찰에서 $\frac23mv_0^2$을 잃는다.
+pitfalls:
+  - 마찰 구간에서 잃는 에너지는 A의 분리 직후 운동 에너지이며, B의 운동 에너지가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·해설을 보기 전에 public/passages 축소본만 보고 풀어 ①. vA=2v0/3, k=10mv0²/(3d²), h2/h1=2/5로 ㄱ만 옳음. 이후 정답표와 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

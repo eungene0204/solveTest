@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4832, 0.497, 0.7251 ]
+problem:
+  body: "그림은 핵반응 Ⅰ, Ⅱ에 대해 학생 A, B, C가 대화하는 모습을 나타낸 것이다. 칠판: 핵반응 Ⅰ은 우라늄과 같은 무거운 원자핵이 가벼운 원자핵으로 쪼개지는 과정에서 에너지를 방출하고, 핵반응 Ⅱ는 수소와 같은 가벼운 원자핵들이 결합하여 무거운 원자핵을 생성하는 과정에서 에너지를 방출한다. 학생 A: Ⅰ은 핵분열 반응이야. 학생 B: Ⅱ는 핵반응 과정에서 증가한 질량에 해당하는 에너지를 방출해. 학생 C: Ⅱ는 태양 내부처럼 매우 높은 온도에서 일어나. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은? [3점]"
+  passage: 2026-june-sci-phys1-2
+  passageOnly: true
+  choices:
+    - A
+    - C
+    - A, B
+    - A, C
+    - B, C
+format: choice
+answer:
+  choice: 4
+  value: A, C
+status: published
+difficulty: basic
+concepts:
+  - label: 핵반응
+    course2015: 물리학Ⅰ
+hint: 원자핵이 나뉘는지 합쳐지는지, 그리고 에너지가 나올 때 전체 질량이 어떻게 변하는지 살펴보자.
+firstIdea: 칠판의 두 설명으로 반응의 종류를 정하고, 질량과 에너지의 관계로 각 학생의 말을 판단한다.
+steps:
+  - title: 반응의 종류
+    body: Ⅰ은 무거운 원자핵이 쪼개지므로 핵분열, Ⅱ는 가벼운 원자핵이 결합하므로 핵융합이다. A의 말은 옳다.
+    why: 원자핵이 나뉘는지 합쳐지는지가 구분 기준이다.
+  - title: 질량 변화
+    body: 핵반응에서 방출되는 에너지는 감소한 질량(질량 결손)에 해당한다. 증가한 질량이라고 한 B의 말은 틀렸다.
+    why: $E=\Delta mc^2$에 따라 질량이 줄어든 만큼 에너지가 나온다.
+  - title: 반응 조건
+    body: 핵융합은 태양 내부처럼 온도가 매우 높아야 일어나므로 C의 말은 옳다. 답은 ④이다.
+    why: 원자핵 사이의 전기적 반발력을 이기려면 큰 운동 에너지가 필요하다.
+pitfalls:
+  - 에너지를 방출하는 핵반응은 핵융합이든 핵분열이든 반응 후 질량의 합이 줄어든다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

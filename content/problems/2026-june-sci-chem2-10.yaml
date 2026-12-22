@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.5857, 0.908, 0.905 ]
+problem:
+  body: 다음은 2A(g)⇄B(g)+C(g) 반응과 평형 상수 K에 대한 자료이다. T₁ K에서 강철 용기에 A(g) n mol을 넣어 도달한 평형 상태 Ⅰ과, Ⅰ에서 온도를 T₂ K로 낮춰 도달한 평형 상태 Ⅱ가 있다. Ⅰ은 온도 T₁, 전체 압력 P₁ atm, A의 몰 분율 2/5이고, Ⅱ는 온도 T₂, 전체 압력 P₂ atm, A의 몰 분율 1/4이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ΔH>0이다. ㄴ. P₁>P₂이다. ㄷ. T₁ K에서의 K/T₂ K에서의 K는 1/4이다.
+  passage: 2026-june-sci-chem2-10
+  passageOnly: true
+  choices:
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 평형 상수와 온도
+    course2015: 화학Ⅱ
+hint: 반응 전후의 기체 양이 어떻게 되는지 확인하고, B와 C의 몰 분율을 정해 두 상태의 K를 구해 보자.
+firstIdea: 반응식 양쪽의 기체 계수 합이 같아 $K$를 몰 분율만으로 나타낼 수 있고, 전체 양도 일정하다.
+steps:
+  - title: 평형 상수 계산
+    body: B와 C의 몰 분율은 같다. Ⅰ은 각각 $\frac{3}{10}$, Ⅱ는 각각 $\frac38$이다. 따라서 $K_1 = \frac{9}{16}$, $K_2 = \frac{9}{4}$이다.
+    why: 부피와 전체 양이 약분되어 몰 분율 식이 된다.
+  - title: 반응열 부호
+    body: 온도를 낮췄더니 $K$가 커졌으므로 정반응은 발열, $\Delta H<0$이다. ㄱ은 틀리다.
+    why: 발열 반응의 $K$는 온도가 낮을수록 크다.
+  - title: 압력과 K의 비
+    body: 전체 양과 부피가 같고 온도만 낮아졌으므로 $P_2 < P_1$이다. $\frac{K_1}{K_2} = \frac{9/16}{9/4} = \frac14$이다. ㄴ, ㄷ은 옳다.
+    why: $PV=nRT$에서 $n$, $V$가 같으면 $P$는 $T$에 비례한다.
+pitfalls:
+  - A의 몰 분율만 빼고 남은 값을 B와 C에 똑같이 반씩 나누어야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

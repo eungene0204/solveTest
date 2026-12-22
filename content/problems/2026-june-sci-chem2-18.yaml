@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.572, 0.497, 0.905 ]
+problem:
+  body: 다음은 CH₃COOH의 이온화 반응식과 25℃에서의 이온화 상수 Ka=1.8×10⁻⁵이다. (가)는 2 M CH₃COOH(aq) 100 mL와 1 M NaOH(aq) 100 mL를 혼합한 용액이고, (나)는 x M HCl(aq) 100 mL와 y M NaOH(aq) 100 mL를 혼합한 용액이다. (가)에서 [H₃O⁺]=1.8×10⁻⁵ M이고, pH는 (가)와 (나)가 같다. 온도는 25℃로 일정하고 혼합 수용액의 부피는 혼합 전 부피의 합과 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. (가)에서 CH₃COOH(aq)과 CH₃COO⁻(aq)의 몰 농도가 같다. ㄴ. x−y=2Ka이다. ㄷ. 1 M NaOH(aq) 1 mL를 (가)와 (나)에 각각 넣었을 때 pH 변화는 (가)가 (나)보다 작다.
+  passage: 2026-june-sci-chem2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 산·염기 평형
+    course2015: 화학Ⅱ
+hint: (가)는 중화 후 무엇이 얼마나 남는지, (나)는 남는 강산의 농도가 얼마인지 각각 구해 보자.
+firstIdea: 두 용액의 pH가 같더라도 용액 속에 남아 있는 화학종까지 같은지는 따로 확인한다.
+steps:
+  - title: (가)의 조성
+    body: $\mathrm{CH_3COOH}$ 0.2 mol 중 0.1 mol이 중화되어 산과 짝염기가 0.1 mol씩 남는다. 두 농도는 같다. ㄱ은 옳다.
+    why: 넣은 $\mathrm{OH^-}$만큼 짝염기가 생긴다.
+  - title: (나)의 농도
+    body: 남은 $\mathrm{H_3O^+}$ 농도는 $\frac{x-y}{2}$이고 이것이 $K_a$와 같다. 따라서 $x-y=2K_a$이다. ㄴ은 옳다.
+    why: 부피가 200 mL가 되어 농도가 절반이 된다.
+  - title: 완충 작용 비교
+    body: (가)는 약산과 짝염기가 함께 있는 완충 용액이라 염기를 넣어도 pH가 거의 변하지 않는다. (나)는 완충 작용이 없어 크게 변한다. ㄷ은 옳다. 따라서 ㄱ, ㄴ, ㄷ 모두 옳다.
+    why: 짝산·짝염기 쌍이 첨가한 $\mathrm{OH^-}$를 소모한다.
+pitfalls:
+  - pH가 같다고 완충 능력까지 같다고 보면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 개념 라벨(완충 용액)과 첫 발상이 ㄷ의 판단을 드러내어 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

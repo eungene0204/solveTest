@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3041, 0.497, 0.6004 ]
+problem:
+  body: 그림 (가)는 두 개의 피스톤으로 분리된 실린더에 왼쪽부터 A(g) 2.7 L(w₁ g), B(g) 1.3 L(w₂ g), A(g) 1 L가 들어 있고 고정 장치 Ⅰ, Ⅱ로 피스톤이 고정된 상태이다. (나)는 고정 장치를 모두 제거하고 충분한 시간이 흐른 후로, 왼쪽부터 A(g) 2 L, B(g) 1 L, A(g) 2 L이다. 분자량은 B가 A의 2배이다. 온도는 일정하고 피스톤의 마찰은 무시한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. w₁=w₂이다. ㄴ. (가)에서 B(g)의 압력/(나)에서 B(g)의 압력은 13/10이다. ㄷ. (가)에서 고정 장치 Ⅰ만 제거하면 B(g)의 부피는 1.3 L보다 작아진다.
+  passage: 2026-june-sci-chem2-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 기체의 압력과 부피 관계
+    course2015: 화학Ⅱ
+hint: 모든 칸의 압력이 같아지는 상태에서 각 칸의 양(mol)을 정한 뒤, 그 값을 처음 부피에 대입해 보자.
+firstIdea: 피스톤이 자유로운 (나)에서는 압력이 같으므로 부피비가 곧 몰비이다. 칸을 넘어 기체가 섞이지 않아 이 몰비는 (가)에서도 같다.
+steps:
+  - title: 몰비와 질량
+    body: (나)의 압력을 $P$라 하면 세 칸의 양의 비는 2:1:2이다. A의 분자량을 $M$, B를 $2M$이라 하면 왼쪽 A의 질량은 $2\times M$, B의 질량은 $1\times 2M$에 비례하므로 서로 같다. ㄱ은 옳다.
+    why: 온도와 압력이 같으면 부피는 양에 비례한다.
+  - title: B의 압력 비교
+    body: B의 양은 그대로이고 부피는 (가) 1.3 L, (나) 1 L이다. 압력비 (가)/(나)는 $\frac{1}{1.3} = \frac{10}{13}$이다. ㄴ은 틀리다.
+    why: 보일 법칙에서 압력은 부피에 반비례한다.
+  - title: 고정 장치 Ⅰ만 제거
+    body: 왼쪽 A와 B의 총 부피 4 L는 그대로이고, 양의 비 2:1로 나뉜다. B의 부피는 $\frac43$ L로 1.3 L보다 크다. ㄷ은 틀리다. 옳은 것은 ㄱ뿐이다.
+    why: 평형에서 두 칸의 압력이 같아지므로 부피는 몰비로 나뉜다.
+pitfalls:
+  - (나)의 부피비를 질량비로 착각하면 분자량 2배를 빠뜨린다.
+  - 고정 장치 하나만 없애면 전체 5 L가 아니라 두 칸의 4 L만 다시 나뉜다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 다시 풀어 ①(ㄱ)을 얻었고, 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 질량 비교 문장 표현을 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

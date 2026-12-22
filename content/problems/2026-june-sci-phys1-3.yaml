@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.7261, 0.497, 0.905 ]
+problem:
+  body: "그림은 직선상에서 운동하는 물체의 위치를 시간에 따라 나타낸 것이다. 그래프: 위치는 0초에 0, 약 1.5초에 최댓값 4 m, 3초에 -2 m, 약 3.7초에 최솟값 -4 m, 5초에 6 m이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 0～5초 동안 물체의 이동 거리는 6 m이다. ㄴ. 1～5초 동안 물체의 운동 방향은 2번 바뀐다. ㄷ. 3～5초 동안 물체의 평균 속도의 크기는 4 m/s이다."
+  passage: 2026-june-sci-phys1-3
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 위치-시간 그래프
+    course2015: 물리학Ⅰ
+hint: 그래프에서 위치가 증가하다 감소하거나, 감소하다 증가하는 곳을 찾고, 이동 거리와 변위를 구별해 보자.
+firstIdea: 위치-시간 그래프의 기울기는 속도이므로 기울기 부호가 바뀌는 점에서 운동 방향이 바뀐다.
+steps:
+  - title: 이동 거리
+    body: 0초에서 5초까지 위치는 $0 \to 4 \to -4 \to 6\,\text{m}$로 변한다. 이동 거리는 $4+8+10=22\,\text{m}$이므로 ㄱ은 틀렸다. $6\,\text{m}$는 변위의 크기이다.
+    why: 이동 거리는 방향이 바뀔 때마다 구간을 나누어 더한다.
+  - title: 운동 방향
+    body: 1초에서 5초 사이에 그래프의 극댓값과 극솟값이 하나씩 있으므로 운동 방향이 2번 바뀐다. ㄴ은 옳다.
+    why: 극값에서 기울기의 부호가 바뀐다.
+  - title: 평균 속도
+    body: 3초일 때 위치는 $-2\,\text{m}$, 5초일 때는 $6\,\text{m}$이다. 평균 속도의 크기는 $\frac{6-(-2)}{2}=4\,\text{m/s}$이므로 ㄷ은 옳다. 답은 ④이다.
+    why: 평균 속도는 변위를 걸린 시간으로 나눈 값이다.
+pitfalls:
+  - 처음 위치와 나중 위치의 차이만으로 이동 거리를 구하면 방향이 바뀐 구간이 빠진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

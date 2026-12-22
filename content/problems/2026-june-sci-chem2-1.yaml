@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2106, 0.497, 0.3816 ]
+problem:
+  body: "다음은 삼투 현상에 대한 학생들의 대화이다. 학생 A: 농도가 묽은 용액의 용매 분자가 반투막을 통해 농도가 진한 용액 쪽으로 이동하는 현상을 삼투 현상이라고 해. 학생 B: 반트호프 법칙에 따르면 용액의 삼투압은 절대 온도에 비례해. 학생 C: 소금을 뿌려 놓은 배추에서 수분이 빠져나오는 것은 삼투 현상으로 설명할 수 있어. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  passage: 2026-june-sci-chem2-1
+  passageOnly: true
+  choices:
+    - A
+    - C
+    - A, B
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 5
+  value: A, B, C
+status: published
+difficulty: basic
+concepts:
+  - label: 삼투 현상
+    course2015: 화학Ⅱ
+hint: 세 말을 각각 삼투의 정의, 삼투압 식 $\Pi = CRT$, 생활 속 사례로 나누어 하나씩 맞춰 보자.
+firstIdea: 삼투에서 무엇이 어느 쪽으로 움직이는지부터 정하면 정의와 사례를 같은 기준으로 판단할 수 있다.
+steps:
+  - title: 정의 확인
+    body: 반투막은 용매 분자는 통과시키고 큰 용질 입자는 통과시키지 않는다. 그래서 용매가 묽은 쪽에서 진한 쪽으로 이동한다. 학생 A의 말은 옳다.
+    why: 농도 차를 줄이는 방향으로 용매만 이동한다.
+  - title: 반트호프 법칙 확인
+    body: 묽은 용액의 삼투압은 $\Pi = CRT$이다. 몰 농도가 일정하면 삼투압은 절대 온도 $T$에 비례한다. 학생 B의 말은 옳다.
+    why: 식에서 $T$는 섭씨 온도가 아니라 절대 온도이다.
+  - title: 사례 확인
+    body: 소금을 뿌리면 배추 겉의 농도가 세포 안보다 진해진다. 세포 안의 물이 세포막을 통해 밖으로 나오므로 학생 C의 말도 옳다.
+    why: 세포막이 반투막 구실을 한다.
+pitfalls:
+  - 삼투에서 이동하는 것은 용질이 아니라 용매이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.4566, 0.908, 0.6906 ]
+problem:
+  body: "표는 원자 W～Z의 이온화 에너지 자료이다. W～Z는 Li, Be, B, Na을 순서 없이 나타낸 것이다. 제1, 제2 이온화 에너지(kJ/mol)는 W: 496, 4560, X: 520, 7300, Y: 801, $a$, Z: 899, $b$이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. W는 Na이다. ㄴ. $a>b$이다. ㄷ. $\\dfrac{\\text{제3 이온화 에너지}}{\\text{제2 이온화 에너지}}$는 Y가 가장 크다."
+  passage: 2026-june-sci-chem1-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 원소의 주기적 성질
+    course2015: 화학Ⅰ
+hint: 제2 이온화 에너지가 제1 이온화 에너지에 견줘 급격히 커지는 원자와, 제1 이온화 에너지의 크기 순서를 함께 살펴보자.
+firstIdea: 원자가 전자가 1개인 원자는 두 번째 전자를 떼기가 매우 어렵다. W와 X의 값이 그 경우이고, Y와 Z는 2주기의 순서 예외로 구분한다.
+steps:
+  - title: 원자 정하기
+    body: $E_2$가 급증하는 W, X는 Li, Na이며 $E_1$이 작은 W가 Na, X가 Li이다. $E_1$은 Be>B이므로 Y는 B, Z는 Be이다.
+    why: Be는 2s가 가득 차 B보다 $E_1$이 크다.
+  - title: a, b 비교
+    body: B의 두 번째 전자는 $2s^2$에서, Be의 두 번째 전자는 $2s^1$에서 떨어지며 B⁺의 핵전하가 더 크므로 $a>b$이다. ㄱ, ㄴ은 옳다.
+    why: $E_2$에서는 순서가 B>Be이다.
+  - title: 비 비교
+    body: $\dfrac{E_3}{E_2}$는 두 번째 전자를 뗀 뒤 안쪽 껍질이 드러나는 원자에서 크다. Be(Z)가 가장 크므로 ㄷ은 옳지 않다. 답은 ③이다.
+    why: Be는 원자가 전자가 2개라 세 번째에서 급증한다.
+pitfalls:
+  - ㄷ에서 Y(B)는 원자가 전자가 3개라 급증이 $E_4$에서 일어난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

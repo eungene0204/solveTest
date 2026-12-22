@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4731, 0.908, 0.83 ]
+problem:
+  body: 25℃에서 (가)는 x M A(aq) 400 mL와 0.5 M HCl(aq) V₁ mL를, (나)는 3x M B(aq) 200 mL와 0.5 M HCl(aq) V₂ mL를 혼합한 용액이다. A와 B는 약염기이다. (가)는 [Cl⁻]=0.1 M, [A]/[AH⁺]=3, pH a이고, (나)는 [Cl⁻]=0.25 M, pH a이다. 온도는 25℃로 일정하고 혼합 수용액의 부피는 혼합 전 부피의 합과 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. x=0.5이다. ㄴ. V₂/V₁=2이다. ㄷ. 25℃에서 B의 이온화 상수(Kb)/A의 이온화 상수(Kb)는 6이다.
+  passage: 2026-june-sci-chem2-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 약염기의 이온화 평형
+    course2015: 화학Ⅱ
+hint: Cl⁻는 반응에 참여하지 않는다는 점으로 넣은 HCl의 부피를 먼저 구해 보자.
+firstIdea: 구경꾼 이온의 농도식에서 부피를 정하면, 중화 반응의 양 관계로 염기와 짝산의 비를 구할 수 있다.
+steps:
+  - title: HCl의 부피
+    body: $\frac{0.5V_1}{400+V_1}=0.1$에서 $V_1=100$이다. $\frac{0.5V_2}{200+V_2}=0.25$에서 $V_2=200$이다. 비가 2이므로 ㄴ은 옳다.
+    why: $\mathrm{Cl^-}$의 양은 넣은 HCl의 양과 같다.
+  - title: x 구하기
+    body: (가)에서 $\mathrm{AH^+}$는 0.05 mol이고 남은 A는 $0.4x-0.05$ mol이다. 그 비가 3이므로 $x=0.5$이다. ㄱ은 옳다.
+    why: 강산은 약염기를 그 양만큼 짝산으로 바꾼다.
+  - title: 이온화 상수 비
+    body: (나)에서 B 0.3 mol 중 0.1 mol이 반응해 $\frac{[\mathrm{B}]}{[\mathrm{BH^+}]}=2$이다. pH가 같아 $[\mathrm{OH^-}]$가 같으므로 $K_b$ 비는 $\frac{1/2}{1/3}=\frac32$이다. ㄷ은 틀리다. 옳은 것은 ㄱ, ㄴ이다.
+    why: $K_b=\frac{[\mathrm{BH^+}][\mathrm{OH^-}]}{[\mathrm{B}]}$이다.
+pitfalls:
+  - $K_b$에 들어가는 것은 짝산 대 염기의 비이므로 표의 비를 뒤집어 써야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보기 전에 public/passages 축소본만 보고 다시 풀어 ③(ㄱ, ㄴ)을 얻었고, 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.5847 ]
+problem:
+  body: 다음은 NH₃(g)를 합성하는 과정에 대한 자료이다. N₂(g)+3H₂(g)⇄2NH₃(g), ΔH<0이며 600℃에서 K=a이다. (가) 600℃로 유지하며 강철 용기에 N₂(g)와 H₂(g)의 부분 압력이 각각 100 atm이 되도록 넣고 평형에 도달할 때까지 반응시킨다. (나) 600℃로 유지하며 합성된 NH₃(g)의 일부를 용기에서 추출한 후 새로운 평형에 도달할 때까지 반응시킨다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. (가)에서 반응 온도를 500℃로 낮추면 K는 a보다 작아진다. ㄴ. (가)에서 600℃로 유지하며 N₂(g)의 부분 압력을 100 atm에서 200 atm으로 증가시키면 합성되는 NH₃(g)의 양(mol)이 증가한다. ㄷ. (나) 과정 후 K는 a보다 커진다.
+  passage: 2026-june-sci-chem2-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: basic
+concepts:
+  - label: 평형 상수와 평형 이동
+    course2015: 화학Ⅱ
+hint: 각 변화가 온도를 바꾸는지 농도만 바꾸는지 먼저 가려 보자.
+firstIdea: $K$는 온도가 바뀔 때만 변하고, 농도 변화는 평형의 위치만 옮긴다.
+steps:
+  - title: 온도 변화
+    body: $\Delta H<0$이므로 발열 반응이다. 온도를 낮추면 정반응 쪽으로 이동해 $K$는 $a$보다 커진다. ㄱ은 틀리다.
+    why: 발열 반응은 온도를 낮출 때 생성물이 늘어난다.
+  - title: 반응물 증가
+    body: $\mathrm{N_2}$를 더 넣으면 정반응 쪽으로 더 많이 진행되어 $\mathrm{NH_3}$의 양이 늘어난다. ㄴ은 옳다.
+    why: 늘어난 반응물을 줄이는 방향으로 평형이 이동한다.
+  - title: 생성물 추출
+    body: 추출 후 정반응이 일어나지만 온도가 600℃ 그대로이므로 $K$는 $a$이다. ㄷ은 틀리다. 옳은 것은 ㄴ뿐이다.
+    why: 평형 이동과 평형 상수의 변화는 다르다.
+pitfalls:
+  - 정반응이 더 진행되면 $K$도 커진다고 생각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

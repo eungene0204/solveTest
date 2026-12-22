@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3989 ]
+problem:
+  body: 그림과 같이 점 p에서 물체 A를 수평면과 $45^\circ$의 각으로 속력 $v$로 던진 순간, 물체 B는 수평면과 $45^\circ$의 각을 이루며 속력 $v$로 점 q를 지난다. A, B는 각각 포물선 운동을 하여 수평면상의 점 r에 동시에 도달한다. A가 최고점 a를 지나는 순간 B는 점 b를 지난다. a와 b 사이의 거리는? (단, 중력 가속도는 $g$이고, A, B는 동일 연직면상에서 운동하며, 물체의 크기는 무시한다.)
+  passage: 2026-june-sci-phys2-19
+  passageOnly: true
+  choices:
+    - $\dfrac{\sqrt{2}v^2}{g}$
+    - $\dfrac{v^2}{g}$
+    - $\dfrac{\sqrt{2}v^2}{2g}$
+    - $\dfrac{v^2}{2g}$
+    - $\dfrac{v^2}{3g}$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{\sqrt{2}v^2}{g}$
+status: published
+difficulty: hard
+concepts:
+  - label: 포물선 운동
+    course2015: 물리학Ⅱ
+hint: A의 비행 시간을 구한 뒤, 같은 시각 동안 B가 q에서 r까지 어떻게 움직이는지 견줘 보자.
+firstIdea: A와 B가 r에 동시에 도달하므로 B가 q에서 r까지 가는 시간은 A의 비행 시간과 같다. p를 원점으로 두 위치를 좌표로 쓴다.
+steps:
+  - title: A의 운동
+    body: 비행 시간은 $\dfrac{\sqrt{2}v}{g}$, pr의 거리는 $\dfrac{v^2}{g}$이다. 최고점 a는 $\left(\dfrac{v^2}{2g},\ \dfrac{v^2}{4g}\right)$이고 시각은 비행 시간의 절반이다.
+    why: 속도의 두 성분은 각각 $\dfrac{v}{\sqrt{2}}$이다.
+  - title: q의 위치
+    body: B는 q에서 왼쪽 아래 $45^\circ$로 움직인다. 비행 시간 동안 수평으로 $\dfrac{v^2}{g}$, 연직으로 $\dfrac{2v^2}{g}$ 이동하므로 q는 $\left(\dfrac{2v^2}{g},\ \dfrac{2v^2}{g}\right)$이다.
+    why: 연직 이동 거리는 처음 속도에 의한 거리와 낙하에 의한 거리의 합이다.
+  - title: b와 거리
+    body: 절반의 시간 뒤 b는 $\left(\dfrac{3v^2}{2g},\ \dfrac{5v^2}{4g}\right)$이다. a와의 차이가 가로, 세로 모두 $\dfrac{v^2}{g}$이므로 거리는 $\dfrac{\sqrt{2}v^2}{g}$이고 답은 ①이다.
+    why: 두 좌표의 차이로 피타고라스 정리를 쓴다.
+pitfalls:
+  - B가 절반의 시간에 q에서 r까지 높이의 절반에 있다고 두지 않는다. 연직 운동은 등속이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답 파일·해설 원고를 보기 전에 public/passages 축소본만 보고 풀어 ①를 얻었고, 이후 저장된 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

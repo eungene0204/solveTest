@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.6595 ]
+problem:
+  body: "다음은 금속 A, B의 산화 환원 실험이다. 화학 반응식: $a\\mathrm{A^{2+}}+b\\mathrm{BO_4^-}+c\\mathrm{H^+}\\to a\\mathrm{A}^{m+}+b\\mathrm{B}^{n+}+d\\mathrm{H_2O}$. B의 산화물에서 O의 산화수는 $-2$이다. (가) A²⁺ $x$ mol과 충분한 H⁺이 든 수용액 $V$ mL를 준비한다. (나) $y$ M BO₄⁻(aq) $V$ mL를 넣어 반응을 완결시킨다. (다) (나)의 수용액에 $y$ M BO₄⁻(aq) $V$ mL를 더 넣어 반응을 완결시킨다. BO₄⁻은 모두 B$^{n+}$이 되었고, (나)와 (다) 후 금속 양이온은 A²⁺, A$^{m+}$, B$^{n+}$이며 B$^{n+}$/A²⁺의 몰비는 (나) $\\dfrac17$, (다) 1이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. (나)와 (다)에서 BO₄⁻은 환원제로 작용한다. ㄴ. $\\dfrac{a+c}{b+d}=\\dfrac{13}{5}$이다. ㄷ. $m+n=5$이다."
+  passage: 2026-june-sci-chem1-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 산화 환원 반응
+    course2015: 화학Ⅰ
+hint: BO₄⁻를 같은 양씩 두 번 넣으므로, 두 시점의 금속 양이온의 양을 같은 문자로 나타내 표의 비와 비교해 보자.
+firstIdea: 전자 수 보존으로 BO₄⁻ 1 mol이 산화시키는 A²⁺의 양이 일정하다. 그 값을 $r$로 두면 표의 두 비가 두 식이 된다.
+steps:
+  - title: 식 세우기
+    body: 한 번에 넣는 BO₄⁻를 $k$ mol, BO₄⁻ 1 mol당 반응하는 A²⁺를 $r$ mol이라 하면 (나)에서 $\dfrac{k}{x-rk}=\dfrac17$, (다)에서 $\dfrac{2k}{x-2rk}=1$이다.
+    why: BO₄⁻는 모두 B$^{n+}$이 되므로 생성 양은 넣은 양과 같다.
+  - title: r, m, n 구하기
+    body: $x=(7+r)k=(2+2r)k$에서 $r=5$이다. B는 $+7\to+n$이므로 $r=\dfrac{7-n}{m-2}=5$, $m=3$, $n=2$이다.
+    why: 산화수 변화량의 비가 반응 계수비를 정한다.
+  - title: 보기 판정
+    body: BO₄⁻는 환원되므로 산화제라 ㄱ은 옳지 않다. $a=5$, $b=1$, $c=8$, $d=4$에서 $\dfrac{a+c}{b+d}=\dfrac{13}{5}$로 ㄴ은 옳고, $m+n=5$로 ㄷ은 옳다. 답은 ⑤이다.
+    why: 산소 수와 전하량으로 $c$, $d$를 맞춘다.
+pitfalls:
+  - (다)는 (나)의 수용액에 이어서 넣으므로 BO₄⁻의 누적량은 2배이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 축소본만 보고 다시 풀어 답을 냈고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

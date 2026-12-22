@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3645 ]
+problem:
+  body: 그림과 같이 xy 평면에 수직인 무한히 긴 직선 도선 P, Q, R가 각각 x축상의 $x=-d$, $x=d$, y축상의 $y=-d$에 고정되어 있다. P, Q, R에는 각각 세기가 $I_P$, $I_Q$, $I_R$인 일정한 전류가 흐른다. y축상의 $y=d$인 점 a에서, P, Q, R에 흐르는 전류에 의한 자기장은 0이다. $\dfrac{I_R}{I_P}$는?
+  passage: 2026-june-sci-phys2-14
+  passageOnly: true
+  choices:
+    - $\dfrac{1}{2}$
+    - $\dfrac{\sqrt{2}}{2}$
+    - $\sqrt{2}$
+    - $2$
+    - $2\sqrt{2}$
+format: choice
+answer:
+  choice: 4
+  value: $2$
+status: published
+difficulty: standard
+concepts:
+  - label: 직선 전류의 자기장
+    course2015: 물리학Ⅱ
+hint: 점 a에서 세 도선이 만드는 자기장의 방향을 각각 그리고, 어떤 성분끼리 지워져야 하는지 살펴보자.
+firstIdea: R의 자기장은 $x$축과 나란하므로 P와 Q의 $y$성분은 서로 지워져야 한다.
+steps:
+  - title: P와 Q
+    body: P, Q에서 a까지의 거리는 각각 $\sqrt{2}d$로 같고 R에 의한 자기장은 $y$성분이 없다. 따라서 $I_P=I_Q$이고 두 전류의 방향은 같다. 합 자기장은 $x$축과 나란하고 크기는 $2\times k\dfrac{I_P}{\sqrt{2}d}\times\dfrac{1}{\sqrt{2}}=k\dfrac{I_P}{d}$이다.
+    why: 직선 전류의 자기장은 도선과 점을 잇는 선에 수직이다.
+  - title: R
+    body: R에서 a까지의 거리는 $2d$이므로 $k\dfrac{I_R}{2d}=k\dfrac{I_P}{d}$에서 $\dfrac{I_R}{I_P}=2$이다. 답은 ④이다.
+    why: 합 자기장이 0이려면 R의 자기장이 P, Q의 합과 크기가 같고 방향이 반대여야 한다.
+pitfalls:
+  - P, Q의 자기장을 크기 그대로 더하지 않는다. 방향이 서로 수직이므로 $x$성분만 남겨 더한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

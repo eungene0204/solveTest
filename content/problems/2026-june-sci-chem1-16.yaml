@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.5967, 0.908, 0.905 ]
+problem:
+  body: 그림은 25 ℃의 수용액 (가)～(다)이다. 각각 HCl(aq)과 NaOH(aq) 중 하나이다. (가) pH $=2x$, $[\mathrm{H_3O^+}]=a$, 부피 $V$ L. (나) pH $=8x$, $[\mathrm{OH^-}]=10a$, $V$ L. (다) pH $=kx$, $[\mathrm{OH^-}]=100b$, $[\mathrm{H_3O^+}]=b$, $2V$ L. 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, $K_w=1\times10^{-14}$이다.) <보기> ㄱ. $k=\dfrac{16}{3}$이다. ㄴ. $\dfrac{\text{(다)에서 }\mathrm{H_3O^+}\text{의 양(mol)}}{\text{(나)에서 }\mathrm{H_3O^+}\text{의 양(mol)}}=1\times10^4$이다. ㄷ. (가)에 물 $V$ L를 추가하여 만든 수용액의 pH는 4보다 작다.
+  passage: 2026-june-sci-chem1-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 물의 자동 이온화와 pH
+    course2015: 화학Ⅰ
+hint: 농도가 두 개 함께 주어진 수용액에서 먼저 $K_w$를 쓰고, 나머지 두 수용액은 pH와 농도를 지수로 나타내 견줘 보자.
+firstIdea: (다)는 [OH⁻]와 [H₃O⁺]가 모두 $b$로 표현되어 있어 $K_w$만으로 값이 정해진다. 거기서 $kx$가 나온다.
+steps:
+  - title: (다) 계산
+    body: $100b\times b=10^{-14}$에서 $b=10^{-8}$, pH $=8=kx$이다.
+    why: "[OH⁻]>[H₃O⁺]이므로 (다)는 염기성이다."
+  - title: (가), (나) 계산
+    body: (가) $a=10^{-2x}$, (나) $10a=[\mathrm{OH^-}]=10^{-(14-8x)}$이므로 $-2x=8x-15$, $x=1.5$이다. 따라서 (가)는 pH 3, (나)는 pH 12, $k=\dfrac{16}{3}$으로 ㄱ은 옳다.
+    why: $a$가 두 식에 공통으로 들어 있다.
+  - title: 보기 판정
+    body: H₃O⁺의 양은 (다) $2V\times10^{-8}$, (나) $V\times10^{-12}$로 비가 $2\times10^4$이라 ㄴ은 옳지 않다. (가)에 물 $V$ L를 넣으면 [H₃O⁺] $=5\times10^{-4}$ M, pH<4이므로 ㄷ은 옳다. 답은 ③이다.
+    why: 희석하면 몰수는 같고 부피만 2배가 된다.
+pitfalls:
+  - ㄴ에서 (다)의 부피가 2V L인 것을 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 축소본만 보고 다시 풀어 답을 냈고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3403, 0.497, 0.6057 ]
+problem:
+  body: "그림은 보어의 수소 원자 모형에서 양자수 $n$에 따른 에너지 준위의 일부를, 표는 전자의 전이 a, b, c에서 방출되는 광자 1개의 에너지를 나타낸 것이다. 에너지 준위: $n=5$는 -0.54 eV, $n=4$는 -0.85 eV, $n=3$은 ㉠, $n=2$는 -3.40 eV. 전이와 광자 에너지: a는 $n=4$에서 ㉡으로 2.55 eV, b는 $n=5$에서 $n=2$로 2.86 eV, c는 $n=5$에서 $n=3$으로 0.97 eV. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠은 -1.51이다. ㄴ. ㉡은 $n=2$이다. ㄷ. 방출되는 빛의 파장은 b에서가 c에서보다 길다."
+  passage: 2026-june-sci-phys1-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 보어의 수소 원자 모형
+    course2015: 물리학Ⅰ
+hint: 각 전이에서 방출된 광자의 에너지를 두 준위의 차와 견줘 보자.
+firstIdea: 광자 에너지는 처음과 나중 에너지 준위의 차이이므로 표의 값으로 모르는 준위와 양자수를 거꾸로 구한다.
+steps:
+  - title: ㉠ 구하기
+    body: c에서 $-0.54-E_3=0.97$이므로 $E_3=-1.51\,\text{eV}$이다. ㄱ은 옳다.
+    why: c는 $n=5$에서 $n=3$으로의 전이이다.
+  - title: ㉡ 구하기
+    body: a에서 $-0.85-E=2.55$이므로 $E=-3.40\,\text{eV}$, 즉 $n=2$이다. ㄴ은 옳다.
+    why: 준위표에서 $-3.40\,\text{eV}$는 $n=2$이다.
+  - title: 파장 비교
+    body: 광자 에너지는 b가 c보다 크므로 파장은 b가 더 짧다. ㄷ은 틀렸고 답은 ③이다.
+    why: $E=\frac{hc}{\lambda}$에서 에너지와 파장은 반비례한다.
+pitfalls:
+  - 에너지가 큰 빛의 파장이 더 길다고 잘못 연결하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

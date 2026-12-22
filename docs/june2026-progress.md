@@ -11,7 +11,7 @@
 - [x] 한국사 20 (공개·커밋)
 - [x] 수학 선택 24 (공개·커밋)
 - [x] 사탐 180 (동아시아사·생윤·윤사·한지·세지·세계사·경제·정치와 법·사회문화 공개·커밋)
-- [ ] 과탐 160: sci-{phys,chem,bio,earth}{1,2}
+- [ ] 과탐 160: phys1·phys2·chem1·chem2 공개·커밋 / 남음: bio1 bio2 earth1 earth2
 - [ ] 직탐 120: voc-life agri ind biz sea human
 - [ ] 제2외국어/한문 270: l2-de fr es zh ja ru ar vi han (l2-ar 좌표 28/30 — 2문항 수동)
 

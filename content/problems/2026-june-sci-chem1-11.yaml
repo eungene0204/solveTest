@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.6916, 0.908, 0.905 ]
+problem:
+  body: 표는 2, 3주기 14～16족 바닥상태 원자 X～Z의 자료이다. $\dfrac{\text{원자가 전자가 들어 있는 오비탈 수}}{\text{전자가 2개 들어 있는 오비탈 수}}$의 상댓값은 X 1, Y 3, Z 4이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X～Z는 임의의 원소 기호이다.) <보기> ㄱ. 2주기 원소는 1가지이다. ㄴ. 홀전자가 들어 있는 오비탈 수는 X와 Y가 같다. ㄷ. $\dfrac{\text{전자가 들어 있는 }p\text{ 오비탈 수}}{\text{전자가 들어 있는 }s\text{ 오비탈 수}}$는 X가 Z보다 크다.
+  passage: 2026-june-sci-chem1-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 전자 배치
+    course2015: 화학Ⅰ
+hint: 2, 3주기 14～16족 여섯 원자에 대해 두 오비탈 수의 비를 모두 구해 놓고 표의 비와 맞춰 보자.
+firstIdea: 후보가 C, N, O, Si, P, S 여섯 개뿐이므로 값을 모두 계산해 1:3:4가 되는 세 원자를 찾는 것이 빠르다.
+steps:
+  - title: 비 계산
+    body: $\dfrac{\text{원자가 전자가 든 오비탈 수}}{\text{전자 2개인 오비탈 수}}$는 C $\dfrac32$, N $\dfrac42$, O $\dfrac43$, Si $\dfrac36$, P $\dfrac46$, S $\dfrac47$이다.
+    why: 전자 2개인 오비탈에는 안쪽 껍질의 오비탈도 포함된다.
+  - title: 1:3:4 찾기
+    body: $\dfrac12:\dfrac32:2=1:3:4$이므로 X는 Si, Y는 C, Z는 N이다.
+    why: 기준이 되는 X는 가장 작은 값이다.
+  - title: 보기 판정
+    body: 2주기 원소는 C, N의 2가지라 ㄱ은 옳지 않다. 홀전자 수는 Si와 C가 2로 같아 ㄴ은 옳다. p/s 오비탈 수 비는 Si $\dfrac53$, N $\dfrac32$이므로 ㄷ은 옳다. 답은 ④이다.
+    why: 전자가 들어 있는 오비탈만 센다.
+pitfalls:
+  - 원자가 전자가 든 오비탈 수를 원자가 전자 수로 세지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

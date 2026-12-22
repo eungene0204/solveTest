@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 11
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3829 ]
+problem:
+  body: 그림과 같이 평행판 축전기 X, Y, Z가 전압이 $V$인 전원에 연결되어 완전히 충전되어 있다. X, Y, Z는 극판 사이의 간격이 $d$로 같고, 극판의 면적은 각각 $S$, $S$, $2S$이다. 유전율이 $\varepsilon$인 유전체가, Y 내부에는 완전히 채워져 있고 Z 내부에는 절반만(면적 $S$인 부분) 채워져 있다. X, Z에 충전된 전하량은 각각 $Q_0$, $3Q_0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, $\varepsilon_0$은 진공의 유전율이다.) [3점] <보기> ㄱ. $\varepsilon=2\varepsilon_0$이다. ㄴ. Y에 충전된 전하량은 $2Q_0$이다. ㄷ. 축전기에 저장된 전기 에너지는 Z가 X보다 크다.
+  passage: 2026-june-sci-phys2-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 축전기
+    course2015: 물리학Ⅱ
+hint: X와 Z의 전하량 비를 면적과 유전체가 다른 두 축전기의 전기 용량 비로 바꿔 보자.
+firstIdea: 모두 전압이 $V$이므로 전하량은 전기 용량에 비례하고, 반만 채운 Z는 두 축전기의 병렬 연결로 본다.
+steps:
+  - title: 유전율
+    body: $C_X=\varepsilon_0\dfrac{S}{d}$이다. Z는 면적 $S$인 진공 부분과 유전체 부분의 병렬이므로 $C_Z=\dfrac{(\varepsilon_0+\varepsilon)S}{d}$이다. $C_Z=3C_X$에서 $\varepsilon=2\varepsilon_0$이고 ㄱ은 옳다.
+    why: 두 부분에 같은 전압이 걸리므로 병렬 연결과 같다.
+  - title: Y의 전하량
+    body: $C_Y=\varepsilon\dfrac{S}{d}=2C_X$이므로 $Q_Y=2Q_0$이고 ㄴ은 옳다.
+    why: 전압이 같으면 $Q=CV$에서 전하량은 전기 용량에 비례한다.
+  - title: 전기 에너지
+    body: $U=\dfrac{1}{2}QV$에서 $Q_Z=3Q_0$이 $Q_X=Q_0$보다 크므로 ㄷ은 옳다. 답은 ⑤이다.
+    why: 전원에 연결되어 전압이 같다.
+pitfalls:
+  - Z의 극판 면적은 $2S$이고 유전체는 그중 면적 $S$인 부분을 채운다. 직렬 연결로 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4677, 0.908, 0.83 ]
+problem:
+  body: "다음은 t ℃, 1기압에서의 기체 자료이다. (가): 피스톤으로 분리된 실린더에 $\\mathrm{X}_a\\mathrm{Y}_{2a}$(g) $3V$ L와 $\\mathrm{X}_b\\mathrm{Y}_{2b}$(g) $2V$ L가 있고 두 기체의 질량은 같다. (나): $\\mathrm{X}_a\\mathrm{Y}_{2a}$ $m$ mmol, $\\mathrm{X}_b\\mathrm{Y}_{2b}$ $3n$ mmol, $7w$ g. (다): $\\mathrm{X}_a\\mathrm{Y}_{3a}$ $m$ mmol, $\\mathrm{X}_b\\mathrm{Y}_{2b}$ $5n$ mmol, $10w$ g. 기체의 $\\dfrac{\\text{Y 원자 수}}{\\text{X 원자 수}}$ 비는 (나):(다) = 7:8이다. $\\dfrac{n}{m}\\times\\dfrac{\\text{(다)에서 }\\mathrm{X}_a\\mathrm{Y}_{3a}\\text{의 질량}}{\\text{(나)에서 }\\mathrm{X}_a\\mathrm{Y}_{2a}\\text{의 질량}}$은? (단, X와 Y는 임의의 원소 기호이다.)"
+  passage: 2026-june-sci-chem1-20
+  passageOnly: true
+  choices:
+    - $\dfrac{5}{21}$
+    - $\dfrac{5}{14}$
+    - $\dfrac{5}{7}$
+    - $\dfrac{7}{5}$
+    - $\dfrac{10}{7}$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{5}{14}$
+status: published
+difficulty: hard
+concepts:
+  - label: 몰과 기체의 양
+    course2015: 화학Ⅰ
+hint: (가)에서 두 기체의 분자량 비를 구해 a와 b의 관계를 정한 뒤, 원자 수 비를 (나)부터 계산해 보자.
+firstIdea: $\mathrm{X}_a\mathrm{Y}_{2a}$와 $\mathrm{X}_b\mathrm{Y}_{2b}$는 실험식이 XY₂로 같아 분자량 비가 $a:b$이다. (나)의 원자 수 비는 $m$, $n$과 무관하게 2이다.
+steps:
+  - title: a:b 정하기
+    body: (가)에서 질량이 같고 몰비는 3:2이므로 분자량 비는 2:3, 즉 $a:b=2:3$이다.
+    why: 같은 온도·압력에서 부피비는 몰비이다.
+  - title: m, n 관계
+    body: (나)의 Y/X $=2$이므로 (다)는 $\dfrac{16}{7}$이다. $a=2k$, $b=3k$로 두면 $\dfrac{6m+30n}{2m+15n}=\dfrac{16}{7}$에서 $m=3n$이다.
+    why: k는 비에서 약분된다.
+  - title: 원자량 비
+    body: X, Y의 원자량을 X, Y, $a=2$, $b=3$으로 두면 $7w=15n(\mathrm{X}+2\mathrm{Y})$, $10w=21n\mathrm{X}+48n\mathrm{Y}$이므로 $\mathrm{X}=12\mathrm{Y}$이다.
+    why: 질량은 분자량 × 몰수의 합이다.
+  - title: 값 구하기
+    body: 분자량은 X₂Y₄가 28Y, X₂Y₆이 30Y이고 몰수는 (나) $m$, (다) $m$으로 같다. 질량비 $\dfrac{15}{14}$에 $\dfrac{n}{m}=\dfrac13$을 곱하면 $\dfrac{5}{14}$이므로 답은 ②이다.
+    why: (나)와 (다)의 해당 기체는 모두 $m$ mmol이다.
+pitfalls:
+  - (다)의 $\mathrm{X}_a\mathrm{Y}_{3a}$를 (나)와 같은 식으로 계산하지 않는다. Y 원자 수가 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 축소본만 보고 다시 풀어 답을 냈고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

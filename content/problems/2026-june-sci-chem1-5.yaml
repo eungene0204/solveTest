@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.677, 0.908, 0.905 ]
+problem:
+  body: "그림은 이온 결합 모형에서 이온 사이의 거리($r_0$)를 나타낸 것이고, 표는 이온 결합 화합물 자료이다. NaX: $r_0$ 231 pm, 녹는점 996 ℃. NaY: 282 pm, 802 ℃. KY: ㉠ pm. 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X와 Y는 임의의 원소 기호이다.) <보기> ㄱ. ㉠ > 282이다. ㄴ. 음이온의 반지름은 NaX가 NaY보다 크다. ㄷ. 1기압에서 KX의 녹는점은 996 ℃보다 낮다."
+  passage: 2026-june-sci-chem1-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 이온 결합의 형성과 녹는점
+    course2015: 화학Ⅰ
+hint: 양이온이 같은 두 화합물과 음이온이 같은 두 화합물을 각각 묶어 이온 사이의 거리를 견줘 보자.
+firstIdea: 이온 사이의 거리는 두 이온의 반지름 합이다. 한쪽 이온을 고정하면 다른 쪽 이온의 크기가 비교되고, 전하가 같으면 거리가 녹는점을 가른다.
+steps:
+  - title: 거리 비교
+    body: NaX(231)와 NaY(282)에서 음이온 반지름은 Y가 X보다 크다. KY는 NaY보다 양이온이 크므로 ㉠ > 282이다. 따라서 ㄱ은 옳고 ㄴ은 옳지 않다.
+    why: 같은 족에서 K⁺은 Na⁺보다 반지름이 크다.
+  - title: 녹는점 비교
+    body: KX는 NaX보다 이온 사이의 거리가 길어 정전기적 인력이 약하므로 녹는점이 996 ℃보다 낮다. ㄷ은 옳다. 답은 ④이다.
+    why: 이온의 전하량이 같으면 이온 사이의 거리가 짧을수록 녹는점이 높다.
+pitfalls:
+  - 표의 거리는 두 이온의 반지름 합이므로, 음이온을 비교할 때는 양이온이 같은 화합물끼리 견준다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.3536, 0.497, 0.6016 ]
+problem:
+  body: 다음은 25℃, 1 atm에서 NH₃에 대한 열화학 반응식 NH₃(l)→NH₃(g), ΔH=20 kJ과 자료이다. N−H의 결합 에너지는 a kJ/mol이고, 생성 엔탈피(kJ/mol)는 N(g) b, H(g) c, NH₃(l) x이다. N₂(g)와 H₂(g)의 생성 엔탈피는 0이다. 이 자료로부터 구한 x는?
+  passage: 2026-june-sci-chem2-12
+  passageOnly: true
+  choices:
+    - $3a+b+3c+20$
+    - $3a+b+3c-20$
+    - $-3a+b+3c-20$
+    - $-3a-b-3c+20$
+    - $-3a-b-3c-20$
+format: choice
+answer:
+  choice: 3
+  value: $-3a+b+3c-20$
+status: published
+difficulty: standard
+concepts:
+  - label: 결합 에너지와 생성 엔탈피
+    course2015: 화학Ⅱ
+hint: 결합 에너지가 적용되는 것은 어떤 상태의 분자인지 확인하고, 그 분자를 원자로 쪼개는 반응을 써 보자.
+firstIdea: 결합 에너지는 기체 상태 분자에 대한 값이므로 먼저 $\mathrm{NH_3}(g)$의 생성 엔탈피를 $x$로 나타낸다.
+steps:
+  - title: 기체의 생성 엔탈피
+    body: $\mathrm{NH_3}(l)$의 생성에 기화를 더하면 $\mathrm{NH_3}(g)$가 되므로 생성 엔탈피는 $x+20$이다.
+    why: 헤스 법칙에 따라 경로의 $\Delta H$를 더한다.
+  - title: 원자화 반응
+    body: $\mathrm{NH_3}(g) \rightarrow \mathrm{N}(g)+3\mathrm{H}(g)$의 $\Delta H$는 $3a$이다. 생성 엔탈피로는 $b+3c-(x+20)$이다.
+    why: N−H 결합 3개를 끊는다.
+  - title: 식 풀기
+    body: $3a = b+3c-x-20$이므로 $x = -3a+b+3c-20$이다.
+    why: 두 가지로 구한 같은 $\Delta H$를 같게 놓는다.
+pitfalls:
+  - 결합 에너지를 액체 $\mathrm{NH_3}$에 바로 쓰면 기화 엔탈피 20이 빠진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

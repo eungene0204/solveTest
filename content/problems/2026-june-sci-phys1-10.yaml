@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.3568, 0.908, 0.6433 ]
+problem:
+  body: "그림은 진동수가 0.75 Hz이고 $+x$방향으로 진행하는 파동의 변위를 위치 $x$에 따라 나타낸 것이다. 실선과 점선은 각각 시간 $t=0$, $t=t_0$일 때 파동의 모습이다. $x=0$에서 파동의 변위는 $t=0$ 이후 $t=t_0$일 때 처음으로 2 m가 된다. 그래프: 진폭 2 m, 파장 4 m이며, 실선은 $x=0$에서 0이고 $x=1$ m에서 마루, 점선은 $x=0$에서 마루이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 파동의 진행 속력은 3 m/s이다. ㄴ. $t_0=1$초이다. ㄷ. $t=2$초일 때, $x=3$ m에서 파동의 변위는 2 m이다."
+  passage: 2026-june-sci-phys1-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 파동의 진행
+    course2015: 물리학Ⅰ
+hint: 그래프에서 파장을 읽고, 진행 방향을 이용해 $x=0$의 변위가 시간에 따라 어떻게 바뀌는지 따라가 보자.
+firstIdea: 진동수가 주어졌으므로 파장으로 속력을 구하고, 파형이 $+x$방향으로 밀려간다고 생각해 $t_0$을 정한다.
+steps:
+  - title: 속력
+    body: 그래프에서 파장은 $4\,\text{m}$이므로 $v=f\lambda=0.75\times4=3\,\text{m/s}$이다. ㄱ은 옳다.
+    why: 이웃한 마루 사이 거리가 파장이다.
+  - title: $t_0$ 구하기
+    body: $x=0$의 변위가 처음 $+2\,\text{m}$가 되려면 $x=-3\,\text{m}$에 있던 마루가 $3\,\text{m}$ 이동해야 한다. 따라서 $t_0=1$초이므로 ㄴ은 옳다.
+    why: $t=0$의 마루는 $x=1\,\text{m}$이고 거기서 한 파장 왼쪽인 $x=-3\,\text{m}$에도 마루가 있다.
+  - title: 특정 지점의 변위
+    body: $t=2$초이면 파형이 $6\,\text{m}$ 이동한다. $t=0$의 $x=-3\,\text{m}$ 마루가 $x=3\,\text{m}$에 오므로 변위는 $2\,\text{m}$이다. ㄷ은 옳고 답은 ⑤이다.
+    why: 파형 전체가 일정한 속력으로 이동한다.
+pitfalls:
+  - $t=0$ 직후 $x=0$의 변위는 감소한다. 파동이 $+x$방향이면 왼쪽의 모양이 다가온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검. t0 단계의 마루 위치 설명('앞선 마루')을 '한 파장 왼쪽 마루'로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

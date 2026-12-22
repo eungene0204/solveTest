@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.5957 ]
+problem:
+  body: "다음은 중화 적정 실험이다. 아세트산($\\mathrm{CH_3COOH}$)의 분자량은 60이다. (가) 25 ℃에서 $\\mathrm{CH_3COOH}(l)$ 0.6 g을 물에 넣어 수용액 100 mL를 만든다. (나) (가)의 수용액 50 mL를 $a$ M NaOH(aq)으로 적정해 넣어 준 부피($V$)를 측정한다. (다) 식초 10 g에 물을 넣어 수용액 100 mL를 만든다. (라) (다)의 수용액 30 mL로 (나)를 반복한다. 결과: (나) $V=x$ mL, (라) $V=y$ mL, 식초 10 g 속 $\\mathrm{CH_3COOH}$의 질량 $w$ g. $\\dfrac{y}{x}$는? (단, 온도는 25 ℃로 일정하고 식초에서 $\\mathrm{CH_3COOH}$만 NaOH과 반응한다.)"
+  passage: 2026-june-sci-chem1-15
+  passageOnly: true
+  choices:
+    - $\dfrac{w}{5}$
+    - $w$
+    - $\dfrac{5w}{3}$
+    - $2w$
+    - $\dfrac{10w}{3}$
+format: choice
+answer:
+  choice: 2
+  value: $w$
+status: published
+difficulty: standard
+concepts:
+  - label: 중화 적정
+    course2015: 화학Ⅰ
+hint: 두 적정에서 NaOH의 양이 각 플라스크 속 아세트산의 양과 같다는 것을 식으로 써 보자.
+firstIdea: 같은 NaOH 수용액을 쓰므로 적정 부피의 비는 적정한 아세트산 몰수의 비이다.
+steps:
+  - title: 표준 용액 쪽
+    body: CH₃COOH 0.6 g은 0.01 mol이고 100 mL 중 50 mL에는 5 mmol이 있다. $ax=5$이다.
+    why: 1가 산과 1가 염기는 몰수 1:1로 중화한다.
+  - title: 식초 쪽
+    body: 식초 10 g으로 만든 100 mL에 w g이 있으므로 30 mL에는 $0.3w$ g, 즉 $5w$ mmol이 있다. $ay=5w$이다.
+    why: $\dfrac{0.3w}{60}$ mol $=5w$ mmol이다.
+  - title: 비 구하기
+    body: $\dfrac{y}{x}=w$이므로 답은 ②이다.
+    why: NaOH의 농도 a는 약분된다.
+pitfalls:
+  - (라)에서 덜어 낸 부피가 50 mL가 아니라 30 mL이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

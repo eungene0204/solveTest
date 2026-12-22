@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.6207 ]
+problem:
+  body: "그림은 서로 다른 두 금속판에서 광전 효과가 일어날 때, 최대 운동 에너지로 방출된 광전자 A～D에 대하여 금속판에 비춘 빛의 진동수와 광전자의 운동 에너지를 나타낸 것이다. 그래프의 (진동수, 운동 에너지): A($3f_0$, $2E_0$), B($4f_0$, $2E_0$), C($2f_0$, $E_0$), D($3f_0$, $E_0$). 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 속력은 A가 B의 2배이다. ㄴ. A와 C는 같은 금속판에서 방출된 광전자이다. ㄷ. 물질파 파장은 B가 D보다 길다."
+  passage: 2026-june-sci-phys1-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 광전 효과
+    course2015: 물리학Ⅰ
+hint: 같은 금속판에서 나온 광전자는 진동수에 따른 최대 운동 에너지가 어떤 직선 관계를 만족하는지 견줘 보자.
+firstIdea: 금속판이 두 개이므로 네 점이 기울기가 같은 직선 두 개에 둘씩 놓이도록 짝짓는다.
+steps:
+  - title: 금속판 짝짓기
+    body: $K=hf-W$이고 금속판은 두 개이다. 네 점의 $hf-K$ 값이 두 가지만 나오려면 $hf_0=E_0$이어야 한다. 이때 A와 C는 일함수가 $E_0$인 금속판, B와 D는 일함수가 $2E_0$인 금속판에서 방출되었다. ㄴ은 옳다.
+    why: 같은 금속판의 광전자는 $hf-K$ 값이 같다.
+  - title: 속력
+    body: A와 B의 운동 에너지는 $2E_0$으로 같으므로 속력도 같다. ㄱ은 틀렸다.
+    why: 광전자의 질량은 모두 같다.
+  - title: 물질파 파장
+    body: $\lambda=\frac{h}{\sqrt{2mK}}$이므로 운동 에너지가 큰 B의 파장이 D보다 짧다. ㄷ은 틀렸고 답은 ②이다.
+    why: 운동량이 클수록 물질파 파장은 짧다.
+pitfalls:
+  - 진동수가 크다고 광전자의 운동 에너지가 항상 큰 것은 아니다. 금속판의 일함수가 다를 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

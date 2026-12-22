@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.7062, 0.497, 0.905 ]
+problem:
+  body: 그림 (가)와 (나)는 xy 평면에서 등가속도 운동을 하는 물체의 가속도의 x성분 $a_x$와 속도의 y성분 $v_y$를 각각 시간에 따라 나타낸 것이다. $a_x$는 $2\,\mathrm{m/s^2}$로 일정하고, $v_y$는 0초에 0에서 2초에 $v_0$까지 일정하게 증가한다. 가속도의 크기는 $2\sqrt{2}\,\mathrm{m/s^2}$이다. (나)에서 $v_0$은? [3점]
+  passage: 2026-june-sci-phys2-3
+  passageOnly: true
+  choices:
+    - "2"
+    - "4"
+    - "6"
+    - "8"
+    - "10"
+format: choice
+answer:
+  choice: 2
+  value: "4"
+status: published
+difficulty: basic
+concepts:
+  - label: 등가속도 운동
+    course2015: 물리학Ⅱ
+hint: 두 그래프에서 가속도의 어느 성분을 바로 읽을 수 있고, 어느 성분을 더 구해야 하는지 살펴보자.
+firstIdea: 가속도의 크기가 주어졌으므로 $a^2=a_x^2+a_y^2$로 $y$성분을 먼저 구한다.
+steps:
+  - title: 가속도의 y성분
+    body: (가)에서 $a_x=2\,\mathrm{m/s^2}$이다. $(2\sqrt{2})^2=2^2+a_y^2$이므로 $a_y$의 크기는 $2\,\mathrm{m/s^2}$이다.
+    why: 가속도의 두 성분은 서로 수직이다.
+  - title: v0 구하기
+    body: (나)에서 $v_y$는 $0$에서 2초 동안 일정하게 증가하므로 $v_0=2\times 2=4\,\mathrm{m/s}$이다. 답은 ②이다.
+    why: 속도-시간 그래프의 기울기가 그 성분의 가속도이다.
+pitfalls:
+  - $2\sqrt{2}\,\mathrm{m/s^2}$를 $v_y$ 그래프의 기울기로 바로 쓰지 않는다. 이 값은 두 성분을 합친 크기이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

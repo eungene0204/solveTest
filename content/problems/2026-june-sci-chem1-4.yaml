@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.676 ]
+problem:
+  body: 다음은 학생 A의 탐구 활동이다. X는 NaOH과 NaCl 중 하나이다. [가설] 25 ℃에서 같은 용질로 만든 수용액 5 M 100 g과 5 % 100 g에 들어 있는 용질의 질량은 같다. [탐구 결과] 25 ℃에서 5 M NaOH(aq)의 밀도는 1.2 g/mL이고, 용액 100 g에 든 용질의 질량은 5 M NaOH(aq)가 $a$ g, 5 % X(aq)가 $b$ g이다. [결론] $a$와 $b$가 다르므로 가설은 옳지 않다. X와 $a:b$로 옳은 것은? (단, NaOH의 화학식량은 40이다.)
+  passage: 2026-june-sci-chem1-4
+  passageOnly: true
+  choices:
+    - NaOH, $4:1$
+    - NaOH, $10:3$
+    - NaOH, $1:12$
+    - NaCl, $4:1$
+    - NaCl, $10:3$
+format: choice
+answer:
+  choice: 2
+  value: NaOH, $10:3$
+status: published
+difficulty: standard
+concepts:
+  - label: 용액의 농도
+    course2015: 화학Ⅰ
+hint: 몰 농도 용액 100 g에 든 용질을 구하려면 질량을 부피로 바꿔야 한다. 가설에서 비교한 두 용액의 용질이 무엇이어야 하는지도 확인하자.
+firstIdea: 가설이 ‘같은 용질로 만든’ 두 용액을 말하므로 X를 먼저 정할 수 있다. 그다음 밀도로 몰 농도 용액의 질량을 부피로 바꾼다.
+steps:
+  - title: 용질 정하기
+    body: 가설은 같은 용질로 만든 두 수용액을 비교하므로 5 M NaOH(aq)와 비교하는 X는 NaOH이다.
+    why: 용질이 다르면 가설을 검증하는 탐구가 되지 않는다.
+  - title: a와 b 계산
+    body: 5 M NaOH(aq) 100 g의 부피는 $\dfrac{100}{1.2}$ mL $=\dfrac{1}{12}$ L, 용질은 $\dfrac{5}{12}$ mol이므로 $a=\dfrac{50}{3}$ g이다. 5 % 용액 100 g에는 $b=5$ g이 있으므로 $a:b=10:3$이다. 답은 ②이다.
+    why: 몰 농도는 용액의 부피 기준, 퍼센트 농도는 용액의 질량 기준이다.
+pitfalls:
+  - 100 g을 100 mL로 놓고 계산하면 $a=20$ g이 되어 틀린다. 밀도 1.2 g/mL를 써야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.4128, 0.908, 0.6692 ]
+problem:
+  body: 다음은 A(g)→B(g)+C(g) 반응이다. 온도 T에서 강철 용기에 A(g) 1 mol을 넣고 반응시킬 때, C(g)의 부분 압력(P_C)/A(g)의 부분 압력(P_A)을 B(g)의 몰 분율(χ_B)에 따라 나타낸 것으로 가장 적절한 것은? 온도는 T로 일정하다.
+  passage: 2026-june-sci-chem2-15
+  passageOnly: true
+  choices:
+    - 원점에서 일정한 기울기로 증가하는 직선
+    - 감소하며 완만해지는 곡선
+    - 원점에서 증가하며 점점 완만해지는 곡선
+    - 원점에서 증가하며 점점 가팔라지는 곡선
+    - 일정한 값을 갖는 수평선
+format: choice
+answer:
+  choice: 4
+  value: 원점에서 증가하며 점점 가팔라지는 곡선
+status: published
+difficulty: standard
+concepts:
+  - label: 부분 압력과 몰 분율
+    course2015: 화학Ⅱ
+hint: 분해된 A의 양을 하나의 문자로 두고, 두 축의 값을 모두 그 문자로 나타내 보자.
+firstIdea: 같은 용기에서는 부분 압력의 비가 몰비이므로 반응한 양만 알면 된다.
+steps:
+  - title: 양 정리
+    body: 반응한 A를 $z$ mol이라 하면 A는 $1-z$, B와 C는 각각 $z$, 전체는 $1+z$이다.
+    why: A 1 mol에서 B와 C가 1 mol씩 생긴다.
+  - title: 두 값의 관계
+    body: $y=\chi_B=\frac{z}{1+z}$에서 $z=\frac{y}{1-y}$이다. 따라서 $\frac{P_C}{P_A}=\frac{z}{1-z}=\frac{y}{1-2y}$이다.
+    why: 가로축 값으로 세로축을 나타내야 모양이 정해진다.
+  - title: 모양 판단
+    body: $y=0$에서 0이고 $y=0.4$에서 2이다. $y=0.2$에서는 $\frac13$로, $y=0.4$에서 값의 절반인 1보다 훨씬 작아 점점 가팔라지는 곡선이다. 답은 ④이다.
+    why: 분자는 커지고 분모는 작아진다.
+pitfalls:
+  - 가로축을 반응한 양으로 착각하면 모양을 잘못 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 그래프 모양 판단의 비교 기준 문장을 명확히 함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

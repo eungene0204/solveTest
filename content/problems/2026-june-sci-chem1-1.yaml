@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2106, 0.497, 0.4671 ]
+problem:
+  body: 다음은 캠핑장에서 사용하는 제품과 성분 ㉠, ㉡에 대한 자료이다. ㉠ 산화 칼슘($\mathrm{CaO}$)과 물의 반응을 이용해 데워 먹는 도시락, ㉡ 에탄올($\mathrm{C_2H_5OH}$)이 주성분인 고체 연료. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉠과 물의 반응은 발열 반응이다. ㄴ. ㉡의 연소 반응이 일어날 때 주위로부터 열을 흡수한다. ㄷ. ㉠과 ㉡은 모두 탄소 화합물이다.
+  passage: 2026-june-sci-chem1-1
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: basic
+concepts:
+  - label: 화학의 유용성
+    course2015: 화학Ⅰ
+hint: 두 성분이 반응할 때 열이 어느 쪽으로 이동하는지와, 각 물질의 화학식에 들어 있는 원소를 확인해 보자.
+firstIdea: 도시락과 고체 연료는 모두 반응에서 나오는 열을 쓰는 제품이다. 반응의 열 출입과 화학식을 따로 판정한다.
+steps:
+  - title: 열 출입 판정
+    body: 산화 칼슘과 물의 반응으로 도시락을 데우므로 발열 반응이다. 에탄올의 연소도 주위로 열을 방출한다. 따라서 ㄱ은 옳고 ㄴ은 옳지 않다.
+    why: 음식을 데우려면 반응계에서 주위로 열이 나와야 한다.
+  - title: 탄소 화합물 판정
+    body: 탄소 화합물은 탄소를 기본 골격으로 한다. CaO에는 탄소가 없으므로 ㄷ은 옳지 않다. 답은 ①이다.
+    why: 에탄올은 탄소 화합물이지만 산화 칼슘은 아니다.
+pitfalls:
+  - ‘연소’는 언제나 열을 방출한다. 따뜻해지는 것은 주위가 열을 받았다는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

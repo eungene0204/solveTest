@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4667 ]
+problem:
+  body: "표는 0.5 M HCl(aq), $a$ M XOH(aq), 0.4 M $\\mathrm{Y(OH)_2}$(aq)의 부피(mL)를 달리해 혼합한 용액이다. (가): 16, 0, $x$, 모든 이온 수 비 1:2:5. (나): $y$, $x$, 0. (다): 16, $x$, $y$, 비 1:3:5. $\\dfrac{\\text{(나)의 모든 양이온의 몰 농도(M) 합}}{\\text{(가)의 모든 양이온의 몰 농도(M) 합}}$은? (단, 부피는 혼합 전 부피의 합이고, XOH와 $\\mathrm{Y(OH)_2}$는 모두 이온화되며 물의 자동 이온화는 무시한다.)"
+  passage: 2026-june-sci-chem1-19
+  passageOnly: true
+  choices:
+    - $2$
+    - $1$
+    - $\dfrac{2}{3}$
+    - $\dfrac{1}{2}$
+    - $\dfrac{1}{4}$
+format: choice
+answer:
+  choice: 1
+  value: $2$
+status: published
+difficulty: hard
+concepts:
+  - label: 산과 염기의 혼합
+    course2015: 화학Ⅰ
+hint: 이온 수 비가 세 항으로 주어진 (가)와 (다)에서 용액의 액성에 따라 존재하는 이온 종류가 몇 가지인지부터 따져 보자.
+firstIdea: 음이온 Cl⁻의 양은 HCl 부피로 바로 정해진다. 그 값이 비의 어느 항인지 맞추면 나머지 부피가 나온다.
+steps:
+  - title: (가) 분석
+    body: Cl⁻ 8 mmol, Y²⁺ $0.4x$ mmol이다. 산성이면 H⁺ $8-0.8x$ mmol이고, 이온 수 비 1:2:5에서 Cl⁻을 5로 두면 H⁺ 1.6, Y²⁺ 3.2이므로 $x=8$이다. 염기성이면 이온은 Cl⁻, Y²⁺, OH⁻인데, 전하 균형 $2[\mathrm{Y^{2+}}]=[\mathrm{Cl^-}]+[\mathrm{OH^-}]$를 만족하는 1:2:5의 배치가 없다.
+    why: 산성에서는 $[\mathrm{Cl^-}]=[\mathrm{H^+}]+2[\mathrm{Y^{2+}}]$이므로 Cl⁻:H⁺:Y²⁺ $=5:1:2$이다.
+  - title: (다) 분석
+    body: 이온이 3종류이려면 중성이어야 한다. $8a+0.8y=8$이고, Cl⁻ 8을 5로 두면 X⁺:Y²⁺ $=3:1$, 즉 X⁺ 4.8, Y²⁺ 1.6이므로 $y=4$, $a=0.6$이다.
+    why: $\mathrm{X^+}+2\mathrm{Y^{2+}}=\mathrm{Cl^-}$의 전하 균형을 만족해야 한다.
+  - title: 농도 비
+    body: (나)는 HCl 4 mL와 XOH 8 mL의 혼합으로 염기성이고 양이온은 X⁺ 4.8 mmol, 0.4 M이다. (가)는 4.8 mmol, 24 mL로 0.2 M이므로 비는 2, 답은 ①이다.
+    why: 염기성에서는 H⁺이 없다.
+pitfalls:
+  - (나)에서 $x$, $y$는 각각 XOH와 HCl의 부피이다. 표의 열 위치를 바꿔 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 축소본만 보고 다시 풀어 답을 냈고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검. (가)의 염기성 경우 배제 근거를 보강.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

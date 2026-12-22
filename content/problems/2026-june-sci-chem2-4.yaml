@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.4759 ]
+problem:
+  body: 그림은 25℃, 1 atm에서 몇 가지 반응의 엔탈피 관계를 나타낸 것이다. 위에서부터 3C(s, 흑연)+4H₂(g)+5O₂(g), 3CO₂(g)+4H₂(g)+2O₂(g), 3CO₂(g)+4H₂O(g), 3CO₂(g)+4H₂O(l)의 순서로 낮아지며, 아래에서 위로 가는 각 구간의 ΔH는 위 구간부터 a kJ, b kJ, c kJ이다. H₂(g)와 O₂(g)의 생성 엔탈피는 0이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. C(s, 흑연) 1 mol이 O₂(g)와 반응하여 CO₂(g) 1 mol이 생성될 때의 반응 엔탈피는 −a/3 kJ이다. ㄴ. H₂O(g)의 생성 엔탈피는 −b kJ/mol이다. ㄷ. H₂O(l) 1 mol이 기화될 때의 엔탈피 변화는 c/4 kJ이다.
+  passage: 2026-june-sci-chem2-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 헤스 법칙과 생성 엔탈피
+    course2015: 화학Ⅱ
+hint: 화살표의 시작과 끝에서 바뀌는 물질만 남기고, 그 반응이 몇 mol 기준인지 확인하자.
+firstIdea: 각 구간에서 양쪽에 공통인 물질을 지우면 하나의 반응식이 되고, 보기의 1 mol 기준으로 나누면 된다.
+steps:
+  - title: 탄소 연소
+    body: 위 구간에서 $\mathrm{3CO_2 \rightarrow 3C + 3O_2}$의 $\Delta H$가 $a$ kJ이다. 뒤집어 3으로 나누면 $\mathrm{CO_2}$ 1 mol 생성 반응이 되고 $\Delta H = -\frac{a}{3}$ kJ이다. ㄱ은 옳다.
+    why: 식을 뒤집으면 부호가 바뀌고, 계수를 나누면 값도 나눈다.
+  - title: 수증기 생성 엔탈피
+    body: 가운데 구간은 $\mathrm{4H_2O}(g) \rightarrow \mathrm{4H_2 + 2O_2}$이고 $\Delta H = b$ kJ이다. 따라서 $\mathrm{H_2O}(g)$의 생성 엔탈피는 $-\frac{b}{4}$ kJ/mol이다. ㄴ은 틀리다.
+    why: 생성 엔탈피는 물질 1 mol 기준이다.
+  - title: 기화 엔탈피
+    body: 아래 구간은 $\mathrm{H_2O}(l)$ 4 mol이 기화하는 반응이고 $\Delta H = c$ kJ이다. 1 mol이면 $\frac{c}{4}$ kJ이다. ㄷ은 옳다. 옳은 것은 ㄱ, ㄷ이다.
+    why: 그림의 값은 반응식에 적힌 양 전체에 대한 것이다.
+pitfalls:
+  - $\mathrm{H_2O}$의 계수 4로 나누는 것을 빠뜨리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

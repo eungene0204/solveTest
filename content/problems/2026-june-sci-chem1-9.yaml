@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4556 ]
+problem:
+  body: 그림 (가)는 밀폐된 진공 용기에 $\mathrm{H_2O}(l)$ $a$ mol을 넣은 후 시간에 따른 액체의 양이고, (나)는 $t_2$일 때 용기 안의 상태($\mathrm{H_2O}(g)$ $x$ mol)이다. 액체의 양은 $a$에서 감소해 $t_2$에 $b$로 평형이 되고, $t_3$에서 꼭지를 연 후 $t_4$에 $c$로 다시 평형이 된다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 일정하다.) <보기> ㄱ. $x=a-b$이다. ㄴ. $\mathrm{H_2O}$의 $\dfrac{\text{응축 속도}}{\text{증발 속도}}$는 $t_4$일 때가 $t_1$일 때보다 크다. ㄷ. $t_5$일 때 $\mathrm{H_2O}(l)$은 증발하지 않는다.
+  passage: 2026-june-sci-chem1-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 동적 평형
+    course2015: 화학Ⅰ
+hint: 평형에 이르기 전과 후에 증발 속도와 응축 속도가 어떤 관계인지, 액체에서 줄어든 양이 어디로 갔는지 따져 보자.
+firstIdea: 밀폐 용기에서 액체가 줄어든 만큼 기체가 생긴다. 그래프의 평평한 구간이 동적 평형이다.
+steps:
+  - title: 양 보존
+    body: 처음 액체 $a$ mol에서 $t_2$에 $b$ mol이 남았으므로 기체는 $a-b$ mol이다. (나)는 $t_2$의 상태이므로 $x=a-b$, ㄱ은 옳다.
+    why: 처음 용기는 진공이므로 기체는 모두 액체에서 왔다.
+  - title: 속도 비교
+    body: $t_1$에는 증발 속도가 응축 속도보다 커서 비가 1보다 작고, $t_4$에는 평형이라 1이다. ㄴ은 옳다.
+    why: 평형 전에는 순증발이 일어난다.
+  - title: 평형의 의미
+    body: $t_5$에도 증발과 응축이 같은 속도로 계속 일어난다. ㄷ은 옳지 않다. 답은 ④이다.
+    why: 동적 평형은 반응이 멈춘 상태가 아니다.
+pitfalls:
+  - 그래프가 수평인 것을 증발이 멈춘 것으로 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.4754, 0.908, 0.7414 ]
+problem:
+  body: 그림과 같이 위성이 행성을 한 초점으로 하는 타원 궤도를 따라 운동한다. 위성의 공전 주기는 $T$이고, 점 a, c는 각각 위성이 행성의 중심으로부터 가장 가까운 지점과 가장 먼 지점이며, 점 b는 궤도상의 한 지점이다. 타원의 면적은 $S$이며, 위성이 a에서 b까지 운동하는 동안 위성과 행성의 중심을 연결한 직선이 쓸고 지나가는 면적은 $\dfrac{1}{4}S$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 위성에 작용하는 중력의 크기는 a에서가 b에서보다 크다. ㄴ. 위성의 운동 에너지는 a에서가 c에서보다 크다. ㄷ. 위성이 b에서 c까지 운동하는 데 걸리는 시간은 $\dfrac{1}{4}T$이다.
+  passage: 2026-june-sci-phys2-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 케플러 법칙
+    course2015: 물리학Ⅱ
+hint: 세 지점의 행성까지 거리를 견주고, 시간은 거리 대신 쓸고 지나간 면적의 비로 따져 보자.
+firstIdea: 면적 속도가 일정하므로 걸린 시간은 쓸고 지나간 면적에 비례한다.
+steps:
+  - title: 힘과 운동 에너지
+    body: a는 행성에서 가장 가까운 지점이므로 중력은 a에서가 b에서보다 크다. 속력도 가장 가까운 a에서가 가장 먼 c에서보다 커서 운동 에너지가 크다. ㄱ, ㄴ은 옳다.
+    why: 중력은 거리의 제곱에 반비례하고, 행성에서 멀어질수록 위성은 느려진다.
+  - title: b에서 c까지의 시간
+    body: a에서 c까지는 타원의 절반이므로 면적 $\dfrac{S}{2}$, 시간 $\dfrac{T}{2}$이다. a에서 b까지의 면적이 $\dfrac{S}{4}$이므로 b에서 c까지의 면적도 $\dfrac{S}{4}$이고 시간은 $\dfrac{T}{4}$이다. ㄷ도 옳아 답은 ⑤이다.
+    why: 타원의 긴 축은 타원의 넓이를 이등분한다.
+pitfalls:
+  - b에서 c까지의 시간을 궤도의 호 길이 비로 어림하지 않는다. 위치마다 속력이 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

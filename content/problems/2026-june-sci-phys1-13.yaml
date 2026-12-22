@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.4808, 0.497, 0.6802 ]
+problem:
+  body: "그림과 같이 단색광 X가 매질 A에서 매질 B에 입사각 $\\theta$로 입사한 후 매질 C와 A의 경계면에서 전반사한다. 그림: B는 45° 각을 가진 삼각형 모양이고, X는 A와 B의 경계면에서 굴절해 B에서 수평으로 진행하며, B와 C의 경계면에 수직으로 입사한 뒤 C와 A의 45° 기울어진 경계면에서 전반사해 연직 위로 진행한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. X의 속력은 A에서가 B에서보다 크다. ㄴ. 굴절률은 B가 C보다 크다. ㄷ. C와 A 사이의 임계각은 $\\theta$보다 크다."
+  passage: 2026-june-sci-phys1-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 빛의 굴절과 전반사
+    course2015: 물리학Ⅰ
+hint: 그림의 45° 조건으로 각 경계면에서의 입사각과 굴절각을 법선 기준으로 정해 서로 견줘 보자.
+firstIdea: 경계면의 기울기가 45°이므로 B 안의 수평 광선의 각도를 바로 알 수 있다. 굴절각과 $\theta$, 임계각과 45°를 비교한다.
+steps:
+  - title: A와 B
+    body: B에서 광선은 수평이므로 A→B의 굴절각은 45°이다. 그림에서 광선이 꺾인 방향을 보면 $\theta>45°$이다. 따라서 $n_B>n_A$이고 속력은 A에서가 더 크다. ㄱ은 옳다.
+    why: X는 법선에 가까워지는 쪽으로 꺾인다.
+  - title: B와 C
+    body: C→A 경계면의 입사각 45°에서 전반사하므로 $\frac{n_A}{n_C}<\sin45°$이다. A→B 굴절에서는 $\frac{n_A}{n_B}=\frac{\sin45°}{\sin\theta}>\sin45°$이다. 따라서 $n_C>n_B$이므로 ㄴ은 틀렸다.
+    why: A를 공통 기준으로 B와 C의 굴절률을 비교한다.
+  - title: 임계각
+    body: C와 A 사이의 임계각은 45°보다 작고 $\theta$는 45°보다 크므로 임계각은 $\theta$보다 작다. ㄷ은 틀렸고 답은 ①이다.
+    why: 전반사는 입사각이 임계각보다 클 때 일어난다.
+pitfalls:
+  - B에서 C로 수직 입사하면 꺾이지 않으므로 이 경계만 보고는 굴절률을 비교할 수 없다. A를 거쳐 비교한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.451, 0.497, 0.7052 ]
+problem:
+  body: "그림은 xy 평면에서 원점 O를 중심으로 반지름이 각각 $2r$, $r$인 원 궤도를 따라 같은 주기로 등속 원운동을 하는 물체 P, Q에 대해 학생 A, B, C가 대화하는 모습을 나타낸 것이다. 학생 A: P, Q에는 구심력이 작용해. 학생 B: 각속도의 크기는 P와 Q가 같아. 학생 C: 속력은 P가 Q보다 커. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  passage: 2026-june-sci-phys2-2
+  passageOnly: true
+  choices:
+    - A
+    - C
+    - A, B
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 5
+  value: A, B, C
+status: published
+difficulty: basic
+concepts:
+  - label: 등속 원운동
+    course2015: 물리학Ⅱ
+hint: P와 Q에서 같은 양이 주기와 반지름 중 무엇인지 확인하고, 학생이 말한 물리량이 어느 것에 따라 정해지는지 견줘 보자.
+firstIdea: 주기가 같다는 조건에서 $\omega=\dfrac{2\pi}{T}$와 $v=r\omega$를 차례로 쓴다.
+steps:
+  - title: 구심력
+    body: 원운동은 속도의 방향이 계속 바뀌는 가속도 운동이므로 원의 중심을 향하는 구심력이 작용한다. A는 옳다.
+    why: 알짜힘이 없으면 물체는 직선으로 등속 운동한다.
+  - title: 각속도와 속력
+    body: $\omega=\dfrac{2\pi}{T}$이므로 P, Q의 각속도는 같다. $v=r\omega$이고 반지름은 P가 2배이므로 속력은 P가 Q보다 크다. B, C도 옳아 답은 ⑤이다.
+    why: 같은 시간에 도는 각이 같아도 큰 원에서는 더 긴 거리를 간다.
+pitfalls:
+  - 각속도가 같다고 속력까지 같다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

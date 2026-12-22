@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4199 ]
+problem:
+  body: "그림 (가)와 같이 $x$축상에서 점전하 A, B를 각각 $x=0$, $x=3d$에 고정하고 점전하 P를 옮기며 고정한다. 그림 (나)와 같이 P의 위치가 $x=x_0$일 때, B에 작용하는 전기력과 P에 작용하는 전기력은 0이다. 그림: (나)에서 $x_0$은 $3d$보다 오른쪽이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 전하의 종류는 A와 P가 같다. ㄴ. 전하량의 크기는 B가 P보다 작다. ㄷ. P에 작용하는 전기력의 크기는 P의 위치가 $x=d$일 때가 $x=2d$일 때보다 크다."
+  passage: 2026-june-sci-phys1-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 점전하 사이의 전기력
+    course2015: 물리학Ⅰ
+hint: (나)에서 B와 P 각각에 작용하는 두 힘이 상쇄되려면 전하의 부호가 어떠해야 하는지, 거리와 함께 견줘 보자.
+firstIdea: 알짜힘이 0이라는 조건 두 개로 부호와 크기의 대소를 정한 뒤 (가) 쪽 위치의 힘을 비교한다.
+steps:
+  - title: 부호
+    body: B가 받는 힘이 0이려면 양쪽에 있는 A와 P의 부호가 같아야 한다. P가 받는 힘이 0이려면 같은 쪽에 있는 A와 B의 부호가 반대여야 한다. ㄱ은 옳다.
+    why: 힘의 방향은 두 전하의 부호와 상대 위치로 정해진다.
+  - title: 크기
+    body: P의 평형에서 $\frac{q_B}{q_A}=\left(\frac{x_0-3d}{x_0}\right)^2$, B의 평형에서 $\frac{q_P}{q_A}=\left(\frac{x_0-3d}{3d}\right)^2$이다. $x_0>3d$이므로 $\frac{q_B}{q_P}=\left(\frac{3d}{x_0}\right)^2<1$이다. ㄴ은 옳다.
+    why: 쿨롱 법칙에서 전기력은 거리의 제곱에 반비례한다.
+  - title: 힘의 비교
+    body: A와 B 사이의 P에는 A의 척력과 B의 인력이 모두 $+x$방향이다. $x=d$와 $x=2d$에서의 차는 $\frac{kq_P}{d^2}\cdot\frac34(q_A-q_B)>0$이다. ㄷ은 옳고 답은 ⑤이다.
+    why: 평형 조건에서 $q_A>q_B$이므로 A에 가까울수록 힘이 크다.
+pitfalls:
+  - (나)에서 A와 B의 부호를 같다고 놓으면 P의 평형이 성립하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·해설을 보기 전에 public/passages 축소본만 보고 풀어 ⑤. 두 평형 조건에서 A·P 동종, A·B 이종, |qB|<|qP|, |qB|<|qA|로 ㄱㄴㄷ 모두 옳음. 이후 정답표와 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

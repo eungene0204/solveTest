@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.7182, 0.497, 0.905 ]
+problem:
+  body: "그림은 실린더에 $\\mathrm{C_3H_6O}(g)$와 $\\mathrm{O_2}(g)$를 넣고 반응을 완결시켰을 때 반응 전후의 물질이다. 반응 전: $\\mathrm{C_3H_6O}(g)$ $x$ g, $\\mathrm{O_2}(g)$ 1 mol, 부피 $V_1$ L. 반응 후: $\\mathrm{CO_2}(g)$, $\\mathrm{H_2O}(g)$ 0.6 mol, $\\mathrm{O_2}(g)$ $y$ g, 부피 $V_2$ L. $(x+y)\\times\\dfrac{V_2}{V_1}$는? (단, 온도와 압력은 일정하고, $\\mathrm{O_2}$와 $\\mathrm{C_3H_6O}$의 분자량은 각각 32, 58이다.)"
+  passage: 2026-june-sci-chem1-3
+  passageOnly: true
+  choices:
+    - "9"
+    - "12"
+    - "15"
+    - "18"
+    - "21"
+format: choice
+answer:
+  choice: 5
+  value: "21"
+status: published
+difficulty: standard
+concepts:
+  - label: 화학 반응의 양적 관계
+    course2015: 화학Ⅰ
+hint: 반응식의 계수를 맞춘 뒤, 생성된 H₂O의 양에서 반응한 물질의 양을 거꾸로 구해 보자.
+firstIdea: 반응 후 H₂O의 양만 주어져 있으므로 이것이 계산의 출발점이다. 온도와 압력이 일정하니 부피비는 전체 기체의 몰비이다.
+steps:
+  - title: 반응식과 양 구하기
+    body: $\mathrm{C_3H_6O + 4O_2 \to 3CO_2 + 3H_2O}$에서 H₂O 0.6 mol이면 C₃H₆O 0.2 mol, O₂ 0.8 mol이 반응했다. $x=0.2\times 58=11.6$, 남은 O₂ 0.2 mol이므로 $y=6.4$이다.
+    why: 생성물이 0.6 mol인 것은 C₃H₆O가 모두 반응한 결과이다. 반응 후 O₂가 남아 있다.
+  - title: 부피비 구하기
+    body: 반응 전 $0.2+1=1.2$ mol, 반응 후 $0.6+0.6+0.2=1.4$ mol이므로 $\dfrac{V_2}{V_1}=\dfrac{7}{6}$이다. $(x+y)\times\dfrac{V_2}{V_1}=18\times\dfrac{7}{6}=21$이므로 답은 ⑤이다.
+    why: 일정한 온도와 압력에서 기체의 부피는 몰수에 비례한다.
+pitfalls:
+  - 반응 후 부피에는 남은 O₂까지 포함해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

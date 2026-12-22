@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3393 ]
+problem:
+  body: 그림 (가)는 물체 A가, (나)는 물체 B가 각각 마찰이 없는 수평면에서 속력 2 m/s로 등속도 운동하여 정지해 있는 물체 C와 충돌한 후의 모습을 나타낸 것이다. A, B, C의 질량은 각각 1 kg, 1 kg, 3 kg이다. (가)에서 A, C는 서로 반대 방향으로 각각 속력 1 m/s, $v_1$로, (나)에서 한 덩어리가 된 B, C는 속력 $v_2$로 등속도 운동한다. $\frac{v_1}{v_2}$은? (단, A, C는 동일 직선상에서 운동한다.)
+  passage: 2026-june-sci-phys1-6
+  passageOnly: true
+  choices:
+    - $\frac{4}{3}$
+    - $\frac{3}{2}$
+    - $\frac{5}{3}$
+    - $2$
+    - $3$
+format: choice
+answer:
+  choice: 4
+  value: $2$
+status: published
+difficulty: standard
+concepts:
+  - label: 운동량 보존
+    course2015: 물리학Ⅰ
+hint: 두 충돌 각각에서 충돌 전후의 운동량 합을 방향까지 넣어 견줘 보자.
+firstIdea: 마찰이 없는 수평면의 충돌이므로 운동량이 보존된다. 처음 운동 방향을 (+)로 정한다.
+steps:
+  - title: (가)의 충돌
+    body: $1\times2=1\times(-1)+3v_1$에서 $v_1=1\,\text{m/s}$이다.
+    why: A는 충돌 후 반대 방향으로 움직이므로 속도에 음의 부호를 붙인다.
+  - title: (나)의 충돌
+    body: $1\times2=(1+3)v_2$에서 $v_2=0.5\,\text{m/s}$이다. 따라서 $\frac{v_1}{v_2}=2$이고 답은 ④이다.
+    why: 한 덩어리가 되면 질량이 합쳐진다.
+pitfalls:
+  - A가 튕겨 나간 방향의 부호를 빠뜨리면 $v_1$이 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.676, 0.497, 0.905 ]
+problem:
+  body: 다음은 바닥상태 P 원자에서 전자가 들어 있는 오비탈 (가)～(다)에 대한 자료이다. $n$은 주 양자수, $l$은 방위(부) 양자수, $m_l$은 자기 양자수이다. $n$은 (가)와 (나)가 같다. $n+l$는 (다)가 (가)의 2배이다. $l+m_l$는 (나):(다) = 2:1이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. (가)는 $2s$이다. ㄴ. $m_l$는 (가)와 (다)가 같다. ㄷ. 에너지 준위는 (나)가 (가)보다 크다.
+  passage: 2026-june-sci-chem1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 양자수와 오비탈
+    course2015: 화학Ⅰ
+hint: P의 전자가 들어 있는 오비탈마다 $n+l$과 $l+m_l$ 값을 적어 놓고 조건을 만족하는 짝을 찾아보자.
+firstIdea: $l+m_l$의 비가 2:1이려면 (나)와 (다) 모두 0이 아니어야 한다. 이 조건이 후보를 크게 줄인다.
+steps:
+  - title: 후보 좁히기
+    body: P의 전자는 1s, 2s, 2p, 3s, 3p에 있다. $l+m_l$은 s에서 0, p에서 0, 1, 2이므로 (나)는 2, (다)는 1이다. (나)는 $m_l=+1$인 p, (다)는 $m_l=0$인 p 오비탈이다.
+    why: 2:1을 만족하는 값은 2와 1뿐이다.
+  - title: n 정하기
+    body: $n+l$이 (다)에서 (가)의 2배이므로 (다)가 3p($n+l=4$), (가)가 2s($n+l=2$)이다. (나)는 (가)와 $n$이 같은 2p이다.
+    why: (다)가 2p($n+l=3$)이면 2배 조건을 만족하는 (가)가 없다.
+  - title: 보기 판정
+    body: (가)는 2s이고, $m_l$은 (가)와 (다)가 모두 0이며, 다전자 원자에서 에너지는 2p>2s이다. ㄱ, ㄴ, ㄷ 모두 옳으므로 답은 ⑤이다.
+    why: 다전자 원자는 주 양자수가 같아도 $l$이 크면 에너지가 높다.
+pitfalls:
+  - 수소 원자처럼 2s와 2p의 에너지가 같다고 보면 ㄷ을 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

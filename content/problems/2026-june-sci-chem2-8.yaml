@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6014, 0.497, 0.905 ]
+problem:
+  body: 다음은 A(g)로부터 B(g)가 생성되는 반응 A(g)⇄2B(g)와 온도 T에서의 평형 상수 K에 대한 것이다. 온도 T에서 실린더 (가)(부피 V L)와 강철 용기 (나)(부피 V L)에 A(g) 1 mol과 B(g) 1 mol이 들어 있는 평형 상태이다. (가)에 He(g) 1 mol을 첨가한 후의 새로운 평형 상태 Ⅰ, (나)에 He(g) 1 mol을 첨가한 후의 새로운 평형 상태 Ⅱ에서 A(g)의 양은 각각 n₁ mol, n₂ mol이다. 온도와 외부 압력은 각각 T와 1 atm으로 일정하고, 피스톤의 질량과 마찰은 무시한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. n₁<1이다. ㄴ. n₂>1이다. ㄷ. Ⅰ에서 기체의 부피는 1.5V L보다 크다.
+  passage: 2026-june-sci-chem2-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 평형 이동
+    course2015: 화학Ⅱ
+hint: He를 넣었을 때 A와 B의 농도가 각 용기에서 어떻게 되는지부터 비교해 보자.
+firstIdea: 평형 상수는 농도로 정해지므로, 부피가 변하는 용기인지가 평형 이동 여부를 가른다.
+steps:
+  - title: 실린더 (가)
+    body: 압력이 1 atm으로 일정하므로 He를 넣으면 부피가 커져 A와 B의 부분 압력이 함께 낮아진다. 기체 양이 늘어나는 정반응 쪽으로 이동하므로 $n_1<1$이다. ㄱ은 옳다.
+    why: $2\mathrm{B}$ 쪽의 계수가 더 커서 부피가 늘면 정반응이 유리하다.
+  - title: 강철 용기 (나)
+    body: 부피가 일정하므로 He를 넣어도 A와 B의 농도는 그대로이다. 평형은 이동하지 않아 $n_2 = 1$이다. ㄴ은 틀리다.
+    why: 반응에 참여하지 않는 기체는 농도를 바꾸지 않는다.
+  - title: Ⅰ의 부피
+    body: 처음에는 기체 2 mol이 $V$ L였다. Ⅰ에서는 He 1 mol이 더해지고 정반응으로 A와 B의 합도 2 mol보다 커져 전체가 3 mol보다 많다. 부피는 $1.5V$ L보다 크다. ㄷ은 옳다. 옳은 것은 ㄱ, ㄷ이다.
+    why: 같은 온도와 압력에서 부피는 전체 양에 비례한다.
+pitfalls:
+  - He를 넣으면 전체 압력과 관계없이 평형이 그대로라고 두 용기를 똑같이 보면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

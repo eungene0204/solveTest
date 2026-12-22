@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3981 ]
+problem:
+  body: 다음은 H와 원소 X, Y로 구성된 분자 (가)～(다)에 대한 자료이다. X와 Y는 O와 F을 순서 없이 나타낸 것이고, (가)～(다)에서 X와 Y는 옥텟 규칙을 만족한다. (가)～(다)의 분자당 원자 수는 각각 4 이하이다. 비공유 전자쌍 수는 (가)가 (나)보다 많다. 원자 수 비는 (가) H:X = 1:1, (나) H:Y = 1:1, (다) X:Y = 1:1이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. (가)에는 무극성 공유 결합이 있다. ㄴ. (나)의 분자당 구성 원자 수는 2이다. ㄷ. (다)에는 다중 결합이 있다.
+  passage: 2026-june-sci-chem1-6
+  passageOnly: true
+  choices:
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 분자의 구조와 결합
+    course2015: 화학Ⅰ
+hint: 원자 수 비에서 가능한 분자식을 원자 수 4 이하로 모두 적고, 비공유 전자쌍 수를 견줘 보자.
+firstIdea: 원 그래프는 (가)～(다) 모두 두 원소가 1:1임을 뜻한다. O와 F로 만들 수 있는 1:1 분자를 먼저 추리면 후보가 좁아진다.
+steps:
+  - title: 후보 정하기
+    body: H와 O, H와 F의 1:1 분자는 $\mathrm{H_2O_2}$와 HF이다. 비공유 전자쌍 수는 $\mathrm{H_2O_2}$가 4, HF가 3이므로 (가)>(나)에 따라 (가)는 $\mathrm{H_2O_2}$, (나)는 HF이다. X는 O, Y는 F이다.
+    why: 비공유 전자쌍 조건이 X와 Y를 가른다.
+  - title: 보기 판정
+    body: (다)는 $\mathrm{O_2F_2}$이다. $\mathrm{H_2O_2}$의 O−O 결합은 무극성 공유 결합이므로 ㄱ은 옳고, HF의 원자 수는 2이므로 ㄴ은 옳다. $\mathrm{O_2F_2}$(F−O−O−F)에는 다중 결합이 없어 ㄷ은 옳지 않다. 답은 ③이다.
+    why: 각 원자가 옥텟(H는 2)을 만족하는 구조를 그려 확인한다.
+pitfalls:
+  - (다)를 $\mathrm{O_2}$나 OF로 착각하지 않는다. 옥텟 규칙을 만족하고 원자 수 비가 1:1인 분자는 $\mathrm{O_2F_2}$이다.
+  - 비공유 전자쌍 수를 거꾸로 세면 X와 Y가 뒤바뀐다. $\mathrm{H_2O_2}$는 4, HF는 3이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

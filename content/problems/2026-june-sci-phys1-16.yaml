@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.6217, 0.908, 0.905 ]
+problem:
+  body: "그림과 같이 수평면에 놓인 질량이 $M$인 수레 위에 추 A와 B 중 하나를 올려놓고 다른 하나는 수레에 연결된 실에 매단다. 표는 출발선에 가만히 놓은 수레가 등가속도 직선 운동하여 기준선을 지날 때까지 걸린 시간 $t$와 A의 역학적 에너지 변화량의 크기를 나타낸 것이다. A, B의 질량은 각각 $m_A$, $m_B$이다. 표: 수레에 A를 올려놓고 B를 실에 매달면 $t_0$, $9E_0$; 수레에 B를 올려놓고 A를 실에 매달면 $3t_0$, $11E_0$. $\\frac{M}{m_B}$은? (단, 실의 질량, 모든 마찰과 공기 저항은 무시한다.) [3점]"
+  passage: 2026-june-sci-phys1-16
+  passageOnly: true
+  choices:
+    - $\frac{1}{9}$
+    - $\frac{2}{9}$
+    - $\frac{1}{3}$
+    - $\frac{4}{9}$
+    - $\frac{5}{9}$
+format: choice
+answer:
+  choice: 2
+  value: $\frac{2}{9}$
+status: published
+difficulty: hard
+concepts:
+  - label: 등가속도 운동과 역학적 에너지
+    course2015: 물리학Ⅰ
+hint: 두 실험의 걸린 시간으로 가속도의 비를 정하고, A가 수평으로 움직일 때와 연직으로 내려갈 때 역학적 에너지가 어떻게 달라지는지 견줘 보자.
+firstIdea: 이동 거리가 같으므로 $s=\frac12at^2$에서 가속도 비를 얻고, 전체 질량이 같은 두 계의 운동 방정식을 세운다.
+steps:
+  - title: 질량비
+    body: A를 올려놓으면 $a_1=\frac{m_Bg}{M+m_A+m_B}$, B를 올려놓으면 $a_2=\frac{m_Ag}{M+m_A+m_B}$이다. $t$가 3배이므로 $a_2=\frac{a_1}{9}$이고 $m_B=9m_A$이다.
+    why: 같은 거리를 가므로 가속도는 걸린 시간의 제곱에 반비례한다.
+  - title: A의 에너지 변화
+    body: 첫 실험에서는 A의 운동 에너지만 늘어 $m_Aa_1s$이다. 둘째 실험에서 A는 내려가며 위치 에너지가 줄고 운동 에너지가 늘어 변화량의 크기는 $m_A(g-a_2)s$이다.
+    why: $\frac12m_Av^2=m_Aas$이다.
+  - title: 가속도 구하기
+    body: $\frac{a_1}{g-a_2}=\frac{9}{11}$에 $a_2=\frac{a_1}{9}$를 넣으면 $11a_1=9g-a_1$, $a_1=\frac34g$이다.
+    why: 두 변화량의 비에서 $m_A$와 $s$가 약분된다.
+  - title: 수레의 질량
+    body: $m_A=m$, $m_B=9m$이면 $\frac{9m}{M+10m}=\frac34$에서 $M=2m$이다. 따라서 $\frac{M}{m_B}=\frac29$이고 답은 ②이다.
+    why: $a_1$ 식에 질량비를 대입한다.
+pitfalls:
+  - 매달린 A의 역학적 에너지 변화에서 위치 에너지 감소만 세거나 운동 에너지만 세지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·해설을 보기 전에 public/passages 축소본만 보고 풀어 ②. a1/a2=9, mB=9mA, A의 에너지 변화 비 9/11에서 M=2mA, M/mB=2/9. 이후 정답표와 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

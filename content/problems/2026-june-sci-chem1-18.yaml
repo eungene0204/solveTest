@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6605, 0.497, 0.905 ]
+problem:
+  body: "$\\mathrm{A}(g)+b\\mathrm{B}(g)\\to c\\mathrm{C}(g)$ 반응에서 A(g) 26 g이 든 실린더에 B(g)의 질량을 달리해 넣고 반응을 완결시킨 실험이다. Ⅰ: B 1 g, 반응 후 전체 기체의 밀도(상댓값) 9. Ⅱ: B 4 g, 밀도 10. Ⅲ: B 10 g, 밀도 3, 남은 반응물 6 g. $b\\times\\dfrac{\\text{C의 분자량}}{\\text{B의 분자량}}$은? (단, 온도와 압력은 일정하다.)"
+  passage: 2026-june-sci-chem1-18
+  passageOnly: true
+  choices:
+    - "15"
+    - "25"
+    - "30"
+    - "35"
+    - "45"
+format: choice
+answer:
+  choice: 3
+  value: "30"
+status: published
+difficulty: hard
+concepts:
+  - label: 화학 반응의 양적 관계
+    course2015: 화학Ⅰ
+hint: 밀도와 전체 질량으로 반응 후 기체의 부피 상댓값을 먼저 구하고, 실험에 따라 부피가 어떻게 달라지는지 견줘 보자.
+firstIdea: 일정한 온도와 압력에서 부피는 몰수이고, 부피 $=$ 질량 ÷ 밀도이다. 반응 후 전체 질량은 반응 전 질량과 같다.
+steps:
+  - title: 부피 구하기
+    body: 전체 질량은 27, 30, 36 g이므로 부피 상댓값은 3, 3, 12이다. B가 한계 반응물인 Ⅰ, Ⅱ에서 B를 늘려도 부피가 같으므로 $c=1$이고, A 26 g의 양은 3이다.
+    why: Ⅲ에서 남은 것이 A이든 B이든 Ⅰ, Ⅱ의 B는 모두 반응한다. 이때 전체 몰수가 B의 양과 무관하게 A의 처음 몰수와 같으려면 $c=1$이어야 한다.
+  - title: Ⅲ 분석
+    body: Ⅲ은 부피가 12이므로 B가 남았다. 남은 6 g이 $12-3=9$의 양이므로 B 1 g은 1.5이고, A가 모두 반응하는 데 B 4 g(6)이 필요하므로 $b=2$이다.
+    why: 반응 후 기체는 C 3과 남은 B이다.
+  - title: 분자량 비
+    body: B의 분자량은 $\dfrac{4}{6}$, C는 $\dfrac{30}{3}=10$이므로 비는 15, $b\times15=30$이다. 답은 ③이다.
+    why: 분자량의 상댓값은 질량 ÷ 몰수이다.
+pitfalls:
+  - Ⅲ의 남은 6 g을 A로 가정하면 부피 12가 설명되지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 축소본만 보고 다시 풀어 답을 냈고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검. c=1 판정의 근거(Ⅰ·Ⅱ에서 B가 모두 반응)를 보강.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6821, 0.497, 0.905 ]
+problem:
+  body: "표는 자연계의 원소 A, B 자료이다. ㉠과 ㉡은 중성자수와 양성자수를 순서 없이 나타낸 것이고 B의 동위 원소는 $^{x}$B, $^{y}$B만 존재한다. A: $^{10n-1}$A(원자량 $10n-1$, 존재 비율 $a$ %, ㉠ $4n+3$), $^{10n+1}$A($10n+1$, $100-a$ %, ㉡ $5n+5$), 평균 원자량 69.8. B: $^{x}$B(원자량 $x$, $a-10$ %, ㉡ $6n+2$), $^{y}$B(원자량 $y$, ㉠ $5n$, ㉡ $6n+4$), 평균 원자량 $z$. $\\dfrac{z}{a}$는? (단, A와 B는 임의의 원소 기호이다.)"
+  passage: 2026-june-sci-chem1-14
+  passageOnly: true
+  choices:
+    - $\dfrac{2}{3}$
+    - $\dfrac{4}{3}$
+    - $2$
+    - $\dfrac{8}{3}$
+    - $4$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{4}{3}$
+status: published
+difficulty: standard
+concepts:
+  - label: 동위 원소와 평균 원자량
+    course2015: 화학Ⅰ
+hint: 같은 원소의 동위 원소끼리 같아야 하는 값이 무엇인지로 ㉠과 ㉡의 정체를 따져 보자.
+firstIdea: 질량수는 양성자수와 중성자수의 합이고, 동위 원소는 양성자수가 같다. A의 두 동위 원소에서 ㉠, ㉡이 엇갈려 주어진 것이 열쇠이다.
+steps:
+  - title: A 정하기
+    body: ㉠을 양성자수로 두면 $(10n+1)-(5n+5)=4n+3$에서 $n=7$이다. A의 질량수는 69, 71이고 $69a+71(100-a)=6980$에서 $a=60$이다.
+    why: 반대로 두면 $n=9$가 되어 평균 원자량 69.8과 맞지 않는다.
+  - title: B 계산
+    body: B의 양성자수는 $5n=35$, 중성자수는 $6n+2=44$, $6n+4=46$이므로 $x=79$, $y=81$이다. 존재 비율은 각각 $a-10=50$ %, 50 %이므로 $z=80$이다.
+    why: 중성자수에 양성자수를 더하면 질량수이다.
+  - title: 값 구하기
+    body: $\dfrac{z}{a}=\dfrac{80}{60}=\dfrac43$이므로 답은 ②이다.
+    why: a는 백분율 값 60이다.
+pitfalls:
+  - ㉠, ㉡ 중 어느 것이 양성자수인지 정하지 않고 한쪽으로 가정하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

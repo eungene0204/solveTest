@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.6026, 0.497, 0.905 ]
+problem:
+  body: 다음은 A(g)→2B(g) 반응(v=k[A])에 대한 자료이다. 온도 T에서 강철 용기에 A(g)를 넣고 반응시킨다. 반응 시간 0에서 [A]는 2 M, 전체 압력은 P atm이다. 2t초에서 A의 순간 반응 속도는 a M/s, 전체 압력은 1.5P atm이다. 순간 반응 속도가 0.7a M/s일 때 전체 압력은 x atm이다. 온도는 T로 일정하다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. T에서 k=a s⁻¹이다. ㄴ. x=1.75P이다. ㄷ. 0~4t초 동안 A(g)의 평균 반응 속도는 1/(8t) M/s이다.
+  passage: 2026-june-sci-chem2-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 1차 반응과 반감기
+    course2015: 화학Ⅱ
+hint: 전체 압력의 증가분에서 각 시점까지 분해된 A의 비율을 구해 보자.
+firstIdea: A 1 mol이 분해되면 전체 양이 1 mol 늘어나므로 압력 변화로 $[\mathrm{A}]$를 알 수 있다.
+steps:
+  - title: 2t에서의 농도
+    body: 전체 압력이 $1.5P$이므로 A의 절반이 분해되었다. $[\mathrm{A}]=1$ M이고 반감기는 $2t$이다. $v=k\times1$이므로 $k=a\ \mathrm{s^{-1}}$이다. ㄱ은 옳다.
+    why: 1차 반응에서 절반이 남는 데 걸리는 시간이 반감기이다.
+  - title: x 구하기
+    body: 속도가 $0.7a$이면 $[\mathrm{A}]=0.7$ M이다. 분해된 비율은 $\frac{1.3}{2}=0.65$이므로 $x=1.65P$이다. ㄴ은 틀리다.
+    why: 속도는 $[\mathrm{A}]$에 비례한다.
+  - title: 평균 속도
+    body: $4t$는 반감기 2번이므로 $[\mathrm{A}]=0.5$ M이다. 평균 속도는 $\frac{1.5}{4t}=\frac{3}{8t}$ M/s이다. ㄷ은 틀리다. 옳은 것은 ㄱ뿐이다.
+    why: 평균 속도는 농도 변화량을 걸린 시간으로 나눈다.
+pitfalls:
+  - 압력이 1.5배가 된 것을 A가 1.5배로 변한 것처럼 읽지 않도록 반응 계수를 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭(타일)과 대조해 크롭 범위·발문·선택지·정답·계산·표와 그림 수치·힌트의 정답 노출·함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

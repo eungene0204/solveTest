@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-chem1
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4681, 0.497, 0.7172 ]
+problem:
+  body: 그림은 1, 2주기 원소 X～Z로 구성된 이온 (가)와 분자 (나)의 루이스 전자점식이다. (가)는 X에 Y 3개가 결합하고 X에 비공유 전자쌍 1개가 있는 $+1$가 이온이고, (나)는 Z가 X와 2중 결합, Y 2개와 단일 결합을 하며 X에 비공유 전자쌍 2개가 있다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X～Z는 임의의 원소 기호이다.) <보기> ㄱ. X는 질소(N)이다. ㄴ. (가)의 단일 결합 수는 3이다. ㄷ. (나)의 $\dfrac{\text{공유 전자쌍 수}}{\text{비공유 전자쌍 수}}=2$이다.
+  passage: 2026-june-sci-chem1-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 화학 결합과 루이스 전자점식
+    course2015: 화학Ⅰ
+hint: 중심 원자 주위의 점을 세고, 이온의 전하까지 반영해 그 원자의 원자가 전자 수를 거꾸로 구해 보자.
+firstIdea: Y는 비공유 전자쌍 없이 결합을 하나만 하는 1, 2주기 원자이다. 결합 수와 점의 수, 이온의 전하가 X와 Z를 정해 준다.
+steps:
+  - title: 원자 정하기
+    body: (가)에서 X는 결합 3개와 비공유 전자쌍 1개를 가지며 전하가 $+1$이므로 원자가 전자는 $5+1=6$개, 즉 O이다. (나)에서 Z는 X와 2중 결합, Y와 단일 결합 2개를 하므로 C, Y는 H이다.
+    why: 이온의 양전하는 원자가 전자 1개를 잃었다는 뜻이다.
+  - title: 보기 판정
+    body: X는 O이므로 ㄱ은 옳지 않다. (가) $\mathrm{H_3O^+}$의 단일 결합은 3개로 ㄴ은 옳다. (나) $\mathrm{CH_2O}$는 공유 전자쌍 4, 비공유 전자쌍 2로 ㄷ은 옳다. 답은 ④이다.
+    why: 2중 결합은 공유 전자쌍 2개로 센다.
+pitfalls:
+  - $\mathrm{H_3O^+}$를 $\mathrm{NH_4^+}$처럼 보고 X를 N으로 잡지 않는다. X 아래의 점 2개는 비공유 전자쌍이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: public/passages 축소본과 YAML·.src를 대조해 크롭 범위, 숨은 본문의 수치·화학식, 선택지, 정답, 계산, 힌트 노출, 함정 서술을 점검. 첫 발상의 Y 판정 근거를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

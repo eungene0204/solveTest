@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys2
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.7424, 0.908, 0.905 ]
+problem:
+  body: 그림은 마찰이 없는 빗면에서 물체가 수평 방향으로 크기가 $F$인 힘을 받아 정지해 있는 모습을 나타낸 것이다. 빗면이 수평면과 이루는 각은 $45^\circ$이다. 물체에 작용하는 중력과 빗면이 물체에 작용하는 힘의 크기를 각각 $W$, $N$이라고 할 때, $F$, $W$, $N$의 크기를 비교한 것으로 옳은 것은? [3점]
+  passage: 2026-june-sci-phys2-6
+  passageOnly: true
+  choices:
+    - $F=N=W$
+    - $F=W<N$
+    - $F<N=W$
+    - $N=W<F$
+    - $W<F<N$
+format: choice
+answer:
+  choice: 2
+  value: $F=W<N$
+status: published
+difficulty: standard
+concepts:
+  - label: 힘의 평형
+    course2015: 물리학Ⅱ
+hint: 물체에 작용하는 세 힘을 그리고, 빗면에 나란한 방향에서 어떤 두 성분이 비기는지 살펴보자.
+firstIdea: 빗면 방향으로 나누면 수직 항력이 빠져 $F$와 $W$만의 관계가 나온다.
+steps:
+  - title: F와 W
+    body: 빗면에 나란한 방향에서 $F\cos 45^\circ=W\sin 45^\circ$이므로 $F=W$이다.
+    why: 수직 항력은 빗면에 수직이라 이 방향의 성분이 없다.
+  - title: N 구하기
+    body: 연직 방향에서 $N\cos 45^\circ=W$이므로 $N=\sqrt{2}\,W$이다. 따라서 $F=W<N$이고 답은 ②이다.
+    why: 수평 방향의 힘 $F$는 연직 성분이 없다.
+pitfalls:
+  - 수직 항력을 $W\cos 45^\circ$로 두면 안 된다. 수평 힘 $F$도 물체를 빗면에 누른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답, 계산과 그림의 수치, 힌트의 정답 노출, 함정 서술을 확인. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

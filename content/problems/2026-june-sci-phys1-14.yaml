@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: june
+  subject: sci-phys1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6812, 0.497, 0.905 ]
+problem:
+  body: 그림은 열효율이 0.4인 열기관에서 일정량의 이상 기체가 상태 A→B→C→A를 따라 순환하는 동안 기체의 압력과 부피를 나타낸 것이다. A→B 과정은 등온 과정, B→C 과정은 부피가 일정한 과정, C→A 과정은 단열 과정이다. B→C 과정에서 기체가 방출하는 열량은 240 J이다. 이에 대한 설명으로 옳은 것은?
+  passage: 2026-june-sci-phys1-14
+  passageOnly: true
+  choices:
+    - A→B 과정에서 기체가 흡수하는 열량은 360 J이다.
+    - B→C 과정에서 기체는 외부에 일을 한다.
+    - C→A 과정에서 기체의 온도는 낮아진다.
+    - C→A 과정에서 기체가 외부로부터 받는 일은 240 J이다.
+    - 기체가 한 번 순환하는 동안 기체가 흡수하는 열량과 방출하는 열량은 같다.
+format: choice
+answer:
+  choice: 4
+  value: C→A 과정에서 기체가 외부로부터 받는 일은 240 J이다.
+status: published
+difficulty: standard
+concepts:
+  - label: 열역학 과정과 열효율
+    course2015: 물리학Ⅰ
+hint: 각 과정에서 열의 출입, 일, 내부 에너지 변화 중 0인 것을 먼저 표시해 보자.
+firstIdea: 열을 방출하는 과정이 하나뿐이므로 열효율로 흡수 열량을 구하고, 등온 조건으로 A와 B의 내부 에너지가 같음을 쓴다.
+steps:
+  - title: 흡수 열량
+    body: C→A는 단열이므로 열을 흡수하는 과정은 A→B, 방출하는 과정은 B→C뿐이다. $0.4=1-\frac{240}{Q}$에서 $Q=400\,\text{J}$이다. ①은 틀렸고 ⑤도 틀렸다.
+    why: 열효율은 $1-\frac{Q_{\text{방출}}}{Q_{\text{흡수}}}$이다.
+  - title: 등적·단열
+    body: B→C는 부피가 일정해 일이 0이므로 ②는 틀렸다. C→A는 단열 압축이라 온도가 올라가므로 ③은 틀렸다.
+    why: 단열 압축에서는 받은 일만큼 내부 에너지가 증가한다.
+  - title: 받은 일
+    body: B→C에서 내부 에너지가 $240\,\text{J}$ 줄고 $T_A=T_B$이므로 C→A에서는 $240\,\text{J}$ 늘어난다. 단열이므로 받은 일도 $240\,\text{J}$이다. 답은 ④이다.
+    why: 순환 과정에서 내부 에너지 변화의 합은 0이다.
+pitfalls:
+  - 열효율 0.4를 흡수 열량에 대한 방출 열량의 비로 놓지 않는다. 그 비는 0.6이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 타일과 크롭 범위·발문·선택지·정답·숨은 본문의 수치와 수식을 대조하고, 계산을 다시 검산했으며 힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
