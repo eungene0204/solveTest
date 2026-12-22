@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: history
+  part: common
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.4113, 0.908, 0.6633 ]
+problem:
+  body: 밑줄 친 ‘이 왕조’의 문화에 대한 설명으로 옳은 것은? [3점]
+  passage: 2025-june-history-4
+  passageOnly: true
+  choices:
+    - 동학이 창시되었다.
+    - 삼국사기가 편찬되었다.
+    - 수원 화성이 건설되었다.
+    - 조선어 학회가 조직되었다.
+    - 석굴암 본존 불상이 조성되었다.
+format: choice
+answer:
+  choice: 2
+  value: 삼국사기가 편찬되었다.
+status: published
+difficulty: standard
+concepts:
+  - label: 전근대의 문화유산
+    course2015: 한국사
+hint: 동상의 주인공과 팔만대장경 제작 시기로 왕조를 정한 뒤, 선택지의 일이 어느 왕조의 것인지 하나씩 표시합니다.
+firstIdea: 태조 왕건이 세우고 강화도로 수도를 옮긴 왕조를 확인합니다.
+steps:
+  - title: 왕조 판단
+    body: 왕건이 건국해 후삼국을 통일하고 몽골에 맞서 강화도로 천도한 왕조는 고려입니다.
+    why: 두 설명이 모두 같은 왕조를 가리킵니다.
+  - title: 문화유산 시대 비교
+    body: 삼국사기는 고려 인종 때 김부식 등이 편찬했으므로 ②입니다.
+    why: 현존하는 가장 오래된 우리 역사서입니다.
+pitfalls:
+  - 석굴암은 통일 신라, 수원 화성은 조선 정조, 동학은 조선 후기에 해당합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한국사 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(크롭)과 YAML을 대조해 번호·배점·자료·선택지 5개 포함과 타 문항 미혼입 확인, 발문·선택지를 PDF 텍스트 레이어 추출본(extract-history.json)과 스크립트 대조해 일치, 정답표 PDF 텍스트와 정답 일치, 자료 판단·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 개념 라벨의 정답 노출 소지를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

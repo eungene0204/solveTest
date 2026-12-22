@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: history
+  part: common
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.4126, 0.497, 0.6501 ]
+problem:
+  body: 밑줄 친 ‘이 사건’에 대한 탐구 활동으로 가장 적절한 것은?
+  passage: 2025-june-history-7
+  passageOnly: true
+  choices:
+    - 별무반 편성을 건의한 인물을 찾아본다.
+    - 나당 연합군의 활동 내용을 알아본다.
+    - 병인박해가 끼친 영향을 살펴본다.
+    - 위화도 회군의 배경을 조사한다.
+    - 이자겸의 난의 결과를 분석한다.
+format: choice
+answer:
+  choice: 3
+  value: 병인박해가 끼친 영향을 살펴본다.
+status: published
+difficulty: standard
+concepts:
+  - label: 근대 전환기의 대외 관계
+    course2015: 한국사
+hint: 단어 구름의 인물·장소·유물을 묶어 사건을 정한 뒤, 그 사건의 배경이나 결과가 될 활동을 고릅니다.
+firstIdea: 프랑스군, 강화도, 외규장각, 양헌수를 한 사건으로 묶습니다.
+steps:
+  - title: 사건 판단
+    body: 프랑스군이 강화도를 침략하고 양헌수·한성근이 맞섰으며 외규장각 의궤가 약탈된 사건은 병인양요(1866)입니다.
+    why: 단어가 모두 한 사건에 연결됩니다.
+  - title: 탐구 활동 연결
+    body: 병인양요는 병인박해를 구실로 일어났으므로 박해의 영향을 살피는 ③이 적절합니다.
+    why: 원인 사건과 결과를 잇는 활동입니다.
+pitfalls:
+  - 별무반은 윤관의 여진 정벌, 위화도 회군은 고려 말 사건입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한국사 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(크롭)과 YAML을 대조해 번호·배점·자료·선택지 5개 포함과 타 문항 미혼입 확인, 발문·선택지를 PDF 텍스트 레이어 추출본(extract-history.json)과 스크립트 대조해 일치, 정답표 PDF 텍스트와 정답 일치, 자료 판단·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 개념 라벨의 정답 노출 소지를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

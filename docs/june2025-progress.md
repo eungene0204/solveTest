@@ -25,3 +25,13 @@
 - 같은 저장소에서 Codex 세션이 병행 작업 중이었다. `git add`는 내 파일만 하고, `exams.ts`는 내 블록만 스테이징한다.
 - 작업 트리의 미완성 문항 때문에 `npm run build`가 실패할 수 있다. 스테이징한 내용을 `git write-tree` → 임시 `git worktree`(node_modules는 `cp -Rc`)에서 검증했다.
 - `npm run overflow`는 `PLAYWRIGHT_MODULE=/Users/eugene/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/index.mjs`가 필요하다. zsh에서 ID 목록은 `${=ids}`로 넘긴다.
+
+## 남은 과목(2026-12-23 요청: 못 올린 과목 모두)
+
+이어 하기: 이 절과 `.cache/june25r/README.md`를 읽는다. 게시 크롭은 WebP다. 배포는 요청받지 않았다. 원자료·정답(`keys.json`)은 33과목 모두 `.cache/papers/2025-june-*`에 준비했다(평가원 게시판 `boardID=1500236`, 5쪽). 묶음이 끝날 때마다 커밋하고 사용자에게 `/clear`를 알린다.
+
+- [x] 한국사 20 (공개·커밋)
+- [ ] 사탐 180
+- [ ] 과탐 160
+- [ ] 직탐 120
+- [ ] 제2외국어/한문 270

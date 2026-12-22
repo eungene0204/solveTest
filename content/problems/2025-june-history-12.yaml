@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: history
+  part: common
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.4164, 0.497, 0.6829 ]
+problem:
+  body: 다음 상황이 나타난 시기에 있었던 사실로 옳은 것은?
+  passage: 2025-june-history-12
+  passageOnly: true
+  choices:
+    - 균역법이 제정되었다.
+    - 도병마사가 설치되었다.
+    - 홍범 14조가 반포되었다.
+    - 헌병 경찰제가 실시되었다.
+    - 삼청 교육대가 운영되었다.
+format: choice
+answer:
+  choice: 4
+  value: 헌병 경찰제가 실시되었다.
+status: published
+difficulty: standard
+concepts:
+  - label: 일제 식민 통치
+    course2015: 한국사
+hint: 대화의 처벌 방식과 회사 설립 제도로 시기를 정하고, 선택지의 사실이 그 시기의 것인지 견줍니다.
+firstIdea: 태형과 회사령(허가제)이 함께 있던 시기를 찾습니다.
+steps:
+  - title: 시기 판단
+    body: 한국인에게만 태형을 집행하고 회사 설립에 총독부 허가를 받게 한 것은 1910년대입니다.
+    why: 조선 태형령과 회사령이 시행된 때입니다.
+  - title: 같은 시기 사실 고르기
+    body: 1910년대에는 헌병이 경찰 업무까지 맡는 헌병 경찰제가 실시되었으므로 ④입니다.
+    why: 무단 통치의 핵심 제도입니다.
+pitfalls:
+  - 홍범 14조는 1895년 초에 반포된 것으로 국권 피탈 전의 일입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한국사 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(크롭)과 YAML을 대조해 번호·배점·자료·선택지 5개 포함과 타 문항 미혼입 확인, 발문·선택지를 PDF 텍스트 레이어 추출본(extract-history.json)과 스크립트 대조해 일치, 정답표 PDF 텍스트와 정답 일치, 자료 판단·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 개념 라벨·힌트의 정답 노출 소지를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

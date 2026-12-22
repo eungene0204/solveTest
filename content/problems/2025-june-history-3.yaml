@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: history
+  part: common
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.1834, 0.908, 0.4103 ]
+problem:
+  body: 밑줄 친 ‘나라’에 대한 설명으로 옳은 것은?
+  passage: 2025-june-history-3
+  passageOnly: true
+  choices:
+    - 지방을 9주 5소경 체제로 정비하였다.
+    - 관리 선발 제도로 과거제를 도입하였다.
+    - 사회 질서 유지를 위해 8조법을 시행하였다.
+    - 국가 운영의 기본 법전인 경국대전을 편찬하였다.
+    - 근대 문물을 살피기 위해 일본에 조사 시찰단을 파견하였다.
+format: choice
+answer:
+  choice: 1
+  value: 지방을 9주 5소경 체제로 정비하였다.
+status: published
+difficulty: standard
+concepts:
+  - label: 고대의 통치 제도
+    course2015: 한국사
+hint: 문서가 발견된 곳, 조사 대상 지역, 신분 제도를 근거로 나라를 정하고 선택지의 제도와 견줍니다.
+firstIdea: 서원경 부근 4개 촌의 문서와 골품제라는 말에 주목합니다.
+steps:
+  - title: 나라 판단
+    body: 일본 도다이사에서 발견된 촌락 문서(민정 문서)는 서원경 부근 촌의 경제 상황을 기록한 것으로, 골품제를 운영한 신라의 문서입니다.
+    why: 서원경은 통일 이후 설치한 5소경 가운데 하나입니다.
+  - title: 제도 연결
+    body: 통일 신라는 전국을 9주로 나누고 5소경을 두었으므로 ①입니다.
+    why: 넓어진 영토를 다스리기 위한 지방 제도입니다.
+pitfalls:
+  - 과거제는 고려 광종, 8조법은 고조선, 경국대전은 조선입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한국사 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(크롭)과 YAML을 대조해 번호·배점·자료·선택지 5개 포함과 타 문항 미혼입 확인, 발문·선택지를 PDF 텍스트 레이어 추출본(extract-history.json)과 스크립트 대조해 일치, 정답표 PDF 텍스트와 정답 일치, 자료 판단·사실 관계·함정 서술과 힌트·첫 발상·개념 라벨의 정답 노출을 점검. 개념 라벨·힌트의 정답 노출 소지를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
