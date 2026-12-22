@@ -1712,6 +1712,17 @@ export const EXAMS: Exam[] = [
   {
     year: 2025,
     kind: 'june',
+    subject: 'english',
+    part: 'common',
+    count: 45,
+    curriculum: '2015',
+    paperUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=6ae9013673bcc7226d19d536d337733c',
+    answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=b589da9509036b93560087955c79d5b0',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2025,
+    kind: 'june',
     subject: 'korean',
     part: 'common',
     count: 34,
