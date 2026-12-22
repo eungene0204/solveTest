@@ -6,7 +6,9 @@
 
 - [x] 수학 46문항(공통 22 + 선택 24) 공개·커밋 `3545143b`
 - [x] 국어 56문항(공통 34, 화법과 작문 35~45, 언어와 매체 35~45) 공개. 독립 재풀이 13문항(26번은 1차 ④·2차 ⑤)
-- [ ] 영어 45문항
+- [x] 영어 45문항(듣기 1~17번은 평가원 대본으로 풀이) 공개. 독립 재풀이 31·33·34·37·39번
+
+세 영역 모두 끝났다. 배포는 하지 않았다.
 
 ## 원자료
 
@@ -17,12 +19,6 @@
 | --- | --- | --- | --- |
 | 국어 | c33572d9b6d556324a5cc93e97eee0fc | b95be6d3cadc766d2f41b7e96e070d9e | |
 | 영어 | 6ae9013673bcc7226d19d536d337733c | b589da9509036b93560087955c79d5b0 | 듣기 대본 a8e37ec95dcf0c8a1640f198a1f4d6ff, 음원 zip a865be83814ad0de8806d3c5d6aef76c |
-
-## 이어서 할 일
-
-- `src/lib/exams.ts`에 `year: 2025, kind: 'june'` 항목을 추가한다(수학 항목 옆). `rights: { ...UNCHECKED, thirdPartyMaterial: true }`. 선택과목 `korean-speech`, `korean-lang`은 `first: 35`.
-- 선택과목은 크롭 스크립트가 `.cache/papers/2025-june-<과목키>.pdf`를 찾으므로 국어 PDF를 `2025-june-korean-speech.pdf`, `2025-june-korean-lang.pdf`로도 복사한다.
-- 국어 지문 묶음은 `passageCrops` + `questionImage`(ADR 0007).
 
 ## 주의
 
