@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: english
+  part: common
+number: 26
+paperType: shared
+paperPage: 4
+paperCrop: [0.095, 0.5502, 0.5, 0.903]
+format: choice
+problem:
+  body: "Claude Shannon에 관한 다음 글의 내용과 일치하지 않는 것은?"
+  passage: 2026-sept-english-26
+  passageOnly: true
+  choices:
+    - "어렸을 때 전기기기에 관심이 있었다."
+    - "스물한 살에 전기공학 석사과정을 시작했다."
+    - "제2차 세계대전 때 독일 로켓의 파괴에 도움이 되는 기계를 발명했다."
+    - "스스로 학습할 수 있는 기계를 1950년에 만들었다."
+    - "MIT에서 20년 이상 교수로 재직 후 1958년에 퇴임했다."
+answer:
+  choice: 5
+  value: "MIT에서 20년 이상 교수로 재직 후 1958년에 퇴임했다."
+status: published
+difficulty: basic
+concepts:
+  - label: "내용 일치"
+    course2015: 영어
+hint: "연도와 나이가 붙은 진술을 원문과 대조하자."
+firstIdea: "1958년에 일어난 일이 정교수 임명인지 퇴임인지 확인한다."
+steps:
+  - title: "근거 확인"
+    body: "1958년에 MIT의 정교수가 되었고 그 뒤 20년 넘게 가르쳤다."
+    why: "20년 이상 재직 후 1958년에 퇴임했다는 진술은 순서가 뒤바뀌었다."
+pitfalls:
+  - "\"20년 이상\"이라는 표현만 보고 일치한다고 판단하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: '2026-12-22'
+    note: '평가원 2026학년도 9월 모의평가 영어 정답표 PDF와 legendstudy 게시 정답·해설의 45문항 정답을 YAML과 기계 대조함. 정답표 텍스트에서 번호가 깨진 33·44번은 해설 정답(⑤·④)과 대조함.'
+  - step: solution-review
+    by: Claude
+    date: '2026-12-22'
+    note: '크롭 전 문항을 눈으로 보고 번호·선택지·그림·지문을 확인했으며 풀이를 PDF 텍스트와 해설(1~15번은 대본 번역)에 대조함. 작성과 같은 Claude 맥락의 검토임.'
+  - step: mobile-preview
+    by: Claude
+    date: '2026-12-22'
+    note: '375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함.'
+changelog:
+  - date: '2026-12-22'
+    note: 최초 공개
