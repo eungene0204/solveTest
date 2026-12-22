@@ -1,0 +1,69 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.4524, 0.497, 0.9023 ]
+problem:
+  body: |-
+    $\mathrm{A}(g) + b\mathrm{B}(g) \rightleftarrows c\mathrm{C}(g)$, $\Delta H \lt 0$이고 X는 A~C 중 하나이다. (가) 실린더에 A, B를 각각 $n$ mol 넣어 $T$ K의 평형 Ⅰ(부피 $2V$ L)에 도달했을 때 A와 B의 몰 분율은 같았다. (나) X 0.5$n$ mol을 추가해 도달한 평형 Ⅱ에서 [A]가 [B]보다 컸다. (다) 추를 올려 외부 압력을 높여 도달한 평형 Ⅲ(부피 $V$ L)에서 각 기체의 양은 Ⅱ와 같았다. (대기압은 일정하고 피스톤의 질량과 마찰은 무시한다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+
+    <보기>
+
+    ㄱ. X는 A이다.
+
+    ㄴ. 기체의 밀도는 Ⅱ에서가 Ⅲ에서의 $\dfrac25$배이다.
+
+    ㄷ. Ⅲ에서 온도를 낮추면 C의 양(mol)은 증가한다.
+  passage: 2026-sept-sci-chem2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 화학 평형 이동
+    course2015: 화학Ⅱ
+hint: Ⅰ의 몰 분율 조건에서 $b$를, Ⅱ와 Ⅲ의 양이 같다는 사실에서 $c$를 정한 다음 상태별 부피를 견주어 보자.
+firstIdea: 처음 A, B의 양이 같으므로 평형에서도 같으려면 소모량이 같아야 한다.
+steps:
+  - title: 계수 결정
+    body: A와 B의 남은 양이 같으므로 $b = 1$이다. 압력을 높여도 양이 변하지 않으므로 기체의 계수 합이 같아 $c = 2$이다.
+    why: 압력 변화에 평형이 이동하지 않는 조건이다.
+  - title: X 판별
+    body: C를 넣으면 A와 B는 같은 양으로 늘어난다. [A]가 [B]보다 크려면 A를 넣어야 하므로 ㄱ은 옳다.
+    why: B를 넣으면 반대로 B가 더 많아진다.
+  - title: 밀도비
+    body: Ⅰ은 $2n$ mol이 $2V$이고 압력이 같은 Ⅱ는 $2.5n$ mol이므로 $2.5V$이다. 질량이 같아 밀도비는 $\frac{V}{2.5V} = \frac25$이다. ㄴ은 옳다.
+    why: 밀도는 부피에 반비례한다.
+  - title: 온도 변화
+    body: 정반응이 발열이므로 온도를 낮추면 정반응 쪽으로 이동해 C가 늘어난다. ㄱ, ㄴ, ㄷ이 모두 옳아 답은 ⑤이다.
+    why: 르샤틀리에 원리에 따라 열을 내는 쪽으로 이동한다.
+pitfalls:
+  - Ⅱ의 부피를 Ⅰ과 같은 $2V$로 두면 안 된다. 외부 압력이 일정해 부피가 늘어난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

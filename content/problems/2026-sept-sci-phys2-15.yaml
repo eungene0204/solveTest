@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.5967 ]
+problem:
+  body: 그림 (가)와 같이 무한히 긴 직선 도선 P, Q가 $xy$평면에 수직으로 고정되어 있고, 무한히 긴 직선 도선 R와 원점 O에 중심이 놓인 원형 도선 S는 $xy$평면에 고정되어 있다. P, Q는 각각 $(-d, d)$, $(-d, -d)$를 지나고, R는 $y$축과 나란하게 $(d, 0)$을 지난다. O에서 P, Q, R, S의 전류에 의한 자기장의 방향은 $+x$방향이고, O에서 R의 전류에 의한 자기장의 세기는 $\frac{B_0}{4}$이다. 그림 (나)와 같이 S를 중심이 점 $A(2d, y)$가 되도록 옮겨 $xy$평면에 고정한다. 각 도선의 전류의 세기와 방향은 (가)와 (나)에서 같고, P, R의 전류의 세기는 각각 $16I_0$, $I_0$이다. (나)의 A에서 P, Q, R, S에 의한 자기장의 세기 $B$를 A의 $y$에 따라 나타낸 그래프로 가장 적절한 것은? (단, 도선의 굵기는 무시한다.)
+  passage: 2026-sept-sci-phys2-15
+  passageOnly: true
+  choices:
+    - $y=0$에서 약 $0.95B_0$로 최대, 멀어지면 $\frac{B_0}{2}$에 접근
+    - $y=0$에서 약 $0.65B_0$로 최대, 멀어지면 $\frac{B_0}{2}$에 접근
+    - $y=0$에서 약 $0.7B_0$로 최대, 멀어지면 $\frac{B_0}{4}$에 접근
+    - $y=0$에서 약 $0.45B_0$로 최대, 멀어지면 0에 접근
+    - $y=0$에서 약 $0.15B_0$로 최대, 멀어지면 0에 접근
+format: choice
+answer:
+  choice: 1
+  value: $y=0$에서 약 $0.95B_0$로 최대, 멀어지면 $\frac{B_0}{2}$에 접근
+status: published
+difficulty: hard
+concepts:
+  - label: 전류에 의한 자기장
+    course2015: 물리학Ⅱ
+hint: O에서 평면에 수직인 성분이 어떻게 되어야 하는지 따져 보고, A에서의 R의 자기장을 O에서와 견줘 보자.
+firstIdea: 직선 전류 R와 원형 전류 S의 $z$방향 자기장과, P·Q의 $xy$평면 자기장을 나눠 구한다.
+steps:
+  - title: R와 S
+    body: O에서 합성 자기장이 $+x$방향이므로 R와 S의 자기장은 상쇄된다. A는 R의 반대쪽 거리 $d$에 있어 R의 자기장 방향이 뒤집히고, S의 중심 자기장은 그대로이다. 둘은 보강되어 $y$와 무관하게 $\frac{B_0}{2}$이다.
+    why: R는 $y$축과 나란하므로 자기장이 $x$좌표에만 의존한다.
+  - title: P와 Q
+    body: O에서 $+x$방향이려면 P, Q의 전류는 세기가 같고 방향이 반대이다. $A(2d,0)$에서는 거리가 $\sqrt{10}d$이고 각 자기장의 세기는 $\frac{4B_0}{\sqrt{10}}$, 합은 $x$방향으로 $\frac{4}{5}B_0$이다.
+    why: 거리 $d$에서 $I_0$의 자기장이 $\frac{B_0}{4}$임을 비례식에 쓴다.
+  - title: 합성
+    body: $y=0$에서 $B=\sqrt{(\frac{4}{5}B_0)^2+(\frac{B_0}{2})^2}\approx0.94B_0$이다. $\lvert y\rvert$가 커지면 P, Q의 몫은 0에 가까워져 $B\to\frac{B_0}{2}$이다. 답은 ①이다.
+    why: 수직인 두 성분은 제곱합의 제곱근으로 더한다.
+pitfalls:
+  - 평면에 수직인 성분과 평면 안의 성분을 그냥 더하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·원고를 보지 않고 public/passages 이미지만 보고 풀어 R·S의 z성분 B0/2와 P·Q의 평면 성분을 합성해 y=0에서 약 0.94B0, 점근값 B0/2 → ①. 이후 keys.json과 대조해 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

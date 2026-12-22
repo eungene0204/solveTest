@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.5065, 0.908, 0.9024 ]
+problem:
+  body: |-
+    $\mathrm{2A}(g) \rightarrow \mathrm{4B}(g) + \mathrm{C}(g)$, $v = k[\mathrm{A}]$이다. 강철 용기 (가)에는 A $w$ g이 $T_1$ K, $2P$ atm, $2V$ L로, (나)에는 A $2w$ g과 C가 $T_2$ K, $3P$ atm, $3V$ L로 들어 있다. (B의 양+C의 양)/(A의 양)은 0, 10 min에서 (가)가 0, $\dfrac{15}{2}$이고 (나)가 $x$, 3이다. 20 min일 때 A의 질량은 (나)에서가 (가)에서의 8배이다. (온도는 일정하고 역반응은 없다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+
+    <보기>
+
+    ㄱ. $T_1$ K에서 반감기는 10 min이다.
+
+    ㄴ. $x = \dfrac14$이다.
+
+    ㄷ. $\dfrac{T_2}{T_1} = \dfrac45$이다.
+  passage: 2026-sept-sci-chem2-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 1차 반응의 반감기와 기체의 상태
+    course2015: 화학Ⅱ
+hint: 각 용기의 비율로 남은 A의 비율을 따로 구하고, 20 min의 A 질량을 견준 뒤 처음 기체의 양과 상태 식을 연결해 보자.
+firstIdea: A가 $f$의 비율만큼 반응할 때 B와 C의 양을 계수로 나타낸다.
+steps:
+  - title: (가)의 반감기
+    body: A의 처음 양을 1이라 하면 B+C는 $\frac52 f$이다. $\frac{5f}{2(1-f)} = \frac{15}{2}$에서 $f = \frac34$이므로 10 min은 반감기 2번, 반감기는 5 min이다. ㄱ은 틀리다.
+    why: 1차 반응은 반감기마다 A가 절반이 된다.
+  - title: (나)의 반감기와 $x$
+    body: 20 min에 (가)의 A는 $\frac{w}{16}$ g이므로 (나)는 $\frac{w}{2}$ g이 남아 반감기가 10 min이다. 10 min의 비율은 $2x + \frac52 = 3$이므로 $x = \frac14$이다. ㄴ은 옳다.
+    why: 처음 있던 C는 분자에 그대로 더해진다.
+  - title: 온도비
+    body: (가)의 A를 $n$ mol이라 하면 (나)의 전체는 $2n + 0.5n = 2.5n$ mol이다. $T = \frac{PV}{nR}$에서 $\frac{T_2}{T_1} = \frac{9 \div 2.5}{4} = \frac{9}{10}$이므로 ㄷ은 틀리다. ㄴ만 옳아 답은 ②이다.
+    why: 전체 양에는 처음 있던 C도 포함된다.
+pitfalls:
+  - 온도가 다르므로 두 용기의 반감기가 같다고 두면 안 된다.
+  - (나)의 처음 기체 양에서 C를 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·원고·해설 텍스트를 보지 않고 문항 크롭(public/passages)만으로 풀어 ②을 얻은 뒤 대조해 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

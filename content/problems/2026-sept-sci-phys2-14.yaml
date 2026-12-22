@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.7419, 0.497, 0.9005 ]
+problem:
+  body: 그림과 같이 등가속도 운동을 하는 물체가 $xy$평면에서 원점 O, 점 p, $x$축상의 점 q를 지난다. 물체의 가속도의 $y$성분 크기는 $x$성분 크기의 2배이다. p와 q의 $x$좌표는 서로 같고, 물체가 p를 지날 때 운동 방향은 $x$축과 나란하며($+x$방향), q를 지날 때 운동 방향이 $x$축과 이루는 각은 $\theta$이다. $\tan\theta$는? (단, 물체의 크기는 무시한다.) [3점]
+  passage: 2026-sept-sci-phys2-14
+  passageOnly: true
+  choices:
+    - $2$
+    - $4$
+    - $6$
+    - $8$
+    - $10$
+format: choice
+answer:
+  choice: 2
+  value: $4$
+status: published
+difficulty: standard
+concepts:
+  - label: 평면에서의 등가속도 운동
+    course2015: 물리학Ⅱ
+hint: p에서 q까지의 $x$방향 변위가 얼마인지와 p에서의 속도 성분을 함께 써 보자.
+firstIdea: p를 출발점으로 하여 $x$, $y$방향 운동을 나눠 쓴다.
+steps:
+  - title: x방향
+    body: p에서의 속력을 $v$, $x$방향 가속도 크기를 $a$라 하면 $x$변위가 0이므로 $vt-\frac{1}{2}at^2=0$이다. q에서 $x$속도의 크기는 $at-v=v$이다.
+    why: p와 q의 $x$좌표가 같고, 등가속도에서는 왕복 뒤 같은 속력이 된다.
+  - title: y방향
+    body: p에서 $y$속도는 0이고 가속도 크기는 $2a$이므로 q에서의 $y$속도 크기는 $2at=4v$이다.
+    why: $at=2v$를 이용한다.
+  - title: 각 구하기
+    body: $\tan\theta=\frac{4v}{v}=4$이므로 답은 ②이다.
+    why: 운동 방향은 속도의 두 성분의 비로 정해진다.
+pitfalls:
+  - q에서의 운동 방향을 가속도 방향(기울기 2)으로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

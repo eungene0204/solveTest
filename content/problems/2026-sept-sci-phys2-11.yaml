@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.7349, 0.908, 0.9005 ]
+problem:
+  body: 그림은 문턱 진동수가 각각 $f_A$, $f_B$인 금속판 A, B에 단색광을 비추는 광전 효과 실험 장치를 나타낸 것이다. A, B에 진동수가 $3f_A$인 단색광을 각각 비추었을 때 방출된 광전자의 최대 운동 에너지에 해당하는 물질파 파장은 각각 $\lambda_A$, $\lambda_B$이고, $\frac{\lambda_B}{\lambda_A}=\sqrt{2}$이다. $\frac{f_B}{f_A}$는? [3점]
+  passage: 2026-sept-sci-phys2-11
+  passageOnly: true
+  choices:
+    - $\sqrt{2}$
+    - $2$
+    - $2\sqrt{2}$
+    - $4$
+    - $4\sqrt{2}$
+format: choice
+answer:
+  choice: 2
+  value: $2$
+status: published
+difficulty: standard
+concepts:
+  - label: 광전 효과와 물질파
+    course2015: 물리학Ⅱ
+hint: 물질파 파장의 비를 광전자의 운동 에너지의 비로 바꿔 보자.
+firstIdea: $\lambda=h/\sqrt{2m_eK}$로 $K_A$와 $K_B$의 관계를 먼저 구한다.
+steps:
+  - title: 에너지 비
+    body: $\lambda\propto\frac{1}{\sqrt{K}}$이고 $\frac{\lambda_B}{\lambda_A}=\sqrt{2}$이므로 $K_A=2K_B$이다.
+    why: 파장의 비는 운동 에너지 제곱근의 역비이다.
+  - title: 문턱 진동수
+    body: $K_A=h(3f_A-f_A)=2hf_A$이므로 $K_B=hf_A$이다. $h(3f_A-f_B)=hf_A$에서 $f_B=2f_A$이다. 답은 ②이다.
+    why: 최대 운동 에너지는 광자 에너지에서 일함수를 뺀 값이다.
+pitfalls:
+  - 파장의 비를 운동 에너지의 비로 그대로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

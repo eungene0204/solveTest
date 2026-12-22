@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.5572, 0.908, 0.6706 ]
+problem:
+  body: 그림과 같이 저항값이 $R$인 저항 8개를 전압이 $V$인 전원에 연결하여 회로를 구성하였다. 전원의 한 극은 점 p와 저항 하나를 거쳐 접점 M에, 다른 극은 접점 G에 연결된다. M과 G 사이에 저항 1개, G와 접점 H 사이에 1개, M과 H 사이에 1개, M과 접점 T 사이에 1개, H와 T 사이에 1개가 있다. 오른쪽 아래 끝점 N은 도선으로 M에 직접 연결되어 있고, T와 N 사이에 1개, H와 N 사이에 1개가 있다. p에 흐르는 전류의 세기는? [3점]
+  passage: 2026-sept-sci-phys2-20
+  passageOnly: true
+  choices:
+    - $\frac{17V}{30R}$
+    - $\frac{19V}{30R}$
+    - $\frac{7V}{10R}$
+    - $\frac{23V}{30R}$
+    - $\frac{5V}{6R}$
+format: choice
+answer:
+  choice: 2
+  value: $\frac{19V}{30R}$
+status: published
+difficulty: hard
+concepts:
+  - label: 저항의 연결
+    course2015: 물리학Ⅱ
+hint: 저항 없는 도선으로 이어진 점들은 전위가 같다. 어느 점들이 하나의 접점인지 먼저 찾자.
+firstIdea: 바깥 도선이 잇는 점에 같은 이름을 붙이고 회로를 다시 그려, 전원에서 먼 쪽부터 합성한다.
+steps:
+  - title: 접점 정리
+    body: 바깥 도선 때문에 오른쪽 아래 끝은 가운데 위 접점 M과 같다. 오른쪽 위를 T, 가운데 아래를 H, 전원의 (−)극과 이어진 왼쪽 아래를 G라 한다.
+    why: 같은 전위의 점은 하나로 합칠 수 있다.
+  - title: 오른쪽 부분
+    body: M과 T 사이는 $R$ 두 개의 병렬이라 $\frac{R}{2}$이고, T와 H 사이의 $R$와 직렬이면 $\frac{3}{2}R$이다. M과 H 사이의 $R$ 두 개와 병렬로 합치면 $\frac{3}{8}R$이다.
+    why: M과 H 사이에는 세 갈래 길이 있다.
+  - title: 전체 저항
+    body: G와 H 사이의 $R$를 직렬로 더해 $\frac{11}{8}R$, 이것과 G와 M 사이의 $R$를 병렬로 합치면 $\frac{11}{19}R$이다. 전원 쪽 $R$를 더하면 $\frac{30}{19}R$이다.
+    why: 전원에서 먼 쪽부터 차례로 줄인다.
+  - title: 전류
+    body: $I=\frac{19V}{30R}$이므로 답은 ②이다.
+    why: p에는 전체 전류가 흐른다.
+pitfalls:
+  - 바깥 도선을 지나치면 접점이 달라져 합성 저항이 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·원고를 보지 않고 public/passages 이미지만 보고 풀어 같은 전위의 접점을 묶어 합성 저항 30R/19 → ②. 이후 keys.json과 대조해 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검. 접점 G의 위치 설명을 명확히 함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

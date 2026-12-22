@@ -1,0 +1,68 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.4106, 0.497, 0.9023 ]
+problem:
+  body: 유전자 x, y, z에서 폴리펩타이드 X, Y, Z가 합성된다. X는 메싸이오닌-트립토판-글루탐산-알라닌-(가)-(나)-아스파라진이며 (가)를 암호화하는 코돈의 염기는 모두 다르다. y는 x의 전사 주형 가닥에서 5′-㉠㉠-3′이 1회 결실된 것이고 Y는 메싸이오닌-트립토판-글루탐산-알라닌-아르지닌이다. z는 y의 전사 주형 가닥에서 5′-㉠㉠-3′이 1회 결실된 것이고 Z는 메싸이오닌-트립토판-(나)이다. 합성은 AUG에서 시작해 종결 코돈에서 끝나며 유전부호표가 주어진다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 핵산 염기 서열 변화는 고려하지 않는다.) [3점] <보기> ㄱ. (나)는 아스파트산이다. ㄴ. ㉠은 구아닌(G)이다. ㄷ. Y와 Z가 합성될 때 사용된 종결 코돈의 염기 서열은 같다.
+  passage: 2026-sept-sci-bio2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 유전자 발현과 결실 돌연변이
+    course2015: 생명과학Ⅱ
+hint: X·Y·Z에서 처음으로 달라지는 아미노산 위치를 서로 비교하고, 두 번의 결실이 각각 어느 코돈부터 영향을 주는지 살펴보자.
+firstIdea: 주형 가닥의 ㉠㉠ 결실은 mRNA에서 상보적인 염기 두 개의 결실이므로, y와 z의 mRNA를 x에서 차례로 지운 서열로 본다.
+steps:
+  - title: 비교 범위
+    body: y의 mRNA는 AUG UGG 뒤에 GA□ GC△, 아르지닌 코돈, 종결 코돈이 이어진다. z는 셋째 코돈 (나)에서 끝나야 하므로, 두 염기가 지워진 뒤 △와 아르지닌 코돈의 앞 두 염기가 종결 코돈이 된다. 따라서 △=U이고 아르지닌 코돈은 AGA 또는 AGG이다.
+    why: 아르지닌 코돈의 앞 두 염기는 CG 또는 AG이고, 이 가운데 종결 코돈이 되는 것은 UAG뿐이다.
+  - title: 결실 염기 판단
+    body: GA□GC에서 같은 염기가 이웃하려면 □=G(GG) 또는 □=A(AA)여야 한다. AA라면 (나)가 글리신(GGC)이라 X의 여섯째 코돈도 GG로 시작해야 한다. AA를 어디에 다시 넣어도 이렇게 만들면서 (가)의 염기를 모두 다르게 할 수 없다(가능해도 (가)는 AAA나 AUA이다). 따라서 mRNA에서 지워진 것은 GG이다.
+    why: 주형의 ㉠은 G와 상보적인 C이다. ㄴ은 틀리다.
+  - title: y 서열 확정
+    body: y가 AUG UGG GAG GCU AGA UAA이면 GG를 지운 z는 AUG UGG GAC UAG…이다. 따라서 (나)는 아스파트산(GAC)이므로 ㄱ은 맞다.
+    why: GAG의 마지막 G와 GCU의 첫 G를 지우면 뒤의 C가 당겨진다.
+  - title: X 확인
+    body: y의 GCU AGA에 GG를 넣으면 X는 AUG UGG GAG GCG GUA GAU AAU(또는 AAC) …이다. (가)는 발린(GUA)으로 염기가 모두 다르다.
+    why: x, y의 관계가 조건을 모두 만족하는지 검산한다.
+  - title: 종결 코돈
+    body: Y는 UAA, Z는 UAG에서 끝나므로 ㄷ은 틀리다. 답은 ①이다.
+    why: z에서는 읽기 틀이 바뀌어 UAG가 먼저 나타난다.
+pitfalls:
+  - ㉠은 주형 가닥의 염기이다. mRNA에서 지워지는 G와 혼동하지 않는다.
+  - Y와 Z는 서로 다른 읽기 틀에서 종결되므로 종결 코돈이 같다고 가정하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 생명과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·해설을 보지 않고 문제 이미지(public/passages)만으로 재풀이해 ①를 얻었고, 이후 대조해 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문제 이미지와 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 결실 염기 후보를 좁히는 근거를 보강하고, 서열 전수 탐색 스크립트로 해가 하나임을 확인했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

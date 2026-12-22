@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.6523, 0.908, 0.9005 ]
+problem:
+  body: 그림 (가), (나)와 같이 극판의 면적과 극판 사이의 간격이 같은 평행판 축전기 A~D와 스위치를 전압이 $V$인 전원에 연결하여 회로를 구성하였다. A와 C가 병렬, B와 D가 병렬이고 두 묶음이 직렬이며, 스위치는 D가 있는 가지에 있다. A, B의 내부는 진공, C, D의 내부는 동일한 유전체로 채워져 있다. 스위치가 열린 (가)에서는 A, B, C가, 닫힌 (나)에서는 A~D가 완전히 충전되어 있다. A에 충전된 전하량은 (나)에서가 (가)에서의 2배이고, 축전기에 저장된 전기 에너지는 (가)의 A와 (나)의 D에서 각각 $W_A$, $W_D$이다. $\frac{W_D}{W_A}$는? [3점]
+  passage: 2026-sept-sci-phys2-16
+  passageOnly: true
+  choices:
+    - $2$
+    - $4$
+    - $6$
+    - $8$
+    - $10$
+format: choice
+answer:
+  choice: 4
+  value: $8$
+status: published
+difficulty: standard
+concepts:
+  - label: 축전기의 연결
+    course2015: 물리학Ⅱ
+hint: 두 상태에서 A에 걸리는 전압을 전원 전압과 견줘 보자.
+firstIdea: A, B의 전기 용량을 $C_0$, C, D를 $kC_0$로 놓고 병렬 묶음의 직렬 연결로 본다.
+steps:
+  - title: 전압 구하기
+    body: (나)는 $(1+k)C_0$인 두 묶음의 직렬이므로 A의 전압은 $\frac{V}{2}$이다. 전하량이 절반인 (가)에서는 $\frac{V}{4}$이다.
+    why: A의 전하량은 전압에 비례한다.
+  - title: 유전율
+    body: (가)에서 A·C의 전하량 합과 B의 전하량이 같다. $(1+k)C_0\frac{V}{4}=C_0\frac{3V}{4}$에서 $k=2$이다.
+    why: 직렬로 이어진 부분의 전하량은 같다.
+  - title: 에너지 비
+    body: $W_A=\frac{1}{2}C_0(\frac{V}{4})^2$, $W_D=\frac{1}{2}(2C_0)(\frac{V}{2})^2$이므로 $\frac{W_D}{W_A}=8$이다. 답은 ④이다.
+    why: 에너지는 $\frac{1}{2}CV^2$이다.
+pitfalls:
+  - (가)에서는 스위치가 열려 D가 회로에서 빠진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

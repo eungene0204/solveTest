@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.3882, 0.497, 0.7123 ]
+problem:
+  body: 그림은 질량이 각각 $3m$, $m$인 물체 A, B를 전동기와 실로 연결하고 A를 빗면의 점 p에 가만히 놓았더니 A와 B가 각각 등가속도 운동을 하여 A가 점 q를 지나는 모습을 나타낸 것이다. A는 도르래 쪽으로 빗면을 내려가고, 도르래에 걸쳐 연결된 B는 연직 아래로 내려간다. A가 p에서 q까지 운동하는 동안, 전동기와 연결된 실이 B를 아래로 당기는 힘의 크기는 $\frac{1}{2}mg$로 일정하고, A, B의 중력 퍼텐셜 에너지 감소량은 각각 $2E_0$, $E_0$이다. 빗면이 연직 방향과 이루는 각은 $\theta$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g$이고, 실의 질량, 물체의 크기, 공기 저항, 모든 마찰은 무시한다.) [3점] <보기> ㄱ. $\cos\theta=\frac{2}{3}$이다. ㄴ. q에서 A의 운동 에너지는 $2E_0$이다. ㄷ. A에 연결된 실이 A에 작용하는 힘의 크기는 $\frac{5}{8}mg$이다.
+  passage: 2026-sept-sci-phys2-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 일과 에너지
+    course2015: 물리학Ⅱ
+hint: 같은 거리를 움직인 두 물체의 퍼텐셜 에너지 감소량을 각각의 질량과 높이 변화로 견줘 보자.
+firstIdea: 이동 거리를 $s$로 놓고 $\cos\theta$를 구한 뒤 전체 계의 일과 에너지를 쓴다.
+steps:
+  - title: 각 구하기
+    body: A의 높이 감소는 $s\cos\theta$, B는 $s$이다. $3mgs\cos\theta=2E_0$, $mgs=E_0$에서 $\cos\theta=\frac{2}{3}$이다. ㄱ은 옳다.
+    why: 빗면이 연직 방향과 $\theta$를 이루므로 높이 변화에 $\cos\theta$가 곱해진다.
+  - title: 운동 에너지
+    body: 전동기가 한 일은 $\frac{1}{2}mgs=\frac{E_0}{2}$이므로 전체 운동 에너지는 $\frac{7}{2}E_0$이다. A의 몫은 질량비 $\frac{3}{4}$인 $\frac{21}{8}E_0$이므로 ㄴ은 틀렸다.
+    why: 속력이 같아 운동 에너지는 질량에 비례한다.
+  - title: 장력
+    body: A가 얻은 $\frac{21}{8}E_0$은 $(2mg+T)s$와 같다. $E_0=mgs$를 넣으면 $T=\frac{5}{8}mg$이다. ㄷ은 옳고 답은 ③이다.
+    why: 실은 A를 도르래 쪽, 곧 운동 방향으로 당긴다.
+pitfalls:
+  - 전동기의 일을 빠뜨리거나 장력의 방향을 거꾸로 잡지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·원고를 보지 않고 public/passages 이미지만 보고 풀어 높이 변화로 cosθ=2/3, 계 전체 일과 에너지로 가속도 7g/8과 장력 5mg/8을 구해 ㄱ, ㄷ → ③. 이후 keys.json과 대조해 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

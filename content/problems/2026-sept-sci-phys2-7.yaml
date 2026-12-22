@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3521, 0.497, 0.6368 ]
+problem:
+  body: 그림 (가)와 같이 전압의 최댓값이 일정한 교류 전원으로 구성한 회로에서 X, Y는 각각 축전기와 코일 중 하나이다. 스위치 S를 a에 연결하면 X만, b에 연결하면 X와 Y가 직렬로 연결된다. 그림 (나)는 전류의 세기를 전원의 진동수에 따라 나타낸 것으로, P는 진동수가 클수록 계속 커지고 Q는 $f_1$에서 최대가 된 뒤 작아진다($f_1<f_2$). P, Q는 S를 각각 a, b에 연결한 결과 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. Y는 코일이다. ㄴ. S를 b에 연결한 결과는 P이다. ㄷ. S를 a에 연결하면, X의 저항 역할은 교류 전원의 진동수가 $f_1$일 때가 $f_2$일 때보다 크다.
+  passage: 2026-sept-sci-phys2-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 교류 회로
+    course2015: 물리학Ⅱ
+hint: 진동수가 커질 때의 전류 변화를 축전기와 코일의 특성과 견줘 보자.
+firstIdea: 최댓값이 있는 곡선이 소자 두 개를 직렬로 연결한 회로임을 먼저 정한다.
+steps:
+  - title: 곡선 짝짓기
+    body: Q는 특정 진동수 $f_1$에서 전류가 최대인 공명 곡선이므로 X와 Y를 직렬로 연결한 b의 결과이다. P가 a의 결과이므로 ㄴ은 틀렸다.
+    why: 공명은 축전기와 코일이 함께 있을 때 일어난다.
+  - title: 소자 판별
+    body: X만 연결한 P는 진동수가 클수록 전류가 커지므로 X는 축전기이고 Y는 코일이다. ㄱ은 옳다.
+    why: 축전기는 높은 진동수의 교류를 잘 통과시킨다.
+  - title: 저항 역할
+    body: 축전기의 저항 역할은 $\frac{1}{2\pi fC}$로 진동수가 작을수록 크다. $f_1<f_2$이므로 ㄷ은 옳다. 답은 ③이다.
+    why: (나)의 P에서도 $f_1$의 전류가 더 작다.
+pitfalls:
+  - a에 연결한 회로에는 X만 있으므로 공명이 나타나지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

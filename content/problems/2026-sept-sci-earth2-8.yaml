@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6501, 0.497, 0.9023 ]
+problem:
+  body: "그림은 서로 다른 두 성단 (가)와 (나)의 색등급도를 나타낸 것이다. (별 ㉠: V 등급 10, 색지수 B−V 0.5) 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 주계열성이 차지하는 비율은 (가)가 (나)보다 작다. ㄴ. B 필터를 이용하여 관측한 별 ㉠의 등급은 10.5이다. ㄷ. 성단까지의 거리는 (가)가 (나)보다 가깝다."
+  passage: 2026-sept-sci-earth2-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 성단의 색등급도
+    course2015: 지구과학Ⅱ
+hint: 두 색등급도에서 별이 모인 위치를 비교하고, 같은 색지수의 주계열성이 두 성단에서 몇 등급으로 보이는지 견주어 보자.
+firstIdea: 색지수는 B 등급에서 V 등급을 뺀 값이라는 정의를 쓴다.
+steps:
+  - title: 주계열 비율
+    body: (가)는 대부분 주계열성이고 (나)는 거성 가지와 수평 가지의 별이 많다. 주계열성의 비율은 (가)가 크므로 ㄱ은 틀렸다.
+    why: 색등급도에서 별의 위치는 진화 단계를 나타낸다.
+  - title: ㉠의 B 등급
+    body: ㉠은 V=10, B−V=0.5이므로 $B=10+0.5=10.5$이다. ㄴ은 옳다.
+    why: 색지수의 정의에서 B 등급을 구한다.
+  - title: 거리 비교
+    body: B−V가 0.5 부근인 주계열성의 V 등급은 (가)에서 약 10, (나)에서는 훨씬 큰 값이다. (가)가 밝게 보여 더 가까우므로 ㄷ은 옳다. 답은 ④ ㄴ, ㄷ이다.
+    why: 색이 같은 주계열성은 절대 등급이 거의 같아 겉보기 밝기 차이가 거리 차이를 뜻한다.
+pitfalls:
+  - 두 그림의 세로축 눈금 범위가 다르다. 점의 높이가 아니라 눈금의 수를 읽는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 YAML의 크롭 범위·발문·선택지·정답을 대조하고 해설의 사실·계산, 힌트 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

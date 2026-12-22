@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.5087 ]
+problem:
+  body: 그림 (가), (나)와 같이 수평면에 정지한 관찰자 A에 대해 관찰자 B가 탄 엘리베이터가 같은 크기의 가속도로 각각 연직 위, 연직 아래 방향으로 등가속도 운동을 한다. 질량이 같은 두 물체 p, q가 엘리베이터 바닥에 q 위에 p 순서로 포개져 B에 대해 정지해 있다. B의 좌표계에서, 엘리베이터 바닥이 q를 떠받치는 힘의 크기는 (가)에서가 (나)에서의 $\frac{3}{2}$배이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g$이다.) [3점] <보기> ㄱ. (가), (나)에서 엘리베이터의 가속도의 크기는 $\frac{1}{5}g$이다. ㄴ. A의 좌표계에서, q에 작용하는 알짜힘의 크기는 (가)에서와 (나)에서가 서로 같다. ㄷ. (가)에서, q가 p를 떠받치는 힘의 크기는 A의 좌표계에서와 B의 좌표계에서가 서로 같다.
+  passage: 2026-sept-sci-phys2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 관성력
+    course2015: 물리학Ⅱ
+hint: 바닥이 떠받치는 것은 q 하나가 아니라 p와 q 전체의 효과임을 두 경우에 견줘 보자.
+firstIdea: p+q를 한 물체로 보고 (가), (나)의 바닥 힘을 가속도 $a$로 나타낸다.
+steps:
+  - title: 가속도
+    body: 질량을 각각 $m$이라 하면 바닥의 힘은 (가) $2m(g+a)$, (나) $2m(g-a)$이다. 비가 $\frac{3}{2}$이므로 $a=\frac{g}{5}$이다. ㄱ은 옳다.
+    why: B의 좌표계에서는 중력에 관성력이 더해져 평형을 이룬다.
+  - title: 알짜힘
+    body: A의 좌표계에서 q의 가속도 크기는 두 경우 모두 $a$이므로 알짜힘의 크기는 $ma$로 같다. ㄴ은 옳다.
+    why: 방향만 반대이고 크기는 같다.
+  - title: 접촉력
+    body: 접촉면에서 주고받는 힘은 좌표계에 따라 달라지지 않는다. ㄷ은 옳고 답은 ⑤이다.
+    why: 좌표계가 바뀌면 관성력이 더해질 뿐 실제 힘은 같다.
+pitfalls:
+  - 관성력은 B의 좌표계에서만 나타나며 수직 항력의 크기를 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

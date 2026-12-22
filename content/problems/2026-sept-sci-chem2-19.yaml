@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4691 ]
+problem:
+  body: $\mathrm{A}(g) + b\mathrm{B}(g) \rightarrow \mathrm{2C}(g)$이다. 온도 $T$에서 강철 용기 Ⅰ에는 A가 1 atm, Ⅱ에는 B가 $P_1$ atm, 실린더 Ⅲ에는 B가 1 atm, Ⅳ에는 Ne가 $P_2$ atm으로 각각 $V$ L씩 있다. Ⅰ과 Ⅲ은 꼭지 1, Ⅱ와 Ⅲ은 꼭지 2로 연결되고 Ⅲ과 Ⅳ 사이의 피스톤은 고정되어 있다. 꼭지 1을 열어 반응을 완결한 뒤 닫았을 때 Ⅲ에서 A와 C의 몰 분율은 같았다. 이어 꼭지 2를 열어 반응을 완결한 뒤 닫았을 때 Ⅱ에서 B의 부분 압력은 1.5 atm이었다. 고정 장치를 제거하면 Ne의 부피는 $0.4V$ L이다. $b \times \dfrac{P_1}{P_2}$는? (연결관의 부피와 피스톤의 마찰은 무시한다.)
+  passage: 2026-sept-sci-chem2-19
+  passageOnly: true
+  choices:
+    - "6"
+    - "12"
+    - "18"
+    - "24"
+    - "30"
+format: choice
+answer:
+  choice: 4
+  value: "24"
+status: published
+difficulty: hard
+concepts:
+  - label: 기체 반응의 양적 관계
+    course2015: 화학Ⅱ
+hint: 양을 압력×부피 단위로 나타내고, 꼭지를 열 때마다 어느 기체가 모두 소모되는지 조건과 견주어 보자.
+firstIdea: $V$가 공통이므로 각 용기의 압력 값을 곧 양으로 본다.
+steps:
+  - title: 첫 반응과 $b$
+    body: A와 B는 1씩이다. A와 C가 Ⅲ에 함께 있으려면 B가 모두 소모되어야 한다. $1 - \frac1b = \frac2b$에서 $b = 3$이다. 반응 후 A, C는 각 $\frac23$이고 Ⅲ에는 $\frac13$씩 남는다.
+    why: 두 용기의 부피가 같아 기체는 반씩 나뉜다.
+  - title: 둘째 반응과 $P_1$
+    body: Ⅱ에서 B의 부분 압력 1.5 atm은 부피 $2V$ 전체의 B가 3임을 뜻한다. A $\frac13$은 B 1과 반응하므로 $P_1 = 4$이다.
+    why: B가 남았으므로 A는 모두 소모된다.
+  - title: Ne의 압력
+    body: 반응 후 Ⅱ와 Ⅲ의 기체는 B 3, C 1이므로 Ⅲ에는 2가 있다. 피스톤이 움직이면 Ⅲ은 $1.6V$가 되어 압력이 1.25 atm이다. $P_2 = 1.25 \times 0.4 = 0.5$이다.
+    why: 평형에서는 피스톤 양쪽의 압력이 같다.
+  - title: 계산
+    body: $b \times \frac{P_1}{P_2} = 3 \times \frac{4}{0.5} = 24$이므로 답은 ④이다.
+    why: 구한 값을 대입한다.
+pitfalls:
+  - 꼭지를 닫은 뒤에는 Ⅲ에 있는 양이 전체의 절반이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·원고·해설 텍스트를 보지 않고 문항 크롭(public/passages)만으로 풀어 ④을 얻은 뒤 대조해 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

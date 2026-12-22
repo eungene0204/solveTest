@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4795, 0.908, 0.8141 ]
+problem:
+  body: "그림은 불포화 상태의 공기 기둥 A가 단열 하강하여 공기 기둥 B로 변화한 것을 나타낸 것이다. A의 윗면 기온은 15℃이고, A 내부의 안정도는 조건부 불안정이며, 하강하는 동안 내부에서 공기의 혼합은 없다. (높이: A 1200~1500m, B 400~1000m) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 건조 단열 감률은 1℃/100m, 습윤 단열 감률은 0.5℃/100m이고, 대기는 정역학 평형 상태에 있으며, 중력 가속도는 일정하다.) [3점] <보기> ㄱ. B의 윗면 기온은 20℃이다. ㄴ. 공기 기둥 내부의 기온 감률은 B가 A보다 작다. ㄷ. A와 B의 내부 공기에 작용하는 연직 기압 경도력은 같다."
+  passage: 2026-sept-sci-earth2-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 단열 변화와 안정도
+    course2015: 지구과학Ⅱ
+hint: 윗면과 아랫면이 각각 내려온 높이를 비교해 B의 양 끝 기온을 A의 아랫면 기온으로 나타내 보자.
+firstIdea: A의 아랫면 기온을 T로 두고 조건부 불안정의 범위를 건다.
+steps:
+  - title: 윗면 기온
+    body: 윗면은 1500m에서 1000m로 500m 내려와 $15+5=20$℃가 된다. ㄱ은 옳다.
+    why: 불포화 공기는 건조 단열 감률로 변한다.
+  - title: 두 기온 감률
+    body: A의 아랫면은 800m 내려와 T+8℃가 된다. 100m당 감률은 A가 $(T-15)/3$, B가 $(T-12)/6$이다.
+    why: A의 두께는 300m, B의 두께는 600m이다.
+  - title: 감률 비교
+    body: 조건부 불안정이므로 $0.5<(T-15)/3<1$, 즉 $16.5<T<18$이다. 이때 B의 감률이 A보다 크므로 ㄴ은 틀렸다.
+    why: 두 감률의 차 $(18-T)/6$이 양수이다.
+  - title: 연직 기압 경도력
+    body: 정역학 평형에서 연직 기압 경도력은 중력과 크기가 같다. 공기의 질량과 g가 그대로이므로 A와 B에서 같다. ㄷ은 옳고 답은 ③ ㄱ, ㄷ이다.
+    why: 혼합이 없는 공기 기둥은 질량이 보존된다.
+pitfalls:
+  - 윗면과 아랫면이 내려온 거리는 각각 500m, 800m로 다르다. 기둥 전체가 같은 거리를 내려왔다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 해설·정답·YAML을 보지 않고 public/passages 원문 크롭만 보고 풀어 3번을 얻었고, 이후 정답표(keys.json)와 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 YAML의 크롭 범위·발문·선택지·정답을 대조하고 해설의 사실·계산, 힌트 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

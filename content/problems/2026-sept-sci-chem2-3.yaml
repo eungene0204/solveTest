@@ -1,0 +1,72 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.6737, 0.497, 0.9021 ]
+problem:
+  body: |-
+    $25\,^\circ\mathrm{C}$, 1 atm에서 $\mathrm{NH_3}(g)$와 관련된 열화학 반응식은 다음과 같다.
+
+    $\mathrm{2NH_3 \rightarrow N_2 + 3H_2}$, $\Delta H = 90$ kJ
+
+    $\mathrm{2NH_3 \rightarrow N_2H_4 + H_2}$, $\Delta H = 190$ kJ
+
+    (모두 기체이고, $\mathrm{N_2}(g)$와 $\mathrm{H_2}(g)$의 생성 엔탈피는 0이다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+
+    <보기>
+
+    ㄱ. 제시된 2가지 반응은 모두 흡열 반응이다.
+
+    ㄴ. $\mathrm{NH_3}(g)$의 생성 엔탈피는 45 kJ/mol이다.
+
+    ㄷ. $\mathrm{N_2H_4}(g)$ 1 mol이 $\mathrm{N_2}(g)$ 1 mol과 $\mathrm{H_2}(g)$ 2 mol로 분해되는 반응의 $\Delta H$는 $-100$ kJ이다.
+  passage: 2026-sept-sci-chem2-3
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 헤스 법칙과 생성 엔탈피
+    course2015: 화학Ⅱ
+hint: 생성 엔탈피는 물질 1 mol 기준임을 확인하고, 두 반응식을 어떻게 더하거나 빼면 원하는 반응이 되는지 살펴보자.
+firstIdea: 첫 식을 뒤집으면 $\mathrm{NH_3}$ 생성 반응이 되므로 그 계수부터 맞춘다.
+steps:
+  - title: ㄱ 확인
+    body: 두 식 모두 $\Delta H$가 양수이므로 흡열 반응이다. ㄱ은 옳다.
+    why: $\Delta H$의 부호가 열의 출입을 나타낸다.
+  - title: ㄴ 확인
+    body: 첫 식을 뒤집고 2로 나누면 $\mathrm{NH_3}$ 1 mol이 원소에서 생긴다. 생성 엔탈피는 $-45$ kJ/mol이므로 ㄴ은 틀리다.
+    why: 식을 뒤집으면 부호가 바뀌고, 계수를 나누면 $\Delta H$도 나눈다.
+  - title: ㄷ 확인
+    body: $\mathrm{N_2H_4 \rightarrow N_2 + 2H_2}$는 첫 식에서 둘째 식을 뺀 것이다. $\Delta H = 90 - 190 = -100$ kJ이다. 옳은 것은 ㄱ, ㄷ이므로 답은 ③이다.
+    why: $\mathrm{NH_3}$를 소거하면 목표 반응이 남는다.
+pitfalls:
+  - 식을 뒤집을 때 $\Delta H$의 부호를 바꾸지 않으면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

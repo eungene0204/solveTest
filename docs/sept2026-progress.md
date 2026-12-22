@@ -5,17 +5,20 @@
 ## 상태
 
 - [x] 동아시아사·세계사·정치와 법·경제·사회·문화 100문항 공개·커밋
-- [ ] 물리학Ⅱ·화학Ⅱ·생명과학Ⅱ·지구과학Ⅱ 80문항: 원자료·정답 80/80 대조 완료, 작성 전
+- [x] 물리학Ⅱ·화학Ⅱ·생명과학Ⅱ·지구과학Ⅱ 80문항 공개·커밋
 - [ ] 제2외국어/한문 9과목 270문항: 미착수
 - [ ] 직업탐구 6과목 120문항: 미착수
 
-## 과학 4과목 이어 하기
+## 이어 하는 법 (`/clear` 뒤에는 "docs/sept2026-progress.md 보고 이어서 해"라고 요청)
 
-작업 폴더 `.cache/sept26s/`에 문제지 줄 좌표(`*.lines.json`), 해설 텍스트(`*-sol.txt`), 정답(`keys.json`), 크롭 좌표(`crops.json`)와 스크립트가 있다. 문제지는 `.cache/papers/2026-sept-<과목>.pdf`, EBSi 목록 HTML은 `dl/6-*.html`.
+절차와 스크립트 설명은 `.cache/sept26s/README.md`. 과목마다 작성 에이전트 1개 → 다른 검수 에이전트 1개, 총괄이 발행·커밋한다.
+다른 세션이 6월 모평을 같은 트리에서 작업 중이다(`src/lib/exams.ts` 공유).
 
-1. `register.py`에서 과학 4과목만 `src/lib/exams.ts`에 다시 등록한다(사회 5과목은 이미 있으므로 `S` 목록을 줄인다).
-2. `node skel.mjs` 뒤 과학 id만 `npm run crop -- <id …>` (사회 초안을 덮지 않도록 `crops.json`에서 과학 항목만 남긴 사본을 쓴다).
-3. `node tile.mjs sci-phys2 …`로 보며 `<과목>.src`를 쓰고 `python3 conv.py <과목>`, `node extract.mjs`, `node gen.mjs <과목>`. 분수·기호 선택지는 `over-<과목>.json`으로 덮는다.
-4. 새 맥락 독립 재풀이·풀이 검수 → `reviews.py` → `node gen.mjs <과목> --final`.
+## 과학 4과목: 완료
 
-해설 텍스트층은 수식이 깨지므로 계산은 직접 다시 한다.
+80문항 공개·커밋. 네 검사와 375px는 `.cache/sept26s/worktree.sh`(HEAD+내 파일만 얹은 worktree `.cache/wt-sept`)로 통과. 375px에는 `PLAYWRIGHT_MODULE=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright/index.mjs`가 필요하다.
+커밋은 임시 `GIT_INDEX_FILE`에 worktree의 `exams.ts`(HEAD+내 항목)를 넣어 한다.
+
+## 이후
+
+제2외국어/한문 270, 직업탐구 120. 원자료 확보부터(과학 때처럼 EBSi 목록, `dl/`·`register.py` 참고).

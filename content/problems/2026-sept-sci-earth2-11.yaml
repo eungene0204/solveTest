@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 11
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4755 ]
+problem:
+  body: "그림은 어느 해파가 연안으로 전파되는 모습을, 표는 지점 A, B, C에서의 수심과 이 해파가 각 지점을 지날 때의 파장을 나타낸 것이다. 이 해파는 A, B, C를 지날 때 천해파이고, 주기는 일정하다. (수심·파장: A 1000m·100km, B 250m·빈칸, C ㉠m·20km) 이 해파에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $10\\,\\mathrm{m/s^2}$이다.) <보기> ㄱ. A를 지날 때 표층의 물 입자는 원운동을 한다. ㄴ. B를 지날 때 해파의 속력은 A를 지날 때의 $\\frac{1}{2}$이다. ㄷ. ㉠은 50이다."
+  passage: 2026-sept-sci-earth2-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 천해파의 속력
+    course2015: 지구과학Ⅱ
+hint: 수심으로 속력을 구하고, 주기가 같다는 조건으로 지점 사이의 파장과 속력을 이어 보자.
+firstIdea: 천해파의 속력 $v=\sqrt{gh}$와 파장 = 속력 × 주기를 함께 쓴다.
+steps:
+  - title: 물 입자 운동
+    body: A에서도 천해파이므로 표층의 물 입자는 타원 운동을 한다. ㄱ은 틀렸다.
+    why: 원운동은 심해파의 표층에서 나타난다.
+  - title: A와 B의 속력
+    body: $v_A=\sqrt{10\times1000}=100$m/s, $v_B=\sqrt{10\times250}=50$m/s이다. B에서의 속력은 A의 $\frac{1}{2}$이므로 ㄴ은 옳다.
+    why: 천해파의 속력은 수심의 제곱근에 비례한다.
+  - title: C의 수심
+    body: 주기는 $100000\div100=1000$s이다. C의 속력은 $20000\div1000=20$m/s이므로 $h=20^2\div10=40$m이다. ㄷ은 틀렸고 답은 ② ㄴ이다.
+    why: 주기가 일정하므로 A에서 구한 값을 C에 쓸 수 있다.
+pitfalls:
+  - 파장의 단위는 km이다. m로 바꾸어 계산한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 YAML의 크롭 범위·발문·선택지·정답을 대조하고 해설의 사실·계산, 힌트 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

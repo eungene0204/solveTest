@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6286, 0.497, 0.8944 ]
+problem:
+  body: 그림 (가), (나)는 동일 연직선상에서 물체 A, B를 동시에 던진 순간을 나타낸 것이다. A가 B보다 위에 있고 높이 차는 $L$이며, A와 B의 속력은 각각 $v_0$, $v$이다. A는 (가)와 (나)에서 수평 방향으로 던져지고, B는 (가)에서는 연직 위 방향으로, (나)에서는 연직 방향과 $\theta$의 각을 이루며 던져진다. (가)에서 A와 B 사이의 최소 거리는 $\frac{L}{2}$이고, (나)에서 A, B는 점 p에 동시에 도달한다. $\tan\theta$는? (단, 물체의 크기와 공기 저항은 무시한다.) [3점]
+  passage: 2026-sept-sci-phys2-18
+  passageOnly: true
+  choices:
+    - $\frac{1}{4}$
+    - $\frac{\sqrt{2}}{4}$
+    - $\frac{1}{2}$
+    - $\frac{\sqrt{2}}{2}$
+    - $1$
+format: choice
+answer:
+  choice: 4
+  value: $\frac{\sqrt{2}}{2}$
+status: published
+difficulty: standard
+concepts:
+  - label: 포물선 운동과 상대 운동
+    course2015: 물리학Ⅱ
+hint: 두 물체의 가속도가 같다는 점에서 B에서 본 A의 운동을 생각해 보자.
+firstIdea: (가)는 상대 속도의 방향으로, (나)는 수평 방향 위치가 같다는 조건으로 식을 세운다.
+steps:
+  - title: (가) 상대 운동
+    body: B에서 본 A는 수평 $v_0$, 아래 $v$인 등속 직선 운동을 한다. 최소 거리 $\frac{L}{2}$는 상대 속도가 연직과 $30^\circ$를 이룰 때이므로 $\frac{v_0}{\sqrt{v_0^2+v^2}}=\frac{1}{2}$, 곧 $v=\sqrt{3}v_0$이다.
+    why: 중력 가속도는 두 물체에 같아 상대 운동에서 사라진다.
+  - title: (나) 만남
+    body: 두 물체의 수평 위치가 늘 같아야 p에서 만나므로 $v\sin\theta=v_0$이다.
+    why: 처음 수평 위치가 같고 수평 운동은 등속이다.
+  - title: 탄젠트
+    body: $\sin\theta=\frac{1}{\sqrt{3}}$이므로 $\tan\theta=\frac{1}{\sqrt{2}}=\frac{\sqrt{2}}{2}$이다. 답은 ④이다.
+    why: $\cos\theta=\sqrt{2/3}$를 이용한다.
+pitfalls:
+  - 최소 거리를 연직 거리로 계산하지 않는다. 상대 경로에 내린 수선의 길이이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

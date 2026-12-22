@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.5491, 0.497, 0.9023 ]
+problem:
+  body: "다음은 삼투에 대한 실험이다. 껍질을 제거한 부피가 같은 달걀 3개를 서로 다른 농도의 NaCl 용액 A～C에 넣었다. 용질은 반투과성 막을 통과할 수 없고 물은 통과한다. 달걀을 넣기 전 용액 부피, 꺼낸 후 용액 부피(mL), 달걀의 부피 변화는 A: 200, 200, 변화 없음 / B: 200, 55, ⓐ / C: 200, 150, 증가이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 조건 이외의 다른 조건은 동일하다.) [3점] <보기> ㄱ. ⓐ는 ‘감소’이다. ㄴ. 달걀을 넣기 전, C의 NaCl 농도는 B의 NaCl 농도보다 높다. ㄷ. 이 실험에서 반투과성 막을 통한 물 분자의 이동에는 ATP가 사용된다."
+  passage: 2026-sept-sci-bio2-3
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 삼투
+    course2015: 생명과학Ⅱ
+hint: 달걀을 넣기 전과 꺼낸 후의 바깥 용액 부피를 용액마다 비교해 물이 어느 쪽으로 옮겨 갔는지 살펴보자.
+firstIdea: 용질은 막을 통과하지 못하므로 용액 부피의 변화는 물의 순이동량이다.
+steps:
+  - title: 부피 변화 해석
+    body: B는 용액이 200 mL에서 55 mL로 줄었다. 줄어든 물은 달걀 안으로 들어갔으므로 ⓐ는 ‘증가’이고 ㄱ은 틀리다.
+    why: 바깥 용액이 잃은 물만큼 달걀이 커진다.
+  - title: 농도 비교
+    body: B에서는 145 mL, C에서는 50 mL의 물이 달걀로 이동했다. 물이 더 많이 들어간 B의 처음 농도가 더 낮으므로 C의 농도가 B보다 높다. ㄴ은 맞다.
+    why: 같은 달걀이라면 바깥 용액이 묽을수록 삼투로 들어가는 물이 많다.
+  - title: 에너지 사용
+    body: 삼투는 확산의 한 종류이므로 ATP를 쓰지 않는다. ㄷ은 틀리고 답은 ②이다.
+    why: ATP를 쓰는 것은 능동 수송이다.
+pitfalls:
+  - 표의 부피는 달걀이 아니라 바깥 NaCl 용액의 부피이다. 용액 부피가 줄면 달걀은 커진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 생명과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문제 이미지와 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

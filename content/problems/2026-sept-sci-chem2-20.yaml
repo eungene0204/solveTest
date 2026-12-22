@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4989, 0.908, 0.8104 ]
+problem:
+  body: $\mathrm{2A}(g) \rightarrow \mathrm{B}(g) + \mathrm{2C}(g)$, $v = k[\mathrm{A}]$이다. 온도 $T$의 부피가 같은 강철 용기에서 (가)는 A $22w$ g, (나)는 A와 B 합 $60w$ g으로 시작한다. $(P_B + P_C)$/전체 압력은 (가)가 $t=0$에서 0, $a$ min에서 $\dfrac35$이고, (나)가 $t=0$에서 $x$, $2a$ min에서 $\dfrac{13}{15}$이다. (가)의 $3a$ min에서의 $P_C$를 (나)의 $a$ min에서의 $P_B$로 나눈 값은 $\dfrac{7}{12}$이다. $x \times$ (B의 분자량/C의 분자량)은? (온도는 일정하고 역반응은 없다.)
+  passage: 2026-sept-sci-chem2-20
+  passageOnly: true
+  choices:
+    - $\dfrac{4}{21}$
+    - $\dfrac{8}{21}$
+    - $\dfrac47$
+    - $\dfrac{16}{21}$
+    - $\dfrac87$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{8}{21}$
+status: published
+difficulty: hard
+concepts:
+  - label: 1차 반응과 기체의 부분 압력
+    course2015: 화학Ⅱ
+hint: (가)에서 반감기를 먼저 구한 뒤, (나)의 비율 조건과 두 용기의 부분 압력 비를 차례로 견주어 보자.
+firstIdea: 온도와 부피가 같으므로 부분 압력비를 양(mol)의 비로 바꾼다.
+steps:
+  - title: 반감기
+    body: (가)에서 반응한 비율을 $f$라 하면 $\frac{3f \div 2}{1 + f \div 2} = \frac35$에서 $f = \frac12$이다. 반감기는 $a$ min이다.
+    why: 전체 양은 반응할수록 $f$의 절반만큼 늘어난다.
+  - title: (나)의 처음 조성
+    body: A $m$, B $k$라 하면 $2a$에 A는 $\frac m4$, 전체는 $k + \frac{11}{8}m$이다. A의 몫이 $\frac{2}{15}$이므로 $k = \frac m2$, $x = \frac13$이다.
+    why: A의 몰 분율은 1에서 주어진 비를 뺀 값이다.
+  - title: 두 용기 연결
+    body: (가)의 A를 $n$이라 하면 $3a$의 C는 $\frac78 n$, (나)의 $a$의 B는 $\frac34 m$이다. 비가 $\frac{7}{12}$이므로 $m = 2n$이다.
+    why: 부피와 온도가 같아 압력비가 양의 비이다.
+  - title: 분자량과 계산
+    body: "A $n$ mol이 $22w$ g이므로 (나)의 A는 $44w$ g, B $n$ mol은 $16w$ g이다. 질량 보존으로 분자량비 A : B : C = 22 : 16 : 14이다. $\\frac13 \\times \\frac87 = \\frac{8}{21}$이므로 답은 ②이다."
+    why: $2M_A = M_B + 2M_C$를 쓴다.
+pitfalls:
+  - (나)에는 처음부터 B가 있으므로 $t=0$의 값이 0이 아니다.
+  - $\frac{7}{12}$는 서로 다른 용기의 서로 다른 시각을 비교한 값이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·원고·해설 텍스트를 보지 않고 문항 크롭(public/passages)만으로 풀어 ②을 얻은 뒤 대조해 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

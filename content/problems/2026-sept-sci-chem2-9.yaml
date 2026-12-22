@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.2031 ]
+problem:
+  body: $25\,^\circ$C에서 3.2 m $\mathrm{A}(aq)$ 110 mL에 물 $x$ g을 추가한 수용액의 농도는 20 %이다. $25\,^\circ$C에서 3.2 m $\mathrm{A}(aq)$의 밀도는 1.2 g/mL이다. $x$는? (A의 화학식량은 100이다.)
+  passage: 2026-sept-sci-chem2-9
+  passageOnly: true
+  choices:
+    - "20"
+    - "28"
+    - "36"
+    - "48"
+    - "56"
+format: choice
+answer:
+  choice: 2
+  value: "28"
+status: published
+difficulty: standard
+concepts:
+  - label: 몰랄 농도와 퍼센트 농도
+    course2015: 화학Ⅱ
+hint: 몰랄 농도의 기준인 용매 1 kg으로 원래 용액의 질량 구성을 만들고, 110 mL의 질량과 견주어 보자.
+firstIdea: 밀도로 110 mL의 질량을 구한 뒤 그 안의 용질 질량을 비례로 찾는다.
+steps:
+  - title: 용질 질량
+    body: 3.2 m은 물 1000 g에 A 320 g이 녹아 용액이 1320 g인 비율이다. 110 mL는 $110 \times 1.2 = 132$ g이므로 A는 32 g이다.
+    why: 물을 더해도 용질의 질량은 그대로이므로 먼저 구한다.
+  - title: 희석
+    body: 20 % 용액의 질량은 $32 \div 0.2 = 160$ g이다. $x = 160 - 132 = 28$이므로 답은 ②이다.
+    why: 늘어난 질량이 넣은 물의 질량이다.
+pitfalls:
+  - 3.2 m의 1000 g은 용액이 아니라 용매의 질량이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

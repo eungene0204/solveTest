@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.7338, 0.497, 0.9014 ]
+problem:
+  body: 용액 (가)는 용매 X 100 g에 용질 A $w$ g, (나)는 X 200 g에 용질 B $3w$ g, (다)는 용매 Y 100 g에 B $2w$ g을 녹인 것이고, 1 atm에서 끓는점 오름은 각각 $2k$, $k$, $8k\,^\circ$C이다. (B의 화학식량/A의 화학식량) × (Y의 몰랄 오름 상수/X의 몰랄 오름 상수)는? (A, B는 비휘발성 비전해질이고 용액은 라울 법칙을 따른다.)
+  passage: 2026-sept-sci-chem2-8
+  passageOnly: true
+  choices:
+    - "6"
+    - "9"
+    - "18"
+    - "24"
+    - "36"
+format: choice
+answer:
+  choice: 3
+  value: "18"
+status: published
+difficulty: standard
+concepts:
+  - label: 끓는점 오름
+    course2015: 화학Ⅱ
+hint: 용매가 같은 두 용액끼리, 용질이 같은 두 용액끼리 끓는점 오름을 비교해 보자.
+firstIdea: $\Delta T_b = K_b m$에서 몰랄 농도를 질량과 화학식량으로 쓴다.
+steps:
+  - title: 화학식량비
+    body: "(가)와 (나)는 용매가 X로 같다. 몰랄 농도비는 $\\frac{10w}{M_A} : \\frac{15w}{M_B} = 2 : 1$이므로 $\\frac{M_B}{M_A} = 3$이다."
+    why: $K_b$가 같으면 끓는점 오름비가 몰랄 농도비이다.
+  - title: 상수비와 계산
+    body: (나)와 (다)는 용질이 B로 같고 몰랄 농도는 (다)가 (나)의 $\frac43$배이다. $\frac{K_Y}{K_X} \times \frac43 = 8$에서 상수비는 6이다. 구하는 값은 $3 \times 6 = 18$이므로 답은 ③이다.
+    why: 끓는점 오름비는 상수비와 농도비의 곱이다.
+pitfalls:
+  - 용매 질량이 200 g인 (나)에서 몰랄 농도를 용질 질량만으로 비교하면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

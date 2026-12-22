@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4398, 0.497, 0.6639 ]
+problem:
+  body: "그림은 수평면에서 진동수가 $f_0$이고 파장이 $\\lambda_0$인 음파를 발생시키는 음원이 정지해 있는 음파 측정기 S를 향해 등속도 운동할 때, S가 측정한 음파의 진동수 $f$와 파장 $\\lambda$에 대해 학생 A, B, C가 대화하는 모습을 나타낸 것이다. A: $f$는 $f_0$보다 커. B: $\\lambda$는 $\\lambda_0$보다 커. C: 음파의 속력은 $f\\lambda$야. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은? (단, 음속은 일정하고, 음원의 속력은 음속보다 작다.)"
+  passage: 2026-sept-sci-phys2-2
+  passageOnly: true
+  choices:
+    - A
+    - B
+    - A, C
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 3
+  value: A, C
+status: published
+difficulty: basic
+concepts:
+  - label: 도플러 효과
+    course2015: 물리학Ⅱ
+hint: 음원이 다가올 때 측정기에 닿는 파면의 간격을 원래 파장과 견줘 보자.
+firstIdea: 진동수와 파장의 변화를 따로 판단하고, 둘의 곱이 무엇인지 확인한다.
+steps:
+  - title: 진동수와 파장
+    body: 음원이 S를 향해 움직이면 음원 앞쪽의 파면 간격이 좁아진다. 따라서 $\lambda<\lambda_0$이고, 음속이 같으므로 $f>f_0$이다.
+    why: 파면을 내보내는 동안 음원도 앞으로 나아가기 때문이다.
+  - title: 학생 판정
+    body: A는 옳고 B는 틀렸다. 측정한 파동에서도 속력은 $f\lambda$이므로 C는 옳다. 답은 ③이다.
+    why: 음속은 매질이 정하므로 $f\lambda=f_0\lambda_0$이다.
+pitfalls:
+  - 음원의 운동은 음속을 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

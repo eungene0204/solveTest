@@ -1,0 +1,71 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4407 ]
+problem:
+  body: |-
+    $25\,^\circ$C에서 약산 HA, HB가 든 혼합 수용액이다. (가)는 0.1 M HA 100 mL와 $x$ M NaOH 50 mL를 섞은 것으로 $\mathrm{[A^-]/[HA]} = \dfrac12$, pH 5이다. (나)는 0.1 M NaA 100 mL와 0.1 M HCl 100 mL를 섞은 것으로 $\mathrm{[A^-]/[HA]} = \dfrac{1}{100}$, pH $y$이다. (다)는 0.1 M HB 100 mL와 $x$ M NaOH 100 mL를 섞은 것으로 pH 4이다. (온도는 일정하고 부피는 합과 같다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?
+
+    <보기>
+
+    ㄱ. $x = \dfrac{1}{15}$이다.
+
+    ㄴ. $y \gt 4$이다.
+
+    ㄷ. $25\,^\circ$C에서 HB의 $K_a$는 HA의 $K_a$의 20배이다.
+  passage: 2026-sept-sci-chem2-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 약산의 이온화 상수와 완충 용액
+    course2015: 화학Ⅱ
+hint: (가)의 비율과 pH로 HA의 이온화 상수를 구한 뒤, (나)와 (다)에서는 산·염기의 양(mmol)이 어떻게 바뀌는지 견주어 보자.
+firstIdea: $K_a = [\mathrm{H^+}] \times \frac{[\mathrm{A^-}]}{[\mathrm{HA}]}$를 (가)에 먼저 쓴다.
+steps:
+  - title: (가) 해석
+    body: "$K_a = 10^{-5} \\times \\frac12 = 5 \\times 10^{-6}$이다. HA 10 mmol이 $\\mathrm{A^-}$ 대 HA로 1 : 2가 되므로 $50x = \\frac{10}{3}$, $x = \\frac{1}{15}$이다. ㄱ은 옳다."
+    why: 넣은 NaOH의 양만큼 $\mathrm{A^-}$이 생긴다.
+  - title: (나)의 pH
+    body: $[\mathrm{H^+}] = K_a \div \frac{1}{100} = 5 \times 10^{-4}$ M이다. pH는 4보다 작으므로 ㄴ은 틀리다.
+    why: 같은 산이므로 $K_a$가 같다.
+  - title: HB의 상수
+    body: "(다)는 NaOH $\\frac{20}{3}$ mmol이 반응해 $\\mathrm{B^-}$ : HB = 2 : 1이다. $K_a = 2 \\times 10^{-4}$로 HA의 40배이므로 ㄷ은 틀리다. ㄱ만 옳아 답은 ①이다."
+    why: (다)의 NaOH 부피는 (가)의 2배이다.
+pitfalls:
+  - (다)의 NaOH를 (가)와 같은 양으로 두면 안 된다. 부피가 100 mL이다.
+  - (나)를 HA와 $\mathrm{A^-}$이 반반인 완충 용액으로 착각하지 않는다. 넣은 HCl과 NaA의 양이 같다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: YAML·정답·원고·해설 텍스트를 보지 않고 문항 크롭(public/passages)만으로 풀어 ①을 얻은 뒤 대조해 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

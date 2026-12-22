@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.718, 0.908, 0.9024 ]
+problem:
+  body: 그림은 캘빈 회로의 일부이다. RuBP가 CO₂와 반응해 X가 되고, X가 과정 Ⅰ을 거쳐 Y가 되며, Y에서 RuBP가 재생된다. X와 Y는 3PG와 PGAL을 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. X는 PGAL이다. ㄴ. 과정 Ⅰ에서 ATP와 NADPH가 사용된다. ㄷ. 1분자당 (RuBP의 탄소 수＋Y의 인산기 수)를 X의 탄소 수로 나눈 값은 2이다.
+  passage: 2026-sept-sci-bio2-6
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 캘빈 회로
+    course2015: 생명과학Ⅱ
+hint: CO₂가 들어오는 화살표를 기준으로, 고정 직후의 물질과 그다음 물질을 회로의 순서와 견주어 보자.
+firstIdea: RuBP와 CO₂가 반응한 직후의 산물이 X를 결정한다.
+steps:
+  - title: 물질 확정
+    body: RuBP가 CO₂를 고정하면 3PG가 생기므로 X는 3PG, Y는 PGAL이다. ㄱ은 틀리다.
+    why: 캘빈 회로는 탄소 고정, 3PG 환원, RuBP 재생 순이다.
+  - title: 환원 단계
+    body: 과정 Ⅰ은 3PG가 PGAL로 환원되는 단계이므로 ATP와 NADPH를 쓴다. ㄴ은 맞다.
+    why: 명반응 산물이 에너지와 환원력을 공급한다.
+  - title: 수 계산
+    body: RuBP의 탄소 수는 5, PGAL의 인산기 수는 1, 3PG의 탄소 수는 3이다. $(5+1)\div3=2$이므로 ㄷ은 맞고 답은 ⑤이다.
+    why: PGAL은 3탄소 화합물에 인산기 하나가 붙어 있다.
+pitfalls:
+  - RuBP의 인산기는 2개지만 식에 필요한 것은 RuBP의 탄소 수와 Y의 인산기 수이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 생명과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문제 이미지와 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

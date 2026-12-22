@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.5908, 0.497, 0.9024 ]
+problem:
+  body: "그림은 서로 다른 두 은하 (가)와 (나)의 실제 관측된 회전 속도 곡선과, 각 은하의 원반 물질과 암흑 물질로 추정한 회전 속도 곡선을 나타낸 것이다. A와 B는 각각 원반 물질과 암흑 물질 중 하나이다. (20kpc에서 관측 속도: (가) 약 280km/s, (나) 약 240km/s) 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. A는 암흑 물질이다. ㄴ. 강체 회전을 하는 구간은 (가)가 (나)보다 크다. ㄷ. 은하 중심으로부터 거리 20kpc까지의 질량은 (가)가 (나)의 1.5배보다 작다."
+  passage: 2026-sept-sci-earth2-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 은하의 회전 속도 곡선
+    course2015: 지구과학Ⅱ
+hint: 중심에서 멀어질 때 A와 B의 곡선이 어떻게 변하는지, 두 은하의 20kpc 지점 관측 속도가 얼마인지 비교해 보자.
+firstIdea: 강체 회전은 속도가 거리에 비례하는 구간, 질량은 속도와 거리로 정한다.
+steps:
+  - title: 물질 판별
+    body: A는 바깥으로 갈수록 기여가 커지고 B는 안쪽에서 최대가 된 뒤 줄어든다. 따라서 A는 암흑 물질이고 ㄱ은 옳다.
+    why: 원반 물질은 안쪽에 몰려 있고 암흑 물질은 은하 바깥까지 퍼져 있다.
+  - title: 강체 회전 구간
+    body: 관측 곡선에서 속도가 거리와 함께 거의 직선으로 커지는 중심부 구간은 (가)가 (나)보다 넓다. ㄴ은 옳다.
+    why: 강체 회전에서는 회전 주기가 같아 속도가 반지름에 비례한다.
+  - title: 질량 비교
+    body: 거리가 같으므로 $M\propto v^2$이다. 질량비는 $(280/240)^2\approx1.36$으로 1.5보다 작다. ㄷ은 옳으므로 답은 ⑤ ㄱ, ㄴ, ㄷ이다.
+    why: 만유인력이 구심력이 되므로 $M=\frac{rv^2}{G}$이다.
+pitfalls:
+  - 질량을 구할 때는 A나 B 곡선이 아니라 실제 관측된 곡선(실선)의 속도를 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 YAML의 크롭 범위·발문·선택지·정답을 대조하고 해설의 사실·계산, 힌트 노출, 함정 서술을 점검함. 회전 속도 곡선의 선 모양·20kpc 값을 원문 확대로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4529 ]
+problem:
+  body: 그림은 북반구 어느 해역에서 밀도가 $\rho_1$과 $\rho_2$로 균일한 해수층의 수직 단면도를 나타낸 것이다. 이 해역은 정역학 평형과 지형류 평형을 이루고 있고, z−z′에서 지형류의 유속은 0이다. ($\rho_1=1024kg/m^3$, $\rho_2=1028kg/m^3$. 해수면은 가운데가 양 끝보다 0.2m 높고, 가운데까지의 거리는 서쪽 끝에서 $2\times10^5$m, 동쪽 끝에서 $3\times10^5$m이다. 양 끝의 윗층 두께는 300m, 경계면은 가운데가 양 끝보다 d만큼 낮다.) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 일정하다.) [3점] <보기> ㄱ. 지점 P에서 지형류는 북쪽으로 흐른다. ㄴ. $\frac{\text{지점 P에서 지형류의 속력}}{\text{지점 Q에서 지형류의 속력}}$은 1.5이다. ㄷ. d는 51.2m이다.
+  passage: 2026-sept-sci-earth2-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 지형류 평형
+    course2015: 지구과학Ⅱ
+hint: P와 Q 위의 해수면 기울기를 비교하고, 유속이 0인 깊이에서 두 연직 기둥의 압력을 견주어 보자.
+firstIdea: 윗층의 지형류는 해수면 경사로, d는 z−z'의 압력이 같다는 조건으로 구한다.
+steps:
+  - title: P의 유향
+    body: P에서는 해수면이 동쪽으로 높아지므로 수압 경도력은 서쪽, 전향력은 동쪽이다. 북반구에서 지형류는 북쪽으로 흐르므로 ㄱ은 옳다.
+    why: 전향력은 운동 방향의 오른쪽 직각이다.
+  - title: 속력의 비
+    body: 속력은 해수면 경사에 비례한다. P와 Q의 경사비는 $\frac{0.2}{2\times10^5}:\frac{0.2}{3\times10^5}=3:2$이므로 ㄴ은 옳다.
+    why: 같은 위도로 보는 단면에서 g와 전향력 계수가 같다.
+  - title: 압력이 같은 조건
+    body: z−z'에서 양 끝 기둥과 가운데 기둥의 압력은 같다. $1024\times300+1028d$와 $1024\times(300.2+d)$를 같게 둔다.
+    why: 지형류 유속이 0이면 그 깊이에서 수평 압력 차가 없다.
+  - title: d 구하기
+    body: $4d=1024\times0.2$이므로 $d=51.2$m이다. ㄷ은 옳고 답은 ⑤ ㄱ, ㄴ, ㄷ이다.
+    why: 두 층의 밀도 차가 작아 경계면의 높이 차가 해수면 높이 차보다 훨씬 크다.
+pitfalls:
+  - 가운데 기둥에는 해수면이 0.2m 더 높은 만큼도 포함해야 한다. 이를 빠뜨리면 d를 구할 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 지구과학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 해설·정답·YAML을 보지 않고 public/passages 원문 크롭만 보고 풀어 5번을 얻었고, 이후 정답표(keys.json)와 대조해 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 YAML의 크롭 범위·발문·선택지·정답을 대조하고 해설의 사실·계산, 힌트 노출, 함정 서술을 점검함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4496 ]
+problem:
+  body: "그림과 같이 길이가 각각 $L_A$, $L_B$인 실에 연결된 추 A, B가 같은 천장에서 각각 단진동을 한다. A와 B의 최고점에서 실이 연직 방향과 이루는 각은 $\\theta$로 같고, A와 B의 최저점과 수평면 사이의 거리는 각각 $\\frac{3}{2}L_A$, $h$이다. 단진동의 주기는 A가 B의 $\\frac{2}{3}$배이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 추의 크기와 실의 질량은 무시한다.) <보기> ㄱ. $L_A : L_B=\\sqrt{2} : \\sqrt{3}$이다. ㄴ. 최대 속력은 B가 A의 3배이다. ㄷ. $h=\\frac{1}{9}L_B$이다."
+  passage: 2026-sept-sci-phys2-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 단진동
+    course2015: 물리학Ⅱ
+hint: 두 진자의 천장 높이가 같다는 것과 주기의 비를 함께 써 보자.
+firstIdea: 주기 비로 실의 길이 비를 구하고, 천장에서 수평면까지의 거리를 두 진자로 각각 나타낸다.
+steps:
+  - title: 길이의 비
+    body: $T\propto\sqrt{L}$이고 주기의 비가 $2:3$이므로 $L_A:L_B=4:9$이다. ㄱ은 틀렸다.
+    why: 진폭이 작은 단진자의 주기는 $2\pi\sqrt{L/g}$이다.
+  - title: 최대 속력
+    body: 최대 속력은 $\sqrt{2gL(1-\cos\theta)}$로 $\sqrt{L}$에 비례한다. B가 A의 $\frac{3}{2}$배이므로 ㄴ은 틀렸다.
+    why: 각이 같으면 낙하 높이는 실의 길이에 비례한다.
+  - title: 높이
+    body: 천장 높이는 $L_A+\frac{3}{2}L_A=L_B+h$이다. $L_B=\frac{9}{4}L_A$를 넣으면 $h=\frac{1}{4}L_A=\frac{1}{9}L_B$이다. ㄷ은 옳고 답은 ②이다.
+    why: 두 진자가 같은 천장에 매달려 있다.
+pitfalls:
+  - 주기의 비를 실 길이의 비로 그대로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.4729, 0.497, 0.72 ]
+problem:
+  body: $t\,^\circ$C에서 $\mathrm{A}(l)$, $\mathrm{B}(l)$, $\mathrm{C}(l)$의 증기 압력은 각각 100, 215, 430 mmHg이다. 진공 상태의 두 용기에 $\mathrm{X}(l)$, $\mathrm{Y}(l)$를 넣고 평형에 도달하게 하였다. 수은 기둥 높이 차는 대기와 X 용기 사이가 $h_1$, X 용기와 Y 용기 사이가 $h_2$, Y 용기와 진공 사이가 $h_3$(mm)이다. X, Y는 각각 A~C 중 하나이고 $h_1 = 2h_2$이다. X와 $h_3$으로 옳은 것은? (대기압은 760 mmHg이고 수은의 증기 압력은 무시한다.)
+  passage: 2026-sept-sci-chem2-7
+  passageOnly: true
+  choices:
+    - X = A, $h_3$ = 330
+    - X = A, $h_3$ = 430
+    - X = B, $h_3$ = 215
+    - X = B, $h_3$ = 430
+    - X = C, $h_3$ = 330
+format: choice
+answer:
+  choice: 2
+  value: X = A, $h_3$ = 430
+status: published
+difficulty: standard
+concepts:
+  - label: 증기 압력과 수은 기둥
+    course2015: 화학Ⅱ
+hint: 세 U자관이 각각 어느 두 압력의 차를 나타내는지 먼저 정리해 보자.
+firstIdea: $h_1$, $h_2$, $h_3$를 용기 속 증기 압력 $P_X$, $P_Y$로 나타낸다.
+steps:
+  - title: 압력 관계식
+    body: $h_1 = 760 - P_X$, $h_2$는 $P_X$와 $P_Y$의 차, $h_3 = P_Y$이다.
+    why: U자관의 높이 차는 양쪽 압력의 차이고, 진공 쪽 압력은 0이다.
+  - title: 조건에 맞는 조합 찾기
+    body: $h_1 = 2h_2$이므로 $P_X = 100$이면 $h_2 = 330$이고 $P_Y = 430$이다. X를 B로 하면 $h_2 = 272.5$, C로 하면 $h_2 = 165$가 되어 맞는 Y가 없다. 따라서 X는 A, $h_3 = 430$이고 답은 ②이다.
+    why: Y의 증기 압력도 주어진 세 값 중 하나여야 한다.
+pitfalls:
+  - $h_3$는 대기압에서 뺀 값이 아니라 Y의 증기 압력 자체이다.
+  - $P_Y$가 $P_X$보다 큰 경우와 작은 경우를 모두 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 화학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 문항 크롭 이미지와 원고·덮어쓰기 본문을 눈으로 대조해 크롭 범위·발문·선택지·정답을 확인하고, 풀이의 사실·계산과 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 수정 사항 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

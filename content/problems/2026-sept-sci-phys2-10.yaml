@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.4703, 0.908, 0.7125 ]
+problem:
+  body: 그림 (가), (나)와 같이 추와 실로 연결된 질량 $m$인 고무마개가 각각 등속 원운동을 한다. (가), (나)에서 추의 질량은 각각 $M_1$, $M_2$이고, 연직 방향으로 고정한 관의 끝에서 고무마개까지 실의 길이는 각각 $L_1$, $L_2$이며, 실이 관과 이루는 각은 각각 $60^\circ$, $30^\circ$이다. 고무마개의 각속도는 서로 같다. $\frac{L_1}{L_2}$은? (단, 고무마개의 크기, 관의 굵기, 실의 질량, 모든 마찰은 무시한다.)
+  passage: 2026-sept-sci-phys2-10
+  passageOnly: true
+  choices:
+    - $1$
+    - $\frac{2\sqrt{3}}{3}$
+    - $\sqrt{2}$
+    - $\sqrt{3}$
+    - $2$
+format: choice
+answer:
+  choice: 4
+  value: $\sqrt{3}$
+status: published
+difficulty: standard
+concepts:
+  - label: 등속 원운동
+    course2015: 물리학Ⅱ
+hint: 고무마개에 작용하는 실의 장력과 원운동의 반지름을 각도로 나타내 보자.
+firstIdea: 장력은 추의 무게와 같고, 수평 성분이 구심력임을 식으로 쓴다.
+steps:
+  - title: 식 세우기
+    body: 장력은 $Mg$, 원의 반지름은 $L\sin\alpha$($\alpha$는 관과 이루는 각)이다. 수평 방향에서 $Mg\sin\alpha=m\omega^2L\sin\alpha$이므로 $Mg=m\omega^2L$이다.
+    why: 양변의 $\sin\alpha$가 소거되어 $L$은 $M$에 비례한다.
+  - title: 연직 평형
+    body: 연직 방향에서 $Mg\cos\alpha=mg$이므로 $M_1=2m$, $M_2=\frac{2}{\sqrt{3}}m$이다.
+    why: 고무마개는 연직 방향으로 움직이지 않는다.
+  - title: 비 구하기
+    body: $\frac{L_1}{L_2}=\frac{M_1}{M_2}=\sqrt{3}$이므로 답은 ④이다.
+    why: 각속도가 같으므로 비례 상수가 같다.
+pitfalls:
+  - 원운동의 반지름은 실의 길이가 아니라 $L\sin\alpha$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 물리학Ⅱ 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 크롭 이미지의 원문과 YAML의 크롭·발문·선택지·정답을 대조하고, 풀이의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
