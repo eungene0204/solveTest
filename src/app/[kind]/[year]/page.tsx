@@ -29,7 +29,19 @@ const SEPT_2026_GRADE1_SUBJECTS = ['korean', 'math', 'english', 'history', 'inte
 // 2026년 9월 고2 학력평가 영역. 문항이 없는 과목은 '준비 중'으로 표시한다.
 const SEPT_2026_GRADE2_SUBJECTS = ['korean', 'math', 'english', 'history', 'integrated-social', 'integrated-science'] as const;
 
-const MIDDLE_GED_PENDING_SUBJECTS = ['영어', '사회', '과학', '도덕', '기술·가정', '체육', '음악', '미술', '정보'];
+const MIDDLE_GED_SUBJECT_SECTIONS = [
+  { key: 'korean', label: '국어' },
+  { key: 'math', label: '수학' },
+  { key: 'english', label: '영어' },
+  { key: 'social', label: '사회' },
+  { key: 'science', label: '과학' },
+  { key: 'ethics', label: '도덕' },
+  { key: 'technology', label: '기술·가정' },
+  { key: 'pe', label: '체육' },
+  { key: 'music', label: '음악' },
+  { key: 'art', label: '미술' },
+  { key: 'info', label: '정보' },
+];
 
 const HIGH_GED_SUBJECT_SECTIONS = [
   { key: 'korean', label: '국어' },
@@ -124,7 +136,8 @@ export default async function Page({ params }: { params: Promise<Params> }) {
               : [];
   const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
   const showHighGedSubjects = examYear.kind === 'ged-high-1' && examYear.year === 2026;
-  const subjectSections = showHighGedSubjects ? HIGH_GED_SUBJECT_SECTIONS : SUBJECT_SECTIONS;
+  const subjectSections = showHighGedSubjects ? HIGH_GED_SUBJECT_SECTIONS
+    : examYear.kind === 'ged-middle-1' ? MIDDLE_GED_SUBJECT_SECTIONS : SUBJECT_SECTIONS;
 
   return (
     <>
@@ -177,19 +190,6 @@ export default async function Page({ params }: { params: Promise<Params> }) {
             </section>
           );
         })}
-        {examYear.kind === 'ged-middle-1' && examYear.year === 2026 &&
-          MIDDLE_GED_PENDING_SUBJECTS.filter((label) =>
-            !areas.some(({ exam }) => SUBJECT_LABEL[exam.subject] === label),
-          ).map((label, index) => (
-            <section key={label} className="exam-subject-section" aria-labelledby={`ged-subject-${index}`}>
-              <h2 id={`ged-subject-${index}`}>{label}</h2>
-              <ul className="exam-subject-cards">
-                <li className="card">
-                  <div className="small muted">준비 중</div>
-                </li>
-              </ul>
-            </section>
-          ))}
       </div>
     </>
   );

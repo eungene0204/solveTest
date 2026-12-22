@@ -12,7 +12,7 @@ export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sep
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
-export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'integrated-social', 'integrated-science', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han', 'cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting'] as const;
+export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'integrated-social', 'integrated-science', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han', 'cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting', 'social', 'science', 'ethics', 'technology', 'pe', 'music', 'art', 'info'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
 export const PARTS = ['common', 'elective'] as const;
@@ -46,6 +46,14 @@ export const KIND_LABEL: Record<ExamKind, string> = {
 };
 
 export const SUBJECT_LABEL: Record<Subject, string> = {
+  social: '사회',
+  science: '과학',
+  ethics: '도덕',
+  technology: '기술·가정',
+  pe: '체육',
+  music: '음악',
+  art: '미술',
+  info: '정보',
   math: '수학',
   'math-prob': '수학(확률과 통계)',
   'math-calc': '수학(미적분)',
@@ -141,6 +149,14 @@ export const SUBJECT_LABEL: Record<Subject, string> = {
 export const PART_LABEL: Record<Part, string> = { common: '공통', elective: '선택' };
 /** 목록·경로 표시에 쓰는 영역 이름 */
 export const AREA_LABEL: Record<Subject, string> = {
+  social: '사회',
+  science: '과학',
+  ethics: '도덕',
+  technology: '기술·가정',
+  pe: '체육',
+  music: '음악',
+  art: '미술',
+  info: '정보',
   math: '수학 공통',
   'math-prob': '수학 확률과 통계',
   'math-calc': '수학 미적분',
@@ -354,6 +370,94 @@ export const EXAMS: Exam[] = [
     count: 25,
     curriculum: '2015',
     paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=0b322ce978338375ba945c4f64d33846',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'social',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=b6e96dfce480befdb158a6e43ffef33f',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'science',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=bbf17e83a0c3ad8344ed88d8aedb42a5',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'ethics',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=07aceff8c1c406362a4878a1b368adb5',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'technology',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=b7309723f98dbd2b319c91966c01699d',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'pe',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=1e5646692f259035885e4dd4b82df820',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'music',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=1a407905323162728cbda49859d21095',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'art',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=6569428ebf8f80f1720b0493b7816b5e',
+    answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'ged-middle-1',
+    subject: 'info',
+    part: 'common',
+    count: 25,
+    curriculum: '2015',
+    paperUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=9b1420db86701c8f0b3f6ced212ef444',
     answerKeyUrl: 'https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=f9413a10b2183f668a9065e69a6e5717',
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   },
