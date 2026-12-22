@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 // 문항 YAML의 paperPage + paperCrop 으로 공식 문제지에서 문항 영역을 잘라
-// .cache/crops/<id>.png 로 저장한다. 원문 대조에 쓰고, problem.passage가 있으면 public/passages/ 에도 두어 화면에 표시한다.
+// .cache/crops/<id>.png 로 저장한다. 원문 대조에 쓰고, problem.passage가 있으면 public/passages/ 에 무손실 WebP로도 두어 화면에 표시한다.
 // macOS(PDFKit) 전용.
 // 사용법: npm run crop            # 이미지가 없는 문항만
 //         npm run crop -- --all   # 전부 다시
 //         npm run crop -- <id> …  # 지정한 문항만 다시 (다른 회차의 public/passages를 건드리지 않는다)
 import { execFileSync } from 'node:child_process';
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const ids = new Set(process.argv.slice(2).filter((a) => !a.startsWith('--')));
@@ -34,6 +35,17 @@ async function paperFile(url) {
   return file;
 }
 
+const publicDir = `${root}public/passages`;
+const published = (name) => ['webp', 'png'].some((ext) => existsSync(`${publicDir}/${name}.${ext}`));
+
+// 화면용 이미지는 무손실 WebP로 둔다(픽셀은 같고 PNG보다 약 45% 작다). 같은 이름의 예전 PNG는 지운다.
+async function publish(png, name) {
+  mkdirSync(publicDir, { recursive: true });
+  await sharp(png).webp({ lossless: true, effort: 6 }).toFile(`${publicDir}/${name}.webp`);
+  rmSync(`${publicDir}/${name}.png`, { force: true });
+  console.log(`게시 ${publicDir}/${name}.webp`);
+}
+
 const dir = `${root}content/problems`;
 for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.startsWith('_'))) {
   const id = name.replace(/\.yaml$/, '');
@@ -42,8 +54,7 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
   const passageName = readFileSync(`${dir}/${name}`, 'utf8').match(/^  passage:\s*([\w-]+)/m)?.[1];
   const src = readFileSync(`${dir}/${name}`, 'utf8');
   const questionImage = /^  questionImage: true/m.test(src);
-  const questionOut = `${root}public/passages/${id}-question.png`;
-  if (!all && existsSync(out) && (!passageName || existsSync(`${root}public/passages/${passageName}.png`)) && (!questionImage || existsSync(questionOut))) continue;
+  if (!all && existsSync(out) && (!passageName || published(passageName)) && (!questionImage || published(`${id}-question`))) continue;
   const page = src.match(/^paperPage:\s*(\d+)/m)?.[1];
   const crop = src.match(/^paperCrop:\s*\[([^\]]+)\]/m)?.[1]?.split(',').map((s) => s.trim());
   if (!page || !crop) {
@@ -78,10 +89,7 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
     execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, page, ...crop, scale, out], { stdio: 'inherit' });
   }
   console.log(`생성 ${out}`);
-  if (questionImage) {
-    mkdirSync(`${root}public/passages`, { recursive: true });
-    copyFileSync(out, questionOut);
-  }
+  if (questionImage) await publish(out, `${id}-question`);
   // 여러 문항이 함께 쓰는 지문: passageCrops 영역들을 잘라 이어 붙인다.
   const pc = src.match(/^passageCrops:\s*\n((?:  - \[[^\]]+\]\n?)+)/m)?.[1];
   const sharedPassage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
@@ -92,17 +100,15 @@ for (const name of readdirSync(dir).filter((f) => f.endsWith('.yaml') && !f.star
       execFileSync('swift', [`${root}scripts/crop-pdf.swift`, pdf, pg, ...c, '2.4', f], { stdio: 'inherit' });
       return f;
     });
-    mkdirSync(`${root}public/passages`, { recursive: true });
-    const dest = `${root}public/passages/${sharedPassage}.png`;
-    if (files.length === 1) copyFileSync(files[0], dest);
-    else execFileSync('swift', [`${root}scripts/stack-images.swift`, dest, ...files], { stdio: 'inherit' });
-    console.log(`지문 ${dest}`);
+    let joined = files[0];
+    if (files.length > 1) {
+      joined = `${outDir}/${id}.passage.png`;
+      execFileSync('swift', [`${root}scripts/stack-images.swift`, joined, ...files], { stdio: 'inherit' });
+    }
+    await publish(joined, sharedPassage);
     continue;
   }
   // 문항 본문에 표시할 지문은 배포 폴더에도 둔다 (ADR 0007).
   const passage = src.match(/^  passage:\s*([\w-]+)/m)?.[1];
-  if (passage && passage === id && !questionImage) {
-    mkdirSync(`${root}public/passages`, { recursive: true });
-    copyFileSync(out, `${root}public/passages/${passage}.png`);
-  }
+  if (passage && passage === id && !questionImage) await publish(out, passage);
 }

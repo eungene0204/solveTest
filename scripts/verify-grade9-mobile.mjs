@@ -26,7 +26,7 @@ for (const subject of new Set(specialists.map((p) => p.exam.subject))) {
 const only = process.env.ONLY && new RegExp(process.env.ONLY);
 const selected = problems.filter((p) => (mode === 'preview' || p.status === 'published') && (!only || only.test(p.id)));
 if (mode === 'public') assert(selected.length >= 60, '기존 공통과목 60문항을 포함해 실제 공개 문항을 검사');
-const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.txt': 'text/plain' };
+const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.txt': 'text/plain' };
 const server = createServer((req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);

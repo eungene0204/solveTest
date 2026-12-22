@@ -16,6 +16,13 @@ export const PREVIEW = process.env.PREVIEW === 'true';
 
 const CONTENT_DIR = path.join(process.cwd(), 'content/problems');
 
+/** 크롭 이미지의 주소. 새 크롭은 WebP이고 이전에 공개한 문항은 PNG다. 둘 다 없으면 빌드를 멈춘다. */
+export function passageSrc(name: string): string {
+  const ext = ['webp', 'png'].find((e) => existsSync(path.join(process.cwd(), 'public/passages', `${name}.${e}`)));
+  if (!ext) throw new Error(`public/passages/${name}.webp 없음 (npm run crop)`);
+  return `/passages/${name}.${ext}`;
+}
+
 /** 문항 하나당 YAML 파일 하나. 스키마 검사에 실패하면 빌드를 멈춘다(ADR 0002). */
 function loadProblem(file: string): Problem {
   const id = file.replace(/\.yaml$/, '');
@@ -28,10 +35,8 @@ function loadProblem(file: string): Problem {
   const expected = problemId(result.data.exam, result.data.number);
   if (id !== expected) throw new Error(`파일명 ${id}.yaml 이 내용(${expected})과 맞지 않습니다.`);
   const passage = result.data.problem?.passage;
-  if (passage && !existsSync(path.join(process.cwd(), 'public/passages', `${passage}.png`)))
-    throw new Error(`public/passages/${passage}.png 없음 (npm run crop)`);
-  if (result.data.problem?.questionImage && !existsSync(path.join(process.cwd(), 'public/passages', `${id}-question.png`)))
-    throw new Error(`public/passages/${id}-question.png 없음 (npm run crop)`);
+  if (passage) passageSrc(passage);
+  if (result.data.problem?.questionImage) passageSrc(`${id}-question`);
   return { id, data: result.data };
 }
 

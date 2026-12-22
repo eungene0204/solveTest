@@ -9,7 +9,7 @@ import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL,
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
 import { pageMeta, SITE_URL } from '../../../../../lib/meta';
 import { SITE_NAME } from '../../../../../site';
-import { allProblems, figureSvg, hasPage, inExam, isListed, PREVIEW, titleOf, urlOf, type Problem } from '../../../../../lib/problems';
+import { allProblems, figureSvg, hasPage, inExam, isListed, passageSrc, PREVIEW, titleOf, urlOf, type Problem } from '../../../../../lib/problems';
 import { publishBlockers } from '../../../../../lib/schema';
 
 export type ProblemParams = { kind: string; year: string; subject: string; number: string };
@@ -224,14 +224,14 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
           <section className="problem" aria-label="문제">
             {pr.passage && pr.passageOnly && (
               // eslint-disable-next-line @next/next/no-img-element
-              <img className="problem-passage" src={`/passages/${pr.passage}.png`} alt={`${title} 문제 전체 (공식 문제지 일부)`} />
+              <img className="problem-passage" src={passageSrc(pr.passage)} alt={`${title} 문제 전체 (공식 문제지 일부)`} />
             )}
             {pr.passage && pr.questionImage && (
               <>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img className="problem-passage" src={`/passages/${pr.passage}.png`} alt={`${title} 지문 또는 자료 (공식 문제지 일부)`} />
+                <img className="problem-passage" src={passageSrc(pr.passage)} alt={`${title} 지문 또는 자료 (공식 문제지 일부)`} />
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img className="problem-passage" src={`/passages/${problem.id}-question.png`} alt={`${title} 발문과 선택지 (공식 문제지 일부)`} />
+                <img className="problem-passage" src={passageSrc(`${problem.id}-question`)} alt={`${title} 발문과 선택지 (공식 문제지 일부)`} />
               </>
             )}
             <div className={pr.passageOnly || pr.questionImage ? 'sr-only' : undefined}>
@@ -240,7 +240,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
                   className="problem-passage"
-                  src={`/passages/${pr.passage}.png`}
+                  src={passageSrc(pr.passage)}
                   alt={`${title} 지문 또는 자료 (공식 문제지 일부)`}
                 />
               )}

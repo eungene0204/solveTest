@@ -25,14 +25,22 @@ description: 다풀어(solveTest)에 새 시험 회차·과목의 기출문항�
 2. **영역 지정**: `paperPage`와 `paperCrop: [x0, y0, x1, y1]`을 문항 번호·발문부터 마지막 선택지까지 잡는다. 과목 전체의 좌표는 PDF 텍스트 위치에서 스크립트로 한꺼번에 구한다. `[17~18]` 같은 공통 자료 표지가 있으면 앞 문항의 영역을 그 직전에서 끊는다.
 3. **YAML**: `problem.passage: <문항 id>`와 `problem.passageOnly: true`를 적는다. `figure` SVG는 만들지 않는다.
 4. **숨은 텍스트**: `problem`의 발문·선택지는 화면 낭독기와 정답 대조에 쓰이므로 남긴다. `npm run text` 결과를 스크립트로 채우고, 깨진 수식·기호와 정답 선택지만 손으로 고친다. 그림·표는 풀이에 필요한 값과 관계만 짧게 적는다.
-5. **생성**: `npm run crop -- <id> …`로 `public/passages/<id>.png`를 만든다. 대상 id를 반드시 지정한다.
+5. **생성**: `npm run crop -- <id> …`로 `public/passages/<id>.webp`를 만든다. 대상 id를 반드시 지정한다.
 6. **확인**: 전 문항의 크롭을 줄인 사본으로 한 번씩 본다. 번호, 배점, 그림, 각주, 마지막 선택지가 모두 들어 있고 옆·아래 문항이 섞이지 않아야 끝난 것이다. 375px에서는 이미지가 로드되고 글자를 읽을 수 있는지 확인한다.
+
+**게시용 크롭은 무손실 WebP로 저장한다** (2026-12-23 사용자 결정). 화면에 표시하는 모든 신규 크롭에 적용해 배포 용량을 줄인다.
+
+- `public/passages/`에는 `npm run crop`이 만든 `.webp`만 새로 넣는다. PNG를 직접 복사하지 않는다. 별도 생성 스크립트를 쓸 때도 `sharp(...).webp({ lossless: true })`로 저장한다.
+- 기존 크롭 해상도를 유지하고 무손실 인코딩을 사용한다. 글자·첨자·표·그림의 가독성을 보존한다.
+- `.cache/crops/<id>.png`는 원문 대조용 중간 파일이라 PNG 그대로다(배포되지 않는다).
+- 이미 공개된 PNG는 화면에서 그대로 읽힌다. 다시 크롭한 문항은 스크립트가 같은 이름의 PNG를 지우므로, 삭제와 새 `.webp`를 함께 커밋한다.
+- 발행 전 대상 YAML의 `problem.passage`와 `questionImage`가 참조하는 신규 크롭을 확인한다. 공통 지문은 한 번만 저장하고, 문항별 크롭은 `<id>-question.webp`로 둔다. 파일 확장자뿐 아니라 실제 WebP 형식인지 확인하고, 새 게시용 PNG가 없는지 검사한다. 375px 브라우저 검사에서 이미지 로드 성공도 확인한다.
 
 **여러 문항이 함께 쓰는 지문·자료**: 지문도 발문·선택지도 모두 크롭으로 보여준다. 발문과 선택지를 텍스트로 화면에 내지 않는다.
 
 1. 첫 문항의 `passageCrops`에 공통 자료만 잡고, 묶음의 모든 문항에 같은 `problem.passage: <첫 문항 id>`를 적는다.
 2. 모든 문항에 `paperPage`·`paperCrop`(해당 문항의 번호부터 마지막 선택지까지)과 `problem.questionImage: true`를 적는다. `passageOnly`는 적지 않는다.
-3. `npm run crop -- <id> …`가 `public/passages/<첫 문항 id>.png`(지문)와 `public/passages/<id>-question.png`(문항)를 만든다. 화면에는 지문, 문항 순으로 나온다.
+3. `npm run crop -- <id> …`가 `public/passages/<첫 문항 id>.webp`(지문)와 `public/passages/<id>-question.webp`(문항)를 만든다. 화면에는 지문, 문항 순으로 나온다.
 4. 숨은 텍스트와 눈 확인 기준은 위 4·6항과 같다. 문항 크롭에 공통 지문이나 옆 문항이 섞이지 않았는지도 본다.
 
 **`solutionOnly` 회차**: 원문을 `problem`에 싣지 않으므로 다음 절을 따른다.
