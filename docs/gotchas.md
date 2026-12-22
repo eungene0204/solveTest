@@ -1,3 +1,4 @@
+- 2026-12-22 | 실패 원인: 홈 개편 때 국가직 9급의 기존 더 보기 예외를 삭제해 카드 높이가 달라짐 → 재발 방지: 추가 회차가 없어도 더 보기와 빈 상태를 유지하고 tests/home.test.ts로 확인한다.
 - 2026-12-22 | 실패 원인: UI 검증용 별도 worktree에서 외부 node_modules 심볼릭 링크를 Turbopack이 해석하지 못해 빌드 실패 → 재발 방지: macOS에서는 cp -Rc로 의존성을 worktree 안에 복제하고 빌드한다.
 - 2026-12-22 | 실패 원인: worktree를 검사 시작 시점의 HEAD로 맞춰 만든 `exams.ts`를 네 검사(수 분) 뒤에 임시 인덱스로 커밋해, 그 사이 다른 세션이 커밋한 6월 모평 회차 4개 등록이 지워짐(후속 커밋으로 복구) → 재발 방지: 커밋 직전에 HEAD가 검사한 커밋과 같은지 비교하고, 다르면 최신 HEAD의 `exams.ts`에 내 항목만 다시 더한다. 커밋 뒤 `git show HEAD -- src/lib/exams.ts`에 `-` 줄이 없는지 확인한다
 - 2026-12-22 | 실패 원인: 2026학년도 9월 모평 사회 5과목에서 EBSi 목록을 `.ebs` 주소·User-Agent 없이 요청해 빈 목록을 받았고, 공통 자료 문항(정치와 법 14~15)을 단독 크롭으로 잡아 자료가 빠졌으며, `passageCrops` 안쪽 배열이 블록 형식이면 `npm run crop`이 읽지 못함 → 재발 방지: 목록은 `previousPaperListAjax.ajax`에 브라우저 User-Agent로 요청하고, 크롭 전에 줄 좌표에서 `[n～m]` 표지를 찾으며, `passageCrops` 항목은 flow 형식으로 쓴다. | 검색어: EBSi 목록, 공통 자료, passageCrops

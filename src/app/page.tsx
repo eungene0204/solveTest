@@ -140,13 +140,17 @@ export default function Home() {
             <section className="home-exam" key={title}>
               <h3>{title}</h3>
               <ExamLinks links={links.slice(0, visibleExamLimit)} />
-              {links.length > visibleExamLimit && (
+              {(links.length > visibleExamLimit || title === '국가직 9급') && (
                 <details className="home-exam-more">
                   <summary>
                     <span className="home-exam-expand">더 보기</span>
                     <span className="home-exam-collapse">접기</span>
                   </summary>
-                  <ExamLinks links={links.slice(visibleExamLimit)} />
+                  {links.length > visibleExamLimit ? (
+                    <ExamLinks links={links.slice(visibleExamLimit)} />
+                  ) : (
+                    <p className="home-exam-empty">추가 회차가 없습니다.</p>
+                  )}
                 </details>
               )}
             </section>
