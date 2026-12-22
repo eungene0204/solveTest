@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 21
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.7512, 0.497, 0.9016]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "A: Tu as lu le livre ?"
+  - "B: Je l’ai à peine commencé."
+  - "A: \\_\\_\\_\\_ ?"
+  - "B: J’ai lu seulement les trois premières pages."
+  passage: 2027-sept-l2-fr-21
+  passageOnly: true
+  choices:
+  - Quel livre
+  - Tu es d’où
+  - Tu en es où
+  - Tu lis ça où
+  - Ce n’est pas la peine
+format: choice
+answer:
+  choice: 3
+  value: Tu en es où
+status: published
+difficulty: standard
+concepts:
+- label: 진행 정도를 묻는 표현
+  course2015: 프랑스어Ⅰ
+hint: B의 마지막 대답 ‘처음 세 쪽만 읽었다’는 무엇에 대한 답인가? 읽은 정도를 묻는 질문을 찾자.
+translation: |-
+  A: 그 책 읽었어?
+
+  B: 겨우 시작했어.
+
+  A: \_\_\_\_?
+
+  B: 처음 세 쪽만 읽었어.
+firstIdea: 대답이 얼마나 읽었는지이므로 진행 정도를 묻는 질문이 들어간다.
+steps:
+- title: 대답
+  body: J’ai lu seulement les trois premières pages는 어디까지 읽었는지 알려 준다.
+  why: à peine는 ‘겨우, 간신히’이다.
+- title: 답 고르기
+  body: Tu en es où?(어디까지 했어?)가 들어간다. 답은 ③이다.
+  why: en être où는 ‘(일이) 어디까지 진행됐나’이다.
+- title: 다른 선택지
+  body: Quel livre(어떤 책), Tu es d’où(어디 출신이야), Tu lis ça où(그걸 어디서 읽어), Ce n’est pas la peine(그럴 필요 없어)는 대답과 맞지 않는다.
+  why: où가 들어가도 장소를 묻는 말은 맞지 않는다.
+pitfalls:
+- où만 보고 Tu lis ça où를 고르기 쉽다. 대답은 장소가 아니라 읽은 분량이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

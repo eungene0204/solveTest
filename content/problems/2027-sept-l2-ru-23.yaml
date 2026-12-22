@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 23
+paperType: shared
+paperPage: 4
+paperCrop: [0.092, 0.1285, 0.497, 0.2619]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "А: Не знаешь, чья это шапка? Я нашла её в классе."
+  - "Б: \\_\\_\\_\\_, это шапка Инны."
+  - "А: Ладно, я ей позвоню и спрошу."
+  passage: 2027-sept-l2-ru-23
+  passageOnly: true
+  choices:
+  - По-моему
+  - Жду ответа
+  - С уважением
+  - Ты ошиблась
+  - Слушаю тебя
+format: choice
+answer:
+  choice: 1
+  value: По-моему
+status: published
+difficulty: basic
+concepts:
+- label: 추측 표현
+  course2015: 러시아어Ⅰ
+hint: A는 B의 말을 듣고도 인나에게 물어보겠다고 한다. B가 확신했는지, 짐작했는지 생각해 보자.
+translation: |-
+  А: 이게 누구 모자인지 알아? 교실에서 찾았어.
+
+  Б: \_\_\_\_, 이건 인나 모자야.
+
+  А: 알았어, 인나한테 전화해서 물어볼게.
+firstIdea: A가 직접 확인하겠다고 하므로 B는 추측으로 말했다.
+steps:
+- title: 흐름
+  body: B는 인나 모자라고 하고, A는 인나에게 전화해 물어보겠다고 한다.
+  why: чья는 ‘누구의’(여성)이다.
+- title: 답 고르기
+  body: По-моему(내 생각에는)가 들어간다. 답은 ①이다.
+  why: 추측이나 의견을 말할 때 쓴다.
+- title: 다른 선택지
+  body: Жду ответа(답을 기다릴게), С уважением(경의를 담아, 편지 끝맺음), Ты ошиблась(네가 틀렸어), Слушаю тебя(듣고 있어)는 맞지 않는다.
+  why: 오답의 뜻도 익혀 두면 비슷한 문항에서 헷갈리지 않는다.
+pitfalls:
+- ④ Ты ошиблась를 고르기 쉽다. A는 아직 아무 판단도 하지 않았으므로 틀렸다고 할 근거가 없다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

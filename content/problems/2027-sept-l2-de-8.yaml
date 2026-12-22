@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 8
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.5718, 0.908, 0.729]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "A: In welchem Fach bist du gut?"
+  - "B: Ich \\_\\_\\_\\_."
+  - "A: Wirklich? Ich bin darin schwach."
+  passage: 2027-sept-l2-de-8
+  passageOnly: true
+  choices:
+  - gehe zu Fuß zur Schule
+  - habe eine Eins in Deutsch
+  - finde diese Aufgabe hart
+  - lerne vier Stunden pro Tag
+  - mache am Montag eine Prüfung
+format: choice
+answer:
+  choice: 2
+  value: habe eine Eins in Deutsch
+status: published
+difficulty: basic
+concepts:
+- label: 학교생활 대화
+  course2015: 독일어Ⅰ
+hint: A는 잘하는 과목을 묻고 있다. 대답에 과목 이름이 들어 있어야 A가 darin(그 과목에서)이라고 받을 수 있다.
+translation: |-
+  A: 너는 어느 과목을 잘하니?
+
+  B: 나는 \_\_\_\_.
+
+  A: 정말? 나는 그 과목을 못하는데.
+firstIdea: 질문의 핵심은 Fach(과목)와 gut(잘하는)이다. 과목과 좋은 성적을 함께 말하는 선택지를 찾는다.
+steps:
+- title: 질문 읽기
+  body: In welchem Fach bist du gut?는 ‘어느 과목을 잘하니?’라는 뜻이다.
+  why: gut in + 과목은 ‘~을 잘하다’이다.
+- title: 답 고르기
+  body: Ich habe eine Eins in Deutsch는 ‘독일어에서 1등급을 받았다’는 뜻이다. 독일 성적은 1이 가장 좋다. 답은 ②이다.
+  why: A의 darin은 in Deutsch를 가리킨다.
+- title: 다른 선택지
+  body: ①은 걸어서 등교, ③은 이 과제가 어렵다, ④는 하루 네 시간 공부, ⑤는 월요일 시험이다.
+  why: 과목을 잘한다는 대답이 아니다.
+pitfalls:
+- eine Eins를 ‘한 개’로 읽어 뜻을 놓치기 쉽다. 독일 학교 성적에서 Eins는 최고 점수(1등급)이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 독일어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

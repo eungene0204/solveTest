@@ -1,0 +1,81 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 15
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.3278, 0.908, 0.5813]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? [1점]
+  conditions:
+  - "A: Tu es occupé cet après-midi ?"
+  - "B: \\_\\_\\_\\_ ?"
+  - "A: Allons au café ensemble !"
+  - "B: À quelle heure ?"
+  - "A: \\_\\_\\_\\_ à 14h ?"
+  - "B: Très bien. \\_\\_\\_\\_."
+  - "A: À tout à l’heure."
+  - <보기> a. Ça me va / b. Pourquoi pas / c. Pour quoi faire
+  passage: 2027-sept-l2-fr-15
+  passageOnly: true
+  choices:
+  - a-b-c
+  - b-a-c
+  - b-c-a
+  - c-a-b
+  - c-b-a
+format: choice
+answer:
+  choice: 5
+  value: c-b-a
+status: published
+difficulty: standard
+concepts:
+- label: 약속 정하기 대화 순서
+  course2015: 프랑스어Ⅰ
+hint: 빈칸마다 바로 뒤에 오는 말을 보자. 첫 빈칸 뒤 A는 하려는 일을 말한다.
+translation: |-
+  A: 오늘 오후에 바빠?
+
+  B: \_\_\_\_?
+
+  A: 같이 카페 가자!
+
+  B: 몇 시에?
+
+  A: 2시 \_\_\_\_?
+
+  B: 아주 좋아. \_\_\_\_.
+
+  A: 이따 봐.
+firstIdea: 첫 빈칸은 A가 ‘카페 가자’로 답할 질문, 둘째는 시간 제안 앞에 붙는 말, 셋째는 시간에 동의하는 말이다.
+steps:
+- title: 첫 빈칸
+  body: A가 바로 ‘카페 가자’고 답하므로 B는 Pour quoi faire?(뭐 하려고?)라고 물었다. c이다.
+  why: pour quoi faire는 ‘무엇을 하려고’이다.
+- title: 둘째 빈칸
+  body: Pourquoi pas à 14h?는 ‘2시 어때?’라는 제안이다. b이다.
+  why: pourquoi pas는 ‘~하는 게 어때’라는 제안으로도 쓴다.
+- title: 셋째 빈칸
+  body: Très bien 뒤 Ça me va(나는 괜찮아)로 시간에 동의한다. a이다. 순서는 c–b–a이고 답은 ⑤이다.
+  why: ça me va는 ‘나에게 맞다, 좋다’이다.
+pitfalls:
+- Pour quoi faire와 Pourquoi를 헷갈려 첫 빈칸에 b를 넣기 쉽다. 첫 빈칸 뒤에는 하려는 일이 오므로 c이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

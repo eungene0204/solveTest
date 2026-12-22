@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 21
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.5713, 0.908, 0.7417]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "А: \\_\\_\\_\\_, скажите, пожалуйста, где находится станция метро «Тургеневская»?"
+  - "Б: Идите прямо, потом поверните налево. Там вы её сразу увидите."
+  - <보기> a. Мне кажется / b. Будьте добры / c. Познакомьтесь / d. Если вам не трудно
+  passage: 2027-sept-l2-ru-21
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+- label: 정중한 부탁 표현
+  course2015: 러시아어Ⅰ
+hint: A는 모르는 사람에게 길을 묻고 있다. 부탁 앞에 붙이는 공손한 말을 보기에서 고르자.
+translation: |-
+  А: \_\_\_\_, ‘투르게네프스카야’ 지하철역이 어디 있는지 말씀해 주시겠어요?
+
+  Б: 똑바로 가다가 왼쪽으로 도세요. 거기서 바로 보일 거예요.
+firstIdea: 빈칸 뒤 скажите, пожалуйста가 부탁이다. 부탁을 부드럽게 여는 표현을 찾는다.
+steps:
+- title: 보기 뜻
+  body: a는 ‘제 생각에는’, b는 ‘친절을 베풀어 주세요(죄송하지만)’, c는 ‘인사하세요(소개할게요)’, d는 ‘괜찮으시다면’이다.
+  why: будьте добры는 부탁할 때 쓰는 공손한 말이다.
+- title: 흐름
+  body: 길을 물을 때 쓸 수 있는 공손한 말은 b와 d이다.
+  why: a는 의견, c는 소개할 때 쓴다.
+- title: 답 고르기
+  body: b, d인 ④가 답이다.
+  why: 고른 조합이 선택지 번호와 맞는지 다시 대조한다.
+pitfalls:
+- Мне кажется를 ‘실례지만’으로 보고 고르기 쉽다. 이 말은 자기 생각을 말할 때 쓴다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

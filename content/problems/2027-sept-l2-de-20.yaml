@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.6667, 0.497, 0.9007]
+problem:
+  body: 대화방의 내용으로 보아 제안을 수락한 사람만을 고른 것은?
+  conditions:
+  - "대화방: 첫 메시지 Wollen wir nach der Schule die Hausaufgaben zusammen machen? / Lea: Ich bin dabei. / Tim: Ich bin deiner Meinung. / Anne: Die mache ich lieber allein. / Theo: Tut mir leid! Ich habe keine Zeit."
+  passage: 2027-sept-l2-de-20
+  passageOnly: true
+  choices:
+  - Lea, Tim
+  - Lea, Anne
+  - Tim, Anne
+  - Tim, Theo
+  - Anne, Theo
+format: choice
+answer:
+  choice: 1
+  value: Lea, Tim
+status: published
+difficulty: basic
+concepts:
+- label: 대화방 내용 이해
+  course2015: 독일어Ⅰ
+hint: 네 사람의 대답을 하나씩 수락과 거절로 나눠 보자.
+translation: "방과 후에 숙제를 같이 할래? / 레아: 나도 할래. / 팀: 네 생각에 찬성이야. / 아네: 숙제는 혼자 하는 게 더 좋아. / 테오: 미안해! 시간이 없어."
+firstIdea: 제안은 숙제를 같이 하자는 것이다. 대답마다 함께하겠다는 뜻인지 본다.
+steps:
+- title: 수락
+  body: Ich bin dabei(나도 낄게)와 Ich bin deiner Meinung(네 생각에 동의해)은 수락이다.
+  why: dabei sein은 ‘함께하다’이다.
+- title: 거절
+  body: Die mache ich lieber allein(혼자 하는 게 낫다)과 Tut mir leid! Ich habe keine Zeit(미안, 시간이 없어)는 거절이다.
+  why: lieber는 ‘(다른 것보다) 차라리, 더 즐겨’라는 뜻이다.
+- title: 답 고르기
+  body: 수락한 사람은 레아와 팀이다. 답은 ①이다.
+  why: 팀은 직접 ‘좋아’라고 하지 않았지만 제안에 동의한다고 답했다.
+pitfalls:
+- Anne의 lieber를 ‘기꺼이’로 읽어 수락으로 보기 쉽다. lieber allein은 ‘차라리 혼자’라는 뜻이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 독일어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 단계 이유 문장 다듬기."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

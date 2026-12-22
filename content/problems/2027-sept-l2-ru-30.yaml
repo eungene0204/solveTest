@@ -1,0 +1,75 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 30
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.6525, 0.908, 0.8096]
+problem:
+  body: 밑줄 친 부분의 쓰임이 옳지 않은 것만을 고른 것은?
+  conditions:
+  - "А: Никита, почему ты опоздал(a) сегодня в школу?"
+  - "Б: Я смотрел(b) фильм и поздно ложился(c) спать."
+  - "А: И во сколько ты вставал(d)?"
+  - "Б: В восемь часов."
+  passage: 2027-sept-l2-ru-30
+  passageOnly: true
+  choices:
+  - (a), (b)
+  - (a), (c)
+  - (b), (c)
+  - (b), (d)
+  - (c), (d)
+format: choice
+answer:
+  choice: 5
+  value: (c), (d)
+status: published
+difficulty: hard
+concepts:
+- label: 동사의 상(완료상·불완료상)
+  course2015: 러시아어Ⅰ
+hint: 밑줄마다 한 번의 완료된 행동인지, 과정이나 반복인지 생각해 보자. 그에 따라 완료상과 불완료상을 고른다.
+translation: |-
+  А: 니키타, 오늘 왜 학교에 늦었어?
+
+  Б: 영화를 보고 늦게 잤어.
+
+  А: 그래서 몇 시에 일어났어?
+
+  Б: 8시에.
+firstIdea: 오늘 한 번 일어난 일의 결과를 말할 때는 완료상을 쓴다. 과정을 말할 때는 불완료상을 쓴다.
+steps:
+- title: (a), (b)
+  body: 오늘 학교에 늦은 한 번의 일은 완료상 опоздал가 맞다. 영화를 보던 과정은 불완료상 смотрел가 맞다.
+  why: 과정·지속은 불완료상이다.
+- title: (c), (d)
+  body: 어젯밤 늦게 잠자리에 든 한 번의 일은 완료상 лёг가, 몇 시에 일어났는지는 완료상 встал가 맞다. ложился, вставал는 틀렸다.
+  why: 특정 시각의 한 번 완료된 행동은 완료상이다.
+- title: 답 고르기
+  body: 옳지 않은 것은 (c), (d)이고 답은 ⑤이다.
+  why: 고른 조합이 선택지 번호와 맞는지 다시 대조한다.
+pitfalls:
+- (b) смотрел도 완료상이어야 한다고 보아 지우기 쉽다. 영화를 보고 있던 과정을 말하므로 불완료상이 자연스럽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설을 보지 않은 새 맥락 에이전트)
+  date: 2026-12-22
+  note: 해설·정답표를 보지 않은 새 맥락 에이전트가 원문 크롭만 보고 다시 풀어 답 ⑤, 공식 정답과 일치.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

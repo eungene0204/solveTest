@@ -1,0 +1,72 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 23
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.3381, 0.908, 0.5079]
+problem:
+  body: 대화의 내용으로 보아 밑줄 친 부분의 의미로 알맞은 것은? [1점]
+  conditions:
+  - "A: Si on allait voir un film ?"
+  - "B: Pas aujourd’hui. Je suis à sec(밑줄: Je suis à sec 전체)."
+  - "A: Tu n’as pas d’argent ?"
+  - "B: Non, je n’ai pas un seul centime sur moi."
+  - "*sec: 건조한"
+  passage: 2027-sept-l2-fr-23
+  passageOnly: true
+  choices:
+  - 나는 돈이 없다
+  - 나는 시간이 없다
+  - 나는 돈을 아껴 쓴다
+  - 나는 삶이 무미건조하다
+  - 나는 영화에 관심이 없다
+format: choice
+answer:
+  choice: 1
+  value: 나는 돈이 없다
+status: published
+difficulty: basic
+concepts:
+- label: 관용 표현 être à sec
+  course2015: 프랑스어Ⅰ
+hint: A가 밑줄 친 말을 듣고 되묻는 말을 보자. 그 질문에 뜻이 드러난다.
+translation: |-
+  A: 영화 보러 갈까?
+
+  B: 오늘은 안 돼. (밑줄 친 부분)
+
+  A: 돈이 없어?
+
+  B: 응, 지금 한 푼도 없어.
+firstIdea: A의 Tu n’as pas d’argent?와 B의 대답이 밑줄 친 표현을 풀어 준다.
+steps:
+- title: 되묻기
+  body: A는 Tu n’as pas d’argent?(돈 없어?)라고 되묻고, B는 한 푼도 없다고 한다.
+  why: centime은 유로의 100분의 1이다.
+- title: 표현 뜻
+  body: être à sec는 ‘마르다’에서 나와 ‘돈이 바닥나다’라는 뜻이다.
+  why: 지갑이 말랐다는 비유이다.
+- title: 답 고르기
+  body: ‘나는 돈이 없다’인 ①이 답이다.
+  why: 모르는 관용 표현은 바로 뒤의 되묻기와 대답에서 뜻을 찾는다.
+pitfalls:
+- sec(건조한)만 보고 ‘삶이 무미건조하다’ ④를 고르기 쉽다. 이어지는 대화가 돈 이야기이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 밑줄 범위와 해석 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

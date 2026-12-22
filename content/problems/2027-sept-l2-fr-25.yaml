@@ -1,0 +1,74 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 25
+paperType: shared
+paperPage: 4
+paperCrop: [0.092, 0.1285, 0.497, 0.551]
+problem:
+  body: Avenue des Champs-Élysées에 관한 대화를 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "그림: 개선문이 보이는 차 없는 샹젤리제 거리에서 사람들이 사진을 찍는다."
+  - "A: Qu’est-ce qu’il y a dans le 8e arrondissement ?"
+  - "B: Il y a l’avenue des Champs-Élysées. Si tu veux, on y va. Aujourd’hui, c’est le dimanche sans voiture. Un dimanche par mois, les voitures ne peuvent pas accéder à cette avenue de Paris."
+  - "A: Super ! Je ne l’ai vue qu’à la télévision pour de grands événements comme l’arrivée du Tour de France et le défilé du 14 juillet."
+  - "B: Là, on va pouvoir se promener et prendre des photos au milieu de cette avenue."
+  - "*accéder: 접근하다 *événement: 행사 *défilé: 행진"
+  - <보기> a. Paris 8구에 있다. / b. 7월 14일에 행사가 열린다. / c. Tour de France의 출발점이다. / d. 매주 일요일에 차량이 통제된다.
+  passage: 2027-sept-l2-fr-25
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: standard
+concepts:
+- label: 대화 이해(샹젤리제 거리)
+  course2015: 프랑스어Ⅰ
+hint: 보기마다 대화의 근거 문장을 찾아보자. 투르 드 프랑스의 ‘출발’과 ‘도착’, 차 없는 날의 빈도를 꼼꼼히 확인한다.
+translation: |-
+  A: 8구에는 뭐가 있어?
+
+  B: 샹젤리제 거리가 있어. 원하면 가 보자. 오늘은 차 없는 일요일이야. 한 달에 한 번 일요일에는 차가 이 파리 거리에 들어갈 수 없어.
+
+  A: 멋지다! 투르 드 프랑스 도착이나 7월 14일 행진 같은 큰 행사 때 텔레비전으로만 봤어.
+
+  B: 거기서 거리 한가운데를 걸으며 사진을 찍을 수 있을 거야.
+firstIdea: 보기 c와 d는 낱말 하나(arrivée, par mois)만 잘못 읽으면 맞다고 착각한다. 그 낱말을 먼저 확인한다.
+steps:
+- title: a, b
+  body: 8구에 샹젤리제 거리가 있다(a 맞음). 7월 14일 행진이 열린다(b 맞음).
+  why: le défilé du 14 juillet은 프랑스 혁명 기념일 행진이다.
+- title: c, d
+  body: l’arrivée du Tour de France는 ‘도착’이므로 출발점이 아니다(c 틀림). Un dimanche par mois는 ‘한 달에 한 번 일요일’이라 매주가 아니다(d 틀림).
+  why: arrivée는 도착, départ는 출발이다.
+- title: 답 고르기
+  body: a, b인 ①이 답이다.
+  why: 고른 조합이 선택지 번호와 맞는지 다시 대조한다.
+pitfalls:
+- le dimanche sans voiture만 보고 매주 일요일로 읽기 쉽다. 뒤에서 Un dimanche par mois(한 달에 한 번)라고 했다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

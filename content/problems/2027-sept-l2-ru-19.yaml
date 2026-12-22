@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 19
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1285, 0.908, 0.3134]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?
+  conditions:
+  - "А: Сегодня ты выглядишь довольным! Что случилось?"
+  - "Б: \\_\\_\\_\\_."
+  - "А: Поздравляю!"
+  - <보기> a. Это говорит Даниил / b. Моя команда победила / c. У меня высокая температура / d. У меня сегодня день рождения
+  passage: 2027-sept-l2-ru-19
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: basic
+concepts:
+- label: 축하받을 일
+  course2015: 러시아어Ⅰ
+hint: A는 B의 대답을 듣고 Поздравляю(축하해)라고 한다. 축하받을 일을 보기에서 고르자.
+translation: |-
+  А: 오늘 너 기분 좋아 보인다! 무슨 일 있어?
+
+  Б: \_\_\_\_.
+
+  А: 축하해!
+firstIdea: B는 기분이 좋아 보이고, A는 축하한다. 좋은 일인 보기를 찾는다.
+steps:
+- title: 보기 뜻
+  body: a는 ‘(전화) 다닐이에요’, b는 ‘우리 팀이 이겼어’, c는 ‘열이 높아’, d는 ‘오늘 내 생일이야’이다.
+  why: Это говорит ...는 전화에서 자기를 밝히는 말이다.
+- title: 흐름
+  body: 축하할 일은 팀의 승리와 생일이다.
+  why: довольный는 ‘만족한’이다.
+- title: 답 고르기
+  body: b, d인 ④가 답이다.
+  why: 고른 조합이 선택지 번호와 맞는지 다시 대조한다.
+pitfalls:
+- c의 высокая를 좋은 뜻으로 읽기 쉽다. высокая температура는 ‘고열’이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 해석 문장 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

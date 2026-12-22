@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1285, 0.908, 0.2753]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "А: Добрый вечер!"
+  - "Б: Дайте, пожалуйста, четыре билета на футбол. \\_\\_\\_\\_?"
+  - "А: Три тысячи рублей."
+  passage: 2027-sept-l2-ru-11
+  passageOnly: true
+  choices:
+  - Как дела
+  - Откуда вы
+  - Который час
+  - Можно войти
+  - Сколько с меня
+format: choice
+answer:
+  choice: 5
+  value: Сколько с меня
+status: published
+difficulty: basic
+concepts:
+- label: 값을 묻는 표현
+  course2015: 러시아어Ⅰ
+hint: A의 대답 ‘3천 루블’은 무엇에 대한 답일까? 그 정보를 묻는 질문을 찾자.
+translation: |-
+  А: 안녕하세요!
+
+  Б: 축구 표 네 장 주세요. \_\_\_\_?
+
+  А: 3천 루블입니다.
+firstIdea: 대답이 금액이므로 빈칸은 값을 묻는 질문이다.
+steps:
+- title: 대답
+  body: Три тысячи рублей는 ‘3천 루블’이다.
+  why: рубль은 러시아 화폐 단위이다.
+- title: 답 고르기
+  body: Сколько с меня?(제가 얼마 내면 돼요?)가 들어간다. 답은 ⑤이다.
+  why: 계산할 때 쓰는 표현이다.
+- title: 다른 선택지
+  body: Как дела(잘 지내요?), Откуда вы(어디서 왔어요?), Который час(몇 시예요?), Можно войти(들어가도 돼요?)는 금액 대답과 맞지 않는다.
+  why: Который час에는 시각으로 답한다.
+pitfalls:
+- Сколько с меня를 낱말대로 ‘나에게서 얼마나’로 읽어 뜻을 놓치기 쉽다. ‘얼마예요?’라는 계산 표현이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

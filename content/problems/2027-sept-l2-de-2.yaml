@@ -1,0 +1,60 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.3253, 0.497, 0.4565]
+problem:
+  body: □에 들어갈 글자를 모두 조합하여 만들 수 있는 낱말의 의미는? [1점]
+  conditions:
+  - "그림과 낱말: 유리잔 □LAS, 칼 MESSE□, 포크 GA□EL, 숟가락 LÖFF□L"
+  passage: 2027-sept-l2-de-2
+  passageOnly: true
+  choices:
+  - 돈
+  - 빵
+  - 산
+  - 쌀
+  - 코
+format: choice
+answer:
+  choice: 3
+  value: 산
+status: published
+difficulty: basic
+concepts:
+- label: 낱말의 철자
+  course2015: 독일어Ⅰ
+hint: 그림 속 식기의 독일어 이름을 떠올려 빈칸 글자를 하나씩 채워 보자. 모은 네 글자로 낱말을 만든다.
+firstIdea: 그림이 무엇인지 알면 빠진 글자가 정해진다. 네 글자를 모두 쓰는 낱말을 선택지 뜻에서 찾는다.
+steps:
+- title: 빈칸 채우기
+  body: Glas(유리잔)의 G, Messer(칼)의 R, Gabel(포크)의 B, Löffel(숟가락)의 E가 빠졌다.
+  why: 네 그림은 모두 식탁에 놓는 식기이다.
+- title: 낱말 만들기
+  body: G, R, B, E를 모두 쓰면 BERG가 된다. Berg는 ‘산’이다.
+  why: 글자 순서를 바꿔 실제 낱말이 되는지 확인한다.
+- title: 답 고르기
+  body: 돈은 Geld, 빵은 Brot, 쌀은 Reis, 코는 Nase이다. 네 글자를 모두 쓰는 것은 Berg이고 답은 ③이다.
+  why: Geld, Brot도 네 글자 중 일부만 맞는다.
+pitfalls:
+- Geld(돈)는 G, E만 맞고 L, D가 없다. 네 글자를 빠짐없이 쓰는지 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 독일어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

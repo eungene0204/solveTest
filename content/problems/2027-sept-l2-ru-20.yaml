@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.3272, 0.908, 0.5579]
+problem:
+  body: 그림으로 보아 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "그림: 해변에서 안전요원이 바다로 가려는 남자를 막는다. 옆 표지판에 수영 금지 그림이 있다."
+  - "안전요원: Молодой человек! Здесь нельзя \\_\\_\\_\\_!"
+  passage: 2027-sept-l2-ru-20
+  passageOnly: true
+  choices:
+  - плавать
+  - фотографировать
+  - гулять с собакой
+  - кататься на лыжах
+  - громко разговаривать
+format: choice
+answer:
+  choice: 1
+  value: плавать
+status: published
+difficulty: basic
+concepts:
+- label: 금지 표현
+  course2015: 러시아어Ⅰ
+hint: 그림 속 표지판이 무엇을 금지하는지 보자.
+translation: "안전요원: 젊은이! 여기서는 \\_\\_\\_\\_ 안 돼요!"
+firstIdea: Здесь нельзя + 동사원형은 ‘여기서 ~하면 안 된다’이다. 표지판 그림이 빈칸을 알려 준다.
+steps:
+- title: 그림
+  body: 표지판에 헤엄치는 사람 위에 금지 표시가 있다. 남자는 바다로 들어가려 한다.
+  why: 그림 속 표지판이 빈칸의 직접 단서이다.
+- title: 답 고르기
+  body: плавать(수영하다)가 들어간다. 답은 ①이다.
+  why: нельзя 뒤에는 동사원형이 온다.
+- title: 다른 선택지
+  body: фотографировать(사진 찍다), гулять с собакой(개와 산책하다), кататься на лыжах(스키 타다), громко разговаривать(크게 말하다)는 표지판과 맞지 않는다.
+  why: 오답의 뜻도 익혀 두면 비슷한 문항에서 헷갈리지 않는다.
+pitfalls:
+- 해변이라 개 산책 금지를 떠올리기 쉽다. 표지판 그림은 수영 금지이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

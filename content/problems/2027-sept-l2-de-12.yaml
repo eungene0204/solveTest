@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.5807, 0.497, 0.709]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "A: Ich spiele gern Gitarre in meiner Freizeit. Und du?"
+  - "B: Ich \\_\\_\\_\\_."
+  - "A: Du magst also Sport."
+  passage: 2027-sept-l2-de-12
+  passageOnly: true
+  choices:
+  - male immer
+  - fahre nie Ski
+  - höre gern Lieder
+  - koche oft italienisch
+  - spiele jeden Tag Tennis
+format: choice
+answer:
+  choice: 5
+  value: spiele jeden Tag Tennis
+status: published
+difficulty: basic
+concepts:
+- label: 여가 활동
+  course2015: 독일어Ⅰ
+hint: A가 B의 대답을 듣고 ‘운동을 좋아하는구나’라고 정리한다. 운동에 해당하는 대답을 찾자.
+translation: |-
+  A: 나는 여가 시간에 기타 치는 걸 좋아해. 너는?
+
+  B: 나는 \_\_\_\_.
+
+  A: 그러니까 너는 운동을 좋아하는구나.
+firstIdea: A의 마지막 말이 B의 대답을 요약한다. Sport에 맞는 활동을 고른다.
+steps:
+- title: A의 정리
+  body: Du magst also Sport는 ‘그러니까 너는 운동을 좋아하는구나’이다.
+  why: also는 앞말을 정리할 때 쓴다.
+- title: 답 고르기
+  body: spiele jeden Tag Tennis(매일 테니스를 친다)가 운동이다. 답은 ⑤이다.
+  why: Tennis spielen은 ‘테니스를 치다’이다.
+- title: 다른 선택지
+  body: ①은 늘 그림을 그린다, ②는 스키를 전혀 안 탄다, ③은 노래 듣기를 좋아한다, ④는 이탈리아 요리를 자주 한다이다.
+  why: ②의 Ski는 운동이지만 nie(전혀 ~않다)가 붙어 운동을 좋아한다는 근거가 되지 않는다.
+pitfalls:
+- Ski만 보고 ②를 고르기 쉽다. fahre nie Ski는 ‘스키를 전혀 타지 않는다’는 뜻이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 독일어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

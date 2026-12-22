@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 9
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.736, 0.908, 0.9018]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "A: Je dois partir pour mon travail. Peux-tu garder mon chat ?"
+  - "B: Oui. \\_\\_\\_\\_ ?"
+  - "A: Jusqu’à vendredi soir."
+  - "B: Oui, ne t’inquiète pas."
+  passage: 2027-sept-l2-fr-9
+  passageOnly: true
+  choices:
+  - C’est combien
+  - C’est à combien
+  - On est le combien
+  - À partir de combien
+  - Pour combien de temps
+format: choice
+answer:
+  choice: 5
+  value: Pour combien de temps
+status: published
+difficulty: standard
+concepts:
+- label: 기간을 묻는 표현
+  course2015: 프랑스어Ⅰ
+hint: A의 대답 Jusqu’à vendredi soir(금요일 저녁까지)가 무엇에 대한 답인지 보자.
+translation: |-
+  A: 일 때문에 떠나야 해. 내 고양이 좀 맡아 줄 수 있어?
+
+  B: 응. \_\_\_\_?
+
+  A: 금요일 저녁까지.
+
+  B: 응, 걱정하지 마.
+firstIdea: 대답이 ‘~까지’이므로 기간을 묻는 질문이 들어간다.
+steps:
+- title: 대답
+  body: Jusqu’à vendredi soir는 ‘금요일 저녁까지’로 맡아 줄 기간을 말한다.
+  why: jusqu’à는 ‘~까지’이다.
+- title: 답 고르기
+  body: Pour combien de temps(얼마 동안)가 기간을 묻는다. 답은 ⑤이다.
+  why: pour + 기간은 예정된 기간을 나타낸다.
+- title: 다른 선택지
+  body: C’est combien(얼마예요), C’est à combien(얼마에 해요), On est le combien(며칠이에요), À partir de combien(얼마부터)은 값이나 날짜를 묻는다.
+  why: combien만 보고 고르지 않는다.
+pitfalls:
+- On est le combien을 ‘며칠 동안’으로 읽기 쉽다. 이 말은 오늘이 며칠인지 묻는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

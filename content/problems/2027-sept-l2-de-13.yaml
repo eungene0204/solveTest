@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 13
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.7294, 0.497, 0.9003]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "A: Was suchen Sie?"
+  - "B: Ich möchte ein leichtes Hemd für den Frühling."
+  - "A: Alles klar. \\_\\_\\_\\_?"
+  - "B: Ich trage 41."
+  passage: 2027-sept-l2-de-13
+  passageOnly: true
+  choices:
+  - Welche Größe haben Sie
+  - Wo bezahle ich das Hemd
+  - Welche Farben möchten Sie
+  - Was kostet ein Frühlingshemd
+  - Warum kaufen Sie ein leichtes Hemd
+format: choice
+answer:
+  choice: 1
+  value: Welche Größe haben Sie
+status: published
+difficulty: basic
+concepts:
+- label: 옷 가게 대화
+  course2015: 독일어Ⅰ
+hint: B가 마지막에 ‘41을 입는다’고 답한다. 41이 무엇을 뜻하는 숫자인지 생각해 보자.
+translation: |-
+  A: 무엇을 찾으세요?
+
+  B: 봄에 입을 가벼운 셔츠를 사고 싶어요.
+
+  A: 알겠습니다. \_\_\_\_?
+
+  B: 저는 41을 입어요.
+firstIdea: 대답 Ich trage 41에서 숫자는 옷 치수이다. 치수를 묻는 질문을 찾는다.
+steps:
+- title: 대답 읽기
+  body: tragen은 ‘입다’이고, 셔츠에서 41은 치수(목둘레)이다.
+  why: 독일에서는 셔츠 치수를 목둘레 cm로 말하기도 한다.
+- title: 답 고르기
+  body: Welche Größe haben Sie?(치수가 어떻게 되세요?)가 들어간다. 답은 ①이다.
+  why: Größe는 크기, 치수이다.
+- title: 다른 선택지
+  body: ②는 계산하는 곳, ③은 원하는 색, ④는 가격, ⑤는 이유를 묻는다.
+  why: 41을 가격으로 보면 ④를 고르게 되지만, 가격에는 Ich trage로 답하지 않는다.
+pitfalls:
+- 41을 가격(41유로)으로 읽어 ④를 고르기 쉽다. Ich trage 41은 ‘41 치수를 입는다’이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 독일어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

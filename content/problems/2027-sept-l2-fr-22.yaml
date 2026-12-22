@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 22
+paperType: shared
+paperPage: 3
+paperCrop: [0.503, 0.1285, 0.908, 0.2977]
+problem:
+  body: 글의 내용으로 보아 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "글: En général, dans un repas à la française, il y a d’abord un plat léger, chaud ou froid, pour ouvrir l’appétit. C’est \\_\\_\\_\\_. Ensuite, vient une viande ou un poisson. C’est le plat principal. Et on finit par un dessert."
+  - "*principal: 주된"
+  passage: 2027-sept-l2-fr-22
+  passageOnly: true
+  choices:
+  - le menu
+  - l’entrée
+  - le beurre
+  - la recette
+  - la confiture
+format: choice
+answer:
+  choice: 2
+  value: l’entrée
+status: published
+difficulty: basic
+concepts:
+- label: 프랑스식 식사 순서
+  course2015: 프랑스어Ⅰ
+hint: 프랑스식 식사는 세 단계로 나온다. 주요리 앞에 나오는 가벼운 요리를 무엇이라 부르는지 떠올려 보자.
+translation: 일반적으로 프랑스식 식사에는 먼저 입맛을 돋우는 가볍고 따뜻하거나 차가운 요리가 나온다. 그것이 \_\_\_\_이다. 이어서 고기나 생선이 나온다. 그것이 주요리이다. 그리고 디저트로 마친다.
+firstIdea: 빈칸은 d’abord(먼저) 나오는 가벼운 요리의 이름이다.
+steps:
+- title: 글 구조
+  body: 먼저 가벼운 요리, 그다음 주요리(고기·생선), 마지막 디저트 순이다.
+  why: d’abord, ensuite, on finit par로 순서를 표시한다.
+- title: 답 고르기
+  body: 주요리 전에 나오는 가벼운 요리는 l’entrée(전채)이다. 답은 ②이다.
+  why: entrée는 본래 ‘입구, 들어감’이다.
+- title: 다른 선택지
+  body: le menu(식단), le beurre(버터), la recette(요리법), la confiture(잼)는 코스 이름이 아니다.
+  why: 오답의 뜻도 익혀 두면 비슷한 문항에서 헷갈리지 않는다.
+pitfalls:
+- 영어 entrée가 미국에서는 주요리라는 걸 떠올려 헷갈리기 쉽다. 프랑스어 entrée는 전채이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

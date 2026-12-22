@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 8
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.5546, 0.908, 0.7068]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "그림: 카페에서 남자가 앉아 있는 여자 옆 빈 의자를 가리킨다."
+  - "A: Excusez-moi, cette chaise est libre ?"
+  - "B: Oui, \\_\\_\\_\\_. Je vous en prie."
+  - "A: Je vous remercie."
+  passage: 2027-sept-l2-fr-8
+  passageOnly: true
+  choices:
+  - pas question
+  - c’est interdit
+  - elle est prise
+  - laissez tomber
+  - comme vous voulez
+format: choice
+answer:
+  choice: 5
+  value: comme vous voulez
+status: published
+difficulty: basic
+concepts:
+- label: 허락 표현
+  course2015: 프랑스어Ⅰ
+hint: B는 Oui로 답하고 Je vous en prie(그러세요)라고 한다. 의자를 써도 된다는 말이 들어간다.
+translation: |-
+  A: 실례합니다, 이 의자 비었나요?
+
+  B: 네, \_\_\_\_. 그러세요.
+
+  A: 감사합니다.
+firstIdea: Oui와 Je vous en prie 사이에 허락의 말이 온다.
+steps:
+- title: 흐름
+  body: A가 의자가 비었는지 묻고, B는 써도 된다며 권한다. A는 고맙다고 한다.
+  why: Je vous en prie는 권하거나 고마움에 답하는 말이다.
+- title: 답 고르기
+  body: comme vous voulez(원하시는 대로 하세요)가 들어간다. 답은 ⑤이다.
+  why: 허락하는 말이다.
+- title: 다른 선택지
+  body: pas question(절대 안 돼), c’est interdit(금지예요), elle est prise(이미 주인이 있어요), laissez tomber(그만두세요)는 Oui와 맞지 않는다.
+  why: elle est prise는 ‘(의자가) 주인 있다’라는 뜻이다.
+pitfalls:
+- libre(빈)에 대한 대답으로 elle est prise를 고르기 쉽다. B가 Oui라고 했으므로 비어 있다는 뜻이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 오답 뜻풀이 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

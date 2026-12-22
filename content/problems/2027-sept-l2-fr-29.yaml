@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 29
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.5047, 0.908, 0.6252]
+problem:
+  body: 밑줄 친 부분의 쓰임이 옳은 것만을 고른 것은?
+  conditions:
+  - a. Elle joue de(밑줄) piano.
+  - b. Je me souviens de(밑줄) village.
+  - c. Ces frites manquent de(밑줄) sel.
+  - d. Cette chambre sert de(밑줄) bureau.
+  passage: 2027-sept-l2-fr-29
+  passageOnly: true
+  choices:
+  - a, b
+  - a, c
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+- label: 전치사 de의 쓰임
+  course2015: 프랑스어Ⅰ
+hint: de 뒤 명사에 정관사가 필요한지, 관사 없이 분량·역할을 나타내는지 생각해 보자. 정관사 le가 오면 de와 합쳐진다.
+translation: |-
+  a. 그녀는 피아노를 연주한다.
+
+  b. 나는 그 마을을 기억한다.
+
+  c. 이 감자튀김은 소금이 부족하다.
+
+  d. 이 방은 사무실로 쓰인다.
+firstIdea: de + le는 du로 합쳐진다. 문장마다 명사 앞에 정관사가 필요한지 판단한다.
+steps:
+- title: a, b
+  body: 악기를 연주할 때는 jouer du piano로 정관사를 쓴다. se souvenir du village도 특정한 마을이라 du이다. 둘 다 틀렸다.
+  why: de + le = du이다.
+- title: c, d
+  body: manquer de + 관사 없는 명사는 ‘~이 부족하다’, servir de + 관사 없는 명사는 ‘~으로 쓰이다’이다. 둘 다 맞다.
+  why: 관사 없이 성질이나 역할을 나타낸다.
+- title: 답 고르기
+  body: 옳은 것은 c, d이고 답은 ⑤이다.
+  why: 고른 조합이 선택지 번호와 맞는지 다시 대조한다.
+pitfalls:
+- jouer de piano를 맞다고 보기 쉽다. 악기 앞에는 정관사가 와서 du piano가 된다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 힌트 설명 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

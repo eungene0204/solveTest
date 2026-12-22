@@ -1,0 +1,68 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 26
+paperType: shared
+paperPage: 4
+paperCrop: [0.092, 0.7695, 0.497, 0.9014]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "А: Максим, что ты делаешь в свободное время?"
+  - "Б: Я занимаюсь теннисом. \\_\\_\\_\\_?"
+  - "А: Я играю на гитаре."
+  passage: 2027-sept-l2-ru-26
+  passageOnly: true
+  choices:
+  - Куда ты идёшь
+  - Кого ты ищешь
+  - Где ты отдыхаешь
+  - Когда у нас лекция
+  - Какое у тебя хобби
+format: choice
+answer:
+  choice: 5
+  value: Какое у тебя хобби
+status: published
+difficulty: basic
+concepts:
+- label: 취미를 묻는 표현
+  course2015: 러시아어Ⅰ
+hint: B는 자기 취미를 말한 뒤 A에게 되묻는다. A의 대답이 무엇인지 보자.
+translation: |-
+  А: 막심, 너 여가 시간에 뭐 해?
+
+  Б: 나는 테니스를 해. \_\_\_\_?
+
+  А: 나는 기타를 쳐.
+firstIdea: A의 대답 ‘기타를 친다’는 취미이다. 취미를 묻는 질문을 찾는다.
+steps:
+- title: 대답
+  body: Я играю на гитаре는 ‘기타를 친다’로 여가 활동이다.
+  why: играть на + 6격은 ‘(악기를) 연주하다’이다.
+- title: 답 고르기
+  body: Какое у тебя хобби?(네 취미는 뭐야?)가 들어간다. 답은 ⑤이다.
+  why: хобби는 중성이고 형태가 바뀌지 않는다.
+- title: 다른 선택지
+  body: Куда ты идёшь(어디 가), Кого ты ищешь(누구 찾아), Где ты отдыхаешь(어디서 쉬어), Когда у нас лекция(강의 언제야)는 대답과 맞지 않는다.
+  why: ③은 장소를 묻는다.
+pitfalls:
+- отдыхаешь(쉬다)가 여가와 비슷해 ③을 고르기 쉽다. Где는 장소를 묻는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

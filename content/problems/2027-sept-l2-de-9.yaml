@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 9
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.7522, 0.908, 0.9016]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "그림: 미술관 그림 옆에 카메라 금지 표지가 붙어 있다."
+  - "A: Das Bild ist toll. Darf ich davon ein Foto machen?"
+  - "B: Nein. \\_\\_\\_\\_. Sieh mal das Schild."
+  passage: 2027-sept-l2-de-9
+  passageOnly: true
+  choices:
+  - Du hast Recht
+  - Nichts zu danken
+  - Das ist hier verboten
+  - Das ist nett von dir
+  - Du kannst es machen
+format: choice
+answer:
+  choice: 3
+  value: Das ist hier verboten
+status: published
+difficulty: basic
+concepts:
+- label: 금지 표현
+  course2015: 독일어Ⅰ
+hint: B는 Nein으로 답하고 표지판을 보라고 한다. 그림 속 표지판이 무엇을 알리는지 보자.
+translation: |-
+  A: 그림 멋지다. 사진 찍어도 돼?
+
+  B: 아니. \_\_\_\_. 저 표지판을 봐.
+firstIdea: Nein 뒤에는 사진을 찍으면 안 되는 이유가 와야 한다.
+steps:
+- title: 상황 파악
+  body: A는 사진을 찍어도 되는지 묻고, B는 안 된다며 카메라 금지 표지를 가리킨다.
+  why: Schild는 표지판이다.
+- title: 답 고르기
+  body: Das ist hier verboten(여기서는 금지야)이 들어간다. 답은 ③이다.
+  why: verboten은 ‘금지된’이다.
+- title: 다른 선택지
+  body: Du hast Recht(네 말이 맞아), Nichts zu danken(천만에), Das ist nett von dir(친절하구나), Du kannst es machen(해도 돼)은 Nein 뒤에 맞지 않는다.
+  why: ⑤는 허락이라 Nein과 모순된다.
+pitfalls:
+- Du hast Recht를 ‘권리가 있다’로 읽어 고르기 쉽다. 이 말은 ‘네 말이 맞아’라는 동의 표현이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 독일어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

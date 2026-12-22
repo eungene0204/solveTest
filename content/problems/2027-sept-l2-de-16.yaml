@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 16
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.6431, 0.908, 0.9009]
+problem:
+  body: 글을 이해한 내용으로 알맞은 것은?
+  conditions:
+  - "이메일: Liebe Iris, es war gut, alte Freunde auf deiner Party zu sehen. Vielen Dank noch einmal für die Einladung! An diesem Samstag mache ich einen Filmabend bei mir zu Hause. Hast du Lust zu kommen? Antworte mir, bitte! Liebe Grüße Lisa"
+  passage: 2027-sept-l2-de-16
+  passageOnly: true
+  choices:
+  - Iris schreibt an Lisa.
+  - Iris war nicht auf der Party.
+  - Bei Lisa findet ein Filmabend statt.
+  - Iris dankt ihrer Freundin für die Einladung.
+  - Lisa hielt das letzte Treffen für unangenehm.
+format: choice
+answer:
+  choice: 3
+  value: Bei Lisa findet ein Filmabend statt.
+status: published
+difficulty: standard
+concepts:
+- label: 이메일 내용 이해
+  course2015: 독일어Ⅰ
+hint: 편지를 쓴 사람과 받는 사람, 파티를 연 사람, 이번 토요일 행사가 어디서 열리는지 차례로 확인하자.
+translation: 사랑하는 이리스에게, 네 파티에서 옛 친구들을 만나서 좋았어. 초대해 줘서 다시 한번 고마워! 이번 토요일에 우리 집에서 영화의 밤을 열어. 올래? 답장 줘! 리자가
+firstIdea: Liebe Iris는 받는 사람, 끝의 Lisa는 쓴 사람이다. 이것부터 정하면 선택지 대부분을 가를 수 있다.
+steps:
+- title: 쓴 사람
+  body: 편지는 리자가 이리스에게 썼다. ①은 반대이다.
+  why: Liebe ...는 받는 사람을 부르는 인사이다.
+- title: 파티
+  body: deiner Party는 이리스의 파티이므로 이리스는 파티에 있었다(② 틀림). 초대에 감사하는 사람은 리자이고(④ 틀림), 옛 친구들을 만나 좋았다고 했으니 ⑤도 틀린다.
+  why: Liebe Iris로 시작하므로 deiner는 이리스를 가리킨다.
+- title: 답 고르기
+  body: bei mir zu Hause(우리 집에서) 영화의 밤을 연다고 했다. ‘리자 집에서 영화의 밤이 열린다’는 ③이 답이다.
+  why: stattfinden은 ‘(행사가) 열리다’이다.
+pitfalls:
+- Vielen Dank für die Einladung을 이리스의 말로 읽어 ④를 고르기 쉽다. 감사하는 사람은 편지를 쓴 리자이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 독일어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 오답 근거 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,62 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.3813, 0.497, 0.5109]
+problem:
+  body: □에 들어갈 글자를 모두 조합하여 만들 수 있는 낱말의 의미는?
+  conditions:
+  - "그림: 채소와 과일 바구니"
+  - Votre s□nté est entre vos ma□ns ! Prenez au moins ci□q légu□es et frui□s par jour.
+  passage: 2027-sept-l2-fr-2
+  passageOnly: true
+  choices:
+  - 기차
+  - 4월
+  - 소음
+  - 아침
+  - 카드
+format: choice
+answer:
+  choice: 4
+  value: 아침
+status: published
+difficulty: basic
+concepts:
+- label: 낱말의 철자
+  course2015: 프랑스어Ⅰ
+hint: 빈칸 낱말이 무엇인지 문맥으로 떠올려 빠진 글자를 하나씩 채우자. 모은 글자로 낱말을 만든다.
+translation: 당신의 건강은 당신 손에 달려 있어요! 하루에 적어도 다섯 가지 채소와 과일을 드세요.
+firstIdea: santé(건강), mains(손), cinq(다섯), légumes(채소), fruits(과일)에서 빠진 글자를 모아 선택지 뜻의 프랑스어와 맞춘다.
+steps:
+- title: 빈칸 채우기
+  body: santé의 a, mains의 i, cinq의 n, légumes의 m, fruits의 t가 빠졌다.
+  why: 문장 뜻이 ‘건강은 손에 달렸다, 채소와 과일을 먹어라’이다.
+- title: 낱말 만들기
+  body: a, i, n, m, t를 모두 쓰면 matin(아침)이 된다.
+  why: 글자 순서를 바꿔 실제 낱말이 되는지 본다.
+- title: 답 고르기
+  body: 기차 train, 4월 avril, 소음 bruit, 카드 carte는 글자가 맞지 않는다. 답은 ④이다.
+  why: train도 t, a, i, n을 쓰지만 m이 없고 r이 더 있다.
+pitfalls:
+- train을 고르기 쉽다. train에는 m이 없고 r이 들어가므로 다섯 글자와 맞지 않는다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,72 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 14
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.1285, 0.908, 0.3109]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "그림: 남자가 지하철역 앞에서 전화로 택시를 부르고, 여자가 전화를 받는다."
+  - "A: Bonjour, je voudrais un taxi pour la gare du Nord."
+  - "B: \\_\\_\\_\\_ ?"
+  - "A: Je suis à la station Odéon, sortie 2."
+  - "B: D’accord. Un taxi est là dans dix minutes."
+  passage: 2027-sept-l2-fr-14
+  passageOnly: true
+  choices:
+  - Pour aller où
+  - Qui est à l’appareil
+  - Vous y allez comment
+  - Vous êtes à quelle adresse
+  - Qu’est-ce que vous cherchez
+format: choice
+answer:
+  choice: 4
+  value: Vous êtes à quelle adresse
+status: published
+difficulty: standard
+concepts:
+- label: 택시 호출 대화
+  course2015: 프랑스어Ⅰ
+hint: A가 대답에서 자신이 있는 곳을 알려 준다. B가 무엇을 물었는지 거꾸로 찾아보자.
+translation: |-
+  A: 안녕하세요, 북역으로 가는 택시를 부르고 싶어요.
+
+  B: \_\_\_\_?
+
+  A: 오데옹역 2번 출구에 있어요.
+
+  B: 알겠습니다. 10분 뒤에 택시가 도착합니다.
+firstIdea: 대답이 현재 위치이므로 빈칸은 손님이 어디 있는지 묻는 질문이다.
+steps:
+- title: 대답
+  body: Je suis à la station Odéon, sortie 2는 ‘오데옹역 2번 출구에 있다’는 현재 위치이다.
+  why: sortie는 출구이다.
+- title: 답 고르기
+  body: Vous êtes à quelle adresse?(어느 주소에 계세요?)가 들어간다. 답은 ④이다.
+  why: 택시를 보낼 곳을 묻는다.
+- title: 다른 선택지
+  body: Pour aller où는 목적지를 묻는데 A가 이미 북역이라고 했다. 나머지는 통화 상대, 가는 방법, 찾는 것을 묻는다.
+  why: Qui est à l’appareil?는 ‘누구세요?’(전화)이다.
+pitfalls:
+- 택시 대화라 Pour aller où를 고르기 쉽다. 목적지는 이미 말했고 대답은 출발 위치이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 프랑스어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,74 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 13
+paperType: shared
+paperPage: 2
+paperCrop: [0.503, 0.5127, 0.908, 0.694]
+problem:
+  body: 대화의 내용으로 보아 두 사람이 만나는 시각은?
+  conditions:
+  - "А: Во сколько увидимся? У меня в час есть урок."
+  - "Б: А сколько он идёт?"
+  - "А: Один час."
+  - "Б: Тогда встретимся сразу после урока."
+  - "А: Договорились!"
+  passage: 2027-sept-l2-ru-13
+  passageOnly: true
+  choices:
+  - 11시
+  - 12시
+  - 1시
+  - 2시
+  - 3시
+format: choice
+answer:
+  choice: 4
+  value: 2시
+status: published
+difficulty: standard
+concepts:
+- label: 시각 표현
+  course2015: 러시아어Ⅰ
+hint: 수업이 시작하는 시각과 수업 시간이 대화에 나온다. 둘을 더하면 만나는 시각이다.
+translation: |-
+  А: 몇 시에 볼까? 나 1시에 수업이 있어.
+
+  Б: 수업은 얼마나 해?
+
+  А: 한 시간.
+
+  Б: 그럼 수업 끝나자마자 만나자.
+
+  А: 그러자!
+firstIdea: в час는 ‘1시에’이다. 수업 길이를 더해 수업이 끝나는 시각을 구한다.
+steps:
+- title: 수업 시작
+  body: У меня в час есть урок은 ‘1시에 수업이 있다’이다.
+  why: в час는 в один час를 줄인 말이다.
+- title: 수업 길이
+  body: Сколько он идёт?(얼마나 해?)에 Один час(한 시간)라고 답했다. 수업은 2시에 끝난다.
+  why: идти는 ‘(수업·영화가) 진행되다’로도 쓴다.
+- title: 답 고르기
+  body: 수업 직후에 만나므로 2시이다. 2시를 가리키는 시계 ④가 답이다.
+  why: сразу после는 ‘~ 직후에’이다.
+pitfalls:
+- 수업이 시작하는 1시만 보고 ③을 고르기 쉽다. 수업이 한 시간 동안 이어진 뒤에 만나므로 2시이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 러시아어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 실수 예시 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스(문항 크롭 이미지 포함) 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개
