@@ -1,0 +1,56 @@
+exam: {year: 2026, kind: june, subject: math-calc, part: elective}
+number: 26
+paperType: odd
+paperPage: 14
+paperCrop: [0.508, 0.128, 0.915, 0.232]
+problem:
+  body: "함수 $f(x)=e^{3x}-3e^{2x}+4e^x$의 역함수를 $g(x)$라 하자. $g'(a)=\\dfrac18$이 되도록 하는 실수 $a$에 대하여 $a+f'(g(a))$의 값은? [3점]"
+  passage: 2026-june-math-calc-26
+  passageOnly: true
+  choices:
+    - "$11$"
+    - "$12$"
+    - "$13$"
+    - "$14$"
+    - "$15$"
+format: choice
+answer:
+  choice: 2
+  value: "$12$"
+status: published
+difficulty: standard
+concepts:
+  - label: "역함수의 미분법"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "$g'(a)$는 $g(a)$에서의 $f'$로 나타난다."
+firstIdea: "$g'(a)=\\dfrac{1}{f'(g(a))}$이므로 $f'(g(a))=8$이다."
+steps:
+  - title: "방정식"
+    body: "$t=e^{g(a)}$라 하면 $3t^3-6t^2+4t=8$"
+    why: "$f'(x)=3e^{3x}-6e^{2x}+4e^x$이다."
+  - title: "풀기"
+    body: "$(t-2)(3t^2+4)=0$이므로 $t=2$"
+    why: "$3t^2+4>0$이라 실근은 하나뿐이다."
+  - title: "값"
+    body: "$a=f(\\ln2)=8-12+8=4$, $a+f'(g(a))=12$"
+    why: "$a=f(g(a))$이다."
+pitfalls:
+  - "$f'(g(a))=\\dfrac18$로 거꾸로 두는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

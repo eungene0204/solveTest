@@ -1,0 +1,60 @@
+exam: {year: 2026, kind: june, subject: math-geom, part: elective}
+number: 28
+paperType: odd
+paperPage: 19
+paperCrop: [0.508, 0.128, 0.915, 0.520]
+problem:
+  body: "그림과 같이 두 점 F$(c, 0)$, F$'(-c, 0)$ $(c>0)$을 초점으로 하는 타원 $C_1: \\dfrac{x^2}{a^2}+y^2=1$과 두 점 G$(0, d)$, G$'(0, -d)$ $(d>1)$을 초점으로 하고 타원 $C_1$의 두 꼭짓점을 지나는 타원 $C_2$가 있다. 직선 FG가 타원 $C_1$과 제$1$사분면에서 만나는 점을 P, 직선 F$'$P가 타원 $C_2$와 제$1$사분면에서 만나는 점을 Q라 하자. $\\overline{\\mathrm{GP}}=\\overline{\\mathrm{PF}}$이고 $\\overline{\\mathrm{GP}}+\\overline{\\mathrm{PF'}}=2\\sqrt2$일 때, $\\overline{\\mathrm{QG}}+\\overline{\\mathrm{QG'}}$의 값은? (단, $a$는 양수이다.) [4점]"
+  passage: 2026-june-math-geom-28
+  passageOnly: true
+  choices:
+    - "$\\sqrt{19}$"
+    - "$2\\sqrt5$"
+    - "$\\sqrt{21}$"
+    - "$\\sqrt{22}$"
+    - "$\\sqrt{23}$"
+format: choice
+answer:
+  choice: 4
+  value: "$\\sqrt{22}$"
+status: published
+difficulty: hard
+concepts:
+  - label: "타원의 정의"
+    course2015: 기하
+    course2022: 기하
+hint: "구하는 값은 Q의 위치가 아니라 $C_2$의 장축의 길이이다."
+firstIdea: "$\\overline{\\mathrm{GP}}=\\overline{\\mathrm{PF}}$이므로 $\\overline{\\mathrm{PF}}+\\overline{\\mathrm{PF'}}=2\\sqrt2$가 되어 $C_1$이 정해진다."
+steps:
+  - title: "$C_1$"
+    body: "$2a=2\\sqrt2$이므로 $a=\\sqrt2$, $c=\\sqrt{a^2-1}=1$"
+    why: "P는 $C_1$ 위의 점이다."
+  - title: "P와 $d$"
+    body: "P는 선분 FG의 중점 $\\left(\\dfrac12,\\dfrac d2\\right)$. $C_1$에 대입하면 $d^2=\\dfrac72$"
+    why: "$\\overline{\\mathrm{GP}}=\\overline{\\mathrm{PF}}$이고 P는 선분 FG 위에 있다."
+  - title: "$C_2$의 장축"
+    body: "$C_2$는 $(\\pm\\sqrt2,0)$을 지나므로 장반경의 제곱은 $2+\\dfrac72=\\dfrac{11}{2}$. 따라서 $\\overline{\\mathrm{QG}}+\\overline{\\mathrm{QG'}}=\\sqrt{22}$"
+    why: "$d>1$이라 $(0,\\pm1)$은 $C_2$의 꼭짓점이 될 수 없어 $C_2$가 지나는 것은 $(\\pm\\sqrt2,0)$이다. 타원 위의 점에서 두 초점까지 거리의 합은 장축의 길이이다."
+pitfalls:
+  - "$C_2$의 장축을 $x$축 방향으로 두는 실수. 초점이 $y$축 위에 있다."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 발문 "그림과 같이" 복원, 꼭짓점 선택 근거 보강.'
+  - step: independent-resolve
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: 'YAML·정답표를 열기 전 크롭만 보고 재풀이, ④ √22 일치'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

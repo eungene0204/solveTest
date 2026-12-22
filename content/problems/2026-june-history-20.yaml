@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: june
+  subject: history
+  part: common
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.5989, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 ‘채택’이 이루어진 시기를 연표에서 옳게 고른 것은? 자료: 〈회담에 임했던 정부 입장〉 분단 55년 만에 최초로 남북의 최고 당국자가 만났고, 대통령과 김 위원장이 6월 15일 발표된 남북 공동 선언을 ⟪채택⟫하였다. 연표: 남북 협상 – (가) – 5·16 군사 정변 – (나) – 7·4 남북 공동 성명 발표 – (다) – 5·18 민주화 운동 – (라) – 남북 기본 합의서 체결 – (마) – 10·4 남북 공동 선언 합의."
+  passage: 2026-june-history-20
+  passageOnly: true
+  choices:
+    - (가)
+    - (나)
+    - (다)
+    - (라)
+    - (마)
+format: choice
+answer:
+  choice: 5
+  value: (마)
+status: published
+difficulty: standard
+concepts:
+  - label: 남북 관계의 흐름과 연표
+    course2015: 한국사
+hint: "'분단 55년'과 발표 날짜로 선언이 나온 해를 정한 뒤, 연표의 각 사건 연도와 견주어 보자."
+firstIdea: 첫 남북 정상 회담이 열린 해를 계산하거나 떠올려 연표의 앞뒤 사건 사이에 놓는다.
+steps:
+  - title: 선언 판별
+    body: 분단 55년 만의 첫 남북 정상 회담에서 채택한 선언은 2000년의 6·15 남북 공동 선언이다.
+    why: 1945년에 55년을 더하면 2000년이다.
+  - title: 연표 대입
+    body: 남북 기본 합의서 체결은 1991년, 10·4 남북 공동 선언은 2007년이므로 2000년은 (마)에 해당한다. 답은 ⑤이다.
+    why: 선언 연도를 앞뒤 사건의 연도 사이에 끼워 넣는다.
+pitfalls:
+  - 6·15 남북 공동 선언(2000)을 7·4 남북 공동 성명(1972)이나 남북 기본 합의서(1991)와 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 6월 모의평가 한국사 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 발문·배점·선택지·정답(직접 판단), 사실, 힌트·개념 라벨 노출, 함정 서술을 확인. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

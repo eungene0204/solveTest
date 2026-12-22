@@ -1,0 +1,66 @@
+exam: {year: 2026, kind: june, subject: math-calc, part: elective}
+number: 28
+paperType: odd
+paperPage: 15
+paperCrop: [0.508, 0.128, 0.915, 0.362]
+problem:
+  body: "실수 전체의 집합에서 이계도함수를 갖는 함수 $f(x)$와 두 상수 $a, b$가 다음 조건을 만족시킬 때, $a\\times e^b$의 값은? [4점]"
+  passage: 2026-june-math-calc-28
+  passageOnly: true
+  conditions:
+    - "(가) 모든 실수 $x$에 대하여 $(f(x))^5+(f(x))^3+ax+b=\\ln\\left(x^2+x+\\dfrac52\\right)$이다."
+    - "(나) $f(-3)f(3)<0$, $f'(2)>0$"
+  choices:
+    - "$-3e^{-\\frac43}$"
+    - "$-\\dfrac53e^{-\\frac43}$"
+    - "$-\\dfrac13e^{-\\frac43}$"
+    - "$e^{-\\frac43}$"
+    - "$\\dfrac73e^{-\\frac43}$"
+format: choice
+answer:
+  choice: 1
+  value: "$-3e^{-\\frac43}$"
+status: published
+difficulty: hard
+concepts:
+  - label: "합성함수의 미분과 이계도함수"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "조건 (나)에서 $f$는 $0$이 되는 점이 있다. 그 점에서 우변이 어떤 모양이어야 하는지 보자."
+firstIdea: "$h(x)=\\ln\\left(x^2+x+\\dfrac52\\right)-ax-b$라 두면 $f^5+f^3=h$이다. $f=0$인 곳에서는 $h$의 값과 도함수, 이계도함수가 모두 $0$이다."
+steps:
+  - title: "영점에서의 조건"
+    body: "$f(-3)f(3)<0$이므로 $f(x_0)=0$인 $x_0$가 있다. 양변을 두 번까지 미분하면 $h(x_0)=h'(x_0)=h''(x_0)=0$"
+    why: "좌변은 $f$의 3차 이상의 식이라 $f=0$에서 1·2계 도함수가 모두 $0$이 된다."
+  - title: "$x_0$ 후보"
+    body: "$h''(x)=\\dfrac{-2(x+2)(x-1)}{(x^2+x+\\frac52)^2}=0$이므로 $x_0=1$ 또는 $-2$. $h'(x_0)=0$에서 $a=\\dfrac23$ 또는 $-\\dfrac23$"
+    why: "$a=\\dfrac{2x_0+1}{x_0^2+x_0+\\frac52}$이다."
+  - title: "부호 정하기"
+    body: "$a=\\dfrac23$이면 $h$는 감소, $a=-\\dfrac23$이면 증가한다. $f$와 $h$는 증감이 같고 $f'(2)>0$이므로 $a=-\\dfrac23$, $x_0=-2$"
+    why: "$u^5+u^3$은 증가함수라 $f$의 증감은 $h$를 따른다."
+  - title: "$b$와 답"
+    body: "$h(-2)=0$에서 $b=\\ln\\dfrac92-\\dfrac43$. $a\\times e^b=-\\dfrac23\\cdot\\dfrac92e^{-\\frac43}=-3e^{-\\frac43}$"
+    why: "$h(x_0)=0$을 쓴다."
+pitfalls:
+  - "$f'(2)>0$을 확인하지 않고 $a=\\dfrac23$을 택하는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: independent-resolve
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: 'YAML·정답표를 열기 전 크롭만 보고 재풀이, ① -3e^(-4/3) 일치'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

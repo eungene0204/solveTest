@@ -1,0 +1,50 @@
+exam: {year: 2026, kind: june, subject: math-prob, part: elective}
+number: 23
+paperType: odd
+paperPage: 9
+paperCrop: [0.095, 0.225, 0.497, 0.292]
+problem:
+  body: "$6$개의 문자 $a, a, a, a, b, c$를 모두 일렬로 나열하는 경우의 수는? [2점]"
+  passage: 2026-june-math-prob-23
+  passageOnly: true
+  choices:
+    - "$18$"
+    - "$24$"
+    - "$30$"
+    - "$36$"
+    - "$42$"
+format: choice
+answer:
+  choice: 3
+  value: "$30$"
+status: published
+difficulty: basic
+concepts:
+  - label: "같은 것이 있는 순열"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "같은 문자가 몇 개인지 먼저 확인해 보자."
+firstIdea: "$a$ 네 개는 서로 자리를 바꿔도 같은 배열이므로 같은 것이 있는 순열을 쓴다."
+steps:
+  - title: "같은 것이 있는 순열"
+    body: "$\\dfrac{6!}{4!}=6\\times5=30$"
+    why: "$a$끼리 바꾼 $4!$가지는 한 가지로 센다."
+pitfalls:
+  - "$6!=720$을 그대로 답하고 같은 문자 $a$로 나누지 않는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

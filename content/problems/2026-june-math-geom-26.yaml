@@ -1,0 +1,56 @@
+exam: {year: 2026, kind: june, subject: math-geom, part: elective}
+number: 26
+paperType: odd
+paperPage: 18
+paperCrop: [0.508, 0.134, 0.915, 0.250]
+problem:
+  body: "쌍곡선 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1$의 한 점근선의 방정식이 $y=\\dfrac12x$이다. 쌍곡선이 직선 $y=1$과 만나는 두 점을 각각 P, Q라 하자. 쌍곡선 위의 점 P에서의 접선과 쌍곡선 위의 점 Q에서의 접선이 서로 수직일 때, $a^2+b^2$의 값은? (단, $a, b$는 양수이다.) [3점]"
+  passage: 2026-june-math-geom-26
+  passageOnly: true
+  choices:
+    - "$15$"
+    - "$\\dfrac{35}{2}$"
+    - "$20$"
+    - "$\\dfrac{45}{2}$"
+    - "$25$"
+format: choice
+answer:
+  choice: 1
+  value: "$15$"
+status: published
+difficulty: standard
+concepts:
+  - label: "쌍곡선의 접선"
+    course2015: 기하
+    course2022: 기하
+hint: "P와 Q는 y축에 대해 대칭이다. 두 접선의 기울기도 대칭이다."
+firstIdea: "$a=2b$이고 P, Q를 $(\\pm x_0, 1)$로 둔다."
+steps:
+  - title: "접선의 기울기"
+    body: "$\\dfrac{x_0x}{4b^2}-\\dfrac{y}{b^2}=1$의 기울기는 $\\dfrac{x_0}{4}$"
+    why: "접선 공식을 쓴다."
+  - title: "수직 조건"
+    body: "$\\dfrac{x_0}{4}\\cdot\\left(-\\dfrac{x_0}{4}\\right)=-1$이므로 $x_0^2=16$"
+    why: "두 접선의 기울기의 곱이 $-1$이다."
+  - title: "값"
+    body: "$x_0^2=4b^2+4$에서 $b^2=3$, $a^2=12$. 합은 $15$"
+    why: "점 $(x_0,1)$은 쌍곡선 위에 있다."
+pitfalls:
+  - "$\\dfrac ba=\\dfrac12$를 $a=\\dfrac b2$로 거꾸로 두는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 숨은 발문 누락 어구 복원.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

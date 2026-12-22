@@ -1,0 +1,62 @@
+exam: {year: 2026, kind: june, subject: math-calc, part: elective}
+number: 30
+paperType: odd
+paperPage: 16
+paperCrop: [0.508, 0.128, 0.915, 0.340]
+problem:
+  body: "최고차항의 계수가 $1$인 삼차함수 $f(x)$에 대하여 함수 $g(x)=\\left|f\\left(\\dfrac{2}{1+e^{-x}}\\right)\\right|$가 실수 전체의 집합에서 미분가능하고 다음 조건을 만족시킨다. $g(0)$의 최솟값을 $\\dfrac qp$라 할 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]"
+  passage: 2026-june-math-calc-30
+  passageOnly: true
+  conditions:
+    - "(가) 함수 $g(x)$는 $x=0$에서 극소이고, $g(0)>0$이다."
+    - "(나) $g'(\\ln3)<0$, $|g'(-\\ln3)|=\\dfrac38g(-\\ln3)$"
+format: short
+answer:
+  value: "25"
+status: published
+difficulty: hard
+concepts:
+  - label: "합성함수의 미분과 절댓값 함수"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "$u=\\dfrac{2}{1+e^{-x}}$로 두면 $u$의 범위와 $x=0,\\pm\\ln3$에 대응하는 값이 정해진다."
+firstIdea: "$u$는 $0$에서 $2$까지 증가하고 $x=0,\\ln3,-\\ln3$은 $u=1,\\dfrac32,\\dfrac12$이다. 조건을 $f$의 조건으로 바꾼다."
+steps:
+  - title: "조건 바꾸기"
+    body: "$u'=\\dfrac{u(2-u)}{2}>0$. 따라서 $f'(1)=0$, $f(1)\\ne0$이고, $x=\\pm\\ln3$에서 $u'=\\dfrac38$이다."
+    why: "$g'$는 $|f|'(u)\\,u'$이다."
+  - title: "모양 정하기"
+    body: "$g'(\\ln3)<0$이 되려면 $f(1)<0$이고 $x=1$에서 극대여야 한다. 그러면 $f(u)=(u-1)^2(u-k)-m$ $(m>0)$이고 다른 극값의 위치 $\\dfrac{2k+1}{3}$은 $1$과 $\\dfrac32$ 사이이다. 즉 $1<k<\\dfrac74$."
+    why: "$f(1)>0$이면 $1$에서 극소이고 이후 증가해 $|f|$가 증가하기 때문이다."
+  - title: "미분가능 조건"
+    body: "$(0,2)$에 단순근이 있으면 $|f|$가 꺾이므로 $f(2)\\le0$, 즉 $m\\ge2-k$"
+    why: "근은 극솟점 뒤에 하나뿐이다."
+  - title: "(나)의 둘째 식"
+    body: "$f(\\tfrac12)<0$, $f'(\\tfrac12)>0$이므로 $f'(\\tfrac12)=-f(\\tfrac12)$. 계산하면 $k-\\dfrac14=m+\\dfrac{k}{4}-\\dfrac18$, 즉 $m=\\dfrac{3k}{4}-\\dfrac18$"
+    why: "$|g'(-\\ln3)|=\\dfrac38|f'(\\tfrac12)|$이다."
+  - title: "최솟값"
+    body: "$m\\ge2-k$에서 $k\\ge\\dfrac{17}{14}$. $g(0)=m$의 최솟값은 $\\dfrac{11}{14}$이므로 $p+q=25$"
+    why: "$m$은 $k$에 대해 증가한다."
+pitfalls:
+  - "미분가능 조건을 $(0,2)$ 밖의 근까지 금지하는 것으로 잘못 해석하거나, 경계 $f(2)=0$을 제외하는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: independent-resolve
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: 'YAML·정답표를 열기 전 크롭만 보고 재풀이, 25 일치'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

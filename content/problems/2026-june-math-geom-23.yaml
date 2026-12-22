@@ -1,0 +1,50 @@
+exam: {year: 2026, kind: june, subject: math-geom, part: elective}
+number: 23
+paperType: odd
+paperPage: 17
+paperCrop: [0.095, 0.225, 0.497, 0.292]
+problem:
+  body: "두 벡터 $\\vec{a}=(2, 6)$, $\\vec{b}=(k, -6)$에 대하여 $\\vec{a}+\\vec{b}$의 모든 성분의 합이 $4$일 때, $k$의 값은? [2점]"
+  passage: 2026-june-math-geom-23
+  passageOnly: true
+  choices:
+    - "$1$"
+    - "$2$"
+    - "$3$"
+    - "$4$"
+    - "$5$"
+format: choice
+answer:
+  choice: 2
+  value: "$2$"
+status: published
+difficulty: basic
+concepts:
+  - label: "벡터의 성분"
+    course2015: 기하
+    course2022: 기하
+hint: "성분끼리 더해 보자."
+firstIdea: "$\\vec{a}+\\vec{b}$의 성분을 구한다."
+steps:
+  - title: "계산"
+    body: "$\\vec{a}+\\vec{b}=(2+k, 0)$이므로 $2+k=4$, $k=2$"
+    why: "두 성분의 합이 4이다."
+pitfalls:
+  - "$y$성분 $6-6=0$을 부호 실수로 $12$로 두는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

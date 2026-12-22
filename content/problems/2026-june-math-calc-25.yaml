@@ -1,0 +1,56 @@
+exam: {year: 2026, kind: june, subject: math-calc, part: elective}
+number: 25
+paperType: odd
+paperPage: 14
+paperCrop: [0.095, 0.128, 0.497, 0.217]
+problem:
+  body: "양수 $a$에 대하여 급수 $\\displaystyle\\sum_{n=1}^{\\infty}\\left(\\dfrac{a-3n}{n}+\\dfrac{an+6}{n+a}\\right)$이 실수 $S$에 수렴할 때, $a+S$의 값은? [3점]"
+  passage: 2026-june-math-calc-25
+  passageOnly: true
+  choices:
+    - "$7$"
+    - "$\\dfrac{15}{2}$"
+    - "$8$"
+    - "$\\dfrac{17}{2}$"
+    - "$9$"
+format: choice
+answer:
+  choice: 4
+  value: "$\\dfrac{17}{2}$"
+status: published
+difficulty: standard
+concepts:
+  - label: "급수의 수렴과 부분분수"
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: "급수가 수렴하면 일반항은 0으로 가야 한다."
+firstIdea: "일반항의 극한이 $0$이라는 필요조건으로 $a$를 먼저 정한다."
+steps:
+  - title: "$a$ 정하기"
+    body: "일반항의 극한은 $-3+a$이므로 $a=3$"
+    why: "수렴하는 급수의 일반항은 0으로 수렴한다."
+  - title: "일반항 정리"
+    body: "$\\dfrac{3}{n}-3+3-\\dfrac{3}{n+3}=3\\left(\\dfrac1n-\\dfrac1{n+3}\\right)$"
+    why: "$\\dfrac{3n+6}{n+3}=3-\\dfrac{3}{n+3}$이다."
+  - title: "합"
+    body: "$S=3\\left(1+\\dfrac12+\\dfrac13\\right)=\\dfrac{11}{2}$, $a+S=\\dfrac{17}{2}$"
+    why: "앞의 세 항만 남고 나머지는 지워진다."
+pitfalls:
+  - "소거 후 남는 항을 $1$ 하나로만 보는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

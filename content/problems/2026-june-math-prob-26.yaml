@@ -1,0 +1,53 @@
+exam: {year: 2026, kind: june, subject: math-prob, part: elective}
+number: 26
+paperType: odd
+paperPage: 10
+paperCrop: [0.508, 0.128, 0.915, 0.235]
+problem:
+  body: "숫자 $1, 2, 3, 4, 5, 6, 7$이 하나씩 적혀 있는 $7$장의 카드가 있다. 이 $7$장의 카드를 모두 한 번씩 사용하여 일렬로 임의로 나열할 때, 양 끝에 놓인 카드에 적힌 두 수의 곱이 짝수가 되도록 카드가 놓일 확률은? [3점]"
+  passage: 2026-june-math-prob-26
+  passageOnly: true
+  choices:
+    - "$\\dfrac{3}{7}$"
+    - "$\\dfrac{1}{2}$"
+    - "$\\dfrac{4}{7}$"
+    - "$\\dfrac{9}{14}$"
+    - "$\\dfrac{5}{7}$"
+format: choice
+answer:
+  choice: 5
+  value: "$\\dfrac{5}{7}$"
+status: published
+difficulty: standard
+concepts:
+  - label: "여사건의 확률"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "곱이 짝수가 아닌 경우가 훨씬 세기 쉽다."
+firstIdea: "곱이 홀수이려면 양 끝이 모두 홀수여야 하므로 여사건을 구한다."
+steps:
+  - title: "양 끝이 모두 홀수"
+    body: "홀수 카드는 $4$장이므로 확률은 $\\dfrac{4}{7}\\times\\dfrac{3}{6}=\\dfrac27$"
+    why: "가운데 카드의 배열은 확률에 영향을 주지 않는다."
+  - title: "여사건"
+    body: "$1-\\dfrac27=\\dfrac57$"
+    why: "곱이 짝수인 사건은 '둘 다 홀수'의 여사건이다."
+pitfalls:
+  - "양 끝 중 하나만 짝수인 경우를 빠뜨리거나 두 번 세는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

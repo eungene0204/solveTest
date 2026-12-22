@@ -1,0 +1,56 @@
+exam: {year: 2026, kind: june, subject: math-geom, part: elective}
+number: 30
+paperType: odd
+paperPage: 20
+paperCrop: [0.508, 0.128, 0.915, 0.400]
+problem:
+  body: "좌표평면에 $\\overline{\\mathrm{AB}}=6$, $\\overline{\\mathrm{AD}}=8$인 직사각형 ABCD와 $2\\overrightarrow{\\mathrm{BE}}=3\\overrightarrow{\\mathrm{BC}}-\\overrightarrow{\\mathrm{BA}}$를 만족시키는 점 E가 있다. 선분 BC 위를 움직이는 점 P에 대하여 점 Q가 $\\overrightarrow{\\mathrm{PQ}}\\cdot(\\overrightarrow{\\mathrm{PQ}}-\\overrightarrow{\\mathrm{AB}})=0$을 만족시킬 때, $\\overrightarrow{\\mathrm{AE}}\\cdot\\overrightarrow{\\mathrm{AQ}}$의 최솟값을 구하시오. [4점]"
+  passage: 2026-june-math-geom-30
+  passageOnly: true
+format: short
+answer:
+  value: "36"
+status: published
+difficulty: hard
+concepts:
+  - label: "벡터의 내적과 원"
+    course2015: 기하
+    course2022: 기하
+hint: "Q가 P를 기준으로 어떤 도형 위를 움직이는지 먼저 보자."
+firstIdea: "B를 원점, C를 $(8,0)$, A를 $(0,6)$으로 두면 Q의 자취는 P를 따라 움직이는 원이다."
+steps:
+  - title: "점 E"
+    body: "E$(12,-3)$이므로 $\\overrightarrow{\\mathrm{AE}}=(12,-9)$"
+    why: "$\\overrightarrow{\\mathrm{BE}}=\\dfrac{3(8,0)-(0,6)}{2}$이다."
+  - title: "Q의 자취"
+    body: "P$(t,0)$일 때 Q는 중심 $(t,-3)$, 반지름 $3$인 원 위의 점이다. $(0\\le t\\le8)$"
+    why: "$\\overrightarrow{\\mathrm{PQ}}\\cdot(\\overrightarrow{\\mathrm{PQ}}-\\overrightarrow{\\mathrm{AB}})=0$은 벡터 $(0,-6)$을 지름으로 하는 원이다."
+  - title: "내적 나누기"
+    body: "원의 중심을 M이라 하면 $\\overrightarrow{\\mathrm{AM}}=(t,-9)$이고 $\\overrightarrow{\\mathrm{AE}}\\cdot\\overrightarrow{\\mathrm{AM}}=12t+81$"
+    why: "$\\overrightarrow{\\mathrm{AQ}}=\\overrightarrow{\\mathrm{AM}}+\\overrightarrow{\\mathrm{MQ}}$로 나눈다."
+  - title: "최솟값"
+    body: "$\\overrightarrow{\\mathrm{AE}}\\cdot\\overrightarrow{\\mathrm{MQ}}$의 최솟값은 $-15\\times3=-45$. $t=0$에서 $81-45=36$"
+    why: "$\\overrightarrow{\\mathrm{MQ}}$가 $\\overrightarrow{\\mathrm{AE}}$와 반대 방향일 때 최소이다."
+pitfalls:
+  - "원의 중심을 $(t,3)$으로, 즉 $\\overrightarrow{\\mathrm{AB}}$의 방향을 위로 두는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: independent-resolve
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: 'YAML·정답표를 열기 전 크롭만 보고 재풀이, 36 일치'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

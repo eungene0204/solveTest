@@ -1,0 +1,59 @@
+exam: {year: 2026, kind: june, subject: math-prob, part: elective}
+number: 30
+paperType: odd
+paperPage: 12
+paperCrop: [0.508, 0.128, 0.915, 0.300]
+problem:
+  body: "집합 $X=\\{1, 2, 3, 4, 5\\}$에 대하여 다음 조건을 만족시키는 함수 $f:X\\to X$의 개수를 구하시오. [4점]"
+  passage: 2026-june-math-prob-30
+  passageOnly: true
+  conditions:
+    - "(가) $x=1, 2, 3, 4$일 때 $f(x+1)+3\\ge f(x)+x$이다."
+    - "(나) $f(2)$의 값은 홀수이다."
+format: short
+answer:
+  value: "115"
+status: published
+difficulty: hard
+concepts:
+  - label: "함수의 개수와 경우의 수"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "조건 (가)를 $x=1,2,3,4$에 하나씩 써 보고, 어느 값에서 연결이 끊기는지 보자."
+firstIdea: "$f(2)$를 정하면 $f(1)$과 $(f(3),f(4),f(5))$를 따로 셀 수 있다."
+steps:
+  - title: "조건 풀어 쓰기"
+    body: "$f(2)\\ge f(1)-2$, $f(3)\\ge f(2)-1$, $f(4)\\ge f(3)$, $f(5)\\ge f(4)+1$"
+    why: "$f(x+1)\\ge f(x)+x-3$에 $x$를 대입한다."
+  - title: "$f(3)=u$일 때"
+    body: "$f(4)=w$ ($u\\le w\\le4$)이면 $f(5)$는 $5-w$가지이다. $u=1,2,3,4$일 때 합은 $10, 6, 3, 1$이다."
+    why: "$f(5)\\ge w+1$이므로 $w=5$는 불가능하다."
+  - title: "$f(2)$로 나누기"
+    body: "$f(2)=1$: $f(1)$ $3$가지, $u\\ge1$ 합 $20$ → $60$. $f(2)=3$: $f(1)$ $5$가지, $u\\ge2$ 합 $10$ → $50$. $f(2)=5$: $f(1)$ $5$가지, $u\\ge4$ 합 $1$ → $5$."
+    why: "조건 (나)에서 $f(2)$는 홀수이고 $f(1)\\le f(2)+2$이다."
+  - title: "합"
+    body: "$60+50+5=115$"
+    why: "세 경우는 서로 겹치지 않는다."
+pitfalls:
+  - "$f(1)\\le f(2)+2$에서 $f(1)\\le5$인 상한을 함께 적용하지 않는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: independent-resolve
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: 'YAML·정답표를 열기 전 크롭만 보고 재풀이, 115(전수 계산 병행) 일치'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

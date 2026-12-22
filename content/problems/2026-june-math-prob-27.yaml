@@ -1,0 +1,53 @@
+exam: {year: 2026, kind: june, subject: math-prob, part: elective}
+number: 27
+paperType: odd
+paperPage: 11
+paperCrop: [0.095, 0.128, 0.497, 0.242]
+problem:
+  body: "$5$명이 둘러앉을 수 있는 원 모양의 탁자와 남학생 $5$명, 여학생 $3$명이 있다. 이 $8$명의 학생 중에서 $4$명 이상의 남학생을 포함하여 $5$명의 학생을 선택하고 이 $5$명의 학생 모두를 일정한 간격으로 탁자에 둘러앉게 하는 경우의 수는? (단, 회전하여 일치하는 것은 같은 것으로 본다.) [3점]"
+  passage: 2026-june-math-prob-27
+  passageOnly: true
+  choices:
+    - "$384$"
+    - "$408$"
+    - "$432$"
+    - "$456$"
+    - "$480$"
+format: choice
+answer:
+  choice: 1
+  value: "$384$"
+status: published
+difficulty: standard
+concepts:
+  - label: "원순열과 조합"
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: "먼저 어떤 5명을 뽑을지, 그다음 앉힐 방법을 센다."
+firstIdea: "남학생이 $4$명인 경우와 $5$명인 경우로 나눠 선택한 뒤 원순열을 곱한다."
+steps:
+  - title: "선택"
+    body: "남 $4$, 여 $1$: ${}_5\\mathrm{C}_4\\times{}_3\\mathrm{C}_1=15$. 남 $5$: $1$. 모두 $16$가지."
+    why: "남학생 $4$명 이상은 $4$명 또는 $5$명이다."
+  - title: "원순열"
+    body: "$16\\times(5-1)!=16\\times24=384$"
+    why: "서로 다른 5명의 원순열은 $4!$가지이다."
+pitfalls:
+  - "원순열인데 $5!$을 곱하는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

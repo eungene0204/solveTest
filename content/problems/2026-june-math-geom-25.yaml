@@ -1,0 +1,53 @@
+exam: {year: 2026, kind: june, subject: math-geom, part: elective}
+number: 25
+paperType: odd
+paperPage: 18
+paperCrop: [0.095, 0.136, 0.497, 0.205]
+problem:
+  body: "좌표평면 위의 두 점 A$(4, 0)$, B$(2, -4)$에 대하여 점 A를 지나고 법선벡터가 $\\overrightarrow{\\mathrm{AB}}$인 직선의 $y$절편은? [3점]"
+  passage: 2026-june-math-geom-25
+  passageOnly: true
+  choices:
+    - "$1$"
+    - "$2$"
+    - "$3$"
+    - "$4$"
+    - "$5$"
+format: choice
+answer:
+  choice: 2
+  value: "$2$"
+status: published
+difficulty: standard
+concepts:
+  - label: "법선벡터와 직선의 방정식"
+    course2015: 기하
+    course2022: 기하
+hint: "법선벡터는 직선 위의 방향과 수직이다."
+firstIdea: "직선 위의 점 X에 대해 $\\overrightarrow{\\mathrm{AB}}\\cdot\\overrightarrow{\\mathrm{AX}}=0$이다."
+steps:
+  - title: "방정식"
+    body: "$\\overrightarrow{\\mathrm{AB}}=(-2,-4)$이므로 $-2(x-4)-4y=0$"
+    why: "내적이 0이다."
+  - title: "$y$절편"
+    body: "$x=0$이면 $y=2$"
+    why: "$x=0$을 대입한다."
+pitfalls:
+  - "$\\overrightarrow{\\mathrm{AB}}$를 방향벡터로 쓰는 실수."
+related: []
+reviews:
+  - step: answer-check
+    by: "Claude"
+    date: 2026-12-22
+    note: "공식 정답표(2026학년도 6월 모의평가)의 선택과목 정답과 대조 일치. 작성 중 직접 계산한 값과도 일치."
+  - step: solution-review
+    by: 'Claude(작성과 분리된 새 맥락 검수 에이전트)'
+    date: 2026-12-22
+    note: '공식 PDF 크롭과 발문·선택지 대조, 정답표 대조, 풀이 계산 재확인, 힌트·첫 발상·개념 라벨의 정답 노출과 함정 확인. 수정 없음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
