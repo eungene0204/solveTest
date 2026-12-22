@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-culture
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4467, 0.908, 0.8085 ]
+problem:
+  body: 다음 자료에 대한 분석 및 추론으로 옳은 것은? [3점]
+  passage: 2026-sept-soc-culture-20
+  passageOnly: true
+  choices:
+    - t년에 노령화 지수는 갑국보다 을국이 크다.
+    - t+30년에 갑국의 노년 부양비는 50보다 클 것이다.
+    - t+30년에 을국의 총부양비는 120보다 클 것이다.
+    - t년 대비 t+30년에 양육에 대한 사회적 비용이 갑국에서는 늘어날 것이고 을국에서는 변함없을 것이다.
+    - t년 대비 t+30년에 노인 일자리 창출의 필요성 정도가 갑국에서는 낮아질 것이고 을국에서는 변함없을 것이다.
+format: choice
+answer:
+  choice: 3
+  value: t+30년에 을국의 총부양비는 120보다 클 것이다.
+status: published
+difficulty: hard
+concepts:
+  - label: 인구 구조와 부양비
+    course2015: 사회·문화
+hint: 부양 인구 비율 45%가 갑국의 0.75배라는 조건에서 갑국 비율부터 구해 보자.
+firstIdea: 세 연령층 비율을 t년과 t+30년에 표로 만든다.
+steps:
+  - title: t년 구성
+    body: 갑국 부양 인구 60%, 을국 45%이다. 노령화 지수·노년 부양비 조건에서 갑국은 유소년·부양·노년 15:60:25, 을국은 45:45:10이다.
+    why: 갑국과 을국의 유소년 부양비 비(0.25배)와, 을국의 노령화 지수=노년 부양비라는 조건을 쓴다.
+  - title: t+30년
+    body: 을국은 유소년 부양비가 100으로 유지되는데 부양 인구 비율 P가 45%보다 낮아진다. 총부양비 (100−P)/P×100은 55/45×100≒122보다 커지므로 120을 넘는다. 답은 ③이다.
+    why: 갑국은 노년 인구 비율이 25%보다 작아져 노년 부양비가 50에 못 미치고 노인 일자리 필요성이 낮아진다. 을국은 유소년 인구가 줄고 노년 인구가 늘어난다.
+pitfalls:
+  - 유소년 부양비가 ‘불변’이어도 부양 인구가 줄면 유소년 인구는 준다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 사회·문화 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ③. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 4건(choices, steps[0].why, steps[1].body, steps[1].why)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

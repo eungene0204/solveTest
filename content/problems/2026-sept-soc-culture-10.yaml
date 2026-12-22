@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-culture
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.5057, 0.908, 0.9016 ]
+problem:
+  body: 다음 자료에 대한 분석으로 옳은 것은? (단, 계층은 상층, 중층, 하층으로만 구분되고, A∼C는 각각 상층, 중층, 하층 중 하나임.) [3점]
+  passage: 2026-sept-soc-culture-10
+  passageOnly: true
+  choices:
+    - 갑의 부모 계층보다 을의 부모 계층이 낮다.
+    - 부모와 계층이 일치하는 자녀의 수는 상층보다 중층이 많다.
+    - 세대 간 하강 이동한 자녀의 수보다 세대 간 상승 이동한 자녀의 수가 적다.
+    - 부모 세대 계층 구조와 달리 자녀 세대 계층 구조는 모래시계형이다.
+    - 자녀 세대 계층 구조에 비해 부모 세대 계층 구조가 사회 통합 실현에 유리하다.
+format: choice
+answer:
+  choice: 2
+  value: 부모와 계층이 일치하는 자녀의 수는 상층보다 중층이 많다.
+status: published
+difficulty: hard
+concepts:
+  - label: 사회 이동과 계층 구조
+    course2015: 사회·문화
+hint: A→C가 상승, A→B가 하강이라는 정보로 A~C의 계층을 먼저 정해 보자.
+firstIdea: 부모×자녀 이동표를 세대별 비율로 채운다.
+steps:
+  - title: 계층 정하기
+    body: A에서 B로, C에서 B로의 이동이 모두 하강이므로 B는 하층, A는 중층, C는 상층이다.
+    why: 하강 이동의 도착지가 가장 낮은 계층이다.
+  - title: 표 완성
+    body: 부모 상:중:하=20:30:50, 자녀 20:50:30이다. 부모·자녀 일치는 상층 5, 중층 10, 하층 15(%)이다. 따라서 중층이 상층보다 많아 답은 ②이다.
+    why: 상승 이동은 45%, 하강 이동은 25%이다.
+pitfalls:
+  - 자료의 A, B, C가 상·중·하 순서라고 가정하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 사회·문화 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ②. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(choices)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

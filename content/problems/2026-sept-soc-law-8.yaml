@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-law
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.6673, 0.497, 0.9014 ]
+problem:
+  body: 다음 사례에 대한 법적 판단으로 옳은 것은? [3점]
+  passage: 2026-sept-soc-law-8
+  passageOnly: true
+  choices:
+    - 갑과 을의 이혼 당시 A에 대한 양육자는 원칙적으로 법원이 지정하여야 한다.
+    - 을의 사망 당시 A와 달리 갑은 을의 재산을 상속받을 수 없다.
+    - 병의 A에 대한 면접 교섭권은 법원으로부터 갑과 병의 이혼 의사 확인을 받은 때부터 인정된다.
+    - 병과 정의 법률혼을 통해 정은 A의 친족이 된다.
+    - 입양된 자녀 B에 대한 친권은 병과 정이 공동으로 행사한다.
+format: choice
+answer:
+  choice: 4
+  value: 병과 정의 법률혼을 통해 정은 A의 친족이 된다.
+status: published
+difficulty: hard
+concepts:
+  - label: 혼인·이혼·친양자의 법률관계
+    course2015: 정치와 법
+hint: 친양자 입양과 이혼, 재혼이 시간 순서로 어떻게 친자 관계를 바꾸는지 정리해 보자.
+firstIdea: 사건을 순서대로 놓고, 각 시점에 A의 법률상 부모가 누구인지 적는다.
+steps:
+  - title: 관계 정리
+    body: 친양자 입양 뒤 A의 부모는 갑과 병이며 생부 을과의 친자 관계는 끝난다. 갑·병이 이혼해도 병과 A의 친자 관계는 유지된다.
+    why: 친양자는 친생 부모와의 관계가 종료된다.
+  - title: 선택지 판정
+    body: 병이 정과 혼인하면 병의 자녀 A와 정은 인척으로 친족이 되므로 ④가 옳다. 양육자는 합의가 원칙이고, 병의 면접 교섭권은 의사 확인이 아니라 이혼의 효력이 생긴 때(이혼 신고)부터 인정되고, 을의 상속인은 갑도 A도 아니며, 성년인 B는 친권 대상이 아니다. 답은 ④이다.
+    why: 친족에는 혈족의 배우자인 인척이 포함된다.
+pitfalls:
+  - 이혼한 배우자 을의 재산을 갑이 상속할 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 정치와 법 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ④. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

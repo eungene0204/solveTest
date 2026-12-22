@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-econ
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4993 ]
+problem:
+  body: 다음 자료에 대한 옳은 분석 및 추론만을 <보기>에서 고른 것은? [3점] <보기> ㄱ. ㉠이 실시되지 않는다면, 갑은 B를 선택할 것이다. ㄴ. ㉠이 실시되면, 갑은 A를 선택할 것이다. ㄷ. ㉠이 실시되면, 갑의 선택에 따른 명시적 비용은 3,900원이다. ㄹ. ㉠에 C를 구매하는 경우도 포함되어 실시된다면, 갑은 C를 선택할 것이다.
+  passage: 2026-sept-soc-econ-9
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 5
+  value: ㄷ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 기회비용과 합리적 선택
+    course2015: 경제
+hint: 콤보마다 편익-가격을 구하고, 가장 큰 것이 합리적 선택이다.
+firstIdea: 콤보별 편익과 가격 표를 만든 뒤 할인 여부에 따라 다시 계산한다.
+steps:
+  - title: 할인 전
+    body: A 편익 10,500·가격 9,000, B 9,500·6,500, C 9,000·5,500이다. 편익-가격이 C가 3,500으로 가장 커서 C를 고른다.
+    why: 합리적 선택은 편익에서 명시적 비용을 뺀 값이 가장 큰 것이다.
+  - title: 할인 후
+    body: 할인하면 A의 가격은 5,400원이 되어 편익-가격이 5,100원, B의 가격은 3,900원이 되어 5,600원이므로 B를 고른다(명시적 비용 3,900원). C까지 40% 할인하면 C의 가격은 3,300원이 되어 5,700원이므로 C를 고른다. ㄷ, ㄹ이 옳으므로 답은 ⑤이다.
+    why: 할인은 암묵적 비용도 바꾼다.
+pitfalls:
+  - ㉠은 A와 B만 할인한다. ㄹ은 별도 가정이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 경제 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ⑤. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 2건(problem.body, steps[1].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

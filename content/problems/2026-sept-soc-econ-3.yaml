@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-econ
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.6365, 0.497, 0.9 ]
+problem:
+  body: 다음 자료에 대한 분석 및 추론으로 옳은 것은?
+  passage: 2026-sept-soc-econ-3
+  passageOnly: true
+  choices:
+    - 수록곡 수가 4곡일 때 총비용은 30만 달러이다.
+    - 수록곡 수가 5곡일 때와 8곡일 때의 이윤은 동일하다.
+    - 수록곡 수가 3곡일 때는 7곡일 때와 달리 총비용이 총수입보다 크다.
+    - ㉠이 42보다 작으면 수록곡 수가 6곡일 때 이윤이 극대화된다.
+    - ㉠이 ‘44’이고 홍보비가 6만 달러이면 수록곡 수에 관계없이 손실이 발생한다.
+format: choice
+answer:
+  choice: 4
+  value: ㉠이 42보다 작으면 수록곡 수가 6곡일 때 이윤이 극대화된다.
+status: published
+difficulty: standard
+concepts:
+  - label: 이윤 극대화
+    course2015: 경제
+hint: 총수입은 가격에 1만 장을 곱하고, 총비용에는 홍보비를 더해 보자.
+firstIdea: 곡 수별 총수입·총비용·이윤 표를 만든다.
+steps:
+  - title: 이윤 계산
+    body: 총수입은 27, 36, 40, 48, 49, 56(만 달러), 총비용은 생산비+5로 30, 35, 40, ㉠+5, 50, 59이다. 이윤은 -3, 1, 0, 43-㉠, -1, -3이다.
+    why: 이윤=총수입-총비용이다.
+  - title: 선택지 판정
+    body: ㉠<42이면 6곡의 이윤이 1만 달러보다 커서 최대가 되므로 ④가 옳다. 4곡 총비용은 35만 달러이고, 5곡(0)과 8곡(-3)은 다르며, 7곡도 총비용이 더 크고, 홍보비 6만이면 4곡의 이윤이 0이다. 답은 ④이다.
+    why: ㉠에 대한 조건을 식으로 만든다.
+pitfalls:
+  - 홍보비를 빠뜨리고 생산비만으로 이윤을 구하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 경제 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

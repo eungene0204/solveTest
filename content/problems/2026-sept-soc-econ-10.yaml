@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-econ
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.5457, 0.908, 0.9012 ]
+problem:
+  body: 다음 자료에 대한 분석 및 추론으로 옳은 것은? [3점]
+  passage: 2026-sept-soc-econ-10
+  passageOnly: true
+  choices:
+    - t기 갑국은 X재 60개를 수입한다.
+    - t기 갑국의 X재 국내 생산자 잉여는 6,400달러이다.
+    - t+1기 갑국의 X재 국내 소비량은 30개이다.
+    - t+1기 갑국의 X재 국내 생산자의 판매 수입은 400달러이다.
+    - t+1기 갑국이 X재 1개당 10달러의 관세를 부과하면, 관세 수입은 200달러이다.
+format: choice
+answer:
+  choice: 5
+  value: t+1기 갑국이 X재 1개당 10달러의 관세를 부과하면, 관세 수입은 200달러이다.
+status: published
+difficulty: hard
+concepts:
+  - label: 국제 가격과 자유 무역
+    course2015: 경제
+hint: 국내 균형 가격과 국제 가격을 비교해 수출인지 수입인지 먼저 정해 보자.
+firstIdea: 국제 가격 80과 30에서 국내 수요량·공급량을 그래프에서 읽는다.
+steps:
+  - title: 수량 읽기
+    body: t기(80달러)에는 생산 80, 소비 20으로 60개 수출한다. t+1기(30달러)에는 소비 70, 생산 30으로 40개 수입한다.
+    why: 수요는 P=100-Q, 공급은 P=Q이다.
+  - title: 선택지 판정
+    body: 10달러 관세로 가격이 40달러가 되면 소비 60, 생산 40으로 20개를 수입해 관세 수입은 200달러이다. 답은 ⑤이다.
+    why: t기 생산자 잉여는 3,200달러, t+1기 국내 판매 수입은 900달러이다.
+pitfalls:
+  - 관세 수입은 수입량에만 부과한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 경제 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ⑤. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

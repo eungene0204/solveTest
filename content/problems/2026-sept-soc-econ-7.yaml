@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-econ
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3836, 0.497, 0.6196 ]
+problem:
+  body: 그림은 갑국의 연도별 고용 관련 지표를 나타낸다. 이에 대한 분석 및 추론으로 옳은 것은? (단, 15세 이상 인구는 변함이 없음.)
+  passage: 2026-sept-soc-econ-7
+  passageOnly: true
+  choices:
+    - 실업자 수는 매년 증가하였다.
+    - 실업률은 t년과 t+3년이 동일하다.
+    - 비경제 활동 인구는 t+2년이 가장 많다.
+    - t+1년의 취업자 수는 전년 대비 10% 증가하였다.
+    - 15세 이상 인구가 2,000만 명이라면, t+3년의 경제 활동 인구는 1,200만 명이다.
+format: choice
+answer:
+  choice: 2
+  value: 실업률은 t년과 t+3년이 동일하다.
+status: published
+difficulty: standard
+concepts:
+  - label: 고용 지표
+    course2015: 경제
+hint: 실업률 = 1 − 고용률/경제 활동 참가율 임을 이용해 보자.
+firstIdea: 연도별 참가율과 고용률을 읽고 비(고용률/참가율)를 구한다.
+steps:
+  - title: 비 구하기
+    body: t년 54/72=0.75, t+1년 60/72, t+2년 64/80=0.8, t+3년 60/80=0.75이다.
+    why: 15세 이상 인구가 같으므로 비율만으로 비교한다.
+  - title: 선택지 판정
+    body: t년과 t+3년의 비가 0.75로 같아 실업률이 25%로 동일하다. 답은 ②이다.
+    why: 실업자는 t+1에 감소, 비경제 활동 인구 비율은 t년과 t+1년(28%)이 t+2년(20%)보다 높고, 취업자 증가율은 6/54(약 11%), t+3 경제 활동 인구는 1,600만 명이다.
+pitfalls:
+  - 고용률의 변화폭(6%p)을 취업자 증가율로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 경제 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 1건(steps[1].why)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: sept
+  subject: soc-econ
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4603 ]
+problem:
+  body: 다음 자료에 대한 옳은 분석 및 추론만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. ㉠의 경우 수영장이 건립되지 않는다. ㄴ. ㉡의 경우 병이 부담하는 비용은 4천만 원이다. ㄷ. ㉡의 경우 갑∼무의 순편익 합계는 5천만 원이다.
+  passage: 2026-sept-soc-econ-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 공공재와 비용 분담
+    course2015: 경제
+hint: 편익의 합과 건립 비용을 비교하고 분담 비율을 구해 보자.
+firstIdea: 실제 편익의 합을 먼저 구하고 ㉠·㉡의 응답 합을 비교한다.
+steps:
+  - title: 편익 합
+    body: 실제 편익의 합은 2억 5천만 원이다. ㉠의 응답 합은 1억 2,500만 원으로 건립 비용 2억 원보다 작다.
+    why: 비용 이상일 때만 건립한다.
+  - title: 보기 판정
+    body: ㉡에서 병의 비율은 5/25=20%로 부담액은 4천만 원이다. 순편익 합은 2억 5천만 원−2억 원=5천만 원이다. ㄱ, ㄴ, ㄷ 모두 옳으므로 답은 ⑤이다.
+    why: 분담금의 합은 건립 비용과 같다.
+pitfalls:
+  - ㉠처럼 과소 응답하면 필요한 공공재가 공급되지 않을 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-22
+    note: 2026학년도 9월 모의평가 경제 정답표(EBSi 공개 정답 이미지)와 EBS 정답·해설 PDF의 정답 목록을 스크립트로 대조해 20/20 일치하고, 작성자 풀이 20문항의 답과도 일치 확인.
+  - step: independent-resolve
+    by: Claude(해설·정답표를 보지 않은 새 맥락 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭만 보고 새 맥락에서 풀이해 ⑤. 공식 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-22
+    note: 원문 크롭과 대조해 크롭 범위, 숨은 발문·<보기>·선택지·정답, 해설의 사실·계산, 힌트·첫 발상의 정답 노출, 함정 서술을 점검. 지적 2건(steps[0].body, steps[1].body)을 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-22
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함. 상세 화면에 공식 문제지·정답 링크가 없음.
+changelog:
+  - date: 2026-12-22
+    note: 최초 공개
