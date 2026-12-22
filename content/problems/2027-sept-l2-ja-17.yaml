@@ -1,0 +1,69 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 17
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.4544, 0.497, 0.7099]
+problem:
+  body: 대화의 내용으로 보아 A가 찾고 있는 장소는?
+  conditions:
+  - "A: すみません。この 辺に すし屋は ありませんか。"
+  - "B: すし屋ですか。この 道を まっすぐ 行って、ふたつ目の 角を 右に 曲がると コンビニが 見えます。すし屋は その となりですよ。"
+  - "A: あ、あの 信号を 右ですね。ありがとうございます。"
+  - "지도: A가 아래쪽 길에서 위로 향해 있다. 위쪽 교차로에 신호등이 있고, 교차로 오른쪽 길가에 편의점과 (c)가 나란히 있다. (a), (b), (d), (e)는 다른 길가의 건물이다."
+  passage: 2027-sept-l2-ja-17
+  passageOnly: true
+  choices:
+  - (a)
+  - (b)
+  - (c)
+  - (d)
+  - (e)
+format: choice
+answer:
+  choice: 3
+  value: (c)
+status: published
+difficulty: standard
+concepts:
+- label: 길 안내
+  course2015: 일본어Ⅰ
+hint: B의 안내를 따라 지도 위에서 A를 움직여 보자. 똑바로 가기, 오른쪽으로 돌기, 편의점 찾기의 순서이다.
+translation: |-
+  A: 실례합니다. 이 근처에 초밥집 없나요?
+
+  B: 초밥집이요? 이 길을 똑바로 가서 두 번째 모퉁이에서 오른쪽으로 돌면 편의점이 보여요. 초밥집은 그 옆이에요.
+
+  A: 아, 저 신호등에서 오른쪽이군요. 고맙습니다.
+firstIdea: A의 확인 あの 信号を 右ですね로 돌아야 할 곳이 신호등이 있는 교차로임을 알 수 있다. 거기서 오른쪽으로 돌아 편의점 옆 건물을 찾는다.
+steps:
+- title: 도는 곳
+  body: A는 똑바로 가서 신호등이 있는 교차로에서 오른쪽으로 돈다.
+  why: 曲がる는 ‘(길을) 돌다’이다.
+- title: 편의점 찾기
+  body: 오른쪽으로 돌면 길가에 편의점(コンビニ)이 보인다. 초밥집은 그 옆이다.
+  why: となり는 ‘옆’이다.
+- title: 답 고르기
+  body: 편의점 옆의 (c)가 초밥집이다. 답은 ③이다.
+  why: 지도에는 편의점이 두 곳이라 돈 방향으로 골라야 한다.
+pitfalls:
+- 교차로 왼쪽에도 편의점이 있어 그 옆의 (b)를 고르기 쉽다. 오른쪽으로 돌았을 때 보이는 편의점을 기준으로 한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 일본어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

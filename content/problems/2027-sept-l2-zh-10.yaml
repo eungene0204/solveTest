@@ -1,0 +1,59 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.3034, 0.497, 0.4542]
+problem:
+  body: 丽丽의 SNS에서 대답을 찾을 수 없는 질문은? [1점]
+  conditions:
+  - "그림: 책과 커피잔이 있는 카페 창가"
+  - 今天下午，我在咖啡店读了一本昨天买的书——《我喜欢我自己》。书里有句话我很喜欢：“我喜欢我自己，我更喜欢爱读书的自己。”这真是一个愉快的秋天下午！
+  passage: 2027-sept-l2-zh-10
+  passageOnly: true
+  choices:
+  - 在哪儿读的书？
+  - 什么时候买的书？
+  - 读的书是谁写的？
+  - 喜欢书上的哪句话？
+  - 在哪个季节看的书？
+format: choice
+answer:
+  choice: 3
+  value: 读的书是谁写的？
+status: published
+difficulty: basic
+concepts:
+- label: SNS 글 이해
+  course2015: 중국어Ⅰ
+hint: 질문 다섯 개에 차례로 답해 보자. 글에서 답이 되는 부분을 찾을 수 없는 질문이 정답이다.
+translation: 오늘 오후 카페에서 어제 산 책 ‘나는 나 자신을 좋아한다’를 읽었다. 책 속에 내가 아주 좋아하는 말이 있다. “나는 나 자신을 좋아하고, 책 읽기를 좋아하는 나를 더 좋아한다.” 정말 즐거운 가을 오후다!
+firstIdea: 장소, 산 날, 지은이, 좋아하는 문장, 계절을 글에서 하나씩 찾는다.
+steps:
+- title: 답이 있는 질문
+  body: 在咖啡店(카페에서), 昨天买的(어제 산), 书里有句话我很喜欢(좋아하는 문장), 秋天下午(가을 오후)가 차례로 ①, ②, ④, ⑤의 답이다.
+  why: 是谁写的는 ‘누가 썼는가’이다.
+- title: 답 고르기
+  body: 책을 쓴 사람은 나오지 않는다. 답은 ③이다.
+  why: 책 제목만 나오고 지은이는 없다.
+pitfalls:
+- 책 제목 《我喜欢我自己》의 我를 지은이로 여기기 쉽다. 제목 속의 ‘나’는 글쓴이가 아니다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 중국어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

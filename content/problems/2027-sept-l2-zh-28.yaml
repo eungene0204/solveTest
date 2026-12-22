@@ -1,0 +1,75 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 28
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.3546, 0.908, 0.4705]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은?
+  conditions:
+  - a. 我家从学校很近。
+  - b. 这次我不从北京走。
+  - c. 我从老师学到了不少。
+  - d. 从这件小事上就能看出他的性格。
+  passage: 2027-sept-l2-zh-28
+  passageOnly: true
+  choices:
+  - a, c
+  - a, d
+  - b, c
+  - b, d
+  - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: hard
+concepts:
+- label: 개사 从의 쓰임
+  course2015: 중국어Ⅰ
+hint: 네 문장 모두 从이 들어 있다. 从 대신 다른 개사를 써야 하는 문장이 있는지, 从 뒤에 무엇이 와야 하는지 살펴보자.
+translation: |-
+  a. 우리 집은 학교에서 매우 가깝다.
+
+  b. 이번에 나는 베이징을 거쳐 가지 않는다.
+
+  c. 나는 선생님에게서 많이 배웠다.
+
+  d. 이 작은 일에서 그의 성격을 알 수 있다.
+firstIdea: 从은 출발점, 경로, 근거를 나타낸다. 거리를 나타낼 때나 사람 뒤에 쓸 때 조건이 있는지 따진다.
+steps:
+- title: a
+  body: 두 곳 사이의 거리를 말할 때는 离를 쓴다. 我家离学校很近이 옳으므로 a는 틀렸다.
+  why: 离는 ‘~로부터 (떨어져)’이다.
+- title: b와 d
+  body: b의 从北京走는 ‘베이징을 거쳐 가다’로 경로를 나타내 옳다. d의 从这件小事上은 판단의 근거를 나타내 옳다.
+  why: 从 ~ 上은 ‘~ 면에서’이다.
+- title: c와 답
+  body: 从 뒤에 사람이 출발점으로 오면 那儿, 这儿을 붙여 장소로 만든다. 我从老师那儿学到了不少가 옳으므로 c는 틀렸다. 옳은 것은 b, d이고 답은 ④이다.
+  why: 跟老师学처럼 跟을 쓸 수도 있다.
+pitfalls:
+- c는 우리말 ‘선생님에게서’를 그대로 옮겨 옳아 보이기 쉽다. 从 뒤의 사람에는 那儿을 붙인다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 중국어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설을 보지 않은 새 맥락 에이전트)
+  date: 2026-12-22
+  note: 해설·정답표를 보지 않은 새 맥락 에이전트가 원문 크롭만 보고 다시 풀어 답 ④, 공식 정답과 일치.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 1
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.2105, 0.497, 0.3166]
+problem:
+  body: 강세의 위치가 나머지 넷과 다른 것은? [1점]
+  conditions:
+  - Carlos está ⟪feliz⟫(a) porque tiene muy buenos amigos. Ellos ⟪viven⟫(b) cerca y ⟪siempre⟫(c) juegan ⟪juntos⟫(d) en el ⟪campo⟫(e).
+  passage: 2027-sept-l2-es-1
+  passageOnly: true
+  choices:
+  - (a)
+  - (b)
+  - (c)
+  - (d)
+  - (e)
+format: choice
+answer:
+  choice: 1
+  value: (a)
+status: published
+difficulty: basic
+concepts:
+- label: 강세 규칙
+  course2015: 스페인어Ⅰ
+hint: 강세 표시가 없는 낱말은 마지막 글자로 강세 자리가 정해진다. 다섯 낱말이 각각 무슨 글자로 끝나는지 보자.
+translation: 카를로스는 아주 좋은 친구들이 있어서 행복하다. 그들은 가까이 살고 늘 들판에서 함께 논다.
+firstIdea: 강세 표시(tilde)가 붙은 낱말이 없으므로 기본 규칙만으로 다섯 낱말의 강세 자리를 정한다.
+steps:
+- title: 기본 규칙
+  body: 모음이나 n, s로 끝나면 끝에서 두 번째 음절에, 그 밖의 자음으로 끝나면 마지막 음절에 강세가 온다.
+  why: 규칙에서 벗어나는 낱말에만 강세 표시를 붙인다.
+- title: 낱말마다 적용
+  body: viven(vi-ven), siempre(siem-pre), juntos(jun-tos), campo(cam-po)는 n, 모음, s, 모음으로 끝나 끝에서 두 번째 음절에 강세가 온다.
+  why: siempre의 ie는 이중 모음이라 한 음절이다.
+- title: 답 고르기
+  body: feliz는 z로 끝나므로 마지막 음절 liz에 강세가 온다. 나머지와 다른 것은 (a)이고 답은 ①이다.
+  why: felices처럼 복수가 되면 e로 끝나 강세 자리가 끝에서 두 번째 음절로 그대로 남는다.
+pitfalls:
+- z도 s처럼 소리 나서 feliz를 끝에서 두 번째 음절로 읽기 쉽다. 규칙의 예외 글자는 n과 s뿐이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 스페인어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

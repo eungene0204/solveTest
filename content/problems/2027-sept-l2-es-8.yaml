@@ -1,0 +1,72 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 8
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.5461, 0.908, 0.6904]
+problem:
+  body: 대화의 내용으로 보아 회의가 시작되는 시각은? [1점]
+  conditions:
+  - "A: Dentro de media hora empieza la reunión."
+  - "B: ¿En serio? ¿Qué hora es ahora?"
+  - "A: Son las tres y media."
+  - "B: Entonces, vamos ya."
+  - "선택지는 시계 그림이다: ① 15:30 ② 16:00 ③ 16:30 ④ 17:00 ⑤ 17:30"
+  passage: 2027-sept-l2-es-8
+  passageOnly: true
+  choices:
+  - 15:30
+  - 16:00
+  - 16:30
+  - 17:00
+  - 17:30
+format: choice
+answer:
+  choice: 2
+  value: 16:00
+status: published
+difficulty: basic
+concepts:
+- label: 시각 표현
+  course2015: 스페인어Ⅰ
+hint: 지금 시각과 회의까지 남은 시간이 대화에 모두 나온다. 두 정보를 더해 보자.
+translation: |-
+  A: 30분 뒤에 회의가 시작해.
+
+  B: 정말? 지금 몇 시야?
+
+  A: 3시 반이야.
+
+  B: 그럼 지금 가자.
+firstIdea: 회의 시각 = 지금 시각 + 남은 시간이다. 두 표현을 숫자로 바꾼다.
+steps:
+- title: 남은 시간
+  body: dentro de media hora는 ‘30분 뒤에’라는 뜻이다.
+  why: media hora는 30분, un cuarto de hora는 15분이다.
+- title: 지금 시각
+  body: Son las tres y media는 3시 30분이다. 오후 회의이므로 15:30이다.
+  why: y media는 ‘~시 반’이다.
+- title: 답 고르기
+  body: 15:30에서 30분 뒤는 16:00이다. 답은 ②이다.
+  why: 지금 시각 15:30을 회의 시각으로 착각하지 않는다.
+pitfalls:
+- tres y media만 듣고 15:30을 고르기 쉽다. 이는 지금 시각이고, 회의는 30분 뒤에 시작한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 스페인어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

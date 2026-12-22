@@ -1,0 +1,71 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 27
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1285, 0.908, 0.285]
+problem:
+  body: 빈칸 (a), (b)에 들어갈 말로 알맞은 것은? [1점]
+  conditions:
+  - "A: Mamá, ¿me traes una toalla, por favor?"
+  - "B: ¿Para qué?"
+  - "A: Para limpiar la mesa."
+  - "B: Un momento, ya (a) \\_\\_\\_\\_ (b) \\_\\_\\_\\_ traigo."
+  passage: 2027-sept-l2-es-27
+  passageOnly: true
+  choices:
+  - te – la
+  - te – lo
+  - le – la
+  - le – lo
+  - se – lo
+format: choice
+answer:
+  choice: 1
+  value: te – la
+status: published
+difficulty: basic
+concepts:
+- label: 목적격 대명사
+  course2015: 스페인어Ⅰ
+hint: (a)는 받는 사람, (b)는 가져오는 물건을 가리킨다. 누가 받고 무엇을 가져오는지 대화에서 찾아보자.
+translation: |-
+  A: 엄마, 수건 하나 가져다주실래요?
+
+  B: 뭐 하려고?
+
+  A: 식탁 닦으려고요.
+
+  B: 잠깐만, 금방 (a) (b) 가져다줄게.
+firstIdea: traer의 간접 목적어(받는 사람)와 직접 목적어(물건)를 정한 뒤 알맞은 대명사로 바꾼다.
+steps:
+- title: 받는 사람
+  body: 엄마가 아이에게 말하므로 받는 사람은 ‘너’이다. 간접 목적격 대명사는 te이다.
+  why: A가 ¿me traes?라고 한 me가 B의 말에서는 te가 된다.
+- title: 물건
+  body: 가져오는 것은 una toalla(여성 단수)이므로 직접 목적격 대명사는 la이다. 답은 ①이다.
+  why: 간접 목적어가 직접 목적어 앞에 온다.
+- title: se가 되는 경우
+  body: le, les가 lo, la 앞에 오면 se로 바뀐다. 여기서는 te이므로 바뀌지 않는다.
+  why: le lo, le la라는 순서는 쓰지 않는다.
+pitfalls:
+- toalla의 성을 확인하지 않고 lo를 넣기 쉽다. a로 끝나는 명사 toalla는 여성이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 스페인어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

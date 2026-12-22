@@ -1,0 +1,73 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 20
+paperType: shared
+paperPage: 3
+paperCrop: [0.092, 0.6544, 0.497, 0.9016]
+problem:
+  body: 대화와 지하철 노선도로 보아 빈칸에 들어갈 말로 알맞은 것은?
+  conditions:
+  - "A: Perdón, ¿cómo puedo llegar a la estación \\_\\_\\_\\_?"
+  - "B: A ver. Estamos aquí, en la estación El Carmen, línea 5. Tiene que ir hasta Pueblo Nuevo. Allí debe cambiar a la línea 7, dirección Pitis, y seguir tres estaciones más."
+  - "A: Muchas gracias."
+  - "노선도: 5호선은 Casa de Campo–El Carmen–Quintana–Pueblo Nuevo–Ciudad Lineal–Suanzes–Alameda de Osuna, 7호선은 Pitis–Cartagena–Parque de las Avenidas–Barrio de la Concepción–Pueblo Nuevo–Ascao–García Noblejas–Simancas–San Blas–Las Musas–Hospital del Henares 순이다."
+  passage: 2027-sept-l2-es-20
+  passageOnly: true
+  choices:
+  - Suanzes
+  - San Blas
+  - Simancas
+  - Las Musas
+  - Cartagena
+format: choice
+answer:
+  choice: 5
+  value: Cartagena
+status: published
+difficulty: hard
+concepts:
+- label: 지하철 노선도 읽기
+  course2015: 스페인어Ⅰ
+hint: B의 설명을 따라 노선도 위에서 직접 이동해 보자. 갈아타는 역과 방향, 정거장 수를 차례로 적용한다.
+translation: |-
+  A: 실례합니다, \_\_\_\_ 역에 어떻게 가나요?
+
+  B: 어디 보자. 우리는 여기 5호선 엘 카르멘 역에 있어요. 푸에블로 누에보까지 가야 해요. 거기서 7호선 피티스 방향으로 갈아타서 세 정거장을 더 가세요.
+
+  A: 정말 감사합니다.
+firstIdea: 출발역에서 갈아타는 역까지 간 뒤, 정해진 방향으로 세 정거장을 센다.
+steps:
+- title: 갈아타기
+  body: El Carmen에서 5호선으로 Pueblo Nuevo까지 간다. 거기서 7호선으로 갈아탄다.
+  why: cambiar a la línea 7은 ‘7호선으로 갈아타다’이다.
+- title: 방향 정하기
+  body: dirección Pitis는 7호선의 Pitis 쪽 끝을 향해 간다는 뜻이다. Pueblo Nuevo에서 Pitis 쪽으로 가는 역은 Barrio de la Concepción, Parque de las Avenidas, Cartagena 순이다.
+  why: 방향은 노선의 종착역 이름으로 말한다.
+- title: 세 정거장
+  body: Pueblo Nuevo에서 세 정거장째는 Cartagena이다. 답은 ⑤이다.
+  why: seguir tres estaciones más는 ‘세 정거장을 더 가다’이다.
+pitfalls:
+- 방향을 반대로 잡으면 Simancas에 닿는다. dirección 뒤의 역 이름 쪽으로 센다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 스페인어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: independent-resolve
+  by: Claude(해설을 보지 않은 새 맥락 에이전트)
+  date: 2026-12-22
+  note: 해설·정답표를 보지 않은 새 맥락 에이전트가 원문 크롭만 보고 다시 풀어 답 ⑤, 공식 정답과 일치.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.092, 0.3388, 0.497, 0.4348]
+problem:
+  body: 세 낱말의 겹쳐진 부분에 공통으로 들어갈 글자는?
+  conditions:
+  - "그림: 가로로 la□□, □□rra, estóma□□가 놓이고 회색 두 칸이 세 낱말에 겹쳐 있다."
+  passage: 2027-sept-l2-es-2
+  passageOnly: true
+  choices:
+  - bo
+  - ca
+  - co
+  - ga
+  - go
+format: choice
+answer:
+  choice: 5
+  value: go
+status: published
+difficulty: basic
+concepts:
+- label: 낱말의 철자
+  course2015: 스페인어Ⅰ
+hint: 세 낱말 모두 같은 두 글자로 끝나거나 시작한다. 선택지를 하나씩 넣어 실제 낱말이 되는지 보자.
+firstIdea: 겹친 칸은 첫째·셋째 낱말의 끝이자 둘째 낱말의 처음이다. 선택지를 세 자리에 모두 넣어 본다.
+steps:
+- title: 넣어 보기
+  body: go를 넣으면 lago(호수), gorra(야구 모자), estómago(위, 배)가 된다.
+  why: 세 낱말이 모두 뜻이 통해야 답이다.
+- title: 답 고르기
+  body: 다른 선택지를 넣으면 셋째 낱말이 estómabo, estómaca, estómaco, estómaga가 되어 낱말이 되지 않는다. 답은 ⑤이다.
+  why: estómago는 끝에서 세 번째 음절에 강세가 있어 ó에 표시를 한다.
+pitfalls:
+- 첫째 낱말만 맞춰 보고 ca를 고르기 쉽다. laca는 낱말이지만 carra, estómaca는 낱말이 되지 않으므로 세 자리를 모두 확인한다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 스페인어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 오답 선택지 설명과 실수 예시의 사실 오류(laca는 실제 낱말) 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

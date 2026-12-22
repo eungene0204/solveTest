@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 8
+paperType: shared
+paperPage: 1
+paperCrop: [0.503, 0.7354, 0.908, 0.9007]
+problem:
+  body: 빈칸에 들어갈 말에 해당하는 그림은? [1점]
+  conditions:
+  - "シン: ねえ、あの 家、窓の 外に 何か かかってるね。"
+  - "田中: ああ、あれは \\_\\_\\_\\_だよ。あした 花火大会だから いい 天気に なるように お願いしてるんじゃ ないかな。"
+  - "선택지는 그림이다: ① 줄에 묶인 쪽지들 ② 말 그림이 있는 나무판 ③ 하얀 천 인형 ④ 合格이라고 쓴 부적 ⑤ 잉어 모양 깃발"
+  passage: 2027-sept-l2-ja-8
+  passageOnly: true
+  choices:
+  - 운세 쪽지 그림
+  - 소원 나무판 그림
+  - 천 인형 그림
+  - 부적 그림
+  - 잉어 깃발 그림
+format: choice
+answer:
+  choice: 3
+  value: 천 인형 그림
+status: published
+difficulty: basic
+concepts:
+- label: 일본의 풍습
+  course2015: 일본어Ⅰ
+hint: 다나카의 말에서 그 물건을 거는 까닭을 찾자. 창문 밖에 걸어 두고 무엇을 비는지가 단서이다.
+translation: |-
+  신: 저기, 저 집 창문 밖에 뭔가 걸려 있네.
+
+  다나카: 아, 저건 \_\_\_\_야. 내일 불꽃 축제라서 날씨가 좋아지게 해 달라고 비는 거 아닐까.
+firstIdea: 창밖에 걸고 날씨가 좋기를 비는 물건을 다섯 그림에서 찾는다.
+steps:
+- title: 단서 찾기
+  body: 窓の 外に かかってる(창밖에 걸려 있다)와 いい 天気に なるように(날씨가 좋아지도록)가 단서이다.
+  why: ように는 ‘~하도록’이다.
+- title: 답 고르기
+  body: 맑은 날을 빌며 창가에 매다는 흰 천 인형은 てるてる坊主이다. 답은 ③이다.
+  why: 비가 그치기를 바랄 때도 건다.
+- title: 다른 선택지
+  body: ① おみくじ는 신사에서 뽑는 운세 쪽지, ② 絵馬는 소원을 적는 나무판, ④ お守り는 부적, ⑤ こいのぼり는 남자아이의 성장을 비는 깃발이다.
+  why: 모두 무엇을 비는 물건이지만 날씨와 관련된 것은 하나뿐이다.
+pitfalls:
+- お願い를 보고 소원을 적는 絵馬를 고르기 쉽다. 창밖에 걸어 날씨를 비는 것은 てるてる坊主이다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 일본어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

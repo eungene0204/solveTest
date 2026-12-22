@@ -1,0 +1,66 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 27
+paperType: shared
+paperPage: 4
+paperCrop: [0.503, 0.1285, 0.908, 0.323]
+problem:
+  body: 빈칸에 들어갈 말을 <보기>의 낱말 카드로 완성할 때 순서대로 바르게 배열한 것은? [1점]
+  conditions:
+  - "A: 外面太热了，中午我\\_\\_\\_\\_去。"
+  - "B: 那我们在网上点东西吃吧。"
+  - "<보기> 낱말 카드: a 不 b 哪儿 c 想 d 也"
+  passage: 2027-sept-l2-zh-27
+  passageOnly: true
+  choices:
+  - a-b-c-d
+  - a-c-b-d
+  - b-d-a-c
+  - c-b-d-a
+  - d-a-c-b
+format: choice
+answer:
+  choice: 3
+  value: b-d-a-c
+status: published
+difficulty: basic
+concepts:
+- label: 부정과 의문사의 어순
+  course2015: 중국어Ⅰ
+hint: B가 배달을 시키자고 한 것으로 보아 A가 밖에 나가고 싶은지 생각해 보자. 의문사가 也와 함께 쓰일 때의 어순을 떠올린다.
+translation: |-
+  A: 밖이 너무 더워서 점심때 나는 \_\_\_\_ 가.
+
+  B: 그럼 우리 인터넷으로 음식 시켜 먹자.
+firstIdea: 의문사 哪儿과 也, 不가 함께 쓰이면 ‘어디에도 ~하지 않다’라는 뜻이 된다. 이 틀에 想을 넣는다.
+steps:
+- title: 뜻 정하기
+  body: A는 더워서 나가기 싫고, B는 배달을 시키자고 한다. 빈칸은 ‘아무 데도 가고 싶지 않다’이다.
+  why: 点东西는 ‘음식을 주문하다’이다.
+- title: 어순
+  body: 의문사 + 也 + 부정은 ‘어디도 ~않다’이다. 哪儿也不想去는 哪儿 + 也 + 不 + 想 + 去 순이다.
+  why: 조동사 想 앞에 부정 不를 둔다.
+- title: 답 고르기
+  body: b-d-a-c이므로 답은 ③이다.
+  why: 谁也不知道(아무도 모른다)처럼 쓴다.
+pitfalls:
+- 우리말 순서대로 不哪儿想也처럼 놓기 쉽다. 의문사가 也 앞으로 나온다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 중국어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: "원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 반영: 힌트의 정답 노출 수정."
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개

@@ -1,0 +1,75 @@
+exam:
+  year: 2027
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 12
+paperType: shared
+paperPage: 2
+paperCrop: [0.092, 0.6741, 0.497, 0.9021]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?
+  conditions:
+  - "A: 昨天那个介绍△△餐厅的节目，你看了吗？"
+  - "B: 看了，(빈칸 1)，我去过一次。"
+  - "A: 我看节目中去吃饭的人很多，菜很好吃吧？"
+  - "B: 好吃是好吃，(빈칸 2)，点完菜会等很久。"
+  - "A: 如果菜好吃的话，(빈칸 3)。"
+  - <보기> a. 我等多久都行 b. 但是餐厅人太多了 c. 那家餐厅就在我家附近
+  passage: 2027-sept-l2-zh-12
+  passageOnly: true
+  choices:
+  - a-b-c
+  - a-c-b
+  - b-a-c
+  - c-a-b
+  - c-b-a
+format: choice
+answer:
+  choice: 5
+  value: c-b-a
+status: published
+difficulty: standard
+concepts:
+- label: 대화의 흐름 완성
+  course2015: 중국어Ⅰ
+hint: 빈칸마다 바로 앞뒤 말과 이어지는지 보자. 특히 앞말이나 뒷말에 이어 주는 말이 있는 빈칸부터 정하면 쉽다.
+translation: |-
+  A: 어제 △△식당을 소개한 그 프로그램 봤어?
+
+  B: 봤어, (빈칸 1), 한 번 가 봤어.
+
+  A: 프로그램에서 보니까 먹으러 간 사람이 많던데, 음식이 맛있지?
+
+  B: 맛있긴 맛있어, (빈칸 2), 주문하고 나서 한참 기다려야 해.
+
+  A: 음식이 맛있다면 (빈칸 3).
+firstIdea: 빈칸 2 앞의 好吃是好吃(맛있긴 맛있지만)는 뒤에 반대되는 말을 부른다. 여기부터 정한다.
+steps:
+- title: 빈칸 2
+  body: ‘맛있긴 맛있다’ 뒤에 ‘하지만 사람이 너무 많다’가 오고 ‘주문하고 한참 기다린다’로 이어진다. b가 들어간다.
+  why: A是A, 但是 ~는 ‘A이긴 하지만 ~’이다.
+- title: 빈칸 1과 3
+  body: 빈칸 1은 ‘한 번 가 봤다’ 앞이므로 식당이 집 근처에 있다는 c가 맞다. 빈칸 3은 ‘음식이 맛있다면’ 뒤이므로 ‘얼마나 기다려도 괜찮다’는 a이다.
+  why: 多久都行은 ‘얼마나 오래든 괜찮다’이다.
+- title: 답 고르기
+  body: 순서는 c-b-a이다. 답은 ⑤이다.
+  why: 如果 ~的话는 ‘만약 ~라면’이다.
+pitfalls:
+- 빈칸 1에 ‘사람이 많다’는 b를 먼저 넣기 쉽다. b는 好吃是好吃 뒤에서 但是로 이어져야 자연스럽다.
+reviews:
+- step: answer-check
+  by: Claude
+  date: 2026-12-22
+  note: 2027학년도 9월 모의평가 중국어Ⅰ 공식 정답표(EBSi 정답 이미지)를 눈으로, EBSi 해설지 PDF 텍스트의 정답표를 스크립트로 문항 데이터의 정답과 전 문항 번호별 대조해 일치 확인.
+- step: solution-review
+  by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+  date: 2026-12-22
+  note: 원문 크롭과 발문·배점·보기·선택지·자료 설명을 대조하고 정답을 다시 풀어 일치 확인. 풀이 단계와 오답 설명, 힌트의 정답 노출 여부, 실수 예시를 점검함. 지적 없음.
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-22
+  note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+- date: 2026-12-22
+  note: 최초 공개
