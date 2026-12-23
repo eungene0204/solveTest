@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth1, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.4469, 0.908, 0.7779]
+problem:
+  body: "이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "Ia형 초신성의 겉보기 밝기. A 최댓값 16F₀, B 최댓값 4F₀. A, B의 시선 방향은 60°. F₀은 100 Mpc에 있을 때의 최댓값. 빛의 속도 3×10⁵ km/s, 허블 상수 70 km/s/Mpc."
+  - "보기. ㄱ. 우리은하에서 관측한 A의 후퇴 속도는 1750 km/s이다. ㄴ. 우리은하에서 B를 관측하면, 기준 파장이 600 nm인 흡수선은 603.5 nm로 관측된다. ㄷ. A에서 B의 Ia형 초신성을 관측하면, 겉보기 밝기의 최댓값은 4F₀/√3이다."
+  passage: 2022-suneung-sci-earth1-20
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "허블 법칙"
+  course2015: "지구과학Ⅰ"
+hint: "Ia형 초신성은 최대 광도가 같아 밝기로 거리를 알 수 있습니다."
+firstIdea: "밝기가 거리의 제곱에 반비례함을 써 두 거리를 먼저 구한다."
+steps:
+- title: "거리"
+  body: "A는 25 Mpc, B는 50 Mpc이다. A의 후퇴 속도는 70×25=1750 km/s이다."
+  why: "밝기가 16배면 거리는 1/4이다."
+- title: "파장"
+  body: "B의 속도는 3500 km/s이므로 파장 변화는 600×3500/300000=7 nm, 관측 파장은 607 nm이다."
+  why: "후퇴 속도와 파장 변화율이 비례한다."
+- title: "A에서 본 B"
+  body: "두 은하 거리는 코사인 법칙으로 25√3 Mpc이다. 밝기는 (100/(25√3))²F₀=16F₀/3이다. 옳은 것은 ㄱ뿐이므로 정답은 ①."
+  why: "세 은하는 한 각이 60°인 삼각형을 이룬다."
+pitfalls:
+- "밝기 비를 거리 비로 그대로 옮기지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭 20개와 풀이를 대조함. 지적 3건(1번 황사 관측 시각, 17번 A 시기 이심률, 8번 곡선 판별 근거)을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

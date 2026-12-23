@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth1, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.612, 0.497, 0.899]
+problem:
+  body: "이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) 00~12시 관측. ㉠은 잔 변동이 큰 곡선으로 2~3시 무렵 최소였다가 급증, ㉡은 매끄러운 곡선으로 4시 무렵 최소. (나) 이동 경로는 관측소 P의 동쪽을 지나며 태풍의 눈은 P의 북동쪽에 있다."
+  - "보기. ㄱ. 기압은 ㉠이다. ㄴ. (가)의 기간 동안 P에서 풍향은 시계 반대 방향으로 변했다. ㄷ. (나)의 영상은 (가)에서 풍속이 최소일 때 촬영한 것이다."
+  passage: 2022-suneung-sci-earth1-8
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "태풍"
+  course2015: "지구과학Ⅰ"
+hint: "P가 이동 경로의 어느 쪽에 있는지 확인하세요."
+firstIdea: "변동이 큰 곡선이 풍속임을 정하고, 눈이 P에 가장 가까운 때를 기압에서 읽는다."
+steps:
+- title: "자료"
+  body: "잘게 요동치는 ㉠은 풍속, 매끄럽게 낮아졌다가 높아지는 ㉡은 기압이다. P는 진행 방향의 왼쪽(안전 반원)이라 풍향이 시계 반대 방향으로 변한다."
+  why: "진행 방향의 왼쪽에서는 풍향이 반시계 방향으로 돈다."
+- title: "촬영 시점"
+  body: "영상에서 눈은 P에 가장 가까운 지점을 이미 지났으므로 기압 최저 시각인 4시 무렵보다 뒤이다. 풍속 최소는 그보다 앞선다. 옳은 것은 ㄴ뿐이므로 정답은 ②."
+  why: "태풍 중심이 가장 가까울 때 기압이 가장 낮다."
+pitfalls:
+- "풍속이 잠시 약한 시각을 곧바로 눈이 영상의 위치에 있던 때로 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭 20개와 풀이를 대조함. 지적 3건(1번 황사 관측 시각, 17번 A 시기 이심률, 8번 곡선 판별 근거)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
