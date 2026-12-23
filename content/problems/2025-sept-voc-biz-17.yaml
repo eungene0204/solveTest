@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-biz
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.6072, 0.497, 0.8297 ]
+problem:
+  body: "위 수출입 계약 조건에 대한 설명으로 적절한 것만을 <보기>에서 고른 것은? (단, 가격 조건은 인코텀스 2010에 의한다.) 우리나라 ○○ (주)는 미국 △△ (주)와 사과를 수출하고 쌀을 수입하는 계약을 체결하였다. 수출: 사과 1,000box, 품질 FAQ, US 10,000달러 FOB BUSAN, D/P, ICC(A). 수입: 쌀 10ton, 품질 FAQ, US 6,000달러 CIF BUSAN, D/A, ICC(C). <보기> ㄱ. 수출 물품과 수입 물품의 위험 분기점은 부산항의 본선 상으로 동일하다. ㄴ. 수출 및 수입 거래 시 물품의 품질 결정 시기는 선적 시점으로 동일하다. ㄷ. ○○ (주)는 수출 시 △△ (주)가 보험 회사와 체결한 적하 보험의 피보험자가 된다. ㄹ. 대금 결제 과정에서 ○○ (주)는 수출 시 환어음의 발행인이 되고, 수입 시 환어음의 지급인이 된다."
+  passage: 2025-sept-voc-biz-17
+  questionImage: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 무역 계약 조건
+    course2015: 상업 경제
+hint: 두 계약서의 조건을 한 줄씩 나란히 놓고, 수출과 수입에서 ○○ (주)의 입장이 어떻게 바뀌는지 견주어 보자.
+firstIdea: 두 계약을 나란히 놓고 위험 이전, 품질, 보험, 결제를 한 줄씩 비교한다.
+steps:
+  - title: 위험 분기점
+    body: FOB BUSAN은 부산항 본선에 실을 때 위험이 넘어간다. CIF BUSAN의 부산은 도착항이며 위험은 선적항(미국) 본선에서 넘어간다. ㄱ은 틀리다.
+    why: CIF는 비용 부담 지점과 위험 이전 지점이 다르다.
+  - title: 품질과 보험
+    body: FAQ는 선적 시점의 품질을 기준으로 하므로 ㄴ은 옳다. FOB 수출에서 △△ (주)가 드는 보험은 매수인 자신을 위한 것이므로 ㄷ은 틀리다.
+    why: FOB에서는 위험을 지는 매수인이 필요에 따라 보험에 든다.
+  - title: 환어음
+    body: 수출할 때 ○○ (주)는 환어음을 발행하고, 수입할 때는 지급인이 되므로 ㄹ은 옳다. 답은 ④이다.
+    why: D/P, D/A 모두 수출상이 환어음을 발행한다.
+pitfalls:
+  - CIF BUSAN에 부산이 적혀 있어도 위험이 부산에서 넘어가는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭 포함)과 크롭 범위·발문·선택지·정답·사실과 계산·힌트 노출·함정 대조. 힌트의 선적항·도착항 단서(ㄱ 노출) 제거, 숨은 본문에 품명·수량 보충 후 반영
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·.src·정답을 보기 전에 public/passages 크롭 축소본만 보고 재풀이, ④로 정답 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
+passageCrops:
+  - [ 4, 0.092, 0.3798, 0.497, 0.6052 ]

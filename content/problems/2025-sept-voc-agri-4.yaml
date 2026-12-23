@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-agri
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.5117, 0.908, 0.905 ]
+problem:
+  body: 다음 학생 A가 작성한 식재 설계에 대한 해석으로 옳은 것만을 <보기>에서 고른 것은? [3점] <보기> ㄱ. 사철나무의 수고는 1.0 m이다. ㄴ. 관목의 식재 수량은 총 10주이다. ㄷ. 산철쭉의 식재 면적은 2.0 m²이다. ㄹ. 단풍나무의 흉고직경은 6 cm이다.
+  passage: 2025-sept-voc-agri-4
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 2
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 조경 식재 설계
+    course2015: 농업 기초 기술
+hint: 도면의 수목 표기에서 앞의 숫자와 H, W, R이 각각 무엇을 뜻하는지, 치수의 단위는 무엇인지 확인하자.
+firstIdea: 수목별로 수량·규격을 읽고, 식재 구역의 가로·세로 치수를 m로 바꾼 뒤 <보기>와 대조한다.
+steps:
+  - title: 표기 읽기
+    body: ‘32.사철나무 H1.0×W0.3’은 32주, 수고 1.0 m, 수관폭 0.3 m이다. ‘10.산철쭉’은 10주, ‘2.단풍나무 H1.5×R6’은 2주, 수고 1.5 m, 근원직경 6 cm이다.
+    why: R은 근원직경, B는 흉고직경을 뜻한다.
+  - title: 수량과 면적
+    body: 관목은 사철나무와 산철쭉이므로 모두 42주이다. 산철쭉 구역은 가로 2,000 mm, 세로 1,000 mm이므로 $2 \times 1 = 2.0$ m²이다.
+    why: 도면 치수의 단위는 mm이다.
+  - title: 보기 판정
+    body: ㄱ과 ㄷ은 옳고, ㄴ(관목 10주)과 ㄹ(흉고직경)은 틀리다. 답은 ②이다.
+    why: 수량과 규격 기호를 각각 확인해야 한다.
+pitfalls:
+  - R6을 흉고직경으로 읽지 않는다. 지면 가까이에서 재는 근원직경이다.
+  - 관목 수량을 셀 때 사철나무를 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 열지 않고 문항(공통 자료 포함) 축소 이미지만 보고 재풀이, ②(ㄱ, ㄷ) 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료 문항은 지문 크롭 축소본 포함)과 발문·선택지·정답·크롭 범위 대조, 해설·힌트·첫 발상·라벨·함정 점검. 숨은 본문 ‘학생 A’ 띄어쓰기 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

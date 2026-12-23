@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-ind
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3637 ]
+problem:
+  body: "다음 기업 채용 공고문을 통해 알 수 있는 내용으로 적절한 것만을 <보기>에서 있는 대로 고른 것은? [공고문] 업체명(업종): ○○ 기업(컴퓨터 제조업). 모집 직종: 전기·전자기기 설치 및 수리원. 우대 사항: 전자 기사 소지자. <보기> ㄱ. 모집 직종은 한국표준직업분류의 대분류 항목 중 ‘장치·기계 조작 및 조립 종사자’에 해당한다. ㄴ. 우대 사항의 국가기술자격은 관련 산업기사 자격 취득 후 해당 분야에서 실무 경력 1년이면 응시하여 자격을 취득할 수 있다. ㄷ. ○○ 기업의 업종은 한국표준산업분류의 대분류 코드 ‘C’에 해당한다."
+  passage: 2025-sept-voc-ind-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 기업 채용 공고문
+    course2015: 공업 일반
+hint: 직종의 업무 성격, 기사 응시 자격, 업종의 산업 분류를 각각 분류 기준에 맞춰 보자.
+firstIdea: 직업 분류(하는 일)와 산업 분류(사업 종류)를 구분해서 판정한다.
+steps:
+  - title: ㄱ 판정
+    body: 설치 및 수리원은 장치·기계를 조작·조립하는 사람이 아니라 ‘기능원 및 관련 기능 종사자’로 분류되므로 ㄱ은 옳지 않다.
+    why: 한국표준직업분류는 수행하는 직무로 나눈다.
+  - title: ㄴ·ㄷ 판정
+    body: 산업기사 취득 후 동일 분야 실무 경력 1년이면 기사에 응시할 수 있어 ㄴ은 옳다. 컴퓨터 제조업은 제조업(C)이므로 ㄷ도 옳다. 답은 ④이다.
+    why: 국가기술자격은 등급마다 응시에 필요한 경력이 다르다.
+pitfalls:
+  - 회사가 제조업이라고 해서 모집 직종까지 조립 종사자로 판단하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표를 보지 않고 public/passages 축소본만 보고 풀어 ④. 이후 대조에서 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 사실·계산, 힌트·첫 발상·개념 라벨, 함정 서술을 점검. 선택지는 PDF 줄 텍스트 또는 타일과 대조. 고친 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

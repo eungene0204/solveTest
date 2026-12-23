@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-ind
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.3647, 0.908, 0.6223 ]
+problem:
+  body: 다음은 A~C기업의 생산 정보 시스템 및 생산 시스템의 적용 사례에 대한 대화 장면이다. 이를 통해 알 수 있는 내용으로 적절한 것만을 <보기>에서 있는 대로 고른 것은? [대화] A기업은 최초 공급 업체부터 최종 고객까지 자재와 제품 생산 및 유통 과정을 통합·관리하는 시스템 적용. B기업은 컴퓨터를 사용해 설계, 구매, 주문 처리, 생산 계획 및 통제 등을 통합 관리. C기업은 제조 실행 시스템(MES) 실행. <보기> ㄱ. A기업이 적용한 시스템은 CRM이다. ㄴ. B기업이 구축한 시스템은 CIM이다. ㄷ. C기업은 제조 현장에서 발생하는 최신 정보를 실시간으로 모니터링하여 설비 관리와 작업 관리를 실행하고 있다.
+  passage: 2025-sept-voc-ind-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 생산 정보 시스템과 생산 시스템
+    course2015: 공업 일반
+hint: 각 기업의 시스템이 어디서부터 어디까지, 어떤 업무를 관리하는지 견주어 보자.
+firstIdea: 말풍선마다 관리 범위의 시작과 끝을 표시한다.
+steps:
+  - title: A·B 판정
+    body: 원자재 공급업체부터 고객까지 생산·유통 전 과정을 통합 관리하는 것은 SCM(공급망 관리)이므로 ㄱ은 옳지 않다. 컴퓨터로 설계·구매·주문·생산 계획 등을 통합 관리하는 것은 CIM이므로 ㄴ은 옳다.
+    why: CRM은 고객 관계 관리이다.
+  - title: C 판정
+    body: MES는 제조 현장의 정보를 실시간으로 수집·감시하여 설비와 작업을 관리하므로 ㄷ은 옳다. 답은 ④이다.
+    why: MES는 계획과 현장 작업을 연결하는 실행 단계의 시스템이다.
+pitfalls:
+  - ‘고객까지’라는 말만 보고 CRM으로 고르지 않는다. 공급업체부터의 흐름 전체를 관리한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 사실·계산, 힌트·첫 발상·개념 라벨, 함정 서술을 점검. 선택지는 PDF 줄 텍스트 또는 타일과 대조. 힌트의 “공급망” 표현이 A기업 시스템을 드러내 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

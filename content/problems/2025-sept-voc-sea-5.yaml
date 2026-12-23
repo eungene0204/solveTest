@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-sea
+  part: elective
+number: 5
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4008 ]
+problem:
+  body: 다음 기사에 나타난 A선사의 해상 여객 운송 사업의 종류로 옳은 것은?
+  passage: 2025-sept-voc-sea-5
+  passageOnly: true
+  choices:
+    - 순항 여객 운송 사업
+    - 내항 정기 여객 운송 사업
+    - 외항 정기 여객 운송 사업
+    - 내항 부정기 여객 운송 사업
+    - 외항 부정기 여객 운송 사업
+format: choice
+answer:
+  choice: 2
+  value: 내항 정기 여객 운송 사업
+status: published
+difficulty: standard
+concepts:
+  - label: 해상 여객 운송 사업의 종류
+    course2015: 수산·해운 산업 기초
+hint: 기사 속 항로의 양 끝이 어디인지, 운항 시각이 정해져 있는지를 사업 종류의 구분 기준과 견줘 보자.
+firstIdea: 국내 항구끼리인지 외국을 오가는지, 일정표가 있는지를 차례로 확인한다.
+steps:
+  - title: 운항 구간
+    body: 포항항과 울릉도 도동항은 모두 국내 항구이므로 내항이다.
+    why: 국내와 외국 사이를 오가면 외항이다.
+  - title: 운항 방식
+    body: 일정한 항로와 일정표에 따라 매일 정해진 시각에 운항하므로 정기이다. 따라서 내항 정기 여객 운송 사업이며 답은 ②이다.
+    why: 순항 여객 운송은 편의 시설을 갖춘 여객선이 관광을 목적으로 바다를 돌아다니는 사업이다.
+pitfalls:
+  - 관광 활성화라는 말만 보고 순항 사업으로 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(16·17번은 공통 지문 크롭 축소본 포함)과 발문·선택지·정답·크롭 범위 대조, 해설·힌트·첫 발상·라벨·함정 점검. 순항 여객 운송 사업 설명에 편의 시설·해상 순회 요건 보강.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

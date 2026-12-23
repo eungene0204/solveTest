@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-sea
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.5677, 0.908, 0.905 ]
+problem:
+  body: 다음 사례에서 알 수 있는 하역 작업 후 ○○호의 흘수와 트림에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 선수 흘수는 8m 10cm이다. ㄴ. 선박의 트림은 등흘수 상태이다. ㄷ. 하역 전보다 타효가 좋은 트림 상태이다.
+  passage: 2025-sept-voc-sea-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 선박의 흘수와 트림
+    course2015: 수산·해운 산업 기초
+hint: 그림의 흘수 눈금을 선수와 선미에서 각각 읽고, 하역 후의 증감을 적용해 앞뒤를 견줘 보자.
+firstIdea: 숫자의 아래 끝이 그 눈금의 값이고 숫자 높이는 10cm라는 규칙으로 수면 위치를 읽는다.
+steps:
+  - title: 하역 전 흘수
+    body: 선수는 수면이 8M 아래 ‘8’의 아래 끝에 있으므로 7m 80cm이다. 선미는 수면이 9M 아래 ‘6’의 위 끝에 있으므로 8m 70cm이다.
+    why: ‘6’의 아래 끝은 8m 60cm, 위 끝은 8m 70cm이다.
+  - title: 하역 후 계산
+    body: 선수는 7m 80cm + 30cm = 8m 10cm, 선미는 8m 70cm − 60cm = 8m 10cm이다. ㄱ은 옳고, 앞뒤 흘수가 같아 등흘수이므로 ㄴ도 옳다.
+    why: 트림은 선수 흘수와 선미 흘수의 차이이다.
+  - title: 타효 판정
+    body: 하역 전에는 선미가 더 잠긴 선미 트림이어서 프로펠러와 키가 잘 잠겨 타효가 좋았다. 등흘수가 된 뒤에 더 좋아졌다고 볼 수 없으므로 ㄷ은 틀렸고, 답은 ③이다.
+    why: 키는 깊이 잠길수록 효과를 내기 쉽다.
+pitfalls:
+  - 눈금 숫자의 가운데를 그 값으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(16·17번은 공통 지문 크롭 축소본 포함)과 발문·선택지·정답·크롭 범위 대조, 해설·힌트·첫 발상·라벨·함정 점검. 흘수 계산(7.80+0.30=8.70−0.60=8.10 m) 재확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성 파일을 보지 않고 지문 크롭 축소본만으로 재풀이, 답 ③(ㄱ, ㄴ). 이후 해설·정답과 일치 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

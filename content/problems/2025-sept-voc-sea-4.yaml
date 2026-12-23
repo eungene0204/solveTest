@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-sea
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.5136, 0.908, 0.905 ]
+problem:
+  body: 다음 수업 장면에서 알 수 있는 선박에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? [3점] <보기> ㄱ. 가연성 가스가 선창 내에 축적되지 않도록 통풍한다. ㄴ. 선박에 설치된 램프(ramp)를 이용하여 화물을 하역한다. ㄷ. 화물의 선적량은 화물 적재 전후의 배수량 차이로 산정할 수 있다. ㄹ. 화물의 비중이 커서 화물 선적 시 선박의 무게 중심이 낮아진다.
+  passage: 2025-sept-voc-sea-4
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 5
+  value: ㄷ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 화물선의 종류와 화물 운송
+    course2015: 수산·해운 산업 기초
+hint: 대화에서 말한 화물의 종류와 싣는 모습을 바탕으로, <보기>의 통풍·하역 장치·화물량 계산·무게 중심이 이 배에 맞는지 견줘 보자.
+firstIdea: 무엇을 어떤 상태로 싣는 배인지 정하고 화물의 성질을 떠올린다.
+steps:
+  - title: 선박 판별
+    body: 철광석을 포장하지 않고 대량으로 선창에 싣는 전용선, 곧 광석 전용선이다.
+    why: 산적 화물 전용선에 해당한다.
+  - title: 화물량과 무게 중심
+    body: 산적 화물은 적재 전후의 흘수를 읽어 배수량 차이로 선적량을 구한다. 철광석은 비중이 커서 선창 아래쪽에 쌓이므로 무게 중심이 낮아진다. ㄷ, ㄹ은 옳다.
+    why: 비중이 큰 화물은 적은 부피로도 무겁다.
+  - title: 나머지 판정
+    body: 가연성 가스를 내보내는 통풍은 석탄 운반 때 중요하다. 램프로 하역하는 배는 자동차 전용선 같은 로로선이다. ㄱ, ㄴ은 틀렸으므로 답은 ⑤이다.
+    why: 화물의 성질에 따라 선박 설비가 다르다.
+pitfalls:
+  - 석탄 전용선의 주의 사항을 철광석에 그대로 적용하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(16·17번은 공통 지문 크롭 축소본 포함)과 발문·선택지·정답·크롭 범위 대조, 해설·힌트·첫 발상·라벨·함정 점검.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성 파일을 보지 않고 지문 크롭 축소본만으로 재풀이, 답 ⑤(ㄷ, ㄹ). 이후 해설·정답과 일치 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

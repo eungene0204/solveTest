@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: voc-ind
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.636, 0.908, 0.842 ]
+problem:
+  body: "[제품 생산 계획] 전체 작업 시간 13:00~17:00(4시간). 작업 시간(분): A 4, B 6, C 20, D 14, E 4. 선행 관계: A→C, B→C, B→D, C→E, D→E. 공정 개선 후에는 작업 C에 1명을 추가해 C의 작업 시간이 절반이 됨. 완제품 1개 총시간은 (가)분 단축되고 개선 후 총생산량은 (나)개. 위 작업 절차를 다음 [작업 조건]에 따라 수행할 경우 (가), (나)의 값으로 옳은 것은? (단, 주어진 [작업 조건] 외의 것은 고려하지 않는다.) [작업 조건] 1) A, B는 13:00에 시작하고 완제품 생산 직후 시간 손실 없이 재개. 2) C, D, E는 선행 작업이 모두 끝나면 손실 없이 시작. 3) 작업 간 이동 시간은 고려하지 않음."
+  passage: 2025-sept-voc-ind-19
+  questionImage: true
+  choices:
+    - (가) 6, (나) 8
+    - (가) 6, (나) 10
+    - (가) 10, (나) 8
+    - (가) 10, (나) 10
+    - (가) 10, (나) 24
+format: choice
+answer:
+  choice: 2
+  value: (가) 6, (나) 10
+status: published
+difficulty: hard
+concepts:
+  - label: 작업 절차와 생산 시간
+    course2015: 공업 일반
+hint: 작업마다 시작 시각을 선행 작업 중 늦게 끝나는 쪽에 맞추고, 개선 전과 후를 따로 계산하자.
+firstIdea: 왼쪽 작업부터 종료 시각을 차례로 적어 완제품 1개의 소요 시간을 구한다.
+steps:
+  - title: 개선 전
+    body: A는 4분, B는 6분에 끝난다. C는 6분에 시작해 26분, D는 20분에 끝나고, E는 26분에 시작해 30분에 끝난다.
+    why: E는 C와 D가 모두 끝나야 시작한다.
+  - title: 개선 후
+    body: C가 10분이 되면 16분에 끝나고 D는 20분에 끝나므로 E는 24분에 끝난다. 단축 시간은 $30-24=6$분이다.
+    why: C를 줄이면 가장 늦게 끝나는 선행 작업이 D로 바뀐다.
+  - title: 생산량
+    body: 전체 240분 동안 $240 \div 24 = 10$개이므로 (가) 6, (나) 10이다. 답은 ②이다.
+    why: 완제품이 나온 직후 다음 작업이 시작되어 시간 손실이 없다.
+pitfalls:
+  - C가 10분 줄었다고 전체 시간도 10분 줄지는 않는다. D 쪽 경로가 새 병목이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표를 보지 않고 public/passages 축소본만 보고 풀어 ②. 이후 대조에서 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 숨은 본문·선택지·정답, 사실·계산, 힌트·첫 발상·개념 라벨, 함정 서술을 점검. 선택지는 PDF 줄 텍스트 또는 타일과 대조. 고친 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
