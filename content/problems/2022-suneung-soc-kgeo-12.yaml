@@ -1,0 +1,58 @@
+exam: { year: 2022, kind: suneung, subject: soc-kgeo, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.4865, 0.497, 0.899]
+problem:
+  body: "(가)～(라) 지역을 그래프의 A～D에서 고른 것은? (단, (가)～(라)와 A～D는 각각 지도에 표시된 네 지역 중 하나임.)"
+  conditions:
+  - "지도에는 경기 남서부(화성), 청주, 울산, 광양이 표시되어 있다. 제조업 종사자 수(2001년=100): (가)는 2001년 이후 320까지 급증, (나)는 약 178, (다)는 1981년 거의 0에 가깝다가 1991년에 크게 늘고 2019년 약 158, (라)는 약 125."
+  - "출하액 상위 업종: A 전자 부품·컴퓨터·영상·통신장비, 자동차, 기타 기계. B 코크스·연탄·석유정제품, 자동차, 화학. C 전자 부품·통신장비, 전기장비, 화학. D 1차 금속이 대부분."
+  passage: 2022-suneung-soc-kgeo-12
+  passageOnly: true
+  choices:
+  - "A, B, D, C"
+  - "A, C, D, B"
+  - "A, D, C, B"
+  - "D, B, A, C"
+  - "D, C, A, B"
+format: choice
+answer:
+  value: "A, C, D, B"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "공업 지역의 특색"
+  course2015: "한국지리"
+hint: "업종 구성으로 A~D의 도시를 정한 뒤, 종사자 수 증가 시점과 맞춰 보세요."
+firstIdea: "1차 금속 위주인 D는 광양, 석유 정제·자동차·화학의 B는 울산이다."
+steps:
+- title: "업종"
+  body: "A는 화성, B는 울산, C는 청주, D는 광양이다."
+  why: "지도의 네 도시와 업종을 대응시킨다."
+- title: "변화"
+  body: "1981년 종사자가 거의 없던 (다)는 제철소가 새로 들어선 광양(D), 2001년 이후 급증한 (가)는 화성(A), 증가가 가장 완만한 (라)는 이미 공업이 성숙한 울산(B), 남은 (나)는 청주(C)이다. 따라서 A, C, D, B이다. 정답은 ②."
+  why: "그래프는 상댓값이라 기준 연도와 비교한 변화 폭을 본다."
+pitfalls:
+- "상댓값 그래프에서 (가)가 종사자 수 자체가 가장 많다는 뜻은 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 문항별로 대조(정답·지도·그래프 판독·선지 사실 관계). 지적한 3·5·7·17·19번 등의 지역 식별·수치·설명을 고친 뒤 반영."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
