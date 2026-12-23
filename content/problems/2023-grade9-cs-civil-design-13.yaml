@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.3265, 0.983, 0.5023 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-13
+  passageOnly: true
+  body: "보통중량콘크리트에 설치된 인장력을 받는 직경이 25 mm인 이형 철근의 기본정착길이[mm]는? (단, 콘크리트의 설계기준압축강도 $f_{ck}=36$ MPa, 철근의 설계기준항복강도 $f_y=400$ MPa, KDS 14 20 52 : 2021을 따른다)"
+  choices:
+    - 1,000
+    - 1,200
+    - 1,400
+    - 1,600
+format: choice
+answer:
+  value: 1,000
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "기본정착길이"
+    course2015: 토목설계
+  - label: "인장 이형철근"
+    course2015: 토목설계
+related: []
+hint: "인장 이형철근의 기본정착길이 식은 지름, 항복강도, 콘크리트 강도의 제곱근에 의존한다."
+firstIdea: "$l_{db}=\\dfrac{0.6d_bf_y}{\\lambda\\sqrt{f_{ck}}}$."
+steps:
+  - title: "대입"
+    body: "$l_{db}=\\dfrac{0.6\\times25\\times400}{1\\times\\sqrt{36}}=1000$ mm(①)이다."
+    why: "보통중량콘크리트는 $\\lambda=1$이다."
+  - title: "오답"
+    body: "②~④의 1,200~1,600은 0.6 대신 다른 계수를 쓰거나 보정계수를 중복 적용한 값이다."
+    why: "문제는 보정 전 기본정착길이를 묻는다."
+pitfalls:
+  - "압축철근식 $0.25$ 계수를 쓰는 실수"
+  - "배근 위치·에폭시 보정계수를 곱하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. KDS 14 20 52 식 (4.1-1) 원문(수식 이미지) 확인, ldb=1000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

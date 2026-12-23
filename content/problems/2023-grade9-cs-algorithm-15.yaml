@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.6984, 0.4962, 0.9221 ]
+problem:
+  passage: 2023-grade9-cs-algorithm-15
+  passageOnly: true
+  body: |-
+    (가)에 들어갈 내용은?
+
+    ○ (가) 는 사용되는 문자가 N개일 때, 문자열 검색을 빠르게 실행할 수 있도록 설계된 N진 트리이다.
+
+    ○ (가) 를 이용한 문자열 검색은 루트 노드에서 시작하여 탐색키의 첫 번째 문자에 연관된 링크를 따라 노드를 찾아가고 그 노드에서 다시 두 번째 문자에 연관된 링크를 따라 노드를 찾아가는 과정을 검색이 완료될 때까지 반복한다.
+  choices:
+    - AVL 트리(AVL tree)
+    - B＋ 트리(B＋ tree)
+    - 레드－블랙 트리(red-black tree)
+    - 트라이(trie)
+format: choice
+answer:
+  value: 트라이(trie)
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 트라이
+    course2015: 알고리즘
+related: []
+hint: 키를 통째로 비교하는 트리인지, 문자 하나씩 따라가는 트리인지 구분하자.
+firstIdea: '"문자마다 링크"라는 구조에 주목한다.'
+steps:
+  - title: 구조
+    body: 노드가 문자 종류 수만큼 링크를 가지고 문자 하나씩 따라 내려간다.
+    why: 탐색 비용이 키 길이에 비례한다.
+  - title: 판별
+    body: 트라이(trie)이며 답은 ④다. AVL·레드-블랙은 균형 이진 탐색 트리, B+ 트리는 디스크 색인용 다원 트리다.
+    why: 이들은 키 값 비교로 분기한다.
+pitfalls:
+  - B+ 트리도 다원 트리지만 문자 단위 분기가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

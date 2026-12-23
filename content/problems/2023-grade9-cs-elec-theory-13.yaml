@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0497, 0.9828, 0.2931 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-13
+  passageOnly: true
+  body: "선형 시불변 시스템의 입력이 $e^{-t}u(t)$일 때 출력은 $10e^{-t}\\cos(2t)u(t)$이다. 시스템의 전달함수는? (단, $u(t)$는 단위계단함수이고 시스템의 초기조건은 0이다)"
+  choices:
+    - "$\\dfrac{5(s+1)}{s^2+2s+5}$"
+    - "$\\dfrac{5(s+1)^2}{s^2+2s+5}$"
+    - "$\\dfrac{10(s+1)}{s^2+2s+5}$"
+    - "$\\dfrac{10(s+1)^2}{s^2+2s+5}$"
+format: choice
+answer:
+  value: "$\\dfrac{10(s+1)^2}{s^2+2s+5}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "전달함수"
+    course2015: 전기이론
+  - label: "라플라스 변환"
+    course2015: 전기이론
+related: []
+hint: "전달함수는 출력의 라플라스 변환을 입력의 라플라스 변환으로 나눈 것이다. 감쇠 항은 복소 이동 정리로 다루자."
+firstIdea: "$X(s)$와 $Y(s)$를 각각 구해 $H=Y/X$."
+steps:
+  - title: "입력과 출력 변환"
+    body: "$X(s)=\\dfrac{1}{s+1}$, $Y(s)=\\dfrac{10(s+1)}{(s+1)^2+4}$이다."
+    why: "$e^{-t}$가 곱해지면 $s$ 자리에 $s+1$이 들어간다."
+  - title: "나눗셈"
+    body: "$H(s)=\\dfrac{Y}{X}=\\dfrac{10(s+1)^2}{s^2+2s+5}$이다(④)."
+    why: "입력으로 나누면 분자에 $(s+1)$이 한 번 더 곱해진다."
+  - title: "오답"
+    body: "①·②는 계수 10을 5로 줄였고, ①·③은 분자의 $(s+1)$이 하나뿐이라 입력으로 나누는 과정이 빠졌다."
+    why: "$\\cos2t$ 변환의 분자는 $s$이지 2가 아니다."
+pitfalls:
+  - "$Y(s)$ 자체를 전달함수로 답하는 실수"
+  - "$\\cos$과 $\\sin$의 변환 분자를 바꾸는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 라플라스 전달함수 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

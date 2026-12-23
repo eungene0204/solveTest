@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.511, 0.3908, 0.9815, 0.6172 ]
+problem:
+  passage: 2023-grade9-cs-statistics-6
+  passageOnly: true
+  body: 정규분포를 따르는 두 모집단 $N(\mu_X,\sigma_X^2)$과 $N(\mu_Y,\sigma_Y^2)$에서 각각 독립표본 $X_1,\dots,X_5$와 $Y_1,\dots,Y_6$을 임의추출하여 구한 표본분산을 순서대로 24와 9라고 하자. 확률변수 $W$는 분자와 분모의 자유도가 각각 4와 5인 $F$분포를 따를 때, 가설 $H_0:\sigma_X^2/\sigma_Y^2=1$ 대 $H_1:\sigma_X^2/\sigma_Y^2>1$에 대한 검정에서 유의확률과 같은 것은?
+  choices:
+    - $P(W\ge \frac{3}{8})$
+    - $P(W\ge \frac{8}{3})$
+    - $P(W\ge \frac{15}{32})$
+    - $P(W\ge \frac{32}{15})$
+format: choice
+answer:
+  value: $P(W\ge \frac{8}{3})$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: F분포
+    course2015: 통계학개론
+  - label: 분산비 검정
+    course2015: 통계학개론
+  - label: 유의확률
+    course2015: 통계학개론
+related: []
+hint: 두 표본분산의 비가 귀무가설 아래에서 어떤 분포를 따르는지, 자유도 순서를 확인하자.
+firstIdea: 분자·분모 자유도가 (4, 5)가 되도록 검정통계량의 분자를 정한다.
+steps:
+  - title: 검정통계량
+    body: $H_0$에서 $F=S_X^2/S_Y^2$는 자유도 $(5-1, 6-1)=(4,5)$인 $F$분포를 따른다. 문제의 $W$와 같은 분포다.
+    why: 표본 크기 5가 분자, 6이 분모에 와야 자유도가 (4, 5)다.
+  - title: 유의확률
+    body: 관측값은 $24/9=8/3$이다. 대립가설이 $\sigma_X^2/\sigma_Y^2>1$인 오른쪽 검정이므로 유의확률은 $P(W\ge 8/3)$이다. 답은 ②이다.
+    why: 대립가설의 방향이 꼬리를 정한다.
+pitfalls:
+  - $9/24=3/8$로 뒤집거나, 자유도를 곱해 보정한 $32/15$ 같은 값을 만들 필요가 없다. 표본분산의 비를 그대로 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; F비 8/3·자유도 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

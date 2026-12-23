@@ -1,0 +1,65 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 1
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0249, 0.1005, 0.4954, 0.3247 ]
+problem:
+  passage: 2023-grade9-cs-statistics-1
+  passageOnly: true
+  body: |
+    두 자료 A, B의 줄기-잎 그림에 대한 설명으로 옳지 않은 것은?
+
+    [A] 줄기 | 잎: 0 | 9, 1 | 5 8, 2 | 4 4 4 8 8 8, 3 | 2 5, 4 | 1
+
+    [B] 줄기 | 잎: 5 | 9, 6 | 5 8, 7 | 4 4 4 8 8 8, 8 | 2 5, 9 | 1
+  choices:
+    - 변동계수는 서로 같다.
+    - 범위는 서로 같다.
+    - 사분위수범위는 서로 같다.
+    - 표준편차는 서로 같다.
+format: choice
+answer:
+  value: 변동계수는 서로 같다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 줄기-잎 그림
+    course2015: 통계학개론
+  - label: 산포의 측도
+    course2015: 통계학개론
+related: []
+hint: 두 자료의 값들을 같은 위치끼리 짝지어 보고, 어떤 관계가 있는지부터 확인해 보자.
+firstIdea: B의 각 관측값이 A의 대응값을 어떻게 바꾼 것인지 살핀다.
+steps:
+  - title: 두 자료의 관계 확인
+    body: '줄기와 잎의 배열이 똑같고 줄기만 5씩 크다. 즉 B의 각 값은 A의 대응값에 50을 더한 것이다: $B = A + 50$.'
+    why: 자료 사이의 변환 관계를 알면 통계량을 하나씩 계산하지 않아도 된다.
+  - title: 평행이동의 효과
+    body: 상수를 더하면 평균·중앙값·사분위수는 모두 50 커지지만, 값들 사이의 간격은 그대로다. 따라서 범위, 사분위수범위, 표준편차는 두 자료가 같다(②·③·④는 옳다).
+    why: 산포의 측도는 차이(간격)로 정의되기 때문이다.
+  - title: 변동계수
+    body: 변동계수는 $CV = s/\bar{x}$이다. $s$는 같고 평균은 B가 50 크므로 B의 변동계수가 더 작다. 따라서 옳지 않은 것은 ①이다.
+    why: 변동계수는 분모에 평균이 있어 위치 이동의 영향을 받는다.
+pitfalls:
+  - 표준편차가 같으니 변동계수도 같다고 넘기기 쉽다. 평균이 다르면 변동계수는 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; 산포 측도 관계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

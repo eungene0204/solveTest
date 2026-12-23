@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5039, 0.3028, 0.9815, 0.6277 ]
+problem:
+  passage: 2023-grade9-cs-statistics-13
+  passageOnly: true
+  body: |
+    다음 표는 단순선형회귀모형 $y_i=\beta_0+\beta_1x_i+\epsilon_i$ $(i=1,2,\dots,26)$에 대한 분산분석표의 일부이다. 이 모형의 결정계수의 값은? (단, $\epsilon_i$는 $N(0,\sigma^2)$을 따르고 서로 독립이다)
+
+    회귀: F-값 5 / 잔차: 제곱합 120 / 계: 자유도 25
+  choices:
+    - $\frac{4}{29}$
+    - $\frac{5}{29}$
+    - $\frac{6}{29}$
+    - $\frac{7}{29}$
+format: choice
+answer:
+  value: $\frac{5}{29}$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 회귀분석 분산분석표
+    course2015: 통계학개론
+  - label: 결정계수
+    course2015: 통계학개론
+related: []
+hint: 자유도를 먼저 모두 채우면 $F$값에서 나머지 칸이 풀린다.
+firstIdea: 잔차 평균제곱을 구해 $F$값으로 회귀제곱합을 역산한다.
+steps:
+  - title: 자유도
+    body: $n=26$이므로 총자유도 25, 회귀 1, 잔차 24이다.
+    why: 단순선형회귀의 회귀 자유도는 1이다.
+  - title: 제곱합
+    body: 잔차 평균제곱은 $120/24=5$이다. $F=5$이므로 회귀 평균제곱은 25이고, 자유도 1이라 회귀제곱합도 25이다.
+    why: $F$는 평균제곱의 비다.
+  - title: 결정계수
+    body: $R^2=25/(25+120)=5/29$이므로 ②이다.
+    why: 분모는 총제곱합이다.
+pitfalls:
+  - 회귀제곱합을 잔차제곱합으로 나눈 $25/120$은 결정계수가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; SSR 25·R² 5/29 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

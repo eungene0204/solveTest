@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.2842, 0.983, 0.5211 ]
+problem:
+  passage: 2023-grade9-cs-infosec-7
+  passageOnly: true
+  body: 블록체인 기술의 하나인 하이퍼레저 패브릭에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 허가형 프라이빗 블록체인의 형태로 MSP(Membership Service Provider)라는 인증 관리 시스템에 등록된 사용자만 참여할 수 있다.
+    - 체인코드라는 스마트 컨트랙트를 통해서 분산 원장의 데이터를 읽고 쓸 수 있다.
+    - 분산 원장은 원장의 현재 상태를 나타내는 월드 스테이트와 원장의 생성 시점부터 현재까지의 사용 기록을 저장하는 블록체인 두 가지로 구성된다.
+    - 트랜잭션을 정해진 순서로 정렬하는 과정을 합의로 정의하고, 이를 위해 지분 증명 방식과 BFT(Byzantine Fault Tolerance) 알고리즘을 사용한다.
+format: choice
+answer:
+  value: 트랜잭션을 정해진 순서로 정렬하는 과정을 합의로 정의하고, 이를 위해 지분 증명 방식과 BFT(Byzantine Fault Tolerance) 알고리즘을 사용한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 하이퍼레저 패브릭
+    course2015: 정보보호론
+  - label: 합의
+    course2015: 정보보호론
+related: []
+hint: "패브릭의 참여 자격, 스마트 컨트랙트, 원장 구조, 합의 방식을 선택지별로 확인하자."
+firstIdea: 패브릭의 ordering 서비스가 무엇을 쓰는지 떠올린다.
+steps:
+  - title: 구조
+    body: MSP로 신원이 확인된 참여자만 있고, 체인코드가 원장을 읽고 쓰며, 원장은 월드 스테이트와 블록체인으로 구성된다.
+    why: ①②③은 옳다.
+  - title: 틀린 설명
+    body: 패브릭의 순서 정렬은 Raft(과거 Kafka·Solo) 같은 합의 방식을 쓰며 지분 증명(PoS)은 쓰지 않는다. 답은 ④다.
+    why: 지분 증명은 암호화폐 기반 공개형 체인의 방식이다.
+pitfalls:
+  - BFT라는 말이 맞아 보여도 "지분 증명"이 함께 있으면 틀렸다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5864, 0.4962, 0.7544 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-13
+  passageOnly: true
+  body: |-
+    2017년에 발표된 OWASP TOP 10의 항목 중 (가)에 해당되는 것은?
+
+    (가) 은(는) 신뢰할 수 없는 데이터가 명령어나 쿼리문의 일부분으로서, 인터프리터로 보내질 때 발생한다. 공격자의 악의적인 데이터는 예기치 않은 명령을 실행하거나 올바른 권한 없이 데이터에 접근하도록 인터프리터를 속일 수 있다.
+  choices:
+    - Broken Access Control
+    - Broken Authentication
+    - Sensitive Data Exposure
+    - Injection
+format: choice
+answer:
+  value: Injection
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: OWASP Top 10
+    course2015: 정보시스템 보안
+  - label: 인젝션
+    course2015: 정보시스템 보안
+related: []
+hint: 제시문의 발생 조건과 결과를 각 항목 이름의 뜻과 하나씩 비교해 보세요.
+firstIdea: 입력 데이터가 명령이나 쿼리의 일부로 해석되는 취약점이다.
+steps:
+  - title: 핵심 문장
+    body: 신뢰할 수 없는 데이터가 명령어·쿼리의 일부로 인터프리터에 전달된다.
+    why: SQL, OS 명령, LDAP 삽입이 대표 사례다.
+  - title: 항목 선택
+    body: Injection이므로 ④다. Broken Access Control은 권한 검사 결함, Broken Authentication은 인증·세션 관리 결함, Sensitive Data Exposure는 중요 정보 보호 미흡이다.
+    why: 나머지는 입력이 코드로 해석되는 현상을 말하지 않는다.
+pitfalls:
+  - 결과로 '권한 없는 데이터 접근'이 언급되어도 원인이 삽입이면 Injection이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 잘린 why 복원, 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

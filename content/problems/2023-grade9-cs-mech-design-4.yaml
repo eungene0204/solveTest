@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.4806, 0.4962, 0.8712 ]
+problem:
+  passage: 2023-grade9-cs-mech-design-4
+  passageOnly: true
+  body: "그림과 같은 단식 블록 브레이크에서 레버에 힘 $F=105$ N이 작용할 때, 제동토크[N·mm]는? (단, $D=200$ mm, $l_1=1{,}000$ mm, $l_2=200$ mm, $l_3=50$ mm, 마찰계수 $\\mu=0.2$이다. 그림: 드럼은 시계방향으로 회전하고 드럼 왼쪽에 수직 레버가 있다. 레버 아래 끝이 힌지이며 힘 $F$는 힌지에서 높이 $l_1$인 레버 윗끝에 드럼 쪽으로 작용한다. 블록은 높이 $l_2$에 있고, $l_3$는 힌지에서 블록 마찰면까지의 수평거리이다)"
+  choices:
+    - 1,000
+    - 2,000
+    - 10,000
+    - 20,000
+format: choice
+answer:
+  value: 10,000
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 단식 블록 브레이크
+    course2015: 기계설계
+  - label: 모멘트 평형
+    course2015: 기계설계
+related: []
+hint: 레버의 힌지에 대한 모멘트를 세울 때 마찰력의 방향을 드럼 회전 방향에서 먼저 정합니다.
+firstIdea: 레버를 자유물체로 떼어 $F$, 수직항력 $N$, 마찰력 $\mu N$을 표시합니다.
+steps:
+  - title: 마찰력 방향
+    body: 시계방향으로 도는 드럼의 왼쪽 표면은 위로 움직이므로 블록이 받는 마찰력은 위쪽입니다. 수직항력은 왼쪽입니다.
+    why: 마찰력은 접촉면의 상대운동 방향으로 끌립니다.
+  - title: 힌지 모멘트 평형
+    body: |-
+      $F$의 모멘트를 $N$과 $\mu N$이 함께 막습니다.
+
+      $Fl_1=N(l_2+\mu l_3)$
+
+      $105\times1000=N(200+0.2\times50)$에서 $N=500$ N입니다.
+    why: 위쪽 마찰력은 힌지 오른쪽 $l_3$에 작용해 수직항력과 같은 회전 방향의 모멘트를 냅니다.
+  - title: 제동토크
+    body: $T=\mu N\dfrac{D}{2}=0.2\times500\times100=10{,}000$ N·mm
+    why: 마찰력이 반지름 $D/2$에서 드럼에 작용합니다.
+pitfalls:
+  - 마찰 모멘트의 부호를 반대로 두면 $N$이 달라져 값이 어긋납니다.
+  - 지름 $D$를 반지름으로 쓰면 ④ 20,000이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

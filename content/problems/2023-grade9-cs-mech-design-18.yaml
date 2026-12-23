@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.2481, 0.983, 0.6506 ]
+problem:
+  passage: 2023-grade9-cs-mech-design-18
+  passageOnly: true
+  body: "그림과 같이 질량관성모멘트가 $J$[kg·m²]인 강체 원판이 설치된 축에 주기적인 토크 $T$[N·m]가 작용하여 비틀림 진동이 발생할 때, 위험속도[rpm]는? (단, 축의 길이는 $l$[m], 지름은 $d$[m], 전단탄성계수는 $G$[N/m²]이고, 축의 자중은 무시한다. 그림: 위 끝이 고정된 축의 아래 끝에 원판이 달려 있다)"
+  choices:
+    - $\dfrac{15d^2}{2\pi}\sqrt{\dfrac{\pi G}{2Jl}}$
+    - $\dfrac{15d^2}{2\pi}\sqrt{\dfrac{\pi Jl}{G}}$
+    - $\dfrac{30d^2}{\pi}\sqrt{\dfrac{G}{\pi Jl}}$
+    - $\dfrac{30d^2}{\pi}\sqrt{\dfrac{\pi Jl}{G}}$
+format: choice
+answer:
+  value: $\dfrac{15d^2}{2\pi}\sqrt{\dfrac{\pi G}{2Jl}}$
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: 비틀림 진동의 위험속도
+    course2015: 기계설계
+related: []
+hint: 위험속도는 비틀림 고유진동수와 같아지는 회전속도입니다.
+firstIdea: 축을 비틀림 스프링으로 보고 $\omega_n=\sqrt{k/J}$를 씁니다.
+steps:
+  - title: 비틀림 강성
+    body: $k=\dfrac{T}{\theta}=\dfrac{GI_p}{l}=\dfrac{\pi d^4G}{32l}$
+    why: 원형축의 비틀림각은 $\theta=Tl/(GI_p)$입니다.
+  - title: 고유 각진동수
+    body: $\omega_n=\sqrt{\dfrac{k}{J}}=d^2\sqrt{\dfrac{\pi G}{32Jl}}$
+    why: 원판 하나와 스프링 하나의 1자유도 진동계입니다.
+  - title: rpm 변환
+    body: $N=\dfrac{60}{2\pi}\omega_n=\dfrac{30d^2}{\pi}\sqrt{\dfrac{\pi G}{32Jl}}$에서 $\sqrt{32}=4\sqrt2$를 밖으로 빼면 $\dfrac{15d^2}{2\pi}\sqrt{\dfrac{\pi G}{2Jl}}$입니다.
+    why: 선택지 모양에 맞추려면 근호 안을 정리해야 합니다.
+pitfalls:
+  - 강성에 $G$가 분자, $J$가 분모에 와야 합니다. $\sqrt{Jl/G}$ 꼴은 진동수의 역수입니다.
+  - $I_p=\pi d^4/32$를 단면 2차 모멘트 $\pi d^4/64$와 혼동하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 1번 일치. N=(30/π)√(Gπd^4/32lJ)=(15d²/2π)√(πG/2Jl) (코드 검산)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.618, 0.4962, 0.7792 ]
+problem:
+  passage: 2023-grade9-cs-electronics-9
+  passageOnly: true
+  body: 반도체 소자에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - JFET에서는 자유전자와 정공이 함께 도전현상에 기여한다.
+    - 포토 다이오드를 이용하여 빛을 검출하려면 역방향 바이어스에서 동작시켜야 한다.
+    - JFET는 게이트와 소스 사이의 역방향 바이어스 전압의 크기에 의해 드레인 전류의 크기를 제어한다.
+    - BJT는 활성 모드 동작을 위해 이미터－베이스 접합은 순방향 바이어스되고, 컬렉터－베이스 접합은 역방향 바이어스가 된다.
+format: choice
+answer:
+  value: JFET에서는 자유전자와 정공이 함께 도전현상에 기여한다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: JFET
+    course2015: 전자공학개론
+  - label: BJT
+    course2015: 전자공학개론
+related: []
+hint: 각 소자의 구조를 떠올리며 전류가 흐르는 원리와 단자에 거는 바이어스를 하나씩 점검해 보세요.
+firstIdea: FET는 단극성 소자, BJT는 양극성 소자다.
+steps:
+  - title: 맞는 설명
+    body: 포토다이오드는 역바이어스에서 쓰고, JFET는 게이트-소스 역바이어스로 채널 전류를 제어하며, BJT 활성 모드는 E-B 순방향·C-B 역방향이다. ②③④는 맞다.
+    why: 역바이어스 상태에서 빛에 의한 전류 변화를 검출하기 쉽다.
+  - title: JFET의 캐리어
+    body: JFET는 채널의 다수 캐리어 한 종류(n채널은 전자, p채널은 정공)만 전도에 기여한다. ①이 옳지 않다.
+    why: 두 캐리어가 함께 쓰이는 것은 BJT다.
+pitfalls:
+  - BJT와 JFET의 캐리어 성격을 바꿔 외우지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

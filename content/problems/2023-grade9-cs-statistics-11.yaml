@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0178, 0.8002, 0.4954, 0.9794 ]
+problem:
+  passage: 2023-grade9-cs-statistics-11
+  passageOnly: true
+  body: |
+    자료의 퍼진 정도를 나타내는 측도 중에서 원자료와 같은 측정 단위를 갖는 것만을 모두 고르면?
+
+    ㄱ. 표준편차
+
+    ㄴ. 사분위수범위
+
+    ㄷ. 분산
+
+    ㄹ. 변동계수
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄱ, ㄴ
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 산포의 측도
+    course2015: 통계학개론
+  - label: 측정 단위
+    course2015: 통계학개론
+related: []
+hint: 각 측도를 계산하는 식에서 원자료의 단위가 어떻게 되는지 따져 보자.
+firstIdea: 단위를 제곱하거나 나누어 없애는 연산이 있는지 확인한다.
+steps:
+  - title: 단위가 그대로인 측도
+    body: ㄱ 표준편차는 분산의 제곱근이고, ㄴ 사분위수범위는 $Q_3-Q_1$이라 원자료와 단위가 같다.
+    why: 차이나 제곱근은 원래 단위로 돌아온다.
+  - title: 단위가 달라지는 측도
+    body: ㄷ 분산은 단위가 제곱이 되고, ㄹ 변동계수는 표준편차를 평균으로 나누어 단위가 없다. 따라서 답은 ① ㄱ, ㄴ이다.
+    why: 상대 비교용 측도는 무차원이다.
+pitfalls:
+  - 분산과 표준편차를 같은 단위로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; 측도 단위 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

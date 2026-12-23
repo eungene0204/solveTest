@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.2359, 0.983, 0.524 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-6
+  passageOnly: true
+  body: |-
+    동일한 네트워크에 있는 DHCP 서버와 클라이언트 간의 동작 과정을 순서대로 나열한 것은?
+
+    (가) 서버는 UDP 목적지 포트 번호 68, 발신지 포트 번호 67로 지정한 뒤, 유니캐스트 메시지나 브로드캐스트 메시지를 클라이언트에 전송
+
+    (나) UDP 사용자 데이터그램(user datagram)으로 캡슐화 이후, IP 데이터그램으로 캡슐화
+
+    (다) DHCP 서버는 UDP 포트 번호 67에 수동 개방(passive open) 명령을 수행
+
+    (라) 부팅된 클라이언트는 포트 번호 68에 능동 개방(active open) 명령을 수행
+  choices:
+    - (다) → (나) → (라) → (가)
+    - (다) → (라) → (나) → (가)
+    - (라) → (다) → (가) → (나)
+    - (라) → (다) → (나) → (가)
+format: choice
+answer:
+  value: (다) → (라) → (나) → (가)
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: DHCP 동작 과정
+    course2015: 정보시스템 보안
+  - label: UDP 포트
+    course2015: 정보시스템 보안
+related: []
+hint: 각 동작이 다른 어떤 동작을 전제로 하는지 화살표로 이어 보세요.
+firstIdea: 서버가 먼저 대기하고, 클라이언트가 열고, 메시지를 캡슐화해 보내면 서버가 응답한다.
+steps:
+  - title: 개방 순서
+    body: DHCP 서버는 언제 올지 모르는 요청을 받으려고 67번 포트를 수동 개방해 둔다(다). 그 뒤 부팅된 클라이언트가 68번 포트를 능동 개방한다(라).
+    why: 서버가 먼저 대기해야 요청을 받을 수 있다.
+  - title: 전송과 응답
+    body: 클라이언트 메시지는 UDP 데이터그램, IP 데이터그램 순으로 캡슐화되어 전송된다(나). 서버는 67에서 68로 응답한다(가). 순서는 (다)→(라)→(나)→(가), ②다.
+    why: 응답은 요청을 받은 뒤에만 가능하다.
+pitfalls:
+  - 클라이언트가 시작한다는 인상 때문에 (라)를 맨 앞에 두기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.3242, 0.9829, 0.5792 ]
+problem:
+  passage: 2023-grade9-cs-algorithm-17
+  passageOnly: true
+  body: "무방향 가중 그래프의 간선: (a,b)4, (a,f)9, (b,f)11, (b,c)8, (f,e)9, (e,c)2, (e,g)6, (f,g)3, (c,d)7, (c,h)4, (d,h)10, (g,h)2. Kruskal 알고리즘으로 찾은 최소 신장 트리의 간선을 나열한 것은?"
+  choices:
+    - (a,b) (a,f) (b,c) (c,d) (c,e) (f,g) (g,h)
+    - (a,b) (a,f) (b,c) (c,d) (e,g) (f,g) (g,h)
+    - (a,b) (b,c) (c,d) (c,e) (c,h) (f,g) (g,h)
+    - (a,b) (b,c) (c,d) (c,e) (e,g) (f,g) (g,h)
+format: choice
+answer:
+  value: (a,b) (b,c) (c,d) (c,e) (c,h) (f,g) (g,h)
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 크루스칼 알고리즘
+    course2015: 알고리즘
+  - label: 최소 신장 트리
+    course2015: 알고리즘
+related: []
+hint: 간선을 가중치 순서로 보며 사이클이 생기면 버린다. 정점이 8개이면 간선은 몇 개인지도 확인하자.
+firstIdea: 간선을 오름차순 정렬한다.
+steps:
+  - title: 정렬
+    body: ce 2, gh 2, fg 3, ab 4, ch 4, eg 6, cd 7, bc 8, af 9, ef 9, dh 10, bf 11.
+    why: 크루스칼은 가장 싼 간선부터 본다.
+  - title: 선택
+    body: ce, gh, fg, ab, ch를 택한다. eg는 e-c-h-g로 이미 연결되어 버린다. 이어 cd, bc를 택하면 7개가 되어 끝난다.
+    why: 8정점의 신장 트리는 7간선이다.
+  - title: 답
+    body: (a,b) (b,c) (c,d) (c,e) (c,h) (f,g) (g,h)로 ③이다.
+    why: ④는 사이클을 만드는 eg를 포함한다.
+pitfalls:
+  - eg(6)를 값이 작다고 넣으면 c-e-g-h 사이클이 생긴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

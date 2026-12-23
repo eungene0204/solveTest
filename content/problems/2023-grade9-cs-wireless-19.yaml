@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.559, 0.983, 0.6718 ]
+problem:
+  passage: 2023-grade9-cs-wireless-19
+  passageOnly: true
+  body: 등방성 방사기가 40 [W]의 송신전력으로 신호를 방사할 때, 1 [km] 떨어진 지점에서의 전력밀도[μW/m²]는?
+  choices:
+    - $\dfrac{2}{\pi}$
+    - $\dfrac{5}{\pi}$
+    - $\dfrac{10}{\pi}$
+    - $\dfrac{20}{\pi}$
+format: choice
+answer:
+  value: $\dfrac{10}{\pi}$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 등방성 안테나
+    course2015: 무선공학개론
+  - label: 전력밀도
+    course2015: 무선공학개론
+related: []
+hint: 모든 방향으로 고르게 퍼진 전력이 어떤 면적에 나뉘는지 생각하고 단위를 확인하세요.
+firstIdea: 전력밀도는 전력을 구의 겉넓이 $4\pi r^2$로 나눈 값이다.
+steps:
+  - title: 식
+    body: $S=\dfrac{P}{4\pi r^2}$.
+    why: 등방성은 모든 방향에 균일하게 방사한다.
+  - title: 대입과 단위
+    body: $S=\dfrac{40}{4\pi\times10^6}=\dfrac{10}{\pi}\times10^{-6}$ W/m², 즉 $\dfrac{10}{\pi}$ μW/m²로 ③이다.
+    why: 묻는 단위가 μW/m²이다.
+pitfalls:
+  - 원의 넓이 $\pi r^2$로 나누거나 km를 m로 바꾸지 않는 실수를 조심한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.1318 ]
+problem:
+  passage: 2023-grade9-cs-infosec-10
+  passageOnly: true
+  body: 프로그램 입력 값에 대한 검증 누락, 부적절한 검증 또는 데이터의 잘못된 형식 지정으로 인해 발생할 수 있는 보안 공격이 아닌 것은?
+  choices:
+    - HTTP GET 플러딩
+    - SQL 삽입
+    - 크로스사이트 스크립트
+    - 버퍼 오버플로우
+format: choice
+answer:
+  value: HTTP GET 플러딩
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 입력값 검증
+    course2015: 정보보호론
+  - label: DoS
+    course2015: 정보보호론
+  - label: 웹 공격
+    course2015: 정보보호론
+related: []
+hint: "네 공격이 각각 서버의 어떤 약점을 노리는지 원인을 한 줄씩 적어 보자."
+firstIdea: 검증 누락이 원인이 되는 공격을 골라낸다.
+steps:
+  - title: 원인 구분
+    body: SQL 삽입, XSS, 버퍼 오버플로우는 입력값의 내용·길이를 제대로 검사하지 않아 생긴다.
+    why: 조작된 입력이 코드·명령·메모리에 영향을 준다.
+  - title: 답
+    body: HTTP GET 플러딩은 정상 형식의 GET 요청을 대량으로 보내 자원을 소모시키는 서비스 거부 공격이므로 ①이다.
+    why: 입력 검증을 잘해도 요청량은 막을 수 없다.
+pitfalls:
+  - 웹 요청이라는 이유로 GET 플러딩을 입력 검증 문제로 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

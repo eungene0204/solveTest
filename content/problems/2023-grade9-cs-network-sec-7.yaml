@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.1914, 0.983, 0.307 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-7
+  passageOnly: true
+  body: POP3에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - POP3는 서버로부터 메일을 다운로드하는 기능을 제공한다.
+    - POP3 서버의 well-known 포트는 25번이다.
+    - ＋OK 응답은 요구한 명령을 성공적으로 처리했음을 의미한다.
+    - POP3 클라이언트와 서버는 명령과 응답으로 동작한다.
+format: choice
+answer:
+  value: POP3 서버의 well-known 포트는 25번이다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: POP3
+    course2015: 네트워크 보안
+  - label: well-known 포트
+    course2015: 네트워크 보안
+related: []
+hint: POP3가 메일 전달 과정의 어느 구간을 담당하는지 떠올리고, 동작 방식과 기본 설정을 하나씩 확인해 보세요.
+firstIdea: 메일 수신 프로토콜의 포트 번호가 송신 프로토콜의 번호와 섞여 있지 않은지 본다.
+steps:
+  - title: POP3의 동작
+    body: POP3는 메일 서버에서 메일을 내려받는 프로토콜이며, 클라이언트 명령에 서버가 +OK 또는 -ERR로 응답한다. ①③④는 맞다.
+    why: 텍스트 기반 명령·응답 구조다.
+  - title: 포트 확인
+    body: POP3는 TCP 110번을 쓰고 25번은 SMTP다. 따라서 ②가 옳지 않다.
+    why: 송신(SMTP 25)과 수신(POP3 110, IMAP 143)을 구분해야 한다.
+pitfalls:
+  - 암호화 포트까지 정리할 때 POP3S 995, IMAPS 993을 25번과 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 잘린 why 복원, 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

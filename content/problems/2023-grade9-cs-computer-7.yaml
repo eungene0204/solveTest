@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.174, 0.983, 0.3299 ]
+problem:
+  passage: 2023-grade9-cs-computer-7
+  passageOnly: true
+  body: 다음 설명에 해당하는 페이지 테이블 기술은? 물리 메모리의 프레임당 단 한 개의 페이지 테이블 항목을 할당함으로써 페이지 테이블이 차지하는 공간을 줄이는 기술
+  choices:
+    - 변환 참조 버퍼
+    - 계층적 페이지 테이블
+    - 역 페이지 테이블
+    - 해시 페이지 테이블
+format: choice
+answer:
+  value: 역 페이지 테이블
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 페이지 테이블
+    course2015: 컴퓨터일반
+  - label: 역 페이지 테이블
+    course2015: 컴퓨터일반
+related: []
+hint: 테이블의 항목 수가 "프로세스의 페이지 수"와 "물리 프레임 수" 중 어느 것에 비례하는지 보자.
+firstIdea: '"프레임당 항목 하나"라는 구절에 주목한다.'
+steps:
+  - title: 핵심 조건
+    body: 보통의 페이지 테이블은 프로세스마다 가상 페이지 수만큼 항목이 있다. 문제의 기술은 물리 프레임마다 항목 하나를 둔다.
+    why: 방향이 거꾸로(프레임 → 페이지)다.
+  - title: 기법 이름
+    body: 이를 역 페이지 테이블(inverted page table)이라 하며 답은 ③이다. TLB는 주소 변환 캐시, 계층적 페이지 테이블은 테이블을 여러 단계로 나눈 것, 해시 페이지 테이블은 가상 페이지 번호를 해시해 찾는 것이다.
+    why: 역 테이블도 검색에 해시를 쓰기도 하지만, 정의의 핵심은 프레임당 한 항목이다.
+pitfalls:
+  - 해시 페이지 테이블과 혼동하지 않는다. 해시는 탐색 방법이고 항목 수의 기준이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

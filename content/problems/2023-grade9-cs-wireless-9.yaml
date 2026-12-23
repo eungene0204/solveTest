@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.601, 0.983, 0.7451 ]
+problem:
+  passage: 2023-grade9-cs-wireless-9
+  passageOnly: true
+  body: 송신기의 출력단은 특성임피던스 50 [Ω]인 무손실 동축케이블과 완벽하게 정합되어 있고, 동축케이블은 입력임피던스가 30 [Ω]인 안테나와 연결되어 있다. 송신기에서 안테나로 64 [W]의 신호전력을 전송할 때, 송신기로 반사되는 신호전력[W]은?
+  choices:
+    - '2'
+    - '4'
+    - '8'
+    - '10'
+format: choice
+answer:
+  value: '4'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 전송선로
+    course2015: 무선공학개론
+  - label: 반사계수
+    course2015: 무선공학개론
+related: []
+hint: 선로와 부하의 임피던스 차이로 생기는 반사계수가 전압의 비라는 점에 주의하세요.
+firstIdea: 반사 전력의 비는 반사계수 크기의 제곱이다.
+steps:
+  - title: 반사계수
+    body: $\Gamma=\dfrac{Z_L-Z_0}{Z_L+Z_0}=\dfrac{30-50}{80}=-\dfrac14$.
+    why: 송신기 쪽은 정합되어 있으므로 반사는 안테나 접속점에서만 생긴다.
+  - title: 반사 전력
+    body: $|\Gamma|^2=1/16$이므로 $64\times\dfrac1{16}=4$ W, 답은 ②다.
+    why: 전력은 전압의 제곱에 비례한다.
+pitfalls:
+  - $64\times1/4=16$처럼 반사계수를 전력에 바로 곱하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

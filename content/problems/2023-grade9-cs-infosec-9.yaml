@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.7642, 0.983, 0.9821 ]
+problem:
+  passage: 2023-grade9-cs-infosec-9
+  passageOnly: true
+  body: (가)와 (나)에 들어갈 용어를 바르게 연결한 것은? 악성 코드의 정적 분석은 파일을 (가) 하여 상세한 동작을 분석하는 단계로 악성 코드 파일을 역공학 분석하여 그 구조, 핵심이 되는 명령 부분, 동작 방식 등을 알아내는 것을 목표로 한다. 이를 위하여 역공학 분석을 위한 (나) 와/과 같은 도구를 활용한다.
+  choices:
+    - (가) 패킹, (나) OllyDbg
+    - (가) 패킹, (나) Regshot
+    - (가) 디스어셈블링, (나) Regshot
+    - (가) 디스어셈블링, (나) OllyDbg
+format: choice
+answer:
+  value: (가) 디스어셈블링, (나) OllyDbg
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 악성코드 분석
+    course2015: 정보보호론
+  - label: 역공학
+    course2015: 정보보호론
+related: []
+hint: "정적 분석의 작업과 각 도구가 실제로 보여 주는 것이 무엇인지 따로 확인하자."
+firstIdea: 역공학의 대표 작업과 대표 도구를 떠올린다.
+steps:
+  - title: (가)
+    body: 상세 동작을 분석하려면 실행 파일의 기계어를 어셈블리로 바꾸는 디스어셈블링이 필요하다. 패킹은 반대로 코드를 압축·은닉하는 것이다.
+    why: 패킹은 분석을 방해한다.
+  - title: (나)
+    body: OllyDbg는 디버거/디스어셈블러다. Regshot은 실행 전후 레지스트리 변화를 비교하는 동적 분석 도구다. 답은 ④다.
+    why: 역공학에는 디버거를 쓴다.
+pitfalls:
+  - Regshot은 레지스트리 스냅숏 비교 도구이지 역공학 도구가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

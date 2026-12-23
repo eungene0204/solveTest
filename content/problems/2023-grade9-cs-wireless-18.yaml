@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.198, 0.983, 0.5391 ]
+problem:
+  passage: 2023-grade9-cs-wireless-18
+  passageOnly: true
+  body: |-
+    반송파 억압 양측파대(DSB-SC, double sideband-suppressed carrier) 방식으로 변조된 신호 $s_m(t)$에 대한 복조기 구조가 그림과 같을 때, 곱셈기 출력 신호 $y(t)$의 스펙트럼 $Y(f)$는? (단, $s_m(t)=m(t)\cos(2\pi f_ct)$이고, 정보신호 $m(t)$의 푸리에 변환은 $M(f)$이다)
+
+    (그림: $s_m(t)$에 $\cos(2\pi f_ct)$를 곱해 $y(t)$를 만든 뒤 저역통과필터를 통과)
+  choices:
+    - $M(f)+\frac12M(f-f_c)+\frac12M(f+f_c)$
+    - $M(f)+\frac12M(f-2f_c)+\frac12M(f+2f_c)$
+    - $\frac12M(f)+\frac14M(f-f_c)+\frac14M(f+f_c)$
+    - $\frac12M(f)+\frac14M(f-2f_c)+\frac14M(f+2f_c)$
+format: choice
+answer:
+  value: $\frac12M(f)+\frac14M(f-2f_c)+\frac14M(f+2f_c)$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: DSB-SC
+    course2015: 무선공학개론
+  - label: 동기 복조
+    course2015: 무선공학개론
+related: []
+hint: 곱셈기 출력은 필터를 거치기 전의 신호입니다. 삼각함수 곱을 합으로 바꿔 보세요.
+firstIdea: $\cos^2\theta=\frac12(1+\cos2\theta)$를 쓴다.
+steps:
+  - title: 시간 영역
+    body: $y=m(t)\cos^2(2\pi f_ct)=\frac12m(t)+\frac12m(t)\cos(4\pi f_ct)$.
+    why: 반송파를 다시 곱하면 기저대역 성분과 2배 주파수 성분이 생긴다.
+  - title: 주파수 영역
+    body: $\cos$를 곱하면 스펙트럼이 좌우로 옮겨지며 절반씩 되므로 $Y(f)=\frac12M(f)+\frac14M(f-2f_c)+\frac14M(f+2f_c)$, 즉 ④다.
+    why: 변조 정리에 따른다.
+pitfalls:
+  - 이동량을 $f_c$로 두거나 계수 $\frac12$을 빠뜨리는 선택지에 주의한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 복조기 그림 대조, 결과 식 표기 명확화
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

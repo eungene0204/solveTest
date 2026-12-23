@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 7
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.4134 ]
+problem:
+  passage: 2023-grade9-cs-electronics-7
+  passageOnly: true
+  body: |-
+    상보형 CMOS 인버터의 직류 전달 특성 곡선이 다음과 같을 때, c점에서 PMOS 트랜지스터와 NMOS 트랜지스터의 동작 모드를 바르게 연결한 것은? (단, $V_{Tn}$과 $V_{Tp}$는 각각 NMOS 트랜지스터와 PMOS 트랜지스터의 문턱전압이다)
+
+    (그림: $V_i$-$V_o$ 전달특성. c점은 $V_i=0.5V_{DD}$, $V_o=0.5V_{DD}$이며 곡선이 가파르게 떨어지는 구간)
+  choices:
+    - PMOS 선형영역, NMOS 선형영역
+    - PMOS 포화영역, NMOS 포화영역
+    - PMOS 포화영역, NMOS 선형영역
+    - PMOS 선형영역, NMOS 포화영역
+format: choice
+answer:
+  value: PMOS 포화영역, NMOS 포화영역
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: CMOS 인버터
+    course2015: 전자공학개론
+  - label: 동작 영역
+    course2015: 전자공학개론
+related: []
+hint: c점처럼 출력이 급격히 변하는 구간에서 두 트랜지스터의 드레인-소스 전압 크기를 비교해 보세요.
+firstIdea: 전환점에서는 두 소자의 $|V_{DS}|$가 모두 충분히 크다.
+steps:
+  - title: 조건
+    body: c점은 $V_i=V_o=V_{DD}/2$다. NMOS는 $V_{DS}=V_{DD}/2\ge V_{GS}-V_{Tn}$, PMOS도 같은 꼴의 조건을 만족한다.
+    why: 포화 조건은 $|V_{DS}|\ge|V_{GS}|-|V_T|$다.
+  - title: 판정
+    body: 두 트랜지스터 모두 포화영역이므로 ②다.
+    why: 그래서 이 구간에서 이득이 가장 크고 전류도 최대다.
+pitfalls:
+  - b점이나 d점처럼 한쪽이 선형영역인 상태와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 전달특성 그림 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

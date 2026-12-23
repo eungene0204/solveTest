@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 13
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.346 ]
+problem:
+  passage: 2023-grade9-cs-algorithm-13
+  passageOnly: true
+  body: "이진 탐색 트리: 루트 55, 왼쪽 15, 오른쪽 60(오른쪽 자식 90). 15의 왼쪽 8(왼쪽 자식 3), 오른쪽 28. 28의 왼쪽 18(왼쪽 자식 16), 오른쪽 30(오른쪽 자식 48). 키 48을 검색할 때 방문하는 노드 순서는?"
+  choices:
+    - 55 － 15 － 28 － 30 － 48
+    - 55 － 60 － 90 － 15 － 28 － 30 － 48
+    - 55 － 15 － 8 － 3 － 28 － 18 － 16 － 30 － 48
+    - 55 － 15 － 60 － 8 － 28 － 90 － 3 － 18 － 30 － 16 － 48
+format: choice
+answer:
+  value: 55 － 15 － 28 － 30 － 48
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 이진 탐색 트리
+    course2015: 알고리즘
+  - label: 탐색
+    course2015: 알고리즘
+related: []
+hint: 각 노드에서 48과 비교해 왼쪽과 오른쪽 중 하나만 내려간다.
+firstIdea: 루트 55부터 크기 비교를 따라간다.
+steps:
+  - title: 비교
+    body: 48<55이므로 왼쪽 15, 48>15이므로 오른쪽 28, 48>28이므로 30, 48>30이므로 48을 만난다.
+    why: BST는 한 갈래만 따라간다.
+  - title: 답
+    body: 방문 순서는 55－15－28－30－48로 ①이다. ②~④는 다른 순회(전체 탐색) 순서다.
+    why: 탐색은 경로 하나만 방문한다.
+pitfalls:
+  - 전위 순회나 레벨 순회 순서와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

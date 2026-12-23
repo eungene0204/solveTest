@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0497, 0.4963, 0.4123 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-16
+  passageOnly: true
+  body: "그림과 같이 콘크리트 직사각형 보 단면의 도심에 프리스트레스 강재를 배치하여 긴장력 750 kN을 도입하였다. 하향 수직하중에 의해 콘크리트 단면 하단에 인장응력이 발생하지 않는 최대휨모멘트 크기[kN·m]는? (단, 폭 300 mm, 높이 500 mm, 총 프리스트레스 손실은 20%이고, 자중은 무시한다)"
+  choices:
+    - '50'
+    - '60'
+    - '70'
+    - '80'
+format: choice
+answer:
+  value: '50'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "프리스트레스 유효응력"
+    course2015: 토목설계
+  - label: "비균열 조건"
+    course2015: 토목설계
+related: []
+hint: "손실 후 긴장력으로 하연의 압축응력을 구하고, 하중 모멘트의 인장응력이 그것을 넘지 않게 하자."
+firstIdea: "$\\dfrac{P_e}{A}=\\dfrac{M}{Z}$."
+steps:
+  - title: "유효 프리스트레스"
+    body: "$P_e=750\\times0.8=600$ kN, $A=150{,}000$ mm²이므로 $P_e/A=4$ MPa이다. 강재가 도심에 있어 편심 모멘트는 없다."
+    why: "도심 배치는 균일 압축을 만든다."
+  - title: "모멘트"
+    body: "$Z=300\\times500^2/6=12.5\\times10^6$ mm³, $M=4\\times12.5\\times10^6=50$ kN·m(①)이다. ②~④의 60~80은 손실을 빼지 않거나 $Z$를 잘못 쓴 값이다."
+    why: "하연 합응력이 0 이상이어야 한다."
+pitfalls:
+  - "손실 20%를 빠뜨려 62.5로 계산하는 실수"
+  - "단면계수에 $bh^2/12$를 쓰는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 50kN·m 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0249, 0.6818, 0.4954, 0.8185 ]
+problem:
+  passage: 2023-grade9-cs-statistics-3
+  passageOnly: true
+  body: 정규분포를 따르는 확률변수 $X$에 대하여 $P(X\le 2)=0.2$이고 $P(X\le 12)=0.8$일 때, $P(2\le X\le 7)$의 값은?
+  choices:
+    - '0.35'
+    - '0.3'
+    - '0.25'
+    - '0.2'
+format: choice
+answer:
+  value: '0.3'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 정규분포
+    course2015: 통계학개론
+  - label: 대칭성
+    course2015: 통계학개론
+related: []
+hint: 주어진 두 확률이 분포의 중심에 대해 어떤 관계인지 살펴보자.
+firstIdea: 대칭성으로 평균을 찾고, 구간을 중심 기준으로 나눈다.
+steps:
+  - title: 평균 찾기
+    body: $P(X\le 2)=0.2$이고 $P(X\ge 12)=1-0.8=0.2$이다. 양쪽 꼬리 확률이 같으므로 평균은 2와 12의 가운데인 $\mu=7$이다.
+    why: 정규분포는 평균에 대해 대칭이다.
+  - title: 구간 확률
+    body: $P(X\le 7)=0.5$이므로 $P(2\le X\le 7)=0.5-0.2=0.3$이다. 답은 ②이다.
+    why: 표준편차를 몰라도 대칭성만으로 구할 수 있다.
+pitfalls:
+  - 2부터 12까지의 확률 0.6을 구간 길이에 비례해 나누면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; 대칭성 계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

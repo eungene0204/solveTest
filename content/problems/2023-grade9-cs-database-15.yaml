@@ -1,0 +1,55 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.0497, 0.9828, 0.4788 ]
+problem:
+  passage: 2023-grade9-cs-database-15
+  passageOnly: true
+  body: "도서(도서번호, 도서명, 저자명, 출판사): (1, 국어 기초, Anderson, Blue), (2, 국어 심화, Bella, White), (3, 국어 심화, Anderson, White), (4, 영어 기초, Anderson, White), (5, 영어 심화, Cooper, Green), (6, 영어 심화, Cooper, Green), (7, 수학 기초, Anderson, Green), (8, 수학 기초, Frank, White), (9, 수학 심화, Davis, Blue), (10, 수학 심화, Frank, Red). SELECT DISTINCT 출판사 FROM 도서 WHERE 저자명 = ‘Anderson’; 의 결과 튜플 수는?"
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+format: choice
+answer:
+  value: "3"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: SELECT DISTINCT
+    course2015: 데이터베이스
+related: []
+hint: 조건에 맞는 행을 먼저 모은 뒤, DISTINCT가 무엇을 없애는지 적용하자.
+firstIdea: 저자명이 Anderson인 행의 출판사를 적는다.
+steps:
+  - title: 조건 적용
+    body: Anderson의 책은 1, 3, 4, 7번이고 출판사는 Blue, White, White, Green이다.
+    why: WHERE가 먼저 적용된다.
+  - title: 중복 제거
+    body: DISTINCT로 Blue, White, Green 3개가 남는다. 답은 ③이다.
+    why: 같은 출판사는 한 번만 출력된다.
+pitfalls:
+  - 중복을 남겨 4(④)를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

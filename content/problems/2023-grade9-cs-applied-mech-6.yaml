@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.5351, 0.983, 0.7352 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-6
+  passageOnly: true
+  body: "그림과 같은 축하중이 단면의 도심에 작용할 때, 부재의 최종 길이 변화량은? (단, 부재의 축방향 강성 EA는 일정하고, 구조물의 자중은 무시한다)
+
+
+    (그림: 왼쪽 A가 고정이고 길이 4L. A에서 L, 2L, 3L 위치에 3P, 2P, 2P, 오른쪽 끝 B에 P가 모두 오른쪽으로 작용한다.)"
+  choices:
+    - "$\\dfrac{13PL}{EA}$"
+    - "$\\dfrac{15PL}{EA}$"
+    - "$\\dfrac{17PL}{EA}$"
+    - "$\\dfrac{19PL}{EA}$"
+format: choice
+answer:
+  value: "$\\dfrac{17PL}{EA}$"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "축력과 변형량"
+    course2015: 응용역학개론
+  - label: "중첩"
+    course2015: 응용역학개론
+related: []
+hint: "각 구간을 잘라서 그 구간의 축력을 오른쪽 하중들의 합으로 구하자."
+firstIdea: "$\\delta=\\sum\\dfrac{N_iL}{EA}$."
+steps:
+  - title: "구간 축력"
+    body: "왼쪽부터 네 구간의 축력은 8P, 5P, 3P, P(모두 인장)이다."
+    why: "자른 면 오른쪽의 하중 합이 그 면의 축력이다."
+  - title: "합산"
+    body: "$\\delta=\\dfrac{(8+5+3+1)PL}{EA}=\\dfrac{17PL}{EA}$(③)이다. ①②④의 13, 15, 19는 구간 축력 하나를 잘못 잡은 값이다."
+    why: "구간 길이가 모두 L이다."
+pitfalls:
+  - "각 하중을 작용점 거리와 곱할 때 거리를 잘못 읽는 실수"
+  - "끝 하중 P를 빠뜨리는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 17PL/EA 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

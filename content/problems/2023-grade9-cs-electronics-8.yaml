@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.4324, 0.4962, 0.599 ]
+problem:
+  passage: 2023-grade9-cs-electronics-8
+  passageOnly: true
+  body: |-
+    다음 회로에서 독립 전류원 0.2 [A]에 의해 공급되는 전력[W]은?
+
+    (회로: 위 마디와 아래 마디 사이에 병렬로 ① 위 방향 0.2 A 독립 전류원 ② 2 Ω(위, 전압 $V_1$, 위가 +)과 2 Ω의 직렬 가지 ③ 위 방향 $V_1/4$ [A] 종속 전류원)
+  choices:
+    - "0.16"
+    - "0.32"
+    - "0.48"
+    - "0.52"
+format: choice
+answer:
+  value: "0.32"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 종속 전원
+    course2015: 전자공학개론
+  - label: KCL
+    course2015: 전자공학개론
+related: []
+hint: 저항 가지의 전류를 미지수로 두고 종속 전원을 그 전류로 나타내 보세요.
+firstIdea: 위 마디에 KCL을 적용하면 미지수가 하나다.
+steps:
+  - title: 마디 방정식
+    body: 저항 가지 전류를 $i$라 하면 $V_1=2i$이고 $i=0.2+V_1/4=0.2+0.5i$이므로 $i=0.4$ A.
+    why: 두 전류원이 같은 방향으로 위 마디에 전류를 넣는다.
+  - title: 전력
+    body: 마디 전압은 $4\times0.4=1.6$ V, 공급 전력은 $1.6\times0.2=0.32$ W로 ②다.
+    why: 독립 전류원 양단 전압은 저항 가지 전체 전압이다.
+pitfalls:
+  - $V_1$(0.8 V)을 전류원 양단 전압으로 쓰면 ①의 0.16 W가 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 회로 대조, 계산 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

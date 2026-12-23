@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.7112, 0.983, 0.9841 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-9
+  passageOnly: true
+  body: |-
+    그림은 3상 수전단의 전압과 전류 파형이다. 역률을 1로 개선하기 위해 동기조상기가 공급해야 하는 무효전력[kVAR]은?
+
+    (그림: 상전압 최댓값 $3000\sqrt{2}$ V, 상전류 최댓값 $200\sqrt{2}$ A이며 전류가 전압보다 $30^\circ$ 뒤진다.)
+  choices:
+    - "−900"
+    - "−300"
+    - "300"
+    - "900"
+format: choice
+answer:
+  value: "900"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "역률 개선"
+    course2015: 전기기기
+  - label: "동기조상기"
+    course2015: 전기기기
+  - label: "무효전력"
+    course2015: 전기기기
+related: []
+hint: "파형에서 전압과 전류 중 어느 쪽이 얼마나 앞서는지, 최댓값이 실효값의 몇 배인지 확인하자."
+firstIdea: "$Q=3V_pI_p\\sin\\theta$를 지상 무효전력으로 구한다."
+steps:
+  - title: "파형 읽기"
+    body: "전류가 전압보다 $30^\\circ$ 뒤지는 지상이고 $V_{rms}=3000$ V, $I_{rms}=200$ A이다."
+    why: "최댓값을 $\\sqrt2$로 나눈다."
+  - title: "무효전력"
+    body: "$Q=3\\times3000\\times200\\times\\sin30^\\circ=900$ kVAR이다. 조상기가 진상 무효전력 900 kVAR를 공급해야 역률이 1이 된다(④). ③ 300은 3배를 빠뜨린 값, ①·②는 \"공급해야 하는 양\"을 음수로 보거나 부호를 반대로 둔 값이다."
+    why: "지상 부하의 무효전력을 그대로 상쇄해야 한다."
+pitfalls:
+  - "3상의 3배를 빠뜨리는 실수"
+  - "$\\cos30^\\circ$를 써 유효전력을 구하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 900 kVAR 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

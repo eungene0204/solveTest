@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 18
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.0496, 0.983, 0.3762 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-18
+  passageOnly: true
+  body: "그림과 같이 C점에 축력 F가 단면의 도심에 작용할 때, C점의 축방향 변위의 크기는? (단, 구조물의 축방향 강성은 EA이고, 구조물의 자중은 무시한다)
+
+
+    (그림: 양단 A, B 고정. A에서 L/4 떨어진 C에 오른쪽으로 F.)"
+  choices:
+    - "$\\dfrac{FL}{8EA}$"
+    - "$\\dfrac{3FL}{16EA}$"
+    - "$\\dfrac{FL}{4EA}$"
+    - "$\\dfrac{5FL}{16EA}$"
+format: choice
+answer:
+  value: "$\\dfrac{3FL}{16EA}$"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "부정정 축력부재"
+    course2015: 응용역학개론
+  - label: "적합조건"
+    course2015: 응용역학개론
+related: []
+hint: "양쪽이 고정이면 전체 길이 변화가 0이어야 한다. 두 구간의 강성을 비교해 보자."
+firstIdea: "두 구간은 C점에서 병렬 스프링처럼 작용한다."
+steps:
+  - title: "강성"
+    body: "$k_{AC}=4EA/L$, $k_{CB}=4EA/(3L)$이다."
+    why: "길이에 반비례한다."
+  - title: "변위"
+    body: "$\\delta=\\dfrac{F}{k_{AC}+k_{CB}}=\\dfrac{3FL}{16EA}$(②)이다. ① $FL/8EA$, ③ $FL/4EA$, ④ $5FL/16EA$는 구간 길이를 섞어 쓴 값이다."
+    why: "C의 변위는 두 구간에서 같고 반력 합이 F다."
+pitfalls:
+  - "짧은 구간 반력이 더 작다고 배분하는 실수"
+  - "한쪽이 자유라고 보고 $FL/4EA$로 답하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 3FL/16EA 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

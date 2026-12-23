@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.0498, 0.983, 0.371 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-19
+  passageOnly: true
+  body: |-
+    그림과 같은 권선수 $N$, 반지름 $r$ [cm], 길이 $l$ [cm]을 갖는 원통 모양의 솔레노이드가 있다. 인덕턴스가 가장 큰 것은? (단, 솔레노이드의 내부 자기장은 균일하고 외부 자기장은 무시할 만큼 작다)
+
+    (선택지는 $N$, $r$, $l$ 순이다.)
+  choices:
+    - "$N=500$, $r=0.5$, $l=25$"
+    - "$N=1{,}000$, $r=0.5$, $l=50$"
+    - "$N=2{,}000$, $r=1.0$, $l=100$"
+    - "$N=3{,}000$, $r=0.5$, $l=150$"
+format: choice
+answer:
+  value: "$N=2{,}000$, $r=1.0$, $l=100$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "솔레노이드 인덕턴스"
+    course2015: 전기이론
+related: []
+hint: "인덕턴스는 권선수·단면 반지름·길이에 각각 몇 제곱으로 의존하는지 정리한 뒤 비교하자."
+firstIdea: "$L=\\mu N^2\\pi r^2/l$이므로 $N^2r^2/l$만 비교하면 된다."
+steps:
+  - title: "비례식"
+    body: "공통 상수를 빼면 $N^2r^2/l$이 크기 순서를 정한다."
+    why: "μ와 π는 네 경우에 같다."
+  - title: "네 값 계산"
+    body: "① $500^2(0.5)^2/25=2500$, ② $1000^2(0.5)^2/50=5000$, ③ $2000^2(1.0)^2/100=40000$, ④ $3000^2(0.5)^2/150=15000$. 가장 큰 것은 ③이다."
+    why: "단위가 모두 cm로 같으므로 수치 비교만으로 충분하다."
+pitfalls:
+  - "권선수나 반지름을 제곱하지 않는 실수"
+  - "길이에 비례한다고 착각하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. N²r²/l 네 값 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

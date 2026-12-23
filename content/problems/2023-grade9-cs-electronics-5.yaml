@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.4619, 0.983, 0.6945 ]
+problem:
+  passage: 2023-grade9-cs-electronics-5
+  passageOnly: true
+  body: |-
+    다음 저주파 소신호 FET 증폭기의 전압이득에 가장 가까운 값은? (단, 순방향 전달 컨덕턴스 $g_m$은 1 [mA/V]이고, 드레인-소스 저항 $r_d$는 10 [kΩ]이다)
+
+    (회로: FET의 드레인에 20 kΩ(전원 $V_{DD}$ 쪽), 소스에 1 kΩ(접지 쪽), 게이트에 입력 $V_i$, 드레인에서 출력 $V_o$)
+  choices:
+    - －1
+    - －5
+    - －10
+    - －20
+format: choice
+answer:
+  value: －5
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: FET 소신호 증폭기
+    course2015: 전자공학개론
+  - label: 소스 저항
+    course2015: 전자공학개론
+related: []
+hint: 소스 저항이 만드는 되먹임과 $r_d$를 모두 넣은 소신호 등가회로를 그려 보세요.
+firstIdea: 소스 저항이 있는 공통소스 증폭기의 이득 식에 $r_d$까지 포함한다.
+steps:
+  - title: 식 세우기
+    body: 증폭률 $\mu=g_mr_d=10$이다. 이득은 $A_v=-\dfrac{\mu R_D}{R_D+r_d+(1+\mu)R_S}$.
+    why: $R_S$의 전압이 게이트-소스 전압을 줄여 분모에 $(1+\mu)R_S$가 붙는다.
+  - title: 대입
+    body: $A_v=-\dfrac{10\times20}{20+10+11}=-\dfrac{200}{41}\approx-4.9$이므로 ②다.
+    why: 가장 가까운 값이 $-5$다.
+pitfalls:
+  - $r_d$나 $R_S$를 무시하면 $-20$, $-10$ 같은 함정 값이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 회로 대조, 이득 -4.88 코드 검산
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 2번 일치. Av=-gm rd RD/(rd+RD+(1+gm rd)RS)=-200/41≈-4.88 (코드 검산)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

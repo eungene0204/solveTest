@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.7014, 0.983, 0.8095 ]
+problem:
+  passage: 2023-grade9-cs-mech-design-9
+  passageOnly: true
+  body: KS 재료 규격에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - "GC150: 회주철품으로 최저인장강도가 150 N/mm²이다."
+    - "SF340A: 탄소강 단강품으로 최저인장강도가 340 N/mm²이다."
+    - "SS400: 일반 구조용 압연 강재로 최저인장강도가 400 N/mm²이다."
+    - "SM20C: 기계구조용 탄소 강재로 최저인장강도가 20 N/mm²이다."
+format: choice
+answer:
+  value: "SS400: 일반 구조용 압연 강재로 최저인장강도가 400 N/mm²이다."
+  choice: 3
+  additionalChoices:
+    - 4
+status: published
+difficulty: standard
+concepts:
+  - label: KS 재료 기호
+    course2015: 기계설계
+related: []
+hint: 재료 기호의 문자와 숫자가 각각 무엇을 뜻하는지 종류별로 확인합니다.
+firstIdea: GC, SF, SS, SM 계열에서 숫자의 의미를 각각 확인합니다.
+steps:
+  - title: 탄소강 기호
+    body: SM20C의 20은 탄소 함유량 약 0.20 %를 뜻합니다. 인장강도 20 N/mm²가 아니므로 ④는 옳지 않습니다.
+    why: C가 붙은 기계구조용 탄소강은 숫자를 탄소량으로 읽습니다.
+  - title: SS400
+    body: KS D 3503(일반 구조용 압연 강재)은 개정으로 SS400 기호를 SS275로 바꿨으므로, 시험 당시 SS400은 옛 기호였습니다. 최종정답은 ③과 ④를 모두 인정했으며, 이 기호 변경이 ③이 인정된 배경으로 보입니다.
+    why: 옛 기호의 400은 최저인장강도(N/mm²)를 뜻하지만, 현행 기호 SS275의 275는 최저항복강도를 뜻합니다.
+  - title: 나머지
+    body: GC150은 최저인장강도 150 N/mm²의 회주철, SF340A는 340 N/mm²의 탄소강 단강품으로 옳습니다. 복수정답은 ③과 ④입니다.
+    why: 두 재료는 숫자가 인장강도를 뜻합니다.
+pitfalls:
+  - 모든 기호의 숫자를 인장강도로 읽지 않습니다.
+  - 개정 전후의 SS 기호가 다르다는 점에 주의합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 답이 드러나는 힌트/첫 발상 수정; KATS 예고고시 2018-0290(standard.go.kr)에서 KS D 3503 기호 SS400→SS275 변경 확인. 복수정답 인정 사유는 확인 못 해 "배경으로 보인다"로 낮춤, 항복강도 기준 의미는 2차 자료(업계 기사·블로그)만 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

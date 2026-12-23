@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.6088, 0.4962, 0.7113 ]
+problem:
+  passage: 2023-grade9-cs-infosec-14
+  passageOnly: true
+  body: RSA를 적용하여 7의 암호문 11과 35의 암호문 42가 주어져 있을 때, 알고리즘의 수학적 특성을 이용하여 계산한 245(＝7 \* 35)의 암호문은? (단, RSA 공개 모듈 n ＝ 247, 공개 지수 e ＝ 5)
+  choices:
+    - '2'
+    - '215'
+    - '239'
+    - '462'
+format: choice
+answer:
+  value: '215'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: RSA
+    course2015: 정보보호론
+  - label: 곱셈 준동형성
+    course2015: 정보보호론
+related: []
+hint: RSA 암호화는 거듭제곱이다. 두 평문의 곱을 암호화한 값이 두 암호문과 어떤 관계인지 식으로 써 보자.
+firstIdea: $(ab)^e = a^e b^e$.
+steps:
+  - title: 성질
+    body: $E(ab) = (ab)^e = E(a)\cdot E(b) \bmod n$ 이다.
+    why: 지수 법칙 때문에 곱이 보존된다.
+  - title: 계산
+    body: $11 \times 42 = 462$, $462 \bmod 247 = 215$. 답은 ②다.
+    why: 법 n으로 줄여야 한다.
+pitfalls:
+  - 462(④)는 mod n을 빼먹은 값이다. 245를 직접 5제곱할 필요도 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

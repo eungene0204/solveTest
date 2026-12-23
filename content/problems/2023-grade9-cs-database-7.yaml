@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 7
+paperType: na
+paperPage: 2
+paperCrop: [ 0.025, 0.0497, 0.4962, 0.219 ]
+problem:
+  passage: 2023-grade9-cs-database-7
+  passageOnly: true
+  body: 데이터베이스 회복(recovery) 기법에 대한 설명으로 옳은 것은?
+  choices:
+    - 트랜잭션이 갱신한 캐시 버퍼 페이지를 트랜잭션이 완료되기 전에 디스크에 기록할 수 있는 방식을 steal이라고 한다.
+    - 트랜잭션이 갱신한 모든 페이지가 트랜잭션이 완료되기 전에 즉시 디스크에 반영되는 것을 no-force 방식이라고 한다.
+    - 지연갱신을 기반으로 하는 회복 기법에서 로그 레코드는 \<트랜잭션 ID, 데이터 아이템, 변경 이전 값>의 형식을 갖는다.
+    - 즉시갱신에 기반을 둔 회복 기법은 NO-UNDO/REDO에 의해 수행된다.
+format: choice
+answer:
+  value: 트랜잭션이 갱신한 캐시 버퍼 페이지를 트랜잭션이 완료되기 전에 디스크에 기록할 수 있는 방식을 steal이라고 한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 회복 기법
+    course2015: 데이터베이스
+  - label: steal/force
+    course2015: 데이터베이스
+  - label: 지연갱신
+    course2015: 데이터베이스
+related: []
+hint: steal/no-steal은 "커밋 전에 디스크에 쓸 수 있는가", force/no-force는 "커밋 시 반드시 쓰는가"의 문제다. 각 로그 형식은 어떤 연산에 필요한지 따져 보자.
+firstIdea: 정책 용어의 정의를 먼저 정리한다.
+steps:
+  - title: 정책 정의
+    body: 커밋 전에도 갱신 페이지를 디스크에 쓸 수 있으면 steal, 커밋 시점에 반드시 디스크에 반영하면 force다. ①은 steal의 정의 그대로다.
+    why: UNDO 필요 여부는 steal, REDO 필요 여부는 force가 좌우한다.
+  - title: 오답 확인
+    body: ② 커밋 전 즉시 반영은 no-force의 정의가 아니다. ③ 지연갱신은 UNDO가 없으므로 로그에는 변경 이후 값이 필요하다. ④ 즉시갱신은 UNDO가 필요해 UNDO/REDO 또는 UNDO/NO-REDO다. 답은 ①이다.
+    why: 지연갱신은 NO-UNDO/REDO다.
+pitfalls:
+  - 지연갱신과 즉시갱신의 UNDO/REDO 조합을 바꾸어 외우지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

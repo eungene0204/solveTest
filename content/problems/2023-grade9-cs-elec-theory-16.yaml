@@ -1,0 +1,68 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0498, 0.4962, 0.3531 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-16
+  passageOnly: true
+  body: |-
+    그림의 회로에서 전류 $I_1$과 $I_2$에 대한 방정식이 다음과 같을 때, $a_1+a_2$의 값은?
+
+    $$
+    \begin{aligned}
+    a_1I_1-20I_2&=15\\
+    -20I_1+a_2I_2&=5
+    \end{aligned}
+    $$
+
+    (그림: 왼쪽 망로에 15 V 전원과 20 Ω, 가운데 공통 가지에 5 Ω과 15 Ω, 오른쪽 망로에 10 Ω과 5 V 전원(−가 위). 두 망로 전류는 모두 시계 방향이다.)
+  choices:
+    - "40"
+    - "50"
+    - "60"
+    - "70"
+format: choice
+answer:
+  value: "70"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "망로해석"
+    course2015: 전기이론
+  - label: "자기저항과 상호저항"
+    course2015: 전기이론
+related: []
+hint: "망로방정식에서 자기 망로 전류의 계수는 그 망로를 따라가며 만나는 저항의 합이다."
+firstIdea: "$a_1$, $a_2$는 각 망로의 자기저항이다."
+steps:
+  - title: "망로 저항 합"
+    body: "$I_1$ 망로는 $20+5+15=40$ Ω, $I_2$ 망로는 $10+5+15=30$ Ω이다. 공통 가지 20 Ω이 $-20$ 항이 된다."
+    why: "두 망로 전류 방향이 같은 시계 방향이라 공통 항이 음수다."
+  - title: "합"
+    body: "$a_1+a_2=40+30=70$(④)이다. ①은 $a_1$만, ②·③은 공통 가지나 10 Ω을 빠뜨린 합이다."
+    why: "방정식의 우변은 각 망로를 따라 전원이 올려 주는 전압이라 주어진 식과 맞는다."
+pitfalls:
+  - "공통 가지 저항을 자기저항에서 빼는 실수"
+  - "5 Ω과 15 Ω 중 하나를 빠뜨리는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. a1+a2=70
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

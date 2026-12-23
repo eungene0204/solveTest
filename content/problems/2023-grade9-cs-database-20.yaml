@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 20
+paperType: na
+paperPage: 4
+paperCrop: [ 0.5047, 0.5369, 0.983, 0.9275 ]
+problem:
+  passage: 2023-grade9-cs-database-20
+  passageOnly: true
+  body: 다음은 A고객의 포인트 1000점을 B고객에게 전송하는 SQL문이다. 이 SQL문을 하나의 트랜잭션으로 처리할 때 이에 대한 설명으로 옳지 않은 것은? (단, A고객과 B고객의 ‘ID’는 각각 123과 456이며, 트랜잭션 수행 전 ‘포인트’는 각각 5000과 200이다) UPDATE 고객 SET 포인트 = 포인트 - 1000 WHERE ID = 123; ················· (가) UPDATE 고객 SET 포인트 = 포인트 + 1000 WHERE ID = 456; ················· (나)
+  choices:
+    - 동시 공유라는 데이터베이스의 특성으로 인해 (가)까지 수행된 결과를 다른 트랜잭션에서 접근할 수 있도록 허용해야 한다.
+    - (가)까지 수행한 직후 시스템이 다운되었다면, 시스템이 재가동된 후에 고객 테이블에서 A고객의 포인트는 5000점으로 되돌려야 한다.
+    - 트랜잭션이 (나)까지 성공적으로 수행된 후에 고객 테이블에서 A고객과 B고객의 포인트 합은 5200점이다.
+    - 트랜잭션이 (나)까지 성공적으로 완료되면 A고객과 B고객의 포인트 변경 결과는 장애가 발생하더라도 손실되지 않도록 보장되어야 한다.
+format: choice
+answer:
+  value: 동시 공유라는 데이터베이스의 특성으로 인해 (가)까지 수행된 결과를 다른 트랜잭션에서 접근할 수 있도록 허용해야 한다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 트랜잭션
+    course2015: 데이터베이스
+  - label: ACID
+    course2015: 데이터베이스
+  - label: 격리성
+    course2015: 데이터베이스
+related: []
+hint: "선택지를 트랜잭션의 네 가지 성질(ACID)에 하나씩 대응시켜 보자."
+firstIdea: 선택지를 원자성·일관성·격리성·지속성에 하나씩 대응시킨다.
+steps:
+  - title: 대응
+    body: ② 원자성(전부 취소), ③ 일관성(합 5200 유지), ④ 지속성이다.
+    why: 4000 + 1200 = 5200이다.
+  - title: 틀린 설명
+    body: ①은 커밋 전 중간 결과를 다른 트랜잭션이 보게 하라는 것으로, 격리성에 어긋난다. 답은 ①이다.
+    why: 동시 공유는 일관성을 해치지 않는 범위에서 제어한다.
+pitfalls:
+  - '"동시 공유"라는 말에 끌려 격리성을 놓치지 않는다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

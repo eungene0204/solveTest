@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.3483, 0.983, 0.6079 ]
+problem:
+  passage: 2023-grade9-cs-electronics-13
+  passageOnly: true
+  body: |-
+    다음 회로에서 발진 주파수 $f$ [Hz]는? (단, 발진을 위한 이득조건을 만족하고, $L_1$과 $L_2$의 상호 인덕턴스는 무시한다)
+
+    (회로: FET 드레인과 접지 사이에 $R$, $L_1$, 그리고 $C$와 $L_2$의 직렬 가지가 병렬. $C$와 $L_2$ 사이 마디를 게이트에 되먹임)
+  choices:
+    - $\dfrac{1}{2\pi\sqrt{(L_1+L_2)C}}$
+    - $\dfrac{1}{2\pi\sqrt{L_1L_2C}}$
+    - $\dfrac{2\pi}{\sqrt{(L_1+L_2)C}}$
+    - $\dfrac{2\pi}{\sqrt{L_1L_2C}}$
+format: choice
+answer:
+  value: $\dfrac{1}{2\pi\sqrt{(L_1+L_2)C}}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 하틀리 발진기
+    course2015: 전자공학개론
+  - label: LC 공진
+    course2015: 전자공학개론
+related: []
+hint: 공진 루프를 따라가며 인덕터 두 개가 직렬인지 병렬인지 확인하세요.
+firstIdea: 코일 두 개와 커패시터 하나로 된 하틀리 발진기다.
+steps:
+  - title: 공진 루프
+    body: $L_1$ - $C$ - $L_2$가 하나의 닫힌 루프를 이루므로 두 인덕터는 직렬이다. 합성 값은 $L_1+L_2$다.
+    why: 상호 인덕턴스는 무시한다.
+  - title: 주파수
+    body: $f=\dfrac{1}{2\pi\sqrt{(L_1+L_2)C}}$로 ①이다.
+    why: LC 공진 주파수 공식에 합성 인덕턴스를 넣는다.
+pitfalls:
+  - 곱 $L_1L_2$는 차원이 맞지 않고, $2\pi$는 분모에 있어야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 발진 회로 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

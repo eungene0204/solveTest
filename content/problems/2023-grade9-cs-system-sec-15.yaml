@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.2073 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-15
+  passageOnly: true
+  body: CSRF에 대한 설명으로 옳은 것은?
+  choices:
+    - 취약한 컴포넌트를 악용하여 공격하면 데이터 손실이나 서버 장악 문제가 발생할 수 있는 취약점이다.
+    - 조작된 XPath(XML Path Language) 쿼리를 보냄으로써 비정상적인 데이터를 쿼리를 이용해 가져올 수 있는 취약점이다.
+    - 적절히 보호되지 않은 쿠키를 사용하여, 쿠키 값 변조를 통한 다른 사용자로의 위장 및 권한 상승 등이 가능한 취약점이다.
+    - 로그인한 사용자 브라우저로 하여금 사용자의 세션 쿠키와 기타 인증 정보를 포함하는 위조된 HTTP 요청을 전송할 수 있는 취약점이다.
+format: choice
+answer:
+  value: 로그인한 사용자 브라우저로 하여금 사용자의 세션 쿠키와 기타 인증 정보를 포함하는 위조된 HTTP 요청을 전송할 수 있는 취약점이다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: CSRF
+    course2015: 정보시스템 보안
+  - label: 웹 취약점
+    course2015: 정보시스템 보안
+related: []
+hint: CSRF를 풀어 쓴 뜻을 확인하고, 각 선택지가 어떤 취약점의 설명인지 이름을 붙여 보세요.
+firstIdea: CSRF는 로그인한 사용자의 브라우저가 공격자가 원하는 요청을 보내게 만든다.
+steps:
+  - title: 다른 선택지 분류
+    body: ①은 알려진 취약점이 있는 컴포넌트 사용, ②는 XPath 삽입, ③은 쿠키 변조(접근 통제·인증 취약)의 설명이다.
+    why: 각각 원인이 되는 대상이 다르다.
+  - title: CSRF의 정의
+    body: 로그인 상태의 브라우저는 요청에 세션 쿠키를 자동으로 붙인다. 이를 이용해 위조된 HTTP 요청을 보내게 하는 ④가 옳다.
+    why: 서버가 사용자의 의도인지 구분하지 못하면 성립한다. 방어에는 CSRF 토큰 등을 쓴다.
+pitfalls:
+  - 쿠키가 등장한다고 해서 ③의 쿠키 값 변조를 CSRF로 보지 않는다. CSRF는 쿠키를 읽거나 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

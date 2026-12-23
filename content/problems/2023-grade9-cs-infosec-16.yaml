@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.1489 ]
+problem:
+  passage: 2023-grade9-cs-infosec-16
+  passageOnly: true
+  body: 보안 서비스와 이를 제공하기 위한 보안 기술을 잘못 연결한 것은?
+  choices:
+    - 데이터 무결성 － 암호학적 해시
+    - 신원 인증 － 인증서
+    - 부인방지 － 메시지 인증 코드
+    - 메시지 인증 － 전자 서명
+format: choice
+answer:
+  value: 부인방지 － 메시지 인증 코드
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 부인방지
+    course2015: 정보보호론
+  - label: 메시지 인증 코드
+    course2015: 정보보호론
+  - label: 전자 서명
+    course2015: 정보보호론
+related: []
+hint: "각 보안 기술이 어떤 키를 쓰고 무엇을 보장할 수 있는지 정리한 뒤 짝을 확인하자."
+firstIdea: 대칭키 방식과 서명 방식의 차이를 본다.
+steps:
+  - title: MAC의 한계
+    body: MAC은 송수신자가 같은 비밀키를 가지므로 수신자도 같은 값을 만들 수 있어 송신 부인을 막지 못한다.
+    why: 증명력이 없다.
+  - title: 답
+    body: 부인방지에는 전자 서명이 필요하므로 ③이 잘못된 연결이다. ①②④는 적절하다.
+    why: 개인키는 서명자만 가진다.
+pitfalls:
+  - MAC이 메시지 인증을 한다고 부인방지까지 된다고 생각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

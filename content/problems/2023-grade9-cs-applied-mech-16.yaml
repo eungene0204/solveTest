@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.4027, 0.4962, 0.6984 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-16
+  passageOnly: true
+  body: |-
+    그림과 같이 도심이 C인 단면의 단면적($A$)이 100 mm²이고, $x_1$축에 대한 단면 2차 모멘트($I_{x_1}$)가 100,000 mm⁴일 때, $x_2$축에 대한 단면 2차 모멘트($I_{x_2}$)의 크기[mm⁴]는?
+
+    (그림: 도심축 $x_c$에서 $x_2$축까지 20 mm, $x_1$축까지 30 mm.)
+  choices:
+    - "50,000"
+    - "80,000"
+    - "100,000"
+    - "140,000"
+format: choice
+answer:
+  value: "50,000"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "평행축 정리"
+    course2015: 응용역학개론
+  - label: "단면 2차 모멘트"
+    course2015: 응용역학개론
+related: []
+hint: "평행축 정리는 도심축을 기준으로 한다. $x_1$에서 $x_2$로 바로 옮기지 말자."
+firstIdea: "$I_x=I_{xc}+Ad^2$."
+steps:
+  - title: "도심축 값"
+    body: "$I_{xc}=100{,}000-100\\times30^2=10{,}000$ mm⁴이다."
+    why: "$x_1$은 도심에서 30 mm 떨어져 있다."
+  - title: "x₂축 값"
+    body: "$I_{x_2}=10{,}000+100\\times20^2=50{,}000$ mm⁴(①)이다. ②~④의 80,000, 100,000, 140,000은 평행축 정리를 잘못 적용한 값이다."
+    why: "도심까지의 거리로 다시 옮긴다."
+pitfalls:
+  - "$x_1$에서 $x_2$까지의 거리 10 mm로 바로 평행이동하는 실수"
+  - "도심축 값을 빼지 않고 더하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 50,000 검산, 오답 설명의 맞지 않는 서술 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

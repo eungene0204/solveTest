@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.6517, 0.4962, 0.9209 ]
+problem:
+  passage: 2023-grade9-cs-algorithm-3
+  passageOnly: true
+  body: "너비 우선 탐색: [1] 시작 정점을 visited로 표시하고 (가)에 (나)한다. [2] (가)에서 정점을 (다)하고, 그 정점의 인접 정점 중 미방문 정점을 visited로 표시하고 (가)에 (나)한다. [3] (가)가 빌 때까지 [2]를 반복한다. (가)~(다)를 바르게 연결한 것은?"
+  choices:
+    - (가) Queue, (나) Dequeue, (다) Enqueue
+    - (가) Queue, (나) Enqueue, (다) Dequeue
+    - (가) Stack, (나) Pop, (다) Push
+    - (가) Stack, (나) Push, (다) Pop
+format: choice
+answer:
+  value: (가) Queue, (나) Enqueue, (다) Dequeue
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 너비 우선 탐색
+    course2015: 알고리즘
+  - label: 큐
+    course2015: 알고리즘
+related: []
+hint: 먼저 발견한 정점을 먼저 처리하는 자료구조와 그 연산 이름을 떠올리자.
+firstIdea: BFS의 방문 순서가 선입선출임을 이용한다.
+steps:
+  - title: 자료구조
+    body: BFS는 가까운 정점부터 방문하므로 선입선출의 Queue를 쓴다.
+    why: DFS는 Stack(또는 재귀)을 쓴다.
+  - title: 연산
+    body: 넣는 연산은 Enqueue, 꺼내 제거하는 연산은 Dequeue다. (가) Queue, (나) Enqueue, (다) Dequeue로 답은 ②다.
+    why: "[단계 2]는 먼저 꺼내고 이웃을 넣는다."
+pitfalls:
+  - (나)와 (다)의 순서를 뒤바꾼 ①을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

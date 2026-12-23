@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.6898, 0.983, 0.9267 ]
+problem:
+  passage: 2023-grade9-cs-database-6
+  passageOnly: true
+  body: |-
+    데이터베이스의 스키마와 인스턴스에 관한 설명을 바르게 연결한 것은?
+
+    ㄱ. 데이터베이스의 논리적, 물리적 구조 정의
+
+    ㄴ. 특정 시점에 데이터베이스에 저장되어 있는 실제 값
+
+    ㄷ. DML(Data Manipulation Language)을 활용하여 생성 및 변환
+
+    ㄹ. DDL(Data Definition Language)을 활용하여 생성 및 변환
+  choices:
+    - 스키마 ㄱ, ㄴ / 인스턴스 ㄷ, ㄹ
+    - 스키마 ㄱ, ㄹ / 인스턴스 ㄴ, ㄷ
+    - 스키마 ㄴ, ㄷ / 인스턴스 ㄱ, ㄹ
+    - 스키마 ㄴ, ㄹ / 인스턴스 ㄱ, ㄷ
+format: choice
+answer:
+  value: 스키마 ㄱ, ㄹ / 인스턴스 ㄴ, ㄷ
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 스키마
+    course2015: 데이터베이스
+  - label: 인스턴스
+    course2015: 데이터베이스
+related: []
+hint: '"구조"와 "특정 시점의 값" 중 어느 쪽을 가리키는지, 각각 어떤 언어로 다루는지 짝지어 보자.'
+firstIdea: 틀(스키마)과 내용(인스턴스)을 나눈다.
+steps:
+  - title: 의미 구분
+    body: 스키마는 데이터베이스의 구조 정의, 인스턴스는 어느 시점에 저장된 실제 값이다.
+    why: 스키마는 잘 안 바뀌고 인스턴스는 자주 바뀐다.
+  - title: 언어 대응
+    body: 구조는 DDL로 만들고 바꾸며, 값은 DML로 넣고 바꾼다. 스키마는 ㄱ, ㄹ이고 인스턴스는 ㄴ, ㄷ이므로 답은 ②다.
+    why: DDL은 정의, DML은 조작이다.
+pitfalls:
+  - ㄷ·ㄹ의 DML과 DDL을 뒤바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

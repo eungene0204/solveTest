@@ -1,0 +1,55 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.8259, 0.4962, 0.9804 ]
+problem:
+  passage: 2023-grade9-cs-mech-design-16
+  passageOnly: true
+  body: 질량관성모멘트가 4 kg·m²인 플라이휠이 부착된 전단기가 강판을 절단하여 회전속도가 $2{,}400/\pi$ rpm에서 $1{,}200/\pi$ rpm으로 감소하였을 경우 전단기가 한 일[kJ]은?
+  choices:
+    - "2.4"
+    - "4.8"
+    - "9.6"
+    - "19.2"
+format: choice
+answer:
+  value: "9.6"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 플라이휠의 에너지
+    course2015: 기계설계
+related: []
+hint: 전단기가 한 일은 플라이휠이 잃은 회전 운동에너지입니다.
+firstIdea: rpm을 rad/s로 바꿔 $\tfrac12J\omega^2$의 차를 구합니다.
+steps:
+  - title: 각속도
+    body: $\omega=\dfrac{2\pi N}{60}$이므로 $\omega_1=80$, $\omega_2=40$ rad/s입니다.
+    why: 분모의 $\pi$가 약분되도록 rpm이 주어졌습니다.
+  - title: 에너지 차
+    body: $W=\dfrac12J(\omega_1^2-\omega_2^2)=\dfrac12\times4\times(6400-1600)=9600$ J = 9.6 kJ
+    why: 손실을 무시하면 운동에너지 감소량이 곧 한 일입니다.
+pitfalls:
+  - $(\omega_1-\omega_2)^2$로 계산하면 3.2 kJ가 되어 틀립니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

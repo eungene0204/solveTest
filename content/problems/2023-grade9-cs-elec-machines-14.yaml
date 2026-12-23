@@ -1,0 +1,56 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.8351, 0.4962, 0.9836 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-14
+  passageOnly: true
+  body: 정격주파수 50 [Hz]의 변압기를 1차측 전압을 유지하며 60 [Hz]로 운전할 때 발생하는 현상이 아닌 것은? (단, 부하는 저항성이다)
+  choices:
+    - 무부하 2차측 전압은 동일하다.
+    - 자화전류가 감소한다.
+    - 철손이 감소한다.
+    - 전압변동률이 감소한다.
+format: choice
+answer:
+  value: 전압변동률이 감소한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "변압기 주파수 특성"
+    course2015: 전기기기
+related: []
+hint: "전압이 일정할 때 자속이 주파수에 따라 어떻게 변하는지부터 정하고, 주파수에 의존하는 양을 하나씩 따져 보자."
+firstIdea: "$V\\approx4.44fN\\Phi_m$이므로 주파수가 오르면 자속이 준다."
+steps:
+  - title: "자속 관련"
+    body: "자속이 줄어 자화전류와 철손(특히 히스테리시스손)이 감소하고, 권수비가 같으므로 무부하 2차 전압은 그대로다."
+    why: "1차 전압을 유지하면 유도기전력도 유지된다."
+  - title: "누설 리액턴스"
+    body: "$X=2\\pi fL$이 커지므로 부하 시 전압강하가 늘어 전압변동률은 커진다. 따라서 감소한다는 ④가 아닌 현상이다."
+    why: "자속이 줄어드는 효과와 누설 임피던스는 별개다."
+pitfalls:
+  - "철손 감소와 전압변동률 감소를 함께 묶는 실수"
+  - "주파수가 올라가면 2차 전압이 변한다고 보는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 힌트의 누설 리액턴스 지목 제거
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

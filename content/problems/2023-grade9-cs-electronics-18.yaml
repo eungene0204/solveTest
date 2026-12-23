@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 18
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.0562, 0.983, 0.33 ]
+problem:
+  passage: 2023-grade9-cs-electronics-18
+  passageOnly: true
+  body: |-
+    다음 연산 증폭기 회로의 전압 이득 $V_o/V_i$는? (단, 모든 회로 소자는 이상적이다)
+
+    (회로: 1단은 $V_i$를 비반전 입력에 받고 $R_2$ 되먹임, $R_1$ 접지. 2단은 1단 출력을 $R_3$을 거쳐 반전 입력에 받고 $R_4$ 되먹임, 비반전 입력 접지)
+  choices:
+    - $-\dfrac{R_2(R_3+R_4)}{R_1R_3}$
+    - $-\dfrac{R_1(R_3+R_4)}{R_2R_3}$
+    - $-\dfrac{(R_1+R_2)R_4}{R_2R_3}$
+    - $-\dfrac{(R_1+R_2)R_4}{R_1R_3}$
+format: choice
+answer:
+  value: $-\dfrac{(R_1+R_2)R_4}{R_1R_3}$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 비반전 증폭기
+    course2015: 전자공학개론
+  - label: 반전 증폭기
+    course2015: 전자공학개론
+related: []
+hint: 두 단을 따로 보고 각 단의 구성 형태를 판별하세요.
+firstIdea: 전체 이득은 단별 이득의 곱이다.
+steps:
+  - title: 단별 이득
+    body: 1단은 비반전 $1+R_2/R_1$, 2단은 반전 $-R_4/R_3$이다.
+    why: 이상적 연산증폭기의 출력 임피던스가 0이라 단 사이 부하 효과가 없다.
+  - title: 곱하기
+    body: $A_v=-\dfrac{(R_1+R_2)R_4}{R_1R_3}$로 ④다.
+    why: $1+R_2/R_1$을 통분한다.
+pitfalls:
+  - 비반전 증폭기의 1을 빠뜨리거나 분모를 $R_2$로 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 회로 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

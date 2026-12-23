@@ -1,0 +1,72 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0178, 0.0496, 0.4954, 0.3936 ]
+problem:
+  passage: 2023-grade9-cs-statistics-15
+  passageOnly: true
+  body: |
+    수준 수가 4인 인자 A와 수준 수가 3인 인자 B의 각 수준조합에서 3회씩 반복 실험을 하였다. 다음 표는 인자 A와 B의 교호작용(interaction)이 유의하지 않아서 교호작용을 오차항에 포함한 후 작성한 분산분석표의 일부이다.
+
+    제곱합: 인자 A 54, 인자 B 72, 계 396
+
+    유의수준 5%에서 검정할 때, 인자 A와 B의 유의성에 대한 설명으로 옳은 것은? (단, $F_{0.05}(2,30)=3.32$, $F_{0.05}(3,30)=2.92$이다)
+  choices:
+    - 인자 A, B는 모두 유의하다.
+    - 인자 A는 유의하고, 인자 B는 유의하지 않다.
+    - 인자 A는 유의하지 않고, 인자 B는 유의하다.
+    - 인자 A, B는 모두 유의하지 않다.
+format: choice
+answer:
+  value: 인자 A는 유의하지 않고, 인자 B는 유의하다.
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+  - label: 이원분산분석
+    course2015: 통계학개론
+  - label: 교호작용 풀링
+    course2015: 통계학개론
+  - label: F검정
+    course2015: 통계학개론
+related: []
+hint: 교호작용을 오차에 합치면 오차의 자유도가 어떻게 바뀌는지부터 정리하자.
+firstIdea: 총자유도에서 두 주효과의 자유도를 빼 풀링된 오차를 구한다.
+steps:
+  - title: 자유도
+    body: 총 관측 수는 $4\times3\times3=36$이므로 총자유도 35, A는 3, B는 2, 풀링된 오차는 $35-3-2=30$이다.
+    why: 교호작용 자유도 6이 원래 오차 24에 더해진다.
+  - title: 평균제곱
+    body: 오차제곱합은 $396-54-72=270$이므로 $MSE=9$이다. $MSA=18$, $MSB=36$이다.
+    why: 남은 변동은 모두 오차다.
+  - title: F검정
+    body: $F_A=18/9=2<2.92$이므로 A는 유의하지 않고, $F_B=36/9=4>3.32$이므로 B는 유의하다. 답은 ③이다.
+    why: 각 인자의 자유도에 맞는 임계값을 쓴다.
+pitfalls:
+  - 오차 자유도를 24로 두지 않는다. 문제의 임계값 $F(\cdot,30)$이 확인 단서다.
+  - 임계값 2.92와 3.32를 서로 바꿔 적용하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; 오차 자유도 30·F 2, 4 검산
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 3번 일치. 오차 df 30, F_A=2<2.92, F_B=4>3.32 (코드 검산)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

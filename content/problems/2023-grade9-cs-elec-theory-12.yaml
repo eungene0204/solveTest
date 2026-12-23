@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.8641, 0.4962, 0.9832 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-12
+  passageOnly: true
+  body: 평형 3상 Y 결선 회로에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - "선간전압의 크기는 상전압 크기의 $\\sqrt{3}$배이다."
+    - "선간전압과 상전압은 동상이다."
+    - "선전류와 상전류의 크기가 같다."
+    - "선간전압 간의 위상차는 120°이다."
+format: choice
+answer:
+  value: "선간전압과 상전압은 동상이다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "평형 3상 Y 결선"
+    course2015: 전기이론
+  - label: "선간전압과 상전압"
+    course2015: 전기이론
+related: []
+hint: "Y 결선의 구조를 그리고 전압과 전류의 크기·위상 관계를 하나씩 확인하자."
+firstIdea: "$\\dot V_{ab}=\\dot V_a-\\dot V_b$를 페이저로 본다."
+steps:
+  - title: "벡터 차"
+    body: "$\\dot V_{ab}=\\sqrt3\\,V_p\\angle30^\\circ$이므로 선간전압은 상전압보다 크기가 $\\sqrt3$배이고 위상이 $30^\\circ$ 앞선다."
+    why: "$120^\\circ$ 벌어진 두 페이저의 차이기 때문이다."
+  - title: "옳지 않은 것"
+    body: "따라서 \"동상\"이라는 ②가 옳지 않다. ①은 크기 관계, ③은 Y 결선에서 선과 상이 직렬이라 전류가 같다는 설명, ④는 평형 3상의 성질로 모두 옳다."
+    why: "결선 방식이 전압과 전류 중 어느 쪽에 차이를 만드는지 구분한다."
+pitfalls:
+  - "Y 결선의 전압·전류 관계를 Δ 결선과 바꿔 기억하는 실수"
+  - "$30^\\circ$ 위상차를 빠뜨리는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 힌트가 오답 선지의 쟁점을 좁혀 일반 접근 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

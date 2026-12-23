@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.3891, 0.4962, 0.7648 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-3
+  passageOnly: true
+  body: |-
+    (가) ∼ (다)에 들어갈 용어를 바르게 연결한 것은?
+
+    리눅스에는 사용자의 비밀번호를 지정하거나 변경할 때 쓰이는 (가) 명령어가 있다. 이 명령어는 사용자의 비밀번호가 저장된 (나) 파일에 접근하여 기존 비밀번호를 새로 입력한 값으로 변경하는 기능을 한다. (가) 명령어를 일반 사용자가 실행하였다고 하더라도, 해당 프로세스가 관리자 계정만 접근권한이 있는 파일에 접근하여 비밀번호를 바꾸는 것이 가능한 이유는 (가) 명령어에 설정된 (다) 때문이다. 일반 사용자가 (다)가 설정된 (가) 명령어를 실행하면 해당 프로세스는 일시적으로 파일 소유자인 관리자(root)의 권한을 얻게 되어 관리자만 접근할 수 있는 (나) 파일에 접근하여 해당 사용자의 비밀번호를 수정할 수 있다.
+  choices:
+    - (가) passwrd, (나) /etc/shadow, (다) SetUID
+    - (가) passwrd, (나) /etc/passwd, (다) SetRID
+    - (가) passwd, (나) /etc/shadow, (다) SetUID
+    - (가) passwd, (나) /etc/shadow, (다) SetRID
+format: choice
+answer:
+  value: (가) passwd, (나) /etc/shadow, (다) SetUID
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: SetUID
+    course2015: 정보시스템 보안
+  - label: /etc/shadow
+    course2015: 정보시스템 보안
+related: []
+hint: 세 빈칸을 따로 판단하세요. 명령어 철자, 암호 해시가 저장되는 파일, 실행 중 소유자 권한을 빌리는 특수 권한입니다.
+firstIdea: 일반 사용자가 실행해도 파일 소유자의 권한으로 동작하게 하는 특수 권한을 떠올린다.
+steps:
+  - title: 명령어와 파일
+    body: 비밀번호를 바꾸는 명령어는 passwd이고, 암호 해시는 root만 읽고 쓸 수 있는 /etc/shadow에 저장된다. passwrd는 존재하지 않는 철자다.
+    why: /etc/passwd는 누구나 읽을 수 있어 해시를 따로 분리해 둔다.
+  - title: 특수 권한
+    body: passwd 파일에는 SetUID가 설정되어 실행 중에 유효 사용자 ID가 root가 된다. 따라서 ③이다. SetRID라는 권한은 없다.
+    why: RID는 Windows SID의 상대 식별자다.
+pitfalls:
+  - 비슷한 철자(passwrd)와 존재하지 않는 용어(SetRID)를 섞은 선택지를 조심한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 1
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.1012, 0.4962, 0.2374 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-1
+  passageOnly: true
+  body: "직각좌표계 $(x,y,z)$에서 전위 함수가 $V=6xy+4y^2$ [V]로 주어질 때, 좌표점 $(4,-1,5)$ [m]에서 $+x$방향의 전계 세기[V/m]는?"
+  choices:
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+format: choice
+answer:
+  value: "6"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "전위 경도"
+    course2015: 전기이론
+  - label: "전계의 세기"
+    course2015: 전기이론
+related: []
+hint: "전계는 전위가 공간에서 얼마나 빨리 변하는지를 보는 양이다. 묻는 방향의 좌표에 대해서만 미분해 보자."
+firstIdea: "$\\mathbf{E}=-\\nabla V$의 $x$성분은 $E_x=-\\partial V/\\partial x$이다."
+steps:
+  - title: "전위를 x로 편미분"
+    body: "$V=6xy+4y^2$에서 $y$를 상수로 두면 $\\dfrac{\\partial V}{\\partial x}=6y$이다. $4y^2$ 항은 $x$에 대해 상수라 사라진다."
+    why: "원하는 성분은 한 방향의 변화율만으로 정해진다."
+  - title: "부호를 붙여 좌표 대입"
+    body: "$E_x=-6y$이고 $y=-1$이므로 $E_x=6$ V/m(①)이다. ②~④는 다른 항이나 다른 좌표를 섞어 넣었을 때 나오는 값일 뿐 $x$성분의 식에서는 나올 수 없다."
+    why: "전계는 전위가 낮아지는 방향이므로 음의 기울기를 취한다."
+pitfalls:
+  - "$E=-\\nabla V$의 음의 부호를 빠뜨려 $-6$으로 계산하는 실수"
+  - "$x=4$를 $y$ 자리에 대입하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 전위 편미분 E=6 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

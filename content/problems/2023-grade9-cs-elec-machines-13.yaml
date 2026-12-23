@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5835, 0.4962, 0.8051 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-13
+  passageOnly: true
+  body: "단상전압 $v(t)=\\sqrt{2}V_0\\sin\\omega t$ [V]를 하나의 SCR를 이용하여 점호각 $\\alpha=60^\\circ$로 위상제어할 때, 저항부하에 공급되는 평균 전압[V]은?"
+  choices:
+    - "$\\dfrac{3}{2\\sqrt{2}\\pi}V_0$"
+    - "$\\dfrac{\\sqrt{2}}{\\pi}V_0$"
+    - "$\\dfrac{3}{\\sqrt{2}\\pi}V_0$"
+    - "$\\dfrac{2\\sqrt{2}}{\\pi}V_0$"
+format: choice
+answer:
+  value: "$\\dfrac{3}{2\\sqrt{2}\\pi}V_0$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "단상 반파 위상제어"
+    course2015: 전기기기
+  - label: "평균전압"
+    course2015: 전기기기
+related: []
+hint: "하나의 SCR은 반파 정류다. 평균값을 구할 때 적분 구간과 한 주기 길이를 확인하자."
+firstIdea: "$V_{avg}=\\dfrac1{2\\pi}\\int_\\alpha^{\\pi}\\sqrt2V_0\\sin\\omega t\\,d(\\omega t)$."
+steps:
+  - title: "적분"
+    body: "$V_{avg}=\\dfrac{\\sqrt2V_0}{2\\pi}(1+\\cos\\alpha)$이다."
+    why: "저항부하는 전압이 0이 되면 소호된다."
+  - title: "대입"
+    body: |-
+      $\cos60^\circ=\dfrac12$이므로 $V_{avg}=\dfrac{\sqrt2V_0}{2\pi}\cdot\dfrac32=\dfrac{3}{2\sqrt2\pi}V_0$이다(①).
+      ②는 $\alpha=0$인 반파 평균, ③은 $\alpha=60^\circ$인 전파 평균, ④는 $\alpha=0$인 전파 평균이다.
+    why: "반파이므로 평균의 분모는 $2\\pi$다."
+pitfalls:
+  - "전파정류처럼 $\\pi$로 나누는 실수"
+  - "$\\cos\\alpha$의 적분 부호를 틀려 $(1-\\cos\\alpha)$로 쓰는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 반파 평균값 적분 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

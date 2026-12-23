@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.048, 0.983, 0.1853 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-5
+  passageOnly: true
+  body: "1방향 철근콘크리트 슬래브의 단면적은 500,000 mm², 사용한 이형 철근의 설계기준항복강도가 500 MPa일 때, 수축 및 온도 철근량[mm²]은? (단, KDS 14 20 50 : 2022를 따른다)"
+  choices:
+    - '600'
+    - '700'
+    - '800'
+    - '900'
+format: choice
+answer:
+  value: '800'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "수축·온도철근"
+    course2015: 토목설계
+  - label: "최소 철근비"
+    course2015: 토목설계
+related: []
+hint: "수축·온도철근비는 철근의 항복강도에 따라 식이 달라진다. 400 MPa를 넘는 경우를 확인하자."
+firstIdea: "$f_y>400$ MPa이면 $\\rho=0.0020\\times400/f_y$(최소 0.0014)이다."
+steps:
+  - title: "철근비"
+    body: "$\\rho=0.0020\\times\\dfrac{400}{500}=0.0016\\ge0.0014$."
+    why: "고강도 철근은 같은 변형률 제어를 위해 비율을 줄여 준다."
+  - title: "철근량"
+    body: "$A_s=0.0016\\times500{,}000=800$ mm²(③)이다. ② 700은 최소 비 0.0014, ①·④의 600, 900은 다른 비를 곱한 값이다."
+    why: "콘크리트 전체 단면적에 비를 곱한다."
+pitfalls:
+  - "$0.0020$을 그대로 곱해 1,000으로 계산하는 실수"
+  - "최소 철근비 0.0014를 무조건 적용하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. KDS 14 20 50 4.6.2 철근비·0.0014 원문 확인, 800 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

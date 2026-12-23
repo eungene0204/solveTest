@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.5459, 0.983, 0.685 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-8
+  passageOnly: true
+  body: 5 [kV], 10 [MVA], Y 결선 3상 동기발전기의 단락비가 0.5일 때, 동기임피던스[Ω]는?
+  choices:
+    - '0.5'
+    - '2'
+    - '5'
+    - '10'
+format: choice
+answer:
+  value: '5'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "동기발전기 단락비"
+    course2015: 전기기기
+  - label: "% 동기임피던스"
+    course2015: 전기기기
+related: []
+hint: "단락비의 역수가 단위법 동기임피던스라는 점을 쓰고, 기준 임피던스를 구해 보자."
+firstIdea: "$Z_s=\\dfrac{1}{K_s}\\times\\dfrac{V^2}{S}$."
+steps:
+  - title: "단위값"
+    body: "$z_s=1/0.5=2$ pu이다."
+    why: "단락비는 %동기임피던스의 역수다."
+  - title: "옴값"
+    body: "$Z_{base}=\\dfrac{(5\\,\\text{kV})^2}{10\\,\\text{MVA}}=2.5$ Ω이므로 $Z_s=5$ Ω이다(③). ① 0.5는 단락비 자체, ② 2는 pu값, ④ 10은 2배 더 곱한 값이다."
+    why: "선간전압과 3상 용량을 그대로 쓰면 Y 결선의 한 상 값이 된다."
+pitfalls:
+  - "단위값 2를 옴으로 답하는 실수"
+  - "상전압을 쓰면서 3상 용량을 1상으로 나누지 않는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. Zs=5Ω 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

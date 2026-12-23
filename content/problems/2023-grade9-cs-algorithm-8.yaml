@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.025, 0.4307, 0.4962, 0.6348 ]
+problem:
+  passage: 2023-grade9-cs-algorithm-8
+  passageOnly: true
+  body: 재귀함수 power()는 $x^n$을 계산한다. 빈칸에 들어갈 내용은? double power(double x, int n) { if (n == 0) return 1; return x * [빈칸] }
+  choices:
+    - power(x, n);
+    - power(x, n-1);
+    - power(x-1, n);
+    - power(x-1, n-1);
+format: choice
+answer:
+  value: power(x, n-1);
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 재귀
+    course2015: 알고리즘
+  - label: 거듭제곱
+    course2015: 알고리즘
+related: []
+hint: x의 n제곱을 x와 더 작은 지수의 거듭제곱으로 나타내 보자.
+firstIdea: $x^n = x\cdot x^{?}$의 형태를 찾는다.
+steps:
+  - title: 점화식
+    body: $x^n = x\cdot x^{n-1}$, $x^0=1$이다.
+    why: 종료 조건 n==0과 맞아야 한다.
+  - title: 빈칸
+    body: 밑 x는 그대로, 지수만 1 줄인 power(x, n-1)이다. 답은 ②다.
+    why: n을 줄이지 않으면 재귀가 끝나지 않는다.
+pitfalls:
+  - 밑까지 x-1로 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.7805, 0.983, 0.9821 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-8
+  passageOnly: true
+  body: (가)에 들어갈 용어로 옳은 것은? x86계열 32-bit CPU 환경에서, 구동 중인 프로세스가 사용하는 메모리 영역 중 스택 영역 관리에 사용되는 주요 레지스터는 EIP, (가) , ESP가 있다. 스택 영역에는 함수 호출 시 전달되는 파라미터, 함수 실행 중 할당되는 지역변수, 함수 종료 시 되돌아갈 리턴 주소 등이 저장된다. 파라미터 및 지역변수는 (가) 를 기준으로 오프셋 값을 설정하여 접근할 수 있다.
+  choices:
+    - ESI
+    - EAX
+    - ECX
+    - EBP
+format: choice
+answer:
+  value: EBP
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: x86 레지스터
+    course2015: 정보시스템 보안
+  - label: 스택 프레임
+    course2015: 정보시스템 보안
+related: []
+hint: 함수가 실행되는 동안 움직이지 않는 기준점 역할을 하는 레지스터를 생각해 보세요.
+firstIdea: 스택에는 꼭대기를 가리키는 레지스터와 프레임의 기준을 가리키는 레지스터가 따로 있다.
+steps:
+  - title: 스택 레지스터
+    body: ESP는 스택 꼭대기, EBP는 현재 스택 프레임의 기준 위치를 가리킨다. EIP는 다음에 실행할 명령의 주소다.
+    why: ESP는 push·pop 때마다 바뀌어 기준으로 삼기 어렵다.
+  - title: 결론
+    body: 파라미터는 [EBP+8] 이후, 지역변수는 EBP보다 낮은 주소로 접근하므로 ④ EBP다. ESI는 문자열 원본 인덱스, EAX는 누산기, ECX는 카운터다.
+    why: 오프셋의 기준은 함수 실행 중 고정되어야 한다.
+pitfalls:
+  - EIP·ESP·EBP 중 이미 제시된 둘을 빼면 남는 것은 프레임 포인터다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

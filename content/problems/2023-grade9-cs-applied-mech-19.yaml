@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.4029, 0.983, 0.6795 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-19
+  passageOnly: true
+  body: "그림과 같은 게르버보에서 C점의 상향 수직반력이 P의 2배가 되기 위한 $\\dfrac{a}{b}$는? (단, $0<a<L$, $0<b<L$이며, 구조물의 자중은 무시한다)
+
+
+    (그림: A, B(내부힌지), C, D. AB와 BD의 길이는 각각 L, P는 A에서 a, C에서 D까지 b.)"
+  choices:
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+format: choice
+answer:
+  value: '2'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "게르버보"
+    course2015: 응용역학개론
+  - label: "반력"
+    course2015: 응용역학개론
+related: []
+hint: "힌지에서 보를 나눠 왼쪽 부분이 힌지에 전달하는 힘을 먼저 구하자."
+firstIdea: "AB의 B 반력이 BD 부분의 하중이 된다."
+steps:
+  - title: "AB"
+    body: "$\\sum M_A=0$에서 B가 AB를 받치는 힘은 $Pa/L$이고, BD에는 같은 크기가 아래로 실린다."
+    why: "AB는 단순보다."
+  - title: "BD의 D점 모멘트"
+    body: "$R_C\\,b=\\dfrac{Pa}{L}\\cdot L=Pa$, $R_C=Pa/b$이다."
+    why: "B에서 D까지의 거리가 L이다."
+  - title: "조건"
+    body: "$R_C=2P$이므로 $\\dfrac ab=2$(①)이다. ②~④의 3~5는 거리를 잘못 잡은 결과다."
+    why: "C에서 D까지 거리가 b임에 주의한다."
+pitfalls:
+  - "b를 B에서 C까지의 거리로 읽는 실수"
+  - "힌지 반력의 방향을 거꾸로 전달하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. a/b=2 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

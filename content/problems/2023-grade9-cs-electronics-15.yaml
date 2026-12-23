@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.7291, 0.983, 0.9814 ]
+problem:
+  passage: 2023-grade9-cs-electronics-15
+  passageOnly: true
+  body: |-
+    다음 연산증폭기 회로에 입력전압 $V_i$를 인가했을 때 출력전압 $V_o$의 주기, $V_{p-p}$, 파형을 바르게 연결한 것은? (단, 모든 회로 소자는 이상적이다)
+
+    (회로: 입력에 직렬 0.001 μF, 반전 입력과 출력 사이 2 kΩ, 비반전 입력 접지. $V_i$는 -5 V에서 5 V까지 오르내리는 삼각파로 상승 5 μs, 하강 5 μs)
+  choices:
+    - 주기 10 μs, $V_{p-p}$ 10 V, 구형파
+    - 주기 5 μs, $V_{p-p}$ 10 V, 사인파
+    - 주기 10 μs, $V_{p-p}$ 5 V, 사인파
+    - 주기 10 μs, $V_{p-p}$ 8 V, 구형파
+format: choice
+answer:
+  value: 주기 10 μs, $V_{p-p}$ 8 V, 구형파
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 미분기
+    course2015: 전자공학개론
+  - label: 삼각파 입력
+    course2015: 전자공학개론
+related: []
+hint: 입력에 커패시터, 되먹임에 저항이 있는 회로가 입력에 어떤 연산을 하는지 생각해 보세요.
+firstIdea: $V_o=-RC\,dV_i/dt$이다.
+steps:
+  - title: 회로 식
+    body: $V_o=-RC\dfrac{dV_i}{dt}$, $RC=2\text{ kΩ}\times1\text{ nF}=2$ μs.
+    why: 커패시터 전류가 그대로 저항을 흐른다.
+  - title: 기울기
+    body: 입력 기울기는 $\pm10\text{ V}/5\,\mu\text{s}=\pm2$ V/μs이므로 $V_o=\mp4$ V다.
+    why: 삼각파의 기울기는 구간마다 일정하다.
+  - title: 파형
+    body: ±4 V를 번갈아 내는 주기 10 μs 구형파이고 $V_{p-p}=8$ V이므로 ④다.
+    why: 주기는 입력과 같다.
+pitfalls:
+  - $V_{p-p}$를 진폭 4 V나 입력의 10 V로 답하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 회로·입력 파형 대조, 계산 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

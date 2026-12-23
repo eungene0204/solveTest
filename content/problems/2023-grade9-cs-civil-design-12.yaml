@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.304 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-12
+  passageOnly: true
+  body: |-
+    그림과 같은 프리스트레스트 콘크리트 단순보의 지간 중앙에서 프리스트레스 힘 $P=3{,}000$ kN에 의한 상향력의 크기[kN]는? (단, $\sin\theta\cong\tan\theta$이고, 자중과 프리스트레스 손실은 무시한다)
+
+    (그림: 지간 $L=20$ m, 긴장재는 양 지점에서 도심에 있고 중앙에서 편심 $e=0.3$ m로 꺾인다.)
+  choices:
+    - '18'
+    - '45'
+    - '90'
+    - '180'
+format: choice
+answer:
+  value: '180'
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "프리스트레스 등가하중"
+    course2015: 토목설계
+  - label: "절곡 긴장재"
+    course2015: 토목설계
+related: []
+hint: "절곡점에서 긴장력의 연직성분이 양쪽에서 합쳐진다. 각 변의 기울기를 정확히 잡자."
+firstIdea: "상향력 $U=2P\\sin\\theta\\approx2P\\tan\\theta$."
+steps:
+  - title: "기울기"
+    body: "편심 0.3 m가 지간의 절반 10 m에 걸쳐 생기므로 $\\tan\\theta=0.03$이다."
+    why: "긴장재는 지점에서 도심에 있고 중앙에서 0.3 m 아래다."
+  - title: "상향력"
+    body: "$U=2\\times3000\\times0.03=180$ kN(④)이다. ③ 90은 한쪽 성분만 계산한 값, ②·①은 지간 전체 20 m를 쓰거나 잘못 나눈 값이다."
+    why: "절곡점 양쪽 긴장재가 모두 위로 당긴다."
+pitfalls:
+  - "한쪽 연직성분만 계산해 2배를 빠뜨리는 실수"
+  - "기울기를 $0.3/20$으로 잡는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 상향력 180kN 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

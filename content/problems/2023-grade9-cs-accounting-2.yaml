@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-accounting
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0194, 0.5137, 0.4962, 0.7133 ]
+problem:
+  passage: 2023-grade9-cs-accounting-2
+  passageOnly: true
+  body: |-
+    다음은 (주)한국의 20×1년도 자기주식과 관련된 거래이다. 자본 총 계가 증가하는 거래만을 모두 고르면?
+
+    ㄱ. 자기주식 1,000주를 주당 ￦ 700에 취득하였다.
+
+    ㄴ. 자기주식 200주를 주당 ￦ 800에 재발행하였다.
+
+    ㄷ. 자기주식 300주를 소각하였다.
+
+    ㄹ. 자기주식 500주를 주당 ￦ 600에 재발행하였다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄴ, ㄹ
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "자기주식"
+    course2015: 회계학
+  - label: "자본 총계의 변화"
+    course2015: 회계학
+related: []
+hint: "거래 때 회사에 현금이 들어오는지 나가는지, 아니면 자본 항목끼리만 옮겨지는지 구분해 보자."
+firstIdea: "자기주식은 자본의 차감 계정이므로 취득은 총자본 감소, 재발행은 증가, 소각은 내부 대체다."
+steps:
+  - title: "거래별 효과"
+    body: "ㄱ 취득은 현금 700,000원이 나가 자본이 감소한다. ㄴ·ㄹ 재발행은 각각 $200\\times800$, $500\\times600$원의 현금이 들어와 자본이 **증가**한다. ㄷ 소각은 자본금과 자기주식을 상계할 뿐 총계는 변하지 않는다."
+    why: "자본 총계는 자산-부채이므로 순자산 변동이 없으면 총계는 그대로다."
+  - title: "결론"
+    body: "자본 총계가 증가하는 거래는 ㄴ, ㄹ이다."
+    why: "취득가(700)보다 낮게 재발행(600)해도 현금이 들어오면 총자본은 증가한다."
+pitfalls:
+  - "취득가보다 낮은 600원 재발행은 처분손실이 생기므로 자본이 감소한다고 착각하기 쉽다. 손실은 자본 내부 항목이고 총자본은 받은 현금만큼 늘어난다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 직접 풀이 일치, 계산·서술 검토, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

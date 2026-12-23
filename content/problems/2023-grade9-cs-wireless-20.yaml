@@ -1,0 +1,65 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.6917, 0.983, 0.9816 ]
+problem:
+  passage: 2023-grade9-cs-wireless-20
+  passageOnly: true
+  body: |-
+    그림은 펄스부호변조(PCM, pulse code modulation)된 이진 데이터에 대해 차동 부호화(differential encoding)를 수행하는 과정이다. 이에 대한 설명으로 옳지 않은 것은?
+
+    이진 데이터: 0 1 1 0 1 0 0 1
+    차동 부호화된 데이터(맨 앞 1은 기준 비트): 1 0 0 0 1 1 0 1 1
+    파형: 비트 1은 양(+) 전압, 0은 음(-) 전압으로 유지
+  choices:
+    - 차동 부호화된 데이터에 양극성 NRZ(non-return to zero)를 이용하여 라인 코딩하였다.
+    - 차동 부호화된 데이터에서 현재 비트의 전송 오류는 다음 비트의 검출에 영향을 주지 않는다.
+    - 기준 비트를 제외한 차동 부호화된 데이터는 XNOR 연산으로 생성할 수 있다.
+    - 수신기에서도 차동 방식으로 복호화(decoding)를 수행한다.
+format: choice
+answer:
+  value: 차동 부호화된 데이터에서 현재 비트의 전송 오류는 다음 비트의 검출에 영향을 주지 않는다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 차동 부호화
+    course2015: 무선공학개론
+  - label: 라인 코딩
+    course2015: 무선공학개론
+related: []
+hint: 그림의 앞 몇 비트로 부호화 규칙을 직접 확인한 뒤, 파형·부호화·복호화에 관한 설명을 차례로 점검해 보세요.
+firstIdea: 차동 복호는 연속한 두 비트를 함께 쓰므로 오류가 번질 수 있다.
+steps:
+  - title: 부호화 규칙 확인
+    body: 기준 1과 데이터 0의 XNOR은 0, 0과 1의 XNOR은 0처럼 표의 값이 $d_k=\overline{b_k\oplus d_{k-1}}$로 만들어진다. ③은 맞다.
+    why: 부호 값을 한두 비트만 대입해도 규칙을 확인할 수 있다.
+  - title: 파형과 복호
+    body: 1이 양, 0이 음이고 0 전압 복귀가 없으므로 양극성 NRZ이며, 수신 측은 인접 비트를 비교해 복호한다. ①④는 맞다.
+    why: 차동 방식은 극성이 뒤집혀도 복원할 수 있다.
+  - title: 오류 전파
+    body: $d_k$가 틀리면 $b_k$와 $b_{k+1}$ 두 비트의 판정에 모두 영향을 준다. 따라서 ②가 옳지 않다.
+    why: 각 부호 비트가 두 번의 복호에 사용된다.
+pitfalls:
+  - XOR과 XNOR은 처음 몇 비트를 직접 계산해 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 그림의 비트열·파형 대조, 부호화 규칙 코드 검산, 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

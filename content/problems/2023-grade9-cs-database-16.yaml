@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.5136, 0.9828, 0.9582 ]
+problem:
+  passage: 2023-grade9-cs-database-16
+  passageOnly: true
+  body: "R1(A1, A2, A3): (s1,t1,u1), (s1,t2,u1), (s2,t1,u1), (s2,t1,u2), (s2,t2,u2), (s3,t1,u1), (s3,t1,u2), (s4,t1,u1), (s5,t2,t2). R2(A2, A3): (t1,u1), (t1,u2). 디비전 연산 R1 ÷ R2의 결과는?"
+  choices:
+    - "A1: s1"
+    - "A1: s2, s3"
+    - "A1: s2, s4, s5"
+    - "A1: s1, s2, s3, s4, s5"
+format: choice
+answer:
+  value: "A1: s2, s3"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 디비전 연산
+    course2015: 데이터베이스
+  - label: 관계 대수
+    course2015: 데이터베이스
+related: []
+hint: R2의 모든 튜플을 함께 가지고 있는 A1 값만 남는다. 하나라도 빠지면 탈락이다.
+firstIdea: A1 값별로 (A2, A3) 쌍의 목록을 만든다.
+steps:
+  - title: 찾을 조건
+    body: R2는 (t1,u1), (t1,u2) 두 쌍이다. 결과는 두 쌍을 모두 가진 A1이다.
+    why: 디비전은 "모두"를 묻는 연산이다.
+  - title: 검사
+    body: s1은 (t1,u1)만, s2와 s3은 둘 다, s4는 (t1,u1)만 있고 s5는 해당 쌍이 없다.
+    why: A1별로 부분집합 여부를 본다.
+  - title: 답
+    body: 결과는 {s2, s3}로 ②다.
+    why: 다른 쌍이 더 있어도 필요한 쌍을 다 가지면 포함된다.
+pitfalls:
+  - R2의 쌍 중 하나만 있어도 넣는(④) 것은 세미조인이지 디비전이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

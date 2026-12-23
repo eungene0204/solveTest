@@ -1,0 +1,62 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.7925, 0.983, 0.9815 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-20
+  passageOnly: true
+  body: |-
+    (가), (나)에 들어갈 용어를 바르게 연결한 것은?
+
+    ○ CVE(Common Vulnerabilities and Exposure)는 공개적으로 알려진 소프트웨어의 보안취약점을 가리키는 고유 표기를 의미한다.
+
+    ○ 취약점명은 CVE - (가) - (나) 형식으로 구성되어 있다.
+  choices:
+    - (가) 일련번호, (나) 소프트웨어 버전
+    - (가) 연도, (나) 소프트웨어 버전
+    - (가) 일련번호, (나) 연도
+    - (가) 연도, (나) 일련번호
+format: choice
+answer:
+  value: (가) 연도, (나) 일련번호
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: CVE
+    course2015: 정보시스템 보안
+  - label: 취약점 식별
+    course2015: 정보시스템 보안
+related: []
+hint: 실제로 본 적 있는 CVE 번호 하나를 떠올려 두 숫자가 무엇인지 생각해 보세요.
+firstIdea: CVE 식별자는 'CVE-네 자리-네 자리 이상' 형태다.
+steps:
+  - title: 형식 확인
+    body: 예를 들어 CVE-2021-44228처럼 첫 숫자는 연도, 둘째 숫자는 그 연도 안에서 부여한 일련번호다.
+    why: 소프트웨어 버전은 식별자에 들어가지 않는다.
+  - title: 결론
+    body: (가) 연도, (나) 일련번호이므로 ④다.
+    why: 여러 버전에 영향을 주는 취약점도 하나의 번호를 가진다.
+pitfalls:
+  - 연도는 취약점 ID가 예약·공개된 해를 뜻하며 결함이 처음 생긴 해와 다를 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

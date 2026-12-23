@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.4508, 0.4962, 0.6762 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-13
+  passageOnly: true
+  body: |-
+    다음에 기술된 IEEE 802.11i RSN의 동작 단계를 순서대로 나열한 것은?
+
+    (가) 인증(authentication)
+
+    (나) 탐색(discovery)
+
+    (다) 안전 데이터 전송(protected data transfer)
+
+    (라) 키 생성 및 분배(key generation and distribution)
+  choices:
+    - (가) → (나) → (다) → (라)
+    - (가) → (나) → (라) → (다)
+    - (나) → (가) → (라) → (다)
+    - (나) → (라) → (가) → (다)
+format: choice
+answer:
+  value: (나) → (가) → (라) → (다)
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: IEEE 802.11i
+    course2015: 네트워크 보안
+  - label: RSN 동작 단계
+    course2015: 네트워크 보안
+related: []
+hint: 상대를 찾기 전에 할 수 없는 일, 상대를 확인하기 전에 해서는 안 되는 일의 순서를 따져 보세요.
+firstIdea: 접속은 탐색, 인증, 키 생성·분배, 보호된 데이터 전송 순으로 진행된다.
+steps:
+  - title: 단계별 의존 관계
+    body: 먼저 AP가 비컨·프로브 응답으로 보안 정책을 알리고 단말이 찾는다(탐색). 그다음 인증 서버를 통해 서로를 인증한다. 인증 결과로 얻은 마스터 키에서 세션 키를 만들어 나눈다. 마지막에 그 키로 데이터를 보호해 전송한다.
+    why: 뒤 단계는 앞 단계의 결과를 입력으로 쓴다.
+  - title: 순서 고르기
+    body: (나) → (가) → (라) → (다)이므로 ③이다. 마지막에는 연결 종료 단계가 이어진다.
+    why: 키는 인증이 끝나야 안전하게 만들 수 있다.
+pitfalls:
+  - ④처럼 키를 먼저 분배하면 인증되지 않은 상대와 키를 나누는 셈이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

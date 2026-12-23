@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.4552, 0.983, 0.5909 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-18
+  passageOnly: true
+  body: 전자 서명(digital signature)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 서명된 문서는 기밀성이 보장된다.
+    - 서명된 문서는 데이터가 변조되지 않았음을 보장하는 무결성을 만족한다.
+    - 한 번 생성된 서명을 다른 문서의 서명으로 사용할 수 없다.
+    - 전자 서명과 관련된 표준으로 DSS가 있다.
+format: choice
+answer:
+  value: 서명된 문서는 기밀성이 보장된다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 전자 서명
+    course2015: 네트워크 보안
+  - label: 보안 서비스
+    course2015: 네트워크 보안
+related: []
+hint: 전자 서명을 만들고 검증할 때 어떤 키를 쓰고 무엇이 전달되는지 따라가 보세요.
+firstIdea: 전자 서명은 인증·무결성·부인 방지를 주지만 내용을 숨기지는 않는다.
+steps:
+  - title: 서명의 동작
+    body: 송신자가 문서의 해시에 개인키로 서명하고, 누구나 공개키로 검증한다.
+    why: 검증 가능성이 목적이라 문서 자체는 그대로 전달된다.
+  - title: 속성 판정
+    body: 변조되면 검증이 실패하므로 무결성이 있고, 서명값은 해시에 묶여 다른 문서에 재사용할 수 없으며, DSS는 NIST의 전자 서명 표준이다. 기밀성은 별도의 암호화가 필요하므로 ①이 옳지 않다.
+    why: 서명과 암호화는 키를 쓰는 방향과 목적이 다르다.
+pitfalls:
+  - 개인키로 '암호화'한다는 설명 때문에 기밀성이 있다고 착각하기 쉽지만 공개키로 누구나 복원·검증할 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

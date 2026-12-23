@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.2617, 0.4962, 0.3963 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-2
+  passageOnly: true
+  body: 자성체에 자기장을 인가할 때, 내부 자속밀도가 큰 자성체부터 순서대로 바르게 나열한 것은?
+  choices:
+    - 상자성체, 페리자성체, 반자성체
+    - 페리자성체, 반자성체, 상자성체
+    - 반자성체, 페리자성체, 상자성체
+    - 페리자성체, 상자성체, 반자성체
+format: choice
+answer:
+  value: 페리자성체, 상자성체, 반자성체
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "자성체의 분류"
+    course2015: 전기이론
+  - label: "비투자율"
+    course2015: 전기이론
+related: []
+hint: "같은 외부 자기장에서 자속밀도는 투자율이 클수록 커진다. 세 물질의 비투자율 크기를 떠올려 보자."
+firstIdea: "$B=\\mu_0\\mu_r H$이므로 비투자율 $\\mu_r$의 크기 순서가 곧 자속밀도의 순서다."
+steps:
+  - title: "비투자율 비교"
+    body: "페리자성체는 인접 자기모멘트가 반대 방향이지만 크기가 달라 큰 순자화가 남아 $\\mu_r\\gg1$이다. 상자성체는 $\\mu_r$이 1보다 아주 조금 크고, 반자성체는 1보다 조금 작다."
+    why: "자속밀도의 차이는 물질 내부 자화의 방향과 크기에서 나온다."
+  - title: "순서 확정"
+    body: "따라서 페리자성체, 상자성체, 반자성체 순(④)이다. ①은 상자성체를 페리자성체보다 앞에 두었고, ②는 반자성체를 상자성체보다 크게 보았으며, ③은 반자성체를 가장 크게 두어 모두 틀렸다."
+    why: "1을 기준으로 큰 값과 작은 값을 나누면 순서가 정해진다."
+pitfalls:
+  - "페리자성체를 반강자성체와 혼동해 자화가 거의 없다고 보는 실수"
+  - "반자성체도 자속밀도를 늘린다고 생각하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 자성체 투자율 순서 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.7657, 0.983, 0.9816 ]
+problem:
+  passage: 2023-grade9-cs-infosec-20
+  passageOnly: true
+  body: 무선 네트워크 보안에 대한 설명으로 옳은 것은?
+  choices:
+    - 이전에 사용했던 WEP의 보안상 약점을 보강하기 위해서 IETF에서 WPA, WPA2, WPA3를 정의하였다.
+    - WPA는 TKIP 프로토콜을 채택하여 보안을 강화하였으나 여전히 WEP와 동일한 메시지 무결성 확인 방식을 사용하는 약점이 있다.
+    - WPA2는 무선 LAN 보안 표준인 IEEE 802.1X의 보안 요건을 충족하기 위하여 CCM 모드의 AES 블록 암호 방식을 채택하고 있다.
+    - WPA-개인 모드에서는 PSK로부터 유도된 암호화 키를 사용하는 반면에, WPA-엔터프라이즈 모드에서는 인증 및 암호화를 강화하기 위해 RADIUS 인증 서버를 두고 EAP 표준을 이용한다.
+format: choice
+answer:
+  value: WPA-개인 모드에서는 PSK로부터 유도된 암호화 키를 사용하는 반면에, WPA-엔터프라이즈 모드에서는 인증 및 암호화를 강화하기 위해 RADIUS 인증 서버를 두고 EAP 표준을 이용한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 무선 보안
+    course2015: 정보보호론
+  - label: WPA
+    course2015: 정보보호론
+  - label: 802.1X
+    course2015: 정보보호론
+related: []
+hint: 표준화 기관, TKIP의 무결성 방식, 802.11i와 802.1X의 구분, 개인/엔터프라이즈 인증 방식을 하나씩 확인하자.
+firstIdea: 각 선택지에서 고유명사 하나씩을 검증한다.
+steps:
+  - title: 오답
+    body: ① WPA 계열은 IETF가 아니라 Wi-Fi Alliance의 인증 규격이다. ② WPA의 TKIP은 Michael이라는 별도 MIC를 써 WEP의 CRC-32와 다르다. ③ CCMP(AES)는 IEEE 802.11i의 요건이다. 802.1X는 포트 기반 인증 표준이다.
+    why: 기관·방식·표준 번호가 각각 틀렸다.
+  - title: 옳은 것
+    body: 개인 모드는 PSK에서 키를 유도하고, 엔터프라이즈 모드는 RADIUS 서버와 EAP(802.1X)로 사용자별 인증을 한다. 답은 ④다.
+    why: 엔터프라이즈는 중앙 인증을 쓴다.
+pitfalls:
+  - ③의 802.1X를 802.11i와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

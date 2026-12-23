@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.0498, 0.983, 0.4434 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-6
+  passageOnly: true
+  body: |-
+    그림의 $R$–$L$–$C$ 직렬회로에서 인가한 전원전압 $v(t)$와 전류 $i(t)$의 페이저도가 다음과 같을 때, 인덕턴스 $L$ [H]은? (단, 전원전압의 주파수는 $f$ [Hz]이다)
+
+    (그림: 전압원 $v(t)$, $C$ [F], $R$ [Ω], $L$ [H]의 직렬회로. 페이저도에서 $\dot I$는 $\dot V$보다 $45^\circ$ 아래(시계 방향)에 있다.)
+  choices:
+    - "$\\dfrac{R+\\frac{1}{2\\pi fC}}{2\\pi f}$"
+    - "$\\dfrac{R-\\frac{1}{2\\pi fC}}{2\\pi f}$"
+    - "$\\dfrac{-R+\\frac{1}{2\\pi fC}}{2\\pi f}$"
+    - "$\\dfrac{R+\\frac{1}{2\\pi fC}}{\\pi f}$"
+format: choice
+answer:
+  value: "$\\dfrac{R+\\frac{1}{2\\pi fC}}{2\\pi f}$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "RLC 직렬회로"
+    course2015: 전기이론
+  - label: "페이저도와 위상각"
+    course2015: 전기이론
+related: []
+hint: "페이저도에서 전류가 전압보다 앞서는지 뒤지는지부터 확인하자. 그 방향이 리액턴스의 부호를 정한다."
+firstIdea: "전류가 전압보다 $45^\\circ$ 뒤지므로 유도성이고 $\\tan45^\\circ=(X_L-X_C)/R=1$이다."
+steps:
+  - title: "위상 판정"
+    body: "$\\dot I$가 $\\dot V$ 아래쪽 $45^\\circ$에 있으므로 전류가 뒤진다. 따라서 임피던스각은 $+45^\\circ$이고 $X_L>X_C$이다."
+    why: "직렬회로의 임피던스각은 전압과 전류의 위상차와 같다."
+  - title: "식 세우기"
+    body: "$X_L-X_C=R$, 즉 $2\\pi fL-\\dfrac{1}{2\\pi fC}=R$이다."
+    why: "$45^\\circ$에서는 리액턴스와 저항의 크기가 같다."
+  - title: "L에 대해 정리"
+    body: |-
+      $L=\dfrac{R+\dfrac{1}{2\pi fC}}{2\pi f}$이다(①).
+      ②는 $X_C$의 부호를, ③은 $R$의 부호를 반대로 둔 결과이고, ④는 $\omega=2\pi f$ 대신 $\pi f$로 나눈 것이다.
+    why: "$X_C$를 반대편으로 옮긴 뒤 $\\omega$로 나누면 $L$만 남는다."
+pitfalls:
+  - "전류가 앞선다고 읽어 용량성으로 계산하는 실수"
+  - "$\\omega=2\\pi f$를 $\\pi f$로 쓰는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 지상 45° 식 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

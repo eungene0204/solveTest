@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.6313, 0.4962, 0.9812 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-3
+  passageOnly: true
+  body: 그림과 같이 직사각형 단면의 단순보에 집중하중 P가 작용할 때, 점 A, B, C, D에서의 응력상태를 응력요소(Stress Element)로 나타낸 것 중 옳지 않은 것은? (단, 깊은보 효과는 고려하지 않으며, 구조물의 자중은 무시한다)
+  choices:
+    - "A: 압축 수직응력과 전단응력(왼쪽 면 위, 오른쪽 면 아래)"
+    - "B: 인장 수직응력만"
+    - "C: 전단응력만(왼쪽 면 위, 오른쪽 면 아래)"
+    - "D: 인장 수직응력만"
+format: choice
+answer:
+  value: "C: 전단응력만(왼쪽 면 위, 오른쪽 면 아래)"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "보의 응력상태"
+    course2015: 응용역학개론
+  - label: "휨응력과 전단응력"
+    course2015: 응용역학개론
+related: []
+hint: "각 점이 하중 사이에 있는지 바깥에 있는지, 그리고 중립축의 어느 쪽에 있는지로 판단하자."
+firstIdea: "두 하중 사이는 전단력이 0인 순수휨 구간이다."
+steps:
+  - title: "구간 구분"
+    body: "하중이 대칭이라 $L/4\\le x\\le3L/4$는 $V=0$, $M$ 일정이고 그 바깥 구간에만 전단력이 있다."
+    why: "두 반력이 각각 $P$다."
+  - title: "점별 확인"
+    body: "A는 전단구간의 중립축 위(압축+전단), B는 순수휨 구간의 중립축 아래(인장), D는 하단(인장)이라 ①②④가 맞다."
+    why: "휨응력은 중립축 위가 압축, 아래가 인장이다."
+  - title: "C 점"
+    body: "C는 순수휨 구간의 중립축 위 점이라 휨응력도 전단응력도 0이다. 전단응력을 그린 ③이 옳지 않다."
+    why: "전단력이 0이면 중립축에도 전단응력이 없다."
+pitfalls:
+  - "중립축에서 전단응력이 최대라는 것만 떠올리고 C에 전단을 그리는 실수"
+  - "순수휨 구간을 놓치는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 응력요소 부호 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

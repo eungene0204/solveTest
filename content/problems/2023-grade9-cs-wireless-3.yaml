@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.4469, 0.4962, 0.6099 ]
+problem:
+  passage: 2023-grade9-cs-wireless-3
+  passageOnly: true
+  body: OFDM(orthogonal frequency division multiplexing)을 사용하는 시스템에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 다수 개의 부반송파를 사용하여 데이터를 전송한다.
+    - 심벌 간 간섭을 완화하기 위해 보호구간을 삽입한다.
+    - 단일반송파 전송 방식에 비해 최대전력 대 평균전력비(peak-to-average power ratio)가 낮다.
+    - 고속 푸리에 역변환(IFFT)을 사용하여 OFDM 변조 기능을 구현할 수 있다.
+format: choice
+answer:
+  value: 단일반송파 전송 방식에 비해 최대전력 대 평균전력비(peak-to-average power ratio)가 낮다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: OFDM
+    course2015: 무선공학개론
+  - label: PAPR
+    course2015: 무선공학개론
+related: []
+hint: OFDM이 데이터를 어떻게 나눠 보내는지 떠올리고, 그 구조에서 생기는 장점과 단점을 나눠 보세요.
+firstIdea: 많은 부반송파가 같은 위상으로 겹치면 큰 피크가 생긴다.
+steps:
+  - title: OFDM의 구성
+    body: 직교하는 다수 부반송파로 병렬 전송하고, 보호구간(순환 전치)으로 심벌 간 간섭을 줄이며, IFFT로 변조를 구현한다. ①②④는 맞다.
+    why: 심벌 길이가 길어져 다중 경로에 강해진다.
+  - title: PAPR
+    body: 부반송파 합은 순간 전력이 크게 치솟을 수 있어 단일반송파보다 PAPR이 높다. ③이 옳지 않다.
+    why: 전력증폭기의 선형 영역이 넓어야 하는 것이 OFDM의 대표 단점이다.
+pitfalls:
+  - 대역 효율이 좋다는 장점을 PAPR까지 좋다는 뜻으로 확대하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 선택지·정답값의 'peak-to- average' 줄바꿈 흔적 제거, 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

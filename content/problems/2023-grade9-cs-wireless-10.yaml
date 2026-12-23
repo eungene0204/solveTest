@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 10
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.7592, 0.983, 0.9823 ]
+problem:
+  passage: 2023-grade9-cs-wireless-10
+  passageOnly: true
+  body: |-
+    그림과 같이 주기 $T$가 200 [μs]인 사각파 정보신호를 1 [MHz]의 반송파로 진폭 변조할 때, 변조된 신호에 나타나지 않는 주파수[kHz]는?
+
+    (그림: 진폭 $+A$와 $-A$를 반주기씩 오가는 사각파 $x(t)$. $t=0$에서 $+A$ 구간이 시작하고 주기는 $T$)
+  choices:
+    - "995"
+    - "1005"
+    - "1010"
+    - "1015"
+format: choice
+answer:
+  value: "1010"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 푸리에 급수
+    course2015: 무선공학개론
+  - label: 진폭변조
+    course2015: 무선공학개론
+related: []
+hint: 반주기 대칭인 사각파에 어떤 차수의 고조파가 들어 있는지부터 따져 보세요.
+firstIdea: 대칭 사각파는 기본파의 홀수 배 성분만 가진다.
+steps:
+  - title: 기본 주파수
+    body: $f_0=1/T=1/(200\,\mu\text{s})=5$ kHz다.
+    why: 주기 신호의 스펙트럼은 $f_0$의 정수배에만 있다.
+  - title: 성분 확인
+    body: $+A$와 $-A$가 대칭인 사각파는 5, 15, 25 kHz처럼 홀수 고조파만 있다.
+    why: 반주기 이동하면 부호가 뒤집히는 신호는 짝수 고조파가 0이다.
+  - title: 변조 후
+    body: 변조하면 1000 kHz ± 5, 15, … kHz가 나타난다. 995, 1005, 1015는 있고 1010(짝수 2차)은 없으므로 ③이다.
+    why: 진폭변조는 기저대역 스펙트럼을 반송파 좌우로 옮긴다.
+pitfalls:
+  - 기본파 5 kHz의 모든 배수가 있다고 보면 답을 고를 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 그림의 사각파 조건 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

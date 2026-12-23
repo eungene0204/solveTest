@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.8295, 0.4962, 0.9793 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-4
+  passageOnly: true
+  body: "받침부 내면과 위험단면 사이에 집중하중이 작용하지 않을 경우, 철근콘크리트 부재의 전단설계를 수행할 때, 받침부의 최대 계수 전단력을 산정하는 위치는? (단, $d$＝단면의 유효깊이이고, KDS 14 20 22 : 2022를 따른다)"
+  choices:
+    - "받침부 내면에서 $d$만큼 떨어진 단면"
+    - "받침부 중심에서 $2d$만큼 떨어진 단면"
+    - "받침부 내면에서 $3d$만큼 떨어진 단면"
+    - "받침부 중심에서 $4d$만큼 떨어진 단면"
+format: choice
+answer:
+  value: "받침부 내면에서 $d$만큼 떨어진 단면"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "전단설계"
+    course2015: 토목설계
+  - label: "위험단면"
+    course2015: 토목설계
+related: []
+hint: "반력이 압축을 만드는 지점 근처에서는 계수전단력을 어느 위치에서 잡는지 떠올려 보자."
+firstIdea: "전단설계의 위험단면 위치 규정을 떠올린다."
+steps:
+  - title: "규정"
+    body: "KDS 14 20 22에 따르면 받침부 반력이 압축을 유발하고 위험단면 안에 집중하중이 없으면, 받침부 내면에서 $d$만큼 떨어진 단면의 계수전단력을 받침부의 최대 계수전단력으로 본다(①)."
+    why: "지점 가까이 하중은 압축대를 통해 직접 받침으로 전달된다."
+  - title: "오답"
+    body: "②~④는 받침부 중심 기준이거나 2d·3d·4d처럼 규정과 다른 거리다. 기준은 내면이다."
+    why: "위험단면은 지점면에서 잰다."
+pitfalls:
+  - "받침부 중심에서 거리를 재는 실수"
+  - "거리를 2d로 기억하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. KDS 14 20 22 받침부 d 위험단면 원문 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

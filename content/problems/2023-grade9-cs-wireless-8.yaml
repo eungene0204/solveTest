@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.4028, 0.983, 0.5862 ]
+problem:
+  passage: 2023-grade9-cs-wireless-8
+  passageOnly: true
+  body: 디지털 변조 방식인 ASK, PSK, FSK 및 QAM에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 이진 변조와 동기식 복조를 사용할 때, 동일한 비트오율을 얻기 위한 $E_b/N_0$는 PSK 방식이 FSK 방식에 비해 작다.
+    - ASK와 FSK는 비동기 복조가 가능하므로 수신기의 복잡도를 낮출 수 있다.
+    - 임의의 $E_b/N_0$에서 QPSK는 BPSK와 동일한 비트오율 성능을 얻을 수 있지만 대역폭 효율은 감소한다.
+    - M진 QAM에서 M을 증가시킬 경우, 심벌당 전송할 수 있는 비트 수가 증가하여 대역폭 효율이 개선된다.
+format: choice
+answer:
+  value: 임의의 $E_b/N_0$에서 QPSK는 BPSK와 동일한 비트오율 성능을 얻을 수 있지만 대역폭 효율은 감소한다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 디지털 변조
+    course2015: 무선공학개론
+  - label: QPSK
+    course2015: 무선공학개론
+related: []
+hint: 각 방식이 정보를 싣는 방법, 복조 방식, 심벌당 비트 수를 표로 정리해 보세요.
+firstIdea: QPSK는 BPSK와 비트오율은 같고 심벌당 2비트를 보낸다.
+steps:
+  - title: 비교 기준
+    body: 같은 BER에 필요한 $E_b/N_0$는 PSK가 FSK보다 작고, ASK·FSK는 비동기(포락선) 복조가 가능하며, M-QAM은 M이 클수록 심벌당 비트가 늘어난다. ①②④는 맞다.
+    why: BPSK는 동기식 FSK보다 약 3 dB 유리하다.
+  - title: QPSK의 대역 효율
+    body: QPSK는 I, Q 두 직교 채널을 써 같은 $E_b/N_0$에서 BER이 BPSK와 같으면서 대역폭 효율은 2배가 된다. 감소한다는 ③이 옳지 않다.
+    why: 같은 비트율이면 심벌율이 절반이라 필요한 대역이 줄어든다.
+pitfalls:
+  - 심벌오율이 커진다는 사실과 비트오율, 대역 효율을 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

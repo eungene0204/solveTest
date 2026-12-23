@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0498, 0.4962, 0.3243 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-9
+  passageOnly: true
+  body: |-
+    그림의 회로에서 절점 $a$와 $b$ 사이의 전압 $V_{ab}$가 4 [V]일 때, 절점 $a$와 $c$ 사이의 전압 $V_{ac}$ [V]는?
+
+    (그림: 20 V 전원(+가 위)과 6 Ω이 직렬로 $a$에 연결되고, $a$–$b$ 사이에 6 Ω, $a$에서 $c$ 방향의 전류원 $I$, $c$–$b$ 사이에 3 Ω이 있다.)
+  choices:
+    - "−10"
+    - "−2"
+    - "1"
+    - "3"
+format: choice
+answer:
+  value: "−2"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "키르히호프 전류법칙"
+    course2015: 전기이론
+  - label: "전류원"
+    course2015: 전기이론
+related: []
+hint: "$V_{ab}$를 알면 $a$에 연결된 두 저항 가지의 전류를 바로 구할 수 있다."
+firstIdea: "절점 $a$에서 KCL을 세워 전류원 $I$를 먼저 구한다."
+steps:
+  - title: "a의 전류 균형"
+    body: "$b$를 기준으로 $V_a=4$ V. 전원 가지에서 $a$로 $\\dfrac{20-4}{6}=\\dfrac83$ A가 들어오고, 가운데 6 Ω으로 $\\dfrac46=\\dfrac23$ A가 나간다."
+    why: "두 저항 양단 전압이 모두 정해진다."
+  - title: "전류원과 c 전위"
+    body: "$I=\\dfrac83-\\dfrac23=2$ A가 $a$에서 $c$로 흐른다. 이 전류가 3 Ω을 지나 $b$로 가므로 $V_c=6$ V이다."
+    why: "전류원 가지의 전류는 3 Ω에도 그대로 흐른다."
+  - title: "두 점의 전압"
+    body: "$V_{ac}=V_a-V_c=4-6=-2$ V(②)이다. ① $-10$, ③ $1$, ④ $3$은 전류 방향이나 3 Ω 강하의 부호를 잘못 잡으면 흔들리는 값들로, 위 전위와 맞지 않는다."
+    why: "$V_{ac}$는 $a$ 전위에서 $c$ 전위를 뺀 것이다."
+pitfalls:
+  - "$V_{ac}$를 $V_c-V_a$로 계산해 부호를 뒤집는 실수"
+  - "전류원 양단 전압을 0으로 두는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. KCL로 -2V 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

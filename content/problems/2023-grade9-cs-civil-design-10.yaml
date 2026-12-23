@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5219, 0.4963, 0.823 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-10
+  passageOnly: true
+  body: "직사각형 단철근 콘크리트 보에 정(＋) 모멘트가 작용하고 전 단면이 탄성범위에 있을 때, 철근을 포함한 비균열 환산단면의 압축연단에서 중립축까지의 거리는? (단, $b$＝단면폭, $h$＝단면높이, $A_s$＝철근면적, $d$＝유효깊이, $n$＝철근과 콘크리트의 탄성계수 비이다)"
+  choices:
+    - "$\\dfrac{\\frac{bh^2}{2}+nA_sd}{bh+nA_s}$"
+    - "$\\dfrac{\\frac{bh^2}{2}+nA_sd}{bh+(n-1)A_s}$"
+    - "$\\dfrac{\\frac{bh^2}{2}+(n-1)A_sd}{bh+nA_s}$"
+    - "$\\dfrac{\\frac{bh^2}{2}+(n-1)A_sd}{bh+(n-1)A_s}$"
+format: choice
+answer:
+  value: "$\\dfrac{\\frac{bh^2}{2}+(n-1)A_sd}{bh+(n-1)A_s}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "환산단면"
+    course2015: 토목설계
+  - label: "중립축"
+    course2015: 토목설계
+related: []
+hint: "철근은 콘크리트 면적 안에 이미 포함되어 있다. 추가로 더해야 하는 환산면적이 얼마인지 따져 보자."
+firstIdea: "단면 1차 모멘트를 전체 환산면적으로 나눈다."
+steps:
+  - title: "환산면적"
+    body: "$bh$에 이미 철근 자리의 콘크리트가 들어 있으므로 추가 면적은 $(n-1)A_s$이다."
+    why: "철근을 콘크리트 $nA_s$로 바꾸면서 원래 자리를 한 번 뺀다."
+  - title: "도심"
+    body: |-
+      $y=\dfrac{\frac{bh^2}{2}+(n-1)A_sd}{bh+(n-1)A_s}$이다(④).
+      ①·②·③은 분자와 분모 중 한쪽 또는 모두에 $nA_s$를 써서 일관성이 깨진다.
+    why: "분자와 분모에 같은 환산면적을 써야 한다."
+pitfalls:
+  - "$(n-1)$ 대신 $n$을 쓰는 실수"
+  - "균열단면(압축측만 유효) 식을 쓰는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 환산단면 도심 식 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

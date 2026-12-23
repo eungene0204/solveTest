@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.6157, 0.983, 0.8424 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-19
+  passageOnly: true
+  body: NAC(Network Access Control) 시스템에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - ARP 방식은 차단하려는 단말에 ARP 스푸핑 패킷을 보내 네트워크 접근을 제어한다.
+    - 802.1x 방식은 802.1x RADIUS 서버와 802.1x를 지원하는 스위치가 필요하다.
+    - 소프트웨어 에이전트 설치 방식은 네트워크에 접속하려는 모든 클라이언트에 에이전트를 설치할 필요는 없다.
+    - VLAN 방식은 인가받지 않은 클라이언트가 인가된 클라이언트와는 다른 별도의 VLAN으로 격리된다.
+format: choice
+answer:
+  value: 소프트웨어 에이전트 설치 방식은 네트워크에 접속하려는 모든 클라이언트에 에이전트를 설치할 필요는 없다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: NAC
+    course2015: 네트워크 보안
+  - label: 접근 통제 방식
+    course2015: 네트워크 보안
+related: []
+hint: 각 방식이 동작하려면 단말·스위치·서버 중 어디에 무엇이 있어야 하는지 따져 보세요.
+firstIdea: 에이전트 기반 통제는 통제 대상 단말에 에이전트가 있어야 성립한다.
+steps:
+  - title: 네트워크 기반 방식
+    body: ARP 방식은 ARP 스푸핑으로 통신을 차단하고, 802.1x는 RADIUS 서버와 지원 스위치가 필요하며, VLAN 방식은 미인가 단말을 별도 VLAN에 격리한다. ①②④는 맞다.
+    why: 각각 네트워크 장비나 프로토콜 수준에서 통제한다.
+  - title: 에이전트 방식
+    body: 에이전트 설치 방식은 단말 상태를 에이전트가 보고하므로 접속하려는 모든 클라이언트에 설치해야 한다. 설치할 필요가 없다는 ③이 옳지 않다.
+    why: 설치되지 않은 단말은 점검할 수 없다.
+pitfalls:
+  - ARP 스푸핑은 공격 기법이지만 NAC에서는 차단 수단으로 쓰인다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

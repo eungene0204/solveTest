@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.511, 0.6362, 0.9815, 0.9829 ]
+problem:
+  passage: 2023-grade9-cs-statistics-7
+  passageOnly: true
+  body: |
+    고혈압 환자 20명 중에서 임의추출한 10명으로 이루어진 집단 A에는 신약을 처방하고 나머지 10명으로 이루어진 집단 B에는 기존 약을 처방한 뒤 4주 후에 혈압을 측정하였다. 다음은 두 집단의 혈압이 각각 동일한 분산을 갖는 정규분포를 따른다고 가정하고 분석한 결과이다.
+
+    공통분산의 추정량의 자유도는 $k$이고 $t_{0.025}(k)=2.1$이라고 할 때, 두 집단의 평균 혈압 차에 대한 95% 신뢰구간은 $(-12.2,-3.8)$이다.
+
+    공통분산의 추정량을 $S_p^2$이라고 할 때, $k$와 $S_p^2$의 값을 바르게 연결한 것은? (단, $t_\alpha(k)$는 자유도가 $k$인 $t$분포의 제$100\times(1-\alpha)$ 백분위수이다)
+  choices:
+    - $k=9$, $S_p^2=10$
+    - $k=9$, $S_p^2=20$
+    - $k=18$, $S_p^2=10$
+    - $k=18$, $S_p^2=20$
+format: choice
+answer:
+  value: $k=18$, $S_p^2=20$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 두 평균 차의 신뢰구간
+    course2015: 통계학개론
+  - label: 합동분산
+    course2015: 통계학개론
+related: []
+hint: 신뢰구간의 가운데 값과 반폭이 각각 무엇으로 만들어지는지 분해해 보자.
+firstIdea: 반폭 = $t$값 × 표준오차 식에서 합동분산을 역산한다.
+steps:
+  - title: 자유도
+    body: 합동분산의 자유도는 $k=n_1+n_2-2=18$이다.
+    why: 두 표본에서 평균을 각각 하나씩 추정했다.
+  - title: 반폭
+    body: 구간 $(-12.2,-3.8)$의 반폭은 $4.2$이다. $4.2 = 2.1\, S_p\sqrt{\frac{1}{10}+\frac{1}{10}}$이다.
+    why: 신뢰구간은 점추정값에서 양쪽으로 같은 폭이다.
+  - title: 분산 계산
+    body: $S_p\sqrt{0.2}=2$이므로 $S_p^2=4/0.2=20$이다. 따라서 $k=18$, $S_p^2=20$인 ④가 답이다.
+    why: 표준오차를 제곱해 분산을 꺼낸다.
+pitfalls:
+  - 자유도를 $10-1=9$로 잡지 않는다.
+  - $\sqrt{1/10}$만 쓰면 $S_p^2$가 달라진다. 두 표본의 항을 더해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; 자유도 18·합동분산 20 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

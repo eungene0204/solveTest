@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.6987, 0.4962, 0.8286 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-14
+  passageOnly: true
+  body: SNMP에서 관리 대상 장치 내부 객체들에 대한 정보 저장소를 나타내는 용어는?
+  choices:
+    - MIB
+    - Community
+    - PDU
+    - Agent
+format: choice
+answer:
+  value: MIB
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: SNMP
+    course2015: 네트워크 보안
+  - label: MIB
+    course2015: 네트워크 보안
+related: []
+hint: SNMP의 구성 요소 중 '누가 묻고 답하는가'와 '무엇에 대해 묻는가'를 구분해 보세요.
+firstIdea: 관리 객체의 정의와 값을 모아 둔 정보 베이스의 이름을 묻는다.
+steps:
+  - title: 구성 요소 구분
+    body: MIB는 관리 대상의 객체들을 계층(트리) 구조로 정리한 정보 저장소다. Agent는 장치에서 요청에 응답하는 프로그램, PDU는 주고받는 메시지 단위, Community는 접근을 구분하는 문자열이다.
+    why: 역할이 서로 달라 저장소는 MIB뿐이다.
+  - title: 결론
+    body: 정답은 ① MIB다.
+    why: 관리자는 OID로 MIB의 객체를 지정해 값을 읽거나 바꾼다.
+pitfalls:
+  - Agent는 MIB를 관리하는 주체이지 저장소 자체가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

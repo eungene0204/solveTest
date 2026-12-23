@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.8747, 0.983, 0.9842 ]
+problem:
+  passage: 2023-grade9-cs-computer-19
+  passageOnly: true
+  body: SQL 뷰에 대한 설명으로 옳은 것은?
+  choices:
+    - 복잡한 질의를 간단하게 표현할 수 있게 한다.
+    - 데이터 무결성을 보장하지만 독립성을 제공하지는 않는다.
+    - 제거할 때는 DELETE문을 사용한다.
+    - 동일한 데이터에 대해 하나의 뷰만 생성 가능하다.
+format: choice
+answer:
+  value: 복잡한 질의를 간단하게 표현할 수 있게 한다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: SQL 뷰
+    course2015: 컴퓨터일반
+  - label: 논리적 독립성
+    course2015: 컴퓨터일반
+related: []
+hint: 뷰가 "저장된 질의"라는 점에서 각 설명이 맞는지 따져 보자.
+firstIdea: 뷰의 장점과 삭제 명령을 떠올린다.
+steps:
+  - title: 뷰의 성격
+    body: 뷰는 SELECT 문에 이름을 붙인 가상 테이블이다.
+    why: 복잡한 조인·집계를 감추어 재사용한다.
+  - title: 판정
+    body: ①이 옳다. ② 뷰는 논리적 데이터 독립성을 제공한다. ③ 뷰 삭제는 DROP VIEW다. ④ 같은 데이터에 여러 뷰를 만들 수 있다.
+    why: DELETE는 행을 지우는 명령이다.
+pitfalls:
+  - DELETE와 DROP을 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

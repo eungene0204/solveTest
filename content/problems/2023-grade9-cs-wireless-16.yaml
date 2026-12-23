@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.7159, 0.4962, 0.9838 ]
+problem:
+  passage: 2023-grade9-cs-wireless-16
+  passageOnly: true
+  body: |-
+    그림은 이동통신 시스템에서 주파수 재사용을 위해 인접한 3개의 셀을 하나의 클러스터로 구성한 것이다. 셀 반경이 2 [km]이고 각 셀에 주파수 대역폭을 균등하게 할당할 때, 동일 주파수 대역을 사용하는 셀 중심 간 최소거리[km]는? (단, 셀은 그림에 도식된 6각형 1개를 의미한다)
+
+    (그림: 번호 1, 2, 3이 붙은 육각형 셀이 반복 배열됨)
+  choices:
+    - "6"
+    - "7"
+    - "8"
+    - "9"
+format: choice
+answer:
+  value: "6"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 주파수 재사용
+    course2015: 무선공학개론
+  - label: 셀룰러
+    course2015: 무선공학개론
+related: []
+hint: 클러스터 크기와 셀 반경으로 재사용 거리를 구하는 관계식을 떠올리세요.
+firstIdea: 육각 셀에서 $D=R\sqrt{3N}$이다.
+steps:
+  - title: 변수
+    body: 클러스터 크기 $N=3$, 반경 $R=2$ km다.
+    why: 클러스터 안의 셀은 서로 다른 대역을 쓴다.
+  - title: 재사용 거리
+    body: $D=2\sqrt{9}=6$ km이므로 ①이다.
+    why: 육각 배열의 동일 채널 셀 중심 거리 공식이다.
+pitfalls:
+  - $\sqrt{3N}$에 반경 대신 지름을 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 그림·조건 대조, 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.2594 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-19
+  passageOnly: true
+  body: "조밀단면 2축대칭 H형강 보가 강축에 대해 휨하중을 받고 있다. 보의 비지지길이가 2.5 m일 때, 공칭휨강도 크기[kN·m]는? (단, 강재는 SM275가 사용되었으며, 항복강도 $F_y=275$ MPa, 인장강도 $F_u=410$ MPa, 소성한계 비지지길이＝3 m, 탄성단면계수＝900 cm³, 소성단면계수＝1,000 cm³, KDS 14 31 10 : 2017을 따른다)"
+  choices:
+    - '247'
+    - '275'
+    - '369'
+    - '410'
+format: choice
+answer:
+  value: '275'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "강재보 휨강도"
+    course2015: 토목설계
+  - label: "소성모멘트"
+    course2015: 토목설계
+related: []
+hint: "비지지길이를 한계길이와 비교해 횡좌굴을 고려해야 하는지 먼저 판단하자."
+firstIdea: "$L_b\\le L_p$이고 조밀단면이면 $M_n=M_p=F_yZ_x$."
+steps:
+  - title: "한계 확인"
+    body: "$L_b=2.5$ m $\\le L_p=3$ m이고 조밀단면이므로 소성모멘트를 발휘한다."
+    why: "횡비틀림좌굴과 국부좌굴이 모두 억제된다."
+  - title: "강도"
+    body: "$M_n=F_yZ=275\\times1{,}000\\times10^3$ N·mm $=275$ kN·m(②)이다. ① 247은 탄성단면계수, ③·④의 369, 410은 인장강도를 쓴 값이다."
+    why: "휨강도는 항복강도와 소성단면계수로 정한다."
+pitfalls:
+  - "탄성단면계수 $S$를 써 247.5로 계산하는 실수"
+  - "$F_u$를 써서 410으로 답하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. KDS 14 31 10 Mn=Mp=FyZ 원문 확인, 275 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

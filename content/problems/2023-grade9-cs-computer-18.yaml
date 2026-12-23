@@ -1,0 +1,62 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.6977, 0.983, 0.8508 ]
+problem:
+  passage: 2023-grade9-cs-computer-18
+  passageOnly: true
+  body: 운영체제 시스템 호출에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - fork( )는 실행 중인 프로세스를 복사하는 함수이다.
+    - fork( ) 호출 시 부모 프로세스와 자식 프로세스가 차지하는 메모리 위치는 동일하다.
+    - exec( )는 이미 만들어진 프로세스의 구조를 재활용하는 함수이다.
+    - exec( ) 호출에 사용되는 함수 중 wait( )는 프로세스 종료 대기를 처리한다.
+format: choice
+answer:
+  value: fork( ) 호출 시 부모 프로세스와 자식 프로세스가 차지하는 메모리 위치는 동일하다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: fork
+    course2015: 컴퓨터일반
+  - label: exec
+    course2015: 컴퓨터일반
+  - label: 시스템 호출
+    course2015: 컴퓨터일반
+related: []
+hint: "fork, exec, wait이 각각 프로세스와 그 메모리에 어떤 일을 하는지 정리한 뒤 선택지를 대조하자."
+firstIdea: fork, exec, wait의 역할을 각각 정리한다.
+steps:
+  - title: fork
+    body: fork()는 호출한 프로세스를 복제해 자식을 만든다. 자식은 별도의 주소 공간과 PID를 가진다. 쓰기 시 복사(COW)로 물리 페이지를 잠시 공유할 수는 있지만 논리적으로 별개의 메모리다.
+    why: 한쪽의 변수 변경이 다른 쪽에 보이지 않는다.
+  - title: 틀린 설명
+    body: 부모와 자식이 차지하는 메모리 위치가 동일하다고 한 ②가 틀렸다. 답은 ②다.
+    why: 별개의 프로세스는 각자의 메모리를 가진다.
+  - title: 나머지 선택지
+    body: ①과 ③은 fork와 exec의 설명으로 옳다. ④는 wait()가 종료 대기를 한다는 취지로 읽는다. 다만 wait()는 exec 계열 함수는 아니므로 표현이 정확하지 않다.
+    why: 가장 명백하게 틀린 진술을 고른다.
+pitfalls:
+  - COW 때문에 ②를 옳다고 판단하지 않는다. 공유는 최적화일 뿐 의미상 별개의 공간이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; ②가 옳지 않음을 확인, ④의 wait() 표현 부정확은 풀이에 명시돼 있음; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

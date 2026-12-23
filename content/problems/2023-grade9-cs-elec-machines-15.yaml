@@ -1,0 +1,56 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.1732 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-15
+  passageOnly: true
+  body: 3상 유도전동기에서 3상 전류에 의한 합성자계의 크기는 한 상 전류에 의한 자계 최대치의 몇 배인가?
+  choices:
+    - '1.5'
+    - '2'
+    - '2.5'
+    - '3'
+format: choice
+answer:
+  value: '1.5'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "회전자계"
+    course2015: 전기기기
+related: []
+hint: "공간적으로 120° 떨어진 세 상의 자계를 벡터로 더해 보자."
+firstIdea: "합성자계는 크기가 일정한 회전자계다."
+steps:
+  - title: "벡터 합"
+    body: "$B_a=B_m\\cos\\omega t$ 등 세 상의 자계를 120° 축으로 더하면 크기가 $\\dfrac32B_m$인 회전자계가 된다."
+    why: "각 상의 직교 성분이 더해지고 상쇄된다."
+  - title: "결론"
+    body: "1.5배(①)다. ④ 3배는 세 상을 스칼라로 더한 값이고, ②·③은 벡터 합으로 나올 수 없다."
+    why: "축 방향이 다르면 크기를 그냥 더할 수 없다."
+pitfalls:
+  - "세 상의 최댓값을 단순히 3배하는 실수"
+  - "시간 위상만 고려하고 공간 배치를 빼는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 합성자계 1.5배 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

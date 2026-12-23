@@ -1,0 +1,55 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.47, 0.4962, 0.5939 ]
+problem:
+  passage: 2023-grade9-cs-wireless-14
+  passageOnly: true
+  body: 지구국과 12 [GHz]의 주파수로 통신하는 정지궤도위성이 최대 10 [kHz]의 주파수 편이를 허용할 때, 위성과 통신 연결을 유지할 수 있는 지구국의 최대 이동속도[m/s]는? (단, 전파속도는 $3\times10^8$ [m/s]이다)
+  choices:
+    - "100"
+    - "150"
+    - "200"
+    - "250"
+format: choice
+answer:
+  value: "250"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 도플러 편이
+    course2015: 무선공학개론
+related: []
+hint: 이동에 따른 주파수 변화량이 속도, 반송파 주파수, 광속과 어떤 비례 관계인지 쓰세요.
+firstIdea: 정지궤도 위성은 지구국에 대해 정지해 있으므로 편이는 지구국 이동에서 생긴다.
+steps:
+  - title: 도플러 식
+    body: $f_d=\dfrac{v}{c}f_c$ (시선 방향 최대).
+    why: 편이가 가장 큰 경우가 허용 속도를 결정한다.
+  - title: 속도
+    body: $v=\dfrac{f_dc}{f_c}=\dfrac{10^4\times3\times10^8}{12\times10^9}=250$ m/s이므로 ④다.
+    why: 10 kHz와 12 GHz의 단위를 Hz로 맞춘다.
+pitfalls:
+  - 레이더 왕복 도플러($2v/c$)를 적용해 절반인 값을 내지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

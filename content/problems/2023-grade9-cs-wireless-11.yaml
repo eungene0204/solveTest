@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0503, 0.4962, 0.1487 ]
+problem:
+  passage: 2023-grade9-cs-wireless-11
+  passageOnly: true
+  body: 비유전율 $\epsilon_r$이 64이고 비투자율 $\mu_r$이 4인 매질에서 진행하는 전파 이동속도는 자유공간에서 진행하는 전파 이동속도의 몇 배인가?
+  choices:
+    - "16"
+    - "4"
+    - $\dfrac14$
+    - $\dfrac1{16}$
+format: choice
+answer:
+  value: $\dfrac1{16}$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 전파 속도
+    course2015: 무선공학개론
+  - label: 비유전율·비투자율
+    course2015: 무선공학개론
+related: []
+hint: 매질 속 속도는 두 상대 상수의 곱과 어떤 관계인지 떠올려 보세요.
+firstIdea: $v=c/\sqrt{\epsilon_r\mu_r}$이다.
+steps:
+  - title: 속도식
+    body: $v=\dfrac{1}{\sqrt{\mu\epsilon}}=\dfrac{c}{\sqrt{\mu_r\epsilon_r}}$.
+    why: 진공의 값 $c=1/\sqrt{\mu_0\epsilon_0}$과 비교한 것이다.
+  - title: 대입
+    body: $\sqrt{64\times4}=16$이므로 $v=c/16$, ④다.
+    why: 매질에서는 진공보다 느려지므로 1보다 큰 ①②는 될 수 없다.
+pitfalls:
+  - 제곱근을 $\epsilon_r$에만 씌우거나 $\mu_r$을 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,62 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.2192 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-9
+  passageOnly: true
+  body: |-
+    (가)에 들어갈 용어로 옳은 것은?
+
+    ○ (가) 은(는) 보안 관리자나 보안 시스템의 탐지를 피하면서 시스템을 제어하기 위해 공격의 의도로 설치되는 악성파일로, 보통 운영체제의 합법적인 명령어처럼 모아 놓은 것을 말한다.
+
+    ○ (가) 은(는) 공격자의 파일, 디렉터리 및 프로세스를 숨기는 것을 제외하고 합법적인 명령어처럼 동작한다.
+  choices:
+    - 랜섬웨어
+    - 키로거
+    - 웜
+    - 루트킷
+format: choice
+answer:
+  value: 루트킷
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 루트킷
+    course2015: 정보시스템 보안
+  - label: 악성코드 분류
+    course2015: 정보시스템 보안
+related: []
+hint: 정상 명령어처럼 보이면서 무엇인가를 숨기는 것이 핵심인 악성코드를 고르세요.
+firstIdea: 탐지를 피하며 관리자 권한의 흔적을 감추는 도구 모음이다.
+steps:
+  - title: 특징 추출
+    body: 탐지를 피해 시스템을 제어하고, 합법적인 명령어 묶음처럼 위장하며, 파일·디렉터리·프로세스를 숨긴다.
+    why: 정상 명령(ls, ps 등)을 바꿔치기하면 관리자가 침입을 보지 못한다.
+  - title: 용어 선택
+    body: 루트킷이므로 ④다. 랜섬웨어는 파일을 암호화해 돈을 요구하고, 키로거는 입력을 기록하며, 웜은 스스로 전파한다.
+    why: 셋 다 은닉용 명령어 모음이라는 정의와 다르다.
+pitfalls:
+  - 키로거도 몰래 동작하지만 다른 흔적을 숨기는 도구는 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 잘린 why 복원
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

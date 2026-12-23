@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.6477, 0.983, 0.8382 ]
+problem:
+  passage: 2023-grade9-cs-chem-eng-19
+  passageOnly: true
+  body: 향류(countercurrent) 이중관 열교환기를 이용해서 난방수를 1.5 kg s⁻¹의 질량 유속으로 20 °C에서 70 °C까지 가열하고자 한다. 열교환기의 총괄열전달계수가 600 W m⁻² K⁻¹이고 열전달 면적은 5 m²라면, 이 열교환기의 대수평균온도차[K]는? (단, 물의 비열은 4 kJ kg⁻¹ K⁻¹이고, 뜨거운 유체의 상변화는 없다)
+  choices:
+    - "10"
+    - "50"
+    - "100"
+    - "200"
+format: choice
+answer:
+  value: "100"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 열교환기
+    course2015: 화학공학일반
+  - label: 대수평균온도차
+    course2015: 화학공학일반
+related: []
+hint: 찬 유체가 받은 열량과 $Q=UA\Delta T_{lm}$을 같게 둡니다.
+firstIdea: 물 쪽 열량을 먼저 계산합니다.
+steps:
+  - title: 열량
+    body: $Q=1.5\times4000\times(70-20)=300{,}000$ W
+    why: 비열을 J 단위로 바꿉니다.
+  - title: 온도차
+    body: $\Delta T_{lm}=\dfrac{Q}{UA}=\dfrac{300000}{600\times5}=100$ K
+    why: 뜨거운 유체의 온도를 몰라도 역산됩니다.
+pitfalls:
+  - kJ를 그대로 쓰면 0.1이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

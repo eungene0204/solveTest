@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.0497, 0.983, 0.2808 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-4
+  passageOnly: true
+  body: "그림과 같은 평면응력상태에 있는 미소응력요소에서 최대전단응력의 크기[MPa]는?
+
+
+    (그림: 75 MPa 인장(수평에서 15° 기운 방향)과 그에 직각인 35 MPa 압축이 작용하고 전단응력 표시는 없다.)"
+  choices:
+    - '50'
+    - '55'
+    - '60'
+    - '65'
+format: choice
+answer:
+  value: '55'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "평면응력"
+    course2015: 응용역학개론
+  - label: "최대전단응력"
+    course2015: 응용역학개론
+related: []
+hint: "요소 면에 전단응력 화살표가 있는지 먼저 확인하자. 그러면 이 두 응력이 무엇인지 알 수 있다."
+firstIdea: "전단응력이 없으므로 75와 $-35$가 주응력이다."
+steps:
+  - title: "주응력"
+    body: "인장 75 MPa, 압축 35 MPa이므로 $\\sigma_1=75$, $\\sigma_2=-35$이다. 기울기 15°는 값에 영향이 없다."
+    why: "주응력면에는 전단이 없다."
+  - title: "최대전단"
+    body: "$\\tau_{max}=\\dfrac{75-(-35)}{2}=55$ MPa(②)이다. ① 50, ③ 60, ④ 65는 부호 처리를 틀리거나 회전각을 계산에 넣었을 때의 값이다."
+    why: "모어원의 반지름이다."
+pitfalls:
+  - "$(75-35)/2=20$처럼 압축의 부호를 빼먹는 실수"
+  - "15° 회전각을 전단 계산에 넣는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. τmax=55 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

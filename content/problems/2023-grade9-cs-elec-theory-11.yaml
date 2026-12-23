@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5432, 0.4962, 0.8369 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-11
+  passageOnly: true
+  body: |-
+    부하 임피던스 $\dot Z$가 $6+j8$ [Ω]인 평형 3상 교류회로에서 상전압 200 [V]를 전원으로 인가할 때, 부하에 흐르는 상전류 $\dot I$의 크기[A]는? (단, 전압과 전류는 실횻값이다)
+
+    (그림: Δ 결선 전원과 Δ 결선 부하가 세 선으로 연결되어 있고, $\dot I$는 부하 한 상에 흐른다.)
+  choices:
+    - "10"
+    - "$10\\sqrt{3}$"
+    - "20"
+    - "$20\\sqrt{3}$"
+format: choice
+answer:
+  value: "20"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "평형 3상 Δ 결선"
+    course2015: 전기이론
+  - label: "상전류"
+    course2015: 전기이론
+related: []
+hint: "전원과 부하가 같은 결선일 때 부하 한 상에 걸리는 전압이 무엇인지 확인하자."
+firstIdea: "상전류는 $I=V_p/|Z|$이다."
+steps:
+  - title: "임피던스 크기"
+    body: "$|Z|=\\sqrt{6^2+8^2}=10$ Ω이다."
+    why: "전류의 크기는 임피던스 크기로 정해진다."
+  - title: "상전류"
+    body: "Δ–Δ 결선에서 부하 한 상에는 전원의 상전압 200 V가 그대로 걸리므로 $I=200/10=20$ A(③)이다."
+    why: "Δ 결선은 상전압과 선간전압이 같다."
+  - title: "오답"
+    body: "④ $20\\sqrt3$은 선전류이고, ②·①은 Y 결선처럼 전압을 $\\sqrt3$으로 나누거나 잘못 반으로 줄인 경우의 값이다."
+    why: "문제의 $\\dot I$는 부하 상에 흐르는 전류다."
+pitfalls:
+  - "상전류 대신 선전류를 답하는 실수"
+  - "Δ 결선에 $\\sqrt3$을 잘못 적용해 전압을 바꾸는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. Δ-Δ 상전류 20A
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

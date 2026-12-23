@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.7932, 0.4962, 0.9767 ]
+problem:
+  passage: 2023-grade9-cs-wireless-5
+  passageOnly: true
+  body: |-
+    디지털 통신시스템의 수신 신호전력을 $S$ [W], 잡음전력을 $N$ [W], 전송 채널 대역폭을 $W$ [MHz], 비트 전송률을 $R$ [MHz]이라고 할 때, 비트에너지 대 잡음전력밀도 $E_b/N_0$가 가장 큰 것은?
+
+    선택지는 $S$, $N$, $W$, $R$의 값이다.
+  choices:
+    - $S=1$, $N=2$, $W=4$, $R=1$
+    - $S=1$, $N=2$, $W=2$, $R=4$
+    - $S=2$, $N=1$, $W=2$, $R=1$
+    - $S=2$, $N=1$, $W=1$, $R=2$
+format: choice
+answer:
+  value: $S=2$, $N=1$, $W=2$, $R=1$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 비트에너지 대 잡음전력밀도
+    course2015: 무선공학개론
+related: []
+hint: 비트 에너지와 잡음전력밀도를 주어진 네 값으로 각각 표현해 보세요.
+firstIdea: $E_b=S/R$, $N_0=N/W$로 놓고 비를 만든다.
+steps:
+  - title: 식 세우기
+    body: $E_b/N_0=\dfrac{S/R}{N/W}=\dfrac{S}{N}\cdot\dfrac{W}{R}$이다.
+    why: 비트 에너지는 전력을 비트율로, 잡음밀도는 잡음전력을 대역폭으로 나눈 것이다.
+  - title: 대입
+    body: ① $2$, ② $0.25$, ③ $4$, ④ $1$. 가장 큰 것은 ③이다.
+    why: SNR과 $W/R$를 함께 키워야 값이 커진다.
+pitfalls:
+  - $W/R$를 $R/W$로 뒤집으면 순서가 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

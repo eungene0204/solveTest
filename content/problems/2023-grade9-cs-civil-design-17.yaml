@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.4618, 0.4963, 0.6733 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-17
+  passageOnly: true
+  body: "계수전단력 $V_u=75$ kN이 작용하는 직사각형 단면의 철근콘크리트 휨부재에서 전단철근을 배근하지 않아도 되는 단면의 최소 유효깊이[mm]는? (단, 보통중량 콘크리트를 사용하였고, 단면폭 $b=400$ mm, $f_{ck}=25$ MPa이며, KDS 14 20 22 : 2022를 따른다)"
+  choices:
+    - '400'
+    - '500'
+    - '600'
+    - '700'
+format: choice
+answer:
+  value: '600'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "전단철근 생략 조건"
+    course2015: 토목설계
+  - label: "콘크리트 전단강도"
+    course2015: 토목설계
+related: []
+hint: "전단철근이 필요 없으려면 계수전단력이 콘크리트 설계전단강도의 얼마 이하여야 하는지 떠올리자."
+firstIdea: "$V_u\\le\\dfrac12\\phi V_c$, $V_c=\\dfrac16\\lambda\\sqrt{f_{ck}}b_wd$."
+steps:
+  - title: "설계전단강도"
+    body: "$\\dfrac12\\phi V_c=\\dfrac12\\times0.75\\times\\dfrac16\\times5\\times400\\,d=125d$(N)이다."
+    why: "전단에는 $\\phi=0.75$를 쓴다."
+  - title: "최소 d"
+    body: "$125d\\ge75{,}000$에서 $d\\ge600$ mm(③)이다. ① 400, ② 500은 조건을 만족하지 못하고, ④ 700은 최소값이 아니다."
+    why: "d가 클수록 전단강도가 커진다."
+pitfalls:
+  - "$\\phi V_c$만 비교해 $d=300$으로 계산하는 실수"
+  - "$\\phi=0.85$를 쓰는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. KDS 14 20 22 4.3.3 ½φVc 원문(수식 이미지) 확인, d=600 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

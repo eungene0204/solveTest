@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0263, 0.7971, 0.496, 0.9839 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-5
+  passageOnly: true
+  body: 다음에서 설명하는 기술은? 트래픽의 경로를 지정하는 제어 평면과 트래픽 전송을 수행하는 데이터 평면을 분리하여, OpenFlow 프로토콜 등을 통해 네트워크를 프로그램할 수 있다.
+  choices:
+    - BSS(Business Support System)
+    - OSS(Operation Support System)
+    - SDN(Software Defined Networking)
+    - MPLS(Multi-Protocol Label Switching)
+format: choice
+answer:
+  value: SDN(Software Defined Networking)
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: SDN
+    course2015: 네트워크 보안
+  - label: 제어 평면과 데이터 평면
+    course2015: 네트워크 보안
+related: []
+hint: 제시문의 '평면 분리'와 'OpenFlow'가 어떤 네트워크 구조를 가리키는지 생각해 보세요.
+firstIdea: 제어 기능을 장비에서 떼어 중앙의 소프트웨어가 관리하는 구조를 묻는다.
+steps:
+  - title: 핵심어 확인
+    body: 제어 평면과 데이터 평면의 분리, OpenFlow, 프로그램 가능한 네트워크가 제시되어 있다.
+    why: OpenFlow는 중앙 컨트롤러가 스위치의 흐름표를 설정하는 규약이다.
+  - title: 용어 선택
+    body: 이는 SDN이므로 ③이다. BSS와 OSS는 통신사업자의 사업·운영 지원 시스템이고, MPLS는 레이블을 보고 빠르게 전달하는 기술이다.
+    why: MPLS도 경로를 다루지만 OpenFlow로 평면을 분리하는 구조는 아니다.
+pitfalls:
+  - MPLS를 경로 지정 기술이라는 점만 보고 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.2129 ]
+problem:
+  passage: 2023-grade9-cs-wireless-6
+  passageOnly: true
+  body: 송신기는 300 [MHz]의 주파수와 16 [W]의 전력을 사용하여 자유 공간으로 신호를 전송한다. 송신안테나와 수신안테나의 이득이 각각 30 [dB]일 때, 송신기로부터 1 [km] 떨어진 지점에 수신되는 전력[W]은? (단, 전파속도는 $3\times10^8$ [m/s]이고, 주어진 조건 외의 영향은 고려하지 않는다)
+  choices:
+    - $\dfrac{1}{\pi^2}$
+    - $\dfrac{8}{\pi^2}$
+    - $\dfrac{16}{\pi^2}$
+    - $\dfrac{30}{\pi^2}$
+format: choice
+answer:
+  value: $\dfrac{1}{\pi^2}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: Friis 전송 공식
+    course2015: 무선공학개론
+related: []
+hint: dB로 주어진 이득을 먼저 배수로 바꾸고 파장을 구하세요.
+firstIdea: 자유공간 수신전력은 Friis 식으로 계산한다.
+steps:
+  - title: 단위 정리
+    body: 30 dB는 $10^3$배다. 파장은 $\lambda=c/f=1$ m다.
+    why: Friis 식에는 배수 이득을 넣어야 한다.
+  - title: Friis 식
+    body: $P_r=P_tG_tG_r\left(\dfrac{\lambda}{4\pi d}\right)^2$에 넣는다.
+    why: 자유공간에서 전력밀도와 유효면적의 곱이 수신전력이다.
+  - title: 계산
+    body: $P_r=\dfrac{16\times10^6}{16\pi^2\times10^6}=\dfrac{1}{\pi^2}$ W이므로 ①이다.
+    why: $(4\pi\times1000)^2=16\pi^2\times10^6$이 분자의 $16\times10^6$과 약분된다.
+pitfalls:
+  - 30 dB를 30배로 그대로 넣거나 $4\pi d$의 4를 빠뜨리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

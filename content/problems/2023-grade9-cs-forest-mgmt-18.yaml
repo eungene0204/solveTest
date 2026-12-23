@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.4037, 0.983, 0.5598 ]
+problem:
+  passage: 2023-grade9-cs-forest-mgmt-18
+  passageOnly: true
+  body: 수확표를 통해 법정축적이 240 m³, 장기보속수확량이 12 m³로 나타난 산림의 훈데스하겐(Hundeshagen)공식에 따른 표준연벌채량이 15 m³일 때, 이 산림의 현실임분축적[m³]은?
+  choices:
+    - '200'
+    - '250'
+    - '300'
+    - '350'
+format: choice
+answer:
+  value: '300'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 수확조정
+    course2015: 임업경영
+  - label: Hundeshagen 공식
+    course2015: 임업경영
+related: []
+hint: 법정림의 생장량과 축적의 비율이 현실림에도 적용된다고 보는 공식이다.
+firstIdea: 표준연벌채량 = 현실축적 × (법정 수확량 ÷ 법정축적) 의 관계를 세운다.
+steps:
+  - title: 이용률 구하기
+    body: 법정축적 $240\,m^3$, 장기보속수확량 $12\,m^3$이므로 이용률은 $\dfrac{12}{240} = 0.05$이다.
+    why: Hundeshagen 공식은 이 비율을 현실림에 곱한다.
+  - title: 현실축적 구하기
+    body: $15 = V_w \times 0.05$에서 $V_w = 300\,m^3$이다.
+    why: 표준연벌채량에서 거꾸로 푼다.
+pitfalls:
+  - 비율을 뒤집어 $240/12$를 곱하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 12/240=0.05, 15/0.05=300 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

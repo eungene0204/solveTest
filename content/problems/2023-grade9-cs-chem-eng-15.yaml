@@ -1,0 +1,55 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.7576, 0.4962, 0.9797 ]
+problem:
+  passage: 2023-grade9-cs-chem-eng-15
+  passageOnly: true
+  body: 동일한 재질의 벽을 두 겹으로 쌓아서 평평한 가열로 벽(flat furnace wall)을 축조하였다. 가열로 내부의 온도는 650 °C, 가열로 외부의 온도는 50 °C로 유지되며, 벽의 열전도도는 1.0 W m⁻¹ °C⁻¹이고 벽 한 층의 두께는 각각 0.1 m이다. 두 겹의 벽 층 사이에 접촉이 불량하여 접촉 저항(contact resistance)이 0.2 °C m² W⁻¹라 할 때, 단위 면적당 열 손실량[W m⁻²]은?
+  choices:
+    - "500"
+    - 1,000
+    - 1,500
+    - 2,000
+format: choice
+answer:
+  value: 1,500
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 직렬 열저항
+    course2015: 화학공학일반
+related: []
+hint: 벽 두 층과 접촉면의 저항은 직렬입니다.
+firstIdea: 면적당 저항 $L/k$에 접촉 저항을 더합니다.
+steps:
+  - title: 총저항
+    body: $\dfrac{0.1}{1.0}+0.2+\dfrac{0.1}{1.0}=0.4$ °C m² W⁻¹
+    why: 같은 열유속이 차례로 통과합니다.
+  - title: 열유속
+    body: $q=\dfrac{650-50}{0.4}=1500$ W m⁻²
+    why: 전체 온도차 ÷ 전체 저항입니다.
+pitfalls:
+  - 접촉 저항을 빠뜨리면 3,000 W m⁻²가 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산; 자주 틀리는 지점 문장을 고침
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

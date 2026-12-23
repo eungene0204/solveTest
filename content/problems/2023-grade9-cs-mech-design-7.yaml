@@ -1,0 +1,55 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.3749, 0.983, 0.483 ]
+problem:
+  passage: 2023-grade9-cs-mech-design-7
+  passageOnly: true
+  body: 두께 5 mm, 바깥지름 305 mm인 원통형 압력용기의 원주방향 허용응력이 90 MPa일 때, 용기 내 최대허용압력[MPa]에 가장 가까운 값은? (단, 박판 용기로 가정한다)
+  choices:
+    - "1.5"
+    - "3.0"
+    - "4.5"
+    - "6.0"
+format: choice
+answer:
+  value: "3.0"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 박판 원통 압력용기
+    course2015: 기계설계
+related: []
+hint: 원주응력 공식의 지름은 안지름입니다.
+firstIdea: 바깥지름에서 두께 두 번을 빼고 $\sigma=pD/(2t)$를 씁니다.
+steps:
+  - title: 안지름
+    body: $D=305-2\times5=295$ mm
+    why: 내압이 작용하는 면은 안쪽입니다.
+  - title: 허용압력
+    body: $p=\dfrac{2t\sigma}{D}=\dfrac{2\times5\times90}{295}\approx3.05$ MPa이므로 3.0에 가장 가깝습니다.
+    why: 원주응력은 축방향응력의 2배라 설계를 지배합니다.
+pitfalls:
+  - 축방향 응력식 $pD/(4t)$를 쓰면 6.0이 나옵니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

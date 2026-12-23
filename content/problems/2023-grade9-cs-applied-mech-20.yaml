@@ -1,0 +1,62 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.7061, 0.983, 0.9815 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-20
+  passageOnly: true
+  body: "그림과 같이 직사각형 단면의 단순보에 등분포하중이 작용할 때, C점의 단면 하단부에서 30 mm만큼 떨어진 높이에 작용하는 휨응력의 크기[MPa]는? (단, 보의 자중은 무시한다)
+
+
+    (그림: 지간 6 m 전체에 2 kN/m, C는 중앙. 단면 폭 100 mm, 높이 200 mm.)"
+  choices:
+    - '4.05'
+    - '6.75'
+    - '9.45'
+    - '13.5'
+format: choice
+answer:
+  value: '9.45'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "휨응력 분포"
+    course2015: 응용역학개론
+related: []
+hint: "지정한 높이가 중립축에서 얼마나 떨어져 있는지 먼저 정하자."
+firstIdea: "$\\sigma=My/I$, $y=h/2-30$."
+steps:
+  - title: "모멘트"
+    body: "$M_C=wL^2/8=2\\times6^2/8=9$ kN·m이다."
+    why: "C는 중앙이다."
+  - title: "응력"
+    body: "$y=100-30=70$ mm, $I=\\dfrac{100\\times200^3}{12}$이므로 $\\sigma=\\dfrac{9\\times10^6\\times70}{100\\times200^3/12}=9.45$ MPa(③)이다."
+    why: "중립축 거리에 비례한다."
+  - title: "오답"
+    body: "④ 13.5는 최하단($y=100$) 값, ① 4.05는 $y=30$을 쓴 값, ② 6.75는 $y=50$의 값이다."
+    why: "y는 단면 도심에서 잰 거리다."
+pitfalls:
+  - "$y=30$ mm를 그대로 넣는 실수"
+  - "최하단의 최대응력을 답하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 9.45MPa 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

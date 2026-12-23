@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 17
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0495, 0.983, 0.178 ]
+problem:
+  passage: 2023-grade9-cs-wireless-17
+  passageOnly: true
+  body: 정보신호 $m(t)=2+5\sin(2\pi t)$를 반송파 전송 양측파대(DSB-TC, double sideband-transmitted carrier) 방식으로 변조하여 $[A_c+m(t)]\cos(2\pi f_ct)$ 신호를 생성할 때, 포락선 검파가 가능하도록 하는 $A_c$의 최솟값은?
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+format: choice
+answer:
+  value: "3"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: DSB-TC
+    course2015: 무선공학개론
+  - label: 포락선 검파
+    course2015: 무선공학개론
+related: []
+hint: 포락선이 음수가 되지 않으려면 어느 순간의 값을 확인해야 할지 생각해 보세요.
+firstIdea: $A_c+m(t)\ge0$이 항상 성립해야 한다.
+steps:
+  - title: 최솟값
+    body: $m(t)$의 최솟값은 $2-5=-3$이다.
+    why: $\sin$의 최솟값은 $-1$이다.
+  - title: 조건
+    body: $A_c-3\ge0$에서 $A_c\ge3$이므로 ③이다.
+    why: 포락선이 0을 가로지르면 위상이 뒤집혀 원신호가 왜곡된다.
+pitfalls:
+  - 진폭 5만 보고 $A_c\ge5$로 잡지 않는다. 직류 성분 2가 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

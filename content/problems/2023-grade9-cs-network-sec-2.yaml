@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0263, 0.3549, 0.496, 0.4644 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-2
+  passageOnly: true
+  body: HTTPS에 의해 암호화되지 않는 통신 요소는?
+  choices:
+    - 요청 문서 URL
+    - 문서의 내용
+    - 포트 번호
+    - HTTP 헤더의 내용
+format: choice
+answer:
+  value: 포트 번호
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: HTTPS
+    course2015: 네트워크 보안
+  - label: TLS 암호화 범위
+    course2015: 네트워크 보안
+related: []
+hint: TLS가 어느 계층 위에서 어떤 데이터를 감싸는지 생각하고, 각 선택지의 정보가 어느 계층에 담기는지 나눠 보세요.
+firstIdea: TLS는 전송 계층 위에서 HTTP 메시지를 암호화하므로 TCP 헤더의 정보는 평문으로 남는다.
+steps:
+  - title: TLS의 위치 확인
+    body: HTTPS는 HTTP를 TLS 위에서 주고받는다. TLS는 TCP 연결 위에서 동작하며 HTTP 메시지 전체를 암호화한다.
+    why: 암호화 대상은 TLS가 응용 계층에서 받은 데이터이기 때문이다.
+  - title: 선택지 판정
+    body: 요청 URL 경로, 문서 내용, HTTP 헤더(쿠키 포함)는 모두 HTTP 메시지라 암호화된다. 포트 번호는 TCP 헤더에 있어 암호화되지 않는다. 답은 ③이다.
+    why: 라우터와 운영체제가 전달하려면 IP 주소와 포트 번호는 읽을 수 있어야 한다.
+pitfalls:
+  - URL 경로는 암호화된다고 보아야 한다. 노출될 수 있는 것은 접속 대상 호스트명(DNS 질의, SNI) 쪽이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 힌트가 계층을 콕 집어 일반 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

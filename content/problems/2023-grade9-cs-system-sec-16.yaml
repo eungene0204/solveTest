@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.2174, 0.983, 0.3423 ]
+problem:
+  passage: 2023-grade9-cs-system-sec-16
+  passageOnly: true
+  body: 다음에서 설명하는 검사 도구는? 어느 한 시점에서 시스템에 존재하는 특정 경로 혹은 모든 파일에 관한 정보를 DB화하여 저장한 후, 수정ㆍ삭제ㆍ생성된 파일에 관한 정보를 알려주며, 해커들에 의한 파일의 위변조 여부를 판별할 수 있는 기능을 제공해 주는 검사 도구이다.
+  choices:
+    - Tripwire
+    - Burp Suite
+    - Snort
+    - NESSUS
+format: choice
+answer:
+  value: Tripwire
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: Tripwire
+    course2015: 정보시스템 보안
+  - label: 무결성 검사
+    course2015: 정보시스템 보안
+related: []
+hint: 저장해 둔 기준과 비교해 달라진 파일을 알려 주는 도구가 무엇을 지키는 것인지 생각해 보세요.
+firstIdea: 파일 무결성 점검 도구를 고른다.
+steps:
+  - title: 동작 원리
+    body: 특정 시점의 파일 정보를 DB로 만들어 두고 이후 상태와 비교해 생성·수정·삭제를 알린다.
+    why: 해시 비교로 위변조를 판별한다.
+  - title: 도구 선택
+    body: Tripwire이므로 ①이다. Burp Suite는 웹 취약점 점검 프록시, Snort는 네트워크 침입 탐지, NESSUS는 취약점 스캐너다.
+    why: 나머지는 파일 기준선을 저장해 비교하는 도구가 아니다.
+pitfalls:
+  - Snort도 탐지 도구지만 감시 대상이 파일이 아니라 네트워크 패킷이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.0497, 0.983, 0.2125 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-5
+  passageOnly: true
+  body: "전기자 총도체수 160인 4극 중권 직류전동기의 극당 자속이 0.01 [Wb], 전기자 전류가 100 [A]일 때 발생 토크[N·m]는? (단, π는 3.14로 계산하며, 최종값은 소수 둘째 자리에서 반올림한다)"
+  choices:
+    - '22.5'
+    - '25.5'
+    - '34.9'
+    - '40.0'
+format: choice
+answer:
+  value: '25.5'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "직류전동기 토크"
+    course2015: 전기기기
+  - label: "중권"
+    course2015: 전기기기
+related: []
+hint: "중권에서 병렬회로수가 무엇과 같은지 먼저 확인하자."
+firstIdea: "$T=\\dfrac{PZ\\phi I_a}{2\\pi a}$에서 중권은 $a=P$이다."
+steps:
+  - title: "병렬회로수"
+    body: "4극 중권이므로 $a=4$이고 $P/a=1$이다."
+    why: "중권의 병렬회로수는 극 수와 같다."
+  - title: "토크 계산"
+    body: "$T=\\dfrac{160\\times0.01\\times100}{2\\times3.14}=\\dfrac{160}{6.28}\\approx25.5$ N·m(②)이다. ① 22.5, ③ 34.9, ④ 40.0은 상수나 병렬회로수를 잘못 쓴 값이다."
+    why: "문제에서 지정한 π=3.14로 계산한다."
+pitfalls:
+  - "파권(a=2)으로 계산해 두 배가 되는 실수"
+  - "$2\\pi$의 2를 빠뜨리는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. T=25.48 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

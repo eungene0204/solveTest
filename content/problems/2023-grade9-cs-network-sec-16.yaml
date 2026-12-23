@@ -1,0 +1,65 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.2469 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-16
+  passageOnly: true
+  body: |-
+    다음과 같이 각 문자에 숫자를 배정할 때, 시저 암호 치환식 C = (P + 3) mod 26을 활용하여 평문 STUDY를 암호화한 것은?
+
+    (단, 치환식에서 C는 암호문, P는 평문이다)
+
+    A=0, B=1, C=2, …, Y=24, Z=25 (알파벳 순서대로 배정)
+  choices:
+    - VWXGB
+    - UVWFA
+    - TUVEZ
+    - VWXFN
+format: choice
+answer:
+  value: VWXGB
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 시저 암호
+    course2015: 네트워크 보안
+  - label: 모듈러 연산
+    course2015: 네트워크 보안
+related: []
+hint: 글자마다 번호로 바꿔 같은 이동을 적용하되, 끝을 넘는 글자가 어떻게 되는지 주의하세요.
+firstIdea: 각 글자를 3칸 뒤로 밀고 26 이상이 되면 처음으로 돌아온다.
+steps:
+  - title: 번호로 바꾸기
+    body: S=18, T=19, U=20, D=3, Y=24다.
+    why: 식이 숫자 위에서 정의되어 있다.
+  - title: 3을 더하고 나머지 구하기
+    body: 21, 22, 23, 6, 27 mod 26 = 1이 된다.
+    why: 26 이상이면 알파벳 처음으로 순환한다.
+  - title: 문자로 되돌리기
+    body: 21=V, 22=W, 23=X, 6=G, 1=B이므로 VWXGB, 즉 ①이다.
+    why: ④ VWXFN처럼 뒤 두 글자가 다른 선택지는 D와 Y의 이동을 잘못한 것이다.
+pitfalls:
+  - Y를 3칸 옮길 때 순환을 놓쳐 Z에서 멈추거나 한 칸 어긋나기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 시저 암호 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

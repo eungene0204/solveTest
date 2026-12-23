@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.7128, 0.983, 0.9831 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-8
+  passageOnly: true
+  body: |-
+    그림의 회로에서 스위치 S가 충분히 긴 시간 동안 닫혀 있다가 $t=0$에서 개방되었다. $t>0$에서 $R$–$L$–$C$ 병렬회로가 임계제동이 되기 위한 저항 $R$ [Ω]는?
+
+    (그림: 100 μF, 10 mH, 10 Ω, $R$이 병렬이고, 스위치 S를 거쳐 5 Ω과 10 V 전원이 연결되어 있다.)
+  choices:
+    - "4"
+    - "6"
+    - "8"
+    - "10"
+format: choice
+answer:
+  value: "10"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "RLC 병렬회로"
+    course2015: 전기이론
+  - label: "임계제동"
+    course2015: 전기이론
+related: []
+hint: "$t>0$에서 남는 소자만 골라 보자. 저항 두 개는 하나로 합칠 수 있다."
+firstIdea: "병렬 RLC의 임계제동 조건은 $R_{eq}=\\dfrac12\\sqrt{L/C}$이다."
+steps:
+  - title: "t>0 회로"
+    body: "스위치가 열리면 전원과 5 Ω은 분리되고 $C$, $L$, 10 Ω, $R$이 병렬이다."
+    why: "개방된 가지는 과도응답에 관여하지 않는다."
+  - title: "임계제동 조건"
+    body: "특성방정식 $s^2+\\dfrac{1}{R_{eq}C}s+\\dfrac{1}{LC}=0$의 판별식이 0이면 $R_{eq}=\\dfrac12\\sqrt{\\dfrac{L}{C}}=\\dfrac12\\sqrt{\\dfrac{10\\times10^{-3}}{100\\times10^{-6}}}=5$ Ω이다."
+    why: "중근이 되는 경계가 임계제동이다."
+  - title: "R 구하기"
+    body: "$\\dfrac{10R}{10+R}=5$에서 $R=10$ Ω(④)이다. ①~③의 4, 6, 8 Ω은 병렬값이 5 Ω이 되지 않는다."
+    why: "회로의 저항은 두 병렬 저항의 합성값이다."
+pitfalls:
+  - "직렬 RLC의 조건 $R=2\\sqrt{L/C}$를 쓰는 실수"
+  - "이미 있는 10 Ω을 빼먹고 $R=5$로 답하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 임계제동 R=10 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

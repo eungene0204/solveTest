@@ -1,0 +1,67 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.6702 ]
+problem:
+  passage: 2023-grade9-cs-electronics-16
+  passageOnly: true
+  body: |-
+    다음 그림은 열평형 상태의 PN접합을 나타낸 것이다. PN접합에 대한 공간전하밀도(ρ), 전계(ε), 전위(φ) 및 에너지(E) 대역도 중 옳지 않은 것은?
+
+    (그림: 왼쪽 P영역($N_a$), 오른쪽 N영역($N_d$), 공간전하영역은 $-x_p$부터 $x_n$까지, P 쪽은 음전하 N 쪽은 양전하)
+    ① 공간전하밀도: $-x_p$∼0에서 $-qN_a$, 0∼$x_n$에서 $+qN_d$
+    ② 전계: $x=0$에서 음의 최댓값을 갖는 삼각형 모양
+    ③ 전위: P 쪽이 높고 N 쪽으로 갈수록 낮아지며 차이가 $\phi_{bi}$
+    ④ 에너지 대역도: $E_C$, $E_V$가 P 쪽에서 높고 N 쪽으로 낮아지며 차이 $q\phi_{bi}$, $E_F$는 일정
+  choices:
+    - 공간전하밀도 그래프(P 쪽 음, N 쪽 양)
+    - 전계 그래프($x=0$에서 음의 최대)
+    - 전위 그래프(P 쪽이 높고 N 쪽이 낮음)
+    - 에너지 대역도(P 쪽이 높고 N 쪽이 낮음)
+format: choice
+answer:
+  value: 전위 그래프(P 쪽이 높고 N 쪽이 낮음)
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: PN 접합
+    course2015: 전자공학개론
+  - label: 내부 전위
+    course2015: 전자공학개론
+related: []
+hint: 네 그래프는 서로 미분·적분이나 부호 관계로 이어집니다. 공간전하밀도부터 차례로 검토해 보세요.
+firstIdea: $E=-d\phi/dx$이므로 전계가 음이면 전위는 $x$를 따라 증가한다.
+steps:
+  - title: 전하와 전계
+    body: P 쪽에는 음의 억셉터 이온, N 쪽에는 양의 도너 이온이 남아 전계는 N에서 P로, 즉 $-x$ 방향이다. ①②는 맞다.
+    why: 가우스 법칙에서 $d\epsilon/dx=\rho/\epsilon_s$다.
+  - title: 전위
+    body: $\phi=-\int\epsilon\,dx$이므로 전위는 N 쪽이 높아야 한다. P 쪽이 높게 그려진 ③이 옳지 않다.
+    why: 내부 전위는 다수 캐리어의 확산을 막는 방향이다.
+  - title: 대역도
+    body: 전자의 에너지는 $-q\phi$이므로 대역은 P 쪽이 높고 $E_F$는 평탄하다. ④는 맞다.
+    why: 전위 그래프와 전자 에너지 그래프는 상하가 반대다.
+pitfalls:
+  - 전위 그래프와 에너지 대역도의 모양이 같다고 생각하면 ④를 틀렸다고 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 네 그래프 대조, 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.404, 0.4962, 0.5553 ]
+problem:
+  passage: 2023-grade9-cs-computer-13
+  passageOnly: true
+  body: 다음에서 설명하는 해시 함수는? 탐색키 값을 여러 부분으로 나눈 후 각 부분의 값을 더하거나 XOR(배타적 논리합) 연산하여 그 결과로 주소를 취하는 방법
+  choices:
+    - 숫자분석함수
+    - 제산함수
+    - 중간제곱함수
+    - 폴딩함수
+format: choice
+answer:
+  value: 폴딩함수
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 해시 함수
+    course2015: 컴퓨터일반
+  - label: 폴딩 함수
+    course2015: 컴퓨터일반
+related: []
+hint: 설명 속 동작(키를 조각내어 합치기)을 그대로 그림으로 그려 보고, 어떤 이름이 어울리는지 보자.
+firstIdea: 키를 "나누어 접는" 방식의 이름을 떠올린다.
+steps:
+  - title: 동작 요약
+    body: 키를 여러 부분으로 나누고 각 부분을 더하거나 XOR해 주소를 만든다.
+    why: 종이를 접어 겹치는 모양이다.
+  - title: 판별
+    body: 이를 폴딩(folding) 함수라 하며 답은 ④다. 숫자분석은 자릿수 분포를 보고 고른 자리를 쓰고, 제산은 나머지를 쓰며, 중간제곱은 제곱한 값의 가운데 자리를 쓴다.
+    why: 각 방식의 핵심 연산이 다르다.
+pitfalls:
+  - XOR이 나온다고 암호 해시를 떠올리지 않는다. 여기서는 자료구조의 주소 계산이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.3195 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-8
+  passageOnly: true
+  body: "그림과 같이 반지름 $r$인 원이 각각 다른 위치에 있을 때, 점 O에 대한 원형 단면 A, B, C의 각각 극관성모멘트의 비 $(I_{PO})_A:(I_{PO})_B:(I_{PO})_C$는?
+
+
+    (그림: A의 중심은 O, B는 오른쪽 $2r$·위 $r$, C는 오른쪽 $4r$·위 $2r$.)"
+  choices:
+    - "1 : 11 : 41"
+    - "1 : 14 : 41"
+    - "1 : 11 : 65"
+    - "1 : 14 : 65"
+format: choice
+answer:
+  value: "1 : 11 : 41"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "극관성모멘트"
+    course2015: 응용역학개론
+  - label: "평행축 정리"
+    course2015: 응용역학개론
+related: []
+hint: "각 원의 중심 좌표를 그림 치수에서 먼저 읽은 뒤 평행축 정리를 쓰자."
+firstIdea: "$I_{PO}=I_{P,G}+Ad^2$, $I_{P,G}=\\pi r^4/2$."
+steps:
+  - title: "중심 좌표"
+    body: "A는 $(0,0)$, B는 $(2r,r)$, C는 $(4r,2r)$이므로 $d^2=0,\\ 5r^2,\\ 20r^2$이다."
+    why: "그림의 치수에서 원의 중심을 읽는다."
+  - title: "비"
+    body: "$\\pi r^4$을 공통으로 두면 $\\dfrac12:\\dfrac12+5:\\dfrac12+20=1:11:41$(①)이다."
+    why: "면적은 $\\pi r^2$이다."
+  - title: "오답"
+    body: "②·④의 14는 B의 거리를, ③·④의 65는 C의 거리를 다른 값으로 읽은 결과다."
+    why: "좌표를 먼저 적으면 거리 혼동을 피한다."
+pitfalls:
+  - "직교 관성모멘트 $\\pi r^4/4$를 극관성모멘트로 쓰는 실수"
+  - "$d^2$ 대신 $x$거리만 쓰는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 극관성모멘트 비 1:11:41 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

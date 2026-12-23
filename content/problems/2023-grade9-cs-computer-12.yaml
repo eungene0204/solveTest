@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.3855 ]
+problem:
+  passage: 2023-grade9-cs-computer-12
+  passageOnly: true
+  body: '다음 C 프로그램의 실행 결과는? #include \<stdio.h> int funa(int); void main() { printf("%d, %d", funa(5), funa(6)); return 0; } int funa(int n) { if(n > 1) return (n + (funa(n-2))); else return (n % 2); }'
+  choices:
+    - 5, 6
+    - 9, 12
+    - 15, 21
+    - 120, 720
+format: choice
+answer:
+  value: 9, 12
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 재귀 함수
+    course2015: 컴퓨터일반
+  - label: C 언어
+    course2015: 컴퓨터일반
+related: []
+hint: n이 2씩 줄어드니 홀수와 짝수가 각각 어디서 멈추는지 먼저 확인하자.
+firstIdea: funa(n)을 n부터 내려가는 합으로 펼친다.
+steps:
+  - title: 종료값
+    body: n ≤ 1이면 n % 2를 반환한다. funa(1)=1, funa(0)=0이다.
+    why: 재귀의 바닥을 먼저 정해야 한다.
+  - title: 전개
+    body: funa(5) = 5 + 3 + funa(1) = 9, funa(6) = 6 + 4 + 2 + funa(0) = 12이다.
+    why: n을 2씩 줄여 가며 더한다.
+  - title: 답
+    body: 출력은 "9, 12"로 ②다.
+    why: printf의 인자 순서대로 출력된다.
+pitfalls:
+  - 1씩 줄어드는 것으로 착각해 15, 21(③)을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

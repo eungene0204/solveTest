@@ -1,0 +1,56 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.2536, 0.4962, 0.4021 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-11
+  passageOnly: true
+  body: 슬립 0.04로 운전 중인 3상 유도전동기의 입력이 50 [kW], 고정자 동손이 1 [kW]일 때, 회전자 동손[kW]은? (단, 철손은 무시한다)
+  choices:
+    - '1.96'
+    - '2.04'
+    - '3.28'
+    - '4.16'
+format: choice
+answer:
+  value: '1.96'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "유도전동기 전력 흐름"
+    course2015: 전기기기
+related: []
+hint: "입력에서 고정자 손실을 빼면 무엇이 남는지, 그리고 그중 슬립만큼이 무엇이 되는지 생각하자."
+firstIdea: "2차 입력 $P_2=P_1-P_{c1}$, 회전자 동손 $=sP_2$."
+steps:
+  - title: "2차 입력"
+    body: "$P_2=50-1=49$ kW이다."
+    why: "철손은 무시하므로 고정자 동손만 뺀다."
+  - title: "회전자 동손"
+    body: "$P_{c2}=0.04\\times49=1.96$ kW(①)이다. ② 2.04는 $0.04\\times51$처럼 동손을 더한 값이고, ③·④는 관계식과 맞지 않는다."
+    why: "2차 입력·동손·기계출력은 $1:s:1-s$로 나뉜다."
+pitfalls:
+  - "입력 50 kW에 바로 $s$를 곱해 2 kW로 계산하는 실수"
+  - "동손을 $s P_2/(1-s)$로 계산하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 1.96kW 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

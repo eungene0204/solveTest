@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-landscape-design
+  part: elective
+number: 10
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.8075, 0.983, 0.9824 ]
+problem:
+  passage: 2023-grade9-cs-landscape-design-10
+  passageOnly: true
+  body: 「조경기준」상 조경기준으로 옳은 것은?
+  choices:
+    - "식재토심: 옥상조경의 경우, 소관목은 15 cm 이상의 토심을 확보한다."
+    - "수목수량: 수고 5 m 이상이고, 흉고직경 18 cm 이상인 낙엽교목 1주는 교목 4주로 산정한다."
+    - "식재수량: 주거지역에서 교목은 1 m²당 0.1주 이상 식재한다."
+    - "옥상조경 면적: 구조물의 벽면녹화의 경우, 근원경 4 cm 이상인 수목은 1주당 0.2 m²로 산정한다."
+format: choice
+answer:
+  value: "수목수량: 수고 5 m 이상이고, 흉고직경 18 cm 이상인 낙엽교목 1주는 교목 4주로 산정한다."
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 조경기준의 수치
+    course2015: 조경계획 및 설계
+related: []
+hint: 각 선지의 숫자를 토심, 수목 가중 산정, 용도지역별 식재밀도, 벽면녹화 인정 면적 항목으로 나눠 확인하자.
+firstIdea: 국토교통부 고시 「조경기준」의 수치를 대조하는 문제이다.
+steps:
+  - title: 옥상 토심
+    body: 옥상·인공지반의 식재 토심은 초화류·지피 15 cm, 소관목 30 cm, 대관목 45 cm, 교목 70 cm 이상이 기준이다(인공토양은 각각 10·20·30·60 cm). ①의 소관목 15 cm는 틀렸다.
+    why: 식물 크기에 따라 토심이 커진다.
+  - title: 가중 산정
+    body: 수고 5 m 이상이고 흉고직경 18 cm 이상인 낙엽교목 1주는 교목 4주로 산정한다. ②가 옳다.
+    why: 큰 나무를 심으면 주수를 가중해 인정한다.
+  - title: 식재 밀도와 벽면녹화
+    body: 주거지역 교목은 $1\,\text{m}^2$당 0.2주 이상이다(③의 0.1주는 상업지역). 근원경 4 cm 이상 수목의 벽면녹화 인정 면적은 1주당 $0.1\,\text{m}^2$이다(④ 틀림).
+    why: 용도지역·시설별 수치가 서로 바뀌어 있다.
+pitfalls:
+  - 용도지역별 교목 기준(상업 0.1, 공업 0.3, 주거 0.2, 녹지 0.2주)을 섞지 않는다.
+  - 토심의 15 cm는 초화류·지피식물 값이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치. 조경기준(국토부고시 2021-1778) 토심·가중산정·식재밀도·벽면녹화 0.1㎡ 원문 확인, 수정 없음
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 2번 일치. 조경기준 7조②2호(원문 확인): 수고5m·흉고18cm 낙엽교목 1주=4주"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

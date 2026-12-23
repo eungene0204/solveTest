@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0497, 0.9828, 0.2004 ]
+problem:
+  passage: 2023-grade9-cs-database-10
+  passageOnly: true
+  body: 역정규화(denormalization)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 중복된 데이터를 일관성 있게 유지하기 위한 추가적인 작업이 필요하다.
+    - 갱신 시간이 중요한(time critical) 연산을 지원하기 위해 사용된다.
+    - 더 높은 정규형 릴레이션들을 조인한 결과를 저장하여 더 낮은 정규형으로 되돌아가는 과정이다.
+    - 여러 테이블을 결합하는 데 시간이 오래 걸리는 경우, 역정규화를 통해 검색 시간을 단축할 수 있다.
+format: choice
+answer:
+  value: 갱신 시간이 중요한(time critical) 연산을 지원하기 위해 사용된다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 역정규화
+    course2015: 데이터베이스
+  - label: 정규화
+    course2015: 데이터베이스
+related: []
+hint: "역정규화가 중복을 늘려서 무엇을 얻고 그 대가로 무엇을 치르는지 정리해 보자."
+firstIdea: 역정규화의 목적(검색 성능)을 기준으로 판정한다.
+steps:
+  - title: 목적
+    body: 역정규화는 조인 비용을 줄여 검색을 빠르게 하려고 중복을 허용하는 것이다.
+    why: 대가로 갱신 때 중복을 함께 고쳐야 한다.
+  - title: 틀린 설명
+    body: ②는 갱신 시간이 중요한 연산을 지원한다고 했는데, 역정규화는 갱신 부담을 늘리고 검색 시간이 중요한 연산에 쓴다. 답은 ②다.
+    why: ①·③·④는 역정규화의 정의와 효과다.
+pitfalls:
+  - '"time critical"이라는 말만 보고 지나치지 않는다. 앞의 "갱신"이 틀렸다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

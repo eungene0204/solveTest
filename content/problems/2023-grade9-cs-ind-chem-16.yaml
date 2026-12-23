@@ -1,0 +1,55 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-ind-chem
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5498, 0.4962, 0.6826 ]
+problem:
+  passage: 2023-grade9-cs-ind-chem-16
+  passageOnly: true
+  body: 10몰의 에테인다이아민(ethanediamine)과 10몰의 아디프산(adipic acid)이 반응하여 합성된 고분자에서 말단 카르복실기의 총량이 0.1몰일 때, 고분자의 수평균 분자량은? (단, 합성된 고분자에서 반복단위의 분자량은 170이고, 말단기 분자량은 무시한다)
+  choices:
+    - 8,500
+    - 17,000
+    - 34,000
+    - 68,000
+format: choice
+answer:
+  value: 17,000
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 축합중합의 수평균 분자량
+    course2015: 공업화학
+related: []
+hint: 사슬 수는 말단기 수에서 구합니다.
+firstIdea: 당량 혼합이면 사슬 하나당 평균 COOH가 1개입니다.
+steps:
+  - title: 사슬 수
+    body: 다이아민과 다이산이 같은 몰수이므로 사슬 양끝은 평균적으로 COOH 하나, NH₂ 하나입니다. COOH 0.1몰이면 사슬도 0.1몰입니다.
+    why: 말단이 두 종류로 고르게 나뉩니다.
+  - title: 분자량
+    body: 반복단위는 다이아민 1 + 다이산 1이므로 10몰입니다. $M_n=\dfrac{10\times170}{0.1}=17{,}000$
+    why: 전체 질량을 사슬 몰수로 나눕니다.
+pitfalls:
+  - 사슬당 COOH를 2개로 보면 34,000, 반복단위를 20몰로 보아도 34,000이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

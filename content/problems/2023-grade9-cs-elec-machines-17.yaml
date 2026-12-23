@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 17
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.3569, 0.983, 0.5107 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-17
+  passageOnly: true
+  body: "3상 유도전동기의 슬립이 0.1에서 0.4가 될 때, 2차 전류는 3배가 된다면 기계적 출력은 몇 배가 되는가?"
+  choices:
+    - "$\\dfrac13$"
+    - "$\\dfrac32$"
+    - "3"
+    - "변화 없음"
+format: choice
+answer:
+  value: "$\\dfrac32$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "유도전동기 기계적 출력"
+    course2015: 전기기기
+  - label: "슬립"
+    course2015: 전기기기
+related: []
+hint: "2차 전류와 슬립으로 2차 저항 손실을 표현한 뒤, 기계출력과의 비를 생각해 보자."
+firstIdea: "$P_m=\\dfrac{1-s}{s}I_2^2r_2$이다."
+steps:
+  - title: "두 상태 쓰기"
+    body: "$s=0.1$: $P_m=9I^2r_2$. $s=0.4$: $P_m=\\dfrac{0.6}{0.4}(3I)^2r_2=13.5I^2r_2$."
+    why: "등가부하저항이 $\\frac{1-s}{s}r_2$이다."
+  - title: "비율"
+    body: "$13.5/9=\\dfrac32$배(②)다. ③ 3은 전류의 배수를 그대로 답한 값이다. 전류 제곱의 효과(9배)와 슬립항의 효과($\\dfrac16$배)를 함께 곱해야 하므로 ①과 ④도 맞지 않는다."
+    why: "전류 9배와 슬립항 $\\frac16$이 곱해진다."
+pitfalls:
+  - "전류의 제곱을 빠뜨리는 실수"
+  - "슬립항을 $1/s$로만 계산하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 1.5배 검산, 오답 설명의 근거 없는 서술 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

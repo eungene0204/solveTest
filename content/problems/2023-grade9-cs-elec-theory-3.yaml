@@ -1,0 +1,56 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.4206, 0.4962, 0.5552 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-3
+  passageOnly: true
+  body: 인덕턴스 20 [H]를 갖는 인덕터에 전류 5 [A]가 흐를 때, 저장된 자기에너지[J]는?
+  choices:
+    - '100'
+    - '125'
+    - '250'
+    - '500'
+format: choice
+answer:
+  value: '250'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "인덕터의 저장 에너지"
+    course2015: 전기이론
+related: []
+hint: "인덕터가 저장하는 에너지는 전류의 제곱에 비례한다. 공식의 계수까지 정확히 떠올려 보자."
+firstIdea: "$W=\\dfrac12 LI^2$을 그대로 쓴다."
+steps:
+  - title: "공식 적용"
+    body: "$W=\\dfrac12\\times20\\times5^2=250$ J이다(③)."
+    why: "인덕터에 흐르는 전류가 만든 자기장에 에너지가 저장된다."
+  - title: "오답 점검"
+    body: "④ 500은 $\\dfrac12$을 빠뜨린 값이고, ②는 계수를 $\\dfrac14$로 쓴 값이고, ①은 $LI=100$을 계산한 값이다."
+    why: "단위 H·A²이 J가 되는지와 계수를 함께 확인한다."
+pitfalls:
+  - "$\\dfrac12$을 빠뜨리는 실수"
+  - "전류를 제곱하지 않는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. ½LI²=250 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

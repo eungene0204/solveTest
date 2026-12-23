@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.3471, 0.9828, 0.9188 ]
+problem:
+  passage: 2023-grade9-cs-database-11
+  passageOnly: true
+  body: "CLUB(CID, 이름, 도시, 회비): (10, Tennis, Atlanta, 50), (12, Music, New York, 30), (13, Art, Atlanta, 40), (15, Book, Dallas, 10), (17, Audio, Macon, 20). MEETING(CID, 날짜, 참석수): (10, 2023-02-10, 2), (10, 2023-04-10, 1), (13, 2023-01-21, 3), (13, 2023-02-21, 4), (15, 2023-09-30, 2). (SELECT CID FROM CLUB WHERE 회비<30) UNION (SELECT CID FROM MEETING WHERE 참석수>=3); 의 실행 결과에 대한 설명으로 옳은 것은?"
+  choices:
+    - ‘회비\<30’와 ‘참석수>=3’를 동시에 만족하는 ‘회비’와 ‘참석수’가 검색된다.
+    - ‘회비\<30’와 ‘참석수>=3’를 동시에 만족하는 ‘CID’가 검색된다.
+    - 결과 테이블의 레코드 수는 총 4개이다.
+    - 검색된 레코드의 합은 45이다.
+format: choice
+answer:
+  value: 검색된 레코드의 합은 45이다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: UNION
+    course2015: 데이터베이스
+  - label: SQL 질의
+    course2015: 데이터베이스
+related: []
+hint: 두 SELECT의 결과를 각각 구한 뒤, UNION이 중복을 어떻게 처리하는지와 검색되는 열이 무엇인지 확인하자.
+firstIdea: 조건별 CID를 따로 뽑는다.
+steps:
+  - title: 각 질의
+    body: 회비 < 30인 CLUB의 CID는 15, 17이다. 참석수 >= 3인 MEETING의 CID는 13, 13이다.
+    why: 조건은 행마다 적용한다.
+  - title: 합집합
+    body: UNION은 중복을 제거해 {13, 15, 17}의 3행이다. 교집합이 아니며 회비·참석수 열은 출력되지 않는다.
+    why: SELECT 목록은 CID 하나다.
+  - title: 판정
+    body: 13 + 15 + 17 = 45이므로 ④가 옳다. ③은 중복을 남긴 개수이고 ①·②는 INTERSECT에 가까운 설명이다.
+    why: 중복 제거를 확인해야 한다.
+pitfalls:
+  - UNION ALL로 착각해 13을 두 번 세지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

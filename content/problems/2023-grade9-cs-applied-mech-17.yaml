@@ -1,0 +1,65 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.7209, 0.4962, 0.9832 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-17
+  passageOnly: true
+  body: "그림과 같이 단순 지지된 트러스 구조물에서 CD부재의 부재력 [kN]은? (단, 구조물의 자중은 무시한다)
+
+
+    (그림: 좌표[m] A(0,0) 힌지, B(16,0) 롤러, C(6,2), D(10,5), E(0,7), F(16,7). E에 오른쪽 50 kN, D와 F에 아래 100 kN. 부재 AE, EF, ED, DF, DC, CA, CB, AB, FB.)"
+  choices:
+    - 31.25 (압축)
+    - 31.25 (인장)
+    - 62.5 (압축)
+    - 62.5 (인장)
+format: choice
+answer:
+  value: 62.5 (인장)
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "트러스 단면법"
+    course2015: 응용역학개론
+  - label: "힘의 평형"
+    course2015: 응용역학개론
+related: []
+hint: "윗부분을 떼어 냈을 때 잘리는 부재 가운데 수평성분을 가진 것이 몇 개인지 살펴보자."
+firstIdea: "AE, CD, BF를 잘라 E·D·F로 된 윗부분의 수평 평형만 세우면 CD가 바로 나온다."
+steps:
+  - title: "윗부분 분리"
+    body: "AE, CD, BF 세 부재를 잘라 E, D, F가 있는 윗부분을 떼어 낸다. AE와 BF는 연직 부재라 수평성분이 없다."
+    why: "미지수가 하나만 남는 평형식을 만들 수 있다."
+  - title: "수평 평형"
+    body: |-
+      CD를 인장 $T$로 두면 D를 C 쪽 $(-4,-3)/5$ 방향으로 당긴다. $\sum F_x=50-0.8T=0$에서 $T=62.5$ kN(인장)으로 ④이다.
+    why: "윗부분에 작용하는 수평 외력은 50 kN뿐이다."
+  - title: "오답"
+    body: "31.25 kN(①·②)은 수평성분 계수를 잘못 쓴 값이고, ③ 62.5 압축은 힘의 방향 판정이 반대다."
+    why: "D를 왼쪽으로 당겨야 오른쪽 50 kN과 균형을 이룬다."
+pitfalls:
+  - "CD의 수평·수직 비를 3:4로 바꾸는 실수"
+  - "반력부터 모두 구하려다 계산이 길어져 부호를 틀리는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 트러스 전체를 수치해석해 CD=62.5 인장 확인, 수식 \\sum 이중 백슬래시 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

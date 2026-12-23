@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.3524 ]
+problem:
+  passage: 2023-grade9-cs-mech-design-6
+  passageOnly: true
+  body: "그림과 같이 볼트에 축하중 $Q$가 작용할 때 볼트 머리부의 전단응력은 볼트축 인장응력의 $\\dfrac12$이다. 이때 볼트 머리부의 높이($H$)와 볼트 지름($d$)의 비 $\\left(\\dfrac{H}{d}\\right)$는? (그림: 판에 걸린 볼트 머리 높이 $H$, 볼트축 지름 $d$, 축 아래로 하중 $Q$)"
+  choices:
+    - $\dfrac13$
+    - $\dfrac12$
+    - $\dfrac23$
+    - $\dfrac34$
+format: choice
+answer:
+  value: $\dfrac12$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 볼트 머리의 전단
+    course2015: 기계설계
+  - label: 인장응력
+    course2015: 기계설계
+related: []
+hint: 머리가 전단으로 파손된다면 어떤 면이 잘려 나갈지 그립니다.
+firstIdea: 인장 단면은 원, 전단면은 지름 $d$, 높이 $H$인 원통면입니다.
+steps:
+  - title: 두 응력
+    body: $\sigma=\dfrac{4Q}{\pi d^2}$, $\tau=\dfrac{Q}{\pi dH}$
+    why: 머리는 축 둘레를 따라 원통면으로 뽑히듯 전단됩니다.
+  - title: 조건 대입
+    body: $\tau=\dfrac{\sigma}{2}$에서 $\dfrac{Q}{\pi dH}=\dfrac{2Q}{\pi d^2}$이므로 $\dfrac{H}{d}=\dfrac12$입니다.
+    why: $Q$와 $\pi$가 약분되어 비만 남습니다.
+pitfalls:
+  - 전단면을 원 단면 $\pi d^2/4$로 잡으면 $H$가 사라집니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 18
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.7221, 0.4963, 0.9807 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-18
+  passageOnly: true
+  body: "직사각형 단면의 철근콘크리트 휨부재에서 부재축에 직각인 U형 전단철근을 간격 200 mm로 배치하였다. 전단력과 휨모멘트만 받고 있는 경우, 직사각형보의 공칭전단강도 크기[kN]는? (단, 보통중량 콘크리트를 사용하였고, 단면폭 400 mm, 단면 유효깊이 600 mm, $f_{ck}=36$ MPa, $f_{yt}=400$ MPa, 전단철근 한가닥의 공칭단면적＝100 mm²이며, KDS 14 20 22 : 2022를 따른다)"
+  choices:
+    - '240'
+    - '360'
+    - '480'
+    - '600'
+format: choice
+answer:
+  value: '480'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "공칭전단강도"
+    course2015: 토목설계
+  - label: "U형 스터럽"
+    course2015: 토목설계
+related: []
+hint: "U형 스터럽은 한 단면에서 다리가 몇 개인지 확인하고 콘크리트와 철근의 몫을 더하자."
+firstIdea: "$V_n=V_c+V_s$."
+steps:
+  - title: "콘크리트"
+    body: "$V_c=\\dfrac16\\sqrt{36}\\times400\\times600=240$ kN."
+    why: "보통중량콘크리트이므로 $\\lambda=1$이다."
+  - title: "전단철근"
+    body: "U형은 두 다리라 $A_v=200$ mm², $V_s=\\dfrac{A_vf_{yt}d}{s}=\\dfrac{200\\times400\\times600}{200}=240$ kN."
+    why: "다리 수가 단면적에 들어간다."
+  - title: "합"
+    body: "$V_n=480$ kN(③)이다. ① 240은 한쪽만, ② 360은 다리를 하나로 본 값, ④ 600은 항을 더 키운 값이다."
+    why: "공칭강도는 φ를 곱하지 않는다."
+pitfalls:
+  - "U형을 한 다리로 보는 실수"
+  - "강도감소계수를 곱해 설계강도를 답하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. KDS 14 20 22 Vc 식 원문(수식 이미지) 확인, 480kN 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

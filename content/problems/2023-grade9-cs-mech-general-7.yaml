@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.0502, 0.983, 0.2138 ]
+problem:
+  passage: 2023-grade9-cs-mech-general-7
+  passageOnly: true
+  body: "진응력($\\sigma$)과 진변형률($\\epsilon$)의 관계가 $\\sigma=K\\epsilon^{n}$($K$: 강도계수, $n$: 변형 경화지수)인 금속재료를 진변형률이 0부터 $\\epsilon_1$이 될 때까지 변화시켰을 때, 소요된 단위 부피당 에너지를 구하면? (단, 주어진 식은 탄성영역 및 소성영역에 모두 적용되고 에너지 손실은 없다)"
+  choices:
+    - $\dfrac{K\epsilon_1^{n}}{n}$
+    - $\dfrac{K\epsilon_1^{n+1}}{n}$
+    - $\dfrac{K\epsilon_1^{n}}{n+1}$
+    - $\dfrac{K\epsilon_1^{n+1}}{n+1}$
+format: choice
+answer:
+  value: $\dfrac{K\epsilon_1^{n+1}}{n+1}$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 진응력-진변형률
+    course2015: 기계일반
+  - label: 소성변형 에너지
+    course2015: 기계일반
+related: []
+hint: 단위 부피당 일은 응력-변형률 선도 아래의 넓이입니다.
+firstIdea: $u=\int\sigma\,d\epsilon$을 세웁니다.
+steps:
+  - title: 에너지 식 세우기
+    body: $u=\displaystyle\int_0^{\epsilon_1}\sigma\,d\epsilon=\int_0^{\epsilon_1}K\epsilon^{n}\,d\epsilon$
+    why: 변형률이 $d\epsilon$만큼 늘 때 단위 부피에 한 일이 $\sigma\,d\epsilon$이기 때문입니다.
+  - title: 적분
+    body: $u=\dfrac{K\epsilon_1^{n+1}}{n+1}$ 입니다.
+    why: 거듭제곱 적분은 지수가 1 커지고 그 지수로 나눕니다.
+pitfalls:
+  - 분모를 $n$으로 두거나 지수를 $n$ 그대로 두면 다른 선택지가 됩니다.
+  - $\sigma\times\epsilon_1$은 직사각형 넓이라서 곡선 아래 넓이가 아닙니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지·정답·풀이 확인(풀기 전에 작성 초안을 본 상태라 블라인드 풀이 아님)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

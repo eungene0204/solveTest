@@ -1,0 +1,66 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.3055, 0.4962, 0.9823 ]
+problem:
+  passage: 2023-grade9-cs-electronics-2
+  passageOnly: true
+  body: |-
+    정논리(positive logic)를 적용할 때, 논리게이트에 대한 트랜지스터 회로의 표현으로 옳지 않은 것은? (단, $A$, $B$는 입력이고 $F$는 출력이다)
+
+    ① $A$, $B$가 각각 다이오드(입력에서 안쪽으로 순방향)를 거쳐 한 마디에 모이고, 이 마디는 $R_D$로 접지되며 $R_B$를 거쳐 베이스에 연결, 컬렉터($R_C$로 $+V_{CC}$)에서 $F$를 얻음(NOR 게이트라고 표기)
+    ② 트랜지스터 두 개를 병렬로 두고 공통 컬렉터(위쪽, $R_C$ 연결)에서 $F$를 얻음(OR 게이트라고 표기)
+    ③ $+V_{CC}$와 접지 사이에 트랜지스터 두 개를 직렬로 두고 아래쪽 이미터 저항 $R$ 위에서 $F$를 얻음(AND 게이트라고 표기)
+    ④ $A$, $B$가 각각 다이오드(안쪽에서 입력으로 순방향)로 한 마디에 연결되고, 이 마디는 $R_D$로 $+V_{CC}$에 연결되며 $R_B$를 거쳐 베이스에 연결, 컬렉터($R_C$로 $+V_{CC}$)에서 $F$를 얻음(NAND 게이트라고 표기)
+  choices:
+    - 다이오드 입력 + 트랜지스터 반전단 회로(NOR 게이트 표기)
+    - 병렬 트랜지스터, 컬렉터 출력 회로(OR 게이트 표기)
+    - 직렬 트랜지스터, 이미터 출력 회로(AND 게이트 표기)
+    - 다이오드 입력 + 트랜지스터 반전단 회로(NAND 게이트 표기)
+format: choice
+answer:
+  value: 병렬 트랜지스터, 컬렉터 출력 회로(OR 게이트 표기)
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 트랜지스터 논리회로
+    course2015: 전자공학개론
+  - label: DTL
+    course2015: 전자공학개론
+related: []
+hint: 출력을 컬렉터에서 뽑는지 이미터에서 뽑는지에 따라 논리가 반전되는지 확인하세요.
+firstIdea: 컬렉터 출력은 트랜지스터가 켜지면 낮아지고, 이미터 출력은 켜지면 높아진다.
+steps:
+  - title: 판별 기준
+    body: 컬렉터에서 출력을 뽑으면 반전, 이미터에서 뽑으면 비반전이다.
+    why: 켜진 트랜지스터는 컬렉터를 접지 쪽으로 끌어내린다.
+  - title: 병렬 구조 ②
+    body: $A$나 $B$ 하나만 1이어도 트랜지스터가 켜져 $F$가 0이 된다. $F=\overline{A+B}$, 즉 NOR이므로 OR이라고 한 ②가 옳지 않다.
+    why: 병렬은 OR 조건으로 도통하고 컬렉터 출력이 이를 반전한다.
+  - title: 나머지 확인
+    body: ①은 다이오드 OR 뒤 반전으로 NOR, ③은 두 개가 모두 켜져야 출력이 높아 AND, ④는 다이오드 AND 뒤 반전으로 NAND다.
+    why: 입력단 논리와 반전 여부를 차례로 따진다.
+pitfalls:
+  - 병렬이라는 모양만 보고 OR로 판단하면 컬렉터 출력의 반전을 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 회로 4개 대조, 숨은 설명에 다이오드 방향·R_D 연결 보완
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

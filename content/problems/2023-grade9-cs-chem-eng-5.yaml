@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.025, 0.8217, 0.4962, 0.9814 ]
+problem:
+  passage: 2023-grade9-cs-chem-eng-5
+  passageOnly: true
+  body: 상변화 없는 유체의 열전달에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 경계층 이론에 따르면, Prandtl 수가 1보다 클 때 운동량확산계수가 열확산계수보다 크다.
+    - 층류(laminar flow)에서의 강제대류(forced convection) 열확산에서 Nusselt 수는 Reynolds 수와 Prandtl 수의 함수로 표현된다.
+    - Peclet 수가 아주 크면 전도에 의한 열전달은 무시할 수 있다.
+    - Nusselt 수는 $\dfrac{\text{전도 열전달}}{\text{대류 열전달}}$에 해당된다.
+format: choice
+answer:
+  value: Nusselt 수는 $\dfrac{\text{전도 열전달}}{\text{대류 열전달}}$에 해당된다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 무차원수
+    course2015: 화학공학일반
+  - label: 대류 열전달
+    course2015: 화학공학일반
+related: []
+hint: 각 무차원수가 어떤 두 양의 비인지 하나씩 적어 봅니다.
+firstIdea: Pr, Nu, Pe의 정의식을 떠올립니다.
+steps:
+  - title: Nu의 정의
+    body: $\mathrm{Nu}=hL/k$는 대류 열전달과 전도 열전달의 비입니다. ④는 거꾸로이므로 옳지 않습니다.
+    why: 분자의 $h$가 대류를 나타냅니다.
+  - title: 나머지
+    body: Pr = ν/α > 1이면 운동량확산이 더 크고, 강제대류의 Nu는 Re와 Pr의 함수이며, Pe가 크면 유동에 의한 이송이 전도를 압도합니다.
+    why: Pe = Re·Pr은 대류 이송과 전도의 비입니다.
+pitfalls:
+  - Biot 수와 모양이 같지만 열전도도가 유체의 것입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 재풀이 일치, 풀이 확인; 답이 드러나는 힌트/첫 발상 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

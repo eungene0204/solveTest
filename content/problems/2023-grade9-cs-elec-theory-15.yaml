@@ -1,0 +1,68 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.7315, 0.9828, 0.9841 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-15
+  passageOnly: true
+  body: |-
+    그림의 회로에서 전류 $I$ [A]는?
+
+    (그림: 직육면체 모양 배선. 앞쪽 위에 1 Ω 세 개가 직렬이고, 첫 세 절점은 각각 2 Ω으로 뒤쪽 위 도선에 연결된다. 둘째·셋째·넷째 절점은 세로 도선으로 아래 도선에 연결되며, 3 A 전류원이 아래에서 첫 절점으로 전류를 보낸다. $I$는 첫 번째 1 Ω의 오른쪽 방향 전류다.)
+  choices:
+    - "0.5"
+    - "1"
+    - "1.5"
+    - "2"
+format: choice
+answer:
+  value: "2"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: "회로의 위상 구조"
+    course2015: 전기이론
+  - label: "전류 분배"
+    course2015: 전기이론
+related: []
+hint: "복잡한 입체 그림이라도 도선으로 이어진 점은 같은 전위다. 어느 점들이 한 덩어리인지 먼저 표시하자."
+firstIdea: "저항이 없는 선으로 연결된 점을 모두 하나의 절점으로 묶으면, 전류원 위쪽 점만 따로 남는 부분이 보인다."
+steps:
+  - title: "같은 전위 묶기"
+    body: "앞쪽 위의 둘째·셋째·넷째 점은 세로 도선으로 아래 도선에 이어져 있고, 오른쪽 면의 도선을 따라 뒤쪽 위 도선까지 연결된다. 그래서 이 점들은 모두 전류원 아래 단자와 같은 전위다."
+    why: "이상적인 도선 양단에는 전위차가 없다."
+  - title: "첫 점의 가지"
+    body: "전류원 위 점(앞쪽 위 첫 점)에서는 1 Ω이 둘째 점으로, 2 Ω이 뒤쪽 도선으로 간다. 두 끝이 같은 절점이므로 두 저항은 병렬이다."
+    why: "그 뒤의 저항들은 양단 전위가 같아 전류가 흐르지 않는다."
+  - title: "전류 분배"
+    body: "$I=3\\times\\dfrac{2}{1+2}=2$ A(④)이다. ② 1 A는 2 Ω 가지의 전류이고, ③ 1.5 A는 반반으로 나눈 값, ① 0.5 A는 뒤쪽 가지까지 흐른다고 본 경우에 가깝다."
+    why: "전류는 저항에 반비례해 나뉜다."
+pitfalls:
+  - "세로 도선을 저항이나 단선으로 보는 실수"
+  - "분배할 때 큰 저항 쪽에 큰 전류를 주는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 그림의 도선 연결 확인, I=2A(점선도 배선으로 해석)
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치. 3A가 1Ω과 2Ω에 분류(나머지 절점 단락) I=2A
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

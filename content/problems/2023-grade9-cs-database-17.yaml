@@ -1,0 +1,76 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 17
+paperType: na
+paperPage: 4
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.4463 ]
+problem:
+  passage: 2023-grade9-cs-database-17
+  passageOnly: true
+  body: |-
+    5개 트랜잭션의 충돌 직렬가능 스케줄에 대한 우선순위 그래프의 간선은 T1→T2, T1→T3, T1→T4, T2→T4, T3→T5이다. 옳은 것만을 모두 고르면?
+
+    ㄱ. 동등한 직렬 스케줄은 6개이다.
+
+    ㄴ. 모든 동등한 직렬 스케줄은 T1에서 시작하고 T5에서 종료한다.
+
+    ㄷ. T2와 T3은 동시에 수행할 수 있지만, T5는 T4가 수행된 후에 수행해야 한다.
+
+    ㄹ. T2와 T5는 같은 데이터 항목에 대한 write 연산이 없다.
+  choices:
+    - ㄱ, ㄷ
+    - ㄱ, ㄹ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+format: choice
+answer:
+  value: ㄱ, ㄹ
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 우선순위 그래프
+    course2015: 데이터베이스
+  - label: 직렬가능성
+    course2015: 데이터베이스
+  - label: 위상 정렬
+    course2015: 데이터베이스
+related: []
+hint: 동등한 직렬 순서는 그래프의 위상 순서와 같다. T1 다음 남은 넷에 걸린 선후 관계만 따져 보자.
+firstIdea: 간선을 적고 순서 제약이 있는 쌍을 찾는다.
+steps:
+  - title: 간선
+    body: T1→T2, T1→T3, T1→T4, T2→T4, T3→T5이다. 위상 순서는 모두 T1로 시작한다.
+    why: T1만 진입 간선이 없다.
+  - title: 개수와 끝
+    body: 나머지 넷은 T2<T4, T3<T5만 지키면 되므로 $\frac{4!}{2\cdot 2}=6$가지다(ㄱ 참). T4로 끝나는 순서도 있으므로 ㄴ은 거짓이다.
+    why: 서로 독립인 두 사슬을 섞는 경우의 수다.
+  - title: ㄷ·ㄹ
+    body: T4와 T5는 간선이 없어 순서 제약이 없으므로 ㄷ은 거짓이다. T2와 T5 사이에도 간선이 없는데, 같은 항목에 둘 다 write를 했다면 충돌 간선이 생겼을 것이므로 ㄹ은 참이다. 답은 ②(ㄱ, ㄹ)다.
+    why: write-write는 항상 충돌한다.
+pitfalls:
+  - 그림에서 T5가 아래에 있다고 항상 마지막이라고 생각하지 않는다.
+  - 간선이 없다는 것은 직접 충돌이 없다는 뜻이다(충돌하는 쌍에는 반드시 간선이 생긴다).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 2번 일치. 위상정렬 6개(코드), T2-T5 간선 없으므로 공통 write 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

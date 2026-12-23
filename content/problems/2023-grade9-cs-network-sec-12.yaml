@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.2456, 0.4962, 0.4283 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-12
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 보안 기술은?
+
+    ○ 사전에 수립한 규칙에 따라 패킷을 차단 또는 허용한다.
+
+    ○ 접근 제어가 가장 기본적이고 중요한 기능이다.
+
+    ○ 구현 방식에 따라 패킷 필터링과 프록시 방식 등이 있다.
+  choices:
+    - SSO
+    - VLAN
+    - DLP
+    - Firewall
+format: choice
+answer:
+  value: Firewall
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 방화벽
+    course2015: 네트워크 보안
+  - label: 접근 제어
+    course2015: 네트워크 보안
+related: []
+hint: 규칙 기반의 차단·허용과 구현 방식 두 가지가 어느 장비의 설명인지 떠올려 보세요.
+firstIdea: 패킷 필터링과 프록시는 방화벽의 대표 구현 방식이다.
+steps:
+  - title: 설명 분석
+    body: 규칙에 따라 패킷을 차단·허용하고, 접근 제어가 핵심이며, 패킷 필터링·프록시 방식이 있다.
+    why: 내부망과 외부망 경계에서 통제하는 장치의 특징이다.
+  - title: 후보 제외
+    body: Firewall이므로 ④다. SSO는 한 번의 로그인으로 여러 서비스를 쓰는 기술, VLAN은 논리적 망 분리, DLP는 정보 유출 방지다.
+    why: 나머지는 패킷 필터링·프록시라는 방식 분류를 갖지 않는다.
+pitfalls:
+  - DLP도 차단 기능이 있지만 판단 대상이 패킷 규칙이 아니라 유출되는 정보의 내용이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

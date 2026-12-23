@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.2237 ]
+problem:
+  passage: 2023-grade9-cs-elec-machines-10
+  passageOnly: true
+  body: "권수비가 200 : 20인 이상적인 단상변압기의 1차측이 $120\\angle0^\\circ$ [V], 60 [Hz]의 전원에 연결되고 2차측은 $100\\angle10^\\circ$ [Ω]의 부하에 연결될 때, 1차측 전류[mA]는?"
+  choices:
+    - "$12\\angle-10^\\circ$"
+    - "$12\\angle10^\\circ$"
+    - "$120\\angle-10^\\circ$"
+    - "$120\\angle10^\\circ$"
+format: choice
+answer:
+  value: "$12\\angle-10^\\circ$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "이상변압기"
+    course2015: 전기기기
+  - label: "전류 변성"
+    course2015: 전기기기
+related: []
+hint: "2차 전압을 권수비로 구한 다음, 2차 전류를 거쳐 1차 전류로 환산해 보자."
+firstIdea: "$a=10$. $V_2=V_1/a$, $I_1=I_2/a$."
+steps:
+  - title: "2차 전류"
+    body: "$V_2=12\\angle0^\\circ$ V, $I_2=\\dfrac{12\\angle0^\\circ}{100\\angle10^\\circ}=120\\angle-10^\\circ$ mA이다."
+    why: "부하각만큼 전류가 뒤진다."
+  - title: "1차 환산"
+    body: "$I_1=I_2/10=12\\angle-10^\\circ$ mA(①)이다. ②·④는 각의 부호를 바꾼 값, ③은 2차 전류를 그대로 답한 값이다."
+    why: "권수가 많은 1차의 전류가 작다."
+pitfalls:
+  - "2차 전류를 1차 전류로 답하는 실수"
+  - "위상각의 부호를 바꾸는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 1차 전류 12∠-10° mA 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

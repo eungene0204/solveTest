@@ -1,0 +1,67 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.4687, 0.983, 0.6882 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-7
+  passageOnly: true
+  body: "단상 교류회로에서 전압 $v(t)=100\\sin\\left(1000t+\\dfrac{\\pi}{3}\\right)$ [V]를 부하에 인가하면, 전류 $i(t)=5\\sin(1000t+\\theta)$ [A]가 흐른다. 부하의 평균전력이 $125\\sqrt{3}$ [W]일 때 $\\theta$ [rad]로 가능한 것은?"
+  choices:
+    - "$0$"
+    - "$\\dfrac{\\pi}{6}$"
+    - "$\\dfrac{\\pi}{4}$"
+    - "$\\dfrac{\\pi}{3}$"
+format: choice
+answer:
+  value: "$\\dfrac{\\pi}{6}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "평균전력"
+    course2015: 전기이론
+  - label: "위상차"
+    course2015: 전기이론
+related: []
+hint: "평균전력은 실효값과 위상차의 코사인으로 쓴다. 코사인값에서 위상차는 부호가 두 가지라는 점도 기억하자."
+firstIdea: "$P=\\dfrac{V_mI_m}{2}\\cos(\\theta_v-\\theta_i)$에 값을 넣고 위상차를 푼다."
+steps:
+  - title: "평균전력 식"
+    body: |
+      $$
+      \begin{aligned}
+      P&=\frac{100\times5}{2}\cos\!\left(\frac{\pi}{3}-\theta\right)\\
+      &=125\sqrt3
+      \end{aligned}
+      $$
+    why: "최댓값의 곱을 2로 나누면 실효값의 곱이다."
+  - title: "위상차 구하기"
+    body: "$\\cos\\!\\left(\\dfrac{\\pi}{3}-\\theta\\right)=\\dfrac{\\sqrt3}{2}$이므로 $\\dfrac{\\pi}{3}-\\theta=\\pm\\dfrac{\\pi}{6}$, 따라서 $\\theta=\\dfrac{\\pi}{6}$ 또는 $\\dfrac{\\pi}{2}$이다."
+    why: "코사인은 우함수라 앞선 경우와 뒤진 경우 모두 가능하다."
+  - title: "선택지 대조"
+    body: "보기에 있는 값은 $\\dfrac{\\pi}{6}$(②)이다. $0$이면 위상차 $\\pi/3$, $\\pi/4$이면 $\\pi/12$, $\\pi/3$이면 $0$이 되어 전력이 맞지 않는다."
+    why: "각 값을 위상차에 넣어 코사인을 비교하면 확인된다."
+pitfalls:
+  - "$\\theta$를 위상차 자체로 착각해 $\\pi/6$과 $\\pi/3$을 혼동하는 실수"
+  - "실효값 대신 최댓값을 그대로 곱해 2배로 계산하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. θ=π/6 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

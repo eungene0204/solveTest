@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.3375, 0.4962, 0.5343 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-9
+  passageOnly: true
+  body: "그림과 같이 게르버보에 집중하중이 작용하여 E점의 상향 수직반력의 크기가 2 kN일 때, 하중 P의 크기[kN]는? (단, 구조물의 자중은 무시한다)
+
+
+    (그림: A 힌지, 3 m에 내부힌지 B(6 kN), 6 m에 롤러 C, 8 m에 D(하중 P), 10 m에 롤러 E.)"
+  choices:
+    - '5'
+    - '9'
+    - '11'
+    - '13'
+format: choice
+answer:
+  value: '13'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "게르버보"
+    course2015: 응용역학개론
+  - label: "반력"
+    course2015: 응용역학개론
+related: []
+hint: "내부힌지에서 보를 나누고, 어느 부분이 다른 부분에 의지하는지 먼저 정하자."
+firstIdea: "AB는 힌지에 실린 6 kN 외에 하중이 없으므로 6 kN은 BE 부분이 받는다."
+steps:
+  - title: "분리"
+    body: "AB에서 A에 대한 모멘트를 보면 힌지 B로 전달되는 6 kN은 그대로 BE 부분의 B점 하중이 된다."
+    why: "AB는 하중이 없는 단순 부재다."
+  - title: "BE의 C점 모멘트"
+    body: "$E_y\\times4+6\\times3=P\\times2$에 $E_y=2$를 넣으면 $P=13$ kN(④)이다. ①~③의 5, 9, 11은 6 kN의 모멘트를 빠뜨리거나 팔길이를 바꾼 값이다."
+    why: "6 kN은 C 왼쪽에 있어 P와 반대 방향 모멘트를 만든다."
+pitfalls:
+  - "힌지의 6 kN을 A 지점이 받는 것으로 보는 실수"
+  - "6 kN 모멘트의 부호를 반대로 두는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. P=13 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0263, 0.4875, 0.496, 0.5971 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-3
+  passageOnly: true
+  body: 커버로스(Kerberos) 버전4에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - MIT에서 개발되어 공공 및 상업 영역에서 사용된다.
+    - 신뢰하는 제3자 인증 서비스를 사용한다.
+    - 클라이언트, 응용 서버, 커버로스 서버(키분배센터)로 구성된다.
+    - 원격 인증에 사용하기에는 부적절하다.
+format: choice
+answer:
+  value: 원격 인증에 사용하기에는 부적절하다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 커버로스
+    course2015: 네트워크 보안
+  - label: 인증 서비스
+    course2015: 네트워크 보안
+related: []
+hint: 커버로스의 개발 배경, 인증에 참여하는 주체, 설계 목적을 하나씩 확인해 보세요.
+firstIdea: 커버로스는 신뢰할 수 없는 네트워크에서 원격의 서버를 이용하는 사용자를 인증하려고 만든 방식이다.
+steps:
+  - title: 커버로스의 구조
+    body: MIT의 Athena 프로젝트에서 개발되었고, 신뢰하는 제3자(KDC)가 티켓을 발급한다. 구성은 클라이언트, 응용 서버, 커버로스 서버다. 따라서 ①②③은 맞는 설명이다.
+    why: 비밀번호를 네트워크로 직접 보내지 않고 티켓으로 인증하려면 제3자가 필요하다.
+  - title: 원격 인증 적합성 판단
+    body: 커버로스는 분산 네트워크 환경에서의 원격 인증을 목적으로 설계되었으므로 '원격 인증에 부적절하다'는 ④가 옳지 않다.
+    why: 도청이 가능한 망을 전제로 대칭키와 티켓을 쓰는 것이 설계의 출발점이다.
+pitfalls:
+  - 버전4에 DES 의존, 영역 간 인증 제한 같은 한계가 있다는 사실을 원격 인증이 부적절하다는 말로 확대하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 힌트를 선택지가 좁혀지지 않게 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

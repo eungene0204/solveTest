@@ -1,0 +1,61 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.7777, 0.4962, 0.9842 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-11
+  passageOnly: true
+  body: "그림과 같은 캔틸레버보에 집중하중 P와 모멘트하중 M ＝ PL이 작용할 때, 옳지 않은 것은? (단, 구조물의 자중은 무시한다)
+
+
+    (그림: A는 자유단(하중 P 아래 방향), L 떨어진 B에 시계 방향 모멘트 M, 다시 L 떨어진 C가 고정단.)"
+  choices:
+    - A점에 발생하는 축력의 크기는 0이다.
+    - B점에 발생하는 전단력의 크기는 P이다.
+    - C점에 발생하는 모멘트 반력의 크기는 0이다.
+    - C점에 발생하는 수직반력의 크기는 P이다.
+format: choice
+answer:
+  value: C점에 발생하는 모멘트 반력의 크기는 0이다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "캔틸레버 반력"
+    course2015: 응용역학개론
+  - label: "단면력"
+    course2015: 응용역학개론
+related: []
+hint: "자유단 쪽에서 차례로 잘라 각 위치의 축력·전단력·모멘트를 방향까지 함께 적어 보자."
+firstIdea: "집중하중 $P$와 모멘트 $M=PL$의 C점 모멘트를 합해 본다."
+steps:
+  - title: "반력"
+    body: "C의 수직반력은 P(위), 수평력은 없으므로 A의 축력도 0이다. B에서의 전단력 크기는 P다. ①②④는 옳다."
+    why: "모멘트하중은 전단력에 영향이 없다."
+  - title: "모멘트"
+    body: "C에 대해 P는 $2PL$, 모멘트하중은 반대 방향으로 $PL$이므로 합이 $PL$이다. 고정단 모멘트 반력이 0이 아니므로 ③이 옳지 않다."
+    why: "두 모멘트의 방향이 반대라 차가 남는다."
+pitfalls:
+  - "M과 P의 모멘트 방향을 같게 두는 실수"
+  - "모멘트하중이 전단력을 바꾼다고 생각하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 힌트가 모멘트 반력 선지를 겨냥해 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

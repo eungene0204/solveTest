@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.3191 ]
+problem:
+  passage: 2023-grade9-cs-algorithm-10
+  passageOnly: true
+  body: 퀵 정렬로 오름차순 정렬한다. low는 왼쪽에서 오른쪽, high는 오른쪽에서 왼쪽으로 탐색한다. A[0..8] = 23, 5, 91, 10, 21, 35, 18, 42, 78. 피벗 초기값은 A[0], low=1, high=8이다. 처음 데이터 교환이 발생하는 인덱스 쌍은?
+  choices:
+    - 1, 8
+    - 2, 6
+    - 2, 7
+    - 3, 8
+format: choice
+answer:
+  value: 2, 6
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 퀵 정렬
+    course2015: 알고리즘
+  - label: 분할
+    course2015: 알고리즘
+related: []
+hint: low는 피벗보다 큰 값을, high는 피벗보다 작은 값을 찾을 때까지 각각 움직인다.
+firstIdea: 피벗 23을 기준으로 두 포인터를 이동한다.
+steps:
+  - title: low 이동
+    body: 피벗은 A[0]=23이다. A[1]=5는 작으므로 넘어가고 A[2]=91에서 멈춘다.
+    why: 오름차순이므로 low는 큰 값을 찾는다.
+  - title: high 이동
+    body: A[8]=78, A[7]=42는 크므로 넘어가고 A[6]=18에서 멈춘다.
+    why: high는 작은 값을 찾는다.
+  - title: 교환
+    body: low=2 < high=6이므로 A[2]와 A[6]을 교환한다. 답은 ②다.
+    why: 두 포인터가 엇갈리기 전이면 교환한다.
+pitfalls:
+  - high가 A[7]=42에서 멈춘다고 보지 않는다. 42는 피벗보다 크다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.3206, 0.983, 0.5753 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-13
+  passageOnly: true
+  body: "그림과 같이 구조물의 C점에 집중모멘트 M이 작용할 때, B점의 수직 반력의 크기는? (단, $0\\le\\theta<90^\\circ$이고, 구조물의 자중은 무시한다)
+
+
+    (그림: B는 힌지, B에서 수평으로 C까지 길이 b, 수평선과 θ를 이루며 왼쪽 위로 A까지 길이 a인 꺾인 보. A는 팔에 수직으로 반력을 주는 롤러, C에 시계 방향 모멘트 M.)"
+  choices:
+    - "$\\dfrac{M\\sin\\theta}{a}$"
+    - "$\\dfrac{M\\cos\\theta}{a}$"
+    - "$\\dfrac{M\\sin\\theta}{b}$"
+    - "$\\dfrac{M\\cos\\theta}{b}$"
+format: choice
+answer:
+  value: "$\\dfrac{M\\cos\\theta}{a}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "지점 반력"
+    course2015: 응용역학개론
+  - label: "경사 롤러"
+    course2015: 응용역학개론
+related: []
+hint: "롤러 지점의 반력 방향은 접한 면에 수직이다. 모멘트 평형을 B에 대해 세우자."
+firstIdea: "A의 반력은 팔 AB에 수직이므로 B에 대한 모멘트 팔이 $a$이다."
+steps:
+  - title: "A 반력"
+    body: "$\\sum M_B=0$에서 $R_A\\,a=M$, $R_A=M/a$이다."
+    why: "외력은 우력 M뿐이다."
+  - title: "수직성분"
+    body: "$R_A$는 팔에 수직이라 수직성분이 $R_A\\cos\\theta$이다. 수직 평형에서 $B_y$의 크기는 $\\dfrac{M\\cos\\theta}{a}$(②)이다."
+    why: "팔과 수평선의 각이 θ이면 그 법선과 연직선의 각도 θ다."
+  - title: "오답"
+    body: "①·③은 수평성분(sin)이고, ③·④는 b를 모멘트 팔로 쓴 것이다. b는 C까지의 거리일 뿐 우력에는 영향이 없다."
+    why: "θ=0이면 팔 a의 단순보가 되어 M/a여야 한다."
+pitfalls:
+  - "우력의 모멘트가 작용점 위치 b에 따라 달라진다고 보는 실수"
+  - "$\\sin$과 $\\cos$을 바꾸는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 롤러 반력 방향·Mcosθ/a 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

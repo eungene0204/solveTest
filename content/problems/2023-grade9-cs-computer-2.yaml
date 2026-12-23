@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0263, 0.2305, 0.4962, 0.3382 ]
+problem:
+  passage: 2023-grade9-cs-computer-2
+  passageOnly: true
+  body: 인터넷 통신에서 IP 주소를 동적으로 할당하는 데 사용되는 것은?
+  choices:
+    - TCP
+    - DNS
+    - SOAP
+    - DHCP
+format: choice
+answer:
+  value: DHCP
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: DHCP
+    course2015: 컴퓨터일반
+  - label: 응용 계층 프로토콜
+    course2015: 컴퓨터일반
+related: []
+hint: 각 프로토콜이 무엇을 "해결"하거나 "전달"하는지 한 줄씩 떠올려 보자.
+firstIdea: 주소를 나누어 주는 일을 맡는 프로토콜을 찾는다.
+steps:
+  - title: 요구 기능
+    body: 네트워크에 접속한 호스트에게 IP 주소를 자동으로, 임대 방식으로 나누어 주는 기능을 묻는다.
+    why: '"동적 할당"이 핵심어다.'
+  - title: 선택지 판별
+    body: DHCP(Dynamic Host Configuration Protocol)가 IP 주소, 서브넷 마스크, 게이트웨이 등을 임대한다. 답은 ④다. TCP는 신뢰성 있는 전송, DNS는 도메인 이름과 IP 주소의 변환, SOAP은 XML 기반 메시지 교환 규약이다.
+    why: DNS는 이미 정해진 주소를 찾아 줄 뿐 할당하지 않는다.
+pitfalls:
+  - DNS의 "이름-주소 변환"을 주소 할당으로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

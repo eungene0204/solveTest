@@ -1,0 +1,71 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.562, 0.983, 0.9827 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-7
+  passageOnly: true
+  body: |-
+    그림과 같이 순수 축하중을 받아 균등한 극한변형률이 발생한 콘크리트 기둥 단면에서 소성중심까지의 거리 $e$ [mm]는? (단, $C_{s1}=500$ kN, $C_{s2}=500$ kN, $C_c=4{,}000$ kN, $d_1=150$ mm, $d_2=50$ mm, 철근으로 인한 콘크리트의 단면 손실은 무시한다)
+
+    (그림: 폭 500 mm, 높이 400 mm 단면. $C_{s1}$은 왼쪽 연단에서 $d_1$, $C_{s2}$는 오른쪽 연단에서 $d_2$, $C_c$는 중앙에 작용하며 $e$는 오른쪽 연단에서 잰 거리다.)
+  choices:
+    - '220'
+    - '230'
+    - '240'
+    - '250'
+format: choice
+answer:
+  value: '240'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "소성중심"
+    course2015: 토목설계
+  - label: "합력의 위치"
+    course2015: 토목설계
+related: []
+hint: "소성중심은 균등 변형률에서 내부 압축력의 합력이 지나는 점이다."
+firstIdea: "오른쪽 연단에 대해 세 힘의 모멘트를 합해 합력의 위치를 구한다."
+steps:
+  - title: "위치 정리"
+    body: "오른쪽 연단에서 $C_{s1}$은 350 mm, $C_c$는 250 mm, $C_{s2}$는 50 mm 떨어져 있다."
+    why: "$d_1=150$은 왼쪽에서 잰 값이라 500에서 뺀다."
+  - title: "합력"
+    body: |
+      $$
+      \begin{aligned}
+      5000e&=500\times350\\
+      &\quad+4000\times250\\
+      &\quad+500\times50\\
+      e&=240\ \mathrm{mm}
+      \end{aligned}
+      $$
+
+      따라서 ③이다. ① 220, ② 230, ④ 250은 위치를 바꿔 넣거나 $C_c$만 본 값(250)이다.
+    why: "합력의 모멘트는 각 힘 모멘트의 합이다."
+pitfalls:
+  - "$d_1$을 오른쪽 연단 기준으로 바로 쓰는 실수"
+  - "콘크리트 압축력만 보고 중앙 250 mm로 답하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 240mm 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0497, 0.4962, 0.3797 ]
+problem:
+  passage: 2023-grade9-cs-applied-mech-15
+  passageOnly: true
+  body: |-
+    그림과 같은 게르버보에서 점 C의 전단력에 대한 영향선은?
+
+    (그림: A는 고정단, B(4 m)는 내부힌지, C(8 m), D(12 m)는 롤러. ①은 B에서 1인 삼각형(0~C), ②는 C에서 −1인 삼각형, ③은 C에서 +1인 삼각형, ④는 B~C에서 0→−0.5로 내려갔다가 C에서 +0.5로 뛰고 D에서 0이 되는 모양이다.)
+  choices:
+    - "B에서 1인 삼각형(A~C), C 이후 0"
+    - "C에서 −1인 삼각형(A~D)"
+    - "C에서 +1인 삼각형(A~D)"
+    - "B에서 0, C 직전 −0.5, C 직후 +0.5, D에서 0"
+format: choice
+answer:
+  value: "B에서 0, C 직전 −0.5, C 직후 +0.5, D에서 0"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "영향선"
+    course2015: 응용역학개론
+  - label: "게르버보"
+    course2015: 응용역학개론
+related: []
+hint: "단위하중이 내부힌지 왼쪽에 있을 때 오른쪽 부재에 힘이 전달되는지 따져 보자."
+firstIdea: "BD는 B와 D에 얹힌 단순보처럼 거동한다."
+steps:
+  - title: "AB 위의 하중"
+    body: "하중이 A~B에 있으면 BD에는 하중이 없어 B에서 힘이 전달되지 않고 C의 전단력은 0이다."
+    why: "AB는 캔틸레버로 혼자 받는다."
+  - title: "BD 위의 하중"
+    body: "C는 BD(8 m)의 중앙이다. 하중이 C 왼쪽이면 $V_C=-R_D$, 오른쪽이면 $V_C=+R_B$이므로 $-0.5$에서 $+0.5$로 뛴다. 이 모양이 ④다."
+    why: "단순보 중앙의 전단 영향선이다."
+  - title: "오답"
+    body: "①~③은 연속된 삼각형이라 C에서의 불연속(1의 뜀)이 없어 전단 영향선이 될 수 없다."
+    why: "전단 영향선은 구하는 단면에서 1만큼 뛴다."
+pitfalls:
+  - "모멘트 영향선 모양(삼각형)을 고르는 실수"
+  - "AB 구간에서도 값이 있다고 보는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 게르버보 전단 영향선 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.1536 ]
+problem:
+  passage: 2023-grade9-cs-computer-6
+  passageOnly: true
+  body: 유닉스 시스템 신호에 대한 설명으로 옳은 것은?
+  choices:
+    - 'SIGKILL: abort()에서 발생되는 종료 시그널'
+    - 'SIGTERM: 잘못된 하드웨어 명령어를 수행하는 시그널'
+    - 'SIGILL: 터미널에서 CTRL ＋ Z 할 때 발생하는 중지 시그널'
+    - 'SIGCHLD: 프로세스의 종료 혹은 중지를 부모에게 알리는 시그널'
+format: choice
+answer:
+  value: 'SIGCHLD: 프로세스의 종료 혹은 중지를 부모에게 알리는 시그널'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 유닉스 시그널
+    course2015: 컴퓨터일반
+  - label: 프로세스 관리
+    course2015: 컴퓨터일반
+related: []
+hint: 시그널 이름의 영어 뜻(kill, term, ill, chld)과 설명이 서로 맞는지 대조해 보자.
+firstIdea: 각 설명에 해당하는 원래 시그널 이름을 떠올린다.
+steps:
+  - title: 설명의 주인 찾기
+    body: abort()가 일으키는 것은 SIGABRT, 잘못된 하드웨어 명령은 SIGILL, 터미널의 Ctrl+Z는 SIGTSTP다.
+    why: 이름과 설명이 엇갈려 있다.
+  - title: 옳은 것
+    body: SIGCHLD는 자식 프로세스가 종료하거나 멈추면 부모에게 보내는 시그널이다. 답은 ④다. SIGKILL은 무시·포착이 불가능한 강제 종료, SIGTERM은 정상 종료 요청이므로 ①·②·③은 틀렸다.
+    why: 부모가 wait()로 자식 상태를 회수하는 근거가 된다.
+pitfalls:
+  - SIGILL의 ILL은 illegal instruction이며 Ctrl+Z와 무관하다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

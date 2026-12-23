@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 11
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5047, 0.8978, 0.983, 0.981 ]
+problem:
+  passage: 2023-grade9-cs-computer-11
+  passageOnly: true
+  body: 시간적으로 연속적인 아날로그 신호에 대해 일정한 시간 간격으로 아날로그 신호 값을 추출하는 과정은?
+  choices:
+    - 표본화
+    - 양자화
+    - 부호화
+    - 자동화
+format: choice
+answer:
+  value: 표본화
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 펄스 부호 변조
+    course2015: 컴퓨터일반
+  - label: 표본화
+    course2015: 컴퓨터일반
+related: []
+hint: 아날로그를 디지털로 바꾸는 세 단계 가운데 "시간축"을 끊는 단계를 생각해 보자.
+firstIdea: 시간 방향의 이산화와 값 방향의 이산화를 구분한다.
+steps:
+  - title: PCM 단계
+    body: PCM은 표본화 → 양자화 → 부호화 순서다.
+    why: 각 단계가 다루는 축이 다르다.
+  - title: 판별
+    body: 일정한 시간 간격으로 값을 뽑는 과정은 표본화로 답은 ①이다. 양자화는 뽑은 값을 유한한 단계로 근사하고, 부호화는 그 단계를 비트열로 바꾼다.
+    why: '"일정한 시간 간격"이 표본화의 표지다.'
+pitfalls:
+  - 양자화는 값(진폭)을 끊는 것이고 시간 간격과는 무관하다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

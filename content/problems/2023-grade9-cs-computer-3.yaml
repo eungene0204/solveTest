@@ -1,0 +1,57 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0263, 0.3604, 0.4962, 0.5107 ]
+problem:
+  passage: 2023-grade9-cs-computer-3
+  passageOnly: true
+  body: UDP 프로토콜에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 흐름 제어가 필요없는 비신뢰적 통신에 사용한다.
+    - 순차적인 데이터 전송을 통해 전송을 보장한다.
+    - 비연결지향으로 송신자와 수신자 사이에 연결 설정 없이 데이터 전송이 가능하다.
+    - 전송되는 데이터 중 일부가 손실되는 경우 손실 데이터에 대한 재전송을 요구하지 않는다.
+format: choice
+answer:
+  value: 순차적인 데이터 전송을 통해 전송을 보장한다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: UDP
+    course2015: 컴퓨터일반
+  - label: 전송 계층
+    course2015: 컴퓨터일반
+related: []
+hint: "UDP가 전송할 때 해 주는 일과 해 주지 않는 일(연결 설정, 순서, 재전송, 흐름 제어)을 먼저 정리한 뒤 선택지를 하나씩 대조하자."
+firstIdea: 순서·재전송·흐름 제어가 있는지로 TCP와 UDP를 가른다.
+steps:
+  - title: UDP의 성질
+    body: UDP는 연결 설정 없이 데이터그램을 보내며 순서 보장, 재전송, 흐름 제어를 하지 않는다.
+    why: 비신뢰성·비연결형이 UDP의 정의다.
+  - title: 틀린 설명 찾기
+    body: ②의 "순차적인 데이터 전송으로 전송을 보장한다"는 TCP의 설명이다. 답은 ②다. ①·③·④는 모두 UDP의 특징이다.
+    why: UDP에는 순서 번호와 확인 응답이 없다.
+pitfalls:
+  - ④의 "재전송을 요구하지 않는다"를 틀린 설명으로 오해하지 않는다. UDP는 손실을 복구하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

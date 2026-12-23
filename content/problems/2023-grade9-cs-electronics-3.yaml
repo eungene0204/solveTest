@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5118, 0.0497, 0.983, 0.3196 ]
+problem:
+  passage: 2023-grade9-cs-electronics-3
+  passageOnly: true
+  body: |-
+    다음 진리표에서 출력 $F$의 논리식은?
+
+    입력 $(A,B,C)$에 대한 $F$: 000→0, 001→0, 010→1, 011→0, 100→1, 101→0, 110→1, 111→1
+  choices:
+    - $AB+B\overline{C}+A\overline{C}$
+    - $AB+\overline{B}C+A\overline{C}$
+    - $AB+B\overline{C}+\overline{A}C$
+    - $\overline{A}B+B\overline{C}+A\overline{C}$
+format: choice
+answer:
+  value: $AB+B\overline{C}+A\overline{C}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 진리표
+    course2015: 전자공학개론
+  - label: 논리식 간소화
+    course2015: 전자공학개론
+related: []
+hint: $F=1$인 행만 모아 서로 한 변수만 다른 쌍을 묶어 보세요.
+firstIdea: 출력이 1인 최소항을 카르노 맵에서 인접한 것끼리 묶는다.
+steps:
+  - title: 최소항
+    body: $F=1$은 010, 100, 110, 111이다.
+    why: 진리표의 1인 행이 곧 곱항이다.
+  - title: 묶기
+    body: 110·111은 $AB$, 010·110은 $B\overline{C}$, 100·110은 $A\overline{C}$로 묶이므로 ①이다.
+    why: 한 변수만 다른 항은 그 변수를 지울 수 있다.
+pitfalls:
+  - 다른 선택지의 $\overline{B}C$, $\overline{A}C$는 001처럼 $F=0$인 행도 1로 만든다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조. 진리표 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

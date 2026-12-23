@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.3444, 0.9828, 0.6058 ]
+problem:
+  passage: 2023-grade9-cs-elec-theory-14
+  passageOnly: true
+  body: |-
+    그림의 회로에서 교류전압 $\dot V_s$와 전류 $\dot I$가 동상일 때, 리액턴스 $X$ [Ω]는?
+
+    (그림: 전원 $\dot V_s$에 4.5 Ω, $j0.5$ Ω이 직렬이고, 이어서 1 Ω과 $-jX$ Ω의 병렬부가 연결되어 있다.)
+  choices:
+    - "0.5"
+    - "1"
+    - "1.5"
+    - "2"
+format: choice
+answer:
+  value: "1"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "합성 임피던스"
+    course2015: 전기이론
+  - label: "역률 1 조건"
+    course2015: 전기이론
+related: []
+hint: "전압과 전류가 동상이면 전체 임피던스의 허수부가 어떻게 되어야 하는지 생각하자."
+firstIdea: "병렬 부분을 직각좌표로 바꾼 뒤 전체 허수부를 0으로 둔다."
+steps:
+  - title: "병렬부 임피던스"
+    body: "$Z_p=\\dfrac{1\\times(-jX)}{1-jX}=\\dfrac{X^2-jX}{1+X^2}$이다."
+    why: "분모를 켤레복소수로 유리화하면 실수부와 허수부가 나뉜다."
+  - title: "허수부 0"
+    body: "$0.5-\\dfrac{X}{1+X^2}=0$에서 $X^2-2X+1=0$, $X=1$ Ω(②)이다."
+    why: "직렬 유도성 리액턴스를 병렬부의 용량성 성분이 정확히 상쇄해야 한다."
+  - title: "오답 점검"
+    body: "$X=0.5$, $1.5$, $2$에서는 $X/(1+X^2)$이 0.4, 약 0.46, 0.4가 되어 0.5를 상쇄하지 못한다."
+    why: "각 값을 대입해 허수부가 남는지 본다."
+pitfalls:
+  - "$X=0.5$로 두어 $j0.5$와 직접 상쇄된다고 보는 실수"
+  - "병렬 임피던스의 허수부를 $-jX$로 착각하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. X=1 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

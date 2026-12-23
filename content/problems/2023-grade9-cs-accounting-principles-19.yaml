@@ -1,0 +1,63 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 19
+paperType: na
+paperPage: 4
+paperCrop: [ 0.5047, 0.0497, 0.983, 0.2679 ]
+problem:
+  passage: 2023-grade9-cs-accounting-principles-19
+  passageOnly: true
+  body: |-
+    (주)한국은 20×2년 말 장부 마감 전에 다음과 같은 오류사항을 발견하였다.
+
+    ○ 20×2년 외상매입액 ￦ 10,000을 20×1년에 매입으로 회계처리하였음
+
+    ○ 20×1년 기말재고자산 ￦ 20,000이 과대계상되었음 (주)한국의 오류수정에 대한 회계처리가 20×2년도 당기순이익에 미치는 영향은?
+  choices:
+    - ￦ 10,000 감소
+    - ￦ 10,000 증가
+    - ￦ 30,000 감소
+    - ￦ 30,000 증가
+format: choice
+answer:
+  value: ￦ 10,000 증가
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "회계오류 수정"
+    course2015: 회계원리
+  - label: "자동조정 오류"
+    course2015: 회계원리
+related: []
+hint: "각 오류가 20×2년 이익을 과대·과소 중 어느 쪽으로 만드는지 따로 판단해 보자."
+firstIdea: "두 오류 모두 두 해에 걸쳐 반대 방향 효과를 내는 자동조정 오류다."
+steps:
+  - title: "매입의 기간 오류"
+    body: "20×2년 매입 10,000원을 20×1년에 기록해 20×2년 매입이 누락되었으므로 20×2년 이익이 10,000원 **과대**다."
+    why: "매입이 빠지면 매출원가가 작아진다."
+  - title: "재고 과대와 순효과"
+    body: "20×1년 말 재고 과대는 20×2년 기초재고 과대가 되어 20×2년 매출원가를 20,000원 늘려 이익을 **과소**로 만든다. 순효과는 10,000원 과소이므로 수정하면 당기순이익이 10,000원 **증가**한다."
+    why: "기말재고 오류는 다음 연도에 반대로 나타난다."
+pitfalls:
+  - "두 금액을 같은 방향으로 더해 30,000원으로 답하기 쉽다."
+  - "\"오류의 영향\"과 \"수정의 영향\"은 부호가 반대다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 직접 풀이 일치, 계산·서술 검토, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

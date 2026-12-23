@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 14
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.4367, 0.4962, 0.6077 ]
+problem:
+  passage: 2023-grade9-cs-algorithm-14
+  passageOnly: true
+  body: |-
+    다음 정렬 알고리즘의 평균 시간복잡도를 바르게 연결한 것은?
+
+    (가) 선택 정렬 (나) 삽입 정렬
+
+    (다) 퀵 정렬 (라) 버블 정렬
+  choices:
+    - (가) $O(n)$, (나) $O(n^2)$, (다) $O(n\log n)$, (라) $O(n^2)$
+    - (가) $O(n)$, (나) $O(n^2)$, (다) $O(n^2)$, (라) $O(n\log n)$
+    - (가) $O(n^2)$, (나) $O(n\log n)$, (다) $O(n)$, (라) $O(n^2)$
+    - (가) $O(n^2)$, (나) $O(n^2)$, (다) $O(n\log n)$, (라) $O(n^2)$
+format: choice
+answer:
+  value: (가) $O(n^2)$, (나) $O(n^2)$, (다) $O(n\log n)$, (라) $O(n^2)$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 정렬의 시간 복잡도
+    course2015: 알고리즘
+related: []
+hint: 평균적으로 제곱 시간인 정렬과 로그가 붙는 정렬을 가려 보자.
+firstIdea: 단순 정렬과 분할 정복 정렬을 구분한다.
+steps:
+  - title: 단순 정렬
+    body: 선택·삽입·버블 정렬의 평균 시간은 $O(n^2)$이다.
+    why: 이중 반복이다.
+  - title: 퀵 정렬
+    body: 퀵 정렬의 평균은 $O(n\log n)$, 최악은 $O(n^2)$이다. 답은 ④다.
+    why: 평균을 물었다.
+pitfalls:
+  - 삽입 정렬의 최선 O(n)이나 퀵 정렬의 최악 O(n²)을 평균으로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

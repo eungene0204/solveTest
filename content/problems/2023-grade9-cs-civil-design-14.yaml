@@ -1,0 +1,58 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.5248, 0.983, 0.6982 ]
+problem:
+  passage: 2023-grade9-cs-civil-design-14
+  passageOnly: true
+  body: 프리스트레스트 콘크리트 보의 양단 정착부에서 각각 4.5 mm의 활동이 발생하였을 경우, 프리스트레스 손실량[MPa]은? (단, 보의 길이 ＝ 18 m, 강선의 탄성계수 ＝ 200 GPa, 초기 프리스트레스 ＝ 1,500 MPa이고, 강재와 쉬스관의 마찰은 고려하지 않는다)
+  choices:
+    - '50'
+    - '100'
+    - '150'
+    - '200'
+format: choice
+answer:
+  value: '100'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "정착장치 활동"
+    course2015: 토목설계
+  - label: "프리스트레스 손실"
+    course2015: 토목설계
+related: []
+hint: "활동량 전체가 긴장재 길이에 걸친 변형률 손실이 된다. 정착부가 몇 개인지 확인하자."
+firstIdea: "$\\Delta f=E_p\\,\\Delta l/l$."
+steps:
+  - title: "총 활동량"
+    body: "양단에서 각각 4.5 mm이므로 $\\Delta l=9$ mm이다."
+    why: "두 정착부가 모두 미끄러진다."
+  - title: "손실"
+    body: "$\\Delta f=200{,}000\\times\\dfrac{9}{18{,}000}=100$ MPa(②)이다. ① 50은 한쪽만, ③·④의 150, 200은 활동량을 중복 계산한 값이다."
+    why: "마찰이 없으므로 손실이 전 길이에 균일하다."
+pitfalls:
+  - "한쪽 활동 4.5 mm만 넣는 실수"
+  - "초기 프리스트레스 1,500 MPa를 식에 섞는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 보기 전 직접 풀이 정답 일치. 100MPa 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

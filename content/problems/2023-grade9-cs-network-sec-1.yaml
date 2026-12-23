@@ -1,0 +1,64 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 1
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0263, 0.1007, 0.496, 0.3317 ]
+problem:
+  passage: 2023-grade9-cs-network-sec-1
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 프로토콜은?
+
+    ○ 인터넷 환경에서 오류에 관한 처리를 지원한다.
+
+    ○ 네트워크 계층의 프로토콜로, 오류가 발생한 IP 패킷에 대하여 그 원인을 송신 호스트에 전달한다.
+
+    ○ 전송과정에서 문제가 발생하면 필요할 경우 라우터에 의해 이 프로토콜 메시지가 자동으로 발생한다.
+  choices:
+    - ICMP
+    - IGMP
+    - ARP
+    - FTP
+format: choice
+answer:
+  value: ICMP
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: ICMP
+    course2015: 네트워크 보안
+  - label: 네트워크 계층 프로토콜
+    course2015: 네트워크 보안
+related: []
+hint: 설명에 나온 역할(무엇을 누구에게 알리는가)과 동작 계층을 기준으로, 각 프로토콜의 본래 목적을 한 줄로 떠올려 비교해 보세요.
+firstIdea: 오류가 난 IP 패킷의 원인을 송신 측에 알려 주는 것은 IP를 보조하는 네트워크 계층 프로토콜의 일이다.
+steps:
+  - title: 설명의 핵심 잡기
+    body: 조건은 세 가지다. 오류 처리 지원, 네트워크 계층, 라우터가 필요할 때 자동으로 보내는 메시지.
+    why: IP 자체에는 오류를 알리는 기능이 없어 이를 보충하는 프로토콜이 따로 필요하다.
+  - title: 후보 비교
+    body: ICMP는 목적지 도달 불가, 시간 초과 같은 오류를 송신 호스트에 보고한다. IGMP는 멀티캐스트 그룹 가입 관리, ARP는 IP 주소에서 MAC 주소 찾기, FTP는 응용 계층의 파일 전송이다. 따라서 ① ICMP다.
+    why: 나머지 셋은 오류 보고가 목적이 아니거나 계층이 다르다.
+pitfalls:
+  - IGMP는 이름이 비슷하지만 오류 보고가 아니라 멀티캐스트 그룹 관리용이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭만 보고 먼저 풀어 공식 정답 일치, 숨은 본문·선택지·힌트·풀이 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

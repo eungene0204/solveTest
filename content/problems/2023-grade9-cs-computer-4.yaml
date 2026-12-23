@@ -1,0 +1,59 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0263, 0.5336, 0.4962, 0.6629 ]
+problem:
+  passage: 2023-grade9-cs-computer-4
+  passageOnly: true
+  body: 플린(Flynn)의 분류법에 따른 병렬 프로세서 구조 중 MIMD(Multiple Instruction stream, Multiple Data stream) 방식에 속하지 않는 것은?
+  choices:
+    - 클러스터
+    - 대칭형 다중 프로세서
+    - 불균일 기억장치 액세스
+    - 배열 프로세서
+format: choice
+answer:
+  value: 배열 프로세서
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 플린의 분류
+    course2015: 컴퓨터일반
+  - label: MIMD
+    course2015: 컴퓨터일반
+  - label: SIMD
+    course2015: 컴퓨터일반
+related: []
+hint: "처리 구조마다 명령어 흐름과 데이터 흐름이 각각 몇 개인지 따져 보자."
+firstIdea: 명령어 흐름이 하나인지 여럿인지로 판별한다.
+steps:
+  - title: 분류 기준
+    body: 플린의 분류는 명령어 흐름과 데이터 흐름의 수로 SISD, SIMD, MISD, MIMD를 나눈다.
+    why: MIMD는 두 흐름이 모두 여럿이어야 한다.
+  - title: 각 구조 판별
+    body: 클러스터, 대칭형 다중 프로세서(SMP), 불균일 기억장치 액세스(NUMA)는 각 프로세서가 독립된 명령어를 실행하는 MIMD다. 배열 프로세서는 하나의 제어장치가 여러 처리 요소에 같은 명령을 내리는 SIMD다. 답은 ④다.
+    why: 명령어 흐름이 하나면 MIMD가 될 수 없다.
+pitfalls:
+  - NUMA는 메모리 접근 방식의 이름이지만 다중 프로세서 구조이므로 MIMD에 속한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5039, 0.6959, 0.9815, 0.8704 ]
+problem:
+  passage: 2023-grade9-cs-statistics-20
+  passageOnly: true
+  body: 어느 지역 남성의 흡연율 $p$를 추정하기 위해 이 지역 남성 $n$명을 임의추출하여 구한 흡연자의 표본비율을 $\hat p$라고 하자. 정규근사를 이용할 때, 모든 $p$에 대하여 부등식 $P(|\hat p-p|\le 0.098)\ge 0.95$를 만족하기 위한 $n$의 최솟값은? (단, 표준정규분포를 따르는 확률변수 $Z$에 대하여 $P(Z\ge 1.96)=0.025$이다)
+  choices:
+    - '64'
+    - '100'
+    - '400'
+    - '625'
+format: choice
+answer:
+  value: '100'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 표본비율
+    course2015: 통계학개론
+  - label: 표본크기 결정
+    course2015: 통계학개론
+related: []
+hint: 모든 $p$에서 성립하려면 가장 불리한 $p$에서 성립하면 된다.
+firstIdea: 표본비율의 분산이 최대가 되는 경우로 부등식을 세운다.
+steps:
+  - title: 정규근사
+    body: $P(|\hat p-p|\le 0.098)\ge 0.95$이려면 $0.098\ge 1.96\sqrt{p(1-p)/n}$이어야 한다.
+    why: 95%에 대응하는 값이 1.96이다.
+  - title: 최악의 경우
+    body: $p(1-p)$는 $p=0.5$에서 최댓값 $0.25$를 가진다. $0.098\ge 1.96\times 0.5/\sqrt{n}$.
+    why: 모든 $p$를 만족해야 한다.
+  - title: 계산
+    body: $\sqrt n\ge 10$이므로 $n\ge100$이다. 답은 ②이다.
+    why: 최솟값은 등호가 성립하는 값이다.
+pitfalls:
+  - $p(1-p)$의 최댓값 $0.25$ 대신 1을 쓰면 400이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답 일치, 문항 범위·숨은 본문 대조; n≥100 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

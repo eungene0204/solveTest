@@ -1,0 +1,71 @@
+exam:
+  year: 2023
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.4799, 0.983, 0.7477 ]
+problem:
+  passage: 2023-grade9-cs-infosec-19
+  passageOnly: true
+  body: |-
+    함수 P에서 호출한 함수 Q가 자신의 작업을 마치고 다시 함수 P로 돌아가는 과정에서의 스택 버퍼 운용 과정을 순서대로 바르게 나열한 것은?
+
+    (가) 스택에 저장되어 있는 복귀 주소(return address)를 pop한다.
+
+    (나) 스택 포인터를 프레임 포인터의 값으로 복원시킨다.
+
+    (다) 이전 프레임 포인터 값을 pop하여 스택 프레임 포인터를 P의 스택 프레임으로 설정한다.
+
+    (라) P가 실행했던 함수 호출(function call) 인스트럭션 다음의 인스트럭션을 실행한다.
+  choices:
+    - (가) → (나) → (다) → (라)
+    - (가) → (다) → (라) → (나)
+    - (나) → (가) → (라) → (다)
+    - (나) → (다) → (가) → (라)
+format: choice
+answer:
+  value: (나) → (다) → (가) → (라)
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 스택 프레임
+    course2015: 정보보호론
+  - label: 함수 복귀
+    course2015: 정보보호론
+  - label: 버퍼 오버플로우
+    course2015: 정보보호론
+related: []
+hint: "함수가 호출될 때 스택에 무엇이 어떤 순서로 쌓이는지 먼저 적어 보자."
+firstIdea: 프롤로그에서 넣은 순서를 적고 반대로 꺼낸다.
+steps:
+  - title: 쌓는 순서
+    body: 호출 시 복귀 주소를 push하고, 이어 이전 프레임 포인터를 push한 뒤 지역 변수 공간을 잡는다.
+    why: 나중에 넣은 것을 먼저 꺼낸다(LIFO).
+  - title: 복귀 순서
+    body: (나) SP를 FP로 되돌려 지역 변수를 버림 → (다) 이전 FP pop → (가) 복귀 주소 pop → (라) 다음 명령 실행.
+    why: x86의 leave; ret에 해당한다.
+  - title: 답
+    body: (나)→(다)→(가)→(라)이므로 ④다.
+    why: 복귀 주소는 가장 먼저 쌓여 가장 나중에 꺼낸다.
+pitfalls:
+  - (가)를 처음에 두면 지역 변수가 아직 위에 남아 있어 복귀 주소에 접근할 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: 2023년 4월 8일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 직접 풀이 정답 일치, 숨은 본문·선택지·풀이 확인; 답이 좁혀지던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
