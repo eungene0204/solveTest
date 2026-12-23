@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 12
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.1324, 0.908, 0.2885]
+problem:
+  body: "실수 전체의 집합에서 연속인 함수 $f(x)$가 모든 실수 $x$에 대하여 $\\{f(x)\\}^3-\\{f(x)\\}^2-x^2f(x)+x^2=0$을 만족시킨다. 함수 $f(x)$의 최댓값이 $1$이고 최솟값이 $0$일 때, $f\\left(-\\dfrac43\\right)+f(0)+f\\left(\\dfrac12\\right)$의 값은? [4점]"
+  passage: 2022-suneung-math-12
+  passageOnly: true
+  choices:
+  - "$\\dfrac12$"
+  - "$1$"
+  - "$\\dfrac32$"
+  - "$2$"
+  - "$\\dfrac52$"
+format: choice
+answer:
+  value: "$\\dfrac32$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "함수의 연속"
+  course2015: "수학Ⅱ"
+hint: "좌변을 인수분해해 f(x)가 될 수 있는 값을 먼저 모아 보세요."
+firstIdea: "두 항씩 묶으면 $f(x)-1$이 공통인수가 된다."
+steps:
+- title: "인수분해"
+  body: "$\\{f(x)-1\\}\\{f(x)-x\\}\\{f(x)+x\\}=0$"
+  why: "각 $x$에서 $f(x)$는 $1$, $x$, $-x$ 중 하나이다."
+- title: "함수 결정"
+  body: "연속이므로 그래프는 세 직선을 교점에서만 갈아탈 수 있다. 값이 $0$ 이상 $1$ 이하이고 최솟값 $0$을 가지려면 $f(x)=\\min\\{|x|,\\,1\\}$이다."
+  why: "$0$이 되는 것은 $x=0$에서 $\\pm x$를 따를 때뿐이다."
+- title: "값"
+  body: "$f\\left(-\\dfrac43\\right)=1$, $f(0)=0$, $f\\left(\\dfrac12\\right)=\\dfrac12$이므로 합은 $\\dfrac32$. 정답은 ③."
+  why: "$|x|\\ge1$이면 $1$, 아니면 $|x|$이다."
+pitfalls:
+- "$f(x)=1$ 또는 $f(x)=|x|$ 하나로 전체를 정하면 최댓값이나 최솟값 조건에 어긋난다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

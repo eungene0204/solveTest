@@ -1,0 +1,65 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 14
+paperType: odd
+paperPage: 5
+paperCrop: [0.507, 0.1278, 0.908, 0.429]
+problem:
+  body: "수직선 위를 움직이는 점 $\\mathrm{P}$의 시각 $t$에서의 위치 $x(t)$가 두 상수 $a$, $b$에 대하여 $x(t)=t(t-1)(at+b)$ $(a\\ne0)$이다. 속도 $v(t)$가 $\\displaystyle\\int_0^1|v(t)|\\,dt=2$를 만족시킬 때, <보기>에서 옳은 것만을 있는 대로 고른 것은? [4점]"
+  conditions:
+  - "ㄱ. $\\displaystyle\\int_0^1v(t)\\,dt=0$"
+  - "ㄴ. $|x(t_1)|>1$인 $t_1$이 열린구간 $(0,1)$에 존재한다."
+  - "ㄷ. $0\\le t\\le1$인 모든 $t$에 대하여 $|x(t)|<1$이면 $x(t_2)=0$인 $t_2$가 열린구간 $(0,1)$에 존재한다."
+  passage: 2022-suneung-math-14
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "속도와 거리"
+  course2015: "수학Ⅱ"
+hint: "처음과 끝의 위치를 확인하고, 움직인 거리 2가 뜻하는 것을 생각해 보세요."
+firstIdea: "$x(0)=x(1)=0$이므로 점 $\\mathrm{P}$는 원점에서 출발해 원점으로 돌아오며, 총 이동 거리가 $2$이다."
+steps:
+- title: "ㄱ"
+  body: "$\\displaystyle\\int_0^1v(t)\\,dt=x(1)-x(0)=0$. 참."
+  why: "속도의 정적분은 위치의 변화량이다."
+- title: "ㄴ"
+  body: "$|x(t_1)|>1$이면 갔다가 돌아오는 거리가 $2|x(t_1)|>2$가 되어 조건에 어긋난다. 거짓."
+  why: "이동 거리는 $2|x(t_1)|$ 이상이어야 한다."
+- title: "ㄷ"
+  body: "$(0,1)$에서 $x(t)\\ne0$이라 하면 $x(t)$는 부호가 일정하다. 삼차함수이므로 구간 안에서 한 번 커졌다가 작아지며(부호가 음이면 반대), $|x|$의 최댓값을 $M$이라 할 때 이동 거리는 $2M=2$이다. 그러면 $M=1$이 되어 $|x(t)|<1$에 모순이다. 따라서 참."
+  why: "근이 양 끝 두 개뿐이고 부호가 일정하면 구간 안의 극점은 하나이다."
+- title: "결론"
+  body: "옳은 것은 ㄱ, ㄷ이므로 정답은 ③."
+  why: "ㄴ만 거짓이다."
+pitfalls:
+- "$a$, $b$의 값을 정하려 하지 않아도 된다. 위치와 이동 거리의 관계만으로 판단한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -119,7 +119,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   areas.sort((a, b) => SUBJECTS.indexOf(a.exam.subject) - SUBJECTS.indexOf(b.exam.subject));
   const showAllSuneungSubjects = (examYear.kind === 'sept' && [2025, 2026, 2027].includes(examYear.year)) ||
     (examYear.kind === 'june' && (examYear.year === 2026 || examYear.year === 2027)) ||
-    (examYear.kind === 'suneung' && [2023, 2024, 2025].includes(examYear.year));
+    (examYear.kind === 'suneung' && [2022, 2023, 2024, 2025].includes(examYear.year));
   const isJune2026Grade2 = examYear.kind === 'grade2-june' && examYear.year === 2026;
   const listedSubjects = examYear.kind === 'grade9'
     ? GRADE9_PENDING_SUBJECTS.get(examYear.year) ?? []

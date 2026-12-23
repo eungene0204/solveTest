@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math-prob, part: elective }
+number: 27
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.128, 0.497, 0.3785]
+problem:
+  body: "전기 자동차의 $1$회 충전 주행 거리는 평균 $m$, 표준편차 $\\sigma$인 정규분포를 따른다. $100$대를 임의추출하여 얻은 표본평균 $\\overline{x_1}$로 구한 $m$의 신뢰도 $95\\%$의 신뢰구간이 $a\\le m\\le b$, $400$대를 임의추출하여 얻은 표본평균 $\\overline{x_2}$로 구한 신뢰도 $99\\%$의 신뢰구간이 $c\\le m\\le d$이다. $\\overline{x_1}-\\overline{x_2}=1.34$이고 $a=c$일 때, $b-a$의 값은? (단, $\\mathrm{P}(|Z|\\le1.96)=0.95$, $\\mathrm{P}(|Z|\\le2.58)=0.99$이고, 주행 거리의 단위는 km, $Z$는 표준정규분포를 따르는 확률변수이다.) [3점]"
+  passage: 2022-suneung-math-prob-27
+  passageOnly: true
+  choices:
+  - "$5.88$"
+  - "$7.84$"
+  - "$9.80$"
+  - "$11.76$"
+  - "$13.72$"
+format: choice
+answer:
+  value: "$7.84$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "모평균의 신뢰구간"
+  course2015: "확률과 통계"
+hint: "a와 c를 표본평균과 σ로 나타내 서로 같다고 두세요."
+firstIdea: "$a=\\overline{x_1}-1.96\\dfrac{\\sigma}{10}$, $c=\\overline{x_2}-2.58\\dfrac{\\sigma}{20}$이다."
+steps:
+- title: "시그마"
+  body: "$a=c$에서 $\\overline{x_1}-\\overline{x_2}=(0.196-0.129)\\sigma=0.067\\sigma=1.34$, $\\sigma=20$"
+  why: "두 구간의 왼쪽 끝이 같다."
+- title: "길이"
+  body: "$b-a=2\\times1.96\\times\\dfrac{20}{10}=7.84$. 정답은 ②."
+  why: "신뢰구간의 길이는 $2k\\dfrac{\\sigma}{\\sqrt n}$이다."
+pitfalls:
+- "$400$대의 표준오차를 $\\dfrac{\\sigma}{400}$으로 두지 않는다. $\\sqrt n=20$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

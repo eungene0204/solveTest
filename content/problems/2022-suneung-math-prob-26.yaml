@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math-prob, part: elective }
+number: 26
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.128, 0.908, 0.3525]
+problem:
+  body: "$1$부터 $10$까지 자연수가 하나씩 적힌 $10$장의 카드가 들어 있는 주머니가 있다. 이 주머니에서 임의로 카드 $3$장을 동시에 꺼낼 때, 가장 작은 수가 $4$ 이하이거나 $7$ 이상일 확률은? [3점]"
+  passage: 2022-suneung-math-prob-26
+  passageOnly: true
+  choices:
+  - "$\\dfrac45$"
+  - "$\\dfrac56$"
+  - "$\\dfrac{13}{15}$"
+  - "$\\dfrac{9}{10}$"
+  - "$\\dfrac{14}{15}$"
+format: choice
+answer:
+  value: "$\\dfrac{13}{15}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "여사건의 확률"
+  course2015: "확률과 통계"
+hint: "반대의 경우, 가장 작은 수가 5 또는 6인 경우를 세어 보세요."
+firstIdea: "조건의 여사건은 가장 작은 수가 $5$ 또는 $6$인 것이다."
+steps:
+- title: "여사건"
+  body: "최솟값 $5$: ${}_5\\mathrm{C}_2=10$가지, 최솟값 $6$: ${}_4\\mathrm{C}_2=6$가지"
+  why: "나머지 두 장은 최솟값보다 큰 수에서 고른다."
+- title: "확률"
+  body: "$1-\\dfrac{16}{120}=\\dfrac{13}{15}$. 정답은 ③."
+  why: "전체는 ${}_{10}\\mathrm{C}_3=120$가지이다."
+pitfalls:
+- "여사건의 확률 $\\dfrac{2}{15}$를 구한 뒤 $1$에서 빼는 것을 잊지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

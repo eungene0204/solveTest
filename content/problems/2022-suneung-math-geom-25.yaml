@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math-geom, part: elective }
+number: 25
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.1338, 0.497, 0.258]
+problem:
+  body: "좌표평면에서 두 직선 $\\dfrac{x+1}{2}=y-3$, $x-2=\\dfrac{y-5}{3}$가 이루는 예각의 크기를 $\\theta$라 할 때, $\\cos\\theta$의 값은? [3점]"
+  passage: 2022-suneung-math-geom-25
+  passageOnly: true
+  choices:
+  - "$\\dfrac12$"
+  - "$\\dfrac{\\sqrt5}{4}$"
+  - "$\\dfrac{\\sqrt6}{4}$"
+  - "$\\dfrac{\\sqrt7}{4}$"
+  - "$\\dfrac{\\sqrt2}{2}$"
+format: choice
+answer:
+  value: "$\\dfrac{\\sqrt2}{2}$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "직선의 방향벡터"
+  course2015: "기하"
+hint: "두 직선의 방향벡터를 읽어 보세요."
+firstIdea: "방향벡터는 $(2,1)$, $(1,3)$이다."
+steps:
+- title: "내적"
+  body: "$(2,1)\\cdot(1,3)=5$, 크기는 $\\sqrt5$, $\\sqrt{10}$"
+  why: "방향벡터가 이루는 각이 직선의 각이다."
+- title: "코사인"
+  body: "$\\cos\\theta=\\dfrac{5}{\\sqrt5\\sqrt{10}}=\\dfrac{\\sqrt2}{2}$. 정답은 ⑤."
+  why: "예각이므로 절댓값을 취한다."
+pitfalls:
+- "방향벡터를 $(1,2)$처럼 뒤집어 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

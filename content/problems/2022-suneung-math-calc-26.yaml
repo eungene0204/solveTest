@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: math-calc, part: elective }
+number: 26
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.1336, 0.908, 0.2015]
+problem:
+  body: "$\\displaystyle\\lim_{n\\to\\infty}\\sum_{k=1}^{n}\\dfrac{k^2+2kn}{k^3+3k^2n+n^3}$의 값은? [3점]"
+  passage: 2022-suneung-math-calc-26
+  passageOnly: true
+  choices:
+  - "$\\ln5$"
+  - "$\\dfrac{\\ln5}{2}$"
+  - "$\\dfrac{\\ln5}{3}$"
+  - "$\\dfrac{\\ln5}{4}$"
+  - "$\\dfrac{\\ln5}{5}$"
+format: choice
+answer:
+  value: "$\\dfrac{\\ln5}{3}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "정적분과 급수"
+  course2015: "미적분"
+hint: "분자와 분모를 n³으로 나누고 k/n을 x로 바꿔 보세요."
+firstIdea: "각 항은 $\\dfrac1n\\cdot g\\!\\left(\\dfrac kn\\right)$ 꼴이 된다."
+steps:
+- title: "변형"
+  body: "$\\dfrac1n\\cdot\\dfrac{x^2+2x}{x^3+3x^2+1}$, $x=\\dfrac kn$"
+  why: "구분구적법의 꼴이다."
+- title: "적분"
+  body: "$\\displaystyle\\int_0^1\\dfrac{x^2+2x}{x^3+3x^2+1}dx=\\left[\\dfrac13\\ln(x^3+3x^2+1)\\right]_0^1$"
+  why: "분자는 분모의 도함수의 $\\dfrac13$이다."
+- title: "값"
+  body: "$\\dfrac{\\ln5}{3}$. 정답은 ③."
+  why: "$x=1$에서 분모는 $5$이다."
+pitfalls:
+- "$\\dfrac13$을 빠뜨리면 $\\ln5$가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

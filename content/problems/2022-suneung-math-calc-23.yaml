@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math-calc, part: elective }
+number: 23
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2297, 0.497, 0.3125]
+problem:
+  body: "$\\displaystyle\\lim_{n\\to\\infty}\\dfrac{\\dfrac5n+\\dfrac{3}{n^2}}{\\dfrac1n-\\dfrac{2}{n^3}}$의 값은? [2점]"
+  passage: 2022-suneung-math-calc-23
+  passageOnly: true
+  choices:
+  - "$1$"
+  - "$2$"
+  - "$3$"
+  - "$4$"
+  - "$5$"
+format: choice
+answer:
+  value: "$5$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "수열의 극한"
+  course2015: "미적분"
+hint: "분자와 분모에 n을 곱해 보세요."
+firstIdea: "가장 느리게 $0$으로 가는 항은 분자와 분모 모두 $\\dfrac1n$이다."
+steps:
+- title: "정리"
+  body: "분자·분모에 $n$을 곱하면 $\\dfrac{5+\\frac3n}{1-\\frac{2}{n^2}}$"
+  why: "$0$으로 가는 항을 분리한다."
+- title: "극한"
+  body: "$\\dfrac{5}{1}=5$. 정답은 ⑤."
+  why: "$\\dfrac1n\\to0$이다."
+pitfalls:
+- "$n^3$을 곱한 뒤 차수를 잘못 비교하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

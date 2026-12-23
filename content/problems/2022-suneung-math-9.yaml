@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 9
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.3652, 0.497, 0.7265]
+problem:
+  body: "직선 $y=2x+k$가 두 함수 $y=\\left(\\dfrac23\\right)^{x+3}+1$, $y=\\left(\\dfrac23\\right)^{x+1}+\\dfrac83$의 그래프와 만나는 점을 각각 $\\mathrm{P}$, $\\mathrm{Q}$라 하자. $\\overline{\\mathrm{PQ}}=\\sqrt5$일 때, 상수 $k$의 값은? [4점]"
+  conditions:
+  - "그림에서 $\\mathrm{Q}$는 $\\mathrm{P}$의 오른쪽 위에 있다."
+  passage: 2022-suneung-math-9
+  passageOnly: true
+  choices:
+  - "$\\dfrac{31}{6}$"
+  - "$\\dfrac{16}{3}$"
+  - "$\\dfrac{11}{2}$"
+  - "$\\dfrac{17}{3}$"
+  - "$\\dfrac{35}{6}$"
+format: choice
+answer:
+  value: "$\\dfrac{17}{3}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "지수함수의 그래프"
+  course2015: "수학Ⅰ"
+hint: "기울기가 2인 직선 위의 두 점 사이 거리를 x좌표의 차로 바꿔 보세요."
+firstIdea: "기울기가 $2$인 직선 위에서 $x$가 $a$만큼 늘면 $y$는 $2a$만큼 늘어 거리는 $\\sqrt5\\,a$이다."
+steps:
+- title: "좌표의 차"
+  body: "$\\overline{\\mathrm{PQ}}=\\sqrt5$이므로 $\\mathrm{P}$의 $x$좌표를 $p$라 하면 $\\mathrm{Q}$의 $x$좌표는 $p+1$이고 $y$좌표의 차는 $2$이다."
+  why: "그림에서 $\\mathrm{Q}$가 오른쪽 위에 있다."
+- title: "p 구하기"
+  body: "$$\\begin{aligned}\\left(\\tfrac23\\right)^{p+2}+\\tfrac83-\\left\\{\\left(\\tfrac23\\right)^{p+3}+1\\right\\}&=2\\\\ \\left(\\tfrac23\\right)^{p+2}\\cdot\\tfrac13&=\\tfrac13\\end{aligned}$$ 따라서 $p=-2$"
+  why: "두 점의 $y$좌표를 각 함수식으로 나타낸다."
+- title: "k 구하기"
+  body: "$\\mathrm{P}$의 $y$좌표는 $\\dfrac23+1=\\dfrac53$이므로 $k=\\dfrac53-2\\cdot(-2)=\\dfrac{17}{3}$. 정답은 ④."
+  why: "$\\mathrm{P}$가 직선 위에 있다."
+pitfalls:
+- "$x$좌표의 차를 $\\sqrt5$로 두지 않는다. $\\sqrt5$는 빗변의 길이이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

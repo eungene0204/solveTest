@@ -1,0 +1,58 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 21
+paperType: odd
+paperPage: 8
+paperCrop: [0.09, 0.1324, 0.497, 0.284]
+problem:
+  body: "수열 $\\{a_n\\}$이 다음 조건을 만족시킬 때, $a_1+a_3+a_5+a_7+a_9$의 값을 구하시오. [4점]"
+  conditions:
+  - "(가) $|a_1|=2$"
+  - "(나) 모든 자연수 $n$에 대하여 $|a_{n+1}|=2|a_n|$이다."
+  - "(다) $\\displaystyle\\sum_{n=1}^{10}a_n=-14$"
+  passage: 2022-suneung-math-21
+  passageOnly: true
+format: short
+answer:
+  value: "678"
+status: published
+difficulty: hard
+concepts:
+- label: "등비수열의 합"
+  course2015: "수학Ⅰ"
+hint: "절댓값은 정해져 있으므로 어떤 항이 음수인지만 정하면 됩니다."
+firstIdea: "$|a_n|=2^n$이고 부호만 모른다."
+steps:
+- title: "모두 양수일 때"
+  body: "$\\displaystyle\\sum_{n=1}^{10}2^n=2046$"
+  why: "첫째항 $2$, 공비 $2$인 등비수열의 합이다."
+- title: "음수 항의 합"
+  body: "음수인 항들의 절댓값의 합을 $N$이라 하면 $2046-2N=-14$, $N=1030$"
+  why: "부호를 바꾸면 합이 그 두 배만큼 줄어든다."
+- title: "음수 항 찾기"
+  body: "$1030=1024+4+2$이므로 $a_1$, $a_2$, $a_{10}$만 음수이다."
+  why: "서로 다른 $2$의 거듭제곱의 합으로 나타내는 방법은 하나뿐이다."
+- title: "합"
+  body: "$a_1+a_3+a_5+a_7+a_9=-2+8+32+128+512=678$"
+  why: "홀수 번째 항 중 음수는 $a_1$뿐이다."
+pitfalls:
+- "$a_{10}$만 음수로 두면 합이 $-2$가 되어 조건에 맞지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

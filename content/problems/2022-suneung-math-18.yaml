@@ -1,0 +1,44 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 18
+paperType: odd
+paperPage: 7
+paperCrop: [0.09, 0.128, 0.497, 0.2194]
+problem:
+  body: "수열 $\\{a_n\\}$에 대하여 $\\displaystyle\\sum_{k=1}^{10}a_k-\\sum_{k=1}^{7}\\dfrac{a_k}{2}=56$, $\\displaystyle\\sum_{k=1}^{10}2a_k-\\sum_{k=1}^{8}a_k=100$일 때, $a_8$의 값을 구하시오. [3점]"
+  passage: 2022-suneung-math-18
+  passageOnly: true
+format: short
+answer:
+  value: "12"
+status: published
+difficulty: standard
+concepts:
+- label: "합의 기호의 성질"
+  course2015: "수학Ⅰ"
+hint: "첫째 식을 2배 하면 두 식에 같은 덩어리가 생깁니다."
+firstIdea: "두 식의 차이는 제$8$항까지의 합과 제$7$항까지의 합이다."
+steps:
+- title: "첫째 식의 2배"
+  body: "$\\displaystyle 2\\sum_{k=1}^{10}a_k-\\sum_{k=1}^{7}a_k=112$"
+  why: "분수를 없애고 첫 항을 맞춘다."
+- title: "두 식의 차"
+  body: "둘째 식을 빼면 $\\displaystyle\\sum_{k=1}^{8}a_k-\\sum_{k=1}^{7}a_k=12$이므로 $a_8=12$"
+  why: "합의 차는 한 항이다."
+pitfalls:
+- "빼는 순서를 바꾸면 부호가 반대가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

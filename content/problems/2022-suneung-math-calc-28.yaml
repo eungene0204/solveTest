@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: math-calc, part: elective }
+number: 28
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.1267, 0.908, 0.244]
+problem:
+  body: "함수 $f(x)=6\\pi(x-1)^2$에 대하여 $g(x)=3f(x)+4\\cos f(x)$라 하자. $0<x<2$에서 $g(x)$가 극소가 되는 $x$의 개수는? [4점]"
+  passage: 2022-suneung-math-calc-28
+  passageOnly: true
+  choices:
+  - "$6$"
+  - "$7$"
+  - "$8$"
+  - "$9$"
+  - "$10$"
+format: choice
+answer:
+  value: "$7$"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "합성함수의 극값"
+  course2015: "미적분"
+hint: "g′(x)를 인수분해한 뒤 f(x)를 한 문자로 두고 부호를 조사하세요."
+firstIdea: "$g'(x)=f'(x)\\{3-4\\sin f(x)\\}$이다."
+steps:
+- title: "u로 치환"
+  body: "$u=f(x)\\in[0,6\\pi)$. $(1,2)$에서 $u$는 증가하고 $f'(x)>0$"
+  why: "$(1,2)$에서 $f'(x)=12\\pi(x-1)>0$이다."
+- title: "(1,2)"
+  body: "$g'$의 부호는 $3-4\\sin u$의 부호이므로 $\\sin u=\\dfrac34$에서 $\\sin u$가 작아지는 근(한 주기의 둘째 근)에서 극소. $3$개"
+  why: "$g'$이 음에서 양으로 바뀌어야 한다."
+- title: "(0,1)과 x=1"
+  body: "$g$는 $x=1$에 대하여 대칭이므로 $(0,1)$에도 $3$개. $x=1$에서는 $3-4\\sin0>0$이고 $f'$이 음에서 양이 되어 극소"
+  why: "$x=1$에서 $f'(x)=0$이다."
+- title: "합"
+  body: "$3+3+1=7$. 정답은 ②."
+  why: "구간의 끝은 제외된다."
+pitfalls:
+- "$x=1$에서의 극소를 빠뜨리면 $6$이 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

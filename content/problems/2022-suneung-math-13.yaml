@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 13
+paperType: odd
+paperPage: 5
+paperCrop: [0.09, 0.1279, 0.497, 0.2455]
+problem:
+  body: "두 상수 $a$, $b$ $(1<a<b)$에 대하여 두 점 $(a,\\log_2a)$, $(b,\\log_2b)$를 지나는 직선의 $y$절편과 두 점 $(a,\\log_4a)$, $(b,\\log_4b)$를 지나는 직선의 $y$절편이 같다. 함수 $f(x)=a^{bx}+b^{ax}$에 대하여 $f(1)=40$일 때, $f(2)$의 값은? [4점]"
+  passage: 2022-suneung-math-13
+  passageOnly: true
+  choices:
+  - "$760$"
+  - "$800$"
+  - "$840$"
+  - "$880$"
+  - "$920$"
+format: choice
+answer:
+  value: "$800$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "로그의 성질"
+  course2015: "수학Ⅰ"
+hint: "두 번째 직선의 y좌표들은 첫 번째의 몇 배인지 비교해 보세요."
+firstIdea: "$\\log_4x=\\dfrac12\\log_2x$이므로 둘째 직선의 $y$절편은 첫째의 절반이다."
+steps:
+- title: "y절편"
+  body: "$c=\\dfrac c2$이므로 $y$절편은 $0$이다."
+  why: "$y$좌표가 모두 절반이면 직선의 $y$절편도 절반이다."
+- title: "a, b의 관계"
+  body: "원점을 지나므로 $\\dfrac{\\log_2a}{a}=\\dfrac{\\log_2b}{b}$, 곧 $a^b=b^a$"
+  why: "원점과 두 점이 한 직선 위에 있다."
+- title: "값"
+  body: "$f(1)=a^b+b^a=40$에서 $a^b=b^a=20$. $f(2)=(a^b)^2+(b^a)^2=800$. 정답은 ②."
+  why: "$a^{2b}=(a^b)^2$이다."
+pitfalls:
+- "$f(2)=\\{f(1)\\}^2=1600$이 아니다. 두 항을 각각 제곱해 더한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

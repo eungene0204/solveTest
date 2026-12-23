@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math-geom, part: elective }
+number: 24
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.1901, 0.908, 0.3075]
+problem:
+  body: "한 초점의 좌표가 $(3\\sqrt2,0)$인 쌍곡선 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{6}=1$의 주축의 길이는? (단, $a$는 양수) [3점]"
+  passage: 2022-suneung-math-geom-24
+  passageOnly: true
+  choices:
+  - "$3\\sqrt3$"
+  - "$\\dfrac{7\\sqrt3}{2}$"
+  - "$4\\sqrt3$"
+  - "$\\dfrac{9\\sqrt3}{2}$"
+  - "$5\\sqrt3$"
+format: choice
+answer:
+  value: "$4\\sqrt3$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "쌍곡선"
+  course2015: "기하"
+hint: "쌍곡선에서 c²과 a², b²의 관계를 떠올려 보세요."
+firstIdea: "$c^2=a^2+b^2$이다."
+steps:
+- title: "a"
+  body: "$18=a^2+6$에서 $a=2\\sqrt3$"
+  why: "$c=3\\sqrt2$"
+- title: "주축"
+  body: "$2a=4\\sqrt3$. 정답은 ③."
+  why: "주축의 길이는 두 꼭짓점 사이의 거리이다."
+pitfalls:
+- "타원처럼 $c^2=a^2-b^2$으로 쓰면 $a^2=24$가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

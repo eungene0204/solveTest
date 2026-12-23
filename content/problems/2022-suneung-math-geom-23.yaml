@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math-geom, part: elective }
+number: 23
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2251, 0.497, 0.3245]
+problem:
+  body: "좌표공간의 점 $\\mathrm{A}(2,1,3)$을 $xy$평면에 대하여 대칭이동한 점을 $\\mathrm{P}$, $yz$평면에 대하여 대칭이동한 점을 $\\mathrm{Q}$라 할 때, 선분 $\\mathrm{PQ}$의 길이는? [2점]"
+  passage: 2022-suneung-math-geom-23
+  passageOnly: true
+  choices:
+  - "$5\\sqrt2$"
+  - "$2\\sqrt{13}$"
+  - "$3\\sqrt6$"
+  - "$2\\sqrt{14}$"
+  - "$2\\sqrt{15}$"
+format: choice
+answer:
+  value: "$2\\sqrt{13}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "공간좌표"
+  course2015: "기하"
+hint: "어느 평면에 대한 대칭이냐에 따라 바뀌는 좌표가 다릅니다."
+firstIdea: "$xy$평면 대칭은 $z$의 부호를, $yz$평면 대칭은 $x$의 부호를 바꾼다."
+steps:
+- title: "좌표"
+  body: "$\\mathrm{P}(2,1,-3)$, $\\mathrm{Q}(-2,1,3)$"
+  why: "대칭이동의 규칙이다."
+- title: "거리"
+  body: "$\\sqrt{4^2+0+6^2}=\\sqrt{52}=2\\sqrt{13}$. 정답은 ②."
+  why: "두 점 사이의 거리 공식이다."
+pitfalls:
+- "$xy$평면 대칭에서 $x$, $y$의 부호를 바꾸지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

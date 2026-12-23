@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: math-calc, part: elective }
+number: 27
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.1278, 0.497, 0.279]
+problem:
+  body: "좌표평면 위를 움직이는 점 $\\mathrm{P}$의 시각 $t$ $(t>0)$에서의 위치가 곡선 $y=x^2$과 직선 $y=t^2x-\\dfrac{\\ln t}{8}$이 만나는 서로 다른 두 점의 중점일 때, $t=1$에서 $t=e$까지 점 $\\mathrm{P}$가 움직인 거리는? [3점]"
+  passage: 2022-suneung-math-calc-27
+  passageOnly: true
+  choices:
+  - "$\\dfrac{e^4}{2}-\\dfrac38$"
+  - "$\\dfrac{e^4}{2}-\\dfrac{5}{16}$"
+  - "$\\dfrac{e^4}{2}-\\dfrac14$"
+  - "$\\dfrac{e^4}{2}-\\dfrac{3}{16}$"
+  - "$\\dfrac{e^4}{2}-\\dfrac18$"
+format: choice
+answer:
+  value: "$\\dfrac{e^4}{2}-\\dfrac38$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "곡선의 길이"
+  course2015: "미적분"
+hint: "두 교점의 x좌표의 합으로 중점을 t에 대한 식으로 나타내세요."
+firstIdea: "교점의 $x$좌표의 합은 $t^2$이다."
+steps:
+- title: "중점"
+  body: "$x=\\dfrac{t^2}{2}$, $y=t^2\\cdot\\dfrac{t^2}{2}-\\dfrac{\\ln t}{8}=\\dfrac{t^4}{2}-\\dfrac{\\ln t}{8}$"
+  why: "중점은 직선 위에 있다."
+- title: "속력"
+  body: "$x'=t$, $y'=2t^3-\\dfrac{1}{8t}$이므로 $\\sqrt{x'^2+y'^2}=2t^3+\\dfrac{1}{8t}$"
+  why: "$t^2+\\left(2t^3-\\frac{1}{8t}\\right)^2$은 완전제곱식이다."
+- title: "거리"
+  body: "$\\displaystyle\\int_1^e\\left(2t^3+\\dfrac{1}{8t}\\right)dt=\\dfrac{e^4}{2}-\\dfrac38$. 정답은 ①."
+  why: "속력을 적분한다."
+pitfalls:
+- "$t=1$에서의 값 $\\dfrac12$을 빠뜨리고 $\\dfrac{e^4}{2}+\\dfrac18$로 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

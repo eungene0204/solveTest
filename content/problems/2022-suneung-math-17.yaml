@@ -1,0 +1,44 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 17
+paperType: odd
+paperPage: 6
+paperCrop: [0.507, 0.5282, 0.908, 0.5695]
+problem:
+  body: "함수 $f(x)$에 대하여 $f'(x)=3x^2+2x$이고 $f(0)=2$일 때, $f(1)$의 값을 구하시오. [3점]"
+  passage: 2022-suneung-math-17
+  passageOnly: true
+format: short
+answer:
+  value: "4"
+status: published
+difficulty: standard
+concepts:
+- label: "부정적분"
+  course2015: "수학Ⅱ"
+hint: "도함수를 적분하고 적분상수를 정하세요."
+firstIdea: "$f(0)=2$가 적분상수를 정한다."
+steps:
+- title: "적분"
+  body: "$f(x)=x^3+x^2+C$"
+  why: "$x^n$의 부정적분을 항별로 구한다."
+- title: "값"
+  body: "$f(0)=2$에서 $C=2$이므로 $f(1)=4$"
+  why: "초기 조건을 대입한다."
+pitfalls:
+- "적분상수를 빠뜨리면 $f(1)=2$가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

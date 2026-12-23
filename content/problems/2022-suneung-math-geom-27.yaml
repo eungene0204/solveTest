@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: math-geom, part: elective }
+number: 27
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.1278, 0.497, 0.3715]
+problem:
+  body: "한 모서리의 길이가 $4$인 정육면체 $\\mathrm{ABCD}-\\mathrm{EFGH}$에서 선분 $\\mathrm{AD}$의 중점을 $\\mathrm{M}$이라 할 때, 삼각형 $\\mathrm{MEG}$의 넓이는? [3점]"
+  passage: 2022-suneung-math-geom-27
+  passageOnly: true
+  choices:
+  - "$\\dfrac{21}{2}$"
+  - "$11$"
+  - "$\\dfrac{23}{2}$"
+  - "$12$"
+  - "$\\dfrac{25}{2}$"
+format: choice
+answer:
+  value: "$12$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "공간도형"
+  course2015: "기하"
+hint: "M에서 직선 EG에 내린 수선의 길이를 삼수선의 정리로 구해 보세요."
+firstIdea: "$\\mathrm{M}$에서 평면 $\\mathrm{EFGH}$에 내린 수선의 발은 $\\mathrm{EH}$의 중점이다."
+steps:
+- title: "수선의 발"
+  body: "$\\mathrm{EH}$의 중점을 $\\mathrm{N}$이라 하면 $\\overline{\\mathrm{MN}}=4$, $\\mathrm{N}$에서 $\\mathrm{EG}$까지의 거리는 $2\\sin45^\\circ=\\sqrt2$"
+  why: "$\\angle\\mathrm{HEG}=45^\\circ$, $\\overline{\\mathrm{EN}}=2$"
+- title: "높이"
+  body: "삼수선의 정리에 의해 높이는 $\\sqrt{4^2+(\\sqrt2)^2}=3\\sqrt2$"
+  why: "$\\mathrm{MN}$은 밑면에 수직이다."
+- title: "넓이"
+  body: "$\\dfrac12\\cdot4\\sqrt2\\cdot3\\sqrt2=12$. 정답은 ④."
+  why: "$\\overline{\\mathrm{EG}}=4\\sqrt2$"
+pitfalls:
+- "높이를 $\\overline{\\mathrm{MN}}=4$로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

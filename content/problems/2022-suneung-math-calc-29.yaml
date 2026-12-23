@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: math-calc, part: elective }
+number: 29
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1656, 0.497, 0.4935]
+problem:
+  body: "길이가 $2$인 선분 $\\mathrm{AB}$를 지름으로 하는 반원의 호 $\\mathrm{AB}$ 위에 두 점 $\\mathrm{P}$, $\\mathrm{Q}$를 $\\angle\\mathrm{PAB}=\\theta$, $\\angle\\mathrm{QBA}=2\\theta$가 되도록 잡고, $\\mathrm{AP}$와 $\\mathrm{BQ}$의 교점을 $\\mathrm{R}$라 하자. $\\mathrm{AB}$ 위의 점 $\\mathrm{S}$, $\\mathrm{BR}$ 위의 점 $\\mathrm{T}$, $\\mathrm{AR}$ 위의 점 $\\mathrm{U}$를 $\\mathrm{UT}\\parallel\\mathrm{AB}$이고 삼각형 $\\mathrm{STU}$가 정삼각형이 되도록 잡는다. 선분 $\\mathrm{AR}$, $\\mathrm{QR}$와 호 $\\mathrm{AQ}$로 둘러싸인 넓이를 $f(\\theta)$, 삼각형 $\\mathrm{STU}$의 넓이를 $g(\\theta)$라 할 때 $\\displaystyle\\lim_{\\theta\\to0+}\\dfrac{g(\\theta)}{\\theta f(\\theta)}=\\dfrac qp\\sqrt3$이다. (단, $0<\\theta<\\dfrac{\\pi}{6}$) $p+q$의 값을 구하시오. (단, $p$, $q$는 서로소인 자연수) [4점]"
+  passage: 2022-suneung-math-calc-29
+  passageOnly: true
+format: short
+answer:
+  value: "11"
+status: published
+difficulty: hard
+concepts:
+- label: "삼각함수의 극한"
+  course2015: "미적분"
+hint: "f는 도형 ABQ의 넓이에서 삼각형 ABR를 빼서 구하고, 정삼각형은 높이를 이용해 AB 위의 길이를 나눠 보세요."
+firstIdea: "중심을 $\\mathrm{O}$라 하면 $\\angle\\mathrm{AOQ}=4\\theta$이다."
+steps:
+- title: "f(θ)"
+  body: "$f(\\theta)=2\\theta+\\dfrac{\\sin4\\theta}{2}-\\dfrac{2\\sin\\theta\\sin2\\theta}{\\sin3\\theta}$"
+  why: "$\\triangle\\mathrm{OBQ}+$부채꼴 $\\mathrm{AOQ}$에서 $\\triangle\\mathrm{ABR}$를 뺀다. 사인법칙으로 $\\overline{\\mathrm{AR}}=\\dfrac{2\\sin2\\theta}{\\sin3\\theta}$"
+- title: "f의 근사"
+  body: "$\\displaystyle\\lim_{\\theta\\to0+}\\dfrac{f(\\theta)}{\\theta}=2+2-\\dfrac43=\\dfrac83$"
+  why: "$\\dfrac{\\sin x}{x}\\to1$이다."
+- title: "정삼각형의 변"
+  body: "한 변을 $s$, 높이를 $h=\\dfrac{\\sqrt3}{2}s$라 하면 $s=2-h(\\cot\\theta+\\cot2\\theta)$이므로 $\\displaystyle\\lim\\dfrac{s}{\\theta}=\\dfrac{8}{3\\sqrt3}$"
+  why: "$\\mathrm{U}$, $\\mathrm{T}$의 $x$좌표 차가 $s$이다."
+- title: "극한"
+  body: "$g=\\dfrac{\\sqrt3}{4}s^2$이므로 $\\displaystyle\\lim\\dfrac{g}{\\theta f}=\\dfrac{\\frac{16\\sqrt3}{27}}{\\frac83}=\\dfrac{2\\sqrt3}{9}$, $p+q=11$"
+  why: "$p=9$, $q=2$이다."
+pitfalls:
+- "$s\\approx2-\\dfrac{3\\sqrt3s}{4\\theta}$에서 $\\dfrac{s}{\\theta}$가 든 항은 $0$으로 가지 않는다. $s\\approx2$로 두면 안 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

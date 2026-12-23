@@ -1,0 +1,44 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 16
+paperType: odd
+paperPage: 6
+paperCrop: [0.507, 0.1626, 0.908, 0.2002]
+problem:
+  body: "$\\log_2120-\\dfrac{1}{\\log_{15}2}$의 값을 구하시오. [3점]"
+  passage: 2022-suneung-math-16
+  passageOnly: true
+format: short
+answer:
+  value: "3"
+status: published
+difficulty: standard
+concepts:
+- label: "로그의 밑 변환"
+  course2015: "수학Ⅰ"
+hint: "분수 모양의 로그를 밑이 2인 로그로 바꿔 보세요."
+firstIdea: "$\\dfrac{1}{\\log_{15}2}=\\log_215$이다."
+steps:
+- title: "밑 변환"
+  body: "$\\log_2120-\\log_215$"
+  why: "$\\log_ab=\\dfrac{1}{\\log_ba}$이다."
+- title: "계산"
+  body: "$\\log_2\\dfrac{120}{15}=\\log_28=3$"
+  why: "로그의 차는 진수의 나눗셈이다."
+pitfalls:
+- "$\\log_2(120-15)$처럼 진수를 빼지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

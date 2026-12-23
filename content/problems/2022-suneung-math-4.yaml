@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 4
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.4824, 0.908, 0.705]
+problem:
+  body: "함수 $y=f(x)$의 그래프가 그림과 같을 때, $\\displaystyle\\lim_{x\\to -1-}f(x)+\\lim_{x\\to 2}f(x)$의 값은? [3점]"
+  conditions:
+  - "$x<-1$의 직선은 빈 점 $(-1,3)$으로 향하고 $f(-1)=2$이다. $-1<x<1$은 빈 점 $(-1,0)$과 $(1,3)$을 잇는 선분이며, $x\\ge1$, $x\\ne2$에서 $f(x)=1$이고 $f(2)=3$이다."
+  passage: 2022-suneung-math-4
+  passageOnly: true
+  choices:
+  - "$1$"
+  - "$2$"
+  - "$3$"
+  - "$4$"
+  - "$5$"
+format: choice
+answer:
+  value: "$4$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "함수의 극한"
+  course2015: "수학Ⅱ"
+hint: "함숫값(검은 점)이 아니라 그래프가 다가가는 높이를 보세요."
+firstIdea: "$x\\to -1-$는 $-1$의 왼쪽에서만 다가가고, $x\\to2$는 양쪽에서 다가간다."
+steps:
+- title: "좌극한"
+  body: "$\\displaystyle\\lim_{x\\to-1-}f(x)=3$"
+  why: "$x=-1$의 왼쪽 그래프는 높이 $3$의 빈 점을 향한다."
+- title: "x=2에서의 극한"
+  body: "$x=2$의 양쪽에서 $f(x)=1$이므로 극한값은 $1$이다."
+  why: "$x=2$에서의 함숫값은 극한에 영향을 주지 않는다."
+- title: "합"
+  body: "$3+1=4$. 정답은 ④."
+  why: "두 극한값을 더한다."
+pitfalls:
+- "$x=2$의 극한값을 함숫값 $f(2)=3$으로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

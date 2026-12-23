@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2245, 0.497, 0.2884]
+problem:
+  body: "$\\left(2^{\\sqrt{3}}\\times 4\\right)^{\\sqrt{3}-2}$의 값은? [2점]"
+  passage: 2022-suneung-math-1
+  passageOnly: true
+  choices:
+  - "$\\dfrac14$"
+  - "$\\dfrac12$"
+  - "$1$"
+  - "$2$"
+  - "$4$"
+format: choice
+answer:
+  value: "$\\dfrac12$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "지수법칙"
+  course2015: "수학Ⅰ"
+hint: "괄호 안을 2의 거듭제곱 하나로 묶어 보세요."
+firstIdea: "$4=2^2$이므로 괄호 안은 $2^{\\sqrt3+2}$이다. 바깥 지수 $\\sqrt3-2$와 곱하면 합차 공식이 된다."
+steps:
+- title: "괄호 안 정리"
+  body: "$2^{\\sqrt3}\\times 4=2^{\\sqrt3+2}$"
+  why: "밑이 같은 거듭제곱의 곱은 지수의 합이다."
+- title: "지수의 곱"
+  body: "$\\left(2^{\\sqrt3+2}\\right)^{\\sqrt3-2}=2^{3-4}=\\dfrac12$. 정답은 ②."
+  why: "$(\\sqrt3+2)(\\sqrt3-2)=3-4=-1$이다."
+pitfalls:
+- "$(\\sqrt3+2)(\\sqrt3-2)$를 $4-3=1$로 순서를 바꿔 계산하면 ④가 나온다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: math-prob, part: elective }
+number: 25
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.128, 0.497, 0.2565]
+problem:
+  body: "다음 조건을 만족시키는 자연수 $a,b,c,d,e$의 모든 순서쌍 $(a,b,c,d,e)$의 개수는? [3점]"
+  conditions:
+  - "(가) $a+b+c+d+e=12$"
+  - "(나) $|a^2-b^2|=5$"
+  passage: 2022-suneung-math-prob-25
+  passageOnly: true
+  choices:
+  - "$30$"
+  - "$32$"
+  - "$34$"
+  - "$36$"
+  - "$38$"
+format: choice
+answer:
+  value: "$30$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "중복조합과 경우의 수"
+  course2015: "확률과 통계"
+hint: "(나)를 인수분해해 a, b를 먼저 정하세요."
+firstIdea: "$|a-b|(a+b)=5$이고 $5$는 소수이다."
+steps:
+- title: "a, b 정하기"
+  body: "$a+b=5$, $|a-b|=1$이므로 $(a,b)=(3,2),(2,3)$"
+  why: "$a+b\\ge2$이고 $a+b>|a-b|$이다."
+- title: "c, d, e"
+  body: "$c+d+e=7$인 자연수의 순서쌍은 ${}_6\\mathrm{C}_2=15$개"
+  why: "$7$을 세 자연수로 나누는 것은 $6$개의 틈에서 $2$곳을 고르는 것이다."
+- title: "곱의 법칙"
+  body: "$2\\times15=30$. 정답은 ①."
+  why: "두 선택이 독립적이다."
+pitfalls:
+- "$(a,b)$의 순서를 하나만 세면 $15$가 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

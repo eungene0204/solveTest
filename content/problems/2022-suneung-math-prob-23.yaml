@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math-prob, part: elective }
+number: 23
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.224, 0.497, 0.2745]
+problem:
+  body: "다항식 $(x+2)^7$의 전개식에서 $x^5$의 계수는? [2점]"
+  passage: 2022-suneung-math-prob-23
+  passageOnly: true
+  choices:
+  - "$42$"
+  - "$56$"
+  - "$70$"
+  - "$84$"
+  - "$98$"
+format: choice
+answer:
+  value: "$84$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "이항정리"
+  course2015: "확률과 통계"
+hint: "x를 5번, 2를 2번 고르는 경우를 생각해 보세요."
+firstIdea: "일반항은 $\\mathrm{{}_7C_r}\\,x^{7-r}2^r$이다."
+steps:
+- title: "일반항"
+  body: "$x^5$항은 $r=2$일 때이다."
+  why: "$x$의 지수 $7-r=5$이다."
+- title: "계수"
+  body: "${}_7\\mathrm{C}_2\\times 2^2=21\\times4=84$. 정답은 ④."
+  why: "상수 $2$의 거듭제곱을 함께 곱한다."
+pitfalls:
+- "$2^2$을 빠뜨리면 $21$이 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

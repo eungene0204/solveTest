@@ -1,0 +1,44 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 19
+paperType: odd
+paperPage: 7
+paperCrop: [0.09, 0.5369, 0.497, 0.5775]
+problem:
+  body: "함수 $f(x)=x^3+ax^2-(a^2-8a)x+3$이 실수 전체의 집합에서 증가하도록 하는 실수 $a$의 최댓값을 구하시오. [3점]"
+  passage: 2022-suneung-math-19
+  passageOnly: true
+format: short
+answer:
+  value: "6"
+status: published
+difficulty: standard
+concepts:
+- label: "증가함수와 도함수"
+  course2015: "수학Ⅱ"
+hint: "모든 실수에서 도함수의 부호가 어떠해야 하는지 생각해 보세요."
+firstIdea: "증가하려면 모든 $x$에서 $f'(x)\\ge0$이어야 한다."
+steps:
+- title: "도함수"
+  body: "$f'(x)=3x^2+2ax-(a^2-8a)$"
+  why: "이차함수이므로 판별식으로 부호를 정한다."
+- title: "판별식"
+  body: "$\\dfrac D4=a^2+3(a^2-8a)=4a(a-6)\\le0$에서 $0\\le a\\le6$. 최댓값은 $6$"
+  why: "$f'(x)\\ge0$이 항상 성립하려면 $D\\le0$이다."
+pitfalls:
+- "$D<0$으로 두면 $a=6$이 빠진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

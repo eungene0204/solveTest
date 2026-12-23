@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 10
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.1279, 0.908, 0.209]
+problem:
+  body: "삼차함수 $f(x)$에 대하여 곡선 $y=f(x)$ 위의 점 $(0,0)$에서의 접선과 곡선 $y=xf(x)$ 위의 점 $(1,2)$에서의 접선이 일치할 때, $f'(2)$의 값은? [4점]"
+  passage: 2022-suneung-math-10
+  passageOnly: true
+  choices:
+  - "$-18$"
+  - "$-17$"
+  - "$-16$"
+  - "$-15$"
+  - "$-14$"
+format: choice
+answer:
+  value: "$-14$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "접선의 방정식"
+  course2015: "수학Ⅱ"
+hint: "두 접선을 각각 식으로 쓰고, 한 직선이 두 점을 모두 지난다는 점을 이용하세요."
+firstIdea: "공통인 접선은 $(0,0)$과 $(1,2)$를 모두 지난다."
+steps:
+- title: "접선의 기울기"
+  body: "두 점을 지나는 직선은 $y=2x$이므로 $f'(0)=2$이고, $g(x)=xf(x)$라 하면 $g'(1)=2$이다."
+  why: "접선이 일치하므로 하나의 직선이다."
+- title: "함숫값"
+  body: "$f(0)=0$, $g(1)=f(1)=2$. $g'(1)=f(1)+f'(1)=2$에서 $f'(1)=0$"
+  why: "곱의 미분법을 쓴다."
+- title: "삼차식 결정"
+  body: "$f(x)=ax^3+bx^2+2x$라 하면 $a+b+2=2$, $3a+2b+2=0$에서 $a=-2$, $b=2$"
+  why: "$f(0)=0$, $f'(0)=2$가 상수항과 일차항을 정한다."
+- title: "값"
+  body: "$f'(x)=-6x^2+4x+2$이므로 $f'(2)=-14$. 정답은 ⑤."
+  why: "구한 식을 미분한다."
+pitfalls:
+- "$g(x)=xf(x)$의 도함수를 $f'(x)$로만 쓰면 $f(x)$ 항이 빠진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

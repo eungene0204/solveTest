@@ -314,6 +314,44 @@ const EBSI_2026_SOURCES = {
   language: ['2nd_mun_K889AG8P.zip', '2nd_main_ans_434A3Q5A_1.png'],
 } as const;
 
+// 2022학년도 수능: 평가원 수능 기출문제 게시판의 영역별 문제지 ZIP과 홀수형 정답표.
+const KICE_FILE = 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=';
+const KICE_2022_SOURCES = {
+  korean: ['86d6f3be90d0815c863d5fe7c6d1d68c', 'f7683448be641c3b3f47900702ea29f2'],
+  math: ['8d1400b002e2a9ab76bc8a45da9ac67a', '17370fa9d479f61bd4fee34e3a6b5153'],
+  english: ['d1f6021c40bf24f50414a3c3899ddfa3', 'ec6cab9fcddcfe1faa365e0659777e80'],
+  history: ['d9e332d27661e811357b2a7945417552', '1d0fef211098fe258b464eefd9f43b05'],
+  social: ['5e702d9247c694e011afb5a966429b7e', 'df4dfe13ce32f4066a7e93dbd85896d1'],
+  science: ['a40cb12d0633adbf38f879c0ba9dbd85', '0312a2c46c76583e6cc548dc9c9a48ce'],
+  vocational: ['1d68baafe4f71c619ce490fdc7250c6f', 'baa06a40d8527806b128d94ef61718f3'],
+  language: ['faeacd586920f0dcce6919e16cd6f026', '2310f320e5ae7ad3ac9bcfdeaffc2775'],
+} as const;
+
+function areas2022(
+  subjects: readonly Subject[],
+  part: Part,
+  count: number,
+  source: keyof typeof KICE_2022_SOURCES,
+  first?: number,
+): Exam[] {
+  const [paper, key] = KICE_2022_SOURCES[source];
+  return subjects.map((subject) => ({
+    year: 2022,
+    kind: 'suneung',
+    subject,
+    part,
+    count,
+    first,
+    curriculum: '2015',
+    paperUrl: KICE_FILE + paper,
+    answerKeyUrl: KICE_FILE + key,
+    rights: {
+      ...UNCHECKED,
+      thirdPartyMaterial: source === 'math' ? null : true,
+    },
+  }));
+}
+
 function areas2026(
   subjects: readonly Subject[],
   part: Part,
@@ -3941,6 +3979,16 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://www.suneung.re.kr/boardCnts/fileDown.do?fileSeq=970fb683af8df94b36d29efe00741532',
     rights: { ...UNCHECKED },
   },
+  ...areas2022(['math'], 'common', 22, 'math'),
+  ...areas2022(['math-prob', 'math-calc', 'math-geom'], 'elective', 8, 'math', 23),
+  ...areas2022(['korean'], 'common', 34, 'korean'),
+  ...areas2022(['korean-speech', 'korean-lang'], 'elective', 11, 'korean', 35),
+  ...areas2022(['english'], 'common', 45, 'english'),
+  ...areas2022(['history'], 'common', 20, 'history'),
+  ...areas2022(['soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture'], 'elective', 20, 'social'),
+  ...areas2022(['sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2'], 'elective', 20, 'science'),
+  ...areas2022(['voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human'], 'elective', 20, 'vocational'),
+  ...areas2022(['l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han'], 'elective', 30, 'language'),
   ...areas2026(['math-prob', 'math-calc', 'math-geom'], 'elective', 8, 'math', 23),
   ...areas2026(['korean'], 'common', 34, 'korean'),
   ...areas2026(['korean-speech', 'korean-lang'], 'elective', 11, 'korean', 35),

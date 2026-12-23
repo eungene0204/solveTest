@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: math-prob, part: elective }
+number: 29
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1658, 0.497, 0.4285]
+problem:
+  body: "연속확률변수 $X$, $Y$의 값의 범위는 $0$ 이상 $6$ 이하이고 확률밀도함수는 각각 $f(x)$, $g(x)$이다. $f(x)$의 그래프는 원점, $\\left(3,\\dfrac14\\right)$, $\\left(5,\\dfrac14\\right)$, $(6,0)$을 차례로 잇는 선분이다(그림 참조). $0\\le x\\le6$인 모든 $x$에 대하여 $f(x)+g(x)=k$ ($k$는 상수)일 때, $\\mathrm{P}(6k\\le Y\\le15k)=\\dfrac qp$이다. $p+q$의 값을 구하시오. (단, $p$, $q$는 서로소인 자연수) [4점]"
+  passage: 2022-suneung-math-prob-29
+  passageOnly: true
+format: short
+answer:
+  value: "31"
+status: published
+difficulty: hard
+concepts:
+- label: "확률밀도함수"
+  course2015: "확률과 통계"
+hint: "g도 확률밀도함수라는 사실에서 k를 정하세요."
+firstIdea: "두 확률밀도함수의 넓이가 모두 $1$이다."
+steps:
+- title: "k"
+  body: "$\\displaystyle\\int_0^6(f+g)\\,dx=6k=2$이므로 $k=\\dfrac13$"
+  why: "확률밀도함수의 전체 넓이는 $1$이다."
+- title: "구간"
+  body: "$6k=2$, $15k=5$이므로 $\\mathrm{P}(2\\le Y\\le5)=3k-\\displaystyle\\int_2^5f(x)\\,dx$"
+  why: "$g=k-f$이다."
+- title: "f의 넓이"
+  body: "$\\displaystyle\\int_2^3\\dfrac{x}{12}dx=\\dfrac{5}{24}$, $\\displaystyle\\int_3^5\\dfrac14dx=\\dfrac12$, 합 $\\dfrac{17}{24}$"
+  why: "$0\\le x\\le3$에서 $f(x)=\\dfrac{x}{12}$이다."
+- title: "값"
+  body: "$1-\\dfrac{17}{24}=\\dfrac{7}{24}$이므로 $p+q=31$"
+  why: "$3k=1$이다."
+pitfalls:
+- "$g$의 넓이 조건을 쓰지 않고 $k=\\dfrac14$로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 24문항 전부 대조하고 수치를 코드로 확인, 지적 사항을 Claude가 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 11
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1323, 0.497, 0.5475]
+problem:
+  body: "양수 $a$에 대하여 집합 $\\left\\{x\\,\\middle|\\,-\\dfrac a2<x\\le a,\\ x\\ne\\dfrac a2\\right\\}$에서 정의된 함수 $f(x)=\\tan\\dfrac{\\pi x}{a}$가 있다. 그래프 위의 세 점 $\\mathrm{O}$, $\\mathrm{A}$, $\\mathrm{B}$를 지나는 직선이 있고, 점 $\\mathrm{A}$를 지나 $x$축에 평행한 직선이 그래프와 만나는 점 중 $\\mathrm{A}$가 아닌 점을 $\\mathrm{C}$라 하자. 삼각형 $\\mathrm{ABC}$가 정삼각형일 때, 그 넓이는? (단, $\\mathrm{O}$는 원점이다.) [4점]"
+  conditions:
+  - "$\\mathrm{A}$는 제3사분면, $\\mathrm{B}$는 제1사분면에 있고 $\\mathrm{C}$는 $\\mathrm{A}$의 오른쪽에 있다."
+  passage: 2022-suneung-math-11
+  passageOnly: true
+  choices:
+  - "$\\dfrac{3\\sqrt3}{2}$"
+  - "$\\dfrac{17\\sqrt3}{12}$"
+  - "$\\dfrac{4\\sqrt3}{3}$"
+  - "$\\dfrac{5\\sqrt3}{4}$"
+  - "$\\dfrac{7\\sqrt3}{6}$"
+format: choice
+answer:
+  value: "$\\dfrac{4\\sqrt3}{3}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "탄젠트함수의 그래프"
+  course2015: "수학Ⅰ"
+hint: "탄젠트함수의 주기가 선분 AC의 길이와 어떤 관계인지, 직선 AB의 기울기는 얼마인지 생각해 보세요."
+firstIdea: "$\\mathrm{AC}$는 $x$축에 평행하고 두 점의 함숫값이 같으므로 길이가 주기 $a$이다."
+steps:
+- title: "한 변의 길이"
+  body: "$\\overline{\\mathrm{AC}}=a$"
+  why: "$\\tan\\dfrac{\\pi x}{a}$의 주기는 $a$이다."
+- title: "점 B의 좌표"
+  body: "$\\mathrm{AC}$가 $x$축에 평행하므로 정삼각형에서 직선 $\\mathrm{AB}$의 기울기는 $\\tan 60^\\circ=\\sqrt3$이다. $\\mathrm{B}(t,\\sqrt3t)$라 하면 $\\mathrm{A}$는 원점 대칭인 점이고 $\\overline{\\mathrm{AB}}=4t=a$이다."
+  why: "탄젠트함수의 그래프와 원점을 지나는 직선은 모두 원점 대칭이다."
+- title: "a 구하기"
+  body: "$t=\\dfrac a4$에서 $f(t)=\\tan\\dfrac\\pi4=1$이므로 $\\sqrt3t=1$, $a=4t=\\dfrac{4}{\\sqrt3}$"
+  why: "$\\mathrm{B}$는 그래프 위의 점이다."
+- title: "넓이"
+  body: "$\\dfrac{\\sqrt3}{4}a^2=\\dfrac{\\sqrt3}{4}\\cdot\\dfrac{16}{3}=\\dfrac{4\\sqrt3}{3}$. 정답은 ③."
+  why: "정삼각형의 넓이 공식이다."
+pitfalls:
+- "$\\tan$의 주기를 $2a$나 $\\pi$로 착각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

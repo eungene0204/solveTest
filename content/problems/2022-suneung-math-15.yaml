@@ -1,0 +1,64 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 15
+paperType: odd
+paperPage: 6
+paperCrop: [0.09, 0.1169, 0.497, 0.7925]
+problem:
+  body: "두 점 $\\mathrm{O_1}$, $\\mathrm{O_2}$를 중심으로 하고 반지름의 길이가 $\\overline{\\mathrm{O_1O_2}}$인 두 원 $C_1$, $C_2$가 있다. $\\overline{\\mathrm{AB}}:\\overline{\\mathrm{O_1D}}=1:2\\sqrt2$이고 $\\theta_3=\\theta_1+\\theta_2$일 때, 선분 $\\mathrm{AB}$와 $\\mathrm{CD}$의 길이의 비를 구하는 과정에서 (가), (다)에 알맞은 식을 각각 $f(k)$, $g(k)$, (나)에 알맞은 수를 $p$라 할 때, $f(p)\\times g(p)$의 값은? [4점]"
+  conditions:
+  - "$C_1$ 위의 세 점 $\\mathrm{A,B,C}$와 $C_2$ 위의 점 $\\mathrm{D}$. $\\mathrm{A,O_1,O_2}$와 $\\mathrm{C,O_2,D}$는 각각 한 직선 위에 있고 $\\angle\\mathrm{BO_1A}=\\theta_1$, $\\angle\\mathrm{O_2O_1C}=\\theta_2$, $\\angle\\mathrm{O_1O_2D}=\\theta_3$이다."
+  - "$\\overline{\\mathrm{AB}}=k$라 할 때 $\\overline{\\mathrm{AO_2}}=$(가), $\\cos\\dfrac{\\theta_1}{2}=$(나), 삼각형 $\\mathrm{O_2BC}$에서 $\\overline{\\mathrm{O_2C}}=$(다)."
+  passage: 2022-suneung-math-15
+  passageOnly: true
+  choices:
+  - "$\\dfrac{169}{27}$"
+  - "$\\dfrac{56}{9}$"
+  - "$\\dfrac{167}{27}$"
+  - "$\\dfrac{166}{27}$"
+  - "$\\dfrac{55}{9}$"
+format: choice
+answer:
+  value: "$\\dfrac{56}{9}$"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "코사인법칙"
+  course2015: "수학Ⅰ"
+hint: "A, O₁, O₂가 한 직선 위에 있으면 선분 AO₂는 원 C₁에서 무엇일까요?"
+firstIdea: "$\\mathrm{AO_2}$는 $C_1$의 지름이므로 $\\angle\\mathrm{ABO_2}=90^\\circ$이다."
+steps:
+- title: "(가)"
+  body: "삼각형 $\\mathrm{O_1O_2B}$와 $\\mathrm{O_2O_1D}$가 합동이므로 $\\overline{\\mathrm{BO_2}}=\\overline{\\mathrm{O_1D}}=2\\sqrt2k$이다. 직각삼각형 $\\mathrm{ABO_2}$에서 $\\overline{\\mathrm{AO_2}}=\\sqrt{k^2+8k^2}=3k$. $f(k)=3k$"
+  why: "지름에 대한 원주각은 직각이다."
+- title: "(나)"
+  body: "$\\angle\\mathrm{BO_2A}=\\dfrac{\\theta_1}{2}$이므로 $\\cos\\dfrac{\\theta_1}{2}=\\dfrac{2\\sqrt2k}{3k}=\\dfrac{2\\sqrt2}{3}$. $p=\\dfrac{2\\sqrt2}{3}$"
+  why: "원주각은 중심각의 절반이다."
+- title: "(다)"
+  body: "$\\angle\\mathrm{CO_1B}=\\theta_1$이므로 $\\overline{\\mathrm{BC}}=\\overline{\\mathrm{AB}}=k$이고 원주각 $\\angle\\mathrm{CO_2B}=\\dfrac{\\theta_1}{2}$이다. $\\overline{\\mathrm{O_2C}}=x$라 하면 $k^2=x^2+8k^2-2\\cdot x\\cdot2\\sqrt2k\\cdot\\dfrac{2\\sqrt2}{3}$, 곧 $3x^2-16kx+21k^2=0$. $x=3k$ 또는 $\\dfrac73k$인데 $x=3k$이면 지름이 되어 $\\mathrm{C}$가 $\\mathrm{A}$와 같아지므로 $g(k)=\\dfrac73k$"
+  why: "$\\angle\\mathrm{CO_2B}=\\dfrac{\\theta_1}{2}$인 삼각형에서 코사인법칙을 쓴다."
+- title: "값"
+  body: "$f(p)\\times g(p)=3p\\times\\dfrac73p=7p^2=\\dfrac{56}{9}$. 정답은 ②."
+  why: "$p^2=\\dfrac89$이다."
+pitfalls:
+- "이차방정식의 두 근 중 $3k$를 버리지 않으면 (다)를 잘못 정한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

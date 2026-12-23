@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: math, part: common }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.5545, 0.497, 0.621]
+problem:
+  body: "방정식 $2x^3-3x^2-12x+k=0$이 서로 다른 세 실근을 갖도록 하는 정수 $k$의 개수는? [3점]"
+  passage: 2022-suneung-math-6
+  passageOnly: true
+  choices:
+  - "$20$"
+  - "$23$"
+  - "$26$"
+  - "$29$"
+  - "$32$"
+format: choice
+answer:
+  value: "$26$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "방정식의 실근과 미분"
+  course2015: "수학Ⅱ"
+hint: "k를 한쪽으로 옮기고 그래프와 수평선의 교점으로 바꿔 보세요."
+firstIdea: "$k=-2x^3+3x^2+12x$로 놓으면 직선 $y=k$와의 교점 개수 문제가 된다."
+steps:
+- title: "극값"
+  body: "$h(x)=-2x^3+3x^2+12x$라 하면 $h'(x)=-6(x+1)(x-2)$이다. $h(-1)=-7$, $h(2)=20$."
+  why: "삼차함수가 세 번 만나려면 $k$가 두 극값 사이에 있어야 한다."
+- title: "정수 개수"
+  body: "$-7<k<20$이므로 정수는 $-6$부터 $19$까지 $26$개이다. 정답은 ③."
+  why: "극값과 같으면 실근이 두 개가 되므로 제외한다."
+pitfalls:
+- "양 끝 $-7$, $20$을 포함하면 개수가 달라진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성 맥락과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 22문항 전부 대조하고 수치를 코드로 확인, 지적 4건을 Claude가 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
