@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3739, 0.497, 0.5256 ]
+problem:
+  body: 밑줄 친 부분과 성조 배열이 같은 것만을 <보기>에서 고른 것은? ⟪欢迎⟫来我们学校! <보기> a. 练习 b. 幸福 c. 虽然 d. 新闻
+  passage: 2025-sept-l2-zh-2
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+  - label: 성조
+    course2015: 중국어Ⅰ
+hint: 밑줄 친 낱말의 성조를 번호로 적고, <보기>의 낱말도 같은 방식으로 적어 견주어 보자.
+firstIdea: 欢迎의 두 글자 성조를 차례대로 확인한 뒤 a~d를 하나씩 대조한다.
+steps:
+  - title: 기준 성조
+    body: 欢迎은 huānyíng으로 1성-2성이다.
+    why: 欢은 1성, 迎은 2성이다.
+  - title: <보기> 확인
+    body: 练习 liànxí(4-2), 幸福 xìngfú(4-2), 虽然 suīrán(1-2), 新闻 xīnwén(1-2)이다.
+    why: 둘째 글자는 모두 2성이어서 첫 글자의 성조가 갈림길이다.
+  - title: 답 고르기
+    body: 1-2인 것은 c, d이므로 답은 ⑤이다.
+    why: 성조는 순서까지 같아야 한다.
+pitfalls:
+  - 둘째 글자가 2성인 것만 보고 a, b를 고르지 않는다. 첫 글자의 성조도 같아야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

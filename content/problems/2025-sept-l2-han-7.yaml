@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4523 ]
+problem:
+  body: "광고의 내용으로 보아 ㉠에 들어갈 것은? ( ㉠ ) 물품, 우리 모두의 것, 내 것처럼 소중히! (그림: 횡단보도, 보행로, 주차 구역 등에 놓이거나 쓰러져 있는 전동 킥보드) 아무 곳에나 놓아두면 ‘공해’입니다."
+  passage: 2025-sept-l2-han-7
+  passageOnly: true
+  choices:
+    - 共有
+    - 不用
+    - 公平
+    - 作用
+    - 私有
+format: choice
+answer:
+  choice: 1
+  value: 共有
+status: published
+difficulty: basic
+concepts:
+  - label: 광고 속 한자어
+    course2015: 한문Ⅰ
+hint: 광고 문구 ‘우리 모두의 것, 내 것처럼 소중히!’가 물품의 어떤 성격을 말하는지 본다.
+firstIdea: ‘물품’ 앞에 붙어 그 소유와 이용 방식을 나타내는 말을 찾는다.
+steps:
+  - title: 광고 내용 파악
+    body: 그림은 여러 곳에 놓인 전동 킥보드이고, 문구는 ‘우리 모두의 것’이라며 소중히 다루라고 한다.
+    why: 빈칸의 뜻은 문구가 직접 알려 준다.
+  - title: 한자어 확인
+    body: 여럿이 함께 소유하는 것은 共有(공유)이므로 ‘共有 물품’이다.
+    why: 共은 함께, 有는 가지다이다. 私有(사유)는 개인이 가지는 것이다.
+pitfalls:
+  - 아래의 ‘공해’에 이끌려 公(공평할 공)이 든 말을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

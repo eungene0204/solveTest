@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3514, 0.497, 0.4407 ]
+problem:
+  body: "밑줄 친 부분과 발음이 같은 것은? [1점] 문장: Ở nhà hàng kia, phở bò ngon nhất. (밑줄: ngon의 ng) 선택지의 밑줄은 각 낱말의 첫 자음이다."
+  passage: 2025-sept-l2-vi-2
+  passageOnly: true
+  choices:
+    - dao
+    - kéo
+    - nghe
+    - thấp
+    - xinh
+format: choice
+answer:
+  choice: 3
+  value: nghe
+status: published
+difficulty: basic
+concepts:
+  - label: 발음
+    course2015: 베트남어Ⅰ
+translation: 저 식당은 쌀국수(phở bò)가 가장 맛있다.
+hint: 밑줄 친 ng가 내는 소리를 먼저 정하고, 선택지의 밑줄 친 첫 자음을 하나씩 소리 내어 견주어 보자.
+firstIdea: 글자 모양이 아니라 실제 소리를 비교한다. 같은 소리를 다른 철자로 적는 경우도 있다.
+steps:
+  - title: 밑줄 친 소리 확인
+    body: ngon의 ng는 콧소리 [ŋ]이다.
+    why: ng 두 글자가 한 자음을 나타낸다.
+  - title: 선택지의 소리
+    body: nghe의 ngh도 [ŋ]이므로 답은 ③이다. dao의 d는 북부에서 [z], kéo의 k는 [k], thấp의 th는 [tʰ], xinh의 x는 [s]이다.
+    why: i, e, ê 앞에서는 ng 대신 ngh로 적을 뿐 소리는 같다.
+pitfalls:
+  - ng와 ngh를 다른 소리로 여기지 않는다. d는 영어의 d처럼 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

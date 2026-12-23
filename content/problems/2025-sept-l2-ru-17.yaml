@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.092, 0.7514, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] 그림: 두 사람이 거리에서 마주 서서 대화한다. Как вы поживаете? — \\_\\_\\_\\_!"
+  passage: 2025-sept-l2-ru-17
+  passageOnly: true
+  choices:
+    - Нельзя
+    - Нормально
+    - Удачи вам
+    - Обязательно
+    - Хорошая идея
+format: choice
+answer:
+  choice: 2
+  value: Нормально
+status: published
+difficulty: basic
+concepts:
+  - label: 안부 인사
+    course2015: 러시아어Ⅰ
+translation: |-
+  — 어떻게 지내세요?
+
+  — \_\_\_\_!
+hint: 첫 말이 무엇을 묻는 인사인지 확인하고, 각 표현이 어떤 상황의 대답인지 나눠 보자.
+firstIdea: Как вы поживаете?는 안부를 묻는 말이다.
+steps:
+  - title: 질문 뜻
+    body: ‘어떻게 지내세요?’라는 안부 인사이다.
+    why: поживать는 ‘지내다’이다.
+  - title: 표현 확인
+    body: Нельзя(안 돼요), Удачи вам(행운을 빌어요), Обязательно(꼭 그럴게요), Хорошая идея(좋은 생각)는 안부에 대한 대답이 아니다.
+    why: 금지·기원·약속·동의를 나타낸다.
+  - title: 답 고르기
+    body: Нормально(그럭저럭)가 안부의 대답이다. 답은 ②이다.
+    why: 일상적인 대답이다.
+pitfalls:
+  - Как вы поживаете?는 건강·생활을 묻는 인사이지 계획을 묻는 말이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

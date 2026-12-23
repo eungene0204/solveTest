@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.6847, 0.908, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 공항에서 서류 가방을 든 사람과 안내 로봇. A: Kannst du mich verstehen? B: Ja, kein Problem. Ich bin KI-2024. \\_\\_\\_\\_? A: Ich suche den Schalter 25. B: Der ist nicht so weit. Ich zeige Ihnen den Weg."
+  passage: 2025-sept-l2-de-9
+  passageOnly: true
+  choices:
+    - Wo ist die Toilette
+    - Woher kommen Sie
+    - Was kann ich für Sie tun
+    - Bis wann bleiben Sie hier
+    - Wie lange dauert der Flug
+format: choice
+answer:
+  choice: 3
+  value: Was kann ich für Sie tun
+status: published
+difficulty: basic
+concepts:
+  - label: 공항 안내 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 내 말 알아들을 수 있니?
+
+  B: 네, 문제없어요. 저는 KI-2024입니다. \_\_\_\_?
+
+  A: 25번 창구를 찾고 있어.
+
+  B: 그리 멀지 않아요. 제가 길을 안내할게요.
+hint: 빈칸 다음에 A가 무엇을 말하는지 보고, 선택지마다 그 대답이 이어질 수 있는 질문인지 따져 보자.
+firstIdea: 빈칸의 질문에 A가 ‘25번 창구를 찾고 있다’고 답하므로 용건을 묻는 말이어야 한다.
+steps:
+  - title: 뒤의 대답 확인
+    body: A는 Ich suche den Schalter 25라고 말하고 로봇이 길을 안내해 준다.
+    why: 그림의 안내 로봇과 공항 배경이 도움을 주는 상황임을 보여 준다.
+  - title: 질문 고르기
+    body: 용건을 물어 도움을 제안하는 말은 Was kann ich für Sie tun?(무엇을 도와드릴까요?)이다. 답은 ③이다.
+    why: 화장실·출신·체류 기간·비행 시간을 묻는 질문에는 창구를 찾는다는 대답이 이어지지 않는다.
+pitfalls:
+  - Wo ist die Toilette?는 장소를 묻는 사람의 말이어서 길을 안내해 주는 쪽의 질문이 될 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

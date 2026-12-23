@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.3581, 0.497, 0.5259 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: 你看上面的云, 这边的像不像包子? 那边的像不像苹果? B: 你怎么看什么都像吃的! ____? A: 是啊, 我肚子空空的。"
+  passage: 2025-sept-l2-zh-10
+  passageOnly: true
+  choices:
+    - 你想看云吗
+    - 你是不是饿了
+    - 你包过包子没有
+    - 你喜欢什么水果
+    - 你吃包子还是苹果
+format: choice
+answer:
+  choice: 2
+  value: 你是不是饿了
+status: published
+difficulty: basic
+concepts:
+  - label: 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 저 위의 구름 좀 봐, 이쪽 건 왕만두 같지 않아? 저쪽 건 사과 같지 않아?
+
+  B: 넌 어째 뭘 봐도 다 먹을 것 같다고 하니! \_\_\_\_?
+
+  A: 그래, 내 배가 텅 비었어.
+hint: 빈칸 바로 앞의 B의 말과, 뒤따르는 A의 대답이 모두 자연스럽게 이어지는지 확인하자.
+firstIdea: A가 ‘맞아, 배가 비었어’라고 답하는 것에서 B가 무엇을 물었을지 거꾸로 생각한다.
+steps:
+  - title: 흐름
+    body: A가 구름을 만두와 사과에 비유하자 B가 ‘어째 뭘 봐도 먹을 것처럼 보느냐’고 한다.
+    why: A의 말에 먹을 것이 거듭 나온다.
+  - title: 뒤의 대답
+    body: A는 是啊, 我肚子空空的라고 한다.
+    why: 是啊는 상대의 물음을 그렇다고 인정하는 말이다.
+  - title: 답 고르기
+    body: ‘너 배고픈 거 아니야?’인 ②가 답이다.
+    why: 선택 의문문이나 과일 취향을 묻는 말에는 是啊로 답하기 어렵다.
+pitfalls:
+  - 包子·苹果라는 낱말이 겹친다고 ③이나 ⑤를 고르지 않는다. 뒤의 대답에 맞아야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

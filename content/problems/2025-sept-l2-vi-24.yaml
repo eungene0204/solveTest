@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 24
+paperPage: 3
+paperCrop: [ 0.503, 0.3787, 0.908, 0.6419 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: Em đi Mũi Né bao giờ chưa? B: Rồi, em \\_\\_\\_\\_. A: Em \\_\\_\\_\\_? B: Em đã đi vào tháng trước. A: Em \\_\\_\\_\\_? B: Em thấy phong cảnh ở Mũi Né đẹp lắm. <보기> a. đi khi nào b. đã đi một lần c. thấy Mũi Né thế nào"
+  passage: 2025-sept-l2-vi-24
+  passageOnly: true
+  choices:
+    - a-c-b
+    - b-a-c
+    - b-c-a
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 2
+  value: b-a-c
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 완성
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 너 Mũi Né에 가 본 적 있니?
+
+  B: 네, 저는 \_\_\_\_.
+
+  A: 너 \_\_\_\_?
+
+  B: 지난달에 갔어요.
+
+  A: 너 \_\_\_\_?
+
+  B: Mũi Né의 풍경이 아주 아름답다고 느꼈어요.
+hint: 각 빈칸 바로 뒤의 대답이 무엇을 말하는지 먼저 보고, 보기의 세 말을 맞추자.
+firstIdea: 빈칸의 앞뒤 문장 끝 부호로 평서문과 의문문도 구별한다.
+steps:
+  - title: 첫 빈칸
+    body: ‘Mũi Né에 가 본 적 있니?’에 대해 Rồi로 답하므로 첫 빈칸은 ‘한 번 가 봤어요’인 b이다.
+    why: 첫 빈칸 뒤에는 마침표가 있다.
+  - title: 두 질문
+    body: ‘지난달에 갔어요’를 끌어내는 질문은 a(언제 갔니), ‘풍경이 아주 아름다웠어요’를 끌어내는 질문은 c(어땠니)이다. 순서는 b-a-c로 답은 ②이다.
+    why: vào tháng trước은 때, đẹp lắm은 느낌을 말한다.
+pitfalls:
+  - thế nào는 ‘어떠한가’를 묻고, khi nào는 ‘언제’를 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

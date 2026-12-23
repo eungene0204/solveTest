@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.384 ]
+problem:
+  body: "대화의 내용으로 보아 밑줄 친 부분의 의미로 알맞은 것은? (식탁에 앉은 사람 맞은편에 토끼가 있는 그림) Mina: Tu reviens déjà ? Tu n'avais pas rendez-vous avec Emma ? Paul: Si, mais elle m'a posé un lapin. Mina: « ⟪Poser un lapin⟫ » ? Je ne comprends pas. Paul: Ça veut dire « ne pas venir au rendez-vous ». Mina: Oh là là ! *poser: 놓다 *lapin: 토끼"
+  passage: 2025-sept-l2-fr-22
+  passageOnly: true
+  choices:
+    - 눈치 보기
+    - 바람맞히기
+    - 고집 피우기
+    - 약속 미루기
+    - 허세 부리기
+format: choice
+answer:
+  choice: 2
+  value: 바람맞히기
+status: published
+difficulty: standard
+concepts:
+  - label: 관용 표현의 의미
+    course2015: 프랑스어Ⅰ
+translation: |-
+  Mina: 벌써 돌아왔어? Emma랑 약속 있지 않았어?
+
+  Paul: 있었지. 그런데 Emma가 \_\_\_\_.
+
+  Mina: '\_\_\_\_'? 무슨 말인지 모르겠어.
+
+  Paul: 그건 '\_\_\_\_'라는 뜻이야.
+
+  Mina: 저런!
+hint: 토끼라는 낱말 뜻에 매이지 말고, Paul이 Ça veut dire 뒤에 덧붙인 설명을 읽어 보자.
+firstIdea: 대화 안에 표현의 뜻을 풀어 주는 문장이 있는지 찾는다.
+steps:
+  - title: 설명 찾기
+    body: Paul은 그 말이 ne pas venir au rendez-vous라는 뜻이라고 설명한다.
+    why: Mina가 모르겠다고 하자 뜻을 풀어 준다.
+  - title: 우리말로 옮기기
+    body: 약속 장소에 나오지 않는 것이므로 ‘바람맞히기’, 답은 ②이다.
+    why: 약속을 뒤로 옮기는 것이 아니라 아예 나타나지 않은 것이다.
+pitfalls:
+  - ‘약속 미루기’는 다음 약속을 새로 정하는 것이어서 설명과 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조. 해석에서 밑줄 표현과 뜻풀이 자리를 빈칸으로 둔 것을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

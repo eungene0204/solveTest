@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3745, 0.497, 0.5377 ]
+problem:
+  body: 밑줄 친 낱말의 철자가 옳지 않은 것은? [1점] (a) Voici mon ⟪copein⟫. (b) J'ai un ⟪livre⟫ français. (c) J'achète des ⟪médicaments⟫. (d) Il est ⟪debout⟫ devant la pharmacie. (e) Donnez-moi un ⟪morceau⟫ de chocolat.
+  passage: 2025-sept-l2-fr-2
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 1
+  value: (a)
+status: published
+difficulty: basic
+concepts:
+  - label: 낱말의 철자
+    course2015: 프랑스어Ⅰ
+hint: 밑줄 친 다섯 낱말을 소리 내어 읽고, 같은 소리를 내는 다른 철자와 헷갈리지 않았는지 하나씩 확인해 보자.
+firstIdea: 비모음처럼 같은 소리를 여러 철자로 적을 수 있는 곳을 특히 살핀다.
+steps:
+  - title: 낱말별 확인
+    body: livre, médicaments, debout, morceau는 올바른 철자이다.
+    why: 각각 ‘책, 약, 서 있는, 조각’을 뜻하는 낱말이다.
+  - title: 틀린 철자 찾기
+    body: ‘남자 친구’는 copain이다. (a)의 copein은 틀렸으므로 답은 ①이다.
+    why: "[ɛ̃] 소리는 ain, ein, in 등으로 적을 수 있지만 낱말마다 정해져 있다. 여성형 copine을 함께 떠올리면 된다."
+pitfalls:
+  - 소리만 읽으면 copein도 그럴듯해 보인다. 철자는 눈으로 확인해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

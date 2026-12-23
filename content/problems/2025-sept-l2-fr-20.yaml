@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.584, 0.497, 0.7477 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? (건물 앞 버스 옆에 선 두 사람 그림) A: Tout le monde est arrivé ? B: Non, \\_\\_\\_\\_."
+  passage: 2025-sept-l2-fr-20
+  passageOnly: true
+  choices:
+    - pas tous
+    - pas encore
+    - toujours pas
+    - seulement trois
+    - le plus tôt possible
+format: choice
+answer:
+  choice: 5
+  value: le plus tôt possible
+status: published
+difficulty: standard
+concepts:
+  - label: 부정의 대답
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 모두 도착했어?
+
+  B: 아니, \_\_\_\_.
+hint: 모두 도착했느냐는 물음에 Non 다음에 이어질 말이다. 다섯 표현이 도착 상황을 알려 주는지 하나씩 따져 보자.
+firstIdea: 각 표현을 ‘아니, …’ 뒤에 넣어 대답이 되는지 확인한다.
+steps:
+  - title: 물음 파악
+    body: 모두 왔느냐는 물음에 아니라고 답하면 덜 온 상태를 말해야 한다.
+    why: Non 뒤에는 현재의 도착 상황이 이어진다.
+  - title: 선택지 판단
+    body: pas tous(다는 아니야), pas encore(아직), toujours pas(여전히 아직), seulement trois(세 명만)는 가능하다. le plus tôt possible(가능한 한 빨리)은 상황을 말하지 않으므로 답은 ⑤이다.
+    why: 마지막 표현은 시기를 요청하거나 약속할 때 쓴다.
+pitfalls:
+  - toujours pas의 toujours는 ‘항상’이 아니라 ‘여전히’의 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

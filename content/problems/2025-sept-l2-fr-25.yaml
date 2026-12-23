@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 25
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.6083 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? (원형 경기장이 있는 도시 사진) A: Tu connais Arles ? B: Oui. C'est une ville dans le Sud de la France, entre Nîmes et Marseille. Elle est connue pour Van Gogh. A: Vraiment ? B: Oui, il a fait beaucoup de dessins et de peintures dans cette ville entre février 1888 et mai 1889. A: Ah, c'est intéressant ! B: Tu peux aussi voir les arènes faites il y a environ deux mille ans. A: Ah bon ! Je veux visiter Arles un jour. *peinture: 그림 *arènes: 원형 경기장 <보기> a. Van Gogh a quitté Arles en 1888. b. Arles a les arènes construites en 2000. c. Arles se trouve dans le Sud de la France. d. Van Gogh a fait des dessins et des peintures à Arles."
+  passage: 2025-sept-l2-fr-25
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+  - label: 도시와 화가에 관한 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 아를을 알아?
+
+  B: 응. 프랑스 남부에 있는 도시로, 님과 마르세유 사이에 있어. 반 고흐로 유명해.
+
+  A: 정말?
+
+  B: 응, 그는 1888년 2월부터 1889년 5월까지 이 도시에서 데생과 그림을 많이 그렸어.
+
+  A: 아, 흥미롭다!
+
+  B: 약 2000년 전에 만들어진 원형 경기장도 볼 수 있어.
+
+  A: 아, 그래! 언젠가 아를에 가 보고 싶어.
+hint: 보기의 연도와 동사를 대화의 해당 문장과 하나씩 대조해 보자.
+firstIdea: 숫자가 들어간 문장은 entre … et, il y a 같은 시간 표현까지 확인한다.
+steps:
+  - title: 일치하는 것
+    body: dans le Sud de la France(c), 아를에서 데생과 그림을 많이 그렸다(d)는 대화와 같다.
+    why: B의 말에 그대로 나온다.
+  - title: 어긋나는 것
+    body: 반 고흐는 1888년 2월부터 1889년 5월까지 작업했고, 원형 경기장은 약 2000년 전에 지어졌다. 답은 ⑤(c, d)이다.
+    why: il y a deux mille ans은 ‘2000년 전’이지 2000년이라는 연도가 아니다.
+pitfalls:
+  - deux mille ans을 보고 b를 맞는 것으로 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

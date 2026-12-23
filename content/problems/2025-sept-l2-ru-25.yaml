@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 25
+paperPage: 4
+paperCrop: [ 0.092, 0.6254, 0.497, 0.7555 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] А: Юра, у тебя есть время? Б: Да, есть. А что? А: Хочешь пойти с нами на футбол? Б: \\_\\_\\_\\_! Я и сам хотел тебе предложить."
+  passage: 2025-sept-l2-ru-25
+  passageOnly: true
+  choices:
+    - Поздно
+    - Скучно
+    - Конечно
+    - Медленно
+    - Осторожно
+format: choice
+answer:
+  choice: 3
+  value: Конечно
+status: published
+difficulty: basic
+concepts:
+  - label: 축구에 관한 대화
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 유라, 시간 있어?
+
+  B: 응, 있어. 왜?
+
+  A: 우리랑 축구 보러 갈래?
+
+  B: \_\_\_\_! 나도 너한테 제안하려던 참이었어.
+hint: 뒤 문장에서 말한 사람의 마음이 제안에 대해 어느 쪽인지 확인해 보자.
+firstIdea: Я и сам хотел …는 상대의 생각과 같다는 뜻이다.
+steps:
+  - title: 태도
+    body: ‘나도 너에게 제안하려던 참이었어’이므로 기꺼이 받아들인다.
+    why: и сам은 ‘나 또한’의 강조이다.
+  - title: 표현 확인
+    body: Поздно(늦었어), Скучно(지루해), Медленно(느려), Осторожно(조심해)는 수락이 아니다.
+    why: 뒤 문장과 어울리지 않는다.
+  - title: 답 고르기
+    body: Конечно(물론이지)가 알맞다. 답은 ③이다.
+    why: 동의를 나타낸다.
+pitfalls:
+  - 빈칸 뒤 문장까지 읽고 태도를 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조. 개념 라벨 변경.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

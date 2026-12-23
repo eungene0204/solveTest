@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.7422, 0.908, 0.905 ]
+problem:
+  body: 화살표 방향으로 성어를 채울 때, ㉠에 들어갈 것은? (가로 네 칸의 마지막 칸이자 세로 네 칸의 마지막 칸이 ㉠) 【가로 열쇠】 잘못이나 허물을 고쳐 착하게 됨. 【세로 열쇠】 많으면 많을수록 더욱 좋음.
+  passage: 2025-sept-l2-han-6
+  passageOnly: true
+  choices:
+    - 改
+    - 益
+    - 遷
+    - 善
+    - 過
+format: choice
+answer:
+  choice: 4
+  value: 善
+status: published
+difficulty: standard
+concepts:
+  - label: 성어 채우기
+    course2015: 한문Ⅰ
+hint: 가로 열쇠와 세로 열쇠를 각각 네 글자 성어로 바꾼 뒤, ㉠이 각 성어의 몇째 글자인지 센다.
+firstIdea: 칸의 위치를 먼저 본다. ㉠은 가로와 세로 모두 넷째 칸이다.
+steps:
+  - title: 가로 성어
+    body: 잘못이나 허물을 고쳐 착하게 되는 것은 改過遷善(개과천선)이다.
+    why: 改過(허물을 고침)와 遷善(착함으로 옮김)으로 나뉜다.
+  - title: 세로 성어
+    body: 많을수록 더욱 좋은 것은 多多益善(다다익선)이다.
+    why: 두 성어의 넷째 글자가 같아야 교차 칸이 성립한다.
+  - title: 교차 칸
+    body: 두 성어의 넷째 글자는 善(착할 선)이다.
+    why: 善은 ‘착하다’와 ‘좋다’ 두 뜻으로 모두 쓰인다.
+pitfalls:
+  - 선택지의 글자가 두 성어에 흩어져 있으므로 몇째 칸인지 확인하고 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

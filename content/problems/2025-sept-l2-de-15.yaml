@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.3514, 0.908, 0.6285 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? Lehrer: Minsu, wie heißt das auf Deutsch? Minsu: \\_\\_\\_\\_. Vielleicht ein Kugelschreiber? Lehrer: Nein. \\_\\_\\_\\_. Minsu: Aha! \\_\\_\\_\\_. Lehrer: B-L-E-I-S-T-I-F-T. <보기> a. Das ist ein Bleistift b. Leider habe ich keine Idee c. Buchstabieren Sie mir das Wort, bitte"
+  passage: 2025-sept-l2-de-15
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - b-c-a
+    - c-b-a
+format: choice
+answer:
+  choice: 3
+  value: b-a-c
+status: published
+difficulty: standard
+concepts:
+  - label: 낱말 묻고 답하기 순서
+    course2015: 독일어Ⅰ
+translation: |-
+  교사: 민수야, 이것을 독일어로 뭐라고 하니?
+
+  민수: \_\_\_\_. 혹시 볼펜(ein Kugelschreiber)인가요?
+
+  교사: 아니. \_\_\_\_.
+
+  민수: 아하! \_\_\_\_.
+
+  교사: B-L-E-I-S-T-I-F-T.
+
+  <보기> a. 그것은 연필이야. b. 유감스럽게도 모르겠어요. c. 그 낱말의 철자를 불러 주세요.
+hint: 각 빈칸의 앞뒤 말을 보자. 특히 첫 빈칸 뒤의 추측과 마지막 줄의 철자 부르기가 어느 보기와 이어지는지 확인하자.
+firstIdea: 앞뒤의 대답이 보기의 기능(모른다고 말하기, 알려 주기, 철자 요청)을 정해 준다.
+steps:
+  - title: 첫 빈칸
+    body: 뜻을 묻는 질문 뒤에 ‘혹시 볼펜인가요?’라고 추측하므로, 잘 모르겠다는 b(Leider habe ich keine Idee)가 온다.
+    why: 확신 없이 추측하는 말 앞에는 모른다는 말이 자연스럽다.
+  - title: 둘째·셋째 빈칸
+    body: 선생님이 Nein이라고 한 뒤 정답을 알려 주는 a가 오고, 민수가 Aha! 하며 철자를 불러 달라는 c를 말한다. 마지막에 선생님이 B-L-E-I-S-T-I-F-T라고 철자를 불러 주므로 순서는 b-a-c이다. 답은 ③이다.
+    why: 철자를 부르는 마지막 줄이 c(Buchstabieren Sie mir das Wort, bitte)에 대한 대답이다.
+pitfalls:
+  - a를 첫 빈칸에 넣으면 선생님의 Nein과 이어지지 않는다. 마지막 줄의 철자 답도 함께 보아야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

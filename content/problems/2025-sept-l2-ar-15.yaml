@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.508, 0.128, 0.908, 0.434 ]
+problem:
+  body: 일정표의 내용으로 보아 مَرْيَمُ가 한 일을 <보기>에서 찾아 순서대로 바르게 배열한 것은? (일정표) ١٠:٣٠ دِرَاسَةُ اللُّغَةِ الْإِنْجِلِيزِيَّةِ / ١٤:٠٠ تَنَاوُلُ الْغَدَاءِ مَعَ سُو جِي / ١٩:٠٠ مُشَاهَدَةُ فِيلْمٍ. <보기> (a) 교실 수업 그림 (b) 식사 그림 (c) 영화 관람 그림
+  passage: 2025-sept-l2-ar-15
+  passageOnly: true
+  choices:
+    - (a)－(b)－(c)
+    - (a)－(c)－(b)
+    - (b)－(c)－(a)
+    - (c)－(a)－(b)
+    - (c)－(b)－(a)
+format: choice
+answer:
+  choice: 1
+  value: (a)－(b)－(c)
+status: published
+difficulty: standard
+concepts:
+  - label: 일정표 읽기
+    course2015: 아랍어Ⅰ
+hint: 표의 시각 숫자를 먼저 읽어 순서를 정하고, 각 칸의 활동을 <보기> 그림과 하나씩 짝지어 보자.
+firstIdea: 표는 시간 순서대로 읽고, 칸의 핵심 낱말(공부, 식사, 관람)로 그림을 가려낸다.
+steps:
+  - title: 활동 읽기
+    body: 10:30 영어 공부, 14:00 수지와 점심 식사, 19:00 영화 관람이다.
+    why: دِرَاسَةٌ은 공부, تَنَاوُلُ الْغَدَاءِ는 점심 먹기, مُشَاهَدَةٌ은 관람이다.
+  - title: 그림 짝짓기
+    body: 수업 장면 (a), 식사 장면 (b), 영화관 장면 (c)의 순서가 된다. 답은 ①이다.
+    why: 세 그림의 장소가 뚜렷이 다르다.
+pitfalls:
+  - 아랍어 표는 시각 칸이 오른쪽에 있다. ١٤를 ١٩와 헷갈리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.34, 0.497, 0.47 ]
+problem:
+  body: "밑줄 친 낱말과 동일한 모음 배열을 가진 것은? A: مَنْ هِيَ؟ B: هِيَ ⟪مُمَرِّضَةٌ⟫."
+  passage: 2025-sept-l2-ar-2
+  passageOnly: true
+  choices:
+    - أَنْفٌ
+    - حِصَانٌ
+    - طَوِيلٌ
+    - مُعَلِّمَةٌ
+    - صَيْدَلِيَّةٌ
+format: choice
+answer:
+  choice: 4
+  value: مُعَلِّمَةٌ
+status: published
+difficulty: standard
+concepts:
+  - label: 모음 부호와 음절
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 그녀는 누구니?
+
+  B: 그녀는 ⟪간호사⟫야.
+hint: 밑줄 친 낱말의 모음 부호를 앞에서부터 차례로 적고, 겹자음 표시가 어느 자리에 있는지까지 선택지와 견주어 보자.
+firstIdea: 모음 배열이 같다는 것은 자음이 달라도 단모음·장모음·탄윈이 놓이는 순서가 같다는 뜻이다.
+steps:
+  - title: 밑줄 친 낱말 분석
+    body: مُمَرِّضَةٌ(간호사)는 담마, 파트하, 카스라(샷다가 붙은 ر), 파트하, 담마 탄윈의 순서이다.
+    why: 샷다는 자음이 겹치는 표시이고 뒤의 모음 부호는 그대로 센다.
+  - title: 선택지 견주기
+    body: مُعَلِّمَةٌ(교사)는 담마, 파트하, 카스라, 파트하, 담마 탄윈으로 같다. 답은 ④이다.
+    why: أَنْفٌ, حِصَانٌ, طَوِيلٌ은 음절 수가 다르고, صَيْدَلِيَّةٌ은 첫 모음이 파트하이다.
+pitfalls:
+  - 끝의 ةٌ이 같다는 것만 보고 صَيْدَلِيَّةٌ을 고르지 말고 첫 음절부터 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

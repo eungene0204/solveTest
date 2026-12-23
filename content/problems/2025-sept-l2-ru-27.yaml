@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1274, 0.908, 0.2867 ]
+problem:
+  body: 빈칸 (a), (b)에 들어갈 말로 알맞은 것은? ◦ Он позвонил \_\_\_\_(a) день после праздника. ◦ Возьми мне, пожалуйста, чай \_\_\_\_(b) кофе.
+  passage: 2025-sept-l2-ru-27
+  passageOnly: true
+  choices:
+    - за – до
+    - за – из
+    - по – вместо
+    - через – до
+    - через – вместо
+format: choice
+answer:
+  choice: 5
+  value: через – вместо
+status: published
+difficulty: standard
+concepts:
+  - label: 전치사의 쓰임
+    course2015: 러시아어Ⅰ
+translation: |-
+  그는 명절 후 하루 \_\_\_\_ 전화했다.
+
+  나에게 차를 커피 \_\_\_\_ 가져다줘.
+hint: 첫 문장은 빈칸 앞뒤의 день, после와 이어지는 뜻을, 둘째 문장은 두 음료의 관계를 살펴보자.
+firstIdea: 시간의 간격을 나타내는 전치사와, 대체를 나타내는 전치사를 구분한다.
+steps:
+  - title: (a)
+    body: через день после праздника는 ‘명절 하루 뒤에’이다.
+    why: через + 대격은 ‘…이 지나서’를 뜻한다. за день до는 ‘…의 하루 전에’로 после와 맞지 않는다.
+  - title: (b)
+    body: чай вместо кофе는 ‘커피 대신 차’이다.
+    why: вместо + 생격은 대체를 나타낸다.
+  - title: 답 고르기
+    body: через와 вместо의 짝이므로 답은 ⑤이다.
+    why: 두 칸이 모두 맞아야 한다.
+pitfalls:
+  - за … до는 ‘전에’, через … после는 ‘뒤에’임을 짝으로 기억한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조. 힌트가 (a)의 뜻을 알려 줘 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

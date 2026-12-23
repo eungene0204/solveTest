@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.508, 0.619, 0.908, 0.721 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: هَلْ كُنْتَ فِي الْبَيْتِ أَمْسِ؟ B: نَعَمْ، \\_\\_\\_\\_ فِي الْبَيْتِ."
+  passage: 2025-sept-l2-ar-9
+  passageOnly: true
+  choices:
+    - كُنْتُ
+    - كُنْتَ
+    - كُنْتِ
+    - كَانَ
+    - كَانَتْ
+format: choice
+answer:
+  choice: 1
+  value: كُنْتُ
+status: published
+difficulty: standard
+concepts:
+  - label: كَانَ 동사의 인칭 변화
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너는 어제 집에 있었니?
+
+  B: 응, \_\_\_\_ 집에.
+hint: 질문 속 동사의 끝이 누구를 가리키는지 확인하고, 대답에서는 주어가 누가 되는지 생각해 보자.
+firstIdea: 완료형 동사는 끝의 접미어가 주어를 알려 주므로 질문과 대답의 화자 전환을 따라가야 한다.
+steps:
+  - title: 질문 해석
+    body: هَلْ كُنْتَ فِي الْبَيْتِ أَمْسِ؟는 ‘너는 어제 집에 있었니?’라는 뜻이다.
+    why: 끝의 ـتَ는 2인칭 남성 단수이다.
+  - title: 답 고르기
+    body: ‘응, 나는 집에 있었어’가 되어야 하므로 1인칭 단수 كُنْتُ가 알맞다. 답은 ①이다.
+    why: 1인칭 단수의 접미어는 ـتُ이다.
+pitfalls:
+  - 끝 모음 하나만 다른 كُنْتَ, كُنْتِ와 구별해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

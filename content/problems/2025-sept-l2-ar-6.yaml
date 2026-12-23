@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.508, 0.209, 0.908, 0.311 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: هَلْ هُوَ مُدِيرٌ؟ B: لَا، \\_\\_\\_\\_ مُهَنْدِسٌ."
+  passage: 2025-sept-l2-ar-6
+  passageOnly: true
+  choices:
+    - أَنَا
+    - أَنْتَ
+    - أَنْتِ
+    - هُوَ
+    - هِيَ
+format: choice
+answer:
+  choice: 4
+  value: هُوَ
+status: published
+difficulty: basic
+concepts:
+  - label: 인칭대명사
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 그는 관리자니?
+
+  B: 아니, \_\_\_\_ 기술자야.
+hint: A가 누구를 두고 묻는지 확인하고, 대답에서도 그 사람을 어떻게 가리켜야 하는지 생각해 보자.
+firstIdea: 질문의 주어가 제삼자이면 대답에서도 같은 인칭 대명사를 그대로 쓴다.
+steps:
+  - title: 질문 해석
+    body: هَلْ هُوَ مُدِيرٌ؟는 ‘그는 관리자니?’라는 뜻이다.
+    why: هُوَ는 3인칭 남성 단수 대명사이다.
+  - title: 답 고르기
+    body: ‘아니, 그는 기술자야’가 되어야 하므로 هُوَ가 알맞다. 답은 ④이다.
+    why: مُهَنْدِسٌ이 남성형이라 هِيَ와는 맞지 않는다.
+pitfalls:
+  - 묻는 상대가 B라고 착각해 أَنَا를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

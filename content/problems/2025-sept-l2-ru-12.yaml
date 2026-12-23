@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.503, 0.6587, 0.908, 0.7832 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? [1점] А: Я думаю, в нашем классе Сумин лучше всех говорит по-русски. Б: \\_\\_\\_\\_, Юмин говорит лучше, чем Сумин."
+  passage: 2025-sept-l2-ru-12
+  passageOnly: true
+  choices:
+    - Кажется
+    - Наверное
+    - Я считаю
+    - По-моему
+    - С любовью
+format: choice
+answer:
+  choice: 5
+  value: С любовью
+status: published
+difficulty: basic
+concepts:
+  - label: 의견 표현
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 우리 반에서는 수민이 러시아어를 제일 잘하는 것 같아.
+
+  B: \_\_\_\_, 유민이 수민보다 더 잘해.
+hint: 빈칸이 뒤에 오는 문장에 어떤 태도를 덧붙이는 말인지 생각하고 각 표현의 쓰임을 견주어 보자.
+firstIdea: 대화에서 상대의 의견에 자기 생각을 말할 때 쓰는 삽입어와 편지 맺음말을 구분한다.
+steps:
+  - title: 상황
+    body: Б는 유민이 더 잘한다는 자기 의견을 말한다.
+    why: A의 Я думаю에 대해 다른 견해를 내는 상황이다.
+  - title: 표현 확인
+    body: Кажется(…인 것 같아), Наверное(아마), Я считаю(나는 …라고 생각해), По-моему(내 생각에)는 의견에 붙는다.
+    why: 모두 판단이나 추측을 나타낸다.
+  - title: 답 고르기
+    body: С любовью(사랑을 담아)는 편지 끝에 쓰는 말이다. 답은 ⑤이다.
+    why: 의견 앞에 붙이는 말이 아니다.
+pitfalls:
+  - Я считаю는 뒤에 문장을 이어 의견을 말할 수 있는 표현이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

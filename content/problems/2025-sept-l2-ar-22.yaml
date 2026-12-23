@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.508, 0.127, 0.908, 0.277 ]
+problem:
+  body: "대화의 내용으로 보아 A와 B가 만날 시각은? A: مَتَى نَلْتَقِي أَمَامَ السِّينَمَا؟ B: فِي السَّاعَةِ الْخَامِسَةِ وَالنِّصْفِ مَسَاءً."
+  passage: 2025-sept-l2-ar-22
+  passageOnly: true
+  choices:
+    - 오후 4:30
+    - 오후 5:00
+    - 오후 5:30
+    - 오후 6:00
+    - 오후 6:30
+format: choice
+answer:
+  choice: 3
+  value: 오후 5:30
+status: published
+difficulty: basic
+concepts:
+  - label: 시각 말하기
+    course2015: 아랍어Ⅰ
+hint: 대답에서 시를 나타내는 서수와 뒤에 붙은 분 표현을 나누어 읽어 보자.
+firstIdea: 아랍어의 시각은 ‘~번째 시’에 분을 더해 말한다.
+steps:
+  - title: 시 읽기
+    body: السَّاعَةِ الْخَامِسَةِ는 5시이다.
+    why: خَامِسَةٌ은 ‘다섯 번째’이다.
+  - title: 분 더하기
+    body: وَالنِّصْفِ는 ‘그리고 반’이므로 5시 30분이다. 답은 ③이다.
+    why: مَسَاءً는 오후·저녁을 뜻한다.
+pitfalls:
+  - 6시를 뜻하는 السَّادِسَة와 헷갈리거나 ‘반’을 놓치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

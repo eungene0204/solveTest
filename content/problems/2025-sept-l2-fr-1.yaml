@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3735 ]
+problem:
+  body: 밑줄 친 부분과 발음이 같은 것은? (커피잔을 든 자명종과 크루아상 그림) Bonjou⟪r⟫, réveillez-vous ! (선택지는 낱말마다 끝의 r에 밑줄)
+  passage: 2025-sept-l2-fr-1
+  passageOnly: true
+  choices:
+    - hiver
+    - cahier
+    - goûter
+    - papier
+    - janvier
+format: choice
+answer:
+  choice: 1
+  value: hiver
+status: published
+difficulty: basic
+concepts:
+  - label: 프랑스어의 어말 자음 발음
+    course2015: 프랑스어Ⅰ
+hint: Bonjour의 마지막 r가 소리 나는지 먼저 정하고, 다섯 낱말의 끝 r를 하나씩 소리 내어 읽어 보자.
+firstIdea: 어말 자음은 낱말에 따라 소리가 나기도 하고 안 나기도 하므로, 제시어의 r부터 확인한다.
+steps:
+  - title: 제시어의 소리
+    body: bonjour [bɔ̃ʒuʁ]는 끝의 r를 발음한다.
+    why: -our로 끝나는 낱말은 r가 소리 난다.
+  - title: 선택지 견주기
+    body: cahier, goûter, papier, janvier는 끝이 [e]로 끝나 r가 묵음이다. hiver [ivɛʁ]는 r가 소리 나므로 답은 ①이다.
+    why: -er, -ier의 r는 대개 묵음이지만 hiver는 소리를 낸다.
+pitfalls:
+  - -er로 끝나면 r가 모두 묵음이라고 생각하면 hiver를 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

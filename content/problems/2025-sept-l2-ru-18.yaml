@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.503, 0.1274, 0.908, 0.302 ]
+problem:
+  body: "대화의 내용으로 보아 두 사람이 만나기로 한 시각은? [1점] А: Настя, я буду тебя ждать у театра в шесть часов. Б: Я немного занята, давай встретимся в половине седьмого. А: Договорились! До встречи!"
+  passage: 2025-sept-l2-ru-18
+  passageOnly: true
+  choices:
+    - 6시 정각
+    - 6시 30분
+    - 7시 정각
+    - 7시 30분
+    - 8시 정각
+format: choice
+answer:
+  choice: 2
+  value: 6시 30분
+status: published
+difficulty: basic
+concepts:
+  - label: 시각 표현
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 나스탸, 6시에 극장 앞에서 기다릴게.
+
+  B: 내가 좀 바빠. \_\_\_\_에 만나자.
+
+  A: 그러자! 그때 봐!
+hint: 처음 제안한 시각이 아니라 마지막에 합의한 표현을 읽고, половина 뒤의 서수가 무슨 시를 가리키는지 따져 보자.
+firstIdea: 러시아어에서 ‘몇 시 반’은 다가올 시각을 서수 생격으로 나타낸다.
+steps:
+  - title: 합의 확인
+    body: Б가 в половине седьмого를 제안하고 А가 Договорились(그러기로 해)라고 했다.
+    why: 처음의 6시는 바뀌었다.
+  - title: 시각 계산
+    body: половина седьмого는 일곱 번째 시간의 절반, 곧 6시 30분이다.
+    why: седьмого는 7시간째(6~7시)를 뜻한다.
+  - title: 답 고르기
+    body: 6시 30분을 가리키는 시계는 ②이다.
+    why: 긴바늘이 6, 짧은바늘이 6과 7 사이에 있다.
+pitfalls:
+  - половине седьмого를 7시 30분으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조. 해석이 합의 시각(정답)을 드러내 빈칸 처리.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

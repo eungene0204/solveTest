@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7859, 0.497, 0.905 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? Das weiß ich von \_\_\_\_. / Das Baby kann noch nicht \_\_\_\_ stehen. / Mich interessiert \_\_\_\_ schon die Sängerin.
+  passage: 2025-sept-l2-de-5
+  passageOnly: true
+  choices:
+    - also
+    - erst
+    - allein
+    - einmal
+    - sicher
+format: choice
+answer:
+  choice: 3
+  value: allein
+status: published
+difficulty: standard
+concepts:
+  - label: 여러 문장에 쓰는 낱말
+    course2015: 독일어Ⅰ
+translation: |-
+  ◦ 그건 내가 von \_\_\_\_ 알아.
+
+  ◦ 아기는 아직 \_\_\_\_ 서지 못한다.
+
+  ◦ \_\_\_\_ 벌써 그 여자 가수가 내 관심을 끈다.
+hint: 세 문장에 선택지를 하나씩 넣어 보되, von 뒤, stehen 앞, schon 앞이라는 세 자리에서 모두 굳은 표현이 되는지 확인하자.
+firstIdea: 공통 빈칸은 한 문장이 아니라 세 문장 모두에서 성립해야 하므로 제약이 가장 큰 von \_\_\_\_부터 살핀다.
+steps:
+  - title: von 뒤의 표현
+    body: von allein은 ‘저절로, 스스로’라는 뜻이어서 Das weiß ich von allein(그건 말 안 해도 안다)이 된다.
+    why: 전치사 von 뒤에 함께 굳어 쓰이는 말이어야 한다.
+  - title: 나머지 문장 확인
+    body: Das Baby kann noch nicht allein stehen(혼자 서지 못한다), Mich interessiert allein schon die Sängerin(그 가수만으로도 관심이 간다)이 모두 자연스럽다. 답은 ③이다.
+    why: allein schon은 ‘~만으로도 벌써’라는 뜻이다.
+pitfalls:
+  - erst나 einmal은 둘째·셋째 문장에 넣어 볼 수 있어 보여도 첫 문장의 von 뒤에서 막힌다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

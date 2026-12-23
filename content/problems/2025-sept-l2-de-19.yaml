@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.5149, 0.497, 0.7292 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? A: Passt Ihnen die Hose? B: Sie ist mir etwas groß. Haben Sie die Hose eine Nummer kleiner? A: \\_\\_\\_\\_. B: Schade."
+  passage: 2025-sept-l2-de-19
+  passageOnly: true
+  choices:
+    - Nein, das ist alles
+    - Nein, leider nicht mehr
+    - Nein, nur in einer anderen Farbe
+    - Aber natürlich, ich hole sie gleich
+    - Leider haben wir sie nur in dieser Größe
+format: choice
+answer:
+  choice: 4
+  value: Aber natürlich, ich hole sie gleich
+status: published
+difficulty: hard
+concepts:
+  - label: 옷 가게 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 바지가 맞으세요?
+
+  B: 저한테 좀 커요. 한 치수 작은 것 있나요?
+
+  A: \_\_\_\_.
+
+  B: 아쉽네요.
+hint: 점원의 답 뒤에 손님이 ‘Schade’라고 반응한다. 선택지마다 그 반응이 나올 수 있는지 하나씩 점검하자.
+firstIdea: Schade(아쉽네요)는 원하는 것을 얻지 못할 때의 말이므로 앞의 대답이 거절의 뜻이어야 한다.
+steps:
+  - title: 반응의 뜻
+    body: 손님은 한 치수 작은 바지를 찾고, 마지막에 Schade라고 한다.
+    why: 아쉬워하려면 작은 치수를 바로 받을 수 없어야 한다.
+  - title: 다섯 답 점검
+    body: ‘그게 전부예요’(①), ‘아니요, 더 없어요’(②), ‘다른 색만 있어요’(③), ‘이 치수뿐이에요’(⑤)는 원하는 것을 줄 수 없다는 말이다. ‘물론이죠, 곧 가져올게요’(④)는 가져다주겠다는 말이어서 Schade와 이어지지 않는다. 답은 ④이다.
+    why: ④만 손님의 요청을 들어주는 대답이다.
+pitfalls:
+  - Nein, das ist alles는 ‘더는 없다’는 뜻으로도 읽힌다. 알맞지 않은 것을 고를 때는 Schade와 어울리는지를 기준으로 삼는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표를 열기 전에 원문 크롭만 보고 풀어 ④를 얻었고 정답과 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

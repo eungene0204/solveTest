@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.092, 0.6462, 0.497, 0.905 ]
+problem:
+  body: "대화의 내용으로 보아 B의 남동생이 하고 있는 행동에 해당하는 그림은? A: Em trai của bạn đang làm gì? B: Nó đang nấu ăn."
+  passage: 2025-sept-l2-vi-14
+  passageOnly: true
+  choices:
+    - 부엌에서 음식을 만드는 사람
+    - 농구대에 공을 던지는 사람
+    - 사진기로 꽃을 찍는 사람
+    - 개를 데리고 산책하는 사람
+    - 청소기로 거실을 청소하는 사람
+format: choice
+answer:
+  choice: 1
+  value: 부엌에서 음식을 만드는 사람
+status: published
+difficulty: basic
+concepts:
+  - label: 일상 활동
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 네 남동생은 뭐 하고 있어?
+
+  B: 걔는 요리하고 있어.
+hint: B가 말한 동작을 나타내는 말을 확인한 뒤 다섯 그림의 행동과 견주어 보자.
+firstIdea: đang은 지금 하고 있는 동작을 나타낸다. 뒤의 동사에 집중한다.
+steps:
+  - title: 대답 확인
+    body: B는 ‘Nó đang nấu ăn(걔는 요리하고 있어)’이라고 말한다.
+    why: nấu ăn은 요리하다이다.
+  - title: 그림 고르기
+    body: 부엌에서 음식을 만드는 그림이 알맞다. 답은 ①이다.
+    why: 다른 그림은 농구, 사진 찍기, 개 산책, 청소를 나타낸다.
+pitfalls:
+  - ăn만 보고 먹는 장면을 찾지 않는다. nấu ăn은 음식을 만드는 것이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인). 해석은 외국어 대화의 직역이라 유지했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

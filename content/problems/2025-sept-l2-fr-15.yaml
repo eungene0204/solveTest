@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.2785, 0.908, 0.457 ]
+problem:
+  body: "밑줄 친 부분과 의미상 바꾸어 쓸 수 없는 것은? (교실에서 선생님과 학생들이 있는 그림) A: Madame, je peux partir maintenant ? B: Non, ⟪il est interdit de⟫ sortir de la salle pendant l'examen."
+  passage: 2025-sept-l2-fr-15
+  passageOnly: true
+  choices:
+    - il ne faut pas
+    - il est impossible de
+    - vous êtes obligé de
+    - vous ne pouvez pas
+    - vous n'avez pas le droit de
+format: choice
+answer:
+  choice: 3
+  value: vous êtes obligé de
+status: published
+difficulty: standard
+concepts:
+  - label: 금지 표현
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 선생님, 지금 나가도 돼요?
+
+  B: 안 돼, 시험 중에는 교실에서 나가는 것이 \_\_\_\_.
+hint: 밑줄 친 표현의 뜻을 정한 다음, 다섯 표현을 하나씩 sortir 앞에 넣어 뜻이 같은지 확인해 보자.
+firstIdea: 표현마다 금지·불가능·의무 중 어느 쪽인지 분류한다.
+steps:
+  - title: 밑줄의 뜻
+    body: il est interdit de는 ‘~하는 것은 금지되어 있다’이다.
+    why: 시험 중에는 나갈 수 없다는 상황이다.
+  - title: 선택지 분류
+    body: il ne faut pas, il est impossible de, vous ne pouvez pas, vous n'avez pas le droit de는 모두 나가면 안 된다는 말이다. vous êtes obligé de는 ‘반드시 ~해야 한다’이므로 답은 ③이다.
+    why: 의무 표현을 넣으면 시험 중에 꼭 나가야 한다는 반대 뜻이 된다.
+pitfalls:
+  - il ne faut pas는 부정형이라 금지를 뜻한다. il faut와 헷갈리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

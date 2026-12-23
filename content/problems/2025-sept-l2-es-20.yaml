@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.5833, 0.497, 0.905 ]
+problem:
+  body: "스페인어 강좌에 관한 광고문을 이해한 내용으로 알맞지 않은 것은? El Centro de Cervantes abre cursos de español para este invierno Fecha: Del 3 al 28 de enero Horario: 4 horas/día (20 horas/semana) por la mañana, de lunes a viernes Cursos: A1, A2 Precio: 600 euros (10% de descuento a estudiantes) Lugar: Edificio Dalí del Centro de Cervantes Para más información: www.cdc.ac.es"
+  passage: 2025-sept-l2-es-20
+  passageOnly: true
+  choices:
+    - 주 2회 수업이 있다.
+    - 수업은 오전에 있다.
+    - A1, A2 과정이 개설된다.
+    - Centro de Cervantes에서 개설한다.
+    - 학생의 경우 수강료는 540 유로이다.
+format: choice
+answer:
+  choice: 1
+  value: 주 2회 수업이 있다.
+status: published
+difficulty: basic
+concepts:
+  - label: 광고문 이해
+    course2015: 스페인어Ⅰ
+translation: |-
+  세르반테스 센터에서 올겨울 스페인어 강좌를 엽니다
+
+  기간: 1월 3일~28일
+
+  시간: 하루 4시간(주 20시간), 오전, 월요일~금요일
+
+  과정: A1, A2
+
+  수강료: 600유로(학생 10% 할인)
+
+  장소: 세르반테스 센터 달리관
+
+  자세한 안내: www.cdc.ac.es
+hint: 광고의 Horario, Cursos, Precio, Lugar 항목을 선택지와 하나씩 짝지어 확인해 보자.
+firstIdea: 선택지의 정보가 광고의 어느 줄에 있는지 먼저 찾는다.
+steps:
+  - title: 항목별 대조
+    body: 오전 수업(por la mañana), A1·A2 과정, Centro de Cervantes 개설은 광고와 같다. 600유로에서 10%를 빼면 540유로이다.
+    why: 할인은 학생에게만 적용된다.
+  - title: 틀린 것 찾기
+    body: 수업은 de lunes a viernes, 곧 주 5일이다. 답은 ① 주 2회 수업이 있다이다.
+    why: 하루 4시간씩 주 20시간이라는 말도 5일과 맞는다.
+pitfalls:
+  - Del 3 al 28 de enero는 강좌 기간이지 수업 요일이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 타일(4문항 합본)로 크롭 범위·발문·선택지를 대조하고, 선택지·숨은 본문은 PDF 텍스트 추출본과 기계 비교. 정답(keys), 어법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

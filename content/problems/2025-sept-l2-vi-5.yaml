@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.6804, 0.497, 0.7827 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ◦ Tôi dùng \_\_\_\_ màu đen để sửa quần. ◦ Giám đốc đã \_\_\_\_ cho tôi chỗ cần kiểm tra an toàn.
+  passage: 2025-sept-l2-vi-5
+  passageOnly: true
+  choices:
+    - hư
+    - kí
+    - rõ
+    - bật
+    - chỉ
+format: choice
+answer:
+  choice: 5
+  value: chỉ
+status: published
+difficulty: standard
+concepts:
+  - label: 어휘
+    course2015: 베트남어Ⅰ
+translation: |-
+  ◦ 나는 바지를 고치려고 검은색 \_\_\_\_을 쓴다.
+
+  ◦ 사장님이 안전 점검이 필요한 곳을 나에게 \_\_\_\_ 주었다.
+hint: 첫 문장에서는 빈칸 뒤에 색을 나타내는 말이, 둘째 문장에서는 빈칸 뒤에 ‘나에게’가 이어진다. 두 자리에 모두 넣어 보자.
+firstIdea: 한 낱말이 물건 이름과 동작으로 모두 쓰일 수 있으므로 두 문장을 따로 확인한 뒤 겹치는 것을 고른다.
+steps:
+  - title: 빈칸의 역할
+    body: 첫 문장은 ‘바지를 고치려고 검은 ~을 쓴다’로 명사가, 둘째 문장은 ‘사장님이 안전 점검이 필요한 곳을 나에게 ~ 주었다’로 동사가 필요하다.
+    why: dùng 뒤에는 쓰는 물건이, đã 뒤에는 동작이 온다.
+  - title: 낱말 고르기
+    body: chỉ는 명사로 ‘실’, 동사로 ‘가리키다, 알려 주다’이므로 답은 ⑤이다.
+    why: chỉ màu đen은 검은 실, chỉ cho tôi는 나에게 알려 주다이다.
+pitfalls:
+  - kí(서명하다), rõ(분명하다)처럼 한쪽 문장만 그럴듯한 말을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

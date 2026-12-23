@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.7302, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? Max: Theo! Lange nicht gesehen. Wie geht’s? Theo: Hallo, Max. Mir geht’s gut. Seit einem Jahr bin ich verheiratet. Max: Was? \\_\\_\\_\\_? Theo: Im November werde ich Vater. Max: Wunderbar! Ich gratuliere dir."
+  passage: 2025-sept-l2-de-20
+  passageOnly: true
+  choices:
+    - Wie alt bist du
+    - Wann heiratest du
+    - Hast du Geschwister
+    - Hast du auch ein Kind
+    - Wann bist du geboren
+format: choice
+answer:
+  choice: 4
+  value: Hast du auch ein Kind
+status: published
+difficulty: standard
+concepts:
+  - label: 오랜만의 근황 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  Max: Theo! 오랜만이야. 어떻게 지내?
+
+  Theo: 안녕, Max. 잘 지내. 결혼한 지 1년 됐어.
+
+  Max: 뭐? \_\_\_\_?
+
+  Theo: 11월에 아빠가 돼.
+
+  Max: 멋지다! 축하해.
+hint: Theo의 다음 대답이 어떤 질문에 대한 것인지 보고, 선택지의 질문마다 그 답이 성립하는지 따져 보자.
+firstIdea: 답 Im November werde ich Vater(11월에 아빠가 돼)가 묻는 내용을 정해 준다.
+steps:
+  - title: 대답의 뜻
+    body: Theo는 결혼한 지 1년이 되었고, 11월에 아버지가 된다고 말한다.
+    why: werde ... Vater는 앞으로 일어날 일이다.
+  - title: 질문 고르기
+    body: 아직 태어나기 전의 소식을 말하게 한 질문은 Hast du auch ein Kind?(아이도 있어?)이다. 답은 ④이다.
+    why: 나이(Wie alt), 결혼 시기(Wann heiratest), 형제자매(Geschwister), 생일(geboren)을 묻는 말에는 아빠가 된다고 답하지 않는다.
+pitfalls:
+  - 결혼 얘기가 나왔다고 Wann heiratest du?를 고르지 않는다. Theo는 이미 결혼했다(bin ich verheiratet).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

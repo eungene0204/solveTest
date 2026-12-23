@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 7
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3971 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? A: Trời đang mưa nhiều mà em đi đâu đấy? B: (a) trời mưa (b) em vẫn đi tập thể dục ạ."
+  passage: 2025-sept-l2-vi-7
+  passageOnly: true
+  choices:
+    - (a) Cả, (b) và
+    - (a) Từ, (b) đến
+    - (a) Vì, (b) nên
+    - (a) Tuy, (b) nhưng
+    - (a) Vừa, (b) vừa
+format: choice
+answer:
+  choice: 4
+  value: (a) Tuy, (b) nhưng
+status: published
+difficulty: standard
+concepts:
+  - label: 접속 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 비가 많이 오는데 어디 가니?
+
+  B: (a) \_\_\_\_ 비가 온다 (b) \_\_\_\_ 저는 여전히 운동하러 가요.
+hint: 비가 많이 온다는 사정과 운동하러 간다는 행동이 서로 어떤 관계인지 보고, 각 짝이 잇는 방식을 비교하자.
+firstIdea: 뒤 절의 vẫn(여전히)이 앞 절과의 관계를 알려 준다.
+steps:
+  - title: 관계 파악
+    body: 비가 많이 오는데 어디 가냐는 물음에, B는 그래도 운동하러 간다고 답한다.
+    why: 앞 절과 뒤 절은 양보 관계이다.
+  - title: 접속어 고르기
+    body: ‘비록 ~이지만’의 Tuy … nhưng이 알맞다. 답은 ④이다.
+    why: Cả … và는 ‘~와 ~ 모두’, Từ … đến은 ‘~부터 ~까지’, Vì … nên은 ‘~ 때문에 그래서’, Vừa … vừa는 ‘~하면서 ~하다’이다.
+pitfalls:
+  - Vì … nên은 원인과 결과를 잇는다. 비가 오는 것이 운동하러 가는 이유는 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인). 해석의 '그래도'가 양보 관계를 드러내어 vẫn의 직역 '여전히'로 고쳤다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

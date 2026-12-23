@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.503, 0.4404, 0.908, 0.781 ]
+problem:
+  body: "밑줄 친 ‘这’에 해당하는 그림으로 알맞은 것은? [1점] A: ⟪这⟫是什么? B: 是糖画, 一种用熬好的糖画各种东西的中国传统民间艺术。 A: 你看! 他现在在画马。 B: 是的。糖画又好看, 又好吃。 (熬: 끓이다, 民间: 민간)"
+  passage: 2025-sept-l2-zh-22
+  passageOnly: true
+  choices:
+    - 국자로 녹인 설탕을 흘려 말과 닭 모양을 만드는 모습
+    - 붓으로 도자기에 대나무를 그리는 모습
+    - 가위로 종이를 오려 모양을 만드는 모습
+    - 막 뒤에서 인형을 움직여 공연하는 모습
+    - 꼬치에 꿴 과일에 설탕물을 입히는 모습
+format: choice
+answer:
+  choice: 1
+  value: 국자로 녹인 설탕을 흘려 말과 닭 모양을 만드는 모습
+status: published
+difficulty: basic
+concepts:
+  - label: 전통 예술 이해
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 이게 뭐야?
+
+  B: 탕화(糖画)야. 끓인 설탕으로 여러 가지 것을 그리는 중국의 전통 민간 예술이지.
+
+  A: 봐! 그가 지금 말을 그리고 있어.
+
+  B: 맞아. 탕화는 보기에도 좋고 맛도 좋아.
+hint: 무엇으로 어떻게 만드는지를 설명한 말에서 재료와 동작을 찾자.
+firstIdea: 糖(설탕), 画(그리다), 又好看, 又好吃를 그림과 맞춰 본다.
+steps:
+  - title: 설명
+    body: 糖画는 끓인 설탕으로 여러 모양을 그리는 민간 예술이다.
+    why: 재료가 설탕이어서 보기에도 좋고 먹을 수도 있다.
+  - title: 그림 대조
+    body: 국자로 설탕을 흘려 말 모양을 그리는 그림이 있다.
+    why: 지금 말을 그리고 있다는 말과도 맞는다.
+  - title: 답 고르기
+    body: 답은 ①이다.
+    why: ②는 도자기 그림, ③은 종이 오리기, ④는 그림자극, ⑤는 탕후루이다.
+pitfalls:
+  - ⑤도 설탕을 쓰지만 과일에 입히는 것이지 그림을 그리는 것이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

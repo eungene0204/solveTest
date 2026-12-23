@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.4189, 0.497, 0.6339 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 탁자에 앉은 두 사람과 창가에 선 한 사람이 이야기한다. A: Wir brauchen nun frische \\_\\_\\_\\_. B: Richtig. Ich mache das Fenster auf."
+  passage: 2025-sept-l2-de-3
+  passageOnly: true
+  choices:
+    - Luft
+    - Milch
+    - Sorge
+    - Einladung
+    - Erkältung
+format: choice
+answer:
+  choice: 1
+  value: Luft
+status: published
+difficulty: basic
+concepts:
+  - label: 그림 상황과 낱말
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 이제 신선한 \_\_\_\_이(가) 필요해.
+
+  B: 맞아. 내가 창문을 열게.
+hint: 두 번째 사람이 무엇을 하겠다고 하는지 그림과 함께 확인하고, 선택지의 명사를 하나씩 그 행동과 이어지는지 따져 보자.
+firstIdea: 대답의 Ich mache das Fenster auf(창문을 열게)가 앞말에서 무엇이 필요하다고 했는지 알려 주는 단서이다.
+steps:
+  - title: 대답의 행동
+    body: Richtig라고 맞장구친 뒤 창문을 열겠다고 한다.
+    why: 창문을 여는 것은 앞 사람의 말에 대한 해결책이다.
+  - title: 낱말 고르기
+    body: brauchen(필요하다)과 frisch(신선한)가 함께 꾸미고, 창문을 열어 얻는 것은 Luft(공기)이다. 답은 ①이다.
+    why: frische Luft는 ‘신선한 공기’라는 굳은 표현이다. Milch(우유)도 frisch와 쓰이지만 창문을 여는 것과는 이어지지 않는다.
+pitfalls:
+  - frisch만 보고 Milch를 고르지 않는다. 뒤 대답의 행동까지 읽어야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

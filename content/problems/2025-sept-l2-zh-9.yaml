@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3571 ]
+problem:
+  body: 포스터의 내용으로 보아 빈칸에 들어갈 말로 알맞은 것은? [1점] 世界节水日 一水多用 接完水, 请关好 这样____
+  passage: 2025-sept-l2-zh-9
+  passageOnly: true
+  choices:
+    - 就可以省水
+    - 没地方打水
+    - 喝水很方便
+    - 才可以洗干净
+    - 只能用矿泉水
+format: choice
+answer:
+  choice: 1
+  value: 就可以省水
+status: published
+difficulty: basic
+concepts:
+  - label: 포스터의 문장 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  세계 물 절약의 날
+
+  물 한 번 받아 여러 번 쓰기
+
+  물을 다 받으면 꼭 잠가 주세요
+
+  이렇게 하면 \_\_\_\_
+hint: 포스터의 제목과 ‘一水多用’, ‘接完水, 请关好’가 무엇을 권하는지 먼저 파악하자.
+firstIdea: ‘이렇게 하면 ___’의 흐름이 되도록 这样 뒤에 선택지를 넣어 본다.
+steps:
+  - title: 주제
+    body: 世界节水日는 ‘세계 물 절약의 날’이다. 물을 여러 번 쓰고 받은 뒤에는 잠그라고 한다.
+    why: 모두 물을 아끼는 행동이다.
+  - title: 이어지는 말
+    body: 这样就可以省水는 ‘이렇게 하면 물을 아낄 수 있다’이다.
+    why: 就는 앞의 조건에서 뒤의 결과가 바로 이어짐을 나타낸다.
+  - title: 답 고르기
+    body: 답은 ①이다.
+    why: 나머지는 물 긷기, 마시기, 씻기, 생수 사용으로 포스터의 목적과 다르다.
+pitfalls:
+  - 물 그림만 보고 마시는 물 이야기로 읽지 않는다. 제목의 节(아끼다)에 주목한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

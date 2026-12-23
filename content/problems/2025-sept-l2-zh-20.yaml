@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2902 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 上个星期你在网上买的衣服到了吗? B: 还没呢。 A: 都五六天了, 怎么还没到呢? 你问了没有? B: 问了, ____, 衣服送到了别的地方。"
+  passage: 2025-sept-l2-zh-20
+  passageOnly: true
+  choices:
+    - 衣服的价格有变化
+    - 他们正在做我的衣服
+    - 原来是我写错了地址
+    - 下星期才进新的衣服
+    - 他们说我什么衣服也没买
+format: choice
+answer:
+  choice: 3
+  value: 原来是我写错了地址
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 지난주에 네가 인터넷에서 산 옷은 도착했어?
+
+  B: 아직이야.
+
+  A: 벌써 대엿새나 됐는데 왜 아직 안 와? 물어봤어?
+
+  B: 물어봤어, \_\_\_\_, 옷이 다른 곳으로 배송됐대.
+hint: 뒤에 붙은 ‘옷이 다른 곳으로 보내졌다’는 결과의 원인이 될 수 있는 말을 고르자.
+firstIdea: 问了(물어봤어) 뒤에 알게 된 사실을 말한다. 뒤의 문장과 인과가 맞아야 한다.
+steps:
+  - title: 상황
+    body: 지난주에 인터넷에서 산 옷이 대엿새가 지나도록 오지 않았다.
+    why: B는 이미 문의를 했다.
+  - title: 뒤의 결과
+    body: 衣服送到了别的地方은 옷이 엉뚱한 곳으로 갔다는 뜻이다.
+    why: 배송지에 문제가 있어야 한다.
+  - title: 답 고르기
+    body: ‘알고 보니 내가 주소를 잘못 썼어’인 ③이 답이다.
+    why: 原来是는 몰랐던 원인을 알게 되었을 때 쓴다.
+pitfalls:
+  - 가격, 제작, 입고에 관한 말은 다른 곳으로 배송된 것의 원인이 되지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

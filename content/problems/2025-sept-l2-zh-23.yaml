@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 23
+paperPage: 3
+paperCrop: [ 0.503, 0.782, 0.908, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? “冷”和“热”除了温度以外, 还可以表示人们是不是有____。比如“汉语热”表示喜欢汉语的人很多, “这个节目很冷”表示喜欢这个节目的人很少。 (温度: 온도)"
+  passage: 2025-sept-l2-zh-23
+  passageOnly: true
+  choices:
+    - 好处
+    - 联系
+    - 条件
+    - 兴趣
+    - 进步
+format: choice
+answer:
+  choice: 4
+  value: 兴趣
+status: published
+difficulty: standard
+concepts:
+  - label: 글의 빈칸 완성
+    course2015: 중국어Ⅰ
+translation: ‘차갑다(冷)’와 ‘뜨겁다(热)’는 온도 말고도 사람들이 \_\_\_\_이(가) 있는지를 나타낼 수 있다. 예를 들어 ‘汉语热’는 중국어를 좋아하는 사람이 많다는 뜻이고, ‘이 프로그램은 차갑다’는 이 프로그램을 좋아하는 사람이 적다는 뜻이다.
+hint: 예로 든 ‘汉语热’와 ‘节目很冷’이 각각 사람들의 어떤 반응을 말하는지 공통점을 찾자.
+firstIdea: 热는 좋아하는 사람이 많고 冷은 적다는 설명에서, 무엇의 있고 없음인지 생각한다.
+steps:
+  - title: 설명 구조
+    body: 冷과 热는 온도 말고도 사람들이 ~이 있는지를 나타낸다.
+    why: 뒤의 比如 문장이 빈칸을 풀어 준다.
+  - title: 예시
+    body: 중국어를 좋아하는 사람이 많으면 热, 프로그램을 좋아하는 사람이 적으면 冷이라고 한다.
+    why: 좋아하는 마음이 있느냐가 기준이다.
+  - title: 답 고르기
+    body: 有兴趣(관심이 있다)가 되므로 답은 ④이다.
+    why: 好处(이점), 联系(연락), 条件(조건), 进步(발전)는 예시와 맞지 않는다.
+pitfalls:
+  - 汉语热를 보고 중국어 실력의 进步로 읽지 않는다. 설명은 좋아하는 사람의 수이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.508, 0.436, 0.908, 0.617 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: هَلِ \\_\\_\\_\\_ جَدِيدَةٌ؟ B: نَعَمْ، هِيَ جَدِيدَةٌ. <보기> (a) الْكِتَابُ (b) الْحَقِيبَةُ (c) الدَّفْتَرُ (d) الدَّرَّاجَةُ"
+  passage: 2025-sept-l2-ar-8
+  passageOnly: true
+  choices:
+    - (a), (b)
+    - (a), (c)
+    - (b), (c)
+    - (b), (d)
+    - (c), (d)
+format: choice
+answer:
+  choice: 4
+  value: (b), (d)
+status: published
+difficulty: standard
+concepts:
+  - label: 명사의 성과 일치
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: \_\_\_\_은(는) 새것이니?
+
+  B: 응, 그것은 새것이야.
+hint: 형용사와 대답의 대명사가 어느 성인지 먼저 확인한 뒤, <보기> 네 명사의 성을 하나씩 따져 보자.
+firstIdea: 빈칸의 명사는 형용사·대명사의 성과 일치해야 한다. 끝의 ة는 여성형을 알려 주는 대표 표지이다.
+steps:
+  - title: 단서 확인
+    body: جَدِيدَةٌ과 هِيَ가 여성형이므로 빈칸에는 여성 명사가 들어간다.
+    why: 아랍어 형용사 술어는 주어의 성을 따른다.
+  - title: 성 판별
+    body: (a) الْكِتَابُ(책)와 (c) الدَّفْتَرُ(공책)는 남성, (b) الْحَقِيبَةُ(가방)와 (d) الدَّرَّاجَةُ(자전거)는 여성이다.
+    why: ة로 끝나는 두 낱말이 여성이다.
+  - title: 답 고르기
+    body: (b), (d)이므로 답은 ④이다.
+    why: 조건에 맞는 것은 이 둘뿐이다.
+pitfalls:
+  - 뜻만 보면 네 물건 모두 새것일 수 있으므로 성의 일치로 가려야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

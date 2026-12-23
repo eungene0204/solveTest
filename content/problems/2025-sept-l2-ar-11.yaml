@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.125, 0.497, 0.376 ]
+problem:
+  body: "일기 예보로 보아 دِمَشْقُ의 현재 날씨는? (지도: بَيْرُوتُ 10°C, دِمَشْقُ 2°C, عَمَّانُ 5°C) اَلْجَوُّ مُمْطِرٌ فِي دِمَشْقَ الْآنَ."
+  passage: 2025-sept-l2-ar-11
+  passageOnly: true
+  choices:
+    - 구름
+    - 해
+    - 눈사람과 눈
+    - 우산과 빗방울
+    - 구름에 가린 해
+format: choice
+answer:
+  choice: 4
+  value: 우산과 빗방울
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨 표현
+    course2015: 아랍어Ⅰ
+hint: 지도의 기온이 아니라 말풍선 속에서 날씨를 설명하는 낱말을 찾아 그 뜻을 확인해 보자.
+firstIdea: 일기 예보 문장은 날씨, 상태, 도시, 때의 순서로 읽으면 된다.
+steps:
+  - title: 문장 해석
+    body: اَلْجَوُّ مُمْطِرٌ فِي دِمَشْقَ الْآنَ은 ‘지금 다마스쿠스의 날씨는 비가 온다’는 뜻이다.
+    why: مُمْطِرٌ은 مَطَرٌ(비)에서 온 말이다.
+  - title: 그림 고르기
+    body: 비를 나타내는 우산 그림이 알맞다. 답은 ④이다.
+    why: 구름, 해, 눈사람, 해와 구름 그림은 비를 나타내지 않는다.
+pitfalls:
+  - 낮은 기온(2°C)만 보고 눈 그림을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함. 본문·풀이의 اَلْجَوُّ 첫 모음 부호 누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

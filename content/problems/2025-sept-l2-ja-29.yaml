@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.3511, 0.908, 0.5709 ]
+problem:
+  body: "포스터의 □에 들어갈 글자를 조합하여 만들 수 있는 낱말은? [1점] 왼쪽 포스터: 집과 아이 그림 / わたしの 住□たい 家！ 오른쪽 포스터: 自転車は 降りて (자전거를 끄는 사람 그림) / お進□ください"
+  passage: 2025-sept-l2-ja-29
+  passageOnly: true
+  choices:
+    - 耳
+    - 島
+    - 紙
+    - 窓
+    - 右
+format: choice
+answer:
+  choice: 1
+  value: 耳
+status: published
+difficulty: basic
+concepts:
+  - label: 한자 읽기와 낱말 조합
+    course2015: 일본어Ⅰ
+hint: 두 포스터의 문장을 완성해 빈 글자를 각각 정한 뒤, 선택지의 한자를 히라가나로 읽어 보자.
+firstIdea: 빈 글자는 동사의 활용 어미이다. 住む와 進む의 형태를 생각한다.
+steps:
+  - title: 빈칸 채우기
+    body: 住みたい와 お進みください이므로 두 빈칸은 모두 み이다.
+    why: たい와 お〜ください 앞에는 동사의 ます형이 온다.
+  - title: 낱말 만들기
+    body: み를 두 번 쓰면 みみ, 곧 耳이다. 답은 ①이다.
+    why: 島(しま), 紙(かみ), 窓(まど), 右(みぎ)는 み 두 글자로 만들 수 없다.
+pitfalls:
+  - 두 빈칸에서 얻은 글자를 모두 써서 낱말을 만든다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 타일과 발문·선택지·정답·해설·힌트·해석을 대조하고, 선택지는 PDF 추출 결과와 기계 대조(8번 그림 선택지는 눈 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6166, 0.497, 0.737 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ◦ 彼の めがねは いつも 人の 目を \_\_\_\_。 ◦ この くすりを 飲めば 熱も すぐ \_\_\_\_と 思うよ。
+  passage: 2025-sept-l2-ja-4
+  passageOnly: true
+  choices:
+    - とる
+    - ひく
+    - おとす
+    - つける
+    - とまる
+format: choice
+answer:
+  choice: 2
+  value: ひく
+status: published
+difficulty: standard
+concepts:
+  - label: 동사의 여러 뜻
+    course2015: 일본어Ⅰ
+translation: |-
+  그의 안경은 언제나 사람들의 눈을 \_\_\_\_.
+
+  이 약을 먹으면 열도 곧 \_\_\_\_고 생각해.
+hint: 첫 문장의 目を, 둘째 문장의 熱も와 각각 자연스럽게 이어지는지 선택지마다 따져 보자.
+firstIdea: 한 동사가 두 문장에서 서로 다른 뜻으로 쓰인다. 조사 を를 받는지, も(が 자리)를 받는지도 함께 본다.
+steps:
+  - title: 첫 문장 보기
+    body: 目を ひく는 눈길을 끈다는 관용 표현이다.
+    why: 안경이 늘 사람들의 주목을 받는다는 뜻이 된다.
+  - title: 둘째 문장 보기
+    body: 熱が ひく는 열이 내린다는 뜻이다.
+    why: ひく는 타동사뿐 아니라 가라앉다·빠지다라는 자동사로도 쓴다.
+  - title: 답 고르기
+    body: 두 문장에 모두 맞는 것은 ひく이다. 답은 ②이다.
+    why: とる·おとす·つける는 둘째 문장에서 熱も를 주어로 받지 못하고, とまる는 目を와 이어지지 않는다.
+pitfalls:
+  - 熱を とる처럼 한 문장에만 그럴듯한 말에 끌리지 말고 조사까지 맞춰 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 타일과 발문·선택지·정답·해설·힌트·해석을 대조하고, 선택지는 PDF 추출 결과와 기계 대조(8번 그림 선택지는 눈 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

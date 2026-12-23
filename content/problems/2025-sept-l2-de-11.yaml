@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.3147, 0.497, 0.501 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Endlich habe ich einen neuen Computer! Ich \\_\\_\\_\\_. B: Toll! Ich freue mich für dich. A: Danke."
+  passage: 2025-sept-l2-de-11
+  passageOnly: true
+  choices:
+    - bin sehr froh
+    - habe keine Lust
+    - bin nicht zufrieden
+    - ärgere mich einfach
+    - bin auf deiner Seite
+format: choice
+answer:
+  choice: 1
+  value: bin sehr froh
+status: published
+difficulty: basic
+concepts:
+  - label: 감정 표현
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 드디어 새 컴퓨터가 생겼어! 나는 \_\_\_\_.
+
+  B: 멋지다! 나도 기뻐.
+
+  A: 고마워.
+hint: A가 처음에 한 말과 B의 반응을 함께 보고, 다섯 표현의 감정이 그 분위기에 맞는지 하나씩 따져 보자.
+firstIdea: 상대가 Toll! Ich freue mich für dich(잘됐다, 나도 기뻐)라고 반응하므로 앞의 감정이 정해진다.
+steps:
+  - title: 분위기 파악
+    body: Endlich habe ich einen neuen Computer!는 ‘드디어 새 컴퓨터가 생겼다’는 말이고 B가 함께 기뻐한다.
+    why: endlich는 기다리던 일이 이루어졌을 때 쓴다.
+  - title: 표현 고르기
+    body: 그에 맞는 말은 Ich bin sehr froh(정말 기뻐)이다. 답은 ①이다.
+    why: habe keine Lust(하기 싫다), bin nicht zufrieden(불만이다), ärgere mich(화난다)는 부정적이고, bin auf deiner Seite는 편을 든다는 뜻이다.
+pitfalls:
+  - B가 ‘너 때문에 기쁘다’고 하니 A의 말도 긍정이어야 한다. 부정 표현은 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

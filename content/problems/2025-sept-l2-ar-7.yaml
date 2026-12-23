@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 7
+paperPage: 1
+paperCrop: [ 0.508, 0.313, 0.908, 0.434 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? فَرِيدٌ: مَاذَا تَشْرَبُ، يَا مُحَمَّدُ؟ مُحَمَّدٌ: \\_\\_\\_\\_ عَصِيرَ الْبُرْتُقَالِ."
+  passage: 2025-sept-l2-ar-7
+  passageOnly: true
+  choices:
+    - أَشْرَبُ
+    - تَشْرَبُ
+    - تَشْرَبِينَ
+    - يَشْرَبُ
+    - يَشْرَبُونَ
+format: choice
+answer:
+  choice: 1
+  value: أَشْرَبُ
+status: published
+difficulty: basic
+concepts:
+  - label: 미완료형 동사의 활용
+    course2015: 아랍어Ⅰ
+translation: |-
+  파리드: 무함마드, 너는 무엇을 마시니?
+
+  무함마드: \_\_\_\_ 오렌지주스를.
+hint: 질문의 동사가 누구를 향한 것인지 확인하고, 대답에서는 주어가 누가 되는지 생각해 보자.
+firstIdea: 미완료형 동사는 앞에 붙는 접두어와 뒤의 접미어로 주어의 인칭과 성, 수를 나타낸다.
+steps:
+  - title: 질문 해석
+    body: مَاذَا تَشْرَبُ، يَا مُحَمَّدُ؟는 ‘무함마드야, 너는 무엇을 마시니?’라는 뜻이다.
+    why: يَا는 상대를 부르는 말이다.
+  - title: 답 고르기
+    body: 무함마드가 자신을 말하므로 1인칭 단수 أَشْرَبُ가 알맞다. 답은 ①이다.
+    why: 1인칭 단수의 접두어는 أَ이다.
+pitfalls:
+  - 질문에 쓰인 تَشْرَبُ를 그대로 옮겨 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함. 힌트가 답의 인칭을 바로 알려 주어 완화함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

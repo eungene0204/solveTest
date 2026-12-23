@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3928 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Demain, je vais au cinéma. Tu viens avec moi ? B: Pourquoi pas ? On se voit \\_\\_\\_\\_ ? A: À 20 heures. B: Entendu. À demain."
+  passage: 2025-sept-l2-fr-6
+  passageOnly: true
+  choices:
+    - après-demain
+    - à quelle heure
+    - dans quel pays
+    - en quelle saison
+    - pour quelle raison
+format: choice
+answer:
+  choice: 2
+  value: à quelle heure
+status: published
+difficulty: basic
+concepts:
+  - label: 약속 정하기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 내일 나 영화관에 가. 같이 갈래?
+
+  B: 좋지. 우리 \_\_\_\_ 만날까?
+
+  A: 20시에.
+
+  B: 알았어. 내일 봐.
+hint: B의 물음에 A가 무엇이라고 답했는지 보고, 그 답에 맞는 의문 표현을 다섯 개 중에서 골라 보자.
+firstIdea: 빈칸 물음은 바로 다음 대답이 무엇을 알려 주는지로 정한다.
+steps:
+  - title: 대답 확인
+    body: A는 À 20 heures라고 답한다.
+    why: 묻는 내용은 시각이다.
+  - title: 의문 표현
+    body: 시각은 à quelle heure로 묻는다. 답은 ②이다.
+    why: 나라, 계절, 이유를 묻는 표현은 ‘20시에’라는 답과 맞지 않는다.
+pitfalls:
+  - Demain이 나온다고 après-demain을 고르면 대답과 어긋나고, 마지막 À demain과도 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

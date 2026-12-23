@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3291 ]
+problem:
+  body: 빈칸에 들어갈 말로 알맞은 것은? 这样穿很特别, 太有意思了! / 是啊, 穿成这样拍毕业照, ____, 真好。
+  passage: 2025-sept-l2-zh-16
+  passageOnly: true
+  choices:
+    - 没办法拍照片
+    - 照片没有特点
+    - 朋友们都不喜欢
+    - 应该要花很多钱
+    - 以后想忘也忘不了
+format: choice
+answer:
+  choice: 5
+  value: 以后想忘也忘不了
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  이렇게 입으니 정말 특별하고 재미있다!
+
+  그래, 이렇게 입고 졸업 사진을 찍으면 \_\_\_\_, 정말 좋아.
+hint: 두 사람이 특별한 옷차림을 어떻게 여기는지 끝말 ‘真好’와 함께 파악하자.
+firstIdea: 빈칸 뒤의 真好에 이어지려면 좋은 점을 말해야 한다.
+steps:
+  - title: 상황
+    body: 이렇게 입으니 특별하고 재미있다고 하고, 이 차림으로 졸업 사진을 찍는다.
+    why: 두 사람 모두 긍정적으로 말한다.
+  - title: 선택지 살피기
+    body: ‘사진을 찍을 방법이 없다’, ‘특징이 없다’, ‘친구들이 싫어한다’, ‘돈이 많이 들 것이다’는 좋다는 말과 맞지 않는다.
+    why: 是啊로 맞장구친 흐름을 따라야 한다.
+  - title: 답 고르기
+    body: ‘앞으로 잊고 싶어도 잊을 수 없겠다’인 ⑤가 답이다.
+    why: 想忘也忘不了는 오래 기억에 남는다는 뜻이다.
+pitfalls:
+  - 忘不了의 부정 형태만 보고 나쁜 말로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

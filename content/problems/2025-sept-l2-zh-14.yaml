@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.3846, 0.908, 0.6296 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞지 않은 것은? A: 你早上已经喝了一杯了, 现在又要喝? 我看, 你很喜欢喝咖啡啊! B: 对。我每天早上、中午、晚上都喝一杯咖啡。 A: 你晚上也喝, 睡觉没问题吗? B: 可能习惯了吧, 喝了也能睡得很好。 A: 我呢, 如果晚上喝咖啡, 很晚才能睡着。所以我晚上从不喝咖啡。"
+  passage: 2025-sept-l2-zh-14
+  passageOnly: true
+  choices:
+    - A晚上不喝咖啡。
+    - B每天喝三杯咖啡。
+    - A最近开始喝咖啡了。
+    - A觉得B很喜欢喝咖啡。
+    - B晚上喝了咖啡也能睡好。
+format: choice
+answer:
+  choice: 3
+  value: A最近开始喝咖啡了。
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 내용 파악
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 너 아침에 벌써 한 잔 마셨는데, 지금 또 마시려고? 내가 보니 너 커피를 정말 좋아하는구나!
+
+  B: 맞아. 난 매일 아침, 점심, 저녁에 커피를 한 잔씩 마셔.
+
+  A: 저녁에도 마시면 잠자는 데 문제없어?
+
+  B: 습관이 됐나 봐, 마셔도 잘 자.
+
+  A: 나는 저녁에 커피를 마시면 아주 늦게야 잠들 수 있어. 그래서 저녁에는 절대 커피를 안 마셔.
+hint: 선택지의 사람이 A인지 B인지 표시하고, 그 사람의 말에서 근거를 찾자.
+firstIdea: 시간을 나타내는 말(早上, 中午, 晚上, 现在, 从不)에 표시하며 읽는다.
+steps:
+  - title: B의 습관
+    body: B는 아침·점심·저녁에 한 잔씩 마시고, 저녁에 마셔도 잘 잔다.
+    why: ②와 ⑤는 일치한다.
+  - title: A의 습관과 생각
+    body: A는 B가 커피를 좋아한다고 보며, 저녁에는 커피를 마시지 않는다.
+    why: ①과 ④도 일치한다.
+  - title: 답 고르기
+    body: A가 최근에 커피를 마시기 시작했다는 말은 없으므로 답은 ③이다.
+    why: 现在又要喝?는 B에게 하는 말이다.
+pitfalls:
+  - 첫 대사의 现在又要喝를 A 자신의 이야기로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

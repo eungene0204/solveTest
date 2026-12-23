@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.706, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 话中有话 ○ 意思: ____ ○ 例句: 他想说的不是这个, 他话中有话。 他开玩笑的时候, 我觉得他话中有话, 好像在批评我。 (例句: 예문)"
+  passage: 2025-sept-l2-zh-12
+  passageOnly: true
+  choices:
+    - 只说话不办事
+    - 喜欢跟别人说话
+    - 说的话很有意思
+    - 话里有别的意思
+    - 经常说好听的话
+format: choice
+answer:
+  choice: 4
+  value: 话里有别的意思
+status: published
+difficulty: standard
+concepts:
+  - label: 관용 표현
+    course2015: 중국어Ⅰ
+translation: |-
+  话中有话
+
+  ○ 뜻: \_\_\_\_
+
+  ○ 예문: 그가 말하고 싶은 것은 이게 아니다. 그는 \_\_\_\_.
+
+  그가 농담할 때, 나는 그가 \_\_\_\_고 느꼈다. 마치 나를 비판하는 것 같았다.
+hint: 두 예문에서 ‘말한 것’과 ‘말하려는 것’이 어떤 관계인지 살펴보자.
+firstIdea: 话中有话의 글자 뜻(말 속에 말이 있다)을 예문의 상황과 맞춰 본다.
+steps:
+  - title: 첫 예문
+    body: 그가 말하려는 것은 이것이 아니다, 그의 말은 话中有话이다.
+    why: 겉으로 한 말과 속뜻이 다름을 보여 준다.
+  - title: 둘째 예문
+    body: 농담을 할 때도 나를 비판하는 것 같았다고 한다.
+    why: 농담 속에 다른 의도가 담겨 있다는 뜻이다.
+  - title: 답 고르기
+    body: ‘말 속에 다른 뜻이 있다’인 ④가 답이다.
+    why: 말이 재미있다거나 말을 좋아한다는 뜻이 아니다.
+pitfalls:
+  - ③의 有意思는 ‘재미있다’는 뜻이어서 ‘다른 뜻이 있다’와 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

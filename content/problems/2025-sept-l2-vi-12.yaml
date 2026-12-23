@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.3593, 0.497, 0.4891 ]
+problem:
+  body: "대화의 내용으로 보아 기차가 출발하는 시각은? [1점] A: Bây giờ là 11 giờ, mấy giờ xe lửa chạy? B: 30 phút nữa."
+  passage: 2025-sept-l2-vi-12
+  passageOnly: true
+  choices:
+    - 11:00
+    - 11:15
+    - 11:30
+    - 11:45
+    - 12:00
+format: choice
+answer:
+  choice: 3
+  value: 11:30
+status: published
+difficulty: basic
+concepts:
+  - label: 시각 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 지금 11시인데, 기차는 몇 시에 떠나?
+
+  B: 30분 뒤에.
+hint: 지금 시각과 B가 말한 시간이 각각 무엇을 뜻하는지 확인하자.
+firstIdea: nữa가 붙은 시간 표현은 지금을 기준으로 앞으로 남은 시간이다.
+steps:
+  - title: 정보 확인
+    body: 지금은 11시이고, 열차가 몇 시에 가느냐는 물음에 ‘30분 더’라고 답한다.
+    why: bây giờ는 지금, 30 phút nữa는 30분 뒤이다.
+  - title: 시각 계산
+    body: 11시에서 30분 뒤는 11시 30분이다. 답은 ③이다.
+    why: 남은 시간을 지금 시각에 더한다.
+pitfalls:
+  - 30 phút을 ‘11시 30분 전’처럼 거꾸로 빼지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인). 해석은 외국어 대화의 직역이라 유지했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

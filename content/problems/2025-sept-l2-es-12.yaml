@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.4977, 0.497, 0.67 ]
+problem:
+  body: "달력과 대화의 내용으로 보아 빈칸에 들어갈 날짜로 알맞은 것은? A: ¿Cuándo vuelves a Busan? B: Este sábado. A: Hoy es martes, nueve de julio. Entonces, vuelves el ____."
+  passage: 2025-sept-l2-es-12
+  passageOnly: true
+  choices:
+    - "9"
+    - "10"
+    - "11"
+    - "12"
+    - "13"
+format: choice
+answer:
+  choice: 5
+  value: "13"
+status: published
+difficulty: basic
+concepts:
+  - label: 요일과 날짜
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 부산에는 언제 돌아가?
+
+  B: 이번 토요일에.
+
+  A: 오늘이 7월 9일 화요일이네. 그럼 \_\_\_\_일에 돌아가는구나.
+hint: 달력의 요일 머리글자를 확인하고, 오늘인 화요일 9일에서 토요일까지 며칠 뒤인지 세어 보자.
+firstIdea: 달력의 M은 화요일(martes), S는 토요일(sábado)이다.
+steps:
+  - title: 기준 날짜 잡기
+    body: 오늘은 7월 9일 화요일이고, B는 이번 토요일에 돌아간다.
+    why: Este sábado는 같은 주의 토요일이다.
+  - title: 날짜 세기
+    body: 9일(화)에서 나흘 뒤인 13일이 토요일이다. 답은 ⑤ 13이다.
+    why: 달력에서 S 열의 같은 주 칸을 읽으면 된다.
+pitfalls:
+  - 달력에서 X는 수요일(miércoles)이다. 열을 하나씩 밀려 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 타일(4문항 합본)로 크롭 범위·발문·선택지를 대조하고, 선택지·숨은 본문은 PDF 텍스트 추출본과 기계 비교. 정답(keys), 어법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

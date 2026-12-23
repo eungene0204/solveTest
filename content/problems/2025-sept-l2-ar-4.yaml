@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.643, 0.497, 0.765 ]
+problem:
+  body: "밑줄 친 부분을 아라비아 숫자로 바르게 표기한 것은? A: كَمْ ثَمَنُ هَذَا الْقَلَمِ؟ B: ثَمَنُهُ ⟪٥٩⟫ جُنَيْهًا."
+  passage: 2025-sept-l2-ar-4
+  passageOnly: true
+  choices:
+    - "47"
+    - "59"
+    - "63"
+    - "71"
+    - "82"
+format: choice
+answer:
+  choice: 2
+  value: "59"
+status: published
+difficulty: basic
+concepts:
+  - label: 아랍 지역 숫자 표기
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 이 펜은 얼마예요?
+
+  B: \_\_\_\_파운드예요.
+hint: 밑줄 친 두 숫자 기호의 모양을 하나씩 확인한 뒤, 어느 쪽이 큰 자리인지 생각해 보자.
+firstIdea: 아랍 지역에서 쓰는 숫자도 여러 자리 수는 큰 자리가 왼쪽에 온다.
+steps:
+  - title: 기호 읽기
+    body: 왼쪽의 ٥는 5, 오른쪽의 ٩는 9이다.
+    why: ٥는 동그란 모양이지만 0이 아니라 5이다.
+  - title: 수 읽기
+    body: 왼쪽부터 읽으면 59이므로 답은 ②이다.
+    why: 글은 오른쪽에서 왼쪽으로 쓰지만 숫자는 왼쪽에서 오른쪽으로 읽는다.
+pitfalls:
+  - ٥를 0으로 읽거나 자리 순서를 뒤집어 95로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

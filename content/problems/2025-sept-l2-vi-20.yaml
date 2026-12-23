@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.3988, 0.497, 0.5123 ]
+problem:
+  body: "밑줄 친 부분과 유사한 의미로 바꾸어 쓸 수 있는 것은? A: Alô! Công ti VIKO đấy ạ? B: Không. Chị gọi nhầm rồi. Đây là khách sạn VIKO. (밑줄: gọi nhầm)"
+  passage: 2025-sept-l2-vi-20
+  passageOnly: true
+  choices:
+    - thuê nhà
+    - gọi sai số
+    - thanh toán
+    - uống cà phê
+    - đặt vé máy bay
+format: choice
+answer:
+  choice: 2
+  value: gọi sai số
+status: published
+difficulty: standard
+concepts:
+  - label: 전화 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 여보세요! VIKO 회사인가요?
+
+  B: 아닙니다. \_\_\_\_. 여기는 VIKO 호텔입니다.
+hint: 상대가 회사인지 묻자 B가 어떻게 바로잡는지 보고, 밑줄 친 말이 그 흐름에서 하는 역할을 생각하자.
+firstIdea: B의 뒷말 ‘여기는 VIKO 호텔’이 밑줄의 뜻을 짐작하게 한다.
+steps:
+  - title: 흐름 파악
+    body: A는 VIKO 회사인지 묻고, B는 아니라며 여기는 VIKO 호텔이라고 한다.
+    why: công ti는 회사, khách sạn은 호텔이다.
+  - title: 바꿔 쓰기
+    body: gọi nhầm은 ‘전화를 잘못 걸다’이므로 gọi sai số와 뜻이 통한다. 답은 ②이다.
+    why: sai는 틀리다, số는 번호이다.
+pitfalls:
+  - 호텔이 나온다고 방이나 표를 예약하는 표현을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

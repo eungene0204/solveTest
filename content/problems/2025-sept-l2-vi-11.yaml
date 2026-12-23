@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3583 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 지하철에서 배낭을 멘 사람과 옆 사람. A: Xin lỗi anh. B: \\_\\_\\_\\_."
+  passage: 2025-sept-l2-vi-11
+  passageOnly: true
+  choices:
+    - Bơi nhé
+    - Hơi đói
+    - Không sao
+    - Chúc ngủ ngon
+    - Tất nhiên là được
+format: choice
+answer:
+  choice: 3
+  value: Không sao
+status: published
+difficulty: basic
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 죄송합니다.
+
+  B: \_\_\_\_.
+hint: 그림의 상황과 먼저 말한 사람의 말을 확인하고, 그런 말을 들었을 때 할 수 있는 대답을 찾자.
+firstIdea: 첫 말이 어떤 인사인지 정한 뒤 선택지의 쓰임을 비교한다.
+steps:
+  - title: 상황 확인
+    body: 지하철에서 배낭을 멘 사람이 옆 사람에게 ‘Xin lỗi anh(죄송합니다)’이라고 말한다.
+    why: 그림에서 배낭이 옆 사람에게 닿은 상황이다.
+  - title: 대답 고르기
+    body: 사과에 대한 대답은 ‘괜찮습니다’인 Không sao이다. 답은 ③이다.
+    why: Bơi nhé(수영하자), Hơi đói(좀 배고파), Chúc ngủ ngon(잘 자), Tất nhiên là được(당연히 되지)은 사과에 대한 답이 아니다.
+pitfalls:
+  - Tất nhiên là được은 허락을 구할 때의 대답이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

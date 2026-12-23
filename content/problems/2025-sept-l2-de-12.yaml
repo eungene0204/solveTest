@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.502, 0.497, 0.7872 ]
+problem:
+  body: "호텔 예약 화면의 정보를 이해한 내용으로 알맞은 것은? Hotel Amelia ★★★★, Kantstraße 17, Leipzig. Daten: 26.01.2025 – 31.01.2025. Gäste: 2 Erwachsene, 1 Kind, 1 Doppelzimmer. Preis 1.000 €, 200 € pro Nacht, mit Frühstück."
+  passage: 2025-sept-l2-de-12
+  passageOnly: true
+  choices:
+    - Das Zimmer ist für vier Nächte.
+    - Das Hotel ist in der Kantstraße 26.
+    - Zwei Erwachsene übernachten mit einem Kind.
+    - Die Übernachtung kostet 1.000 Euro pro Nacht.
+    - Die Gäste suchen ein Doppelzimmer ohne Frühstück.
+format: choice
+answer:
+  choice: 3
+  value: Zwei Erwachsene übernachten mit einem Kind.
+status: published
+difficulty: standard
+concepts:
+  - label: 예약 정보 읽기
+    course2015: 독일어Ⅰ
+translation: |-
+  Amelia 호텔(4성), Leipzig시 Kantstraße 17
+
+  날짜: 2025년 1월 26일 – 1월 31일
+
+  투숙객: 어른 2명, 어린이 1명, 2인실 1개
+
+  가격 1,000유로, 1박 200유로, 조식 포함
+hint: 선택지마다 화면의 어느 항목(주소·날짜·인원·가격·조식)과 견줄지 정한 뒤, 숫자를 하나씩 대조하자.
+firstIdea: 사실 확인 문제이므로 선택지의 수치와 화면의 수치를 일대일로 맞춰 본다. 숙박 일수는 날짜에서 계산해야 한다.
+steps:
+  - title: 날짜와 가격
+    body: 26일에서 31일까지는 5박이고, 1박은 200유로, 전체가 1,000유로이다. 따라서 ①의 4박, ④의 1박 1,000유로는 틀리다.
+    why: 200유로에 5를 곱하면 1,000유로가 되어 5박임도 맞아떨어진다.
+  - title: 주소·인원·조식
+    body: 주소는 Kantstraße 17이어서 ②는 틀리고, 조식 포함(mit Frühstück)이어서 ⑤도 틀리다. 어른 2명과 아이 1명이 묵는다는 ③이 맞다. 답은 ③이다.
+    why: 화면의 2 Erwachsene, 1 Kind가 ③의 내용과 일치한다.
+pitfalls:
+  - Preis 1.000 €는 1박 요금이 아니라 전체 요금이다. 1박 요금은 그 아래 pro Nacht에 적혀 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

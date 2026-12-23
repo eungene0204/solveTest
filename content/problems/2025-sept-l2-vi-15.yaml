@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.1273, 0.908, 0.3222 ]
+problem:
+  body: "Hà의 가족에 관한 글에 언급된 것만을 <보기>에서 고른 것은? [1점] Gia đình của Hà có 5 người: bà, bố mẹ, em trai và Hà. Bà của Hà 78 tuổi mà vẫn khoẻ. Bố của Hà là giáo viên còn mẹ của Hà là y tá. Cả hai chị em Hà là sinh viên. <보기> a. 남동생의 성격 b. 아버지의 직업 c. 어머니의 고향 d. 할머니의 나이"
+  passage: 2025-sept-l2-vi-15
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: basic
+concepts:
+  - label: 가족 소개
+    course2015: 베트남어Ⅰ
+translation: Hà의 가족은 할머니, 부모님, 남동생, Hà까지 5명이다. Hà의 할머니는 78세인데도 여전히 건강하시다. Hà의 아버지는 교사이고 어머니는 간호사이다. Hà 남매는 둘 다 대학생이다.
+hint: 보기의 네 항목이 글에 실제로 나오는지 가족 한 사람씩 문장을 확인하자.
+firstIdea: 사람이 언급된 것과 그 사람의 해당 정보가 언급된 것은 다르다.
+steps:
+  - title: 가족별 정보
+    body: 할머니는 78세로 건강하고, 아버지는 교사, 어머니는 간호사이며, Hà 남매는 대학생이다.
+    why: tuổi는 나이, giáo viên은 교사, y tá는 간호사이다.
+  - title: 보기 판단
+    body: 아버지의 직업(b)과 할머니의 나이(d)는 나오지만 남동생의 성격과 어머니의 고향은 나오지 않는다. 답은 ④이다.
+    why: 남동생은 대학생이라는 정보만 있다.
+pitfalls:
+  - 어머니의 직업은 나오지만 고향은 나오지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

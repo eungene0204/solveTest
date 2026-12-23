@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.6295, 0.908, 0.905 ]
+problem:
+  body: 글을 이해한 내용으로 알맞은 것은? Liebe Sonja, ich werde bald zwanzig. Das möchte ich mit meinen Freunden feiern. Die Party ist nächste Woche Freitag, um 20 Uhr bei mir zu Hause. Ich koche für euch alle italienisch. Kannst du kommen? Bitte antworte mir bis Dienstag. Dein Bernd
+  passage: 2025-sept-l2-de-16
+  passageOnly: true
+  choices:
+    - Sonja muss für alle kochen.
+    - Sonja will ihren Geburtstag feiern.
+    - Bernd antwortet Sonja bis Freitag.
+    - Die Party beginnt am Dienstag um 20 Uhr.
+    - Bernd möchte mit Freunden eine Party machen.
+format: choice
+answer:
+  choice: 5
+  value: Bernd möchte mit Freunden eine Party machen.
+status: published
+difficulty: standard
+concepts:
+  - label: 초대 편지 읽기
+    course2015: 독일어Ⅰ
+translation: |-
+  Sonja에게,
+
+  나는 곧 스무 살이 돼. 그걸 친구들과 함께 축하하고 싶어. 파티는 다음 주 금요일 20시에 우리 집에서 해. 너희 모두를 위해 내가 이탈리아 요리를 할게. 올 수 있니? 화요일까지 답해 줘.
+
+  너의 Bernd
+hint: 편지를 누가 누구에게 썼는지부터 정하고, 선택지마다 행동의 주어와 요일을 편지 본문과 대조하자.
+firstIdea: 서명 Dein Bernd와 받는 사람 Liebe Sonja를 먼저 보면 생일·요리·답장의 주인이 정해진다.
+steps:
+  - title: 편지의 내용
+    body: Bernd는 곧 스무 살이 되어 친구들과 축하하려 한다. 파티는 다음 주 금요일 20시에 Bernd 집에서 열리고, Bernd가 요리하며, 화요일까지 답해 달라고 한다.
+    why: 1인칭 ich는 글쓴이 Bernd를 가리킨다.
+  - title: 선택지 대조
+    body: 요리하는 사람은 Bernd이고(①), 생일인 사람도 Bernd이며(②), 답은 화요일까지 Sonja가 하고(③), 파티는 금요일이다(④). 친구들과 파티를 하려 한다는 ⑤가 맞다. 답은 ⑤이다.
+    why: ⑤는 Das möchte ich mit meinen Freunden feiern을 다시 말한 것이다.
+pitfalls:
+  - bis Dienstag는 답장의 기한이지 파티 날짜가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

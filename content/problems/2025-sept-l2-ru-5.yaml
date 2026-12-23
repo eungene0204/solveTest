@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7839, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] А: Аня, ты завтракала? Б: Нет ещё. Я очень \\_\\_\\_\\_, а ты? А: Я тоже хочу есть. Пойдём сейчас в столовую!"
+  passage: 2025-sept-l2-ru-5
+  passageOnly: true
+  choices:
+    - голодна
+    - красива
+    - полезна
+    - способна
+    - симпатична
+format: choice
+answer:
+  choice: 1
+  value: голодна
+status: published
+difficulty: basic
+concepts:
+  - label: 단어 뜻
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 아냐, 아침 먹었어?
+
+  B: 아직. 나 정말 \_\_\_\_, 너는?
+
+  A: 나도 배고파. 지금 식당에 가자!
+hint: 빈칸 뒤에서 상대가 ‘나도 …’라고 받는 말을 보고 빈칸의 뜻을 짐작해 보자.
+firstIdea: 대답의 тоже 뒤에 나오는 상태가 빈칸의 단서다.
+steps:
+  - title: 단서 찾기
+    body: Я тоже хочу есть는 ‘나도 배고파’라는 뜻이다.
+    why: тоже는 앞사람의 말과 같은 상태를 나타낸다.
+  - title: 뜻 확인
+    body: голодна는 배고픈, красива는 아름다운, полезна는 유익한, способна는 능력 있는, симпатична는 호감 가는이다.
+    why: 아침을 안 먹었다는 말과 이어지는 뜻이 필요하다.
+  - title: 답 고르기
+    body: 답은 ① голодна이다.
+    why: 아직 아침을 안 먹은 상황이다.
+pitfalls:
+  - 단형 형용사의 뜻을 장형과 연결해 익힌다. голодный의 여성 단형이 голодна이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

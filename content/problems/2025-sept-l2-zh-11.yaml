@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.5269, 0.497, 0.705 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: 后天是你的生日吧? B: ____, 还有两个月呢。 <보기> a. 猜对了 b. 哪儿啊 c. 没错儿 d. 谁说的"
+  passage: 2025-sept-l2-zh-11
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+  - label: 응답 표현
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 모레가 네 생일이지?
+
+  B: \_\_\_\_, 아직 두 달이나 남았어.
+hint: B의 뒷말 ‘아직 두 달 남았다’가 A의 추측을 받아들이는 말인지 아닌지 먼저 판단하자.
+firstIdea: <보기>의 네 표현을 ‘맞다’는 쪽과 ‘아니다’는 쪽으로 나눈다.
+steps:
+  - title: 흐름
+    body: A는 모레가 B의 생일인지 확인하고, B는 아직 두 달 남았다고 한다.
+    why: 뒷말은 A의 생각이 틀렸음을 알려 준다.
+  - title: 표현 나누기
+    body: 猜对了(맞혔어), 没错儿(맞아)은 긍정이고, 哪儿啊(아니야), 谁说的(누가 그래)는 부정이다.
+    why: 哪儿啊와 谁说的는 모양은 의문문이지만 상대 말을 부정한다.
+  - title: 답 고르기
+    body: b, d이므로 답은 ④이다.
+    why: 긍정 표현을 넣으면 뒤의 말과 충돌한다.
+pitfalls:
+  - 哪儿啊를 ‘어디?’라는 물음으로만 알면 놓치기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

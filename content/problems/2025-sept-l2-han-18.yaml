@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.2909 ]
+problem:
+  body: 글의 내용으로 보아 ㉠과 ㉡에 공통으로 들어갈 것은? ◦ 禍莫( ㉠ )於不知足. -『도덕경』- ◦ 輕者重之端, 小者( ㉡ )之源. -『후한서』-
+  passage: 2025-sept-l2-han-18
+  passageOnly: true
+  choices:
+    - 能
+    - 始
+    - 大
+    - 上
+    - 後
+format: choice
+answer:
+  choice: 3
+  value: 大
+status: published
+difficulty: standard
+concepts:
+  - label: 공통으로 들어갈 한자
+    course2015: 한문Ⅰ
+translation: |-
+  재앙은 만족할 줄 모르는 것보다 \_\_\_\_ 것이 없다.
+
+  가벼운 것은 무거운 것의 실마리이고, 작은 것은 \_\_\_\_ 것의 근원이다.
+hint: 두 문장에 선택지의 글자를 각각 넣고, 둘 다 자연스럽게 풀이되는지 확인한다.
+firstIdea: 莫( )於는 ‘～보다 더 ( )한 것은 없다’는 구조다. 둘째 문장은 앞 구 ‘輕者重之端’과 짝을 맞춘다.
+steps:
+  - title: 첫 문장
+    body: ‘재앙은 만족할 줄 모르는 것보다 큰 것이 없다.’이므로 ㉠에는 大가 어울린다.
+    why: 莫～於는 최상의 뜻을 나타내는 비교 구문이다.
+  - title: 둘째 문장
+    body: ‘가벼운 것은 무거운 것의 실마리이고, 작은 것은 큰 것의 근원이다.’
+    why: 輕－重의 짝에 맞춰 小의 짝은 大이다.
+pitfalls:
+  - 둘째 문장만 보고 端에 맞춰 始를 고르면 첫 문장이 성립하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.209, 0.497, 0.338 ]
+problem:
+  body: 밑줄 친 부분에 공통으로 사용된 자음은? هَذَا ⟪بَقَرٌ⟫. هَذِهِ ⟪سَيَّارَةٌ⟫.
+  passage: 2025-sept-l2-ar-1
+  passageOnly: true
+  choices:
+    - ر
+    - ش
+    - ظ
+    - ك
+    - ن
+format: choice
+answer:
+  choice: 1
+  value: ر
+status: published
+difficulty: basic
+concepts:
+  - label: 아랍 문자와 자음
+    course2015: 아랍어Ⅰ
+translation: 이것은 ⟪소⟫이다. 이것은 ⟪자동차⟫이다.
+hint: 두 밑줄 낱말을 글자 단위로 나눈 다음, 양쪽에 모두 들어 있는 글자가 무엇인지 점의 위치까지 확인해 보자.
+firstIdea: 아랍 문자는 낱말 속 위치에 따라 모양이 달라지므로 뼈대와 점을 기준으로 자음을 하나씩 가려낸다.
+steps:
+  - title: 낱말 나누기
+    body: بَقَرٌ(소)은 ب, ق, ر이고 سَيَّارَةٌ(자동차)은 س, ي, ا, ر, ة이다.
+    why: 이어 쓴 형태에서는 글자 경계가 잘 안 보이므로 하나씩 떼어 놓아야 비교할 수 있다.
+  - title: 공통 글자 찾기
+    body: 두 낱말에 함께 있는 자음은 ر이므로 답은 ①이다.
+    why: ن, ك, ظ, ش은 두 낱말 어느 쪽에도 함께 나타나지 않는다.
+pitfalls:
+  - 밑줄 밖의 هَذَا, هَذِهِ의 글자를 섞어 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

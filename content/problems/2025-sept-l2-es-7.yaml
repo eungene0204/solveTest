@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 7
+paperPage: 1
+paperCrop: [ 0.503, 0.3629, 0.908, 0.5588 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 빈칸에 들어갈 말로 알맞은 것은? A: Perdón, ¿está libre este lugar? B: Lo siento, ____. La mochila es de mi amigo. Él regresa en seguida. A: No pasa nada."
+  passage: 2025-sept-l2-es-7
+  passageOnly: true
+  choices:
+    - está ocupado
+    - está contento
+    - me da lo mismo
+    - puedes llevártela
+    - no estoy cansado
+format: choice
+answer:
+  choice: 1
+  value: está ocupado
+status: published
+difficulty: basic
+concepts:
+  - label: 자리 묻기
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 실례합니다, 이 자리 비어 있나요?
+
+  B: 죄송해요, \_\_\_\_. 그 가방은 제 친구 거예요. 친구는 곧 돌아와요.
+
+  A: 괜찮아요.
+hint: 그림에서 A가 가리키는 자리에 무엇이 놓여 있는지 보고, B가 Lo siento라고 한 뒤 덧붙이는 설명과 이어지는 말을 선택지에서 견주어 보자.
+firstIdea: A의 질문은 자리가 비었는지 묻는 말이고, B의 설명은 그 자리의 사정을 알려 준다.
+steps:
+  - title: 질문과 그림 확인
+    body: A는 ¿está libre este lugar?라고 묻고, 그 자리의 책상에는 가방이 놓여 있다.
+    why: libre는 자리가 비어 있다는 뜻이다.
+  - title: 대답 고르기
+    body: 가방 주인인 친구가 곧 돌아오므로 그 자리는 주인이 있다. 답은 ① está ocupado이다.
+    why: ocupado는 libre와 반대되는 말이다.
+pitfalls:
+  - 가방 이야기에 이끌려 puedes llevártela(가져가도 돼)를 고르면 친구의 가방이라는 말과 어긋난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 타일(4문항 합본)로 크롭 범위·발문·선택지를 대조하고, 선택지·숨은 본문은 PDF 텍스트 추출본과 기계 비교. 정답(keys), 어법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 가방이 의자가 아니라 책상 위에 있어 힌트·풀이를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

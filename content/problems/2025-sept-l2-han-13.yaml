@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.503, 0.7935, 0.908, 0.905 ]
+problem:
+  body: 글의 내용과 관계있는 것은? 愛人無可憎, 憎人無可愛. -『순오지』-
+  passage: 2025-sept-l2-han-13
+  passageOnly: true
+  choices:
+    - 角者無齒
+    - 欲速不達
+    - 人之常情
+    - 背恩忘德
+    - 後生可畏
+format: choice
+answer:
+  choice: 3
+  value: 人之常情
+status: published
+difficulty: standard
+concepts:
+  - label: 문장의 의미와 성어
+    course2015: 한문Ⅰ
+translation: 사랑하는 사람에게는 미워할 만한 것이 없고, 미워하는 사람에게는 사랑할 만한 것이 없다.
+hint: 愛人과 憎人을 ‘어떤 사람을 대할 때’로 나누어, 각 경우에 無可( )가 무엇을 말하는지 풀어 본다.
+firstIdea: 無可憎은 ‘미워할 만한 것이 없다’는 구조다. 두 구를 같은 방식으로 풀고 공통으로 말하는 사람의 마음을 생각한다.
+steps:
+  - title: 문장 풀이
+    body: ‘사랑하는 사람에게는 미워할 만한 것이 없고, 미워하는 사람에게는 사랑할 만한 것이 없다.’는 말이다.
+    why: 可憎은 미워할 만함, 可愛는 사랑할 만함이다.
+  - title: 의미 확인
+    body: 좋아하면 좋게만 보이고 미워하면 나쁘게만 보이는 것은 사람이 보통 가지는 마음, 곧 人之常情(인지상정)이다.
+    why: 감정에 따라 평가가 달라지는 일반적인 심리를 말한다.
+pitfalls:
+  - 憎이 나온다고 背恩忘德(배은망덕)처럼 나쁜 행동을 꾸짖는 말로 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

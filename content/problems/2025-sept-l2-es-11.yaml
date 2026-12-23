@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.3233, 0.497, 0.4967 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: ¿Puedes sacar la basura, por favor? B: ____, pero más tarde. Ahora estoy haciendo la tarea. <보기> a. Desde luego b. Claro que sí c. Eso no es así d. Estás equivocado"
+  passage: 2025-sept-l2-es-11
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: basic
+concepts:
+  - label: 부탁에 답하기
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 쓰레기 좀 내다 줄래?
+
+  B: \_\_\_\_, 하지만 좀 이따가. 지금 숙제하는 중이야.
+hint: 빈칸 뒤의 pero más tarde를 보고, 보기의 네 표현이 부탁을 받아들이는 말인지 상대 말을 부정하는 말인지 나누어 보자.
+firstIdea: 뒤에 ‘하지만 나중에’가 붙으므로 빈칸에는 부탁 자체에 대한 태도가 온다.
+steps:
+  - title: 흐름 파악
+    body: 쓰레기를 내놓아 달라는 부탁에 B는 나중에 하겠다고 하며 지금은 숙제 중이라고 말한다.
+    why: pero 앞은 부탁을 수락하는 내용이어야 한다.
+  - title: 보기 분류
+    body: Desde luego와 Claro que sí는 ‘물론이지’이고, Eso no es así와 Estás equivocado는 상대의 말이 틀렸다는 뜻이다. 답은 ① a, b이다.
+    why: 부탁에는 ‘틀렸다’고 대꾸할 수 없다.
+pitfalls:
+  - luego를 ‘나중에’로만 알면 Desde luego를 놓치기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 타일(4문항 합본)로 크롭 범위·발문·선택지를 대조하고, 선택지·숨은 본문은 PDF 텍스트 추출본과 기계 비교. 정답(keys), 어법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

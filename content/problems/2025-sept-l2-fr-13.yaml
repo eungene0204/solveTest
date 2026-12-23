@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.092, 0.7493, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Vous désirez ? B: Des tomates, s'il vous plaît. A: \\_\\_\\_\\_ ? B: Un kilo."
+  passage: 2025-sept-l2-fr-13
+  passageOnly: true
+  choices:
+    - Quel est le prix
+    - De quelle couleur
+    - C'est pour quand
+    - Vous en voulez combien
+    - C'est de la part de qui
+format: choice
+answer:
+  choice: 4
+  value: Vous en voulez combien
+status: published
+difficulty: basic
+concepts:
+  - label: 가게에서의 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 무엇을 드릴까요?
+
+  B: 토마토 주세요.
+
+  A: \_\_\_\_?
+
+  B: 1킬로요.
+hint: B의 대답 Un kilo가 무엇을 알려 주는지 보고 다섯 물음이 각각 무엇을 묻는지 정리해 보자.
+firstIdea: 빈칸 다음의 대답에 맞는 의문사를 찾는다.
+steps:
+  - title: 대답 확인
+    body: Un kilo는 토마토의 양이다.
+    why: 수량을 묻는 물음이 필요하다.
+  - title: 물음 고르기
+    body: Vous en voulez combien은 ‘얼마나 드릴까요’이다. 답은 ④이다.
+    why: 값, 색깔, 시기, 전화 건 사람을 묻는 말에는 Un kilo로 답하지 않는다.
+pitfalls:
+  - Quel est le prix는 값을 묻는 말이어서 대답이 금액이어야 한다. en은 앞의 tomates를 받는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.503, 0.2919, 0.908, 0.49 ]
+problem:
+  body: 글의 내용과 관계있는 것은? 治之於微, 則用力寡而功多. -『전가집』-
+  passage: 2025-sept-l2-han-19
+  passageOnly: true
+  choices:
+    - 자기 마음을 잘 다스려야 성공한다.
+    - 큰일을 하려면 계획부터 잘 세워야 한다.
+    - 많이 하는 것보다 잘하는 것이 중요하다.
+    - 불길은 작을 때 잡아야 쉽게 끌 수 있다.
+    - 일의 결과보다 과정을 즐길 줄 알아야 한다.
+format: choice
+answer:
+  choice: 4
+  value: 불길은 작을 때 잡아야 쉽게 끌 수 있다.
+status: published
+difficulty: basic
+concepts:
+  - label: 문장의 의미
+    course2015: 한문Ⅰ
+translation: 미미할 때 다스리면 힘은 적게 들고 공은 많다.
+hint: 微(작다, 아직 드러나지 않다)할 때 다스리면 힘과 성과가 어떻게 되는지 풀어 본다.
+firstIdea: 則 앞은 조건, 뒤는 결과다. 언제 손쓰는가에 초점을 둔다.
+steps:
+  - title: 문장 풀이
+    body: ‘일이 미미할 때 다스리면 힘은 적게 들고 공은 많다.’는 뜻이다.
+    why: 寡는 적다, 多는 많다이다.
+  - title: 비유 맞추기
+    body: 문제가 커지기 전에 손써야 한다는 말이므로, 불길은 작을 때 잡아야 쉽게 끌 수 있다는 진술과 통한다.
+    why: 작을 때 다스린다는 조건이 같다.
+pitfalls:
+  - 治를 보고 마음을 다스리라는 말로 좁히지 않는다. 핵심은 於微, 곧 시기다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

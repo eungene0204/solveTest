@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.503, 0.4956, 0.908, 0.7925 ]
+problem:
+  body: "그림의 내용과 관계있는 것은? (네 칸 그림) 1: 조개가 “일광욕이나 해야지.” 2: 새가 “웬 떡이야. 배고픈데 잘됐다.” 3: 새의 부리와 조개가 맞물려 “네가 먼저 놔.”, “놔라.” 4: 낚싯대를 든 사람이 둘을 함께 잡고 “오늘은 정말 운수가 좋네.”"
+  passage: 2025-sept-l2-han-12
+  passageOnly: true
+  choices:
+    - 烏飛梨落
+    - 漁父之利
+    - 鷄鳴狗盜
+    - 水魚之交
+    - 鶴首苦待
+format: choice
+answer:
+  choice: 2
+  value: 漁父之利
+status: published
+difficulty: basic
+concepts:
+  - label: 성어와 이야기
+    course2015: 한문Ⅰ
+hint: 네 장면을 순서대로 이어 보고, 마지막에 누가 이득을 얻는지 본다.
+firstIdea: 다툰 두 주인공과 마지막에 나타난 인물의 관계를 성어의 뜻과 맞춘다.
+steps:
+  - title: 장면 정리
+    body: 볕을 쬐던 조개를 새가 쪼자 조개가 새의 부리를 물고 서로 놓지 않았고, 그 사이에 어부가 둘 다 잡았다.
+    why: 마지막 장면의 어부가 힘들이지 않고 이득을 본다.
+  - title: 성어 확인
+    body: 漁父之利(어부지리)는 둘이 다투는 사이에 제삼자가 이익을 얻는 것을 뜻한다.
+    why: 그림의 구도가 성어의 유래 그대로다.
+pitfalls:
+  - 烏飛梨落(오비이락)은 새가 나오지만 우연히 때가 겹쳐 의심받는다는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.5586, 0.908, 0.6685 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: J'ai envie d'aller au concert de vendredi. B: Pour \\_\\_\\_\\_ faire, tu dois d'abord finir tes devoirs."
+  passage: 2025-sept-l2-fr-29
+  passageOnly: true
+  choices:
+    - y
+    - en
+    - le
+    - ces
+    - les
+format: choice
+answer:
+  choice: 3
+  value: le
+status: published
+difficulty: standard
+concepts:
+  - label: 대명사의 선택
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 금요일 콘서트에 가고 싶어.
+
+  B: \_\_\_\_ 하려면 먼저 숙제를 끝내야 해.
+hint: 빈칸의 대명사가 faire와 함께 앞 문장의 무엇을 대신하는지 먼저 찾아보자.
+firstIdea: 대신하는 것이 장소, 명사, 행동 전체 가운데 무엇인지 정한다.
+steps:
+  - title: 대신하는 내용
+    body: B의 faire는 A가 말한 ‘금요일 콘서트에 가는 것’을 하는 것이다.
+    why: 콘서트에 가려면 숙제를 먼저 끝내라는 말이다.
+  - title: 대명사 선택
+    body: 앞에 나온 행동 전체는 중성 대명사 le로 받는다. Pour le faire가 되어 답은 ③이다.
+    why: y는 à+명사, en은 de+명사를 받고, faire의 직접 목적어 자리에는 le가 온다.
+pitfalls:
+  - au concert를 보고 y를 고르기 쉽지만 빈칸은 faire의 목적어이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

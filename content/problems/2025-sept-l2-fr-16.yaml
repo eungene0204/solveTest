@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.458, 0.908, 0.6235 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Qu'est-ce qu'il fait chaud aujourd'hui ! B: Oui, \\_\\_\\_\\_ ? A: 33 degrés."
+  passage: 2025-sept-l2-fr-16
+  passageOnly: true
+  choices:
+    - c'est à toi
+    - tu sais nager
+    - il fait combien
+    - on est le combien
+    - tu as son numéro
+format: choice
+answer:
+  choice: 3
+  value: il fait combien
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨에 관한 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 오늘 정말 덥다!
+
+  B: 그래, \_\_\_\_?
+
+  A: 33도야.
+hint: 대답 33 degrés가 무엇의 수치인지 보고, 다섯 물음이 묻는 내용을 정리해 보자.
+firstIdea: 대답의 단위가 물음의 종류를 정한다.
+steps:
+  - title: 대답 확인
+    body: 33 degrés는 기온 33도이다.
+    why: 덥다는 감탄에 이어 온도를 묻는 흐름이다.
+  - title: 물음 고르기
+    body: il fait combien은 ‘몇 도야’라는 뜻이다. 답은 ③이다.
+    why: on est le combien은 날짜를 묻는 말이다.
+pitfalls:
+  - on est le combien에도 combien이 있지만 le가 붙으면 날짜를 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

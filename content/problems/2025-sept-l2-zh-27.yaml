@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3475 ]
+problem:
+  body: "빈칸에 들어갈 말을 <보기>의 카드로 완성할 때 순서대로 바르게 배열한 것은? [1점] A: 小李怎么不见了? B: 他笑着____了。 <보기> a 教室 b 跑 c 去 d 出"
+  passage: 2025-sept-l2-zh-27
+  passageOnly: true
+  choices:
+    - a-b-c-d
+    - a-d-b-c
+    - b-d-a-c
+    - b-d-c-a
+    - c-b-a-d
+format: choice
+answer:
+  choice: 3
+  value: b-d-a-c
+status: published
+difficulty: standard
+concepts:
+  - label: 방향 보어의 어순
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 샤오리가 왜 안 보여?
+
+  B: 그는 웃으면서 \_\_\_\_.
+hint: 동작을 나타내는 말, 방향을 나타내는 말, 장소를 나타내는 말로 카드를 나누고 어순 규칙을 떠올리자.
+firstIdea: 복합 방향 보어에 장소 목적어가 붙을 때 장소가 어디에 오는지 생각한다.
+steps:
+  - title: 카드의 역할
+    body: 跑는 동작, 出와 去는 방향, 教室는 장소이다.
+    why: 出去가 합쳐진 복합 방향 보어이다.
+  - title: 장소의 위치
+    body: 장소 목적어는 来·去 앞에 온다. 跑出教室去가 된다.
+    why: ‘跑出去教室’처럼 去 뒤에 장소를 두지 않는다.
+  - title: 답 고르기
+    body: b-d-a-c 순서이므로 답은 ③이다.
+    why: 他笑着跑出教室去了는 ‘그는 웃으면서 교실을 뛰어나갔어’이다.
+pitfalls:
+  - b-d-c-a처럼 出去를 붙인 뒤 장소를 쓰는 것이 흔한 실수이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

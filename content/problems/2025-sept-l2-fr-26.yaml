@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 26
+paperPage: 4
+paperCrop: [ 0.092, 0.6093, 0.497, 0.905 ]
+problem:
+  body: "Alain Rey에 관한 글을 이해한 내용으로 알맞은 것은? Alain Rey, linguiste français, a joué un grand rôle dans l'histoire des dictionnaires de la langue française. Il a commencé à travailler dans la maison d'édition « Le Robert » en 1952. Sous sa direction, plusieurs dictionnaires importants sont nés comme Le Petit Robert. Il a fait entrer de nouveaux mots et des mots étrangers dans ces dictionnaires. De plus, il était pour la féminisation des noms de métier. *linguiste: 언어학자 *rôle: 역할 *maison d'édition: 출판사 *féminisation: 여성화(化)"
+  passage: 2025-sept-l2-fr-26
+  passageOnly: true
+  choices:
+    - Il est né en 1952.
+    - Il était contre la féminisation des noms de métier.
+    - Il n'a rien à voir avec la maison d'édition «Le Robert».
+    - Il n'a pas mis de mots étrangers dans Le Petit Robert.
+    - Il a travaillé sur des dictionnaires comme Le Petit Robert.
+format: choice
+answer:
+  choice: 5
+  value: Il a travaillé sur des dictionnaires comme Le Petit Robert.
+status: published
+difficulty: standard
+concepts:
+  - label: 인물 소개 글
+    course2015: 프랑스어Ⅰ
+translation: 프랑스의 언어학자 Alain Rey는 프랑스어 사전의 역사에서 큰 역할을 했다. 그는 1952년에 '르 로베르' 출판사에서 일하기 시작했다. 그의 지휘 아래 『Le Petit Robert』 같은 중요한 사전이 여럿 나왔다. 그는 새로운 낱말과 외래어를 이 사전들에 실었다. 또한 직업명의 여성형 사용에 찬성했다.
+hint: 다섯 선택지의 연도, pour/contre, 부정 표현을 글의 문장과 차례로 맞춰 보자.
+firstIdea: 선택지마다 글의 어느 문장과 대응하는지 표시한다.
+steps:
+  - title: 틀린 것 지우기
+    body: 1952년은 일을 시작한 해이고, 그는 직업명 여성형에 찬성(pour)했으며, Le Robert에서 일했고, 외래어를 사전에 넣었다. ①~④는 틀렸다.
+    why: né, contre, rien à voir, pas mis가 각각 글과 다르다.
+  - title: 맞는 것 확인
+    body: 그의 지휘 아래 Le Petit Robert 같은 사전이 나왔으므로 답은 ⑤이다.
+    why: Sous sa direction … sont nés 문장이 근거이다.
+pitfalls:
+  - a commencé à travailler en 1952를 태어난 해로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

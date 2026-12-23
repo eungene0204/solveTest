@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.503, 0.7252, 0.908, 0.7972 ]
+problem:
+  body: "㉮와 짜임이 같은 것은? 孔子之敎, 亦旣庶富而敎之. 何嘗使裸體乞食, 不奉祖先之祀, 不㉠顧父母之養, 不有㉮妻子之倫, 而坐㉡談道德仁義哉? ※ 裸(라): 벌거벗다 -『택리지』-"
+  passage: 2025-sept-l2-han-20
+  questionImage: true
+  choices:
+    - 克己
+    - 日出
+    - 犬馬
+    - 年長
+    - 育兒
+format: choice
+answer:
+  choice: 3
+  value: 犬馬
+status: published
+difficulty: standard
+concepts:
+  - label: 한자어의 짜임
+    course2015: 한문Ⅰ
+translation: 공자의 가르침 또한 백성을 많게 하고 부유하게 한 뒤에 가르치는 것이었다. 어찌 일찍이 헐벗고 빌어먹게 하여, 조상의 제사를 받들지 못하고 부모의 봉양을 돌아보지 않으며 \_\_\_\_의 도리가 없게 해 놓고, 앉아서 도덕과 인의를 말하게 하였겠는가?
+hint: ㉮의 두 글자가 서로 어떤 관계인지 정한 뒤, 선택지도 같은 방법으로 풀어 본다.
+firstIdea: 수식, 주술, 술목, 병렬 가운데 무엇인지 두 글자를 우리말로 옮겨 판단한다.
+steps:
+  - title: ㉮ 분석
+    body: 妻子는 여기서 ‘아내와 자식’이므로 두 글자가 대등하게 나열된 병렬 관계다.
+    why: 뒤에 倫(인륜)이 붙어 가족 관계를 말한다.
+  - title: 선택지 비교
+    body: 犬馬(개와 말)는 병렬이다. 克己·育兒는 술목, 日出·年長은 주술 관계다.
+    why: 克己는 자기를 이기다, 日出은 해가 뜨다, 年長은 나이가 많다로 풀린다.
+pitfalls:
+  - 年長은 ‘나이가 많은’으로 보여 수식처럼 느껴지지만 ‘나이(주어)가 많다(서술어)’의 구조다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

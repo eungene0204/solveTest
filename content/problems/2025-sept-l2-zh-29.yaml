@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.4741, 0.908, 0.6149 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. 你的书包被他会找到的。 b. 今天他被老师说了几句。 c. 我的房间被弟弟总是弄乱。 d. 没想到我们的话被他听见了。
+  passage: 2025-sept-l2-zh-29
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: hard
+concepts:
+  - label: 被자문의 어순
+    course2015: 중국어Ⅰ
+hint: 被자문에서 조동사·부사의 위치와 동사 뒤에 오는 말을 문장마다 점검하자.
+firstIdea: 会, 总是, 没想到 같은 말이 被의 앞과 뒤 중 어디에 있는지 확인한다.
+steps:
+  - title: 조동사와 부사의 위치
+    body: 被자문에서 会, 总是 같은 말은 被 앞에 온다. a는 会被他找到, c는 总是被弟弟弄乱이 되어야 한다.
+    why: a와 c는 이 말을 被 뒤의 동사 앞에 두어 틀렸다.
+  - title: 동사 뒤의 성분
+    body: b의 说了几句, d의 听见了는 동사 뒤에 수량이나 결과를 나타내는 말이 있다.
+    why: 被자문의 동사는 홀로 쓰지 않고 처리 결과를 함께 나타낸다.
+  - title: 답 고르기
+    body: b, d가 옳으므로 답은 ④이다.
+    why: 被老师说了几句는 ‘선생님께 몇 마디 꾸중을 들었다’이다.
+pitfalls:
+  - b의 说를 피동으로 쓰는 것이 낯설어 틀렸다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답·작성 파일을 보지 않고 문항 크롭만으로 다시 풀어 ④(b, d)를 얻었고 정답표와 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

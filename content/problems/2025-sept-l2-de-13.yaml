@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.092, 0.7882, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? A: Was machst du in deiner Freizeit? B: Ich treibe oft Sport, zum Beispiel \\_\\_\\_\\_."
+  passage: 2025-sept-l2-de-13
+  passageOnly: true
+  choices:
+    - male ich gern
+    - fahre ich Ski
+    - spiele ich Tennis
+    - spiele ich Fußball
+    - schwimme ich gern
+format: choice
+answer:
+  choice: 1
+  value: male ich gern
+status: published
+difficulty: basic
+concepts:
+  - label: 여가 활동과 운동
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 여가 시간에 뭐 해?
+
+  B: 운동을 자주 해. 예를 들면 \_\_\_\_.
+hint: 질문의 뒷말에 있는 Sport와 zum Beispiel을 확인하고, 다섯 활동을 운동인 것과 아닌 것으로 나누어 보자.
+firstIdea: B의 말은 ‘운동을 자주 해, 예를 들면…’이므로 빈칸에는 운동의 보기만 들어갈 수 있다.
+steps:
+  - title: 조건 확인
+    body: Ich treibe oft Sport, zum Beispiel은 ‘나는 운동을 자주 해. 예를 들면’이라는 뜻이다.
+    why: zum Beispiel 뒤에는 앞의 Sport에 속하는 예가 온다.
+  - title: 선택지 분류
+    body: fahre ich Ski(스키), spiele ich Tennis(테니스), spiele ich Fußball(축구), schwimme ich gern(수영)은 운동이고, male ich gern(그림을 그리다)은 운동이 아니다. 답은 ①이다.
+    why: malen은 색을 칠하거나 그림을 그리는 활동이다.
+pitfalls:
+  - ‘알맞지 않은 것’을 고르는 문제이다. 운동이 아닌 것 하나를 찾는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

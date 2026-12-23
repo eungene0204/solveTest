@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.2983 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Wie findest du deine neue Wohnung? B: \\_\\_\\_\\_, weil es in der Nacht zu laut ist. A: Das tut mir leid für dich."
+  passage: 2025-sept-l2-de-17
+  passageOnly: true
+  choices:
+    - Nicht so schön
+    - Sehr angenehm
+    - Ich bin nicht von hier
+    - Ich bin deiner Meinung
+    - Damit bin ich einverstanden
+format: choice
+answer:
+  choice: 1
+  value: Nicht so schön
+status: published
+difficulty: basic
+concepts:
+  - label: 의견 말하기
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 새 집은 어떠니?
+
+  B: \_\_\_\_. 밤에 너무 시끄럽거든.
+
+  A: 그것 참 안됐다.
+hint: 이유로 든 weil절과 A의 마지막 반응을 보고, 선택지의 평가가 긍정인지 부정인지 가려 보자.
+firstIdea: weil es in der Nacht zu laut ist(밤에 너무 시끄러워서)와 Das tut mir leid(안됐다)가 평가의 방향을 알려 준다.
+steps:
+  - title: 방향 파악
+    body: 이유가 소음이고 A가 안타까워하므로 B의 평가는 좋지 않다.
+    why: zu laut의 zu는 ‘지나치게’라는 불만의 표현이다.
+  - title: 표현 고르기
+    body: 새 집을 묻는 말에 대한 답은 Nicht so schön(그다지 좋지 않아)이다. 답은 ①이다.
+    why: Sehr angenehm(아주 쾌적해)은 방향이 반대이고, 나머지는 출신·동의에 관한 말이라 집 평가가 아니다.
+pitfalls:
+  - Ich bin deiner Meinung과 Damit bin ich einverstanden은 상대 의견에 동의하는 말인데, A는 의견을 말하지 않고 물었다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

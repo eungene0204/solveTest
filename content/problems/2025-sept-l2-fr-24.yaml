@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 24
+paperPage: 3
+paperCrop: [ 0.503, 0.6118, 0.908, 0.905 ]
+problem:
+  body: "Astérix에 관한 글을 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? [1점] Astérix est un héros de bande dessinée. Il est connu en France et partout dans le monde. Il a vu le jour pour la première fois en 1959 dans une bande dessinée du journal Pilote. Dans cette bande dessinée, il habite avec son ami Obélix dans un petit village de Bretagne. Ensemble, ils essaient de garder leur village contre les Romains. *héros: 주인공 *bande dessinée: 만화 *Romain: 로마인 <보기> a. 로마인들의 승리를 위해 싸운다. b. Bretagne의 작은 마을에 살고 있다. c. 세계적으로 유명한 만화 주인공이다. d. 1959년에 처음으로 세계 일주를 하였다."
+  passage: 2025-sept-l2-fr-24
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 만화 주인공 소개 글
+    course2015: 프랑스어Ⅰ
+hint: 보기 네 문장을 각각 글의 어느 문장에서 확인할 수 있는지 찾고, 숫자와 전치사를 꼼꼼히 보자.
+firstIdea: contre, partout, a vu le jour 같은 표현의 뜻을 정확히 잡는다.
+steps:
+  - title: 일치하는 것
+    body: partout dans le monde(c), habite … dans un petit village de Bretagne(b)가 글과 같다.
+    why: 각각 직접 대응하는 문장이 있다.
+  - title: 어긋나는 것
+    body: contre les Romains는 로마인에 맞서는 것이고, a vu le jour en 1959는 1959년에 처음 등장했다는 뜻이다. 답은 ③(b, c)이다.
+    why: voir le jour는 ‘태어나다, 세상에 나오다’이다.
+pitfalls:
+  - 1959라는 숫자가 같다고 d를 고르지 않는다. 그해는 작품에 처음 나온 해이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.503, 0.6019, 0.908, 0.7254 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Em chào cô ạ. B: \\_\\_\\_\\_. Rất vui được gặp em."
+  passage: 2025-sept-l2-vi-17
+  passageOnly: true
+  choices:
+    - Cay quá
+    - Mát thế
+    - Chào em
+    - Để lần sau
+    - Không xa lắm
+format: choice
+answer:
+  choice: 3
+  value: Chào em
+status: published
+difficulty: basic
+concepts:
+  - label: 인사
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 선생님, 안녕하세요.
+
+  B: \_\_\_\_. 만나서 반갑구나.
+hint: 학생이 먼저 선생님에게 건넨 말이 무엇인지 보고, 뒤에 이어지는 문장과 함께 어울리는 답을 찾자.
+firstIdea: 첫 말과 Rất vui được gặp em 사이에 들어갈 말이므로 만남의 장면을 떠올린다.
+steps:
+  - title: 상황 확인
+    body: A가 ‘선생님, 안녕하세요’라고 인사하고 B는 만나서 반갑다고 말한다.
+    why: chào는 인사말, cô는 여자 선생님을 부르는 말이다.
+  - title: 대답 고르기
+    body: 인사에 인사로 답하는 Chào em이 알맞다. 답은 ③이다.
+    why: Cay quá(너무 맵다), Mát thế(시원하네), Để lần sau(다음에), Không xa lắm(그리 멀지 않아)은 인사의 답이 아니다.
+pitfalls:
+  - 베트남어 인사는 상대의 호칭을 바꾸어 되받는다. 선생님은 학생을 em이라 부른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

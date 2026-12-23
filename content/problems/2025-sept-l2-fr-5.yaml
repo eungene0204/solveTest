@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.7956, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 공통으로 들어갈 말로 알맞은 것은? A: Tu arrives quand ? Je vais te \\_\\_\\_\\_ à la gare ? B: Non merci. Je vais \\_\\_\\_\\_ à rentrer seul."
+  passage: 2025-sept-l2-fr-5
+  passageOnly: true
+  choices:
+    - passer
+    - servir
+    - prendre
+    - chercher
+    - promettre
+format: choice
+answer:
+  choice: 4
+  value: chercher
+status: published
+difficulty: standard
+concepts:
+  - label: 기본 동사의 여러 뜻
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 언제 도착해? 내가 역으로 너를 \_\_\_\_ 갈까?
+
+  B: 아니, 괜찮아. 나는 혼자 돌아가는 걸 \_\_\_\_.
+hint: A의 말은 역과 관련된 제안이고, B의 말은 ‘à+동사원형’이 뒤따른다. 다섯 동사를 두 틀에 모두 넣어 보자.
+firstIdea: 한 동사가 사람을 목적어로 할 때와 à 앞에서 쓰일 때의 뜻을 각각 확인한다.
+steps:
+  - title: A의 말
+    body: A는 도착 시간을 물으며 역에서 해 줄 일을 제안한다. aller chercher quelqu'un은 ‘누구를 데리러 가다’이다.
+    why: B가 Non merci로 사양하고 혼자 오겠다고 한다.
+  - title: B의 말
+    body: chercher à+동사원형은 ‘~하려고 애쓰다’이다. 두 자리에 모두 맞으므로 답은 ④이다.
+    why: 혼자 돌아가 보겠다는 뜻이 된다.
+pitfalls:
+  - chercher를 ‘찾다’로만 외우면 ‘데리러 가다’와 ‘~하려 하다’의 뜻을 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

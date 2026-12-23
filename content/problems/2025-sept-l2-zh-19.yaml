@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.7718, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 餐厅里人怎么这么多, 咱们换一家吃吧。 B: 既然来了, ____。 A: 好吧, 那我去取号。"
+  passage: 2025-sept-l2-zh-19
+  passageOnly: true
+  choices:
+    - 回家吃也不错
+    - 我们马上离开
+    - 今天就不应该来
+    - 你可能不喜欢这里
+    - 还是再等一会儿吧
+format: choice
+answer:
+  choice: 5
+  value: 还是再等一会儿吧
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 식당에 사람이 왜 이렇게 많아, 우리 다른 집에 가서 먹자.
+
+  B: 기왕 왔으니, \_\_\_\_.
+
+  A: 좋아, 그럼 내가 번호표를 뽑으러 갈게.
+hint: 마지막 A의 ‘그럼 내가 번호표를 뽑으러 갈게’가 어떤 제안을 받아들인 것인지 생각하자.
+firstIdea: 取号는 식당에서 차례를 기다리려고 번호표를 뽑는 일이다.
+steps:
+  - title: 흐름
+    body: A는 손님이 많으니 다른 식당에 가자고 하고, B는 既然来了(기왕 왔으니)라고 한다.
+    why: 既然 뒤에는 그 사실을 바탕으로 한 판단이나 제안이 온다.
+  - title: 뒤의 반응
+    body: A가 好吧라며 번호표를 뽑겠다고 한다.
+    why: 기다리기로 했다는 뜻이다.
+  - title: 답 고르기
+    body: ‘그래도 조금 더 기다리자’인 ⑤가 답이다.
+    why: 떠나자는 말이나 후회하는 말 뒤에는 번호표를 뽑지 않는다.
+pitfalls:
+  - 还是는 여기서 ‘~하는 편이 낫겠다’는 제안의 뜻이다. ‘아직도’로만 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

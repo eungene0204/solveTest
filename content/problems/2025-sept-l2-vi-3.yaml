@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.4417, 0.497, 0.576 ]
+problem:
+  body: "□에 들어갈 글자의 성조 표기가 옳은 것은? 그림: 표지에 Tiếng Việt라고 적힌 책. 낱말: s□ch"
+  passage: 2025-sept-l2-vi-3
+  passageOnly: true
+  choices:
+    - a
+    - à
+    - ả
+    - á
+    - ã
+format: choice
+answer:
+  choice: 4
+  value: á
+status: published
+difficulty: basic
+concepts:
+  - label: 성조
+    course2015: 베트남어Ⅰ
+hint: 그림의 물건을 베트남어로 말할 때 음이 어떻게 오르내리는지 떠올려 성조 부호를 견주어 보자.
+firstIdea: 그림으로 낱말을 먼저 정한 뒤, 그 낱말을 소리 낼 때의 높낮이와 성조 부호를 맞춘다.
+steps:
+  - title: 낱말 확인
+    body: 그림은 겉표지에 Tiếng Việt라고 적힌 책이다.
+    why: 책은 베트남어 sách이다.
+  - title: 성조 고르기
+    body: sách은 올라가는 sắc 성조이므로 á를 쓴다. 답은 ④이다.
+    why: a는 부호 없는 ngang, à는 huyền, ả는 hỏi, ã는 ngã 성조이며 -ch로 끝나는 음절에는 이 성조들이 오지 않는다.
+pitfalls:
+  - 부호가 올라가는 모양(´)인 sắc과 내려가는 모양(`)인 huyền을 바꾸어 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인). 첫 발상이 -ch 음절 성조 규칙으로 선택지를 하나로 좁혀 일반 표현으로 고쳤다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

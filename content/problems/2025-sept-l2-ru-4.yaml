@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6733, 0.497, 0.7829 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ◦ Автобус \_\_\_\_ школьников по городу. ◦ Каждое утро папа \_\_\_\_ сына в детский сад.
+  passage: 2025-sept-l2-ru-4
+  passageOnly: true
+  choices:
+    - идёт
+    - бежит
+    - ведёт
+    - возит
+    - несёт
+format: choice
+answer:
+  choice: 4
+  value: возит
+status: published
+difficulty: basic
+concepts:
+  - label: 운동 동사
+    course2015: 러시아어Ⅰ
+translation: |-
+  버스가 시내에서 학생들을 \_\_\_\_.
+
+  아빠는 매일 아침 아들을 유치원에 \_\_\_\_.
+hint: 두 문장의 주어가 사람을 어떤 방식으로, 한 방향인지 반복인지 나누어 옮기는지 생각해 보자.
+firstIdea: 운동 동사는 이동 수단(걸어서·타고)과 방향성(한 방향·여러 번 또는 여러 방향)으로 나눈다.
+steps:
+  - title: 문맥 확인
+    body: 버스는 시내를 이리저리(по городу) 다니고, 아빠는 매일 아침(каждое утро) 아이를 데려다준다.
+    why: 둘 다 반복·여러 방향의 이동이다.
+  - title: 동사 구분
+    body: возить는 탈것으로 나르는 부정태 동사이고, идти·бежать는 목적어를 취하지 않는다. вести와 нести는 정태이며 버스에 맞지 않는다.
+    why: 버스는 사람을 타게 해서 옮긴다.
+  - title: 답 고르기
+    body: возит가 두 문장에 모두 알맞다. 답은 ④이다.
+    why: 반복되는 탈것 이동이다.
+pitfalls:
+  - ведёт(데리고 걸어가다)를 버스 문장에도 쓰지 않는다. 버스가 주어이면 탈것 이동 동사가 필요하다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조. 해석에서 반복 이동을 암시한 표현 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

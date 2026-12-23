@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.092, 0.7837, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Cậu đã nuôi con chó này được bao lâu? B: Tớ đã nuôi \\_\\_\\_\\_."
+  passage: 2025-sept-l2-vi-6
+  passageOnly: true
+  choices:
+    - được 3 năm rồi
+    - được năm rồi 3
+    - năm được 3 rồi
+    - năm được rồi 3
+    - rồi 3 được năm
+format: choice
+answer:
+  choice: 1
+  value: được 3 năm rồi
+status: published
+difficulty: standard
+concepts:
+  - label: 어순
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 너 이 개를 기른 지 얼마나 됐니?
+
+  B: 나는 \_\_\_\_ 길렀어.
+hint: 질문이 기간을 묻는다. 대답에서 ‘지금까지 얼마가 되었다’를 나타내는 말들의 차례를 세워 보자.
+firstIdea: được, 수, năm, rồi가 각각 문장에서 어디에 놓이는지 확인한다.
+steps:
+  - title: 질문 확인
+    body: A는 이 개를 얼마 동안 길렀는지 묻는다.
+    why: được bao lâu는 ‘얼마나 되었나’이다.
+  - title: 어순 맞추기
+    body: ‘되다(được) + 수(3) + 단위(năm) + 완료(rồi)’ 순서이므로 được 3 năm rồi이다. 답은 ①이다.
+    why: 수는 단위 명사 앞에 오고, rồi는 문장 끝에 온다.
+pitfalls:
+  - năm은 ‘해’와 숫자 ‘5’를 모두 뜻하지만, 여기서는 3 뒤의 단위 ‘년’이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

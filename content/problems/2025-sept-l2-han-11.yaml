@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.3015, 0.908, 0.4946 ]
+problem:
+  body: 글의 내용과 관계있는 것은? 광형(匡衡)은 공부를 무척 좋아하고 열심히 했지만, 밤에 공부하기 위해 필요한 등을 켤 기름을 살 수 없을 정도로 가난했다. 그래서 광형은 벽에 구멍을 뚫어 그 사이로 들어오는 이웃집 등불에 비추어 책을 읽었다. 훗날 그는 과거 시험에 장원으로 합격했고 승상 자리에까지 올랐다. -『몽구』-
+  passage: 2025-sept-l2-han-11
+  passageOnly: true
+  choices:
+    - 螢雪之功
+    - 燈下不明
+    - 敎學相長
+    - 風前燈火
+    - 牛耳讀經
+format: choice
+answer:
+  choice: 1
+  value: 螢雪之功
+status: published
+difficulty: basic
+concepts:
+  - label: 성어와 이야기
+    course2015: 한문Ⅰ
+hint: 이야기에서 광형이 어떤 어려움 속에서 무엇을 해서 어떤 결과를 얻었는지 한 문장으로 줄여 본다.
+firstIdea: 등불이라는 소재보다 이야기의 결론을 기준으로 성어의 뜻과 맞춘다.
+steps:
+  - title: 줄거리 파악
+    body: 광형은 기름을 살 수 없을 만큼 가난했지만 벽에 구멍을 뚫어 이웃집 불빛으로 책을 읽었고, 뒤에 장원 급제해 승상이 되었다.
+    why: 어려운 처지에서 공부해 성공한 이야기다.
+  - title: 성어 확인
+    body: 螢雪之功(형설지공)은 반딧불과 눈빛으로 공부했다는 데서 온 말로, 고생하며 공부해 이룬 성과를 뜻한다.
+    why: 소재는 달라도 어려움을 이기고 공부해 성공한 뜻이 같다.
+pitfalls:
+  - 燈下不明(등하불명)과 風前燈火(풍전등화)는 등불 글자가 있을 뿐 뜻은 가까운 일을 모름, 위태로운 처지이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

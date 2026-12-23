@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6349, 0.497, 0.7849 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? A: Der Film gefällt mir gut. B: Mir auch. Trotzdem ist das Kino fast \\_\\_\\_\\_(a). A: Stimmt. Es ist leider \\_\\_\\_\\_(b) besetzt."
+  passage: 2025-sept-l2-de-4
+  passageOnly: true
+  choices:
+    - leer genug
+    - leer stark
+    - leer schwach
+    - voll stark
+    - voll schwach
+format: choice
+answer:
+  choice: 3
+  value: leer schwach
+status: published
+difficulty: standard
+concepts:
+  - label: 반대말과 정도 표현
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 나는 그 영화가 마음에 들어.
+
+  B: 나도. 그런데도 영화관은 거의 \_\_\_\_(a).
+
+  A: 맞아. 안타깝게도 자리가 \_\_\_\_(b) 차 있어.
+hint: 첫 문장의 Trotzdem(그럼에도)이 ‘영화가 좋다’와 어떤 대조를 만드는지 보고, (b)는 (a)의 내용을 다시 말한 것인지 확인하자.
+firstIdea: Trotzdem은 앞 내용에서 기대되는 것과 어긋나는 사실을 잇고, Stimmt(맞아)는 그 사실에 동의한다.
+steps:
+  - title: (a) 극장의 상태
+    body: (a)의 후보는 leer(빈)와 voll(꽉 찬)이다. 영화가 마음에 드는데 Trotzdem(그런데도)이 이어지므로 기대와 어긋나는 leer가 알맞다.
+    why: 좋은 영화에 사람이 꽉 찼다면 ‘그럼에도’로 이을 까닭이 없다.
+  - title: (b) 자리 채움
+    body: leider(유감스럽게도) 뒤의 besetzt(자리가 찬)는 schwach와 함께 schwach besetzt, 곧 ‘자리가 드문드문 찬’이 된다. 답은 ③이다.
+    why: stark besetzt는 자리가 많이 찼다는 뜻이라 fast leer와 반대가 된다.
+pitfalls:
+  - voll(꽉 찬)을 고르면 Trotzdem과 leider가 어색해진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검. 텍스트층의 ler는 크롭의 leer로 확인. 1단계 설명 문장을 다듬음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.6343, 0.908, 0.7978 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. Nó ngày càng bận hơn nên đi du lịch đâu cả. b. Không phải là máy giặt nào đắt như em nghĩ đến. c. Hãy tìm cách điều trị trước khi bệnh trở nên nặng thêm. d. Tất cả đều tới rồi mà không biết sao chưa thấy anh ấy.
+  passage: 2025-sept-l2-vi-9
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: hard
+concepts:
+  - label: 문장 구조
+    course2015: 베트남어Ⅰ
+hint: 네 문장에서 각각 đâu cả, nào, trước khi, mà 주변의 구조가 짝을 제대로 갖추었는지 확인하자.
+firstIdea: 의문사가 들어간 표현은 부정어나 cũng 같은 짝말이 필요한지부터 살핀다.
+steps:
+  - title: a와 b 확인
+    body: a는 ‘어디에도 가지 않는다’가 되려면 không đi du lịch đâu cả처럼 부정어가 필요하다. b는 Không phải máy giặt nào cũng đắt như em nghĩ(모든 세탁기가 네 생각처럼 비싼 것은 아니다)가 되어야 한다.
+    why: a에는 không이, b에는 nào와 짝이 되는 cũng이 빠졌다.
+  - title: c와 d 확인
+    body: c는 ‘병이 더 심해지기 전에 치료법을 찾아라’, d는 ‘모두 왔는데 왜 그 사람은 아직 안 보이는지 모르겠다’로 바르다. 답은 ⑤이다.
+    why: trở nên nặng thêm, tất cả đều, chưa thấy가 모두 자연스럽게 쓰였다.
+pitfalls:
+  - đâu cả만 보고 부정문이라고 착각하지 않는다. 부정어가 실제로 있어야 ‘아무 데도 ~않다’가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답·초안을 보지 않고 문항 크롭만으로 재풀이해 ⑤(c, d)를 얻었고 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인). 풀이의 'đến이 어색하다'는 근거 없는 지적을 삭제했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

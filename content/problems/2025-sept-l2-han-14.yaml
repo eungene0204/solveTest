@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.359 ]
+problem:
+  body: "글의 내용으로 보아 ㉠에 들어갈 것은? 성찰 일지. 옛글: 天下之理, 不( ㉠ )則必退. -『농암집』- 나의 다짐: 세상은 빠르게 변화하는데 나만 제자리에 멈춰 있었네. 강물을 거슬러 올라가는 배와 마찬가지로, 내가 나아가지 않으면 뒤처질 거야. 그러니 앞으로는 발전하기 위해 노력해야지."
+  passage: 2025-sept-l2-han-14
+  passageOnly: true
+  choices:
+    - 逆
+    - 眞
+    - 進
+    - 當
+    - 正
+format: choice
+answer:
+  choice: 3
+  value: 進
+status: published
+difficulty: standard
+concepts:
+  - label: 문맥에 맞는 한자
+    course2015: 한문Ⅰ
+translation: 천하의 이치는 \_\_\_\_하지 않으면 반드시 물러난다.
+hint: 아래 ‘나의 다짐’에서 물러남과 짝이 되는 상황이 어떻게 표현되었는지 찾는다.
+firstIdea: 不( ㉠ )則必退는 ‘( ㉠ )하지 않으면 반드시 물러난다’는 구조다. 退와 맞서는 말을 생각한다.
+steps:
+  - title: 구조 파악
+    body: ‘천하의 이치는 ( ㉠ )하지 않으면 반드시 물러난다.’는 문장이다.
+    why: 不～則은 ‘～하지 않으면’의 조건을 만든다.
+  - title: 다짐과 대조
+    body: 다짐에서는 거슬러 올라가는 배처럼 내가 나아가지 않으면 뒤처진다고 했으므로 ㉠은 進(나아갈 진)이다.
+    why: 進과 退는 서로 반대되는 짝이다.
+pitfalls:
+  - 배가 강을 거슬러 간다는 말에 끌려 逆(거스를 역)을 고르지 않는다. 빈칸은 退와 맞서는 동작이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

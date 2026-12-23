@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.668, 0.497, 0.7795 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ○ 几天前买的牛奶有点儿___了, 别喝了。 ○ 听了这个消息, 他鼻子一___, 哭了起来。
+  passage: 2025-sept-l2-zh-4
+  passageOnly: true
+  choices:
+    - 坏
+    - 酸
+    - 疼
+    - 甜
+    - 差
+format: choice
+answer:
+  choice: 2
+  value: 酸
+status: published
+difficulty: standard
+concepts:
+  - label: 공통으로 쓰이는 어휘
+    course2015: 중국어Ⅰ
+translation: |-
+  ○ 며칠 전에 산 우유가 좀 \_\_\_\_, 마시지 마.
+
+  ○ 이 소식을 듣고 그는 코가 \_\_\_\_ 울기 시작했다.
+hint: 두 문장의 빈칸에 선택지를 하나씩 넣어 보자. 한쪽에만 어울리는 것은 답이 될 수 없다.
+firstIdea: 첫 문장은 며칠 지난 우유의 상태, 둘째 문장은 울음이 터지기 직전의 코의 느낌을 말한다.
+steps:
+  - title: 첫 문장
+    body: 며칠 전에 산 우유가 ‘좀 상해서 시어졌다’는 뜻이면 마시지 말라는 말과 이어진다.
+    why: 우유가 상하면 坏了, 酸了를 쓸 수 있다.
+  - title: 둘째 문장
+    body: 鼻子一酸은 코끝이 찡해지는 것을 말한다.
+    why: 울음이 나오기 전의 감각을 나타내는 굳어진 표현이다.
+  - title: 답 고르기
+    body: 두 문장에 모두 쓸 수 있는 것은 酸이므로 답은 ②이다.
+    why: 坏는 첫 문장에는 맞지만 鼻子一坏라고는 하지 않는다.
+pitfalls:
+  - 첫 문장만 보고 坏를 고르기 쉽다. 반드시 두 문장에 모두 넣어 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

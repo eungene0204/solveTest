@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ru
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.626, 0.908, 0.83 ]
+problem:
+  body: 밑줄 친 부분의 쓰임이 옳은 것만을 고른 것은? Вчера у ⟪неё⟫(a) дочери был день рождения. К ней пришли почти все её близкие ⟪подруг⟫(b). Они слушали музыку, пели много ⟪песен⟫(c), танцевали и очень ⟪устали⟫(d).
+  passage: 2025-sept-l2-ru-30
+  passageOnly: true
+  choices:
+    - (a), (b)
+    - (a), (d)
+    - (b), (c)
+    - (b), (d)
+    - (c), (d)
+format: choice
+answer:
+  choice: 5
+  value: (c), (d)
+status: published
+difficulty: standard
+concepts:
+  - label: 격과 일치
+    course2015: 러시아어Ⅰ
+translation: 어제는 그녀 딸의 생일이었다. 그녀에게 친한 친구들이 거의 모두 왔다. 그들은 음악을 듣고, 노래를 많이 부르고, 춤추고, 매우 지쳤다.
+hint: 밑줄마다 앞의 말과의 수식 관계, 문장 안의 역할, много 뒤의 격을 확인해 보자.
+firstIdea: 소유를 나타내는 말의 형태, 주어의 격, 수량어 뒤의 생격, 주어와 동사의 일치를 본다.
+steps:
+  - title: (a)와 (b)
+    body: (a)는 ‘그녀의 딸’이므로 у её дочери여야 하고, (b)는 주어이므로 подруги여야 한다.
+    why: 소유의 её는 형태가 변하지 않으며, 주어는 주격이다.
+  - title: (c)와 (d)
+    body: много 뒤에는 복수 생격 песен이 맞고, 주어 они에 맞춰 устали가 맞다.
+    why: песня의 복수 생격은 песен이다.
+  - title: 답 고르기
+    body: (c), (d)가 옳으므로 답은 ⑤이다.
+    why: (a), (b)는 틀렸다.
+pitfalls:
+  - 전치사 뒤의 인칭 대명사에 붙는 н-(у неё)를 소유어 её에는 붙이지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML의 크롭·발문·선택지·정답(keys)·힌트·첫 발상·라벨·풀이·해석·함정을 대조. 숨은 본문의 러시아어 낱말은 PDF 텍스트 줄과 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

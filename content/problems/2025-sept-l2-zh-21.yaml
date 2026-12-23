@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.503, 0.2912, 0.908, 0.4394 ]
+problem:
+  body: "대화의 내용으로 보아 밑줄 친 부분의 의미로 알맞은 것은? A: 老师, 这次是我负责写学校新闻, 应该怎么写呢? B: 写新闻的时候, 不能⟪听风就是雨⟫。自己不想, 只听别人说是不行的。要自己去了解情况后再写。"
+  passage: 2025-sept-l2-zh-21
+  passageOnly: true
+  choices:
+    - 不听别人说的话
+    - 不喜欢刮风和下雨
+    - 所有的事都往好里想
+    - 听到什么都相信是真的
+    - 反对跟自己不一样的意见
+format: choice
+answer:
+  choice: 4
+  value: 听到什么都相信是真的
+status: published
+difficulty: standard
+concepts:
+  - label: 관용 표현의 뜻
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 선생님, 이번에 제가 학교 뉴스 쓰기를 맡았는데 어떻게 써야 하나요?
+
+  B: 뉴스를 쓸 때는 \_\_\_\_ 해서는 안 돼. 스스로 생각하지 않고 남의 말만 들어서는 안 되지. 직접 상황을 알아본 뒤에 써야 해.
+hint: 밑줄 뒤의 ‘스스로 생각하지 않고 남의 말만 듣는다’와 ‘직접 알아본 뒤 써라’에서 뜻을 짐작하자.
+firstIdea: 听风(바람 소리를 듣고)과 就是雨(곧 비라고 한다)의 관계를 생각한다.
+steps:
+  - title: 문맥
+    body: 뉴스를 쓸 때는 그렇게 해서는 안 되고, 직접 상황을 알아봐야 한다고 한다.
+    why: 밑줄은 피해야 할 태도이다.
+  - title: 속뜻
+    body: 바람 소리만 듣고 비가 온다고 하는 것은 들은 말을 확인 없이 믿는다는 말이다.
+    why: 바로 뒤의 只听别人说이 풀이해 준다.
+  - title: 답 고르기
+    body: ‘무엇을 듣든 사실이라고 믿는다’인 ④가 답이다.
+    why: ①은 남의 말을 듣지 않는다는 뜻이어서 반대이다.
+pitfalls:
+  - 风과 雨를 글자 그대로 날씨로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

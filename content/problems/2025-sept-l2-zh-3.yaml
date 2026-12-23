@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.5266, 0.497, 0.667 ]
+problem:
+  body: 밑줄 친 부분의 한자 표기가 옳은 것만을 고른 것은? a. 下午有⟪休育⟫课。 b. 这次太⟪麻烦⟫你了。 c. 我的爱好是⟪旅游⟫。 d. 这本书是他⟪播译⟫的。
+  passage: 2025-sept-l2-zh-3
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 간체자 표기
+    course2015: 중국어Ⅰ
+hint: 밑줄 친 낱말마다 뜻을 떠올리고, 소리나 모양이 비슷한 다른 글자가 끼어 있지 않은지 한 글자씩 확인하자.
+firstIdea: a~d의 밑줄 낱말을 각각 수업 과목·폐 끼치기·취미·책의 번역에 관한 말로 읽고, 그 뜻에 맞는 글자를 직접 써 본다.
+steps:
+  - title: a와 d
+    body: ‘체육’ tǐyù는 体育이므로 休育는 틀렸다. ‘번역하다’ fānyì는 翻译이므로 播译도 틀렸다.
+    why: 休(xiū)는 ‘쉬다’, 播(bō)는 ‘퍼뜨리다·방송하다’로 모양만 비슷하다.
+  - title: b와 c
+    body: 麻烦(máfan, 번거롭게 하다)과 旅游(lǚyóu, 여행)는 바르게 썼다.
+    why: 麻烦의 烦은 불 화(火), 旅游의 游는 물 수(氵) 부수이다.
+  - title: 답 고르기
+    body: 바른 것은 b, c이므로 답은 ③이다.
+    why: a와 d는 첫 글자가 다른 글자이다.
+pitfalls:
+  - 休와 体는 가로획 하나 차이여서 그냥 지나치기 쉽다. 播와 翻도 구별한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

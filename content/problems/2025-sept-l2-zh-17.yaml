@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.092, 0.3301, 0.497, 0.5354 ]
+problem:
+  body: 빈칸에 들어갈 말로 알맞지 않은 것은? 很多人说大学的学习跟高中不一样, 我很担心。 / 担心什么啊, ____, 我知道你一定可以做好!
+  passage: 2025-sept-l2-zh-17
+  passageOnly: true
+  choices:
+    - 再努力也没用
+    - 不用怕将来的事
+    - 一步一步慢慢来
+    - 认真做每一件事就行
+    - 像现在这样用功就可以
+format: choice
+answer:
+  choice: 1
+  value: 再努力也没用
+status: published
+difficulty: standard
+concepts:
+  - label: 격려하는 말
+    course2015: 중국어Ⅰ
+translation: |-
+  많은 사람이 대학 공부는 고등학교와 다르다고 해서 나는 걱정돼.
+
+  뭘 걱정해, \_\_\_\_, 네가 분명히 잘 해낼 거라는 걸 난 알아!
+hint: 뒤의 ‘네가 반드시 잘 해낼 것을 알아’와 어울리지 않는 말을 찾자.
+firstIdea: 걱정하는 친구를 안심시키는 말인지, 힘을 빼는 말인지를 선택지마다 판단한다.
+steps:
+  - title: 상황
+    body: 대학 공부가 고등학교와 달라 걱정된다는 말에 担心什么啊(뭘 걱정해)라고 답한다.
+    why: 격려하는 흐름이다.
+  - title: 선택지 판단
+    body: ‘미래 일을 두려워할 필요 없다’, ‘차근차근 해라’, ‘하나하나 성실히 하면 된다’, ‘지금처럼 열심히 하면 된다’는 모두 격려이다.
+    why: 뒤의 可以做好와 이어진다.
+  - title: 답 고르기
+    body: ‘아무리 노력해도 소용없다’인 ①이 알맞지 않다.
+    why: 再……也는 ‘아무리 ~해도’라는 양보의 뜻이다.
+pitfalls:
+  - 알맞지 ‘않은’ 것을 고르는 문제임을 놓치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

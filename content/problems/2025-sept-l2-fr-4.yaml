@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6672, 0.497, 0.7946 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] Mère: Tu préfères quel jour pour ta soirée ? Tu es \\_\\_\\_\\_ de choisir la date. Fils: Alors, je préfère le 5 septembre."
+  passage: 2025-sept-l2-fr-4
+  passageOnly: true
+  choices:
+    - frais
+    - libre
+    - absent
+    - présent
+    - portable
+format: choice
+answer:
+  choice: 2
+  value: libre
+status: published
+difficulty: basic
+concepts:
+  - label: 형용사의 쓰임
+    course2015: 프랑스어Ⅰ
+translation: |-
+  어머니: 네 파티는 어느 날이 좋니? 날짜를 고르는 건 네가 \_\_\_\_.
+
+  아들: 그럼 저는 9월 5일이 좋아요.
+hint: 어머니가 파티 날짜를 아들에게 묻고 있다. 다섯 형용사를 Tu es … de choisir에 넣어 뜻을 따져 보자.
+firstIdea: 날짜를 누가 정하는지에 주목해 ‘de+동사’와 이어지는 형용사를 찾는다.
+steps:
+  - title: 상황 파악
+    body: 어머니는 어느 날이 좋은지 묻고, 아들은 9월 5일을 고른다.
+    why: 빈칸 문장은 날짜 선택을 아들에게 맡기는 말이다.
+  - title: 형용사 고르기
+    body: être libre de는 ‘자유롭게 ~할 수 있다’는 뜻이다. 답은 ②이다.
+    why: frais(신선한), absent(결석한), présent(참석한), portable(휴대할 수 있는)은 날짜를 고른다는 말과 어울리지 않는다.
+pitfalls:
+  - soirée만 보고 présent(참석한)를 고르면 de choisir la date와 이어지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

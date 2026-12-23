@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.313, 0.497, 0.54 ]
+problem:
+  body: "학생증에 제시되지 않은 것은? بِطَاقَةُ طَالِبٍ: اَلِاسْمُ: خَالِد سَالِم / رَقْمُ الطَّالِبِ: ٢٠٢٢٠٠٦٧ / تَارِيخُ الْمِيلَادِ: ٢٠٠٣/١٢/٢٨ / اَلتَّخَصُّصُ: اَللُّغَةُ الْعَرَبِيَّةُ"
+  passage: 2025-sept-l2-ar-19
+  passageOnly: true
+  choices:
+    - 이름
+    - 전공
+    - 주소
+    - 학번
+    - 생년월일
+format: choice
+answer:
+  choice: 3
+  value: 주소
+status: published
+difficulty: basic
+concepts:
+  - label: 학생증 정보
+    course2015: 아랍어Ⅰ
+hint: 학생증의 각 줄에서 콜론 앞에 있는 항목 이름을 하나씩 읽고 선택지와 짝지어 지워 보자.
+firstIdea: 항목 이름만 정확히 읽으면 값은 몰라도 풀 수 있다.
+steps:
+  - title: 항목 읽기
+    body: اَلِاسْمُ(이름), رَقْمُ الطَّالِبِ(학번), تَارِيخُ الْمِيلَادِ(생년월일), اَلتَّخَصُّصُ(전공)가 적혀 있다.
+    why: رَقْمٌ은 번호, مِيلَادٌ은 출생이다.
+  - title: 답 고르기
+    body: 주소에 해당하는 항목은 없으므로 답은 ③이다.
+    why: 주소는 عُنْوَانٌ인데 카드에 나오지 않는다.
+pitfalls:
+  - ‘않은 것’을 묻는다. 학번의 긴 숫자를 주소로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

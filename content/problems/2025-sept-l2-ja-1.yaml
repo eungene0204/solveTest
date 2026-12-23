@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2101, 0.497, 0.3748 ]
+problem:
+  body: "낱말 카드의 □에 공통으로 들어갈 글자는? [1점] 카드 1: 화장실 표지 그림 / ト□レ 카드 2: 휴대 전화 그림 / ケータ□"
+  passage: 2025-sept-l2-ja-1
+  passageOnly: true
+  choices:
+    - イ
+    - マ
+    - ヌ
+    - ナ
+    - エ
+format: choice
+answer:
+  choice: 1
+  value: イ
+status: published
+difficulty: basic
+concepts:
+  - label: 가타카나 표기
+    course2015: 일본어Ⅰ
+hint: 두 그림이 가리키는 물건이나 장소를 일본어로 어떻게 부르는지 떠올려, 빈 글자 자리를 견주어 보자.
+firstIdea: 두 낱말 모두 가타카나로 적는다. 그림마다 낱말을 따로 완성한 뒤 같은 글자가 들어가는지 확인한다.
+steps:
+  - title: 낱말 완성
+    body: 화장실 그림은 トイレ, 휴대 전화 그림은 ケータイ이다.
+    why: ケータイ는 携帯電話를 줄여 부르는 말이다.
+  - title: 답 고르기
+    body: 두 낱말의 □에 공통으로 들어가는 글자는 イ이다. 답은 ①이다.
+    why: マ, ヌ, ナ, エ를 넣으면 그림에 맞는 낱말이 되지 않는다.
+pitfalls:
+  - トイレ의 가운데 글자를 エ로 잘못 적지 않도록 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 타일과 발문·선택지·정답·해설·힌트·해석을 대조하고, 선택지는 PDF 추출 결과와 기계 대조(8번 그림 선택지는 눈 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

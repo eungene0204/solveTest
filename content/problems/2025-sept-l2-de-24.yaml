@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 24
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4278 ]
+problem:
+  body: ‘아인슈페너(Einspänner)’에 관한 글을 이해한 내용으로 알맞지 않은 것은? Der Einspänner ist ein Wiener Kaffee im Glas mit viel Schlagsahne darauf. Der Name des Kaffees kommt vom Wort „Einspänner“, einer Kutsche mit nur einem Pferd. Die Fahrer der Kutsche tranken den Kaffee gern. Denn an kalten Tagen war der Kaffee wegen der Schlagsahne länger warm. Dadurch hatten die Fahrer warme Hände.
+  passage: 2025-sept-l2-de-24
+  passageOnly: true
+  choices:
+    - Der Einspänner kommt aus Wien.
+    - Auf dem Kaffee ist viel Schlagsahne.
+    - Die Fahrer tranken den Kaffee aus einem Glas.
+    - Der Einspänner war ein Name von einem Pferd.
+    - Mit dem Kaffee waren die Hände der Fahrer warm.
+format: choice
+answer:
+  choice: 4
+  value: Der Einspänner war ein Name von einem Pferd.
+status: published
+difficulty: standard
+concepts:
+  - label: 커피 이름의 유래
+    course2015: 독일어Ⅰ
+translation: 아인슈페너는 위에 휘핑크림을 듬뿍 얹어 유리잔에 담는 빈의 커피이다. 커피 이름은 말 한 마리가 끄는 마차를 뜻하는 낱말 ‘Einspänner’에서 왔다. 마차의 마부들은 이 커피를 즐겨 마셨다. 추운 날에 휘핑크림 덕분에 커피가 더 오래 따뜻했기 때문이다. 그 덕에 마부들은 손이 따뜻했다.
+hint: 선택지마다 근거 문장을 찾되, Einspänner라는 낱말이 커피와 마차 가운데 무엇을 가리키는지 따로 확인하자.
+firstIdea: 글에 Einspänner가 커피 이름과 마차 이름으로 모두 나오므로 각 문장에서 가리키는 대상을 구별한다.
+steps:
+  - title: 이름의 유래
+    body: 커피 이름은 말 한 마리가 끄는 마차를 뜻하는 말 Einspänner에서 왔다. 말의 이름이 아니다.
+    why: einer Kutsche mit nur einem Pferd는 ‘말 한 마리의 마차’라는 동격 설명이다.
+  - title: 나머지 대조
+    body: 빈의 커피(①), 위에 휘핑크림이 많음(②), 마부들이 유리잔의 커피를 즐김(③), 손이 따뜻했음(⑤)은 글과 맞는다. 틀린 것은 ④이고 답은 ④이다.
+    why: ein Wiener Kaffee im Glas와 die Fahrer hatten warme Hände가 근거이다.
+pitfalls:
+  - Pferd(말)가 나온다고 Einspänner를 말 이름으로 읽지 않는다. 마차를 가리키는 말이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

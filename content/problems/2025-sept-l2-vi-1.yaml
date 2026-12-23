@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2101, 0.497, 0.3504 ]
+problem:
+  body: "□에 들어갈 글자는? 그림: 흰 가운을 입고 청진기를 목에 건 사람. 낱말: bác □ĩ"
+  passage: 2025-sept-l2-vi-1
+  passageOnly: true
+  choices:
+    - d
+    - h
+    - s
+    - t
+    - v
+format: choice
+answer:
+  choice: 3
+  value: s
+status: published
+difficulty: basic
+concepts:
+  - label: 철자
+    course2015: 베트남어Ⅰ
+hint: 그림 속 인물의 직업을 베트남어로 떠올리고, 선택지의 글자를 빈칸에 하나씩 넣어 읽어 보자.
+firstIdea: 앞 낱말 bác과 그림을 함께 보면 완성해야 할 낱말 전체를 정할 수 있다.
+steps:
+  - title: 그림 확인
+    body: 흰 가운을 입고 청진기를 목에 건 사람이므로 의사를 나타낸다.
+    why: 청진기와 가운이 직업을 알려 준다.
+  - title: 글자 넣기
+    body: 의사는 베트남어로 bác sĩ이므로 빈칸에는 s가 들어간다. 답은 ③이다.
+    why: d, h, t, v를 넣은 말은 의사를 뜻하지 않는다.
+pitfalls:
+  - 그림의 직업을 먼저 정하지 않고 글자 조합만 보면 헷갈릴 수 있다. 성조 부호 ĩ도 낱말의 일부이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

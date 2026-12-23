@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3159 ]
+problem:
+  body: "밑줄 친 부분과 같은 발음이 들어 있는 것은? A: Was hast du im Urlaub vor? B: Ich mache eine Reise nach Spanien. (밑줄: Reise의 s)"
+  passage: 2025-sept-l2-de-1
+  passageOnly: true
+  choices:
+    - Fisch
+    - Kasse
+    - Stuhl
+    - Ausflug
+    - Gesicht
+format: choice
+answer:
+  choice: 5
+  value: Gesicht
+status: published
+difficulty: basic
+concepts:
+  - label: "발음: s의 소리"
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 휴가 때 뭐 할 계획이야?
+
+  B: 스페인으로 여행 가.
+hint: 밑줄 친 s가 낱말의 어느 자리에 있는지 본 뒤, 선택지마다 s가 모음 앞·겹글자·다른 자음 앞·sch 가운데 어느 경우인지 나누어 견주어 보자.
+firstIdea: 독일어의 s는 놓인 자리와 이어지는 글자에 따라 [z], [s], [ʃ]로 갈리므로 철자가 같아도 소리를 따로 확인한다.
+steps:
+  - title: 밑줄 친 소리
+    body: Reise의 s는 모음 앞에서 음절을 시작하므로 울림소리 [z]로 난다.
+    why: 모음 앞에 홑글자 s가 오면 독일어에서는 [z]로 읽는다.
+  - title: 선택지의 소리
+    body: Fisch(sch)와 Stuhl(어두 st)은 [ʃ], Kasse(ss)와 Ausflug(자음 f 앞)는 [s], Gesicht의 s는 모음 앞이라 [z]이다. 답은 ⑤이다.
+    why: Ge-sicht에서 s는 둘째 음절의 첫소리이고 뒤에 모음 i가 온다.
+pitfalls:
+  - Gesicht처럼 s가 낱말 가운데 있어도 뒤에 모음이 오면 [z]이다. 낱말 첫머리에서만 [z]가 되는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검. 텍스트층의 Kase는 크롭의 Kasse로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

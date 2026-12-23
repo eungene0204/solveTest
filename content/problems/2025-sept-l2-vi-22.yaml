@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.092, 0.7695, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? Cô Linh: Bài này có khó không? Học sinh: Không ạ. Em \\_\\_\\_\\_ ạ. Cô Linh: Em giỏi quá!"
+  passage: 2025-sept-l2-vi-22
+  passageOnly: true
+  choices:
+    - hiểu hết rồi
+    - có hẹn khác
+    - gửi bảo đảm
+    - bán đúng giá
+    - thức dậy muộn
+format: choice
+answer:
+  choice: 1
+  value: hiểu hết rồi
+status: published
+difficulty: basic
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  Linh 선생님: 이 과는 어렵니?
+
+  학생: 아니요. 저는 \_\_\_\_.
+
+  Linh 선생님: 정말 잘하는구나!
+hint: 선생님의 질문과 마지막 칭찬 사이에서 학생이 어떤 말을 했을지 생각해 보자.
+firstIdea: Không ạ 다음 말은 ‘어렵지 않다’는 대답을 보충한다.
+steps:
+  - title: 흐름 파악
+    body: 선생님이 이 과가 어려운지 묻자 학생은 아니라고 하고, 선생님은 잘한다고 칭찬한다.
+    why: khó는 어렵다, giỏi는 잘하다이다.
+  - title: 말 고르기
+    body: ‘다 이해했어요’인 hiểu hết rồi가 알맞다. 답은 ①이다.
+    why: 나머지는 다른 약속, 등기 발송, 정가 판매, 늦잠에 관한 말이다.
+pitfalls:
+  - hết은 여기서 ‘다, 모두’의 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

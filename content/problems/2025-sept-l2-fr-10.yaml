@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3354 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (카페 계산대 앞의 손님과 점원 그림) A: Bonjour, je voudrais un café. B: Vous prenez votre café ici ? A: Oui, \\_\\_\\_\\_. B: Asseyez-vous, je vous l'apporte."
+  passage: 2025-sept-l2-fr-10
+  passageOnly: true
+  choices:
+    - sur place
+    - à la ligne
+    - vous avez tort
+    - c'est votre tour
+    - je déteste le café
+format: choice
+answer:
+  choice: 1
+  value: sur place
+status: published
+difficulty: basic
+concepts:
+  - label: 카페에서의 주문
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 안녕하세요, 커피 한 잔 주세요.
+
+  B: 커피는 여기서 드시나요?
+
+  A: 네, \_\_\_\_.
+
+  B: 앉아 계세요, 가져다드릴게요.
+hint: 점원의 물음이 무엇을 확인하려는 것인지, 그리고 그 뒤에 앉으라고 한 까닭을 생각해 보자.
+firstIdea: Oui 뒤의 말은 물음의 ici를 다시 확인하는 내용이어야 한다.
+steps:
+  - title: 물음 파악
+    body: 점원은 커피를 여기에서 마시는지 묻는다.
+    why: 뒤에 Asseyez-vous라고 하므로 손님은 가게에서 마신다.
+  - title: 표현 고르기
+    body: sur place는 ‘여기에서(매장에서)’라는 뜻이다. 답은 ①이다.
+    why: à la ligne(줄 바꿈), vous avez tort(당신이 틀렸어요), c'est votre tour(당신 차례예요), je déteste le café(나는 커피를 싫어해요)는 흐름에 맞지 않는다.
+pitfalls:
+  - 반대 표현인 à emporter(포장)와 함께 sur place를 익혀 두면 헷갈리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

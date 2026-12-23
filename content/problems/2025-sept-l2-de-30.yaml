@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6625, 0.908, 0.83 ]
+problem:
+  body: 문장 표현이 옳은 것만을 있는 대로 고른 것은? a. Einer von euch muss ihn abholen. b. So ein Glück kann nicht jedem passieren. c. Wir möchten lieber keins von beiden haben.
+  passage: 2025-sept-l2-de-30
+  passageOnly: true
+  choices:
+    - a
+    - c
+    - a, b
+    - b, c
+    - a, b, c
+format: choice
+answer:
+  choice: 5
+  value: a, b, c
+status: published
+difficulty: hard
+concepts:
+  - label: 부정 대명사와 격
+    course2015: 독일어Ⅰ
+hint: 문장마다 주어와 동사의 일치, 대명사의 성과 격, 부정어의 위치를 따로 점검하자.
+firstIdea: 세 문장을 각각 독립해 판정하고, 부정 대명사(einer, jedem, keins)의 형태를 확인한다.
+steps:
+  - title: a의 einer
+    body: Einer von euch(너희 중 한 사람)는 남성 1격 부정 대명사이고 동사 muss, 4격 ihn과 함께 쓰여 옳다.
+    why: einer가 주어일 때 동사는 단수이다.
+  - title: b의 jedem
+    body: passieren(일어나다)은 3격을 취하므로 nicht jedem(누구에게나 ~는 아니다)이 옳다.
+    why: So ein Glück은 주어이고 jedem은 일이 일어나는 사람이다.
+  - title: c의 keins
+    body: keins von beiden(둘 중 어느 것도 아닌 것)은 중성 4격 부정 대명사로 haben의 목적어이며 옳다. 세 문장 모두 옳아 답은 ⑤이다.
+    why: keins는 keines의 줄임형이고, lieber는 möchten과 함께 ‘차라리’를 뜻한다.
+pitfalls:
+  - keins를 kein의 잘못으로 보지 않는다. 명사 없이 홀로 쓰는 중성형은 어미가 붙어 keins가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검. 힌트에서 정답 방향을 암시하는 문장을 삭제.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표를 열기 전에 원문 크롭만 보고 풀어 ⑤를 얻었고 정답과 일치함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

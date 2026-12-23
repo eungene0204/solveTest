@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.092, 0.7487, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? Léa: Tu vas partir où pour les vacances de Noël ? Luc: \\_\\_\\_\\_. Je n'ai pas décidé. Léa: Je te conseille la Suisse, c'est génial. Luc: Bonne idée. Je vais réfléchir."
+  passage: 2025-sept-l2-fr-21
+  passageOnly: true
+  choices:
+    - Enchanté
+    - C'est gratuit
+    - Chaque samedi
+    - Je ne suis pas sûr
+    - De temps en temps
+format: choice
+answer:
+  choice: 4
+  value: Je ne suis pas sûr
+status: published
+difficulty: basic
+concepts:
+  - label: 방학 계획 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  Léa: 크리스마스 방학에 어디로 떠날 거야?
+
+  Luc: \_\_\_\_. 아직 정하지 않았어.
+
+  Léa: 스위스를 추천해. 정말 멋져.
+
+  Luc: 좋은 생각이다. 생각해 볼게.
+hint: Luc이 바로 뒤에 Je n'ai pas décidé라고 말한다. 다섯 표현 중 이 말과 같은 상태를 나타내는 것을 찾아보자.
+firstIdea: 빈칸 뒤 문장이 앞 표현의 뜻을 풀어 준다.
+steps:
+  - title: 뒤 문장 확인
+    body: Je n'ai pas décidé는 아직 정하지 않았다는 말이다.
+    why: 어디로 갈지 확실하지 않은 상태이다.
+  - title: 표현 고르기
+    body: Je ne suis pas sûr는 ‘잘 모르겠어’이다. 답은 ④이다.
+    why: Enchanté(만나서 반가워), C'est gratuit(무료야), Chaque samedi(토요일마다), De temps en temps(가끔)는 물음과 맞지 않는다.
+pitfalls:
+  - Noël이라는 말만 보고 시간 표현을 고르면 ‘어디로’라는 물음을 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

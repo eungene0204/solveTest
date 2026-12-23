@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.092, 0.6088, 0.497, 0.905 ]
+problem:
+  body: "베트남 교육 제도에 관한 대화를 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? Su-ho: Học sinh Việt Nam cũng học 12 năm à? Tuấn: Ừ, nhưng học sinh trường tiểu học ở Việt Nam học 5 năm thôi. Su-ho: Thế, trường trung học cơ sở thì sao? Tuấn: 4 năm. Còn trường trung học phổ thông thì 3 năm. Su-ho: Thế à? Có gì khác với ở Hàn Quốc nữa không? Tuấn: Có, ví dụ ở Việt Nam năm học mới thường bắt đầu vào tháng 9. ※ trường tiểu học: 초등학교, ví dụ: 예를 들어 <보기> a. Trường tiểu học đóng cửa vào thứ tư. b. Học sinh thường mặc áo dài khi đi học. c. Năm học mới thường bắt đầu vào tháng 9. d. Học sinh trường trung học cơ sở học 4 năm."
+  passage: 2025-sept-l2-vi-28
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+  - label: 교육 제도
+    course2015: 베트남어Ⅰ
+translation: |-
+  Su-ho: 베트남 학생들도 12년 동안 공부하니?
+
+  Tuấn: 응, 하지만 베트남의 초등학생은 5년만 공부해.
+
+  Su-ho: 그럼 중학교는?
+
+  Tuấn: 4년이야. 그리고 고등학교는 3년이고.
+
+  Su-ho: 그래? 한국과 다른 점이 또 있어?
+
+  Tuấn: 있어. 예를 들어 베트남에서는 새 학년이 보통 9월에 시작해.
+hint: 보기의 네 문장에 나오는 요일, 옷, 시기, 햇수를 대화에서 각각 찾아보자.
+firstIdea: 대화에 없는 내용은 알고 있는 사실과 비슷해도 고르지 않는다.
+steps:
+  - title: 대화의 정보
+    body: 초등학교 5년, 중학교 4년, 고등학교 3년이고, 새 학년은 보통 9월에 시작한다.
+    why: trung học cơ sở는 중학교, năm học mới는 새 학년이다.
+  - title: 보기 판단
+    body: 새 학년이 9월에 시작한다는 c와 중학교가 4년이라는 d가 일치한다. 답은 ⑤이다.
+    why: 수요일 휴교와 아오자이 착용은 대화에 나오지 않는다.
+pitfalls:
+  - 초등학교 5년과 중학교 4년의 햇수를 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

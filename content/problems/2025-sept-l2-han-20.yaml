@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.503, 0.6028, 0.908, 0.7242 ]
+problem:
+  body: "㉠과 ㉡의 풀이가 모두 옳은 것은? 孔子之敎, 亦旣庶富而敎之. 何嘗使裸體乞食, 不奉祖先之祀, 不㉠顧父母之養, 不有㉮妻子之倫, 而坐㉡談道德仁義哉? ※ 裸(라): 벌거벗다 -『택리지』-"
+  passage: 2025-sept-l2-han-20
+  questionImage: true
+  choices:
+    - 돌아보다 말하다
+    - 다만 말하다
+    - 돌아보다 비웃다
+    - 다만 비웃다
+    - 돌아보다 받들다
+format: choice
+answer:
+  choice: 1
+  value: 돌아보다 말하다
+status: published
+difficulty: basic
+concepts:
+  - label: 문맥 속 한자의 뜻
+    course2015: 한문Ⅰ
+translation: 공자의 가르침 또한 백성을 많게 하고 부유하게 한 뒤에 가르치는 것이었다. 어찌 일찍이 헐벗고 빌어먹게 하여, 조상의 제사를 받들지 못하고 부모의 봉양을 \_\_\_\_지 않으며 처자의 도리가 없게 해 놓고, 앉아서 도덕과 인의를 \_\_\_\_게 하였겠는가?
+hint: 두 글자가 뒤의 말과 어떻게 이어지는지 본다. ‘부모의 봉양’과 ‘도덕인의’를 각각 목적어로 삼는다.
+firstIdea: ㉠과 ㉡을 따로 풀고 두 뜻이 함께 맞는 조합을 고른다.
+steps:
+  - title: ㉠의 뜻
+    body: 不顧父母之養은 ‘부모의 봉양을 돌아보지 않다’이므로 顧는 ‘돌아보다’이다.
+    why: 顧는 돌아볼 고로, 여기서는 보살펴 살핀다는 뜻이다. 但(다만 단)과 다르다.
+  - title: ㉡의 뜻
+    body: 坐談道德仁義는 ‘앉아서 도덕과 인의를 말하다’이므로 談은 ‘말하다’이다.
+    why: 談은 말씀 담이다.
+pitfalls:
+  - 顧는 ‘다만’의 뜻으로도 쓰이지만, 不 뒤에서 목적어를 거느릴 때는 서술어다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
+passageCrops:
+  - [ 3, 0.503, 0.497, 0.908, 0.601 ]

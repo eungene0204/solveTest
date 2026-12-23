@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6413, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 쓰임이 옳은 것만을 있는 대로 고른 것은? A: María, te veo preocupada. B: Es que mi hija lleva un año aprendiendo a tocar la guitarra, pero todavía no la toca nada ⟪buena⟫ (a). A: No te preocupes. Mi hija también es algo ⟪lenta⟫ (b) en aprender. Solo necesita practicarla ⟪dura⟫ (c)."
+  passage: 2025-sept-l2-es-30
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (a), (c)
+    - (b), (c)
+    - (a), (b), (c)
+format: choice
+answer:
+  choice: 2
+  value: (b)
+status: published
+difficulty: hard
+concepts:
+  - label: 형용사와 부사
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 마리아, 걱정 있어 보이네.
+
+  B: 딸이 기타를 배운 지 1년이 됐는데 아직 전혀 \_\_\_\_ 치지 못해서.
+
+  A: 걱정 마. 우리 딸도 배우는 게 좀 \_\_\_\_. \_\_\_\_ 연습하기만 하면 돼.
+hint: 밑줄 친 세 낱말이 각각 사람이나 사물의 성질을 말하는지, 동작의 방식을 말하는지 무엇을 꾸미는지부터 찾아보자.
+firstIdea: 여성형 어미 -a에 끌리지 말고 꾸밈을 받는 것이 명사인지 동사인지 확인한다.
+steps:
+  - title: 동사를 꾸미는 자리
+    body: (a)는 toca(연주하다), (c)는 practicar(연습하다)를 꾸미므로 부사 bien, duro가 와야 한다.
+    why: 동작의 방식은 부사나 변하지 않는 형태로 말한다.
+  - title: 주어를 설명하는 자리
+    body: (b)의 lenta는 es 뒤에서 주어 Mi hija를 설명하므로 여성형이 맞다. 답은 ② (b)이다.
+    why: ser 뒤의 형용사는 주어의 성·수에 맞춘다.
+pitfalls:
+  - practicarla의 la(기타)에 맞춰 dura가 옳다고 보기 쉽지만, 여기서는 ‘열심히’ 연습한다는 뜻이므로 성·수가 변하지 않는 부사 duro를 써야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표를 보기 전에 공식 문제지 크롭만 보고 풀어 ②를 얻었고 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 타일(4문항 합본)로 크롭 범위·발문·선택지를 대조하고, 선택지·숨은 본문은 PDF 텍스트 추출본과 기계 비교. 정답(keys), 어법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 해석이 밑줄 자리의 부사 쓰임을 드러내 빈칸으로 바꾸고 함정 문장을 다듬음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

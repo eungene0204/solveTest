@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.6306, 0.908, 0.905 ]
+problem:
+  body: 그림과 대화의 내용으로 보아 빈칸 (a), (b)에 들어갈 말로 알맞은 것은? 太累了, 我不想爬了! / ___(a)___, 加油! / 到山顶了, ___(b)___。 / 是啊, 空气也好!
+  passage: 2025-sept-l2-zh-15
+  passageOnly: true
+  choices:
+    - 太远了, 回去吧 我的脚非常疼
+    - 你放心, 有我呢 没什么可看的
+    - 那好吧, 别爬了 我们终于到了
+    - 还可以, 我不累 下次别爬山了
+    - 快到了, 你行的 你看风景多美
+format: choice
+answer:
+  choice: 5
+  value: 快到了, 你行的 你看风景多美
+status: published
+difficulty: standard
+concepts:
+  - label: 그림 속 대화 완성
+    course2015: 중국어Ⅰ
+translation: |-
+  너무 힘들어, 더는 오르기 싫어!
+
+  \_\_\_\_(a), 힘내!
+
+  산꼭대기에 도착했다, \_\_\_\_(b).
+
+  그래, 공기도 좋아!
+hint: 왼쪽 그림의 加油와 오른쪽 그림의 ‘공기도 좋다’는 대답에 각각 이어질 수 있는 말을 확인하자.
+firstIdea: (a)는 지친 사람에게 하는 말, (b)는 산꼭대기에서 상대가 是啊, ~也로 맞장구칠 말이다.
+steps:
+  - title: (a)
+    body: 힘들어 그만 오르겠다는 사람에게 ‘加油’로 끝나는 말이므로 격려하는 말이 온다.
+    why: 돌아가자거나 오르지 말라는 말 뒤에는 加油가 이어지지 않는다.
+  - title: (b)
+    body: 상대가 ‘그래, 공기도 좋아!’라고 하므로 앞에는 좋은 점을 말한다.
+    why: 也는 앞에서 말한 좋은 점에 하나를 더한다.
+  - title: 답 고르기
+    body: 快到了, 你行的와 你看风景多美인 ⑤가 답이다.
+    why: ②의 (a)는 어울려도 (b) ‘볼 것이 없다’가 맞지 않는다.
+pitfalls:
+  - (a)만 맞춰 보고 ②를 고르지 않는다. 두 칸을 모두 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.3582, 0.908, 0.5576 ]
+problem:
+  body: "<보기>의 낱말을 모두 사용하여 대화를 완성할 때, 빈칸 (a)에 들어갈 말로 알맞은 것은? A: Ce travail va prendre pas mal de temps. B: Ne vous inquiétez pas ! On \\_\\_\\_\\_ demande \\_\\_\\_\\_ \\_\\_(a)\\_\\_ \\_\\_\\_\\_ \\_\\_\\_\\_ se dépêcher. <보기> à ne de(d') jamais personne"
+  passage: 2025-sept-l2-fr-28
+  passageOnly: true
+  choices:
+    - à
+    - ne
+    - de(d')
+    - jamais
+    - personne
+format: choice
+answer:
+  choice: 1
+  value: à
+status: published
+difficulty: hard
+concepts:
+  - label: 부정 표현의 어순
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 이 일은 시간이 꽤 걸릴 거예요.
+
+  B: 걱정하지 마세요! \_\_\_\_
+hint: demander가 사람과 할 일을 각각 어떤 전치사로 이끄는지, 그리고 부정어가 동사 주위 어디에 놓이는지 차례로 정해 보자.
+firstIdea: demander가 사람과 할 일을 이끄는 틀을 먼저 세운 다음 부정어의 자리를 끼워 넣는다.
+steps:
+  - title: 동사의 틀
+    body: demander à+사람+de+동사원형이 ‘누구에게 ~하라고 요구하다’이다.
+    why: à 뒤에 사람, de 뒤에 할 일이 온다.
+  - title: 부정어 배치
+    body: ne는 동사 앞, jamais는 동사 뒤에 오고 사람 자리에는 personne이 온다. On ne demande jamais à personne de se dépêcher가 되어 (a)는 à, 답은 ①이다.
+    why: 빈칸은 ne, jamais, à, personne, de 순으로 채워진다.
+pitfalls:
+  - jamais를 personne 뒤에 두거나 (a)에 personne을 넣기 쉽다. 빈칸 개수를 세어 자리를 맞춘다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조. 첫 발상이 낱말 자리를 거의 알려 줘 완화.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않고 문항 크롭만으로 재풀이: On ne demande jamais à personne de se dépêcher, (a)=à(①). 이후 정답표와 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

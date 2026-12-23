@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3764 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Guten Tag! Zwei Stück Pizza, bitte. B: \\_\\_\\_\\_? A: Nein, zum Mitnehmen. B: Okay. Kommt sofort."
+  passage: 2025-sept-l2-de-6
+  passageOnly: true
+  choices:
+    - Essen Sie hier
+    - Schmeckt es Ihnen
+    - Zahlen Sie mit Karte
+    - Hätten Sie gern Pizza
+    - Haben Sie eine Speisekarte
+format: choice
+answer:
+  choice: 1
+  value: Essen Sie hier
+status: published
+difficulty: basic
+concepts:
+  - label: 식당 주문
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 안녕하세요! 피자 두 조각 주세요.
+
+  B: \_\_\_\_?
+
+  A: 아니요, 포장이요.
+
+  B: 좋아요. 바로 나옵니다.
+hint: 빈칸의 질문에 대한 답이 ‘Nein, zum Mitnehmen’임을 보고, 선택지의 질문마다 어떤 답이 올지 하나씩 떠올려 보자.
+firstIdea: 대답이 질문의 내용을 거꾸로 알려 준다. zum Mitnehmen(가져갈 것)이 어느 말과 짝이 되는지 본다.
+steps:
+  - title: 대답 분석
+    body: Nein, zum Mitnehmen은 ‘아니요, 포장이요’라는 뜻이다.
+    why: Nein은 예·아니요로 답하는 질문에 대한 대답이다.
+  - title: 질문 고르기
+    body: 포장과 짝이 되는 선택지는 ‘여기서 드시나요?’이므로 Essen Sie hier?이다. 답은 ①이다.
+    why: zum Mitnehmen은 ‘여기서 먹기’와 대비되는 말이다. 맛(Schmeckt es), 결제 수단, 메뉴를 묻는 말은 포장 여부와 관계없다.
+pitfalls:
+  - Zahlen Sie mit Karte?에는 현금·카드로 답하지, 가져갈 것인지로 답하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검. 텍스트층의 Esen은 크롭의 Essen으로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-es
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3709 ]
+problem:
+  body: 밑줄 친 낱말과 강세의 위치가 다른 것은? NO ⟪PISAR⟫
+  passage: 2025-sept-l2-es-1
+  passageOnly: true
+  choices:
+    - hotel
+    - nariz
+    - pared
+    - reloj
+    - tenis
+format: choice
+answer:
+  choice: 5
+  value: tenis
+status: published
+difficulty: basic
+concepts:
+  - label: 낱말의 강세
+    course2015: 스페인어Ⅰ
+hint: 표지판의 밑줄 친 낱말과 선택지 다섯 낱말이 각각 어느 음절을 세게 읽는지, 마지막 글자를 보고 따져 보자.
+firstIdea: 강세 부호가 없는 낱말은 끝 글자가 모음·n·s인지, 그 밖의 자음인지에 따라 강세 위치가 정해진다.
+steps:
+  - title: 기준 낱말의 강세
+    body: PISAR는 r로 끝나므로 마지막 음절 SAR에 강세가 온다.
+    why: n, s가 아닌 자음으로 끝나는 낱말은 마지막 음절에 강세를 둔다.
+  - title: 선택지 견주기
+    body: hotel, nariz, pared, reloj는 마지막 음절에, tenis는 s로 끝나므로 끝에서 둘째 음절 te에 강세가 온다. 답은 ⑤ tenis이다.
+    why: 모음이나 n, s로 끝나는 낱말은 끝에서 둘째 음절을 세게 읽는다.
+pitfalls:
+  - tenis를 영어식으로 읽지 말고 끝 글자 s에 규칙을 적용해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 타일(4문항 합본)로 크롭 범위·발문·선택지를 대조하고, 선택지·숨은 본문은 PDF 텍스트 추출본과 기계 비교. 정답(keys), 어법·사실, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.4533, 0.497, 0.6834 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? (그림: 구급 차량 앞의 두 사람) 사람 1: 이곳 타이완에서는 ‘환자를 빨리 병원으로 옮길 때 쓰는 자동차’를 ‘救護車’라고 해. 사람 2: 그렇구나. 한국에서는 ‘救( ㉠ )車’라고 하는데."
+  passage: 2025-sept-l2-han-8
+  passageOnly: true
+  choices:
+    - 危
+    - 急
+    - 命
+    - 給
+    - 吸
+format: choice
+answer:
+  choice: 2
+  value: 急
+status: published
+difficulty: basic
+concepts:
+  - label: 나라마다 다른 한자어
+    course2015: 한문Ⅰ
+hint: 타이완의 말과 한국의 말이 같은 자동차를 가리킨다. 한국식 이름을 소리 내어 읽어 본다.
+firstIdea: ‘救( ㉠ )車’의 음이 되는 우리말 낱말을 먼저 떠올린다.
+steps:
+  - title: 대상 확인
+    body: 환자를 빨리 병원으로 옮길 때 쓰는 자동차를 타이완에서는 救護車, 한국에서는 구급차라고 한다.
+    why: 두 사람은 같은 대상을 서로 다른 한자어로 부른다.
+  - title: 글자 확인
+    body: 구급차는 救急車이므로 ㉠은 急(급할 급)이다.
+    why: 急은 급하다는 뜻이다. 給(줄 급)은 음만 같다.
+pitfalls:
+  - 給과 吸은 急과 음이 같거나 비슷해 헷갈리기 쉽다. 뜻까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

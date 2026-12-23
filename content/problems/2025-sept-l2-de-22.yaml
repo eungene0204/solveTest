@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.503, 0.345, 0.908, 0.5878 ]
+problem:
+  body: "대화의 내용으로 보아 밑줄 친 부분의 의미로 알맞은 것은? Leonie: Machen wir Hausaufgaben zusammen. Vier Augen sehen mehr als zwei. Yuna: Vier Augen? Was meinst du damit? Leonie: Mit „vier Augen sehen mehr als zwei“ meint man, dass zwei Menschen zusammen etwas besser machen können. Yuna: Ach so! Jetzt verstehe ich es. Danke! (밑줄: vier Augen sehen mehr als zwei)"
+  passage: 2025-sept-l2-de-22
+  passageOnly: true
+  choices:
+    - 눈은 마음의 거울이다.
+    - 안 보면 마음도 멀어진다.
+    - 눈 깜짝할 사이에 사라진다.
+    - 함께하면 더 잘 할 수 있다.
+    - 목표를 이루기 위해 더 노력해야 한다.
+format: choice
+answer:
+  choice: 4
+  value: 함께하면 더 잘 할 수 있다.
+status: published
+difficulty: basic
+concepts:
+  - label: 속담의 뜻
+    course2015: 독일어Ⅰ
+translation: |-
+  Leonie: 우리 숙제 같이 하자. \_\_\_\_.
+
+  Yuna: 눈이 네 개? 그게 무슨 뜻이야?
+
+  Leonie: 「\_\_\_\_」라는 말은 \_\_\_\_는 뜻이야.
+
+  Yuna: 아, 그렇구나! 이제 알겠어. 고마워!
+hint: 밑줄 친 말 뒤의 meint man, dass 문장이 뜻풀이이다. 그 풀이를 읽고 선택지의 속담과 견주어 보자.
+firstIdea: 대화 안에 뜻이 직접 설명되어 있으므로 낱말 ‘눈’의 연상이 아니라 설명 문장을 근거로 삼는다.
+steps:
+  - title: 설명 문장 읽기
+    body: Leonie는 ‘두 사람이 함께 하면 무언가를 더 잘 할 수 있다’는 뜻이라고 말한다.
+    why: dass 뒤의 zwei Menschen zusammen etwas besser machen können이 풀이이다.
+  - title: 선택지 맞추기
+    body: 그에 해당하는 말은 ‘함께하면 더 잘 할 수 있다’이다. 답은 ④이다.
+    why: 첫 말 Machen wir Hausaufgaben zusammen(같이 숙제하자)과도 이어진다.
+pitfalls:
+  - Augen(눈)이라는 낱말에 끌려 ‘눈은 마음의 거울’이나 ‘안 보면 마음도 멀어진다’를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

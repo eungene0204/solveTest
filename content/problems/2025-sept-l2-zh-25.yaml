@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 25
+paperPage: 4
+paperCrop: [ 0.092, 0.4679, 0.497, 0.6398 ]
+problem:
+  body: "‘타이위안(太原)’에 관한 글에서 언급되지 않은 것은? [1점] 太原是山西省省会, 在山西省中部, 已经有2000多年的历史了, 还有“龙城”等名字。太原是有名的文化城市, 有很多非物质文化遗产, 比如传统演出晋剧等。太原还有晋祠、永祚寺等很多可去的地方。 (省会: 성 행정부 소재지, 非物质文化遗产: 무형 문화유산, 晋剧: 산시 지방의 전통극)"
+  passage: 2025-sept-l2-zh-25
+  passageOnly: true
+  choices:
+    - 위치
+    - 역사
+    - 별칭
+    - 명소
+    - 기후
+format: choice
+answer:
+  choice: 5
+  value: 기후
+status: published
+difficulty: basic
+concepts:
+  - label: 지역 소개글 이해
+    course2015: 중국어Ⅰ
+translation: 타이위안은 산시성의 행정 중심지로 산시성 중부에 있으며, 이미 2000여 년의 역사가 있고 ‘룽청(龙城)’ 등의 이름도 있다. 타이위안은 유명한 문화 도시로 전통 공연인 진극 같은 무형 문화유산이 많다. 타이위안에는 진사, 영조사 등 가 볼 만한 곳도 많다.
+hint: 선택지의 항목을 글의 문장에 하나씩 대응해 지워 가자.
+firstIdea: 위치, 역사, 별칭, 명소, 기후를 나타내는 말을 글에서 찾는다.
+steps:
+  - title: 대응
+    body: 山西省中部는 위치, 2000多年的历史는 역사, ‘龙城’ 등의 이름은 별칭이다.
+    why: 名字가 여러 개라는 말이 별칭에 해당한다.
+  - title: 명소
+    body: 晋祠, 永祚寺 등 갈 만한 곳이 많다고 한다.
+    why: 可去的地方이 명소이다.
+  - title: 답 고르기
+    body: 기후에 관한 말은 없으므로 답은 ⑤이다.
+    why: 날씨나 기온을 나타내는 낱말이 없다.
+pitfalls:
+  - 晋剧는 전통 공연이므로 선택지의 항목과 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.577, 0.497, 0.6794 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Ngày mai, mình làm việc này cũng được nhỉ? B: Hôm nay làm trước thì ngày mai bạn sẽ \\_\\_\\_\\_ vất vả mà."
+  passage: 2025-sept-l2-vi-4
+  passageOnly: true
+  choices:
+    - đỡ
+    - to
+    - bay
+    - chật
+    - trượt
+format: choice
+answer:
+  choice: 1
+  value: đỡ
+status: published
+difficulty: standard
+concepts:
+  - label: 어휘
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 내일 이 일을 해도 괜찮겠지?
+
+  B: 오늘 미리 해 두면 내일 네가 \_\_\_\_ 힘들 거야.
+hint: A가 일을 내일 해도 되는지 묻자 B는 오늘 하라는 쪽이다. vất vả 앞에 각 선택지를 넣어 B의 말이 그 뜻과 맞는지 보자.
+firstIdea: ‘오늘 미리 하면 내일은 어떻게 된다’는 흐름을 먼저 잡는다.
+steps:
+  - title: 흐름 파악
+    body: B는 ‘오늘 미리 해 두면 내일 ~ 힘들 것’이라며 오늘 일하기를 권한다.
+    why: làm trước은 ‘미리 하다’, vất vả는 ‘고생스럽다’이다.
+  - title: 낱말 고르기
+    body: 힘든 정도가 줄어든다는 뜻의 đỡ(덜)가 알맞다. 답은 ①이다.
+    why: đỡ vất vả는 ‘덜 힘들다’이다. to(크다), bay(날다), chật(좁다), trượt(미끄러지다)은 이 자리에 맞지 않는다.
+pitfalls:
+  - đỡ는 ‘받치다, 돕다’라는 뜻 외에 형용사 앞에서 ‘덜’의 뜻으로도 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.3694, 0.908, 0.5309 ]
+problem:
+  body: 빈칸 (a), (b)에 들어갈 말로 알맞은 것은? Sie hält \_\_\_\_(a) für einen netten Herrn. / Er entschuldigt \_\_\_\_(b) für die falsche Rechnung.
+  passage: 2025-sept-l2-de-28
+  passageOnly: true
+  choices:
+    - ihm ihn
+    - ihm sich
+    - ihn ihm
+    - ihn sich
+    - sich ihm
+format: choice
+answer:
+  choice: 4
+  value: ihn sich
+status: published
+difficulty: standard
+concepts:
+  - label: 대명사의 격
+    course2015: 독일어Ⅰ
+translation: |-
+  ◦ 그녀는 \_\_\_\_(a) 친절한 신사라고 여긴다.
+
+  ◦ 그는 잘못된 계산서에 대해 \_\_\_\_(b) 사과한다.
+hint: (a)는 halten A für B의 A가 무슨 격인지, (b)는 entschuldigen이 ‘사과하다’로 쓰일 때 무엇을 함께 쓰는지 확인하자.
+firstIdea: 빈칸의 격은 동사가 정한다. 문장마다 동사의 짜임을 먼저 본다.
+steps:
+  - title: (a) halten의 목적어
+    body: jemanden für etwas halten(~를 ~라고 여기다)에서 여기는 대상은 4격이므로 ihn이다.
+    why: 전치사 für가 이끄는 einen netten Herrn과 같은 4격 대상을 가리킨다.
+  - title: (b) 재귀 대명사
+    body: ‘사과하다’는 sich entschuldigen이고 für 뒤에 사과하는 까닭이 온다. 따라서 sich이며 ihn sich이다. 답은 ④이다.
+    why: Er가 주어이고 자기 일을 사과하므로 4격 재귀 대명사 sich를 쓴다.
+pitfalls:
+  - ‘~에게’라는 우리말에 이끌려 (a)에 3격 ihm을 넣지 않는다. halten의 대상은 4격이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3169, 0.497, 0.4179 ]
+problem:
+  body: "끝 글자를 이어 갈 때 빈칸에 들어갈 수 있는 낱말의 의미는? 기차 칸의 낱말: DOSE → EIS → \\_\\_\\_\\_ → LÖFFEL"
+  passage: 2025-sept-l2-de-2
+  passageOnly: true
+  choices:
+    - 배
+    - 거울
+    - 소금
+    - 아들
+    - 양말
+format: choice
+answer:
+  choice: 2
+  value: 거울
+status: published
+difficulty: basic
+concepts:
+  - label: 끝 글자 잇기
+    course2015: 독일어Ⅰ
+hint: 빈칸 앞 낱말의 마지막 글자와 뒤 낱말의 첫 글자를 먼저 확인하고, 선택지의 뜻을 하나씩 독일어로 바꿔 두 조건에 맞는지 살펴보자.
+firstIdea: 끝말잇기이므로 빈칸에 들어갈 낱말은 시작 글자와 끝 글자가 모두 정해진다.
+steps:
+  - title: 조건 찾기
+    body: DOSE의 끝 E로 EIS가 시작하므로, 빈칸은 EIS의 끝 글자 S로 시작해야 한다. 또 뒤의 LÖFFEL이 L로 시작하므로 빈칸은 L로 끝나야 한다.
+    why: 앞뒤 낱말이 빈칸의 첫 글자와 끝 글자를 하나씩 정해 준다.
+  - title: 낱말 대조
+    body: 배는 Schiff, 거울은 Spiegel, 소금은 Salz, 아들은 Sohn, 양말은 Socke이다. S로 시작해 L로 끝나는 것은 Spiegel이다. 답은 ②이다.
+    why: 다섯 낱말은 모두 S로 시작하므로 끝 글자로 갈린다.
+pitfalls:
+  - 첫 글자 S만 맞추고 멈추지 않는다. 선택지의 낱말이 모두 S로 시작하므로 LÖFFEL과 이어지는 끝 글자까지 확인해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

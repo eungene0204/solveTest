@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ar
+  part: elective
+number: 10
+paperPage: 1
+paperCrop: [ 0.508, 0.723, 0.908, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (두 사람이 악수하는 그림) A: كَيْفَ حَالُكَ؟ B: \\_\\_\\_\\_، وَالْحَمْدُ لِلّهِ."
+  passage: 2025-sept-l2-ar-10
+  passageOnly: true
+  choices:
+    - أَهْلًا بِكِ
+    - أَنَا بِخَيْرٍ
+    - إِلَى اللِّقَاءِ
+    - مَسَاءَ النُّورِ
+    - فُرْصَةٌ سَعِيدَةٌ
+format: choice
+answer:
+  choice: 2
+  value: أَنَا بِخَيْرٍ
+status: published
+difficulty: basic
+concepts:
+  - label: 안부 인사
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 어떻게 지내?
+
+  B: \_\_\_\_, 하나님께 감사하게도.
+hint: A의 말이 어떤 때 쓰는 인사인지 확인하고, 뒤에 이어지는 وَالْحَمْدُ لِلّهِ와 어울리는 응답을 골라 보자.
+firstIdea: 인사말은 짝이 정해져 있으므로 A의 질문 유형에서 출발한다.
+steps:
+  - title: A의 말
+    body: كَيْفَ حَالُكَ؟는 ‘어떻게 지내?’라고 안부를 묻는 말이다.
+    why: 그림에서는 두 사람이 만나 악수하고 있다.
+  - title: 답 고르기
+    body: 안부에는 أَنَا بِخَيْرٍ(나는 잘 지내)로 답한다. 답은 ②이다.
+    why: 뒤의 ‘하나님께 감사하게도’와 자연스럽게 이어진다.
+pitfalls:
+  - أَهْلًا بِكَ, مَسَاءَ النُّورِ는 환영·저녁 인사에 답하는 말이라 안부 질문의 대답이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "풀이 검수: 문항 크롭을 확대해 범위(옆 문항·확인 사항 미포함)를 보고, 아랍어 본문·선택지의 글자·모음 부호·함자를 눈으로 대조함(PDF 텍스트층에 아랍 글자가 없어 기계 대조는 불가). 정답은 keys.json과 30자리 대조, 힌트·첫 발상·개념 라벨·해석의 정답 노출과 함정 서술을 점검함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-fr
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.5626, 0.908, 0.7482 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (두 사람이 식탁에서 식사하는 그림) A: Tu veux encore de la viande ? B: \\_\\_\\_\\_. Je ne peux plus rien manger. Mais c'était délicieux."
+  passage: 2025-sept-l2-fr-8
+  passageOnly: true
+  choices:
+    - Volontiers
+    - Avec plaisir
+    - Non, c'est bon
+    - Je veux bien
+    - Ça me plaît bien
+format: choice
+answer:
+  choice: 3
+  value: Non, c'est bon
+status: published
+difficulty: standard
+concepts:
+  - label: 식사 자리의 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 고기 좀 더 먹을래?
+
+  B: \_\_\_\_. 이제 아무것도 더 못 먹겠어. 그래도 맛있었어.
+hint: 고기를 더 먹겠냐는 권유에 B가 뒤에서 무엇이라고 말하는지 읽고, 다섯 대답이 수락인지 사양인지 나누어 보자.
+firstIdea: 빈칸 뒤 문장이 대답의 방향을 정한다.
+steps:
+  - title: 뒤 문장 확인
+    body: Je ne peux plus rien manger는 ‘더는 아무것도 못 먹겠어’이다.
+    why: ne … plus rien은 ‘더 이상 아무것도 ~않다’이므로 사양의 말이 필요하다.
+  - title: 대답 고르기
+    body: Non, c'est bon은 ‘아니, 됐어’이다. 답은 ③이다.
+    why: Volontiers, Avec plaisir, Je veux bien은 수락이고, Ça me plaît bien은 마음에 든다는 말이다.
+pitfalls:
+  - 뒤의 délicieux만 보고 긍정의 대답을 고르면 더 못 먹겠다는 말과 모순된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일 30문항과 작성 원고(.src·해석)를 대조해 크롭 범위, 발문·선택지, 정답표(keys.json) 일치, 사실·어법, 힌트·첫 발상·개념 라벨·해석의 정답 노출, 함정 서술을 점검. 선택지·본문은 PDF 추출 텍스트와 글자 단위로 기계 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

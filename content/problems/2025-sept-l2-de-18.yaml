@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.2993, 0.497, 0.5139 ]
+problem:
+  body: "대화의 내용으로 보아 München의 현재 날씨는? (Am Telefon) Lena: Hallo, Sven! Kommst du morgen? Sven: Ja, ich komme um 13 Uhr an. Wie ist das Wetter jetzt in München? Lena: Es regnet gerade. Aber es soll morgen sonnig und windig sein. Abends wird es ein bisschen kühler."
+  passage: 2025-sept-l2-de-18
+  passageOnly: true
+  choices:
+    - 구름 그림
+    - 비와 우산 그림
+    - 눈과 눈사람 그림
+    - 해 그림
+    - 바람에 날리는 풍향 자루 그림
+format: choice
+answer:
+  choice: 2
+  value: 비와 우산 그림
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨 표현
+    course2015: 독일어Ⅰ
+translation: |-
+  (전화 통화)
+
+  Lena: 안녕, Sven! 내일 오니?
+
+  Sven: 응, 13시에 도착해. 지금 뮌헨 날씨는 어때?
+
+  Lena: 지금은 「Es regnet gerade.」 그렇지만 내일은 맑고 바람이 분대. 저녁에는 조금 더 서늘해져.
+hint: Lena의 말에서 jetzt·gerade가 붙은 부분과 morgen·abends가 붙은 부분을 나누어 보자.
+firstIdea: 묻는 것은 München의 현재 날씨이므로 현재를 나타내는 말이 붙은 문장만 근거가 된다.
+steps:
+  - title: 현재를 묻는 말
+    body: Sven이 jetzt(지금) 날씨를 묻고 Lena가 gerade(지금 한창)로 답한다.
+    why: gerade는 지금 진행 중인 일을 나타낸다.
+  - title: 그림 고르기
+    body: Es regnet gerade(지금 비가 온다)이므로 우산과 빗방울 그림이다. 답은 ②이다.
+    why: 맑고 바람 부는 것(sonnig und windig)은 내일, 쌀쌀해지는 것(kühler)은 저녁 예보이다.
+pitfalls:
+  - sonnig와 windig는 내일 날씨이다. 시점을 섞으면 해나 바람 그림을 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

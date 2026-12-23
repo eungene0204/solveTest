@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-zh
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.3485, 0.908, 0.4731 ]
+problem:
+  body: 문장 표현이 옳지 않은 것은?
+  passage: 2025-sept-l2-zh-28
+  passageOnly: true
+  choices:
+    - 我妹妹比我聪明得多。
+    - 这双袜子比那双挺贵。
+    - 他比我早来了二十分钟。
+    - 今天车堵得比昨天更厉害。
+    - 附近没有比这家再大的餐厅了。
+format: choice
+answer:
+  choice: 2
+  value: 这双袜子比那双挺贵。
+status: published
+difficulty: standard
+concepts:
+  - label: 比자 비교문
+    course2015: 중국어Ⅰ
+hint: 比를 쓴 문장에서 형용사 앞에 올 수 있는 부사와 뒤에 올 수 있는 말을 확인하자.
+firstIdea: 각 문장의 형용사 앞뒤에 붙은 정도 표현을 표시한다.
+steps:
+  - title: 비교문의 규칙
+    body: 比자문의 형용사 앞에는 更, 还, 再 등을 쓸 수 있지만 很, 挺, 非常 같은 정도 부사는 쓰지 않는다.
+    why: 비교 자체가 정도의 차이를 말하기 때문이다.
+  - title: 문장 확인
+    body: ②의 比那双挺贵는 挺을 썼으므로 틀렸다. 更贵나 贵得多로 고친다.
+    why: 나머지는 得多, 시간량 보어, 更, 再의 올바른 쓰임이다.
+  - title: 답 고르기
+    body: 답은 ②이다.
+    why: ⑤의 没有比……再大的는 ‘이보다 더 큰 곳은 없다’는 올바른 표현이다.
+pitfalls:
+  - ④의 堵得比昨天更厉害는 得 뒤에 比를 쓸 수 있는 정상 어순이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "작성 맥락과 분리해 30문항 타일(원문 크롭)과 대조: 크롭 범위·발문·선택지·정답(keys.json)·해설 사실·어법·힌트/첫 발상/개념/해석 노출·함정 점검. 숨은 본문의 한자·병음·한글은 PDF 텍스트 층(lines.json)과 구간 단위 기계 대조(그림 속 제목 9번은 타일로 확인)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

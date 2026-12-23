@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 23
+paperPage: 3
+paperCrop: [ 0.503, 0.5888, 0.908, 0.905 ]
+problem:
+  body: Hiddensee에 관한 글을 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? Hiddensee ist eine deutsche Insel in der Ostsee. Sie ist fast 17 Kilometer lang. Da leben rund 1.000 Einwohner. Hiddensee ist ein Naturschutzgebiet. Auf der ganzen Insel gibt es keine privaten Autos und Fabriken. Deshalb fährt man meistens mit dem Fahrrad oder geht zu Fuß. Dazu gibt es aber auch einen Inselbus. <보기> a. Die Insel liegt in der Ostsee. b. Die Insel hat ein paar Fabriken. c. Auf der Insel wohnen ungefähr ein tausend Leute. d. Auf der Insel kann man mit privaten Autos fahren.
+  passage: 2025-sept-l2-de-23
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - a, d
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: standard
+concepts:
+  - label: 섬 소개 글 읽기
+    course2015: 독일어Ⅰ
+translation: Hiddensee는 발트해에 있는 독일의 섬이다. 길이는 거의 17km이다. 약 1,000명의 주민이 산다. Hiddensee는 자연 보호 구역이다. 섬 전체에 개인 자동차와 공장이 없다. 그래서 주로 자전거를 타거나 걸어 다닌다. 그 밖에 섬 버스도 있다.
+hint: 보기 네 개를 하나씩 본문의 문장과 대조하자. keine, ungefähr, rund처럼 있고 없음과 수를 나타내는 말에 주의하자.
+firstIdea: 사실 확인이므로 보기의 핵심어(위치, 공장, 인구, 자가용)가 나오는 문장을 찾아 비교한다.
+steps:
+  - title: 위치와 인구
+    body: in der Ostsee(발트해)라고 했으므로 a는 맞고, 주민이 약 1,000명(rund 1.000 Einwohner)이므로 c도 맞다.
+    why: rund와 ungefähr는 모두 ‘약’이라는 뜻이다.
+  - title: 공장과 자동차
+    body: 섬 전체에 개인 자동차와 공장이 없다(keine privaten Autos und Fabriken)고 했으므로 b와 d는 틀리다. 따라서 a, c이고 답은 ②이다.
+    why: keine이 Autos와 Fabriken 둘 다를 부정한다.
+pitfalls:
+  - 섬에 버스(Inselbus)가 있다는 말을 자가용을 탈 수 있다는 뜻으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

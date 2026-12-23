@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.308 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? (줄을 선 카페 계산대 그림) 店員: 次の お客さま。\\_\\_\\_\\_。お決まりでしょうか。 客: コーヒー ひとつ お願いします。 店員: はい、コーヒー ひとつですね。"
+  passage: 2025-sept-l2-ja-13
+  passageOnly: true
+  choices:
+    - お持ちしました
+    - お待たせしました
+    - ごくろうさまでした
+    - 楽しみに して います
+    - たすけても いいですか
+format: choice
+answer:
+  choice: 2
+  value: お待たせしました
+status: published
+difficulty: basic
+concepts:
+  - label: 가게에서의 표현
+    course2015: 일본어Ⅰ
+translation: |-
+  점원: 다음 손님. \_\_\_\_. 정하셨습니까?
+
+  손님: 커피 하나 부탁합니다.
+
+  점원: 네, 커피 하나군요.
+hint: 점원이 이 말을 하는 때가 주문을 받기 전인지 물건을 건넬 때인지, 그림의 줄과 함께 살펴보자.
+firstIdea: 次の お客さま라고 부른 뒤 주문을 묻는 흐름이다. 이 시점에 점원이 손님에게 건넬 말을 선택지별 사용 장면과 비교한다.
+steps:
+  - title: 상황 파악
+    body: 점원이 차례가 된 손님을 불러 주문을 받기 직전이다.
+    why: 뒤에 お決まりでしょうか가 이어진다.
+  - title: 답 고르기
+    body: 기다리게 한 손님에게 하는 お待たせしました가 알맞다. 답은 ②이다.
+    why: お持ちしました는 물건을 가져왔을 때, ごくろうさまでした는 수고를 치하할 때 쓰며, ④·⑤는 주문 받는 말이 아니다.
+pitfalls:
+  - お持ちしました와 お待たせしました는 모양이 비슷하므로 쓰는 때를 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 타일과 발문·선택지·정답·해설·힌트·해석을 대조하고, 선택지는 PDF 추출 결과와 기계 대조(8번 그림 선택지는 눈 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

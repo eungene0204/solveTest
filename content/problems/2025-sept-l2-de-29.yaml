@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.5319, 0.908, 0.6615 ]
+problem:
+  body: "밑줄 친 부분의 쓰임이 옳지 않은 것은? Er ist das Flugzeug geflogen. / Ich habe mir ein Buch geliehen. / Du hast deine Sachen vergessen. / Sie hat ihren Mantel ausgezogen. / Das Handy ist mir aus der Tasche gefallen. (밑줄: 조동사와 과거분사)"
+  passage: 2025-sept-l2-de-29
+  passageOnly: true
+  choices:
+    - Er ist das Flugzeug geflogen.
+    - Ich habe mir ein Buch geliehen.
+    - Du hast deine Sachen vergessen.
+    - Sie hat ihren Mantel ausgezogen.
+    - Das Handy ist mir aus der Tasche gefallen.
+format: choice
+answer:
+  choice: 1
+  value: Er ist das Flugzeug geflogen.
+status: published
+difficulty: standard
+concepts:
+  - label: 현재완료의 조동사
+    course2015: 독일어Ⅰ
+hint: 다섯 문장마다 4격 목적어가 있는지, 없다면 장소 이동이나 상태 변화인지 확인한 뒤 haben과 sein을 가려 보자.
+firstIdea: 현재완료의 조동사는 4격 목적어를 갖는 타동사면 haben, 이동·상태 변화의 자동사면 sein이 원칙이다.
+steps:
+  - title: 4격 목적어가 있는 문장
+    body: ①은 das Flugzeug, ②는 ein Buch, ③은 deine Sachen, ④는 ihren Mantel을 4격 목적어로 갖는다. 따라서 haben을 써야 한다.
+    why: fliegen처럼 평소 sein을 쓰는 동사도 ‘~을 조종하다’라는 타동사로 쓰면 haben을 쓴다.
+  - title: 판정
+    body: ①만 타동사 문장에 ist를 썼으므로 옳지 않고, ⑤의 gefallen(떨어지다)은 4격 목적어가 없는 이동·상태 변화라 ist가 맞다. 답은 ①이다.
+    why: Er hat das Flugzeug geflogen이 원칙에 맞는 표현이다.
+pitfalls:
+  - fliegen은 늘 sein이라고 외우면 틀린다. 목적어를 먼저 확인한다. 또 ⑤의 gefallen은 gefallen(마음에 들다)이 아니라 fallen의 과거분사이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검. Duden(fliegen, 조종하다 타동사 뜻은 haben)과 DWDS(ein Luftfahrzeug steuern은 haben)를 확인함. ist 병용은 자동사의 조종 능력·비행 시간 뜻 등에 해당해 정답 ①에 이의 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

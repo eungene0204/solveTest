@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.58, 0.908, 0.7412 ]
+problem:
+  body: "단어장의 내용으로 보아 ㉠에 들어갈 것은? 단어: ㉠, 원래의 뜻: 나무와 돌 → 확장된 뜻: 아무런 감정도 없는 사람을 비유적으로 이르는 말"
+  passage: 2025-sept-l2-han-5
+  passageOnly: true
+  choices:
+    - 玉石
+    - 樹立
+    - 木石
+    - 樹木
+    - 寶石
+format: choice
+answer:
+  choice: 3
+  value: 木石
+status: published
+difficulty: basic
+concepts:
+  - label: 어휘의 원래 뜻과 확장된 뜻
+    course2015: 한문Ⅰ
+hint: 원래의 뜻 ‘나무와 돌’에 들어 있는 두 대상을 각각 한 글자로 바꾸어 본다.
+firstIdea: 원래의 뜻은 글자 그대로의 풀이이므로 두 글자의 뜻과 순서를 모두 맞춘다.
+steps:
+  - title: 원래의 뜻
+    body: 나무는 木(나무 목), 돌은 石(돌 석)이다.
+    why: 원래의 뜻은 한자를 그대로 풀이한 것이다.
+  - title: 확장된 뜻 확인
+    body: 木石(목석)은 아무런 감정도 없는 사람을 비유한다.
+    why: 나무와 돌에는 감정이 없다는 데서 뜻이 넓어졌다.
+pitfalls:
+  - 樹木(수목)은 ‘나무’만 뜻하고, 玉石(옥석)은 옥과 돌이다. 두 대상을 모두 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

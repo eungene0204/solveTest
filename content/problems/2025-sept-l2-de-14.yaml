@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3504 ]
+problem:
+  body: "표지판으로 보아 빈칸에 들어갈 말로 알맞은 것은? 표지판: 컵과 포크·나이프에 금지선. A: Einen Moment, bitte. \\_\\_\\_\\_. Da ist ein Schild. B: Oh, Entschuldigung. Das wusste ich nicht. A: Im Erdgeschoss gibt es Platz dafür."
+  passage: 2025-sept-l2-de-14
+  passageOnly: true
+  choices:
+    - Rauchen ist verboten
+    - Hier darf man nicht essen
+    - Hunde müssen draußen bleiben
+    - Hier darf man nicht telefonieren
+    - Man darf hier keine Fotos machen
+format: choice
+answer:
+  choice: 2
+  value: Hier darf man nicht essen
+status: published
+difficulty: basic
+concepts:
+  - label: 금지 표지
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 잠깐만요. \_\_\_\_. 저기 표지판이 있어요.
+
+  B: 아, 죄송합니다. 몰랐어요.
+
+  A: 1층에 그럴 수 있는 공간이 있어요.
+hint: 표지판의 그림에서 금지된 것이 무엇인지 먼저 정하고, 선택지의 동사를 하나씩 그 그림과 맞춰 보자.
+firstIdea: 빈칸은 표지판을 가리키며 상대에게 알려 주는 말이므로 표지의 내용과 같아야 한다.
+steps:
+  - title: 표지 읽기
+    body: 표지에는 컵과 포크·나이프에 금지선이 그어져 있다.
+    why: 식기와 음료 컵은 먹고 마시는 것을 뜻한다.
+  - title: 문장 고르기
+    body: 음식물 섭취 금지이므로 Hier darf man nicht essen이 알맞다. 답은 ②이다.
+    why: 나머지는 흡연, 반려견, 통화, 사진 촬영에 관한 문장이라 표지와 다르다.
+pitfalls:
+  - Im Erdgeschoss gibt es Platz dafür(1층에 그럴 곳이 있다)는 다른 곳에서는 할 수 있다는 뜻이지, 표지의 금지 내용을 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

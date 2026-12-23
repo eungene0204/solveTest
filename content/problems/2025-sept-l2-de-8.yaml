@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.5308, 0.908, 0.6837 ]
+problem:
+  body: "A와 B가 대화를 나누고 있는 시각은? A: Der nächste Unterricht fängt um halb elf an. Wir haben noch fünfzehn Minuten. B: Prima! Gehen wir zum Kiosk."
+  passage: 2025-sept-l2-de-8
+  passageOnly: true
+  choices:
+    - halb zehn
+    - Viertel nach elf
+    - fünf vor halb elf
+    - Viertel nach zehn
+    - fünf nach halb elf
+format: choice
+answer:
+  choice: 4
+  value: Viertel nach zehn
+status: published
+difficulty: standard
+concepts:
+  - label: 시각 읽기
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 다음 수업은 halb elf에 시작해. 아직 15분 남았어.
+
+  B: 좋아! 매점에 가자.
+hint: halb와 elf가 함께일 때 가리키는 시각을 먼저 정확히 정하고, 거기에서 남은 시간만큼 거꾸로 계산하자.
+firstIdea: 대화의 지금은 수업 시작 시각에서 15분을 뺀 때이다.
+steps:
+  - title: 시작 시각
+    body: halb elf는 11시의 30분 전, 곧 10시 30분이다.
+    why: 독일어의 halb는 다음 정시를 향해 절반이 남았다는 뜻이다.
+  - title: 지금 시각
+    body: 15분이 남았으므로 지금은 10시 15분, 곧 Viertel nach zehn이다. 답은 ④이다.
+    why: 10:30에서 15분을 빼면 10:15이다.
+pitfalls:
+  - halb elf를 11시 30분으로 읽으면 Viertel nach elf를 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

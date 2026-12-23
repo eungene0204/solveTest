@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-vi
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.3981, 0.908, 0.6333 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] 그림: 자전거 가게에 자전거 두 대가 놓여 있다. 손님: Chị ơi, có xe đạp thể thao không ạ? 점원: Vâng, có 2 \\_\\_\\_\\_ này."
+  passage: 2025-sept-l2-vi-8
+  passageOnly: true
+  choices:
+    - tờ
+    - đôi
+    - trái
+    - chiếc
+    - quyển
+format: choice
+answer:
+  choice: 4
+  value: chiếc
+status: published
+difficulty: basic
+concepts:
+  - label: 분류사
+    course2015: 베트남어Ⅰ
+translation: |-
+  손님: 저기요, 스포츠 자전거 있나요?
+
+  점원: 네, 여기 2 \_\_\_\_ 있습니다.
+hint: 그림에서 두 사람이 말하는 물건이 무엇인지 확인하고, 그것을 셀 때 쓰는 단위 말을 생각해 보자.
+firstIdea: 빈칸은 수 2와 지시어 này 사이이므로 분류사 자리이다.
+steps:
+  - title: 물건 확인
+    body: 손님이 스포츠 자전거가 있는지 묻고, 점원이 2대가 있다고 가리킨다.
+    why: xe đạp thể thao는 스포츠 자전거이다.
+  - title: 분류사 고르기
+    body: 탈것을 하나씩 셀 때 쓰는 chiếc이 알맞다. 답은 ④이다.
+    why: tờ는 종이, đôi는 짝을 이루는 것, trái는 과일, quyển은 책에 쓴다.
+pitfalls:
+  - 바퀴가 두 개라는 이유로 đôi를 고르지 않는다. đôi는 두 개가 한 벌인 물건을 센다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위·발문·선택지·정답·사실·어법·힌트와 첫 발상·개념 라벨·해석의 정답 노출·함정 서술을 점검. 선택지와 숨은 본문은 추출문·PDF 줄 텍스트와 단어 단위로 대조(그림 속 글자는 타일로 확인).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

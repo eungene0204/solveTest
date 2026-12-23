@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 7
+paperPage: 1
+paperCrop: [ 0.503, 0.3774, 0.908, 0.5298 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Die Medikamente sind für zwei Wochen. B: \\_\\_\\_\\_? A: Gleich nach dem Aufstehen."
+  passage: 2025-sept-l2-de-7
+  passageOnly: true
+  choices:
+    - Wofür sind sie
+    - Was fehlt Ihnen
+    - Wer bekommt sie
+    - Wo tut es Ihnen weh
+    - Wann soll ich sie nehmen
+format: choice
+answer:
+  choice: 5
+  value: Wann soll ich sie nehmen
+status: published
+difficulty: basic
+concepts:
+  - label: 약에 관한 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 이 약은 2주 치입니다.
+
+  B: \_\_\_\_?
+
+  A: 일어나자마자요.
+hint: A의 마지막 답이 ‘언제·어디·누가·무엇’ 가운데 무엇에 답하는지 확인한 뒤, 각 선택지의 의문사와 맞춰 보자.
+firstIdea: 답의 Gleich nach dem Aufstehen(일어나자마자)이 시점을 나타내므로 의문사가 기준이 된다.
+steps:
+  - title: 답의 종류
+    body: nach dem Aufstehen은 ‘일어난 뒤’라는 때를 말한다.
+    why: 전치사 nach가 시점을 나타낸다.
+  - title: 질문 고르기
+    body: 때를 묻는 의문사는 Wann이므로 Wann soll ich sie nehmen?(언제 먹어야 하나요?)이 알맞다. 답은 ⑤이다.
+    why: Wofür(무슨 용도), Was(무엇), Wer(누가), Wo(어디)는 때를 묻지 않는다.
+pitfalls:
+  - 약 이야기라는 이유로 Was fehlt Ihnen?(어디가 아프세요?)이나 Wo tut es Ihnen weh?를 고르지 않는다. 이들은 증상을 묻는 말이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

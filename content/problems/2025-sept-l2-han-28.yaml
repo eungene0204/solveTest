@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-han
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.348 ]
+problem:
+  body: 글의 내용과 관계있는 것은? 입에서 나오는 대로 말하여 자기가 하는 말의 옳고 그름을 알지 못하다가 말을 내뱉고 나서야 잘못된 줄 알게 된다. 이는 시위를 떠난 화살과 같으니 후회한들 무슨 소용이랴. -『묵수당집』-
+  passage: 2025-sept-l2-han-28
+  passageOnly: true
+  choices:
+    - 百聞不如一見.
+    - 鳥久止, 必帶矢.
+    - 當動而動, 動亦無尤.
+    - 不登高山, 不知天之高也.
+    - 水去不復回, 言出難更收.
+format: choice
+answer:
+  choice: 5
+  value: 水去不復回, 言出難更收.
+status: published
+difficulty: basic
+concepts:
+  - label: 글과 속담·격언
+    course2015: 한문Ⅰ
+hint: 우리말 글에서 ‘내뱉은 말’과 ‘시위를 떠난 화살’의 공통점을 찾는다.
+firstIdea: 소재가 겹치는 선택지보다 글의 결론인 ‘후회한들 소용없다’와 뜻이 같은 문장을 찾는다.
+steps:
+  - title: 글의 요지
+    body: 함부로 한 말은 입 밖에 나간 뒤에는 잘못을 알아도 되돌릴 수 없다.
+    why: 화살의 비유는 돌이킬 수 없음을 뜻한다.
+  - title: 문장 확인
+    body: 水去不復回, 言出難更收는 ‘흘러간 물은 다시 돌아오지 않고, 내뱉은 말은 다시 거두기 어렵다.’는 뜻이다.
+    why: 말을 되돌릴 수 없다는 요지와 같다.
+pitfalls:
+  - 鳥久止, 必帶矢는 화살(矢)이 나오지만 ‘새가 오래 머물면 반드시 화살을 맞는다’는 다른 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일(공통 자료는 지문 크롭)과 YAML을 대조해 크롭 범위·발문·선택지·정답(keys.json)·한문 풀이·힌트와 첫 발상·해석의 정답 노출·함정 서술을 점검. 선택지는 추출 텍스트와 기계 대조하고 27·30번 그림 선택지는 타일로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

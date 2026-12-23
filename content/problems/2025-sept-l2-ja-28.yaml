@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-ja
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3501 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? 医者: 目が 赤いですね。パソコンとか よく 使われますか。 山本: そうですね。仕事で よく 使います。 医者: 薬、出しますので、週末は パソコンを \\_\\_(a)\\_\\_、ゆっくり \\_\\_(b)\\_\\_ ください。"
+  passage: 2025-sept-l2-ja-28
+  passageOnly: true
+  choices:
+    - (a) 使わないで / (b) いたして
+    - (a) 使わないで / (b) なさって
+    - (a) 使わないと / (b) いたして
+    - (a) 使わなくて / (b) されて
+    - (a) 使わなくて / (b) なさって
+format: choice
+answer:
+  choice: 2
+  value: (a) 使わないで / (b) なさって
+status: published
+difficulty: standard
+concepts:
+  - label: 경어와 동사의 て형
+    course2015: 일본어Ⅰ
+translation: |-
+  의사: 눈이 빨갛네요. 컴퓨터 같은 것을 자주 쓰시나요?
+
+  야마모토: 네. 일 때문에 자주 씁니다.
+
+  의사: 약을 처방할 테니 주말에는 컴퓨터를 \_\_\_\_(a), 푹 \_\_\_\_(b) 주세요.
+hint: (a)는 뒤의 동작과 이어지는 부정형을, (b)는 그 동작을 누가 하는지를 따져 보자.
+firstIdea: ‘〜하지 않고 …해 주세요’의 연결 형태와, 환자의 행동을 높일 때 쓰는 경어를 정한다.
+steps:
+  - title: (a) 연결
+    body: 동작을 하지 않은 채 다른 일을 하라는 뜻이므로 使わないで를 쓴다.
+    why: 使わなくて는 주로 이유·상태를 잇는 말이다.
+  - title: (b) 경어
+    body: 환자가 쉬는 것이므로 する의 존경어 なさって를 쓴다.
+    why: いたす는 자신을 낮추는 겸양어이다.
+  - title: 답 고르기
+    body: 使わないで / なさって인 ②가 답이다.
+    why: いたして는 상대의 행동에 쓸 수 없고, ゆっくり されて ください는 부탁 형태로 바르지 않다.
+pitfalls:
+  - ないで와 なくて를 구분하고, 존경어와 겸양어의 주어를 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 크롭 타일과 발문·선택지·정답·해설·힌트·해석을 대조하고, 선택지는 PDF 추출 결과와 기계 대조(8번 그림 선택지는 눈 확인). (a)/(b) 선택지를 크롭과 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3684 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 캠핑장에서 두 사람이 앉아 보름달을 가리킨다. A: Ben, \\_\\_\\_\\_ doch den Mond am Himmel! B: Der ist so hell und schön!"
+  passage: 2025-sept-l2-de-27
+  passageOnly: true
+  choices:
+    - sah
+    - seht
+    - sieh
+    - sieht
+    - siehst
+format: choice
+answer:
+  choice: 3
+  value: sieh
+status: published
+difficulty: basic
+concepts:
+  - label: 명령법
+    course2015: 독일어Ⅰ
+translation: |-
+  A: Ben, 하늘의 달 좀 \_\_\_\_!
+
+  B: 정말 밝고 아름답다!
+hint: 누구에게 하는 말인지(한 사람에게 du인지 여럿에게 ihr인지) 먼저 정하고, 다섯 형태가 각각 어떤 쓰임인지 구별하자.
+firstIdea: 이름을 부르며 doch를 붙여 권하므로 한 사람에게 하는 명령형이 필요하다.
+steps:
+  - title: 문장 유형
+    body: Ben, ... doch den Mond am Himmel!은 Ben 한 사람에게 보라고 권하는 말이다.
+    why: 주어가 없고 느낌표와 doch가 있어 명령문이다.
+  - title: sehen의 du 명령형
+    body: sehen은 du 형이 du siehst이며, 명령형은 어간 모음이 바뀐 sieh이다. 답은 ③이다.
+    why: e가 ie로 바뀌는 동사는 du 명령형에도 그 변화가 남고 -st는 붙지 않는다. seht는 ihr에게 하는 말이다.
+pitfalls:
+  - du 형 siehst를 그대로 쓰지 않는다. 명령형에서는 -st를 뺀다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

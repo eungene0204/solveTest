@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: l2-de
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3137 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Zu Ostern besuche ich Klara. B: Ach, deine Schwester in der Schweiz. Na, dann \\_\\_\\_\\_. A: Ja, das sage ich ihr."
+  passage: 2025-sept-l2-de-10
+  passageOnly: true
+  choices:
+    - bis später
+    - nichts zu danken
+    - schönen Tag noch
+    - herzlich willkommen
+    - schöne Grüße von mir
+format: choice
+answer:
+  choice: 5
+  value: schöne Grüße von mir
+status: published
+difficulty: standard
+concepts:
+  - label: 방문 계획 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 부활절에 Klara를 방문해.
+
+  B: 아, 스위스에 사는 너의 자매 말이구나. 그럼 \_\_\_\_.
+
+  A: 응, 그렇게 전할게.
+hint: 마지막 말의 das sage ich ihr(그녀에게 그렇게 전할게)가 무엇을 전한다는 뜻인지 보고, 선택지마다 누가 누구에게 하는 인사인지 살펴보자.
+firstIdea: sage ich ihr의 ihr는 언니·여동생인 Klara이므로 빈칸은 Klara에게 전해 달라는 말이다.
+steps:
+  - title: 상황 파악
+    body: A가 부활절에 Klara를 방문한다고 하고, B는 그녀가 스위스에 사는 동생(또는 언니)임을 확인한다.
+    why: B는 함께 가지 않으므로 방문하지 않는 사람의 말이 된다.
+  - title: 전할 말 고르기
+    body: 본인 대신 전해 달라는 말은 schöne Grüße von mir(내 안부 전해 줘)이다. 답은 ⑤이다.
+    why: bis später(이따 봐), schönen Tag noch(좋은 하루 보내), nichts zu danken(천만에), herzlich willkommen(환영해)은 상대에게 직접 하는 인사라 Klara에게 전하는 말로는 어색하다.
+pitfalls:
+  - schönen Tag noch는 지금 A에게 하는 작별 인사이지 다른 사람에게 전해 달라는 말이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 작성과 분리된 새 맥락에서 원문 크롭 타일과 발문·선택지·해설·해석을 대조하고 선택지는 PDF 텍스트 추출본과 기계 비교, 정답은 keys.json과 대조함. 크롭 범위·정답 노출·함정 서술 점검. 해석의 ‘네 자매’를 ‘너의 자매’로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
