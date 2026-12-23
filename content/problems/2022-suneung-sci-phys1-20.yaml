@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.5668, 0.908, 0.8289]
+problem:
+  body: "h_A는?"
+  conditions:
+  - "(가) 높이 hA인 평면에서 질량 m인 A로 용수철을 d만큼 압축해 놓고, 질량 2m인 B는 높이 9h에서 가만히 놓으면 두 물체는 수평면에서 같은 속력으로 충돌한다. A는 높이차 2h인 마찰 구간을 내려갈 때 등속도 운동한다. (나) 충돌 후 A는 용수철을 2d만큼 압축하고 B는 높이 h에서 속력이 0이 된다. 마찰 구간을 올라갈 때 손실 에너지는 내려갈 때와 같다."
+  passage: 2022-suneung-sci-phys1-20
+  passageOnly: true
+  choices:
+  - "7h"
+  - "13h/2"
+  - "6h"
+  - "11h/2"
+  - "9h/2"
+format: choice
+answer:
+  value: "7h"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "역학적 에너지 보존과 운동량 보존"
+  course2015: "물리학Ⅰ"
+hint: "마찰 구간에서 잃는 에너지는 등속 조건으로 알 수 있습니다."
+firstIdea: "충돌 전후의 A, B 속력을 에너지와 운동량으로 구한다."
+steps:
+- title: "충돌 전"
+  body: "마찰 구간에서 A는 2mgh를 잃는다. B의 속력 v는 v² = 18gh이고 A도 같으므로 E + mg hA − 2mgh = 9mgh이다(E는 d 압축 에너지)."
+  why: "등속 구간에서 줄어든 퍼텐셜 에너지가 모두 손실된다."
+- title: "충돌"
+  body: "B는 충돌 후 v_B² = 2gh, 즉 v/3으로 되돌아간다. mv − 2mv = −mu + 2m(v/3)에서 A는 u = 5v/3으로 되돌아간다."
+  why: "운동량 방향의 부호를 맞춘다."
+- title: "올라가기"
+  body: "A의 운동 에너지는 25mgh이다. 4E + mg hA = 25mgh − 2mgh = 23mgh이고 E + mg hA = 11mgh이므로 E = 4mgh, hA = 7h이다. 따라서 정답은 ①."
+  why: "압축 길이가 2배면 탄성 에너지는 4배다."
+pitfalls:
+- "올라갈 때의 마찰 손실 2mgh를 빠뜨리지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

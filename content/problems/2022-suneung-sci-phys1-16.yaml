@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.5968, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "직선 도로에서 A는 속력 v로 등속 운동하며 P를 지날 때, P에 정지해 있던 B가 출발한다. B는 P→Q 등가속도, Q→R 등속도, R→S 등가속도 운동한다. A, B는 R를 동시에 지나고 S도 동시에 지난다. PQ, QR, RS 거리는 모두 L이다."
+  - "보기. ㄱ. A가 Q를 지나는 순간, 속력은 B가 A보다 크다. ㄴ. B가 P에서 Q까지 운동하는 데 걸린 시간은 4L/(3v)이다. ㄷ. B의 가속도의 크기는 P와 Q 사이에서가 R와 S 사이에서보다 작다."
+  passage: 2022-suneung-sci-phys1-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "등가속도 직선 운동"
+  course2015: "물리학Ⅰ"
+hint: "B의 Q에서의 속력을 u로 두고 P→R 시간을 A와 맞추세요."
+firstIdea: "평균 속력으로 구간 시간을 u와 L로 나타낸다."
+steps:
+- title: "속력"
+  body: "B가 P→Q에 2L/u, Q→R에 L/u 걸려 3L/u = 2L/v이므로 u = 3v/2이다. 따라서 PQ 시간은 4L/(3v)이다."
+  why: "등가속도 구간의 평균 속력은 u/2이다."
+- title: "Q 시점"
+  body: "A가 Q를 지나는 시각 L/v에 B의 속력은 (3v/2)(3/4) = 9v/8 > v이다."
+  why: "B는 아직 가속 중이다."
+- title: "가속도"
+  body: "R→S는 L/v 걸려 평균 속력 v이므로 나중 속력 v/2, 가속도 크기 v²/L이다. PQ에서는 9v²/(8L)로 더 크다. 옳은 것은 ㄱ, ㄴ이므로 정답은 ③."
+  why: "A와 B가 S를 동시에 지난다."
+pitfalls:
+- "R→S에서 B가 가속한다고 가정하지 않는다. 평균 속력 조건으로 감속임을 알 수 있다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

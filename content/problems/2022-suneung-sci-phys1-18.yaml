@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.5789, 0.497, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "xy 평면에 A(y=d, −x 방향 전류 I0), B(y=−2d), C(x=3d, y축 방향)가 고정되어 있다. A, B, C의 전류 세기는 I0, IB, 3I0. P(0,−d)에서 세 도선에 의한 자기장 세기는 B0, Q(d,0)에서는 3B0이고, P에서 A에 의한 자기장 세기는 B0이다."
+  - "보기. ㄱ. IB = I0 이다. ㄴ. C의 전류의 방향은 −y 방향이다. ㄷ. Q에서 A, B, C의 전류에 의한 자기장의 방향은 xy 평면에서 수직으로 나오는 방향이다."
+  passage: 2022-suneung-sci-phys1-18
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄷ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "직선 전류에 의한 자기장"
+  course2015: "물리학Ⅰ"
+hint: "거리에 반비례하는 값을 B0의 배수로 모두 적으세요."
+firstIdea: "xy 평면에서 나오는 방향을 +로 두고 P, Q의 식을 세운다."
+steps:
+- title: "값"
+  body: "A: P에서 +1, Q에서 +2. C: P에서 2, Q에서 3. B는 IB = kI0일 때 P에서 2k, Q에서 k이다(단위 B0)."
+  why: "자기장은 I/r에 비례한다."
+- title: "식"
+  body: "B와 C의 부호를 s, t(±1)라 하면 |1 + 2sk + 2t| = 1, |2 + sk + 3t| = 3이다. t = +1이면 첫 식에서 sk = −1 또는 −2, 둘째 식에서 sk = −2 또는 −8이므로 sk = −2이고, t = −1이면 공통인 해가 없다. 따라서 t = +1, s = −1, k = 2이다."
+  why: "P, Q는 B의 같은 쪽, C의 같은 쪽에 있어 부호가 각각 같다."
+- title: "해석"
+  body: "IB = 2I0이고, t = +1이면 C의 왼쪽에서 자기장이 나오므로 C의 전류는 +y 방향이다. Q의 합은 2 − 2 + 3 = +3B0으로 나오는 방향이다. 옳은 것은 ㄷ뿐이므로 정답은 ②."
+  why: "오른손 법칙으로 방향을 정한다."
+pitfalls:
+- "C까지의 거리를 P에서 3d, Q에서 2d로 읽는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 2
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.3578, 0.497, 0.5427]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) 235/92 U + 1/0 n → 141/56 Ba + ㉠ + 3 1/0 n + 약 200 MeV. (나) 235/92 U + ㉡ → 140/54 Xe + 94/38 Sr + 2 1/0 n + 약 200 MeV."
+  - "보기. ㄱ. ㉠은 94/38 Sr보다 질량수가 크다. ㄴ. ㉡은 중성자이다. ㄷ. (가)에서 질량 결손에 의해 에너지가 방출된다."
+  passage: 2022-suneung-sci-phys1-2
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "핵반응"
+  course2015: "물리학Ⅰ"
+hint: "반응 전후의 질량수 합과 전하량 합을 맞추세요."
+firstIdea: "㉠, ㉡의 질량수와 원자 번호를 보존 법칙으로 구한다."
+steps:
+- title: "㉠"
+  body: "질량수는 236 − 141 − 3 = 92, 원자 번호는 92 − 56 = 36이므로 ㉠의 질량수는 92로 94보다 작다. ㄱ은 틀렸다."
+  why: "핵반응에서 질량수와 전하량은 보존된다."
+- title: "㉡과 에너지"
+  body: "(나)의 오른쪽 질량수 합은 140 + 94 + 2 = 236이고 원자 번호 합은 92이므로 ㉡은 중성자이다. 방출 에너지는 질량 결손에서 온다. 옳은 것은 ㄴ, ㄷ이므로 정답은 ④."
+  why: "감소한 질량만큼 에너지가 방출된다."
+pitfalls:
+- "방출되는 중성자 3개의 질량수를 빼는 것을 잊지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

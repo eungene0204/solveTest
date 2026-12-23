@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.6842, 0.497, 0.899]
+problem:
+  body: "물체를 미는 동안 학생이 B로부터 받은 평균 힘의 크기는?"
+  conditions:
+  - "마찰 없는 수평면에서 40 kg 학생이 10 kg 물체 A, 20 kg 물체 B와 함께 2 m/s로 운동한다. 0.5초 동안 A, B를 동시에 밀어 학생은 정지하고 A는 왼쪽, B는 오른쪽으로 운동한다. 운동량의 크기는 B가 A의 8배이다."
+  passage: 2022-suneung-sci-phys1-9
+  passageOnly: true
+  choices:
+  - "160N"
+  - "240N"
+  - "320N"
+  - "360N"
+  - "400N"
+format: choice
+answer:
+  value: "240N"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "운동량 보존과 충격량"
+  course2015: "물리학Ⅰ"
+hint: "밀기 전후의 전체 운동량은 같습니다."
+firstIdea: "A의 운동량 크기를 p로 놓고 보존식을 세운다."
+steps:
+- title: "보존"
+  body: "처음 운동량은 70 × 2 = 140 kg·m/s이다. 나중에는 8p − p = 140이므로 p = 20 kg·m/s이다."
+  why: "A는 처음 운동 방향과 반대로 움직인다."
+- title: "충격량"
+  body: "B의 운동량은 40에서 160으로 120 kg·m/s 늘었다. 평균 힘은 120 / 0.5 = 240 N이고, 작용 반작용으로 학생이 B로부터 받은 힘도 240 N이므로 정답은 ②."
+  why: "힘의 크기는 운동량 변화량을 시간으로 나눈 값이다."
+pitfalls:
+- "B의 처음 운동량 20 × 2 = 40을 빼는 것을 잊지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

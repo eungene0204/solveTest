@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.1285, 0.497, 0.3574]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "LED(왼쪽 p, 오른쪽 n)가 연결된 솔레노이드의 중심축에 마찰 없는 레일이 있다. a에 가만히 놓은 자석(앞쪽 극 X)은 솔레노이드를 통과해 d에서 방향을 바꾸고, d에서 내려와 c를 지날 때 LED가 빛난다. b는 솔레노이드 왼쪽, c는 오른쪽이다."
+  - "보기. ㄱ. X는 N극이다. ㄴ. a로부터 내려온 자석이 b를 지날 때 LED에서 빛이 방출된다. ㄷ. 자석의 역학적 에너지는 a에서와 d에서가 같다."
+  passage: 2022-suneung-sci-phys1-12
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "전자기 유도"
+  course2015: "물리학Ⅰ"
+hint: "c로 돌아올 때 솔레노이드에 가까워지는 극은 X의 반대쪽입니다."
+firstIdea: "c에서의 유도 전류로 극을 정하고 b에서의 자속 변화와 비교한다."
+steps:
+- title: "극"
+  body: "c에서 되돌아올 때는 X의 반대쪽 극이 다가온다. LED에 순방향 전류가 흐르려면 그림의 감은 방향에서 솔레노이드 오른쪽 끝이 S극이 되어야 하고, 다가오는 극을 밀어내야 하므로 그 극은 S극, X는 N극이다."
+  why: "유도 전류는 자석의 접근을 방해한다."
+- title: "b"
+  body: "자석의 방향은 그대로이므로 b에서 다가올 때도 솔레노이드를 지나는 자기장 방향이 같고 자속이 증가한다. 따라서 c에서와 같은 방향의 유도 전류가 흘러 LED가 빛난다."
+  why: "자속의 방향과 증감이 같으면 유도 전류 방향이 같다."
+- title: "에너지"
+  body: "LED에서 빛이 나므로 자석의 역학적 에너지는 감소한다. 옳은 것은 ㄱ, ㄴ이므로 정답은 ③."
+  why: "빛에너지는 자석의 역학적 에너지에서 온다."
+pitfalls:
+- "다가오는 극이 다르다는 이유로 전류 방향이 반대라고 하지 않는다. 진행 방향도 함께 반대이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

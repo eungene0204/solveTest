@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 11
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.5352, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "반원형 매질 A, B, C를 둘씩 붙이고 단색광 P를 입사시킨 결과. Ⅰ: A에서 B로, 입사각 45°, 굴절각 30°. Ⅱ: B에서 C로, 30°, 25°. Ⅲ: C에서 A로, 30°, ㉠."
+  - "보기. ㄱ. ㉠은 45°보다 크다. ㄴ. P의 파장은 A에서가 B에서보다 짧다. ㄷ. 임계각은 P가 B에서 A로 진행할 때가 C에서 A로 진행할 때보다 작다."
+  passage: 2022-suneung-sci-phys1-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "굴절 법칙과 임계각"
+  course2015: "물리학Ⅰ"
+hint: "A, B, C의 굴절률 크기 순서부터 정하세요."
+firstIdea: "스넬 법칙으로 굴절률의 비를 구한다."
+steps:
+- title: "굴절률"
+  body: "Ⅰ에서 nB/nA = sin45°/sin30° = √2, Ⅱ에서 nC/nB = sin30°/sin25° > 1이므로 nA < nB < nC이다. A는 굴절률이 가장 작아 파장이 가장 길다."
+  why: "굴절각이 작아지는 쪽 매질의 굴절률이 크다. ㄴ은 틀렸다."
+- title: "㉠"
+  body: "sin㉠ = (nC/nA) sin30°이고 nC/nA > √2이므로 sin㉠ > √2/2, 즉 ㉠ > 45°이다."
+  why: "nC는 nB보다 크다."
+- title: "임계각"
+  body: "임계각의 사인값은 (작은 굴절률)/(큰 굴절률)이므로 nA/nB > nA/nC, B→A의 임계각이 더 크다. 옳은 것은 ㄱ뿐이므로 정답은 ①."
+  why: "굴절률 차이가 클수록 임계각이 작다."
+pitfalls:
+- "Ⅲ의 입사 매질은 C이다. 방향을 뒤집어 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

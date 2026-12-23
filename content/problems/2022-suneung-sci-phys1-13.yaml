@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 13
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.3869, 0.497, 0.5884]
+problem:
+  body: "m_A : m_B는?"
+  conditions:
+  - "(가) 수평면에서 A는 오른쪽으로 2 m/s, B는 왼쪽으로 등속도 운동하며 거리는 12 m이다. (나) 두 물체 사이 거리는 0초에 12 m, 3초에 0, 7초에 12 m. A의 충돌 후 속력은 1 m/s이고 충돌 후 운동량의 크기는 B가 A보다 크다."
+  passage: 2022-suneung-sci-phys1-13
+  passageOnly: true
+  choices:
+  - "1:1"
+  - "4:3"
+  - "5:3"
+  - "2:1"
+  - "5:2"
+format: choice
+answer:
+  value: "4:3"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "운동량 보존"
+  course2015: "물리학Ⅰ"
+hint: "거리–시간 그래프의 기울기는 상대 속력입니다."
+firstIdea: "충돌 전 B의 속력과 충돌 후 상대 속력을 구한다."
+steps:
+- title: "속력"
+  body: "충돌 전 상대 속력 12/3 = 4 m/s에서 B는 2 m/s이다. 충돌 후 상대 속력은 12/4 = 3 m/s이다."
+  why: "마주 보고 운동할 때 상대 속력은 두 속력의 합이다."
+- title: "A의 방향"
+  body: "A가 왼쪽으로 1 m/s이면 B는 오른쪽으로 2 m/s이다. 2mA − 2mB = −mA + 2mB에서 mA : mB = 4 : 3이고 B의 운동량이 더 크다."
+  why: "A가 오른쪽 1 m/s인 경우는 mA = 6mB가 되어 B의 운동량이 A보다 작으므로 제외한다."
+- title: "결론"
+  body: "따라서 mA : mB = 4 : 3이므로 정답은 ②."
+  why: "운동량 크기 조건까지 만족한다."
+pitfalls:
+- "충돌 후 A의 방향을 확인 없이 정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

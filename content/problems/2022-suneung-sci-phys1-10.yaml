@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.1285, 0.908, 0.5297]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "다이오드 4개로 만든 다리 회로. 위 마디는 단자 a에, 아래 마디는 전구를 거쳐 단자 b에 연결된다. 왼쪽 가지는 위 마디–다이오드(위쪽 반도체 Y)–점 c–다이오드–아래 마디, 오른쪽 가지는 위 마디–다이오드–점 d–스위치 S2–다이오드(위 p, 아래 n)–아래 마디이다. c와 d 사이에 검류계와 스위치 S1이 있다. 결과: (나) S1, S2 열림, 전구 꺼짐. (다) S1만 닫음, 전구 켜짐, 전류 c→S1→d. (라) 단자를 바꾸고 S1, S2 닫음, 전구 켜짐, 전류 방향 ㉠."
+  - "보기. ㄱ. Y는 p형 반도체이다. ㄴ. (나)에서 a는 (+) 단자에 연결되어 있다. ㄷ. ㉠은 ‘d→S1→c’이다."
+  passage: 2022-suneung-sci-phys1-10
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "p-n 접합 다이오드"
+  course2015: "물리학Ⅰ"
+hint: "(다)에서 S2가 열려 있으니 전류가 갈 수 있는 길은 하나입니다."
+firstIdea: "c→d로 흐르는 전류가 지나는 경로를 거꾸로 따라가 전원 극을 정한다."
+steps:
+- title: "(다)"
+  body: "d에서 나갈 길은 위 마디뿐이므로 전류는 b → 아래 마디 → c → d → a로 흐른다. 따라서 a는 (−), b는 (+) 단자이다."
+  why: "S2가 열려 오른쪽 아래 가지는 끊겨 있다."
+- title: "Y"
+  body: "(나)에서 b → 아래 마디 → c → Y → a의 길이 막혔으므로 Y 다이오드는 위에서 아래로만 전류를 통과시킨다. 따라서 Y는 p형이다."
+  why: "전류는 p형에서 n형 쪽으로만 흐른다."
+- title: "(라)"
+  body: "a가 (+)이면 a → Y → c → S1 → d → S2 → 아래 오른쪽 다이오드 → b로 흐르므로 ㉠은 c→S1→d이다. 옳은 것은 ㄱ뿐이므로 정답은 ①."
+  why: "왼쪽 아래 다이오드는 c에서 아래로 흐르는 전류를 막는다."
+pitfalls:
+- "전원 단자를 바꾸면 검류계의 전류도 반드시 반대라고 단정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

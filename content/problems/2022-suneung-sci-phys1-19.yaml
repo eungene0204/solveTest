@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys1, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.1285, 0.908, 0.4208]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "x축에 음전하 A(x=0), B(x=3d), 양전하 C(x=5d), D(x=8d)가 고정되어 있고 |A|=|B|, |C|=|D|이다. 양전하 P를 옮기며 받는 전기력을 나타낸 그래프(부호의 방향 표시 없음)는 x=d에서 0보다 아래, x=2d에서 0이고, 3d와 5d에서 발산한다."
+  - "보기. ㄱ. x=d에서 P에 작용하는 전기력의 방향은 −x 방향이다. ㄴ. 전하량의 크기는 A가 C보다 작다. ㄷ. 5d<x<6d 인 구간에 P에 작용하는 전기력이 0이 되는 위치가 있다."
+  passage: 2022-suneung-sci-phys1-19
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "쿨롱 법칙"
+  course2015: "물리학Ⅰ"
+hint: "x=2d에서 힘이 0이라는 조건을 쓰세요."
+firstIdea: "A, B의 전하량을 q, C, D를 Q로 두고 x=2d에서 평형식을 세운다."
+steps:
+- title: "부호"
+  body: "x=0 근처에서 P는 A 쪽으로 끌려 힘이 음이므로 그래프의 양은 +x이고, x=d에서는 음, 즉 −x 방향이다."
+  why: "음전하는 양전하를 당긴다."
+- title: "크기"
+  body: "x=2d에서 q(1 − 1/4) = Q(1/9 + 1/36)이므로 Q = 5.4q이다. A가 C보다 작다."
+  why: "B가 가장 가까워 +x로 당기고 나머지는 −x이다."
+- title: "구간"
+  body: "x=6d에서 합력은 +x 방향으로 Q(1 − 1/4) − q(1/36 + 1/9) > 0이고, 5d<x≤6d 전체에서 C가 +x로 미는 힘이 A, B, D의 −x 방향 힘을 합한 것보다 커서 0이 되지 않는다. 옳은 것은 ㄱ, ㄴ이므로 정답은 ③."
+  why: "이 구간에서 힘을 kP/d²의 배수로 보면 C는 Q 이상이고, D는 Q/4, B는 q/4, A는 q/25 이하이다."
+pitfalls:
+- "6d에서의 부호를 확인하지 않고 평형점이 있다고 판단하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 19·13·15·14·18번의 설명·힌트를 보강함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
