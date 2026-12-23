@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.4433, 0.497, 0.6315 ]
+problem:
+  body: 그림은 빅뱅 우주론에 따라 팽창하는 우주 모형 A와 B의 우주 팽창 속도를 시간에 따라 나타낸 것이다. 현재 우주 배경 복사의 온도는 A와 B에서 동일하다. 그래프에서 현재 속도는 둘 다 1이고, A는 T부터 계속 감소하며 1보다 크고, B는 T에서 약 1로 시작해 잠시 감소한 뒤 증가한다. <보기> ㄱ. T 시기에 A의 우주는 팽창하고 있다. ㄴ. T 시기 이후 현재까지 B의 우주는 계속 가속 팽창한다. ㄷ. T 시기에 우주 배경 복사의 온도는 A가 B보다 낮다.
+  passage: 2025-sept-sci-earth1-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 우주 팽창
+    course2015: 지구과학Ⅰ
+hint: 현재의 조건이 같다는 점에서 출발해, 두 곡선에서 T부터 현재까지 팽창 속도가 어느 쪽이 더 컸는지 비교해 보자.
+firstIdea: 팽창 속도의 부호는 팽창 여부를, 속도의 증감은 가속 여부를 알려 준다.
+steps:
+  - title: 팽창 여부
+    body: T에서 A의 팽창 속도는 양수이므로 팽창하고 있다. ㄱ은 옳다.
+    why: 속도가 0보다 크면 우주의 크기는 커진다.
+  - title: 가속 여부
+    body: B의 속도는 처음에 감소했다가 증가하므로 계속 가속한 것은 아니다. ㄴ은 틀렸다.
+    why: 속도가 감소하는 구간은 감속 팽창이다.
+  - title: 온도 비교
+    body: 현재 크기 기준으로 T 이후 A가 더 빠르게 팽창했으므로 T 때 A의 우주가 더 작았고 배경 복사 온도는 더 높았다. ㄷ은 틀렸으므로 답은 ① ㄱ이다.
+    why: 우주 배경 복사의 온도는 우주의 크기에 반비례한다.
+pitfalls:
+  - 감속 팽창도 팽창이다. 속도가 줄어든다고 우주가 작아지는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

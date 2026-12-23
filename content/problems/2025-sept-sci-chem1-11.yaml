@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.6651, 0.908, 0.905 ]
+problem:
+  body: 그림은 수소(H)와 원소 X～Z로 구성된 분자 (가)～(다)의 구조식을 단일 결합과 다중 결합의 구분 없이 나타낸 것이다. (가)는 X 2개가 서로 결합하고 X마다 H 2개가 결합한다. (나)는 H－Y－Y－H, (다)는 H－Z－Z－H이다. X～Z는 C, N, O를 순서 없이 나타낸 것이고, (가)～(다)에서 X～Z는 옥텟 규칙을 만족한다. 비공유 전자쌍 수는 (가) > (나)이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. X는 C이다. ㄴ. 공유 전자쌍 수는 (나) > (다)이다. ㄷ. (다)에는 다중 결합이 있다.
+  passage: 2025-sept-sci-chem1-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 분자의 구조식
+    course2015: 화학Ⅰ
+hint: 원자마다 필요한 결합 수를 적고, 각 구조식에서 부족한 결합을 다중 결합으로 채워 보자.
+firstIdea: H 2개씩과 연결된 원자와 H 1개씩과 연결된 원자는 가능한 원소가 다르다. 비공유 전자쌍 수의 대소가 조합을 정한다.
+steps:
+  - title: 후보 정하기
+    body: (가)는 $\mathrm{C_2H_4}$ 또는 $\mathrm{N_2H_4}$이고, (나)와 (다)는 $\mathrm{C_2H_2}$, $\mathrm{N_2H_2}$, $\mathrm{H_2O_2}$ 중 하나이다.
+    why: C는 결합 4개, N은 3개, O는 2개를 만든다.
+  - title: 원소 확정
+    body: 비공유 전자쌍 수가 (가) > (나)이려면 (가)는 $\mathrm{N_2H_4}$(2개), (나)는 $\mathrm{C_2H_2}$(0개)이다. 따라서 X = N, Y = C, Z = O이다.
+    why: (가)가 $\mathrm{C_2H_4}$이면 비공유 전자쌍이 없어 부등식이 성립하지 않는다.
+  - title: 보기 판정
+    body: X는 N이므로 ㄱ은 옳지 않다. 공유 전자쌍 수는 $\mathrm{C_2H_2}$ 5, $\mathrm{H_2O_2}$ 3이므로 ㄴ은 옳다. $\mathrm{H_2O_2}$는 단일 결합만 있으므로 ㄷ은 옳지 않다. 답은 ②이다.
+    why: 3중 결합은 공유 전자쌍 3개이다.
+pitfalls:
+  - 구조식이 모두 선 하나로 그려져 있어도 단일 결합이라는 뜻은 아니다. 문제에서 구분을 생략했다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다. 그림을 말로 푼 숨은 본문을 원문 그림과 대조해 일치를 확인했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4247 ]
+problem:
+  body: "표는 어느 온대 저기압이 우리나라를 통과하는 동안 관측소 P에서 $t_1$→$t_5$ 시기에 6시간 간격으로 관측한 기상 요소를, 그림은 이 중 어느 한 시각의 지상 일기도에 온대 저기압 중심의 이동 경로를 나타낸 것이다. 이 기간 중 온난 전선과 한랭 전선 중 하나가 P를 통과하였다. 기압(hPa)/풍향: $t_1$ 1007/남남서, $t_2$ 1002/남서, $t_3$ 998/남서, $t_4$ 999/남서, $t_5$ 1003/서북서. <보기> ㄱ. $t_1$∼$t_2$ 사이에 전선이 P를 통과하였다. ㄴ. P의 기온은 $t_1$일 때가 $t_5$일 때보다 높다. ㄷ. $t_2$일 때, P의 상공에는 전선면이 나타난다."
+  passage: 2025-sept-sci-earth1-6
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 온대 저기압과 전선
+    course2015: 지구과학Ⅰ
+hint: 표에서 풍향과 기압이 눈에 띄게 바뀌는 시각을 찾고, 일기도의 전선 위치와 P의 위치를 견주어 보자.
+firstIdea: 저기압 중심이 P의 북쪽을 지나가므로 P에서 풍향이 어떻게 바뀌는지부터 정리한다.
+steps:
+  - title: 통과한 전선
+    body: $t_4$에서 $t_5$ 사이에 풍향이 남서에서 서북서로 바뀌고 기압이 뚜렷이 올라가므로 이때 한랭 전선이 P를 통과했다. ㄱ은 틀렸다.
+    why: 한랭 전선이 지나가면 남서풍이 북서풍 계열로 바뀌고 기압이 상승한다.
+  - title: 기온 비교
+    body: $t_1$의 P는 따뜻한 공기 속, $t_5$의 P는 전선 뒤의 찬 공기 속에 있으므로 ㄴ은 옳다.
+    why: 한랭 전선 통과 후에는 기온이 내려간다.
+  - title: 전선면
+    body: $t_2$의 P는 두 전선 사이의 따뜻한 구역에 있어 상공에 전선면이 없다. ㄷ은 틀렸으므로 답은 ② ㄴ이다.
+    why: 한랭 전선면은 전선 뒤쪽, 온난 전선면은 전선 앞쪽으로 기울어져 있다.
+pitfalls:
+  - 일기도는 한 시각의 모습일 뿐이므로 다른 시각의 전선 위치는 표의 변화로 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

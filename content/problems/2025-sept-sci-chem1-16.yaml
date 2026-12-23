@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.7719, 0.908, 0.905 ]
+problem:
+  body: 그림은 A($aq$) (가)와 (나)의 몰 농도와 $\dfrac{\text{용매의 양(mol)}}{\text{용질의 양(mol)}}$을 나타낸 것이다. (가)는 몰 농도 $3a$ M, 값 $2k$이고, (나)는 $5a$ M, 값 $k$이다. (가)와 (나)의 밀도는 각각 1.1 g/mL, 1.2 g/mL이다. $a$는? (단, A의 화학식량은 40이다.)
+  passage: 2025-sept-sci-chem1-16
+  passageOnly: true
+  choices:
+    - $\dfrac{5}{7}$
+    - $\dfrac{5}{4}$
+    - $\dfrac{17}{8}$
+    - $\dfrac{17}{6}$
+    - $\dfrac{19}{6}$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{17}{6}$
+status: published
+difficulty: standard
+concepts:
+  - label: 용액의 농도
+    course2015: 화학Ⅰ
+hint: 용액 1 L를 기준으로 잡고, 용액의 질량에서 용질의 질량을 빼 용매의 양을 나타내 보자.
+firstIdea: 몰 농도는 부피 1 L 속 용질의 양을 바로 알려 준다. 밀도가 주어졌으므로 용액의 질량과 용매의 질량까지 $a$로 쓸 수 있다.
+steps:
+  - title: 용매의 양 나타내기
+    body: 1 L 기준으로 (가)는 용질 $3a$ mol, 물 $1100-120a$ g이고, (나)는 용질 $5a$ mol, 물 $1200-200a$ g이다.
+    why: 용매의 질량은 용액의 질량에서 용질의 질량을 뺀 값이다.
+  - title: 비 세우기
+    body: $\dfrac{1100-120a}{18\times 3a}=2\times\dfrac{1200-200a}{18\times 5a}$에서 $a=\dfrac{17}{6}$이다. 답은 ④이다.
+    why: 세로축 값이 (가)는 $2k$, (나)는 $k$이다.
+pitfalls:
+  - 용액 1 L의 질량 전체를 용매의 질량으로 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

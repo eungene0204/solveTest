@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.3095, 0.908, 0.5486 ]
+problem:
+  body: 표는 $\mathrm{X}(l)$~$\mathrm{Z}(l)$의 증기 압력 자료이고, 그림은 $\mathrm{X}(l)$~$\mathrm{Z}(l)$ 중 $2$가지 물질의 증기 압력 곡선 ㉠과 ㉡을 나타낸 것이다. 증기 압력이 $100$ mmHg인 온도는 X $34$℃, Y $51$℃이고, $760$ mmHg인 온도는 Y $100$℃, Z $34$℃이다. 그래프에서 ㉠은 ㉡의 왼쪽에 있고 두 곡선 모두 $60$℃보다 높은 온도에서 $760$ mmHg에 이른다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. ㉡은 $\mathrm{Y}(l)$의 증기 압력 곡선이다. ㄴ. Z의 기준 끓는점에서 $\mathrm{Y}(l)$의 증기 압력은 $100$ mmHg보다 작다. ㄷ. $60$℃, $760$ mmHg에서 X의 안정한 상은 기체이다.
+  passage: 2025-sept-sci-chem2-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 증기 압력과 끓는점
+    course2015: 화학Ⅱ
+hint: 같은 압력이 되는 온도를 서로 견주고, 그래프의 곡선이 $760$ mmHg에 닿는 온도가 $60$℃의 어느 쪽인지 살펴보자.
+firstIdea: 표의 기준 끓는점과 그래프의 위치를 대조하면 곡선이 어느 물질인지 가릴 수 있다.
+steps:
+  - title: 곡선 고르기
+    body: 두 곡선은 모두 $60$℃보다 높은 온도에서 $760$ mmHg가 되므로, 기준 끓는점이 $34$℃인 Z는 아니다. 남은 X, Y 중 같은 $100$ mmHg에서 온도가 더 낮은 X가 ㉠, Y가 ㉡이다. ㄱ은 옳다.
+    why: 같은 온도에서 증기 압력이 큰 곡선이 왼쪽에 놓인다.
+  - title: Z의 끓는점에서 Y
+    body: Y가 $100$ mmHg가 되는 온도는 $51$℃이므로 $34$℃에서는 $100$ mmHg보다 작다. ㄴ은 옳다.
+    why: 증기 압력은 온도가 높을수록 크다.
+  - title: X의 상태
+    body: X(㉠)의 기준 끓는점은 $60$℃보다 높으므로 $60$℃, $760$ mmHg에서 X는 액체이다. ㄷ은 틀려 답은 ③이다.
+    why: 외부 압력이 $760$ mmHg일 때 끓는점보다 낮은 온도에서는 액체가 안정하다.
+pitfalls:
+  - 표에서 X의 $34$℃는 $100$ mmHg일 때의 값이고 기준 끓는점이 아니다. Z의 $34$℃와 압력 행이 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검. 증기 압력 그래프는 크롭을 확대해 두 곡선이 760 mmHg에 닿는 온도가 모두 60℃보다 높음을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

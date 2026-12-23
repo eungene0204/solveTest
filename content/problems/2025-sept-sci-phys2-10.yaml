@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.4017, 0.908, 0.5723 ]
+problem:
+  body: 그림과 같이 동일한 재질의 원통형 금속 저항 X, Y, Z를 전압이 일정한 전원에 연결하여 회로를 구성하였다. Y와 Z는 병렬로 연결되고, 이 병렬 부분이 X와 직렬로 연결된다. 표에서 (길이, 단면적)은 X가 $(2L, A)$, Y가 $(L, 2A)$, Z가 $(L, A)$이다. X, Y에서 소비되는 전력은 각각 $P_X$, $P_Y$이다. $\dfrac{P_X}{P_Y}$는?
+  passage: 2025-sept-sci-phys2-10
+  passageOnly: true
+  choices:
+    - "3"
+    - "6"
+    - "8"
+    - "9"
+    - "12"
+format: choice
+answer:
+  choice: 4
+  value: "9"
+status: published
+difficulty: standard
+concepts:
+  - label: 저항의 연결과 소비 전력
+    course2015: 물리학Ⅱ
+hint: 길이와 단면적으로 세 저항값의 비를 먼저 정하고, 직렬과 병렬에서 각각 무엇이 같은지 확인하자.
+firstIdea: 저항값은 길이에 비례하고 단면적에 반비례한다. 그다음 X에 흐르는 전류를 기준으로 Y의 전압을 구한다.
+steps:
+  - title: 저항값
+    body: Z의 저항을 $R$라 하면 X는 $2R$, Y는 $\dfrac{R}{2}$이다.
+    why: $R=\rho\dfrac{l}{S}$에서 비저항은 같다.
+  - title: 전류와 전압
+    body: Y와 Z의 합성 저항은 $\dfrac{R}{3}$이다. 전체 전류를 $I$라 하면 Y에 걸리는 전압은 $\dfrac{IR}{3}$이다.
+    why: X에는 전체 전류가 흐르고, Y와 Z의 전압은 같다.
+  - title: 전력비
+    body: $P_X=2I^2R$, $P_Y=\dfrac{(IR/3)^2}{R/2}=\dfrac{2}{9}I^2R$이므로 비는 9이다. 답은 ④이다.
+    why: X는 전류로, Y는 전압으로 전력을 구하면 간단하다.
+pitfalls:
+  - Y에도 전체 전류 $I$가 흐른다고 두면 안 된다. 병렬에서 전류가 나뉜다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

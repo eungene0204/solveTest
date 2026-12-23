@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3514 ]
+problem:
+  body: 다음은 자연계에 존재하는 원소 X와 Y에 대한 자료이다. X의 동위 원소 $^{8m-n}\mathrm{X}$, $^{8m+n}\mathrm{X}$의 원자량은 $8m-n$, $8m+n$이고 존재 비율은 70 %, 30 %이며 평균 원자량은 $8m-\dfrac{2}{5}$이다. Y의 동위 원소 $^{4m+3n}\mathrm{Y}$, $^{5m-3n}\mathrm{Y}$의 원자량은 $4m+3n$, $5m-3n$이고 존재 비율은 $a$ %, $b$ %이며 평균 원자량은 $4m+\dfrac{7}{2}$이다. $\mathrm{XY_2}$의 화학식량은 134.6이고 $a+b=100$이다. $\dfrac{a}{m+n}$는? (단, X와 Y는 임의의 원소 기호이다.)
+  passage: 2025-sept-sci-chem1-14
+  passageOnly: true
+  choices:
+    - $\dfrac{25}{3}$
+    - $\dfrac{15}{2}$
+    - $\dfrac{25}{4}$
+    - $5$
+    - $\dfrac{25}{9}$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{25}{3}$
+status: published
+difficulty: standard
+concepts:
+  - label: 동위 원소와 평균 원자량
+    course2015: 화학Ⅰ
+hint: 존재 비율이 모두 주어진 X의 평균 원자량 식부터 세워 보자.
+firstIdea: X의 식에는 $a$, $b$가 없어 $n$이 바로 정해진다. 그다음 화학식량에서 $m$이 나오고, 마지막에 Y의 비율을 구한다.
+steps:
+  - title: $n$과 $m$ 구하기
+    body: X의 평균 원자량은 $0.7(8m-n)+0.3(8m+n)=8m-0.4n$이므로 $n=1$이다. $\mathrm{XY_2}$의 화학식량은 $8m-\dfrac{2}{5}+2\left(4m+\dfrac{7}{2}\right)=134.6$이므로 $m=8$이다.
+    why: 화학식량은 평균 원자량의 합이다.
+  - title: $a$ 구하기
+    body: Y의 원자량은 35, 37이고 평균은 35.5이므로 $a=75$이다. $\dfrac{a}{m+n}=\dfrac{75}{9}=\dfrac{25}{3}$이므로 답은 ①이다.
+    why: 평균 원자량은 존재 비율로 가중 평균한 값이다.
+pitfalls:
+  - Y는 $5m-3n$이 $4m+3n$보다 크다. 어느 비율이 $a$인지 표에서 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

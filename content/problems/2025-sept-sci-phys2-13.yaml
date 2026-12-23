@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.5974, 0.497, 0.905 ]
+problem:
+  body: 그림 (가)와 같이 전압의 최댓값이 일정한 교류 전원, 전류계, 저항, 스위치 S, 전기 소자 X, Y, Z를 이용해 회로를 구성하였다. S를 a에 연결하면 X, b에 연결하면 Y, c에 연결하면 직렬로 이어진 Y와 Z가 회로에 연결된다. 그림 (나)는 S를 a, b, c에 각각 연결하였을 때, 교류 전원의 진동수에 따라 회로에 흐르는 전류의 세기를 나타낸 것이다. a에 연결하면 일정하고, b에 연결하면 진동수가 커질수록 감소하며, c에 연결하면 진동수 $f_2$에서 최대이다($f_1<f_2$). X, Y, Z는 각각 저항, 코일, 축전기 중 하나이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. X는 저항이다. ㄴ. S를 b에 연결하면, Y의 저항 역할은 교류 전원의 진동수가 $f_2$일 때가 $f_1$일 때보다 작다. ㄷ. S를 c에 연결하면, 회로의 공명 진동수는 $f_2$이다.
+  passage: 2025-sept-sci-phys2-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 교류 회로
+    course2015: 물리학Ⅱ
+hint: 진동수가 변할 때 전류가 어떻게 변하는지를 세 그래프에서 각각 보고, 소자별 저항 역할과 견줘 보자.
+firstIdea: 전압의 최댓값이 일정하므로 전류가 작아지는 것은 회로의 저항 역할이 커진다는 뜻이다.
+steps:
+  - title: X와 Y
+    body: a에 연결하면 진동수에 관계없이 전류가 같으므로 X는 저항이다. ㄱ은 옳다. b에 연결하면 진동수가 커질수록 전류가 줄므로 Y는 코일이다.
+    why: 코일의 저항 역할은 $2\pi fL$로 진동수에 비례한다.
+  - title: 저항 역할 비교
+    body: $f_2>f_1$이므로 Y의 저항 역할은 $f_2$에서 더 크다. ㄴ은 틀렸다.
+    why: 그래프에서도 $f_2$일 때 전류가 더 작다.
+  - title: 공명
+    body: Z는 축전기이고, 코일과 축전기가 연결된 c의 그래프는 $f_2$에서 전류가 최대이다. ㄷ은 옳고 답은 ③이다.
+    why: 전류가 최대인 진동수가 공명 진동수이다.
+pitfalls:
+  - 전류 그래프의 높낮이와 저항 역할의 크기는 반대이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

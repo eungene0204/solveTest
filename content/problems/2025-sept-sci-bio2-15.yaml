@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4813 ]
+problem:
+  body: "다음은 미토콘드리아의 ATP 합성에 대한 실험이다. 물질 X는 내막의 인지질을 통해 $\\mathrm{H^+}$을 새어 나가게 하고, 물질 Y는 전자 전달계를 통한 전자 이동을 차단한다. 시험관 A～C에 미토콘드리아, 4탄소 화합물, ADP, $\\mathrm{P_i}$를 충분히 넣고 물질을 첨가했다. ㉠과 ㉡은 X와 Y를 순서 없이 나타낸 것이다. 표(첨가 물질, ATP 합성 여부, 남은 $\\mathrm{O_2}$ 상댓값): A: 없음, 합성됨, 10. B: ㉠, 합성 안 됨, ⓐ. C: ㉡, ?, 0. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 조건 이외의 다른 조건은 동일하다.) [3점] <보기> ㄱ. ㉠은 X이다. ㄴ. ⓐ는 10보다 크다. ㄷ. A에서 $\\mathrm{H_2O}$가 생성된다."
+  passage: 2025-sept-sci-bio2-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 미토콘드리아의 ATP 합성
+    course2015: 생명과학Ⅱ
+hint: 두 물질이 각각 전자 이동과 $\mathrm{O_2}$ 소비를 어떻게 바꾸는지 예상하고, B와 C의 결과를 A와 견주어 보자.
+firstIdea: $\mathrm{O_2}$는 전자 전달계의 마지막 전자 수용체이므로 남은 양으로 전자 이동 정도를 알 수 있다.
+steps:
+  - title: 물질 확정
+    body: C에서는 $\mathrm{O_2}$가 모두 소모되었으므로 전자 전달이 더 활발해진 ㉡은 X이고, ㉠은 Y이다. ㄱ은 틀리다.
+    why: X로 $\mathrm{H^+}$이 새면 농도 기울기가 낮아져 전자 전달이 빨라진다.
+  - title: ⓐ 비교
+    body: B는 Y로 전자 이동이 차단되어 $\mathrm{O_2}$가 덜 소비되므로 ⓐ는 10보다 크다. ㄴ은 맞다.
+    why: 전자 전달이 멈추면 $\mathrm{O_2}$가 남는다.
+  - title: A의 산물
+    body: A에서는 전자 전달의 끝에 $\mathrm{O_2}$가 전자와 $\mathrm{H^+}$을 받아 $\mathrm{H_2O}$가 생성된다. ㄷ은 맞으므로 답은 ④이다.
+    why: ATP가 합성되는 A에서는 전자 전달이 일어난다.
+pitfalls:
+  - ATP가 합성되지 않는다고 전자 전달까지 멈춘 것은 아니다. X 처리 시에는 $\mathrm{O_2}$ 소비가 늘어난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

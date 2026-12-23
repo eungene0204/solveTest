@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4029, 0.908, 0.83 ]
+problem:
+  body: 다음은 기체와 관련된 실험이다. [화학 반응식] $\mathrm{A}(g)+3\mathrm{B}(g)\rightarrow2\mathrm{C}(g)$. [실험 과정] (가) 온도 $T$ K에서 꼭지로 분리된 실린더(부피 $2V$ L, $\mathrm{C}(g)$ $2$ mol과 $\mathrm{B}(g)$, 고정 장치로 피스톤 고정)와 두 강철 용기(각 $V$ L, 왼쪽 $\mathrm{A}(g)$ $0.5$ atm, 오른쪽 $\mathrm{A}(g)$ $a$ mol)에 기체를 넣는다. (나) 꼭지 1을 열고 반응을 완결시킨다. (다) 꼭지 2를 열고 고정 장치를 제거한 후 반응을 완결시킨다. [실험 결과] 실린더 속 부분 압력(atm)은 (가)에서 B $x$, C $5P$, (나)에서 A $0$, B $\frac{2}{3}$, C $\frac{2}{3}$, (다)에서 C $8P$이다. (다) 후 혼합 기체의 전체 압력과 부피는 각각 $1$ atm과 $\frac{25}{6}V$ L이다. $a\times x$는? (단, 온도는 일정하고, 연결관의 부피는 무시한다.) [3점]
+  passage: 2025-sept-sci-chem2-20
+  passageOnly: true
+  choices:
+    - $\frac{7}{4}$
+    - $\frac{21}{8}$
+    - $\frac{7}{2}$
+    - $\frac{21}{4}$
+    - $7$
+format: choice
+answer:
+  choice: 4
+  value: $\frac{21}{4}$
+status: published
+difficulty: hard
+concepts:
+  - label: 기체의 반응과 부분 압력
+    course2015: 화학Ⅱ
+hint: $\frac{PV}{RT}$ 꼴의 양을 단위로 잡고, (나)에서 C의 양을 두 가지 방법으로 써 보자.
+firstIdea: (나)에서는 A가 모두 소모되므로 C의 부분 압력 식 하나로 $V$를 정할 수 있다.
+steps:
+  - title: 단위 정하기
+    body: $RT=1$로 두면 (가)의 A(왼쪽)는 $0.5V$ mol, 실린더의 C는 $2$ mol$=5P\times2V$, B는 $2Vx$ mol이다.
+    why: 몰수 $n=\frac{PV}{RT}$.
+  - title: (나) 해석
+    body: 연결 부피는 $3V$이고 C는 $2+2(0.5V)=2+V$ mol이다. $\frac{2+V}{3V}=\frac{2}{3}$에서 $V=2$, $P=0.1$이다. B는 $4x-3=\frac{2}{3}\times6=4$이므로 $x=\frac{7}{4}$이다.
+    why: A $1$ mol이 B $3$ mol과 반응해 C $2$ mol이 된다.
+  - title: (다) 해석
+    body: 전체 부피 $\frac{25}{6}V=\frac{25}{3}$, $1$ atm이므로 총 $\frac{25}{3}$ mol이고 C는 $0.8\times\frac{25}{3}=\frac{20}{3}$ mol이다. C가 $\frac{8}{3}$ 늘어 A $\frac{4}{3}$, B $4$가 소모되므로 남은 A는 $\frac{5}{3}$, $a=3$이다. $a\times x=\frac{21}{4}$로 답은 ④이다.
+    why: B가 모두 소모되면 남는 기체는 A와 C이다.
+pitfalls:
+  - $\frac{25}{6}V$는 실린더만이 아니라 두 강철 용기를 포함한 전체 부피이다. 실린더 부피로만 두면 몰수가 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성본을 보지 않고 public/passages 크롭 축소본만 보고 먼저 풀어 ④을 얻었고, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

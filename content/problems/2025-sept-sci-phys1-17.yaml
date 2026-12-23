@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4355 ]
+problem:
+  body: 그림 (가)와 같이 $x$축상에 점전하 A, 양(+)전하인 점전하 C를 각각 $x=0$, $x=5d$에 고정하고, 점전하 B를 $x$축상의 $d\leq x\leq 3d$인 구간에서 옮기며 고정한다. 그림 (나)는 (가)에서 C에 작용하는 전기력을 B의 위치에 따라 나타낸 것이고, 전기력의 방향은 $+x$방향이 양(+)이다. B가 $x=d$에 있을 때 $-F$, $x=3d$에 있을 때 $2F$이고, 그 사이에서 계속 증가한다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. A는 음(-)전하이다. ㄴ. 전하량의 크기는 A가 B보다 작다. ㄷ. B가 $x=3d$에 있을 때, B에 작용하는 전기력의 크기는 $2F$보다 작다.
+  passage: 2025-sept-sci-phys1-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 쿨롱 법칙
+    course2015: 물리학Ⅰ
+hint: C에 작용하는 힘 중 B의 위치에 따라 변하는 것과 변하지 않는 것을 나누고, 그래프의 두 끝 값을 이용하자.
+firstIdea: A가 C에 주는 힘은 일정하므로, 그래프의 변화는 모두 B가 C에 주는 힘의 변화이다.
+steps:
+  - title: 부호 판정
+    body: B가 C에 가까워질수록 C에 작용하는 힘이 $+x$방향 쪽으로 커지므로 B는 C를 밀어내는 양(+)전하이다. $x=d$에서 합력이 음이므로 A는 C를 당기는 음(-)전하이다. ㄱ은 옳다.
+    why: 거리가 가까워지면 전기력의 크기가 커진다.
+  - title: 크기 비교
+    body: A가 C에 주는 힘의 크기를 $f_{\mathrm{A}}$, B가 $x=d$에 있을 때 B가 C에 주는 힘을 $f$라 하면 $x=3d$에서는 거리가 절반이라 $4f$이다. $f-f_{\mathrm{A}}=-F$, $4f-f_{\mathrm{A}}=2F$에서 $f=F$, $f_{\mathrm{A}}=2F$이다.
+    why: $F\propto \dfrac{1}{r^2}$이다.
+  - title: 전하량
+    body: $f_{\mathrm{A}}\propto \dfrac{Q_{\mathrm{A}}}{25d^2}$, $f\propto \dfrac{Q_{\mathrm{B}}}{16d^2}$이므로 $Q_{\mathrm{A}}:Q_{\mathrm{B}}=50:16$이다. A가 더 크므로 ㄴ은 틀리다.
+    why: 두 힘 모두 C의 전하량이 공통이다.
+  - title: B가 받는 힘
+    body: $x=3d$에서 C가 B에 주는 힘은 $4F$이고 $-x$방향이다. A가 B를 당기는 힘도 $-x$방향이므로 합력은 $4F$보다 크다. ㄷ은 틀리고 답은 ①이다.
+    why: A와 B는 다른 부호라 서로 당긴다.
+pitfalls:
+  - A가 C에 주는 힘이 $2F$로 B가 C에 주는 처음 힘 $F$보다 크다고 해서 전하량도 2배라고 하지 않는다. 거리가 $5d$와 $4d$로 달라 거리 제곱까지 곱해 비교한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 크롭 축소본(9번은 그림 확대 포함)만 보고 풀어 정답표와 같은 답을 얻음.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

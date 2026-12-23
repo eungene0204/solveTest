@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2106, 0.497, 0.4083 ]
+problem:
+  body: 다음은 빛과 물질의 이중성에 대한 내용이다. A 실험에서 금속판에 문턱 진동수보다 큰 진동수의 빛을 비추면 전자가 튀어나온다. 데이비슨·거머 실험에서 전자가 니켈 결정의 표면에 입사하여 산란될 때, 니켈 결정에 입사하는 전자의 속력이 클수록 전자의 물질파 파장은 B. A, B로 가장 적절한 것은?
+  passage: 2025-sept-sci-phys2-1
+  passageOnly: true
+  choices:
+    - 광전 효과, 짧아진다
+    - 광전 효과, 길어진다
+    - 도플러 효과, 짧아진다
+    - 도플러 효과, 길어진다
+    - 전자기 유도, 짧아진다
+format: choice
+answer:
+  choice: 1
+  value: 광전 효과, 짧아진다
+status: published
+difficulty: basic
+concepts:
+  - label: 빛과 물질의 이중성
+    course2015: 물리학Ⅱ
+hint: 빛을 받은 금속에서 무엇이 나오는 현상인지 확인하고, 물질파 파장이 입자의 어떤 양에 따라 정해지는지 떠올려 보자.
+firstIdea: 문턱 진동수라는 말로 실험의 종류를 정한 뒤, 물질파 파장의 식에 전자의 속력이 어떻게 들어가는지 본다.
+steps:
+  - title: 실험 이름 정하기
+    body: 문턱 진동수보다 큰 진동수의 빛을 비출 때 금속에서 전자가 튀어나오는 현상은 광전 효과이다.
+    why: 문턱 진동수는 광전 효과에서 전자를 방출시키는 최소 진동수이다.
+  - title: 파장 변화 판단
+    body: 물질파 파장은 $\lambda=\dfrac{h}{mv}$이므로 전자의 속력 $v$가 클수록 짧아진다. 따라서 답은 ①이다.
+    why: 전자의 질량과 플랑크 상수는 일정하고 속력만 분모에서 커진다.
+pitfalls:
+  - 전자의 속력과 물질파 파장은 반비례한다. 빛의 파장이 아니라 전자의 파장이 변하는 상황이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

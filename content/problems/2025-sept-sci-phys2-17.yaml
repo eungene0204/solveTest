@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4172 ]
+problem:
+  body: 그림 (가)와 같이 중심이 원점 O인 원형 도선 A와 무한히 긴 직선 도선 B가 $xy$평면에 고정되어 있고, 무한히 긴 직선 도선 C는 $xy$평면에 수직으로 $x$축상의 $x=d$인 점에 고정되어 있다. B는 $x=-2d$와 $y=2d$인 점을 지난다. O에서 A, B, C에 의한 자기장은 방향이 $-y$방향이고 세기는 $B_0$이다. 그림 (나)와 같이 (가)에서 A의 중심을 $x$축상의 $x=2d$인 점 P로 옮겨 A를 고정한다. A, B, C에 흐르는 전류의 세기와 방향은 (가)와 (나)에서 동일하고, B, C에 흐르는 전류의 세기는 각각 $4I_0$, $I_0$이다. (나)의 P에서 A, B, C에 의한 자기장의 세기는? (단, 도선의 굵기는 무시한다.)
+  passage: 2025-sept-sci-phys2-17
+  passageOnly: true
+  choices:
+    - $\dfrac{2\sqrt{3}}{3}B_0$
+    - $\sqrt{2}B_0$
+    - $\sqrt{3}B_0$
+    - $2\sqrt{2}B_0$
+    - $2\sqrt{3}B_0$
+format: choice
+answer:
+  choice: 3
+  value: $\sqrt{3}B_0$
+status: published
+difficulty: hard
+concepts:
+  - label: 전류에 의한 자기장
+    course2015: 물리학Ⅱ
+hint: 각 도선이 만드는 자기장이 $xy$평면에 수직인지 나란한지부터 나눠 보자.
+firstIdea: A와 B의 자기장은 $z$방향, C의 자기장은 $xy$평면에 나란하다. O의 합성 자기장이 $-y$방향이라는 조건이 성분별로 식을 준다.
+steps:
+  - title: O에서의 조건
+    body: O의 자기장에 $z$성분이 없으므로 A와 B의 자기장은 상쇄되고, $B_0$은 C만의 것이다. 곧 $B_0=k\dfrac{I_0}{d}$이다.
+    why: 서로 수직인 성분은 따로 비교한다.
+  - title: A의 세기
+    body: O에서 B까지의 거리는 $\sqrt{2}d$이므로 B의 자기장은 $k\dfrac{4I_0}{\sqrt{2}d}=2\sqrt{2}B_0$이다. A가 중심에 만드는 자기장도 $2\sqrt{2}B_0$이고 방향은 반대이다.
+    why: 원형 도선의 중심 자기장은 도선을 옮겨도 같다.
+  - title: P에서의 B와 C
+    body: P에서 B까지의 거리는 $2\sqrt{2}d$이고 P는 O와 같은 쪽이므로 B의 자기장은 방향이 같고 $\sqrt{2}B_0$이다. C의 자기장은 세기가 $B_0$이고 $+y$방향이다.
+    why: P는 C를 기준으로 O의 반대쪽에 있다.
+  - title: 합성
+    body: $z$성분은 $2\sqrt{2}B_0-\sqrt{2}B_0=\sqrt{2}B_0$이고, 여기에 수직인 $B_0$을 합하면 $\sqrt{3}B_0$이다. 답은 ③이다.
+    why: 수직인 두 성분은 제곱의 합의 제곱근으로 합한다.
+pitfalls:
+  - B까지의 거리는 $x$축을 따라 잰 값이 아니라 도선에 내린 수선의 길이이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·작성 자료를 보기 전에 문항 크롭 축소본만 보고 풀어 ③을 얻었고 평가원 정답표 값(keys.json)과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

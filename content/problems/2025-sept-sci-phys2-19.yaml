@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3402 ]
+problem:
+  body: 그림과 같이 전하량이 각각 $q_A$, $+2q$, $-q$인 점전하 A, B, C가 $xy$평면에 고정되어 있고, 점 P에서 A, B, C에 의한 전기장의 방향은 $+x$방향이다. A는 $(0, d)$, B는 원점, C는 $(\sqrt{3}d, 0)$에 있고, P는 $\left(\dfrac{\sqrt{3}}{2}d, \dfrac{d}{2}\right)$이다. P에서 C에 의한 전기장의 세기는 $E_0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. $q_A=+2q$이다. ㄴ. P에서 A, B, C에 의한 전기장의 세기는 $2\sqrt{3}E_0$이다. ㄷ. A와 C가 B에 작용하는 전기력의 크기는 $\sqrt{6}qE_0$이다.
+  passage: 2025-sept-sci-phys2-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 점전하의 전기장
+    course2015: 물리학Ⅱ
+hint: P에서 세 점전하까지의 거리를 먼저 견주고, 합성 전기장의 방향 조건에서 어느 성분이 0인지 확인하자.
+firstIdea: P는 A와 C를 잇는 선분의 중점이라 세 거리가 같다. $y$성분이 0이라는 조건으로 $q_A$를 정한다.
+steps:
+  - title: 거리와 방향
+    body: P에서 A, B, C까지의 거리는 모두 $d$이다. C와 B에 의한 전기장의 세기는 각각 $E_0$, $2E_0$이다.
+    why: 세기가 전하량에만 비례하게 된다.
+  - title: A의 전하량
+    body: $y$성분은 B가 $+E_0$, C가 $-\dfrac{E_0}{2}$이므로 A는 $-\dfrac{E_0}{2}$이어야 한다. 따라서 A에 의한 전기장은 A에서 멀어지는 방향의 $E_0$이고 $q_A=+q$이다. ㄱ은 틀렸다.
+    why: A는 P보다 위에 있어 아래 성분을 주려면 양전하여야 한다.
+  - title: P의 전기장
+    body: $x$성분의 합은 $\dfrac{\sqrt{3}}{2}(1+2+1)E_0=2\sqrt{3}E_0$이다. ㄴ은 옳다.
+    why: 세 전기장의 $x$성분은 모두 $+x$방향이다.
+  - title: B가 받는 힘
+    body: A가 주는 척력은 $-y$방향 $2qE_0$, C가 주는 인력은 $+x$방향 $\dfrac{2}{3}qE_0$이다. 합력은 $\dfrac{2\sqrt{10}}{3}qE_0$이므로 ㄷ은 틀렸고 답은 ②이다.
+    why: B에서 C까지의 거리는 $\sqrt{3}d$이다.
+pitfalls:
+  - B에 작용하는 힘을 구할 때 P까지의 거리 $d$를 B와 C 사이에도 쓰면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·작성 자료를 보기 전에 문항 크롭 축소본만 보고 풀어 ②을 얻었고 평가원 정답표 값(keys.json)과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

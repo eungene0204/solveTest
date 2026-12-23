@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.6007 ]
+problem:
+  body: 다음은 진핵생물의 유전자 $x$와 돌연변이 유전자 $y$, $z$의 발현에 대한 자료이다. $x$, $y$, $z$로부터 각각 폴리펩타이드 X, Y, Z가 합성된다. $x$의 DNA 한 가닥의 서열은 ⓐ-TCGAGTACACG㉢㉣㉢㉠㉡㉣㉢㉣㉡㉢㉣㉣CTCTGGACTTGCATTGAT-ⓑ이다. ㉠～㉣은 A, C, G, T를 순서 없이 나타낸 것이고 ㉢은 퓨린 계열이다. ⓐ와 ⓑ는 각각 5′ 말단과 3′ 말단 중 하나이다. X의 세 번째와 네 번째 아미노산은 같다. $y$는 $x$의 전사 주형 가닥에서 ㉮연속된 6개 염기가 1회 결실된 것이며 X와 Y의 아미노산 서열은 같다. $z$는 $y$의 전사 주형 가닥에서 피리미딘 계열의 동일한 염기 3개가 연속된 부분이 1회 결실된 것이고 Z는 7개의 아미노산으로 구성된다. 합성은 개시 코돈 AUG에서 시작해 종결 코돈에서 끝나며 유전부호표가 주어진다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 돌연변이 이외의 염기 서열 변화는 고려하지 않는다.) [3점] <보기> ㄱ. ㉣은 구아닌(G)이다. ㄴ. ㉮에는 타이민(T)이 2개 있다. ㄷ. Z는 글루탐산을 가진다.
+  passage: 2025-sept-sci-bio2-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 유전자 발현과 돌연변이
+    course2015: 생명과학Ⅱ
+hint: ㉢이 퓨린인 조건에서 AUG가 나오는 방향을 정하고, X의 3·4번째 아미노산이 같은지와 결실 결과를 차례로 맞춰 보자.
+firstIdea: 주형 가닥의 상보 서열을 두 방향으로 읽어 개시 코돈이 생기는 배치를 찾는다.
+steps:
+  - title: 염기와 방향
+    body: ㉠=T, ㉡=C, ㉢=A, ㉣=G이고 ⓐ는 3′ 말단이다. ㄱ은 맞다.
+    why: 이 배치에서만 3·4번째 아미노산이 같고 y, z의 조건이 함께 성립한다.
+  - title: X
+    body: mRNA는 AUG UGC UCU AGC UCG UCC GAG ACC UGA로 번역되어 X는 8개의 아미노산(세 번째와 네 번째는 세린)이다.
+    why: 종결 코돈 UGA 앞까지가 폴리펩타이드이다.
+  - title: y의 결실
+    body: ㉮는 주형 가닥의 3′-CTGGAC-5′이고 결실 후에는 GAA ACG UAA로 읽혀 X와 같은 아미노산 서열이 된다. ㉮의 T는 1개이므로 ㄴ은 틀리다.
+    why: GAG와 GAA는 모두 글루탐산, ACC와 ACG는 모두 트레오닌을 지정한다.
+  - title: z의 결실
+    body: y에서 TTT가 결실되면 GCG UAA가 되어 Z는 메싸이오닌-시스테인-세린 4개-알라닌의 7개이다. 글루탐산이 없으므로 ㄷ은 틀리고 답은 ①이다.
+    why: 3개가 빠지면 종결 코돈 위치가 당겨진다.
+pitfalls:
+  - 동의 코돈 때문에 염기가 결실되어도 아미노산 서열이 같을 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보지 않고 public/passages 크롭 축소본(필요한 서열 줄은 확대 사본)만 보고 풀어 정답과 일치. 염기 기호 배정은 스크립트 전수 탐색으로 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. ㉮ 서열에 방향(3′→5′) 표시를 더함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

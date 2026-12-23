@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.5758, 0.908, 0.905 ]
+problem:
+  body: 그림은 남반구 어느 지역의 750 hPa 등압면을 입체적으로 나타낸 것이다. 방위표의 북쪽을 기준으로 등압면은 북동쪽 모서리에서 높고(약 3.2 km) 남서쪽으로 갈수록 낮아진다(약 3.0 km). 지점 A, B, P는 3.1 km 등고도면에 위치하고, A는 P의 북동쪽, B는 남서쪽에 있다. P의 기압은 750 hPa이며, 900 hPa 등압면은 1.0 km 등고도면과 일치한다. P에는 지균풍 또는 경도풍이 불고 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 이 대기는 정역학 평형 상태이다.) [3점] <보기> ㄱ. 기압은 A와 B가 같다. ㄴ. P에서 부는 바람은 경도풍이다. ㄷ. 900 hPa과 750 hPa 사이의 평균 기온은 P의 북동쪽이 남서쪽보다 높다.
+  passage: 2025-sept-sci-earth2-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 등압면과 상층 바람
+    course2015: 지구과학Ⅱ
+hint: 3.1 km 면을 기준으로 등압면이 위·아래 어디에 있는지, P를 지나는 등고선이 어떤 모양인지 견주어 보자.
+firstIdea: 등압면이 높은 곳은 같은 고도에서 기압이 높다. 방위표로 방향을 먼저 정한다.
+steps:
+  - title: A와 B의 기압
+    body: A 쪽은 750 hPa 등압면이 3.1 km보다 높고 B 쪽은 낮다. 따라서 3.1 km에서 기압은 A가 750 hPa보다 크고 B는 작아 ㄱ은 틀리다.
+    why: 기압은 위로 갈수록 낮아지므로 등압면이 위에 있으면 그 아래 지점의 기압은 더 크다.
+  - title: 바람과 기온
+    body: P 부근의 등고선은 휘어 있어 구심력이 필요한 경도풍이 분다. ㄴ은 옳다. 900 hPa 면은 평평하므로 두 등압면 사이가 두꺼운 북동쪽의 평균 기온이 더 높다. ㄷ은 옳다. 답은 ⑤이다.
+    why: 정역학 평형에서 같은 기압 차의 공기층은 따뜻할수록 두껍다.
+pitfalls:
+  - 방위표를 보지 않고 화면 위쪽을 북쪽으로 두면 북동과 남서를 반대로 읽게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src를 보지 않고 public/passages 크롭(축소본, 그림 확대본)만으로 먼저 풀어 ⑤를 얻었고 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위, 선택지, 정답, 사실·계산, 힌트 노출, 함정 서술을 확인. 확대 크롭으로 방위표(북쪽이 화면 왼쪽 아래), A·B의 방향, 3.1 km 등고선의 휘어짐을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

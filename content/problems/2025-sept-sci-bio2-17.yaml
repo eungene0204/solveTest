@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.5311 ]
+problem:
+  body: 다음은 복제 중인 이중 가닥 DNA에 대한 자료이다. Ⅰ과 Ⅱ는 각각 22개 염기의 상보적인 복제 주형 가닥이고, Ⅱ의 서열은 ⓐ-TAATCCGATTGCGTTAGCCCTT-ⓑ이다. ⓐ와 ⓑ는 각각 5′ 말단과 3′ 말단 중 하나이다. 새로 합성된 ㉠은 22개, ㉡과 ㉢은 각각 11개의 염기로 구성된다. 그림에서 ㉠은 Ⅰ을 주형으로, ㉡과 ㉢은 Ⅱ를 주형으로 합성된 가닥이다. 프라이머 X는 ㉠에, Y는 ㉡과 ㉢ 중 하나에, Z는 나머지 하나에 있다. 프라이머는 각각 4개 염기이고 G+C 함량은 Y>Z>X이다. ㉢에서 프라이머를 제외한 부분과 Ⅱ 사이의 염기 간 수소 결합은 18개이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않는다.) <보기> ㄱ. ⓐ는 3′ 말단이다. ㄴ. Y는 ㉢에 존재한다. ㄷ. Z에 있는 퓨린 계열 염기의 개수는 4개이다.
+  passage: 2025-sept-sci-bio2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: DNA의 복제
+    course2015: 생명과학Ⅱ
+hint: ⓐ가 5′일 때와 3′일 때 각각 세 가닥의 5′ 말단 4개 염기를 써 보고 G+C 수의 대소 조건과 견주어 보자.
+firstIdea: 새 가닥은 주형과 반대 방향이며 프라이머는 각 가닥의 5′ 말단에 있다.
+steps:
+  - title: 방향 결정
+    body: ⓐ가 5′이면 프라이머의 G+C 수는 X 0, 나머지 1과 2로 조건에 맞는다. ⓐ가 3′이면 X가 가장 작을 수 없다. 따라서 ⓐ는 5′ 말단이고 ㄱ은 틀리다.
+    why: 프라이머는 RNA이며 주형에 상보적이다.
+  - title: ㉢의 위치
+    body: 프라이머를 뺀 7개 염기의 수소 결합이 18개인 것은 G+C가 4개인 구간 CGTTAGC와 결합한 가닥이다. 이 가닥이 ㉢이며 프라이머는 5′-AAGG-3′이다.
+    why: 7쌍에서 $2\times3+3\times4=18$이다. 다른 쪽 구간 TAATCCG는 17개이다.
+  - title: Y와 Z
+    body: AAGG는 G+C가 2개로 가장 많으므로 Y이고 ㉢에 있다. Z는 ㉡의 5′-CAAU-3′이다. ㄴ은 맞다.
+    why: Y>Z>X 조건을 적용한다.
+  - title: 퓨린 수
+    body: CAAU의 퓨린은 A 2개이므로 ㄷ은 틀리다. 답은 ②이다.
+    why: 퓨린은 A와 G이다.
+pitfalls:
+  - 프라이머에는 T 대신 U가 들어가며, 5′ 말단이 가닥의 어느 쪽인지 먼저 정해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보지 않고 public/passages 크롭 축소본(필요한 서열 줄은 확대 사본)만 보고 풀어 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 숨은 본문에 가닥과 주형의 대응을, 풀이에 다른 쪽 구간의 수소 결합 수를 보탬.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

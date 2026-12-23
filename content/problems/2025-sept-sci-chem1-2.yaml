@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.502, 0.497, 0.7279 ]
+problem:
+  body: "다음은 XOH와 HY가 반응하여 XY와 $\\mathrm{H_2O}$을 생성하는 반응의 반응물을 화학 결합 모형으로 나타낸 화학 반응식이다. 모형에서 $\\mathrm{X^+}$은 첫째 전자 껍질에 전자 2개를 가지고, $\\mathrm{OH^-}$에서 O는 둘째 전자 껍질에 H와의 공유 전자쌍을 포함한 전자 8개를 가진다. HY에서 Y는 H와 전자쌍 1개를 공유하며, 셋째 전자 껍질에 그 공유 전자쌍을 포함한 전자 8개를 가진다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, X와 Y는 임의의 원소 기호이다.) <보기> ㄱ. X($s$)는 전성(펴짐성)이 있다. ㄴ. XY는 이온 결합 물질이다. ㄷ. X와 O는 2 : 1로 결합하여 안정한 화합물을 형성한다."
+  passage: 2025-sept-sci-chem1-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 화학 결합의 종류
+    course2015: 화학Ⅰ
+hint: 모형에서 이온의 전하와 전자 수를 세어 X와 Y가 어떤 원소인지부터 정해 보자.
+firstIdea: 이온의 전하만큼 전자 수를 되돌리면 중성 원자의 전자 수가 나온다. 원소가 정해지면 금속인지 비금속인지로 결합의 종류를 판정할 수 있다.
+steps:
+  - title: 원소 정하기
+    body: $\mathrm{X^+}$은 전자 2개이므로 X는 전자 3개인 Li이다. $\mathrm{HY}$에서 Y는 전자 껍질 3개에 원자가 전자가 7개인 Cl이다.
+    why: 양이온은 원자가 전자를 잃은 상태이다.
+  - title: 보기 판정
+    body: "Li은 금속이므로 전성이 있다. LiCl은 금속 양이온과 비금속 음이온의 이온 결합 물질이다. $\\mathrm{Li^+}$과 $\\mathrm{O^{2-}}$은 2 : 1로 결합해 $\\mathrm{Li_2O}$를 만든다. ㄱ, ㄴ, ㄷ 모두 옳으므로 답은 ⑤이다."
+    why: 화합물은 전체 전하가 0이 되는 비로 결합한다.
+pitfalls:
+  - $\mathrm{X^+}$의 전자 2개만 보고 X를 He으로 잡지 않는다. 전하 $+1$이므로 원자의 전자는 3개이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다. 결합 모형을 말로 푼 숨은 본문의 O·Y 전자 배치 서술을 원문 그림에 맞게 고쳤다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

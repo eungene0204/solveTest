@@ -10,7 +10,7 @@
 - [x] 국어 선택 22(화법과 작문 35~45, 언어와 매체 35~45) 공개·커밋(다음: 한국사 20). 고난도 5문항 독립 재풀이 일치, 375px 22쪽 통과. 생성 원본은 `.cache/sept25k/`(`data.py`·`gen.py`)
 - [x] 한국사 20 공개·커밋(다음: 사탐 180). 375px 20쪽 통과. 생성 원본은 `.cache/sept25h/`(`history.src`·`gen.mjs`, 검증은 `wt/`, `publish.mjs`)
 - [x] 사탐 180(9과목) 공개·커밋(다음: 과탐 160). hard 문항 독립 재풀이 모두 일치, 375px 180쪽 통과. 생성 원본·작업 지침은 `.cache/sept25s/`(`README.md`, `<과목>.src`, `publish.mjs`, `verify-wt.sh`, `commit.sh`)
-- [ ] 과탐 160
+- [x] 과탐 160(8과목) 공개·커밋(다음: 직탐 120). hard 문항 독립 재풀이 모두 일치, 375px 160쪽 통과. 생성 원본은 `.cache/sept25s/`(크롭 여백 정리 `trim-sci.mjs`)
 - [ ] 직탐 120
 - [ ] 제2외국어/한문 270
 
@@ -28,7 +28,7 @@
 | 직탐(zip) | f2edd3aeecc0ccd652fd1bdbfaada068 | 6dc0aea838fc0c094204e4b1d72bd698 |
 | 제2외국어(zip) | 0e9338c019edf2eb3d797c6764d3427f | b918182bb85698fe790c1833db4c6f38 |
 
-받은 파일은 `.cache/papers/2025-sept-<과목>.pdf`, `-ans.pdf`에 둔다. 국어·수학·한국사·사탐은 받아 두었다.
+받은 파일은 `.cache/papers/2025-sept-<과목>.pdf`, `-ans.pdf`에 둔다. 국어·수학·한국사·사탐·과탐은 받아 두었다.
 
 ## 작업 방법
 

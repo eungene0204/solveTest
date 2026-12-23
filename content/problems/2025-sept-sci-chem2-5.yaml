@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.4775, 0.908, 0.6633 ]
+problem:
+  body: 다음은 $25$℃, $1$ atm에서 $\mathrm{CH_4}(g)$과 $\mathrm{Cl_2}(g)$가 반응하여 $\mathrm{CH_3Cl}(g)$과 $\mathrm{HCl}(g)$가 생성되는 반응을 구조식으로 나타낸 열화학 반응식($\Delta H=x$ kJ)과 $4$가지 결합의 결합 에너지(kJ/mol)이다. 결합 에너지는 C–H $a$, Cl–Cl $b$, C–Cl $c$, H–Cl $d$이다. 이 자료로부터 구한 $x$는?
+  passage: 2025-sept-sci-chem2-5
+  passageOnly: true
+  choices:
+    - $a+b+c+d$
+    - $a+b-c-d$
+    - $a-b-c+d$
+    - $-a+b+c-d$
+    - $-a-b+c+d$
+format: choice
+answer:
+  choice: 2
+  value: $a+b-c-d$
+status: published
+difficulty: basic
+concepts:
+  - label: 결합 에너지와 반응 엔탈피
+    course2015: 화학Ⅱ
+hint: 반응에서 끊어지는 결합과 새로 생기는 결합만 골라 세어 보자.
+firstIdea: 반응 엔탈피는 끊는 결합의 에너지 합에서 만드는 결합의 에너지 합을 뺀 값이다.
+steps:
+  - title: 결합 세기
+    body: $\mathrm{CH_4}$의 C–H 4개 중 3개는 $\mathrm{CH_3Cl}$에 그대로 남는다. 실질적으로 끊어지는 것은 C–H 1개와 Cl–Cl 1개, 생기는 것은 C–Cl 1개와 H–Cl 1개이다.
+    why: 양쪽에 똑같이 있는 결합은 계산에서 상쇄된다.
+  - title: 식 세우기
+    body: $x=(a+b)-(c+d)=a+b-c-d$이므로 답은 ②이다.
+    why: 결합을 끊을 때는 에너지를 흡수하고, 만들 때는 방출한다.
+pitfalls:
+  - 생성물에서 반응물을 빼는 순서로 쓰면 부호가 뒤집힌다. 결합 에너지 식은 '끊는 것 − 만드는 것'이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.6755, 0.908, 0.905 ]
+problem:
+  body: 표는 $3$가지 물질 (가)~(다)에 대한 자료이다. (가)는 $\mathrm{H_2O}$, 분자량 $18$, 기준 끓는점 $100$℃이고, (나)는 $\mathrm{CCl_4}$, 분자량 $154$, 기준 끓는점 $77$℃이며, (다)는 $\mathrm{CBr_4}$, 분자량 $332$, 기준 끓는점 $190$℃이다. 액체 상태의 (가)~(다)에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 분자 사이에 수소 결합이 존재하는 물질은 $1$가지이다. ㄴ. 기준 끓는점이 (다)가 (나)보다 높은 주된 이유는 (다)가 (나)보다 분자 사이의 분산력이 크기 때문이다. ㄷ. 분자 사이의 인력이 가장 큰 것은 (가)이다.
+  passage: 2025-sept-sci-chem2-6
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 분자 사이의 상호 작용
+    course2015: 화학Ⅱ
+hint: 기준 끓는점이 높을수록 액체에서 분자 사이의 인력이 크다. 표의 끓는점과 분자량을 함께 보자.
+firstIdea: 수소 결합 여부는 분자식으로, 인력의 전체 크기는 끓는점으로 판단한다.
+steps:
+  - title: 수소 결합
+    body: F, O, N에 결합한 H가 있는 것은 $\mathrm{H_2O}$뿐이므로 수소 결합이 존재하는 물질은 1가지이다. ㄱ은 옳다.
+    why: $\mathrm{CCl_4}$, $\mathrm{CBr_4}$에는 H가 없다.
+  - title: 분산력 비교
+    body: (나)와 (다)는 둘 다 정사면체 무극성 분자이므로 끓는점 차이는 분자량에 따른 분산력 차이에서 온다. ㄴ은 옳다.
+    why: 분자량이 클수록 대체로 편극이 잘 일어나 분산력이 크다.
+  - title: 인력의 최댓값
+    body: 액체에서 분자 사이의 인력이 가장 큰 것은 기준 끓는점이 가장 높은 (다)($190$℃)이다. ㄷ은 틀려 답은 ③이다.
+    why: 끓는점은 분자 사이의 모든 인력을 합친 결과를 반영한다.
+pitfalls:
+  - 수소 결합이 있다고 해서 언제나 인력이 가장 크지는 않다. 분자량이 큰 무극성 분자는 분산력만으로 물보다 끓는점이 높을 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

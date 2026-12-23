@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6848, 0.497, 0.905 ]
+problem:
+  body: 그림은 케플러 제3법칙을 만족하는 하나의 공전 계에서 공전 주기($P$)와 공전 궤도 긴반지름($a$)의 관계를 나타낸 것이다. 가로축은 $P$, 세로축은 $\frac{a^3}{P^2}$이며 값이 $k$로 일정하다. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 공전하는 천체의 질량은 무시한다.) [3점] <보기> ㄱ. 태양을 공전하는 혜성과 지구의 $k$ 값은 같다. ㄴ. 토성을 중심으로 공전하는 위성의 $k$는 $1\left(\frac{\mathrm{AU}^3}{\text{년}^2}\right)$이다. ㄷ. $P$가 5년, $a$는 2.5 AU인 행성의 중심별 질량은 태양 질량의 0.5배보다 작다.
+  passage: 2025-sept-sci-earth2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 케플러 법칙
+    course2015: 지구과학Ⅱ
+hint: $k$가 무엇에 따라 정해지는 값인지 정한 뒤, 태양-지구를 기준으로 견주어 보자.
+firstIdea: $\frac{a^3}{P^2}$은 중심 천체의 질량에 비례한다.
+steps:
+  - title: k의 의미
+    body: $\frac{a^3}{P^2}=\frac{GM}{4\pi^2}$이므로 $k$는 중심 천체의 질량으로 정해진다. 혜성과 지구는 모두 태양을 돌므로 ㄱ은 옳다. 토성의 질량은 태양보다 훨씬 작으므로 위성의 $k$는 1보다 작아 ㄴ은 틀리다.
+    why: 태양을 중심으로 할 때만 $k=1\ \mathrm{AU^3/년^2}$이다.
+  - title: 중심별 질량
+    body: $\frac{2.5^3}{5^2}=0.625$이므로 중심별 질량은 태양의 0.625배이다. ㄷ은 틀리다. 답은 ①이다.
+    why: AU, 년, 태양 질량 단위에서는 $\frac{a^3}{P^2}=M$이다.
+pitfalls:
+  - $a^3/P^2=1$은 모든 행성계에 성립하는 값이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위, 선택지, 정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

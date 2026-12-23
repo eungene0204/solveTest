@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3479 ]
+problem:
+  body: 표는 $x$ M $\mathrm{H_2A}(aq)$과 $y$ M $\mathrm{NaOH}(aq)$의 부피를 달리하여 혼합한 용액 (가)～(다)에 대한 자료이다. 혼합 전 부피(mL)는 $\mathrm{H_2A}(aq)$, $\mathrm{NaOH}(aq)$ 순으로 (가) 10, 30, (나) 20, 20, (다) 30, 10이다. 액성은 (가) 염기성, (다) 산성이다. $\dfrac{\mathrm{A^{2-}}\text{의 양(mol)}}{\text{모든 이온의 양(mol)}}$의 상댓값은 (가) 3, (나) $a$, (다) 8이다. $a\times\dfrac{y}{x}$는? (단, 수용액에서 $\mathrm{H_2A}$는 $\mathrm{H^+}$과 $\mathrm{A^{2-}}$으로 모두 이온화되고, 물의 자동 이온화는 무시한다.)
+  passage: 2025-sept-sci-chem1-19
+  passageOnly: true
+  choices:
+    - $\dfrac{1}{12}$
+    - $\dfrac{3}{16}$
+    - $2$
+    - $\dfrac{16}{3}$
+    - $12$
+format: choice
+answer:
+  choice: 5
+  value: $12$
+status: published
+difficulty: hard
+concepts:
+  - label: 중화 반응의 이온 수
+    course2015: 화학Ⅰ
+hint: 액성이 주어진 두 용액부터 남는 이온의 종류를 정해 전체 이온의 양을 식으로 써 보자.
+firstIdea: 염기성이면 남는 이온은 $\mathrm{Na^+}$, $\mathrm{A^{2-}}$, $\mathrm{OH^-}$이고, 산성이면 $\mathrm{Na^+}$, $\mathrm{A^{2-}}$, $\mathrm{H^+}$이다. (다)의 비는 $x$, $y$에 관계없이 정해지므로 상댓값의 기준이 된다.
+steps:
+  - title: 기준 잡기
+    body: (다)의 이온은 $\mathrm{A^{2-}}$ $30x$, 전체 $90x$이므로 비가 $\dfrac{1}{3}$이다. 상댓값 8이 $\dfrac{1}{3}$이므로 3은 $\dfrac{1}{8}$이다.
+    why: 산성 용액의 전체 이온 수는 산이 내놓은 이온 수와 같다.
+  - title: $\dfrac{y}{x}$ 구하기
+    body: (가)의 전체 이온은 $60y-10x$이므로 $\dfrac{10x}{60y-10x}=\dfrac{1}{8}$, $\dfrac{y}{x}=\dfrac{3}{2}$이다.
+    why: 염기성 용액에서는 $\mathrm{Na^+}$과 $\mathrm{OH^-}$을 함께 센다.
+  - title: $a$ 구하기
+    body: (나)는 $\mathrm{H_2A}$ $20x$, NaOH $30x$이므로 산성이고 비가 $\dfrac{1}{3}$, 즉 $a=8$이다. $a\times\dfrac{y}{x}=12$이므로 답은 ⑤이다.
+    why: 산성이면 비가 항상 $\dfrac{1}{3}$이다.
+pitfalls:
+  - (나)의 액성은 주어지지 않았으므로 $\dfrac{y}{x}$를 구한 뒤에 판정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src를 보지 않고 public/passages 크롭 축소본만 보고 풀어 ⑤을 얻었고, 이후 정답과 일치를 확인했다.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

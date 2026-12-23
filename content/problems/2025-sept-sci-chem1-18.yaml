@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.641, 0.497, 0.905 ]
+problem:
+  body: "다음은 $t$ ℃, 1기압에서 실린더 (가)와 (나)에 들어 있는 기체에 대한 자료이다. (가): $\\mathrm{X_{2a}Y_{2b}}(g)$ $n$ mol, $\\mathrm{X_{2a}Y_{3b}}(g)$ 3 mol, 부피 $11V$ L. (나): $\\mathrm{X_aY_{2b}}(g)$ $2n$ mol, $\\mathrm{X_{3a}Y_{2b}}(g)$, 부피 $14V$ L. (가)와 (나)에서 Y의 질량은 같다. (가)에서 $\\dfrac{\\text{X 원자 수}}{\\text{전체 원자 수}}=\\dfrac{11}{39}$이다. (나)에서 $\\mathrm{X_aY_{2b}}(g)$와 $\\mathrm{X_{3a}Y_{2b}}(g)$의 질량은 같다. $\\dfrac{\\text{X의 원자량}}{\\text{Y의 원자량}}\\times\\dfrac{b}{a}$는? (단, X와 Y는 임의의 원소 기호이다.)"
+  passage: 2025-sept-sci-chem1-18
+  passageOnly: true
+  choices:
+    - "28"
+    - "24"
+    - "12"
+    - "7"
+    - "6"
+format: choice
+answer:
+  choice: 2
+  value: "24"
+status: published
+difficulty: hard
+concepts:
+  - label: 몰과 화학식량
+    course2015: 화학Ⅰ
+hint: (나)의 모르는 기체 양을 문자로 놓고, Y의 질량 조건과 부피 조건을 함께 세워 보자.
+firstIdea: Y의 질량이 같다는 것은 Y 원자 수가 같다는 뜻이고, 부피비는 분자 수의 비이다. 이 두 식에서 기체의 몰수가 먼저 정해진다.
+steps:
+  - title: 몰수 구하기
+    body: (나)의 $\mathrm{X_{3a}Y_{2b}}$를 $m$ mol이라 하면 Y 원자 수에서 $2bn+9b=4bn+2bm$, 부피에서 $\dfrac{n+3}{2n+m}=\dfrac{11}{14}$이다. $n=\dfrac{5}{2}$, $m=2$이다.
+    why: 같은 온도와 압력에서 기체의 부피는 몰수에 비례한다.
+  - title: $\dfrac{b}{a}$ 구하기
+    body: (가)의 X 원자는 $11a$ mol, Y 원자는 $14b$ mol이므로 $\dfrac{11a}{11a+14b}=\dfrac{11}{39}$, $b=2a$이다.
+    why: 원자 수 비는 분자식의 원자 수에 분자의 몰수를 곱해 구한다.
+  - title: 원자량비 구하기
+    body: (나)에서 $\mathrm{X_aY_{4a}}$ 5 mol과 $\mathrm{X_{3a}Y_{4a}}$ 2 mol의 질량이 같으므로 $5(X+4Y)=2(3X+4Y)$, $X=12Y$이다. 구하는 값은 $12\times 2=24$이므로 답은 ②이다.
+    why: 여기서 $X$, $Y$는 원자량이다.
+pitfalls:
+  - 질량이 같다는 조건을 몰수가 같다는 조건으로 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src를 보지 않고 public/passages 크롭 축소본만 보고 풀어 ②을 얻었고, 이후 정답과 일치를 확인했다.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

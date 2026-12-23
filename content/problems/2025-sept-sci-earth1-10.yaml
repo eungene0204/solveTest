@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.352, 0.908, 0.666 ]
+problem:
+  body: 그림 (가)는 어떤 은하의 모습(중심이 별처럼 매우 밝게 보임)을, (나)는 이 은하에서 관측된 수소 방출선 A의 위치를 나타낸 것이다. A의 기준 파장은 656.3 nm이고 관측 파장은 760.0 nm이다. (단, 빛의 속도는 $3\times10^5$ km/s이고, 허블 상수는 70 km/s/Mpc이다.) <보기> ㄱ. 단위 시간 동안 방출하는 에너지양은 우리은하보다 적다. ㄴ. 중심부에는 거대 질량의 블랙홀이 존재할 것으로 추정된다. ㄷ. 은하까지의 거리는 400 Mpc보다 멀다.
+  passage: 2025-sept-sci-earth1-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 특이 은하
+    course2015: 지구과학Ⅰ
+hint: 방출선의 관측 파장과 기준 파장의 차이로 후퇴 속도를 구한 뒤 허블 법칙에 넣어 보자.
+firstIdea: 적색 편이량 $z=\Delta\lambda/\lambda_0$을 먼저 계산한다.
+steps:
+  - title: 은하의 종류
+    body: 별처럼 보이지만 넓은 방출선과 큰 적색 편이를 보이는 퀘이사이다. 매우 멀리 있어도 밝게 보이므로 방출 에너지는 우리은하보다 많다. ㄱ은 틀렸다.
+    why: 퀘이사는 은하 중심부의 활동으로 보통 은하의 수백 배 에너지를 낸다.
+  - title: 중심부
+    body: 이런 막대한 에너지의 원천은 중심의 거대 질량 블랙홀로 추정되므로 ㄴ은 옳다.
+    why: 블랙홀로 떨어지는 물질이 중력 에너지를 빛으로 바꾼다.
+  - title: 거리 계산
+    body: $z=\frac{760.0-656.3}{656.3}\approx0.158$, $v=cz\approx4.7\times10^4$ km/s이므로 $r=v/H\approx680$ Mpc이다. ㄷ은 옳다. 답은 ⑤ ㄴ, ㄷ이다.
+    why: 허블 법칙 $v=Hr$에서 거리를 구한다.
+pitfalls:
+  - $z$를 구할 때 분모는 관측 파장이 아니라 기준 파장이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.637, 0.497, 0.905 ]
+problem:
+  body: 그림 (가)는 어느 태풍의 이동 경로에 6시간 간격으로 나타낸 태풍 중심의 위치를, (나)는 $t_1$ 시각의 적외 영상을 나타낸 것이다. (가)에서 경로는 $t_1$부터 $t_8$까지 남해상에서 우리나라를 거쳐 북동쪽으로 이어지며 관측소 A는 $t_6$, $t_7$ 구간의 서북쪽에 있다. (나)에는 북쪽 영역 B와 남쪽 태풍 구름 위의 영역 C가 표시되어 있고 C가 더 밝다. <보기> ㄱ. 태풍의 중심 기압은 $t_4$일 때가 $t_7$일 때보다 높다. ㄴ. $t_6$→$t_7$ 동안 관측소 A의 풍향은 시계 반대 방향으로 변한다. ㄷ. (나)에서 구름 최상부의 온도는 영역 B가 영역 C보다 낮다.
+  passage: 2025-sept-sci-earth1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 태풍
+    course2015: 지구과학Ⅰ
+hint: 관측소 A가 태풍 진행 경로의 어느 쪽에 있는지 정하고, 적외 영상의 밝기가 무엇을 뜻하는지 떠올려 보자.
+firstIdea: 경로를 따라 진행 방향을 정한 뒤 A의 좌우 위치를 확인한다.
+steps:
+  - title: 중심 기압
+    body: 태풍은 북상해 육지를 지나며 약해지므로 중심 기압은 $t_7$이 $t_4$보다 높다. ㄱ은 틀렸다.
+    why: 수증기 공급이 줄고 지면 마찰이 커지면 태풍은 약해진다.
+  - title: 풍향 변화
+    body: A는 진행 방향의 왼쪽(안전 반원)에 있으므로 풍향이 시계 반대 방향으로 변한다. ㄴ은 옳다.
+    why: 태풍 진행 방향의 오른쪽은 시계 방향, 왼쪽은 시계 반대 방향으로 바뀐다.
+  - title: 적외 영상
+    body: 적외 영상에서는 구름 최상부가 차가울수록 밝게 보이므로 더 밝은 C의 온도가 낮다. ㄷ은 틀렸으므로 답은 ② ㄴ이다.
+    why: 높이 솟은 구름일수록 꼭대기의 온도가 낮다.
+pitfalls:
+  - 적외 영상의 밝기를 가시 영상의 두께 해석과 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 숨은 본문의 경로·관측소·영상 서술은 크롭 확대로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

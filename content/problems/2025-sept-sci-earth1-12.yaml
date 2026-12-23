@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.402 ]
+problem:
+  body: 그림은 동태평양 적도 부근 해역에서 관측한 해수면의 높이 편차를 시간에 따라 나타낸 것이다. A와 B는 각각 엘니뇨 시기와 라니냐 시기 중 하나이고, 편차는 (관측값 − 평년값)이다. A에서는 편차가 약 −12 cm, B에서는 약 +8 cm이다. <보기> ㄱ. 동태평양 적도 부근 해역의 용승은 A가 B보다 약하다. ㄴ. 서태평양 적도 부근 해역에서 A의 강수량 편차는 (+) 값이다. ㄷ. 적도 부근 해역에서 (동태평양 해면 기압 편차 − 서태평양 해면 기압 편차) 값은 A가 B보다 크다.
+  passage: 2025-sept-sci-earth1-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 엘니뇨와 라니냐
+    course2015: 지구과학Ⅰ
+hint: 동태평양 해수면 높이 편차의 부호를 보고 A와 B에서 무역풍, 용승, 기압이 평년과 어떻게 다른지 차례로 견주어 보자.
+firstIdea: 해수면 편차의 부호로 두 시기의 정체를 먼저 정한다.
+steps:
+  - title: 시기 판정
+    body: A는 동태평양 해수면이 평년보다 낮으므로 라니냐, B는 높으므로 엘니뇨이다.
+    why: 라니냐에는 무역풍이 강해져 따뜻한 해수가 서쪽으로 더 몰린다.
+  - title: 용승과 강수
+    body: 라니냐에는 동태평양 용승이 강하므로 ㄱ은 틀렸다. 서태평양은 수온이 높아 강수량이 늘어 ㄴ은 옳다.
+    why: 따뜻한 해수 위에서 상승 기류가 발달한다.
+  - title: 기압 편차
+    body: 라니냐에는 동태평양 기압 편차가 (+), 서태평양이 (−)라 차가 양수이고, 엘니뇨에는 음수이다. ㄷ은 옳으므로 답은 ⑤ ㄴ, ㄷ이다.
+    why: 수온이 낮은 곳은 기압이 높아지고 높은 곳은 낮아진다.
+pitfalls:
+  - 해수면이 높으면 따뜻한 해수층이 두꺼운 것이므로 용승이 강하다고 연결하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 편차 값(약 −12 cm, +8 cm)은 크롭 확대로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

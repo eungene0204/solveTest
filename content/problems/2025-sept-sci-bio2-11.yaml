@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.4647, 0.908, 0.905 ]
+problem:
+  body: "다음은 이중 가닥 DNA $x$와 제한 효소에 대한 자료이다. $x$는 35개의 염기쌍으로 이루어져 있고, 한 가닥의 염기 서열은 3′-㉡㉣㉠㉠㉣㉢㉡㉡㉠㉣㉣㉢㉢㉡㉡㉢㉡㉠㉣㉠㉣㉠㉠㉣㉢㉡㉡㉠㉠㉢㉣㉡㉡㉠㉡-5′이다. ㉠～㉣은 A, C, G, T를 순서 없이 나타낸 것이다. 제한 효소 인식 서열과 절단 위치(/): BamHⅠ 5′-G/GATCC-3′, EcoRⅠ 5′-G/AATTC-3′, KpnⅠ 5′-GGTAC/C-3′, XhoⅠ 5′-C/TCGAG-3′. 표(시험관: 효소, 조각 수, 각 조각의 염기 수): Ⅰ: ⓐ, 2, 22와 48. Ⅱ: ⓑ, 3, ?. Ⅲ: ⓒ, 2, 10과 60. Ⅳ: ⓓ, 2, ?. Ⅴ: ?, 4, 10·14·22·24. ⓐ～ⓓ는 네 효소를 순서 없이 나타낸 것이고, Ⅴ에는 그중 2가지를 첨가했다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. ⓒ는 KpnⅠ이다. ㄴ. Ⅱ에서 염기 개수가 38개인 DNA 조각이 생성된다. ㄷ. Ⅴ에서 생성된 DNA 조각 중 염기 개수가 22개인 조각에서 아데닌(A)의 개수는 3개이다."
+  passage: 2025-sept-sci-bio2-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 제한 효소
+    course2015: 생명과학Ⅱ
+hint: 조각의 염기 수는 두 가닥을 합한 값이다. 인식 서열의 회문 구조와 조각 수를 이용해 ㉠～㉣과 각 효소의 절단 위치를 견주어 보자.
+firstIdea: 인식 서열은 회문이므로 주어진 가닥에서 상보 관계가 되는 기호 짝부터 찾는다.
+steps:
+  - title: 염기 결정
+    body: 인식 서열 6개가 회문으로 나타나는 자리를 대조하면 ㉠=C, ㉡=G, ㉢=A, ㉣=T이다. 상보 가닥은 5′-CAGGATCCGA ATTCCTCGAG AGGATCCGGT ACCGC-3′이다(10개씩 띄어 씀).
+    why: 이 배열에 BamHⅠ 자리 2곳, EcoRⅠ, XhoⅠ, KpnⅠ 자리 1곳씩이 있다.
+  - title: 효소 결정
+    body: 조각 수와 길이를 맞추면 ⓐ=EcoRⅠ(22, 48), ⓑ=BamHⅠ, ⓒ=KpnⅠ(10, 60), ⓓ=XhoⅠ이다. ㄱ은 맞다.
+    why: BamHⅠ만 자리가 2곳이라 조각이 3개이다.
+  - title: Ⅱ의 조각
+    body: BamHⅠ 처리 조각은 10, 22, 38이므로 염기 38개인 조각이 있다. ㄴ은 맞다.
+    why: 각 가닥의 절단 위치가 어긋나므로 두 가닥의 염기 수를 따로 센 뒤 더한다.
+  - title: Ⅴ의 조각
+    body: BamHⅠ과 XhoⅠ을 함께 넣으면 10, 14, 22, 24가 된다. 22인 조각은 두 번째 BamHⅠ 자리부터 끝까지이며 A가 3개이다. ㄷ도 맞으므로 답은 ⑤이다.
+    why: 위 가닥 13개에 A 2개, 아래 가닥 9개에 A 1개가 있다.
+pitfalls:
+  - 조각의 염기 수를 염기쌍 수로 착각하면 전체가 70이 아닌 35가 되어 표와 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보지 않고 public/passages 크롭 축소본(필요한 서열 줄은 확대 사본)만 보고 풀어 정답과 일치. 염기 기호 배정은 스크립트 전수 탐색으로 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

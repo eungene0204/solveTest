@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4471 ]
+problem:
+  body: 그림은 동일 경도를 따라 이동한 지괴의 현재 위치와 시기별 고지자기극의 위치를 나타낸 것이다. 지괴의 현재 위치는 15°N이다. 고지자기극은 500 Ma에 지괴 쪽 45°N, 400 Ma에 지괴 쪽 75°N, 250 Ma에 북극 너머 75°N, 90 Ma에 북극 너머 60°N에 있다. (단, 고지자기극은 고지자기 방향으로 추정한 지리상 북극이고, 지리상 북극은 변하지 않았다.) <보기> ㄱ. 90 Ma에 지괴는 북반구에 위치하였다. ㄴ. 지괴에서 구한 고지자기 복각은 400 Ma일 때가 500 Ma일 때보다 작다. ㄷ. 지괴의 평균 이동 속도는 400 Ma∼250 Ma가 90 Ma∼현재보다 빠르다.
+  passage: 2025-sept-sci-earth1-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 고지자기와 대륙 이동
+    course2015: 지구과학Ⅰ
+hint: 각 시기 고지자기극과 지괴 현재 위치 사이의 각거리를 구해, 당시 지괴의 위도를 차례로 정해 보자.
+firstIdea: 고지자기극은 당시 지괴에서 본 북극이므로, 극과 지괴 사이의 각거리가 당시의 북극까지 거리이다.
+steps:
+  - title: 당시 위도 구하기
+    body: 지괴와 극의 각거리를 $\theta$라 하면 당시 위도는 $90^\circ-\theta$이다. 500 Ma는 60°N, 400 Ma는 30°N, 250 Ma는 0°, 90 Ma는 15°S이다.
+    why: 현재 지괴는 15°N이고 극은 같은 경도선 위에 있으므로 위도 차로 각거리를 센다.
+  - title: 반구와 복각
+    body: 90 Ma에는 남반구였으므로 ㄱ은 틀렸다. 복각은 위도가 높을수록 크므로 400 Ma(30°N)가 500 Ma(60°N)보다 작아 ㄴ은 옳다.
+    why: 북반구에서 복각은 자기 위도가 높을수록 커진다.
+  - title: 이동 속도
+    body: 400∼250 Ma는 150 Ma 동안 30°, 90 Ma∼현재는 90 Ma 동안 30° 이동했으므로 뒤쪽이 빠르다. ㄷ은 틀렸으므로 답은 ② ㄴ이다.
+    why: 같은 거리를 더 짧은 시간에 이동하면 빠르다.
+pitfalls:
+  - 북극 너머에 있는 극은 북극을 지나는 거리를 더해 각거리를 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src를 보기 전에 passages 크롭 축소본만 보고 풀어 ②을 얻음. 이후 대조해 정답 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 극·지괴의 위도는 격자를 확대해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

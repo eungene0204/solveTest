@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.684, 0.908, 0.905 ]
+problem:
+  body: 그림과 같이 경사각이 $45^\circ$인 빗면을 따라 등가속도 직선 운동 하는 물체 A가 빗면 위의 점 p를 속력 $v_A$로 빗면 아래쪽을 향해 지나는 순간, 수평면상의 점 q에서 물체 B가 수평면과 $45^\circ$의 각을 이루며 속력 $v_B$로 발사되었다. A, B는 빗면 위의 점 r에서 만난다. p, r의 높이는 각각 $4h$, $h$이고, q는 수평면과 빗면이 만나는 점으로부터 $2h$만큼 떨어져 있다. $\dfrac{v_B}{v_A}$는? (단, 물체는 동일 연직면상에서 운동하고, 물체의 크기, 모든 마찰과 공기 저항은 무시한다.)
+  passage: 2025-sept-sci-phys2-16
+  passageOnly: true
+  choices:
+    - $1$
+    - $\dfrac{3}{2}$
+    - $2$
+    - $\dfrac{5}{2}$
+    - $3$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{3}{2}$
+status: published
+difficulty: hard
+concepts:
+  - label: 포물선 운동과 빗면 운동
+    course2015: 물리학Ⅱ
+hint: B가 q에서 r까지 간 수평 거리와 높이를 먼저 읽고, 두 물체에 공통인 양이 무엇인지 찾자.
+firstIdea: B의 궤적 조건으로 $v_B$와 만나는 시간을 구하고, 같은 시간 동안 A가 빗면을 따라 이동한 거리를 맞춘다.
+steps:
+  - title: B의 운동
+    body: r의 높이가 $h$이므로 빗면 시작점에서 수평으로 $h$ 떨어져 있다. q에서 r까지 수평 $3h$, 연직 $h$이다. $h=3h-\dfrac{g(3h)^2}{v_B^2}$에서 $v_B=3\sqrt{\dfrac{gh}{2}}$이다.
+    why: $45^\circ$ 발사의 궤적은 $y=x-\dfrac{gx^2}{v_B^2}$이다.
+  - title: 만나는 시간
+    body: 수평 속도는 $\dfrac{v_B}{\sqrt{2}}=\dfrac{3}{2}\sqrt{gh}$이므로 $t=2\sqrt{\dfrac{h}{g}}$이다.
+    why: 포물선 운동의 수평 속도는 일정하다.
+  - title: A의 운동
+    body: A는 $t$ 동안 $3\sqrt{2}h$를 내려가고 가속도는 $\dfrac{g}{\sqrt{2}}$이다. $3\sqrt{2}h=v_At+\dfrac{g}{2\sqrt{2}}t^2$에서 $v_A=\sqrt{2gh}$이다.
+    why: 빗면 가속도는 $g\sin45^\circ$이다.
+  - title: 속력비
+    body: $\dfrac{v_B}{v_A}=\dfrac{3}{2}$이므로 답은 ②이다.
+    why: 두 속력 모두 $\sqrt{gh}$에 비례한다.
+pitfalls:
+  - B의 수평 이동 거리는 $2h$가 아니라 r까지의 $3h$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·작성 자료를 보기 전에 문항 크롭 축소본만 보고 풀어 ②을 얻었고 평가원 정답표 값(keys.json)과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

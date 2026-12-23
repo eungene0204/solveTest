@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6045, 0.497, 0.905 ]
+problem:
+  body: "그림은 세포 호흡과 알코올 발효의 물질 전환 과정 Ⅰ～Ⅳ를, 표는 각 과정에서 생성되는 물질 ㉠～㉣의 분자 수를 나타낸 것이다. 과정은 Ⅰ: A → 2B, Ⅱ: B → C, Ⅲ: B → D, Ⅳ: D → E이다. A～E는 과당 2인산, 아세트알데하이드, 아세틸 CoA, 에탄올, 피루브산을, ㉠～㉣은 ATP, $\\mathrm{CO_2}$, $\\mathrm{NAD^+}$, NADH를 순서 없이 나타낸 것이다. 표(㉠, ㉡, ㉢, ㉣): Ⅰ: ⓐ, ?, 0, 2. Ⅱ: 0, 0, ?, 1. Ⅲ: 0, ?, 1, 0. Ⅳ: 0, ⓑ, ?, 0. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, CoA의 탄소 수는 고려하지 않는다.) [3점] <보기> ㄱ. ⓐ+ⓑ=4이다. ㄴ. 1분자당 B의 탄소 수를 E의 탄소 수로 나눈 값은 $\\dfrac32$이다. ㄷ. Ⅱ에서 탈수소 반응이 일어난다."
+  passage: 2025-sept-sci-bio2-18
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 세포 호흡과 발효
+    course2015: 생명과학Ⅱ
+hint: 생성물의 분자 수가 1이나 0인 과정들을 비교해 $\mathrm{CO_2}$와 NADH가 어느 열인지 먼저 정하자.
+firstIdea: 과당 2인산에서 2분자가 생기는 과정 Ⅰ로 출발 물질을 잡고, 각 과정의 생성물을 적는다.
+steps:
+  - title: 물질 배치
+    body: A는 과당 2인산, B는 피루브산, C는 아세틸 CoA, D는 아세트알데하이드, E는 에탄올이다.
+    why: 1분자에서 2분자가 생기는 Ⅰ이 해당 과정의 후반이고, D에서 E로 가는 반응이 있다.
+  - title: 열 확정
+    body: Ⅱ는 $\mathrm{CO_2}$와 NADH, Ⅲ은 $\mathrm{CO_2}$를 만든다. 따라서 ㉢은 $\mathrm{CO_2}$, ㉣은 NADH이고, Ⅳ에서 생기는 ㉡은 $\mathrm{NAD^+}$, ㉠은 ATP이다.
+    why: Ⅳ는 NADH를 써서 $\mathrm{NAD^+}$를 만든다.
+  - title: ⓐ, ⓑ
+    body: Ⅰ에서 ATP는 4분자(ⓐ=4), Ⅳ에서 $\mathrm{NAD^+}$는 1분자(ⓑ=1)가 생기므로 ⓐ+ⓑ=5이다. ㄱ은 틀리다.
+    why: 과당 2인산에서 피루브산까지 ATP 4분자가 생성된다.
+  - title: ㄴ, ㄷ
+    body: 피루브산은 3탄소, 에탄올은 2탄소이므로 비는 $\dfrac32$이다. Ⅱ에서는 NADH가 생기므로 탈수소 반응이 일어난다. 답은 ④이다.
+    why: NADH는 $\mathrm{NAD^+}$가 수소를 받아 생긴다.
+pitfalls:
+  - 해당 과정의 순생성 ATP 2와 생성량 4를 구분한다. 과당 2인산에서 출발하면 4이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

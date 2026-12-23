@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.6814, 0.908, 0.905 ]
+problem:
+  body: "그림과 같이 가늘고 무한히 긴 직선 도선 A, C와 중심이 원점 O인 원형 도선 B가 $xy$평면에 고정되어 있다. A는 $x=-d$, C는 $x=2d$에 $y$축과 나란하게 놓여 있다. A에는 세기가 $I_0$인 전류가 $+y$방향으로 흐르고, B와 C에는 각각 세기가 일정한 전류가 흐른다. 표는 B, C에 흐르는 전류의 방향에 따른 O에서 A, B, C의 전류에 의한 자기장의 세기를 나타낸 것이다. B 시계 방향, C $+y$방향: 0. B 시계 방향, C $-y$방향: $4B_0$. B 시계 반대 방향, C $-y$방향: $2B_0$. C에 흐르는 전류의 세기는? [3점]"
+  passage: 2025-sept-sci-phys1-16
+  passageOnly: true
+  choices:
+    - $I_0$
+    - $2I_0$
+    - $4I_0$
+    - $6I_0$
+    - $8I_0$
+format: choice
+answer:
+  choice: 3
+  value: $4I_0$
+status: published
+difficulty: hard
+concepts:
+  - label: 전류에 의한 자기장의 합성
+    course2015: 물리학Ⅰ
+hint: 세 도선이 O에 만드는 자기장을 미지수로 두고, 표의 세 줄에서 바뀌는 것이 무엇인지 살펴보자.
+firstIdea: 방향을 부호로 바꾸면 표의 각 줄이 하나의 식이 된다. 세기가 0인 줄이 가장 먼저 쓸 관계식이다.
+steps:
+  - title: 문자 정하기
+    body: O에서 A, B, C에 의한 자기장의 세기를 각각 $a$, $b$, $c$라 하자. A에 의한 방향은 $xy$평면에 들어가는 방향이고, B는 시계 방향일 때 들어가는 방향, C는 $+y$방향일 때 나오는 방향이다.
+    why: 오른손 법칙으로 도선마다 방향을 정한다.
+  - title: 연립
+    body: 첫 줄에서 $c=a+b$, 둘째 줄에서 $a+b+c=4B_0$이므로 $c=2B_0$이다. 셋째 줄에서 세기는 $a-b+c$이고 $c=a+b$를 넣으면 $2a=2B_0$, $a=B_0$이다.
+    why: C의 방향이 바뀌면 $c$의 부호만 바뀐다.
+  - title: 전류 구하기
+    body: $B\propto \dfrac{I}{r}$이므로 $\dfrac{I_{\mathrm{C}}}{2d}=2\times\dfrac{I_0}{d}$에서 $I_{\mathrm{C}}=4I_0$이다. 답은 ③이다.
+    why: C는 O에서 $2d$만큼 떨어져 있다.
+pitfalls:
+  - C까지의 거리를 $d$로 놓으면 $2I_0$이 나와 ②를 고르게 된다. C는 $x=2d$에 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 크롭 축소본(9번은 그림 확대 포함)만 보고 풀어 정답표와 같은 답을 얻음.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

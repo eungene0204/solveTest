@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.4418 ]
+problem:
+  body: 다음은 탈출 속도와 어떤 천체에 대한 설명이다. 물체가 천체의 중력을 벗어나 무한히 먼 곳까지 가기 위한 최소 속도를 탈출 속도라고 한다. 탈출 속도가 매우 커서 빛조차 벗어날 수 없는 천체를 ㉠(이)라고 하는데, ㉠ 주변에서는 ㉡중력이 매우 커서 시공간이 극도로 휘어진다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 천체의 반지름이 일정할 때, 천체의 질량이 클수록 탈출 속도는 작아진다. ㄴ. ‘블랙홀’은 ㉠에 해당한다. ㄷ. ㉡은 아인슈타인의 일반 상대성 이론으로 설명된다.
+  passage: 2025-sept-sci-phys2-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: basic
+concepts:
+  - label: 중력과 상대성 이론
+    course2015: 물리학Ⅱ
+hint: 탈출 속도의 식에서 질량과 반지름이 어떻게 들어가는지 확인하고, 중력에 의한 시공간의 휨을 다루는 이론을 떠올려 보자.
+firstIdea: 탈출 속도는 역학적 에너지 보존에서 나오므로 식을 세워 질량 의존성을 먼저 본다.
+steps:
+  - title: 탈출 속도
+    body: $\dfrac{1}{2}mv^2-\dfrac{GMm}{R}=0$에서 $v=\sqrt{\dfrac{2GM}{R}}$이다. 반지름이 같으면 질량이 클수록 탈출 속도가 커지므로 ㄱ은 틀렸다.
+    why: 무한히 먼 곳에서 역학적 에너지가 0 이상이어야 벗어날 수 있다.
+  - title: 천체와 이론
+    body: 빛조차 벗어날 수 없는 천체는 블랙홀이고, 중력에 의한 시공간의 휨은 일반 상대성 이론이 설명한다. ㄴ, ㄷ은 옳으므로 답은 ⑤이다.
+    why: 일반 상대성 이론은 중력을 시공간의 휨으로 설명한다.
+pitfalls:
+  - 특수 상대성 이론은 등속으로 움직이는 관찰자를 다룬다. 중력에 의한 휨은 일반 상대성 이론이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

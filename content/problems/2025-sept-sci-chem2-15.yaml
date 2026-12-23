@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4258 ]
+problem:
+  body: 다음은 $2\mathrm{A}(g)\rightleftarrows\mathrm{B}(g)$ 반응과 농도로 정의되는 평형 상수($K$)이다. 그림 (가)는 $T_1$ K에서 $1$ atm의 실린더에 $\mathrm{A}(g)$가 들어 있는 초기 상태를, (나)는 (가)에서 반응이 진행되어 도달한 평형 상태를, (다)는 (나)에서 피스톤을 고정하고 온도를 $T_2$ K로 변화시킨 후 도달한 새로운 평형 상태를 나타낸 것이다. (나)에서 B(g)의 부분 압력은 $\frac{3}{8}$ atm이고, (다)에서 A(g)의 몰 분율은 $\frac{3}{7}$이다. $\frac{T_1\,\mathrm{K에서의}\ K}{T_2\,\mathrm{K에서의}\ K}$는? (단, 외부 압력은 일정하고, 피스톤의 질량과 마찰은 무시한다.)
+  passage: 2025-sept-sci-chem2-15
+  passageOnly: true
+  choices:
+    - $\frac{27}{100}$
+    - $\frac{3}{10}$
+    - $\frac{9}{25}$
+    - $\frac{2}{5}$
+    - $\frac{9}{20}$
+format: choice
+answer:
+  choice: 1
+  value: $\frac{27}{100}$
+status: published
+difficulty: hard
+concepts:
+  - label: 화학 평형과 평형 상수
+    course2015: 화학Ⅱ
+hint: (나)에서의 몰수를 정하고, 부피가 고정된 (다)에서 반응한 양을 미지수로 두어 보자.
+firstIdea: (나)→(다)는 부피가 같으므로 몰수만으로 두 평형 상수의 비를 만들 수 있다.
+steps:
+  - title: (나) 몰수
+    body: "외부 압력 $1$ atm에서 B의 부분 압력이 $\\frac{3}{8}$이므로 A : B $=5:3$이다. A $5$ mol, B $3$ mol, 부피 $V$로 둔다."
+    why: 부분 압력의 비는 몰수의 비이다.
+  - title: (다) 몰수
+    body: A가 $2y$ 줄면 A $5-2y$, B $3+y$, 전체 $8-y$이다. $\frac{5-2y}{8-y}=\frac{3}{7}$에서 $y=1$, A $3$, B $4$이다.
+    why: 화학 반응식 $2\mathrm{A}\rightleftarrows\mathrm{B}$의 계수비를 따른다.
+  - title: 평형 상수 비
+    body: $K=\frac{[\mathrm{B}]}{[\mathrm{A}]^2}$에서 $K(T_1)\propto\frac{3}{25}$, $K(T_2)\propto\frac{4}{9}$(같은 $V$)이므로 비는 $\frac{3}{25}\times\frac{9}{4}=\frac{27}{100}$이다. 답은 ①이다.
+    why: 부피가 같으면 $V$ 항은 비에서 약분된다.
+pitfalls:
+  - (다)의 압력은 $1$ atm이 아니다. 피스톤이 고정되어 부피가 일정하므로 압력으로 계산하지 말고 몰농도(몰수)로 비교한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성본을 보지 않고 public/passages 크롭 축소본만 보고 먼저 풀어 ①을 얻었고, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

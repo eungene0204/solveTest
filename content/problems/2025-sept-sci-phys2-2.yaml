@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4471, 0.497, 0.6726 ]
+problem:
+  body: "그림은 빛의 간섭 실험에서 단색광 레이저를 이중 슬릿에 비춘 후, 스크린에 생긴 간섭무늬를 보고 학생 A, B, C가 대화하는 모습을 나타낸 것이다. 점 P는 가장 밝은 무늬의 중심이고, $\\Delta x$는 이웃한 밝은 무늬 사이의 간격이다. 학생 A: P에서는 보강 간섭이 일어나. 학생 B: 레이저의 파장만 더 짧은 것으로 바꾸면 $\\Delta x$는 감소해. 학생 C: 두 슬릿 사이의 간격만 늘리면 $\\Delta x$는 증가해. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  passage: 2025-sept-sci-phys2-2
+  passageOnly: true
+  choices:
+    - A
+    - C
+    - A, B
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 3
+  value: A, B
+status: published
+difficulty: standard
+concepts:
+  - label: 빛의 간섭
+    course2015: 물리학Ⅱ
+hint: 밝은 무늬가 생기는 간섭의 종류를 먼저 보고, 무늬 간격의 식에서 파장과 슬릿 간격이 어디에 놓이는지 견줘 보자.
+firstIdea: 이중 슬릿의 무늬 간격 관계식 하나를 세우면 파장을 바꿀 때와 슬릿 간격을 바꿀 때를 각각 판단할 수 있다.
+steps:
+  - title: 밝은 무늬의 조건
+    body: P는 밝은 무늬의 중심이므로 두 슬릿에서 온 빛이 같은 위상으로 만나 보강 간섭한다. A는 옳다.
+    why: 보강 간섭이 일어나는 곳이 밝게 보인다.
+  - title: 무늬 간격
+    body: 슬릿 간격을 $d$, 슬릿에서 스크린까지의 거리를 $L$이라 하면 $\Delta x=\dfrac{L\lambda}{d}$이다. 파장이 짧아지면 $\Delta x$는 감소하므로 B는 옳고, $d$가 커지면 $\Delta x$는 감소하므로 C는 틀렸다. 답은 ③이다.
+    why: 무늬 간격은 파장에 비례하고 슬릿 간격에 반비례한다.
+pitfalls:
+  - 슬릿 간격을 넓히면 무늬 간격도 넓어진다고 착각하기 쉽다. $d$는 분모에 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

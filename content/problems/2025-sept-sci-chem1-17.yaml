@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3752 ]
+problem:
+  body: 그림은 25 ℃에서 HCl($aq$) (가)～(다)의 $\dfrac{\mathrm{pH}}{\mathrm{pOH}}$를 나타낸 것이다. 값은 (가) $2k$, (나) $4k$, (다) $9k$이다. (가)는 $x$ M HCl($aq$) 10 mL이고, (나)는 (가)에 물을 추가하여 만든 수용액이며, (다)는 (나)에 물을 추가하여 만든 수용액이다. pH는 (다)가 (가)의 3배이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 25 ℃로 일정하고, 25 ℃에서 물의 이온화 상수($K_w$)는 $1\times10^{-14}$이다.) <보기> ㄱ. $x=0.01$이다. ㄴ. 수용액의 부피는 (나)가 (가)의 10배이다. ㄷ. (다) 100 mL에서 $\mathrm{H_3O^+}$의 양은 $1\times10^{-7}$ mol이다.
+  passage: 2025-sept-sci-chem1-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 물의 자동 이온화와 pH
+    course2015: 화학Ⅰ
+hint: $\mathrm{pH}+\mathrm{pOH}=14$를 이용해 각 막대의 값을 pH에 대한 식으로 바꿔 보자.
+firstIdea: pH의 3배 관계는 (가)와 (다) 사이에 있다. 두 용액의 pH를 $k$로 나타내면 $k$가 정해진다.
+steps:
+  - title: $k$ 구하기
+    body: $\dfrac{\mathrm{pH}}{\mathrm{pOH}}=r$이면 $\mathrm{pH}=\dfrac{14r}{1+r}$이다. $\dfrac{9k}{1+9k}=3\times\dfrac{2k}{1+2k}$에서 $k=\dfrac{1}{12}$이다.
+    why: (다)의 pH가 (가)의 3배이다.
+  - title: pH와 보기 판정
+    body: pH는 (가) 2, (나) 3.5, (다) 6이다. $x=0.01$이므로 ㄱ은 옳다. (나)는 (가)를 $10^{1.5}$배 묽힌 것이므로 ㄴ은 옳지 않다. (다) 100 mL의 $\mathrm{H_3O^+}$은 $10^{-6}\times 0.1=10^{-7}$ mol이므로 ㄷ은 옳다. 답은 ③이다.
+    why: $\mathrm{H_3O^+}$의 양은 몰 농도에 부피를 곱한 값이고, pH 6은 $10^{-6}$ M이다.
+pitfalls:
+  - pH 차이 1.5는 농도비 10배가 아니라 $10^{1.5}$배이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

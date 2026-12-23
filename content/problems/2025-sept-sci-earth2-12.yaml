@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.3212, 0.497, 0.6227 ]
+problem:
+  body: 그림은 정역학 평형과 지형류 평형이 이루어진 북반구 중위도의 어느 해역에서 등수압면의 연직 단면을 나타낸 것이다. 해수면은 서쪽에서 동쪽으로 갈수록 높아지고, 그 아래 등수압선도 같은 방향으로 높아진다. 지점 A는 해수면 가까이, 지점 B는 깊은 곳에 있다. 등수압선의 수압 간격은 일정하고, 길이 $d_1$은 길이 $d_2$보다 크다($d_1$은 A 부근, $d_2$는 B 부근의 등수압선 간격). 지점 A와 B에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 일정하다.) [3점] <보기> ㄱ. 해수의 밀도는 A와 B가 같다. ㄴ. 지형류의 방향은 A와 B가 같다. ㄷ. 해수면의 경사가 커지면 A에서의 지형류 유속은 빨라진다.
+  passage: 2025-sept-sci-earth2-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 지형류
+    course2015: 지구과학Ⅱ
+hint: 같은 수압 차에 대한 층의 두께와, 두 지점에서 등수압면이 기운 방향을 견주어 보자.
+firstIdea: 정역학 평형 식으로 밀도를, 등수압면 경사로 지형류의 방향과 속력을 판단한다.
+steps:
+  - title: 밀도
+    body: $\Delta P=\rho g\,\Delta z$에서 $\Delta P$와 $g$가 같은데 간격 $d_1>d_2$이므로 A의 밀도가 B보다 작다. ㄱ은 틀리다.
+    why: 같은 압력 차를 만들려면 밀도가 작을수록 두꺼운 층이 필요하다.
+  - title: 방향과 속력
+    body: A와 B 모두 등수압면이 동쪽으로 갈수록 높아 수압 경도력이 서쪽, 전향력이 동쪽이므로 지형류는 북쪽으로 흐른다. ㄴ은 옳다. 해수면 경사가 커지면 A의 수압 경도력이 커져 유속이 빨라지므로 ㄷ도 옳다. 답은 ⑤이다.
+    why: 북반구에서 전향력은 운동 방향의 오른쪽으로 작용한다.
+pitfalls:
+  - 깊이에 따라 등수압면의 기울기가 작아지는 것과 방향이 바뀌는 것을 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위, 선택지, 정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

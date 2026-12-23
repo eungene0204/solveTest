@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.4455, 0.497, 0.905 ]
+problem:
+  body: "다음은 p-n 접합 발광 다이오드(LED)와 고체 막대를 이용한 회로에 대한 실험이다. 전압이 같은 직류 전원 2개, 저항, 동일한 LED $\\mathrm{D_1}$∼$\\mathrm{D_4}$, 고체 막대 X와 Y, 스위치 $\\mathrm{S_1}$과 $\\mathrm{S_2}$로 회로를 구성한다. X와 Y는 도체와 절연체를 순서 없이 나타낸 것이다. $\\mathrm{S_2}$를 c에 연결하면 X, d에 연결하면 Y가 회로에 연결된다. [실험 결과] $\\mathrm{S_1}$이 a, $\\mathrm{S_2}$가 c: 없음. a, d: $\\mathrm{D_2}$, $\\mathrm{D_3}$. b, c: 없음. b, d: ㉠. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. X는 절연체이다. ㄴ. ㉠은 $\\mathrm{D_1}$, $\\mathrm{D_4}$이다. ㄷ. $\\mathrm{S_1}$을 a에 연결하고 $\\mathrm{S_2}$를 d에 연결했을 때, $\\mathrm{D_1}$에는 순방향 전압이 걸린다."
+  passage: 2025-sept-sci-phys1-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: p-n 접합 발광 다이오드
+    course2015: 물리학Ⅰ
+hint: 막대를 바꿨을 때의 차이와, 전원을 바꿨을 때 전류의 방향이 어떻게 되는지를 나누어 생각하자.
+firstIdea: $\mathrm{S_2}$의 연결만 다른 두 경우를 비교하면 X와 Y의 정체가, 전원의 극 방향을 보면 켜지는 LED가 정해진다.
+steps:
+  - title: 막대 판별
+    body: c(X)에 연결하면 어느 LED도 켜지지 않고 d(Y)에 연결하면 켜진다. 따라서 X는 절연체, Y는 도체이다. ㄱ은 옳다.
+    why: 절연체가 연결된 길로는 전류가 흐르지 않는다.
+  - title: 전원 반전
+    body: $\mathrm{S_1}$을 b로 바꾸면 전류 방향이 반대가 되어, a일 때 꺼져 있던 $\mathrm{D_1}$, $\mathrm{D_4}$가 켜진다. ㄴ은 옳다.
+    why: LED는 p형에서 n형 방향으로만 전류가 흐른다.
+  - title: 바이어스 판정
+    body: a, d일 때 빛을 내는 것은 $\mathrm{D_2}$, $\mathrm{D_3}$이고 $\mathrm{D_1}$에는 역방향 전압이 걸린다. ㄷ은 틀리므로 답은 ③이다.
+    why: 순방향 전압이 걸린 LED에서만 빛이 방출된다.
+pitfalls:
+  - $\mathrm{S_1}$을 바꿔도 같은 LED가 켜진다고 생각하지 않는다. 두 전원은 극의 방향이 서로 반대라서 다른 대각선 쌍이 켜진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

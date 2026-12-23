@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3812 ]
+problem:
+  body: 다음은 $2\mathrm{A}(g)\rightarrow b\mathrm{B}(g)+\mathrm{C}(g)$ ($b$는 반응 계수) 반응이며 반응 속도식은 $v=k[\mathrm{A}]$ ($k$는 반응 속도 상수)이다. 그림은 온도 $T$에서 강철 용기에 $\mathrm{A}(g)$와 $\mathrm{B}(g)$를 넣은 초기 상태를, 표는 반응 시간 $0$, $t$, $2t$에 따른 B의 몰 분율 $\frac{1}{2}$, $x$, $\frac{14}{19}$와 전체 압력(상댓값) $16$, $18$, $19$를 나타낸 것이다. $\frac{b}{x}$는? (단, 온도는 $T$로 일정하고, 역반응은 일어나지 않는다.)
+  passage: 2025-sept-sci-chem2-12
+  passageOnly: true
+  choices:
+    - $\frac{3}{2}$
+    - $\frac{9}{4}$
+    - $3$
+    - $\frac{9}{2}$
+    - $9$
+format: choice
+answer:
+  choice: 3
+  value: $3$
+status: published
+difficulty: hard
+concepts:
+  - label: 1차 반응과 몰 분율
+    course2015: 화학Ⅱ
+hint: 전체 압력의 상댓값을 기체의 전체 양으로 보고, 처음 A와 B의 양을 정해 보자.
+firstIdea: 강철 용기·일정 온도에서 압력은 양에 비례한다. $0$과 $2t$의 정보로 반응 계수를 먼저 구한다.
+steps:
+  - title: 처음 상태
+    body: 처음 전체를 $16$으로 두면 B의 몰 분율이 $\frac{1}{2}$이므로 A $8$, B $8$이다.
+    why: 일정한 $T$, $V$에서 압력의 비는 몰수의 비이다.
+  - title: 계수 결정
+    body: $2t$까지 A가 $2y$ 반응하면 전체는 $16+(b-1)y=19$, B는 $8+by=19\times\frac{14}{19}=14$이다. 따라서 $y=3$, $b=2$이다.
+    why: 반응한 A의 양으로 모든 성분을 표현한다.
+  - title: 1차 반응 적용
+    body: A는 $8\rightarrow2$로 $2t$ 동안 $\frac{1}{4}$이 되었으므로 반감기는 $t$이다. $t$에서 A $4$, B $12$, 전체 $18$(표와 일치)이므로 $x=\frac{2}{3}$이다. $\frac{b}{x}=3$으로 답은 ③이다.
+    why: 1차 반응은 반감기가 일정하다.
+pitfalls:
+  - 처음에 B가 이미 들어 있다. B의 양을 생성된 양 $by$만으로 두면 계수가 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성본을 보지 않고 public/passages 크롭 축소본만 보고 먼저 풀어 ③을 얻었고, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

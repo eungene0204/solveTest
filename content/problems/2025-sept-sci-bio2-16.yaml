@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.515, 0.908, 0.905 ]
+problem:
+  body: 다음은 동물 종 P의 두 집단 Ⅰ과 Ⅱ에 대한 자료이다. 두 집단은 각각 하디·바인베르크 평형이 유지되며, 한 집단의 개체 수는 다른 집단의 2배이다. 몸 색은 상염색체의 회색 몸 대립유전자 A와 검은색 몸 대립유전자 A*에 의해 결정되며 A는 A*에 대해 완전 우성이다. ㉠과 ㉡은 각각 AA, AA*, A*A* 중 하나이다. Ⅰ에서 (㉠ 개체 수)÷(검은색 몸 개체 수)는 $\dfrac23$이다. Ⅰ에서 ㉡ 개체를 제외한 나머지의 A* 빈도는 $\dfrac37$이다. (Ⅰ의 ㉠ 개체 수)÷(Ⅱ의 ㉡ 개체 수)는 $\dfrac{25}{48}$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, Ⅰ과 Ⅱ에서 각각 암컷과 수컷의 개체 수는 같다.) <보기> ㄱ. Ⅰ에서 A의 빈도는 $\dfrac14$이다. ㄴ. (Ⅱ의 검은색 몸 개체 수)÷(Ⅰ의 검은색 몸 대립유전자 수)는 $\dfrac{3}{25}$이다. ㄷ. Ⅱ에서 AA*인 암컷이 임의의 수컷과 교배하여 $\mathrm{F_1}$을 낳을 때, 이 $\mathrm{F_1}$이 회색 몸일 확률은 $\dfrac{7}{10}$이다.
+  passage: 2025-sept-sci-bio2-16
+  passageOnly: true
+  choices:
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 하디·바인베르크 평형
+    course2015: 생명과학Ⅱ
+hint: Ⅰ의 첫 비가 유리수가 되는 ㉠을 고르고, ㉡을 제외한 집단의 A* 빈도 조건을 두 후보로 시험해 보자.
+firstIdea: 유전자형 비율을 $p^2$, $2pq$, $q^2$로 놓고 Ⅰ의 조건에서 $p$, $q$를 먼저 구한다.
+steps:
+  - title: ㉠과 Ⅰ의 빈도
+    body: ㉠이 AA*이면 $\dfrac{2pq}{q^2}=\dfrac{2p}{q}=\dfrac{2}{3}$에서 A 빈도는 $\dfrac14$이다. ㄱ은 맞다.
+    why: ㉠이 AA면 $p/q$가 무리수가 되고, A*A*면 비가 1이다.
+  - title: ㉡ 결정
+    body: AA와 AA*만 남기면 A* 빈도는 $\dfrac{6}{14}=\dfrac37$이므로 ㉡은 A*A*이다.
+    why: "Ⅰ의 비율은 AA : AA* : A*A* = 1 : 6 : 9이다."
+  - title: Ⅱ의 빈도
+    body: Ⅱ의 개체 수가 Ⅰ의 2배일 때 $\dfrac{(6/16)N}{q^2\cdot 2N}=\dfrac{25}{48}$에서 $q=0.6$이다.
+    why: 반대로 Ⅰ이 2배이면 $q$가 1을 넘는다.
+  - title: ㄴ 판단
+    body: Ⅱ의 검은색 몸 개체 수는 $0.72N$, Ⅰ의 A* 수는 $1.5N$이므로 비는 $\dfrac{12}{25}$이다. ㄴ은 틀리다.
+    why: 대립유전자 수는 개체 수의 2배에 빈도를 곱한다.
+  - title: 교배 확률
+    body: AA* 암컷의 자손이 검은색 몸일 확률은 $\dfrac12\times0.6=0.3$이므로 회색 몸은 $\dfrac{7}{10}$이다. ㄷ은 맞으므로 답은 ④이다.
+    why: 임의의 수컷이 A*를 줄 확률은 집단의 A* 빈도이다.
+pitfalls:
+  - 두 집단의 개체 수가 다르므로 개체 수 비를 빈도 비로만 계산하면 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보지 않고 public/passages 크롭 축소본(필요한 서열 줄은 확대 사본)만 보고 풀어 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

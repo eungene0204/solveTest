@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio1
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4053 ]
+problem:
+  body: 표 (가)는 특정 형질의 유전자형이 RR인 어떤 사람의 세포 Ⅰ～Ⅲ에서 핵막 소실 여부를, (나)는 Ⅰ～Ⅲ 중 2개의 세포에서 R의 DNA 상대량을 더한 값을 나타낸 것이다. Ⅰ～Ⅲ은 체세포의 세포 주기 중 M기(분열기)의 중기, G₁기, G₂기에 각각 관찰되는 세포를 순서 없이 나타낸 것이다. ㉠은 ‘소실됨’과 ‘소실 안 됨’ 중 하나이다. (가)에서 핵막 소실 여부는 Ⅰ이 ?, Ⅱ가 ‘소실됨’, Ⅲ이 ㉠이다. (나)에서 Ⅰ과 Ⅱ를 더한 값은 8이고, Ⅰ과 Ⅲ, Ⅱ와 Ⅲ을 더한 값은 ?이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않으며, R의 1개당 DNA 상대량은 1이다.) <보기> ㄱ. ㉠은 ‘소실 안 됨’이다. ㄴ. Ⅰ은 G₁기의 세포이다. ㄷ. R의 DNA 상대량은 Ⅱ에서와 Ⅲ에서가 서로 같다.
+  passage: 2025-sept-sci-bio1-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 세포 주기와 DNA 상대량
+    course2015: 생명과학Ⅰ
+hint: 세 시기 각각에서 R의 상대량과 핵막의 상태를 먼저 적고, (나)의 합과 견주어 보자.
+firstIdea: 합이 정해진 두 세포가 어떤 시기의 조합일 수 있는지부터 따진다.
+steps:
+  - title: 시기별 값 정리
+    body: 유전자형이 RR이므로 G₁기는 2, G₂기와 M기 중기는 4이다. 핵막은 M기 중기에만 소실되어 있다.
+    why: G₁기 뒤 S기를 거치면 DNA가 2배가 된다.
+  - title: 세포 정하기
+    body: Ⅰ과 Ⅱ의 합이 8이려면 둘 다 4이어야 한다. 핵막이 소실된 Ⅱ가 M기 중기, Ⅰ이 G₂기이고 남은 Ⅲ이 G₁기이다. ㄴ은 옳지 않다.
+    why: 4와 4만 합이 8이 된다.
+  - title: 보기 판정
+    body: G₁기인 Ⅲ은 핵막이 있으므로 ㉠은 ‘소실 안 됨’이다. ㄱ은 옳다. R의 상대량은 Ⅱ가 4, Ⅲ이 2로 다르므로 ㄷ은 옳지 않다. 답은 ①이다.
+    why: 시기를 정하면 나머지 값이 모두 정해진다.
+pitfalls:
+  - G₂기 세포의 핵막은 아직 남아 있다. DNA 양이 같다고 M기 중기와 같게 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 대조해 크롭 범위, 발문·선택지·정답(keys.json), 사실·계산, 힌트 노출, 함정 서술 점검 / 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

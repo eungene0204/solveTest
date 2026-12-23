@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.3857, 0.908, 0.7387 ]
+problem:
+  body: 다음은 금속 A～C의 산화 환원 반응 실험이다. $\mathrm{B}^{b+}$과 $\mathrm{C}^{c+}$의 $b$와 $c$는 3 이하의 서로 다른 자연수이다. (가) $\mathrm{A^+}$이 들어 있는 수용액 $V$ mL를 준비한다. (나) (가)의 수용액에 B($s$)를 넣어 반응을 완결시킨다. (다) (나)의 수용액에 C($s$)를 넣어 반응을 완결시킨다. (다)에서 $\mathrm{B}^{b+}$은 C와 반응하지 않았다. 양이온의 종류와 전체 양이온의 양은 (가) $\mathrm{A^+}$, $16N$ mol, (나) $\mathrm{A^+}$, $\mathrm{B}^{b+}$, $8N$ mol, (다) $\mathrm{A^+}$, $\mathrm{B}^{b+}$, $\mathrm{C}^{c+}$, $7N$ mol이다. 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A～C는 임의의 원소 기호이고 물과 반응하지 않으며, 음이온은 반응에 참여하지 않는다.) <보기> ㄱ. (나)와 (다)에서 $\mathrm{A^+}$은 산화제로 작용한다. ㄴ. $b:c=2:3$이다. ㄷ. (다) 과정 후 $\mathrm{A^+}$의 양은 $N$ mol이다.
+  passage: 2025-sept-sci-chem1-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 금속의 산화 환원 반응
+    course2015: 화학Ⅰ
+hint: 전체 양이온 수가 줄어든 만큼을 $\mathrm{A^+}$의 감소량과 새 이온의 증가량으로 나타내 보자.
+firstIdea: 반응에서 이동한 전하량은 보존된다. $\mathrm{A^+}$ $x$ mol이 환원되면 $\mathrm{B}^{b+}$은 $\dfrac{x}{b}$ mol 생긴다. 모든 과정 뒤에 $\mathrm{A^+}$이 남아 있어야 한다.
+steps:
+  - title: 관계식 세우기
+    body: (나)에서 $x\left(1-\dfrac{1}{b}\right)=8N$, (다)에서 $y\left(1-\dfrac{1}{c}\right)=N$이다. $x$, $y$는 각 과정에서 환원된 $\mathrm{A^+}$의 양이다.
+    why: 양이온 수의 변화는 감소량에서 증가량을 뺀 값이다.
+  - title: $b$, $c$ 정하기
+    body: $b=2$이면 $x=16N$으로 $\mathrm{A^+}$이 남지 않는다. $b=3$이면 $x=12N$이다. 남은 $c$는 1, 2이고 $c=1$은 양이온 수가 줄지 않으므로 $c=2$, $y=2N$이다.
+    why: $b$와 $c$는 3 이하의 서로 다른 자연수이다.
+  - title: 보기 판정
+    body: $\mathrm{A^+}$은 환원되므로 산화제이다. ㄱ은 옳다. $b:c=3:2$이므로 ㄴ은 옳지 않다. (다) 후 $\mathrm{A^+}$은 $16N-12N-2N=2N$이므로 ㄷ은 옳지 않다. 답은 ①이다.
+    why: 산화제는 자신이 환원된다.
+pitfalls:
+  - $b=2$를 먼저 넣고 끝내지 않는다. 표에서 (나), (다) 후에도 $\mathrm{A^+}$이 남아 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src를 보지 않고 public/passages 크롭 축소본만 보고 풀어 ①을 얻었고, 이후 정답과 일치를 확인했다.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

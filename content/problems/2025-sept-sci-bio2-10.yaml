@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3164 ]
+problem:
+  body: "그림은 광합성이 활발하게 일어나고 있는 어떤 식물의 엽록체 구조를 나타낸 것이다. ㉠～㉢은 스트로마, 틸라코이드 막, 틸라코이드 내부를 순서 없이 나타낸 것이다. 그림: ㉠은 납작한 주머니 구조의 막을, ㉡은 그 주머니의 안쪽을, ㉢은 주머니 바깥의 엽록체 내부 공간을 가리킨다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 광계 Ⅱ는 ㉠에 존재한다. ㄴ. 광합성에서 H2O의 광분해는 ㉢에서 일어난다. ㄷ. pH는 ㉡에서가 ㉢에서보다 높다."
+  passage: 2025-sept-sci-bio2-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 엽록체의 구조와 광합성
+    course2015: 생명과학Ⅱ
+hint: 그림의 지시선이 막, 막으로 둘러싸인 안쪽, 그 바깥 기질 중 어디를 가리키는지 먼저 정하자.
+firstIdea: 광계와 광분해의 위치, 빛이 있을 때 수소 이온이 쌓이는 곳을 차례로 따진다.
+steps:
+  - title: 구조 확정
+    body: ㉠은 틸라코이드 막, ㉡은 틸라코이드 내부, ㉢은 스트로마이다.
+    why: 틸라코이드는 납작한 주머니 모양의 막 구조이다.
+  - title: 광계와 광분해
+    body: 광계 Ⅱ는 틸라코이드 막 ㉠에 있다. $\mathrm{H_2O}$의 광분해는 틸라코이드 내부 쪽에서 일어난다. ㄱ은 맞고 ㄴ은 틀리다.
+    why: 광분해로 생긴 $\mathrm{H^+}$은 틸라코이드 내부에 쌓인다.
+  - title: pH 비교
+    body: 광합성이 활발하면 틸라코이드 내부의 $\mathrm{H^+}$ 농도가 높아 pH는 ㉡에서가 ㉢에서보다 낮다. ㄷ은 틀리므로 답은 ①이다.
+    why: $\mathrm{H^+}$ 농도가 높을수록 pH는 낮다.
+pitfalls:
+  - $\mathrm{H^+}$ 농도가 높은 것을 pH가 높은 것으로 거꾸로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 숨은 본문에 그림 설명을 보탬.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

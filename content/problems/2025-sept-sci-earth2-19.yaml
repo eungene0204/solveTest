@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3867 ]
+problem:
+  body: 그림은 세페이드 변광성의 변광 주기(1~1000일, 로그 눈금)와 광도(태양=1, 1~$10^6$, 로그 눈금) 관계를 나타낸 것이다. 같은 주기에서 종족 Ⅰ의 광도가 종족 Ⅱ보다 크며, 주기 100일에서 종족 Ⅱ의 광도는 $10^4$보다 작다. 종족 Ⅱ 세페이드 변광성 A와 B의 평균 겉보기 등급은 각각 +22와 +23이고, 이들의 변광 주기는 100일로 같다. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 태양의 절대 등급은 +4.8이다.) [3점] <보기> ㄱ. 광도가 같은 세페이드 변광성의 변광 주기는 종족 Ⅰ이 Ⅱ보다 짧다. ㄴ. A의 거리 지수는 27.2보다 크다. ㄷ. 지구로부터 거리는 B가 A보다 2.5배 멀다.
+  passage: 2025-sept-sci-earth2-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 세페이드 변광성과 거리
+    course2015: 지구과학Ⅱ
+hint: 같은 광도선을 따라 두 종족의 주기를 견주고, 광도를 절대 등급으로 바꿔 보자.
+firstIdea: 100일에서 광도를 읽어 태양의 절대 등급과 비교한다.
+steps:
+  - title: 주기와 절대 등급
+    body: 같은 광도에서 종족 Ⅰ 직선은 왼쪽에 있으므로 주기가 짧다. ㄱ은 옳다. 100일인 종족 Ⅱ의 광도는 $10^4$보다 작으므로 절대 등급은 $4.8-2.5\times4=-5.2$보다 크다.
+    why: 광도가 100배이면 절대 등급은 5만큼 작아진다.
+  - title: 거리 지수와 거리 비
+    body: A의 거리 지수는 $22-M<22+5.2=27.2$이므로 ㄴ은 틀리다. B는 절대 등급이 A와 같고 1등급 어두워 거리는 $10^{0.2}\approx1.6$배이다. ㄷ은 틀리다. 답은 ①이다.
+    why: $\Delta m=5\log(r_B/r_A)$이다.
+pitfalls:
+  - 1등급 차의 밝기 비 약 2.5배를 거리 비로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src를 보지 않고 public/passages 크롭(축소본)만으로 먼저 풀어 ①를 얻었고 정답표와 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위, 선택지, 정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

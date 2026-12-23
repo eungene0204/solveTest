@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.5727, 0.908, 0.905 ]
+problem:
+  body: 다음은 $25$℃, $1$ atm에서 $3$가지 열화학 반응식과 관련 물질의 생성 엔탈피 자료이다. (가) $\mathrm{C}(s,\ 흑연)+\mathrm{O_2}(g)\rightarrow\mathrm{CO_2}(g)$, $\Delta H=a$ kJ. (나) $2\mathrm{CO}(g)\rightarrow 2\mathrm{C}(s,\ 흑연)+\mathrm{O_2}(g)$, $\Delta H=b$ kJ. (다) $\mathrm{CO}(g)+\frac{1}{2}\mathrm{O_2}(g)\rightarrow\mathrm{CO_2}(g)$, $\Delta H=c$ kJ. [자료] 흑연과 $\mathrm{O_2}(g)$의 생성 엔탈피는 $0$이고, 생성 엔탈피는 $\mathrm{CO_2}(g)<\mathrm{CO}(g)<0$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, C, O의 원자량은 각각 $12$, $16$이다.) [3점] <보기> ㄱ. 흑연과 $\mathrm{O_2}(g)$가 반응하여 $\mathrm{CO_2}(g)$ $22$ g이 생성될 때의 반응 엔탈피($\Delta H$)는 $\frac{a}{2}$ kJ이다. ㄴ. $\lvert a\rvert>\lvert c\rvert$이다. ㄷ. $2a+b<0$이다.
+  passage: 2025-sept-sci-chem2-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 헤스 법칙과 생성 엔탈피
+    course2015: 화학Ⅱ
+hint: $a$, $b$, $c$를 각각 $\mathrm{CO_2}$와 CO의 생성 엔탈피로 나타내 보자.
+firstIdea: 원소의 생성 엔탈피가 $0$이므로 모든 반응 엔탈피를 두 화합물의 생성 엔탈피로 바꿔 비교한다.
+steps:
+  - title: 생성 엔탈피로 표현
+    body: $\mathrm{CO_2}$, CO의 생성 엔탈피를 $p$, $q$라 하면 $p<q<0$이고 $a=p$, $b=-2q$, $c=p-q$이다.
+    why: 반응 엔탈피 = 생성물의 생성 엔탈피 합 − 반응물의 생성 엔탈피 합.
+  - title: 양과 크기
+    body: $\mathrm{CO_2}$ $22$ g은 $0.5$ mol이므로 $\Delta H=\frac{a}{2}$ kJ이다(ㄱ 옳음). $p<q<0$에서 $\lvert p\rvert>\lvert p-q\rvert$이므로 $\lvert a\rvert>\lvert c\rvert$이다(ㄴ 옳음).
+    why: $c=p-q$는 음수이며 크기는 $p$의 크기보다 $q$의 크기만큼 작다.
+  - title: 식 조합
+    body: $2a+b=2p-2q=2c<0$이므로 ㄷ도 옳다. 답은 ⑤이다.
+    why: (가)를 2배 하여 (나)와 더하면 (다)의 2배가 된다.
+pitfalls:
+  - (나)는 CO의 생성 반응을 거꾸로 쓰고 2배 한 것이다. $b$를 $2q$로 두면 ㄷ의 부호가 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검. 숨은 본문 ㄱ에 빠진 ΔH 표기를 보충.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

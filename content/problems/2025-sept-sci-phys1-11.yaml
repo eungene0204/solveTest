@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.6004, 0.908, 0.905 ]
+problem:
+  body: 그림과 같이 관찰자 A에 대해, 검출기 P와 점 Q가 정지해 있고 관찰자 B가 탄 우주선이 A, P, Q를 잇는 직선과 나란하게 $0.6c$의 속력으로 A를 향해 등속도 운동을 한다. A의 관성계에서 B가 Q를 지나는 순간, A와 B는 동시에 P를 향해 빛을 방출한다. A의 관성계에서, A에서 P까지의 거리와 P에서 Q까지의 거리는 $L$로 같다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, $c$는 빛의 속력이고, 우주선과 관찰자의 크기는 무시한다.) <보기> ㄱ. A의 관성계에서, A가 방출한 빛의 속력과 B가 방출한 빛의 속력은 같다. ㄴ. A의 관성계에서, B가 방출한 빛이 P에 도달하는 데 걸리는 시간은 $\dfrac{L}{c}$이다. ㄷ. B의 관성계에서, A가 방출한 빛이 P에 도달하는 데 걸리는 시간은 B가 방출한 빛이 P에 도달하는 데 걸리는 시간보다 크다.
+  passage: 2025-sept-sci-phys1-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 특수 상대성 이론
+    course2015: 물리학Ⅰ
+hint: 빛의 속력은 어느 관성계에서나 같다. B의 관성계에서는 빛이 진행하는 동안 P가 어떻게 움직이는지 그려 보자.
+firstIdea: A의 관성계에서는 거리를 $c$로 나누면 되고, B의 관성계에서는 P가 빛에 다가오는지 멀어지는지를 따진다.
+steps:
+  - title: A의 관성계
+    body: 빛의 속력은 광원의 운동과 관계없이 $c$이고, 두 빛 모두 $L$을 가므로 시간은 $\dfrac{L}{c}$이다. ㄱ, ㄴ은 옳다.
+    why: 광속 불변 원리이다.
+  - title: B의 관성계
+    body: B가 보면 P는 $0.6c$로 B 쪽으로 온다. 그래서 P는 B의 빛에는 다가오고 A의 빛에서는 멀어진다.
+    why: A, P, Q는 같은 속도로 함께 움직이며 간격은 길이 수축으로 각각 $0.8L$이 된다.
+  - title: 시간 비교
+    body: B의 빛은 $\dfrac{0.8L}{c+0.6c}$, A의 빛은 $\dfrac{0.8L}{c-0.6c}$가 걸려 A의 빛이 더 오래 걸린다. ㄷ도 옳으므로 답은 ⑤이다.
+    why: 빛과 P의 거리가 줄어드는 빠르기가 서로 다르다.
+pitfalls:
+  - 두 거리 $L$이 같으니 B의 관성계에서도 걸리는 시간이 같다고 하면 ㄷ을 버려 ③을 고르게 된다. B의 관성계에서는 P가 움직인다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

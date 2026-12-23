@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.6828, 0.497, 0.905 ]
+problem:
+  body: 다음은 $25$℃, $1$ atm에서 $\mathrm{A}(g)$로부터 $\mathrm{B}(g)$가 생성되는 반응에 대한 열화학 반응식 $\mathrm{A}(g)\rightleftarrows \mathrm{B}(g)$, $\Delta H$이고, 그림은 반응의 진행에 따른 엔탈피(kJ)를 나타낸 것이다. 그래프에서 A(g)의 엔탈피는 $y$, B(g)의 엔탈피는 $x$이고 $x>y$이며, 그 사이에 더 높은 꼭대기가 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 정반응은 흡열 반응이다. ㄴ. $\Delta H=(x-y)$ kJ이다. ㄷ. 역반응의 활성화 에너지는 정반응의 활성화 에너지보다 크다.
+  passage: 2025-sept-sci-chem2-3
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 반응 엔탈피와 활성화 에너지
+    course2015: 화학Ⅱ
+hint: 그래프에서 반응물과 생성물의 높이, 그리고 꼭대기까지의 높이 차이를 세 개 표시해 보자.
+firstIdea: $\Delta H$는 생성물 엔탈피에서 반응물 엔탈피를 뺀 값이므로, 그래프에서 A와 B의 높이를 먼저 읽는다.
+steps:
+  - title: 반응의 방향
+    body: 반응물 $\mathrm{A}(g)$의 엔탈피는 $y$, 생성물 $\mathrm{B}(g)$의 엔탈피는 $x$이고 $x>y$이므로 정반응은 흡열 반응이다. $\Delta H=(x-y)$ kJ이므로 ㄱ, ㄴ은 옳다.
+    why: $\Delta H$는 생성물의 엔탈피 합에서 반응물의 엔탈피 합을 뺀다.
+  - title: 활성화 에너지 비교
+    body: 활성화 에너지는 각 출발 물질에서 꼭대기까지의 높이이다. B가 A보다 높이 있으므로 역반응의 활성화 에너지가 정반응보다 작다. ㄷ은 틀려 답은 ③이다.
+    why: 두 방향은 같은 전이 상태를 넘으므로 출발점이 높을수록 넘어야 할 높이가 작다.
+pitfalls:
+  - 생성물이 반응물보다 높으면 역반응의 장벽은 오히려 낮아진다. 흡열이라는 이유로 두 활성화 에너지의 대소를 거꾸로 잡지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

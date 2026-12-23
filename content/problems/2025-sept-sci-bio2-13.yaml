@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 13
+paperPage: 3
+paperCrop: [ 0.092, 0.3708, 0.497, 0.6657 ]
+problem:
+  body: 다음은 이중 가닥 DNA X와 mRNA Y에 대한 자료이다. X는 상보적인 단일 가닥 $\mathrm{X_1}$과 $\mathrm{X_2}$로 구성된다. $\mathrm{X_1}$과 $\mathrm{X_2}$ 중 하나로부터 Y가 전사되었고, 염기 개수는 X가 Y의 2배이다. $\mathrm{X_1}$에서 $\dfrac{A}{C}=\dfrac{7}{5}$이다. $\mathrm{X_2}$에서 피리미딘 계열 염기 수를 퓨린 계열 염기 수로 나눈 값은 $\dfrac{13}{7}$이고, 타이민(T)은 35개이다. Y에서 사이토신(C)은 유라실(U)보다 15개 많다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 돌연변이는 고려하지 않는다.) [3점] <보기> ㄱ. $\mathrm{X_1}$에서 사이토신(C)의 개수는 25개이다. ㄴ. Y는 $\mathrm{X_1}$로부터 전사되었다. ㄷ. X에서 염기 간 수소 결합의 총개수는 255개이다.
+  passage: 2025-sept-sci-bio2-13
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: DNA의 구조와 전사
+    course2015: 생명과학Ⅱ
+hint: $\mathrm{X_1}$의 염기 수를 A, G, T, C로 나타내고, Y가 $\mathrm{X_1}$, $\mathrm{X_2}$ 중 어느 가닥의 상보 서열인지 두 경우를 견주어 보자.
+firstIdea: $\mathrm{X_2}$의 비율과 T 개수는 상보 관계를 이용해 $\mathrm{X_1}$의 값으로 바꿀 수 있다.
+steps:
+  - title: $\mathrm{X_1}$의 A, C
+    body: $\mathrm{X_2}$의 T가 35개이므로 $\mathrm{X_1}$의 A는 35개이고, A:C=7:5이므로 C는 25개이다. ㄱ은 맞다.
+    why: A와 T, G와 C가 상보적이다.
+  - title: 비율 정리
+    body: $\mathrm{X_1}$의 퓨린:피리미딘은 13:7이므로 A+G=13k, T+C=7k이다.
+    why: $\mathrm{X_2}$의 피리미딘은 $\mathrm{X_1}$의 퓨린에 대응한다.
+  - title: 주형 결정
+    body: Y가 $\mathrm{X_2}$에서 전사되면 Y는 $\mathrm{X_1}$과 같은 서열(T 대신 U)이다. C−U=15에서 T=10, k=5, G=30으로 성립한다. $\mathrm{X_1}$이 주형이면 정수가 나오지 않는다. ㄴ은 틀리다.
+    why: 전사된 mRNA는 주형 가닥에 상보적이다.
+  - title: 수소 결합
+    body: $\mathrm{X_1}$은 A 35, T 10, G 30, C 25이다. A–T 45쌍, G–C 55쌍이므로 $45\times2+55\times3=255$개이다. ㄷ은 맞으므로 답은 ③이다.
+    why: A–T는 2개, G–C는 3개의 수소 결합을 한다.
+pitfalls:
+  - Y의 주형 가닥을 $\mathrm{X_1}$로 단정하지 말고 개수가 정수가 되는지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·해설을 보지 않고 public/passages 크롭 축소본(필요한 서열 줄은 확대 사본)만 보고 풀어 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

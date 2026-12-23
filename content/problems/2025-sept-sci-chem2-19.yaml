@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4019 ]
+problem:
+  body: 다음은 $\mathrm{A}(g)\rightarrow2\mathrm{B}(g)$ 반응이며 반응 속도식은 $v=k[\mathrm{A}]$이다. 서로 다른 온도 $T_1$, $T_2$에서 부피 $V$ L의 강철 용기 (가)에는 $\mathrm{A}(g)$ $n$ mol과 $\mathrm{B}(g)$ $w_1$ g을, (나)에는 $\mathrm{A}(g)$ $n$ mol과 $\mathrm{B}(g)$ $w_2$ g을 넣었다. 표의 B(g)의 질량 백분율(%)은 (가)가 $a$ min에 $52$, $2a$ min에 $76$이고, (나)가 $0$에 $x$, $a$ min에 $80$이다. $t=a$ min일 때 (나)에 들어 있는 B(g)의 양은 $2n$ mol이다. $x\times\frac{\text{(나) 전체 기체의 질량}}{\text{(가) 전체 기체의 질량}}$은? (단, 온도는 각각 일정하고, 역반응은 일어나지 않는다.)
+  passage: 2025-sept-sci-chem2-19
+  passageOnly: true
+  choices:
+    - $24$
+    - $21$
+    - $20$
+    - $18$
+    - $15$
+format: choice
+answer:
+  choice: 1
+  value: $24$
+status: published
+difficulty: hard
+concepts:
+  - label: 반응 속도와 질량 백분율
+    course2015: 화학Ⅱ
+hint: 반응 전후 전체 질량은 변하지 않는다. 질량 백분율에서 A의 남은 비율을 읽어 보자.
+firstIdea: 1차 반응에서는 A의 질량 백분율이 일정한 시간마다 일정 비율로 줄어드는 것을 이용한다.
+steps:
+  - title: (가) 처음 상태
+    body: A의 질량 백분율은 $a$ min에 $48\%$, $2a$ min에 $24\%$이므로 반감기가 $a$ min이고 처음에는 $96\%$이다. A의 화학식량을 $M$이라 하면 (가)의 전체 질량은 $\frac{nM}{0.96}$이다.
+    why: 전체 질량이 일정하므로 A의 백분율은 A의 양에 비례한다.
+  - title: (나) 질량
+    body: $a$ min에 B는 $2n$ mol이고 B의 화학식량은 $\frac{M}{2}$이므로 B의 질량은 $nM$이다. 이것이 $80\%$이므로 전체 질량은 $\frac{5}{4}nM$이다.
+    why: $\mathrm{A}\rightarrow2\mathrm{B}$에서 B의 화학식량은 A의 절반이다.
+  - title: x 구하기
+    body: 처음 A의 질량 $nM$은 전체의 $80\%$이므로 $x=20$이다. 질량비는 $\frac{5}{4}\times0.96=\frac{6}{5}$이므로 $20\times\frac{6}{5}=24$, 답은 ①이다.
+    why: (나)의 A 처음 양도 $n$ mol이다.
+pitfalls:
+  - (가)와 (나)는 온도가 달라 반감기가 같지 않다. (가)의 반감기를 (나)에 그대로 적용하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성본을 보지 않고 public/passages 크롭 축소본만 보고 먼저 풀어 ①을 얻었고, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.7327, 0.497, 0.905 ]
+problem:
+  body: 표는 $\mathrm{A}(aq)$ (가)와 (나)에 대한 자료이다. A의 화학식량은 $M$이고, $t$℃에서 물의 증기 압력은 $P$ atm이다. (가)는 퍼센트 농도 $\frac{300}{103}\%$, $1$ atm에서의 어는점 내림 $9k$℃, $t$℃에서의 증기 압력 $\frac{1000}{1009}P$ atm이고, (나)는 어는점 내림 $xk$℃, 증기 압력 $\frac{200}{201}P$ atm이다. $M\times x$는? (단, 물의 분자량은 $18$이다. A는 비휘발성, 비전해질이고, 용액은 라울 법칙을 따른다.) [3점]
+  passage: 2025-sept-sci-chem2-14
+  passageOnly: true
+  choices:
+    - $180$
+    - $240$
+    - $270$
+    - $300$
+    - $360$
+format: choice
+answer:
+  choice: 4
+  value: $300$
+status: published
+difficulty: hard
+concepts:
+  - label: 묽은 용액의 총괄성
+    course2015: 화학Ⅱ
+hint: 증기 압력에서 용질과 용매의 몰수 비를, 퍼센트 농도에서 질량 비를 읽어 연결해 보자.
+firstIdea: 라울 법칙에서 용액의 증기 압력 ÷ 순수한 물의 증기 압력은 물의 몰 분율이므로 여기서 시작한다.
+steps:
+  - title: 화학식량
+    body: "(가)의 질량비는 A : 물 $=3:100$, 물의 몰 분율은 $\\frac{1000}{1009}$이므로 A : 물의 몰비는 $9:1000$이다. 물 $100$ g$=\\frac{50}{9}$ mol이면 A는 $0.05$ mol이고 $M=\\frac{3}{0.05}=60$이다."
+    why: 퍼센트 농도 $\frac{300}{103}\%$는 용액 $103$ g에 A $3$ g이 든 것이다.
+  - title: 몰랄 농도 비교
+    body: "(가)는 $0.5$ m이다. (나)는 A : 물 $=1:200$이므로 $\\frac{1}{200\\times0.018}=\\frac{5}{18}$ m이다."
+    why: 몰랄 농도는 물 $1$ kg당 A의 몰수이다.
+  - title: 어는점 내림
+    body: 어는점 내림은 몰랄 농도에 비례하므로 $x=9\times\frac{5/18}{1/2}=5$이다. $M\times x=300$으로 답은 ④이다.
+    why: 같은 용매이면 어는점 내림 상수가 같다.
+pitfalls:
+  - "$\\frac{1000}{1009}$의 분모 $1009$는 전체 몰수이다. A : 물을 $9:1009$로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성본을 보지 않고 public/passages 크롭 축소본만 보고 먼저 풀어 ④을 얻었고, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

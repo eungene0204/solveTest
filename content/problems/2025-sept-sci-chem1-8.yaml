@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.68, 0.497, 0.905 ]
+problem:
+  body: "표는 원소 W～Z로 구성된 분자 (가)～(다)에 대한 자료이다. (가)～(다)의 중심 원자는 W이고, 분자에서 모든 원자는 옥텟 규칙을 만족한다. W～Z는 C, N, O, F을 순서 없이 나타낸 것이다. (가): 구성 원소 W, X, 분자당 구성 원자 수 5, 비공유 전자쌍 수 12. (나): W, X, Y, 4, 8. (다): W, X, Z, 3, 4. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. Z는 N이다. ㄴ. 결합각은 (가) > (다)이다. ㄷ. (나)의 분자 모양은 평면 삼각형이다."
+  passage: 2025-sept-sci-chem1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 분자의 구조
+    course2015: 화학Ⅰ
+hint: 비공유 전자쌍이 가장 많고 원소가 두 종류인 분자부터, 구성 원자 수에 맞춰 찾아보자.
+firstIdea: 옥텟 규칙을 만족하면 원소마다 비공유 전자쌍 수가 정해진다(C 0, N 1, O 2, F 3). 표의 합을 이 값으로 나눠 분자식을 정한다.
+steps:
+  - title: 분자 정하기
+    body: (가)는 원자 5개, 비공유 전자쌍 12개이므로 $\mathrm{CF_4}$(W = C, X = F)이다. (나)는 원자 4개, 비공유 전자쌍 8개인 $\mathrm{COF_2}$(Y = O), (다)는 원자 3개, 비공유 전자쌍 4개인 FCN(Z = N)이다.
+    why: 중심 원자 W는 세 분자에 공통이다.
+  - title: 보기 판정
+    body: Z는 N이므로 ㄱ은 옳다. 결합각은 정사면체형 (가) 약 109.5°, 직선형 (다) 180°이므로 ㄴ은 옳지 않다. (나)는 중심 원자 주위에 전자 영역 3개이므로 평면 삼각형이다. ㄷ은 옳다. 답은 ③이다.
+    why: 다중 결합은 전자 영역 하나로 센다.
+pitfalls:
+  - 원자 수가 많다고 결합각이 큰 것은 아니다. 중심 원자의 전자 영역 수를 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

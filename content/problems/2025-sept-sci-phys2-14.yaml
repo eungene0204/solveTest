@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1285, 0.908, 0.415 ]
+problem:
+  body: 그림은 전압이 일정한 전원, 평행판 축전기 A와 B, 스위치로 구성된 회로에서 A, B가 완전히 충전된 것을 나타낸 것이다. A와 B는 전원에 병렬로 연결되어 있고, 스위치는 B에 직렬로 연결되어 닫혀 있다. 표에서 (극판의 면적, 극판 사이의 간격, 유전체의 유전율)은 A가 $(S, d, \varepsilon)$, B가 $(2S, 2d, 2\varepsilon)$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 전기 용량은 A가 B의 2배이다. ㄴ. 축전기에 저장된 전하량은 A가 B의 $\dfrac{1}{2}$배이다. ㄷ. 스위치를 연 후 축전기 양단에 걸리는 전압은 A와 B가 같다.
+  passage: 2025-sept-sci-phys2-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 축전기
+    course2015: 물리학Ⅱ
+hint: 표의 세 값으로 전기 용량을 견주고, 스위치를 연 뒤 각 축전기가 전원과 이어져 있는지 확인하자.
+firstIdea: $C=\varepsilon\dfrac{S}{d}$로 용량비를 구하고, 병렬 연결에서는 전압이 같다는 점을 쓴다.
+steps:
+  - title: 전기 용량
+    body: $C_A=\varepsilon\dfrac{S}{d}$, $C_B=2\varepsilon\dfrac{2S}{2d}=2C_A$이다. ㄱ은 틀렸다.
+    why: 용량은 유전율과 면적에 비례하고 간격에 반비례한다.
+  - title: 전하량
+    body: 두 축전기의 전압이 전원 전압으로 같으므로 $Q=CV$에서 A의 전하량은 B의 $\dfrac{1}{2}$배이다. ㄴ은 옳다.
+    why: 전압이 같으면 전하량은 용량에 비례한다.
+  - title: 스위치를 연 뒤
+    body: B는 분리되어 전하가 보존되므로 전압이 그대로이고, A는 전원에 계속 연결되어 있다. 두 전압은 모두 전원 전압으로 같다. ㄷ은 옳고 답은 ④이다.
+    why: 분리될 때 조건이 바뀌지 않으면 B의 전압은 변하지 않는다.
+pitfalls:
+  - 스위치를 열면 B가 방전되어 전압이 0이 된다고 보지 않는다. 고립된 극판의 전하는 그대로이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

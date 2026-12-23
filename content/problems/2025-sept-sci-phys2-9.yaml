@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.2987 ]
+problem:
+  body: 그림은 수평면에 정지해 있는 음파 측정기 A, B 사이에서 음원 S가 일정한 속력으로 A를 향해 움직이는 모습을 나타낸 것이다. S는 진동수 $f_0$인 음파를 발생시키며, A가 측정한 음파의 진동수는 $\dfrac{9}{8}f_0$이다. B가 측정한 음파의 진동수는? (단, A, B, S는 동일 직선상에 있고, 음속은 일정하다.)
+  passage: 2025-sept-sci-phys2-9
+  passageOnly: true
+  choices:
+    - $\dfrac{10}{11}f_0$
+    - $\dfrac{9}{10}f_0$
+    - $\dfrac{8}{9}f_0$
+    - $\dfrac{7}{8}f_0$
+    - $\dfrac{6}{7}f_0$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{9}{10}f_0$
+status: published
+difficulty: standard
+concepts:
+  - label: 도플러 효과
+    course2015: 물리학Ⅱ
+hint: 음원이 다가가는 쪽과 멀어지는 쪽에서 도플러 식의 분모가 어떻게 달라지는지 견줘 보자.
+firstIdea: A의 측정값으로 음원의 속력을 음속에 대한 비로 구한 뒤 B에 적용한다.
+steps:
+  - title: 음원의 속력
+    body: 음속을 $V$, 음원의 속력을 $u$라 하면 A에서 $\dfrac{V}{V-u}f_0=\dfrac{9}{8}f_0$이므로 $u=\dfrac{V}{9}$이다.
+    why: 음원이 다가가면 파장이 짧아져 진동수가 커진다.
+  - title: B의 진동수
+    body: B에서는 음원이 멀어지므로 $\dfrac{V}{V+u}f_0=\dfrac{9}{10}f_0$이다. 답은 ②이다.
+    why: 멀어지는 쪽의 파장은 $V+u$에 비례한다.
+pitfalls:
+  - 진동수 변화량이 양쪽에서 같다고 보고 $\dfrac{7}{8}f_0$으로 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

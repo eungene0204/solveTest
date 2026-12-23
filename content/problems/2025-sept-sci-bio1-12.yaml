@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio1
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3655 ]
+problem:
+  body: 그림 (가)는 같은 종의 동물 A와 B 중 A에게는 충분히 먹이를 섭취하게 하고, B에게는 구간 Ⅰ에서만 적은 양의 먹이를 섭취하게 하면서 측정한 체중의 변화를, (나)는 시점 $t_1$과 $t_2$일 때 A와 B에서 측정한 체지방량을 나타낸 것이다. ㉠과 ㉡은 A와 B를 순서 없이 나타낸 것이다. (가)에서 ㉠의 체중은 늘고 ㉡은 구간 Ⅰ에서 감소한다. (나)에서 ㉠의 체지방량은 $t_2$에 약간 크고, ㉡은 $t_1$보다 $t_2$에 훨씬 작다. 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 제시된 조건 이외는 고려하지 않는다.) [3점] <보기> ㄱ. ㉠은 A이다. ㄴ. 구간 Ⅰ에서 ㉡은 에너지 소비량이 에너지 섭취량보다 많다. ㄷ. B의 체지방량은 $t_1$일 때가 $t_2$일 때보다 적다.
+  passage: 2025-sept-sci-bio1-12
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 에너지 균형
+    course2015: 생명과학Ⅰ
+hint: 구간 Ⅰ에서 두 곡선의 체중 변화 방향을 견주어 보자.
+firstIdea: 먹이를 적게 준 쪽의 체중이 어떻게 변할지 예상해 곡선과 연결한다.
+steps:
+  - title: 동물 정하기
+    body: 구간 Ⅰ에서 체중이 줄어드는 ㉡이 B, 계속 늘어나는 ㉠이 A이다. ㄱ은 옳다.
+    why: 먹이가 부족하면 체중이 감소한다.
+  - title: 에너지 균형
+    body: ㉡의 체중이 줄었으므로 소비량이 섭취량보다 많다. ㄴ은 옳다.
+    why: 부족한 에너지는 몸에 저장한 물질로 채운다.
+  - title: 체지방량 읽기
+    body: B는 ㉡이고 체지방량은 $t_1$일 때가 $t_2$일 때보다 많다. ㄷ은 옳지 않다. 답은 ④이다.
+    why: (나)의 흰 막대가 ㉡이다.
+pitfalls:
+  - (나)의 색 구분(㉠, ㉡)을 A, B와 바로 같다고 두지 말고 (가)로 먼저 정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 대조해 크롭 범위, 발문·선택지·정답(keys.json), 사실·계산, 힌트 노출, 함정 서술 점검 / 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.371, 0.497, 0.5589 ]
+problem:
+  body: 그림은 매질 A에서 매질 B로 입사한 단색광 P가 굴절각 $45^\circ$로 진행하여 B와 매질 C의 경계면에서 전반사한 후 B와 매질 D의 경계면에서 굴절하여 진행하는 모습을 나타낸 것이다. 그림에서 A에서의 입사각은 $45^\circ$보다 크고, D에서의 굴절각은 $45^\circ$보다 작다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. B와 C 사이의 임계각은 $45^\circ$보다 크다. ㄴ. 굴절률은 A가 C보다 크다. ㄷ. P의 속력은 A에서가 D에서보다 크다.
+  passage: 2025-sept-sci-phys1-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 빛의 굴절과 전반사
+    course2015: 물리학Ⅰ
+hint: 경계면마다 법선과 광선이 이루는 각을 비교하고, 전반사가 일어난 면에서는 입사각과 임계각의 대소를 쓰자.
+firstIdea: 모든 경계면에서 B 쪽의 각이 $45^\circ$이므로, B를 기준으로 A, C, D의 굴절률을 견준다.
+steps:
+  - title: 전반사 조건
+    body: B와 C의 경계면에서 입사각 $45^\circ$로 전반사하므로 임계각은 $45^\circ$보다 작다. ㄱ은 틀리다.
+    why: 전반사는 입사각이 임계각보다 클 때 일어난다.
+  - title: A와 C
+    body: A에서의 입사각을 $\theta$라 하면 $n_{\mathrm{A}}\sin\theta=n_{\mathrm{B}}\sin45^\circ$이므로 $n_{\mathrm{A}}\geq n_{\mathrm{B}}\sin45^\circ$이다. 전반사 조건에서 $n_{\mathrm{C}}$는 $n_{\mathrm{B}}\sin45^\circ$보다 작으므로 $n_{\mathrm{A}}>n_{\mathrm{C}}$이다. ㄴ은 옳다.
+    why: $\sin\theta$는 1을 넘지 않는다.
+  - title: A와 D
+    body: 그림에서 A의 입사각은 $45^\circ$보다 크므로 $n_{\mathrm{A}}<n_{\mathrm{B}}$이고, D의 굴절각은 $45^\circ$보다 작으므로 $n_{\mathrm{D}}>n_{\mathrm{B}}$이다. 따라서 속력은 A에서가 D에서보다 크다. ㄷ도 옳아 답은 ④이다.
+    why: 속력은 굴절률에 반비례한다.
+pitfalls:
+  - A와 C는 직접 맞닿지 않으니 비교할 수 없다고 넘기면 ㄴ을 버려 ②를 고르게 된다. 둘 다 B와의 관계로 바꾸면 비교된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검. 숨은 본문에 덧붙인 A의 입사각·D의 굴절각 대소가 그림과 맞음을 확인(결론·힌트는 대신하지 않음).
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

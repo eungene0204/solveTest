@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.5944, 0.497, 0.905 ]
+problem:
+  body: 그림 (가)는 강철 용기에 $\mathrm{A}(g)$ $w$ g과 $\mathrm{B}(g)$ $2w$ g을 $T$ K에서 넣은 상태를, (나)는 (가)의 온도가 $2T$ K일 때 $\mathrm{A}(g)$의 부분 압력 $5P$ atm과 $3T$ K일 때 $\mathrm{B}(g)$의 부분 압력 $3P$ atm을 나타낸 것이다. (가)에서 용기 속 혼합 기체의 전체 압력은 $\frac{7}{5}$ atm이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, A와 B는 반응하지 않는다.) <보기> ㄱ. $P=\frac{2}{5}$이다. ㄴ. (가)에서 A의 몰 분율은 $\frac{5}{7}$이다. ㄷ. 분자량은 B가 A의 $5$배이다.
+  passage: 2025-sept-sci-chem2-8
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 기체의 법칙과 부분 압력
+    course2015: 화학Ⅱ
+hint: 강철 용기는 부피가 일정하다. (나)의 두 부분 압력을 (가)의 온도 $T$ K로 환산해 보자.
+firstIdea: 부피와 양이 일정하면 압력은 절대 온도에 비례하므로, 같은 온도로 맞추면 부분 압력을 더할 수 있다.
+steps:
+  - title: 온도 환산
+    body: $T$ K에서 A의 부분 압력은 $5P\times\frac{1}{2}=\frac{5}{2}P$, B는 $3P\times\frac{1}{3}=P$이다.
+    why: $V$, $n$이 일정하면 $P$는 $T$에 비례한다.
+  - title: 전체 압력
+    body: $\frac{5}{2}P+P=\frac{7}{5}$에서 $P=\frac{2}{5}$이고, A의 몰 분율은 $\frac{5/2}{7/2}=\frac{5}{7}$이다. ㄱ, ㄴ은 옳다.
+    why: 부분 압력의 합이 전체 압력이고, 부분 압력의 비가 몰비이다.
+  - title: 분자량 비
+    body: "몰비 A : B $=5:2$, 질량비 $w:2w=1:2$이므로 분자량 비는 $\\frac{1}{5}:\\frac{2}{2}=1:5$이다. ㄷ도 옳아 답은 ⑤이다."
+    why: 분자량은 질량을 몰수로 나눈 값에 비례한다.
+pitfalls:
+  - (나)의 두 점은 서로 다른 온도의 값이다. $5P+3P$를 그대로 (가)의 전체 압력으로 두면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

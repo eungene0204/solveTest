@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.3307 ]
+problem:
+  body: 그림은 서로 다른 외계 행성계에 위치한 행성 A∼D가 중심별로부터 단위 시간당 단위 면적에서 받는 복사 에너지(S)와 중심별의 광도(L)를 나타낸 것이다. (L, S) 값은 A (1, 4), B (4, 4), C (1, 1), D (4, 1)이다. (S는 지구=1, L은 태양=1) 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 액체 상태의 물이 존재할 가능성은 A가 D보다 높다. ㄴ. 생명 가능 지대의 폭은 B의 중심별이 C의 중심별보다 넓다. ㄷ. 중심별의 중심으로부터의 거리는 C가 D보다 멀다.
+  passage: 2025-sept-sci-earth1-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 생명 가능 지대
+    course2015: 지구과학Ⅰ
+hint: 단위 면적당 받는 에너지, 광도, 거리의 관계식을 세우고 각 행성의 거리를 지구를 기준으로 구해 보자.
+firstIdea: $S=L/d^2$ 관계를 이용해 네 행성의 거리를 먼저 계산한다.
+steps:
+  - title: 거리 계산
+    body: $d=\sqrt{L/S}$이므로 A는 0.5, B는 1, C는 1, D는 2(AU)이다.
+    why: 지구는 $L=1$, $S=1$, $d=1$이므로 비례식으로 계산할 수 있다.
+  - title: 물의 존재
+    body: D는 $S=1$로 지구와 같은 에너지를 받지만 A는 4배를 받으므로 액체 상태의 물이 있을 가능성은 D가 더 높다. ㄱ은 틀렸다.
+    why: 받는 에너지가 지구와 비슷할수록 액체 상태의 물이 있을 수 있다.
+  - title: 지대의 폭과 거리
+    body: B의 중심별은 광도가 4, C의 중심별은 1이므로 B 쪽 생명 가능 지대가 더 넓다. ㄴ은 옳다. 거리는 C가 1, D가 2이므로 ㄷ은 틀렸다. 답은 ② ㄴ이다.
+    why: 광도가 큰 별일수록 생명 가능 지대가 멀고 폭이 넓다.
+pitfalls:
+  - 그래프의 $S$를 광도로 착각하거나 $S$가 크면 거리가 멀다고 생각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 숨은 본문에 행성 A∼D의 (L, S) 값을 보충.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

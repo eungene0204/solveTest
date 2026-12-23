@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.5317, 0.908, 0.8137 ]
+problem:
+  body: 그림과 같이 수평면으로부터 높이가 $h$인 수평 구간에서 질량이 각각 $m$, $3m$인 물체 A와 B로 용수철을 압축시킨 후 가만히 놓았더니, A, B는 각각 수평면상의 마찰 구간 Ⅰ, Ⅱ를 지나 높이 $3h$, $2h$에서 정지하였다. 이 과정에서 A의 운동 에너지의 최댓값은 A의 중력 퍼텐셜 에너지의 최댓값의 4배이다. A, B가 각각 Ⅰ, Ⅱ를 한 번 지날 때 손실되는 역학적 에너지는 각각 $W_{\mathrm{I}}$, $W_{\mathrm{II}}$이다. $\dfrac{W_{\mathrm{I}}}{W_{\mathrm{II}}}$은? (단, 수평면에서 중력 퍼텐셜 에너지는 0이고, A와 B는 동일 연직면상에서 운동한다. 물체의 크기, 용수철의 질량, 공기 저항과 마찰 구간 외의 모든 마찰은 무시한다.)
+  passage: 2025-sept-sci-phys1-20
+  passageOnly: true
+  choices:
+    - $9$
+    - $\dfrac{21}{2}$
+    - $12$
+    - $\dfrac{27}{2}$
+    - $15$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{27}{2}$
+status: published
+difficulty: hard
+concepts:
+  - label: 역학적 에너지 보존과 운동량 보존
+    course2015: 물리학Ⅰ
+hint: A의 운동 에너지가 가장 큰 위치를 찾고, 용수철에서 분리된 직후 A와 B의 속력 관계를 이용하자.
+firstIdea: 분리 순간에는 운동량 보존, 그 뒤 각 물체의 운동에는 에너지 관계를 따로 적용한다.
+steps:
+  - title: A의 에너지
+    body: A의 중력 퍼텐셜 에너지의 최댓값은 $3mgh$이므로 운동 에너지의 최댓값은 $12mgh$이다. 이는 Ⅰ에 들어가기 전 수평면에서의 값이므로 분리 직후는 $11mgh$이다.
+    why: 높이 $h$에서 내려오면 $mgh$만큼 늘어난다.
+  - title: 손실 Ⅰ
+    body: $W_{\mathrm{I}}=12mgh-3mgh=9mgh$이다.
+    why: Ⅰ을 지난 뒤 $3h$에서 정지한다.
+  - title: B의 에너지
+    body: 운동량 보존에서 $v_{\mathrm{B}}=\tfrac{1}{3}v_{\mathrm{A}}$이므로 분리 직후 B의 운동 에너지는 A의 $\tfrac{1}{3}$인 $\tfrac{11}{3}mgh$이다. 수평면에서는 $\tfrac{11}{3}mgh+3mgh=\tfrac{20}{3}mgh$이다.
+    why: 운동량의 크기가 같으면 운동 에너지는 질량에 반비례한다.
+  - title: 비 구하기
+    body: $W_{\mathrm{II}}=\tfrac{20}{3}mgh-6mgh=\tfrac{2}{3}mgh$이므로 $\dfrac{W_{\mathrm{I}}}{W_{\mathrm{II}}}=\tfrac{27}{2}$이다. 답은 ④이다.
+    why: $2h$에서 B의 퍼텐셜 에너지는 $3mg\times 2h$이다.
+pitfalls:
+  - $12mgh$를 분리 직후의 운동 에너지로 잘못 두면 수평 구간의 높이 $h$가 빠져 $W_{\mathrm{I}}=10mgh$, $W_{\mathrm{II}}=1mgh$가 되어 비가 10이 된다. 선택지에 없으면 최대 운동 에너지의 위치를 다시 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 크롭 축소본(9번은 그림 확대 포함)만 보고 풀어 정답표와 같은 답을 얻음.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

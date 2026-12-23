@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.4443 ]
+problem:
+  body: 그림은 어느 지역의 지질 단면을, 표는 화성암 P와 Q에 포함된 방사성 동위 원소 X의 자원소 Y의 함량을 시기별로 나타낸 것이다. Y는 모두 X가 붕괴하여 생성되었고, X의 반감기는 1.5억 년이다. 단면에서 P 위에 기저역암이 놓인 A층이 있고, 단층 $f-f'$은 P와 A를 끊지만 그 위의 Q는 끊지 않으며, Q를 만든 관입암체는 P와 A를 뚫는다. 암석 생성 1.5억 년 후 Y 함량(%)은 P, Q 모두 $a$, 현재는 P $1.8a$, Q $1.6a$이다. <보기> ㄱ. P에는 암석 A가 포획암으로 나타난다. ㄴ. 단층 $f-f'$은 고생대에 형성되었다. ㄷ. 현재로부터 1.5억 년 후까지 P의 X 함량(%)의 감소량은 Q의 Y 함량(%)의 증가량보다 적다.
+  passage: 2025-sept-sci-earth1-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 지질 단면과 절대 연령
+    course2015: 지구과학Ⅰ
+hint: 관입·부정합·단층이 서로를 끊는 관계로 순서를 정하고, 표의 함량으로 P와 Q의 나이 범위를 구해 보자.
+firstIdea: 반감기가 한 번 지난 때의 Y 함량이 50%라는 점에서 a의 값을 먼저 구한다.
+steps:
+  - title: 순서 정하기
+    body: A의 밑에 P의 조각이 든 역암이 있으므로 P가 먼저이고, P에는 A의 포획암이 없다. ㄱ은 틀렸다.
+    why: 부정합면 위 기저역암은 아래 암석의 조각이다.
+  - title: 나이 계산
+    body: $a=50$이므로 현재 Y는 P 90%, Q 80%이다. X는 P 10%, Q 20% 남아 P는 약 4.98억 년, Q는 약 3.48억 년 전에 생겼다.
+    why: 남은 비율 $(1/2)^n$에서 $n$은 P 약 3.3, Q 약 2.3이다.
+  - title: 단층 시기
+    body: 단층은 P와 A보다 나중이고 Q보다 먼저이므로 4.98억 년 전과 3.48억 년 전 사이, 고생대이다. ㄴ은 옳다.
+    why: 고생대는 약 5.39억∼2.52억 년 전이다.
+  - title: 함량 변화
+    body: 1.5억 년 뒤 P의 X는 10%에서 5%로 5% 줄고, Q의 Y는 80%에서 90%로 10% 늘어난다. ㄷ은 옳으므로 답은 ⑤ ㄴ, ㄷ이다.
+    why: 한 반감기 동안 남은 X의 절반이 붕괴한다.
+pitfalls:
+  - $1.8a$를 반감기 1.8번으로 읽지 않는다. Y 함량의 값이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src를 보기 전에 passages 크롭 축소본만 보고 풀어 ⑤을 얻음. 이후 대조해 정답 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 축소본과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 단층이 Q를 끊지 않음을 크롭 확대로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

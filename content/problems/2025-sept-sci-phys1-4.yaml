@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.4273 ]
+problem:
+  body: 다음은 두 가지 핵반응이다. (가)와 (나)에서 방출되는 에너지는 각각 $E_1$, $E_2$이고, 질량 결손은 (가)에서가 (나)에서보다 크다. (가) ㉠ $+\,{}^{1}_{0}\mathrm{n}\rightarrow {}^{141}_{56}\mathrm{Ba}+{}^{92}_{36}\mathrm{Kr}+3\,{}^{1}_{0}\mathrm{n}+E_1$ (나) ${}^{2}_{1}\mathrm{H}+{}^{3}_{1}\mathrm{H}\rightarrow {}^{4}_{2}\mathrm{He}+{}^{1}_{0}\mathrm{n}+E_2$ 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. ㉠의 질량수는 238이다. ㄴ. (나)는 핵융합 반응이다. ㄷ. $E_1$은 $E_2$보다 크다.
+  passage: 2025-sept-sci-phys1-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 핵반응과 질량 결손
+    course2015: 물리학Ⅰ
+hint: 반응 전후에 보존되는 양을 먼저 세우고, 방출 에너지는 문제에서 비교해 준 양과 연결하자.
+firstIdea: 핵반응식에서는 질량수와 전하량이 보존되므로 양변의 합을 맞추면 모르는 원자핵이 정해진다.
+steps:
+  - title: 질량수 보존
+    body: ㉠의 질량수를 $A$라 하면 $A+1=141+92+3\times 1$이므로 $A=235$이다. ㄱ은 틀리다.
+    why: 중성자 3개의 질량수까지 모두 더해야 한다.
+  - title: 반응 종류
+    body: (나)는 가벼운 원자핵 둘이 합쳐져 더 무거운 원자핵이 되는 핵융합 반응이다. ㄴ은 옳다.
+    why: (가)처럼 무거운 핵이 쪼개지면 핵분열이다.
+  - title: 에너지 비교
+    body: 방출 에너지는 $E=\Delta mc^2$로 질량 결손에 비례하므로 $E_1>E_2$이다. ㄷ은 옳아 답은 ④이다.
+    why: 질량 결손의 대소가 문제에 주어져 있다.
+pitfalls:
+  - 좌변의 중성자 1개를 빼지 않고 $A=141+92+3=236$으로 쓰지 않는다. 236은 중성자를 흡수한 직후의 질량수이고 ㉠은 235이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

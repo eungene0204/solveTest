@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.374 ]
+problem:
+  body: "표는 빅뱅 우주론에 따라 팽창하는 우주에서 우주 구성 요소의 밀도와 우주의 크기를 시기별로 나타낸 것이다. A, B, C는 보통 물질, 암흑 물질, 암흑 에너지를 순서 없이 나타낸 것이다. 현재 총 밀도는 1이다. 현재: A 0.27, B ( ), C 0.05, 크기 1. T: A ( ), B 0.68, C ( ), 크기 0.5. (단, 우주의 크기는 은하 간 거리를 나타낸 척도이다.) <보기> ㄱ. 중력 렌즈 현상을 통해 A가 존재함을 추정할 수 있다. ㄴ. 우주가 팽창하는 동안 B의 총량은 일정하다. ㄷ. T 시기에 우주 구성 요소 중 C가 차지하는 비율은 10 %보다 낮다."
+  passage: 2025-sept-sci-earth1-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: hard
+concepts:
+  - label: 우주 구성 요소
+    course2015: 지구과학Ⅰ
+hint: 현재와 T의 밀도를 견주어 우주가 커질 때 밀도가 줄어드는 성분과 그렇지 않은 성분을 가려 보자.
+firstIdea: 총 밀도 1에서 현재 B의 값을 먼저 구하고 T의 값과 비교한다.
+steps:
+  - title: 성분 구별
+    body: 현재 B는 $1-0.27-0.05=0.68$로 T 때와 같으므로 밀도가 일정한 암흑 에너지이다. A는 암흑 물질, C는 보통 물질이다.
+    why: 물질의 밀도는 부피가 커지면 줄지만 암흑 에너지의 밀도는 변하지 않는다.
+  - title: 암흑 물질과 총량
+    body: 암흑 물질은 중력 렌즈로 존재를 추정하므로 ㄱ은 옳다. B는 밀도가 일정하고 부피가 늘어나므로 총량이 증가한다. ㄴ은 틀렸다.
+    why: 총량은 밀도에 부피를 곱한 값이다.
+  - title: T 때의 비율
+    body: 크기가 0.5이면 물질 밀도는 8배이므로 A는 2.16, C는 0.40이다. C의 비율은 $0.40/(2.16+0.40+0.68)\approx12\%$로 10%보다 크다. ㄷ은 틀렸으므로 답은 ① ㄱ이다.
+    why: 부피는 크기의 세제곱에 비례한다.
+pitfalls:
+  - 표의 빈칸을 비율 그대로 옮기지 말고 T의 총 밀도를 다시 계산한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src를 보기 전에 passages 크롭 축소본만 보고 풀어 ①을 얻음. 이후 대조해 정답 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 축소본과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

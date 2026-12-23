@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.6588, 0.908, 0.905 ]
+problem:
+  body: 그림은 우리나라 동해의 어느 해역에서 깊이 0∼200 m의 해수 특성을 A 시기와 B 시기에 각각 측정하여 수온-염분도에 나타낸 것이다. A와 B는 2월과 8월을 순서 없이 나타낸 것이다. 그래프에서 표층 수온은 A가 약 24℃, B가 약 11℃이고 200 m 값은 거의 같다. <보기> ㄱ. A의 해수 밀도는 표층이 깊이 200 m보다 크다. ㄴ. B는 2월이다. ㄷ. 수온만을 고려할 때, 표층에서 산소 기체의 용해도는 A가 B보다 작다.
+  passage: 2025-sept-sci-earth1-5
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 해수의 성질
+    course2015: 지구과학Ⅰ
+hint: 수온-염분도에서 A와 B의 표층 수온을 비교하고, 등밀도선을 따라 깊이에 따른 밀도 변화를 읽어 보자.
+firstIdea: 곡선의 위쪽 끝이 표층이므로 표층 수온의 차이로 계절을 먼저 정한다.
+steps:
+  - title: 계절 판정
+    body: 표층 수온이 A는 약 24℃로 높고 B는 약 11℃로 낮으므로 A는 8월, B는 2월이다. ㄴ은 옳다.
+    why: 우리나라 주변 표층 수온은 8월이 2월보다 훨씬 높다.
+  - title: 밀도 비교
+    body: A에서는 깊이가 깊어질수록 등밀도선의 값이 커지는 쪽으로 이동하므로 표층의 밀도가 200 m보다 작다. ㄱ은 틀렸다.
+    why: 수온-염분도에서 밀도는 오른쪽 아래로 갈수록 크다.
+  - title: 용해도
+    body: 기체의 용해도는 수온이 낮을수록 크므로 수온이 높은 A의 표층이 더 작다. ㄷ은 옳으므로 답은 ④ ㄴ, ㄷ이다.
+    why: 차가운 물일수록 기체를 많이 녹인다.
+pitfalls:
+  - 실선과 점선 중 어느 것이 A인지 지시선을 따라 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 숨은 본문의 그래프 값(표층 약 24℃·11℃, 200 m 값)은 크롭 확대로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

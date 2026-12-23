@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys2
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.7587, 0.908, 0.905 ]
+problem:
+  body: 그림과 같이 물체 A가 추와 실로 연결되어 등속 원운동을 한다. A와 추의 질량은 각각 $m$, $2m$이다. 연직 방향으로 세운 관의 끝점 O에서 A까지 실의 길이는 $l$이고, 실이 연직 방향과 이루는 각은 $60^\circ$이다. A의 운동 에너지는? (단, 중력 가속도는 $g$이고, 물체의 크기, 관의 굵기, 실의 질량, 모든 마찰은 무시한다.)
+  passage: 2025-sept-sci-phys2-6
+  passageOnly: true
+  choices:
+    - $\dfrac{1}{3}mgl$
+    - $\dfrac{1}{2}mgl$
+    - $\dfrac{2}{3}mgl$
+    - $\dfrac{3}{4}mgl$
+    - $\dfrac{4}{5}mgl$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac{3}{4}mgl$
+status: published
+difficulty: standard
+concepts:
+  - label: 등속 원운동
+    course2015: 물리학Ⅱ
+hint: 정지해 있는 추로부터 실의 장력을 먼저 정하고, A에 작용하는 힘을 연직 방향과 수평 방향으로 나눠 보자.
+firstIdea: 추가 정지해 있으므로 장력이 정해진다. 장력의 수평 성분이 A의 구심력이 된다.
+steps:
+  - title: 장력
+    body: 추가 정지해 있으므로 실의 장력은 $T=2mg$이다. A의 연직 방향에서는 $T\cos60^\circ=mg$로 평형이 맞는다.
+    why: 한 가닥의 실이므로 장력은 어디에서나 같다.
+  - title: 구심력
+    body: 원의 반지름은 $l\sin60^\circ$이고 $T\sin60^\circ=\dfrac{mv^2}{l\sin60^\circ}$이다. 따라서 $mv^2=2mg\,l\sin^2 60^\circ=\dfrac{3}{2}mgl$이다.
+    why: 수평 방향의 알짜힘은 장력의 수평 성분뿐이다.
+  - title: 운동 에너지
+    body: $\dfrac{1}{2}mv^2=\dfrac{3}{4}mgl$이므로 답은 ④이다.
+    why: 구한 $mv^2$의 절반이 운동 에너지이다.
+pitfalls:
+  - 원의 반지름은 실의 길이 $l$이 아니라 $l\sin60^\circ$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 해설 원고(.src, 생성 YAML의 원본)를 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

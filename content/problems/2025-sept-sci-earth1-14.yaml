@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.092, 0.6729, 0.497, 0.905 ]
+problem:
+  body: 그림은 지구 자전축 경사각과 지구 공전 궤도 이심률을 시간에 따라 나타낸 것이다. A에서 경사각은 현잿값과 같고 이심률은 현재보다 크며, B에서 경사각은 현재보다 작고 이심률은 현잿값과 같다. (단, 경사각과 이심률 이외의 요인은 변하지 않는다.) <보기> ㄱ. 35°N에서 기온의 연교차는 A 시기가 현재보다 크다. ㄴ. 지구가 근일점에 위치할 때 지구에 도달하는 태양 복사 에너지양은 B 시기와 현재가 같다. ㄷ. 35°S에서 겨울철 평균 기온은 A 시기가 B 시기보다 낮다.
+  passage: 2025-sept-sci-earth1-14
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 기후 변화의 천문학적 요인
+    course2015: 지구과학Ⅰ
+hint: A와 B에서 경사각과 이심률이 각각 현잿값과 어떻게 다른지 표로 정리한 뒤, 계절별 태양 복사 에너지를 견주어 보자.
+firstIdea: 현재 근일점이 북반구 겨울이라는 사실을 기준으로, 두 요인의 변화를 하나씩 적용한다.
+steps:
+  - title: 그래프 읽기
+    body: A는 경사각이 현재와 같고 이심률이 크다. B는 경사각이 작고 이심률이 현재와 같다.
+    why: 점선(이심률)과 실선(경사각)이 현잿값 선과 만나는지 본다.
+  - title: 북반구 연교차
+    body: A는 근일점인 북반구 겨울은 더 가까워 따뜻하고, 원일점인 여름은 더 멀어 서늘하므로 연교차가 작다. ㄱ은 틀렸다.
+    why: 이심률이 커지면 근일점은 더 가깝고 원일점은 더 멀어진다.
+  - title: 근일점 에너지
+    body: B의 이심률은 현재와 같아 근일점 거리가 같으므로 ㄴ은 옳다.
+    why: 지구 전체가 받는 에너지는 태양과의 거리로만 정해진다.
+  - title: 남반구 겨울
+    body: 남반구 겨울은 원일점 부근이다. A는 원일점이 더 멀고, 경사각도 B보다 커서 겨울 태양 고도가 낮아 더 춥다. ㄷ은 옳으므로 답은 ⑤ ㄴ, ㄷ이다.
+    why: 경사각이 클수록 겨울의 태양 고도가 낮아진다.
+pitfalls:
+  - 북반구와 남반구는 계절이 반대이므로 근일점과 원일점이 어느 계절인지 다시 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·.src를 보기 전에 passages 크롭 축소본만 보고 풀어 ⑤을 얻음. 이후 대조해 정답 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 그래프 판독 값은 크롭으로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

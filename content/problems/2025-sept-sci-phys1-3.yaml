@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.685, 0.497, 0.905 ]
+problem:
+  body: "그림은 수소 원자에서 방출되는 빛의 스펙트럼과 보어의 수소 원자 모형에 대한 학생 A, B, C의 대화를 나타낸 것이다. A: 수소 원자 내의 전자는 불연속적인 에너지 준위를 가져. B: 전자가 높은 에너지 준위에서 낮은 에너지 준위로 전이할 때 빛이 방출돼. C: 전자가 전이할 때 에너지 준위 차이가 클수록 방출되는 빛의 파장이 짧아. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  passage: 2025-sept-sci-phys1-3
+  passageOnly: true
+  choices:
+    - A
+    - C
+    - A, B
+    - B, C
+    - A, B, C
+format: choice
+answer:
+  choice: 5
+  value: A, B, C
+status: published
+difficulty: basic
+concepts:
+  - label: 수소 원자의 선 스펙트럼과 보어 모형
+    course2015: 물리학Ⅰ
+hint: 학생의 말을 하나씩 선 스펙트럼, 전이에 따른 빛의 방출, 광자 에너지와 파장의 관계로 확인해 보자.
+firstIdea: 보어 모형에서 방출되는 빛의 에너지는 두 준위의 에너지 차이와 같다는 관계에서 출발한다.
+steps:
+  - title: 에너지 준위
+    body: 수소 원자의 전자는 불연속적인 에너지 준위만 가질 수 있고, 그래서 선 스펙트럼이 나타난다. A는 옳다.
+    why: 스펙트럼이 띄엄띄엄한 선인 것이 근거이다.
+  - title: 전이와 방출
+    body: 높은 준위에서 낮은 준위로 전이하면 그 차이만큼의 에너지를 빛으로 방출한다. B는 옳다.
+    why: 에너지 보존에 따른 결과이다.
+  - title: 파장
+    body: $E=\dfrac{hc}{\lambda}$이므로 에너지 차이가 클수록 파장이 짧다. C도 옳으므로 답은 ⑤이다.
+    why: 광자 에너지는 파장에 반비례한다.
+pitfalls:
+  - 에너지가 크면 파장도 길다고 생각하면 C를 틀리다고 판단해 ③을 고르게 된다. 에너지는 진동수에 비례하고 파장에 반비례한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검. 숨은 본문에 학생 A~C의 말을 보충.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

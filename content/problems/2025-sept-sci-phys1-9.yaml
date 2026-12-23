@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.092, 0.5856, 0.497, 0.905 ]
+problem:
+  body: 그림 (가)는 두 점 $\mathrm{S_1}$, $\mathrm{S_2}$에서 진동수 $f$로 발생시킨 진폭이 같고 위상이 반대인 두 물결파의 어느 순간의 모습을, (나)는 (가)의 $\mathrm{S_1}$, $\mathrm{S_2}$에서 진동수 $2f$로 발생시킨 진폭과 위상이 같은 두 물결파의 어느 순간의 모습을 나타낸 것이다. (가)와 (나)에서 발생시킨 물결파의 진행 속력은 같다. $d_1$과 $d_2$는 $\mathrm{S_2}$에서 발생시킨 물결파의 파장이다. 그림에서 $\mathrm{S_1}$과 $\mathrm{S_2}$ 사이의 거리는 $2d_1$이고, (가)의 점 A는 $\mathrm{S_1}$, $\mathrm{S_2}$에서 각각 $\tfrac{3}{2}d_1$, $2d_1$만큼 떨어져 있다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, $\mathrm{S_1}$, $\mathrm{S_2}$, A는 동일 평면상에 고정된 지점이다.) [3점] <보기> ㄱ. (가)의 A에서는 보강 간섭이 일어난다. ㄴ. (나)의 $\overline{\mathrm{S_1S_2}}$에서 상쇄 간섭이 일어나는 지점의 개수는 5개이다. ㄷ. $d_1=2d_2$이다.
+  passage: 2025-sept-sci-phys1-9
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 물결파의 간섭
+    course2015: 물리학Ⅰ
+hint: 두 파원의 위상이 같은지 반대인지에 따라 간섭 조건이 달라진다. 파장과 파원 사이 거리를 원의 간격으로 먼저 정하자.
+firstIdea: 진동수가 2배가 되면 파장이 절반이 되므로, 모든 거리를 $d_2$ 단위로 바꿔 경로차로 판단한다.
+steps:
+  - title: 파장 관계
+    body: 속력이 같고 진동수가 2배이므로 $d_2=\tfrac{1}{2}d_1$이다. ㄷ은 옳다.
+    why: $v=f\lambda$이다.
+  - title: A의 간섭
+    body: A까지의 경로차는 $\tfrac{1}{2}d_1$이다. 위상이 반대인 파원에서는 경로차가 반파장의 홀수 배일 때 보강 간섭이 일어난다. ㄱ은 옳다.
+    why: 파원의 위상이 반대이면 보통의 조건이 뒤바뀐다.
+  - title: 상쇄 지점
+    body: (나)에서 $\overline{\mathrm{S_1S_2}}=4d_2$이고 위상이 같으므로 경로차가 $\pm0.5d_2,\ \pm1.5d_2,\ \pm2.5d_2,\ \pm3.5d_2$인 곳에서 상쇄된다. 8개이므로 ㄴ은 틀리고 답은 ③이다.
+    why: 선분 위의 경로차는 $-4d_2$에서 $4d_2$까지 변한다.
+pitfalls:
+  - (가)의 A에서 위상이 같은 파원의 조건을 그대로 쓰면 상쇄라고 판단해 ㄱ을 버리게 된다. 발문의 ‘위상이 반대’를 먼저 표시한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 크롭 축소본(9번은 그림 확대 포함)만 보고 풀어 정답표와 같은 답을 얻음.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검. 숨은 본문의 S₁S₂=2d₁, A까지 거리 3d₁/2·2d₁를 크롭 확대로 원 간격과 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

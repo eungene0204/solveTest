@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 19
+paperPage: 4
+paperCrop: [ 0.503, 0.1285, 0.908, 0.5053 ]
+problem:
+  body: 그림 (가)와 같이 질량이 각각 $2m$, $m$, $3m$인 물체 A, B, C를 실로 연결하고 B를 점 p에 가만히 놓았더니 A, B, C는 등가속도 운동을 한다. A와 C는 수평면 양쪽의 도르래에 걸려 매달려 있고, B는 C 쪽으로 움직인다. 그림 (나)와 같이 B가 점 q를 속력 $v_0$으로 지나는 순간 B와 C를 연결한 실이 끊어지면, A와 B는 등가속도 운동하여 B가 점 r에서 속력이 0이 된 후 다시 q와 p를 지난다. p, q, r는 수평면상의 점이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 중력 가속도는 $g$이고, 물체의 크기, 실의 질량, 모든 마찰과 공기 저항은 무시한다.) [3점] <보기> ㄱ. (가)에서 B가 p와 q 사이를 지날 때, A에 연결된 실이 A를 당기는 힘의 크기는 $\dfrac{7}{3}mg$이다. ㄴ. q와 r 사이의 거리는 $\dfrac{3v_0^2}{4g}$이다. ㄷ. (나)에서 B가 p를 지나는 순간 B의 속력은 $\sqrt{5}v_0$이다.
+  passage: 2025-sept-sci-phys1-19
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 뉴턴 운동 법칙과 등가속도 운동
+    course2015: 물리학Ⅰ
+hint: 실이 끊어지기 전과 후에 각각 한 덩어리로 움직이는 물체들의 가속도를 따로 구하자.
+firstIdea: 두 상황의 가속도를 구하면 p, q, r 사이의 거리는 모두 $v_0$으로 나타낼 수 있다.
+steps:
+  - title: 끊어지기 전
+    body: 알짜힘 $3mg-2mg=mg$, 전체 질량 $6m$이므로 가속도는 $\tfrac{g}{6}$이다. A에 대해 $T-2mg=2m\times\tfrac{g}{6}$이므로 $T=\tfrac{7}{3}mg$이다. ㄱ은 옳다.
+    why: 한 실에 연결된 물체들은 가속도의 크기가 같다.
+  - title: 끊어진 뒤
+    body: A와 B의 가속도는 $\dfrac{2mg}{3m}=\tfrac{2}{3}g$이고 운동 방향과 반대이다. $\overline{\mathrm{qr}}=\dfrac{v_0^2}{2\times\frac{2}{3}g}=\dfrac{3v_0^2}{4g}$이다. ㄴ은 옳다.
+    why: 남은 외력은 A의 중력뿐이다.
+  - title: p에서의 속력
+    body: $\overline{\mathrm{pq}}=\dfrac{v_0^2}{2\times\frac{g}{6}}=\dfrac{3v_0^2}{g}$이므로 $\overline{\mathrm{rp}}=\dfrac{15v_0^2}{4g}$이다. $v^2=2\times\tfrac{2}{3}g\times\overline{\mathrm{rp}}=5v_0^2$에서 $v=\sqrt{5}v_0$이다. ㄷ도 옳아 답은 ⑤이다.
+    why: r에서 정지한 뒤에도 같은 가속도로 되돌아온다.
+pitfalls:
+  - 되돌아올 때 거리를 $\overline{\mathrm{pq}}$만 쓰면 속력이 $2v_0$이 되어 ㄷ을 틀리다고 하게 된다. 출발점은 r이므로 $\overline{\mathrm{rp}}$를 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src·data를 보기 전에 public/passages 크롭 축소본(9번은 그림 확대 포함)만 보고 풀어 정답표와 같은 답을 얻음.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

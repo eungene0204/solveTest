@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.2106, 0.908, 0.466 ]
+problem:
+  body: 그림은 $25$℃에서 $3$가지 염의 $0.1$ M 수용액을 분류하는 과정을 나타낸 것이다. $\mathrm{CH_3COONa}(aq)$, $\mathrm{NH_4Cl}(aq)$, $\mathrm{NaCl}(aq)$에 대해 '수용액은 산성인가?'에 예이면 X이고, 아니요이면 ㉠에 따라 예는 Y, 아니요는 $\mathrm{NaCl}(aq)$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, $25$℃에서 물의 이온화 상수($K_\mathrm{w}$)는 $1\times10^{-14}$이다.) <보기> ㄱ. X는 $\mathrm{CH_3COONa}(aq)$이다. ㄴ. '염의 가수 분해가 일어나는가?'는 ㉠으로 적절하다. ㄷ. Y의 $\mathrm{pOH}>7$이다.
+  passage: 2025-sept-sci-chem2-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 염의 가수 분해
+    course2015: 화학Ⅱ
+hint: 세 염이 각각 어떤 산과 어떤 염기에서 만들어졌는지 적고, 수용액의 액성을 따져 보자.
+firstIdea: 염을 이루는 이온 가운데 약산의 음이온이나 약염기의 양이온이 있는지 보면 액성을 알 수 있다.
+steps:
+  - title: 첫 번째 분류
+    body: 산성 수용액은 약염기의 짝산 $\mathrm{NH_4^+}$이 가수 분해하는 $\mathrm{NH_4Cl}(aq)$이므로 X는 $\mathrm{NH_4Cl}(aq)$이다. ㄱ은 틀리다.
+    why: $\mathrm{NH_4^+}+\mathrm{H_2O}\rightleftarrows\mathrm{NH_3}+\mathrm{H_3O^+}$ 반응으로 $\mathrm{H_3O^+}$이 생긴다.
+  - title: 두 번째 분류
+    body: 남은 $\mathrm{CH_3COONa}$은 $\mathrm{CH_3COO^-}$이 가수 분해하고, $\mathrm{NaCl}$은 가수 분해하지 않는다. 따라서 이 질문은 ㉠으로 적절하고 Y는 $\mathrm{CH_3COONa}(aq)$이다. ㄴ은 옳다.
+    why: 강산과 강염기로 만든 염의 이온은 물과 반응하지 않는다.
+  - title: pOH 판단
+    body: Y는 염기성이므로 pH가 $7$보다 크고, pH + pOH = $14$에서 pOH는 $7$보다 작다. ㄷ은 틀려 답은 ②이다.
+    why: $25$℃에서 $K_\mathrm{w}=1\times10^{-14}$이다.
+pitfalls:
+  - 염기성 수용액에서는 pOH가 $7$보다 작다. pH 조건과 pOH 조건의 부등호를 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

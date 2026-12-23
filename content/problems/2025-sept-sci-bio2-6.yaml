@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-bio2
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.6551, 0.908, 0.905 ]
+problem:
+  body: "그림은 캘빈 회로에서 물질 전환 과정의 일부를, 표는 물질 (가), (나), PGAL의 1분자당 탄소 수와 인산기 수를 나타낸 것이다. (가)와 (나)는 3PG와 RuBP를 순서 없이 나타낸 것이다. 표: (가)는 탄소 수 ㉠, 인산기 수 ㉡이고, (나)는 탄소 수 ㉢, 인산기 수 ㉣이며, PGAL은 탄소 수 ㉢, 인산기 수 1이다. 그림에서 과정 Ⅰ은 3PG에서 PGAL, 과정 Ⅱ는 PGAL에서 RuBP로의 전환이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. (가)는 RuBP이다. ㄴ. $\\dfrac{\\text{㉡}+\\text{㉣}}{\\text{㉠}+\\text{㉢}}=\\dfrac{1}{2}$이다. ㄷ. 과정 Ⅰ과 Ⅱ에서 모두 ATP가 사용된다."
+  passage: 2025-sept-sci-bio2-6
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 캘빈 회로
+    course2015: 생명과학Ⅱ
+hint: 화살표와 $\mathrm{CO_2}$ 유입 위치로 과정 Ⅰ, Ⅱ를 정하고, PGAL과 탄소 수가 같은 물질이 무엇인지 표에서 찾아보자.
+firstIdea: 3PG, PGAL, RuBP의 탄소 수와 인산기 수를 적어 두고 표와 맞춘다.
+steps:
+  - title: 물질 확정
+    body: (나)의 탄소 수는 PGAL과 같은 ㉢이므로 (나)는 3PG, (가)는 RuBP이다. ㄱ은 맞다.
+    why: 3PG와 PGAL은 3탄소, RuBP는 5탄소이다.
+  - title: 값 대입
+    body: ㉠=5, ㉡=2, ㉢=3, ㉣=1이다. $\dfrac{\text{㉡}+\text{㉣}}{\text{㉠}+\text{㉢}}=\dfrac{3}{8}$이므로 ㄴ은 틀리다.
+    why: RuBP는 인산기가 2개, 3PG는 1개이다.
+  - title: ATP 사용
+    body: Ⅰ(3PG → PGAL)과 Ⅱ(PGAL → RuBP)에서 모두 ATP가 쓰인다. ㄷ은 맞으므로 답은 ④이다.
+    why: 환원 단계와 RuBP 재생 단계가 ATP를 소모한다.
+pitfalls:
+  - RuBP 재생 단계의 ATP 사용을 빠뜨리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 생명과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭·타일과 대조해 크롭 범위, 발문·보기·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 수식 안 원문자를 \text{}로 바꿈.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

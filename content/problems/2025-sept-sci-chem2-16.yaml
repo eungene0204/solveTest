@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.503, 0.5472, 0.908, 0.905 ]
+problem:
+  body: 다음은 약산 HA의 이온화 반응식 $\mathrm{HA}(aq)+\mathrm{H_2O}(l)\rightleftarrows\mathrm{A^-}(aq)+\mathrm{H_3O^+}(aq)$과 $25$℃에서의 이온화 상수($K_\mathrm{a}$)이다. 수용액 (가)~(다)는 $0.1$ M $\mathrm{HA}(aq)$과 $0.1$ M $\mathrm{NaA}(aq)$의 부피를 달리하여 혼합한 것이다. 그래프에서 (가)는 $\frac{[\mathrm{HA}]}{[\mathrm{A^-}]}=0.5$, pH $=x+a$이고, (나)는 $\frac{[\mathrm{HA}]}{[\mathrm{A^-}]}=1$, pH $=x$이다. (다)의 $\frac{[\mathrm{HA}]}{[\mathrm{A^-}]}=2$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 수용액의 온도는 $25$℃로 일정하다.) <보기> ㄱ. $K_\mathrm{a}=1\times10^{-x}$이다. ㄴ. (나)에 소량의 $\mathrm{NaOH}(s)$을 첨가하면 $\frac{[\mathrm{HA}]}{[\mathrm{A^-}]}<1$이다. ㄷ. (다)의 $\mathrm{pH}=x-a$이다.
+  passage: 2025-sept-sci-chem2-16
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 완충 용액과 pH
+    course2015: 화학Ⅱ
+hint: 약산의 이온화 상수 식을 $[\mathrm{H_3O^+}]$에 대해 정리하고, 그래프의 두 점을 넣어 보자.
+firstIdea: $[\mathrm{H_3O^+}]=K_\mathrm{a}\times\frac{[\mathrm{HA}]}{[\mathrm{A^-}]}$이므로 비가 $1$인 점에서 $K_\mathrm{a}$를 바로 읽는다.
+steps:
+  - title: 두 점 읽기
+    body: (나)는 비가 $1$이고 pH $x$이므로 $K_\mathrm{a}=1\times10^{-x}$이다(ㄱ 옳음). (가)는 비가 $0.5$라 $[\mathrm{H_3O^+}]$가 절반이 되어 pH $=x+\log2$, 즉 $a=\log2$이다.
+    why: pH $=-\log[\mathrm{H_3O^+}]$.
+  - title: 염기 첨가
+    body: NaOH을 넣으면 $\mathrm{HA}$가 $\mathrm{OH^-}$과 반응해 $\mathrm{A^-}$으로 바뀌므로 비가 $1$보다 작아진다. ㄴ은 옳다.
+    why: 완충 용액은 첨가한 $\mathrm{OH^-}$을 약산이 소모한다.
+  - title: (다)의 pH
+    body: 비가 $2$이면 $[\mathrm{H_3O^+}]=2K_\mathrm{a}$이므로 pH $=x-\log2=x-a$이다. ㄷ도 옳아 답은 ⑤이다.
+    why: (가)와 (다)는 비가 $1$에서 각각 $\frac{1}{2}$배, $2$배이다.
+pitfalls:
+  - $\frac{[\mathrm{HA}]}{[\mathrm{A^-}]}$와 $\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}$를 바꿔 쓰면 (다)의 pH 부호가 뒤집힌다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

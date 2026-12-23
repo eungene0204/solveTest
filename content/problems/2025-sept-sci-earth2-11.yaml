@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 11
+paperPage: 3
+paperCrop: [ 0.092, 0.1285, 0.497, 0.3044 ]
+problem:
+  body: 그림은 어느 지역의 지하 내부 물질 분포를 나타낸 것이다. 지표면의 지점 A 아래에는 밀도 $\rho_1$인 물질만 있고, 지점 B 아래에는 밀도 $\rho_2$인 둥근 물질 덩어리가 묻혀 있다. 위도가 동일한 지점 A와 B의 고도는 같고, 물질의 밀도는 $\rho_1<\rho_2$이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 표준 중력은 B가 A보다 크다. ㄴ. 중력 이상은 B가 A보다 크다. ㄷ. 동일한 단진자를 사용했을 때, 주기는 B가 A보다 짧다.
+  passage: 2025-sept-sci-earth2-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 중력과 중력 이상
+    course2015: 지구과학Ⅱ
+hint: 표준 중력이 무엇에 따라 정해지는지와, 실제 중력이 지하 밀도에 따라 어떻게 달라지는지를 구분해 견주어 보자.
+firstIdea: 표준 중력과 실측 중력을 나눠 생각한다.
+steps:
+  - title: 중력과 중력 이상
+    body: A와 B는 위도가 같아 표준 중력이 같으므로 ㄱ은 틀리다. B 아래에 밀도가 큰 물질이 있어 실측 중력과 중력 이상이 B에서 더 크다. ㄴ은 옳다.
+    why: 중력 이상은 실측 중력에서 표준 중력을 뺀 값이다.
+  - title: 단진자 주기
+    body: $T=2\pi\sqrt{l/g}$이므로 $g$가 큰 B에서 주기가 짧다. ㄷ은 옳다. 답은 ④이다.
+    why: 같은 단진자라면 길이 $l$이 같아 주기는 $g$만으로 정해진다.
+pitfalls:
+  - 표준 중력에는 지하의 밀도 분포가 반영되지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위, 선택지, 정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

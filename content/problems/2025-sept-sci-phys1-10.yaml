@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-phys1
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.1285, 0.908, 0.5994 ]
+problem:
+  body: "다음은 수레를 이용한 충격량에 대한 실험이다. 질량 $0.5\\,\\mathrm{kg}$인 수레 A와 질량 $1.0\\,\\mathrm{kg}$인 수레 B를 각각 일정한 속도로 운동시켜 고정된 힘 센서에 충돌하게 하고, 충돌 직전과 직후의 속도와 충돌 시간을 측정하였다. [실험 결과] A: 직전 $0.4\\,\\mathrm{m/s}$, 직후 $-0.2\\,\\mathrm{m/s}$, 충돌 시간 $0.02\\,\\mathrm{s}$. B: 직전 $0.4\\,\\mathrm{m/s}$, 직후 $-0.1\\,\\mathrm{m/s}$, 충돌 시간 $0.05\\,\\mathrm{s}$. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 충돌 직전 운동량의 크기는 A가 B보다 작다. ㄴ. 충돌하는 동안 힘 센서로부터 받은 충격량의 크기는 A가 B보다 크다. ㄷ. 충돌하는 동안 힘 센서로부터 받은 평균 힘의 크기는 A가 B보다 작다."
+  passage: 2025-sept-sci-phys1-10
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ
+status: published
+difficulty: standard
+concepts:
+  - label: 운동량과 충격량
+    course2015: 물리학Ⅰ
+hint: 운동량, 운동량의 변화량, 그 변화량을 시간으로 나눈 값을 A와 B에 대해 차례로 구해 보자.
+firstIdea: 충격량은 운동량의 변화량이므로, 속도의 부호를 살려 표의 값만으로 계산한다.
+steps:
+  - title: 운동량
+    body: 직전 운동량은 A가 $0.5\times0.4=0.2$, B가 $1.0\times0.4=0.4$ (kg·m/s)이다. ㄱ은 옳다.
+    why: $p=mv$이다.
+  - title: 충격량
+    body: A는 $0.5\times(0.4+0.2)=0.3$, B는 $1.0\times(0.4+0.1)=0.5$ (N·s)이다. ㄴ은 틀리다.
+    why: 방향이 바뀌었으므로 속력을 더해야 변화량의 크기가 된다.
+  - title: 평균 힘
+    body: A는 $\dfrac{0.3}{0.02}=15\,\mathrm{N}$, B는 $\dfrac{0.5}{0.05}=10\,\mathrm{N}$이다. ㄷ은 틀리므로 답은 ①이다.
+    why: 평균 힘은 충격량을 충돌 시간으로 나눈 값이다.
+pitfalls:
+  - 충돌 시간이 짧은 A의 평균 힘이 작다고 짐작하면 ㄷ을 옳다고 하게 된다. 충격량까지 구한 뒤 시간으로 나눠 비교한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 물리학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 숨은 본문·선택지·정답·해설을 대조해 크롭 범위, 사실·계산, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

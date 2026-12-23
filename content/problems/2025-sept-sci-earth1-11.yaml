@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth1
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.503, 0.6873, 0.908, 0.905 ]
+problem:
+  body: 그림은 대기와 해양에 의한 남북 방향으로의 연평균 에너지 수송량을 위도별로 나타낸 것이다. (+는 북쪽, −는 남쪽 방향) A는 남위 약 15°, B는 북위 약 25°이고, A에서 수송량은 대기가 약 $-2.5\times10^{15}$ W, 해양이 약 $-1\times10^{15}$ W이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. A에서는 대기에 의한 에너지 수송량이 해양에 의한 에너지 수송량보다 많다. ㄴ. A는 대기 대순환의 간접 순환 영역에 위치한다. ㄷ. B의 해역에서 쿠로시오 해류에 의한 에너지 수송이 일어난다.
+  passage: 2025-sept-sci-earth1-11
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 대기와 해양의 에너지 수송
+    course2015: 지구과학Ⅰ
+hint: 각 위도에서 대기와 해양 곡선의 절댓값을 읽고, 대기 대순환의 세 순환 세포가 놓인 위도를 떠올려 보자.
+firstIdea: 부호는 수송 방향이고 크기는 절댓값이라는 점을 먼저 정한다.
+steps:
+  - title: 수송량 비교
+    body: A에서 대기 곡선의 절댓값이 해양보다 크므로 ㄱ은 옳다.
+    why: 음의 값은 남쪽 방향 수송을 뜻할 뿐이다.
+  - title: 순환 세포
+    body: A는 남위 30°보다 저위도에 있어 직접 순환인 해들리 순환 영역이다. ㄴ은 틀렸다.
+    why: 간접 순환인 페렐 순환은 30°∼60°에 있다.
+  - title: 해류
+    body: B는 북위 20°∼30° 부근이며 저위도에서 북상하는 쿠로시오 해류가 에너지를 수송한다. ㄷ은 옳으므로 답은 ③ ㄱ, ㄷ이다.
+    why: 난류는 저위도의 열을 고위도로 옮긴다.
+pitfalls:
+  - 곡선의 부호를 크기 비교에 그대로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 .src·YAML을 대조해 크롭 범위·정답·사실·계산·힌트 노출·함정 서술 점검. 그래프를 확대해 숨은 본문에 A·B 위도와 A의 수송량을 보충하고 B 위도 표현 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

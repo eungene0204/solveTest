@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4835 ]
+problem:
+  body: 다음은 학생 A가 수행한 탐구 활동이다. [가설] NaCl(aq)과 NaCl(l)을 각각 전기 분해할 때 (+)극에서 생성되는 물질은 서로 같고, (−)극에서 생성되는 물질도 서로 같다. [탐구 과정 및 결과] 전기 분해 결과 (+)극에서는 NaCl(aq)과 NaCl(l) 모두 ㉠이 생성되었고, (−)극에서는 NaCl(aq)은 $\mathrm{H_2}(g)$, NaCl(l)은 $\mathrm{Na}(l)$이 생성되었다. [결론] 탐구 결과가 가설에 어긋나므로 가설은 옳지 않다. 학생 A의 탐구 과정 및 결과와 결론이 타당할 때, 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. ㉠은 $\mathrm{Cl_2}(g)$이다. ㄴ. NaCl(aq)을 전기 분해할 때 산화 반응은 (+)극에서 일어난다. ㄷ. NaCl(l)을 전기 분해할 때 (−)극에서 일어나는 반응의 화학 반응식은 $\mathrm{Na^+}(l)+\mathrm{e^-}\rightarrow\mathrm{Na}(l)$이다.
+  passage: 2025-sept-sci-chem2-7
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 전기 분해
+    course2015: 화학Ⅱ
+hint: 수용액에는 물이 함께 있고 용융액에는 이온만 있다. 각 극에서 무엇이 반응할 수 있는지 따로 써 보자.
+firstIdea: 두 전해질의 전극별 생성물을 나란히 적은 뒤 가설의 '(+)극'과 '(−)극' 부분을 각각 견준다.
+steps:
+  - title: 생성물 확인
+    body: 용융액에서는 (+)극에서 $\mathrm{Cl^-}$이 산화되어 $\mathrm{Cl_2}(g)$, (−)극에서 $\mathrm{Na^+}$이 환원되어 $\mathrm{Na}(l)$이 생긴다. 수용액의 (+)극에서도 $\mathrm{Cl_2}(g)$가 생기므로 ㉠은 $\mathrm{Cl_2}(g)$이다. ㄱ은 옳다.
+    why: 수용액의 (−)극에서는 $\mathrm{Na^+}$ 대신 물이 환원되어 $\mathrm{H_2}(g)$가 생긴다.
+  - title: 전극 반응
+    body: 산화 반응은 (+)극에서 일어나므로 ㄴ은 옳고, 용융액의 (−)극 반응은 $\mathrm{Na^+}(l)+\mathrm{e^-}\rightarrow\mathrm{Na}(l)$이므로 ㄷ도 옳다. 답은 ⑤이다.
+    why: 전기 분해에서는 전원의 (+)극에 연결된 전극에서 이온이나 물이 전자를 잃는다.
+pitfalls:
+  - 전기 분해의 극 부호를 화학 전지와 섞지 않는다. 전기 분해에서는 (+)극이 산화 전극이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검. 전극 반응 설명 문장을 다듬음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

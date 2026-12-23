@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.1285, 0.497, 0.4691 ]
+problem:
+  body: 다음은 $\mathrm{A}(g)\rightarrow\mathrm{B}(g)+\mathrm{C}(g)$ 반응이며 반응 속도식은 $v=k[\mathrm{A}]$ ($k$는 반응 속도 상수)이다. 표는 온도 $T$에서 강철 용기에 $\mathrm{A}(g)$를 넣고 반응시킬 때 반응 시간 $0$, $t$, $2t$, $3t$에 따른 $\frac{P_\mathrm{B}+P_\mathrm{C}}{P_\mathrm{A}}$가 $0$, $2$, $6$, $18$임을 나타낸 자료이다. $2t$와 $3t$ 사이의 특정 시점에 소량의 촉매 $\mathrm{X}(s)$를 첨가하였다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (단, 온도는 $T$로 일정하고, 촉매의 부피는 무시한다.) [3점] <보기> ㄱ. $\mathrm{X}(s)$는 정촉매이다. ㄴ. $2t$일 때와 $t$일 때 A(g)의 순간 반응 속도의 비($2t$ / $t$)는 $\frac{1}{2}$이다. ㄷ. $2t$~$3t$ 동안과 $t$~$2t$ 동안 A(g)의 평균 반응 속도의 비($2t$~$3t$ / $t$~$2t$)는 $\frac{3}{5}$이다.
+  passage: 2025-sept-sci-chem2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 5
+  value: ㄱ, ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 1차 반응 속도와 촉매
+    course2015: 화학Ⅱ
+hint: 처음 A의 압력을 $1$로 두고, 각 시각의 값에서 남은 A의 비율을 구해 보자.
+firstIdea: $P_\mathrm{B}=P_\mathrm{C}$이고 A가 줄어든 만큼 생기므로, 표의 값 하나로 남은 A를 바로 정할 수 있다.
+steps:
+  - title: 남은 A 구하기
+    body: A가 처음 $1$, 남은 양이 $p$이면 $\frac{P_\mathrm{B}+P_\mathrm{C}}{P_\mathrm{A}}=\frac{2(1-p)}{p}$이다. $t$, $2t$, $3t$에서 $p=\frac{1}{2}$, $\frac{1}{4}$, $\frac{1}{10}$이다.
+    why: $\mathrm{A}\rightarrow\mathrm{B}+\mathrm{C}$에서 B와 C의 증가량은 A의 감소량과 같다.
+  - title: 촉매 판단
+    body: 촉매가 없다면 $3t$에서 $p=\frac{1}{8}$이어야 하는데 $\frac{1}{10}$로 더 작다. X는 정촉매이다(ㄱ 옳음).
+    why: 1차 반응은 반감기마다 절반이 된다.
+  - title: 속도 비
+    body: $2t$까지는 촉매가 없으므로 순간 속도 비는 $[\mathrm{A}]$의 비 $\frac{1/4}{1/2}=\frac{1}{2}$이다(ㄴ 옳음). 평균 속도 비는 $\frac{1/4-1/10}{1/2-1/4}=\frac{3}{5}$(ㄷ 옳음)이므로 답은 ⑤이다.
+    why: 같은 시간 간격이면 평균 속도는 감소량에 비례한다.
+pitfalls:
+  - 촉매는 $2t$와 $3t$ 사이에 넣었다. $t$와 $2t$의 순간 속도는 촉매의 영향을 받지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성본을 보지 않고 public/passages 크롭 축소본만 보고 먼저 풀어 ⑤을 얻었고, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭과 작성본(.src)·생성 YAML을 대조해 크롭 범위, 발문 요지·선택지·정답, 사실과 계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

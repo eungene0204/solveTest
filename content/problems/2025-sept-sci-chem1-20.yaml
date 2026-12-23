@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-chem1
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4499, 0.908, 0.7395 ]
+problem:
+  body: "다음은 A($g$)와 B($g$)가 반응하여 C($g$)를 생성하는 반응의 화학 반응식이다. $2\\mathrm{A}(g)+\\mathrm{B}(g)\\to 2\\mathrm{C}(g)$. 그림 (가)는 $t$ ℃, 1기압에서 실린더에 A($g$)와 B($g$)를 넣은 것을, (나)는 (가)에서 반응을 완결시킨 것을, (다)는 (나)에 A($g$)를 추가하여 반응을 완결시킨 것을 나타낸 것이다. (가): A($g$), B($g$) $1.5w$ g, $4V$ L. (나): B($g$), C($g$). (다): A($g$) $3w$ g, C($g$), $6V$ L. (가)와 (나)에서 전체 기체의 밀도(g/L)는 각각 $\\dfrac{3w}{4}$, $w$이다. $V\\times\\dfrac{\\text{A의 분자량}}{\\text{C의 분자량}}$은? (단, 온도와 압력은 일정하다.)"
+  passage: 2025-sept-sci-chem1-20
+  passageOnly: true
+  choices:
+    - $\dfrac{6}{5}$
+    - $\dfrac{8}{5}$
+    - $2$
+    - $\dfrac{12}{5}$
+    - $4$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{6}{5}$
+status: published
+difficulty: hard
+concepts:
+  - label: 화학 반응의 양적 관계
+    course2015: 화학Ⅰ
+hint: 반응 전후에 질량이 보존된다는 점과 밀도를 이용해 (나)의 부피부터 구해 보자.
+firstIdea: (가)와 (나)는 질량이 같으므로 밀도의 비가 부피의 반비이다. 부피 감소량이 반응한 A와 B의 양을 알려 준다.
+steps:
+  - title: 처음 양 구하기
+    body: (나)의 부피는 $3V$ L이다. 반응에서 부피가 $V$만큼 줄었으므로 A $2V$, B $V$가 반응했고, A가 모두 반응했으므로 처음에는 A $2V$, B $2V$(부피 단위)이다.
+    why: $2\mathrm{A}+\mathrm{B}\to 2\mathrm{C}$에서는 반응한 B의 양만큼 전체 몰수가 줄어든다.
+  - title: A 추가 후 분석
+    body: (나)의 B $V$는 추가한 A $2V$와 반응해 (다)의 C는 $4V$이고, 남은 A는 $6V-4V=2V$이며 $3w$ g이다. 따라서 처음 A $2V$도 $3w$ g이다.
+    why: 같은 부피의 같은 기체는 질량이 같다.
+  - title: 값 구하기
+    body: (가)의 질량은 $\dfrac{3w}{4}\times 4V=3w+1.5w$에서 $V=\dfrac{3}{2}$이다. 분자량비는 $\mathrm{A}:\mathrm{B}=2:1$, 질량 보존에서 $\mathrm{A}:\mathrm{C}=4:5$이다. $V\times\dfrac{4}{5}=\dfrac{6}{5}$이므로 답은 ①이다.
+    why: $2M_A+M_B=2M_C$이다.
+pitfalls:
+  - (다)의 A $3w$ g은 추가한 A의 질량이 아니라 실린더에 남아 있는 A의 질량이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 화학Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·.src를 보지 않고 public/passages 크롭 축소본만 보고 풀어 ①을 얻었고, 이후 정답과 일치를 확인했다.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 해설 원고를 대조해 크롭 범위, 발문 요약·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

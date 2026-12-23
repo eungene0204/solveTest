@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: sci-earth2
+  part: elective
+number: 17
+paperPage: 4
+paperCrop: [ 0.092, 0.4674, 0.497, 0.6276 ]
+problem:
+  body: 표는 별 A와 B의 적경과 적위 자료이다. A는 적경 18h, 적위 0°이고 B는 적경 18h, 적위 +30°이다. 하짓날 적도의 어느 지역에서 A와 B를 관측한 특징에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 자정에 A와 B의 고도는 같다. ㄴ. 지평선 위로 뜨는 시각은 A와 B가 같다. ㄷ. 18시~19시 동안의 고도 변화량은 A가 B보다 크다.
+  passage: 2025-sept-sci-earth2-17
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: standard
+concepts:
+  - label: 천체의 좌표와 일주 운동
+    course2015: 지구과학Ⅱ
+hint: 적도에서 적위가 다른 별의 일주권이 지평선과 어떻게 만나는지, 자오선에 올 때의 높이를 견주어 보자.
+firstIdea: 하짓날 태양의 적경으로 자정의 자오선에 오는 적경을 먼저 정한다.
+steps:
+  - title: 자정과 뜨는 시각
+    body: 하짓날 태양의 적경은 6h이므로 자정에 적경 18h인 A, B가 남중(정중)한다. 고도는 A가 90°, B가 60°로 ㄱ은 틀리다. 적도에서는 적위와 관계없이 남중 6시간 전에 뜨므로 ㄴ은 옳다.
+    why: 적도에서는 모든 별의 일주권이 지평선에 수직이고 지평선에 의해 절반으로 나뉜다.
+  - title: 고도 변화
+    body: 18시에 뜬 뒤 1시간(시간각 15°) 동안 A의 고도는 15° 올라가고, B는 $\sin h=\cos30^\circ\sin15^\circ$에서 약 13°이다. ㄷ은 옳다. 답은 ④이다.
+    why: 적위가 클수록 일주권의 반지름이 작아 같은 시간에 고도 변화가 작다.
+pitfalls:
+  - 뜨는 방위가 다르다고 뜨는 시각도 다르다고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 지구과학Ⅱ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위, 선택지, 정답, 사실·계산, 힌트 노출, 함정 서술을 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
