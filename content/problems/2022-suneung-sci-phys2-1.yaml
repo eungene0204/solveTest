@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2106, 0.497, 0.3917]
+problem:
+  body: "제시한 내용이 옳은 학생만을 있는 대로 고른 것은?"
+  conditions:
+  - "방송국, 중계소, 가정의 안테나에 대한 대화. 학생 A: 방송국의 안테나는 전자기파를 송신해. 학생 B: 안테나에는 교류가 흘러. 학생 C: 가정의 안테나는 초음파를 수신해."
+  passage: 2022-suneung-sci-phys2-1
+  passageOnly: true
+  choices:
+  - "A"
+  - "C"
+  - "A, B"
+  - "B, C"
+  - "A, B, C"
+format: choice
+answer:
+  value: "A, B"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "전자기파의 송수신"
+  course2015: "물리학Ⅱ"
+hint: "방송 전파가 어떤 종류의 파동인지 확인하세요."
+firstIdea: "안테나가 주고받는 것과 안테나에 흐르는 전류를 따로 판정한다."
+steps:
+- title: "송신"
+  body: "방송국의 안테나에는 교류가 흐르고, 진동하는 전하에서 전자기파가 송신된다. A, B는 옳다."
+  why: "전류의 세기와 방향이 계속 바뀌어야 전자기파가 발생한다."
+- title: "수신"
+  body: "가정의 안테나가 받는 것은 초음파가 아니라 전자기파이다. 옳은 학생은 A, B이므로 정답은 ③."
+  why: "초음파는 매질이 필요한 음파이다."
+pitfalls:
+- "방송 전파를 음파의 한 종류로 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

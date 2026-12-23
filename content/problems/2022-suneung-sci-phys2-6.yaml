@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.1285, 0.497, 0.4218]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) 유전율 ε인 평행판 축전기를 전원에 연결해 완전히 충전한다. (나) 스위치를 연 뒤 유전율 2ε인 유전체로 바꾼다. (다) 스위치를 닫아 완전히 충전한다."
+  - "보기. ㄱ. 축전기의 전기 용량은 (나)에서가 (가)에서의 2배이다. ㄴ. 축전기에 저장된 전하량은 (다)에서와 (나)에서가 서로 같다. ㄷ. 축전기에 저장된 전기 에너지는 (다)에서가 (나)에서의 2배이다."
+  passage: 2022-suneung-sci-phys2-6
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "축전기와 유전체"
+  course2015: "물리학Ⅱ"
+hint: "스위치를 연 동안 무엇이 보존되는지 확인하세요."
+firstIdea: "(가)의 전기 용량을 C, 전압을 V로 두고 Q와 U를 구한다."
+steps:
+- title: "용량"
+  body: "유전율이 2배가 되면 전기 용량은 2C가 된다. (나)에서는 전하량 CV가 그대로이고, (다)에서는 전압이 V이므로 전하량이 2CV이다."
+  why: "스위치가 열려 있으면 전하가 빠져나갈 수 없다."
+- title: "에너지"
+  body: "(나)의 에너지는 (CV)²/(2·2C) = CV²/4, (다)는 (2C)V²/2 = CV²이므로 4배이다. 옳은 것은 ㄱ뿐이므로 정답은 ①."
+  why: "(나)에서는 전압이 V/2로 줄어든다."
+pitfalls:
+- "(나)에서도 전압이 V라고 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

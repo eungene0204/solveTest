@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.4373, 0.497, 0.7078]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "위성 A는 행성을 중심으로 원 궤도를, B는 행성을 한 초점으로 하는 타원 궤도를 돈다. 근점 p, 원점 r(두 궤도의 접점). B에 작용하는 중력은 p에서가 r에서의 9배이고, p에서 q까지 T, 공전 주기는 6T이다."
+  - "보기. ㄱ. A의 공전 주기는 $\\frac{9\\sqrt6}{2}T$이다. ㄴ. B가 q에서 r까지 가는 데 걸리는 시간은 2T이다. ㄷ. r에서 속력은 A가 B보다 크다."
+  passage: 2022-suneung-sci-phys2-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "케플러 법칙"
+  course2015: "물리학Ⅱ"
+hint: "중력의 비에서 p, r의 거리 비를 구하세요."
+firstIdea: "A의 반지름과 B의 긴반지름을 p까지의 거리로 나타낸다."
+steps:
+- title: "거리"
+  body: "중력은 거리 제곱에 반비례하므로 r까지의 거리는 p까지 거리 d의 3배이다. B의 긴반지름은 2d, A의 반지름은 3d이다."
+  why: "타원의 긴반지름은 (근점 거리 + 원점 거리)/2이다."
+- title: "주기"
+  body: "T_A = 6T × (3/2)^{3/2} = (9√6/2)T이다. p에서 r까지 3T이므로 q에서 r까지는 2T이다."
+  why: "p→r는 반 주기이다."
+- title: "속력"
+  body: "r에서 A는 원운동에 필요한 속력이고, B는 가장 먼 점 r에서 원 궤도 안쪽으로 들어가므로 그보다 느리다. ㄱ, ㄴ, ㄷ 모두 옳으므로 정답은 ⑤."
+  why: "같은 점에서는 긴반지름이 작은 궤도일수록 속력이 작다."
+pitfalls:
+- "A의 반지름을 B의 긴반지름과 같다고 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

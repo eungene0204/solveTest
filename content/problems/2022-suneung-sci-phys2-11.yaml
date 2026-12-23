@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 11
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.6342, 0.908, 0.899]
+problem:
+  body: "(가), (나)의 p에서 A, B에 의한 자기장 세기의 비 B(가)/B(나)는?"
+  conditions:
+  - "xy 평면에 수직인 직선 도선 A(y=d), B(y=−d)와 점 p(x=2d). 전류 세기는 I0. (가)에서는 A, B의 방향이 같고(둘 다 나오는 방향), (나)에서는 A는 나오고 B는 들어간다."
+  passage: 2022-suneung-sci-phys2-11
+  passageOnly: true
+  choices:
+  - "$2$"
+  - "$\\frac94$"
+  - "$\\frac52$"
+  - "$\\frac{11}4$"
+  - "$3$"
+format: choice
+answer:
+  value: "$2$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "직선 전류에 의한 자기장"
+  course2015: "물리학Ⅱ"
+hint: "p까지의 거리는 두 도선에서 같습니다."
+firstIdea: "각 도선의 자기장을 성분으로 나눠 합한다."
+steps:
+- title: "성분"
+  body: "A, B에서 p까지의 거리는 √5 d로 같고 각 자기장의 세기 B1도 같다. 자기장의 방향은 도선에서 p를 잇는 선에 수직이어서 (1, 2)/√5, (−1, 2)/√5 방향이다(B의 전류가 나올 때)."
+  why: "오른손 법칙으로 반시계 방향이다."
+- title: "합"
+  body: "(가)의 합은 y성분 4B1/√5, (나)는 B의 방향이 반대라 x성분 2B1/√5이다. 비는 2이므로 정답은 ①."
+  why: "(가)에서는 x성분이, (나)에서는 y성분이 상쇄된다."
+pitfalls:
+- "두 자기장의 크기를 그냥 더하거나 빼지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

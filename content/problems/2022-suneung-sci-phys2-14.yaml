@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 14
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.6971, 0.497, 0.899]
+problem:
+  body: "볼록 렌즈의 초점 거리 f는?"
+  conditions:
+  - "초점 거리 f인 볼록 렌즈 앞에 크기 h인 물체를 놓아 실상을 만든다. (가) 물체-렌즈 거리 a, 상-렌즈 거리 b, 상 크기 h1. (나) 물체 거리 b, 상 거리 a, 상 크기 h2. $h_1-h_2=\\frac56h$."
+  passage: 2022-suneung-sci-phys2-14
+  passageOnly: true
+  choices:
+  - "$\\frac25a$"
+  - "$\\frac7{15}a$"
+  - "$\\frac8{15}a$"
+  - "$\\frac35a$"
+  - "$\\frac23a$"
+format: choice
+answer:
+  value: "$\\frac35a$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "렌즈 방정식"
+  course2015: "물리학Ⅱ"
+hint: "배율은 상 거리를 물체 거리로 나눈 값입니다."
+firstIdea: "b/a를 x로 두고 배율 차 식을 세운다."
+steps:
+- title: "배율"
+  body: "h1 = (b/a)h, h2 = (a/b)h이므로 x − 1/x = 5/6에서 x = 3/2, 곧 b = (3/2)a이다."
+  why: "x는 양수이다."
+- title: "초점"
+  body: "1/f = 1/a + 1/b = 5/(3a)이므로 f = (3/5)a, 정답은 ④."
+  why: "실상에서는 상 거리를 양수로 둔다."
+pitfalls:
+- "(나)의 배율을 (가)와 같게 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

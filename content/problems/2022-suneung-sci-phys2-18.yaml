@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.5447, 0.497, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "실 p, q에 매달린 막대 A(길이 10L, 질량 2m)와, A의 왼쪽 끝에서 L, 오른쪽 끝에서 L인 곳의 두 실에 매달린 막대 B(길이 10L, 질량 m, 왼쪽 끝이 실 r에 연결). A 위 C(2m)는 왼쪽으로, B 위 D(m)는 오른쪽으로 등속 운동하며 p, q의 장력은 같다."
+  - "보기. ㄱ. 속력은 D가 C의 2배이다. ㄴ. C와 D가 동일 연직선상에 있을 때, C는 A의 오른쪽 끝으로부터 $\\frac{16}3L$만큼 떨어져 있다. ㄷ. C가 A의 오른쪽 끝으로부터 7L만큼 떨어져 있을 때, 실 r가 B를 당기는 힘의 크기는 $\\frac34mg$이다."
+  passage: 2022-suneung-sci-phys2-18
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+- label: "돌림힘의 평형"
+  course2015: "물리학Ⅱ"
+hint: "p, q의 장력이 항상 같다는 것은 전체의 무게중심 위치가 일정하다는 뜻입니다."
+firstIdea: "A의 왼쪽 끝을 원점으로 전체 계의 돌림힘 평형을 쓴다."
+steps:
+- title: "전체 평형"
+  body: "A의 왼쪽 끝을 0으로 하면 p, q 장력이 같아 전체 무게중심이 x=5L이다. 2m×5 + m×6 + 2m×x_C + m×x_D = 6m×5에서 2x_C + x_D = 14L이다."
+  why: "B의 무게중심은 x=6L이다."
+- title: "속력과 위치"
+  body: "위 식에서 x_C가 줄면 x_D는 2배로 늘어 D의 속력이 C의 2배이다. x_C = x_D이면 x = 14L/3이고 오른쪽 끝에서 16L/3이다."
+  why: "두 물체는 반대 방향으로 움직인다."
+- title: "장력"
+  body: "x_C = 3L이면 x_D = 8L로 B의 왼쪽 끝에서 7L이다. 오른쪽 실(B 왼쪽 끝에서 8L)에 대한 돌림힘 평형 r×8L = mg×3L + mg×L에서 r = mg/2이다. 옳은 것은 ㄱ, ㄴ이므로 정답은 ③."
+  why: "B에는 r, 오른쪽 실, 막대와 D의 무게가 작용한다."
+pitfalls:
+- "D의 위치를 A의 좌표와 B의 좌표로 섞어 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

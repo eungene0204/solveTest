@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.1285, 0.497, 0.3194]
+problem:
+  body: "추의 속력의 비 v2/v1는?"
+  conditions:
+  - "길이 l인 실에 매달린 추가 단진동하다가 최고점에서 실이 끊어져 2l만큼 낙하해 수평면에 도달한다. 천장의 높이는 $\\frac{59}{20}l$이다. 단진동 중 최대 속력은 v1, 수평면 도달 속력은 v2이다."
+  passage: 2022-suneung-sci-phys2-12
+  passageOnly: true
+  choices:
+  - "$2\\sqrt5$"
+  - "$5$"
+  - "$\\sqrt{30}$"
+  - "$6$"
+  - "$2\\sqrt{10}$"
+format: choice
+answer:
+  value: "$2\\sqrt{10}$"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "단진동과 역학적 에너지 보존"
+  course2015: "물리학Ⅱ"
+hint: "끊어지는 순간 추는 정지해 있고 높이는 2l입니다."
+firstIdea: "천장에서 최고점까지의 연직 거리로 진폭의 각도를 구한다."
+steps:
+- title: "각도"
+  body: "최고점은 천장보다 (59/20 − 2)l = (19/20)l 아래이므로 cosθ = 19/20이다."
+  why: "최고점에서 실의 연직 성분은 l cosθ이다."
+- title: "속력"
+  body: "v1² = 2gl(1 − cosθ) = gl/10, v2² = 2g(2l) = 4gl이다. v2/v1 = √40 = 2√10이므로 정답은 ⑤."
+  why: "최고점에서 속력이 0이라 그 뒤는 자유 낙하이다."
+pitfalls:
+- "끊어진 뒤 포물선 운동을 한다고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

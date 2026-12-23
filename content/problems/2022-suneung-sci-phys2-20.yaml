@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.4377, 0.908, 0.7779]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "t=0에 원점의 A를 x축과 60°, 속력 v0으로, x=d의 B를 +y 방향 속력 √3v0으로 발사한다. 가속도는 같다. B의 속도 성분 그래프에서 vBx는 0에서 t0에 v0, vBy는 √3v0에서 t0에 0이 된다."
+  - "보기. ㄱ. A의 가속도의 크기는 $\\frac{2v_0}{t_0}$이다. ㄴ. A는 x축상의 $x=\\frac38v_0t_0$인 점을 지난다. ㄷ. $t=\\frac{d}{2v_0}$일 때, A와 B 사이의 거리는 최소가 된다."
+  passage: 2022-suneung-sci-phys2-20
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "평면에서의 등가속도 운동"
+  course2015: "물리학Ⅱ"
+hint: "두 물체의 가속도가 같으면 상대 속도는 일정합니다."
+firstIdea: "그래프에서 가속도 성분을 읽고 상대 운동으로 거리를 따진다."
+steps:
+- title: "가속도"
+  body: "a_x = v0/t0, a_y = −√3v0/t0이므로 크기는 2v0/t0이다."
+  why: "그래프의 기울기가 가속도이다."
+- title: "x축"
+  body: "A의 y = (√3/2)v0 t − (√3/2)v0 t²/t0은 t = t0에 다시 0이고, 이때 x = v0t0이다. ㄴ은 틀렸다."
+  why: "출발점 x=0에서도 y=0이다."
+- title: "최소 거리"
+  body: "A에 대한 B의 상대 위치는 (d, 0)에서 출발해 상대 속도 (−v0/2, √3v0/2)로 등속 운동한다. 최소 거리 시각은 t = (d v0/2)/v0² = d/(2v0)이다. 옳은 것은 ㄱ, ㄷ이므로 정답은 ⑤."
+  why: "상대 위치와 상대 속도가 수직인 때이다."
+pitfalls:
+- "중력 방향이 아래라고 가정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

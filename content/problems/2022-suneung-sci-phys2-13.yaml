@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 13
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.4164, 0.497, 0.6031]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "트랜지스터(컬렉터 왼쪽, 이미터 오른쪽, 베이스 아래)의 이미터 화살표는 바깥을 향한다(n-p-n). 전원 장치의 왼쪽 단자 P는 컬렉터 쪽, 오른쪽 단자는 이미터 쪽에 연결된다. 베이스 전류는 컬렉터 전류보다 매우 작다."
+  - "보기. ㄱ. P는 양(+)극이다. ㄴ. 트랜지스터에서 다수의 전자는 컬렉터에서 이미터로 이동한다. ㄷ. 컬렉터 단자의 전위는 베이스 단자의 전위보다 높다."
+  passage: 2022-suneung-sci-phys2-13
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "트랜지스터"
+  course2015: "물리학Ⅱ"
+hint: "이미터 화살표의 방향으로 트랜지스터의 종류를 정하세요."
+firstIdea: "n-p-n의 증폭 동작 조건을 적용한다."
+steps:
+- title: "종류"
+  body: "화살표가 바깥을 향하므로 n-p-n이고, 전류는 컬렉터에서 이미터로 흐른다. 따라서 P는 양극이고 컬렉터의 전위가 베이스보다 높다."
+  why: "베이스-이미터는 순방향, 베이스-컬렉터는 역방향이다."
+- title: "전자"
+  body: "n-p-n에서 전자는 전류와 반대로 이미터에서 컬렉터로 이동한다. 옳은 것은 ㄱ, ㄷ이므로 정답은 ③."
+  why: "이미터는 전자를 내보내는 쪽이다."
+pitfalls:
+- "전류 방향을 전자의 이동 방향으로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

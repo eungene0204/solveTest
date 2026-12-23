@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.5464, 0.908, 0.896]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "xy 평면에 중심 O인 원형 고리. 영역 Ⅰ(x>0, y>0, 나오는 방향)과 영역 Ⅱ(y<0, 들어가는 방향). BⅠ은 0초에 0에서 2초에 2B0까지 늘고 이후 일정, BⅡ는 B0에서 5초에 2B0까지 일정하게 증가한다."
+  - "보기. ㄱ. 고리면을 통과하는 BⅠ과 BⅡ에 의한 자기 선속의 크기는 1초일 때가 4초일 때보다 작다. ㄴ. 고리에 유도되는 기전력의 크기는 1초일 때가 4초일 때보다 크다. ㄷ. 1초일 때 유도 전류는 시계 방향으로 흐른다."
+  passage: 2022-suneung-sci-phys2-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "전자기 유도"
+  course2015: "물리학Ⅱ"
+hint: "고리에서 각 영역이 차지하는 넓이를 먼저 정하세요."
+firstIdea: "4분원 넓이를 S로 두고 나오는 방향을 +로 선속을 쓴다."
+steps:
+- title: "선속"
+  body: "고리에서 Ⅰ은 S, Ⅱ는 2S를 차지한다. 1초: (1 − 2×1.2)B0S = −1.4B0S, 4초: (2 − 2×1.8)B0S = −1.6B0S이므로 크기는 1초가 작다."
+  why: "반원은 4분원의 두 배이다."
+- title: "기전력"
+  body: "선속의 변화율은 1초에 (1 − 0.4)B0S = +0.6B0S/s, 4초에 −0.4B0S/s이므로 1초가 크다."
+  why: "BⅠ의 세기는 1초마다 B0씩, BⅡ는 1초마다 B0/5씩 변한다."
+- title: "방향"
+  body: "1초에 나오는 방향을 +로 한 알짜 선속이 증가하므로 유도 전류는 들어가는 방향의 자기장을 만든다. 곧 시계 방향이다. ㄱ, ㄴ, ㄷ 모두 옳으므로 정답은 ⑤."
+  why: "렌츠 법칙: 변화를 방해하는 방향이다."
+pitfalls:
+- "Ⅱ의 넓이를 Ⅰ과 같게 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.1285, 0.908, 0.3719]
+problem:
+  body: "B의 수평 발사 속력 v는?"
+  conditions:
+  - "경사면 위 점 p(높이 h)를 지나는 A가 점 r(높이 2h)에서 속력 0이 될 때, 점 q(높이 5h)에서 수평으로 속력 v로 던진 B와 r에서 만난다."
+  passage: 2022-suneung-sci-phys2-15
+  passageOnly: true
+  choices:
+  - "$\\frac{\\sqrt{11gh}}2$"
+  - "$\\sqrt{3gh}$"
+  - "$\\frac{\\sqrt{13gh}}2$"
+  - "$\\frac{\\sqrt{14gh}}2$"
+  - "$\\frac{\\sqrt{15gh}}2$"
+format: choice
+answer:
+  value: "$\\sqrt{3gh}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "포물선 운동과 빗면 운동"
+  course2015: "물리학Ⅱ"
+hint: "B의 낙하 높이에서 걸리는 시간을 먼저 구하세요."
+firstIdea: "경사각을 θ로 두고 A의 이동 시간을 B와 같게 둔다."
+steps:
+- title: "시간"
+  body: "B는 3h를 낙하하므로 t² = 6h/g이다. A는 감속도 g sinθ로 빗면 거리 h/sinθ를 이동해 멈추므로 h/sinθ = (1/2)g sinθ t², sin²θ = 1/3이다."
+  why: "멈추는 운동은 거꾸로 보면 정지에서 출발한 운동이다."
+- title: "수평"
+  body: "tanθ = 1/√2이므로 q와 r의 수평 거리는 3h/tanθ = 3√2 h이다. v = 3√2 h/t = √(3gh)이므로 정답은 ②."
+  why: "B는 수평 방향으로 등속이다."
+pitfalls:
+- "q와 r의 수평 거리를 빗면 거리로 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

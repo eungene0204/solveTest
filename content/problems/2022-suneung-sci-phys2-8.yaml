@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.7233, 0.497, 0.896]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "11 V 전원과 2 Ω 저항이 가운데 가지에 직렬로 있고, 위 가지의 1 Ω 저항과 아래 가지의 3 Ω 저항이 병렬로 연결된 회로."
+  - "보기. ㄱ. 저항값이 1 Ω인 저항에 흐르는 전류의 세기는 3 A이다. ㄴ. 저항값이 2 Ω인 저항 양단에 걸린 전압은 6 V이다. ㄷ. 저항값이 3 Ω인 저항에서 소비되는 전력은 3 W이다."
+  passage: 2022-suneung-sci-phys2-8
+  passageOnly: true
+  choices:
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "저항의 직렬·병렬 연결"
+  course2015: "물리학Ⅱ"
+hint: "1 Ω과 3 Ω이 어떻게 연결되어 있는지 보세요."
+firstIdea: "병렬 부분의 합성 저항부터 구한다."
+steps:
+- title: "전체"
+  body: "1 Ω과 3 Ω의 합성 저항은 3/4 Ω이고 전체는 11/4 Ω이므로 전원 전류는 4 A이다."
+  why: "2 Ω은 병렬 묶음과 직렬이다."
+- title: "각 저항"
+  body: "2 Ω에는 8 V, 병렬 부분에는 3 V가 걸린다. 1 Ω에는 3 A, 3 Ω의 전력은 3²/3 = 3 W이다. 옳은 것은 ㄱ, ㄷ이므로 정답은 ④."
+  why: "병렬 저항에는 같은 전압이 걸린다."
+pitfalls:
+- "2 Ω 저항도 병렬이라고 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

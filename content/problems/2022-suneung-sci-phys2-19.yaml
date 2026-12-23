@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.1285, 0.908, 0.3732]
+problem:
+  body: "f1은?"
+  conditions:
+  - "직선상에서 음원 A, B(음파 측정기 왼쪽, 오른쪽으로 운동), C(오른쪽, 멀어지는 방향)가 등속 운동한다. A–B 거리는 2초 동안 4d에서 d로, B–C 거리는 6d에서 8d로 변한다. 측정 진동수는 f1, $\\frac{10}9f_0$, $\\frac34f_1$이다."
+  passage: 2022-suneung-sci-phys2-19
+  passageOnly: true
+  choices:
+  - "$\\frac{39}{34}f_0$"
+  - "$\\frac{20}{17}f_0$"
+  - "$\\frac{41}{34}f_0$"
+  - "$\\frac{21}{17}f_0$"
+  - "$\\frac{43}{34}f_0$"
+format: choice
+answer:
+  value: "$\\frac{20}{17}f_0$"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "도플러 효과"
+  course2015: "물리학Ⅱ"
+hint: "B의 측정 진동수로 B의 속력부터 구하세요."
+firstIdea: "거리 그래프의 기울기로 A, C의 속력을 B로 나타낸다."
+steps:
+- title: "B"
+  body: "f0 V/(V − v_B) = (10/9)f0에서 v_B = V/10이다."
+  why: "B는 측정기에 다가간다."
+- title: "속력 관계"
+  body: "A–B 거리는 초당 1.5d씩 줄어 v_A = v_B + 1.5d, B–C 거리는 초당 d씩 늘어 v_C = v_B + d이다."
+  why: "같은 방향 운동이므로 속력의 차가 거리 변화율이다."
+- title: "진동수"
+  body: "f0V/(V + v_C) = (3/4) f0V/(V − v_A)에서 4(V − v_A) = 3(V + v_C)이고 d = V/30, v_A = 0.15V이다. f1 = f0/0.85 = (20/17)f0이므로 정답은 ②."
+  why: "C는 멀어져 분모가 V + v_C이다."
+pitfalls:
+- "C의 속력을 v_B − d로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

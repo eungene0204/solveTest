@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: sci-phys2, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.4618, 0.908, 0.6167]
+problem:
+  body: "수평면이 물체를 떠받치는 힘의 크기는?"
+  conditions:
+  - "질량 m인 물체가 길이 l인 실에 매달려 수평면에서 등속 원운동을 한다. 실과 연직 방향이 이루는 각은 60°, 주기는 $4\\pi\\sqrt{l/g}$이다."
+  passage: 2022-suneung-sci-phys2-10
+  passageOnly: true
+  choices:
+  - "$\\frac14mg$"
+  - "$\\frac13mg$"
+  - "$\\frac12mg$"
+  - "$\\frac78mg$"
+  - "$\\frac89mg$"
+format: choice
+answer:
+  value: "$\\frac78mg$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "원운동과 힘의 평형"
+  course2015: "물리학Ⅱ"
+hint: "주기에서 각속도를 구하세요."
+firstIdea: "수평 방향은 구심력, 연직 방향은 힘의 평형으로 나눈다."
+steps:
+- title: "장력"
+  body: "ω = 2π/T = (1/2)√(g/l)이다. 수평 방향에서 T sin60° = mω² l sin60°이므로 장력은 mg/4이다."
+  why: "원의 반지름은 l sin60°이다."
+- title: "수직 항력"
+  body: "N + T cos60° = mg에서 N = mg − mg/8 = (7/8)mg이므로 정답은 ④."
+  why: "실과 수평면이 함께 무게를 받친다."
+pitfalls:
+- "장력의 연직 성분을 빼지 않고 N = mg로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 계산·보기 판정·힌트를 검수. 7번·16번 표현 2건 수정 반영. 발문 수식은 텍스트 층에 없어 크롭과 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
