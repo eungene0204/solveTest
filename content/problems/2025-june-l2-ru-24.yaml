@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 24
+paperPage: 4
+paperCrop: [ 0.092, 0.5065, 0.497, 0.6559 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? А: Алло! Аня, ты свободна? Пойдём на Арбат! Б: \\_\\_\\_\\_. Я сейчас на даче. А: Ладно! Позвоню в другой раз."
+  passage: 2025-june-l2-ru-24
+  passageOnly: true
+  choices:
+    - Как хочешь
+    - Да, пожалуйста
+    - Извини, не могу
+    - Ну конечно, можно
+    - Обязательно пойду
+format: choice
+answer:
+  choice: 3
+  value: Извини, не могу
+status: published
+difficulty: basic
+concepts:
+  - label: 전화 대화
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 여보세요! 아냐, 시간 있어? 아르바트에 가자!
+
+  B: \_\_\_\_. 나 지금 별장에 있어.
+
+  A: 알았어! 다음에 전화할게.
+hint: 빈칸 뒤에서 밝힌 현재 위치와 상대의 마지막 말을 보고, 선택지가 수락인지 아닌지 나누어 보자.
+firstIdea: на даче(별장에)와 ‘다음에 전화하겠다’는 말이 대답의 방향을 알려 준다.
+steps:
+  - title: 단서
+    body: Б는 지금 별장에 있고 А는 다음에 전화하겠다고 한다.
+    why: 함께 갈 수 없는 상황이다.
+  - title: 선택지 구분
+    body: 마음대로 해, 그래 부탁해, 물론 좋아, 꼭 갈게는 이 상황에 맞지 않는다.
+    why: 수락하는 말 뒤에는 ‘다음에’가 이어지지 않는다.
+  - title: 답 고르기
+    body: 미안하지만 안 된다는 Извини, не могу가 알맞다. 답은 ③이다.
+    why: 거절한 까닭이 별장에 있다는 말이다.
+pitfalls:
+  - 첫 제안만 읽고 수락 표현을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src·해석을 대조해 크롭 범위·발문·선택지(밑줄 포함)·정답표 일치, 사실·어법 설명, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

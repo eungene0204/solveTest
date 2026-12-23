@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.33, 0.497, 0.453 ]
+problem:
+  body: "밑줄 친 낱말과 동일한 모음 배열을 가진 것은? [1점] A: مَا لَوْنُ الْحِذَاءِ؟ B: لَوْنُهُ ⟪أَصْفَرُ⟫."
+  passage: 2025-june-l2-ar-2
+  passageOnly: true
+  choices:
+    - فَصْلٌ
+    - أَحْمَرُ
+    - خَفِيفٌ
+    - دَجَاجٌ
+    - مَوْجُودٌ
+format: choice
+answer:
+  choice: 2
+  value: أَحْمَرُ
+status: published
+difficulty: basic
+concepts:
+  - label: 모음 부호와 음절
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 그 신발은 무슨 색이니?
+
+  B: 그것의 색은 ⟪노란색⟫이야.
+hint: 밑줄 친 낱말의 모음 부호를 앞에서부터 차례로 적어 보자. 수쿤의 자리, 장모음이 있는지, 마지막 부호까지 선택지와 견주어야 한다.
+firstIdea: 같은 모음 배열이란 자음이 달라도 모음·수쿤·장모음과 끝 부호가 놓이는 순서가 같다는 뜻이다.
+steps:
+  - title: 밑줄 친 낱말 분석
+    body: أَصْفَرُ(노란)은 파트하, 수쿤, 파트하, 담마의 순서이며 탄윈이 없다.
+    why: 색을 나타내는 이 형태는 격 어미에 탄윈이 붙지 않는다.
+  - title: 선택지 견주기
+    body: أَحْمَرُ(빨간)도 파트하, 수쿤, 파트하, 담마이므로 답은 ②이다.
+    why: فَصْلٌ은 끝이 담마 탄윈이고, خَفِيفٌ·دَجَاجٌ·مَوْجُودٌ은 장모음이 있다.
+pitfalls:
+  - 앞의 파트하와 수쿤만 보고 فَصْلٌ을 고르지 말고 뒤 음절의 모음과 끝 부호까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

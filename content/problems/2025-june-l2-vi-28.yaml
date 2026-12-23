@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.092, 0.5963, 0.497, 0.905 ]
+problem:
+  body: "Nguyễn Trãi에 관한 글을 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? 그림: Nguyễn Trãi의 초상이 있는 우표. Nguyễn Trãi (1380－1442) là một anh hùng dân tộc của Việt Nam. Ông đã có những đóng góp to lớn trong việc xây dựng nhà Hậu Lê. Ngoài ra, ông còn nổi tiếng với các tác phẩm như Bình Ngô đại cáo, Quốc âm thi tập,... Năm 1980, ông được UNESCO chọn là Danh nhân văn hoá thế giới. \\*anh hùng: 영웅 \\*tác phẩm: 작품 \\*danh nhân văn hoá: 문화인물 <보기> a. Đã làm các đường phố mang tên mình. b. Đã được chọn là Danh nhân văn hoá thế giới. c. Có những đóng góp để xây dựng nhà Hậu Lê. d. Quốc âm thi tập là truyện ngắn cuối cùng của ông."
+  passage: 2025-june-l2-vi-28
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 인물 글
+    course2015: 베트남어Ⅰ
+translation: |-
+  Nguyễn Trãi(1380~1442)는 베트남의 민족 영웅이다. 그는 후 레 왕조를 세우는 데 큰 기여를 했다. 또한 Bình Ngô đại cáo, Quốc âm thi tập 등의 작품으로도 유명하다. 1980년에 UNESCO가 그를 세계 문화 인물로 선정했다.
+
+  <보기> a. 자신의 이름을 딴 거리들을 만들었다. b. 세계 문화 인물로 선정되었다. c. 후 레 왕조를 세우는 데 기여했다. d. Quốc âm thi tập은 그의 마지막 단편 소설이다.
+hint: 보기의 내용이 글에 적혀 있는지, 적혀 있지 않은지 하나씩 확인하자.
+firstIdea: 그럴듯해 보여도 글에 근거가 없으면 제외한다.
+steps:
+  - title: 글 확인
+    body: Nguyễn Trãi는 민족 영웅으로 후 레 왕조를 세우는 데 크게 기여했고, Bình Ngô đại cáo, Quốc âm thi tập 같은 작품으로 유명하며, 1980년 UNESCO가 세계 문화 인물로 선정했다.
+    why: đóng góp은 기여이다.
+  - title: 보기 판정
+    body: b와 c는 글에 있고, a(그의 이름을 딴 거리)와 d(마지막 단편 소설)는 근거가 없다. 답은 ③이다.
+    why: thi tập은 시집이지 단편 소설(truyện ngắn)이 아니다.
+pitfalls:
+  - 유명한 인물이니 거리 이름이 있을 것이라는 배경지식으로 a를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3941 ]
+problem:
+  body: "그림의 발음 기호 중 두 개를 조합하여 만들 수 있는 발음에 해당하는 글자는? [1점] 코끼리에 적힌 발음 기호: j, iù, l, iǎn"
+  passage: 2025-june-l2-zh-1
+  passageOnly: true
+  choices:
+    - 牛
+    - 冷
+    - 接
+    - 钱
+    - 六
+format: choice
+answer:
+  choice: 5
+  value: 六
+status: published
+difficulty: basic
+concepts:
+  - label: 한어 병음의 조합
+    course2015: 중국어Ⅰ
+hint: 코끼리에 적힌 것 가운데 성모와 운모를 가려 붙일 수 있는 음절을 모두 만들고, 선택지 한자의 병음과 하나씩 견주어 보자.
+firstIdea: j와 l은 성모, iù와 iǎn은 운모이다. 성모 하나에 운모 하나를 붙이면 만들 수 있는 음절이 정해진다.
+steps:
+  - title: 가능한 조합
+    body: j·l과 iù·iǎn을 짝지으면 jiù, jiǎn, liù, liǎn이 된다.
+    why: 음절은 성모 뒤에 운모를 붙여 만들며, 성조 표시는 운모에 적힌 그대로다.
+  - title: 한자의 발음
+    body: 牛 niú, 冷 lěng, 接 jiē, 钱 qián, 六 liù이다. 조합에 있는 것은 六(liù)이므로 답은 ⑤이다.
+    why: 牛는 운모 iu가 같아도 성모가 n이고 성조가 2성이라 조합으로 만들 수 없다.
+pitfalls:
+  - 牛(niú)의 운모만 보고 고르기 쉽다. 성모와 성조까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

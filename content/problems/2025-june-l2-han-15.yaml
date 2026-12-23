@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.092, 0.4677, 0.497, 0.7001 ]
+problem:
+  body: "글의 내용으로 보아 ㉠에 들어갈 것은? 성찰 일지. 옛글: 未可以言而言者, 其罪小, 可以言而不言者, 其罪( ㉠ ). -『홍재전서』- 풀이: 말하면 안 되는데 말하는 것은 그 죄가 작지만, 말해야 하는데 말하지 않는 것은 그 죄가 크다. 다짐: 잘못된 것을 보고도 비겁하게 침묵하면 안 되겠다."
+  passage: 2025-june-l2-han-15
+  passageOnly: true
+  choices:
+    - 大
+    - 微
+    - 非
+    - 細
+    - 寡
+format: choice
+answer:
+  choice: 1
+  value: 大
+status: published
+difficulty: basic
+concepts:
+  - label: 문장의 빈칸 추론
+    course2015: 한문Ⅰ
+translation: 말해서는 안 되는데 말하는 것은 그 죄가 작고, 말해야 하는데 말하지 않는 것은 그 죄가 \_\_\_\_.
+hint: 성찰 일지의 풀이에서 빈칸에 해당하는 부분을 찾아 한자로 바꾼다.
+firstIdea: 원문과 풀이를 앞뒤로 맞추면 빈칸의 뜻이 정해진다.
+steps:
+  - title: 대응 찾기
+    body: 앞 절 其罪小는 ‘그 죄가 작지만’이고, 뒤 절 其罪( ㉠ )은 ‘그 죄가 크다’에 해당한다.
+    why: 풀이가 원문 순서대로 옮겨져 있다.
+  - title: 한자
+    body: 크다는 뜻의 大(대)가 들어간다.
+    why: 小와 대를 이룬다.
+pitfalls:
+  - 微(작을 미)·細(가늘 세)·寡(적을 과)는 앞 절의 小와 비슷한 쪽이므로 대비가 되지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

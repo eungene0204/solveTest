@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.503, 0.1274, 0.908, 0.2723 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] 그림: 건물 앞에서 남자와 여자가 마주 서 있다. А: Иван, \\_\\_\\_\\_? Б: Я из Иркутска. Он рядом с озером Байкал."
+  passage: 2025-june-l2-ru-17
+  passageOnly: true
+  choices:
+    - как дела
+    - откуда вы
+    - как вас зовут
+    - сколько стоит
+    - сколько вам лет
+format: choice
+answer:
+  choice: 2
+  value: откуда вы
+status: published
+difficulty: basic
+concepts:
+  - label: 대화 완성
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 이반, \_\_\_\_?
+
+  B: 나는 이르쿠츠크 출신이야. 바이칼 호수 옆에 있어.
+hint: 대답의 첫머리가 무엇을 알려 주는 말인지 확인하고, 선택지의 의문문이 각각 무엇을 묻는지 견주어 보자.
+firstIdea: Я из …라는 대답의 전치사에 주목한다.
+steps:
+  - title: 대답 분석
+    body: Я из Иркутска는 ‘나는 이르쿠츠크 출신이야’라는 말이다.
+    why: из + 생격은 출신을 나타낸다.
+  - title: 선택지 구분
+    body: как дела는 안부, как вас зовут는 이름, сколько стоит는 값, сколько вам лет는 나이를 묻는다.
+    why: 대답과 묻는 내용이 맞아야 한다.
+  - title: 답 고르기
+    body: 어디 출신인지 묻는 откуда вы가 알맞다. 답은 ②이다.
+    why: откуда에 из로 답한다.
+pitfalls:
+  - 뒤의 Байкал 설명만 보고 장소의 위치를 묻는 말로 오해하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src·해석을 대조해 크롭 범위·발문·선택지(밑줄 포함)·정답표 일치, 사실·어법 설명, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

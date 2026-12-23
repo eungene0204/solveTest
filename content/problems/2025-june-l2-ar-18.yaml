@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 18
+paperPage: 2
+paperCrop: [ 0.508, 0.844, 0.908, 0.905 ]
+problem:
+  body: "대화의 내용으로 보아 B가 받을 금액은? A: أَيُّ خِدْمَةٍ؟ B: أُرِيدُ أَنْ أَصْرِفَ الدُّولَارَ إِلَى الدِّينَارِ التُّونِسِيِّ. \\_\\_\\_\\_؟ A: اَلدُّولَارُ الْوَاحِدُ بِثَلَاثَةِ دَنَانِيرَ. كَمْ دُولَارًا تَصْرِفُ؟ B: مِائَةَ دُولَارٍ."
+  passage: 2025-june-l2-ar-17
+  questionImage: true
+  choices:
+    - 100디나르
+    - 200디나르
+    - 300디나르
+    - 400디나르
+    - 500디나르
+format: choice
+answer:
+  choice: 3
+  value: 300디나르
+status: published
+difficulty: basic
+concepts:
+  - label: 환전 금액 계산
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 무엇을 도와드릴까요?
+
+  B: 달러를 튀니지 디나르로 바꾸고 싶어요. \_\_\_\_?
+
+  A: 1달러는 3디나르입니다. 몇 달러를 바꾸시겠어요?
+
+  B: 100달러요.
+hint: 1달러가 몇 디나르인지와 B가 바꾸려는 달러가 얼마인지를 각각 찾아보자.
+firstIdea: 받을 금액은 환율과 바꾸는 금액의 곱이다.
+steps:
+  - title: 정보 찾기
+    body: 1달러는 3디나르이고, B는 100달러를 바꾼다.
+    why: ثَلَاثَةٌ은 3, مِائَةٌ은 100이다.
+  - title: 계산
+    body: $100\times3=300$이므로 답은 ③이다.
+    why: 받는 돈은 디나르로 환산한 값이다.
+pitfalls:
+  - 바꾸려는 달러 액수 100을 그대로 답하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조. 17~18 공통 지문 묶음 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

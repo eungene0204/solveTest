@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 7
+paperPage: 1
+paperCrop: [ 0.503, 0.7504, 0.908, 0.905 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? [1점] А: Привет! Меня зовут Евгения. Зови меня (a). Б: Очень приятно. Я – Екатерина. Просто (b). А: Я тоже рада."
+  passage: 2025-june-l2-ru-7
+  passageOnly: true
+  choices:
+    - Галя – Катя
+    - Галя – Коля
+    - Женя – Катя
+    - Женя – Коля
+    - Женя – Лена
+format: choice
+answer:
+  choice: 3
+  value: Женя – Катя
+status: published
+difficulty: basic
+concepts:
+  - label: 소개 대화
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 안녕! 내 이름은 예브게니야야. 나를 \_\_\_\_라고 불러.
+
+  B: 정말 반가워. 나는 예카테리나야. 그냥 \_\_\_\_.
+
+  A: 나도 기뻐.
+hint: 두 사람이 밝힌 정식 이름 각각에 어떤 애칭이 대응하는지 따져 보자.
+firstIdea: 러시아어의 애칭은 정식 이름에서 나온다. 두 이름을 따로 확인한다.
+steps:
+  - title: 첫 번째 이름
+    body: Евгения의 애칭은 Женя이다.
+    why: Галя는 Галина의 애칭이다.
+  - title: 두 번째 이름
+    body: Екатерина의 애칭은 Катя이다.
+    why: Коля는 남자 이름 Николай, Лена는 Елена의 애칭이다.
+  - title: 답 고르기
+    body: Женя, Катя의 짝이므로 답은 ③이다.
+    why: 두 칸이 모두 맞아야 한다.
+pitfalls:
+  - 애칭은 정식 이름의 앞 글자와 모양이 달라질 수 있으므로 이름과 함께 묶어 익혀야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src·해석을 대조해 크롭 범위·발문·선택지(밑줄 포함)·정답표 일치, 사실·어법 설명, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

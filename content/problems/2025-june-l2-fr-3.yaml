@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.4917, 0.497, 0.6206 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Qu'est-ce que tu fais maintenant ? B: Je suis en \\_\\_\\_\\_ de lire un livre. Il est intéressant !"
+  passage: 2025-june-l2-fr-3
+  passageOnly: true
+  choices:
+    - côté
+    - moto
+    - queue
+    - train
+    - départ
+format: choice
+answer:
+  choice: 4
+  value: train
+status: published
+difficulty: basic
+concepts:
+  - label: 굳어진 표현
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 너 지금 뭐 해?
+
+  B: 나는 책 읽기 \_\_\_\_야. 재미있어!
+hint: A가 무엇을 묻는지 확인하고, 'Je suis en … de + 동사원형' 틀에 다섯 낱말을 넣어 굳어진 표현이 되는지 보자.
+firstIdea: 질문의 maintenant이 지금 하고 있는 일을 묻는 단서이다.
+steps:
+  - title: 질문 파악
+    body: A는 지금 무엇을 하는지 묻고, B는 책을 읽는다고 답한다.
+    why: fais maintenant이 현재 진행 중인 행동을 묻는다.
+  - title: 표현 완성
+    body: être en train de + 동사원형은 '~하는 중이다'이다. 답은 ④이다.
+    why: en과 de 사이에 train이 들어가 하나의 표현을 이룬다.
+pitfalls:
+  - queue나 côté도 en이나 de와 함께 쓰이지만 진행의 뜻을 만들지는 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

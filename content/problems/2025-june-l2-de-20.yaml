@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.6628, 0.497, 0.905 ]
+problem:
+  body: 휴대폰 앱의 기차 시간표를 이해한 내용으로 알맞은 것은? Mo. 24. 06. 2024, Klasse 2, Umsteigen 0, 98,50 €, ab 11:00 Berlin Hbf (ICE 806), an 12:50 Hamburg Hbf.
+  passage: 2025-june-l2-de-20
+  passageOnly: true
+  choices:
+    - Man steigt einmal um.
+    - Man fährt in erster Klasse.
+    - Der Zug fährt von Hamburg ab.
+    - Die Fahrkarte kostet über 100 Euro.
+    - Die Fahrt dauert weniger als zwei Stunden.
+format: choice
+answer:
+  choice: 5
+  value: Die Fahrt dauert weniger als zwei Stunden.
+status: published
+difficulty: basic
+concepts:
+  - label: 기차 시간표
+    course2015: 독일어Ⅰ
+translation: 2024년 6월 24일(월), 2등석, 환승 0회, 98.50유로. 11:00 베를린 중앙역 출발(ICE 806), 12:50 함부르크 중앙역 도착.
+hint: 화면에서 환승 횟수, 좌석 등급, 출발역과 도착역, 요금, 시각을 찾아 선택지와 하나씩 대조하자.
+firstIdea: ab은 출발, an은 도착을 뜻하므로 역 이름과 시각을 이 표시에 맞춰 읽는다.
+steps:
+  - title: 정보 읽기
+    body: 환승은 0회, 2등석, 요금 98,50유로, ab 11:00 Berlin Hbf, an 12:50 Hamburg Hbf이다.
+    why: Umsteigen은 갈아타기, Klasse 2는 2등석이다.
+  - title: 시간 계산
+    body: 11시에 출발해 12시 50분에 도착하므로 1시간 50분 걸린다. 두 시간이 안 되므로 답은 ⑤이다.
+    why: 환승 0회, 2등석, 베를린 출발, 100유로 미만이라 나머지는 화면과 다르다.
+pitfalls:
+  - ab과 an을 거꾸로 읽으면 함부르크에서 출발한다고 착각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정: 첫 발상의 소요 시간 암시 제거."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

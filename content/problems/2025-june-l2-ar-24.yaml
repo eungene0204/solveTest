@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 24
+paperPage: 3
+paperCrop: [ 0.508, 0.384, 0.908, 0.653 ]
+problem:
+  body: "광고문에 언급되지 않은 것은? دَرَّاجَةٌ لِلْبَيْعِ ○ مُدَّةُ الْإِسْتِخْدَامِ: شَهْرٌ وَاحِدٌ ○ اَلثَّمَنُ: 4,000 جُنَيْهٍ ○ اَلْحَالَةُ: جَيِّدَةٌ جِدًّا ○ رَقْمُ الْهَاتِفِ: 011543****"
+  passage: 2025-june-l2-ar-24
+  passageOnly: true
+  choices:
+    - 가격
+    - 상태
+    - 연락처
+    - 사용 기간
+    - 제조 국가
+format: choice
+answer:
+  choice: 5
+  value: 제조 국가
+status: published
+difficulty: basic
+concepts:
+  - label: 광고문 읽기
+    course2015: 아랍어Ⅰ
+translation: |-
+  자전거 팝니다
+
+  사용 기간: 한 달
+
+  가격: 4,000파운드
+
+  상태: 아주 좋음
+
+  전화번호: 011543****
+hint: 광고문의 항목 제목을 하나씩 해석해 선택지와 차례로 지워 보자.
+firstIdea: 각 줄 앞의 명사가 그 줄이 알려 주는 정보의 종류이다.
+steps:
+  - title: 항목 해석
+    body: مُدَّةُ الْإِسْتِخْدَامِ은 사용 기간, الثَّمَنُ은 가격, الْحَالَةُ는 상태, رَقْمُ الْهَاتِفِ는 전화번호이다.
+    why: 항목 네 개가 선택지 넷에 대응한다.
+  - title: 답 고르기
+    body: 제조 국가는 나오지 않으므로 답은 ⑤이다.
+    why: 제목은 ‘자전거 팝니다’일 뿐 만든 나라를 밝히지 않는다.
+pitfalls:
+  - 가격의 통화 단위(جُنَيْهٍ)를 제조 국가 정보로 해석하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.522, 0.497, 0.7304 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: Hôm nay, chúng ta học đến đây nhé. \\_\\_\\_\\_? B: Không ạ. Em hiểu hết rồi. A: Em học giỏi quá! <보기> a. Bao giờ em về nhà b. Em có hỏi gì không c. Bài này có khó không d. Em vẫn chưa đi ngủ à"
+  passage: 2025-june-l2-vi-12
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 오늘은 여기까지 공부하자. \_\_\_\_?
+
+  B: 아니요. 다 이해했어요.
+
+  A: 정말 잘하는구나!
+hint: 수업을 마치는 말 다음에 나올 수 있는 질문인지, B의 대답과 맞는지 보기마다 따져 보자.
+firstIdea: B의 ‘아니요, 다 이해했어요’가 대답이 되는 질문을 고른다.
+steps:
+  - title: 흐름 확인
+    body: A가 ‘오늘은 여기까지 공부하자’고 한 뒤 묻고, B는 ‘아니요. 다 이해했어요’라고 답한다. A는 ‘정말 잘하는구나!’라고 칭찬한다.
+    why: hiểu hết은 ‘다 이해하다’이다.
+  - title: 보기 판정
+    body: b ‘질문 있니?’와 c ‘이 과가 어렵니?’는 대답과 이어지고, a ‘언제 집에 가니’와 d ‘아직 안 잤니’는 맞지 않는다. 답은 ③이다.
+    why: có … không 질문에는 không으로 답할 수 있다.
+pitfalls:
+  - Không ạ라는 대답만 보고 d를 고르지 않는다. 뒤의 ‘다 이해했다’까지 이어져야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

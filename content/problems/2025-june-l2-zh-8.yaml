@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.7026, 0.908, 0.905 ]
+problem:
+  body: "포스터에서 대답을 찾을 수 있는 질문은? [1점] 公园跑 我运动 我健康 我快乐 我们一起去约跑 ○ 活动时间: 每星期六上午6:30 ○ 活动地方: △△公园"
+  passage: 2025-june-l2-zh-8
+  passageOnly: true
+  choices:
+    - 跑多少公里?
+    - 每个星期几跑?
+    - 什么时候结束?
+    - 每次多少人参加?
+    - 跑步的人需要准备什么?
+format: choice
+answer:
+  choice: 2
+  value: 每个星期几跑?
+status: published
+difficulty: basic
+concepts:
+  - label: 포스터 정보 찾기
+    course2015: 중국어Ⅰ
+translation: |-
+  공원 달리기. 나는 운동해요, 나는 건강해요, 나는 즐거워요. 우리 함께 달리러 가요.
+
+  ○ 활동 시간: 매주 토요일 오전 6시 30분
+
+  ○ 활동 장소: △△공원
+hint: 선택지의 질문마다 무엇을 묻는지(거리·요일·시각·인원·준비물) 정리하고, 포스터에 그 정보가 적혀 있는지 확인하자.
+firstIdea: 포스터의 구체적인 정보는 活动时间과 活动地方 두 줄에 모여 있다.
+steps:
+  - title: 포스터 정보
+    body: 활동 시간은 매주 토요일 오전 6시 30분, 장소는 △△공원이다.
+    why: 每星期六上午6:30은 요일과 시작 시각을 알려 준다.
+  - title: 질문 대조
+    body: 每个星期几跑?(매주 무슨 요일에 뛰는가?)에는 ‘토요일’이라고 답할 수 있다. 거리·끝나는 시각·인원·준비물은 나오지 않는다. 답은 ②이다.
+    why: 星期几는 요일을 묻는 말이다.
+pitfalls:
+  - 6:30은 시작 시각일 뿐이므로 什么时候结束(언제 끝나는가)의 답이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

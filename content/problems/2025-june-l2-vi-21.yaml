@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.092, 0.5076, 0.497, 0.7975 ]
+problem:
+  body: "그림에 대한 설명으로 알맞은 것은? 그림: 공원 벤치에서 두 사람이 이야기하고, 한 사람은 개와 달리며, 한 사람은 사진을 찍는다."
+  passage: 2025-june-l2-vi-21
+  passageOnly: true
+  choices:
+    - Một người đang viết thư.
+    - Hai người đang chụp ảnh.
+    - Hai người đang chơi bóng rổ.
+    - Ba người đang nói chuyện với nhau.
+    - Một người đang chạy với một con chó.
+format: choice
+answer:
+  choice: 5
+  value: Một người đang chạy với một con chó.
+status: published
+difficulty: basic
+concepts:
+  - label: 그림 설명
+    course2015: 베트남어Ⅰ
+hint: 그림 속 사람들을 한 명씩 세어 가며 각자 하는 행동을 선택지와 견주어 보자.
+firstIdea: 인원수와 동작이 모두 맞는 문장을 고른다.
+steps:
+  - title: 그림 확인
+    body: 두 사람은 벤치에서 이야기하고, 한 사람은 개와 함께 달리며, 한 사람은 사진을 찍는다.
+    why: đang은 진행 중인 동작을 나타낸다.
+  - title: 문장 고르기
+    body: ‘한 사람이 개와 함께 달리고 있다’가 맞으므로 답은 ⑤이다.
+    why: 편지 쓰기와 농구는 없고, 사진 찍는 사람은 한 명, 이야기하는 사람은 두 명이다.
+pitfalls:
+  - 동작이 맞아도 Một, Hai, Ba의 수가 틀린 문장을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

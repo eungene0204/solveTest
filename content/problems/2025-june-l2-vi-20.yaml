@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.2969, 0.497, 0.5066 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것은? [1점] A: Alô! Tớ nghe đây. B: Chào cậu. Cậu có biết số điện thoại của cô Lâm không? Tớ muốn hỏi cô ấy về nhóm học văn học. A: Ừ. Tớ gửi qua tin nhắn nhé. B: Cảm ơn cậu."
+  passage: 2025-june-l2-vi-20
+  passageOnly: true
+  choices:
+    - B là học sinh của A.
+    - B đang ăn cơm với A.
+    - A và B đều thích leo núi.
+    - B muốn biết số điện thoại của cô Lâm.
+    - A hay đi chơi ở công viên với gia đình.
+format: choice
+answer:
+  choice: 4
+  value: B muốn biết số điện thoại của cô Lâm.
+status: published
+difficulty: basic
+concepts:
+  - label: 전화 대화
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 여보세요! 나 듣고 있어.
+
+  B: 안녕. 너 럼 선생님 전화번호 알아? 문학 공부 모임에 관해 선생님께 여쭤보고 싶어.
+
+  A: 응. 문자로 보내 줄게.
+
+  B: 고마워.
+hint: 선택지마다 전화 대화에서 근거가 되는 말이 있는지 찾아보자.
+firstIdea: 대화에 직접 드러난 내용만 고른다.
+steps:
+  - title: 대화 확인
+    body: B는 럼 선생님의 전화번호를 아느냐고 묻고, 문학 공부 모임에 관해 여쭤보고 싶다고 한다. A는 문자로 보내 주겠다고 한다.
+    why: số điện thoại는 전화번호, tin nhắn은 문자 메시지이다.
+  - title: 선택지 판정
+    body: B가 럼 선생님의 전화번호를 알고 싶어 하므로 답은 ④이다. 사제 관계, 식사, 등산, 공원 이야기는 없다.
+    why: cô Lâm의 cô는 선생님을 부르는 말이다.
+pitfalls:
+  - cậu–tớ는 친구끼리 쓰는 호칭이므로 B를 A의 학생으로 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

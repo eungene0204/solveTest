@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.4191 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? (학생이 ㉠이 적힌 판을 들고 있다.) 학생 1: 이 한자의 음은 ‘虎’와 같아. 학생 2: 총획은 ‘宇’와 같지. 학생 3: 부수는 ‘姓’과 같아. 학생 4: 이 글자 뒤에 ‘感’을 결합하면 ‘좋은 감정’을 뜻하는 말로 쓰여."
+  passage: 2025-june-l2-han-3
+  passageOnly: true
+  choices:
+    - 乎
+    - 有
+    - 好
+    - 所
+    - 始
+format: choice
+answer:
+  choice: 3
+  value: 好
+status: published
+difficulty: basic
+concepts:
+  - label: 한자의 음·총획·부수
+    course2015: 한문Ⅰ
+hint: 학생들이 말한 음, 총획, 부수, 결합 단어의 네 조건을 선택지에 차례로 대어 본다.
+firstIdea: 총획과 부수처럼 글자 모양으로 바로 셀 수 있는 조건부터 걸러 낸다.
+steps:
+  - title: 조건 정리
+    body: 음은 虎와 같은 ‘호’, 총획은 宇와 같은 6획, 부수는 姓과 같은 女다.
+    why: 네 사람의 말이 모두 한 글자를 가리킨다.
+  - title: 글자 확인
+    body: 好(좋을 호)는 女 부수의 6획 글자이고, 뒤에 感을 붙인 好感(호감)은 좋은 감정이다.
+    why: 乎는 음이 ‘호’이지만 5획이고 부수도 女가 아니다.
+pitfalls:
+  - 乎도 음이 ‘호’이므로 음만 보고 정하지 말고 총획과 부수까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

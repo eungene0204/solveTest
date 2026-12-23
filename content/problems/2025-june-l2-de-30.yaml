@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6257, 0.908, 0.83 ]
+problem:
+  body: 문장 표현이 옳은 것만을 있는 대로 고른 것은? a. Die Polizisten suchten einige Blonde. b. Der Chef schickte den Angestellten Pakete. c. Meine Tante lieh ihrer Bekannten ein Fahrrad.
+  passage: 2025-june-l2-de-30
+  passageOnly: true
+  choices:
+    - b
+    - c
+    - a, b
+    - a, c
+    - a, b, c
+format: choice
+answer:
+  choice: 5
+  value: a, b, c
+status: published
+difficulty: hard
+concepts:
+  - label: 명사처럼 쓰는 형용사
+    course2015: 독일어Ⅰ
+hint: 문장마다 쓰인 명사화된 형용사(또는 분사)의 앞말, 성·수·격을 적고 어미를 점검하자.
+firstIdea: 형용사에서 온 명사도 앞의 관사류에 따라 형용사처럼 어미가 바뀐다.
+steps:
+  - title: a
+    body: einige 뒤의 Blonde는 복수 4격의 강변화에 해당해 옳다.
+    why: einige는 뒤의 형용사가 강변화하게 한다.
+  - title: b와 c
+    body: b의 den Angestellten은 복수 3격으로 -en이 옳고, c의 ihrer Bekannten은 여성 단수 3격으로 -en이 옳다. 세 문장이 모두 옳으므로 답은 ⑤이다.
+    why: schicken과 leihen은 받는 사람을 3격으로 나타낸다.
+pitfalls:
+  - einige 뒤를 정관사 뒤처럼 생각해 Blonden으로 고치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 열지 않고 public/passages 크롭만 보고 풀어 ⑤. 이후 작성 해설의 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

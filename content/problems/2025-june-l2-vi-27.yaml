@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.092, 0.3105, 0.497, 0.5953 ]
+problem:
+  body: "‘분짜(bún chả)’에 관한 대화를 이해한 내용으로 알맞은 것은? Vỹ: Hun ơi, trưa nay chúng ta đi ăn bún chả nhé! Hun: Bún chả là gì? Vỹ: Bún chả là món ăn thường gồm bún, thịt nướng, nước chấm và có thể ăn cùng với rau sống. Hun: Thế, người Việt Nam có thích món này không? Vỹ: Có chứ! Món này rất ngon nên nhiều người nước ngoài cũng thích. Hun: Thế à? Bây giờ đi ăn ngay nhé! \\*gồm: 구성되다, 포함하다 \\*nước chấm: 소스"
+  passage: 2025-june-l2-vi-27
+  passageOnly: true
+  choices:
+    - 채소 튀김과 함께 먹는다.
+    - 남부 지역에서 처음으로 만들어졌다.
+    - 개발자의 이름을 음식명으로 사용했다.
+    - 베트남 음력설에 빠질 수 없는 음식이다.
+    - 일반적으로 분, 구운 고기, 소스로 구성된다.
+format: choice
+answer:
+  choice: 5
+  value: 일반적으로 분, 구운 고기, 소스로 구성된다.
+status: published
+difficulty: standard
+concepts:
+  - label: 음식 문화
+    course2015: 베트남어Ⅰ
+translation: |-
+  Vỹ: Hun, 오늘 점심에 분짜 먹으러 가자!
+
+  Hun: 분짜가 뭐야?
+
+  Vỹ: 분짜는 보통 분(쌀국수), 구운 고기, 소스로 이루어지고 생채소와 함께 먹을 수 있는 음식이야.
+
+  Hun: 그럼 베트남 사람들은 이 음식을 좋아해?
+
+  Vỹ: 당연하지! 아주 맛있어서 많은 외국인도 좋아해.
+
+  Hun: 그래? 지금 바로 먹으러 가자!
+hint: 재료, 유래, 먹는 때에 관한 말이 대화에 있는지 선택지마다 확인하자.
+firstIdea: 선택지마다 대화에서 근거 문장을 찾는다.
+steps:
+  - title: 대화 확인
+    body: Vỹ는 분짜가 보통 분, 구운 고기, 소스로 이루어지고 생채소와 함께 먹을 수 있으며, 맛있어서 많은 외국인도 좋아한다고 말한다.
+    why: gồm은 ‘~으로 구성되다’, rau sống은 생채소이다.
+  - title: 선택지 판정
+    body: 구성을 말한 ⑤가 일치한다. 답은 ⑤이다.
+    why: 채소는 튀김이 아니라 생채소이고, 발상지·개발자 이름·설 음식 이야기는 없다.
+pitfalls:
+  - rau sống(생채소)을 채소 튀김으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.5035, 0.908, 0.6233 ]
+problem:
+  body: 문장 표현이 옳은 것은?
+  passage: 2025-june-l2-ru-29
+  passageOnly: true
+  choices:
+    - У Олега болен грипп.
+    - Мы надеемся на успехе.
+    - Она вела собой как хозяйка.
+    - Это стоит глубокого изучения.
+    - Завтра в центре города состоит концерт.
+format: choice
+answer:
+  choice: 4
+  value: Это стоит глубокого изучения.
+status: published
+difficulty: hard
+concepts:
+  - label: 문장 표현
+    course2015: 러시아어Ⅰ
+hint: 선택지마다 서술어가 요구하는 주어·격·전치사 형태가 지켜졌는지, 모양이 비슷한 동사와 견주어 보자.
+firstIdea: 각 문장의 핵심 동사(또는 서술어)의 격 지배를 하나씩 확인한다.
+steps:
+  - title: 병·희망 표현
+    body: ‘독감에 걸렸다’는 У Олега грипп 또는 Олег болен гриппом이다. надеяться на 뒤에는 대격 успех가 온다.
+    why: болен은 사람을 주어로 하고 조격을 받는다.
+  - title: 행동·개최 표현
+    body: ‘행동하다’는 вести себя이다. 행사가 ‘열리다’는 состоится이며 состоит는 ‘~로 이루어져 있다’ 쪽의 말이다.
+    why: 모양이 비슷한 낱말을 구별한다.
+  - title: 답 고르기
+    body: стоить가 ‘~할 가치가 있다’일 때는 생격을 받으므로 Это стоит глубокого изучения이 옳다. 답은 ④이다.
+    why: изучения는 생격이다.
+pitfalls:
+  - стоить를 ‘값이 ~이다’로만 알면 생격과 쓰는 용법을 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답·YAML을 보기 전에 public/passages 크롭 축소본만 보고 재풀이. ④, 이후 등록 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src·해석을 대조해 크롭 범위·발문·선택지(밑줄 포함)·정답표 일치, 사실·어법 설명, 힌트 노출, 함정 서술을 점검. грипп 해석을 독감으로 정정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.278 ]
+problem:
+  body: "날씨 정보에 대한 설명으로 알맞은 것은? (스페인 지도: León 눈사람, Madrid 바람자루, Barcelona 우산, Valencia 구름, Sevilla 해)"
+  passage: 2025-june-l2-es-10
+  passageOnly: true
+  choices:
+    - En Madrid nieva.
+    - En Barcelona llueve.
+    - En León hace viento.
+    - En Valencia hace sol.
+    - En Sevilla está nublado.
+format: choice
+answer:
+  choice: 2
+  value: En Barcelona llueve.
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨 표현
+    course2015: 스페인어Ⅰ
+hint: 지도의 다섯 도시에 붙은 그림을 하나씩 확인하고 각 설명의 날씨 표현과 짝지어 보자.
+firstIdea: 그림 기호를 우리말 날씨로 바꾼 뒤 스페인어 표현과 견준다.
+steps:
+  - title: 지도 읽기
+    body: León은 눈, Madrid는 바람, Barcelona는 비, Valencia는 구름, Sevilla는 맑음이다.
+    why: 도시마다 점 옆의 기호가 날씨를 나타낸다.
+  - title: 설명 대조
+    body: nieva(눈), llueve(비), hace viento(바람), hace sol(맑음), está nublado(흐림)를 도시와 맞추면 En Barcelona llueve만 맞다. 답은 ②이다.
+    why: 나머지는 도시와 날씨가 서로 어긋난다.
+pitfalls:
+  - 기호가 도시 이름의 위나 옆에 흩어져 있으므로 가까운 점을 기준으로 짝을 짓는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

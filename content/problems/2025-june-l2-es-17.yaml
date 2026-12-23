@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.503, 0.7542, 0.908, 0.905 ]
+problem:
+  body: "대화의 내용으로 보아 회의가 시작되는 시각은? A: ¿Qué hora es? B: Son las dos menos cuarto. A: ¡Uy! Tenemos que irnos. Dentro de treinta minutos empieza la reunión. Vamos."
+  passage: 2025-june-l2-es-17
+  passageOnly: true
+  choices:
+    - 13:45
+    - 14:00
+    - 14:15
+    - 14:30
+    - 14:45
+format: choice
+answer:
+  choice: 3
+  value: 14:15
+status: published
+difficulty: standard
+concepts:
+  - label: 시각 표현
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 몇 시야?
+
+  B: 2시 15분 전이야.
+
+  A: 이런! 가야 해. 30분 뒤에 회의가 시작돼. 가자.
+hint: 지금 시각을 말하는 표현과 앞으로 남은 시간을 각각 숫자로 바꾼 뒤 이어서 계산해 보자.
+firstIdea: menos cuarto는 빼는 표현이므로 현재 시각을 먼저 정확히 정한다.
+steps:
+  - title: 현재 시각
+    body: Son las dos menos cuarto는 2시 15분 전, 곧 13시 45분이다.
+    why: menos는 정시에서 빼라는 뜻이다.
+  - title: 시작 시각
+    body: 30분 뒤에 회의가 시작하므로 14시 15분이다. 답은 ③ 14:15이다.
+    why: dentro de는 지금부터 그만큼 지난 뒤를 말한다.
+pitfalls:
+  - menos cuarto를 2시 15분으로 읽으면 14:45가 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

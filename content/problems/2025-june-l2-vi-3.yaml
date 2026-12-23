@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.447, 0.497, 0.5851 ]
+problem:
+  body: "□에 들어갈 글자의 성조 표기가 옳은 것은? 그림: 돼지. 낱말: l□n"
+  passage: 2025-june-l2-vi-3
+  passageOnly: true
+  choices:
+    - ợ
+    - ờ
+    - ơ
+    - ỡ
+    - ở
+format: choice
+answer:
+  choice: 1
+  value: ợ
+status: published
+difficulty: basic
+concepts:
+  - label: 성조
+    course2015: 베트남어Ⅰ
+hint: 그림의 동물을 베트남어로 말할 때의 모음과 음의 높낮이를 떠올려, 모음 모양과 성조 부호를 견주어 보자.
+firstIdea: 그림으로 낱말을 정한 뒤 모음 글자와 성조 부호를 함께 확인한다.
+steps:
+  - title: 낱말 확인
+    body: 그림은 돼지이고, 돼지는 베트남어로 lợn이다.
+    why: 남부에서는 heo라고도 하지만 빈칸의 틀 l□n에 맞는 것은 lợn이다.
+  - title: 성조 고르기
+    body: lợn은 ơ에 아래 점을 찍는 nặng 성조이므로 ợ를 쓴다. 답은 ①이다.
+    why: ờ는 huyền, ỡ는 ngã, ở는 hỏi 성조이고 ơ는 부호가 없다.
+pitfalls:
+  - lớn(크다)처럼 부호만 다른 낱말과 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

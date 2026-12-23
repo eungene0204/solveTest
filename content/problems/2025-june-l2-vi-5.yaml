@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.6969, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 두 아이가 하늘의 구름을 가리키며 이야기한다. A: Mây đẹp quá! B: Ừ, \\_\\_\\_\\_ con chim nhỉ."
+  passage: 2025-june-l2-vi-5
+  passageOnly: true
+  choices:
+    - khá
+    - chép
+    - quen
+    - giống
+    - trắng
+format: choice
+answer:
+  choice: 4
+  value: giống
+status: published
+difficulty: basic
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 구름 정말 예쁘다!
+
+  B: 응, 새 \_\_\_\_네.
+hint: 두 사람이 무엇을 보며 무엇에 대해 말하는지 그림과 첫 말에서 확인하자.
+firstIdea: 뒤에 con chim이 이어지므로 구름과 새를 이어 주는 말을 찾는다.
+steps:
+  - title: 상황 확인
+    body: 남자아이가 ‘구름이 정말 예쁘다!’라고 하자 여자아이가 ‘응, 새 ~네’라고 답한다.
+    why: mây는 구름, con chim은 새이다.
+  - title: 낱말 고르기
+    body: 구름 모양을 새에 빗대는 ‘~와 닮다’인 giống이 알맞다. 답은 ④이다.
+    why: giống con chim nhỉ는 ‘새 같네’이다.
+pitfalls:
+  - quen(익숙하다, 알다)이나 trắng(희다)은 뒤의 con chim과 바로 이어지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조. 구름 그림은 확대본으로 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

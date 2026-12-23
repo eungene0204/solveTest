@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3951, 0.497, 0.5397 ]
+problem:
+  body: 밑줄 친 부분과 성조 배열이 같은 것만을 <보기>에서 고른 것은? 我喜欢打⟪篮球⟫。 <보기> a. 熊猫 b. 厨房 c. 传统 d. 旗袍
+  passage: 2025-june-l2-zh-2
+  passageOnly: true
+  choices:
+    - a, c
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+  - label: 성조
+    course2015: 중국어Ⅰ
+translation: 나는 농구하는 것을 좋아해.
+hint: 밑줄 친 두 글자의 성조 번호를 먼저 적고, <보기>의 낱말에도 같은 방식으로 번호를 매겨 순서까지 견주어 보자.
+firstIdea: 篮球의 두 글자 성조를 차례대로 확인한 뒤 a~d를 하나씩 대조한다.
+steps:
+  - title: 기준 성조
+    body: 篮球는 lánqiú로 2성-2성이다.
+    why: 篮과 球 모두 올라가는 2성이다.
+  - title: <보기> 확인
+    body: 熊猫 xióngmāo(2-1), 厨房 chúfáng(2-2), 传统 chuántǒng(2-3), 旗袍 qípáo(2-2)이다.
+    why: 네 낱말 모두 첫 글자는 2성이므로 둘째 글자의 성조에서 갈린다.
+  - title: 답 고르기
+    body: 2-2인 것은 b, d이므로 답은 ④이다.
+    why: 성조는 두 글자가 순서대로 모두 같아야 한다.
+pitfalls:
+  - 첫 글자의 성조만 맞춰 보면 네 낱말이 모두 같아 보인다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

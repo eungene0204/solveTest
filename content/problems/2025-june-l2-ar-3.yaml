@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.454, 0.497, 0.602 ]
+problem:
+  body: 그림의 모든 글자를 순서대로 바르게 연결한 것은? [1점] (오른쪽에서 왼쪽 화살표 방향으로) جَ / دْ / وَ / لٌ
+  passage: 2025-june-l2-ar-3
+  passageOnly: true
+  choices:
+    - جَدْوَلٌ
+    - شَارِعٌ
+    - مَلْبَسٌ
+    - تَعْبَانُ
+    - صُنْدُوقٌ
+format: choice
+answer:
+  choice: 1
+  value: جَدْوَلٌ
+status: published
+difficulty: basic
+concepts:
+  - label: 글자의 연결
+    course2015: 아랍어Ⅰ
+hint: 화살표가 가리키는 읽기 방향을 먼저 확인하고, 그 순서대로 자음과 부호를 이어 읽어 보자.
+firstIdea: 아랍어는 오른쪽에서 왼쪽으로 쓰므로 오른쪽 칸의 글자와 부호부터 차례로 연결한다.
+steps:
+  - title: 순서 읽기
+    body: 오른쪽부터 جَ, دْ, وَ, لٌ이다.
+    why: 화살표가 오른쪽에서 왼쪽을 가리킨다.
+  - title: 연결하기
+    body: 이어 쓰면 جَدْوَلٌ(표, 시간표)이 되므로 답은 ①이다.
+    why: د과 و은 뒤 글자에 이어 쓰지 않는 글자라서 사이가 떨어져 보인다.
+pitfalls:
+  - د, و처럼 왼쪽으로 이어지지 않는 글자 때문에 낱말이 끊긴 것으로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

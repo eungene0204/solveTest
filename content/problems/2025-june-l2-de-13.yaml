@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.092, 0.6408, 0.497, 0.905 ]
+problem:
+  body: 글을 이해한 내용으로 알맞지 않은 것은? Liebe Monika, gestern war ich in der Tanzschule D&D am Hauptbahnhof. Es gibt vom 13. bis 17. März ein neues Tanzprogramm am Abend. Ich schlage vor, wir gehen da zusammen hin. Anna ist auch gern dabei. Willst du mitkommen? Antworte bald. Deine Lena
+  passage: 2025-june-l2-de-13
+  passageOnly: true
+  choices:
+    - Anna geht auch in die Tanzschule.
+    - Die Tanzschule hat ein neues Tanzprogramm.
+    - Lena ist am neuen Tanzprogramm interessiert.
+    - Monika will mit Lena in die Tanzschule gehen.
+    - Am Abend findet das neue Tanzprogramm statt.
+format: choice
+answer:
+  choice: 4
+  value: Monika will mit Lena in die Tanzschule gehen.
+status: published
+difficulty: basic
+concepts:
+  - label: 편지 읽기
+    course2015: 독일어Ⅰ
+translation: |-
+  Monika에게,
+
+  어제 나는 중앙역에 있는 D&D 댄스 학교에 갔어. 3월 13일부터 17일까지 저녁에 새 댄스 프로그램이 있어. 우리 거기 같이 가자. Anna도 기꺼이 함께할 거야. 너도 같이 갈래? 곧 답장해 줘.
+
+  너의 Lena
+hint: 편지를 누가 누구에게 썼는지 먼저 정하고, 선택지의 내용이 글에 쓰여 있는지 문장 하나씩 대조하자.
+firstIdea: Liebe …와 Deine …에서 받는 사람과 보낸 사람이 드러나므로, 선택지의 인물마다 글에 쓰인 말을 찾아 견준다.
+steps:
+  - title: 글의 흐름
+    body: Lena는 댄스 학교의 새 저녁 프로그램(3월 13～17일)을 알리며 함께 가자고 제안하고, Anna도 가고 싶어 한다고 쓴다.
+    why: Ich schlage vor는 제안하는 말이다.
+  - title: 선택지 대조
+    body: Willst du mitkommen? Antworte bald.로 Monika의 대답을 묻고 있으므로 Monika가 함께 가려 한다는 내용은 알 수 없다. 답은 ④이다.
+    why: 아직 답장을 받기 전의 편지이다.
+pitfalls:
+  - 받는 사람의 이름이 선택지에 있다고 편지에 그 뜻이 담겨 있는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정: 첫 발상의 정답 선택지 암시 제거."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.503, 0.8294, 0.908, 0.905 ]
+problem:
+  body: 윗글의 내용으로 알 수 없는 것은? 京中則鑄鐵爲器, 名曰測雨器. 長一尺五寸, 經七寸, 用周尺. 作臺於書雲觀, 置器於臺上. 每當雨水後, 本觀官員, 親視下( ㉠ )之狀, 以周尺量水深淺. -『세종실록』-
+  passage: 2025-june-l2-han-20
+  questionImage: true
+  choices:
+    - 기구의 재질
+    - 기구의 설치 장소
+    - 기구의 명칭
+    - 기구의 제작 기간
+    - 기구의 크기
+format: choice
+answer:
+  choice: 4
+  value: 기구의 제작 기간
+status: published
+difficulty: standard
+concepts:
+  - label: 글의 세부 정보
+    course2015: 한문Ⅰ
+translation: 서울에서는 쇠를 부어 그릇을 만들고 이름을 측우기라 하였다. 길이는 1자 5치, 지름은 7치이며 주척을 썼다. 서운관에 대를 만들고 대 위에 그릇을 두었다. 비가 온 뒤마다 서운관의 관원이 \_\_\_\_이(가) 내린 상태를 직접 살피고, 주척으로 물의 깊이를 쟀다.
+hint: 글의 문장을 하나씩 선택지의 다섯 항목에 연결해 본다.
+firstIdea: 재료, 이름, 치수, 장소를 나타내는 말을 찾아 표시하고 남는 항목을 확인한다.
+steps:
+  - title: 항목 대응
+    body: 鑄鐵爲器는 재질, 名曰測雨器는 명칭, 長一尺五寸·經七寸은 크기, 作臺於書雲觀·置器於臺上은 설치 장소다.
+    why: 네 항목은 글에 근거가 있다.
+  - title: 없는 항목
+    body: 기구를 만드는 데 걸린 기간은 나오지 않는다.
+    why: 每當雨水後는 관측하는 때이지 제작 기간이 아니다.
+pitfalls:
+  - 每當雨水後처럼 때를 나타내는 말을 제작 기간으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

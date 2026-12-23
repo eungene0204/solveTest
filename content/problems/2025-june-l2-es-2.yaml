@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3239, 0.497, 0.5005 ]
+problem:
+  body: "□에 들어갈 글자를 모두 조합하여 만들 수 있는 낱말은? Para preparar el flan necesitas: 5 huev□s, 1 taza de lech□, 1/2 taza de □zúcar, 1 taza de zu□o de naranja, □iel de naranja"
+  passage: 2025-june-l2-es-2
+  passageOnly: true
+  choices:
+    - bolsa
+    - campo
+    - juego
+    - oliva
+    - poema
+format: choice
+answer:
+  choice: 5
+  value: poema
+status: published
+difficulty: basic
+concepts:
+  - label: 낱말의 철자
+    course2015: 스페인어Ⅰ
+hint: 조리법의 다섯 줄에서 빠진 글자를 하나씩 채운 뒤, 그 글자들을 모두 한 번씩 써서 만들 수 있는 낱말을 찾아보자.
+firstIdea: 재료 이름의 철자를 먼저 완성해야 글자 다섯 개가 정해진다.
+steps:
+  - title: 빈 글자 채우기
+    body: huevos(달걀)의 o, leche(우유)의 e, azúcar(설탕)의 a, zumo(즙)의 m, piel(껍질)의 p가 들어간다.
+    why: 요리 재료를 나타내는 기본 낱말의 철자를 알면 빠진 글자가 하나씩 정해진다.
+  - title: 글자 조합하기
+    body: o, e, a, m, p를 모두 써서 만들 수 있는 낱말은 poema(시)이다. 답은 ⑤ poema이다.
+    why: 나머지 보기에는 다섯 글자에 없는 글자가 들어 있다.
+pitfalls:
+  - 마지막 줄의 □iel de naranja는 ‘오렌지 껍질’이다. 요리법이라고 miel(꿀)로 채우면 m이 두 번 나오고 p가 빠진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6749, 0.497, 0.7792 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ○ 不要只\_\_\_\_眼睛看, 要多听多想。 ○ 韩国队先\_\_\_\_了一分, 大家都挺高兴的。
+  passage: 2025-june-l2-zh-4
+  passageOnly: true
+  choices:
+    - 拿
+    - 赢
+    - 得
+    - 用
+    - 取
+format: choice
+answer:
+  choice: 1
+  value: 拿
+status: published
+difficulty: hard
+concepts:
+  - label: 다의어
+    course2015: 중국어Ⅰ
+translation: |-
+  ○ 눈\_\_\_\_ 보기만 하지 말고 많이 듣고 많이 생각해야 한다.
+
+  ○ 한국 팀이 먼저 1점을 \_\_\_\_ 모두 무척 기뻐했다.
+hint: 두 빈칸 뒤의 말을 각각 확인하고, 선택지마다 두 문장에 모두 넣어 뜻이 통하는지 따져 보자.
+firstIdea: 첫 문장은 ‘무엇으로 보는가’, 둘째 문장은 ‘점수를 어떻게 했는가’를 말한다. 한 글자가 두 가지 구실을 해야 한다.
+steps:
+  - title: 첫 문장
+    body: 不要只____眼睛看에는 도구를 이끄는 말이 필요하다. 拿眼睛看은 ‘눈으로 보다’이다.
+    why: 拿는 동사 ‘쥐다’ 말고도 用처럼 ‘~으로’라는 뜻의 전치사로 쓰인다.
+  - title: 둘째 문장
+    body: 韩国队先拿了一分은 ‘한국 팀이 먼저 1점을 땄다’이다.
+    why: 拿分은 ‘점수를 따다’라는 표현이다.
+  - title: 답 고르기
+    body: 두 곳에 모두 쓸 수 있는 것은 拿이므로 답은 ①이다.
+    why: 用은 첫 문장에는 맞지만 점수를 땄다는 뜻이 되지 않고, 得·赢·取는 첫 문장의 ‘~으로’ 구실을 하지 못한다.
+pitfalls:
+  - 첫 문장만 보고 用을, 둘째 문장만 보고 得를 고르기 쉽다. 두 문장에 모두 넣어 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·작성 자료를 열지 않고 문항 크롭만 보고 재풀이. 답 ① 도출, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

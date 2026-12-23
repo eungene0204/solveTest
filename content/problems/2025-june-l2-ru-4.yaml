@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.7419, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? [1점] А: Смотри, одежду продают на втором этаже. Там я куплю \\_\\_\\_\\_. Б: Там дорого. Купи по Интернету. <보기> a. юбку b. платье c. кровать d. фотоаппарат"
+  passage: 2025-june-l2-ru-4
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: basic
+concepts:
+  - label: 어휘
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 봐, 옷은 2층에서 팔아. 거기서 나는 \_\_\_\_ 살 거야.
+
+  B: 거긴 비싸. 인터넷으로 사.
+hint: 2층에서 무엇을 판다고 했는지 확인하고, 보기의 낱말 뜻을 하나씩 분류해 보자.
+firstIdea: 앞 문장의 목적어가 가리키는 물건의 종류를 먼저 정하고, 보기의 낱말이 거기에 드는지 본다.
+steps:
+  - title: 단서
+    body: 첫 문장은 2층에서 одежду(옷)를 판다고 말한다. 빈칸에는 거기에서 살 물건이 온다.
+    why: Там은 옷을 파는 곳을 가리킨다.
+  - title: 답 고르기
+    body: юбку(치마), платье(원피스)는 옷이고 кровать(침대), фотоаппарат(카메라)는 옷이 아니다. 답은 ①이다.
+    why: 옷에 해당하는 낱말은 a, b뿐이다.
+pitfalls:
+  - 인터넷으로 살 수 있는 물건이라는 점만 보면 모두 가능해 보인다. 첫 문장의 одежду가 범위를 정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src·해석을 대조해 크롭 범위·발문·선택지(밑줄 포함)·정답표 일치, 사실·어법 설명, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.092, 0.7985, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Cháu \\_\\_\\_\\_? B: Cháu 9 tuổi ạ."
+  passage: 2025-june-l2-vi-22
+  passageOnly: true
+  choices:
+    - mấy tuổi
+    - tên là gì
+    - học với ai
+    - đi đâu đấy
+    - làm nghề gì
+format: choice
+answer:
+  choice: 1
+  value: mấy tuổi
+status: published
+difficulty: basic
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 너 \_\_\_\_?
+
+  B: 저는 아홉 살이에요.
+hint: 대답에 담긴 정보의 종류가 무엇인지 확인하자.
+firstIdea: 대답의 핵심 낱말에 맞는 의문 표현을 고른다.
+steps:
+  - title: 대답 확인
+    body: B는 ‘저는 아홉 살이에요’라고 답한다.
+    why: tuổi는 나이이다.
+  - title: 질문 고르기
+    body: 나이를 묻는 mấy tuổi가 알맞다. 답은 ①이다.
+    why: mấy는 주로 10 이하로 짐작되는 수를 물을 때 써서 어린아이의 나이를 물을 때 알맞다.
+pitfalls:
+  - 이름, 함께 공부하는 사람, 행선지, 직업을 묻는 말은 나이 대답과 이어지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

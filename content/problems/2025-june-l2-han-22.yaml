@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 22
+paperPage: 4
+paperCrop: [ 0.092, 0.2047, 0.497, 0.2639 ]
+problem:
+  body: "㉠의 독음으로 옳은 것은? 子曰: “吾嘗終日不食, 終夜不寢, 以思, ㉠無益, 不如學也.” -『논어』-"
+  passage: 2025-june-l2-han-22
+  questionImage: true
+  choices:
+    - 무용
+    - 무해
+    - 수익
+    - 무익
+    - 물론
+format: choice
+answer:
+  choice: 4
+  value: 무익
+status: published
+difficulty: basic
+concepts:
+  - label: 한자어의 독음
+    course2015: 한문Ⅰ
+translation: 공자께서 말씀하셨다. “내가 일찍이 종일 먹지 않고 밤새 자지 않으면서 생각해 보았으나 \_\_\_\_, 배우는 것만 못하였다.”
+hint: 두 글자를 한 글자씩 나누어 음을 읽는다.
+firstIdea: 선택지의 음은 첫 글자와 둘째 글자를 각각 맞춰 확인한다.
+steps:
+  - title: 글자별 음
+    body: 無는 ‘무’, 益은 ‘익’이다.
+    why: 無는 없다, 益은 더하다·이롭다는 뜻이다.
+  - title: 독음
+    body: 無益은 무익이라 읽고, 이로움이 없다는 뜻이다.
+    why: 문맥의 뜻과도 맞는다.
+pitfalls:
+  - 문맥만 보고 뜻이 비슷해 보이는 ‘무해’나 ‘무용’을 고르지 않는다. 독음은 글자 그대로 읽는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검. 함정 서술을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
+passageCrops:
+  - [ 4, 0.092, 0.129, 0.497, 0.2 ]

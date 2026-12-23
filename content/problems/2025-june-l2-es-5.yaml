@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.787, 0.497, 0.905 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? Juan y María ____ la mesa para sus vecinos. Hay muchas cosas que me ____ triste. ¿Qué ____ esta noche en el cine Gran Vía?
+  passage: 2025-june-l2-es-5
+  passageOnly: true
+  choices:
+    - ponen
+    - ayudan
+    - sirven
+    - sientan
+    - arreglan
+format: choice
+answer:
+  choice: 1
+  value: ponen
+status: published
+difficulty: standard
+concepts:
+  - label: 여러 뜻을 가진 동사
+    course2015: 스페인어Ⅰ
+translation: |-
+  ◦ 후안과 마리아는 이웃들을 위해 식탁을 \_\_\_\_.
+
+  ◦ 나를 슬프게 \_\_\_\_ 일이 많다.
+
+  ◦ 오늘 밤 그란 비아 극장에서는 무엇을 \_\_\_\_?
+hint: 식탁, 감정, 영화관이라는 세 상황에 같은 동사를 넣었을 때 모두 자연스러운지 하나씩 확인해 보자.
+firstIdea: 한 문장에만 맞는 동사는 버려야 하므로, 뜻이 여러 가지인 동사를 세 문장에 차례로 넣어 본다.
+steps:
+  - title: 세 문장의 뜻 확인
+    body: ‘이웃을 위해 식탁을 ____’, ‘나를 슬프게 ____ 것이 많다’, ‘오늘 밤 영화관에서 무엇을 ____?’이다.
+    why: 세 문장이 요구하는 뜻이 서로 다르다.
+  - title: 공통 동사 고르기
+    body: poner la mesa(상을 차리다), poner triste(슬프게 하다)처럼 누군가를 어떤 상태로 만드는 poner, 영화를 상영하는 poner가 모두 된다. 답은 ① ponen이다.
+    why: poner는 ‘놓다’에서 출발해 여러 표현에 쓰인다.
+pitfalls:
+  - 첫 문장만 보고 arreglan(정돈하다)이나 sirven(차려 내다)을 고르면 나머지 문장이 어색해진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검. 풀이의 ‘ponerse triste’ 표기를 문장 구조에 맞는 ‘poner triste’로 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

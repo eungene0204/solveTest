@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 17
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3459 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: コンサート 見に 来たの ひさしぶりだから、楽しみだね。 B: ほんとう そうね。あ、もう 時間だから \\_\\_\\_\\_。 A: そうだね。"
+  passage: 2025-june-l2-ja-17
+  passageOnly: true
+  choices:
+    - はやく ならべようか
+    - そろそろ 入らなくちゃ
+    - 今なら まだ 間に合うよ
+    - 暗く ならない うちに 帰ろう
+    - そんなに 急がなくても いいよ
+format: choice
+answer:
+  choice: 2
+  value: そろそろ 入らなくちゃ
+status: published
+difficulty: standard
+concepts:
+  - label: 공연장에서의 대화
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 콘서트를 보러 온 게 오랜만이라 기대되네.
+
+  B: 정말 그래. 아, 벌써 시간이 됐으니까 \_\_\_\_.
+
+  A: 그러게.
+hint: もう 時間だから의 결과로 자연스러운 행동이 무엇인지, 문장 끝의 말투까지 보고 견주어 보자.
+firstIdea: 두 사람은 공연을 보러 왔고 시간이 되었다. 시간이 되어 해야 할 일을 고른다.
+steps:
+  - title: 상황 파악
+    body: 공연을 보러 온 두 사람에게 시간이 되었다.
+    why: 첫 말과 もう 時間だから에서 알 수 있다.
+  - title: 답 고르기
+    body: 이제 슬슬 들어가야겠다는 そろそろ 入らなくちゃ가 알맞다. 답은 ②이다.
+    why: 물건 늘어놓기(ならべる)·아직 여유 있다·집에 가기·서두르지 않기는 공연 시작을 앞둔 말과 맞지 않는다.
+pitfalls:
+  - もう 時間だから 뒤에 아직 여유가 있다는 말은 이어지지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검. 선택지 ①(ならべようか) 설명 오류를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

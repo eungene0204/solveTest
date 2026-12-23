@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 13
+paperPage: 2
+paperCrop: [ 0.092, 0.6415, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? (En el aeropuerto) A: Buenos días. ¿____? B: Sí, un momento. Aquí lo tiene. A: ¿____? B: Si es posible, al lado de la ventana, por favor. A: Sí, no hay problema. ¿____? B: Estas dos. <보기> a. Dónde prefiere sentarse b. Cuántas maletas va a mandar c. Puedo ver su pasaporte, por favor"
+  passage: 2025-june-l2-es-13
+  passageOnly: true
+  choices:
+    - a-b-c
+    - b-a-c
+    - b-c-a
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 4
+  value: c-a-b
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 순서 맞추기
+    course2015: 스페인어Ⅰ
+translation: |-
+  (공항에서)
+
+  A: 안녕하세요. \_\_\_\_?
+
+  B: 네, 잠시만요. 여기 있습니다.
+
+  A: \_\_\_\_?
+
+  B: 가능하면 창가 쪽으로 부탁합니다.
+
+  A: 네, 문제없습니다. \_\_\_\_?
+
+  B: 이 두 개요.
+hint: 빈칸마다 바로 뒤에 오는 B의 대답을 보고, 각 대답이 어떤 질문에 어울리는지 짝지어 보자.
+firstIdea: 질문보다 대답이 먼저 단서가 되므로 세 대답의 종류를 구별한다.
+steps:
+  - title: 대답 분류
+    body: 첫 대답은 무언가를 건네는 말, 둘째는 창가라는 위치, 셋째는 ‘이 두 개’라는 개수이다.
+    why: 대답의 종류가 서로 달라 질문이 하나씩 정해진다.
+  - title: 질문 연결
+    body: 여권 요청(c), 앉고 싶은 자리(a), 부칠 가방 수(b)의 차례이다. 답은 ④ c-a-b이다.
+    why: estas dos의 여성형은 maletas를 받는다.
+pitfalls:
+  - Aquí lo tiene의 lo는 남성 단수라 pasaporte를 받는다. 가방 질문을 첫 자리에 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

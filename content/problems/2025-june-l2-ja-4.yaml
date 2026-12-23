@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.6679, 0.497, 0.8003 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ◦ あの いすに \_\_\_\_ 待って ください。 ◦ 時間を \_\_\_\_ ゆっくり 考えて みます。
+  passage: 2025-june-l2-ja-4
+  passageOnly: true
+  choices:
+    - おりて
+    - かけて
+    - すぎて
+    - つかって
+    - のこって
+format: choice
+answer:
+  choice: 2
+  value: かけて
+status: published
+difficulty: hard
+concepts:
+  - label: 동사의 여러 뜻
+    course2015: 일본어Ⅰ
+translation: |-
+  저 의자에 \_\_\_\_ 기다려 주세요.
+
+  시간을 \_\_\_\_ 천천히 생각해 보겠습니다.
+hint: 첫 문장의 いすに, 둘째 문장의 時間を와 각각 함께 쓸 수 있는지 선택지마다 따져 보자.
+firstIdea: 한 동사가 두 문장에서 서로 다른 뜻으로 쓰인다. 조사에·를까지 맞는지 보고 한 문장에만 맞는 후보는 지운다.
+steps:
+  - title: 첫 문장 보기
+    body: いすに かけて는 의자에 앉아서라는 뜻이다.
+    why: かける에는 걸터앉다라는 뜻이 있다.
+  - title: 둘째 문장 보기
+    body: 時間を かけて는 시간을 들여서라는 뜻이다.
+    why: 시간·돈을 들일 때도 かける를 쓴다.
+  - title: 답 고르기
+    body: 두 문장에 모두 맞는 것은 かけて이다. 답은 ②이다.
+    why: おりて·すぎて·のこって는 時間を와 이 뜻으로 이어지지 않고, つかって는 いすに 앉는 뜻이 없다.
+pitfalls:
+  - 둘째 문장만 보고 つかって를 고르면 첫 문장이 성립하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않고 public/passages 크롭만으로 풀어 답이 keys.json과 일치함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

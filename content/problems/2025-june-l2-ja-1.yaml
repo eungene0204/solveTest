@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2101, 0.497, 0.3867 ]
+problem:
+  body: "낱말 카드의 □에 공통으로 들어갈 글자는? [1점] 카드 1: 표 두 장 그림 / チ□ット 카드 2: 조각 케이크 그림 / □ーキ"
+  passage: 2025-june-l2-ja-1
+  passageOnly: true
+  choices:
+    - ケ
+    - ヌ
+    - ク
+    - テ
+    - ウ
+format: choice
+answer:
+  choice: 1
+  value: ケ
+status: published
+difficulty: basic
+concepts:
+  - label: 가타카나 표기
+    course2015: 일본어Ⅰ
+hint: 두 그림의 대상을 일본어로 무엇이라고 부르는지 떠올려, 빈 글자 자리를 견주어 보자.
+firstIdea: 두 낱말은 가타카나로 적는 외래어이다. 그림마다 낱말을 따로 완성한 뒤 같은 글자가 들어가는지 확인한다.
+steps:
+  - title: 낱말 완성
+    body: 왼쪽 그림은 표이므로 チケット, 오른쪽 그림은 케이크이므로 ケーキ이다.
+    why: 둘 다 영어 ticket, cake를 옮긴 외래어이다.
+  - title: 답 고르기
+    body: 두 낱말의 □에 공통으로 들어가는 글자는 ケ이다. 답은 ①이다.
+    why: 다른 글자를 넣으면 그림에 맞는 낱말이 되지 않는다.
+pitfalls:
+  - ク와 ケ는 모양이 비슷하니 획을 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3855 ]
+problem:
+  body: "글의 내용에 해당하는 지역을 지도에서 고른 것은? [1점] ◦ 日本の 古都の 一つです。 ◦ 夏の 祇園まつりが 有名です。 ◦ 金閣寺や 清水寺など、お寺が たくさん あります。(주: 古都 옛 수도) 지도: (a) 홋카이도 남서부, (b) 혼슈 북단, (c) 혼슈 중서부, (d) 시코쿠, (e) 규슈 북부"
+  passage: 2025-june-l2-ja-9
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 3
+  value: (c)
+status: published
+difficulty: basic
+concepts:
+  - label: 일본의 지역
+    course2015: 일본어Ⅰ
+translation: 일본의 옛 수도 가운데 하나입니다. 여름의 기온 축제가 유명합니다. 금각사와 청수사 등 절이 많이 있습니다.
+hint: 축제와 절의 이름으로 도시를 먼저 정한 뒤, 다섯 점의 위치와 견주어 보자.
+firstIdea: 金閣寺·清水寺·祇園まつり가 함께 있는 옛 수도를 떠올리고 그 도시가 어느 섬의 어디쯤인지 찾는다.
+steps:
+  - title: 도시 정하기
+    body: 옛 수도이며 기온 축제와 금각사·청수사가 있는 곳은 교토이다.
+    why: 세 단서가 모두 교토를 가리킨다.
+  - title: 위치 확인
+    body: 교토는 혼슈의 중서부에 있다. 지도의 (c)이다. 답은 ③이다.
+    why: 나머지 점은 홋카이도, 혼슈 북단, 시코쿠, 규슈에 있다.
+pitfalls:
+  - 옛 수도라는 말만 보지 말고 지도에서 섬을 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

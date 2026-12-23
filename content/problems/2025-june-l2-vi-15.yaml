@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.2498, 0.908, 0.4188 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 진료실에서 의사와 환자가 마주 앉아 있다. A: Chào anh. Anh đau ở đâu? B: Tôi \\_\\_\\_\\_ ạ. A: Để tôi khám cho."
+  passage: 2025-june-l2-vi-15
+  passageOnly: true
+  choices:
+    - chưa tắt đèn
+    - rẽ trái ở ngã tư
+    - thấy đau đầu quá
+    - vừa thuê phòng rồi
+    - mở tài khoản hôm qua
+format: choice
+answer:
+  choice: 3
+  value: thấy đau đầu quá
+status: published
+difficulty: basic
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 안녕하세요. 어디가 아프세요?
+
+  B: 저는 \_\_\_\_.
+
+  A: 진찰해 드릴게요.
+hint: 대화가 이루어지는 장소를 그림과 앞뒤 말에서 확인하고, 질문에 대한 답이 되는 말을 찾자.
+firstIdea: ‘어디가 아프세요?’에 대한 답을 고른다.
+steps:
+  - title: 상황 확인
+    body: 진료실에서 의사가 ‘어디가 아프세요?’라고 묻고, 답을 들은 뒤 ‘진찰해 드릴게요’라고 한다.
+    why: khám은 ‘진찰하다’이다.
+  - title: 말 고르기
+    body: ‘머리가 너무 아파요’인 thấy đau đầu quá가 알맞다. 답은 ③이다.
+    why: đau đầu는 두통이다.
+pitfalls:
+  - 다른 선택지는 불, 길 안내, 방 임대, 은행 계좌에 관한 말이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.1273, 0.908, 0.5999 ]
+problem:
+  body: "Huế에 관한 글을 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? 그림: 후에의 옛 궁궐 문. Huế nằm ở miền Trung, Việt Nam. Trước đây, Huế là kinh đô của nhà Nguyễn (1802－1945). Hiện nay, Huế vẫn còn giữ được nhiều di sản văn hoá. Vì thế, du khách đến đây có thể hiểu rõ hơn lịch sử, văn hoá truyền thống của Việt Nam. \\*kinh đô: 수도 \\*di sản văn hoá: 문화유산 \\*văn hoá truyền thống: 전통문화 <보기> a. Còn giữ được nhiều di sản văn hoá. b. Có cảng biển lớn nhất ở Việt Nam. c. Nằm ở trung tâm miền Nam Việt Nam. d. Trước đây là kinh đô của nhà Nguyễn."
+  passage: 2025-june-l2-vi-29
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, d
+status: published
+difficulty: standard
+concepts:
+  - label: 도시 설명 글
+    course2015: 베트남어Ⅰ
+translation: |-
+  Huế는 베트남 중부에 있다. 예전에 Huế는 응우옌 왕조(1802~1945)의 수도였다. 지금도 Huế는 많은 문화유산을 간직하고 있다. 그래서 이곳에 오는 여행객은 베트남의 역사와 전통문화를 더 잘 이해할 수 있다.
+
+  <보기> a. 많은 문화유산을 간직하고 있다. b. 베트남에서 가장 큰 항구가 있다. c. 베트남 남부의 중심에 있다. d. 예전에 응우옌 왕조의 수도였다.
+hint: 보기의 위치, 항구, 역사, 문화유산 내용을 글의 문장과 하나씩 맞춰 보자.
+firstIdea: 보기마다 글에서 근거가 되는 문장을 찾아 낱말 단위로 대조한다.
+steps:
+  - title: 글 확인
+    body: Huế는 베트남 중부에 있고, 예전에 응우옌 왕조(1802－1945)의 수도였으며, 지금도 많은 문화유산을 간직해 방문객이 역사와 전통문화를 더 잘 이해할 수 있다.
+    why: miền Trung은 중부, kinh đô는 수도이다.
+  - title: 보기 판정
+    body: a와 d는 글에 있고, b(가장 큰 항구)는 언급이 없으며 c(남부)는 중부와 어긋난다. 답은 ②이다.
+    why: miền Nam은 남부이다.
+pitfalls:
+  - trung tâm(중심)이라는 낱말 때문에 c를 중부 설명으로 착각하지 않는다. c는 남부의 중심이라는 말이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조. 첫 발상이 한 보기만 짚어 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

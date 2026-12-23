@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.5401, 0.908, 0.6441 ]
+problem:
+  body: "㉠과 ㉡의 풀이가 모두 옳은 것은? 楊震, …(중략)… 性公廉, 不㉠受私謁. 子孫, 常蔬食步行, 故舊長者, 或欲令爲開産業, 震, 不肯曰: “使㉮後世稱爲淸白吏子孫, 以此㉡遺之, 不亦厚乎?” -『후한서』-"
+  passage: 2025-june-l2-han-28
+  questionImage: true
+  choices:
+    - ㉠ 받다, ㉡ 남겨주다
+    - ㉠ 주다, ㉡ 남겨주다
+    - ㉠ 받다, ㉡ 버리다
+    - ㉠ 주다, ㉡ 버리다
+    - ㉠ 받다, ㉡ 보내다
+format: choice
+answer:
+  choice: 1
+  value: ㉠ 받다, ㉡ 남겨주다
+status: published
+difficulty: standard
+concepts:
+  - label: 문맥 속 한자의 뜻
+    course2015: 한문Ⅰ
+translation: 양진은 …(중략)… 성품이 공정하고 청렴하여 사사로운 청탁을 \_\_\_\_ 않았다. 자손들은 늘 채소 음식을 먹고 걸어 다녔다. 옛 친구와 어른들 가운데 어떤 이가 그에게 재산을 마련하게 하려 하니, 양진이 허락하지 않고 말하였다. “\_\_\_\_ 사람들이 청백리의 자손이라 일컫게 하여 이것을 \_\_\_\_(한)다면, 또한 두텁지 않겠는가?”
+hint: 각 글자 뒤에 오는 말(私謁, 之)과 앞뒤 흐름을 보고 누가 누구에게 하는 행동인지 정한다.
+firstIdea: 한자 하나가 여러 뜻을 가지므로 문장에 넣어 뜻이 통하는지 확인한다.
+steps:
+  - title: ㉠
+    body: 不受私謁은 사사로운 청탁을 받지 않았다는 말이므로 受는 ‘받다’이다.
+    why: 청렴한 성품을 설명하는 문맥이다.
+  - title: ㉡
+    body: 以此遺之는 이것(청백리의 자손이라는 이름)을 자손에게 남겨 준다는 말이므로 遺는 ‘남겨주다’이다.
+    why: 재산 대신 물려줄 것을 말하고 있다.
+pitfalls:
+  - 遺에는 ‘버리다, 잃다’의 뜻도 있으나, 이 문장은 자손에게 물려주는 상황이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검. 해석 문장 다듬음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
+passageCrops:
+  - [ 4, 0.503, 0.434, 0.908, 0.536 ]

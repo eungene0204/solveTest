@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.508, 0.127, 0.908, 0.367 ]
+problem:
+  body: 글의 내용으로 보아 مِين جِي가 한 일을 <보기>에서 찾아 순서대로 바르게 배열한 것은? نَظَّفَتْ مِين جِي غُرْفَتَهَا صَبَاحًا، وَتَنَاوَلَتِ الْغَدَاءَ مَعَ صَدِيقَتِهَا فِي الْمَطْعَمِ. ثُمَّ شَاهَدَتْ فِيلْمًا مَعَهَا فِي السِّينَمَا. <보기> (a) 청소기로 방 청소 (b) 영화관에서 영화 보기 (c) 식당에서 식사
+  passage: 2025-june-l2-ar-15
+  passageOnly: true
+  choices:
+    - (a)-(b)-(c)
+    - (a)-(c)-(b)
+    - (b)-(c)-(a)
+    - (c)-(a)-(b)
+    - (c)-(b)-(a)
+format: choice
+answer:
+  choice: 2
+  value: (a)-(c)-(b)
+status: published
+difficulty: basic
+concepts:
+  - label: 행동의 순서
+    course2015: 아랍어Ⅰ
+translation: 민지는 아침에 자기 방을 청소했고, 친구와 함께 식당에서 점심을 먹었다. 그다음 영화관에서 친구와 영화를 보았다.
+hint: 글의 동사를 차례로 찾고, 시간 표현과 접속사를 살펴 <보기> 그림과 하나씩 짝지어 보자.
+firstIdea: 시간 표현 صَبَاحًا와 접속사 وَ, ثُمَّ이 일이 일어난 순서를 알려 준다.
+steps:
+  - title: 동사 찾기
+    body: ‘아침에 방을 청소했고, 친구와 식당에서 점심을 먹었다. 그런 다음 영화관에서 친구와 영화를 보았다.’
+    why: نَظَّفَ(청소하다), تَنَاوَلَ(먹다), شَاهَدَ(보다)가 핵심 동사이다.
+  - title: 순서 맞추기
+    body: 청소 (a), 식사 (c), 영화 (b)의 순서이므로 답은 ②이다.
+    why: ثُمَّ은 ‘그다음에’라는 뜻이다.
+pitfalls:
+  - <보기>의 (a), (b), (c) 순서를 그대로 일어난 순서로 여기지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

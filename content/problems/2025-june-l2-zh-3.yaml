@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.5407, 0.497, 0.6739 ]
+problem:
+  body: 밑줄 친 부분의 한자 표기가 옳은 것만을 고른 것은? a. 请大家⟪安静⟫一下。 b. 学习书法不⟪闻单⟫。 c. 我是三⟪年极⟫的学生。 d. 中秋节买票很⟪紧张⟫。
+  passage: 2025-june-l2-zh-3
+  passageOnly: true
+  choices:
+    - a, c
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, d
+status: published
+difficulty: standard
+concepts:
+  - label: 간체자 표기
+    course2015: 중국어Ⅰ
+translation: |-
+  a. 여러분, 잠깐 조용히 해 주세요.
+
+  b. 서예를 배우는 것은 간단하지 않다.
+
+  c. 나는 3학년 학생이다.
+
+  d. 추석에는 표 사기가 아주 빠듯하다.
+hint: 밑줄 친 낱말마다 뜻을 떠올리고, 소리나 모양이 비슷한 다른 글자가 끼어 있지 않은지 한 글자씩 확인하자.
+firstIdea: 문장 전체의 뜻에서 밑줄 낱말이 무엇을 말하는지 정한 뒤, 그 뜻에 맞는 글자를 직접 써 본다.
+steps:
+  - title: a와 b
+    body: 安静(ānjìng, 조용하다)은 바르다. ‘간단하다’ jiǎndān은 简单이므로 闻单은 틀렸다.
+    why: 简은 대 죽(竹) 머리를 쓴 글자이고, 闻(wén)은 ‘듣다’이다.
+  - title: c와 d
+    body: ‘학년’ niánjí는 年级이므로 年极는 틀렸다. 紧张(jǐnzhāng, 빠듯하다·긴장되다)은 바르다.
+    why: 级은 실 사(纟) 부수이고, 极(jí)는 ‘지극히’라는 다른 글자이다.
+  - title: 답 고르기
+    body: 바른 것은 a, d이므로 답은 ②이다.
+    why: b와 c는 모양이나 소리가 비슷한 글자를 잘못 썼다.
+pitfalls:
+  - 级과 极는 오른쪽 부분과 발음이 같아 지나치기 쉽다. 부수를 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

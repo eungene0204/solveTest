@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.7839, 0.908, 0.905 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. Tôi bị bạn ấy giận vì không đến đúng hẹn. b. Cô ấy nhắc học trò làm bài tập trước học trò về. c. Đó là nhà riêng của anh Minh chứ không là của tớ. d. Em cần nói cảm ơn khi có người làm giúp em việc gì.
+  passage: 2025-june-l2-vi-9
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, d
+status: published
+difficulty: hard
+concepts:
+  - label: 어법
+    course2015: 베트남어Ⅰ
+hint: 네 문장에서 bị 구문, trước 뒤에 오는 말, 부정하는 표현, 인과 관계의 짜임을 하나씩 점검하자.
+firstIdea: 문장마다 뒤에 절이 오는지 명사가 오는지, 빠진 낱말이 없는지 확인한다.
+steps:
+  - title: a와 d 점검
+    body: a ‘Tôi bị bạn ấy giận …’은 ‘bị + 행위자 + 동사’ 구조로 약속 시간에 못 가 친구를 화나게 했다는 뜻이고, d ‘Em cần nói cảm ơn khi …’도 바르다.
+    why: bị는 주어에게 좋지 않은 일을 나타낸다.
+  - title: b와 c 점검
+    body: b는 뒤에 절(học trò về)이 오므로 trước khi가 되어야 하고, c는 chứ không phải (là)가 되어야 한다. 옳은 것은 a, d이므로 답은 ②이다.
+    why: 명사를 ‘~이 아니다’로 부정할 때는 không phải를 쓴다.
+pitfalls:
+  - không là를 ‘아니다’로 그대로 인정하지 않는다. trước와 trước khi도 구별한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답 자료를 보지 않고 public/passages 크롭만 보고 재풀이해 ②(a, d)를 얻었고, 이후 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

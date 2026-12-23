@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.4198, 0.908, 0.5411 ]
+problem:
+  body: "대화의 내용으로 보아 B가 시험을 볼 날짜는? [1점] A: Hôm nay là ngày 11 tháng 7 nhỉ. Khi nào con thi? B: Ngày mai con thi, chỉ còn 1 ngày nữa mẹ ạ."
+  passage: 2025-june-l2-vi-16
+  passageOnly: true
+  choices:
+    - 7월 11일
+    - 7월 12일
+    - 7월 13일
+    - 7월 14일
+    - 7월 15일
+format: choice
+answer:
+  choice: 2
+  value: 7월 12일
+status: published
+difficulty: basic
+concepts:
+  - label: 날짜
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 오늘이 7월 11일이지. 시험이 언제니?
+
+  B: 내일 시험이에요. 하루밖에 안 남았어요, 엄마.
+hint: 오늘 날짜와 시험까지 남은 시간을 말하는 부분을 각각 찾아보자.
+firstIdea: 오늘을 기준으로 시험 날이 며칠 뒤인지 센다.
+steps:
+  - title: 날짜 확인
+    body: A는 ‘오늘이 7월 11일이지’라고 말한다.
+    why: ngày 11 tháng 7은 7월 11일이다.
+  - title: 날짜 계산
+    body: B는 ‘내일 시험이고 하루 남았어요’라고 하므로 7월 12일이다. 답은 ②이다.
+    why: ngày mai는 내일이다.
+pitfalls:
+  - còn 1 ngày nữa를 보고 하루를 두 번 더해 13일로 세지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

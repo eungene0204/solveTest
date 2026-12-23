@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 16
+paperPage: 3
+paperCrop: [ 0.092, 0.7011, 0.497, 0.905 ]
+problem:
+  body: 글의 내용과 관계있는 것은? 보통 사람도 뜻을 확고하게 세우지 않으면 성공할 수 없는데, 천하와 국가는 더 심하지 않겠는가? 예로부터 모든 군주는 천하와 국가를 잘 다스리고 싶었지만, 그렇게 하지 못한 이유는 뜻이 세워지지 않았기 때문이다. -『백호집』-
+  passage: 2025-june-l2-han-16
+  passageOnly: true
+  choices:
+    - 知而不爲, 不如不知.
+    - 天下之事, 莫貴於習.
+    - 不患無位, 患所以立.
+    - 事不循理, 欲速, 何成.
+    - 志不立, 天下無可成之事.
+format: choice
+answer:
+  choice: 5
+  value: 志不立, 天下無可成之事.
+status: published
+difficulty: standard
+concepts:
+  - label: 글의 내용과 문장
+    course2015: 한문Ⅰ
+hint: 글에서 군주가 천하와 국가를 잘 다스리지 못한 까닭으로 무엇을 드는지 확인한다.
+firstIdea: 선택지마다 핵심어를 하나씩 뽑아 글의 핵심어와 견준다.
+steps:
+  - title: 글의 주장
+    body: 보통 사람도 뜻을 확고히 세우지 않으면 성공할 수 없고, 군주가 잘 다스리지 못한 것도 뜻이 서지 않았기 때문이라고 한다.
+    why: 마지막 문장이 결론이다.
+  - title: 문장 선택
+    body: 志不立, 天下無可成之事(뜻이 서지 않으면 천하에 이룰 수 있는 일이 없다)가 같은 내용이다.
+    why: 志不立이 글의 ‘뜻이 세워지지 않음’에 해당한다.
+pitfalls:
+  - ③의 立은 ‘자리에 설 만한 능력’을 말한다. 立이 있다고 뜻을 세운다는 말로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

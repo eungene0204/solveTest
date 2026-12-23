@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.3991, 0.908, 0.5025 ]
+problem:
+  body: 빈칸에 들어갈 말로 알맞지 않은 것은? Это одна из самых известных \_\_\_\_.
+  passage: 2025-june-l2-ru-28
+  passageOnly: true
+  choices:
+    - песен
+    - певиц
+    - церквей
+    - деревень
+    - спектаклей
+format: choice
+answer:
+  choice: 5
+  value: спектаклей
+status: published
+difficulty: standard
+concepts:
+  - label: 문장 완성
+    course2015: 러시아어Ⅰ
+translation: 이것은 가장 유명한 \_\_\_\_ 중 하나이다.
+hint: 빈칸 앞의 수사가 뒤의 명사에 어떤 조건을 요구하는지, 선택지 명사의 원형과 견주어 보자.
+firstIdea: одна из … 뒤에는 복수 생격이 온다. 형태뿐 아니라 одна의 성도 명사와 맞아야 한다.
+steps:
+  - title: 구조 확인
+    body: ‘이것은 가장 유명한 ~ 중 하나이다’라는 문장이며 одна는 여성형이다.
+    why: одна из 뒤 명사의 성에 따라 один/одна/одно가 정해진다.
+  - title: 원형 확인
+    body: 원형은 песня, певица, церковь, деревня, спектакль이다. 앞의 넷은 여성 명사이고 спектакль는 남성 명사이다.
+    why: -ь로 끝나는 명사는 성을 따로 익혀야 한다.
+  - title: 답 고르기
+    body: 남성 명사에는 один이 필요하므로 спектаклей는 알맞지 않다. 답은 ⑤이다.
+    why: 다섯 낱말 모두 복수 생격이라 성이 갈림길이다.
+pitfalls:
+  - 복수 생격 꼴만 확인하면 모두 맞아 보인다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src·해석을 대조해 크롭 범위·발문·선택지(밑줄 포함)·정답표 일치, 사실·어법 설명, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

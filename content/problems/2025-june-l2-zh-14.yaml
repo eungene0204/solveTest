@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.3847, 0.908, 0.6238 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: 老师, 我终于考上大学了。 B: 祝贺你! \\_\\_\\_\\_。 A: \\_\\_\\_\\_。感谢您的关心和照顾! B: 不用谢! 没有你自己的努力, \\_\\_\\_\\_。 <보기> a. 我就知道你能做到 b. 我到现在也不敢相信 c. 就不会有这么好的结果"
+  passage: 2025-june-l2-zh-14
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-c-a
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 1
+  value: a-b-c
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 순서 배열
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 선생님, 저 드디어 대학에 합격했어요.
+
+  B: 축하해! \_\_\_\_.
+
+  A: \_\_\_\_. 관심 갖고 돌봐 주셔서 감사합니다!
+
+  B: 고맙긴! 너 자신의 노력이 없었다면 \_\_\_\_.
+
+  <보기> a. 나는 네가 해낼 줄 알았어 b. 저는 지금까지도 믿기지 않아요 c. 이렇게 좋은 결과는 없었을 거야
+hint: 빈칸마다 앞뒤 말을 보고, 누가 누구에게 하는 말인지와 앞의 조건절에 이어지는 결과절인지를 확인하자.
+firstIdea: 마지막 빈칸은 ‘네 노력이 없었다면’ 뒤에 온다. 여기부터 정하면 나머지 순서를 좁힐 수 있다.
+steps:
+  - title: 셋째 빈칸
+    body: 没有你自己的努力, 뒤에는 就不会有这么好的结果(이렇게 좋은 결과는 없었을 거야)가 온다. c이다.
+    why: 就不会는 조건에 따른 결과를 말한다.
+  - title: 첫째·둘째 빈칸
+    body: 선생님 B는 축하하며 我就知道你能做到(해낼 줄 알았어)라고 하고(a), 학생 A는 我到现在也不敢相信(아직도 믿기지 않아요)이라고 답한다(b).
+    why: ‘너’라고 부르는 a는 선생님의 말이다.
+  - title: 답 고르기
+    body: a-b-c이므로 답은 ①이다.
+    why: 세 빈칸이 축하, 소감, 격려의 차례로 이어진다.
+pitfalls:
+  - a와 b를 바꾸면 선생님이 믿기지 않는다고 하고 학생이 ‘네가 해낼 줄 알았다’고 하게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

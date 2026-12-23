@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.414, 0.908, 0.5622 ]
+problem:
+  body: 밑줄 친 부분의 쓰임이 옳은 것은? ① Sa mère ⟪lui⟫ a remercié. ② Ce film ⟪lui⟫ a coupé l'appétit. ③ Mon frère ⟪lui⟫ a conduit chez lui. ④ Son cousin ⟪lui⟫ a appelé hier soir. ⑤ Le directeur ⟪lui⟫ a prié de venir au bureau.
+  passage: 2025-june-l2-fr-29
+  passageOnly: true
+  choices:
+    - Sa mère lui a remercié.
+    - Ce film lui a coupé l'appétit.
+    - Mon frère lui a conduit chez lui.
+    - Son cousin lui a appelé hier soir.
+    - Le directeur lui a prié de venir au bureau.
+format: choice
+answer:
+  choice: 2
+  value: Ce film lui a coupé l'appétit.
+status: published
+difficulty: hard
+concepts:
+  - label: lui의 쓰임
+    course2015: 프랑스어Ⅰ
+hint: lui는 간접 목적 대명사이다. 각 문장의 동사가 사람을 목적어로 받을 때 전치사 à가 필요한지 하나씩 확인하자.
+firstIdea: 우리말의 '~에게', '~를'이 아니라 프랑스어 동사의 구문으로 판단한다.
+steps:
+  - title: 기준 세우기
+    body: 동사가 'à + 사람'을 취하면 lui, 사람을 직접 목적어로 취하면 le나 la를 쓴다.
+    why: lui는 à quelqu'un을 대신한다.
+  - title: 동사 확인
+    body: remercier, conduire, appeler, prier는 사람을 직접 목적어로 받는다. couper l'appétit à quelqu'un(~의 입맛을 떨어뜨리다)은 à를 쓰고 l'appétit이 직접 목적어이다. 답은 ②이다.
+    why: ②에는 직접 목적어가 따로 있어 사람은 간접 목적어가 된다.
+pitfalls:
+  - appeler는 '~에게 전화하다'로 옮겨져도 직접 목적어를 받는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 열기 전에 public/passages 크롭 축소본만 보고 풀어 ② (couper l'appétit à qqn). 이후 대조한 등록 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

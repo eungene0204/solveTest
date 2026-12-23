@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.4288, 0.497, 0.5974 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞지 않은 것은? A: Monsieur, \\_\\_\\_\\_ ? B: Je voudrais un sandwich avec un café. A: C'est sur place ? B: Oui, s'il vous plaît."
+  passage: 2025-june-l2-fr-11
+  passageOnly: true
+  choices:
+    - que prenez-vous
+    - que désirez-vous
+    - que vendez-vous
+    - que souhaitez-vous
+    - qu'est-ce que je vous sers
+format: choice
+answer:
+  choice: 3
+  value: que vendez-vous
+status: published
+difficulty: standard
+concepts:
+  - label: 식당에서 주문 받기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 손님, \_\_\_\_?
+
+  B: 샌드위치와 커피 한 잔 주세요.
+
+  A: 여기서 드시나요?
+
+  B: 네, 부탁해요.
+hint: 뒤에서 B가 무엇을 원한다고 말하는지 보고, A와 B 가운데 누가 점원인지 생각하며 다섯 질문을 하나씩 넣어 보자.
+firstIdea: 알맞지 않은 것을 고르므로 같은 대답을 이끄는 질문들과 다른 하나를 가려낸다.
+steps:
+  - title: 상황 파악
+    body: B가 샌드위치와 커피를 주문하고, A는 매장에서 먹는지 묻는다. A는 점원이다.
+    why: Je voudrais는 주문할 때 쓰는 공손한 표현이다.
+  - title: 질문 견주기
+    body: prenez, désirez, souhaitez, je vous sers는 모두 손님에게 무엇을 드릴지 묻는다. que vendez-vous는 '무엇을 파세요?'이므로 점원이 손님에게 할 말이 아니다. 답은 ③이다.
+    why: vendre는 '팔다'여서 말하는 사람의 역할이 뒤바뀐다.
+pitfalls:
+  - "'않은'을 놓치고 자연스러운 질문을 고르지 않도록 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

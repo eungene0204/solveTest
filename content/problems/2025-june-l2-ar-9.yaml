@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.508, 0.592, 0.908, 0.694 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: هَلْ أَنْتَ طَالِبٌ؟ B: لَا، لَسْتُ \\_\\_\\_\\_. أَنَا مُهَنْدِسٌ."
+  passage: 2025-june-l2-ar-9
+  passageOnly: true
+  choices:
+    - طَالِبٌ
+    - طَالِبٍ
+    - طَالِبًا
+    - الطَّالِبُ
+    - الطَّالِبِ
+format: choice
+answer:
+  choice: 3
+  value: طَالِبًا
+status: published
+difficulty: standard
+concepts:
+  - label: 부정문의 술어와 격
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: 너는 학생이니?
+
+  B: 아니, 나는 \_\_\_\_가 아니야. 나는 기술자야.
+hint: 빈칸 앞의 낱말이 술어에 어떤 격을 요구하는지 떠올리고, 관사가 필요한지도 함께 살펴보자.
+firstIdea: لَسْتُ는 ‘나는 ~가 아니다’를 뜻하는 لَيْسَ의 활용형이므로 빈칸은 그 술어 자리이다.
+steps:
+  - title: 문장 구조
+    body: A가 ‘너는 학생이니?’라고 묻고, B는 ‘아니, 나는 ~가 아니야. 나는 기술자야’라고 답한다.
+    why: 주어는 لَسْتُ의 접미어에 이미 들어 있다.
+  - title: 격 판단
+    body: لَيْسَ의 술어는 목적격이고 여기서는 비한정형이므로 طَالِبًا가 들어간다. 답은 ③이다.
+    why: لَيْسَ는 كَانَ처럼 술어를 목적격으로 만든다.
+pitfalls:
+  - 질문의 주격 طَالِبٌ을 그대로 옮겨 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.092, 0.4586, 0.497, 0.704 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? (책이 진열된 가게 앞) 남자: 여행 기념으로 책을 몇 권 사고 싶었는데, 마침 저기 ‘( ㉠ )’이 있네. 여자: 한자를 잘 아니, 일본에서도 편하구나."
+  passage: 2025-june-l2-han-8
+  passageOnly: true
+  choices:
+    - 工房
+    - 溫室
+    - 食堂
+    - 書店
+    - 銀行
+format: choice
+answer:
+  choice: 4
+  value: 書店
+status: published
+difficulty: basic
+concepts:
+  - label: 일상생활의 한자어
+    course2015: 한문Ⅰ
+hint: 남자가 무엇을 사고 싶어 했는지와 그림 속 건물 안에 무엇이 있는지 확인한다.
+firstIdea: 선택지를 음과 뜻으로 바꾼 뒤 대화의 목적에 맞는 장소를 찾는다.
+steps:
+  - title: 상황 확인
+    body: 남자는 여행 기념으로 책을 몇 권 사고 싶어 하고, 그림에는 책이 진열된 가게가 있다.
+    why: 사려는 물건이 장소를 정한다.
+  - title: 한자어 선택
+    body: 책을 파는 가게는 書店(서점)이다.
+    why: 書는 책, 店은 가게다.
+pitfalls:
+  - 장소를 나타내는 다른 말(工房, 食堂, 銀行)은 책을 파는 곳이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

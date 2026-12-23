@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 23
+paperPage: 4
+paperCrop: [ 0.092, 0.2649, 0.497, 0.45 ]
+problem:
+  body: "윗글에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? <보기> ㄱ. 자신의 경험을 말하였다. ㄴ. 사색과 배움의 관계에 대해 말하였다. ㄷ. 타인의 여러 가지 사례를 들어 말하였다. 子曰: “吾嘗終日不食, 終夜不寢, 以思, ㉠無益, 不如學也.” -『논어』-"
+  passage: 2025-june-l2-han-22
+  questionImage: true
+  choices:
+    - ㄱ
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 3
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 글의 서술 방식
+    course2015: 한문Ⅰ
+translation: 공자께서 말씀하셨다. “내가 일찍이 종일 먹지 않고 밤새 자지 않으면서 생각해 보았으나 \_\_\_\_, 배우는 것만 못하였다.”
+hint: 문장의 주어와 시간을 나타내는 말을 확인한 뒤, <보기>의 세 진술을 하나씩 대어 본다.
+firstIdea: 누구의 일을 말하는지, 무엇과 무엇을 견주는지 본다.
+steps:
+  - title: 화자와 경험
+    body: 吾嘗은 ‘내가 일찍이’이므로 자신의 경험을 말한 것이다(ㄱ).
+    why: 嘗은 지난 경험을 나타낸다.
+  - title: 주제
+    body: 思와 學을 견주어 생각만 하는 것은 배우는 것만 못하다고 했다(ㄴ).
+    why: 不如는 ‘~만 못하다’이다.
+  - title: 남의 사례
+    body: 다른 사람의 사례는 나오지 않으므로 ㄷ은 틀리다. 답은 ㄱ, ㄴ이다.
+    why: 글 전체가 ‘나’의 이야기다.
+pitfalls:
+  - 終日·終夜처럼 긴 시간 표현을 여러 사례로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

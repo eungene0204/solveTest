@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ru
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.503, 0.4478, 0.908, 0.6054 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? А: Боми, куда ты идёшь? Б: В общежитие. А ты? А: \\_\\_\\_\\_. Б: Поняла! Хорошо отдохни там!"
+  passage: 2025-june-l2-ru-19
+  passageOnly: true
+  choices:
+    - Я иду в парк
+    - У меня всё хорошо
+    - Мне тоже нравится
+    - Я живу в общежитии
+    - Я делаю домашнее задание
+format: choice
+answer:
+  choice: 1
+  value: Я иду в парк
+status: published
+difficulty: standard
+concepts:
+  - label: 일상 대화
+    course2015: 러시아어Ⅰ
+translation: |-
+  A: 보미, 어디 가?
+
+  B: 기숙사에. 너는?
+
+  A: \_\_\_\_.
+
+  B: 알았어! 거기서 잘 쉬어!
+hint: 되묻는 말이 무엇을 묻는지 확인하고, 마지막 인사의 там이 가리키는 말이 어떤 것이어야 하는지 따져 보자.
+firstIdea: А ты?는 앞의 물음을 상대에게 되돌리는 말이다. там에 주목한다.
+steps:
+  - title: 질문 확인
+    body: Б의 А ты?는 ‘너는 어디 가?’라는 뜻이다.
+    why: 앞의 куда ты идёшь를 되받는다.
+  - title: 선택지 대조
+    body: 우리말로 ‘공원에 간다’, ‘다 잘 지낸다’, ‘나도 좋다’, ‘기숙사에 산다’, ‘숙제를 한다’ 가운데 가는 곳을 알리는 말을 찾는다.
+    why: 마지막 인사 ‘거기서 잘 쉬어’와 이어져야 한다.
+  - title: 답 고르기
+    body: Я иду в парк가 알맞다. 답은 ①이다.
+    why: там이 공원을 받고, отдохни와도 어울린다.
+pitfalls:
+  - Я живу в общежитии는 사는 곳을 말할 뿐 지금 가는 곳이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 러시아어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src·해석을 대조해 크롭 범위·발문·선택지(밑줄 포함)·정답표 일치, 사실·어법 설명, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

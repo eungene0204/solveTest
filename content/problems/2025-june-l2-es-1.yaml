@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.3229 ]
+problem:
+  body: 밑줄 친 부분과 발음이 같은 것은? Esta es la pá⟪g⟫ina web de mi tienda.
+  passage: 2025-june-l2-es-1
+  passageOnly: true
+  choices:
+    - ⟪g⟫ato
+    - ⟪h⟫otel
+    - abri⟪g⟫o
+    - e⟪x⟫amen
+    - e⟪j⟫emplo
+format: choice
+answer:
+  choice: 5
+  value: e⟪j⟫emplo
+status: published
+difficulty: basic
+concepts:
+  - label: 자음의 발음
+    course2015: 스페인어Ⅰ
+translation: 이것은 내 가게의 웹 페이지야.
+hint: 다섯 낱말의 밑줄 친 글자가 각각 어떤 소리를 내는지, 뒤에 오는 모음까지 살펴 기준 낱말과 견주어 보자.
+firstIdea: g는 뒤따르는 모음에 따라 소리가 달라지므로 página에서 어떤 모음 앞에 있는지부터 확인한다.
+steps:
+  - title: 기준 소리 정하기
+    body: página의 g는 i 앞에 있으므로 우리말 ‘ㅎ’에 가까운 [x] 소리이다.
+    why: g는 e, i 앞에서는 [x], a, o, u 앞에서는 [g]로 소리 난다.
+  - title: 낱말별로 견주기
+    body: gato와 abrigo의 g는 [g], hotel의 h는 소리가 없고, examen의 x는 [ks]이며, ejemplo의 j는 [x]이다. 답은 ⑤ ejemplo이다.
+    why: j는 뒤에 어떤 모음이 와도 [x] 소리이다.
+pitfalls:
+  - 같은 글자 g를 고르는 문제가 아니라 같은 소리를 고르는 문제이다. 글자 모양만 보면 gato나 abrigo로 가기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

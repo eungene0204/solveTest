@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.508, 0.426, 0.908, 0.591 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: هَلِ \\_\\_\\_\\_ بَعِيدٌ عَنْ هُنَا؟ B: نَعَمْ، هُوَ بَعِيدٌ. <보기> (a) الْمَتْحَفُ (b) الْمَنْزِلُ (c) الْجَامِعَةُ (d) الشَّرِكَةُ"
+  passage: 2025-june-l2-ar-8
+  passageOnly: true
+  choices:
+    - (a), (b)
+    - (a), (c)
+    - (b), (c)
+    - (b), (d)
+    - (c), (d)
+format: choice
+answer:
+  choice: 1
+  value: (a), (b)
+status: published
+difficulty: standard
+concepts:
+  - label: 명사의 성과 일치
+    course2015: 아랍어Ⅰ
+translation: |-
+  A: \_\_\_\_은(는) 여기서 머니?
+
+  B: 응, 그것은 멀어.
+hint: 질문의 형용사와 대답의 대명사가 어떤 성인지 먼저 확인하고, <보기> 명사의 성을 하나씩 따져 보자.
+firstIdea: 빈칸의 명사는 술어 형용사와 그것을 받는 대명사의 성에 맞아야 한다.
+steps:
+  - title: 단서 확인
+    body: بَعِيدٌ과 هُوَ가 모두 남성형이다.
+    why: 따라서 빈칸에는 남성 단수 명사가 들어간다.
+  - title: 성 판별
+    body: (a) الْمَتْحَفُ(박물관)와 (b) الْمَنْزِلُ(집)은 남성 명사이고, (c) الْجَامِعَةُ(대학교)와 (d) الشَّرِكَةُ(회사)는 여성 명사이다.
+    why: 끝의 ة는 여성 명사의 대표 표지이다.
+  - title: 답 고르기
+    body: (a), (b)이므로 답은 ①이다.
+    why: 두 낱말만 남성형 술어와 일치한다.
+pitfalls:
+  - 뜻으로는 네 장소가 모두 ‘멀다’와 어울리므로 성의 일치로 가려야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

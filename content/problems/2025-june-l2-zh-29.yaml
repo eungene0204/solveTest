@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.4788, 0.908, 0.6221 ]
+problem:
+  body: 문장 표현이 옳은 것만을 고른 것은? a. 姐姐让我进的房间。 b. 他的女儿是下个月出生的。 c. 我们今天是坐地铁来学校的。 d. 昨天晚饭我是吃馒头, 不是吃的米饭。
+  passage: 2025-june-l2-zh-29
+  passageOnly: true
+  choices:
+    - a, c
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, c
+status: published
+difficulty: hard
+concepts:
+  - label: 是…的 구문
+    course2015: 중국어Ⅰ
+hint: 문장마다 이미 일어난 일인지 앞으로의 일인지, 무엇(때·방법·행위자·대상)을 강조하는지, 是와 的의 자리가 맞는지 살피자.
+firstIdea: 是…的 구문은 쓸 수 있는 시제와 的의 위치에 조건이 있다.
+steps:
+  - title: a와 c
+    body: 姐姐让我进的房间은 是를 생략하고 행위자(姐姐)를 강조한 말로 쓸 수 있고(‘나를 방에 들어가게 한 사람은 언니이다’), 我们今天是坐地铁来学校的는 교통수단을 강조한 바른 문장이다.
+    why: 긍정문에서는 是를 생략할 수 있고, 목적어(房间)가 있으면 的를 동사와 목적어 사이에 둘 수 있다.
+  - title: b와 d
+    body: b는 下个月(다음 달)의 일이므로 是…的를 쓸 수 없다. d는 앞 절도 是吃的馒头처럼 的가 있어야 뒤의 不是吃的米饭과 맞는다.
+    why: 是…的는 이미 이루어진 일의 때·장소·방식 등을 강조한다.
+  - title: 답 고르기
+    body: 옳은 것은 a, c이므로 답은 ①이다.
+    why: b는 시제, d는 的가 문제다.
+pitfalls:
+  - a를 是가 없다는 이유만으로 틀렸다고 판단하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·작성 자료를 열지 않고 문항 크롭만 보고 재풀이. 답 ① 도출, 이후 대조에서 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조. a의 是 생략·的 위치 설명 보강.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

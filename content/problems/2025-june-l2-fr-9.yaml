@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 9
+paperPage: 1
+paperCrop: [ 0.503, 0.6501, 0.908, 0.905 ]
+problem:
+  body: 일기 예보로 보아 Bordeaux의 오늘 날씨는? [1점] Voici la météo du jour ! Aujourd'hui, il pleut toute la journée à Bordeaux. (지도에 Bordeaux가 표시된 일기 예보 그림)
+  passage: 2025-june-l2-fr-9
+  passageOnly: true
+  choices:
+    - 바람에 부푼 바람자루 그림
+    - 구름 그림
+    - 비를 맞는 우산 그림
+    - 눈 내리는 가운데 선 눈사람 그림
+    - 해 그림
+format: choice
+answer:
+  choice: 3
+  value: 비를 맞는 우산 그림
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨 표현
+    course2015: 프랑스어Ⅰ
+translation: 오늘의 일기 예보입니다! 오늘 Bordeaux에는 하루 종일 비가 옵니다.
+hint: 예보 문장에서 날씨를 나타내는 동사를 찾아 다섯 그림이 뜻하는 날씨와 견주어 보자.
+firstIdea: 날씨는 il + 동사 또는 il fait + 형용사 꼴로 말한다.
+steps:
+  - title: 예보 읽기
+    body: il pleut toute la journée는 '하루 종일 비가 온다'이다.
+    why: pleut는 pleuvoir(비가 오다)의 현재형이다.
+  - title: 그림 고르기
+    body: 비가 오는 날씨를 나타낸 그림은 우산 그림이다. 답은 ③이다.
+    why: 나머지는 바람, 구름, 눈, 맑음을 나타낸다.
+pitfalls:
+  - il neige(눈이 온다), il y a du vent(바람이 분다)과 구별한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

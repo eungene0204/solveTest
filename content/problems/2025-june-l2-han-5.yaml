@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.503, 0.5839, 0.908, 0.7418 ]
+problem:
+  body: "단어장의 내용으로 보아 ㉠에 들어갈 것은? 단어: ㉠, 원래의 뜻: 붉은색 글자 → 확장된 뜻: 지출이 수입보다 많아서 생기는 손해"
+  passage: 2025-june-l2-han-5
+  passageOnly: true
+  choices:
+    - 赤字
+    - 赤手
+    - 文字
+    - 黑字
+    - 靑雲
+format: choice
+answer:
+  choice: 1
+  value: 赤字
+status: published
+difficulty: basic
+concepts:
+  - label: 어휘의 원래 뜻과 확장된 뜻
+    course2015: 한문Ⅰ
+hint: 원래의 뜻 ‘붉은색 글자’를 색과 대상으로 나누어 한자로 바꾸어 본다.
+firstIdea: 원래의 뜻은 글자 그대로의 풀이이므로 색을 나타내는 글자와 뒤의 글자를 모두 맞춘다.
+steps:
+  - title: 원래의 뜻
+    body: 붉은색은 赤(붉을 적), 글자는 字(글자 자)로 적는다.
+    why: 원래의 뜻은 한자를 그대로 풀이한 것이다.
+  - title: 확장된 뜻 확인
+    body: 赤字(적자)는 지출이 수입보다 많아 생기는 손해를 뜻한다.
+    why: 장부에서 모자라는 금액을 붉은 글씨로 적은 데서 왔다.
+pitfalls:
+  - 黑字(흑자)는 검은색 글자로, 수입이 지출보다 많은 이익을 뜻해 반대다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

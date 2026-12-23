@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.092, 0.8027, 0.497, 0.905 ]
+problem:
+  body: 밑줄 친 부분의 쓰임이 옳지 않은 것은?
+  passage: 2025-june-l2-ja-27
+  passageOnly: true
+  choices:
+    - 公園⟪に⟫ 散歩に 行きませんか。
+    - 彼の 背は 190cm⟪も⟫ あります。
+    - これは 私⟪には⟫ できない 仕事です。
+    - イさんは パソコン⟪が⟫ とても 上手です。
+    - この おかしは 日本⟪で⟫ 持って きました。
+format: choice
+answer:
+  choice: 5
+  value: この おかしは 日本⟪で⟫ 持って きました。
+status: published
+difficulty: standard
+concepts:
+  - label: 조사의 쓰임
+    course2015: 일본어Ⅰ
+hint: 밑줄 친 조사마다 뒤의 서술어와 맺는 관계(장소, 정도, 대상, 출발점 등)를 확인해 보자.
+firstIdea: 조사의 뜻을 하나씩 정하고 서술어가 요구하는 관계와 맞는지 비교한다.
+steps:
+  - title: 쓰임 확인
+    body: に는 가는 곳, も는 그만큼이나, には는 능력의 주체, が는 上手의 대상이다.
+    why: 앞의 네 문장은 자연스럽다.
+  - title: 답 고르기
+    body: 일본에서 가져왔다는 것은 출발점이므로 日本から라고 해야 한다. 답은 ⑤이다.
+    why: で는 동작이 일어나는 장소를 나타낸다.
+pitfalls:
+  - 우리말 ‘일본에서’만 보고 で를 옳다고 여기기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

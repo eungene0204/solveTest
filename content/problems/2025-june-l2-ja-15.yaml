@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.4589, 0.908, 0.6752 ]
+problem:
+  body: "빈칸 (a), (b)에 들어갈 말로 알맞은 것은? A: どうしたの？ B: 実は \\_\\_(a)\\_\\_……。 A: え、それは 大変だね。じゃ、あした 映画は \\_\\_(b)\\_\\_ B: ざんねんだけど、そうなの。ごめん。"
+  passage: 2025-june-l2-ja-15
+  passageOnly: true
+  choices:
+    - (a) 風邪 ひいちゃって / (b) 行けそうに ないね。
+    - (a) しんぱいに なって / (b) だいじょうぶ？
+    - (a) 熱が でて しまって / (b) よさそう？
+    - (a) つごうが よく なって / (b) 見られないよね。
+    - (a) きゅうな 用事が できて / (b) 行けるんじゃ ない？
+format: choice
+answer:
+  choice: 1
+  value: (a) 風邪 ひいちゃって / (b) 行けそうに ないね。
+status: published
+difficulty: standard
+concepts:
+  - label: 영화 약속에 관한 대화
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 무슨 일이야?
+
+  B: 실은 \_\_\_\_……。
+
+  A: 어, 그거 큰일이네. 그럼 내일 영화는 \_\_\_\_
+
+  B: 아쉽지만 그래. 미안.
+hint: (a)가 A의 반응을 부를 만한 사정인지, (b)에 B의 ざんねんだけど、そうなの가 답이 되는지 각각 확인해 보자.
+firstIdea: B의 마지막 말은 A의 추측에 그렇다고 하며 사과한다. 그 답에 맞는 (b)를 먼저 가린 뒤 (a)를 확인한다.
+steps:
+  - title: (b) 정하기
+    body: ざんねんだけど、そうなの。ごめん이 이어지려면 (b)는 영화를 못 가겠다는 추측이어야 한다.
+    why: 그렇다고 인정하며 사과한다.
+  - title: (a) 정하기
+    body: A가 큰일이라고 하므로 (a)는 안 좋은 사정이다.
+    why: つごうが よく なる는 사정이 좋아졌다는 말이라 맞지 않는다.
+  - title: 답 고르기
+    body: 風邪 ひいちゃって와 行けそうに ないね의 짝이다. 답은 ①이다.
+    why: ④의 (a)는 좋은 소식이고, 다른 짝은 (b)가 B의 답과 맞지 않는다.
+pitfalls:
+  - (a)만 보고 熱が でて しまって를 고르지 말고 (b)까지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검. 답을 좁히던 개념 라벨을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

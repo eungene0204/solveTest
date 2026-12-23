@@ -1,0 +1,70 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4278 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: Restaurant La Seine, bonjour. B: Bonjour, est-ce que je peux réserver une table ? A: Oui. \\_\\_\\_\\_ ? B: Le vendredi 13 juillet. A: \\_\\_\\_\\_ ? B: Nous sommes quatre. A: Entendu. \\_\\_\\_\\_ ? B: Denoël, D-E-N-O-Ë-L. <보기> a. C'est à quel nom b. C'est pour quand c. Pour combien de personnes"
+  passage: 2025-june-l2-fr-10
+  passageOnly: true
+  choices:
+    - a-b-c
+    - b-a-c
+    - b-c-a
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 3
+  value: b-c-a
+status: published
+difficulty: standard
+concepts:
+  - label: 식당 예약 대화
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: La Seine 식당입니다, 안녕하세요.
+
+  B: 안녕하세요, 자리를 예약할 수 있을까요?
+
+  A: 네. \_\_\_\_?
+
+  B: 7월 13일 금요일이요.
+
+  A: \_\_\_\_?
+
+  B: 네 명이에요.
+
+  A: 알겠습니다. \_\_\_\_?
+
+  B: Denoël이요, D-E-N-O-Ë-L.
+hint: 각 빈칸 바로 뒤에 있는 B의 대답이 어떤 정보인지 먼저 표시한 뒤 <보기>의 질문과 연결하자.
+firstIdea: 질문을 고를 때는 뒤의 대답이 가장 확실한 단서이다.
+steps:
+  - title: 대답 분류
+    body: B의 대답은 차례로 날짜, 인원, 이름이다.
+    why: Le vendredi 13 juillet, Nous sommes quatre, 철자를 불러 주는 Denoël이 근거이다.
+  - title: 질문 연결
+    body: 날짜는 C'est pour quand(b), 인원은 Pour combien de personnes(c), 이름은 C'est à quel nom(a)이다. 순서는 b-c-a이므로 답은 ③이다.
+    why: quand은 때, combien은 수, quel nom은 이름을 묻는다.
+pitfalls:
+  - 전화 예약이라고 이름부터 묻는다고 생각하지 말고 대답의 내용을 따른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

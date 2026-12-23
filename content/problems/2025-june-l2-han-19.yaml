@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.503, 0.5194, 0.908, 0.645 ]
+problem:
+  body: 윗글의 흐름으로 보아 ㉡에 들어갈 내용으로 알맞은 것은? 先生, 對人說話, ㉠動靜語默, 各有其節. 人若有不當問而問, 不當言而言, 則必正色( ㉡ ). -『퇴계선생어록』-
+  passage: 2025-june-l2-han-18
+  questionImage: true
+  choices:
+    - 거들먹거렸다.
+    - 눈치를 보았다.
+    - 경솔히 판단하였다.
+    - 변명을 늘어놓았다.
+    - 대답을 하지 않았다.
+format: choice
+answer:
+  choice: 5
+  value: 대답을 하지 않았다.
+status: published
+difficulty: hard
+concepts:
+  - label: 문맥에 맞는 내용 추론
+    course2015: 한문Ⅰ
+translation: 선생은 남과 이야기할 때 \_\_\_\_에 각각 알맞은 절도가 있었다. 남이 만약 물어서는 안 되는데 묻거나 말해서는 안 되는데 말하면, 반드시 낯빛을 바로 하고 \_\_\_\_.
+hint: ‘不當問而問, 不當言而言’이 어떤 상황인지 읽고, 正色한 뒤 선생이 보였을 태도를 앞 문장과 견준다.
+firstIdea: 앞 문장의 ‘各有其節’이 뒤의 행동을 정하는 기준이다.
+steps:
+  - title: 상황 파악
+    body: 남이 물어서는 안 될 것을 묻거나 말해서는 안 될 것을 말하는 상황이다.
+    why: 不當은 ‘마땅하지 않다’는 뜻이다.
+  - title: 태도 추론
+    body: 선생은 말과 침묵에 절도가 있으므로, 이런 때는 낯빛을 바로 하고 침묵했을 것이다. 따라서 ‘대답을 하지 않았다’가 알맞다.
+    why: 正色은 엄정한 낯빛이고, 앞의 默이 이 경우에 해당한다.
+pitfalls:
+  - 거들먹거리거나 눈치를 보는 태도는 正色, 節과 어울리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않고 public/passages 크롭(18 지문, 19 문항)만 보고 풀어 ⑤. 이후 YAML 정답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검. 첫 발상에서 선택지 ⑤를 가리키던 '말과 침묵' 표현을 원문 '各有其節'로 바꿈."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

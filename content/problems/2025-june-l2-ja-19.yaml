@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.6479, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? ヨンス: けんた、泳ぎ すごいね。 けんた: そうだろう？ \\_\\_\\_\\_。 ヨンス: ぼくも けんたみたいに \\_\\_\\_\\_。 けんた: それなら 水泳教室に 通って みたら？ ヨンス: そう？ \\_\\_\\_\\_。 けんた: いいんじゃ ない？ <보기> a. 泳げたら いいな b. 小さい ころから 習ってるんだ c. 来月から はじめて みようかな"
+  passage: 2025-june-l2-ja-19
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - b-c-a
+    - c-a-b
+format: choice
+answer:
+  choice: 3
+  value: b-a-c
+status: published
+difficulty: standard
+concepts:
+  - label: 대화 배열
+    course2015: 일본어Ⅰ
+translation: |-
+  용수: 켄타, 수영 대단하네.
+
+  켄타: 그렇지? \_\_\_\_.
+
+  용수: 나도 켄타처럼 \_\_\_\_.
+
+  켄타: 그럼 수영 교실에 다녀 보는 게 어때?
+
+  용수: 그래? \_\_\_\_.
+
+  켄타: 괜찮지 않아?
+hint: 빈칸마다 앞뒤 말과의 연결, 곧 칭찬, ～みたいに, 권유에 대한 반응을 확인해 보자.
+firstIdea: けんたみたいに 뒤에 올 말과 통학 권유에 대한 반응을 먼저 정하고 남은 말을 넣는다.
+steps:
+  - title: 확실한 자리
+    body: ぼくも けんたみたいに 뒤에는 헤엄칠 수 있으면 좋겠다는 a, 교실에 다녀 보라는 말 뒤에는 시작해 볼까라는 c가 온다.
+    why: 바람과 결심의 말투가 앞말과 맞는다.
+  - title: 나머지 자리
+    body: 칭찬에 대한 첫 답에는 어릴 때부터 배우고 있다는 b가 온다.
+    why: 수영을 잘하는 까닭을 말한다.
+  - title: 답 고르기
+    body: b-a-c 순서이다. 답은 ③이다.
+    why: 대화 순서대로 넣으면 흐름이 맞는다.
+pitfalls:
+  - 보기 기호 순서대로 a부터 넣지 말고 각 빈칸의 앞말을 본다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

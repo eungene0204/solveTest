@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 21
+paperPage: 3
+paperCrop: [ 0.503, 0.3193, 0.908, 0.4647 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 先生、この 漢字は これで いいですか。 B: とても \\_\\_\\_\\_。 A: ありがとうございます。"
+  passage: 2025-june-l2-ja-21
+  passageOnly: true
+  choices:
+    - かまいません
+    - よく できました
+    - とんでもないです
+    - もう けっこうです
+    - わるいんじゃ ないですか
+format: choice
+answer:
+  choice: 2
+  value: よく できました
+status: published
+difficulty: standard
+concepts:
+  - label: 교실에서의 대화
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 선생님, 이 한자는 이대로 괜찮나요?
+
+  B: 아주 \_\_\_\_.
+
+  A: 감사합니다.
+hint: A가 무엇을 확인받고 있는지, とても 뒤에 붙고 감사 인사가 이어질 수 있는 말인지 살펴보자.
+firstIdea: 학생이 쓴 한자가 맞는지 묻는다. 선생님의 평가에 해당하는 말을 찾는다.
+steps:
+  - title: 상황 파악
+    body: 학생이 한자를 보여 주며 이대로 괜찮은지 묻고, 답을 들은 뒤 감사한다.
+    why: 좋은 평가를 받았다.
+  - title: 답 고르기
+    body: とても よく できました가 알맞다. 답은 ②이다.
+    why: かまいません·とんでもないです·もう けっこうです는 とても와 평가의 뜻으로 이어지지 않고, ⑤는 감사할 말이 아니다.
+pitfalls:
+  - これで いいですか만 보고 허락의 かまいません을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

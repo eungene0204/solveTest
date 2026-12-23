@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6102, 0.908, 0.83 ]
+problem:
+  body: 밑줄 친 부분의 표현이 옳지 않은 것은? 日本へ ⟪留学に 来た 後⟫(a) 6ヶ月に なる。来たばかりの 時は 日本語が ぜんぜん ⟪分からなくて⟫(b) 大変だったが、多くの 人から ⟪親切に されて⟫(c) 日本の せいかつにも だんだん ⟪なれて きた⟫(d)。国へ ⟪帰るまで⟫(e) 日本語の 勉強を がんばりたいと 思う。
+  passage: 2025-june-l2-ja-30
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (c)
+    - (d)
+    - (e)
+format: choice
+answer:
+  choice: 1
+  value: (a)
+status: published
+difficulty: standard
+concepts:
+  - label: 표현의 쓰임
+    course2015: 일본어Ⅰ
+hint: 밑줄마다 뒤에 이어지는 말과의 관계(기간, 원인, 받은 일, 변화, 끝나는 때)를 확인해 보자.
+firstIdea: 각 표현이 뒤의 6ヶ月に なる, 大変だった, なれる, がんばる와 자연스럽게 이어지는지 본다.
+steps:
+  - title: 시간 표현
+    body: 동작이 일어난 뒤 지금까지의 기간을 말할 때는 来て から를 쓴다. 来た 後 6ヶ月に なる는 맞지 않는다.
+    why: ～て から ～に なる는 그때부터 흐른 시간을 나타낸다.
+  - title: 나머지 확인
+    body: 分からなくて(원인), 親切に されて(받은 일), なれて きた(변화), 帰るまで(끝나는 때)는 자연스럽다.
+    why: 뒤의 말과 관계가 맞는다.
+  - title: 답 고르기
+    body: 옳지 않은 것은 (a)이다. 답은 ①이다.
+    why: 留学に 来て から 6ヶ月に なる로 고친다.
+pitfalls:
+  - 우리말 ‘온 후 6개월’에 끌려 後를 그대로 두기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 28
+paperPage: 4
+paperCrop: [ 0.503, 0.2419, 0.908, 0.4678 ]
+problem:
+  body: "빈칸 (a)∼(c)에 들어갈 말로 알맞은 것은? A: ¿Me puede (a) dónde está el banco MMD? B: ¿Cómo? A: ¿Ud. (b) dónde está el banco MMD? Lo estoy (c), pero no lo veo. B: Ah, siga todo recto. Está al final de la calle. A: Gracias."
+  passage: 2025-june-l2-es-28
+  passageOnly: true
+  choices:
+    - decir sabe buscando
+    - decir conoce encontrando
+    - decir sabe encontrando
+    - hablar sabe buscando
+    - hablar conoce encontrando
+format: choice
+answer:
+  choice: 1
+  value: decir sabe buscando
+status: published
+difficulty: standard
+concepts:
+  - label: 동사의 쓰임
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: MMD 은행이 어디에 있는지 \_\_\_\_ 주시겠어요?
+
+  B: 뭐라고요?
+
+  A: MMD 은행이 어디 있는지 \_\_\_\_? 그곳을 \_\_\_\_ 있는데 보이지 않네요.
+
+  B: 아, 쭉 가세요. 길 끝에 있어요.
+
+  A: 감사합니다.
+hint: 빈칸마다 뒤에 오는 말의 종류를 확인하고, 각 열의 두 낱말을 넣어 견주어 보자.
+firstIdea: 길을 묻는 문장의 뼈대를 세운 뒤 빈칸을 하나씩 채운다.
+steps:
+  - title: (a)와 (b)
+    body: ‘알려 주다’는 decir를 써서 ¿Me puede decir …?라고 한다. 의문사절의 내용을 아는지는 saber로 묻는다.
+    why: hablar는 의문사절을 목적어로 받지 않고, conocer는 사람이나 장소를 아는 것을 말한다.
+  - title: (c)
+    body: ‘보이지 않는다’는 말이 뒤에 오므로 아직 찾고 있는 중인 buscando이다. 답은 ① decir sabe buscando이다.
+    why: encontrar는 ‘찾아내다’라서 no lo veo와 어긋난다.
+pitfalls:
+  - buscar(찾아다니다)와 encontrar(발견하다)를 우리말 ‘찾다’ 하나로 묶지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

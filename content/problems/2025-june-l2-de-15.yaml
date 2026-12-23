@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.3792, 0.908, 0.6405 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: Entschuldigung! \\_\\_\\_\\_? B: Ja, natürlich. \\_\\_\\_\\_? A: Ich suche ein helles Hemd. B: \\_\\_\\_\\_? A: Gut, das nehme ich. <보기> a. Haben Sie Hemden b. Wie finden Sie das weiße hier c. Was für ein Hemd möchten Sie"
+  passage: 2025-june-l2-de-15
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-c-a
+    - c-a-b
+    - c-b-a
+format: choice
+answer:
+  choice: 2
+  value: a-c-b
+status: published
+difficulty: standard
+concepts:
+  - label: 옷 가게에서의 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 실례합니다! \_\_\_\_?
+
+  B: 네, 물론이죠. \_\_\_\_?
+
+  A: 밝은색 셔츠를 찾고 있어요.
+
+  B: \_\_\_\_?
+
+  A: 좋아요, 그걸로 할게요.
+hint: 빈칸 앞뒤의 A와 B가 각각 손님인지 점원인지 정하고, 보기의 문장이 누구의 말인지 나눈 뒤 대답과 맞춰 보자.
+firstIdea: 손님이 찾는 것을 말하는 대답(Ich suche ein helles Hemd)과 고르겠다는 말(das nehme ich)이 순서의 기준점이다.
+steps:
+  - title: 말하는 사람 나누기
+    body: A는 손님, B는 점원이다. ‘실례합니다!’ 다음에는 손님의 물음이 오고, Ja, natürlich 다음에는 점원이 무엇을 원하는지 묻는다.
+    why: 뒤의 대답 ‘밝은색 셔츠를 찾아요’가 점원의 물음을 정해 준다.
+  - title: 순서 정하기
+    body: Haben Sie Hemden(a) → Was für ein Hemd möchten Sie(c) → Wie finden Sie das weiße hier(b)의 순서이다. 답은 ②이다.
+    why: 마지막 물음에 das nehme ich로 답하므로 특정 셔츠를 권하는 말이 끝에 온다.
+pitfalls:
+  - das weiße hier는 앞에서 원하는 셔츠의 색을 들은 뒤에야 권할 수 있는 말이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

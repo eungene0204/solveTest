@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 15
+paperPage: 2
+paperCrop: [ 0.503, 0.3869, 0.908, 0.5912 ]
+problem:
+  body: "빈칸에 들어갈 말로 가장 알맞은 것은? A: ¡Ay! No entiendo estos ejercicios de matemáticas. B: A ver, yo te los explico. A: ¿En serio? Mil gracias. B: Sí, claro. Ya sabes que «____». A: Así es. Después yo te ayudo con el inglés."
+  passage: 2025-june-l2-es-15
+  passageOnly: true
+  choices:
+    - voz del pueblo, voz del cielo
+    - hoy por ti, mañana por mí
+    - de una mentira salen ciento
+    - quien tiene boca se equivoca
+    - a buena hambre no hay pan duro
+format: choice
+answer:
+  choice: 2
+  value: hoy por ti, mañana por mí
+status: published
+difficulty: standard
+concepts:
+  - label: 속담
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 아! 이 수학 문제들이 이해가 안 돼.
+
+  B: 어디 보자, 내가 설명해 줄게.
+
+  A: 정말? 정말 고마워.
+
+  B: 그럼, 당연하지. ‘\_\_\_\_’라는 말 알잖아.
+
+  A: 맞아. 나중에 내가 영어를 도와줄게.
+hint: 두 사람이 서로 무엇을 해 주기로 하는지 살펴보고, 다섯 속담의 뜻을 그 관계와 견주어 보자.
+firstIdea: 빈칸 뒤의 Después yo te ayudo con el inglés.가 속담의 뜻을 풀어 준다.
+steps:
+  - title: 상황 파악
+    body: B가 수학을 설명해 주고, A는 나중에 영어를 도와주겠다고 한다.
+    why: 도움을 서로 주고받는 상황이다.
+  - title: 속담 고르기
+    body: hoy por ti, mañana por mí는 ‘오늘은 너를 위해, 내일은 나를 위해’, 곧 서로 돕는다는 뜻이다. 답은 ②이다.
+    why: 다른 속담은 여론, 거짓말, 실수, 배고픔에 관한 말이다.
+pitfalls:
+  - voz del pueblo, voz del cielo는 모양이 대칭이라 눈이 가지만 ‘민심이 천심’이라는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 29
+paperPage: 4
+paperCrop: [ 0.503, 0.3535, 0.908, 0.6092 ]
+problem:
+  body: "포스터의 □에 들어갈 글자를 조합하여 만들 수 있는 낱말은? [1점] 포스터 1: 땀 흘리는 지구와 공장 / かんきょうを 守□う 포스터 2: 모닥불에 물을 붓는 그림 / 消□ましょう その 時"
+  passage: 2025-june-l2-ja-29
+  passageOnly: true
+  choices:
+    - 足
+    - 白
+    - 色
+    - 西
+    - 前
+format: choice
+answer:
+  choice: 2
+  value: 白
+status: published
+difficulty: hard
+concepts:
+  - label: 활용형과 낱말 조합
+    course2015: 일본어Ⅰ
+hint: 두 동사를 ～う와 ～ましょう에 맞는 꼴로 바꾼 뒤, 얻은 두 글자를 순서를 바꿔 가며 읽어 보자.
+firstIdea: 守る는 권유형, 消す는 ます형을 만들어 빈칸의 글자를 정한다. 그다음 선택지 한자의 읽기와 맞춘다.
+steps:
+  - title: 빈칸 채우기
+    body: 守る의 권유형은 守ろう이고, 消す의 ます형은 消し이다.
+    why: 1그룹 동사는 끝소리가 お단·い단으로 바뀐다.
+  - title: 낱말 만들기
+    body: ろ와 し를 조합하면 しろ, 곧 白이다. 답은 ②이다.
+    why: 足(あし), 色(いろ), 西(にし), 前(まえ)는 두 글자로 만들 수 없다.
+pitfalls:
+  - 글자 순서는 문제에 정해져 있지 않으니 ろし만 읽고 버리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않고 public/passages 크롭만으로 풀어 답이 keys.json과 일치함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

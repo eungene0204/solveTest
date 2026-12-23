@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.503, 0.5774, 0.908, 0.905 ]
+problem:
+  body: "대화의 내용과 관계있는 것은? (장면 1) 아이 1: 우리 아버지가 네 아버지보다 더 훌륭해. (장면 2) 아이 2: 그렇지 않아. 우리 아버지가 더 대단해. (장면 3) 아이: 할아버지, 누구 아버지가 더 훌륭한가요? (장면 4) 할아버지: 둘 다 내 아들이지만, 우열을 가리기 힘들구나. 형이 낫다고 하기도 어렵고, 동생이 낫다고 하기도 어렵네!"
+  passage: 2025-june-l2-han-12
+  passageOnly: true
+  choices:
+    - 先見之明
+    - 東奔西走
+    - 聞一知十
+    - 難兄難弟
+    - 漁父之利
+format: choice
+answer:
+  choice: 4
+  value: 難兄難弟
+status: published
+difficulty: basic
+concepts:
+  - label: 성어와 이야기
+    course2015: 한문Ⅰ
+hint: 네 장면에서 누가 무엇을 가리려 했고, 할아버지가 어떤 결론을 내렸는지 확인한다.
+firstIdea: 마지막 장면의 할아버지 말이 이야기의 핵심이다.
+steps:
+  - title: 장면 정리
+    body: 두 아이가 서로 자기 아버지가 더 낫다고 다투자, 할아버지는 형이 낫다고도 동생이 낫다고도 하기 어렵다고 한다.
+    why: 두 아들의 우열을 가리기 힘들다는 말이다.
+  - title: 성어
+    body: 難兄難弟(난형난제)는 누구를 형이라 하고 누구를 아우라 하기 어렵다는 뜻으로, 우열을 가리기 힘듦을 이른다.
+    why: 難은 어렵다는 뜻이다.
+pitfalls:
+  - 先見之明(선견지명)이나 聞一知十(문일지십)처럼 뛰어남을 뜻하는 말을 고르기 쉽지만, 핵심은 둘을 견주기 어렵다는 점이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

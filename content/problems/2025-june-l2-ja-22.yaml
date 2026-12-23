@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 22
+paperPage: 3
+paperCrop: [ 0.503, 0.4657, 0.908, 0.6642 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? むすめ: ただいま。おなか すいた。 母: どうしよう。お母さんも 今 帰った ところなの。 むすめ: じゃ、今日は \\_\\_\\_\\_？ 母: それも いいね。 <보기> a. 何に するの b. おかわり する c. ラーメンでも とる d. 外で 食べるのは どう"
+  passage: 2025-june-l2-ja-22
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: hard
+concepts:
+  - label: 저녁 식사 대화
+    course2015: 일본어Ⅰ
+translation: |-
+  딸: 다녀왔습니다. 배고파.
+
+  어머니: 어쩌지. 엄마도 지금 막 들어온 참이야.
+
+  딸: 그럼 오늘은 \_\_\_\_?
+
+  어머니: 그것도 좋네.
+hint: 어머니의 それも いいね가 대답이 되려면 딸의 말이 어떤 종류여야 하는지 보기마다 따져 보자.
+firstIdea: 어머니는 막 돌아와 식사 준비가 안 되어 있다. それも いいね는 제안을 받아들이는 말이다.
+steps:
+  - title: 상황 파악
+    body: 어머니도 방금 돌아와 저녁이 준비되지 않았고, 딸의 말에 그것도 좋다고 답한다.
+    why: 딸의 말은 제안이어야 한다.
+  - title: 보기 판정
+    body: 라면이라도 시켜 먹자(c), 밖에서 먹는 건 어때(d)는 제안이다. 何に するの는 질문이고 おかわり는 먹는 중에 하는 말이다.
+    why: とる에는 음식을 배달시키다라는 뜻이 있다.
+  - title: 답 고르기
+    body: c와 d이다. 답은 ⑤이다.
+    why: 두 말 모두 それも いいね로 받을 수 있다.
+pitfalls:
+  - ラーメンでも とる의 とる를 ‘가져오다’로만 읽지 않는다. 여기서는 배달시킨다는 뜻이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않고 public/passages 크롭만으로 풀어 답이 keys.json과 일치함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

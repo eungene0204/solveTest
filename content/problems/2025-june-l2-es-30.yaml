@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 30
+paperPage: 4
+paperCrop: [ 0.503, 0.6123, 0.908, 0.83 ]
+problem:
+  body: "밑줄 친 부분의 쓰임이 옳은 것만을 있는 대로 고른 것은? A: ¿A quién ⟪le⟫(a) escribes esa carta? B: ⟪Se⟫(b) la escribo a Ana. Es que mañana es su cumpleaños. Pienso enviar⟪le⟫(c) estos chocolates con la carta. A: ¡Qué buena amiga eres!"
+  passage: 2025-june-l2-es-30
+  passageOnly: true
+  choices:
+    - (a)
+    - (b)
+    - (a), (c)
+    - (b), (c)
+    - (a), (b), (c)
+format: choice
+answer:
+  choice: 5
+  value: (a), (b), (c)
+status: published
+difficulty: hard
+concepts:
+  - label: 간접 목적어 대명사
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 그 편지는 누구에게 쓰는 거야?
+
+  B: 아나에게 쓰는 거야. 내일이 아나의 생일이거든. 편지와 함께 이 초콜릿을 보낼 생각이야.
+
+  A: 너는 정말 좋은 친구구나!
+hint: 밑줄 친 대명사마다 가리키는 사람과 목적어의 종류를 정하고, 동사와의 위치를 확인해 보자.
+firstIdea: 편지와 초콜릿을 받는 사람이 누구인지 찾으면 세 대명사를 같은 기준으로 판단할 수 있다.
+steps:
+  - title: (a)
+    body: ¿A quién le escribes esa carta?에서 le는 A quién을 다시 받는 간접 목적어이다.
+    why: a + 사람은 간접 목적어 대명사와 함께 쓸 수 있다.
+  - title: (b)
+    body: 간접 목적어 le가 직접 목적어 la 앞에 오면 se로 바뀐다. Se la escribo는 맞다.
+    why: le la처럼 이어 쓸 수 없다.
+  - title: (c)
+    body: enviarle의 le는 Ana를 가리키며 원형 뒤에 붙여 쓸 수 있다. 셋 다 맞으므로 답은 ⑤ (a), (b), (c)이다.
+    why: 직접 목적어 estos chocolates는 그대로 적혀 있어 le만 필요하다.
+pitfalls:
+  - (b)의 se를 재귀 대명사로 보고 틀렸다고 판단하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답표·숨은 본문을 열기 전에 public/passages 크롭 축소본만 보고 재풀이해 ⑤를 얻었고, 이후 기록된 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

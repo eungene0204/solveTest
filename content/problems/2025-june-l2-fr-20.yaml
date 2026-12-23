@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.092, 0.4905, 0.497, 0.7359 ]
+problem:
+  body: 초대장에 언급되지 않은 것은? [1점] Salut les copains ! Vous êtes libres le 5 juin de 16 heures à 18 heures ? Je vous invite tous au café Printemps pour fêter mes 20 ans. Est-ce que vous pouvez venir ? Dites-le-moi avant le 31 mai. Je vous embrasse ! Mathieu
+  passage: 2025-june-l2-fr-20
+  passageOnly: true
+  choices:
+    - 모임 날짜
+    - 초대 목적
+    - 모임 시간
+    - 참석 인원
+    - 모임 장소
+format: choice
+answer:
+  choice: 4
+  value: 참석 인원
+status: published
+difficulty: standard
+concepts:
+  - label: 초대장 읽기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  친구들아 안녕!
+
+  6월 5일 16시부터 18시까지 시간 있니? 내 스무 살 생일을 축하하려고 너희 모두를 Printemps 카페에 초대해. 올 수 있니? 5월 31일 전까지 알려 줘.
+
+  사랑을 담아, Mathieu
+hint: 선택지 다섯 항목을 차례로 초대장에서 찾아 해당 구절에 밑줄을 그어 보자.
+firstIdea: 언급되지 않은 것은 근거 구절을 끝내 찾지 못하는 항목이다.
+steps:
+  - title: 근거 찾기
+    body: 날짜는 le 5 juin, 시간은 de 16 heures à 18 heures, 장소는 au café Printemps, 목적은 fêter mes 20 ans이다.
+    why: pour + 동사원형이 초대의 목적을 말한다.
+  - title: 남는 항목
+    body: 몇 명이 모이는지는 적혀 있지 않다. 답은 ④이다.
+    why: vous … tous는 모두를 부를 뿐 인원수를 말하지 않는다.
+pitfalls:
+  - 20 ans의 20을 인원수로, 31 mai를 모임 날짜로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

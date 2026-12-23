@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3185, 0.497, 0.4607 ]
+problem:
+  body: "글자 맞추기의 세로줄에 들어갈 낱말의 의미는? 가로줄(회색 칸은 □): A□ZUG, ST□HL, BIL□, TAF□L, GE□D."
+  passage: 2025-june-l2-de-2
+  passageOnly: true
+  choices:
+    - 국수
+    - 사과
+    - 수프
+    - 우유
+    - 샐러드
+format: choice
+answer:
+  choice: 1
+  value: 국수
+status: published
+difficulty: basic
+concepts:
+  - label: 글자 맞추기
+    course2015: 독일어Ⅰ
+hint: 가로줄의 낱말을 하나씩 완성해 회색 칸에 들어갈 글자를 구한 뒤, 위에서 아래로 이어 읽어 보자.
+firstIdea: 가로줄은 각각 빈칸 하나만 비어 있는 낱말이므로 잘 아는 것부터 채우면 세로줄이 드러난다.
+steps:
+  - title: 가로줄 완성
+    body: 가로줄은 차례로 ANZUG(정장), STUHL(의자), BILD(그림), TAFEL(칠판), GELD(돈)이다.
+    why: 회색 칸에는 N, U, D, E, L이 들어간다.
+  - title: 세로줄 읽기
+    body: 세로로 읽으면 Nudel이고, 이는 국수를 뜻한다. 답은 ①이다.
+    why: Nudel은 면 종류를 가리키며 흔히 복수형 Nudeln으로 쓴다.
+pitfalls:
+  - BIL 뒤의 칸처럼 낱말 끝 글자를 채우는 줄이 있다. BILD의 d는 [t]로 소리 나지만 철자는 d이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

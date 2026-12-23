@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 20
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3394 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것은? A: 您好! 你们几位? B: 六位, 有座儿吗? A: 现在只有那张桌子了, 只能坐四个人, 但是你们愿意的话, 我可以给你们再加两把椅子。 B: 那行, 就这样吧。"
+  passage: 2025-june-l2-zh-20
+  passageOnly: true
+  choices:
+    - A不愿意给B加椅子。
+    - B打算请四个朋友吃饭。
+    - B决定坐A说的那张桌子。
+    - 现在这家餐厅有很多座儿。
+    - 这家餐厅的菜没有不好吃的。
+format: choice
+answer:
+  choice: 3
+  value: B决定坐A说的那张桌子。
+status: published
+difficulty: standard
+concepts:
+  - label: 식당 좌석 대화
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 안녕하세요! 몇 분이세요?
+
+  B: 여섯 명인데 자리 있어요?
+
+  A: 지금은 저 탁자밖에 없어요. 네 명만 앉을 수 있는데, 원하시면 의자 두 개를 더 놓아 드릴게요.
+
+  B: 그럼 좋아요, 그렇게 하죠.
+hint: 인원수, 남은 탁자, 직원의 제안, 손님의 마지막 대답을 차례로 정리한 뒤 선택지와 대조하자.
+firstIdea: 愿意的话가 붙은 제안에 B가 뭐라고 답하는지가 결정을 알려 준다.
+steps:
+  - title: 대화 파악
+    body: 손님은 6명인데 4인용 탁자 하나만 남아 있고, 직원은 원하면 의자 두 개를 더 놓아 주겠다고 한다.
+    why: 加椅子는 ‘의자를 추가하다’이다.
+  - title: 결정 확인
+    body: B는 那行, 就这样吧(그럼 좋아요, 그렇게 하죠)라고 답한다.
+    why: 제안을 받아들였다는 말이다.
+  - title: 답 고르기
+    body: B는 그 탁자에 앉기로 했으므로 답은 ③이다.
+    why: 자리는 하나뿐이고 음식 맛이나 누가 사는지는 나오지 않는다.
+pitfalls:
+  - 六位·四个人 같은 숫자를 섞어 ‘친구 4명을 대접한다’고 짐작하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

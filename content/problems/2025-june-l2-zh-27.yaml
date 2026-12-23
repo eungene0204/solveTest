@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3499 ]
+problem:
+  body: "빈칸에 들어갈 말을 <보기>의 카드로 완성할 때 순서대로 바르게 배열한 것은? [1점] A: 你们常常见面吗? B: 最近我们都很忙, 只\\_\\_\\_\\_。 <보기> a. 见 b. 面 c. 一次 d. 过"
+  passage: 2025-june-l2-zh-27
+  passageOnly: true
+  choices:
+    - a-b-d-c
+    - a-d-b-c
+    - a-d-c-b
+    - c-a-b-d
+    - c-a-d-b
+format: choice
+answer:
+  choice: 3
+  value: a-d-c-b
+status: published
+difficulty: standard
+concepts:
+  - label: 이합사와 어순
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 너희는 자주 만나니?
+
+  B: 요즘 우리 둘 다 바빠서 겨우 \_\_\_\_.
+hint: 见面의 두 글자 사이에 다른 말이 들어갈 수 있는지, 경험을 나타내는 말과 횟수를 나타내는 말의 자리를 각각 따져 보자.
+firstIdea: 见面은 ‘동사+목적어’ 구조의 낱말이다. 过와 一次가 어느 글자에 붙는지 생각한다.
+steps:
+  - title: 过의 자리
+    body: "见面은 见(보다)+面(얼굴)이므로 过는 동사 见 바로 뒤에 온다: 见过."
+    why: 이합사에서 동태조사는 앞의 동사 성분에 붙는다.
+  - title: 횟수의 자리
+    body: "횟수를 나타내는 一次는 동태조사 뒤, 목적어 앞에 온다: 见过一次面."
+    why: 동량사구는 명사 목적어 앞에 놓는다.
+  - title: 답 고르기
+    body: a-d-c-b이므로 답은 ③이다.
+    why: ‘우리는 겨우 한 번 만났어’라는 뜻이 된다.
+pitfalls:
+  - 见面过一次처럼 한 낱말로 묶어 过를 뒤에 붙이기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

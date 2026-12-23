@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.6415, 0.908, 0.905 ]
+problem:
+  body: "그림에 대한 설명으로 알맞은 것은? 평면도: 위쪽 왼쪽부터 Wohnzimmer(넓음), Schlafzimmer, Bad. 가운데 복도. 아래쪽 왼쪽부터 Esszimmer, Küche, Kinderzimmer, 계단."
+  passage: 2025-june-l2-de-16
+  passageOnly: true
+  choices:
+    - Das Esszimmer liegt gleich neben dem Bad.
+    - Das Wohnzimmer ist kleiner als die Küche.
+    - Das Kinderzimmer liegt in der Mitte der Wohnung.
+    - Das Schlafzimmer liegt dem Kinderzimmer gegenüber.
+    - Das Bad liegt zwischen dem Esszimmer und der Küche.
+format: choice
+answer:
+  choice: 4
+  value: Das Schlafzimmer liegt dem Kinderzimmer gegenüber.
+status: published
+difficulty: basic
+concepts:
+  - label: 집의 평면도
+    course2015: 독일어Ⅰ
+translation: "Wohnzimmer: 거실, Schlafzimmer: 침실, Bad: 욕실, Esszimmer: 식당, Küche: 부엌, Kinderzimmer: 아이 방"
+hint: 선택지마다 방의 위치나 크기를 나타내는 말(neben, gegenüber, zwischen, in der Mitte, kleiner als)을 골라 평면도와 하나씩 대조하자.
+firstIdea: 그림에 방 이름이 적혀 있으므로 위치를 나타내는 전치사와 비교 표현의 뜻이 판단 기준이다.
+steps:
+  - title: 배치 읽기
+    body: 위쪽에는 왼쪽부터 거실, 침실, 욕실이 있고, 복도 아래에는 왼쪽부터 식당, 부엌, 아이 방, 계단이 있다.
+    why: Wohnzimmer는 거실, Esszimmer는 식당, Küche는 부엌이다.
+  - title: 선택지 대조
+    body: 침실(Schlafzimmer)은 복도를 사이에 두고 아이 방(Kinderzimmer)과 마주 보고 있다. 답은 ④이다.
+    why: 식당은 욕실 옆이 아니고, 거실은 부엌보다 크며, 아이 방은 집 한가운데가 아니고, 욕실은 식당과 부엌 사이에 있지 않다.
+pitfalls:
+  - gegenüber는 3격 명사 뒤에 놓이기도 한다(dem Kinderzimmer gegenüber).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

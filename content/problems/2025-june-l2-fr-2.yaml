@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.3625, 0.497, 0.4907 ]
+problem:
+  body: "□에 들어갈 글자를 모두 조합하여 만들 수 있는 낱말은? [1점] 고양이 그림: cha□, 치마 그림: ju□e, 달 그림: □une, 빵 그림: p□in"
+  passage: 2025-june-l2-fr-2
+  passageOnly: true
+  choices:
+    - gens
+    - menu
+    - nuit
+    - page
+    - plat
+format: choice
+answer:
+  choice: 5
+  value: plat
+status: published
+difficulty: basic
+concepts:
+  - label: 글자 조합
+    course2015: 프랑스어Ⅰ
+hint: 네 그림이 무엇인지 프랑스어로 떠올려 빠진 글자를 하나씩 채운 다음, 모은 글자를 선택지와 대조하자.
+firstIdea: 그림이 낱말의 뜻을 알려 주므로 네 칸을 모두 확정한 뒤에 조합한다.
+steps:
+  - title: 빈칸 채우기
+    body: 고양이 chat, 치마 jupe, 달 lune, 빵 pain이므로 빠진 글자는 t, p, l, a이다.
+    why: 그림의 사물 이름을 그대로 철자로 옮긴다.
+  - title: 조합하기
+    body: t, p, l, a를 모두 써서 만들 수 있는 낱말은 plat이다. 답은 ⑤이다.
+    why: 나머지 선택지에는 모은 글자에 없는 글자가 들어 있다.
+pitfalls:
+  - page처럼 일부 글자만 겹치는 낱말을 고르지 않도록 네 글자를 모두 썼는지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

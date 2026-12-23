@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.5474, 0.497, 0.7093 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: 今天的比赛非常重要, 我们一定要赢! B: \\_\\_\\_\\_, 为了这次比赛我们练习了那么长时间, 加油! <보기> a. 哪里哪里 b. 怎么会呢 c. 可不是嘛 d. 那还用说"
+  passage: 2025-june-l2-zh-11
+  passageOnly: true
+  choices:
+    - a, c
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+  - label: 상대 말에 답하는 표현
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 오늘 경기는 정말 중요해, 우리 꼭 이겨야 해!
+
+  B: \_\_\_\_, 이번 경기를 위해 그렇게 오래 연습했잖아, 힘내!
+hint: B의 뒷말은 A의 생각에 동의하는지 아닌지부터 정한 뒤, <보기>의 네 표현이 각각 어떤 상황에서 쓰이는지 견주어 보자.
+firstIdea: B는 오래 연습했다며 加油를 외친다. A의 ‘꼭 이겨야 해’를 어떤 태도로 받는지 본다.
+steps:
+  - title: 대화 흐름
+    body: "A: 오늘 경기는 아주 중요해, 꼭 이겨야 해! B는 이 경기를 위해 그렇게 오래 연습했으니 힘내자고 한다."
+    why: 뒷말이 A의 말을 뒷받침하므로 빈칸에는 동의하는 말이 온다.
+  - title: <보기> 확인
+    body: 可不是嘛(그렇고말고), 那还用说(말할 것도 없지)는 동의이다. 哪里哪里(별말씀을)는 칭찬에 겸손하게 답하는 말, 怎么会呢(그럴 리가)는 부정이다.
+    why: 可不是는 ‘不是’가 들어 있어도 강한 긍정이다.
+  - title: 답 고르기
+    body: c, d이므로 답은 ⑤이다.
+    why: 두 표현 모두 상대의 말에 힘을 실어 준다.
+pitfalls:
+  - 可不是嘛를 ‘아니야’로 해석하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조. 개념 라벨과 단계 문장 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

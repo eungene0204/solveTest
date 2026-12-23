@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 26
+paperPage: 4
+paperCrop: [ 0.092, 0.6534, 0.497, 0.905 ]
+problem:
+  body: "‘잉셴 목탑(应县木塔)’에 관한 글을 이해한 내용으로 알맞은 것만을 <보기>에서 고른 것은? 应县木塔在山西省, 是中国最古老、最高大的木塔, 已经有九百多年的历史。它从外面看有五层, 但是里面有四个楼层是双层的, 所以一共有九层。 *古老: 오래되다 *木塔: 목탑 *楼层: (건물의) 층 <보기> a. 900年에 완공되었다. b. 밖에서 보면 5층탑이다. c. 4층만 복층으로 되어 있다. d. 중국에서 가장 높고 큰 목탑이다."
+  passage: 2025-june-l2-zh-26
+  passageOnly: true
+  choices:
+    - a, c
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 4
+  value: b, d
+status: published
+difficulty: standard
+concepts:
+  - label: 목탑 소개글
+    course2015: 중국어Ⅰ
+translation: 잉셴 목탑은 산시성에 있으며 중국에서 가장 오래되고 가장 높고 큰 목탑으로, 이미 900년이 넘는 역사를 지녔다. 밖에서 보면 5층이지만 안에는 네 개 층이 복층이어서 모두 9층이다.
+hint: <보기> 문장마다 글의 연도·층수·복층·규모에 관한 대목을 찾고, 세는 대상과 범위를 나타내는 말까지 대조하자.
+firstIdea: 九百多年, 五层, 四个楼层, 九层이 각각 무엇을 세는 숫자인지 구분한다.
+steps:
+  - title: a와 b
+    body: ‘900년이 넘는 역사’는 900년에 완공되었다는 뜻이 아니다(a 틀림). 밖에서 보면 5층이다(b 맞음).
+    why: 历史는 지나온 기간이다.
+  - title: c와 d
+    body: 四个楼层是双层的는 네 개 층이 복층이라는 뜻이지 4층 하나만이 아니다(c 틀림). 中国最古老、最高大的木塔이므로 d는 맞다.
+    why: 5개 층 가운데 4개가 두 겹이라 모두 9층이 된다.
+  - title: 답 고르기
+    body: b, d이므로 답은 ④이다.
+    why: a와 c는 숫자를 다른 뜻으로 바꾸었다.
+pitfalls:
+  - 四个楼层(네 개 층)과 第四层(4층)을 혼동하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조. 힌트의 특정 보기 지칭 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

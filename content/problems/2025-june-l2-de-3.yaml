@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.4617, 0.497, 0.6598 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 음료가 담긴 바구니를 든 사람이 다른 사람에게 말을 건다. A: Möchtest du etwas trinken? B: Ja, \\_\\_\\_\\_ bitte."
+  passage: 2025-june-l2-de-3
+  passageOnly: true
+  choices:
+    - Reis
+    - Durst
+    - Wurst
+    - Hunger
+    - Wasser
+format: choice
+answer:
+  choice: 5
+  value: Wasser
+status: published
+difficulty: basic
+concepts:
+  - label: 권유에 답하기
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 뭐 좀 마실래?
+
+  B: 응, \_\_\_\_ 부탁해.
+hint: 권하는 질문이 무엇을 하자는 것인지 확인하고, 선택지의 낱말 뜻을 하나씩 확인해 질문에 맞는 대답인지 따져 보자.
+firstIdea: trinken(마시다)이 질문의 동사이므로 대답에서 bitte와 함께 청할 수 있는 것을 찾는다.
+steps:
+  - title: 질문 파악
+    body: Möchtest du etwas trinken?은 ‘뭐 좀 마실래?’라는 권유이다. 그림에도 음료가 담긴 바구니가 보인다.
+    why: etwas trinken은 마실 것을 묻는 말이다.
+  - title: 낱말 고르기
+    body: 마실 것은 Wasser(물)이므로 Ja, Wasser, bitte.가 된다. 답은 ⑤이다.
+    why: Reis(쌀밥)와 Wurst(소시지)는 먹는 것이고, Durst(갈증)와 Hunger(허기)는 상태를 나타낸다.
+pitfalls:
+  - Durst는 ‘목마름’이라는 상태이지 마실 것이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정: 개념 라벨의 ‘음료’ 제거, 힌트의 선택지 분류어 제거."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

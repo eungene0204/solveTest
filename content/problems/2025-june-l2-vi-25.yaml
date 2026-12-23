@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 25
+paperPage: 3
+paperCrop: [ 0.503, 0.7213, 0.908, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 우체국(Post Office) 창구에서 손님과 직원이 소포를 주고받는다. A: Cho tôi gửi bưu kiện này đi Sa Pa. B: Dạ, vâng. Chị \\_\\_\\_\\_ nhé."
+  passage: 2025-june-l2-vi-25
+  passageOnly: true
+  choices:
+    - đi bộ đến công ti
+    - nghiên cứu lịch sử
+    - trả sách ở thư viện
+    - cho tôi đổi đôi giày này
+    - ghi các thông tin vào đây
+format: choice
+answer:
+  choice: 5
+  value: ghi các thông tin vào đây
+status: published
+difficulty: standard
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 이 소포를 사파로 보내 주세요.
+
+  B: 네. 손님, \_\_\_\_ 주세요.
+hint: 장소를 그림에서 확인하고, 그곳의 직원이 손님에게 부탁할 만한 일을 선택지에서 찾자.
+firstIdea: 앞의 요청을 받아 직원이 이어서 안내하는 말을 고른다.
+steps:
+  - title: 상황 확인
+    body: 우체국에서 손님이 ‘이 소포를 사파로 보내 주세요’라고 하자 직원이 ‘네’라고 하고 무언가를 부탁한다.
+    why: bưu kiện은 소포이다.
+  - title: 말 고르기
+    body: ‘여기에 정보들을 적어 주세요’인 ghi các thông tin vào đây가 알맞다. 답은 ⑤이다.
+    why: ghi는 ‘적다’이다.
+pitfalls:
+  - đổi đôi giày(신발 바꾸기)처럼 ‘해 주세요’ 꼴이어도 손님이 할 말은 직원의 안내가 될 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

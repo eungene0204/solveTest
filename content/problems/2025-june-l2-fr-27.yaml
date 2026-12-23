@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 27
+paperPage: 4
+paperCrop: [ 0.092, 0.7594, 0.497, 0.905 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: Tiens, c'est qui ? C'est Cécile ? B: Oui, c'est elle. Elle court \\_\\_\\_\\_ vite. <보기> a. si b. bien c. plein d. meilleur"
+  passage: 2025-june-l2-fr-27
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - a, d
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 1
+  value: a, b
+status: published
+difficulty: hard
+concepts:
+  - label: 부사의 수식
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 어, 저게 누구야? Cécile이야?
+
+  B: 응, 그 애야.
+
+  그 애는 \_\_\_\_ 빨리 달려.
+hint: 빈칸 뒤의 vite는 부사이다. <보기> 네 낱말이 각각 부사를 앞에서 꾸밀 수 있는 말인지 확인하자.
+firstIdea: 뜻보다 먼저 품사와 수식 관계를 따져야 한다.
+steps:
+  - title: 수식 대상
+    body: 빈칸은 부사 vite를 꾸미는 자리이므로 정도를 나타내는 부사가 와야 한다.
+    why: court vite는 '빨리 달리다'이다.
+  - title: 보기 판단
+    body: si vite(그렇게 빨리), bien vite(아주 빨리)는 가능하다. plein은 부사 vite를 직접 꾸미지 않고, meilleur는 bon의 비교급 형용사이다. 따라서 a, b이며 답은 ①이다.
+    why: si와 bien은 형용사나 부사를 강조하는 말이다.
+pitfalls:
+  - bien을 '잘'로만 알면 지우기 쉽다. '아주'라는 강조의 뜻도 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·keys·.src·data를 열기 전에 public/passages 크롭 축소본만 보고 풀어 ① (a si, b bien). 이후 대조한 등록 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

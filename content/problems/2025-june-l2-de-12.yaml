@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 12
+paperPage: 2
+paperCrop: [ 0.092, 0.4636, 0.497, 0.6398 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: Ich habe große Angst vor dem Abitur. B: \\_\\_\\_\\_. Du hast doch fleißig gelernt, oder? <보기> a. Keine Sorge b. Nichts zu danken c. Das brauchst du nicht d. Das ist eine gute Idee"
+  passage: 2025-june-l2-de-12
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - a, d
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 2
+  value: a, c
+status: published
+difficulty: standard
+concepts:
+  - label: 시험을 앞둔 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 나는 아비투어(대학 입학 자격시험)가 너무 두려워.
+
+  B: \_\_\_\_. 너 열심히 공부했잖아, 그렇지?
+hint: 상대가 시험을 두려워한다는 점을 확인하고, 뒤에 이어지는 ‘너 열심히 공부했잖아’와 같은 방향인지 보기를 하나씩 점검하자.
+firstIdea: 빈칸 뒤의 말이 상대를 안심시키는 근거이므로 빈칸도 그에 맞는 반응이어야 한다.
+steps:
+  - title: 상황 파악
+    body: A는 아비투어가 몹시 두렵다고 하고, B는 ‘그래도 열심히 공부했잖아’라고 말한다.
+    why: oder?는 동의를 구하는 말이다.
+  - title: 보기 점검
+    body: Keine Sorge(걱정 마)와 Das brauchst du nicht(그럴 필요 없어)는 안심시키는 말이다. Nichts zu danken(천만에)은 감사에 대한 대답이고, Das ist eine gute Idee(좋은 생각이야)는 제안에 대한 반응이다. 답은 ②이다.
+    why: 두려움을 말하는 상대에게는 두려워할 필요가 없다는 말이 맞는다.
+pitfalls:
+  - Das brauchst du nicht의 das는 앞에서 말한 ‘두려워하는 것’을 가리킨다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정: 개념 라벨의 ‘위로’ 제거."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

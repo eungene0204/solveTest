@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 17
+paperPage: 2
+paperCrop: [ 0.503, 0.6721, 0.908, 0.905 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것은? [1점] Rémy: Léa, je viens d'arriver au parc. Tu es où ? Léa: Rémy ! J'arrive au parc dans 15 minutes. Je suis descendue à la mauvaise station. Rémy: Prends ton temps. Je t'attends !"
+  passage: 2025-june-l2-fr-17
+  passageOnly: true
+  choices:
+    - Léa는 Rémy를 공원에서 기다린다.
+    - Rémy는 15분 안에 공원에 도착한다.
+    - Léa와 Rémy는 역에서 만나기로 했다.
+    - Rémy가 Léa보다 공원에 먼저 도착했다.
+    - Rémy는 Léa에게 빨리 오라고 재촉한다.
+format: choice
+answer:
+  choice: 4
+  value: Rémy가 Léa보다 공원에 먼저 도착했다.
+status: published
+difficulty: standard
+concepts:
+  - label: 문자 대화 이해
+    course2015: 프랑스어Ⅰ
+translation: |-
+  Rémy: Léa, 나 방금 공원에 도착했어. 너 어디야?
+
+  Léa: Rémy! 나는 15분 뒤에 공원에 도착해. 역을 잘못 내렸어.
+
+  Rémy: 천천히 와. 기다릴게!
+hint: 각 말풍선을 누가 보냈는지 부르는 이름으로 구분하고, 누가 어디에 있는지 정리한 뒤 선택지의 주어를 하나씩 확인하자.
+firstIdea: viens d'arriver는 막 도착함, arrive dans은 앞으로 도착함이라 시점이 다르다.
+steps:
+  - title: 인물과 위치
+    body: Léa를 부른 첫 메시지는 Rémy의 것으로, 그는 막 공원에 도착했다. Léa는 역을 잘못 내려 15분 뒤에 도착한다.
+    why: venir de + 동사원형은 '방금 ~하다'이다.
+  - title: 선택지 판단
+    body: Rémy가 Léa보다 공원에 먼저 도착했으므로 답은 ④이다. 기다리는 사람과 15분 뒤 오는 사람을 뒤바꾼 것, 역에서 만나기로 한 것, 재촉한 것은 틀렸다.
+    why: Prends ton temps은 '천천히 와'라는 뜻이다.
+pitfalls:
+  - 말풍선마다 상대의 이름을 부르므로 그 이름을 보낸 사람으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

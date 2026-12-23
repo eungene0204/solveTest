@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 24
+paperPage: 3
+paperCrop: [ 0.503, 0.4485, 0.908, 0.7203 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은? A: Chào anh. \\_\\_\\_\\_? B: 600 nghìn đồng em ạ. A: Hơi đắt! Anh bớt cho em một chút, được không? B: Cũng được. \\_\\_\\_\\_. A: Vâng. \\_\\_\\_\\_. <보기> a. Em mua cái này ạ b. Cái áo này giá bao nhiêu c. Anh bớt 50 nghìn đồng cho em"
+  passage: 2025-june-l2-vi-24
+  passageOnly: true
+  choices:
+    - a-b-c
+    - a-c-b
+    - b-a-c
+    - b-c-a
+    - c-a-b
+format: choice
+answer:
+  choice: 4
+  value: b-c-a
+status: published
+difficulty: standard
+concepts:
+  - label: 물건 사기 대화
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 안녕하세요. \_\_\_\_?
+
+  B: 60만 동이에요.
+
+  A: 조금 비싸네요! 조금만 깎아 주실 수 있어요?
+
+  B: 그럴게요. \_\_\_\_.
+
+  A: 네. \_\_\_\_.
+
+  <보기> a. 이것을 살게요 b. 이 옷은 얼마예요 c. 5만 동 깎아 줄게요
+hint: 빈칸마다 앞뒤의 말이 어떤 흐름인지 정한 뒤, 보기의 세 말을 각각 넣어 보자.
+firstIdea: 값이 답으로 나오는 자리, 깎아 달라는 말 뒤의 자리, 마무리 자리를 나누어 본다.
+steps:
+  - title: 보기 확인
+    body: a는 ‘이것을 살게요’, b는 ‘이 옷은 얼마예요’, c는 ‘오빠(아저씨)가 5만 동 깎아 줄게’이다.
+    why: bớt은 ‘깎아 주다’이다.
+  - title: 자리 맞추기
+    body: 첫 빈칸은 값을 묻는 b, ‘좋아’ 뒤는 깎아 주는 c, 마지막은 사겠다는 a이다. b-c-a이므로 답은 ④이다.
+    why: B가 ‘600,000동’이라 답하고 A가 비싸다며 깎아 달라고 한다.
+pitfalls:
+  - Anh bớt … cho em을 손님의 부탁으로 읽지 않는다. 여기서는 파는 사람이 깎아 주겠다는 말이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

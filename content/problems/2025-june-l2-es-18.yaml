@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.3482 ]
+problem:
+  body: "대화의 내용으로 보아 B가 한 일이 아닌 것은? A: ¿Qué has hecho hoy? B: Por la mañana, después de desayunar, he corrido en el parque. Luego, me he duchado y he ido a la biblioteca para estudiar. Por la tarde, he visto la televisión en casa."
+  passage: 2025-june-l2-es-18
+  passageOnly: true
+  choices:
+    - (그림) 샤워하기
+    - (그림) 식탁에서 식사하기
+    - (그림) 공원에서 달리기
+    - (그림) 도서관에서 공부하기
+    - (그림) 청소기로 청소하기
+format: choice
+answer:
+  choice: 5
+  value: (그림) 청소기로 청소하기
+status: published
+difficulty: basic
+concepts:
+  - label: 하루 일과
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 오늘 뭐 했어?
+
+  B: 오전에 아침을 먹고 공원에서 달렸어. 그다음 샤워하고 공부하러 도서관에 갔어. 오후에는 집에서 텔레비전을 봤어.
+hint: B가 말한 동사를 차례로 표시하고 다섯 그림을 하나씩 지워 보자.
+firstIdea: 아닌 것을 찾는 문제이므로 말한 행동을 빠짐없이 적는 데서 시작한다.
+steps:
+  - title: 말한 일 정리
+    body: 아침 식사, 공원 달리기, 샤워, 도서관에서 공부, 집에서 텔레비전 보기이다.
+    why: he corrido, me he duchado, he ido, he visto가 행동을 알려 준다.
+  - title: 그림 대조
+    body: 샤워, 식사, 달리기, 도서관 공부 그림은 말한 일이고 청소기 그림은 나오지 않는다. 답은 ⑤이다.
+    why: 청소에 해당하는 동사가 대화에 없다.
+pitfalls:
+  - después de desayunar 속의 아침 식사도 B가 한 일이다. 식사 그림을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

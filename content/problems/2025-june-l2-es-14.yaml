@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3859 ]
+problem:
+  body: "버스 노선도와 대화로 보아 A의 현재 위치는? (F번 버스 노선도, 위에서 아래로: Ciudad Universitaria, Profesor Aranguren, José Antonio Novais, Av. Gregorio del Amo(지하철 6호선), Av. Reina Victoria, Cuatro Caminos(지하철 6호선)) (En la parada del autobús) A: Perdón, ¿para ir a Cuatro Caminos desde aquí? B: Tiene que tomar el autobús F y bajarse en la última parada. A: Allí puedo tomar la línea 6 del metro, ¿verdad? B: Sí. Pero si va a tomar esa línea, es mejor bajarse en la próxima parada."
+  passage: 2025-june-l2-es-14
+  passageOnly: true
+  choices:
+    - Ciudad Universitaria
+    - Profesor Aranguren
+    - José Antonio Novais
+    - Av. Gregorio del Amo
+    - Av. Reina Victoria
+format: choice
+answer:
+  choice: 3
+  value: José Antonio Novais
+status: published
+difficulty: standard
+concepts:
+  - label: 노선도 읽기
+    course2015: 스페인어Ⅰ
+translation: |-
+  (버스 정류장에서)
+
+  A: 실례합니다, 여기서 Cuatro Caminos에 가려면 어떻게 하나요?
+
+  B: F번 버스를 타고 마지막 정류장에서 내리셔야 해요.
+
+  A: 거기서 지하철 6호선을 탈 수 있지요?
+
+  B: 네. 하지만 그 노선을 타실 거라면 다음 정류장에서 내리시는 게 더 좋아요.
+hint: 노선도에서 지하철 표시가 있는 정류장과 버스 진행 방향을 확인한 뒤, 마지막 대답의 ‘다음 정류장’을 노선도에 대어 보자.
+firstIdea: 6호선을 탈 수 있는 곳이 어디인지 찾고 거기서 거꾸로 한 정류장을 센다.
+steps:
+  - title: 노선과 대화 읽기
+    body: 버스는 Ciudad Universitaria에서 Cuatro Caminos 방향으로 내려간다. 6호선 표시는 Av. Gregorio del Amo와 Cuatro Caminos에 있다.
+    why: 화살표가 진행 방향을 알려 준다.
+  - title: 현재 위치 정하기
+    body: 6호선을 타려면 la próxima parada(바로 다음 정류장)에서 내리라고 하므로 다음이 Av. Gregorio del Amo이다. 현재 위치는 그 앞의 José Antonio Novais이다. 답은 ③이다.
+    why: 종점이 아닌 곳에서 지하철로 갈아탈 수 있는 정류장이 ‘다음’이 된다.
+pitfalls:
+  - Av. Gregorio del Amo는 내릴 곳이지 지금 있는 곳이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

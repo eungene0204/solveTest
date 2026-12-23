@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3962 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: Chiều chủ nhật này, em có thời gian không? B: Có ạ. Sao thế anh? A: Anh định tổ chức tiệc sinh nhật của anh nên anh muốn \\_\\_\\_\\_. B: Hay quá! Tất nhiên em sẽ đến."
+  passage: 2025-june-l2-vi-6
+  passageOnly: true
+  choices:
+    - dự em mời đến
+    - đến mời dự em
+    - em dự đến mời
+    - mời dự đến em
+    - mời em đến dự
+format: choice
+answer:
+  choice: 5
+  value: mời em đến dự
+status: published
+difficulty: standard
+concepts:
+  - label: 어순
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 이번 일요일 오후에 시간 있니?
+
+  B: 네. 왜요?
+
+  A: 내 생일 파티를 열 예정이라서 나는 \_\_\_\_ 싶어.
+
+  B: 정말 좋아요! 당연히 갈게요.
+hint: muốn 뒤에서 누가 누구를 청하고 그다음에 무슨 동작이 이어지는지 차례를 세워 보자.
+firstIdea: 청하는 동사, 청받는 사람, 와서 할 동작의 순서를 확인한다.
+steps:
+  - title: 문장 틀
+    body: A는 자기 생일 파티를 열 예정이라 ‘나는 ~하고 싶다’고 말하고, B는 꼭 가겠다고 답한다.
+    why: 빈칸은 muốn 뒤의 초대 표현이다.
+  - title: 어순 맞추기
+    body: ‘초대하다(mời) + 대상(em) + 오다(đến) + 참석하다(dự)’ 순서이므로 mời em đến dự이다. 답은 ⑤이다.
+    why: mời 뒤에는 초대받는 사람이 먼저 오고, 그 사람이 할 동작이 뒤따른다.
+pitfalls:
+  - dự나 đến을 맨 앞에 두거나 em을 동작 뒤로 보내지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

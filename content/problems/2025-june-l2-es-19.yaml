@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.3492, 0.497, 0.5542 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: Mamá, ¿puedo salir a jugar con mis primos? B: ____. A: ¿Por qué? B: Porque estás resfriado y tienes que descansar. <보기> a. Desde luego b. Por supuesto c. Claro que no d. De ninguna manera"
+  passage: 2025-june-l2-es-19
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 5
+  value: c, d
+status: published
+difficulty: standard
+concepts:
+  - label: 허락과 거절
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 엄마, 사촌들이랑 놀러 나가도 돼요?
+
+  B: \_\_\_\_.
+
+  A: 왜요?
+
+  B: 너는 감기에 걸려서 쉬어야 하니까.
+hint: 빈칸 뒤에 이어지는 이유가 어떤 답에 붙는 말인지 보고, 보기 네 표현이 허락인지 거절인지 나누어 보자.
+firstIdea: 감기에 걸렸으니 쉬어야 한다는 말에서 엄마의 답의 방향을 정한다.
+steps:
+  - title: 이유 읽기
+    body: 엄마는 감기에 걸렸으니 쉬어야 한다고 말한다.
+    why: porque 뒤의 내용이 앞선 답의 까닭이다.
+  - title: 보기 판정
+    body: Claro que no와 De ninguna manera는 거절, Desde luego와 Por supuesto는 허락이다. 답은 ⑤ c, d이다.
+    why: 뒤의 이유와 어울리는 것은 거절 표현이다.
+pitfalls:
+  - Claro로 시작한다고 허락으로 읽지 않는다. Claro que no는 ‘당연히 안 돼’이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.3692, 0.497, 0.521 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Bạn có anh trai không? B: Có, mình \\_\\_\\_\\_."
+  passage: 2025-june-l2-vi-11
+  passageOnly: true
+  choices:
+    - gặp em trai
+    - hay đi công tác
+    - có một anh trai
+    - chưa lập gia đình
+    - vừa mới lấy vợ rồi
+format: choice
+answer:
+  choice: 3
+  value: có một anh trai
+status: published
+difficulty: basic
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 너는 오빠(형)가 있니?
+
+  B: 있어. 나는 \_\_\_\_.
+hint: 질문이 무엇의 있고 없음을 묻는지 확인하고, Có 뒤에 이어질 말을 선택지마다 대어 보자.
+firstIdea: 대답의 첫마디 Có와 뜻이 이어지고 질문의 대상을 다루는 말을 고른다.
+steps:
+  - title: 질문 확인
+    body: ‘너는 오빠(형)가 있니?’에 ‘있어’라고 답한다.
+    why: có … không은 있는지를 묻는다.
+  - title: 내용 고르기
+    body: ‘나는 오빠(형)가 한 명 있어’인 có một anh trai가 알맞다. 답은 ③이다.
+    why: anh trai는 오빠·형, em trai는 남동생이다.
+pitfalls:
+  - em trai(남동생)를 anh trai와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

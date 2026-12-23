@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.3167, 0.497, 0.4895 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? [1점] A: Qui est-ce ? B: C'est mon grand frère. A: \\_\\_\\_\\_ ? B: Il est journaliste."
+  passage: 2025-june-l2-fr-19
+  passageOnly: true
+  choices:
+    - Quel âge a-t-il
+    - Qui est à l'appareil
+    - Quelle est sa nationalité
+    - Comment s'appelle-t-il
+    - Qu'est-ce qu'il fait dans la vie
+format: choice
+answer:
+  choice: 5
+  value: Qu'est-ce qu'il fait dans la vie
+status: published
+difficulty: basic
+concepts:
+  - label: 사람에 대해 묻기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 누구야?
+
+  B: 우리 큰오빠(형)야.
+
+  A: \_\_\_\_?
+
+  B: 기자야.
+hint: 빈칸 뒤의 대답이 그 사람의 어떤 정보를 알려 주는지 확인하고, 다섯 질문이 각각 묻는 것과 견주어 보자.
+firstIdea: 질문 빈칸은 뒤의 대답에서 거꾸로 찾는다.
+steps:
+  - title: 대답 분석
+    body: B는 '그는 기자야.'라고 답한다. 직업을 말한 것이다.
+    why: journaliste는 직업 이름이다.
+  - title: 질문 고르기
+    body: Qu'est-ce qu'il fait dans la vie?는 '그는 무슨 일을 해?'이다. 답은 ⑤이다.
+    why: faire dans la vie는 직업을 묻는 표현이며, 나머지는 나이, 전화 상대, 국적, 이름을 묻는다.
+pitfalls:
+  - dans la vie를 '인생에서 무엇을 하느냐'로만 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

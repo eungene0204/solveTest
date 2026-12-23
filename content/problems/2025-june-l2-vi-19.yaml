@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 19
+paperPage: 3
+paperCrop: [ 0.092, 0.1272, 0.497, 0.2959 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 식당에서 손님이 직원을 부른다. A: Chị ơi, \\_\\_\\_\\_. B: Dạ, tất cả là 700.000 đồng ạ."
+  passage: 2025-june-l2-vi-19
+  passageOnly: true
+  choices:
+    - hết vé rồi
+    - mặc thử nhé
+    - không xa lắm
+    - tính tiền cho tôi
+    - đi thẳng đường này
+format: choice
+answer:
+  choice: 4
+  value: tính tiền cho tôi
+status: published
+difficulty: basic
+concepts:
+  - label: 의사소통 표현
+    course2015: 베트남어Ⅰ
+translation: |-
+  A: 여기요, \_\_\_\_.
+
+  B: 네, 모두 700,000동입니다.
+hint: 장소를 그림에서 확인하고, 금액을 알려 주는 대답을 끌어내는 말을 찾자.
+firstIdea: 식당에서 직원에게 건네는 말 가운데 B의 대답과 맞는 것을 고른다.
+steps:
+  - title: 상황 확인
+    body: 식당에서 직원이 ‘네, 모두 700,000동입니다’라고 답한다.
+    why: tất cả는 ‘모두’이다.
+  - title: 말 고르기
+    body: ‘계산해 주세요’인 tính tiền cho tôi가 알맞다. 답은 ④이다.
+    why: tính tiền은 ‘계산하다’이다.
+pitfalls:
+  - 금액만 보고 mặc thử nhé(입어 보세요)처럼 옷 가게에서 쓰는 말을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

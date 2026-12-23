@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-es
+  part: elective
+number: 6
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.3495 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: ¡Cuánto tiempo, Hugo! B: ¡Hola! ¡Qué gusto verte! ¿____? A: Muy bien, gracias."
+  passage: 2025-june-l2-es-6
+  passageOnly: true
+  choices:
+    - Adónde vas
+    - Dónde vives
+    - A cómo está
+    - Cómo te va
+    - Por qué te vas
+format: choice
+answer:
+  choice: 4
+  value: Cómo te va
+status: published
+difficulty: basic
+concepts:
+  - label: 안부 묻기
+    course2015: 스페인어Ⅰ
+translation: |-
+  A: 정말 오랜만이다, 우고!
+
+  B: 안녕! 만나서 정말 반가워! \_\_\_\_?
+
+  A: 아주 좋아, 고마워.
+hint: 빈칸의 질문 뒤에 A가 무엇이라고 대답하는지 보고, 다섯 질문이 각각 어떤 대답을 요구하는지 견주어 보자.
+firstIdea: 대답 Muy bien, gracias.에서 거꾸로 질문의 종류를 정한다.
+steps:
+  - title: 대답 살피기
+    body: 오랜만에 만난 두 사람이고 A는 ‘아주 잘 지내, 고마워.’라고 답한다.
+    why: 대답이 장소나 이유가 아니라 상태를 말한다.
+  - title: 질문 고르기
+    body: 안부를 묻는 말은 ¿Cómo te va?이다. 답은 ④ Cómo te va이다.
+    why: Adónde·Dónde는 장소, Por qué는 이유, A cómo está는 값을 묻는다.
+pitfalls:
+  - Cómo가 들어 있다고 A cómo está를 고르지 않는다. 이 말은 시세나 가격을 묻는 표현이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 스페인어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 크롭 타일과 .src·해석·생성 YAML의 선택지·정답을 대조해 크롭 범위, 발문·선택지·정답, 사실·설명, 힌트·해석의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

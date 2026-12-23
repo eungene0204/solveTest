@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 5
+paperPage: 1
+paperCrop: [ 0.092, 0.8013, 0.497, 0.905 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ◦ あした 会った とき、\_\_\_\_ ことを 話します。 ◦ 今 \_\_\_\_ お金が ないので、一万円を 出します。
+  passage: 2025-june-l2-ja-5
+  passageOnly: true
+  choices:
+    - あまい
+    - かるい
+    - うるさい
+    - くわしい
+    - こまかい
+format: choice
+answer:
+  choice: 5
+  value: こまかい
+status: published
+difficulty: hard
+concepts:
+  - label: 형용사의 여러 뜻
+    course2015: 일본어Ⅰ
+translation: |-
+  내일 만났을 때 \_\_\_\_ 것을 이야기하겠습니다.
+
+  지금 \_\_\_\_ 돈이 없어서 만 엔을 내겠습니다.
+hint: 다섯 낱말이 こと와 お金 각각의 앞에 놓일 수 있는지 두 문장에 차례로 넣어 보자.
+firstIdea: 둘째 문장은 만 엔을 내는 까닭이다. 어떤 돈이 없으면 만 엔짜리를 내게 되는지 생각한다.
+steps:
+  - title: 둘째 문장 보기
+    body: 만 엔짜리를 내는 까닭은 こまかい お金, 곧 잔돈이 없기 때문이다.
+    why: こまかい는 돈의 단위가 작다는 뜻으로 쓴다.
+  - title: 첫 문장 확인
+    body: こまかい ことを 話します는 자세한 것을 이야기한다는 뜻이다.
+    why: こまかい에는 자세하다는 뜻도 있다.
+  - title: 답 고르기
+    body: 두 문장에 모두 맞는 것은 こまかい이다. 답은 ⑤이다.
+    why: くわしい는 첫 문장에는 맞지만 돈에는 쓰지 않는다.
+pitfalls:
+  - 첫 문장만 보고 くわしい를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않고 public/passages 크롭만으로 풀어 답이 keys.json과 일치함.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

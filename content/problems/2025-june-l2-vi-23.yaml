@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 23
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.4475 ]
+problem:
+  body: 이메일을 이해한 내용으로 알맞은 것은? [1점] Nam thân mến! Bạn vẫn khoẻ chứ? Lớp của mình đang chuẩn bị chương trình thời trang Việt Nam. Vì vậy, mình nhờ bạn gửi 10 cái nón lá cho mình nhé. Mình mong thư trả lời của bạn. Bạn thân Su-ho
+  passage: 2025-june-l2-vi-23
+  passageOnly: true
+  choices:
+    - Nam은 Su-ho보다 나이가 적다.
+    - Su-ho는 곧 베트남에 갈 예정이다.
+    - Nam은 베트남 지리에 관심이 많다.
+    - Su-ho와 Nam은 같은 학교에서 공부한 적이 있다.
+    - Su-ho는 Nam에게 논라 10개를 보내 달라고 부탁했다.
+format: choice
+answer:
+  choice: 5
+  value: Su-ho는 Nam에게 논라 10개를 보내 달라고 부탁했다.
+status: published
+difficulty: standard
+concepts:
+  - label: 이메일
+    course2015: 베트남어Ⅰ
+translation: |-
+  사랑하는 Nam에게!
+
+  잘 지내지? 우리 반은 베트남 패션 프로그램을 준비하고 있어. 그래서 나에게 논라(베트남 전통 모자) 10개를 보내 주길 부탁해. 네 답장을 기다릴게.
+
+  친한 친구 Su-ho
+hint: 선택지마다 이메일 본문에서 근거가 되는 문장이 있는지 확인하자.
+firstIdea: 호칭, 준비하는 행사, 부탁한 내용을 차례로 읽는다.
+steps:
+  - title: 이메일 확인
+    body: Su-ho는 반에서 베트남 패션 프로그램을 준비 중이라며 Nam에게 논라 10개를 보내 달라고 부탁하고 답장을 기다린다.
+    why: nhờ bạn gửi는 ‘너에게 보내 달라고 부탁하다’이다.
+  - title: 선택지 판정
+    body: 논라를 부탁했다는 ⑤가 본문과 일치한다. 답은 ⑤이다.
+    why: 나이, 베트남 방문 계획, 지리에 대한 관심, 같은 학교를 다닌 일은 나오지 않는다.
+pitfalls:
+  - thời trang Việt Nam(베트남 패션)이라는 말을 보고 베트남에 간다고 생각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

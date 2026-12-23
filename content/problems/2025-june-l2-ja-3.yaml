@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.092, 0.52, 0.497, 0.6669 ]
+problem:
+  body: 밑줄 친 부분의 한자 읽기가 같은 것만을 고른 것은? a. 彼女の ⟪返⟫事を 待って いる。 b. 母と 二人で お⟪弁⟫当を 作った。 c. 電車の ほうが もっと ⟪便⟫利だ。 d. 私は あなたの 考えには ⟪反⟫対だ。
+  passage: 2025-june-l2-ja-3
+  passageOnly: true
+  choices:
+    - a, b
+    - a, d
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 한자 읽기
+    course2015: 일본어Ⅰ
+hint: 밑줄 친 한자가 든 낱말 전체를 히라가나로 적고, 청음·탁음까지 맞추어 견주어 보자.
+firstIdea: 한자 하나의 음만 떠올리지 말고 返事, お弁当, 便利, 反対를 낱말째 읽은 뒤 밑줄 부분을 떼어 비교한다.
+steps:
+  - title: 읽기 적기
+    body: 返事는 へんじ, お弁当は おべんとう, 便利は べんり, 反対は はんたい이다.
+    why: 낱말 속에서 실제 읽기를 확인한다.
+  - title: 비교
+    body: 返은 へん, 弁은 べん, 便은 べん, 反은 はん이다.
+    why: 탁음 여부와 모음이 다르면 다른 읽기이다.
+  - title: 답 고르기
+    body: 읽기가 같은 것은 b와 c의 べん이다. 답은 ③이다.
+    why: へん과 はん은 べん과 소리가 다르다.
+pitfalls:
+  - 便은 便利에서는 べん, 郵便에서는 びん으로 읽어 낱말에 따라 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

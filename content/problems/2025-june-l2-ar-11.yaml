@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ar
+  part: elective
+number: 11
+paperPage: 2
+paperCrop: [ 0.092, 0.127, 0.497, 0.415 ]
+problem:
+  body: 일기 예보로 보아 دُبَيُّ의 오늘 날씨는? [1점] سَيَكُونُ الْجَوُّ مُشْمِسًا فِي دُبَيَّ الْيَوْمَ. اَلرِّبَاطُ 19℃ مُمْطِرٌ / دِمَشْقُ 22℃ غَائِمٌ / دُبَيُّ 38℃ مُشْمِسٌ
+  passage: 2025-june-l2-ar-11
+  passageOnly: true
+  choices:
+    - 눈(눈사람)
+    - 비 내리는 구름
+    - 구름
+    - 우산과 빗방울
+    - 해
+format: choice
+answer:
+  choice: 5
+  value: 해
+status: published
+difficulty: basic
+concepts:
+  - label: 날씨 표현
+    course2015: 아랍어Ⅰ
+translation: |-
+  오늘 두바이의 날씨는 맑겠습니다.
+
+  라바트 19℃ 비, 다마스쿠스 22℃ 흐림, 두바이 38℃ 맑음
+hint: 발문의 지명을 일기 예보 화면에서 찾고, 그 지역에 적힌 날씨 낱말의 뜻을 떠올려 보자.
+firstIdea: 여러 도시가 함께 제시되므로 묻는 도시를 먼저 정확히 골라야 한다.
+steps:
+  - title: 정보 찾기
+    body: دُبَيُّ(두바이)의 날씨는 مُشْمِسٌ이며, 진행자도 ‘오늘 두바이의 날씨는 맑겠다’라고 말한다.
+    why: الرِّبَاطُ는 مُمْطِرٌ(비), دِمَشْقُ는 غَائِمٌ(흐림)이다.
+  - title: 답 고르기
+    body: 해가 그려진 그림이 알맞으므로 답은 ⑤이다.
+    why: مُشْمِسٌ은 شَمْسٌ(해)에서 나온 말이다.
+pitfalls:
+  - 다른 도시의 날씨를 두바이의 것으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 아랍어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 확대본으로 크롭 범위·발문·선택지·모음 부호·정답(정답표)·해설 사실·힌트 노출을 대조. 발문의 دُبَيُّ 모음 부호 누락을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

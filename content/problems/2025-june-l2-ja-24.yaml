@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 24
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.2952 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? A: 味 どう？ B: おいしい。あ、そうだ。たけしも とんカツ 好きって 言ってたなあ。 A: だったら たけしも \\_\\_\\_\\_。 B: そうだね。つぎ いっしょに 来よう。"
+  passage: 2025-june-l2-ja-24
+  passageOnly: true
+  choices:
+    - 食べたかったし
+    - 楽しみに してるって
+    - さそえば よかったね
+    - おいしいと 言ってたよ
+    - 来る ことに なってるよ
+format: choice
+answer:
+  choice: 3
+  value: さそえば よかったね
+status: published
+difficulty: standard
+concepts:
+  - label: 식사 중의 대화
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 맛이 어때?
+
+  B: 맛있어. 아, 맞다. 다케시도 돈가스 좋아한다고 했었지.
+
+  A: 그렇다면 다케시도 \_\_\_\_.
+
+  B: 그러게. 다음에 같이 오자.
+hint: だったら와 B의 そうだね、つぎ いっしょに 来よう를 모두 만족하는 말인지 선택지마다 확인해 보자.
+firstIdea: B의 마지막 말은 다음에는 함께 오자는 것이다. 이번에 다케시가 함께 있는지부터 생각한다.
+steps:
+  - title: 상황 파악
+    body: 돈가스를 좋아한다는 다케시는 지금 이 자리에 없고, B는 다음에 같이 오자고 한다.
+    why: つぎ いっしょに 来よう에서 알 수 있다.
+  - title: 답 고르기
+    body: 그렇다면 다케시도 부를 걸 그랬다는 さそえば よかったね가 알맞다. 답은 ③이다.
+    why: 나머지는 A가 알 수 없는 다케시의 사정을 전하거나, B의 ‘다음에 같이 오자’와 이어지지 않는다.
+pitfalls:
+  - ～ば よかった는 하지 않은 일을 아쉬워하는 표현이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검. 오답 설명 문장을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

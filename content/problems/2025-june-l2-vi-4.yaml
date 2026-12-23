@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-vi
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.092, 0.5861, 0.497, 0.6959 ]
+problem:
+  body: 빈칸에 공통으로 들어갈 말로 알맞은 것은? ◦ Công ti này tốt lắm, em đừng \_\_\_\_ việc! ◦ Máy vi tính của tôi có vấn đề một chút \_\_\_\_.
+  passage: 2025-june-l2-vi-4
+  passageOnly: true
+  choices:
+    - chữa
+    - thôi
+    - xong
+    - ngừng
+    - trượt
+format: choice
+answer:
+  choice: 2
+  value: thôi
+status: published
+difficulty: standard
+concepts:
+  - label: 어휘
+    course2015: 베트남어Ⅰ
+translation: |-
+  ◦ 이 회사는 정말 좋아. 일을 \_\_\_\_지 마!
+
+  ◦ 내 컴퓨터에 문제가 조금 있어 \_\_\_\_.
+hint: 첫 문장의 đừng 뒤와 둘째 문장의 một chút 뒤에 각각 어떤 말이 올 수 있는지 보자.
+firstIdea: 한 낱말이 두 가지 쓰임을 가질 수 있으므로 두 문장에 모두 넣어 확인한다.
+steps:
+  - title: 빈칸의 역할
+    body: 첫 문장은 ‘이 회사는 정말 좋으니 일을 ~하지 마’로 동사가, 둘째 문장은 ‘내 컴퓨터에 문제가 조금 있을 ~이야’로 문장 끝에 붙는 말이 필요하다.
+    why: đừng 뒤에는 동사가 오고, 둘째 문장은 문장이 이미 완성되어 있다.
+  - title: 낱말 고르기
+    body: thôi는 동사로 ‘그만두다’(thôi việc), 문장 끝에서는 ‘~뿐이다’를 뜻하므로 답은 ②이다.
+    why: một chút thôi는 ‘조금일 뿐’이다.
+pitfalls:
+  - ngừng(멈추다)은 첫 문장만 그럴듯해 보이고, chữa(고치다)·xong(끝내다)은 두 문장에 함께 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 베트남어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·해석을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검하고, 숨은 본문·선택지의 낱말을 PDF 텍스트 층과 스크립트로 대조. 해석의 빈칸 앞 말이 뜻을 암시해 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

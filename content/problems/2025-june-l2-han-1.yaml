@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-han
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.6623 ]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은? (그림: 갈대와 게를 그린 그림) 교사: 이 그림은 조선 시대의 화가인 최북의 작품입니다. 그림을 감상해 볼까요? 소정: 그림의 주된 소재인 게는 상징적 의미를 지니고 있는 것 같아요. 교사: 그래요. 게의 껍데기를 뜻하는 ‘甲’이 장원 급제를 상징하기에, 과거를 보는 사람에게 게 그림을 선물로 주어 격려했다는군요. 재윤: 안정적인 구도뿐 아니라 게의 다리와 갈대를 거침없이 그려낸 필치가 인상적입니다. 교사: 예. 그림 왼쪽에 붓 대신 ‘손가락 끝으로 그렸다.’는 의미의 ‘( ㉠ )頭作’이라는 말이 쓰여 있네요."
+  passage: 2025-june-l2-han-1
+  passageOnly: true
+  choices:
+    - 魚
+    - 指
+    - 江
+    - 飛
+    - 林
+format: choice
+answer:
+  choice: 2
+  value: 指
+status: published
+difficulty: basic
+concepts:
+  - label: 그림 감상과 한자
+    course2015: 한문Ⅰ
+hint: 교사의 마지막 말에서 따옴표 안의 우리말 풀이와 ‘( ㉠ )頭作’을 나란히 놓아 본다.
+firstIdea: 頭는 ‘끝’, 作은 ‘그렸다’에 해당한다. 풀이에서 남는 부분을 한 글자로 바꾼다.
+steps:
+  - title: 풀이 확인
+    body: 교사는 ‘( ㉠ )頭作’이 붓 대신 ‘손가락 끝으로 그렸다.’는 뜻이라고 설명한다.
+    why: 빈칸의 뜻은 교사의 마지막 말에 그대로 나온다.
+  - title: 글자 대응
+    body: 頭(끝), 作(그렸다)을 빼면 ‘손가락’이 남으므로 ㉠은 指(가리킬 지, 손가락)이다.
+    why: 指頭는 손가락 끝을 뜻하는 말이다.
+pitfalls:
+  - 그림이나 화제에 끌려 魚·江·林 같은 소재의 글자를 고르기 쉽다. 빈칸은 그린 방법을 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 한문Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: "원문 타일 축소본과 .src·해석 대조: 크롭 범위, 발문·선택지·정답(keys.json), 사실, 힌트 노출, 함정 서술 점검."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

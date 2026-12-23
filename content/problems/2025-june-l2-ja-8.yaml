@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-ja
+  part: elective
+number: 8
+paperPage: 1
+paperCrop: [ 0.503, 0.7433, 0.908, 0.905 ]
+problem:
+  body: "밑줄 친 ‘これ’에 해당하는 그림은? A: ねえ、⟪これ⟫ 何？ たくさん かかって いるけど。 B: あ、それはね、自分の 願いを 書く ものだよ。やって みる？ A: うん。じゃ、「いい 人に 会えますように」って 書こう。"
+  passage: 2025-june-l2-ja-8
+  passageOnly: true
+  choices:
+    - 틀에 매어 둔 줄에 종이를 많이 묶어 둔 그림
+    - ‘合格’이라고 적힌 부적 주머니 그림
+    - 장대에 매단 잉어 모양 깃발 그림
+    - 글씨가 적힌 오각형 나무판 그림
+    - 대나무와 소나무로 꾸민 장식 그림
+format: choice
+answer:
+  choice: 4
+  value: 글씨가 적힌 오각형 나무판 그림
+status: published
+difficulty: standard
+concepts:
+  - label: 일본의 풍습
+    course2015: 일본어Ⅰ
+translation: |-
+  A: 저기, 이거 뭐야? 많이 걸려 있는데.
+
+  B: 아, 그건 말이야, 자기 소원을 적는 거야. 해 볼래?
+
+  A: 응. 그럼 ‘좋은 사람을 만나게 해 주세요’라고 써야지.
+hint: 걸려 있다는 점과 직접 소원을 적는다는 점을 함께 갖춘 것인지 그림마다 확인해 보자.
+firstIdea: かかって いる와 願いを 書く 두 조건을 그림에 차례로 적용한다.
+steps:
+  - title: 조건 확인
+    body: 여러 개가 걸려 있고, 자기 소원을 적어 넣는 물건이다.
+    why: B의 설명과 A의 행동에서 알 수 있다.
+  - title: 답 고르기
+    body: 소원을 적어 거는 나무판인 絵馬(えま)이다. 답은 ④이다.
+    why: 묶어 둔 점괘 종이, 부적, 잉어 깃발, 門松는 소원을 직접 적는 것이 아니다.
+pitfalls:
+  - 점괘 종이(おみくじ)도 많이 걸려 있지만 자기 소원을 적는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 일본어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: PDF 텍스트 층과 발문·선택지를 기계 대조하고(그림 묘사·후리가나 불일치만 눈 확인) 크롭 타일과 대조해 정답·해설·힌트 노출·함정 서술을 점검. 선택지 ① 그림 묘사를 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

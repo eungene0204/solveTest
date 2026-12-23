@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-fr
+  part: elective
+number: 16
+paperPage: 2
+paperCrop: [ 0.503, 0.4798, 0.908, 0.6711 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은? A: Quelle heure est-il ? B: Il est midi. On déjeune ensemble ? A: \\_\\_\\_\\_ J'ai très faim. <보기> a. De rien. b. Avec plaisir ! c. Pourquoi pas ? d. Oui, je suis pris."
+  passage: 2025-june-l2-fr-16
+  passageOnly: true
+  choices:
+    - a, b
+    - a, c
+    - b, c
+    - b, d
+    - c, d
+format: choice
+answer:
+  choice: 3
+  value: b, c
+status: published
+difficulty: standard
+concepts:
+  - label: 제안에 답하기
+    course2015: 프랑스어Ⅰ
+translation: |-
+  A: 몇 시야?
+
+  B: 정오야. 같이 점심 먹을래?
+
+  A: \_\_\_\_ 나 정말 배고파.
+hint: 빈칸은 B의 제안에 대한 대답이다. 바로 뒤의 말과도 이어지는지 <보기> 네 가지를 하나씩 확인하자.
+firstIdea: 제안을 받는지 거절하는지는 뒤 문장이 알려 준다.
+steps:
+  - title: 흐름 파악
+    body: B가 함께 점심을 먹자고 하고, A는 몹시 배고프다고 덧붙인다.
+    why: J'ai très faim은 제안을 받아들이는 이유가 된다.
+  - title: 보기 판단
+    body: b '좋아!'와 c '안 될 것 없지'는 수락이다. a는 감사에 대한 답이고, d는 '나는 선약이 있어'여서 뒤의 말과 함께 쓰기 어렵다. 답은 ③이다.
+    why: être pris는 '바쁘다, 일이 있다'의 뜻이다.
+pitfalls:
+  - d를 Oui만 보고 수락으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 프랑스어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위·발문·선택지·정답(keys)·사실·힌트 노출·해석·함정을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

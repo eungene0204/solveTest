@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-zh
+  part: elective
+number: 18
+paperPage: 3
+paperCrop: [ 0.092, 0.6256, 0.497, 0.7849 ]
+problem:
+  body: "대화를 이해한 내용으로 알맞은 것은? A: 妈妈, 我头很疼。 B: 我看看。你发烧了, 38度! 怎么回事? A: 可能是因为中午下雨的时候我在外边踢足球了。 B: 应该是感冒了。我们去医院看看吧。"
+  passage: 2025-june-l2-zh-18
+  passageOnly: true
+  choices:
+    - A和B都感冒了。
+    - B要带A去看大夫。
+    - A很喜欢看足球比赛。
+    - B不让A去踢足球。
+    - A从昨天中午开始头疼。
+format: choice
+answer:
+  choice: 2
+  value: B要带A去看大夫。
+status: published
+difficulty: standard
+concepts:
+  - label: 건강에 관한 대화
+    course2015: 중국어Ⅰ
+translation: |-
+  A: 엄마, 머리가 많이 아파요.
+
+  B: 어디 보자. 열이 나네, 38도야! 어떻게 된 거니?
+
+  A: 아마 점심때 비 올 때 밖에서 축구를 해서 그런 것 같아요.
+
+  B: 감기인가 보다. 우리 병원에 가 보자.
+hint: 선택지마다 누가(A·B) 무엇을 했는지와 때를 대화의 해당 줄에서 찾아 확인하자.
+firstIdea: 头疼, 发烧, 感冒, 去医院의 주어가 각각 누구인지 살핀다.
+steps:
+  - title: 대화 파악
+    body: A는 머리가 아프고 38도의 열이 난다. 점심때 비 올 때 밖에서 축구를 했고, B는 감기 같으니 병원에 가 보자고 한다.
+    why: 应该是는 ‘아마 ~일 것이다’라는 추측이다.
+  - title: 선택지 대조
+    body: 감기는 A만, 축구는 A가 직접 한 것이고, B가 금지하는 말은 없으며, 시점은 어제가 아니다.
+    why: 踢足球는 ‘축구를 하다’이지 ‘보다’가 아니다.
+  - title: 답 고르기
+    body: ‘B는 A를 데리고 진찰받으러 가려 한다’가 맞으므로 답은 ②이다.
+    why: 去医院看看을 看大夫로 바꿔 말했다.
+pitfalls:
+  - 看大夫는 ‘의사를 보다’가 아니라 ‘진찰을 받다’이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 중국어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 크롭 범위·발문·선택지·정답, 해설 사실·힌트 노출·함정·해석을 대조.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

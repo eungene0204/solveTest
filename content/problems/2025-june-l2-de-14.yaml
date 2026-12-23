@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: june
+  subject: l2-de
+  part: elective
+number: 14
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3782 ]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것은? 그림: 호텔 접수대의 직원과 여행 가방을 가진 손님. A: Guten Tag. \\_\\_\\_\\_? B: Ja, ein Einzelzimmer für drei Nächte. Mein Name ist Lisa Bauer. A: Ja, stimmt. Hier steht Ihr Name. Ihre Zimmernummer ist 526. B: Danke sehr!"
+  passage: 2025-june-l2-de-14
+  passageOnly: true
+  choices:
+    - Ist Ihr Zimmer sauber
+    - Ist noch ein Zimmer frei
+    - Haben Sie ein Zimmer reserviert
+    - Soll ich mein Zimmer aufräumen
+    - Sind Sie mit Ihrem Zimmer zufrieden
+format: choice
+answer:
+  choice: 3
+  value: Haben Sie ein Zimmer reserviert
+status: published
+difficulty: basic
+concepts:
+  - label: 호텔에서의 대화
+    course2015: 독일어Ⅰ
+translation: |-
+  A: 안녕하세요. \_\_\_\_?
+
+  B: 네, 사흘 밤 묵을 1인실이요. 제 이름은 Lisa Bauer입니다.
+
+  A: 네, 맞습니다. 여기 성함이 있네요. 객실 번호는 526호입니다.
+
+  B: 감사합니다!
+hint: B가 빈칸의 질문에 Ja와 함께 무엇을 말하는지, 이어지는 A의 확인 말까지 읽고 선택지의 물음을 견주어 보자.
+firstIdea: 대답에 객실 종류, 숙박 일수, 이름이 차례로 나오므로 그것을 묻는 물음이어야 한다.
+steps:
+  - title: 대답 확인
+    body: B는 ‘네, 사흘 밤 묵을 1인실이요. 제 이름은 Lisa Bauer예요’라고 말하고, A는 이름이 여기 있다고 확인한다.
+    why: A의 Hier steht Ihr Name은 명단을 확인한 말이다.
+  - title: 질문 고르기
+    body: 예약했는지 묻는 Haben Sie ein Zimmer reserviert?가 알맞다. 답은 ③이다.
+    why: 빈 방이 있는지는 손님이 직원에게 묻는 말이고, 청소나 만족 여부는 체크인 전의 대화에 맞지 않는다.
+pitfalls:
+  - Ist noch ein Zimmer frei?는 손님이 하는 말이다. A가 직원이라는 점을 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 독일어Ⅰ 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공개 크롭 타일과 대조해 크롭 범위·발문·선택지·정답·사실·힌트 노출·함정을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
