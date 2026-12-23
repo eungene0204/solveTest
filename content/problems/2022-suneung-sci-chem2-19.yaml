@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.1285, 0.908, 0.4849]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "2A(g) → B(g), v=k[A]. A, B 혼합 기체를 강철 용기 (가)(T₁), (나)(T₂)에 넣고 반응. B/A(몰)은 (가)에서 2t에 7, 3t에 29/2. (나)에서 3t에 7/2. (나)의 반응 전 A의 몰 분율 2/3."
+  - "보기. ㄱ. (가)에서 반응 전 A(g)의 몰 분율은 1/2이다. ㄴ. T₂에서 이 반응의 반감기는 3t/2이다. ㄷ. T₂>T₁이다."
+  passage: 2022-suneung-sci-chem2-19
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "1차 반응과 반응 속도 상수"
+  course2015: "화학Ⅱ"
+hint: "A의 양 + 2×B의 양은 반응 내내 일정합니다."
+firstIdea: "보존량으로 각 시각의 A를 처음 A에 대해 나타내 반감기를 구한다."
+steps:
+- title: "(가)"
+  body: "2t에서 A=p이면 B=7p, 3t에서 A=q이면 B=29q/2이다. A+2B = 15p = 30q에서 q = p/2이므로 반감기는 t이다. p는 처음 A의 1/4이므로 처음 B는 처음 A의 11/8배, A의 몰 분율은 8/19이다. ㄱ은 틀렸다."
+  why: "A 2 mol이 사라질 때 B 1 mol이 생긴다."
+- title: "(나)"
+  body: "처음 A=2, B=1이면 A+2B=4이다. 3t에서 B = 7A/2이므로 A = 1/2, 처음의 1/4이다. 3t가 반감기 2번이므로 반감기는 3t/2이다. ㄴ은 옳다."
+  why: "1/4이 남으면 반감기가 두 번 지난 것이다."
+- title: "온도"
+  body: "(나)의 반감기가 더 길어 k가 작고 T₂<T₁이다. ㄷ은 틀렸다. 정답은 ②."
+  why: "같은 반응은 온도가 높을수록 반응 속도 상수가 크다."
+pitfalls:
+- "(가)의 처음 몰 분율을 (나)의 값처럼 가정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

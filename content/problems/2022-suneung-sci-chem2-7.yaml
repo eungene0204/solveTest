@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.4257, 0.497, 0.5728]
+problem:
+  body: "이 자료로부터 구한 x는?"
+  conditions:
+  - "2CH₄(g)+O₂(g) → 2CH₃OH(g), ΔH=x kJ. 2CH₃OH(g)+3O₂(g) → 2CO₂(g)+4H₂O(g), ΔH=−1352 kJ. 결합 에너지(kJ/mol): C-H 410, C=O 799, O-H 460, O=O 498."
+  passage: 2022-suneung-sci-chem2-7
+  passageOnly: true
+  choices:
+  - "$-2956$"
+  - "$-252$"
+  - "$-154$"
+  - "$252$"
+  - "$2956$"
+format: choice
+answer:
+  value: "$-252$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "결합 에너지와 헤스 법칙"
+  course2015: "화학Ⅱ"
+hint: "두 식을 더해 CH₃OH를 없애면 결합 에너지만으로 계산할 수 있는 반응이 됩니다."
+firstIdea: "두 식의 합 2CH₄+4O₂ → 2CO₂+4H₂O의 ΔH를 결합 에너지로 구한다."
+steps:
+- title: "합"
+  body: "두 식을 더하면 2CH₄ + 4O₂ → 2CO₂ + 4H₂O, ΔH = x − 1352이다."
+  why: "중간 물질 CH₃OH에 있는 C-O 결합의 에너지는 주어지지 않았다."
+- title: "결합 에너지"
+  body: "끊는 결합 8×410 + 4×498 = 5272, 만드는 결합 4×799 + 8×460 = 6876이므로 ΔH = −1604 kJ이다."
+  why: "ΔH = (끊는 결합의 에너지 합) − (만드는 결합의 에너지 합)"
+- title: "x"
+  body: "x − 1352 = −1604에서 x = −252이므로 정답은 ②."
+  why: "헤스 법칙에 따라 경로가 달라도 ΔH의 합은 같다."
+pitfalls:
+- "C-O 결합 에너지가 없으므로 CH₃OH가 든 식에 바로 적용하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

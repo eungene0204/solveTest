@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 13
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.1285, 0.497, 0.5042]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "t℃에서 진공 플라스크에 X(l)를 넣고 외부 압력 760 mmHg에서 평형. 한쪽 U자관은 외부와 연결(높이차 h₁), 다른 쪽은 진공과 연결(높이차 h₂). X: h₁=460, h₂=300. Y: h₁=a, h₂=140."
+  - "보기. ㄱ. a=620이다. ㄴ. 외부 압력이 770 mmHg일 때, X(l)를 사용한 실험에서 h₂>300이다. ㄷ. 외부 압력이 300 mmHg일 때, 끓는점은 Y(l)가 X(l)보다 높다."
+  passage: 2022-suneung-sci-chem2-13
+  passageOnly: true
+  choices:
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "증기 압력과 끓는점"
+  course2015: "화학Ⅱ"
+hint: "진공 쪽 수은 기둥의 높이차가 곧 증기 압력입니다."
+firstIdea: "h₂로 증기 압력을 읽고, h₁은 외부 압력과의 차로 구한다."
+steps:
+- title: "증기 압력"
+  body: "X의 증기 압력은 300 mmHg, Y는 140 mmHg이다. a = 760 − 140 = 620이므로 ㄱ은 옳다."
+  why: "진공과 연결된 쪽은 플라스크 압력을 그대로 가리킨다."
+- title: "압력 변화"
+  body: "증기 압력은 온도만의 함수라 외부 압력을 770 mmHg로 바꿔도 h₂는 300이다. ㄴ은 틀렸다."
+  why: "바깥 압력이 달라지면 h₁만 달라진다."
+- title: "끓는점"
+  body: "300 mmHg에서 X는 t℃에서 끓고, Y는 t℃의 증기 압력이 140 mmHg뿐이라 더 높은 온도가 필요하다. ㄱ, ㄷ이 옳으므로 정답은 ④."
+  why: "증기 압력이 작을수록 끓는점이 높다."
+pitfalls:
+- "외부 압력과 증기 압력을 섞지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

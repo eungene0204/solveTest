@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.1285, 0.497, 0.379]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "캘빈 회로 (가)→(나)(Ⅰ)→(다)(Ⅱ)→(가)(Ⅲ). (가)~(다)는 3PG, PGAL, RuBP. ㉠, ㉡은 ADP와 NADP⁺ 중 하나. Ⅰ: ㉠× ㉡○, Ⅱ: ㉠× ㉡×, Ⅲ: ㉠○ ㉡○."
+  - "보기. ㄱ. (나)는 PGAL이다. ㄴ. Ⅱ에서 CO₂가 고정된다. ㄷ. 1분자당 인산기 수는 (가)와 (다)가 같다."
+  passage: 2022-suneung-sci-bio2-12
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "캘빈 회로"
+  course2015: "생명과학Ⅱ"
+hint: "ADP와 NADP⁺가 둘 다 생기는 단계가 어디인지 찾으세요."
+firstIdea: "Ⅲ을 환원 단계로 정하고 나머지를 순환 방향으로 맞춘다."
+steps:
+- title: "대응"
+  body: "ADP와 NADP⁺가 모두 생기는 Ⅲ은 3PG→PGAL이므로 (다)=3PG, (가)=PGAL이다. Ⅰ은 PGAL→RuBP로 ADP만 생겨 ㉡=ADP, (나)=RuBP이다. ㄱ은 틀렸다."
+  why: "환원 단계에서만 NADPH가 쓰인다."
+- title: "판정"
+  body: "Ⅱ는 RuBP→3PG로 CO₂ 고정 단계이다(ㄴ 옳음). PGAL과 3PG는 인산기가 1개씩이다(ㄷ 옳음). 정답은 ④."
+  why: "RuBP는 인산기가 2개이다."
+pitfalls:
+- "(나)를 PGAL로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

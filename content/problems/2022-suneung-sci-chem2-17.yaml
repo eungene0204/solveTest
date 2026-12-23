@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 17
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1285, 0.497, 0.3535]
+problem:
+  body: "b×x는?"
+  conditions:
+  - "3A(g) → bB(g)+cC(g), v=k[A]. 강철 용기의 전체 압력은 0, t, 2t에서 1, 4/3, 3/2 atm. (C의 질량)/(전체 기체 질량)은 t에서 x, 2t에서 1/8. 3t에서 C의 부분 압력 7/24 atm."
+  passage: 2022-suneung-sci-chem2-17
+  passageOnly: true
+  choices:
+  - "$\\frac18$"
+  - "$\\frac16$"
+  - "$\\frac14$"
+  - "$\\frac13$"
+  - "$\\frac12$"
+format: choice
+answer:
+  value: "$\\frac13$"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "1차 반응의 반감기"
+  course2015: "화학Ⅱ"
+hint: "압력 증가량이 1/3, 1/6으로 줄어드는 것에서 반감기를 읽으세요."
+firstIdea: "반감기를 정한 뒤 b+c와 c를 압력에서 차례로 구한다."
+steps:
+- title: "반감기"
+  body: "압력 증가량이 0~t에서 1/3, t~2t에서 1/6이므로 반감기는 t이다. A의 압력은 1, 1/2, 1/4, 1/8 atm이다."
+  why: "1차 반응은 일정한 시간마다 남은 A가 절반이 된다."
+- title: "계수"
+  body: "t까지 A 1/2 atm이 반응해 (b+c−3)/3 × 1/2 = 1/3이므로 b+c = 5이다. 3t에서 C = c/3 × 7/8 = 7/24이므로 c = 1, b = 4이다."
+  why: "부분 압력 변화는 계수 비를 따른다."
+- title: "x"
+  body: "2t에서 C는 1/4 atm, 전체 질량은 처음 A의 질량으로 일정하므로 (1/4)M_C/M_A = 1/8에서 M_C = M_A/2이다. t에서 C는 1/6 atm이므로 x = 1/12이고 b×x = 1/3이다. 정답은 ④."
+  why: "밀폐 용기에서 전체 질량은 보존된다."
+pitfalls:
+- "C의 질량 비율을 압력 비율로 착각하지 않고 분자량 비를 곱한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

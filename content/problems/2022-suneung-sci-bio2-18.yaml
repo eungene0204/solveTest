@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.4042, 0.497, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "x의 주형 가닥 5'-TCAGTT ㉠ ACACC ㉡ TAC ㉢ TAA-3'. ㉠~㉢은 Ⅰ(ⓐ-CAGACA), Ⅱ(ⓑ-CACGTA), Ⅲ(ⓒ-ATAGAT)이고 ⓐ~ⓒ는 5' 또는 3' 말단. X는 7개 아미노산, y는 x에 1염기쌍 삽입되어 Y는 5개, z는 y에서 연속 2염기쌍 결실되어 Z는 8개: 메싸이오닌-시스테인-류신-글리신-(가)-발린-히스티딘-아스파라진."
+  - "보기. ㄱ. ㉢은 Ⅲ이다. ㄴ. ⓑ는 5' 말단이다. ㄷ. Z에서 (가)의 유전부호는 GUG이다."
+  passage: 2022-suneung-sci-bio2-18
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "유전부호와 돌연변이"
+  course2015: "생명과학Ⅱ"
+hint: "Z의 뒷부분 발린-히스티딘-아스파라진과 종결 코돈을 mRNA의 3' 쪽에서 맞춰 보세요."
+firstIdea: "mRNA를 주형의 상보 서열로 쓰고, Z의 끝부터 ㉠을 정한다."
+steps:
+- title: "mRNA"
+  body: "mRNA는 5'-UUA-(㉢ 상보)-GUA-(㉡ 상보)-GGUGU-(㉠ 상보)-AACUGA-3'이다. Z의 끝 발린-히스티딘-아스파라진-종결은 GUG CAU AAC UGA이므로 ㉠의 상보 서열은 GUGCAU이고 ㉠은 Ⅱ, ⓑ는 3' 말단이다. ㄴ은 틀렸다."
+  why: "주형을 3'→5'로 읽어 mRNA를 5'→3'로 만든다."
+- title: "X"
+  body: "㉢이 Ⅲ(5'-ATAGAT-3'), ㉡이 Ⅰ(5'-CAGACA-3')이면 개시 코돈 뒤가 UAU GUC UGG GUG UGU GCA UAA로 X가 7개 아미노산이 된다. ㄱ은 옳다."
+  why: "이 배치에서는 AUG부터 7개 아미노산 뒤에 종결 코돈 UAA가 나온다."
+- title: "Y, Z"
+  body: "y는 A가 끼어들어 UAU GUC UGG GUG UAG(5개)가 되고, z는 개시 코돈 뒤 UA가 빠져 UGU CUG GGU GUA GUG CAU AAC UGA가 된다. (가)의 코돈은 GUA이므로 ㄷ은 틀렸다. 정답은 ①."
+  why: "삽입과 결실로 번역틀이 바뀐다."
+pitfalls:
+- "(가)가 발린이라고 GUG로 단정하지 않고 실제 염기 배열을 읽는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

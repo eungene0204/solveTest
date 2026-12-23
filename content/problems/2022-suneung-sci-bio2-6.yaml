@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 6
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.6417, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "특징: CO₂ 생성, NADH 산화, 기질 수준 인산화, ATP를 소모하는 단계. 과정 Ⅰ ㉠→㉡ 특징 1개, Ⅱ 포도당→2㉠ 2개, Ⅲ 포도당→2㉢ ⓐ개. ㉠~㉢은 에탄올, 젖산, 피루브산."
+  - "보기. ㄱ. ㉡은 젖산이다. ㄴ. ⓐ는 3이다. ㄷ. Ⅱ에서 탈수소 반응이 일어난다."
+  passage: 2022-suneung-sci-bio2-6
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "세포 호흡과 발효"
+  course2015: "생명과학Ⅱ"
+hint: "포도당에서 피루브산까지(해당 과정)의 특징 개수를 먼저 세어 보세요."
+firstIdea: "특징이 2개인 과정에서 ㉠을 정하고 나머지를 좁힌다."
+steps:
+- title: "㉠"
+  body: "해당 과정은 ATP 소모와 기질 수준 인산화의 2개이고 NADH는 생성된다. Ⅱ의 특징이 2개이므로 ㉠은 피루브산이다."
+  why: "젖산·에탄올까지 가는 과정은 NADH 산화가 더 포함된다."
+- title: "㉡, ㉢"
+  body: "Ⅰ의 특징이 1개이므로 ㉡은 NADH 산화만 있는 젖산(ㄱ 옳음)이고, ㉢은 에탄올이다. 포도당→2에탄올은 네 특징을 모두 가져 ⓐ=4이므로 ㄴ은 틀렸다."
+  why: "피루브산→에탄올은 CO₂ 생성과 NADH 산화가 함께 일어난다."
+- title: "Ⅱ"
+  body: "해당 과정에서 탈수소 반응으로 NAD⁺가 NADH로 환원되므로 ㄷ은 옳다. 정답은 ③."
+  why: "탈수소 효소가 전자를 NAD⁺에 넘긴다."
+pitfalls:
+- "해당 과정에서 NADH가 산화된다고 착각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.1285, 0.497, 0.4059]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "명반응의 전자 전달 경로. (가)와 (나)는 광계 Ⅰ, Ⅱ. 경로 1은 (가)→전자 수용체→(나)→전자 수용체→최종 전자 수용체, 경로 2는 (나)에서 나간 전자가 (나)로 돌아온다. X는 ㉠에서 전자 전달을 차단."
+  - "보기. ㄱ. (가)는 광계 Ⅱ이다. ㄴ. 경로 2를 통해 NADPH가 생성된다. ㄷ. (틸라코이드 내부의 H⁺ 농도)/(스트로마의 H⁺ 농도)는 X를 처리한 후가 처리하기 전보다 크다."
+  passage: 2022-suneung-sci-bio2-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "광합성의 명반응"
+  course2015: "생명과학Ⅱ"
+hint: "전자가 처음 공급되는 광계가 어느 것인지 보세요."
+firstIdea: "비순환적·순환적 전자 흐름을 구분한다."
+steps:
+- title: "광계"
+  body: "(가)에서 시작해 (나)를 거쳐 최종 전자 수용체로 가는 경로 1은 비순환적 전자 흐름이므로 (가)는 광계 Ⅱ, (나)는 광계 Ⅰ이다. ㄱ은 옳다."
+  why: "광계 Ⅱ의 전자가 광계 Ⅰ으로 전달된다."
+- title: "순환"
+  body: "(나)로 돌아오는 경로 2는 순환적 전자 흐름이라 NADPH가 생기지 않는다. ㄴ은 틀렸다."
+  why: "전자가 NADP⁺로 가지 않는다."
+- title: "X"
+  body: "X가 (가)에서 (나)로 가는 전자 전달을 막으면 H⁺ 수송이 줄어 틸라코이드 내부와 스트로마의 H⁺ 농도 비가 작아진다. ㄷ은 틀려 정답은 ①."
+  why: "전자 전달이 진행되어야 H⁺가 틸라코이드 안으로 들어온다."
+pitfalls:
+- "순환적 전자 흐름에서 NADPH가 만들어진다고 생각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

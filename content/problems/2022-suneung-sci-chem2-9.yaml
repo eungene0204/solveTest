@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.8264, 0.497, 0.899]
+problem:
+  body: "x는? (단, A의 화학식량은 100이다.)"
+  conditions:
+  - "1 M A(aq) 200 mL에 x g의 A(s)를 녹인 후 물로 희석하여 만든 A(aq)의 부피, 몰랄 농도, 밀도는 각각 1 L, 1 m, 1.1 g/mL."
+  passage: 2022-suneung-sci-chem2-9
+  passageOnly: true
+  choices:
+  - "$80$"
+  - "$70$"
+  - "$60$"
+  - "$50$"
+  - "$40$"
+format: choice
+answer:
+  value: "$80$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "농도 환산"
+  course2015: "화학Ⅱ"
+hint: "용액 1 L의 질량에서 용질 질량을 빼면 용매 질량입니다."
+firstIdea: "최종 용질의 몰수를 n으로 두고 용매 질량을 n으로 나타낸다."
+steps:
+- title: "질량"
+  body: "최종 용액 1 L의 질량은 1100 g이고 용질 n mol의 질량은 100n g이므로 용매는 (1100 − 100n) g이다."
+  why: "밀도는 부피를 용액의 질량으로 바꾼다."
+- title: "몰랄 농도"
+  body: "몰랄 농도 1 m: n = (1100 − 100n)/1000에서 n = 1이다."
+  why: "몰랄 농도는 용매 1 kg당 용질의 몰수이다."
+- title: "x"
+  body: "처음 0.2 mol이 있었으므로 추가한 A는 0.8 mol = 80 g이다. 정답은 ①."
+  why: "희석해도 용질의 몰수는 변하지 않는다."
+pitfalls:
+- "용액의 질량을 용매의 질량으로 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

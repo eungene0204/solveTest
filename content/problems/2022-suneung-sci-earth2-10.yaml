@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth2, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.6148, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "5개월 동안 행성 A(실선)와 B(점선)의 적경·적위. t₁, t₂, t₃은 A와 태양이 동시에 남중하는 날. A는 t₁, t₃ 부근에서 역행 고리를 그리고, B는 t₂ 부근에서 역행 고리를 그린다."
+  - "보기. ㄱ. t₁, t₂, t₃ 중 A와 B가 동시에 역행하는 날이 있다. ㄴ. A의 공전 주기는 5개월보다 짧다. ㄷ. B는 외행성이다."
+  passage: 2022-suneung-sci-earth2-10
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "행성의 겉보기 운동"
+  course2015: "지구과학Ⅱ"
+hint: "A와 태양이 동시에 남중하면 태양의 적경은 A의 적경과 같습니다."
+firstIdea: "A의 역행 횟수로 주기를, B의 역행 때 태양의 위치로 내·외행성을 정한다."
+steps:
+- title: "A"
+  body: "t₁과 t₃에서 A가 태양과 같은 적경에서 역행하므로 A는 내행성이다. 회합 주기(t₁~t₃)가 5개월보다 짧고 내행성의 공전 주기는 회합 주기보다 짧으므로 ㄴ은 옳다."
+  why: "내행성은 1/P = 1/E + 1/S이므로 P<S이다."
+- title: "동시 역행"
+  body: "t₁, t₃에는 A가 역행하지만 B는 순행하고, t₂에는 B가 역행하지만 A는 순행한다. ㄱ은 틀렸다."
+  why: "같은 날짜의 두 점을 함께 비교한다."
+- title: "B"
+  body: "B는 태양의 적경과 가까운 t₂에 역행하므로 내합 부근의 내행성이다. 외행성은 태양 반대편(충)에서 역행한다. ㄷ은 틀리고 정답은 ②."
+  why: "역행이 일어나는 태양과의 위치 관계가 다르다."
+pitfalls:
+- "역행 고리가 있다는 것만으로 외행성이라 하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항을 검수. 9번 ㄷ 풀이 수치(구름 밑면 약 2 km), 18번 힌트 용어, 16·20번 힌트 노출, 10번 논리와 7·4·14·16번 표현을 수정."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

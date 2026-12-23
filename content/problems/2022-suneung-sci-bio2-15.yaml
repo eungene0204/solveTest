@@ -1,0 +1,64 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.1285, 0.908, 0.5577]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "x는 40염기쌍, x₁ 5'-ATATC ? ATAAT-3'. EcoRⅠ(G^AATTC), PvuⅠ(CGAT^CG), RsaⅠ(GT^AC), XhoⅠ(C^TCGAG). 조각의 염기 수: EcoRⅠ 16,26,38 / PvuⅠ 14,26,40 / RsaⅠ 34,46 / XhoⅠ 36,44 / PvuⅠ+XhoⅠ 14,18,22,26."
+  - "보기. ㄱ. x₁에는 염기 서열이 5'-GTACG-3'인 부위가 있다. ㄴ. Ⅱ에서 생성된 DNA 조각 중 염기 개수가 26개인 조각에서 아데닌(A)의 개수는 10개이다. ㄷ. Ⅵ(EcoRⅠ, RsaⅠ)에서 염기 개수가 20개인 DNA 조각이 생성된다."
+  passage: 2022-suneung-sci-bio2-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "제한 효소"
+  course2015: "생명과학Ⅱ"
+hint: "조각의 염기 수를 반으로 나눠 절단 위치를 염기쌍 좌표로 나타내세요."
+firstIdea: "PvuⅠ과 XhoⅠ의 자리를 ATATC와 ATAAT 조건에 맞춰 먼저 확정한다."
+steps:
+- title: "PvuⅠ·XhoⅠ"
+  body: "끊기는 지점을 염기쌍 좌표로 보면 PvuⅠ은 7, 27, XhoⅠ은 18이다. 7번 자리의 CGATCG는 5번째 C에서 시작해 5'-ATATC와 맞는다."
+  why: "반대 배치는 3' 말단 ATAAT과 맞지 않는다."
+- title: "RsaⅠ·EcoRⅠ"
+  body: "RsaⅠ은 17이면 XhoⅠ 자리와 겹치므로 23(22~25번 GTAC)이고, 25번 C가 PvuⅠ 자리(25~30번)의 첫 C이므로 26번은 G이다. 따라서 GTACG가 있어 ㄱ은 옳다. EcoRⅠ은 13, 32이다."
+  why: "인식 서열이 겹치는 자리는 염기가 서로 맞아야 한다."
+- title: "ㄴ"
+  body: "PvuⅠ의 26개짜리 조각은 27~40번 구간이다. 윗가닥 29~40번의 A는 5개, 아랫가닥 27~40번의 A는 윗가닥의 T 수와 같은 5개로 모두 10개이다. ㄴ은 옳다."
+  why: "절단 위치가 두 가닥에서 2염기 어긋난 점착 말단이 생긴다."
+- title: "ㄷ"
+  body: "EcoRⅠ과 RsaⅠ의 절단 지점은 13, 23, 32이므로 조각은 13, 10, 9, 8 염기쌍이다. 10 염기쌍 = 염기 20개여서 ㄷ은 옳다. 정답은 ⑤."
+  why: "조각의 염기 수는 염기쌍 수의 두 배이다."
+pitfalls:
+- "A의 수를 셀 때 점착 말단 때문에 두 가닥의 길이가 다른 점을 반영한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

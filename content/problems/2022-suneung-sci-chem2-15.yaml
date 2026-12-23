@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.1285, 0.908, 0.3971]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "HA(aq)+H₂O(l) ⇄ A⁻(aq)+H₃O⁺(aq). (가) 25℃의 0.3 M HA 100 mL, pH 3.0. (나) (가)에 소량의 NaOH(s)을 녹인 용액, pH 5.0. Kw=1×10⁻¹⁴."
+  - "보기. ㄱ. 25℃에서 Ka=3×10⁻⁵이다. ㄴ. (나)에서 [A⁻]/[HA]=1/3이다. ㄷ. (나)에 NaOH(s)을 추가로 녹여 [Na⁺]=0.3 M가 되도록 만든 수용액의 pH>9.0이다."
+  passage: 2022-suneung-sci-chem2-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "산의 이온화 상수와 염의 가수 분해"
+  course2015: "화학Ⅱ"
+hint: "(가)의 pH로 Ka를 먼저 계산하세요."
+firstIdea: "Ka를 구해 (나)의 비를 정하고, 마지막 용액은 NaA 수용액으로 본다."
+steps:
+- title: "Ka"
+  body: "[H₃O⁺] = 10⁻³ M이므로 Ka = (10⁻³)²/0.3 = (1/3)×10⁻⁵이다. ㄱ은 틀렸다."
+  why: "약산의 이온화는 적어 [HA] ≈ 0.3 M로 둔다."
+- title: "(나)"
+  body: "[A⁻]/[HA] = Ka/[H₃O⁺] = (1/3)×10⁻⁵/10⁻⁵ = 1/3이다. ㄴ은 옳다."
+  why: "평형 상수 식은 혼합 용액에서도 성립한다."
+- title: "NaA"
+  body: "[Na⁺]=0.3 M이면 HA가 모두 A⁻로 바뀐 셈이다. Kb = Kw/Ka = 3×10⁻⁹, [OH⁻] = √(0.3×3×10⁻⁹) = 3×10⁻⁵ M이므로 pH는 9보다 크다. ㄴ, ㄷ이 옳으므로 정답은 ⑤."
+  why: "[OH⁻]가 10⁻⁵ M보다 크면 pH>9이다."
+pitfalls:
+- "Ka를 구할 때 10⁻⁶/0.3을 3×10⁻⁵로 계산하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

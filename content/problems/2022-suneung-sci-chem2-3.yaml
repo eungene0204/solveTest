@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.6531, 0.497, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A(g) ⇄ B(g). 온도 T에서 정반응과 역반응의 활성화 에너지는 260 kJ/mol, 245 kJ/mol. 실험 Ⅰ은 촉매 없이, Ⅱ는 X(s)를 첨가하며 초기 반응 속도는 v₁, v₂이고 v₂>v₁."
+  - "보기. ㄱ. 정반응은 흡열 반응이다. ㄴ. X(s)는 정촉매이다. ㄷ. Ⅱ에서 정반응의 활성화 에너지는 260 kJ/mol보다 크다."
+  passage: 2022-suneung-sci-chem2-3
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "활성화 에너지와 촉매"
+  course2015: "화학Ⅱ"
+hint: "두 활성화 에너지의 차로 반응열의 부호를 정하세요."
+firstIdea: "ΔH = (정반응 Ea) − (역반응 Ea)를 계산하고, 속도 변화로 촉매의 종류를 정한다."
+steps:
+- title: "반응열"
+  body: "ΔH = 260 − 245 = 15 kJ/mol > 0이므로 정반응은 흡열 반응이다. ㄱ은 옳다."
+  why: "생성물의 에너지가 더 높으면 정반응의 활성화 에너지가 더 크다."
+- title: "촉매"
+  body: "반응 속도가 빨라졌으므로 X는 활성화 에너지를 낮추는 정촉매이다. Ⅱ의 정반응 활성화 에너지는 260 kJ/mol보다 작다. ㄱ, ㄴ이 옳으므로 정답은 ③."
+  why: "정촉매는 활성화 에너지가 낮은 다른 경로를 만든다."
+pitfalls:
+- "촉매는 활성화 에너지를 바꾸지만 반응열은 바꾸지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

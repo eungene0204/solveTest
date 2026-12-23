@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.479, 0.497, 0.899]
+problem:
+  body: "(다) 과정 후 A(g)의 밀도(g/L)는?"
+  conditions:
+  - "aA(g)+B(g) → 2C(g). (가) 피스톤 두 개로 나뉜 실린더에 A(g) w g 1 L, He 2 atm 1 L, B(g) 1 L, A와 B 칸은 꼭지가 있는 관으로 연결. (나) 고정 장치를 제거하면 He의 부피 4/5 L. (다) 꼭지를 열어 반응 완결 후 He의 압력 5/2 atm, 혼합 기체에서 A의 몰 분율 1/11."
+  passage: 2022-suneung-sci-chem2-18
+  passageOnly: true
+  choices:
+  - "$\\frac{5}{66}w$"
+  - "$\\frac{5}{22}w$"
+  - "$\\frac{5}{11}w$"
+  - "$\\frac{5}{6}w$"
+  - "$\\frac{5}{3}w$"
+format: choice
+answer:
+  value: "$\\frac{5}{66}w$"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "기체 법칙과 반응의 양적 관계"
+  course2015: "화학Ⅱ"
+hint: "He는 반응하지 않으므로 He의 압력으로 다른 칸의 압력을 알 수 있습니다."
+firstIdea: "(나)와 (다)에서 A·B 쪽의 압력과 부피가 같음을 이용해 a를 정한다."
+steps:
+- title: "압력"
+  body: "(나)에서 He의 부피가 4/5 L이므로 압력은 2×1/(4/5) = 5/2 atm이고, A, B 쪽 압력도 5/2 atm, 부피 합은 11/5 L이다. 온도 일정에서 PV로 몰수를 나타내면 합이 11/2이다."
+  why: "평형에서 피스톤 양쪽의 압력은 같다."
+- title: "계수"
+  body: "(다)에서도 He 압력이 5/2 atm이므로 A·B 쪽 부피와 압력이 같아 전체 몰수가 그대로이다. 따라서 a+1 = 2, a = 1이다."
+  why: "반응해도 몰수가 같으려면 계수 합이 같아야 한다."
+- title: "A"
+  body: "A의 몰 분율 1/11이면 남은 A는 1/2이다. A+B = 11/2, A−B = 1/2이므로 처음 A는 3, B는 5/2이다. 남은 A의 질량은 w/6이고 밀도는 (w/6)/(11/5) = 5w/66이므로 정답은 ①."
+  why: "남은 기체는 연결된 전체 부피에 퍼진다."
+pitfalls:
+- "밀도를 구할 때 He 칸의 부피를 빼고 A·B 쪽 부피 11/5 L로 나눈다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

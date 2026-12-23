@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.5579, 0.908, 0.8024]
+problem:
+  body: "(나)에서 (B의 질량)/(A의 질량)은?"
+  conditions:
+  - "aA(g) → B(g). (가) T K에서 A w g, B 2w g, 1 atm, 3V L. (나) 2T K, 추를 올려 2 atm, 2V L에서 A의 일부가 반응, A의 부분 압력 2/3 atm."
+  passage: 2022-suneung-sci-chem2-20
+  passageOnly: true
+  choices:
+  - "$8$"
+  - "$7$"
+  - "$6$"
+  - "$5$"
+  - "$4$"
+format: choice
+answer:
+  value: "$8$"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "기체의 양적 관계"
+  course2015: "화학Ⅱ"
+hint: "PV/T의 비로 (가)와 (나)의 전체 몰수를 비교하세요."
+firstIdea: "전체 몰수와 A의 몰 분율을 구하고, 분자량 관계 M_B = aM_A를 쓴다."
+steps:
+- title: "몰수"
+  body: "PV/T로 (가):(나) = 3 : 2이다. (나)에서 A의 몰 분율은 1/3이므로 전체를 2라 하면 A 2/3, B 4/3이다. 전체 감소량 1 = (a−1)ξ이다."
+  why: "PV = nRT"
+- title: "계수"
+  body: "M_B = aM_A이므로 처음 몰수 비는 A:B = a:2이다. 처음 A = 3a/(a+2), B = 6/(a+2)이고 ξ = 4/3 − 6/(a+2)이다. (a−1)ξ = 1에서 4a²−17a+4 = 0이므로 a = 4이다."
+  why: "질량 보존으로 분자량 비가 계수 비가 된다."
+- title: "질량"
+  body: "처음 A는 2, B는 1이고 M_A = w/2이다. (나)의 A는 2/3 mol로 w/3 g이므로 B는 3w − w/3 = 8w/3 g이다. 비는 8이므로 정답은 ①."
+  why: "전체 질량 3w는 일정하다."
+pitfalls:
+- "a = 1/4이면 반응 진행량이 음수가 되어 A의 일부가 반응했다는 조건에 맞지 않으므로 버린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth2, part: elective }
+number: 16
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1285, 0.497, 0.3435]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "서에서 동으로 등밀도선이 낮아지는 해수 밀도 연직 분포. 정역학 평형, 지형류 평형이며 해저면의 수압은 일정. 동일 수심에서 밀도는 서쪽이 항상 크다."
+  - "보기. ㄱ. 해수면 높이는 서쪽에서가 동쪽에서보다 높다. ㄴ. 수심이 깊어질수록 수평 수압 경도력의 크기는 작아진다. ㄷ. 표층과 반대 방향의 지형류가 나타나는 수심이 있다."
+  passage: 2022-suneung-sci-earth2-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "지형류"
+  course2015: "지구과학Ⅱ"
+hint: "해저에서 위로 올라가며 양쪽 수압이 얼마나 줄어드는지 비교해 보세요."
+firstIdea: "해저 수압이 같다는 조건에서 위로 올라가며 수압 차를 추적한다."
+steps:
+- title: "해수면"
+  body: "해저 수압이 같고 서쪽의 밀도가 크므로 서쪽 해수면이 낮다. ㄱ은 틀렸다."
+  why: "수압은 위에 놓인 각 층의 (밀도 × g × 두께)를 더한 값이다."
+- title: "경도력"
+  body: "수압 차는 해저에서 0이고 위로 갈수록 커지므로 깊어질수록 수평 수압 경도력이 작아진다. ㄴ은 옳다."
+  why: "밀도 차가 같은 부호로 누적된다."
+- title: "방향"
+  body: "수압 차의 부호가 모든 수심에서 같아 흐름 방향이 반대인 층이 없다. ㄷ은 틀리고 정답은 ②."
+  why: "방향이 바뀌려면 수압 경도력의 부호가 바뀌어야 한다."
+pitfalls:
+- "밀도가 큰 쪽의 해수면이 높다고 생각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항을 검수. 9번 ㄷ 풀이 수치(구름 밑면 약 2 km), 18번 힌트 용어, 16·20번 힌트 노출, 10번 논리와 7·4·14·16번 표현을 수정."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

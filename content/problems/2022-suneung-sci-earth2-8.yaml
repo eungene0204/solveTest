@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth2, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.6988, 0.497, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "지진파가 관측소에 최초 도달하는 시간 t와 PS시: A 9초, 9초 / B 15초, ㉠. P파, S파 속도는 일정하고 S파 속도 3 km/s."
+  - "보기. ㄱ. A에서 진앙 거리는 54 km보다 멀다. ㄴ. P파 속도는 6 km/s이다. ㄷ. ㉠은 15이다."
+  passage: 2022-suneung-sci-earth2-8
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "지진파"
+  course2015: "지구과학Ⅱ"
+hint: "최초 도달 시간은 P파의 도달 시간입니다."
+firstIdea: "A의 S파 도달 시간으로 거리를 구한다."
+steps:
+- title: "A"
+  body: "P파 9초, S파 18초 만에 도달하므로 A의 거리는 3×18=54 km이다. ㄱ은 틀렸다."
+  why: "PS시 = S 도달 시간 − P 도달 시간"
+- title: "속도와 B"
+  body: "P파 속도는 54/9=6 km/s이다. B는 90 km이고 S파 30초, PS시 15초이다. ㄴ, ㄷ이 옳아 정답은 ④."
+  why: "거리 = 속도 × 시간"
+pitfalls:
+- "t를 S파 도달 시간으로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항을 검수. 9번 ㄷ 풀이 수치(구름 밑면 약 2 km), 18번 힌트 용어, 16·20번 힌트 노출, 10번 논리와 7·4·14·16번 표현을 수정."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

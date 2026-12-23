@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 14
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.6082, 0.497, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "2A(g) → bB(g)+C(g). 강철 용기에 A(g)를 1 atm 넣고 반응. P_C(atm)은 t=0, 100, 200 s에서 0, 1/4, 3/8. t=100 s에서 B의 부분 압력 1 atm."
+  - "보기. ㄱ. t=200 s일 때, 혼합 기체의 압력은 17/8 atm이다. ㄴ. 순간 반응 속도는 t=100 s일 때가 t=200 s일 때의 2배이다. ㄷ. 평균 반응 속도는 t=0~100 s 동안이 t=0~200 s 동안의 2배이다."
+  passage: 2022-suneung-sci-chem2-14
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "반감기와 반응 속도"
+  course2015: "화학Ⅱ"
+hint: "C의 압력에서 남은 A의 압력을 구해 반감기를 찾으세요."
+firstIdea: "b를 정하고 A의 압력이 시간에 따라 어떻게 줄어드는지 본다."
+steps:
+- title: "b"
+  body: "t=100에서 P_C = 1/4, P_B = 1이므로 b = 4이다."
+  why: "분압의 변화는 계수에 비례한다."
+- title: "A"
+  body: "P_A는 1, 1/2, 1/4 atm으로 100 s마다 절반이 되어 반감기 100 s인 1차 반응이다. t=200에서 P = 1/4 + 3/2 + 3/8 = 17/8 atm이므로 ㄱ은 옳다."
+  why: "2 mol의 A가 반응하면 C 1 mol이 생긴다."
+- title: "속도"
+  body: "1차 반응의 속도는 A의 농도에 비례해 100 s가 200 s의 2배이므로 ㄴ은 옳다. 평균 속도는 (1/2)/100과 (3/4)/200으로 4:3이어서 ㄷ은 틀렸다. 정답은 ③."
+  why: "평균 속도는 구간의 농도 변화를 시간으로 나눈 값이다."
+pitfalls:
+- "평균 속도의 비를 순간 속도의 비처럼 2배로 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

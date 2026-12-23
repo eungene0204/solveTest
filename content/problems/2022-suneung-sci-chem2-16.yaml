@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.5661, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A(g)+B(g) ⇄ C(g), K. T에서 실린더(1 atm)에 C 1 mol 1 L, 강철 용기 1 L에 B 1/5 atm, 꼭지로 분리. 실린더가 평형 Ⅰ에 도달했을 때 부피 5/4 L. Ⅰ에서 피스톤을 고정하고 꼭지를 열어 평형 Ⅱ."
+  - "보기. ㄱ. K=15이다. ㄴ. Ⅰ에서 C(g)의 부분 압력은 3/5 atm이다. ㄷ. Ⅱ에서 A(g)의 양은 1/4 mol보다 작다."
+  passage: 2022-suneung-sci-chem2-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "평형 상수와 반응 지수"
+  course2015: "화학Ⅱ"
+hint: "일정 압력이므로 늘어난 부피가 늘어난 몰수를 알려 줍니다."
+firstIdea: "Ⅰ의 조성과 K를 구한 뒤, 꼭지를 연 직후의 반응 지수를 K와 비교한다."
+steps:
+- title: "Ⅰ"
+  body: "처음 1 mol이 1 L이므로 부피 5/4 L는 5/4 mol이다. C → A + B가 1/4 mol 진행되어 A 1/4, B 1/4, C 3/4 mol이다. K = (0.75/1.25)/(0.25/1.25)² = 15이므로 ㄱ은 옳고, P_C = (3/5)×1 atm이어서 ㄴ도 옳다."
+  why: "일정 T, P에서 부피는 몰수에 비례한다."
+- title: "Ⅱ"
+  body: "용기의 B는 0.2 mol이다(처음 1 mol이 1 L, 1 atm이므로 RT=1). 섞은 직후 B 0.45 mol, 전체 9/4 L에서 Q = (0.75×2.25)/(0.25×0.45) = 15 = K이다."
+  why: "반응 지수가 K와 같으면 평형이 이동하지 않는다."
+- title: "판정"
+  body: "A는 1/4 mol 그대로이므로 ㄷ은 틀렸다. ㄱ, ㄴ이 옳아 정답은 ③."
+  why: "B가 늘어도 부피가 함께 늘어 Q가 변하지 않았다."
+pitfalls:
+- "B를 더 넣었으니 정반응이 진행된다고 바로 판단하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

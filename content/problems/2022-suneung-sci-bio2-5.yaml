@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 5
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.4332, 0.908, 0.6342]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "효소 X 반응에서 물질 ㉠~㉢의 농도 변화 그래프. ㉠은 계속 증가, ㉡은 0에서 빠르게 늘어난 뒤 천천히 감소, ㉢은 처음 값에서 빠르게 줄어든 뒤 낮게 유지된다. ㉠~㉢은 생성물, 효소, 효소·기질 복합체."
+  - "보기. ㄱ. ㉡은 효소·기질 복합체이다. ㄴ. X에 의한 반응 속도는 t₂일 때가 t₁일 때보다 빠르다. ㄷ. X에 의한 반응의 활성화 에너지는 t₁일 때가 t₂일 때보다 작다."
+  passage: 2022-suneung-sci-bio2-5
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "효소의 작용"
+  course2015: "생명과학Ⅱ"
+hint: "처음에 0인 물질과 처음에 많은 물질을 구분하세요."
+firstIdea: "처음 값과 증감 방향으로 세 물질을 정한다."
+steps:
+- title: "대응"
+  body: "계속 늘어나는 ㉠은 생성물, 0에서 늘어나는 ㉡은 효소·기질 복합체, 처음에 많고 줄어드는 ㉢은 효소이다. ㄱ은 옳다."
+  why: "효소와 복합체의 합은 일정하다."
+- title: "속도"
+  body: "생성 속도는 ㉠ 곡선의 기울기이므로 t₂보다 t₁에서 크다. ㄴ은 틀렸다."
+  why: "시간이 지나면 기질이 줄어 반응 속도가 느려진다."
+- title: "활성화 에너지"
+  body: "같은 효소의 반응은 시간에 따라 활성화 에너지가 변하지 않으므로 ㄷ은 틀렸다. 정답은 ①."
+  why: "활성화 에너지는 효소와 반응의 성질이다."
+pitfalls:
+- "반응 속도가 느려진 것을 활성화 에너지가 커진 것으로 해석하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

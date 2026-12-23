@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.1285, 0.908, 0.5439]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "w, x, y, z는 전사 인자 W와 효소 X, Y, Z를 암호화. 유전자 (가)는 결합 부위 A, (나)는 B, (다)는 A·C, (라)는 A·B·D. ㉠은 A, ㉡은 B, ㉢은 C, W는 D에 결합. 모든 결합 부위에 전사 인자가 결합해야 전사 촉진. Ⅰ은 ㉠~㉢ 모두 발현, Ⅱ~Ⅳ는 서로 다른 1가지씩 미발현. 전사 여부(w,x,y,z): Ⅱ ○,ⓐ,×,× / Ⅲ ×,×,○,○ / Ⅳ ○,?,?,○."
+  - "보기. ㄱ. ⓐ는 '×'이다. ㄴ. (가)는 z이다. ㄷ. Ⅳ는 ㉢이 발현되지 않는 세포이다."
+  passage: 2022-suneung-sci-bio2-10
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "진핵생물의 유전자 발현 조절"
+  course2015: "생명과학Ⅱ"
+hint: "w가 꺼진 세포 Ⅲ에서는 W가 필요한 (라)도 꺼집니다."
+firstIdea: "Ⅲ에서 발현되지 않는 인자를 가정해 y, z가 켜질 수 있는지 확인한다."
+steps:
+- title: "Ⅲ"
+  body: "Ⅲ에서는 y, z만 켜진다. ㉠이 없으면 (나)만 켜질 수 있어 모순이다. ㉢이 없으면 y, z는 (가), (나)인데, Ⅱ에서 둘 다 꺼지려면 ㉠, ㉡이 함께 없어야 해 모순이다. 따라서 Ⅲ은 ㉡ 미발현이고 y, z는 (가), (다)이다."
+  why: "Ⅱ~Ⅳ는 인자 하나씩만 발현되지 않는다."
+- title: "Ⅱ"
+  body: "Ⅱ에서 y, z가 꺼지므로 ㉠이 없다. w는 켜지므로 w=(나), x=(라)이고, x는 ㉠이 필요해 꺼진다. ⓐ=×이다."
+  why: "(라)는 A에 ㉠이 결합해야 전사된다."
+- title: "Ⅳ"
+  body: "Ⅳ는 ㉢ 미발현이고 z가 켜지므로 z=(가), y=(다)이다. ㄱ, ㄴ, ㄷ 모두 옳아 정답은 ⑤."
+  why: "(다)는 ㉢이 없으면 전사되지 않는다."
+pitfalls:
+- "전사 인자 W의 유무가 w의 전사 여부에 따른다는 점을 놓치지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

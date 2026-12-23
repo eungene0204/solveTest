@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth2, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.6734, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "35°N에서 본 태양, 별 A, B의 방위각(북점 기준)과 고도. 태양은 추분점에 있고 서쪽 지평선(방위각 270°)에 있다. A는 북점에서 서쪽으로 조금 벗어난 방위(약 345°), B는 남중(방위각 180°), 고도 약 30°."
+  - "보기. ㄱ. A의 고도는 현재 낮아지고 있다. ㄴ. 현재 태양을 지나는 시간권이 자오선과 이루는 각은 90°보다 작다. ㄷ. 30일 후 22시에 B를 관측할 수 있다."
+  passage: 2022-suneung-sci-earth2-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "천체의 좌표계"
+  course2015: "지구과학Ⅱ"
+hint: "태양이 서쪽 지평선의 추분점에 있다는 것은 지금이 해 지는 때라는 뜻입니다."
+firstIdea: "일주 운동 방향, 춘·추분점의 시간각, B의 적위를 차례로 구한다."
+steps:
+- title: "A"
+  body: "북쪽 하늘의 별은 시계 반대 방향으로 돈다. 자오선 서쪽의 A는 하방 남중을 향해 내려가므로 ㄱ은 옳다."
+  why: "북쪽 하늘에서 서쪽에 있는 별은 고도가 낮아진다."
+- title: "시간권"
+  body: "서점에 있는 추분점의 시간각은 6시이므로 시간권과 자오선이 이루는 각은 90°이다. ㄴ은 틀렸다."
+  why: "적도 위의 점이 서점에 있을 때 시간각은 90°이다."
+- title: "B"
+  body: "B의 적위는 30°−55°=−25°이다. 30일 후 B는 약 16시에 남중하므로 22시의 시간각은 6시간인데, 적위 −25°의 별은 약 4.7시간 만에 진다. ㄷ은 틀려 정답은 ①."
+  why: "별은 하루에 약 4분씩 일찍 남중한다."
+pitfalls:
+- "30일 후 B의 남중 시각이 2시간 빨라지는 점을 빠뜨리지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항을 검수. 9번 ㄷ 풀이 수치(구름 밑면 약 2 km), 18번 힌트 용어, 16·20번 힌트 노출, 10번 논리와 7·4·14·16번 표현을 수정."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

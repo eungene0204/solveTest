@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 10
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.1285, 0.908, 0.4236]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "A(l): 기준 어는점 5.5℃, 몰랄 내림 상수 5.1℃/m. B(l): 6.7℃, 20.4℃/m. Ⅰ: A(l) 100 g + X 1 g, 어는점 5.0℃. Ⅱ: B(l) 50 g + X 1 g, 어는점 a℃. X는 비휘발성, 비전해질."
+  - "보기. ㄱ. Ⅰ의 몰랄 농도는 0.1 m보다 작다. ㄴ. a=4.7이다. ㄷ. X의 화학식량은 102이다."
+  passage: 2022-suneung-sci-chem2-10
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "어는점 내림"
+  course2015: "화학Ⅱ"
+hint: "ΔT_f = K_f × m에서 Ⅰ의 몰랄 농도부터 구하세요."
+firstIdea: "Ⅰ의 자료로 X의 화학식량을 구해 Ⅱ에 적용한다."
+steps:
+- title: "Ⅰ"
+  body: "ΔT_f = 0.5℃이므로 m = 0.5/5.1 = 5/51 (m)로 0.1 m보다 작다. ㄱ은 옳다."
+  why: "ΔT_f는 몰랄 농도에 비례한다."
+- title: "화학식량"
+  body: "용매 0.1 kg 속 X는 0.5/51 = 1/102 mol이고 질량이 1 g이므로 화학식량은 102이다. ㄷ은 옳다."
+  why: "몰랄 농도 × 용매 질량(kg) = 용질의 몰수"
+- title: "Ⅱ"
+  body: "Ⅱ는 m = 10/51이고 ΔT_f = 20.4 × 10/51 = 4.0이므로 a = 2.7이다. ㄴ은 틀렸다. 정답은 ④."
+  why: "용매가 바뀌면 K_f와 기준 어는점이 함께 바뀐다."
+pitfalls:
+- "Ⅱ의 용매 질량이 Ⅰ의 절반인 점과 K_f가 4배인 점을 함께 반영한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

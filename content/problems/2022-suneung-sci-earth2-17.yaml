@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth2, part: elective }
+number: 17
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.3525, 0.497, 0.6644]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "나선 은하의 회전 곡선: 중심에서 1 kpc까지 속도가 거리에 비례해 200 km/s가 되고 그 밖은 200 km/s로 일정. P와 B는 반지름 1 kpc, C는 2 kpc 원 궤도, 시선 PABC는 P에서 중심 방향과 30°. A는 중심에서 0.5 kpc."
+  - "보기. ㄱ. P에서 관측한 A의 수소선 파장은 21 cm보다 길다. ㄴ. P에서 관측한 B의 접선 속도는 200√3 km/s이다. ㄷ. B와 C의 궤도 사이에 위치한 별들은 케플러 회전을 한다."
+  passage: 2022-suneung-sci-earth2-17
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "은하의 회전"
+  course2015: "지구과학Ⅱ"
+hint: "중심에서 1 kpc 안쪽은 강체처럼 회전합니다."
+firstIdea: "회전 곡선에서 구간별 회전 방식을 읽고 P, A, B의 상대 운동을 본다."
+steps:
+- title: "강체 회전"
+  body: "1 kpc 안에서는 각속도가 일정해 P, A, B 사이의 거리가 변하지 않는다. A의 시선 속도는 0이라 파장은 21 cm이고 ㄱ은 틀렸다."
+  why: "강체 회전에서는 두 점 사이 거리가 일정하다."
+- title: "B"
+  body: "PB = 2×1×cos30° = √3 kpc이고 각속도는 200 km/s/kpc이므로 상대 속도는 200√3 km/s이며 시선에 수직이다. ㄴ은 옳다."
+  why: "상대 속도 = 각속도 × 두 점 사이 거리"
+- title: "바깥"
+  body: "1 kpc 밖은 속도가 일정해 케플러 회전이 아니다. ㄷ은 틀리고 정답은 ②."
+  why: "케플러 회전이면 속도가 거리의 제곱근에 반비례한다."
+pitfalls:
+- "P와 B의 원 궤도 속도 200 km/s를 그대로 접선 속도로 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항을 검수. 9번 ㄷ 풀이 수치(구름 밑면 약 2 km), 18번 힌트 용어, 16·20번 힌트 노출, 10번 논리와 7·4·14·16번 표현을 수정."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

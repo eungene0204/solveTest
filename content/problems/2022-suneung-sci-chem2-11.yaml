@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 11
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.4351, 0.908, 0.7116]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "H₂A⁻(aq)+H₂O(l) ⇄ HA²⁻(aq)+H₃O⁺(aq), Ka=1×10⁻⁸. 1 M NaH₂A와 1 M Na₂HA를 섞어 만든 (가) 100 mL에서 [HA²⁻]/[H₂A⁻]=0.9. (가)에 0.1 M HCl 1 mL를 넣어 (나), (나)에 0.1 M NaOH 1 mL를 넣어 (다)."
+  - "보기. ㄱ. (가)에서 pH>7.0이다. ㄴ. (나)에서 [HA²⁻]/[H₂A⁻]>0.9이다. ㄷ. H₂A⁻(aq)의 양(mol)은 (다)에서가 (나)에서보다 많다."
+  passage: 2022-suneung-sci-chem2-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "완충 용액"
+  course2015: "화학Ⅱ"
+hint: "Ka 식에서 [H₃O⁺]를 비로 나타내세요."
+firstIdea: "(가)의 pH를 구하고 산·염기를 넣을 때 H₂A⁻와 HA²⁻가 어떻게 바뀌는지 본다."
+steps:
+- title: "pH"
+  body: "[H₃O⁺] = Ka × [H₂A⁻]/[HA²⁻] = 10⁻⁸/0.9 ≈ 1.1×10⁻⁸ M이므로 pH는 약 8로 7보다 크다. ㄱ은 옳다."
+  why: "짝산·짝염기의 비가 pH를 정한다."
+- title: "HCl"
+  body: "HCl을 넣으면 HA²⁻가 H₂A⁻로 바뀌어 비는 0.9보다 작아진다. ㄴ은 틀렸다."
+  why: "H₃O⁺은 염기인 HA²⁻와 반응한다."
+- title: "NaOH"
+  body: "같은 양의 NaOH을 넣으면 H₂A⁻가 다시 HA²⁻로 바뀌어 (다)의 H₂A⁻는 (나)보다 적다. ㄱ만 옳으므로 정답은 ①."
+  why: "넣은 HCl과 NaOH의 몰수가 같다."
+pitfalls:
+- "(나)와 (다)의 H₂A⁻ 양의 대소를 반대로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

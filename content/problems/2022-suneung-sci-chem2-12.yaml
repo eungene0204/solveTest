@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem2, part: elective }
+number: 12
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.7236, 0.908, 0.899]
+problem:
+  body: "P는?"
+  conditions:
+  - "A(g)+B(g) ⇄ C(g). 온도 T, 1 atm에서 실린더에 A, B, C가 각 1 mol씩 평형. 외부 압력을 P atm으로 바꾼 새 평형에서 C의 몰 분율은 1/2."
+  passage: 2022-suneung-sci-chem2-12
+  passageOnly: true
+  choices:
+  - "$\\frac{11}{4}$"
+  - "$\\frac{8}{3}$"
+  - "$\\frac{7}{4}$"
+  - "$\\frac{5}{3}$"
+  - "$\\frac{3}{2}$"
+format: choice
+answer:
+  value: "$\\frac{8}{3}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "평형 이동과 평형 상수"
+  course2015: "화학Ⅱ"
+hint: "분압으로 쓴 평형 상수는 온도가 같으면 일정합니다."
+firstIdea: "처음 평형에서 평형 상수를 구하고, 반응 진행량 y로 새 평형을 나타낸다."
+steps:
+- title: "처음"
+  body: "분압은 각각 1/3 atm이므로 K_p = (1/3)/(1/3)² = 3이다."
+  why: "온도가 일정하면 평형 상수는 변하지 않는다."
+- title: "새 평형"
+  body: "C가 (1+y) mol, A와 B가 (1−y) mol이면 (1+y)/(3−y) = 1/2에서 y = 1/3이다. 몰 분율은 A, B가 1/4, C가 1/2이다."
+  why: "몰 분율 조건으로 조성이 결정된다."
+- title: "P"
+  body: "K_p = (P/2)/(P/4)² = 8/P = 3에서 P = 8/3이므로 정답은 ②."
+  why: "분압 = 몰 분율 × 전체 압력"
+pitfalls:
+- "몰 분율을 그대로 평형 상수에 넣지 말고 전체 압력을 곱한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항의 수치·계산·보기 판정·힌트를 검수. 7·8·20번 표현 3건 수정 반영. 크롭 수식은 텍스트 층에 없어 이미지와 눈으로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

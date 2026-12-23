@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio2, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.6098, 0.497, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "TCA 회로의 ⓐ~ⓓ는 4탄소 화합물, 5탄소 화합물, 시트르산, 옥살아세트산. ㉠~㉣은 ATP, CO₂, FADH₂, NADH. 1분자당 (ⓑ의 탄소 수)/(ⓒ+ⓓ의 탄소 수)=2/5. Ⅰ ⓐ→ⓑ: ㉠:㉡:㉢:㉣=1:1:1:2. Ⅱ ⓒ→ⓓ: ㉡:㉢:㉣=1:2:2. Ⅲ ⓓ→ⓑ: ㉠:㉣=1:1."
+  - "보기. ㄱ. ⓑ는 옥살아세트산이다. ㄴ. ㉢은 CO₂이다. ㄷ. 1분자의 ⓐ가 1분자의 ⓓ로 전환되는 과정에서 생성되는 (㉣의 분자 수)/(㉡의 분자 수)=2이다."
+  passage: 2022-suneung-sci-bio2-9
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "TCA 회로"
+  course2015: "생명과학Ⅱ"
+hint: "탄소 수의 비로 ⓑ, ⓒ, ⓓ를 좁히세요."
+firstIdea: "각 구간에서 생기는 CO₂, NADH, FADH₂, ATP의 수를 세어 대응시킨다."
+steps:
+- title: "화합물"
+  body: "ⓑ=4, ⓒ+ⓓ=10이므로 ⓒ, ⓓ는 6탄소(시트르산)와 4탄소이다. Ⅲ의 생성물이 두 종류뿐이고 Ⅱ가 CO₂를 내므로 ⓒ는 시트르산, ⓓ는 4탄소 화합물, ⓑ는 옥살아세트산(ㄱ 옳음), ⓐ는 5탄소 화합물이다."
+  why: "4탄소 화합물에서 옥살아세트산까지는 FADH₂와 NADH만 생긴다."
+- title: "물질"
+  body: "Ⅰ(5탄소→옥살아세트산)은 CO₂ 1, ATP 1, FADH₂ 1, NADH 2이므로 ㉣=NADH이다. Ⅲ에서 ㉠=FADH₂, Ⅱ(시트르산→4탄소)의 1:2:2에서 ㉡=ATP, ㉢=CO₂이다. ㄴ은 옳다."
+  why: "시트르산→4탄소 화합물은 CO₂ 2, NADH 2, ATP 1이 생긴다."
+- title: "ㄷ"
+  body: "5탄소→4탄소 화합물은 NADH 1, ATP 1이므로 비는 1이다. ㄷ은 틀려 정답은 ③."
+  why: "이 구간은 탈탄산이 한 번 일어난다."
+pitfalls:
+- "Ⅰ 전체의 비를 ⓐ→ⓓ 구간에 그대로 적용하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 1~19번을 검수. 3번(t₂ 부피), 16번(주형 결정 근거), 18번(Y 서열) 추론 오류와 13·14번 숨은 자료 누락, 7·10·11·15번 표현을 수정. 3번 그래프는 작성자가 확대해 재확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

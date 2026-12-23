@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-earth2, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.1285, 0.908, 0.4813]
+problem:
+  body: "이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "고도 0~6 km의 기온선. 지표 20℃에서 감소하다가 약 1.3~1.5 km에서 역전층이 있고 그 위로 다시 감소. 건조 단열선, 습윤 단열선, 이슬점 감률선이 함께 있다. 지표 공기 A는 기온 20℃, 이슬점 10℃."
+  - "보기. ㄱ. A를 강제 상승시키면 응결 고도는 1 km보다 높다. ㄴ. A를 강제 상승시키면 자발적 상승 구간이 나타난다. ㄷ. A가 가열되어 자발적으로 상승하여 구름이 생성되는 경우 구름 밑면의 고도는 1.5 km보다 높다."
+  passage: 2022-suneung-sci-earth2-9
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "대기 안정도"
+  course2015: "지구과학Ⅱ"
+hint: "상승 공기의 온도와 주변 기온을 고도별로 비교하세요."
+firstIdea: "응결 고도를 구하고 그 위에서는 습윤 단열선을 따라 비교한다."
+steps:
+- title: "응결 고도"
+  body: "기온과 이슬점의 차 10℃는 1 km마다 약 8℃씩 좁혀지므로 응결 고도는 약 1.25 km이다. ㄱ은 옳다."
+  why: "건조 단열 감률 10℃/km, 이슬점 감률 2℃/km"
+- title: "강제 상승"
+  body: "그 위로 습윤 단열선을 따라 올라간 공기는 모든 고도에서 주위보다 차다. 자발적 상승 구간이 없으므로 ㄴ은 틀렸다."
+  why: "주위보다 차가우면 가라앉으려 한다."
+- title: "가열"
+  body: "지표에서 이슬점 감률선을 따라 올라가면 약 2 km에서 기온선과 만난다. 가열된 공기가 자발적으로 여기까지 오르려면 지표 기온이 약 26℃ 이상이어야 하고, 구름 밑면은 약 2 km이다. ㄷ은 옳고 정답은 ③."
+  why: "구름이 생기려면 응결 고도까지 상승 공기가 주위보다 차갑지 않아야 한다."
+pitfalls:
+- "역전층 아래만 보고 상승 여부를 판단하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문항 크롭과 해설을 대조해 20문항을 검수. 9번 ㄷ 풀이 수치(구름 밑면 약 2 km), 18번 힌트 용어, 16·20번 힌트 노출, 10번 논리와 7·4·14·16번 표현을 수정."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
