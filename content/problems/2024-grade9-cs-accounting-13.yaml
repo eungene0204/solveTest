@@ -1,0 +1,73 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-accounting
+  part: elective
+number: 13
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.6471, 0.4959, 0.8777 ]
+problem:
+  passage: 2024-grade9-cs-accounting-13
+  passageOnly: true
+  body: |-
+    다음 자료를 이용한 당기 매입채무 현금지급액은?
+
+    ○ 당기 매출액 ￦ 200
+
+    ○ 기초 상품재고액 ￦ 30
+
+    ○ 기말 상품재고액 ￦ 20
+
+    ○ 기초 매입채무 ￦ 50
+
+    ○ 기말 매입채무 ￦ 60
+
+    ○ 매출총이익률 20 %
+
+    ○ 당기 매입액 중 외상매입 비율 60 %
+  choices:
+    - ￦ 80
+    - ￦ 90
+    - ￦ 140
+    - ￦ 150
+format: choice
+answer:
+  value: ￦ 80
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 매출원가 흐름
+    course2015: 회계학
+  - label: 매입채무 현금흐름
+    course2015: 회계학
+related: []
+hint: '매출원가, 당기 매입액, 외상매입액, 매입채무 지급액 순서로 이어 계산하세요.'
+firstIdea: '매입채무 T계정에는 외상매입만 들어간다는 점에 주의해 흐름을 연결한다.'
+steps:
+  - title: 매입액 구하기
+    body: 매출원가 = 200 × (1 − 0.2) = 160원이다. 당기 매입액 = 매출원가 160 + 기말재고 20 − 기초재고 30 = 150원이고, 외상매입은 150 × 60% = 90원이다.
+    why: 재고 관계식으로 매입액을 거꾸로 구한다.
+  - title: 매입채무 지급액
+    body: 지급액 = 기초 50 + 외상매입 90 − 기말 60 = 80원이므로 ①이다.
+    why: 매입채무 잔액의 증감만큼 지급액이 외상매입액과 달라진다.
+pitfalls:
+  - 현금매입 60원까지 지급액에 더하면 140원(③)이 된다. 묻는 것은 "매입채무" 지급액이다.
+  - 총매입액 150원(④)이나 외상매입액 90원(②)에서 계산을 멈추지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 일치·본문/선택지 PDF 텍스트 대조. 매입채무 지급액 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

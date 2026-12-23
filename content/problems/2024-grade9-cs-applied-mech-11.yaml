@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.6622, 0.9822, 0.977 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-11
+  passageOnly: true
+  body: |-
+    그림과 같이 두께가 얇은 강판이 마찰이 없는 강체벽에 의해 x방향으로 구속되어 있다. 50 MPa의 압력이 y방향으로 작용할 때, 강판의 y방향 수축변형률[$10^{-3}$]은? (단, 강판의 탄성계수 E = 200 GPa, 포아송 비 $\nu=0.2$이며, 강판의 자중은 무시한다)
+    (그림: 폭 300 mm, 높이 500 mm 강판의 좌우가 벽이고, 위아래에서 50 MPa 압축을 받는다.)
+  choices:
+    - "0.20"
+    - "0.22"
+    - "0.24"
+    - "0.26"
+format: choice
+answer:
+  value: "0.24"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 일반화 훅의 법칙
+    course2015: 응용역학개론
+  - label: 포아송 효과
+    course2015: 응용역학개론
+related: []
+hint: 벽이 막고 있는 방향에서는 변형률과 응력 중 무엇이 0인지 먼저 정하자.
+firstIdea: x방향 변형률이 0이라는 조건으로 x방향 구속응력을 구한다.
+steps:
+  - title: 구속응력
+    body: $\varepsilon_x=\dfrac1E(\sigma_x-\nu\sigma_y)=0$ 이므로 $\sigma_x=\nu\sigma_y=0.2\times(-50)=-10$ MPa. 두께 방향은 자유라 $\sigma_z=0$이다.
+    why: 벽이 포아송 팽창을 막으면서 압축응력이 생긴다.
+  - title: y방향 변형률
+    body: $\varepsilon_y=\dfrac{-50-0.2(-10)}{200{,}000}=-0.24\times10^{-3}$. 수축변형률은 0.24, ③이다. ④ 0.26은 구속응력 항의 부호를 반대로 한 값이고, 0.25($=50/E$)는 구속을 무시한 값이다.
+    why: 옆에서 누르는 압축은 y방향 수축을 줄인다.
+pitfalls:
+  - 구속 없는 $\sigma/E$로 계산하는 실수
+  - 구속응력의 포아송 효과 부호를 반대로 적용하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 평면응력 변형률"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

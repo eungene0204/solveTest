@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.6626, 0.9822, 0.8323 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-19
+  passageOnly: true
+  body: 윈도 운영체제의 감사 정책에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 권한 사용은 관리자 권한이 필요한 작업을 수행할 때 감사한다.
+    - 계정 로그온 이벤트는 로컬 계정에 접근할 때 생성되는 이벤트를 감사한다.
+    - 개체 액세스는 파일, 디렉터리, 레지스트리 키, 프린터와 같은 개체에 접근 시도나 속성 변경 등을 감사한다.
+    - 계정 관리는 신규 사용자 및 그룹 추가, 기존 사용자 그룹 변경, 사용자 활성화 및 비활성화, 계정 패스워드 변경 등을 감사한다.
+format: choice
+answer:
+  value: 계정 로그온 이벤트는 로컬 계정에 접근할 때 생성되는 이벤트를 감사한다.
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 윈도 감사 정책
+    course2015: 정보시스템 보안
+  - label: 계정 로그온 이벤트
+    course2015: 정보시스템 보안
+related: []
+hint: 윈도 감사 정책의 항목별 이름과 감사 대상을 짝지어 정리해 보자.
+firstIdea: 계정 로그온은 자격 증명을 검증하는 쪽(도메인 컨트롤러)의 기록이다.
+steps:
+  - title: 두 로그온 감사
+    body: Microsoft 감사 정책 문서에 따르면 「계정 로그온 이벤트」는 도메인 계정이 도메인 컨트롤러에서 인증될 때 생겨 도메인 컨트롤러의 보안 로그에 남는다. 로컬 사용자가 로컬 컴퓨터에서 인증될 때 생기는 것은 「로그온 이벤트」로, 로컬 보안 로그에 남는다.
+    why: 이름이 비슷해도 로그온 세션이 생기는 곳과 계정을 확인하는 곳이 다를 수 있다.
+  - title: 선택지 판단
+    body: ②는 계정 로그온 이벤트를 로컬 계정 접근 이벤트라고 했으므로 옳지 않다. 권한 사용(①), 개체 액세스(③), 계정 관리(④) 설명은 각 정책의 감사 대상과 일치한다.
+    why: 두 항목은 계정을 검증하는 쪽의 기록과 로그온이 일어나는 쪽의 기록으로 나뉜다.
+pitfalls:
+  - ④처럼 긴 설명은 길이 때문에 의심하기 쉽지만 계정 관리 감사의 대상 그대로다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. Microsoft Learn 「Audit account logon events」로 ② 오류 확인(도메인 계정·DC 대 로컬 로그온 이벤트), 해설 근거를 문서 내용으로 수정, 힌트 수정
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 2번 일치. 계정 로그온 이벤트는 자격증명 검증(도메인) 감사
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

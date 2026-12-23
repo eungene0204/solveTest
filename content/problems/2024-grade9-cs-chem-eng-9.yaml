@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4959, 0.5619 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-9
+  passageOnly: true
+  body: |-
+    다음은 성분 A의 기체흡수에서 기－액 계면 근처의 몰분율을 나타낸 그림과 A의 물질전달속도 $r$를 총괄 물질전달계수 $K_y$로 나타낸 식 $r=K_y(y_A-y_A^*)$이다. 계면으로의 물질전달속도는 계면으로부터의 물질전달속도와 같다. 액체 경막과 기체 경막의 물질전달계수는 각각 $k_x$, $k_y$이고, $x_A$와 $y_A$는 벌크 액체와 벌크 기체의 몰분율, $x_{A,i}$와 $y_{A,i}$는 계면에서 액체와 기체의 몰분율일 때, $\dfrac{1}{K_y}$은? (단, 기체흡수는 이중경막론을 따르고, $y_A^*$는 $x_A$와 평형을 이루는 기체의 몰분율이다)
+    그림: 기체 쪽 $y_A$에서 계면 $y_{A,i}$로 감소하고, 계면의 $x_{A,i}$에서 액체 벌크 $x_A$로 감소한다.
+  choices:
+    - $\dfrac{1}{k_x}+\dfrac{y_A-y_A^*}{k_y(y_A-y_{A,i})}$
+    - $\dfrac{1}{k_x}+\dfrac{y_{A,i}-y_A^*}{k_y(y_A-y_{A,i})}$
+    - $\dfrac{y_A-y_A^*}{k_x(x_{A,i}-x_A)}+\dfrac{1}{k_y}$
+    - $\dfrac{y_{A,i}-y_A^*}{k_x(x_{A,i}-x_A)}+\dfrac{1}{k_y}$
+format: choice
+answer:
+  value: $\dfrac{y_{A,i}-y_A^*}{k_x(x_{A,i}-x_A)}+\dfrac{1}{k_y}$
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 이중경막론
+    course2015: 화학공학일반
+  - label: 총괄 물질전달계수
+    course2015: 화학공학일반
+related: []
+hint: '총괄 구동력 $y_A-y_A^*$를 기체 경막 몫과 나머지 몫으로 쪼갠다.'
+firstIdea: '같은 $r$가 $k_y(y_A-y_{A,i})$와 $k_x(x_{A,i}-x_A)$로도 쓰인다.'
+steps:
+  - title: 속도식 세 가지
+    body: $r=k_y(y_A-y_{A,i})=k_x(x_{A,i}-x_A)=K_y(y_A-y_A^*)$
+    why: 정상상태에서 두 경막을 지나는 속도가 같다.
+  - title: 구동력 분해
+    body: $\dfrac{1}{K_y}=\dfrac{y_A-y_A^*}{r}=\dfrac{y_A-y_{A,i}}{r}+\dfrac{y_{A,i}-y_A^*}{r}$
+    why: 계면 값 $y_{A,i}$를 더하고 빼면 두 저항이 분리된다.
+  - title: 각 항에 속도식 대입
+    body: 첫 항은 $\dfrac{1}{k_y}$, 둘째 항은 $\dfrac{y_{A,i}-y_A^*}{k_x(x_{A,i}-x_A)}$이다.
+    why: 둘째 항의 분수 $(y_{A,i}-y_A^*)/(x_{A,i}-x_A)$는 평형선의 기울기 $m$이라 $1/K_y=1/k_y+m/k_x$가 된다.
+pitfalls:
+  - 액체 경막 저항의 분자는 전체 구동력이 아니라 $y_{A,i}-y_A^*$이다.
+  - $1/k_x$에 기울기 $m$을 곱하지 않으면 단위(기체/액체 몰분율 기준)가 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 이중경막 저항 분해 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치. 1/Ky=1/ky+(yi-y*)/(kx(xi-x))
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

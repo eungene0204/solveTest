@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.4194, 0.9822, 0.5459 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-19
+  passageOnly: true
+  body: SSH(Secure Shell)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - SSH는 안전한 원격 로그온 기능을 제공하기 위해 설계되었다.
+    - 사용자 인증 프로토콜을 통해 사용자가 서버에게 인증받는다.
+    - 포트 전달을 통해 임의의 안전하지 않은 TCP 연결을 안전한 SSH 연결로 변환시킬 수 있다.
+    - 전송 계층 프로토콜은 하나의 SSH 연결을 여러 개의 논리적 통신 채널로 다중화한다.
+format: choice
+answer:
+  value: 전송 계층 프로토콜은 하나의 SSH 연결을 여러 개의 논리적 통신 채널로 다중화한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: SSH
+    course2015: 네트워크 보안
+  - label: 프로토콜 계층
+    course2015: 네트워크 보안
+related: []
+hint: SSH를 이루는 세 하위 프로토콜의 역할을 나눠 보자.
+firstIdea: 전송 계층, 사용자 인증, 연결 프로토콜의 담당 기능을 확인한다.
+steps:
+  - title: 하위 프로토콜
+    body: 전송 계층 프로토콜은 서버 인증·기밀성·무결성을, 사용자 인증 프로토콜은 사용자 인증을, 연결 프로토콜은 하나의 SSH 연결 위에 여러 논리 채널을 만드는 일을 맡는다.
+    why: 계층별로 책임이 나뉜다.
+  - title: 판단
+    body: 채널 다중화는 연결 프로토콜의 기능이므로 ④가 옳지 않다. 안전한 원격 로그온(①), 사용자 인증 프로토콜(②), 포트 전달(③) 설명은 옳다.
+    why: 전송 계층은 안전한 통로를 만들 뿐 채널을 나누지 않는다.
+pitfalls:
+  - 「전송」이라는 말 때문에 다중화까지 전송 계층의 일로 보기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

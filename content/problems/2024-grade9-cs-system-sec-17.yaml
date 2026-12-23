@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 17
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.3485, 0.9822, 0.4543 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-17
+  passageOnly: true
+  body: 리눅스 bash shell의 환경 변수에 대한 설명으로 옳은 것은?
+  choices:
+    - TERM은 접속 호스트 이름을 나타낸다.
+    - SHELL은 서브 셸을 사용할 때 서브 셸을 의미한다.
+    - PATH는 명령을 탐색할 경로를 의미한다.
+    - PWD는 현재 사용 중인 패스워드의 위치를 나타낸다.
+format: choice
+answer:
+  value: PATH는 명령을 탐색할 경로를 의미한다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: bash 환경 변수
+    course2015: 정보시스템 보안
+related: []
+hint: 각 환경 변수 이름이 무엇의 줄임말인지 풀어 보자.
+firstIdea: TERM, SHELL, PATH, PWD의 뜻을 하나씩 대조한다.
+steps:
+  - title: 변수의 의미
+    body: TERM은 터미널 종류, SHELL은 사용자의 로그인 셸 경로, PATH는 명령을 찾는 디렉터리 목록, PWD는 현재 작업 디렉터리(Print Working Directory)다.
+    why: 변수 이름이 곧 의미를 나타낸다.
+  - title: 판단
+    body: PATH를 명령 탐색 경로라고 한 ③이 옳다. 접속 호스트 이름은 TERM이 아니며(①), SHELL은 서브 셸이 아니라 기본 셸의 경로이고(②), PWD는 패스워드와 무관하다(④). 서브 셸의 깊이는 SHLVL이 나타낸다.
+    why: 호스트 이름은 HOSTNAME 변수가 담당한다.
+pitfalls:
+  - PWD를 password의 약자로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

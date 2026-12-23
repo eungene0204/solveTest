@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.3274, 0.9821, 0.6694 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-12
+  passageOnly: true
+  body: 위상 정렬(topological sort)을 적용할 때 모든 정점을 포함하는 결과가 생성될 수 없는 그래프는? (선택지는 정점 A∼G의 유향 그래프)
+  choices:
+    - "그래프: A→B, A→D, B→C, B→E, B→F, C→G, D→E, F→G"
+    - "그래프: A→B, A→D, D→E, E→B, B→F, F→C, C→G, F→G"
+    - "그래프: A→B, A→D, C→B, B→E, E→D, B→F, F→C, C→G, F→G"
+    - "그래프: A→B, B→C, B→F, C→G, G→F, D→A, E→D"
+format: choice
+answer:
+  value: '그래프: A→B, A→D, C→B, B→E, E→D, B→F, F→C, C→G, F→G'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 위상 정렬
+    course2015: 알고리즘
+  - label: 유향 비순환 그래프
+    course2015: 알고리즘
+related: []
+hint: '화살표를 따라갔을 때 출발한 정점으로 되돌아오는 길이 있는지 그래프마다 찾아보자.'
+firstIdea: '위상 정렬은 사이클이 없는 유향 그래프에서만 모든 정점을 늘어놓을 수 있다.'
+steps:
+  - title: 판정 기준
+    body: 사이클이 있으면 그 안의 정점들은 진입 차수가 0이 되지 않아 순서에 넣을 수 없다.
+    why: 서로가 서로보다 앞서야 하기 때문이다.
+  - title: 사이클 찾기
+    body: ③에는 B→F→C→B가 있다. ①, ②, ④는 화살표를 따라 되돌아오는 길이 없다.
+    why: ④의 D→A, E→D는 앞으로만 이어진다.
+  - title: 결론
+    body: 모든 정점을 포함한 결과를 만들 수 없는 것은 ③이다.
+    why: 사이클이 있는 그래프다.
+pitfalls:
+  - 삼각형 모양만 보고 판단하지 말고 화살표 방향이 한 바퀴 이어지는지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

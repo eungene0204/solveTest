@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-plan
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.6543, 0.9823, 0.7927 ]
+problem:
+  passage: 2024-grade9-cs-arch-plan-9
+  passageOnly: true
+  body: 공기선도(psychrometric chart)와 관련된 설명으로 옳지 않은 것은?
+  choices:
+    - 노점온도는 공기 중의 수증기가 응축되어 이슬이 형성되는 온도이다.
+    - 공기선도에는 건구온도, 습구온도, 상대습도, 절대습도, 비체적, 엔탈피 등을 표시할 수 있다.
+    - 상대습도가 100 %일 때 노점온도는 건구온도보다 낮다.
+    - 건구온도와 습구온도를 알면, 공기선도를 활용하여 노점온도를 알 수 있다.
+format: choice
+answer:
+  value: 상대습도가 100 %일 때 노점온도는 건구온도보다 낮다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 습공기선도
+    course2015: 건축계획
+  - label: 노점온도
+    course2015: 건축계획
+related: []
+hint: 습공기의 여러 온도가 각각 어떻게 정의되고 서로 어떤 관계인지 선도 위에서 생각해 보자.
+firstIdea: 상대습도 100 %가 선도의 어느 선인지 떠올린다.
+steps:
+  - title: 포화 상태의 온도
+    body: 상대습도 100 %인 포화선에서는 더 냉각할 여유 없이 바로 응결하므로 건구온도 = 습구온도 = 노점온도다.
+    why: 노점온도는 포화가 되는 온도인데 이미 포화 상태다.
+  - title: 틀린 진술 찾기
+    body: ③은 노점온도가 건구온도보다 낮다고 했으므로 옳지 않다.
+    why: 낮다는 관계는 불포화 상태에서만 성립한다.
+  - title: 나머지 확인
+    body: ① 노점온도의 정의, ② 선도에 표시되는 상태량, ④ 두 상태량으로 상태점을 정해 노점온도를 읽는 것은 모두 옳다.
+    why: 습공기의 상태점은 두 상태량이 주어지면 정해진다.
+pitfalls:
+  - 불포화 공기의 관계(노점 < 습구 < 건구)를 포화 상태에도 적용한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

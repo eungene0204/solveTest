@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.5837, 0.4959, 0.8043 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-14
+  passageOnly: true
+  body: 철근콘크리트 휨부재 설계에 대한 설명으로 옳지 않은 것은? (단, $f_y$는 철근의 설계기준항복강도이다)
+  choices:
+    - 휨모멘트를 받는 부재의 콘크리트 압축연단의 극한변형률은 콘크리트의 설계기준압축강도가 40 MPa 이하인 경우에는 0.003으로 가정한다.
+    - 철근과 콘크리트의 변형률은 중립축부터 거리에 비례하는 것으로 가정할 수 있다. 그러나 설계 기준에 규정된 깊은 보는 비선형 변형률 분포를 고려하여야 한다.
+    - 철근의 변형률이 $f_y$에 대응하는 변형률보다 큰 경우 철근의 응력은 변형률에 관계없이 $f_y$로 하여야 한다.
+    - 콘크리트 압축응력의 분포와 콘크리트변형률 사이의 관계는 직사각형, 사다리꼴, 포물선형 등으로 가정할 수 있다.
+format: choice
+answer:
+  value: 휨모멘트를 받는 부재의 콘크리트 압축연단의 극한변형률은 콘크리트의 설계기준압축강도가 40 MPa 이하인 경우에는 0.003으로 가정한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 휨부재 설계 가정
+    course2015: 건축구조
+  - label: 극한변형률
+    course2015: 건축구조
+related: []
+hint: 현행 설계기준의 휨부재 설계 가정을 항목별로 떠올려 대조해 보자.
+firstIdea: KDS 14 20 20의 휨·압축 설계 가정을 하나씩 대조한다.
+steps:
+  - title: 극한변형률
+    body: KDS 14 20 20(2021)은 $f_{ck}\le 40$ MPa일 때 압축연단 극한변형률을 0.0033으로 가정한다. ①의 0.003은 옛 기준이므로 옳지 않다.
+    why: 현행 기준은 등가응력블록과 함께 값을 바꾸었다.
+  - title: 변형률·응력 가정
+    body: ② 변형률은 중립축 거리에 비례(깊은 보는 비선형 고려), ③ 항복 이후 철근응력은 $f_y$, ④ 콘크리트 응력분포는 직사각형·사다리꼴·포물선형 가정 가능. 모두 옳다.
+    why: 평면유지 가정과 탄소성 철근 모델이다.
+pitfalls:
+  - 개정 전 값 0.003을 옳다고 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음(KDS 수치는 검수자 지식과 대조, 원문 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

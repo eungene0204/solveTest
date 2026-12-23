@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9798, 0.2436 ]
+problem:
+  passage: 2024-grade9-cs-mech-general-19
+  passageOnly: true
+  body: |-
+    다음 설명에 해당하는 제조 방법은?
+    ○ 대표적인 재료로 종이나 폴리머를 사용한다.
+    ○ 돌출부나 깨지기 쉬운 부분을 지지하기 위한 별도의 지지구조(support)가 필요하지 않다.
+  choices:
+    - 폴리젯(polyjet)
+    - 광조형법(stereolithography)
+    - 융해용착모델링(fused-deposition modeling)
+    - 박판적층공정(laminated-object manufacturing)
+format: choice
+answer:
+  value: 박판적층공정(laminated-object manufacturing)
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 적층제조
+    course2015: 기계일반
+related: []
+hint: "별도의 지지구조 없이 쌓으려면, 만드는 동안 돌출부를 무엇이 받쳐 주어야 하는지 생각해 보자."
+firstIdea: 종이를 재료로 쓰는 적층 방식을 떠올린다.
+steps:
+  - title: 지지 방식
+    body: 박판적층(LOM)은 얇은 판재를 붙이고 윤곽을 잘라 쌓는다. 잘라내지 않은 주변 재료가 지지 역할을 한다.
+    why: 적층 중에는 재료 블록 전체가 유지된다.
+  - title: 판정
+    body: ④다. 폴리젯·광조형은 액상 광경화 수지를, FDM은 녹인 필라멘트를 쓰며 돌출부에 지지구조가 필요하다.
+    why: 액체나 압출 선재는 허공에 쌓을 수 없다.
+pitfalls:
+  - FDM을 폴리머 재료라는 조건만 보고 고르는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: LOM 지지 원리(힌트 수정)"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

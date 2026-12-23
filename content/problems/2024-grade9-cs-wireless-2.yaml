@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.3703, 0.4958, 0.5173 ]
+problem:
+  passage: 2024-grade9-cs-wireless-2
+  passageOnly: true
+  body: 대역폭이 10 [kHz]인 메시지를 1,500 [kHz]의 반송파로 단측파대 (SSB, single sideband) 변조하였을 때, 변조된 신호에 대한 양의 스펙트럼에서 상측파대(USB, upper sideband) 점유주파수 대역 [kHz]은?
+  choices:
+    - 1,490 ～ 1,500
+    - 1,490 ～ 1,510
+    - 1,495 ～ 1,505
+    - 1,500 ～ 1,510
+format: choice
+answer:
+  value: 1,500 ～ 1,510
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: SSB
+    course2015: 무선공학개론
+  - label: 주파수 스펙트럼
+    course2015: 무선공학개론
+related: []
+hint: 메시지 스펙트럼이 반송파 주파수 주변으로 옮겨진 뒤 위쪽 측파대가 어디에 놓이는지 그려 보자.
+firstIdea: 상측파대는 $f_c$부터 $f_c+W$까지다.
+steps:
+  - title: 스펙트럼 이동
+    body: 대역폭 $W=10$ kHz인 메시지를 $f_c=1500$ kHz로 올리면 DSB 스펙트럼은 $f_c-W$부터 $f_c+W$까지, 곧 1,490～1,510 kHz를 차지한다.
+    why: 곱셈 변조는 스펙트럼을 반송파 주파수만큼 옮긴다.
+  - title: 상측파대 선택
+    body: USB는 반송파보다 위쪽 절반이므로 1,500～1,510 kHz(④)다. 1,490～1,500 kHz(①)는 하측파대, 1,490～1,510 kHz(②)는 양측파대 전체, ③은 폭을 반으로 잘못 잡은 것이다.
+    why: SSB는 두 측파대 중 하나만 남긴다.
+pitfalls:
+  - SSB의 점유 대역폭은 메시지 대역폭과 같은 10 kHz다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

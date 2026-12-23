@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.6717, 0.9821, 0.8587 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-14
+  passageOnly: true
+  body: "그림의 회로에서 전압 $v(t)=5+3\\cos(t+45^\\circ)+\\cos(2t+60^\\circ)$ [V]일 때, 전원이 부하 전체에 공급하는 평균전력[W]은? 회로: 10 [Ω] 직렬 뒤 40 [Ω] 병렬, 윗선 8 [Ω]·아랫선 12 [Ω], 다시 40 [Ω] 병렬, 끝에 10+20+10 [Ω] 직렬."
+  choices:
+    - '1'
+    - '5'
+    - '10'
+    - '20'
+format: choice
+answer:
+  value: '1'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 비정현파 전력
+    course2015: 전기이론
+  - label: 합성저항
+    course2015: 전기이론
+related: []
+hint: '회로에는 저항만 있습니다. 합성저항을 구한 뒤 주파수 성분별 전력을 따로 생각해 보세요.'
+firstIdea: '서로 다른 주파수 성분의 평균전력은 각각 구해 더한다.'
+steps:
+  - title: 합성저항
+    body: 오른쪽부터 $40\parallel40=20$, $20+8+12=40$, $40\parallel40=20$, $20+10=30\,\Omega$입니다.
+    why: 사다리 회로는 전원에서 먼 쪽부터 접으면 됩니다.
+  - title: 평균전력
+    body: |-
+      $$
+      \begin{aligned}
+      P&=\frac{5^2}{30}+\frac{3^2/2}{30}+\frac{1^2/2}{30}\\
+      &=\frac{30}{30}=1
+      \end{aligned}
+      $$
+    why: 직류는 값 그대로, 정현파는 최댓값의 제곱을 2로 나눈 실횻값 제곱을 씁니다.
+pitfalls:
+  - 교류 성분의 최댓값을 실횻값처럼 제곱하면 값이 커집니다.
+  - 성분을 먼저 더한 뒤 제곱하거나 위상각을 전력 계산에 반영할 필요는 없습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

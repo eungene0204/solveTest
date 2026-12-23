@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.3024, 0.9822, 0.6354 ]
+problem:
+  passage: 2024-grade9-cs-elec-machines-12
+  passageOnly: true
+  body: 그림과 같은 두 가지 회전자 타입의 영구자석 동기전동기에 대한 설명으로 옳지 않은 것은? Type 1은 자석을 회전자 표면에 붙인 형태, Type 2는 자석을 회전자 철심 내부에 넣은 형태이며, d축은 자석 자속축, q축은 그와 직교하는 축이다.
+  choices:
+    - Type 1은 제작이 간단하고 약계자 제어영역이 작다.
+    - Type 2는 자석이 회전자 철심 내부에 있어 고속동작에 유리하다.
+    - Type 1은 전기자전류를 q축과 전기적으로 90 °가 되도록 제어하면 최대토크를 얻을 수 있다.
+    - Type 2는 자석이 전기자권선과 떨어져 있어서 열에 의한 감자의 염려가 작다.
+format: choice
+answer:
+  value: Type 1은 전기자전류를 q축과 전기적으로 90 °가 되도록 제어하면 최대토크를 얻을 수 있다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: SPMSM
+    course2015: 전기기기
+  - label: IPMSM
+    course2015: 전기기기
+  - label: d-q축 제어
+    course2015: 전기기기
+related: []
+hint: '자석을 표면에 붙일 때와 안에 묻을 때의 차이를 제작·속도·열·제어 관점에서 하나씩 따져 보세요.'
+firstIdea: '영구자석 토크는 자석 자속과 직교하는 $i_q$가 만든다.'
+steps:
+  - title: 구조 특징
+    body: Type 1(SPM)은 제작이 쉽지만 약계자 영역이 좁고, Type 2(IPM)는 자석이 철심에 묻혀 고속에서 비산 위험이 작고 열적으로도 유리합니다.
+    why: 자석 위치가 기계 강도와 열 노출을 좌우합니다.
+  - title: 최대토크 조건
+    body: 표면부착형은 $T\propto\lambda_{pm}i_q$이므로 전류를 q축에 맞춰야 합니다. q축에서 90° 떨어지면 d축 전류가 되어 토크가 생기지 않으므로 ③이 틀립니다.
+    why: 90°를 이루어야 하는 기준은 q축이 아니라 자석 자속축(d축)입니다.
+pitfalls:
+  - “90°”라는 숫자만 보고 옳다고 하기 쉽습니다. 기준 축을 확인하세요.
+  - IPM의 릴럭턴스 토크 때문에 최대토크 위상이 달라지는 것과 구분하세요.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인; 힌트가 ③(전류 축)을 지목해 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

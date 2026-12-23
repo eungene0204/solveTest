@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.6713, 0.4957, 0.8878 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-10
+  passageOnly: true
+  body: "그림의 회로에서 전류 $I$가 최소가 되는 저항 $R_2$ [Ω]는? (단, 가변 저항에서 화살표는 10 [Ω]을 저항 $R_1$과 $R_2$로 분할한다) 회로: 전원 $V$–5 [Ω]–가변저항의 접점, 가변저항의 위·아래 끝은 모두 전원의 음극에 연결."
+  choices:
+    - '0'
+    - '5'
+    - '7.5'
+    - '10'
+format: choice
+answer:
+  value: '5'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 병렬 합성저항
+    course2015: 전기이론
+related: []
+hint: '가변저항의 양 끝이 어디에 연결되어 있는지 따라가 보세요. 두 부분은 직렬일까요?'
+firstIdea: '접점에서 보면 $R_1$과 $R_2$가 병렬이며, 전류가 최소이려면 합성저항이 최대여야 한다.'
+steps:
+  - title: 연결 관계
+    body: 위 끝과 아래 끝이 같은 마디이므로 총 저항은 $5+\dfrac{R_1R_2}{R_1+R_2}$입니다.
+    why: 두 저항이 같은 두 마디 사이에 놓이면 병렬입니다.
+  - title: 최대 조건
+    body: $R_1+R_2=10$이므로 병렬값은 $\dfrac{R_2(10-R_2)}{10}$이고 $R_2=5\,\Omega$에서 최대입니다.
+    why: 합이 일정한 두 수의 곱은 두 수가 같을 때 가장 큽니다.
+pitfalls:
+  - $R_2=0$ 또는 10이면 한쪽이 단락되어 오히려 전류가 최대입니다.
+  - 10 [Ω] 전체가 직렬로 들어간다고 보면 안 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

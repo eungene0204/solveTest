@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9823, 0.2581 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-4
+  passageOnly: true
+  body: |-
+    그림과 같이 게르버보에 집중하중 P가 작용할 때, A점과 D점의 전단력의 크기 $V_A$, $V_D$는? (단, 구조물의 자중은 무시한다)
+    (그림: A, D는 고정단, B, C는 내부 힌지. AB = 3b, BC 사이 길이는 2b이고 그 중앙에 P, CD = b다.)
+  choices:
+    - $V_A=0.1P$, $V_D=0.9P$
+    - $V_A=0.3P$, $V_D=0.7P$
+    - $V_A=0.5P$, $V_D=0.5P$
+    - $V_A=0.9P$, $V_D=0.1P$
+format: choice
+answer:
+  value: $V_A=0.5P$, $V_D=0.5P$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 게르버보
+    course2015: 응용역학개론
+  - label: 전단력
+    course2015: 응용역학개론
+related: []
+hint: 내부 힌지에서 보를 나눠 보고, 어느 부분이 다른 부분에 얹혀 있는지부터 가려 보자.
+firstIdea: 두 힌지 사이 BC를 떼어 단순보처럼 힌지 반력을 구한다.
+steps:
+  - title: 매달린 부분 BC
+    body: B, C는 힌지라 휨모멘트가 0이다. BC의 길이는 $2b$이고 P가 중앙에 있으므로 힌지 반력은 B, C에서 각각 $P/2$다.
+    why: 양쪽이 힌지인 구간은 단순보로 풀 수 있다.
+  - title: 캔틸레버로 전달
+    body: AB와 CD는 끝에 $P/2$를 받는 캔틸레버이고 그 사이에 다른 하중이 없으므로 $V_A=V_D=0.5P$다. ③이다. 다른 선택지는 캔틸레버 길이(3b, b)에 따라 하중을 나눈 것처럼 잘못 배분한 값이다.
+    why: 캔틸레버의 길이는 고정단 모멘트에만 영향을 주고 전단력은 바꾸지 않는다.
+pitfalls:
+  - 좌우 캔틸레버의 길이 비로 하중을 나누는 실수
+  - 고정단 모멘트와 전단력을 혼동하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 게르버보 반력"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

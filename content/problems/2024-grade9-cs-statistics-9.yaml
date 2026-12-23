@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.0485, 0.4957, 0.1596 ]
+problem:
+  passage: 2024-grade9-cs-statistics-9
+  passageOnly: true
+  body: 독립변수 $X$와 종속변수 $Y$를 갖는, 절편이 있는 단순선형회귀모형에서 최소제곱법을 적용했을 때, 결정계수에 대한 설명으로 옳은 것은?
+  choices:
+    - 결정계수가 0이면 모든 잔차가 0이다.
+    - 결정계수가 큰 모형일수록 설명력이 낮은 모형이다.
+    - 결정계수는 $X$, $Y$의 표본상관계수를 이용하여 구할 수 있다.
+    - 만약 새로운 독립변수를 모형에 추가한다면 결정계수는 감소한다.
+format: choice
+answer:
+  value: 결정계수는 $X$, $Y$의 표본상관계수를 이용하여 구할 수 있다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 결정계수
+    course2015: 통계학개론
+related: []
+hint: '결정계수를 제곱합의 비로 쓰고, 각 선택지가 그 정의와 맞는지 하나씩 확인해 보세요.'
+firstIdea: '단순선형회귀에서는 $R^2=r^2$이다.'
+steps:
+  - title: 관계식
+    body: $R^2=\dfrac{SSR}{SST}=r_{XY}^2$이므로 ③이 옳습니다.
+    why: 절편이 있는 단순회귀의 SSR은 표본상관계수로 표현됩니다.
+  - title: 나머지
+    body: R²=0이면 회귀가 설명하는 변동이 없어 잔차가 남고, 클수록 설명력이 높으며, 변수를 더하면 감소하지 않습니다.
+    why: SSE는 변수를 추가할 때 커지지 않습니다.
+pitfalls:
+  - R²=0과 잔차 0(R²=1)을 거꾸로 생각하지 마세요.
+  - 수정결정계수는 감소할 수 있지만 R²은 그렇지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인; 힌트가 ③을 지목해 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

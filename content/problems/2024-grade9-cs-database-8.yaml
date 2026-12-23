@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 8
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.026, 0.0483, 0.4958, 0.3759 ]
+problem:
+  passage: 2024-grade9-cs-database-8
+  passageOnly: true
+  body: |-
+    다음 개체－관계 다이어그램(E-R Diagram)을 관계형 데이터베이스의 스키마(schema)로 적절하게 나타낸 것은? (단, 밑줄이 표시된 속성은 키(key) 속성을 뜻한다)
+
+    다이어그램: EMPLOYEE(속성 ID(키), Name)와 PROJECT(속성 Number(키), Location)가 M : N 관계 WORKS_ON(속성 Hours)으로 연결되며, 양쪽 모두 전체 참여이다.
+  choices:
+    - EMPLOYEE_WORKS_ON_PROJECT(ID, Name, Hours, Number, Location)
+    - EMPLOYEE(ID, Name, Hours), PROJECT(Number, Location, Hours)
+    - EMPLOYEE(ID, Name), WORKS_ON(Hours), PROJECT(Number, Location)
+    - EMPLOYEE(ID, Name), WORKS_ON(ID, Number, Hours), PROJECT(Number, Location)
+format: choice
+answer:
+  value: "EMPLOYEE(ID, Name), WORKS_ON(ID, Number, Hours), PROJECT(Number, Location)"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: E-R 모델
+    course2015: 데이터베이스
+  - label: 릴레이션 변환
+    course2015: 데이터베이스
+related: []
+hint: '다대다 관계와 그 관계에 붙은 속성이 관계형 스키마에서 어디에 놓여야 하는지 떠올려 보자.'
+firstIdea: 'M:N 관계는 별도 릴레이션이 되고 양쪽 키를 가져온다.'
+steps:
+  - title: 개체 변환
+    body: EMPLOYEE(ID, Name)와 PROJECT(Number, Location)가 각각 릴레이션이 된다.
+    why: 개체의 키 속성이 기본키가 된다.
+  - title: 관계 변환
+    body: M:N 관계 WORKS_ON은 두 기본키 ID, Number와 관계 속성 Hours를 갖는 릴레이션이 되며 (ID, Number)가 기본키다. 따라서 ④이다.
+    why: Hours는 사원과 프로젝트의 조합마다 정해지는 값이다.
+  - title: 다른 선택지
+    body: ①은 하나로 합쳐 중복이 생기고, ②는 관계가 사라져 누가 어느 프로젝트를 하는지 알 수 없으며, ③은 WORKS_ON에 연결할 키가 없다.
+    why: 관계를 식별할 외래키가 필요하다.
+pitfalls:
+  - 관계 속성 Hours를 한쪽 개체에 넣으면 조합별 시간을 저장할 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

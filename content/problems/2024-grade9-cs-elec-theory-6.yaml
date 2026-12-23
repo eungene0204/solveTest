@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.5203, 0.9823, 0.6756 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-6
+  passageOnly: true
+  body: 부하에 전압 $\dot V=100+j50$ [V]을 인가했을 때, $\dot I=4+j3$ [A]의 전류가 흐른다. 이 부하의 유효전력[W]과 무효전력[VAR]은? (단, 전압과 전류는 실횻값이다)
+  choices:
+    - 유효전력 250, 무효전력 －500
+    - 유효전력 250, 무효전력 500
+    - 유효전력 550, 무효전력 －100
+    - 유효전력 550, 무효전력 100
+format: choice
+answer:
+  value: 유효전력 550, 무효전력 －100
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 복소전력
+    course2015: 전기이론
+related: []
+hint: '복소전력은 전압과 전류를 그대로 곱하지 않습니다. 어느 쪽에 켤레를 취해야 할까요?'
+firstIdea: '$S=\dot V\dot I^{*}=P+jQ$로 계산한다.'
+steps:
+  - title: 켤레 전류
+    body: $\dot I^{*}=4-j3$
+    why: 복소전력의 위상은 전압과 전류의 위상차여야 하므로 전류의 각을 빼야 합니다.
+  - title: 곱 정리
+    body: $S=(100+j50)(4-j3)=550-j100$이므로 $P=550$ [W], $Q=-100$ [VAR]입니다.
+    why: 실수부가 유효전력, 허수부가 무효전력이고 음의 무효전력은 진상(용량성)을 뜻합니다.
+pitfalls:
+  - 켤레 없이 $\dot V\dot I$를 곱하면 $250+j500$이 되어 250, 500을 고르게 됩니다.
+  - 전류의 위상각이 전압보다 크므로 무효전력 부호는 음입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

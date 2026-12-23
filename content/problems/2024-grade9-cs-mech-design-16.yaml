@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0485, 0.9823, 0.2912 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-16
+  passageOnly: true
+  body: 일정한 내부 압력 p를 받는 얇은 벽의 원통형 압력용기에서, 원주방향 응력(hoop stress) $\sigma_1$, 길이방향 응력(axial stress) $\sigma_2$, 원통용기 바깥 표면에서 최대 면내(in-plane) 전단응력 $\tau$로 옳은 것은? (단, 압력용기 안쪽 반지름은 r, 벽 두께는 t이다)
+  choices:
+    - $\sigma_1=\dfrac{pr}{2t}$, $\sigma_2=\dfrac{pr}{t}$, $\tau=\dfrac{pr}{2t}$
+    - $\sigma_1=\dfrac{pr}{t}$, $\sigma_2=\dfrac{pr}{2t}$, $\tau=\dfrac{pr}{t}$
+    - $\sigma_1=\dfrac{pr}{2t}$, $\sigma_2=\dfrac{pr}{t}$, $\tau=\dfrac{pr}{4t}$
+    - $\sigma_1=\dfrac{pr}{t}$, $\sigma_2=\dfrac{pr}{2t}$, $\tau=\dfrac{pr}{4t}$
+format: choice
+answer:
+  value: $\sigma_1=\dfrac{pr}{t}$, $\sigma_2=\dfrac{pr}{2t}$, $\tau=\dfrac{pr}{4t}$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 압력용기
+    course2015: 기계설계
+  - label: 원주·축방향 응력
+    course2015: 기계설계
+related: []
+hint: 두 주응력을 먼저 정한 뒤, '면내'라는 말에 맞는 모어원을 그리자.
+firstIdea: 원주응력이 축응력의 두 배이고, 면내 전단은 두 응력 차의 절반이다.
+steps:
+  - title: 주응력
+    body: $\sigma_1=\dfrac{pr}{t}$, $\sigma_2=\dfrac{pr}{2t}$.
+    why: 종단면과 횡단면의 힘 평형에서 나온다.
+  - title: 면내 전단
+    body: $\tau=\dfrac{\sigma_1-\sigma_2}{2}=\dfrac{pr}{4t}$ (④). ①·③은 σ₁과 σ₂를 바꿨고, ②의 pr/t는 전단응력으로 너무 크다.
+    why: 바깥 표면의 반지름 방향 응력은 0이지만 '면내'는 접선 평면의 두 응력만 비교한다.
+pitfalls:
+  - 면외 최대전단 pr/2t와 혼동하는 실수
+  - 원주응력과 축응력을 뒤바꾸는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 면내 전단"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

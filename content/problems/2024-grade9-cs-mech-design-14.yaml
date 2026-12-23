@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.6786, 0.4959, 0.8115 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-14
+  passageOnly: true
+  body: 원통 코일 스프링에 작용하는 하중 1,750 N에 의한 스프링 소선의 최대 전단응력이 800 N/mm²일 때, 소선의 지름[mm]은? (단, 스프링 지수는 7, Wahl의 응력수정계수는 1.2, $\pi=3$이다)
+  choices:
+    - "7"
+    - "8"
+    - "9"
+    - "10"
+format: choice
+answer:
+  value: "7"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 코일 스프링
+    course2015: 기계설계
+  - label: Wahl 수정계수
+    course2015: 기계설계
+related: []
+hint: 스프링 지수를 이용하면 코일 지름을 소선 지름으로 바꿔 쓸 수 있다.
+firstIdea: τ = K·8PD/(πd³)에 D = Cd를 대입한다.
+steps:
+  - title: 식 정리
+    body: $\tau=K\dfrac{8PD}{\pi d^3}=K\dfrac{8PC}{\pi d^2}$ ($C=D/d$).
+    why: 미지수가 d 하나만 남는다.
+  - title: 계산
+    body: $d^2=\dfrac{1.2\times8\times1750\times7}{3\times800}=49$, $d=7$ mm (①). 수정계수를 빼면 선택지에 딱 맞지 않는다.
+    why: N, mm, MPa 단위계라 그대로 대입한다.
+pitfalls:
+  - D와 d를 혼동하거나 Wahl 계수를 빠뜨리는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: Wahl 식"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

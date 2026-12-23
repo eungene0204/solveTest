@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.7559, 0.4959, 0.867 ]
+problem:
+  passage: 2024-grade9-cs-elec-machines-17
+  passageOnly: true
+  body: 10 [kVA], 1,000/100 [V] 변압기에서 1차측으로 환산한 등가 임피던스가 $3+j4$ [Ω]일 때 이 변압기의 %리액턴스 강하[%]는?
+  choices:
+    - '3'
+    - '4'
+    - '5'
+    - '10'
+format: choice
+answer:
+  value: '4'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "%임피던스 강하"
+    course2015: 전기기기
+related: []
+hint: '환산된 쪽의 정격전류를 구한 뒤, 리액턴스 전압강하를 그쪽 정격전압과 비교하세요.'
+firstIdea: '$\%X=\dfrac{I_{1n}X}{V_{1n}}\times100$'
+steps:
+  - title: 1차 정격전류
+    body: $I_{1n}=\dfrac{10000}{1000}=10$ A
+    why: 임피던스가 1차 환산값이므로 전류와 전압도 1차 기준이어야 합니다.
+  - title: "%X"
+    body: $\%X=\dfrac{10\times4}{1000}\times100=4\%$
+    why: 리액턴스 성분은 허수부 4 Ω입니다.
+pitfalls:
+  - 임피던스 크기 5 Ω을 쓰면 %Z=5가 됩니다. 문제는 %리액턴스입니다.
+  - 실수부 3 Ω을 쓰면 %저항 강하 3이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,68 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.2493 ]
+problem:
+  passage: 2024-grade9-cs-computer-10
+  passageOnly: true
+  body: '3개의 페이지 프레임으로 구성된 기억장치에서 다음과 같은 참조열 순으로 페이지가 참조될 때, 페이지 부재 발생 횟수가 가장 적은 교체 방법은? (단, 초기 페이지 프레임은 비어 있으며, 페이지 교체 과정에서 사용 빈도수가 동일한 경우는 가장 오래된 것을 먼저 교체한다) 참조열: 2 1 2 3 1 4 5 1 4 3'
+  choices:
+    - FIFO(First In First Out)
+    - LFU(Least Frequently Used)
+    - LRU(Least Recently Used)
+    - MFU(Most Frequently Used)
+format: choice
+answer:
+  value: LRU(Least Recently Used)
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+  - label: 페이지 교체 알고리즘
+    course2015: 컴퓨터일반
+  - label: 페이지 부재
+    course2015: 컴퓨터일반
+related: []
+hint: '네 방법을 같은 표에 놓고, 참조할 때마다 프레임 내용과 교체 대상을 한 칸씩 기록해 보자.'
+firstIdea: '처음 세 페이지가 채워지는 부재는 모두 같으니, 그 뒤 교체 선택의 차이만 추적하면 된다.'
+steps:
+  - title: FIFO
+    body: 가장 먼저 들어온 페이지를 내보내며 세면 부재는 2, 1, 3, 4, 5, 1, 3에서 일어나 7회다.
+    why: 적중해도 들어온 순서는 바뀌지 않는다.
+  - title: LRU
+    body: 가장 오래 전에 쓴 페이지를 내보내면 부재는 2, 1, 3, 4, 5, 3에서 일어나 6회다. 4를 넣을 때 2, 5를 넣을 때 3, 마지막 3을 넣을 때 5를 내보낸다.
+    why: 적중한 페이지가 최근 쪽으로 옮겨져 1이 계속 남는다.
+  - title: LFU와 MFU
+    body: LFU는 참조 횟수가 가장 적은 것을 내보내 2, 1, 3, 4, 5, 4, 3에서 7회, MFU는 가장 많은 것을 내보내(동률이면 먼저 들어온 것) 2, 1, 3, 4, 5, 1, 3에서 7회다.
+    why: 동률 처리 규칙을 적용해야 교체 대상이 하나로 정해진다.
+  - title: 비교
+    body: FIFO 7회, LFU 7회, LRU 6회, MFU 7회이므로 부재가 가장 적은 것은 ③ LRU이다.
+    why: 문제는 부재 횟수가 가장 적은 방법을 묻는다.
+pitfalls:
+  - FIFO에서 적중한 페이지의 순서를 갱신하면 LRU와 섞인 계산이 된다.
+  - LFU·MFU에서 내보냈다가 다시 들어온 페이지의 참조 횟수는 새로 1부터 세는 방식으로 일관되게 적용한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 네 교체 방식 부재 횟수를 코드로 검산(7·7·6·7)
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 3번 일치. 부재 수 LRU 6, FIFO·LFU·MFU 7
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

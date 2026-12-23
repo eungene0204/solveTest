@@ -1,0 +1,62 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.3675, 0.9821, 0.5286 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-19
+  passageOnly: true
+  body: |-
+    다음 설명의 (가)에 들어갈 용어로 옳은 것은? (단, P ≠ NP이다)
+
+    어떤 문제 A가 다음을 모두 만족하면 (가) 이다.
+    ○ 문제 A는 NP에 속한다.
+    ○ 모든 NP 문제들은 다항식 시간에 문제 A로 변환할 수 있다.
+  choices:
+    - P 문제
+    - NP 문제
+    - NP－하드(NP-hard) 문제
+    - NP－완전(NP-complete) 문제
+format: choice
+answer:
+  value: NP－완전(NP-complete) 문제
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 계산 복잡도
+    course2015: 알고리즘
+  - label: NP-완전
+    course2015: 알고리즘
+related: []
+hint: '두 조건이 각각 ‘NP에 속함’과 ‘NP의 모든 문제가 변환됨’ 중 무엇을 뜻하는지 나눠 보자.'
+firstIdea: 'NP-하드의 정의에 NP 소속 조건이 더해지면 무엇이 되는지 본다.'
+steps:
+  - title: 조건 해석
+    body: 모든 NP 문제가 다항 시간에 A로 변환되는 것은 NP-하드의 조건이다.
+    why: A가 NP의 어떤 문제 못지않게 어렵다는 뜻이다.
+  - title: 결론
+    body: 여기에 A가 NP에 속한다는 조건까지 만족하므로 NP-완전, ④다.
+    why: NP-완전 = NP ∩ NP-하드다.
+pitfalls:
+  - 두 조건 중 하나만 보고 NP-하드나 NP를 고르지 않는다. 더 구체적인 분류가 정답이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

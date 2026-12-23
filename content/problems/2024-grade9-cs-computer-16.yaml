@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.2301, 0.9821, 0.9815 ]
+problem:
+  passage: 2024-grade9-cs-computer-16
+  passageOnly: true
+  body: |-
+    다음 \<정보>를 이용하여 아래에 주어진 \<연산>을 차례대로 수행한 후의 스택 상태는?
+
+    \<정보>
+    ○ Create(s, n): 스택을 위한 크기 n의 비어 있는 배열 s를 생성하고, top의 값을 －1로 지정한다.
+    ○ Push(s, e): top을 1 증가시킨 후, s[top]에 요소 e를 할당한다.
+    ○ Pop(s): s[top]의 요소를 삭제한 후, top을 1 감소시킨다.
+
+    \<연산>
+    Create(s, 4); Push(s, 'S'); Push(s, 'T'); Pop(s); Push(s, 'R'); Push(s, 'P'); Push(s, 'Q'); Pop(s);
+  choices:
+    - 인덱스 0=S, 1=R, 2=P, 3=빈 칸, top=2
+    - 인덱스 0=P, 1=R, 2=S, 3=빈 칸, top=2
+    - 인덱스 0=S, 1=R, 2=P, 3=빈 칸, top=3
+    - 인덱스 0=P, 1=R, 2=S, 3=빈 칸, top=3
+format: choice
+answer:
+  value: 인덱스 0=S, 1=R, 2=P, 3=빈 칸, top=2
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 스택
+    course2015: 컴퓨터일반
+related: []
+hint: 'Push와 Pop을 순서대로 따라가며 매번 top이 가리키는 위치를 함께 적어 보자.'
+firstIdea: 'top은 −1에서 시작하고 Push 때 먼저 증가한다.'
+steps:
+  - title: 앞부분
+    body: S, T를 넣고 Pop하면 S만 남고 top은 0이다.
+    why: 마지막에 넣은 T가 먼저 나간다.
+  - title: 뒷부분
+    body: R, P, Q를 넣으면 인덱스 0∼3에 S, R, P, Q가 쌓이고, Pop하면 Q가 빠져 top은 2다.
+    why: Pop은 top 위치의 요소를 지운 뒤 top을 줄인다.
+  - title: 상태 대응
+    body: 인덱스 0=S, 1=R, 2=P, top=2인 ①이다. ②는 쌓인 순서가 뒤집혔고, ③·④는 top이 빈 칸 3을 가리킨다.
+    why: top은 마지막 요소 자체를 가리키도록 정의되어 있다.
+pitfalls:
+  - top을 다음에 넣을 빈 칸으로 생각하면 ③을 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

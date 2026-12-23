@@ -1,0 +1,99 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5047, 0.3305, 0.983, 0.8303 ]
+problem:
+  passage: 2024-grade9-cs-computer-20
+  passageOnly: true
+  body: "다음 C 프로그램의 출력 결과는?
+
+
+    ```
+
+    #include <stdio.h>
+
+    int recursive(int n) {
+
+    \    int sum;
+
+    \    if (n > 2) {
+
+    \        sum = recursive(n-1) + recursive(n-2);
+
+    \        printf(\"%d \", sum);
+
+    \    }
+
+    \    else
+
+    \        sum = n;
+
+    \    return sum;
+
+    }
+
+    int main(void) {
+
+    \    int result;
+
+    \    result = recursive(5);
+
+    \    printf(\"%d\", result);
+
+    \    return 0;
+
+    }
+
+    ```"
+  choices:
+    - 1 2 3 5 7
+    - 1 3 5 7 9
+    - 3 3 5 9 9
+    - 3 5 3 8 8
+format: choice
+answer:
+  value: 3 5 3 8 8
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 재귀 호출
+    course2015: 컴퓨터일반
+  - label: C 프로그래밍
+    course2015: 컴퓨터일반
+related: []
+hint: 'recursive(5)의 호출 트리를 그리고, 각 호출의 printf는 두 하위 호출이 끝난 뒤에 실행된다는 점을 표시해 보자.'
+firstIdea: '$n \le 2$이면 출력 없이 n을 돌려주고, $n > 2$일 때만 합을 출력한다.'
+steps:
+  - title: 첫 번째 가지
+    body: recursive(5)는 recursive(4)를 먼저 부르고, 그 안의 recursive(3) = 2 + 1 = 3에서 3이 출력된다. 이어 recursive(4) = 3 + 2 = 5에서 5가 출력된다.
+    why: 덧셈의 왼쪽 호출부터 계산하는 흐름으로 추적한다.
+  - title: 두 번째 가지
+    body: recursive(3)을 다시 호출해 3이 출력되고, recursive(5) = 5 + 3 = 8에서 8이 출력된다.
+    why: 계산 결과를 저장하지 않으므로 recursive(3)이 두 번 실행된다.
+  - title: main의 출력
+    body: 마지막으로 main이 result인 8을 출력해 3 5 3 8 8이 되므로 ④이다.
+    why: main의 printf도 출력에 포함된다.
+pitfalls:
+  - main의 마지막 printf를 빠뜨리거나, 중복 호출 recursive(3)의 출력을 한 번만 세기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

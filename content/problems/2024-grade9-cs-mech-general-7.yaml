@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.3446 ]
+problem:
+  passage: 2024-grade9-cs-mech-general-7
+  passageOnly: true
+  body: |-
+    (가)와 같이 테이퍼진 공작물을 선반가공으로 만들기 위해서 (나)와 같이 심압대를 편위할 때, 심압대 편위량(e)은?
+    (그림: 큰 지름 D, 작은 지름 d, 테이퍼부 길이 l, 공작물 전체 길이 L. 심압대를 옮겨 양 센터를 잇는 축이 기울어진다.)
+  choices:
+    - $L\sin\left[\tan^{-1}\left(\dfrac{D-d}{2l}\right)\right]$
+    - $2L\sin\left[\tan^{-1}\left(\dfrac{D-d}{l}\right)\right]$
+    - $l\sin\left[\tan^{-1}\left(\dfrac{D-d}{2L}\right)\right]$
+    - $2l\sin\left[\tan^{-1}\left(\dfrac{D-d}{L}\right)\right]$
+format: choice
+answer:
+  value: $L\sin\left[\tan^{-1}\left(\dfrac{D-d}{2l}\right)\right]$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 선반 테이퍼 가공
+    course2015: 기계일반
+  - label: 심압대 편위
+    course2015: 기계일반
+related: []
+hint: 테이퍼 반각이 어느 길이에서 정해지고, 편위는 어느 길이에 걸쳐 생기는지 구분하자.
+firstIdea: 반각은 테이퍼부의 반지름 차와 길이 l에서, 편위는 센터 사이 길이 L에서 나온다.
+steps:
+  - title: 반각
+    body: $\tan\alpha=\dfrac{(D-d)/2}{l}=\dfrac{D-d}{2l}$.
+    why: 지름 차의 절반이 반지름 차다.
+  - title: 편위량
+    body: 센터축을 α만큼 기울이면 길이 L의 끝에서 $e=L\sin\alpha$, 곧 ①이다. ②·④는 반지름 차의 2분의 1을 빠뜨렸고, ③·④는 l과 L의 역할을 뒤바꿨다.
+    why: α가 작으면 $e\approx\dfrac{L(D-d)}{2l}$이다.
+pitfalls:
+  - l과 L을 바꿔 쓰는 실수
+  - 지름 차를 2로 나누지 않는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 편위량 기하"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

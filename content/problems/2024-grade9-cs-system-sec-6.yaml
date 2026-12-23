@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.1974 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-6
+  passageOnly: true
+  body: x86 32bit 계열 CPU의 레지스터에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - EDI는 목적지 주소 값을 저장한다.
+    - ECX는 반복적으로 실행되는 특정 명령에 사용된다.
+    - CS는 프로그램에서 정의된 데이터, 상수, 작업 영역의 메모리 주소를 저장한다.
+    - EFLAGS는 연산 결과 및 시스템의 상태와 관련된 여러 가지 플래그 값을 저장한다.
+format: choice
+answer:
+  value: CS는 프로그램에서 정의된 데이터, 상수, 작업 영역의 메모리 주소를 저장한다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: x86 레지스터
+    course2015: 정보시스템 보안
+  - label: 세그먼트 레지스터
+    course2015: 정보시스템 보안
+related: []
+hint: 각 레지스터 이름이 무엇의 약자인지 풀어 쓰고 설명과 맞춰 보자.
+firstIdea: 각 레지스터의 전용 용도를 이름과 짝지어 확인한다.
+steps:
+  - title: 범용·플래그 레지스터
+    body: EDI는 목적지 인덱스라 목적지 주소를 담고(①), ECX는 카운터라 반복 명령에 쓰이며(②), EFLAGS는 연산 결과와 시스템 상태 플래그를 담는다(④). 모두 옳다.
+    why: Destination Index, Counter, Flags라는 이름이 용도를 그대로 말한다.
+  - title: 세그먼트 레지스터
+    body: CS(Code Segment)는 실행할 명령어(코드)가 있는 영역의 시작 주소를 가리킨다. 데이터·상수·작업 영역 주소를 가리키는 것은 DS(Data Segment)이므로 ③이 옳지 않다.
+    why: 코드 영역과 데이터 영역은 서로 다른 세그먼트 레지스터가 관리한다.
+pitfalls:
+  - SS는 스택, ES는 추가 데이터 세그먼트다. CS를 「공통 저장 영역」처럼 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 힌트가 세그먼트 레지스터 선택지를 집어 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

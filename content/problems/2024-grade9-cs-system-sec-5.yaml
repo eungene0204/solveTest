@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.6672, 0.4957, 0.98 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-5
+  passageOnly: true
+  body: |-
+    다음 리눅스 시스템 사용자 패스워드 저장 과정의 (가) ～ (다)에 들어갈 내용을 바르게 연결한 것은?
+
+    그림: 사용자 패스워드에 (가)를 더한 뒤 (나)를 거쳐 암호화된 패스워드를 만들고, 이를 (다)에 저장한다.
+  choices:
+    - (가) Salt, (나) RSA, (다) /etc/passwd
+    - (가) Salt, (나) SHA256, (다) /etc/shadow
+    - (가) 암호키, (나) MD5, (다) /etc/passwd
+    - (가) 암호키, (나) ARIA, (다) /etc/shadow
+format: choice
+answer:
+  value: (가) Salt, (나) SHA256, (다) /etc/shadow
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 패스워드 저장
+    course2015: 정보시스템 보안
+  - label: Salt
+    course2015: 정보시스템 보안
+  - label: /etc/shadow
+    course2015: 정보시스템 보안
+related: []
+hint: 패스워드는 복호화할 필요가 있는 값인지, 그리고 저장 파일을 누가 읽을 수 있어야 하는지 생각해 보자.
+firstIdea: 리눅스는 패스워드에 임의의 값을 덧붙여 일방향 해시한 결과를 저장한다.
+steps:
+  - title: 저장 방식
+    body: 패스워드에 임의의 문자열인 Salt를 덧붙인 뒤 일방향 해시 함수(MD5, SHA-256, SHA-512 등)를 적용한다.
+    why: 같은 패스워드라도 저장값이 달라져 레인보우 테이블 공격이 어려워진다.
+  - title: 저장 위치
+    body: 해시값은 root만 읽을 수 있는 /etc/shadow에 저장한다. 따라서 (가) Salt, (나) SHA256, (다) /etc/shadow인 ②다.
+    why: /etc/passwd는 누구나 읽을 수 있어 해시를 두면 오프라인 추측 공격에 노출된다.
+pitfalls:
+  - RSA·ARIA는 복호화가 가능한 암호 알고리즘이라 패스워드 저장용 해시가 아니다(①, ④).
+  - MD5는 해시 함수지만 ③은 (가)를 암호키, (다)를 /etc/passwd로 두어 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

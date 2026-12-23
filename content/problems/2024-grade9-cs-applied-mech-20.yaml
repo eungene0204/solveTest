@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 20
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.5043, 0.4993, 0.9821, 0.7778 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-20
+  passageOnly: true
+  body: |-
+    그림은 두께 t인 판 3개를 접착시켜 제작한 단순보에 하중 P를 0에서부터 서서히 증가시키는 실험을 나타낸다. 만일 P = 9 kN일 때 접착면 전단파괴가 발생하였다면, 판의 두께 t[mm]는? (단, 접착면의 전단강도는 5 MPa이고, 전단파괴 이전에 접착면 미끄러짐은 발생하지 않으며, 구조물의 자중은 무시한다)
+    (그림: 지간 중앙에 P, 단면은 폭 50 mm, 두께 t인 판 3장을 쌓은 직사각형.)
+  choices:
+    - "8"
+    - "16"
+    - "24"
+    - "32"
+format: choice
+answer:
+  value: "8"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: 전단응력
+    course2015: 응용역학개론
+  - label: 접착면
+    course2015: 응용역학개론
+related: []
+hint: 접착면은 중립축에 있지 않다. 그 위치에서의 전단응력을 구하는 식을 쓰자.
+firstIdea: 지점 전단력 P/2에 대해 τ = VQ/(Ib)를 접착면 위치에 적용한다.
+steps:
+  - title: 단면 성질
+    body: $V=P/2=4{,}500$ N, $I=\dfrac{50(3t)^3}{12}$, 접착면 바깥의 판 한 장에 대해 $Q=(50t)(t)=50t^2$.
+    why: 판 한 장의 도심은 중립축에서 t만큼 떨어져 있다.
+  - title: 전단응력
+    body: 단위를 N, mm로 두면 $\tau=\dfrac{4500\cdot50t^2}{\dfrac{50\cdot27t^3}{12}\cdot50}=\dfrac{40}{t}$.
+    why: 접착면이 먼저 파괴된 조건은 이 값이 5 MPa라는 뜻이다.
+  - title: 두께
+    body: $\dfrac{40}{t}=5$ 에서 $t=8$ mm. ①이다. 중립축 응력이나 P 전체를 전단력으로 쓰면 다른 값이 나온다.
+    why: 3장 적층에서 접착면은 중립축에서 t/2 위치다.
+pitfalls:
+  - 전단력을 P 전체로 쓰는 실수
+  - 중립축의 최대전단응력 1.5V/A를 접착면에 그대로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 접착면 τ, t=8"
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 1번 일치. τ=VQ/Ib=40/t=5 → t=8
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

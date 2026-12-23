@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.413, 0.4958, 0.6384 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-2
+  passageOnly: true
+  body: |-
+    그림과 같이 구속조건이 다른 두 장주가 있다. 기둥 (a)의 좌굴하중이 100 kN일 때, 기둥 (b)의 좌굴하중[kN]은? (단, 기둥의 휨강성 EI는 같고, 구조물의 자중은 무시한다)
+    (그림: 길이 L로 같고, (a)는 양단 힌지, (b)는 양단 고정이다.)
+  choices:
+    - "25"
+    - "200"
+    - $200\sqrt{2}$
+    - "400"
+format: choice
+answer:
+  value: "400"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 좌굴하중
+    course2015: 응용역학개론
+  - label: 유효길이
+    course2015: 응용역학개론
+related: []
+hint: 두 기둥의 지지조건이 좌굴 모양의 반파장 길이를 어떻게 바꾸는지 생각해 보자.
+firstIdea: 오일러 하중은 유효길이의 제곱에 반비례한다.
+steps:
+  - title: 유효길이계수
+    body: 오일러 하중은 $P_{cr}=\dfrac{\pi^2EI}{(KL)^2}$ 이다. 양단 힌지는 $K=1$, 양단 고정은 $K=0.5$다.
+    why: 지지조건의 차이는 모두 K에 담긴다.
+  - title: 비율 계산
+    body: $\dfrac{P_b}{P_a}=\left(\dfrac{1}{0.5}\right)^2=4$ 이므로 $P_b=400$ kN이다. ①은 비를 거꾸로 적용한 값, ②는 제곱을 빠뜨린 값이다.
+    why: EI와 L이 같아 K의 제곱비만 남는다.
+pitfalls:
+  - 유효길이계수를 제곱하지 않는 실수
+  - 고정단 조건의 K를 2와 혼동해 하중이 작아진다고 판단하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 유효길이 비"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.3026, 0.4957, 0.5601 ]
+problem:
+  passage: 2024-grade9-cs-wireless-10
+  passageOnly: true
+  body: |-
+    그림과 같이 수신기가 $v$의 속도로 화살표 방향으로 이동하면서 정지된 송신기로부터 주파수가 $f_0$인 신호를 받고 있다. $\theta=30^\circ$일 때, 도플러 주파수[Hz]는? (단, 전파속도는 $3\times10^8$ [m/s]이다)
+
+    그림: 수신기의 속도 $v=30$ [m/s] 방향과 수신기에서 송신기를 향하는 선이 이루는 각이 $\theta$이고, $f_0=600$ [MHz]이다.
+  choices:
+    - $60\sqrt{3}$
+    - $30\sqrt{3}$
+    - $60$
+    - $30$
+format: choice
+answer:
+  value: $30\sqrt{3}$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 도플러 효과
+    course2015: 무선공학개론
+related: []
+hint: 수신기 속도 가운데 송신기 방향 성분만 따져 보자.
+firstIdea: $f_d=\frac{v}{c}f_0\cos\theta$를 쓴다.
+steps:
+  - title: 속도 성분
+    body: 송신기를 향하는 속도 성분은 $30\cos30^\circ=15\sqrt3$ m/s다.
+    why: 전파 진행 방향의 상대속도만 주파수를 바꾼다.
+  - title: 도플러 주파수
+    body: $f_d=\frac{15\sqrt3}{3\times10^8}\times 600\times10^6=30\sqrt3$ Hz로 ②다.
+    why: $\frac{f_0}{c}=2$ (Hz per m/s)이다.
+pitfalls:
+  - $\cos\theta$를 곱하지 않으면 ③, $\sin\theta$를 쓰면 ④가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

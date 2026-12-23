@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.2447, 0.9821, 0.3192 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-12
+  passageOnly: true
+  body: 정전용량 2 [F]인 커패시터에 2 [C]의 전하가 저장되어 있다. 이 커패시터에 저장되는 에너지[J]는?
+  choices:
+    - '0.5'
+    - '1'
+    - '1.5'
+    - '2'
+format: choice
+answer:
+  value: '1'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 커패시터 에너지
+    course2015: 전기이론
+related: []
+hint: '전압 대신 전하량과 정전용량으로 나타낸 에너지 식을 떠올려 보세요.'
+firstIdea: '$W=\dfrac{Q^2}{2C}$를 쓴다.'
+steps:
+  - title: 식 선택
+    body: $W=\frac12CV^2$에 $V=Q/C$를 넣으면 $W=\dfrac{Q^2}{2C}$입니다.
+    why: 주어진 값이 Q와 C뿐이므로 이 형태가 바로 쓰입니다.
+  - title: 대입
+    body: $W=\dfrac{2^2}{2\times2}=1$ [J]
+    why: 전압으로 확인해도 V=1 V라 같은 값이 됩니다.
+pitfalls:
+  - $\frac12$을 빠뜨리면 2가 됩니다.
+  - $W=\frac12 QC$처럼 섞어 쓰면 안 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.3048, 0.9821, 0.3974 ]
+problem:
+  passage: 2024-grade9-cs-electronics-7
+  passageOnly: true
+  body: 슈미트 트리거 회로의 응용 분야가 아닌 것은?
+  choices:
+    - D/A 변환
+    - 구형파 발생
+    - 전압 비교
+    - 잡음 제거
+format: choice
+answer:
+  value: D/A 변환
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 슈미트 트리거
+    course2015: 전자공학개론
+  - label: 히스테리시스
+    course2015: 전자공학개론
+related: []
+hint: 두 개의 문턱 전압을 가진 비교 회로가 할 수 있는 일을 생각해 보자.
+firstIdea: 슈미트 트리거는 입력을 디지털 두 값으로 바꾼다.
+steps:
+  - title: 동작
+    body: 슈미트 트리거는 상·하 문턱 전압이 다른(히스테리시스) 비교기다. 느리거나 잡음 섞인 입력을 깨끗한 구형파로 바꾼다.
+    why: 문턱 사이에서는 출력이 유지되어 잡음에 반응하지 않는다.
+  - title: 판단
+    body: 구형파 발생(②), 전압 비교(③), 잡음 제거(④)는 응용 분야다. D/A 변환(①)은 저항 가중 회로나 R-2R 사다리 회로가 맡는 일로 슈미트 트리거의 응용이 아니다.
+    why: D/A 변환은 여러 단계의 아날로그 값을 만들어야 한다.
+pitfalls:
+  - 출력이 두 값뿐인 회로로는 다단계 아날로그 출력을 만들 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

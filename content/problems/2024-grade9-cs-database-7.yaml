@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.4131, 0.9821, 0.8553 ]
+problem:
+  passage: 2024-grade9-cs-database-7
+  passageOnly: true
+  body: |-
+    개체－관계 모델(E-R Model)을 통해 학생들의 수강 신청 관리시스템 데이터베이스를 설계하고자 한다. 사상 원소 수(mapping cardinality)를 포함한 개체－관계 다이어그램(E-R Diagram)으로 표현할 때, 다음 \<요구사항>에 부합하지 않는 다이어그램은? (단, 참여 제약 조건(participation constraint)은 고려하지 않는다)
+
+    \<요구사항>
+    ○ 대학에는 여러 개의 학과가 있고 각 학과에는 여러 명의 학생이 소속되어 있다. 또한 각 학생은 필요에 따라 복수전공 등으로 여러 학과에 소속될 수 있다.
+    ○ 학생은 한 학기에 여러 개의 교과목을 수강하며, 교과목이 운영되려면 반드시 여러 명의 학생이 수강해야 한다.
+    ○ 학과에는 여러 명의 교수가 있으며, 각 교수는 단일 학과에 소속된다.
+    ○ 교수는 한 학기에 여러 교과목을 강의할 수 있고, 각 교과목은 한 명의 교수가 강의한다.
+  choices:
+    - 학생 (N) — 소속 — (M) 학과
+    - 학생 (N) — 수강 — (M) 교과목
+    - 교수 (1) — 소속 — (N) 학과
+    - 교수 (1) — 강의 — (N) 교과목
+format: choice
+answer:
+  value: '교수 (1) — 소속 — (N) 학과'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: E-R 모델
+    course2015: 데이터베이스
+  - label: 사상 원소 수
+    course2015: 데이터베이스
+related: []
+hint: '요구사항 문장마다 ‘한쪽 하나에 다른 쪽이 몇 개까지’를 양방향으로 적어 보자.'
+firstIdea: '선이 붙은 쪽의 1·N 표시가 문장의 방향과 맞는지 확인한다.'
+steps:
+  - title: 학생 관계
+    body: 학생은 여러 학과에 속할 수 있고 학과에는 여러 학생이 있으므로 M:N, 학생과 교과목도 M:N이다.
+    why: 양쪽 모두 여러 개가 대응한다.
+  - title: 교수 관계
+    body: "교수는 한 학과에 소속되고 학과에는 여러 교수가 있으므로 교수 N : 학과 1이다. 교수는 여러 교과목을 강의하고 교과목은 교수 1명이므로 교수 1 : 교과목 N이다."
+    why: 각 개체 옆의 1·N은 상대 개체 하나에 그 개체가 몇 개까지 대응하는지를 나타낸다.
+  - title: 판정
+    body: "③은 교수 1 : 학과 N으로, 교수 한 명이 여러 학과에 속하는 뜻이 되어 요구사항과 반대다."
+    why: 단일 학과 소속 조건에 어긋난다.
+pitfalls:
+  - 1과 N의 위치를 확인하지 않고 ‘1:N이면 맞다’고 넘기면 ③을 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 2단계의 사상 원소 수 표기 설명 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

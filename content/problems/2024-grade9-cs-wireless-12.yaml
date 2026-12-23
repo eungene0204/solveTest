@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.1773 ]
+problem:
+  passage: 2024-grade9-cs-wireless-12
+  passageOnly: true
+  body: 비동기 BFSK(binary frequency shift keying) 시스템에서 비트 전송률이 800 [bps]일 때, 두 반송파가 서로 직교하기 위해 필요한 최소 주파수 간격[Hz]은?
+  choices:
+    - "400"
+    - "800"
+    - 1,600
+    - 2,400
+format: choice
+answer:
+  value: "800"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: BFSK
+    course2015: 무선공학개론
+  - label: 직교 조건
+    course2015: 무선공학개론
+related: []
+hint: 동기 검파와 비동기 검파에서 직교를 만드는 최소 주파수 간격이 어떻게 다른지 떠올려 보자.
+firstIdea: 비동기 검파는 위상을 모르는 상태에서도 직교해야 한다.
+steps:
+  - title: 심볼 주기
+    body: 이진 방식이므로 심볼률은 비트율과 같고 $T_b=1/800$ s다.
+    why: BFSK는 심볼 하나가 1비트를 나른다.
+  - title: 직교 간격
+    body: 비동기 BFSK의 최소 직교 간격은 $\Delta f=1/T_b=800$ Hz이므로 ②다. 동기 검파라면 $1/(2T_b)=400$ Hz다.
+    why: 임의의 위상차에서도 상관값이 0이 되려면 한 주기 차이가 필요하다.
+pitfalls:
+  - 동기 방식의 값 400 Hz(①)를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

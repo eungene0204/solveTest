@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.3397, 0.4957, 0.4505 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-2
+  passageOnly: true
+  body: 충격관(impact tube)과 정압관(static tube)에 가해지는 압력차를 측정하여 관내 유체의 국부 유속을 측정하는 장치는?
+  choices:
+    - 로터미터(rotameter)
+    - 벤투리 미터(Venturi meter)
+    - 피토관(Pitot tube)
+    - 점도계(viscometer)
+format: choice
+answer:
+  value: 피토관(Pitot tube)
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 유속 측정
+    course2015: 화학공학일반
+  - label: 피토관
+    course2015: 화학공학일반
+related: []
+hint: '두 관이 각각 어떤 압력을 받는지, 그 차가 베르누이 식에서 무엇이 되는지 생각한다.'
+firstIdea: '충격압(정체압)과 정압의 차는 동압 $\rho u^2/2$이다.'
+steps:
+  - title: 압력차의 의미
+    body: 충격관은 흐름을 정면으로 받아 정체압을, 정압관은 정압을 측정한다. 두 값의 차 $\Delta p=\rho u^2/2$에서 그 지점의 유속을 구한다.
+    why: 베르누이 식에서 정체점의 운동에너지가 모두 압력으로 바뀐다.
+  - title: 장치 고르기
+    body: 이 구조가 피토관이다. 로터미터는 부자의 위치로, 벤투리 미터는 단면 축소에 따른 차압으로 관 전체 유량(평균 유속)을 재고, 점도계는 점도를 잰다.
+    why: ‘국부 유속’을 재는 것은 한 점에 탐침을 두는 장치다.
+pitfalls:
+  - 벤투리 미터도 차압을 이용하지만 국부 유속이 아니라 단면 전체의 유량을 잰다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 해설 사실·계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

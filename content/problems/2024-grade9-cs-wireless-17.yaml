@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.3656, 0.4957, 0.4764 ]
+problem:
+  passage: 2024-grade9-cs-wireless-17
+  passageOnly: true
+  body: 디지털통신에 대한 설명으로 옳은 것은?
+  choices:
+    - 비트 주기와 심볼 주기의 값은 같을 수 없다.
+    - 표본화된 신호의 스펙트럼 중첩 현상을 에일리어싱(aliasing)이라고 한다.
+    - 데이터를 압축하기 위해 채널코딩을 사용한다.
+    - 수신 신호대잡음비(SNR)가 커지면 비트오류율이 증가한다.
+format: choice
+answer:
+  value: 표본화된 신호의 스펙트럼 중첩 현상을 에일리어싱(aliasing)이라고 한다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 디지털통신
+    course2015: 무선공학개론
+  - label: 에일리어싱
+    course2015: 무선공학개론
+related: []
+hint: 각 문장의 용어가 원래 뜻과 맞는지 하나씩 대조해 보자.
+firstIdea: 표본화, 부호화, 오류율의 기본 개념을 확인한다.
+steps:
+  - title: 옳은 설명
+    body: 표본화 주파수가 부족해 주기적으로 복제된 스펙트럼이 겹치는 현상이 에일리어싱이므로 ②가 옳다.
+    why: 겹친 성분은 원신호와 구분할 수 없다.
+  - title: 틀린 이유
+    body: 이진 방식에서는 비트 주기와 심볼 주기가 같다(①). 데이터 압축은 원천 부호화의 일이고 채널 부호화는 오류 제어용이다(③). SNR이 커지면 비트오류율은 감소한다(④).
+    why: 채널 부호화는 오히려 여분 비트를 더한다.
+pitfalls:
+  - 원천 부호화와 채널 부호화의 목적을 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 15
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.2721, 0.4958, 0.401 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-15
+  passageOnly: true
+  body: '미국재료시험협회(ASTM) 규격에 따른 50 메시(mesh) 체의 단위 면적당 체눈(screen opening) 개수(N 50 )와 100 메시 체의 단위 면적당 체눈 개수(N 100 )의 비(N 50 : N 100 )는?'
+  choices:
+    - '1 : 4'
+    - '1 : 2'
+    - '2 : 1'
+    - '4 : 1'
+format: choice
+answer:
+  value: '1 : 4'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 표준체
+    course2015: 화학공학일반
+  - label: 메시
+    course2015: 화학공학일반
+related: []
+hint: '메시 수가 길이 기준인지 면적 기준인지 떠올린다.'
+firstIdea: '메시는 1인치 길이당 체눈 수다.'
+steps:
+  - title: 메시의 정의
+    body: 50메시는 한 변 1인치에 50개, 100메시는 100개의 체눈이 있다.
+    why: 메시는 선 길이당 개수로 정의한다.
+  - title: 면적당 개수
+    body: $N_{50}:N_{100}=50^2:100^2=1:4$
+    why: 정사각 눈이 가로·세로 두 방향으로 배열되므로 면적당 개수는 제곱에 비례한다.
+pitfalls:
+  - "메시 비 그대로 1 : 2로 답하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 해설 사실·계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

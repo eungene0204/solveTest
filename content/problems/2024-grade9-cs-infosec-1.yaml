@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.0997, 0.4957, 0.2323 ]
+problem:
+  passage: 2024-grade9-cs-infosec-1
+  passageOnly: true
+  body: 사용자 A가 사용자 B에게 보낼 메시지에 대한 전자서명을 생성하는 데 필요한 키는?
+  choices:
+    - 사용자 A의 개인키
+    - 사용자 A의 공개키
+    - 사용자 B의 개인키
+    - 사용자 B의 공개키
+format: choice
+answer:
+  value: 사용자 A의 개인키
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 전자서명
+    course2015: 정보보호론
+  - label: 공개키 암호
+    course2015: 정보보호론
+related: []
+hint: '서명은 ‘누가 만들었는지’를 증명해야 하므로 누구만 가진 키를 써야 하는지 생각해 보자.'
+firstIdea: '서명 생성과 검증에 쓰는 키의 주인을 구분한다.'
+steps:
+  - title: 서명의 목적
+    body: 전자서명은 송신자 인증과 부인 방지를 위한 것이라 송신자 A만 아는 키로 만들어야 한다.
+    why: 다른 사람도 만들 수 있으면 증거가 되지 않는다.
+  - title: 키 선택
+    body: 따라서 A의 개인키, ①이다. 검증은 A의 공개키(②)로 하며, B의 공개키(④)는 A가 B만 읽게 암호화할 때, B의 개인키(③)는 B가 복호화할 때 쓴다.
+    why: 서명과 암호화는 키의 방향이 다르다.
+pitfalls:
+  - 암호화(수신자 공개키)와 서명(송신자 개인키)의 방향을 뒤바꾼다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

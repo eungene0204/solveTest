@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 16
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.2724 ]
+problem:
+  passage: 2024-grade9-cs-database-16
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 모든 조건을 만족하는 릴레이션 R의 정규형은?
+
+    ○ 릴레이션 R의 함수 종속 관계에서 기본키가 아닌 모든 속성들이 기본키에 이행적 함수 종속이 아니다.
+
+    ○ 릴레이션 R에 속한 모든 속성의 도메인이 원잣값만으로 되어 있으며, 기본키가 아닌 모든 속성이 기본키에 완전 함수 종속이다.
+
+    ○ 릴레이션 R의 함수 종속 관계에서 결정자(determinant) 중에 후보키가 아닌 것이 포함되어 있을 수 있다.
+  choices:
+    - 제2정규형
+    - 제3정규형
+    - 제4정규형
+    - BCNF
+format: choice
+answer:
+  value: 제3정규형
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 정규화
+    course2015: 데이터베이스
+  - label: 정규형
+    course2015: 데이터베이스
+related: []
+hint: '조건을 만족하는 가장 낮은 단계를 순서대로 쌓아 보고, 아직 남아도 되는 종속이 무엇인지 보자.'
+firstIdea: '원자값(1NF) → 부분 종속 제거(2NF) → 이행 종속 제거(3NF) → 모든 결정자가 후보키(BCNF).'
+steps:
+  - title: 만족하는 단계
+    body: 원자값과 완전 함수 종속이 있어 2NF이고, 이행적 종속이 없어 3NF까지 만족한다.
+    why: 각 조건이 정규형 정의에 대응한다.
+  - title: 넘지 않는 단계
+    body: 후보키가 아닌 결정자가 남을 수 있다는 것은 BCNF를 만족한다고 볼 수 없다는 뜻이므로 ② 제3정규형이다.
+    why: BCNF는 모든 결정자가 후보키여야 한다.
+pitfalls:
+  - 3NF와 BCNF의 차이를 잊고 ④를 고르거나, 2NF에서 멈춰 ①을 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

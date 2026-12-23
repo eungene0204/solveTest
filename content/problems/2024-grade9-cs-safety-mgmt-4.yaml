@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-safety-mgmt
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.4605, 0.4957, 0.5647 ]
+problem:
+  passage: 2024-grade9-cs-safety-mgmt-4
+  passageOnly: true
+  body: 산업재해의 수준을 측정하는 방식 중 종합재해지수에 해당하는 것은?
+  choices:
+    - $\sqrt{\text{도수율}\times\text{강도율}}$
+    - $\sqrt{\text{도수율}\times\text{연천인율}}$
+    - $\text{도수율}\times\text{강도율}$
+    - $\text{도수율}\times\text{연천인율}$
+format: choice
+answer:
+  value: $\sqrt{\text{도수율}\times\text{강도율}}$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 종합재해지수
+    course2015: 안전관리론
+  - label: 도수율
+    course2015: 안전관리론
+  - label: 강도율
+    course2015: 안전관리론
+related: []
+hint: '재해의 빈도와 심각도를 함께 나타내는 지표의 결합 방식을 떠올린다.'
+firstIdea: '빈도 지표와 강도 지표의 기하평균이다.'
+steps:
+  - title: 구성 지표
+    body: 도수율은 재해 발생 빈도, 강도율은 근로손실의 심각도를 나타낸다.
+    why: 빈도와 강도를 모두 반영해야 종합지수가 된다.
+  - title: 계산식
+    body: 종합재해지수(FSI)는 도수율과 강도율을 곱해 제곱근을 취한 $\sqrt{\text{도수율}\times\text{강도율}}$이다.
+    why: 두 지표의 기하평균이다. 연천인율은 도수율처럼 빈도 지표라 강도를 반영하지 못한다.
+pitfalls:
+  - 제곱근을 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 해설 사실·계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

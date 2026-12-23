@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.6061, 0.4958, 0.6988 ]
+problem:
+  passage: 2024-grade9-cs-wireless-3
+  passageOnly: true
+  body: 다음 전력 값 중 가장 큰 것은?
+  choices:
+    - 10 [W]
+    - 1,000 [mW]
+    - 10 [dBm]
+    - 0 [dBW]
+format: choice
+answer:
+  value: 10 [W]
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 데시벨
+    course2015: 무선공학개론
+  - label: dBm
+    course2015: 무선공학개론
+  - label: dBW
+    course2015: 무선공학개론
+related: []
+hint: 네 값을 모두 같은 단위로 바꿔 비교하자.
+firstIdea: dBm은 1 mW 기준, dBW는 1 W 기준이다.
+steps:
+  - title: 와트로 환산
+    body: 10 W, 1,000 mW = 1 W, 10 dBm = 10 mW, 0 dBW = 1 W다.
+    why: $10\log_{10}$ 비율이므로 10 dB는 전력 10배다.
+  - title: 비교
+    body: 가장 큰 값은 10 W(①)다. 1,000 mW(②)와 0 dBW(④)는 1 W로 같고, 10 dBm(③)은 0.01 W다.
+    why: 숫자 크기가 아니라 기준 전력까지 함께 봐야 한다.
+pitfalls:
+  - 1,000이라는 숫자만 보고 ②를 고르거나 dBm과 dBW의 기준을 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

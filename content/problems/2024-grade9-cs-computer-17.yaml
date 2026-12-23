@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.0484, 0.4961, 0.2678 ]
+problem:
+  passage: 2024-grade9-cs-computer-17
+  passageOnly: true
+  body: 다음은 전체 버킷 개수가 11개이고 버킷당 1개의 슬롯을 가지는 빈 해시 테이블(버킷 번호 0∼10)이다. 입력키 12, 33, 13, 55, 23, 83, 11을 순서대로 저장하였을 때, 입력키 23이 저장된 버킷 번호는? (단, 해시 함수는 h(k) ＝ k mod 11이고, 충돌 해결은 선형 조사법을 사용한다)
+  choices:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+format: choice
+answer:
+  value: '4'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 해시 테이블
+    course2015: 컴퓨터일반
+  - label: 선형 조사법
+    course2015: 컴퓨터일반
+related: []
+hint: '23보다 먼저 들어온 키들이 어느 버킷을 차지하는지 순서대로 채워 보자.'
+firstIdea: '나머지를 구하고, 차 있으면 다음 버킷으로 이동한다.'
+steps:
+  - title: 앞선 키 저장
+    body: 12 → 1, 33 → 0, 13 → 2에 저장된다. 55는 $55 \bmod 11 = 0$이라 0, 1, 2가 차 있어 3에 저장된다.
+    why: 입력 순서대로 빈 칸이 줄어든다.
+  - title: 23 저장
+    body: $23 \bmod 11 = 1$이므로 1, 2, 3을 차례로 조사하고 빈 버킷 4에 저장한다. 따라서 ④이다.
+    why: 선형 조사법은 한 칸씩 뒤로 옮겨 가며 빈 곳을 찾는다.
+pitfalls:
+  - 해시값 1을 그대로 답하거나, 55가 3번 버킷으로 밀려난 것을 놓쳐 ③을 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 선형 조사 결과를 코드로 검산(4번)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

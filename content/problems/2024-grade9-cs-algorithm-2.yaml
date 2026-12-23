@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.3891, 0.4957, 0.4818 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-2
+  passageOnly: true
+  body: 안정 정렬(stable sort) 알고리즘에 해당하지 않는 것은?
+  choices:
+    - 퀵 정렬(quick sort)
+    - 버블 정렬(bubble sort)
+    - 삽입 정렬(insertion sort)
+    - 병합 정렬(merge sort)
+format: choice
+answer:
+  value: 퀵 정렬(quick sort)
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 안정 정렬
+    course2015: 알고리즘
+related: []
+hint: '각 정렬이 원소를 옮기는 방식을 떠올려, 키가 같은 원소의 앞뒤 순서가 유지되는지 확인해 보자.'
+firstIdea: '안정 정렬은 동일 키의 원래 순서를 보존한다.'
+steps:
+  - title: 안정 정렬
+    body: 버블·삽입 정렬은 인접 원소를 엄격히 클 때만 옮기고, 병합 정렬은 같으면 앞쪽 것을 먼저 가져와 순서가 유지된다.
+    why: 같은 값끼리 자리를 바꾸지 않는다.
+  - title: 불안정 정렬
+    body: 퀵 정렬은 분할 과정에서 떨어진 원소를 교환하므로 같은 키의 순서가 바뀔 수 있다. 따라서 ①이다.
+    why: 일반적인 제자리 분할 방식은 안정성을 보장하지 않는다.
+pitfalls:
+  - 평균 성능이 좋다는 점과 안정성은 별개다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 힌트가 퀵 정렬을 좁혀 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

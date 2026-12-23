@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 7
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.026, 0.0483, 0.4958, 0.355 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-7
+  passageOnly: true
+  body: |-
+    한 변의 길이가 h인 정사각형 단면 (a)와 45° 회전한 단면 (b)에서 x축에 관한 단면성질에 대한 설명으로 옳은 것은? (단, 재료는 균질하며, 단면 (a), 단면 (b)에 대한 단면2차모멘트는 각각 $I_{(a)}$, $I_{(b)}$이고, 단면계수는 각각 $Z_{(a)}$, $Z_{(b)}$이다)
+    (그림: (a)는 변이 x축에 평행한 정사각형, (b)는 대각선이 x축에 놓인 마름모 자세의 같은 정사각형이며 x축은 도심을 지난다.)
+  choices:
+    - $I_{(a)}=I_{(b)}$이고, $Z_{(a)}=Z_{(b)}$이다.
+    - $I_{(a)}>I_{(b)}$이고, $Z_{(a)}>Z_{(b)}$이다.
+    - $I_{(a)}=I_{(b)}$이고, $Z_{(a)}>Z_{(b)}$이다.
+    - $I_{(a)}>I_{(b)}$이고, $Z_{(a)}=Z_{(b)}$이다.
+format: choice
+answer:
+  value: $I_{(a)}=I_{(b)}$이고, $Z_{(a)}>Z_{(b)}$이다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 단면2차모멘트
+    course2015: 응용역학개론
+  - label: 단면계수
+    course2015: 응용역학개론
+related: []
+hint: 도심축을 돌려도 변하지 않는 성질과, 가장 먼 연단까지의 거리에 따라 달라지는 성질을 나눠 생각하자.
+firstIdea: 정사각형은 도심을 지나는 모든 축에 대해 단면2차모멘트가 같다.
+steps:
+  - title: 단면2차모멘트
+    body: 정사각형은 직교축의 $I_x=I_y$이고 상승모멘트가 0이므로, 어느 각도의 도심축에도 $I=\dfrac{h^4}{12}$다.
+    why: 모어원의 반지름이 0이라 회전에 대해 불변이다.
+  - title: 단면계수
+    body: $Z=I/y_{max}$에서 (a)는 $y_{max}=h/2$, (b)는 $y_{max}=h/\sqrt2$로 더 크다. 따라서 $Z_{(a)}>Z_{(b)}$이고 ③이다. ②·④는 I가 달라진다고 본 것, ①은 연단거리 차이를 놓친 것이다.
+    why: I가 같으면 단면계수는 연단거리에 반비례한다.
+pitfalls:
+  - 마름모 자세에서 단면2차모멘트까지 작아진다고 생각하는 실수
+  - 단면계수 계산에서 연단거리를 h/2로 그대로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: I·Z 비교"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

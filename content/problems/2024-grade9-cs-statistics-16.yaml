@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.3917, 0.4957, 0.6992 ]
+problem:
+  passage: 2024-grade9-cs-statistics-16
+  passageOnly: true
+  body: |-
+    자료 $(x_{1i},x_{2i},y_i)$ $(i=1,\dots,23)$에 다중선형회귀모형 $y_i=\beta_0+\beta_1x_{1i}+\beta_2x_{2i}+\epsilon_i$를 적합한 분산분석표: 회귀 제곱합 420, 평균제곱 (가), F (다), p<0.001, 잔차 평균제곱 (나), 계 480. 옳은 것만을 모두 고르면? ㄱ. 결정계수는 0.875이다. ㄴ. 유의수준 1 %에서 모형이 유의하다. ㄷ. (가)+(나)+(다)=283이다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 회귀 분산분석표
+    course2015: 통계학개론
+  - label: 결정계수
+    course2015: 통계학개론
+related: []
+hint: '표본 수와 설명변수 수로 자유도부터 채우세요.'
+firstIdea: '자유도는 회귀 $p=2$, 잔차 $n-p-1=20$이다.'
+steps:
+  - title: 표 완성
+    body: SSE=60, (가)$=\dfrac{420}{2}=210$, (나)$=\dfrac{60}{20}=3$, (다)$=70$
+    why: 제곱합과 자유도는 각각 회귀와 잔차의 합이 계입니다.
+  - title: 판정
+    body: $R^2=\frac{420}{480}=0.875$, $p<0.001<0.01$, $210+3+70=283$이므로 모두 옳습니다.
+    why: p값이 유의수준보다 작으면 귀무가설을 기각합니다.
+pitfalls:
+  - 잔차 자유도를 n−2로 두면 (나)가 달라집니다.
+  - 자유도를 1로 두면 (가)가 420이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

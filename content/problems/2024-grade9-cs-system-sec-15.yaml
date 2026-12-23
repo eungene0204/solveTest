@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.1327 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-15
+  passageOnly: true
+  body: syslogd 데몬에서 사용하는 다음 메시지 중 우선순위가 가장 높은 것은?
+  choices:
+    - alert
+    - crit
+    - err
+    - debug
+format: choice
+answer:
+  value: alert
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: syslog
+    course2015: 정보시스템 보안
+  - label: 우선순위
+    course2015: 정보시스템 보안
+related: []
+hint: syslog 심각도 단계를 가장 급한 것부터 순서대로 적어 보자.
+firstIdea: 심각도는 emerg, alert, crit, err, warning, notice, info, debug 순이다.
+steps:
+  - title: 단계 순서
+    body: syslog의 심각도는 emerg(0) > alert(1) > crit(2) > err(3) > warning(4) > notice(5) > info(6) > debug(7)이다.
+    why: 번호가 작을수록 우선순위가 높다.
+  - title: 선택지 비교
+    body: 제시된 alert, crit, err, debug 중 가장 높은 것은 alert(①)다. crit(②)와 err(③)는 그보다 낮고, debug(④)는 가장 낮다.
+    why: alert는 즉시 조치가 필요한 상태를 뜻한다.
+pitfalls:
+  - 이름의 느낌으로 crit를 최상위로 고르지 않는다. 가장 높은 emerg는 이 문제의 선택지에 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

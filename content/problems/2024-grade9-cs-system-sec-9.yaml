@@ -1,0 +1,66 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.6191, 0.9821, 0.831 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-9
+  passageOnly: true
+  body: |-
+    (가)에 들어갈 리눅스 메일 시스템의 구성 요소는?
+
+    ○ 메일 클라이언트에서 (가) 로 메일을 보낼 때와 (가) 에서
+
+    (가) 로 메일이 중계될 때 SMTP 프로토콜을 사용한다.
+
+    ○ 불특정 다수의 메일 전송 및 중계를 허용하면 공격자는 스팸 메일을 보내는 도구로 (가) 를 악용할 수 있다.
+  choices:
+    - MTA(Message Transfer Agent)
+    - MDA(Mail Delivery Agent)
+    - MUA(Mail User Agent)
+    - MRA(Mail Relay Agent)
+format: choice
+answer:
+  value: MTA(Message Transfer Agent)
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 메일 시스템
+    course2015: 정보시스템 보안
+  - label: MTA
+    course2015: 정보시스템 보안
+  - label: SMTP
+    course2015: 정보시스템 보안
+related: []
+hint: 메일이 작성·전송·배달되는 단계에서 각 에이전트가 어디에 서 있는지 순서대로 그려 보자.
+firstIdea: 클라이언트가 보내는 대상이자, 서버끼리 중계하는 주체를 찾는다.
+steps:
+  - title: 흐름 파악
+    body: MUA(메일 클라이언트)가 작성한 메일은 MTA로 전달되고, MTA끼리 SMTP로 중계한 뒤, 목적지에서 MDA가 사용자 메일함에 넣는다.
+    why: SMTP는 전송·중계 구간의 프로토콜이다.
+  - title: (가) 결정
+    body: 클라이언트에서 (가)로 보내고 (가)에서 (가)로 중계되므로 (가)는 MTA(①)다. MDA(②)는 메일함 배달, MUA(③)는 사용자용 프로그램, MRA(④)는 원격 메일을 가져오는 역할로 중계 주체가 아니다.
+    why: 릴레이 허용 범위를 제한해야 하는 대상도 sendmail 같은 MTA다.
+pitfalls:
+  - MRA는 보통 원격 메일함에서 메일을 가져오는 Mail Retrieval Agent를 뜻한다. ④의 「Relay」 표기에 끌리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. MRA 통상 명칭(Mail Retrieval Agent)으로 pitfalls 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

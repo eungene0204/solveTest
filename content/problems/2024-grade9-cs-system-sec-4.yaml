@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.4909, 0.4957, 0.6461 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-4
+  passageOnly: true
+  body: 다음에서 설명하는 웹 취약점은? 웹 애플리케이션을 구동하는 웹 서버의 보안 설정이 취약하여 발생하는 보안 설정 오류 취약점이다. 정상적인 URL 경로 중 확인 대상 디렉터리까지만 직접 접근하여 이 취약점을 점검할 수 있다.
+  choices:
+    - SQL Injection
+    - 디렉터리 인덱싱
+    - 운영체제 명령어 실행
+    - XSS(Cross Site Scripting)
+format: choice
+answer:
+  value: 디렉터리 인덱싱
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 웹 취약점
+    course2015: 정보시스템 보안
+  - label: 디렉터리 인덱싱
+    course2015: 정보시스템 보안
+related: []
+hint: URL을 디렉터리 경로까지만 입력했을 때 서버 설정에 따라 어떤 화면이 나올 수 있는지 생각해 보자.
+firstIdea: 「서버 설정 오류」와 「디렉터리까지만 접근」이 단서다.
+steps:
+  - title: 현상 파악
+    body: 기본 문서가 없는 디렉터리를 요청했을 때 서버 설정이 잘못되어 있으면 그 안의 파일 목록이 그대로 보인다.
+    why: 백업 파일이나 설정 파일의 존재가 노출되어 추가 공격에 쓰인다.
+  - title: 취약점 이름
+    body: 이 현상이 디렉터리 인덱싱(②)이다. SQL Injection(①)은 입력값으로 DB 질의를 조작하고, 운영체제 명령어 실행(③)은 입력값으로 시스템 명령을 실행하며, XSS(④)는 악성 스크립트를 브라우저에서 실행시킨다. 셋 모두 입력값 검증 문제이지 디렉터리 접근 설정 문제가 아니다.
+    why: 지문은 입력값이 아니라 서버의 보안 설정을 원인으로 든다.
+pitfalls:
+  - 아파치의 Options Indexes처럼 목록 표시 옵션을 끄는 것이 대응책이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

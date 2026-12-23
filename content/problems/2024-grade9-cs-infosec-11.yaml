@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.1826 ]
+problem:
+  passage: 2024-grade9-cs-infosec-11
+  passageOnly: true
+  body: 역공학을 위해 로우레벨 언어에서 하이레벨 언어로 변환할 목적을 가진 도구는?
+  choices:
+    - 디버거(Debugger)
+    - 디컴파일러(Decompiler)
+    - 패커(Packer)
+    - 어셈블러(Assembler)
+format: choice
+answer:
+  value: 디컴파일러(Decompiler)
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 역공학
+    course2015: 정보보호론
+  - label: 디컴파일러
+    course2015: 정보보호론
+related: []
+hint: '저급 언어를 고급 언어로 되돌리는 방향인지, 그 반대인지 구분해 보자.'
+firstIdea: '각 도구의 입력과 출력을 비교한다.'
+steps:
+  - title: 도구 구분
+    body: 디버거는 실행 흐름 분석, 패커는 실행 파일 압축·난독화, 어셈블러는 어셈블리어를 기계어로 바꾼다.
+    why: 모두 고급 언어를 만들어 내지 않는다.
+  - title: 결론
+    body: 기계어·바이트코드를 고급 언어 형태로 복원하는 도구는 디컴파일러 ②다.
+    why: 컴파일의 역방향이다.
+pitfalls:
+  - 디스어셈블러는 어셈블리어까지만 복원한다. 어셈블러는 반대 방향이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9822, 0.1777 ]
+problem:
+  passage: 2024-grade9-cs-computer-6
+  passageOnly: true
+  body: 10진수 뺄셈 (7 － 12)를 2의 보수를 이용하여 계산한 결과는? (단, 저장 공간은 8비트로 한다)
+  choices:
+    - 0000 0100
+    - 0000 0101
+    - 1111 0101
+    - 1111 1011
+format: choice
+answer:
+  value: 1111 1011
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 2의 보수
+    course2015: 컴퓨터일반
+  - label: 정수 표현
+    course2015: 컴퓨터일반
+related: []
+hint: '뺄셈을 음수의 덧셈으로 바꾸거나, 결과값을 먼저 구한 뒤 8비트 2의 보수로 표현해 보자.'
+firstIdea: '$7-12=-5$를 8비트 2의 보수로 나타낸다.'
+steps:
+  - title: 5를 이진수로
+    body: $5 = 0000\,0101$이다.
+    why: 음수의 2의 보수는 양수 표현에서 만든다.
+  - title: 2의 보수 만들기
+    body: 모든 비트를 뒤집으면 $1111\,1010$, 1을 더하면 $1111\,1011$이므로 ④이다.
+    why: 2의 보수는 1의 보수에 1을 더한 값이다.
+  - title: 검산
+    body: $0000\,0111 + 1111\,0100 = 1111\,1011$로 직접 더해도 같다($1111\,0100$은 $-12$).
+    why: 문제에서 말한 계산 방식 그대로 확인할 수 있다.
+pitfalls:
+  - ②는 부호를 빼고 절댓값 5만 적은 값이다.
+  - 1의 보수만 하고 1을 더하지 않거나 더하는 위치를 잘못 잡으면 다른 값이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

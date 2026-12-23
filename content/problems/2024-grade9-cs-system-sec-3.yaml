@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.388, 0.4957, 0.4698 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-3
+  passageOnly: true
+  body: 사용자 및 그룹 계정 정보에 대한 데이터베이스를 관리하는 윈도 인증 구성 요소는?
+  choices:
+    - LSA
+    - SAM
+    - SRM
+    - SID
+format: choice
+answer:
+  value: SAM
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 윈도 인증 구성 요소
+    course2015: 정보시스템 보안
+  - label: SAM
+    course2015: 정보시스템 보안
+related: []
+hint: 윈도 인증에서 LSA, SAM, SRM이 각각 무슨 일을 맡는지 구분해 보자.
+firstIdea: 질문의 핵심어는 「계정 정보 데이터베이스 관리」다.
+steps:
+  - title: 구성 요소의 역할
+    body: LSA는 로그인 검증과 보안 정책을 총괄하고, SAM은 사용자·그룹 계정 정보 데이터베이스를 관리하며, SRM은 접근 요청에 대한 접근 허용 여부 판정과 감사를 담당한다.
+    why: 세 구성 요소는 「총괄 – 계정 저장 – 접근 판정」으로 역할이 나뉜다.
+  - title: 선택지 대응
+    body: 계정 데이터베이스를 관리하는 것은 SAM(②)이다. LSA(①)는 SAM을 이용해 인증을 처리하는 쪽이고, SRM(③)은 권한 판정, SID(④)는 계정에 부여되는 식별자일 뿐 구성 요소가 아니다.
+    why: 「데이터베이스 관리」라는 표현은 저장 주체를 묻는다.
+pitfalls:
+  - LSA를 「인증의 중심」이라고 외워 계정 저장까지 LSA의 일로 보면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

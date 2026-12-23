@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.0485, 0.4959, 0.3607 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-11
+  passageOnly: true
+  body: |-
+    그림과 같이 90 kN의 하중 P를 받는 피벗(pivot) 베어링의 안지름 $d_1$이 100 mm일 때, 베어링의 바깥지름 $d_2$[mm]는? (단, 평균 베어링 압력은 4 MPa, $\pi=3$이다)
+    (그림: 가운데가 빈 고리 모양 접촉면의 수직 피벗.)
+  choices:
+    - "150"
+    - "200"
+    - "250"
+    - "300"
+format: choice
+answer:
+  value: "200"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 피벗 베어링
+    course2015: 기계설계
+  - label: 베어링 압력
+    course2015: 기계설계
+related: []
+hint: 하중을 실제로 받는 접촉면의 모양이 무엇인지 확인하자.
+firstIdea: 평균압력은 하중을 고리 모양 면적으로 나눈 값이다.
+steps:
+  - title: 면적
+    body: $p=\dfrac{P}{\frac{\pi}{4}(d_2^2-d_1^2)}$.
+    why: 가운데 빈 부분은 하중을 받지 않는다.
+  - title: 바깥지름
+    body: $4=\dfrac{90{,}000}{0.75(d_2^2-10{,}000)}$ 에서 $d_2^2=40{,}000$, $d_2=200$ mm (②). 안지름을 빼지 않으면 선택지에 없는 값이 나온다.
+    why: MPa = N/mm²이므로 mm로 계산한다.
+pitfalls:
+  - 원 전체 면적을 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 피벗 면적"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

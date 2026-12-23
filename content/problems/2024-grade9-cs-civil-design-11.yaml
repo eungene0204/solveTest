@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.4133, 0.4962, 0.74 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-11
+  passageOnly: true
+  body: |-
+    그림과 같이 철근콘크리트보 단면의 등가직사각형 응력블록과 철근 인장력의 크기가 주어졌을 때, 깊이 y[mm]는?
+    (그림: 폭 300 mm 단면의 상부 중앙에 폭 100 mm(양옆 플랜지 100 mm씩), 깊이 y인 홈이 있다. 응력블록 깊이 a = 80 mm, 응력 $\eta(0.85f_{ck})=20$ MPa, T = 400 kN.)
+  choices:
+    - "20"
+    - "40"
+    - "60"
+    - "80"
+format: choice
+answer:
+  value: "40"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 등가직사각형 응력블록
+    course2015: 토목설계
+  - label: 힘의 평형
+    course2015: 토목설계
+related: []
+hint: 압축력과 인장력이 같아야 한다. 압축을 받는 실제 면적을 따져 보자.
+firstIdea: C = T에서 필요한 압축면적을 구하고, 홈을 뺀 면적과 같게 둔다.
+steps:
+  - title: 압축면적
+    body: $A_c=\dfrac{400{,}000}{20}=20{,}000$ mm².
+    why: 휨 평형에서 C=T다.
+  - title: 홈 깊이
+    body: 직사각형 $300\times80=24{,}000$에서 홈 $100y$를 빼면 $24{,}000-100y=20{,}000$, $y=40$ mm(②).
+    why: 홈은 콘크리트가 없어 압축에 저항하지 못한다.
+pitfalls:
+  - 홈을 빼지 않고 전체 폭으로 계산하는 실수
+  - 홈 폭 100 mm를 양옆 100 mm와 혼동하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 압축면적 y=40"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

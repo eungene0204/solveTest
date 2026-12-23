@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.2667, 0.4957, 0.5172 ]
+problem:
+  passage: 2024-grade9-cs-electronics-10
+  passageOnly: true
+  body: |-
+    다음 회로에서 부하 저항 $R_L$에 최대 전력이 전달되기 위해 필요한 $R_L$ [Ω]의 값과 전달되는 최대 전력 $P_L$ [W]은?
+
+    그림: 18 V 전압원과 6 Ω이 직렬이고, 그 뒤에 12 Ω과 $R_L$이 병렬로 연결되어 있다.
+  choices:
+    - $R_L=4$, $P_L=9$
+    - $R_L=4$, $P_L=18$
+    - $R_L=6$, $P_L=9$
+    - $R_L=6$, $P_L=18$
+format: choice
+answer:
+  value: $R_L=4$, $P_L=9$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 최대전력 전달
+    course2015: 전자공학개론
+  - label: 테브난 정리
+    course2015: 전자공학개론
+related: []
+hint: 부하를 떼어 낸 나머지 회로를 등가 전원 하나로 바꿔 보자.
+firstIdea: 테브난 등가로 바꾸면 부하 저항이 등가 저항과 같을 때 최대 전력이다.
+steps:
+  - title: 테브난 등가
+    body: $V_{th}=18\cdot\frac{12}{18}=12$ V, $R_{th}=6\parallel12=4$ Ω이다.
+    why: 전압원을 단락하고 부하 쪽에서 본 저항이 등가 저항이다.
+  - title: 최대 전력
+    body: $R_L=4$ Ω일 때 $P_L=\frac{12^2}{4\times4}=9$ W로 ①이다.
+    why: 최대 전력은 $V_{th}^2/(4R_{th})$다.
+pitfalls:
+  - 부하 저항을 6 Ω(직렬 저항)으로 고르면 ③·④에 빠진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

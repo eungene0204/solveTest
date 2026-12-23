@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.6604, 0.4957, 0.9046 ]
+problem:
+  passage: 2024-grade9-cs-electronics-11
+  passageOnly: true
+  body: |-
+    다음 회로에서 $I(t)=5\cos(100t)$ [A]일 때, $V(t)$ [V]는?
+
+    그림: 전압원 $V(t)$에 1 Ω, 20 mH, 10 mF이 직렬로 연결되어 있다.
+  choices:
+    - $5\sqrt2\cos(100t+45^\circ)$
+    - $5\sqrt2\cos(100t-45^\circ)$
+    - $10\sqrt2\cos(100t+45^\circ)$
+    - $10\sqrt2\cos(100t-45^\circ)$
+format: choice
+answer:
+  value: $5\sqrt2\cos(100t+45^\circ)$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: RLC 회로
+    course2015: 전자공학개론
+  - label: 페이저
+    course2015: 전자공학개론
+  - label: 임피던스
+    course2015: 전자공학개론
+related: []
+hint: 각 소자의 리액턴스를 주어진 각주파수에서 구해 합쳐 보자.
+firstIdea: $Z=R+j(\omega L-\frac{1}{\omega C})$, $V=IZ$.
+steps:
+  - title: 임피던스
+    body: $\omega=100$에서 $X_L=2$ Ω, $X_C=1$ Ω이므로 $Z=1+j1=\sqrt2\angle45^\circ$ Ω이다.
+    why: 직렬 연결에서는 임피던스를 더한다.
+  - title: 전압
+    body: $V=5\angle0^\circ\times\sqrt2\angle45^\circ$이므로 $V(t)=5\sqrt2\cos(100t+45^\circ)$로 ①이다.
+    why: 유도성이므로 전압이 전류보다 앞선다.
+pitfalls:
+  - 직렬 $LC$의 리액턴스는 $X_L-X_C$로 뺀다. 더하면 $1+j3$이 되어 선택지에 없는 값이 나온다.
+  - 부호를 거꾸로 해 용량성으로 보면 ②를 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. pitfalls의 틀린 오답 유래(③·④) 정정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

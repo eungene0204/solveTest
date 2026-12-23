@@ -1,0 +1,62 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.7622, 0.4957, 0.9814 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-6
+  passageOnly: true
+  body: |-
+    DNS 스푸핑 공격의 순서를 바르게 나열한 것은?
+
+    (가) 클라이언트는 공격자가 전송한 DNS Response를 올바른 메시지로 인식한다.
+
+    (나) 로컬에 존재하며 DNS 서버보다 클라이언트와 가까이 위치한 공격자는 위조된 DNS Response를 클라이언트에게 전송한다.
+
+    (다) 공격자는 스니핑 공격을 통해 클라이언트가 DNS 서버로 DNS Query를 전송하는 것을 확인한다.
+  choices:
+    - (가) → (나) → (다)
+    - (나) → (가) → (다)
+    - (나) → (다) → (가)
+    - (다) → (나) → (가)
+format: choice
+answer:
+  value: (다) → (나) → (가)
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: DNS 스푸핑
+    course2015: 네트워크 보안
+related: []
+hint: 위조 응답을 만들려면 공격자가 먼저 무엇을 알아야 하는지 생각해 보자.
+firstIdea: 질의 관찰 → 위조 응답 → 수용의 순서를 세운다.
+steps:
+  - title: 질의 관찰
+    body: 공격자는 먼저 스니핑으로 클라이언트가 보내는 DNS Query를 확인한다(다).
+    why: 질의의 ID와 포트, 도메인을 알아야 맞는 응답을 위조할 수 있다.
+  - title: 위조와 수용
+    body: 가까이 있는 공격자의 위조 응답이 진짜보다 먼저 도착하고(나), 클라이언트는 이를 정상 응답으로 받아들인다(가). (다) → (나) → (가)인 ④다.
+    why: DNS는 먼저 도착한 응답을 채택하고 뒤의 응답은 버린다.
+pitfalls:
+  - (나)를 처음에 두는 ②·③은 질의를 보기 전에 응답을 위조하는 순서라 성립하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

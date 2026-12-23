@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.7742, 0.9823, 0.928 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-8
+  passageOnly: true
+  body: |-
+    제작비용이 A인 1,000 L 용량의 반응기를 10,000 L 용량으로 스케일 업(scale-up) 한다면, 10,000 L 용량 반응기의 추정 제작비용은?
+    (단, 스케일 업에 따른 반응기의 추정 제작비용은 6/10 인자 법칙 (six-tenths factor rule)을 따른다)
+  choices:
+    - $10\times A^{0.6}$
+    - $(10\times A)^{0.6}$
+    - $10^{0.6}\times A$
+    - $0.6\times 10\times A$
+format: choice
+answer:
+  value: $10^{0.6}\times A$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 스케일 업
+    course2015: 화학공학일반
+  - label: 6/10 인자 법칙
+    course2015: 화학공학일반
+related: []
+hint: '비용이 용량의 몇 제곱에 비례하는지 식으로 쓰고, 어떤 양에 지수가 붙는지 본다.'
+firstIdea: '$C_2=C_1\left(\dfrac{S_2}{S_1}\right)^{0.6}$'
+steps:
+  - title: 관계식
+    body: 6/10 인자 법칙은 장치 비용이 용량의 $0.6$제곱에 비례한다는 경험식이다.
+    why: 용량이 커질수록 단위 용량당 비용이 줄어드는 규모의 경제를 반영한다.
+  - title: 대입
+    body: 용량비가 $10$이므로 $C_2=A\times10^{0.6}$ (약 $3.98A$).
+    why: 지수는 용량비에만 붙고 기준 비용 $A$에는 붙지 않는다.
+pitfalls:
+  - $(10A)^{0.6}$처럼 비용까지 거듭제곱하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 10^0.6 배 관계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

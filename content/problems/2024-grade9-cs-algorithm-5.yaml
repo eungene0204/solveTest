@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.2354, 0.9823, 0.4488 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-5
+  passageOnly: true
+  body: |-
+    다음 이진트리(binary tree)가 이진탐색트리(binary search tree)의 조건을 만족하려면 제거되어야 할 단말 노드(leaf node)의 최소 개수는?
+
+    트리: 루트 7의 왼쪽 자식 4, 오른쪽 자식 8. 4의 왼쪽 자식 2, 오른쪽 자식 8. 2의 왼쪽 자식 1, 오른쪽 자식 6. 오른쪽의 8은 왼쪽 자식 9를 갖는다.
+  choices:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+format: choice
+answer:
+  value: '3'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 이진 탐색 트리
+    course2015: 알고리즘
+related: []
+hint: '노드마다 부모뿐 아니라 모든 조상이 정해 주는 값의 범위를 함께 적어 내려가 보자.'
+firstIdea: '왼쪽 부분 트리의 모든 값은 루트보다 작고 오른쪽은 커야 한다.'
+steps:
+  - title: 범위 표시
+    body: 루트 7의 왼쪽은 7 미만, 오른쪽은 7 초과여야 한다. 4의 왼쪽(2)은 4 미만, 2의 오른쪽은 2 초과 4 미만이다.
+    why: 조상 조건이 누적된다.
+  - title: 위반 단말
+    body: 2의 오른쪽 6은 4 미만을 어기고, 4의 오른쪽 8은 7 미만을 어기며, 오른쪽 8의 왼쪽 자식 9는 8 미만을 어긴다.
+    why: 셋 다 단말 노드다.
+  - title: 최소 개수
+    body: 6, 8, 9의 세 단말을 지우면 나머지는 모든 조건을 만족하므로 ③ 3개다.
+    why: 1, 2, 4, 7, 8의 배치는 규칙에 맞는다.
+pitfalls:
+  - 부모 값만 비교하면 6과 4의 오른쪽 8의 위반을 놓쳐 ①을 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

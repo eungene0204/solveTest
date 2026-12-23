@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.1678, 0.4957, 0.2394 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-2
+  passageOnly: true
+  body: route 명령으로 얻은 라우팅 테이블 정보와 같은 결과물을 출력할 수 있는 것은?
+  choices:
+    - traceroute
+    - tcpdump
+    - netstat
+    - ping
+format: choice
+answer:
+  value: netstat
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: netstat
+    course2015: 네트워크 보안
+  - label: 라우팅 테이블
+    course2015: 네트워크 보안
+related: []
+hint: 각 명령이 무엇을 조회하거나 시험하는 도구인지 옵션까지 떠올려 보자.
+firstIdea: 옵션으로 라우팅 테이블을 출력하는 명령을 찾는다.
+steps:
+  - title: 명령의 용도
+    body: netstat은 연결 상태, 인터페이스 통계, 라우팅 테이블을 보여 주며 -r 옵션이면 route 명령과 같은 라우팅 테이블을 출력한다.
+    why: 두 명령 모두 커널의 같은 라우팅 테이블을 읽는다.
+  - title: 다른 선택지
+    body: traceroute(①)는 목적지까지의 경로상 홉을 추적하고, tcpdump(②)는 패킷을 수집해 보여 주며, ping(④)은 도달 가능 여부를 확인한다. 정답은 ③이다.
+    why: 경로를 추적하는 것과 테이블을 조회하는 것은 다르다.
+pitfalls:
+  - traceroute가 「경로」를 보여 준다고 라우팅 테이블 출력으로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 힌트가 netstat을 드러내 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

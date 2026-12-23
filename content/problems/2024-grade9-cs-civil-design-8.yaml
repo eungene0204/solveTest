@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5127, 0.7177, 0.9829, 0.8193 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-8
+  passageOnly: true
+  body: 고장력볼트 마찰연결에서 공칭마찰강도 계산에 고려하지 않는 것은?
+  choices:
+    - 마찰면 상태
+    - 전단면의 수
+    - 연결부재의 두께
+    - 설계볼트의 장력
+format: choice
+answer:
+  value: 연결부재의 두께
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 고장력볼트
+    course2015: 토목설계
+  - label: 마찰연결
+    course2015: 토목설계
+related: []
+hint: 마찰력은 무엇의 곱으로 정해지는지 생각해 보자.
+firstIdea: 마찰강도는 마찰계수, 조임력, 마찰면 수의 곱이 기본이다.
+steps:
+  - title: 공칭마찰강도
+    body: "강구조 연결 기준(KDS 14 31 25)의 미끄럼강도는 $R_n=\\mu h_f T_o N_s$ (μ: 미끄럼계수, h_f: 필러계수, T_o: 설계볼트장력, N_s: 전단면 수)다."
+    why: 볼트 조임력이 만드는 마찰로 저항한다.
+  - title: 판정
+    body: 연결부재의 두께는 식에 없으므로 ③이다. 두께는 지압강도 검토에 쓰인다.
+    why: 마찰연결은 볼트 지압 이전의 상태다.
+pitfalls:
+  - 지압강도 식의 판 두께를 마찰강도에도 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: Rn 식 KDS 14 31 25, 조항 명시"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

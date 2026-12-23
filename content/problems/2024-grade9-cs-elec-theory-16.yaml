@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.373, 0.4959, 0.5498 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-16
+  passageOnly: true
+  body: "그림의 회로에서 전류 $I$ [A]는? 회로: 100 [V]–5 [Ω]–마름모 브리지(위–왼쪽 12, 위–오른쪽 24, 왼쪽–오른쪽 36, 왼쪽–아래 6, 오른쪽–아래 120 [Ω])."
+  choices:
+    - '5'
+    - '10'
+    - '15'
+    - '20'
+format: choice
+answer:
+  value: '5'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: Δ-Y 변환
+    course2015: 전기이론
+  - label: 합성저항
+    course2015: 전기이론
+related: []
+hint: '브리지가 평형인지 먼저 확인하고, 평형이 아니면 삼각형 모양의 저항 세 개를 주목하세요.'
+firstIdea: '위쪽 Δ(12, 24, 36 Ω)를 Y로 바꾸면 직병렬 회로가 된다.'
+steps:
+  - title: Δ-Y 변환
+    body: 합 72 Ω이므로 위 단자 쪽 $\dfrac{12\times24}{72}=4$, 왼쪽 $\dfrac{12\times36}{72}=6$, 오른쪽 $\dfrac{24\times36}{72}=12\,\Omega$
+    why: 각 Y 저항은 그 단자에 닿은 두 Δ 저항의 곱을 세 저항의 합으로 나눈 값입니다.
+  - title: 직병렬 정리
+    body: $(6+6)\parallel(12+120)=11\,\Omega$, 총 저항 $5+4+11=20\,\Omega$, $I=5$ A
+    why: 변환 뒤에는 중심점에서 아래 단자까지 두 갈래가 병렬입니다.
+pitfalls:
+  - $12:6\ne24:120$이라 평형이 아니므로 36 [Ω]을 그냥 없애면 안 됩니다.
+  - 직렬 5 [Ω]을 마지막에 더하는 것을 잊지 마세요.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

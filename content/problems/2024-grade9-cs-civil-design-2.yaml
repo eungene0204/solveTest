@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0194, 0.3253, 0.4961, 0.5048 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-2
+  passageOnly: true
+  body: 양단이 힌지로 지지된 정사각형 단면 기둥의 좌굴 임계하중이 20 kN일 때, 일단 고정 타단 자유인 동일한 단면을 가진 기둥의 좌굴 임계하중[kN]은? (단, 두 기둥의 길이는 같고, 동일한 재료로 균질하게 제작되었으며, 탄성거동한다)
+  choices:
+    - "5"
+    - "10"
+    - "40"
+    - "80"
+format: choice
+answer:
+  value: "5"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 좌굴
+    course2015: 토목설계
+  - label: 유효길이계수
+    course2015: 토목설계
+related: []
+hint: 지지조건에 따른 유효길이를 비교해 보자.
+firstIdea: 임계하중은 유효길이의 제곱에 반비례한다.
+steps:
+  - title: 유효길이
+    body: 양단 힌지 $K=1$, 고정-자유 $K=2$.
+    why: 캔틸레버 기둥은 좌굴 반파장이 길이의 2배다.
+  - title: 임계하중
+    body: $P=20\times\left(\dfrac12\right)^2=5$ kN, ①이다. ②는 제곱을 빠뜨렸고 ③·④는 비를 거꾸로 적용했다.
+    why: EI와 L이 같아 K만 비교하면 된다.
+pitfalls:
+  - K를 제곱하지 않는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 유효길이"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

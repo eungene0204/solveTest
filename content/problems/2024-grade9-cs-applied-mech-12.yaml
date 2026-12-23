@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 12
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.0483, 0.4959, 0.3973 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-12
+  passageOnly: true
+  body: |-
+    그림과 같이 B점과 C점에서 케이블로 지지된 강체보의 C점에 하중 10 kN이 작용할 때, 지점 A에서의 수직 반력의 크기[kN]와 방향은? (단, 케이블의 탄성계수는 200 GPa, 단면적은 100 mm²이고, 모든 부재의 자중은 무시한다)
+    (그림: A 힌지, AB = BC = 5 m. B에는 길이 2 m, C에는 길이 4 m인 연직 케이블이 위로 연결된다.)
+  choices:
+    - $\dfrac{20}{3}$ (↓)
+    - $\dfrac{20}{3}$ (↑)
+    - $\dfrac{10}{3}$ (↓)
+    - $\dfrac{10}{3}$ (↑)
+format: choice
+answer:
+  value: $\dfrac{10}{3}$ (↓)
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+  - label: 부정정 구조
+    course2015: 응용역학개론
+  - label: 적합조건
+    course2015: 응용역학개론
+related: []
+hint: 평형식만으로는 모자란다. 강체보가 A를 중심으로 회전할 때 두 지점의 처짐 관계를 써 보자.
+firstIdea: 강체보이므로 C의 처짐은 B의 두 배다. 케이블 길이가 다른 점을 함께 반영한다.
+steps:
+  - title: 적합조건
+    body: $\delta_C=2\delta_B$. $T=\dfrac{EA\,\delta}{L}$ 에서 $T_B=\dfrac{EA\,\delta_B}{2}$, $T_C=\dfrac{EA(2\delta_B)}{4}=\dfrac{EA\,\delta_B}{2}$ 이므로 $T_B=T_C=T$.
+    why: 처짐 2배와 길이 2배가 상쇄된다.
+  - title: 평형
+    body: "$\\sum M_A=0$: $5T+10T=10\\times10$, $T=\\dfrac{20}{3}$ kN. 연직평형에서 $R_A+2T-10=0$, $R_A=-\\dfrac{10}{3}$ kN이므로 아래 방향 $\\dfrac{10}{3}$ kN, ③이다."
+    why: 반력의 음의 부호는 가정한 위 방향과 반대라는 뜻이다.
+  - title: 오답 점검
+    body: ①·②의 $20/3$은 케이블 장력이지 A의 반력이 아니고, ④는 방향을 반대로 읽은 것이다.
+    why: 두 케이블 장력의 합이 하중보다 커서 A는 보를 아래로 잡아야 한다.
+pitfalls:
+  - 케이블 장력을 지점 반력으로 답하는 실수
+  - 처짐비나 케이블 길이 차이 중 하나를 빠뜨리는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 적합조건·반력"
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 3번 일치. 적합조건으로 두 케이블 장력 20/3, A는 10/3 하향
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

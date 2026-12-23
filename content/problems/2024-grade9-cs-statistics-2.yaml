@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.3654, 0.4958, 0.5613 ]
+problem:
+  passage: 2024-grade9-cs-statistics-2
+  passageOnly: true
+  body: 세 사건 $A$, $B$, $C$가 서로 독립이고 $P(A)=\dfrac14$, $P(B)=3P(C)$, $P(A\cap B^c\cap C)=\dfrac1{48}$일 때, $P(B\cap C^c)$는?
+  choices:
+    - $\dfrac1{12}$
+    - $\dfrac5{12}$
+    - $\dfrac7{12}$
+    - $\dfrac{11}{12}$
+format: choice
+answer:
+  value: $\dfrac5{12}$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 사건의 독립
+    course2015: 통계학개론
+related: []
+hint: '독립이면 여사건을 섞은 교집합도 확률의 곱으로 쓸 수 있습니다.'
+firstIdea: '$P(C)=c$로 두면 $P(B)=3c$이다.'
+steps:
+  - title: 식 세우기
+    body: $\dfrac14(1-3c)c=\dfrac1{48}$
+    why: 서로 독립인 사건은 여사건으로 바꿔도 독립입니다.
+  - title: 풀이
+    body: $36c^2-12c+1=0$이므로 $c=\dfrac16$, $P(B)=\dfrac12$
+    why: 중근이어서 확률이 하나로 정해집니다.
+  - title: 구하는 값
+    body: $P(B\cap C^c)=\dfrac12\times\dfrac56=\dfrac5{12}$
+    why: B와 C의 여사건도 독립입니다.
+pitfalls:
+  - $P(B)-P(C)$로 계산하면 $\frac13$이 되어 틀립니다.
+  - $P(B\cap C)=\frac1{12}$를 답으로 착각하지 마세요.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

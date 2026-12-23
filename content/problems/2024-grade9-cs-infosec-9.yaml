@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.6481, 0.9825, 0.8315 ]
+problem:
+  passage: 2024-grade9-cs-infosec-9
+  passageOnly: true
+  body: '다음 /etc/passwd 파일 내용에 대한 설명으로 옳지 않은 것은?
+
+
+    root : x : 0 : 0 : root : /root : /bin/bash
+
+
+    (㉠은 첫 번째 필드 root, ㉡은 세 번째 필드 0, ㉢은 여섯 번째 필드 /root, ㉣은 일곱 번째 필드 /bin/bash를 가리킨다)'
+  choices:
+    - ㉠은 사용자 ID이다.
+    - ㉡은 UID 정보이다.
+    - ㉢은 사용자 홈 디렉터리 경로이다.
+    - ㉣은 패스워드가 암호화되어 /bin/bash 경로에 저장되어 있음을 의미한다.
+format: choice
+answer:
+  value: ㉣은 패스워드가 암호화되어 /bin/bash 경로에 저장되어 있음을 의미한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 리눅스 계정
+    course2015: 정보보호론
+  - label: /etc/passwd
+    course2015: 정보보호론
+related: []
+hint: 'passwd 파일의 일곱 필드를 순서대로 이름 붙여 보자.'
+firstIdea: '계정명:암호:UID:GID:설명:홈 디렉터리:로그인 셸.'
+steps:
+  - title: 필드 대응
+    body: ㉠은 계정(사용자) ID, ㉡은 UID, ㉢은 홈 디렉터리, ㉣은 로그인 셸이다.
+    why: 위치로 의미가 정해진다.
+  - title: 판정
+    body: /bin/bash는 로그인 후 실행할 셸의 경로다. 암호는 두 번째 필드의 x가 뜻하듯 /etc/shadow에 해시로 저장되므로 ④가 옳지 않다.
+    why: passwd 파일은 모두가 읽을 수 있어 암호를 분리했다.
+pitfalls:
+  - x를 암호 자체로, 마지막 필드를 암호 저장 경로로 오해한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.6885, 0.4959, 0.8448 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-15
+  passageOnly: true
+  body: 암호 알고리즘에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - SEED는 128비트의 블록 암호 알고리즘이며, SEED 128과 SEED 256의 키 길이는 각각 128비트와 256비트이다.
+    - HIGHT는 경량 환경 및 하드웨어의 효율성 향상을 위해 개발된 128비트의 블록 암호 알고리즘이다.
+    - DES는 64비트의 블록 암호 알고리즘으로 16라운드로 구성되어 있다.
+    - LEA는 국내에서 개발된 128비트의 블록 암호 알고리즘으로 128비트, 192비트, 256비트의 비밀키를 사용할 수 있다.
+format: choice
+answer:
+  value: HIGHT는 경량 환경 및 하드웨어의 효율성 향상을 위해 개발된 128비트의 블록 암호 알고리즘이다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 블록 암호
+    course2015: 네트워크 보안
+  - label: HIGHT
+    course2015: 네트워크 보안
+  - label: SEED
+    course2015: 네트워크 보안
+related: []
+hint: 알고리즘마다 블록 크기, 키 길이, 라운드 수를 표로 적어 대조해 보자.
+firstIdea: 알고리즘별 블록 크기·키 길이·라운드 수를 대조한다.
+steps:
+  - title: HIGHT
+    body: HIGHT는 RFID·센서 같은 경량 환경을 위한 64비트 블록 암호(키 128비트)다. 128비트 블록이라고 한 ②가 옳지 않다.
+    why: 자원이 적은 장치를 위해 블록 크기를 작게 잡았다.
+  - title: 나머지
+    body: SEED는 128비트 블록에 128·256비트 키(①), DES는 64비트 블록 16라운드(③), LEA는 128비트 블록에 128·192·256비트 키(④)를 쓴다.
+    why: 국산 암호 중 SEED, ARIA, LEA는 128비트 블록이다.
+pitfalls:
+  - LEA도 경량 암호지만 블록은 128비트다. HIGHT(64비트)와 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 힌트가 ②(경량 암호 블록)를 집어 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

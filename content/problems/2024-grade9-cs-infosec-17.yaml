@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 17
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.155, 0.9822, 0.2817 ]
+problem:
+  passage: 2024-grade9-cs-infosec-17
+  passageOnly: true
+  body: SSL에서 기밀성과 메시지 무결성을 제공하기 위해 단편화, 압축, MAC 첨부, 암호화를 수행하는 프로토콜은?
+  choices:
+    - 경고 프로토콜
+    - 레코드 프로토콜
+    - 핸드셰이크 프로토콜
+    - 암호 명세 변경 프로토콜
+format: choice
+answer:
+  value: 레코드 프로토콜
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: SSL/TLS
+    course2015: 정보보호론
+  - label: 레코드 프로토콜
+    course2015: 정보보호론
+related: []
+hint: 'SSL의 네 하위 프로토콜이 각각 언제 무슨 일을 맡는지 정리해 보자.'
+firstIdea: '단편화→압축→MAC→암호화 순서를 수행하는 주체를 찾는다.'
+steps:
+  - title: 하위 프로토콜 역할
+    body: 핸드셰이크는 인증과 키 협상, 암호 명세 변경은 협상한 방식의 적용 알림, 경고는 오류 통지를 맡는다.
+    why: 이들은 데이터 보호 처리를 직접 하지 않는다.
+  - title: 결론
+    body: 상위 메시지를 단편화, 압축, MAC 부착, 암호화해 전송하는 것은 레코드 프로토콜 ②다.
+    why: 다른 세 프로토콜의 메시지도 레코드 계층에 실린다.
+pitfalls:
+  - 키를 정하는 핸드셰이크가 암호화까지 한다고 생각해 ③을 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 힌트가 레코드 프로토콜을 좁혀 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

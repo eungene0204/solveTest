@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.5097, 0.4959, 0.6608 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-13
+  passageOnly: true
+  body: 고정용 치공구 중 클램프(clamp)의 설계 조건으로 옳지 않은 것은?
+  choices:
+    - 클램핑 기구는 조작이 간단하고 급속 클램핑 형식을 택한다.
+    - 클램프의 고정력은 위치결정구나 지지구에 직접 가하여 공작물을 견고히 고정한다.
+    - 공작물의 손상, 변형, 뒤틀림을 방지하기 위하여 여러 개의 작은 힘으로 분산하여 고정한다.
+    - 절삭력은 클램프가 위치한 방향으로 작용하도록 하고, 절삭력의 반대편에 고정력을 배치한다.
+format: choice
+answer:
+  value: 절삭력은 클램프가 위치한 방향으로 작용하도록 하고, 절삭력의 반대편에 고정력을 배치한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 치공구
+    course2015: 기계설계
+  - label: 클램프 설계
+    course2015: 기계설계
+related: []
+hint: "클램프, 위치결정구, 지지구가 각각 맡는 역할을 먼저 나눠 보자."
+firstIdea: 절삭력은 고정된 견고한 부분이 받도록 설계한다.
+steps:
+  - title: 설계 원칙
+    body: 절삭력은 위치결정구나 지지구 같은 고정 요소가 받게 하고, 클램프 쪽으로 향하지 않게 한다.
+    why: 클램프는 움직이는 부품이라 큰 반복 절삭력을 받으면 풀릴 수 있다.
+  - title: 판정
+    body: ④는 절삭력이 클램프 쪽으로 작용하게 한다고 했으므로 옳지 않다. ① 급속 조작, ② 지지부 바로 위에서 가압, ③ 힘의 분산은 올바른 원칙이다.
+    why: 지지부를 벗어난 가압은 공작물을 휘게 한다.
+pitfalls:
+  - 고정력을 크게 하면 절삭력 방향은 상관없다고 생각하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 클램프 원칙(답을 드러내던 힌트 수정)"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

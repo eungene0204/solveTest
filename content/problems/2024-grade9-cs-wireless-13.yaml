@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.3024, 0.9822, 0.4315 ]
+problem:
+  passage: 2024-grade9-cs-wireless-13
+  passageOnly: true
+  body: 펄스 레이더 시스템에서 평균 송신전력이 200 [W]이고 펄스 폭이 0.1 [μs]이며 펄스 반복 주파수가 2 [kHz]일 때, 첨두 송신전력 [kW]은?
+  choices:
+    - "100"
+    - "400"
+    - 1,000
+    - 4,000
+format: choice
+answer:
+  value: 1,000
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 펄스 레이더
+    course2015: 무선공학개론
+  - label: 첨두전력
+    course2015: 무선공학개론
+  - label: 듀티비
+    course2015: 무선공학개론
+related: []
+hint: 한 주기 가운데 펄스가 켜져 있는 비율을 먼저 구해 보자.
+firstIdea: 평균전력 = 첨두전력 × 듀티비.
+steps:
+  - title: 듀티비
+    body: $\tau\cdot\mathrm{PRF}=0.1\times10^{-6}\times2000=2\times10^{-4}$이다.
+    why: 듀티비는 펄스 폭과 반복 주기의 비다.
+  - title: 첨두전력
+    body: $200/(2\times10^{-4})=10^6$ W = 1,000 kW로 ③이다.
+    why: 짧게 켜는 만큼 순간 전력이 커진다.
+pitfalls:
+  - 마지막에 W를 kW로 바꾸는 것과 μs 환산을 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

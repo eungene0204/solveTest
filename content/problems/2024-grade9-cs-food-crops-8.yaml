@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-food-crops
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.4339, 0.9822, 0.5148 ]
+problem:
+  passage: 2024-grade9-cs-food-crops-8
+  passageOnly: true
+  body: 밭작물 재배 시 질소를 성분량 기준으로 10 a당 23 kg 시비하는 경우, 1 ha에 시비할 요소비료의 양[kg]은?
+  choices:
+    - "40"
+    - "50"
+    - "400"
+    - "500"
+format: choice
+answer:
+  value: "500"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 요소비료 시비량 계산
+    course2015: 식용작물
+related: []
+hint: 요소의 질소 함량과 10 a를 1 ha로 바꾸는 배수를 확인하자.
+firstIdea: 성분량을 질소 함량 46 %로 나눠 실량을 구한다.
+steps:
+  - title: 10 a당 요소량
+    body: 요소의 질소 함량은 약 46 %이므로 $23\div0.46=50$ kg이다.
+    why: 시비량 문제의 성분량은 비료 무게가 아니라 질소 자체의 무게다.
+  - title: 1 ha 환산
+    body: $1\,\text{ha}=100\,\text{a}$이므로 $50\times10=500$ kg, 답은 ④다.
+    why: 10 a 기준값은 1 ha에서 10배가 된다.
+pitfalls:
+  - 10배 환산을 빠뜨리면 50 kg(②)이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 전체·직접 풀이 정답 일치, 본문·해설 대조; 요소 500 kg/ha 재계산; paperCrop 한 줄 형식
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

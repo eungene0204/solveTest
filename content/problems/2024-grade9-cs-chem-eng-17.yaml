@@ -1,0 +1,62 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.7842, 0.4958, 0.9749 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-17
+  passageOnly: true
+  body: 성분 A와 B의 이성분계가 기－액 평형 상태에 있고, 이 온도에서 A의 증기압은 900 mmHg, B의 증기압은 400 mmHg이다. 전체 압력이 450 mmHg일 때, A의 액상 몰분율($x_A$), A의 기상 몰분율($y_A$), B에 대한 A의 상대휘발도($\alpha_{AB}$)는? (단, 라울(Raoult)의 법칙과 돌턴(Dalton)의 부분 압력 법칙을 따른다)
+  choices:
+    - $x_A=0.10$, $y_A=0.20$, $\alpha_{AB}=1.50$
+    - $x_A=0.10$, $y_A=0.20$, $\alpha_{AB}=2.25$
+    - $x_A=0.20$, $y_A=0.40$, $\alpha_{AB}=1.50$
+    - $x_A=0.20$, $y_A=0.40$, $\alpha_{AB}=2.25$
+format: choice
+answer:
+  value: $x_A=0.10$, $y_A=0.20$, $\alpha_{AB}=2.25$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 라울의 법칙
+    course2015: 화학공학일반
+  - label: 상대휘발도
+    course2015: 화학공학일반
+  - label: 기액평형
+    course2015: 화학공학일반
+related: []
+hint: '전압을 두 성분의 부분압 합으로 쓰면 미지수가 하나가 된다.'
+firstIdea: '$P=x_AP_A^s+(1-x_A)P_B^s$'
+steps:
+  - title: 액상 조성
+    body: $450=900x_A+400(1-x_A)$에서 $x_A=0.10$
+    why: 라울의 법칙으로 부분압을 쓰고 돌턴 법칙으로 합한다.
+  - title: 기상 조성
+    body: $y_A=\dfrac{900\times0.10}{450}=0.20$
+    why: 기상 몰분율은 부분압을 전압으로 나눈 값이다.
+  - title: 상대휘발도
+    body: $\alpha_{AB}=\dfrac{900}{400}=2.25$
+    why: 이상 용액에서는 증기압의 비와 같고, $(y_A/x_A)/(y_B/x_B)$로 확인해도 같다.
+pitfalls:
+  - $y_A/x_A=2$를 상대휘발도로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. Raoult 계산 재확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

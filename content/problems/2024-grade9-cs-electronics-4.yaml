@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.669, 0.4957, 0.7845 ]
+problem:
+  passage: 2024-grade9-cs-electronics-4
+  passageOnly: true
+  body: JFET에 대한 설명으로 옳은 것은?
+  choices:
+    - 드레인 전류 $I_D$는 게이트와 소스 사이의 전압 $V_{GS}$의 영향을 받지 않는다.
+    - JFET의 채널 양 끝은 드레인과 소스이다.
+    - 핀치－오프 전압에서의 드레인 전류 $I_D$는 0이다.
+    - n채널 JFET의 n형 영역은 게이트와 연결되어 있다.
+format: choice
+answer:
+  value: JFET의 채널 양 끝은 드레인과 소스이다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: JFET
+    course2015: 전자공학개론
+related: []
+hint: JFET의 구조에서 채널과 게이트가 각각 어떤 반도체인지, 단자가 어디에 붙는지 그려 보자.
+firstIdea: 채널, 게이트의 연결과 핀치오프의 의미를 확인한다.
+steps:
+  - title: 구조
+    body: JFET는 채널의 양 끝에 드레인과 소스를 두고, 채널과 반대 형의 영역을 게이트로 둔다. ②가 옳다.
+    why: 게이트의 공핍층이 채널 폭을 조절한다.
+  - title: 틀린 이유
+    body: $I_D$는 $V_{GS}$로 제어된다(①). 핀치오프 전압 $V_{DS}=V_P$에서는 전류가 0이 아니라 포화된다(③). n채널 JFET의 게이트는 p형 영역에 연결된다(④).
+    why: 핀치오프는 전류 차단이 아니라 더 늘지 않는 상태다.
+pitfalls:
+  - $V_{GS}=V_{GS(off)}$에서 $I_D=0$이 되는 것과 핀치오프 전압을 혼동하면 ③을 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

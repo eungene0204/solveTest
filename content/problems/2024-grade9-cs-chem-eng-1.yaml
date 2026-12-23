@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.0999, 0.4957, 0.2744 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-1
+  passageOnly: true
+  body: Mach 수($Ma$)는 $Ma=u/a$로 정의된다. 아음속(subsonic) 영역에 해당하는 Mach 수는? (단, $u$는 유속, $a$는 유체가 흐르는 조건에서의 음속이다)
+  choices:
+    - '0.5'
+    - '1.0'
+    - '1.5'
+    - '5.0'
+format: choice
+answer:
+  value: '0.5'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: Mach 수
+    course2015: 화학공학일반
+  - label: 압축성 유동
+    course2015: 화학공학일반
+related: []
+hint: '정의식에서 유속과 음속의 대소 관계가 유동 영역을 가른다는 점을 떠올린다.'
+firstIdea: '아음속은 ‘음속보다 느리다’는 뜻이므로 $Ma$의 기준값과 비교한다.'
+steps:
+  - title: 유동 영역 구분
+    body: $Ma<1$은 아음속, $Ma=1$은 음속(sonic), $Ma>1$은 초음속(supersonic), 대략 5 이상은 극초음속이다.
+    why: $Ma$는 유속을 음속으로 나눈 값이라 1이 음속과 같아지는 경계다.
+  - title: 선택지 판정
+    body: 선택지 중 1보다 작은 값은 $0.5$뿐이다. $1.0$은 음속, $1.5$와 $5.0$은 음속보다 빠른 유동이다.
+    why: 아음속 조건 $u<a$를 만족해야 하기 때문이다.
+pitfalls:
+  - $Ma=1.0$은 아음속이 아니라 음속(임계) 상태다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 해설 사실·계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

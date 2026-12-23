@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-safety-mgmt
+  part: elective
+number: 20
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.17, 0.9808, 0.2712 ]
+problem:
+  passage: 2024-grade9-cs-safety-mgmt-20
+  passageOnly: true
+  body: 주된 기능의 후방에서 주기능의 고장 시에 그 기능을 대행하는 기법은?
+  choices:
+    - Fail－Safe
+    - Back－Up
+    - Fail－Soft
+    - Fool－Proof
+format: choice
+answer:
+  value: Back－Up
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 신뢰성 설계
+    course2015: 안전관리론
+  - label: 백업
+    course2015: 안전관리론
+related: []
+hint: '‘뒤에서 대기하다가 대신한다’는 기능 구조를 본다.'
+firstIdea: '고장 때 안전을 유지하는 것, 기능을 낮춰 유지하는 것, 대신하는 것을 구분한다.'
+steps:
+  - title: 개념
+    body: Back-Up은 주기능 뒤에 예비 기능을 두어 주기능이 고장 나면 대행하게 한다.
+    why: 대기 중복 구조다.
+  - title: 비교
+    body: Fail-Safe는 고장 시 안전 상태 유지, Fail-Soft는 기능을 줄여 계속 운전, Fool-Proof는 사람의 실수를 막는 설계다.
+    why: 목적이 각각 다르다.
+pitfalls:
+  - Fail-Safe는 ‘대행’이 아니라 ‘안전 확보’가 핵심이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 해설 사실·계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

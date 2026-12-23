@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.2819 ]
+problem:
+  passage: 2024-grade9-cs-database-10
+  passageOnly: true
+  body: |-
+    다음 릴레이션에서 속성(A, B, C)들의 함수 종속을 화살표(→)로 표현할 때 옳지 않은 것은? (단, 아래 투플을 기준으로 판단하며, 새로운 투플은 추가되지 않는다고 가정한다)
+
+    (A, B, C): (c, d, i), (f, j, g), (h, j, g), (f, c, b)
+  choices:
+    - A → B는 성립하지 않는다.
+    - B → C는 성립한다.
+    - (A, B) → C는 성립한다.
+    - (B, C) → A는 성립한다.
+format: choice
+answer:
+  value: (B, C) → A는 성립한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 함수 종속
+    course2015: 데이터베이스
+related: []
+hint: '왼쪽 속성 값이 같은 투플끼리 모아 오른쪽 값이 하나로 정해지는지 확인해 보자.'
+firstIdea: '종속 X→Y는 X가 같으면 Y도 같아야 한다.'
+steps:
+  - title: A와 B
+    body: A=f인 두 투플의 B가 j, c로 달라 A→B는 성립하지 않는다. B=j인 두 투플의 C가 모두 g이고 다른 B값은 하나씩이라 B→C는 성립한다.
+    why: 반례 하나면 종속이 깨진다.
+  - title: 복합 결정자
+    body: (A,B) 조합은 네 투플 모두 달라 (A,B)→C는 성립한다. (B,C)=(j,g)인 두 투플의 A는 f, h로 다르다.
+    why: 조합이 같은 투플만 비교하면 된다.
+  - title: 판정
+    body: (B,C)→A가 성립한다는 ④가 옳지 않다.
+    why: 같은 결정자 값에 A가 두 개 나온다.
+pitfalls:
+  - A→B에서 f의 두 행을 놓치면 성립한다고 착각한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

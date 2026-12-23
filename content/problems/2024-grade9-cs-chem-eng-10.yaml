@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.6145, 0.4959, 0.9643 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-10
+  passageOnly: true
+  body: 그림과 같이 무한한 두 평행판 사이에서 완전히 발달된 층류로 흐르는 비압축성 뉴턴유체(Newtonian fluid)에 대해 a와 b 지점 간의 압력차 $(P_a-P_b)$는? (단, $L$은 a와 b 지점 간의 판 길이, $\bar v$는 유체의 평균 속도, $\mu$는 유체의 점도, $H$는 판 사이의 간격이고, 유체는 정상상태로 $x$축 방향으로만 흐르며, 중력과 말단 영향(end effect)은 무시한다)
+  choices:
+    - $\dfrac{6\mu\bar vL}{H}$
+    - $\dfrac{6\mu\bar vL}{H^2}$
+    - $\dfrac{12\mu\bar vL}{H}$
+    - $\dfrac{12\mu\bar vL}{H^2}$
+format: choice
+answer:
+  value: $\dfrac{12\mu\bar vL}{H^2}$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 평행판 층류
+    course2015: 화학공학일반
+  - label: Hagen-Poiseuille 유동
+    course2015: 화학공학일반
+related: []
+hint: '운동량 수지에서 속도 분포를 구하고 평균 속도와 압력 강하의 관계를 만든다. 차원 확인도 함께 한다.'
+firstIdea: '$\mu\,d^2v/dy^2=-\Delta P/L$을 두 벽의 비미끄럼 조건으로 푼다.'
+steps:
+  - title: 속도 분포
+    body: 중심을 $y=0$으로 두면 $v(y)=\dfrac{\Delta P}{2\mu L}\left(\dfrac{H^2}{4}-y^2\right)$
+    why: 벽 $y=\pm H/2$에서 속도가 0이다.
+  - title: 평균 속도
+    body: $\bar v=\dfrac{1}{H}\int_{-H/2}^{H/2}v\,dy=\dfrac{\Delta P\,H^2}{12\mu L}$
+    why: 문제의 식은 평균 속도로 표현돼 있어 최대 속도를 평균해야 한다.
+  - title: 압력차
+    body: $P_a-P_b=\dfrac{12\mu\bar vL}{H^2}$
+    why: 위 식을 $\Delta P$에 대해 정리한다. 원형관의 $32\mu\bar vL/D^2$와 같은 꼴이다.
+pitfalls:
+  - $H$의 지수가 1이면 압력의 차원이 되지 않는다.
+  - 반간격 $h=H/2$를 쓴 식 $3\mu\bar vL/h^2$을 $H$와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 평행판 평균속도 식 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

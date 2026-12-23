@@ -1,0 +1,78 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.613, 0.9821, 0.8319 ]
+problem:
+  passage: 2024-grade9-cs-electronics-20
+  passageOnly: true
+  body: |-
+    다음 논리 회로에서 출력 $Z$의 논리식은?
+
+    그림: NAND$(A,D)$의 출력과 $\overline{C}$를 NAND하고, 그 출력과 $B$를 NAND한다. 따로 $\overline{A}$와 $\overline{D}$를 NAND한다. 두 결과를 마지막 NAND에 넣은 출력이 $Z$다.
+  choices:
+    - $B\cdot C+A\cdot B\cdot D+\overline{A}\cdot\overline{D}$
+    - $B\cdot\overline{C}+A\cdot B\cdot D+\overline{A}\cdot\overline{D}$
+    - $B\cdot\overline{C}+A\cdot B\cdot D+A\cdot D$
+    - $\overline{B}\cdot C+A\cdot\overline{B}\cdot D+\overline{A}\cdot\overline{D}$
+format: choice
+answer:
+  value: $B\cdot C+A\cdot B\cdot D+\overline{A}\cdot\overline{D}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 논리 회로
+    course2015: 전자공학개론
+  - label: NAND 게이트
+    course2015: 전자공학개론
+  - label: 드모르간 법칙
+    course2015: 전자공학개론
+related: []
+hint: 게이트마다 중간 출력에 이름을 붙이고 드모르간 법칙으로 차례로 정리해 보자.
+firstIdea: 입력 쪽부터 NAND 출력을 하나씩 적는다.
+steps:
+  - title: 첫 두 게이트
+    body: |-
+      $X_1=\overline{AD}$이고, 다음 게이트 출력은
+      $$
+      X_2=\overline{X_1\overline{C}}=AD+C
+      $$
+      이다.
+    why: 드모르간 법칙으로 NAND의 보수가 풀린다.
+  - title: 마지막 게이트
+    body: |-
+      $X_3=\overline{X_2B}$, $X_4=\overline{\overline{A}\,\overline{D}}$이므로
+      $$
+      \begin{aligned}
+      Z&=\overline{X_3X_4}\\
+      &=X_2B+\overline{A}\,\overline{D}
+      \end{aligned}
+      $$
+      이다.
+    why: 마지막 NAND는 두 NAND 출력의 AND-OR 구조가 된다.
+  - title: 전개
+    body: $Z=BC+ABD+\overline{A}\,\overline{D}$이므로 ①이다.
+    why: $(AD+C)B$를 분배한다.
+pitfalls:
+  - $\overline{C}$ 입력이 NAND를 한 번 더 거치며 $C$로 바뀌는 것을 놓치면 ②를 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

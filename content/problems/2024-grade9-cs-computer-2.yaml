@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.2679, 0.4957, 0.4959 ]
+problem:
+  passage: 2024-grade9-cs-computer-2
+  passageOnly: true
+  body: "다음 논리회로도에서 출력 F가 0이 되는 입력 조합을 바르게 연결한 것은? (회로: Y와 Z가 XOR 게이트에 입력되고, 그 출력과 X가 OR 게이트에 입력되어 F를 출력한다. 선택지는 X, Y, Z 순서)"
+  choices:
+    - X=0, Y=0, Z=1
+    - X=0, Y=1, Z=0
+    - X=0, Y=1, Z=1
+    - X=1, Y=0, Z=0
+format: choice
+answer:
+  value: X=0, Y=1, Z=1
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 논리게이트
+    course2015: 컴퓨터일반
+  - label: XOR
+    course2015: 컴퓨터일반
+related: []
+hint: 'OR 게이트의 출력이 0이 되려면 두 입력이 어떤 값이어야 하는지부터 거꾸로 따져 보자.'
+firstIdea: '회로는 $F = X + (Y \oplus Z)$이다. 출력 쪽 게이트부터 조건을 역추적한다.'
+steps:
+  - title: 회로를 식으로 옮기기
+    body: Y와 Z가 XOR 게이트에 들어가고 그 결과와 X가 OR 게이트에 들어가므로 $F = X + (Y \oplus Z)$이다.
+    why: 식으로 바꾸면 조합을 하나씩 대입하는 대신 조건으로 풀 수 있다.
+  - title: OR의 조건
+    body: $F=0$이려면 $X=0$이고 $Y \oplus Z=0$이어야 한다.
+    why: OR는 모든 입력이 0일 때만 0을 출력한다.
+  - title: XOR의 조건
+    body: $Y \oplus Z=0$은 $Y=Z$라는 뜻이므로 $(X,Y,Z)=(0,1,1)$인 ③이 해당한다. ①·②는 Y와 Z가 달라 XOR가 1이 되고, ④는 $X=1$이라 F가 1이다.
+    why: XOR는 두 입력이 서로 다를 때만 1이다.
+pitfalls:
+  - XOR를 OR로 착각하면 Y, Z가 모두 1인 조합의 출력을 1로 잘못 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

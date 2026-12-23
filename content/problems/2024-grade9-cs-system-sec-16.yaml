@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.1556, 0.9822, 0.3253 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-16
+  passageOnly: true
+  body: 웹 취약점에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 입력 값에 대한 특수문자 검증을 통해 XSS 공격에 대응할 수 있다.
+    - 리버스 텔넷은 방화벽의 아웃바운드 정책에서 별다른 필터링을 수행하지 않는 허점을 이용한다.
+    - 취약점이 있는 컴포넌트, 라이브러리, 프레임워크 및 다른 소프트 웨어 모듈이 악용되는 경우 데이터에 손실을 발생시킬 수 있다.
+    - CSRF는 사용자의 브라우저로 전달되는 데이터에 악성코드가 포함되어 브라우저에서 실행되면서 공격하는 기법이다.
+format: choice
+answer:
+  value: CSRF는 사용자의 브라우저로 전달되는 데이터에 악성코드가 포함되어 브라우저에서 실행되면서 공격하는 기법이다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: XSS
+    course2015: 정보시스템 보안
+  - label: CSRF
+    course2015: 정보시스템 보안
+related: []
+hint: 각 공격이 어떤 경로로 이루어지고 누구에게서 실행되는지 정의를 하나씩 적어 보자.
+firstIdea: CSRF와 XSS의 정의가 뒤바뀌지 않았는지 확인한다.
+steps:
+  - title: 옳은 설명 확인
+    body: 특수문자 검증·치환은 XSS 대응책이고(①), 리버스 텔넷은 느슨한 아웃바운드 정책을 이용해 서버가 공격자에게 접속하게 하며(②), 취약한 컴포넌트 사용은 데이터 손실을 부를 수 있다(③).
+    why: OWASP가 다루는 일반적인 내용이다.
+  - title: CSRF 정의
+    body: 브라우저로 전달된 데이터 속 악성코드가 브라우저에서 실행되는 것은 XSS다. CSRF는 로그인한 사용자가 의도하지 않은 요청을 서버에 보내도록 만드는 공격이므로 ④가 옳지 않다.
+    why: XSS는 사용자 쪽에서 스크립트가 실행되고, CSRF는 사용자의 권한으로 서버 요청이 위조된다.
+pitfalls:
+  - 두 공격 모두 이름에 Cross Site가 있어 설명을 맞바꿔 출제하기 좋다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 힌트가 XSS/CSRF 선택지로 좁혀 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

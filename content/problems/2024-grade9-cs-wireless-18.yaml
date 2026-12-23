@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.6015, 0.4957, 0.8744 ]
+problem:
+  passage: 2024-grade9-cs-wireless-18
+  passageOnly: true
+  body: |-
+    다중경로 페이딩으로 인한 무선 채널의 전력지연 프로파일(power delay profile)이 다음 그림과 같을 때, 이 채널의 평균초과지연(mean excess delay)[μs]은? (단, $P(\tau)$는 지연시간 $\tau$에서의 전력이고, $\log_{10}2=0.3$이다)
+
+    그림: $\tau=1$ μs에서 -3 dB, $\tau=2$ μs에서 -3 dB, $\tau=4$ μs에서 -6 dB.
+  choices:
+    - "1"
+    - "1.5"
+    - "2"
+    - "2.5"
+format: choice
+answer:
+  value: "2"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 전력지연 프로파일
+    course2015: 무선공학개론
+  - label: 평균초과지연
+    course2015: 무선공학개론
+related: []
+hint: dB 값을 선형 전력으로 바꾼 뒤 전력을 가중치로 써 보자.
+firstIdea: $\bar\tau=\sum P\tau/\sum P$를 선형 전력으로 계산한다.
+steps:
+  - title: 선형 전력
+    body: -3 dB는 0.5, -6 dB는 0.25다.
+    why: $10\log_{10}2=3$ dB다.
+  - title: 가중 평균
+    body: |-
+      $$
+      \begin{aligned}
+      \bar\tau&=\frac{0.5(1)+0.5(2)+0.25(4)}{1.25}\\
+      &=2
+      \end{aligned}
+      $$
+      이므로 ③이다.
+    why: 지연 시간을 전력 비중으로 평균한다.
+pitfalls:
+  - dB 값을 그대로 가중치로 쓰거나, 지연만 산술평균(약 2.33)하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

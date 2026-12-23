@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 18
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.0179, 0.7676, 0.4957, 0.9745 ]
+problem:
+  passage: 2024-grade9-cs-database-18
+  passageOnly: true
+  body: |-
+    NoSQL의 특징으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 반정형 데이터(semi-structured data)를 처리하기에는 적합하지 않다.
+
+    ㄴ. 트랜잭션의 ACID 성질을 완벽히 보장하는 것이 중요하다.
+
+    ㄷ. 문서－기반 모델은 NoSQL에서 사용되는 데이터 모델의 한 종류이다.
+
+    ㄹ. 스키마를 요구하지 않는 경우가 있다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄷ, ㄹ
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: NoSQL
+    course2015: 데이터베이스
+related: []
+hint: 'NoSQL이 관계형 데이터베이스와 달리 무엇을 유연하게 하고 무엇을 느슨하게 하는지 생각해 보자.'
+firstIdea: '스키마 유연성, 분산 확장, 일관성 완화라는 특징으로 보기를 판정한다.'
+steps:
+  - title: ㄱ·ㄴ
+    body: NoSQL은 반정형·비정형 데이터 처리에 적합하고, 엄격한 ACID 대신 BASE처럼 가용성·확장성을 우선하는 경우가 많아 ㄱ, ㄴ은 틀렸다.
+    why: 두 설명은 관계형 데이터베이스와의 차이를 거꾸로 말한다.
+  - title: ㄷ·ㄹ
+    body: 키-값, 문서, 컬럼, 그래프 모델이 있고 스키마 없이 저장할 수 있으므로 ㄷ, ㄹ이 옳아 ④이다.
+    why: 문서 모델은 JSON 같은 구조를 저장한다.
+pitfalls:
+  - ‘NoSQL은 ACID를 전혀 지원하지 않는다’까지 단정하지 않는다. 보기 ㄴ은 완벽한 보장이 핵심이라는 점이 틀렸다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

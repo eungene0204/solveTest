@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-cultivation
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.7839, 0.9821, 0.9808 ]
+problem:
+  passage: 2024-grade9-cs-cultivation-10
+  passageOnly: true
+  body: 다음은 보리 종자 100립의 발아조사 결과이다. 이에 대한 설명으로 옳지 않은 것은? (단, 최종 조사일은 파종 후 7일, 발아세 조사일은 파종 후 4일이다. 소수점 이하는 둘째 자리에서 반올림한다) 파종 후 일수(일) 1 2 3 4 5 6 7 합계 조사 당일 발아종자수(개) 0 3 15 40 15 10 2 85
+  choices:
+    - 발아율은 85 %이다.
+    - 발아세는 58 %이다.
+    - 평균발아일수는 3.6일이다.
+    - 발아전은 파종 후 6일이다.
+format: choice
+answer:
+  value: 평균발아일수는 3.6일이다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 발아율·발아세·평균발아일수·발아전
+    course2015: 재배학개론
+related: []
+hint: 표에서 누적 발아수를 먼저 만들고, 각 지표의 정의와 분모를 확인하자.
+firstIdea: 일수별 발아수에서 누적값과 $\sum(\text{일수}\times\text{발아수})$를 구한다.
+steps:
+  - title: 발아율·발아세·발아전
+    body: 누적 발아수는 0, 3, 18, 58, 73, 83, 85이다. 100립 중 85립이 발아해 발아율 85 %, 4일까지 58립이므로 발아세 58 %다. 80 % 이상 발아한 날은 6일째(83 %)이므로 발아전은 파종 후 6일이다.
+    why: 발아세는 정해진 조사일까지의 누적, 발아전은 대부분(80 % 이상)이 발아한 시점이다.
+  - title: 평균발아일수
+    body: |-
+      일수에 발아수를 곱해 더하면
+      $$
+      \begin{aligned}
+      &6+45+160+75+60+14=360\\
+      &360\div 85\approx 4.2\text{일}
+      \end{aligned}
+      $$
+      이므로 3.6일이라고 한 ③이 옳지 않다.
+    why: 평균발아일수의 분모는 파종 종자수가 아니라 발아한 종자수다.
+pitfalls:
+  - 평균발아일수를 100립으로 나누면 3.6일이 되어 ③을 옳다고 착각한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 전체·직접 풀이 정답 일치, 본문·해설 대조; 누적 발아수·평균발아일수(360/85≈4.24) 재계산; 정답을 좁히던 힌트 수정; paperCrop 한 줄 형식
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

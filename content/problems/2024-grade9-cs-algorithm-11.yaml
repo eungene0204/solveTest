@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.2684 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-11
+  passageOnly: true
+  body: |-
+    다음 그래프에서 생성이 가능한 신장 트리(spanning tree)의 최대 개수는?
+
+    그래프: 정점 A, B, C, D가 모두 서로 연결된 무방향 그래프(간선 AB, AC, AD, BC, BD, CD)
+  choices:
+    - '4'
+    - '8'
+    - '16'
+    - '32'
+format: choice
+answer:
+  value: '16'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 신장 트리
+    course2015: 알고리즘
+  - label: 완전 그래프
+    course2015: 알고리즘
+related: []
+hint: '그림의 그래프가 어떤 종류인지 먼저 확인하고, 그 종류에 알려진 신장 트리 개수 공식을 떠올려 보자.'
+firstIdea: '정점 4개가 모두 서로 연결된 완전 그래프 $K_4$다.'
+steps:
+  - title: 그래프 확인
+    body: 간선이 6개로 모든 정점 쌍이 연결된 $K_4$다.
+    why: 대각선 두 개까지 포함해 센다.
+  - title: 케일리 공식
+    body: 완전 그래프 $K_n$의 신장 트리 수는 $n^{n-2}$이므로 $4^2=16$, ③이다.
+    why: 직접 세면 간선 3개 조합 $\binom{6}{3}=20$에서 삼각형 4개를 빼도 16이다.
+pitfalls:
+  - 6개 중 3개를 고르는 20에서 사이클을 이루는 경우를 빼지 않으면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.851, 0.4957, 0.9436 ]
+problem:
+  passage: 2024-grade9-cs-electronics-5
+  passageOnly: true
+  body: TCP/IP 프로토콜을 구성하는 계층이 아닌 것은?
+  choices:
+    - 응용(application) 계층
+    - 네트워크(network) 계층
+    - 전송(transport) 계층
+    - 세션(session) 계층
+format: choice
+answer:
+  value: 세션(session) 계층
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: TCP/IP 모델
+    course2015: 전자공학개론
+related: []
+hint: TCP/IP 4계층과 OSI 7계층의 차이를 비교해 보자.
+firstIdea: OSI에만 따로 있는 계층을 찾는다.
+steps:
+  - title: TCP/IP 계층
+    body: TCP/IP 모델은 네트워크 접속(링크), 인터넷(네트워크), 전송, 응용 계층으로 구성한다.
+    why: OSI의 상위 3계층을 응용 계층 하나로 묶는다.
+  - title: 판단
+    body: 세션 계층(④)은 OSI 모델의 계층이며 TCP/IP에는 별도로 없다. 응용(①), 네트워크(②), 전송(③)은 있다.
+    why: 세션 기능은 응용 계층에서 처리한다.
+pitfalls:
+  - 네트워크 계층을 TCP/IP에서는 인터넷 계층이라고도 부른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

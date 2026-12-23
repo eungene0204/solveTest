@@ -1,0 +1,68 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 17
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.0179, 0.3249, 0.4957, 0.7151 ]
+problem:
+  passage: 2024-grade9-cs-database-17
+  passageOnly: true
+  body: |-
+    U1 ～ U5는 데이터베이스 일반 사용자들의 계정명이며, 사용자 U1은 ‘성적’ 테이블을 생성한 이 테이블의 소유자이다. 다음과 같은 순서대로 5번까지 각 사용자들이 SQL문을 수행하였다. 이에 대한 설명으로 옳은 것은?
+
+    순번, 수행한 사용자, 수행한 SQL문
+    - 1, U1: GRANT SELECT, INSERT ON 성적 TO U2 WITH GRANT OPTION;
+    - 2, U1: GRANT SELECT, INSERT ON 성적 TO U3 WITH GRANT OPTION;
+    - 3, U3: GRANT SELECT ON 성적 TO U4;
+    - 4, U1: REVOKE SELECT ON 성적 FROM U2;
+    - 5, U4: GRANT SELECT ON 성적 TO U5;
+  choices:
+    - 사용자 U1은 데이터베이스 관리자(DBA)가 아니므로 다른 사용자에게 성적 테이블에 대한 SELECT 및 INSERT 권한을 부여할 수 없다.
+    - 사용자 U2는 성적 테이블에 대한 SELECT 권한이 있다.
+    - 사용자 U4는 성적 테이블에 대한 SELECT 권한이 있다.
+    - 사용자 U5는 성적 테이블에 대한 SELECT 권한이 있다.
+format: choice
+answer:
+  value: 사용자 U4는 성적 테이블에 대한 SELECT 권한이 있다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 접근 권한
+    course2015: 데이터베이스
+  - label: GRANT와 REVOKE
+    course2015: 데이터베이스
+related: []
+hint: '사용자마다 어떤 권한을 ‘재부여 권리와 함께’ 받았는지 표로 적으며 순서대로 따라가 보자.'
+firstIdea: 'WITH GRANT OPTION이 없으면 받은 권한을 남에게 줄 수 없다.'
+steps:
+  - title: 1∼2번
+    body: U1은 테이블 소유자라 U2, U3에게 SELECT, INSERT를 재부여 가능하게 줄 수 있다.
+    why: 소유자는 DBA가 아니어도 권한을 부여할 수 있어 ①은 틀렸다.
+  - title: 3∼4번
+    body: U3는 U4에게 SELECT를 옵션 없이 부여한다. 4번에서 U1이 U2의 SELECT를 회수하므로 U2는 SELECT 권한이 없다(②는 틀림).
+    why: U4의 권한은 U3에게서 온 것이라 U2 회수와 무관하다.
+  - title: 5번
+    body: U4는 재부여 권리가 없어 U5에게 주는 문장이 실패한다(④는 틀림). U4의 SELECT 권한은 그대로이므로 ③이 옳다.
+    why: 권한 보유와 재부여 권리는 별개다.
+pitfalls:
+  - GRANT 문이 실행됐다고 해서 성공한 것으로 보면 U5에게 권한이 있다고 착각한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

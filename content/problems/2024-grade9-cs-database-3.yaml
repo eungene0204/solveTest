@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.5314, 0.4957, 0.6491 ]
+problem:
+  passage: 2024-grade9-cs-database-3
+  passageOnly: true
+  body: 관계형 데이터베이스의 릴레이션에 대한 특성으로 옳지 않은 것은?
+  choices:
+    - 하나의 릴레이션에는 동일한 투플(tuple)이 존재할 수 없다.
+    - 릴레이션의 투플에 저장되는 값의 집합을 도메인(domain)이라 한다.
+    - 하나의 릴레이션에서 투플의 순서는 의미가 없다.
+    - 하나의 릴레이션에는 동일한 이름의 속성(attribute)을 가질 수 없다.
+format: choice
+answer:
+  value: 릴레이션의 투플에 저장되는 값의 집합을 도메인(domain)이라 한다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 관계형 데이터 모델
+    course2015: 데이터베이스
+  - label: 릴레이션 특성
+    course2015: 데이터베이스
+related: []
+hint: '릴레이션을 이루는 용어의 정의를 하나씩 적고 선택지의 설명과 대조해 보자.'
+firstIdea: '용어 정의(도메인, 투플, 속성)와 릴레이션의 집합적 성질을 확인한다.'
+steps:
+  - title: 릴레이션의 성질
+    body: 릴레이션은 투플의 집합이라 중복 투플이 없고 순서가 의미 없으며, 속성 이름은 서로 달라야 한다.
+    why: ①·③·④는 이 성질 그대로다.
+  - title: 도메인
+    body: 도메인은 한 속성이 가질 수 있는 같은 타입의 원자값 전체의 집합이다. 투플에 저장된 값의 집합이 아니므로 ②가 옳지 않다.
+    why: 아직 저장되지 않은 값도 도메인에 속할 수 있다.
+pitfalls:
+  - 현재 저장된 값의 모음과 허용되는 값의 범위를 혼동한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 힌트가 ②를 드러내 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

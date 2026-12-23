@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.6702, 0.4959, 0.7968 ]
+problem:
+  passage: 2024-grade9-cs-mech-general-5
+  passageOnly: true
+  body: 베어링의 호칭 번호가 ‘6212 ZZ’일 때, 내륜에 조립되는 축의 기준 치수[mm]는?
+  choices:
+    - $\phi 12$
+    - $\phi 24$
+    - $\phi 60$
+    - $\phi 62$
+format: choice
+answer:
+  value: $\phi 60$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 베어링 호칭번호
+    course2015: 기계일반
+related: []
+hint: 구름 베어링 호칭번호에서 안지름 번호가 어느 자리인지 떠올려 보자.
+firstIdea: 6212의 마지막 두 자리가 안지름 번호다.
+steps:
+  - title: 호칭번호 구성
+    body: 6은 깊은 홈 볼 베어링, 2는 치수계열, 12는 안지름 번호, ZZ는 양쪽 실드다.
+    why: 자리마다 의미가 정해져 있다.
+  - title: 안지름
+    body: 안지름 번호 04 이상은 5를 곱하므로 $12\times5=60$ mm, ③이다. ①은 번호를 그대로 읽은 것, ②는 2를 곱한 것이다.
+    why: 00~03은 예외로 10, 12, 15, 17 mm다.
+pitfalls:
+  - 안지름 번호를 그대로 mm로 읽는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 호칭번호 안지름"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

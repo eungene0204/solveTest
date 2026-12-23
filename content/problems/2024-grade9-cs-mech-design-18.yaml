@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.6462, 0.9823, 0.7652 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-18
+  passageOnly: true
+  body: 엔드 저널 베어링에서 저널의 지름이 30 mm, 저널면에 작용하는 평균압력이 3 MPa, 허용굽힘응력이 64 MPa일 때, 베어링 폭[mm]은? (단, 저널을 외팔보 구조로 가정하여 베어링의 폭 길이에 걸쳐 균일 분포하중이 작용하는 것으로 설계하고, $\pi=3$이다)
+  choices:
+    - "30"
+    - "40"
+    - "50"
+    - "60"
+format: choice
+answer:
+  value: "60"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 엔드 저널
+    course2015: 기계설계
+  - label: 굽힘강도
+    course2015: 기계설계
+related: []
+hint: 압력에서 전체 하중을 먼저 표현하고, 외팔보 뿌리의 굽힘모멘트를 생각하자.
+firstIdea: W = p·d·l이고 최대 굽힘모멘트는 W·l/2다.
+steps:
+  - title: 하중과 모멘트
+    body: $W=pdl$, $M=\dfrac{Wl}{2}=\dfrac{pdl^2}{2}$.
+    why: 등분포하중의 합력은 폭 중앙에 작용한다.
+  - title: 굽힘 조건
+    body: $M=\sigma_a\dfrac{\pi d^3}{32}$ 에서 $l^2=\dfrac{\sigma_a\pi d^2}{16p}=\dfrac{64\times3\times900}{48}=3600$, $l=60$ mm (④). M=Wl로 잡으면 선택지에 없는 값이 나온다.
+    why: 원형 단면의 단면계수를 쓴다.
+pitfalls:
+  - 모멘트 팔을 l 전체로 잡는 실수
+  - 투영면적 dl 대신 원주면적을 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 외팔보 굽힘"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

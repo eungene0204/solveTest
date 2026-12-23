@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5047, 0.8643, 0.9829, 0.9825 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-16
+  passageOnly: true
+  body: 계수전단력 $V_u$가 작용하는 직사각형 단면의 철근콘크리트 휨부재에서 공칭전단강도 $V_n$의 최솟값[kN]은? (단, 계수전단력 $V_u$는 75 kN이다)
+  choices:
+    - "85"
+    - "90"
+    - "95"
+    - "100"
+format: choice
+answer:
+  value: "100"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 전단설계
+    course2015: 토목설계
+  - label: 강도감소계수
+    course2015: 토목설계
+related: []
+hint: 전단설계의 기본 부등식과 전단의 강도감소계수를 쓰자.
+firstIdea: V_u ≤ φV_n에서 전단의 φ는 0.75다.
+steps:
+  - title: 설계 조건
+    body: $\phi V_n\ge V_u$, 전단 $\phi=0.75$.
+    why: 전단은 취성적이라 휨보다 작은 φ를 쓴다.
+  - title: 최솟값
+    body: $V_n\ge\dfrac{75}{0.75}=100$ kN, ④다. 휨의 0.85를 쓰면 약 88이 되어 잘못된 선택을 하게 된다.
+    why: 부등호의 등호 상태가 최솟값이다.
+pitfalls:
+  - 휨의 φ = 0.85를 적용하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: phi 0.75"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

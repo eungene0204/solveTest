@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.5747, 0.9823, 0.6674 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-7
+  passageOnly: true
+  body: Nusselt 수와 Prandtl 수의 정의에 공통으로 사용되는 물성은?
+  choices:
+    - 대류 열전달계수(heat transfer coefficient)
+    - 열전도도(thermal conductivity)
+    - 점도(viscosity)
+    - 비열용량(specific heat capacity)
+format: choice
+answer:
+  value: 열전도도(thermal conductivity)
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 무차원수
+    course2015: 화학공학일반
+  - label: Nusselt 수
+    course2015: 화학공학일반
+  - label: Prandtl 수
+    course2015: 화학공학일반
+related: []
+hint: '두 무차원수의 정의식을 각각 쓰고 겹치는 물성을 찾는다.'
+firstIdea: '$Nu=hL/k$, $Pr=c_p\mu/k$를 떠올린다.'
+steps:
+  - title: 정의식
+    body: $Nu=\dfrac{hL}{k}$, $Pr=\dfrac{c_p\mu}{k}=\dfrac{\nu}{\alpha}$
+    why: Nu는 대류와 전도의 비, Pr은 운동량 확산과 열 확산의 비다.
+  - title: 공통 물성
+    body: 두 식에 모두 있는 것은 열전도도 $k$다. $h$는 Nu에만, $\mu$와 $c_p$는 Pr에만 있다.
+    why: 대류 열전달계수는 유동 조건에 따른 계수라 Pr 정의에 들어가지 않는다.
+pitfalls:
+  - Nu의 $k$는 (Biot 수와 달리) 고체가 아니라 유체의 열전도도다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 해설 사실·계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

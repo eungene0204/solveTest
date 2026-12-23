@@ -1,0 +1,62 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.3024, 0.4959, 0.5035 ]
+problem:
+  passage: 2024-grade9-cs-elec-machines-9
+  passageOnly: true
+  body: 농형유도전동기는 심구효과를 어느 정도 이용하는지에 따라 몇 가지 유형으로 나누어진다. 대표적으로 NEMA 분류법에서는 농형유도 전동기를 A, B, C, D의 4가지 설계 유형으로 나누고 있다. 각 설계 유형에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - A형은 회전자 도체 단면적이 크며, C형과 D형보다 전부하시 운전효율이 높다.
+    - B형의 회전자 슬롯은 심구형이며, A형보다 높은 기동토크를 갖는다.
+    - C형의 회전자 슬롯은 이중 농형이며, B형보다 높은 기동토크를 갖는다.
+    - D형은 회전자 도체 단면적이 작으며, C형보다 높은 기동토크를 갖는다.
+format: choice
+answer:
+  value: B형의 회전자 슬롯은 심구형이며, A형보다 높은 기동토크를 갖는다.
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: NEMA 설계 유형
+    course2015: 전기기기
+  - label: 심구효과
+    course2015: 전기기기
+related: []
+hint: '설계 유형마다 회전자 도체의 단면적과 슬롯 모양이 저항·누설리액턴스를 어떻게 바꾸고, 그 결과 기동 특성이 어떻게 달라지는지 표로 비교해 보세요.'
+firstIdea: 'B형은 A형과 비슷한 기동토크에 기동전류를 낮춘 설계다.'
+steps:
+  - title: 유형별 특징
+    body: A형은 도체가 커서 저항이 작고 효율이 높습니다. C형은 이중 농형으로 기동토크가 크고, D형은 가는 도체의 고저항형으로 기동토크가 가장 큽니다.
+    why: 회전자 저항과 누설리액턴스의 분포가 기동 특성을 결정합니다.
+  - title: B형
+    body: B형은 심구형 슬롯으로 누설리액턴스를 키워 기동전류를 줄인 것이며, 기동토크는 A형과 비슷합니다. “A형보다 높다”는 ②가 틀립니다.
+    why: 누설리액턴스가 커져 줄어드는 기동토크를, 심구효과에 따른 실효저항 증가가 메워 줍니다.
+pitfalls:
+  - 심구형이라는 말 때문에 B형의 기동토크가 당연히 A형보다 크다고 생각하기 쉽습니다.
+  - A, B, C, D 순으로 무조건 기동토크가 커지는 것이 아닙니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인; 힌트가 B형(정답)을 지목해 수정, 뜻이 뒤집혀 읽히는 why 수정
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 2번 일치. B형 기동토크는 A형과 비슷
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

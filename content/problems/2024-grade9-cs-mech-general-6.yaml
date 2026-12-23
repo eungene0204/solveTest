@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.8192, 0.4959, 0.981 ]
+problem:
+  passage: 2024-grade9-cs-mech-general-6
+  passageOnly: true
+  body: 회전수가 N[rpm]이고 전달 토크가 T[N·m]인 축의 전달 동력[W]은?
+  choices:
+    - $\dfrac{\pi TN}{30}$
+    - $\dfrac{\pi TN}{60}$
+    - $\dfrac{30}{\pi TN}$
+    - $\dfrac{60}{\pi TN}$
+format: choice
+answer:
+  value: $\dfrac{\pi TN}{30}$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 동력과 토크
+    course2015: 기계일반
+related: []
+hint: 동력은 토크와 각속도의 곱이다. rpm을 rad/s로 바꿔 보자.
+firstIdea: ω = 2πN/60이다.
+steps:
+  - title: 각속도
+    body: $\omega=\dfrac{2\pi N}{60}=\dfrac{\pi N}{30}$ rad/s.
+    why: 1회전은 2π rad이다.
+  - title: 동력
+    body: $P=T\omega=\dfrac{\pi TN}{30}$ W, ①이다. ②는 2π 대신 π를 쓴 절반 값이고, ③·④는 차원이 동력이 되지 않는 역수다.
+    why: 동력은 토크와 회전수에 비례해야 한다.
+pitfalls:
+  - 2π의 2를 빠뜨리는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 동력식"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

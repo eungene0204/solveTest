@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.7124, 0.4959, 0.9718 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-3
+  passageOnly: true
+  body: "그림 (a)의 선형 변압기를 그림 (b)와 같이 T형 등가회로로 나타내었을 때, $L_a$, $L_b$, $L_c$의 각 인덕턴스[H]는? (a): 1차 6 [H], 2차 4 [H], 상호 2 [H]. 점은 1차 코일 위쪽(a 쪽), 2차 코일 아래쪽(d 쪽)에 있고 $I_1$, $I_2$는 각각 a, c로 들어간다."
+  choices:
+    - $L_a=4$, $L_b=-2$, $L_c=6$
+    - $L_a=4$, $L_b=6$, $L_c=-2$
+    - $L_a=8$, $L_b=-2$, $L_c=6$
+    - $L_a=8$, $L_b=6$, $L_c=-2$
+format: choice
+answer:
+  value: $L_a=8$, $L_b=6$, $L_c=-2$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 상호유도
+    course2015: 전기이론
+  - label: T형 등가회로
+    course2015: 전기이론
+related: []
+hint: '점의 위치와 두 전류 방향을 보고 상호인덕턴스의 부호부터 정하세요.'
+firstIdea: 'T형 등가회로는 $L_a=L_1-M$, $L_b=L_2-M$, $L_c=M$이며, $M$에 부호를 넣어 쓴다.'
+steps:
+  - title: M의 부호
+    body: $I_1$은 점이 있는 단자로 들어가고 $I_2$는 점이 없는 단자로 들어가므로 자속이 상쇄됩니다. 따라서 $M=-2$ [H]입니다.
+    why: 두 전류가 모두 점 쪽으로 들어갈 때만 상호유도항이 양(+)이 됩니다.
+  - title: 세 인덕턴스
+    body: $L_a=6-(-2)=8$, $L_b=4-(-2)=6$, $L_c=-2$ [H]입니다.
+    why: (b)에서 a–b를 본 값 $L_a+L_c=6$, c–d를 본 값 $L_b+L_c=4$, 상호항 $L_c=M$이 (a)와 같아야 합니다.
+pitfalls:
+  - 점 방향을 확인하지 않고 $M=+2$로 두면 4, 2, 2 꼴이 되어 값이 맞지 않습니다.
+  - $L_c$와 $L_b$의 자리를 바꿔 읽으면 6과 −2의 순서가 뒤바뀐 선택지에 걸립니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

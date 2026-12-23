@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5127, 0.2319, 0.9829, 0.3742 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-6
+  passageOnly: true
+  body: 동일한 크기의 두 단부 모멘트가 단일 곡률을 일으키는 횡구속된 압축부재의 모멘트확대계수는? (단, 압축부재의 좌굴하중 $P_c$는 20,000 kN이고, 계수축하중 $P_u$는 3,000 kN이다)
+  choices:
+    - "1.20"
+    - "1.25"
+    - "1.30"
+    - "1.35"
+format: choice
+answer:
+  value: "1.25"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 장주
+    course2015: 토목설계
+  - label: 모멘트확대계수
+    course2015: 토목설계
+related: []
+hint: 횡구속 골조의 확대계수식에서 분자 계수와 분모의 저감계수를 확인하자.
+firstIdea: δ_ns = C_m/(1 − P_u/(0.75 P_c))이고 같은 크기의 단일곡률이면 C_m은 최대다.
+steps:
+  - title: 등가모멘트계수
+    body: 같은 크기의 단부모멘트가 단일곡률을 만들면 $C_m=1.0$이다.
+    why: 전 길이에 모멘트가 균일해 가장 불리하다.
+  - title: 확대계수
+    body: $\delta_{ns}=\dfrac{1.0}{1-\dfrac{3{,}000}{0.75\times20{,}000}}=\dfrac{1}{0.8}=1.25$, ②다. 0.75를 빼면 약 1.18로 선택지에 없는 값이 된다.
+    why: 0.75는 좌굴강성의 불확실성을 반영한다.
+pitfalls:
+  - 0.75를 빠뜨리는 실수
+  - 단일곡률의 Cm을 0.6으로 두는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: Cm·0.75Pc KDS 14 20 20 식, 1.25"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

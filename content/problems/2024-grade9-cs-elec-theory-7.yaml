@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.7116, 0.9823, 0.9422 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-7
+  passageOnly: true
+  body: |-
+    그림의 회로에서 입력전압 $v_i(t)$와 출력전압 $v_o(t)$에 대한 전달함수는? (단, $t=0$에서 인덕터의 초기전류는 0 [A]이고, 커패시터의 초기전압은 0 [V]이다) 회로: 직렬 $R$ 뒤에 $L$과 $C$가 병렬, 출력은 $C$ 양단.
+  choices:
+    - $\dfrac{1}{RLCs^2+LCs+1}$
+    - $\dfrac{LCs}{RLCs^2+LCs+1}$
+    - $\dfrac{Ls}{RLCs^2+Ls+R}$
+    - $\dfrac{1}{RLCs^2+Ls+R}$
+format: choice
+answer:
+  value: $\dfrac{Ls}{RLCs^2+Ls+R}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 전달함수
+    course2015: 전기이론
+  - label: 라플라스 변환
+    course2015: 전기이론
+  - label: 전압분배
+    course2015: 전기이론
+related: []
+hint: '출력은 두 소자가 함께 만드는 하나의 임피던스에 걸리는 전압입니다.'
+firstIdea: '$L\parallel C$를 한 임피던스 $Z(s)$로 묶고 $R$과의 전압분배를 쓴다.'
+steps:
+  - title: 병렬 임피던스
+    body: $Z(s)=\dfrac{sL\cdot\frac{1}{sC}}{sL+\frac{1}{sC}}=\dfrac{sL}{LCs^2+1}$
+    why: 초기값이 0이면 소자를 s영역 임피던스로 바로 바꿀 수 있습니다.
+  - title: 전압분배
+    body: $\dfrac{V_o}{V_i}=\dfrac{Z}{R+Z}=\dfrac{Ls}{RLCs^2+Ls+R}$
+    why: 분자·분모에 $LCs^2+1$을 곱하면 분수가 정리됩니다.
+pitfalls:
+  - $s\to0$에서 인덕터는 단락이므로 이득이 0이어야 합니다. 분자가 1인 식은 이 검사에서 걸립니다.
+  - 분모의 각 항 단위가 저항 차원으로 같은지 확인하면 잘못된 식을 걸러낼 수 있습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

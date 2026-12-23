@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.0997, 0.4957, 0.2471 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-1
+  passageOnly: true
+  body: 축과 구멍의 끼워맞춤에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 끼워맞춤 방식은 구멍기준 끼워맞춤과 축기준 끼워맞춤이 있다.
+    - 구멍이 크고 축이 작아서 헐겁게 끼워 맞출 때, 그 치수의 차가 틈새이다.
+    - 헐거운 끼워맞춤에서 최소 틈새는 구멍의 최소 허용치수에서 축의 최대 허용치수를 뺀 수치이다.
+    - 억지 끼워맞춤에서 최대 죔새는 축의 최소 허용치수에서 구멍의 최대 허용치수를 뺀 수치이다.
+format: choice
+answer:
+  value: 억지 끼워맞춤에서 최대 죔새는 축의 최소 허용치수에서 구멍의 최대 허용치수를 뺀 수치이다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 끼워맞춤
+    course2015: 기계설계
+related: []
+hint: 틈새와 죔새의 최대·최소가 각각 구멍과 축의 어느 한계치수 조합에서 생기는지 정리해 보자.
+firstIdea: '"최대"가 되려면 두 치수가 서로 가장 멀어지는 조합이어야 한다.'
+steps:
+  - title: 한계치수 조합
+    body: 최대 죔새 = 축의 최대 허용치수 − 구멍의 최소 허용치수, 최소 죔새 = 축의 최소 허용치수 − 구멍의 최대 허용치수다.
+    why: 축이 가장 크고 구멍이 가장 작을 때 가장 빡빡하다.
+  - title: 판정
+    body: ④는 최소 죔새의 정의를 최대 죔새라고 했으므로 옳지 않다. ①은 기준 방식 두 가지, ②는 틈새의 정의, ③은 최소 틈새(가장 작은 구멍과 가장 큰 축)로 모두 옳다.
+    why: 틈새와 죔새는 대칭적으로 정의된다.
+pitfalls:
+  - 최대 죔새와 최소 죔새의 치수 조합을 뒤바꾸는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 죔새·틈새 정의"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

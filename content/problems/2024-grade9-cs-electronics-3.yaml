@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.4875, 0.4957, 0.5983 ]
+problem:
+  passage: 2024-grade9-cs-electronics-3
+  passageOnly: true
+  body: 부하전압변동률이 10 [%]인 전원공급기의 전부하(full-load) 전압이 100 [V]일 때 이 전원공급기의 무부하(no-load) 전압[V]은?
+  choices:
+    - "90"
+    - "100"
+    - "110"
+    - "120"
+format: choice
+answer:
+  value: "110"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 전압변동률
+    course2015: 전자공학개론
+related: []
+hint: 전압변동률의 분모가 어느 전압인지 확인해 보자.
+firstIdea: $VR=\frac{V_{NL}-V_{FL}}{V_{FL}}\times100\%$.
+steps:
+  - title: 식 세우기
+    body: $\frac{V_{NL}-100}{100}=0.1$이다.
+    why: 부하전압변동률은 전부하 전압을 기준으로 한다.
+  - title: 풀이
+    body: $V_{NL}=110$ V이므로 ③이다.
+    why: 부하를 걸면 전압이 떨어지므로 무부하 전압이 더 높다.
+pitfalls:
+  - 100보다 10% 낮은 90 V(①)를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

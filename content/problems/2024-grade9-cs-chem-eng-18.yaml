@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9823, 0.2366 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-18
+  passageOnly: true
+  body: 이중관 열교환기의 원형 내관의 안지름과 두께는 각각 20 mm, 5 mm이다. 내관의 외부 표면적 기준 총괄 열전달계수($U_o$)에 대한 내부 표면적 기준 총괄 열전달계수($U_i$)의 비($U_i/U_o$)는? (단, 리턴 밴드와 리턴 헤드는 없고, 원형관에서만 정상상태의 열교환이 일어난다)
+  choices:
+    - '0.5'
+    - '0.8'
+    - '1.5'
+    - '2.0'
+format: choice
+answer:
+  value: '1.5'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 총괄 열전달계수
+    course2015: 화학공학일반
+  - label: 이중관 열교환기
+    course2015: 화학공학일반
+related: []
+hint: '같은 열량을 어느 면적 기준으로 쓰든 값이 같다는 점을 이용한다.'
+firstIdea: '$U_iA_i=U_oA_o$'
+steps:
+  - title: 지름
+    body: 바깥지름은 $20+2\times5=30$ mm다.
+    why: 두께는 양쪽에 더해진다.
+  - title: 비
+    body: $\dfrac{U_i}{U_o}=\dfrac{A_o}{A_i}=\dfrac{D_o}{D_i}=\dfrac{30}{20}=1.5$
+    why: 길이가 같은 원통의 표면적은 지름에 비례하고, $q=UA\Delta T$의 $q$와 $\Delta T$가 동일하다.
+pitfalls:
+  - 바깥지름을 25 mm로 잡지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 외경 30 mm·면적비 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.8541, 0.9821, 0.982 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-10
+  passageOnly: true
+  body: 보안 취약점으로 인해 실제 발생한 취약점의 등급을 매기는 공개 프레임워크는?
+  choices:
+    - CVE
+    - CVSS
+    - CWE
+    - NVD
+format: choice
+answer:
+  value: CVSS
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: CVSS
+    course2015: 정보시스템 보안
+  - label: 취약점 평가
+    course2015: 정보시스템 보안
+related: []
+hint: CVE, CWE, NVD, CVSS가 각각 식별·분류·저장·점수 가운데 무엇을 맡는지 구분해 보자.
+firstIdea: 「등급을 매기는」이 점수 체계를 가리킨다.
+steps:
+  - title: 약어의 역할
+    body: CVE는 개별 취약점의 식별 번호, CWE는 약점 유형 분류, NVD는 미국의 취약점 데이터베이스, CVSS는 취약점의 심각도를 점수화하는 공개 평가 체계다.
+    why: 비슷한 약어라도 역할이 서로 다르다.
+  - title: 정답 확인
+    body: 실제 발생한 취약점에 등급을 매기는 프레임워크는 CVSS(②)다. CVE(①)는 번호만 부여하고, CWE(③)는 유형을 분류하며, NVD(④)는 CVE와 CVSS 점수를 모아 제공하는 저장소다.
+    why: 문제는 저장소나 식별자가 아니라 평가 방법을 묻는다.
+pitfalls:
+  - NVD에서 CVSS 점수를 볼 수 있다는 이유로 ④를 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

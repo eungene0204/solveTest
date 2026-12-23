@@ -1,0 +1,69 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0194, 0.7017, 0.4958, 0.9801 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-4
+  passageOnly: true
+  body: |-
+    그림과 같은 단순보 중앙에 집중하중 24 kN이 작용할 때, 단순보 단면에 발생할 수 있는 최대 전단응력[MPa]은? (단, 보의 자중은 무시한다)
+
+    그림: 지간 10 m(5 m + 5 m) 단순보 중앙에 24 kN. 단면은 폭 0.5 m, 높이 1.0 m 직사각형.
+  choices:
+    - "0.018"
+    - "0.036"
+    - "0.048"
+    - "0.072"
+format: choice
+answer:
+  value: "0.036"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 단순보 전단응력
+    course2015: 건축구조
+related: []
+hint: 최대 전단력을 구한 뒤 직사각형 단면의 전단응력 분포를 적용하자.
+firstIdea: 직사각형 단면의 최대 전단응력은 평균값의 몇 배인지 떠올린다.
+steps:
+  - title: 최대 전단력
+    body: 중앙 집중하중이므로 양 지점 반력은 12 kN이고 최대 전단력은 $V=12$ kN이다.
+    why: 하중이 대칭이라 반력이 절반씩이다.
+  - title: 최대 전단응력
+    body: |-
+      직사각형 단면은 중립축에서 평균의 1.5배다.
+
+      $$
+      \tau_{max}=\frac{3}{2}\cdot\frac{12000}{500\times 1000}=0.036\ \text{MPa}
+      $$
+
+      답은 ②다.
+    why: 단위를 N, mm로 통일하면 결과가 바로 MPa다.
+  - title: 오답 확인
+    body: 0.072는 전단력을 24 kN 전체로 넣은 값이고, 0.048·0.018은 계수나 하중을 잘못 적용한 값이다.
+    why: 반력과 전단력을 먼저 확인하면 실수를 막을 수 있다.
+pitfalls:
+  - 전단력에 전체 하중 24 kN을 쓴다.
+  - 평균 전단응력(0.024)에 1.5를 곱하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 전단응력 0.036 MPa 검산 일치, 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

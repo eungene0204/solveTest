@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.6036, 0.4958, 0.7798 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-16
+  passageOnly: true
+  body: |-
+    다음 중 그리디 알고리즘에 해당하는 것만을 모두 고르면?
+
+    ㄱ. 라빈－카프(Rabin-Karp) 알고리즘
+
+    ㄴ. 병합 정렬 알고리즘
+
+    ㄷ. 다익스트라 알고리즘
+
+    ㄹ. 플로이드－워셜 알고리즘
+  choices:
+    - ㄷ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄱ, ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄷ
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 그리디 알고리즘
+    course2015: 알고리즘
+related: []
+hint: '각 알고리즘의 설계 기법(해싱, 분할 정복, 탐욕, 동적 계획)을 하나씩 붙여 보자.'
+firstIdea: '매 단계에서 지금 가장 좋은 것을 확정하는 방식만 고른다.'
+steps:
+  - title: 기법 분류
+    body: 라빈-카프는 해시값 비교를 이용한 문자열 탐색, 병합 정렬은 분할 정복, 플로이드-워셜은 동적 계획법이다.
+    why: 셋은 국소 최선을 확정하며 진행하지 않는다.
+  - title: 다익스트라
+    body: 미확정 정점 중 거리가 가장 작은 것을 골라 확정하는 그리디이므로 ㄷ만, 즉 ①이다.
+    why: 한 번 확정한 거리는 바꾸지 않는다.
+pitfalls:
+  - 플로이드-워셜을 최단 경로라는 이유로 다익스트라와 같은 기법으로 묶지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9823, 0.1588 ]
+problem:
+  passage: 2024-grade9-cs-wireless-5
+  passageOnly: true
+  body: FM(frequency modulation) 변조에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 변조된 신호의 평균전력은 일정하다.
+    - 복조기에서 PLL(phase locked loop)을 사용할 수 있다.
+    - 변조된 신호의 진폭은 메시지 신호의 적분에 비례한다.
+    - 최대 주파수 편이가 증가할수록 카슨(Carson)의 법칙으로 구한 변조 신호의 유효 대역폭도 증가한다.
+format: choice
+answer:
+  value: 변조된 신호의 진폭은 메시지 신호의 적분에 비례한다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: FM
+    course2015: 무선공학개론
+  - label: Carson 법칙
+    course2015: 무선공학개론
+related: []
+hint: FM 신호의 식을 직접 써 놓고 각 문장을 식에서 확인해 보자.
+firstIdea: 진폭, 주파수, 위상 가운데 무엇이 변하는지 따진다.
+steps:
+  - title: FM의 파형
+    body: FM 신호는 $A_c\cos(2\pi f_ct+2\pi k_f\int m(\tau)d\tau)$이다. 진폭은 $A_c$로 일정하고, 메시지의 적분에 비례하는 것은 위상이다. 그래서 ③이 옳지 않다.
+    why: 각 변조는 각도에 정보를 싣는다.
+  - title: 나머지
+    body: 진폭이 일정하니 평균전력도 일정하고(①), PLL로 복조할 수 있으며(②), Carson 대역폭 $2(\Delta f+W)$는 최대 주파수 편이와 함께 커진다(④).
+    why: 편이가 클수록 차지하는 스펙트럼이 넓어진다.
+pitfalls:
+  - 「적분에 비례」라는 올바른 표현에 「진폭」을 붙여 놓은 함정이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 힌트가 ③으로 좁혀 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

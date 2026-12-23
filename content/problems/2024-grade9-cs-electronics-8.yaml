@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.4869, 0.9821, 0.8043 ]
+problem:
+  passage: 2024-grade9-cs-electronics-8
+  passageOnly: true
+  body: |-
+    다음 선형 병렬 전압 조정기(shunt regulator)의 $R_1$에서 소모되는 최대 전력[W]은? (단, 입력의 범위는 $0\le V_{in}\le10$ [V]이며, 모든 회로 소자는 이상적이다)
+
+    그림: $V_{in}$과 $V_{out}$ 사이에 직렬 저항 $R_1=10$ Ω이 있고, 병렬 트랜지스터가 출력과 접지 사이에 있다. $R_2=1$ kΩ과 제너 다이오드가 기준전압을 만들고, $R_3=R_4=10$ kΩ이 출력을 분배해 연산증폭기에 되먹인다.
+  choices:
+    - "5"
+    - "10"
+    - "50"
+    - "100"
+format: choice
+answer:
+  value: "10"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: 병렬 전압 조정기
+    course2015: 전자공학개론
+  - label: 최대 소비전력
+    course2015: 전자공학개론
+related: []
+hint: R1 양단 전압이 가장 커지는 것은 출력 쪽 전압이 어떤 극단일 때인지 생각해 보자.
+firstIdea: $R_1$의 전력은 $(V_{in}-V_{out})^2/R_1$이다.
+steps:
+  - title: 최악 조건
+    body: $R_1$ 양단 전압이 가장 큰 경우는 입력이 최대 10 V이고 출력이 0 V(출력 단락)인 때다.
+    why: 직렬 저항은 출력이 단락되어도 견뎌야 하므로 이 조건으로 정격을 정한다.
+  - title: 최대 전력
+    body: $P=10^2/10=10$ W로 ②다.
+    why: 제너 전압이 주어지지 않아도 최대 정격은 입력과 직렬 저항만으로 정해진다.
+pitfalls:
+  - R2의 1 kΩ이나 분배 저항값은 R1의 최대 전력 계산에 필요하지 않다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 2번 일치. 확신 중간: 제너전압 미제시, Vout 최소 0 가정 시 10V²/10Ω=10W"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

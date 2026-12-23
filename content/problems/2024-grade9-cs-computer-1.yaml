@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.0997, 0.4957, 0.2249 ]
+problem:
+  passage: 2024-grade9-cs-computer-1
+  passageOnly: true
+  body: 컴퓨터에서 사용하는 정보량의 단위를 크기가 작은 것부터 큰 것 순서대로 바르게 나열한 것은?
+  choices:
+    - EB, GB, PB, TB
+    - EB, PB, GB, TB
+    - GB, TB, EB, PB
+    - GB, TB, PB, EB
+format: choice
+answer:
+  value: GB, TB, PB, EB
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 정보량 단위
+    course2015: 컴퓨터일반
+related: []
+hint: '킬로·메가 다음에 오는 접두어를 1024배씩 커지는 순서로 차례대로 적어 보자.'
+firstIdea: '접두어 순서 K → M → G → T → P → E를 떠올리고 선택지를 왼쪽부터 확인한다.'
+steps:
+  - title: 접두어 순서 확인
+    body: 저장 용량 단위는 KB, MB, GB, TB, PB, EB, ZB, YB 순으로 각각 앞 단위의 $2^{10}=1024$배다.
+    why: 접두어의 크기 순서를 알면 네 단위의 상대 위치가 바로 정해진다.
+  - title: 네 단위 배열
+    body: 주어진 GB, TB, PB, EB는 $GB<TB<PB<EB$이므로 ④이다. ①·②는 가장 큰 EB를 맨 앞에 두었고, ③은 PB와 EB의 순서가 뒤바뀌었다.
+    why: 작은 것부터 큰 것 순서를 요구하므로 EB가 맨 뒤에 와야 한다.
+pitfalls:
+  - PB와 EB의 순서를 바꿔 기억해 ③을 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

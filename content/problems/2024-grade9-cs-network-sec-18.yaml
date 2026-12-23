@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.1907, 0.9822, 0.4038 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-18
+  passageOnly: true
+  body: |-
+    하트블리드(Heartbleed)에 대한 다음 설명의 (가)와 (나)에 들어갈 내용을 바르게 연결한 것은?
+
+    TLS를 구현하기 위한 오픈 소스인 OpenSSL에 내재된 버그로, (가) 프로토콜의 요청을 받은 컴퓨터에서 적절한 (나)이 이루어지지 않아서 피해자가 의도하지 않은 내용이 응답 패킷의 페이로드에 복사되어 공격자에게 전송될 수 있다.
+  choices:
+    - (가) Handshake, (나) 페이로드 길이 확인
+    - (가) Handshake, (나) 사용자 인증
+    - (가) Heartbeat, (나) 페이로드 길이 확인
+    - (가) Heartbeat, (나) 사용자 인증
+format: choice
+answer:
+  value: (가) Heartbeat, (나) 페이로드 길이 확인
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: Heartbleed
+    course2015: 네트워크 보안
+  - label: OpenSSL
+    course2015: 네트워크 보안
+related: []
+hint: 문제가 된 기능이 주고받는 메시지의 구조를 떠올리고, 받은 쪽이 무엇을 그대로 믿었는지 생각해 보자.
+firstIdea: 연결 유지 확인용 확장에서 생긴 경계 검사 누락이다.
+steps:
+  - title: 대상 프로토콜
+    body: Heartbleed(CVE-2014-0160)는 TLS의 Heartbeat 확장 구현에서 발생한다.
+    why: Heartbeat는 받은 페이로드를 그대로 돌려보내 연결이 살아 있는지 확인한다.
+  - title: 원인
+    body: 요청에 적힌 길이가 실제 페이로드 길이와 맞는지 확인하지 않아, 적힌 길이만큼 서버 메모리를 읽어 보낸다. 따라서 ③이다.
+    why: 경계 검사 누락으로 개인키나 비밀번호가 노출될 수 있다.
+pitfalls:
+  - 이름에 「bleed」가 있어도 Handshake 과정의 인증 문제가 아니다(①, ②).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 힌트가 Heartbeat로 좁혀 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

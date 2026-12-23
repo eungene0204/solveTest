@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 14
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.3378 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-14
+  passageOnly: true
+  body: |-
+    그림과 같이 등분포하중 w가 작용하는 단순보에서 소성힌지의 형성으로 소성붕괴될 때의 등분포 소성붕괴하중 $w_u$는? (단, $M_p$는 소성모멘트이고, 구조물의 자중은 무시한다)
+    (그림: 지간 L인 단순보 전 구간에 등분포하중 w.)
+  choices:
+    - $\dfrac{8M_p}{L^2}$
+    - $\dfrac{4M_p}{L^2}$
+    - $\dfrac{2M_p}{L^2}$
+    - $\dfrac{M_p}{L^2}$
+format: choice
+answer:
+  value: $\dfrac{8M_p}{L^2}$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 소성힌지
+    course2015: 응용역학개론
+  - label: 붕괴하중
+    course2015: 응용역학개론
+related: []
+hint: 정정보는 힌지가 몇 개 생기면 무너지는지, 그 위치가 어디인지 생각해 보자.
+firstIdea: 최대 휨모멘트가 소성모멘트에 도달하는 순간이 붕괴다.
+steps:
+  - title: 붕괴 위치
+    body: 단순보는 소성힌지 1개로 기구가 된다. 최대 모멘트는 중앙의 $\dfrac{wL^2}{8}$이다.
+    why: 정정구조는 한 단면이 소성화하면 모멘트 재분배 여지가 없다.
+  - title: 붕괴하중
+    body: $\dfrac{w_uL^2}{8}=M_p$ 에서 $w_u=\dfrac{8M_p}{L^2}$. ①이다. ②~④는 최대 모멘트 계수를 잘못 쓴 값이다.
+    why: 등분포하중 단순보의 최대 모멘트 계수는 1/8이다.
+pitfalls:
+  - 중앙 집중하중의 $4M_p/L$ 꼴과 섞어 계수를 4로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 붕괴하중"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

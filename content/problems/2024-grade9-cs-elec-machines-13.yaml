@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.6809, 0.9822, 0.9705 ]
+problem:
+  passage: 2024-grade9-cs-elec-machines-13
+  passageOnly: true
+  body: "그림과 같은 컨버터회로에서 입력전압 $V_i=100$ [V]이고 듀티비(duty ratio)가 0.5일 때, 출력전압 $V_o$ [V]는? (단, 모든 소자는 이상적으로 동작하고, 커패시턴스 $C$와 인덕턴스 $L$은 충분히 크다고 가정한다) 회로: 전원–$L$ 직렬, 그 뒤 스위치 $S$가 병렬, 다이오드 $D$ 직렬 뒤 $C$와 $R$ 병렬."
+  choices:
+    - '50'
+    - '100'
+    - '150'
+    - '200'
+format: choice
+answer:
+  value: '200'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 부스트 컨버터
+    course2015: 전기기기
+related: []
+hint: '인덕터와 스위치, 다이오드의 배치로 컨버터 종류를 먼저 판별하세요.'
+firstIdea: '부스트 컨버터는 $V_o=\dfrac{V_i}{1-D}$이다.'
+steps:
+  - title: 회로 판별
+    body: 입력에 직렬 인덕터, 그 뒤에 병렬 스위치가 있는 승압형(부스트)입니다.
+    why: 스위치 ON에서 인덕터가 에너지를 저장하고 OFF에서 전원과 함께 출력으로 내보냅니다.
+  - title: 전압비
+    body: 인덕터 전압의 한 주기 평균이 0이므로 $V_iD+(V_i-V_o)(1-D)=0$, $V_o=\dfrac{100}{0.5}=200$ V
+    why: 정상상태에서는 인덕터 전류가 주기마다 같은 값으로 돌아옵니다.
+pitfalls:
+  - 강압형으로 보고 $V_o=DV_i$를 쓰면 50 V가 됩니다.
+  - 벅-부스트 식 $\frac{D}{1-D}V_i$를 쓰면 100 V가 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

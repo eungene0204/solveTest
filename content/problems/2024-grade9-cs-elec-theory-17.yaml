@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.6931, 0.4959, 0.918 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-17
+  passageOnly: true
+  body: |-
+    양전하 $Q$ [C]가 균등하게 분포된 반경이 $a$ [m]인 구형 도체가 자유공간에 있다. 이 도체에서 무한대 떨어진 위치의 전위를 0 [V]이라 할 때, 구형 도체 중심으로부터 반경 $b$ [m]인 곳의 전위[V]는? (단, $\varepsilon_o$는 자유공간의 유전율이고, $b<a$이다)
+  choices:
+    - $-\displaystyle\int_{\infty}^{b}\frac{Qr}{4\pi\varepsilon_o a^3}dr$
+    - $-\displaystyle\int_{\infty}^{b}\frac{Q}{4\pi\varepsilon_o r^2}dr$
+    - $-\displaystyle\int_{\infty}^{a}\frac{Q}{4\pi\varepsilon_o r^2}dr$
+    - $-\displaystyle\int_{\infty}^{a}\frac{Q}{4\pi\varepsilon_o r^2}dr-\int_{a}^{b}\frac{Qr}{4\pi\varepsilon_o a^3}dr$
+format: choice
+answer:
+  value: $-\displaystyle\int_{\infty}^{a}\frac{Q}{4\pi\varepsilon_o r^2}dr$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 도체구의 전위
+    course2015: 전기이론
+  - label: 가우스 법칙
+    course2015: 전기이론
+related: []
+hint: '도체인지 부도체인지에 따라 내부 전기장이 다릅니다.'
+firstIdea: '전위는 무한대에서 $b$까지 전기장을 적분한 값이며, 도체 내부의 전기장은 0이다.'
+steps:
+  - title: 구간별 전기장
+    body: $r>a$에서 $E=\dfrac{Q}{4\pi\varepsilon_o r^2}$, $r<a$에서 $E=0$입니다.
+    why: 정전 상태의 도체에서는 전하가 표면에만 있어 내부 가우스면에 둘러싸이는 전하가 없습니다.
+  - title: 적분
+    body: $a$에서 $b$까지의 기여가 0이므로 $V=-\displaystyle\int_{\infty}^{a}\frac{Q}{4\pi\varepsilon_o r^2}dr$
+    why: 도체 내부는 등전위여서 표면 전위와 같습니다.
+pitfalls:
+  - ④는 전하가 부피 전체에 고르게 퍼진 부도체 구의 식입니다.
+  - ②처럼 점전하 식을 $b$까지 적분하면 도체 내부에서도 전기장이 있다고 본 것입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

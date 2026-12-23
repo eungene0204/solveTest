@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-plan
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.4041, 0.9823, 0.6405 ]
+problem:
+  passage: 2024-grade9-cs-arch-plan-8
+  passageOnly: true
+  body: |-
+    「주택건설기준 등에 관한 규정」상 공동주택의 층간소음 방지를 위한 세대 내의 층간바닥 기준에 적합한 것만을 모두 고르면? (단, 공업화주택이 아님)
+
+    ㄱ. 벽식구조의 침실 바닥 콘크리트 슬래브 두께를 230밀리미터로 하였다.
+
+    ㄴ. 라멘구조의 침실 바닥 콘크리트 슬래브 두께를 160밀리미터로 하였다.
+
+    ㄷ. 벽식구조의 침실 바닥 경량충격음을 50데시벨로 하였다.
+
+    ㄹ. 벽식구조의 침실 바닥 중량충격음을 45데시벨로 하였다.
+  choices:
+    - ㄱ, ㄷ
+    - ㄴ, ㄹ
+    - ㄱ, ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄹ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄹ
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 공동주택 층간소음 기준
+    course2015: 건축계획
+related: []
+hint: 구조형식별 슬래브 최소두께와, 경량·중량 충격음의 상한값을 각각 따로 확인하자.
+firstIdea: 주택건설기준 등에 관한 규정 제14조의2의 두께·데시벨 기준을 떠올린다.
+steps:
+  - title: 두께 기준
+    body: 「주택건설기준 등에 관한 규정」 제14조의2에 따라 콘크리트 슬래브는 벽식구조 210 mm, 라멘구조 150 mm 이상이어야 한다. ㄱ(230)과 ㄴ(160)은 적합하다.
+    why: 하한값이므로 기준보다 두꺼우면 된다.
+  - title: 충격음 기준
+    body: 같은 조에서 경량충격음과 중량충격음은 각각 49 dB 이하여야 한다(2024-03-23 기준). ㄷ의 50 dB은 초과, ㄹ의 45 dB은 적합하다.
+    why: 상한값이므로 1 dB이라도 넘으면 부적합하다.
+  - title: 조합 고르기
+    body: 적합한 것은 ㄱ, ㄴ, ㄹ이므로 ④다.
+    why: ㄷ이 들어간 ①·③은 제외되고 ②는 ㄱ이 빠졌다.
+pitfalls:
+  - 개정 전 기준(경량 58 dB, 중량 50 dB)으로 ㄷ을 적합하다고 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 직접 풀이 ④ 일치. 주택건설기준규정 제14조의2(시험일 시행본, 210·150mm, 49dB) 원문 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

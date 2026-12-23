@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.0999, 0.4957, 0.2353 ]
+problem:
+  passage: 2024-grade9-cs-electronics-1
+  passageOnly: true
+  body: $n$개의 선택 신호를 가진 멀티플렉서의 입력 개수와 $m$개의 선택 신호를 가진 디멀티플렉서의 출력 개수는?
+  choices:
+    - 입력 $n$, 출력 $2^m$
+    - 입력 $2^n$, 출력 $m$
+    - 입력 $2^n$, 출력 $2^m$
+    - 입력 $n$, 출력 $m$
+format: choice
+answer:
+  value: 입력 $2^n$, 출력 $2^m$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 멀티플렉서
+    course2015: 전자공학개론
+  - label: 디멀티플렉서
+    course2015: 전자공학개론
+related: []
+hint: 선택선의 비트 조합으로 몇 가지를 구별할 수 있는지 생각해 보자.
+firstIdea: 선택선 $k$개는 $2^k$개의 경로를 고를 수 있다.
+steps:
+  - title: 멀티플렉서
+    body: 선택선 $n$개의 조합은 $2^n$가지이므로 입력을 $2^n$개까지 고를 수 있다.
+    why: 각 조합이 입력 하나를 지정한다.
+  - title: 디멀티플렉서
+    body: 디멀티플렉서도 선택선 $m$개로 $2^m$개 출력 중 하나를 고른다. 따라서 ③이다. 선택선 개수를 그대로 입출력 수로 본 ①·②·④는 틀리다.
+    why: 두 회로는 데이터 방향만 반대다.
+pitfalls:
+  - 선택선 수와 데이터선 수를 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

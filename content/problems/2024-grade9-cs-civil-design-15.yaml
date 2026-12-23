@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5047, 0.5846, 0.9829, 0.845 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-15
+  passageOnly: true
+  body: |-
+    그림과 같이 치수가 주어진 슬래브와 보를 일체로 친 T형보의 플랜지 유효폭 b[mm]는? (단, 보의 경간은 12 m이다)
+    (그림: 슬래브 두께 150 mm, 복부폭 400 mm인 가운데 보의 왼쪽 순간격 1,000 mm, 오른쪽 순간격 1,400 mm.)
+  choices:
+    - 1,200
+    - 1,600
+    - 2,800
+    - 3,000
+format: choice
+answer:
+  value: 1,600
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: T형보
+    course2015: 토목설계
+  - label: 플랜지 유효폭
+    course2015: 토목설계
+related: []
+hint: 대칭 T형보의 세 가지 후보값을 모두 구해 비교하자.
+firstIdea: 16t_f + b_w, 슬래브 중심 간 거리, 경간의 1/4 중 가장 작은 값이다.
+steps:
+  - title: 후보값
+    body: $16\times150+400=2{,}800$, 슬래브 중심 간 거리 $=400+\dfrac{1{,}000}{2}+\dfrac{1{,}400}{2}=1{,}600$, $\dfrac{12{,}000}{4}=3{,}000$.
+    why: 가운데 보는 양쪽에 슬래브가 있어 대칭 T형보 규정을 쓴다.
+  - title: 결정
+    body: 최솟값 1,600 mm(②)다. ③·④는 다른 후보를 그대로 고른 값이다.
+    why: 플랜지가 실제로 분담할 수 있는 폭은 세 조건을 모두 만족해야 한다.
+pitfalls:
+  - 순간격을 그대로 더해 중심 간 거리를 틀리는 실수
+  - 반T형보 규정을 적용하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 유효폭 KDS 14 20 10 4.3.10"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

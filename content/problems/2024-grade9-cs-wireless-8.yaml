@@ -1,0 +1,65 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.788, 0.9823, 0.962 ]
+problem:
+  passage: 2024-grade9-cs-wireless-8
+  passageOnly: true
+  body: 각 변조된 신호 $s(t)=\cos[2\pi f_c t+\beta\sin(2\pi f_m t)]$의 최대 주파수 편이는? (단, $f_c$와 $f_m$은 각각 반송파와 메시지 신호의 주파수이고, $f_c\gg f_m>1$이며 $\beta$는 0이 아닌 변조지수이다)
+  choices:
+    - $\frac{\beta}{2\pi f_m}$
+    - $2\pi\beta f_m$
+    - $\frac{\beta}{f_m}$
+    - $\beta f_m$
+format: choice
+answer:
+  value: $\beta f_m$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 각 변조
+    course2015: 무선공학개론
+  - label: 주파수 편이
+    course2015: 무선공학개론
+related: []
+hint: 순간 주파수를 위상에서 어떻게 구하는지 떠올려 보자.
+firstIdea: 순간 주파수는 위상을 미분해 2π로 나눈 값이다.
+steps:
+  - title: 순간 주파수
+    body: |-
+      위상 $\theta(t)$를 미분하면
+      $$
+      \begin{aligned}
+      f_i&=\frac{1}{2\pi}\frac{d\theta}{dt}\\
+      &=f_c+\beta f_m\cos(2\pi f_mt)
+      \end{aligned}
+      $$
+      이다.
+    why: 주파수는 위상의 변화율이다.
+  - title: 최대 편이
+    body: $f_c$에서 벗어나는 최댓값은 $\beta f_m$(④)이다.
+    why: $\cos$의 최댓값이 1이다.
+pitfalls:
+  - $2\pi$로 나누는 것을 빠뜨리면 ②를 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 긴 별도 줄 수식 aligned 처리
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

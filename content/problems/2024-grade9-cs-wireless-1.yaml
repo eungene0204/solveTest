@@ -1,0 +1,62 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.1, 0.4958, 0.2812 ]
+problem:
+  passage: 2024-grade9-cs-wireless-1
+  passageOnly: true
+  body: 평균전력이 $P_m$인 메시지 신호 $m(t)$를 반송파 억압 양측파대(DSB-SC, double sideband-suppressed carrier) 방식으로 변조한 신호 $s(t)=A_c m(t)\cos(2\pi f_c t)$의 평균전력은? (단, $A_c$는 상수인 반송파 진폭이고, $m(t)$의 주파수는 반송파의 주파수 $f_c$보다 매우 작다)
+  choices:
+    - $\frac{1}{2}A_c^2P_m$
+    - $A_c^2P_m$
+    - $\sqrt{2}A_c^2P_m$
+    - $2A_c^2P_m$
+format: choice
+answer:
+  value: $\frac{1}{2}A_c^2P_m$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: DSB-SC
+    course2015: 무선공학개론
+  - label: 평균전력
+    course2015: 무선공학개론
+related: []
+hint: 신호를 제곱해 시간 평균을 낼 때 반송파의 제곱 항이 어떻게 되는지 살펴보자.
+firstIdea: 전력은 $s^2(t)$의 시간 평균이고, $\cos^2$은 반각 공식으로 푼다.
+steps:
+  - title: 제곱 전개
+    body: |-
+      $s^2(t)=A_c^2m^2(t)\cos^2(2\pi f_ct)$이고
+      $$
+      \cos^2\theta=\frac{1+\cos 2\theta}{2}
+      $$
+      를 적용한다.
+    why: 전력은 신호 제곱의 평균으로 정의된다.
+  - title: 시간 평균
+    body: $2f_c$ 성분을 곱한 항은 $m(t)$가 훨씬 느리게 변하므로 평균이 0이다. 남는 값은 $\frac{1}{2}A_c^2P_m$이므로 ①이다.
+    why: 반송파를 곱하면 메시지 전력이 절반으로 평균된다.
+pitfalls:
+  - $\cos^2$의 평균 $\frac12$을 빠뜨리면 ②를 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

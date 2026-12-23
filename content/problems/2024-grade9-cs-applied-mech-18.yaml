@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 18
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.0179, 0.4997, 0.4958, 0.7969 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-18
+  passageOnly: true
+  body: |-
+    그림과 같은 트러스에서 부재 BC의 부재력[kN]은? (단, 구조물의 자중은 무시한다)
+    (그림: A(0,0) 힌지, F(1,0), C(2,0), B(1,1), E(2,−1), D(3,−1) 롤러, 단위 m. B와 C에 각각 아래로 5 kN. 부재 AB, BF, BC, AF, FC, FE, CE, CD, ED.)
+  choices:
+    - 5 (인장)
+    - 5 (압축)
+    - $5\sqrt{2}$ (인장)
+    - $5\sqrt{2}$ (압축)
+format: choice
+answer:
+  value: $5\sqrt{2}$ (압축)
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 트러스 부재력
+    course2015: 응용역학개론
+  - label: 절점법
+    course2015: 응용역학개론
+related: []
+hint: 지점반력을 구한 뒤, 미지 부재가 적은 절점부터 차례로 풀어 가자.
+firstIdea: A점에서 AB를 구하고, B점의 수평 평형으로 BC를 얻는다.
+steps:
+  - title: 반력
+    body: "$\\sum M_A=0$: $3D=5(1)+5(2)$, $D=5$ kN, 따라서 $A_y=5$ kN, $A_x=0$."
+    why: D는 롤러라 연직반력만 있다.
+  - title: 절점 A와 B
+    body: A에서 $N_{AB}\sin45^\circ+5=0$, $N_{AB}=-5\sqrt2$(압축). B의 수평평형 $-\dfrac{N_{AB}}{\sqrt2}+\dfrac{N_{BC}}{\sqrt2}=0$ 에서 $N_{BC}=N_{AB}=-5\sqrt2$.
+    why: BF는 연직 부재라 수평식에 들어오지 않는다.
+  - title: 판정
+    body: 음수이므로 $5\sqrt2$ kN 압축, ④다. ①·②는 45° 성분을 빠뜨린 값, ③은 부호를 반대로 읽은 것이다.
+    why: 인장을 양으로 가정했으므로 음은 압축이다.
+pitfalls:
+  - 경사 부재의 $\sqrt2$를 빠뜨리는 실수
+  - 압축과 인장의 부호를 뒤바꾸는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 절점법"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

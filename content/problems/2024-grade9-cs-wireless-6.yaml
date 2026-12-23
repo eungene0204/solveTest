@@ -1,0 +1,62 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.2524, 0.9823, 0.4452 ]
+problem:
+  passage: 2024-grade9-cs-wireless-6
+  passageOnly: true
+  body: 평균은 0이고 평균전력은 1 [W]인 정규화된 메시지 신호 $m_n(t)$를 평균전력이 100 [W]인 반송파를 이용하여 반송파 전송 양측파대(DSB-TC) 방식으로 변조한다. 변조된 신호 $s(t)=A_c[1+a m_n(t)]\cos(2\pi f_c t)$의 평균전력이 125 [W]일 때, 변조지수 $a$는? (단, $0<a\le1$이고, $A_c$는 상수인 반송파 진폭이며, $m_n(t)$의 주파수는 반송파의 주파수 $f_c$보다 매우 작다)
+  choices:
+    - "0.2"
+    - "0.3"
+    - "0.4"
+    - "0.5"
+format: choice
+answer:
+  value: "0.5"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: DSB-TC
+    course2015: 무선공학개론
+  - label: 변조지수
+    course2015: 무선공학개론
+related: []
+hint: 전체 전력을 반송파 몫과 측파대 몫으로 나눠 식을 세워 보자.
+firstIdea: 메시지의 평균이 0이면 교차항이 사라져 $P=P_c(1+a^2P_{m})$이다.
+steps:
+  - title: 전력식
+    body: |-
+      $[1+am_n]^2$의 평균은 $1+a^2$이다. 반송파 전력 $P_c=A_c^2/2=100$ W이므로
+      $$
+      P=100(1+a^2)
+      $$
+      이다.
+    why: 평균 0인 메시지의 1차 항은 평균하면 없어진다.
+  - title: 변조지수
+    body: $100(1+a^2)=125$에서 $a^2=0.25$, 따라서 $a=0.5$로 ④다.
+    why: $0<a\le 1$이므로 양의 근을 택한다.
+pitfalls:
+  - 정현파 AM의 $P_c(1+a^2/2)$를 그대로 쓰면 안 된다. 여기서는 메시지 평균전력이 1로 주어졌다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-tax-law
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.5089, 0.9821, 0.7519 ]
+problem:
+  passage: 2024-grade9-cs-tax-law-20
+  passageOnly: true
+  body: |-
+    (주)서울은 한국에서 제조한 A제품을 미국에 USD 1,000에 수출하면서 A제품을 선적하기 전에 수출대금을 먼저 수령하여 원화로 환가(換價)하였다. 부가가치세법령상 2023년 제1기 부가가치세 신고 시 과세표준에 포함할 금액은?
+
+    ○ A제품 제조일(2023.1.10.) 기준환율: USD 1 = 1,100원
+
+    ○ 수출대금 수령 및 원화 환가일(2023.1.12.) 기준환율: USD 1 = 1,150원
+
+    ○ A제품 선적일(2023.1.16.) 기준환율: USD 1 = 1,200원
+
+    ○ A제품 미국 도착일(2023.1.18.) 기준환율: USD 1 = 1,250원
+  choices:
+    - 1,100,000원
+    - 1,150,000원
+    - 1,200,000원
+    - 1,250,000원
+format: choice
+answer:
+  value: 1,150,000원
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 영세율 과세표준
+    course2015: 세법개론
+  - label: 외화 환산
+    course2015: 세법개론
+related: []
+hint: '공급시기와 대금을 원화로 바꾼 시점의 앞뒤를 비교하세요.'
+firstIdea: '「부가가치세법 시행령」 제59조의 외화 환산 규정을 적용한다.'
+steps:
+  - title: 공급시기
+    body: 수출 재화의 공급시기는 선적일(2023년 1월 16일)이다. 대금은 그 전인 1월 12일에 받아 원화로 환가했다.
+    why: 환산 방법은 환가 시점이 공급시기 전인지로 갈린다.
+  - title: 과세표준
+    body: 공급시기 전에 원화로 환가한 경우 그 **환가한 금액**이 과세표준이므로 USD 1,000 × 1,150 = 1,150,000원, ②다.
+    why: 이후 환율 변동은 과세표준에 반영하지 않는다.
+pitfalls:
+  - 선적일 환율(1,200,000원)은 환가하지 않았거나 공급시기 후에 환가한 경우에 쓴다.
+  - 도착일 환율은 기준이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 일치·본문/선택지 PDF 텍스트 대조. 부가세 과세표준 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

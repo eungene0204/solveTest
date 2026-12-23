@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.3592, 0.4957, 0.5711 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-12
+  passageOnly: true
+  body: 다음에서 설명하는 인증 방법은? 사용자가 많이 가입한 웹 사이트(네이버, 구글, 페이스북 등)의 사용자 가입 정보를 이용해서 다른 웹 사이트에 별도의 가입 과정 없이 단순하게 사용자 신원을 검증하는 토큰을 제공하여 제삼자 인증 서비스를 이용할 수 있게 해 준다.
+  choices:
+    - Kerberos
+    - OAuth
+    - SSO
+    - DIAMETER
+format: choice
+answer:
+  value: OAuth
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: OAuth
+    course2015: 정보시스템 보안
+  - label: 인증·인가
+    course2015: 정보시스템 보안
+related: []
+hint: 다른 서비스의 계정 정보를 토큰으로 빌려 쓰는 표준이 무엇인지 떠올려 보자.
+firstIdea: 「다른 웹 사이트에 토큰을 제공」하는 제삼자 인증 방식이다.
+steps:
+  - title: 단서 정리
+    body: 포털·SNS 계정으로 다른 사이트를 별도 가입 없이 이용하게 하고, 비밀번호 대신 토큰을 넘겨주는 방식이다.
+    why: 비밀번호를 제삼자에게 알려 주지 않으면서 권한을 위임한다.
+  - title: 선택지 판별
+    body: 이 표준이 OAuth(②)다. Kerberos(①)는 KDC가 티켓을 발급하는 네트워크 인증, SSO(③)는 한 번 로그인으로 여러 시스템을 쓰는 일반 개념, DIAMETER(④)는 RADIUS를 잇는 AAA 프로토콜이다.
+    why: 지문은 일반 개념이 아니라 토큰 기반의 구체적 방식을 묻는다.
+pitfalls:
+  - 「한 번의 계정으로 여러 곳」만 보고 SSO를 고르기 쉽다. 외부 사이트 가입 정보 활용과 토큰이 단서다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

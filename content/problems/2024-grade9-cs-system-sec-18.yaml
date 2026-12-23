@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.4772, 0.9822, 0.6397 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-18
+  passageOnly: true
+  body: 다음에서 설명하는 공격을 수행할 수 있는 도구로 옳지 않은 것은? 관리자 인증 등 정상적인 절차를 거치지 않고 시스템에 접근하기 위해 제작된 프로그램으로, 원격지에서 공격자가 몰래 정보를 수집하거나 시스템의 특정 명령을 수행하고 재구성할 수 있도록 통제한다.
+  choices:
+    - Netbus
+    - Schoolbus
+    - Nessus
+    - Back Orifice
+format: choice
+answer:
+  value: Nessus
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 백도어
+    course2015: 정보시스템 보안
+  - label: 취약점 스캐너
+    course2015: 정보시스템 보안
+related: []
+hint: 설명하는 악성 프로그램 유형을 먼저 정하고, 각 도구의 본래 목적을 따져 보자.
+firstIdea: 지문은 백도어(트로이 목마형 원격 제어 도구)를 설명한다.
+steps:
+  - title: 유형 파악
+    body: 정상 인증을 거치지 않고 원격에서 몰래 정보를 수집하고 시스템을 조종하는 프로그램은 백도어다.
+    why: 은밀한 원격 제어가 핵심이다.
+  - title: 도구 구별
+    body: Netbus(①), Schoolbus(②), Back Orifice(④)는 윈도를 원격 조종하는 대표적 백도어다. Nessus(③)는 시스템의 알려진 취약점을 점검하는 스캐너이므로 옳지 않은 것이다.
+    why: Nessus는 점검 도구이지 침투 후 은밀하게 제어하는 도구가 아니다.
+pitfalls:
+  - Schoolbus는 낯선 이름이지만 Netbus 계열의 원격 제어 트로이 목마다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

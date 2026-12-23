@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.6729, 0.4958, 0.9273 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-3
+  passageOnly: true
+  body: |-
+    그림과 같은 평면응력상태에 있는 응력요소의 주응력[MPa]과 최대 전단응력[MPa]은?
+    (그림: 정사각형 요소의 x, y 방향 수직응력은 모두 10 MPa 인장이고, 전단응력은 5 MPa이다.)
+  choices:
+    - $\sigma_1=15$, $\sigma_2=5$, $\tau_{max}=5\sqrt{5}$
+    - $\sigma_1=15$, $\sigma_2=5$, $\tau_{max}=5$
+    - $\sigma_1=10$, $\sigma_2=5$, $\tau_{max}=5\sqrt{5}$
+    - $\sigma_1=10$, $\sigma_2=5$, $\tau_{max}=5$
+format: choice
+answer:
+  value: $\sigma_1=15$, $\sigma_2=5$, $\tau_{max}=5$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 평면응력
+    course2015: 응용역학개론
+  - label: 모어원
+    course2015: 응용역학개론
+related: []
+hint: 응력 상태를 모어원의 중심과 반지름으로 바꿔 보자.
+firstIdea: 중심은 두 수직응력의 평균, 반지름은 수직응력 차의 절반과 전단응력의 합성이다.
+steps:
+  - title: 모어원
+    body: 중심 $C=\dfrac{10+10}{2}=10$, 반지름 $R=\sqrt{\left(\dfrac{10-10}{2}\right)^2+5^2}=5$ MPa다.
+    why: 두 수직응력이 같으면 반지름은 전단응력 크기와 같다.
+  - title: 주응력과 최대 전단응력
+    body: $\sigma_{1,2}=C\pm R=15,\ 5$ MPa, $\tau_{max}=R=5$ MPa이므로 ②다. ③·④는 $\sigma_1$을 수직응력 10 그대로 둔 것이고, $5\sqrt5$는 반지름식에 수직응력을 잘못 넣은 값이다.
+    why: 주응력면에서는 전단응력이 0이므로 원이 가로축과 만나는 점이 주응력이다.
+pitfalls:
+  - 반지름식에 수직응력의 차 대신 수직응력 값 10을 넣는 실수
+  - 전단응력이 있는데도 주어진 수직응력을 주응력으로 읽는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 모어원"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

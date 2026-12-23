@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9821, 0.1773 ]
+problem:
+  passage: 2024-grade9-cs-accounting-principles-3
+  passageOnly: true
+  body: (주)한국의 재무상태표에 계상된 기초 선수임대료는 ￦ 16,000이고 기말 선수임대료는 ￦ 24,000이다. 당기에 현금으로 수취한 임대료가 ￦ 50,000인 경우, 당기 임대료수익은?
+  choices:
+    - ￦ 42,000
+    - ￦ 50,000
+    - ￦ 58,000
+    - ￦ 66,000
+format: choice
+answer:
+  value: ￦ 42,000
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 선수수익
+    course2015: 회계원리
+  - label: 발생주의 손익계산
+    course2015: 회계원리
+related: []
+hint: '선수임대료 계정의 기초 잔액, 당기 현금 수취액, 기말 잔액을 한 줄로 연결해 보세요.'
+firstIdea: '선수수익은 부채 계정이므로 T계정에 기초·증가·감소·기말을 채운다.'
+steps:
+  - title: T계정 관계
+    body: 기초 선수임대료 16,000원에 당기 현금 수취 50,000원을 더한 금액 가운데, 기말에도 남은 선수분 24,000원을 빼면 당기에 용역을 제공한 몫이 남는다.
+    why: 현금은 받았지만 아직 제공하지 않은 임대 기간은 수익이 아니라 부채다.
+  - title: 수익 계산
+    body: 임대료수익 = 16,000 + 50,000 − 24,000 = 42,000원이다. 따라서 ①이다.
+    why: 선수 부채가 8,000원 늘었으므로 수익은 현금 수취액보다 그만큼 작아야 한다.
+pitfalls:
+  - 50,000원은 현금 수취액일 뿐 수익이 아니다(②).
+  - 기초·기말 차이를 더해 58,000원(③)으로 계산하면 방향이 반대다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 일치·본문/선택지 PDF 텍스트 대조. 선수임대료 계산 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

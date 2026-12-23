@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.1324 ]
+problem:
+  passage: 2024-grade9-cs-infosec-16
+  passageOnly: true
+  body: 128비트 키를 이용한 AES 알고리즘 연산 수행에 필요한 내부 라운드 수는?
+  choices:
+    - '10'
+    - '12'
+    - '14'
+    - '16'
+format: choice
+answer:
+  value: '10'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: AES
+    course2015: 정보보호론
+related: []
+hint: 'AES는 키 길이에 따라 라운드 수가 달라진다. 가장 짧은 키의 경우를 떠올려 보자.'
+firstIdea: '128/192/256비트 키와 라운드 수의 대응을 쓴다.'
+steps:
+  - title: 대응 관계
+    body: AES의 라운드 수는 키 128비트 10, 192비트 12, 256비트 14다.
+    why: 키가 길수록 라운드가 늘어난다.
+  - title: 결론
+    body: 128비트 키이므로 10라운드, ①이다.
+    why: 블록 크기는 키 길이와 관계없이 128비트다.
+pitfalls:
+  - DES의 16라운드와 혼동해 ④를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.8782, 0.4957, 0.9811 ]
+problem:
+  passage: 2024-grade9-cs-mech-general-18
+  passageOnly: true
+  body: 평벨트 전동에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 벨트와 풀리 사이의 마찰이 없으면 장력비는 1이다.
+    - 림의 중앙부를 높게 하여 벨트의 이탈을 방지할 수 있다.
+    - 바로 걸기에서 벨트의 이완부가 위로 가면 접촉각이 감소한다.
+    - 유효장력이 증가하면 크리핑(creeping) 현상이 발생할 수 있다.
+format: choice
+answer:
+  value: 바로 걸기에서 벨트의 이완부가 위로 가면 접촉각이 감소한다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 평벨트 전동
+    course2015: 기계일반
+related: []
+hint: "접촉각, 림 형상, 장력비, 미끄럼 현상을 각각 기본 원리에 비춰 보자."
+firstIdea: 수평 바로걸기에서 늘어진 쪽이 위일 때와 아래일 때를 비교한다.
+steps:
+  - title: 접촉각
+    body: 이완부가 위에 있으면 자중에 의해 안쪽으로 처져 풀리를 더 감싸므로 접촉각이 커진다.
+    why: 접촉각이 클수록 전달할 수 있는 힘이 커진다.
+  - title: 판정
+    body: 감소한다고 한 ③이 옳지 않다. ① $T_t/T_s=e^{\mu\theta}$에서 μ=0이면 1, ② 크라운 가공, ④ 장력차에 따른 탄성 신축으로 생기는 크리핑은 옳다.
+    why: 긴장측은 아래에 두는 것이 원칙이다.
+pitfalls:
+  - 긴장부와 이완부 중 어느 쪽이 위인지 뒤바꿔 기억하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 벨트 접촉각(답을 드러내던 힌트 수정)"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

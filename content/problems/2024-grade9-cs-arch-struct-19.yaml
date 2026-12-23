@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.6337, 0.9823, 0.7951 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-19
+  passageOnly: true
+  body: 강합성구조 합성단면의 공칭강도에 대한 설명으로 옳지 않은 것은? (단, $f_{ck}$는 콘크리트의 설계기준압축강도이다)
+  choices:
+    - 소성응력분포법에서는 강재가 인장 또는 압축으로 항복응력에 도달할 때 콘크리트는 축력 또는 휨으로 인한 압축으로 $0.8f_{ck}$의 응력에 도달한 것으로 가정하여 공칭강도를 계산한다.
+    - 합성단면의 공칭강도를 결정할 때 콘크리트의 인장강도는 무시한다.
+    - 변형률적합법에서는 단면에 걸쳐 변형률이 선형적으로 분포한다고 가정한다.
+    - 매입형 합성부재는 국부좌굴을 고려할 필요가 없다.
+format: choice
+answer:
+  value: 소성응력분포법에서는 강재가 인장 또는 압축으로 항복응력에 도달할 때 콘크리트는 축력 또는 휨으로 인한 압축으로 $0.8f_{ck}$의 응력에 도달한 것으로 가정하여 공칭강도를 계산한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 합성단면 공칭강도
+    course2015: 건축구조
+  - label: 소성응력분포법
+    course2015: 건축구조
+related: []
+hint: 공칭강도를 구하는 두 방법의 가정과 단면 형식별 제한을 나누어 확인해 보자.
+firstIdea: KDS 14 31 80의 공칭강도 산정 가정을 대조한다.
+steps:
+  - title: 콘크리트 응력
+    body: 소성응력분포법에서는 강재가 $F_y$에 도달할 때 콘크리트 압축응력을 $0.85f_{ck}$로 가정한다(원형 충전강관은 $0.95f_{ck}$ 가능). ①의 $0.8f_{ck}$는 옳지 않다.
+    why: 등가직사각형 응력블록의 계수가 0.85다.
+  - title: 나머지 확인
+    body: ② 콘크리트 인장강도 무시, ③ 변형률적합법의 선형 변형률 분포, ④ 매입형 합성부재의 국부좌굴 불필요는 옳다.
+    why: 강재가 콘크리트에 둘러싸여 국부좌굴이 억제된다.
+pitfalls:
+  - 0.85를 0.8로 바꾼 수치를 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음(KDS 수치는 검수자 지식과 대조, 원문 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

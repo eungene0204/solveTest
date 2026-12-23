@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.3106, 0.9823, 0.6261 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-5
+  passageOnly: true
+  body: |-
+    휨강성(EI)이 동일한 두 캔틸레버보 (a)와 (b)에서 자유단 B점의 처짐이 같아지도록 하는 하중 P는? (단, 구조물의 자중은 무시한다)
+    (그림: 길이 L로 같고, (a)는 자유단에 연직하중 P, (b)는 자유단에 모멘트 M이 작용한다.)
+  choices:
+    - $\dfrac{1}{2}\dfrac{M}{L}$
+    - $\dfrac{M}{L}$
+    - $\dfrac{3}{2}\dfrac{M}{L}$
+    - $2\dfrac{M}{L}$
+format: choice
+answer:
+  value: $\dfrac{3}{2}\dfrac{M}{L}$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 캔틸레버 처짐
+    course2015: 응용역학개론
+related: []
+hint: 캔틸레버의 기본 처짐 공식 두 가지를 나란히 놓아 보자.
+firstIdea: 끝단 집중하중과 끝단 모멘트의 처짐식을 같다고 둔다.
+steps:
+  - title: 두 처짐식
+    body: (a) $\delta=\dfrac{PL^3}{3EI}$, (b) $\delta=\dfrac{ML^2}{2EI}$
+    why: 모멘트면적법으로 M/EI 선도의 면적과 도심거리를 곱하면 나오는 식이다.
+  - title: 같다고 놓기
+    body: $\dfrac{PL^3}{3EI}=\dfrac{ML^2}{2EI}$ 에서 $P=\dfrac{3M}{2L}$ 이다. ②는 $P L=M$처럼 고정단 모멘트를 맞춘 값이라 처짐이 같지 않다.
+    why: 고정단 모멘트가 같아도 모멘트 분포 모양(삼각형과 직사각형)이 달라 처짐은 다르다.
+pitfalls:
+  - 고정단 모멘트만 같게 해 $P=M/L$로 두는 실수
+  - 처짐식의 분모 3과 2를 뒤바꾸는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 처짐식"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

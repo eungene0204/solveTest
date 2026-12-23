@@ -1,0 +1,72 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 12
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.0473, 0.4958, 0.4656 ]
+problem:
+  passage: 2024-grade9-cs-database-12
+  passageOnly: true
+  body: |-
+    다음 두 릴레이션 ‘Emp’와 ‘Dep’에서 id(사번)와 d_code(부서코드)는 각 릴레이션의 기본키이다. 두 릴레이션에 대하여 다음 \<관계대수>의 연산 결과와 동일한 결과를 나타내는 SQL문으로 옳은 것은? (단, 아래 릴레이션을 기준으로 판단하며, 새로운 투플은 추가되지 않는다고 가정한다)
+
+    Emp(id, name, d_code): (10, 홍길동, b), (20, 이순신, c), (30, 김유신, a)
+
+    Dep(d_code, d_name): (a, 전산부), (b, 인사부), (c, 총무부)
+
+    \<관계대수>
+    ```
+    Temp1 ← σ[Emp.d_code=Dep.d_code](Emp × σ[d_name='전산부'](Dep))
+    Temp2 ← ρ E(id, name, code, d_code, d_name)(Temp1)
+    π[d_code](Temp2)
+    ```
+  choices:
+    - SELECT d_code FROM Emp, Dep WHERE d_name ＝ ‘전산부’;
+    - SELECT d.d_code AS d_code FROM Emp AS e, Dep AS d WHERE d_code ＝ d_code HAVING d_name ＝ ‘전산부’;
+    - SELECT d_code FROM Emp AS e, Dep AS d WHERE e.d_code ＝ d.d_code and e.d_name ＝ ‘전산부’;
+    - SELECT d.d_code AS d_code FROM Emp AS e INNER JOIN Dep AS d ON e.d_code ＝ d.d_code WHERE d_name ＝ ‘전산부’;
+format: choice
+answer:
+  value: SELECT d.d_code AS d_code FROM Emp AS e INNER JOIN Dep AS d ON e.d_code ＝ d.d_code WHERE d_name ＝ ‘전산부’;
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 관계대수
+    course2015: 데이터베이스
+  - label: SQL 조인
+    course2015: 데이터베이스
+related: []
+hint: '관계대수의 선택·곱·추출이 SQL의 어느 절에 해당하는지 옮기고, 각 SQL의 열 이름이 모호하지 않은지 확인해 보자.'
+firstIdea: '먼저 관계대수 결과를 구하고, 문법상 실행 가능한 SQL만 남겨 비교한다.'
+steps:
+  - title: 관계대수 결과
+    body: Dep에서 d_name이 ‘전산부’인 행은 (a, 전산부)이고, Emp의 d_code가 a인 행은 30 김유신 하나다. 최종 d_code는 a 한 행이다.
+    why: 곱한 뒤 d_code가 같은 조합만 남긴다.
+  - title: SQL 문법 확인
+    body: ①은 d_code가 두 릴레이션에 모두 있어 모호하고 조인 조건도 없다. ②는 조인 조건의 d_code가 모호하다. ③은 Emp에 없는 e.d_name을 참조한다.
+    why: 실행할 수 없는 문장은 같은 결과를 낼 수 없다.
+  - title: 정답
+    body: ④는 e.d_code = d.d_code로 내부 조인하고 ‘전산부’를 선택해 d.d_code, 곧 a를 낸다.
+    why: 선택 조건과 조인 조건이 모두 반영됐다.
+pitfalls:
+  - ③은 구조가 그럴듯하지만 d_name의 소속 릴레이션이 틀렸다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

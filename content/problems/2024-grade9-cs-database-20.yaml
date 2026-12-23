@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 20
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.5043, 0.3249, 0.9822, 0.5774 ]
+problem:
+  passage: 2024-grade9-cs-database-20
+  passageOnly: true
+  body: |-
+    다음은 ‘학원생’ 릴레이션이다. 후보키(candidate key)에 해당하는 것은? (단, 아래 투플을 기준으로 판단하며, 투플은 추가ㆍ변경ㆍ삭제되지 않는다고 가정한다)
+
+    학원생(학원생이름, 전화번호, 나이, 학교이름, 학년, 반): (홍길동, 1237－6542, 19, A고, 3, 1), (이순신, 3218－8465, 18, B고, 2, 2), (홍길동, 4567－8910, 20, A고, 1, 1), (유관순, 3247－6512, 18, C고, 3, 1)
+  choices:
+    - '{전화번호}'
+    - '{학원생이름}'
+    - '{전화번호, 학년}'
+    - '{학년, 반}'
+format: choice
+answer:
+  value: '{전화번호}'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 후보키
+    course2015: 데이터베이스
+  - label: 유일성과 최소성
+    course2015: 데이터베이스
+related: []
+hint: '각 속성 조합이 네 투플을 모두 구별하는지 확인한 뒤, 속성을 빼도 구별되는지 따져 보자.'
+firstIdea: '후보키는 유일성과 최소성을 모두 만족해야 한다.'
+steps:
+  - title: 유일성
+    body: 전화번호는 네 값이 모두 달라 유일하다. 학원생이름은 ‘홍길동’이 두 번, (학년, 반)은 (3, 1)이 두 번 나온다.
+    why: 주어진 투플만 기준으로 판단한다.
+  - title: 최소성
+    body: "{전화번호, 학년}은 유일하지만 전화번호만으로 충분하므로 최소성을 어긴다. 따라서 후보키는 ① {전화번호}다."
+    why: 슈퍼키와 후보키의 차이가 최소성이다.
+pitfalls:
+  - 유일하기만 하면 후보키로 보고 ③을 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

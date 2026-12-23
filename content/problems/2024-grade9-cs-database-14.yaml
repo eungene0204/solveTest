@@ -1,0 +1,67 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 14
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.3157 ]
+problem:
+  passage: 2024-grade9-cs-database-14
+  passageOnly: true
+  body: |-
+    다음 두 릴레이션 ‘고객’과 ‘주문’에 대하여 아래 SQL문의 수행 결과 값은?
+
+    고객(ID, Name, 나이): (good, 김유신, 20), (best, 유관순, 30), (better, 강감찬, 50), (nice, 이순신, 20)
+
+    주문(ID, 고객ID, 제품): (1001, good, brush), (1002, better, book), (1003, best, umbrella), (1004, nice, cup)
+
+    ```
+    SELECT SUM(나이) FROM 고객
+    WHERE ID NOT IN (SELECT 고객ID FROM 주문 WHERE 제품 LIKE '%u%');
+    ```
+  choices:
+    - '50'
+    - '70'
+    - '80'
+    - '100'
+format: choice
+answer:
+  value: '50'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: SQL 중첩 질의
+    course2015: 데이터베이스
+  - label: LIKE
+    course2015: 데이터베이스
+related: []
+hint: '안쪽 질의의 결과 목록을 먼저 적고, 바깥에서 그 목록에 없는 고객만 골라 보자.'
+firstIdea: '‘%u%’는 제품 이름 어디든 u가 들어가면 일치한다.'
+steps:
+  - title: 안쪽 질의
+    body: u가 든 제품은 brush, umbrella, cup이므로 고객ID는 good, best, nice다. book에는 u가 없다.
+    why: "%는 0개 이상의 임의 문자다."
+  - title: 바깥 질의
+    body: 이 목록에 없는 고객은 better뿐이고 나이는 50이므로 SUM은 50, 정답은 ①이다.
+    why: NOT IN은 목록에 없는 행을 남긴다.
+pitfalls:
+  - NOT IN을 IN으로 읽으면 20+30+20=70(②)이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

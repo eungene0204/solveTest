@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.6036, 0.4957, 0.7256 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-5
+  passageOnly: true
+  body: |-
+    두 축의 중심선이 일직선상에 있지 않은 경우에 사용할 수 있는 커플링만을 모두 고르면?
+
+    ㄱ. 원통 커플링 ㄴ. 올덤 커플링
+
+    ㄷ. 플랜지 커플링 ㄹ. 유니버설 커플링
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄴ, ㄹ
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 커플링
+    course2015: 기계설계
+related: []
+hint: 고정 커플링과 축의 어긋남을 허용하는 커플링을 구분해 보자.
+firstIdea: 두 축이 평행하게 어긋나거나 각도를 이루는 경우에 쓰는 형식을 찾는다.
+steps:
+  - title: 고정 커플링
+    body: 원통 커플링(ㄱ)과 플랜지 커플링(ㄷ)은 두 축의 중심선이 일치해야 하는 고정 커플링이다.
+    why: 강체로 결합하므로 어긋남을 흡수하지 못한다.
+  - title: 어긋남 허용
+    body: 올덤 커플링(ㄴ)은 두 축이 평행하게 편심된 경우, 유니버설 커플링(ㄹ)은 두 축이 어떤 각도로 만나는 경우에 쓴다. 따라서 ③(ㄴ, ㄹ)이다.
+    why: 두 경우 모두 중심선이 일직선상에 있지 않다.
+pitfalls:
+  - 플랜지 커플링이 볼트 결합이라 어긋남을 흡수한다고 오해하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 커플링 종류"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

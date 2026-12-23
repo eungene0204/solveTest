@@ -1,0 +1,76 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.5075, 0.9822, 0.982 ]
+problem:
+  passage: 2024-grade9-cs-computer-9
+  passageOnly: true
+  body: |-
+    다음 파이썬 코드는 이진 탐색을 이용하여 자연수 데이터를 탐색하는 함수이다. (가), (나)에 들어갈 내용을 바르게 연결한 것은? (단, ds는 오름차순으로 정렬된 중복 없는 자연수 리스트이고, key는 찾고자 하는 값이다)
+
+    ```
+    def binary(ds, key):
+        low = 0
+        high = len(ds) - 1
+        while low <= high:
+            mid = (low+high) // 2
+            if key == ds[mid]:
+                return mid
+            elif key < ds[mid]:
+                (가)
+            else:
+                (나)
+        return
+    ```
+  choices:
+    - (가) high = mid - 1, (나) low = mid - 1
+    - (가) high = mid - 1, (나) low = mid + 1
+    - (가) high = mid + 1, (나) low = mid - 1
+    - (가) high = mid + 1, (나) low = mid + 1
+format: choice
+answer:
+  value: (가) high = mid - 1, (나) low = mid + 1
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 이진 탐색
+    course2015: 컴퓨터일반
+  - label: 파이썬
+    course2015: 컴퓨터일반
+related: []
+hint: '찾는 값이 가운데 값보다 작을 때와 클 때 각각 남겨야 할 구간이 어느 쪽인지 그려 보자.'
+firstIdea: '이미 비교한 mid는 제외하고 남은 구간의 경계를 옮긴다.'
+steps:
+  - title: 작은 경우
+    body: key < ds[mid]이면 key는 mid 왼쪽에 있으므로 high = mid - 1로 줄인다.
+    why: 오름차순 리스트라 mid 오른쪽 값은 모두 더 크다.
+  - title: 큰 경우
+    body: 그 밖(key > ds[mid])에는 key가 mid 오른쪽에 있으므로 low = mid + 1이다. 따라서 ②이다.
+    why: mid는 이미 확인했으니 다음 구간에서 뺀다.
+  - title: 다른 선택지
+    body: ①은 큰 경우에 low를 mid 왼쪽으로 옮기고, ③·④는 작은 경우에 high를 오른쪽으로 옮겨 key가 있을 수 없는 구간까지 남긴다.
+    why: 구간이 줄지 않으면 반복이 끝나지 않을 수 있다.
+pitfalls:
+  - low와 high 중 어느 쪽을 옮기는지보다 $+1$, $-1$의 방향을 거꾸로 적는 실수가 많다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

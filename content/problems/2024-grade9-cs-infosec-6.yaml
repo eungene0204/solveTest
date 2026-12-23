@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.0483, 0.9825, 0.1982 ]
+problem:
+  passage: 2024-grade9-cs-infosec-6
+  passageOnly: true
+  body: 로컬에서 통신하고 있는 서버와 클라이언트의 IP 주소에 대한 MAC 주소를 공격자의 MAC 주소로 속여, 클라이언트와 서버 간에 이동하는 패킷이 공격자로 전송되도록 하는 공격 기법은?
+  choices:
+    - SYN 플러딩
+    - DNS 스푸핑
+    - ARP 스푸핑
+    - ICMP 리다이렉트 공격
+format: choice
+answer:
+  value: ARP 스푸핑
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: ARP 스푸핑
+    course2015: 정보보호론
+  - label: 스니핑
+    course2015: 정보보호론
+related: []
+hint: '네 공격이 각각 어떤 정보를 위조하거나 조작하는지 정리해 보자.'
+firstIdea: '위조하는 대응 관계가 어떤 것인지가 공격 이름이다.'
+steps:
+  - title: 대상 확인
+    body: IP 주소에 대응하는 MAC 주소를 알려 주는 것이 ARP다. 가짜 ARP 응답으로 캐시를 오염시키면 패킷이 공격자로 향한다.
+    why: ARP는 응답을 인증하지 않는다.
+  - title: 결론
+    body: 이 공격이 ARP 스푸핑 ③이다. DNS 스푸핑은 도메인-IP 대응, ICMP 리다이렉트는 라우팅 경로를 조작하고, SYN 플러딩은 서비스 거부 공격이다.
+    why: 조작 대상이 다르다.
+pitfalls:
+  - 패킷 경로를 바꾼다는 공통점 때문에 ICMP 리다이렉트를 고르기 쉽다. 문제는 MAC 주소 위조를 말한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 힌트가 ARP를 드러내 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.6726, 0.9822, 0.8195 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-9
+  passageOnly: true
+  body: 한쪽 덮개판 한줄 맞대기 이음과 양쪽 덮개판 두줄 맞대기 이음에서, 리벳 1피치당 허용 인장하중을 각각 $W_1$, $W_2$라고 할 때, 하중비($W_2/W_1$)는? (단, 리벳의 전단만을 고려한다)
+  choices:
+    - "1"
+    - "1.8"
+    - "2"
+    - "3.6"
+format: choice
+answer:
+  value: "3.6"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 리벳 이음
+    course2015: 기계설계
+  - label: 전단강도
+    course2015: 기계설계
+related: []
+hint: 1피치 안에서 하중을 받는 리벳 수와 리벳 하나의 전단면 수를 각각 세어 보자.
+firstIdea: 양쪽 덮개판은 전단면이 2개지만 설계에서는 그 효과를 2배로 다 보지 않는다.
+steps:
+  - title: 한쪽 덮개판 한줄
+    body: 1피치당 리벳 1개, 전단면 1개이므로 $W_1=\tau A$.
+    why: 맞대기 이음은 한쪽 판을 기준으로 리벳을 센다.
+  - title: 양쪽 덮개판 두줄
+    body: 리벳 2개가 각각 복전단을 받고, 복전단 면적은 보통 1.8배로 보므로 $W_2=2\times1.8\,\tau A=3.6\,\tau A$. 비는 3.6(④)이다. ② 1.8은 리벳 2개를, ③ 2는 복전단을 빠뜨린 값이다.
+    why: 두 전단면이 하중을 균등하게 받지 못할 수 있어 계수 1.8을 쓴다.
+pitfalls:
+  - 복전단을 2배로 계산해 4라고 생각하는 실수
+  - 줄 수를 반영하지 않는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 복전단 1.8배 관례로 3.6"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

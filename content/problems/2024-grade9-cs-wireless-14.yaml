@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.5024, 0.9822, 0.6153 ]
+problem:
+  passage: 2024-grade9-cs-wireless-14
+  passageOnly: true
+  body: 수동형 무선항법 시스템에서 편도 전파시간 측정오차가 2 [μs]일 때, 거리 불확실성[m]은? (단, 전파속도는 $3\times10^8$ [m/s]이다)
+  choices:
+    - "300"
+    - "600"
+    - 1,200
+    - 2,400
+format: choice
+answer:
+  value: "600"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 무선항법
+    course2015: 무선공학개론
+  - label: 거리 측정 오차
+    course2015: 무선공학개론
+related: []
+hint: 전파가 한 방향으로만 가는지 왕복하는지 확인해 보자.
+firstIdea: 편도이므로 거리 = 속도 × 시간.
+steps:
+  - title: 편도 조건
+    body: 수동형 항법은 신호원이 보낸 전파를 받기만 하므로 전파 경로가 편도다.
+    why: 레이더의 왕복 거리 계산과 구분해야 한다.
+  - title: 계산
+    body: $\Delta R=3\times10^8\times2\times10^{-6}=600$ m로 ②다.
+    why: 시간 오차가 속도만큼 곱해져 거리 오차가 된다.
+pitfalls:
+  - 왕복이라 생각해 2로 나누면 ①이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

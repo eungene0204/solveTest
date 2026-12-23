@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.8686, 0.4958, 0.9794 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-17
+  passageOnly: true
+  body: 퀵 정렬 시 시간복잡도가 최악의 경우가 되는 것으로 가장 적절한 것은?
+  choices:
+    - 피벗(pivot)을 최대값으로 정한다.
+    - 피벗을 랜덤(random)하게 정한다.
+    - 피벗을 중간값(median)으로 정한다.
+    - 피벗을 파티션(partition)의 중간에 위치한 값으로 정한다.
+format: choice
+answer:
+  value: 피벗(pivot)을 최대값으로 정한다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 퀵 정렬
+    course2015: 알고리즘
+  - label: 최악의 경우
+    course2015: 알고리즘
+related: []
+hint: '분할이 가장 치우치게 되는 피벗이 어떤 값인지 생각해 보자.'
+firstIdea: '한쪽이 비고 다른 쪽에 n−1개가 몰리면 최악이다.'
+steps:
+  - title: 치우친 분할
+    body: 피벗이 매번 최댓값(또는 최솟값)이면 $T(n)=T(n-1)+\Theta(n)$이 되어 $\Theta(n^2)$이다.
+    why: 문제 크기가 1씩만 줄어든다.
+  - title: 판정
+    body: 따라서 ①이다. 중간값을 고르면 균형 분할, 랜덤 선택은 기대 시간이 $O(n\log n)$이다. ④의 중간 위치 값은 입력에 따라 다르지만 항상 최악이 되게 하는 선택은 아니다.
+    why: 문제는 가장 적절한 것을 묻는다.
+pitfalls:
+  - ‘위치의 중간’과 ‘값의 중간값’을 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

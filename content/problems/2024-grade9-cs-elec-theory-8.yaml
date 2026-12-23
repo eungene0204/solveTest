@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 8
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.2702 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-8
+  passageOnly: true
+  body: "그림과 같은 평형 3상 회로로 운전되는 3상 유도전동기에서 전력계 $W_1$, $W_2$, 전압계 V, 전류계 A의 측정값이 각각 $W_1=2$ [kW], $W_2=2.2$ [kW], $V=100$ [V], $A=20\\sqrt3$ [A]이다. 이 유도전동기의 역률은? (단, 전력계, 전압계, 전류계는 이상적이다) 회로: 2전력계법, V는 a–b 선간전압, A는 b선 전류."
+  choices:
+    - '0.7'
+    - '0.8'
+    - '0.9'
+    - '1.0'
+format: choice
+answer:
+  value: '0.7'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 2전력계법
+    course2015: 전기이론
+  - label: 3상 전력
+    course2015: 전기이론
+related: []
+hint: '두 전력계의 값으로 알 수 있는 전력과, 전압계·전류계 값으로 알 수 있는 전력을 구분해 보세요.'
+firstIdea: '유효전력은 $W_1+W_2$, 피상전력은 $\sqrt3 V_L I_L$이다.'
+steps:
+  - title: 유효전력
+    body: $P=W_1+W_2=4.2$ [kW]
+    why: 2전력계법에서 두 지시값의 합이 3상 전체 유효전력입니다.
+  - title: 피상전력과 역률
+    body: $S=\sqrt3\times100\times20\sqrt3=6000$ [VA], $\cos\theta=\frac{4200}{6000}=0.7$
+    why: 계기가 직접 읽은 선간전압과 선전류로 피상전력을 구하면 역률은 정의대로 비가 됩니다.
+pitfalls:
+  - $\cos\theta=\frac{W_1+W_2}{2\sqrt{W_1^2+W_2^2-W_1W_2}}$만 쓰면 전압·전류 측정값과 다른 값이 나올 수 있습니다. 주어진 V, A를 사용하세요.
+  - 피상전력의 $\sqrt3$을 빠뜨리지 마세요.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.1821, 0.4957, 0.3665 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-2
+  passageOnly: true
+  body: PGP의 인증에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 송신자는 일방향 해시함수를 사용하여 송신 메시지의 해시 코드를 생성한다.
+    - 송신자가 생성한 해시 코드는 송신자의 개인키를 사용하여 암호화 되며, 그 결괏값이 메시지에 포함된다.
+    - 수신자는 수신한 메시지를 송신자의 공개키로 복호화하고 해시 코드를 알아낸다.
+    - 디지털 서명을 생성하는 데 DSS를 사용하는 것은 허용하지 않는다.
+format: choice
+answer:
+  value: 디지털 서명을 생성하는 데 DSS를 사용하는 것은 허용하지 않는다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: PGP
+    course2015: 정보시스템 보안
+  - label: 디지털 서명
+    course2015: 정보시스템 보안
+related: []
+hint: PGP 인증의 처리 순서를 송신 쪽과 수신 쪽으로 나눠 적고, 각 단계에 쓰이는 키와 알고리즘을 확인해 보자.
+firstIdea: PGP 인증은 「해시 → 개인키로 서명 → 공개키로 검증」 흐름이다.
+steps:
+  - title: 인증 절차 확인
+    body: 송신자는 메시지의 해시 코드를 만들고(①), 자신의 개인키로 암호화해 메시지에 붙인다(②). 수신자는 송신자의 공개키로 복호화해 해시 코드를 얻고(③), 받은 메시지로 직접 계산한 해시와 비교한다.
+    why: 개인키는 송신자만 가지므로 이 서명은 송신자를 증명하고 메시지 변조를 드러낸다.
+  - title: 서명 알고리즘
+    body: PGP는 RSA/SHA-1 외에 DSS/SHA-1 조합의 디지털 서명도 지원한다. DSS 사용을 허용하지 않는다는 ④가 옳지 않다.
+    why: PGP는 특정 알고리즘 하나에 묶이지 않고 여러 서명 방식을 선택할 수 있게 설계되었다.
+pitfalls:
+  - 서명에는 송신자의 개인키를, 세션 키 보호(기밀성)에는 수신자의 공개키를 쓴다. 두 용도를 섞으면 ②·③을 잘못 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 힌트가 ④(서명 알고리즘)를 콕 집어 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

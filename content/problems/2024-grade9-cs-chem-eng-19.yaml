@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.2716, 0.9823, 0.4774 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-19
+  passageOnly: true
+  body: 고체의 열전도도 $k$가 온도 $T$의 선형함수 $k=k_0(1+\beta T)$일 때, $T_1$과 $T_2$의 온도 범위에서 평균 열전도도($k_{avg}$)는? (단, $k_0$와 $\beta$는 상수이다)
+  choices:
+    - $k_0\left(1+\beta\dfrac{T_1+T_2}{2}\right)$
+    - $k_0\left(1+\beta\sqrt{T_1T_2}\right)$
+    - $k_0\left(1+\beta\dfrac{2T_1T_2}{T_1+T_2}\right)$
+    - $k_0\left(1+\beta\dfrac{T_1+T_2}{2\sqrt{T_1T_2}}\right)$
+format: choice
+answer:
+  value: $k_0\left(1+\beta\dfrac{T_1+T_2}{2}\right)$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 열전도도의 온도 의존성
+    course2015: 화학공학일반
+  - label: 평균값
+    course2015: 화학공학일반
+related: []
+hint: '평균값을 적분 정의로 계산해 본다.'
+firstIdea: '$k_{avg}=\dfrac{1}{T_2-T_1}\int_{T_1}^{T_2}k\,dT$'
+steps:
+  - title: 적분
+    body: $\int_{T_1}^{T_2}k_0(1+\beta T)\,dT=k_0\left[(T_2-T_1)+\dfrac{\beta}{2}(T_2^2-T_1^2)\right]$
+    why: 푸리에 법칙의 열플럭스에는 $k$의 온도 적분이 나타난다.
+  - title: 평균
+    body: $T_2-T_1$로 나누면 $k_{avg}=k_0\left(1+\beta\dfrac{T_1+T_2}{2}\right)$
+    why: $T_2^2-T_1^2$이 인수분해된다. 1차 함수의 평균은 중간 온도에서의 값이다.
+pitfalls:
+  - 기하평균·조화평균은 선형함수의 평균과 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 해설 사실·계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5127, 0.0484, 0.9829, 0.2111 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-5
+  passageOnly: true
+  body: 철근콘크리트보의 휨설계에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 강도감소계수를 고려한 설계강도는 소요강도 이상이 되도록 설계하여야 한다.
+    - 콘크리트 압축파괴 이전에 철근의 항복이 먼저 일어나는 연성 파괴가 되도록 설계하여야 한다.
+    - 압축측 콘크리트의 갑작스런 취성파괴 방지를 위하여 압축지배 단면으로 설계한다.
+    - 인장지배단면의 강도감소계수 $\phi$의 값은 0.85이다.
+format: choice
+answer:
+  value: 압축측 콘크리트의 갑작스런 취성파괴 방지를 위하여 압축지배 단면으로 설계한다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 휨설계 원칙
+    course2015: 토목설계
+related: []
+hint: "휨부재가 파괴될 때 어떤 거동을 하도록 설계해야 하는지를 기준으로 선택지를 하나씩 점검하자."
+firstIdea: 압축지배단면이 어떤 파괴를 보이는지 떠올린다.
+steps:
+  - title: 지배단면의 거동
+    body: 압축지배단면은 철근이 충분히 늘기 전에 콘크리트가 압괴되는 취성 거동을 보인다. 휨부재는 인장지배에 가깝게 최소 허용변형률을 만족해야 한다.
+    why: 휨부재는 예고 있는 파괴가 필요하다.
+  - title: 판정
+    body: 취성파괴를 막으려 압축지배로 설계한다는 ③은 반대다. ① φSn ≥ 요구강도, ② 철근 선항복, ④ 인장지배 φ=0.85는 옳다.
+    why: 압축지배의 φ가 더 작은 것도 취성을 반영한 것이다.
+pitfalls:
+  - "'압축측 파괴 방지'라는 말에 끌려 압축지배를 옳다고 보는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: phi 0.85 KDS 14 20 10(답을 드러내던 힌트 수정)"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,71 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 13
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.5053, 0.4958, 0.9814 ]
+problem:
+  passage: 2024-grade9-cs-database-13
+  passageOnly: true
+  body: |-
+    다음 릴레이션 ‘프로젝트’에 대하여 아래와 같은 SQL문을 수행한 결과는?
+
+    프로젝트(관리번호, 관리자사번, 연구비): (1,1,500), (2,1,2200), (3,2,900), (4,3,400), (5,4,1500), (6,1,1700), (7,2,3000), (8,3,1700), (9,2,550), (10,3,2000)
+
+    ```
+    SELECT 관리자사번, SUM(연구비) AS 연구비총액
+    FROM 프로젝트
+    WHERE 연구비 > 1000
+    GROUP BY 관리자사번
+    HAVING COUNT(*) > 1;
+    ```
+  choices:
+    - "(관리자사번, 연구비총액): (1, 3900), (3, 3700)"
+    - "(관리자사번, 연구비총액): (1, 3900), (2, 3000), (3, 3700)"
+    - "(관리자사번, 연구비총액): (1, 4400), (2, 4450), (3, 4100)"
+    - "(관리자사번, 연구비총액): (1, 3900), (2, 3000), (3, 3700), (4, 1500)"
+format: choice
+answer:
+  value: "(관리자사번, 연구비총액): (1, 3900), (3, 3700)"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: SQL 집계
+    course2015: 데이터베이스
+  - label: HAVING
+    course2015: 데이터베이스
+related: []
+hint: 'WHERE로 행을 먼저 거른 뒤 관리자별로 묶고, 마지막에 HAVING을 적용하는 순서를 따라 보자.'
+firstIdea: '실행 순서는 WHERE → GROUP BY → HAVING → SELECT다.'
+steps:
+  - title: WHERE
+    body: 연구비가 1000 초과인 행은 (1, 2200), (4, 1500), (1, 1700), (2, 3000), (3, 1700), (3, 2000)이다.
+    why: 묶기 전에 행 단위로 거른다.
+  - title: 묶기
+    body: 관리자별 합과 건수는 1번 3900(2건), 2번 3000(1건), 3번 3700(2건), 4번 1500(1건)이다.
+    why: 관리자사번이 같은 행끼리 한 그룹이 된다.
+  - title: HAVING
+    body: 건수가 2 이상인 1번, 3번만 남아 ①이다.
+    why: COUNT(*)는 WHERE를 통과한 행 수다.
+pitfalls:
+  - HAVING을 빼먹으면 4개 그룹(④), WHERE를 빼먹으면 합계가 달라진 ③이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

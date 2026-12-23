@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5047, 0.0484, 0.983, 0.296 ]
+problem:
+  passage: 2024-grade9-cs-computer-19
+  passageOnly: true
+  body: DBMS에서의 병행 수행 및 병행 제어에 대한 설명으로 옳은 것은?
+  choices:
+    - 2단계 로킹 규약을 적용하면 트랜잭션 스케줄의 직렬 가능성을 보장할 수 있으나 교착상태가 발생할 수도 있다.
+    - 트랜잭션이 데이터에 공용 lock 연산을 수행하면 해당 데이터에 read, write 연산을 모두 수행할 수 있다.
+    - 연쇄 복귀는 하나의 트랜잭션이 여러 개의 데이터 변경 연산을 수행할 때 일관성 없는 상태의 데이터베이스에서 데이터를 가져와 연산을 수행함으로써 모순된 결과가 발생하는 것이다.
+    - 갱신 분실은 트랜잭션이 완료되기 전에 장애가 발생하여 rollback 연산을 수행하면, 이 트랜잭션이 장애 발생 전에 변경한 데이터를 가져가 변경 연산을 수행한 또 다른 트랜잭션에도 rollback 연산을 수행하여야 한다는 것이다.
+format: choice
+answer:
+  value: 2단계 로킹 규약을 적용하면 트랜잭션 스케줄의 직렬 가능성을 보장할 수 있으나 교착상태가 발생할 수도 있다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 병행 제어
+    course2015: 컴퓨터일반
+  - label: 2단계 로킹
+    course2015: 컴퓨터일반
+related: []
+hint: '공용 lock이 허용하는 연산과, 병행 제어에서 생기는 문제 이름들의 정의를 하나씩 대조해 보자.'
+firstIdea: '각 선택지의 용어를 정의와 맞춰 본다.'
+steps:
+  - title: 2단계 로킹
+    body: 확장 단계와 축소 단계를 지키면 직렬 가능성이 보장되지만, 서로의 lock을 기다리는 교착상태는 막지 못한다. ①은 옳다.
+    why: 규약은 lock을 하나라도 푼 뒤에는 새로 걸지 못하게 할 뿐, 획득 순서는 정하지 않는다.
+  - title: 공용 lock
+    body: 공용 lock은 read만 허용하고 write에는 전용 lock이 필요하므로 ②는 틀렸다.
+    why: 읽기끼리만 함께 할 수 있기 때문이다.
+  - title: 문제 현상의 이름
+    body: ③의 일관성 없는 데이터를 읽어 생기는 모순은 모순성(불일치 분석)이고, ④의 다른 트랜잭션까지 되돌리는 것은 연쇄 복귀다. 두 설명은 이름이 잘못 붙었다. 따라서 정답은 ①이다.
+    why: 갱신 분실은 한 트랜잭션의 갱신을 다른 트랜잭션이 덮어써 사라지는 현상이다.
+pitfalls:
+  - ③·④는 설명 내용 자체는 그럴듯하지만 용어가 다른 현상의 것이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 1단계 이유의 2단계 로킹 설명 정밀화
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

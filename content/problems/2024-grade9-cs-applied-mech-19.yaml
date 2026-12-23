@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 19
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.5043, 0.049, 0.9821, 0.2909 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-19
+  passageOnly: true
+  body: |-
+    그림과 같은 단순보에서 A점의 회전각 $\theta_A$[radian]와 C점의 처짐 $\delta_C$[m]는? (단, 보의 휨강성 EI = 1,200 kN·m²이고, 구조물의 자중은 무시한다)
+    (그림: 지간 6 m 단순보 중앙 C에 8 kN.)
+  choices:
+    - $\theta_A=0.015$, $\delta_C=0.02$
+    - $\theta_A=0.015$, $\delta_C=0.03$
+    - $\theta_A=0.01$, $\delta_C=0.03$
+    - $\theta_A=0.01$, $\delta_C=0.02$
+format: choice
+answer:
+  value: $\theta_A=0.015$, $\delta_C=0.03$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 단순보 처짐각
+    course2015: 응용역학개론
+  - label: 처짐
+    course2015: 응용역학개론
+related: []
+hint: 중앙 집중하중을 받는 단순보의 기본 처짐각·처짐 공식을 떠올리자.
+firstIdea: L = 6 m를 넣는다. 반지간 3 m를 넣지 않도록 주의한다.
+steps:
+  - title: 처짐각
+    body: $\theta_A=\dfrac{PL^2}{16EI}=\dfrac{8\times36}{16\times1200}=0.015$ rad.
+    why: 대칭이므로 M/EI 선도의 절반 면적이 A의 회전각이다.
+  - title: 처짐
+    body: $\delta_C=\dfrac{PL^3}{48EI}=\dfrac{8\times216}{48\times1200}=0.03$ m. 따라서 ②다. ①은 처짐을, ③·④는 처짐각을 잘못 계산한 조합이다.
+    why: 최대 처짐은 중앙에서 생긴다.
+pitfalls:
+  - 반지간 길이를 공식의 L에 넣는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 처짐각·처짐"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

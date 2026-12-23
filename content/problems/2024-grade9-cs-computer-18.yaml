@@ -1,0 +1,80 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.3306, 0.4961, 0.9221 ]
+problem:
+  passage: 2024-grade9-cs-computer-18
+  passageOnly: true
+  body: |-
+    다음 파이썬 코드는 std 변수에 저장된 각각의 Student 객체에 대해 학생 id 및 국어, 영어 성적의 평균을 출력한다. (가) ～ (다)에 들어갈 내용을 바르게 연결한 것은?
+
+    ```
+    class Student:
+        def __init__(self, id, kor, eng):
+            self.id = id
+            self.kor = kor
+            self.eng = eng
+        def sum(self):
+            return self.kor + self.eng
+        def avg(self):
+            return (가)
+    std = [
+        Student("ok", 90, 100),
+        Student("pk", 80, 90),
+        Student("rk", 80, 80)
+    ]
+    for to in (나):
+        print((다))
+    ```
+  choices:
+    - (가) self.sum() / 2, (나) std, (다) to.id, to.avg()
+    - (가) self.sum() / 2, (나) Student, (다) Student.id, Student.avg()
+    - (가) sum(self) / 2, (나) std, (다) to.id, to.avg(self)
+    - (가) sum(self) / 2, (나) Student, (다) Student.id, Student.avg(self)
+format: choice
+answer:
+  value: (가) self.sum() / 2, (나) std, (다) to.id, to.avg()
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 파이썬 클래스
+    course2015: 컴퓨터일반
+  - label: 메서드 호출
+    course2015: 컴퓨터일반
+related: []
+hint: '객체의 메서드를 그 객체 안에서 부를 때와 밖에서 부를 때 self가 어떻게 전달되는지 확인해 보자.'
+firstIdea: '(가)는 메서드 호출, (나)는 반복 대상, (다)는 각 객체의 속성·메서드 접근이다.'
+steps:
+  - title: (가)
+    body: 같은 객체의 sum 메서드는 self.sum()으로 부른다. sum(self)는 내장 함수 sum에 객체를 넘기는 것이어서 오류가 난다. 평균은 self.sum() / 2이다.
+    why: 클래스 안의 메서드는 이름만으로는 찾을 수 없다.
+  - title: (나)
+    body: 객체 세 개가 담긴 것은 리스트 std이므로 for to in std이다. Student는 클래스라 반복할 수 없다.
+    why: 반복 대상은 순회할 수 있는 자료여야 한다.
+  - title: (다)
+    body: 반복 변수 to가 각 객체이므로 to.id, to.avg()이다. 따라서 ①이다.
+    why: 객체를 통해 메서드를 부르면 self는 자동으로 전달되므로 to.avg(self)라고 쓰지 않는다.
+pitfalls:
+  - 내장 함수 sum과 클래스에 정의한 sum 메서드를 혼동한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.855, 0.9825, 0.9833 ]
+problem:
+  passage: 2024-grade9-cs-infosec-10
+  passageOnly: true
+  body: 리눅스에서 설정된 umask 값이 027일 때, 생성된 디렉터리의 기본 접근 권한으로 옳은 것은?
+  choices:
+    - drw-r-----
+    - d---r--rw-
+    - drwxr-x---
+    - d---r-xrwx
+format: choice
+answer:
+  value: drwxr-x---
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: umask
+    course2015: 정보보호론
+  - label: 파일 권한
+    course2015: 정보보호론
+related: []
+hint: '디렉터리의 최대 기본 권한에서 umask에 지정된 비트를 꺼 보자.'
+firstIdea: '디렉터리 기준 777에서 027을 제거한다.'
+steps:
+  - title: 기준 값
+    body: 새 디렉터리의 기준 권한은 777이다(일반 파일은 666).
+    why: 디렉터리는 들어가려면 실행 권한이 필요하다.
+  - title: 계산
+    body: 027은 그룹의 쓰기(2)와 기타의 모든 권한(7)을 끈다. 결과는 750, 즉 drwxr-x---로 ③이다.
+    why: umask는 빼기가 아니라 해당 비트를 지운다.
+pitfalls:
+  - 파일 기준 666으로 계산하면 640(drw-r-----, ①)이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-econ-intro
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5047, 0.3665, 0.9828, 0.5235 ]
+problem:
+  passage: 2024-grade9-cs-econ-intro-19
+  passageOnly: true
+  body: 일인당 생산함수가 $y=k^{1/2}$인 솔로우 성장모형에서 저축률과 감가상각률은 각각 40 %와 20 %이다. 균제상태에 대한 설명으로 옳지 않은 것은? (단, 인구증가와 기술진보는 없다)
+  choices:
+    - 일인당 자본량은 4이다.
+    - 황금률이 달성되지 않는다.
+    - 자본의 한계생산성은 0.2이다.
+    - 일인당 소비는 1.2이다.
+format: choice
+answer:
+  value: 자본의 한계생산성은 0.2이다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 솔로우 모형
+    course2015: 경제학개론
+  - label: 황금률
+    course2015: 경제학개론
+related: []
+hint: '균제상태 조건으로 자본량을 먼저 구한 뒤 나머지를 차례로 계산하세요.'
+firstIdea: '$sk^{1/2}=\delta k$'
+steps:
+  - title: 균제상태
+    body: $0.4\sqrt k=0.2k$에서 $k=4$, $y=2$, $c=0.6\times2=1.2$
+    why: 투자와 감가상각이 같아 자본이 변하지 않습니다.
+  - title: 한계생산
+    body: $MPK=\dfrac{1}{2\sqrt k}=0.25$이므로 ③이 틀립니다. 황금률 조건 $MPK=\delta=0.2$와 달라 황금률은 아닙니다.
+    why: 황금률은 소비를 최대화하는 조건입니다.
+pitfalls:
+  - δ=0.2를 MPK로 그대로 읽으면 안 됩니다.
+  - APK(y/k=0.5)와 MPK를 혼동하지 마세요.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인; 크롭의 k^(1/2) 분수 잘림 없음 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

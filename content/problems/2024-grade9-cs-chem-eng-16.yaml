@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.5085, 0.4958, 0.7317 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-16
+  passageOnly: true
+  body: 298 K에서 각 반응의 표준 반응 엔탈피($\Delta H^\circ_{298}$)가 다음과 같을 때, 298 K에서 $CH_4(g)+2O_2(g)\to CO_2(g)+2H_2O(g)$ 반응의 표준 반응 엔탈피[kJ]는?
+
+    $CH_4(g)\to C(s)+2H_2(g)$, $\Delta H=70$ kJ
+
+    $C(s)+O_2(g)\to CO_2(g)$, $\Delta H=-390$ kJ
+
+    $H_2(g)+\frac12O_2(g)\to H_2O(g)$, $\Delta H=-240$ kJ
+  choices:
+    - －940
+    - －800
+    - －560
+    - '700'
+format: choice
+answer:
+  value: －800
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: Hess의 법칙
+    course2015: 화학공학일반
+  - label: 반응 엔탈피
+    course2015: 화학공학일반
+related: []
+hint: '목표 반응이 되도록 주어진 반응에 몇을 곱해 더할지 계수를 맞춘다.'
+firstIdea: '생성물 $2H_2O$에 맞춰 세 번째 반응의 배수를 정한다.'
+steps:
+  - title: 반응식 조합
+    body: 목표 = (첫째) + (둘째) + 2×(셋째)
+    why: 중간체 $C(s)$와 $2H_2$가 양변에서 소거된다.
+  - title: 합산
+    body: $\Delta H=70-390+2(-240)=-800$ kJ
+    why: 엔탈피는 상태함수라 경로와 무관하게 더할 수 있다.
+pitfalls:
+  - 셋째 반응을 2배 하지 않으면 $-560$이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. Hess 합산 재계산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

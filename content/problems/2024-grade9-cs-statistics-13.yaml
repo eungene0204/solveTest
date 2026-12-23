@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.3103, 0.9822, 0.5102 ]
+problem:
+  passage: 2024-grade9-cs-statistics-13
+  passageOnly: true
+  body: 앞면이 나올 확률이 $p$인 동전에 대해 가설 $H_0:p=\dfrac12$, $H_1:p>\dfrac12$을 검정하려고 한다. 이 동전을 다섯 번 던져 보니 앞면이 네 번 나왔다면, 유의확률($p$-value)은?
+  choices:
+    - $\dfrac1{16}$
+    - $\dfrac2{16}$
+    - $\dfrac3{16}$
+    - $\dfrac4{16}$
+format: choice
+answer:
+  value: $\dfrac3{16}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 이항분포
+    course2015: 통계학개론
+  - label: 유의확률
+    course2015: 통계학개론
+related: []
+hint: '유의확률은 관측값과 같거나 더 극단적인 결과의 확률입니다.'
+firstIdea: '$H_0$에서 $X\sim B(5,\frac12)$이다.'
+steps:
+  - title: 범위
+    body: $p>\frac12$ 방향이므로 $P(X\ge4)$를 구합니다.
+    why: 대립가설 방향의 꼬리를 모두 포함합니다.
+  - title: 계산
+    body: $\dfrac{5+1}{32}=\dfrac3{16}$
+    why: X=4는 5가지, X=5는 1가지입니다.
+pitfalls:
+  - $P(X=4)=\frac5{32}$만 구하거나 $P(X=5)$를 빠뜨리지 마세요.
+  - 단측검정이므로 2배 하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

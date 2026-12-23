@@ -1,0 +1,62 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.6849, 0.9822, 0.832 ]
+problem:
+  passage: 2024-grade9-cs-wireless-15
+  passageOnly: true
+  body: 자유공간의 전파(propagation) 모델에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 송수신기가 장애물이 없는 LOS(line of sight)에 있다고 가정하여 수신 신호 세기의 예측을 위해 사용된다.
+    - 송수신기 간의 거리가 기준거리의 두 배가 되면, 수신전력은 기준거리에서보다 약 6 [dB] 감소한다.
+    - 반송파의 주파수가 높을수록 송수신 안테나 사이의 경로손실은 커진다.
+    - 전체 경로손실은 반송파 파장의 제곱에 비례한다.
+format: choice
+answer:
+  value: 전체 경로손실은 반송파 파장의 제곱에 비례한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 자유공간 경로손실
+    course2015: 무선공학개론
+  - label: Friis 공식
+    course2015: 무선공학개론
+related: []
+hint: Friis 전달 공식과 경로손실 식을 직접 써 놓고, 거리·주파수·파장에 따른 변화를 하나씩 확인해 보자.
+firstIdea: 수신전력과 경로손실은 파장 의존성이 서로 반대다.
+steps:
+  - title: 경로손실 식
+    body: |-
+      자유공간 경로손실은
+      $$
+      L=\left(\frac{4\pi d}{\lambda}\right)^2
+      $$
+      이므로 파장의 제곱에 반비례한다. ④가 옳지 않다.
+    why: 주파수가 높아지면 등방성 안테나의 유효 면적이 작아진다.
+  - title: 나머지
+    body: LOS를 가정한 수신 세기 예측 모델이고(①), 거리 2배면 전력이 $\frac14$이 되어 약 6 dB 감소하며(②), 주파수가 높을수록 손실이 크다(③).
+    why: $10\log_{10}4\approx 6$ dB다.
+pitfalls:
+  - 수신전력이 $\lambda^2$에 비례하는 것과 경로손실을 혼동한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 힌트가 ④(파장 의존성)를 드러내 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

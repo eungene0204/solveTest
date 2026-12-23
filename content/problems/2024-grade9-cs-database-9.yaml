@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.026, 0.4106, 0.4958, 0.9322 ]
+problem:
+  passage: 2024-grade9-cs-database-9
+  passageOnly: true
+  body: |-
+    다음 ‘학생성적’ 릴레이션과 각 투플의 레코드 번호를 참고하여 ‘성적’ 속성에 대한 비트맵 인덱스를 적절히 표현한 것은?
+
+    학생성적 (레코드번호 : 학생ID, 성별, 성적)
+    - 0 : 88, 남성, A
+    - 1 : 13, 여성, D
+    - 2 : 87, 여성, A
+    - 3 : 53, 남성, C
+    - 4 : 75, 남성, B
+  choices:
+    - A 10100 B 00001 C 00010 D 01000
+    - A 00110 B 00001 C 00100 D 01000
+    - A 00010 B 00100 C 00011 D 00001
+    - A 01111 B 11110 C 11101 D 10111
+format: choice
+answer:
+  value: A 10100 B 00001 C 00010 D 01000
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 비트맵 인덱스
+    course2015: 데이터베이스
+related: []
+hint: '성적 값 하나마다 레코드 0∼4번 자리에 해당하면 1, 아니면 0을 적어 보자.'
+firstIdea: '비트 문자열의 왼쪽부터 레코드 번호 0, 1, 2, 3, 4에 대응한다.'
+steps:
+  - title: 값별 레코드
+    body: A는 0, 2번, D는 1번, C는 3번, B는 4번 레코드다.
+    why: 표의 성적 열을 레코드 번호와 짝짓는다.
+  - title: 비트맵
+    body: A=10100, B=00001, C=00010, D=01000이므로 ①이다. 각 자리에는 정확히 한 비트맵만 1이 된다.
+    why: 각 레코드의 성적은 하나뿐이다.
+pitfalls:
+  - 비트 자리를 성적 값의 순서나 학생ID로 잡으면 다른 선택지가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

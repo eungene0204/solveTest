@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.0997, 0.4958, 0.3783 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-1
+  passageOnly: true
+  body: |-
+    그림과 같이 지면에 케이블로 고정한 기구가 부양력 120 kN과 수평풍하중(W)에 의해 케이블 각도가 60°에서 정지상태를 유지할 때, 케이블의 장력 T의 크기[kN]는? (단, 케이블의 형상은 선형이다)
+    (그림: 기구에 위쪽 부양력 120 kN, 왼쪽 풍하중 W가 작용하고, 케이블은 지면과 60°를 이루며 기구에서 오른쪽 아래로 이어진다.)
+  choices:
+    - $120\sqrt{3}$
+    - $\dfrac{240}{\sqrt{3}}$
+    - $\dfrac{120}{\sqrt{3}}$
+    - $240\sqrt{3}$
+format: choice
+answer:
+  value: $\dfrac{240}{\sqrt{3}}$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 힘의 평형
+    course2015: 응용역학개론
+  - label: 케이블 장력
+    course2015: 응용역학개론
+related: []
+hint: 기구에 작용하는 힘을 모두 그린 뒤, 미지수가 하나만 들어가는 방향의 평형식을 골라 보자.
+firstIdea: 풍하중 W는 모르므로, W가 나타나지 않는 연직방향 평형식을 쓴다.
+steps:
+  - title: 자유물체도
+    body: 기구에는 부양력 120 kN(위), 풍하중 $W$(수평), 케이블 장력 $T$(케이블을 따라 지면 쪽)가 작용한다. 케이블은 지면과 $60^\circ$를 이루므로 $T$의 연직성분은 $T\sin60^\circ$(아래)다.
+    why: 케이블은 인장만 받으므로 장력 방향이 케이블 방향으로 정해진다.
+  - title: 연직 평형
+    body: $T\sin60^\circ=120$ 이므로 $T=\dfrac{120}{\sqrt3/2}=\dfrac{240}{\sqrt3}$ kN이다. ②가 옳고, ①·④는 삼각비를 곱하는 위치를 잘못 잡은 값, ③은 $\sin60^\circ$의 $1/2$을 빠뜨린 값이다.
+    why: 연직식에는 W가 없어 바로 장력이 결정된다.
+pitfalls:
+  - $\sin60^\circ$ 대신 $\cos60^\circ$를 써서 연직성분을 잘못 잡는 실수
+  - $120\sin60^\circ$처럼 곱해야 할 곳과 나눠야 할 곳을 뒤바꾸는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 평형 계산"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

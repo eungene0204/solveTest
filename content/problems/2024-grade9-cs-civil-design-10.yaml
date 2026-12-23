@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.0484, 0.4962, 0.3861 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-10
+  passageOnly: true
+  body: |-
+    그림과 같은 프리스트레스트 콘크리트 단순보의 지간 중앙에서 프리스트레스 힘 P에 의한 솟음의 크기가 $C_1\dfrac{PL^2e_c}{EI}$일 때, $C_1$은? (단, 보의 휨강성 EI는 일정하다)
+    (그림: 지점에서는 도심축에 있고 중앙에서 아래로 $e_c$ 편심된 포물선 긴장재.)
+  choices:
+    - $\dfrac{5}{48}$
+    - $\dfrac{5}{64}$
+    - $\dfrac{5}{128}$
+    - $\dfrac{5}{384}$
+format: choice
+answer:
+  value: $\dfrac{5}{48}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 프리스트레스
+    course2015: 토목설계
+  - label: 등가하중
+    course2015: 토목설계
+  - label: 솟음
+    course2015: 토목설계
+related: []
+hint: 포물선 긴장재를 보에 작용하는 분포하중으로 바꿔 생각하자.
+firstIdea: 등가 상향 등분포하중을 구한 뒤 단순보 처짐식을 쓴다.
+steps:
+  - title: 등가하중
+    body: 포물선 긴장재의 상향 하중은 $u=\dfrac{8Pe_c}{L^2}$.
+    why: 긴장재의 곡률이 콘크리트를 위로 밀어 올린다.
+  - title: 솟음
+    body: $\delta=\dfrac{5uL^4}{384EI}=\dfrac{40Pe_cL^2}{384EI}=\dfrac{5}{48}\dfrac{PL^2e_c}{EI}$. ①이다. ④는 등분포하중 처짐계수만 쓴 값이다.
+    why: 양끝 편심이 0이라 끝모멘트는 없다.
+pitfalls:
+  - u의 8을 대입하지 않고 5/384를 답하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 등가하중 5/48"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

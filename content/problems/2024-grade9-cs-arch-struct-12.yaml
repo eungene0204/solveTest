@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.2948, 0.4959, 0.4802 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-12
+  passageOnly: true
+  body: 철근콘크리트 보에 10년 동안 지속하중이 작용할 때, 이 보의 장기 추가처짐에 대한 계수($\lambda_\Delta$)는? (단, 압축철근비($\rho'$)는 0.00096이며, 인장철근비($\rho$)는 0.0066이다)
+  choices:
+    - $\lambda_\Delta=\dfrac{1}{1+50(0.0066)}$
+    - $\lambda_\Delta=\dfrac{2}{1+50(0.0066)}$
+    - $\lambda_\Delta=\dfrac{1}{1+50(0.00096)}$
+    - $\lambda_\Delta=\dfrac{2}{1+50(0.00096)}$
+format: choice
+answer:
+  value: $\lambda_\Delta=\dfrac{2}{1+50(0.00096)}$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 장기처짐 계수
+    course2015: 건축구조
+related: []
+hint: 장기처짐 계수에 들어가는 철근비가 인장인지 압축인지, 시간계수는 얼마인지 확인하자.
+firstIdea: $\lambda_\Delta=\xi/(1+50\rho')$을 떠올린다.
+steps:
+  - title: 공식
+    body: 장기 추가처짐 계수는 $\lambda_\Delta=\dfrac{\xi}{1+50\rho'}$이며 $\rho'$은 압축철근비다.
+    why: 압축철근이 크리프와 건조수축 처짐을 억제하기 때문이다.
+  - title: 시간경과계수
+    body: 지속하중 5년 이상이면 $\xi=2.0$이므로 10년도 2.0을 쓴다. $\lambda_\Delta=\dfrac{2}{1+50(0.00096)}$인 ④다.
+    why: 5년 이후 증가는 고려하지 않는다.
+  - title: 오답 확인
+    body: ①·②는 인장철근비 0.0066을 넣었고, ①·③은 $\xi=1$(3개월)을 썼다.
+    why: 두 조건을 함께 맞춰야 한다.
+pitfalls:
+  - 인장철근비를 대입한다.
+  - $\xi$를 12개월 값 1.4나 3개월 값 1.0으로 쓴다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음(KDS 수치는 검수자 지식과 대조, 원문 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

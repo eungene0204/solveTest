@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 15
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.3677, 0.4958, 0.5148 ]
+problem:
+  passage: 2024-grade9-cs-algorithm-15
+  passageOnly: true
+  body: 텍스트 문자열 01001에 대하여 패턴 문자열 001을 찾기 위해 브루트－포스(brute-force) 문자열 검색 알고리즘을 사용할 경우, 문자를 비교한 총 횟수는? (단, 패턴 문자열이 한번 검색되면 더 이상 검색하지 않는다)
+  choices:
+    - '1'
+    - '3'
+    - '5'
+    - '6'
+format: choice
+answer:
+  value: '6'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 문자열 탐색
+    course2015: 알고리즘
+  - label: 브루트 포스
+    course2015: 알고리즘
+related: []
+hint: '시작 위치를 한 칸씩 옮기면서 불일치가 나올 때까지의 비교 횟수를 위치별로 적어 보자.'
+firstIdea: '불일치한 비교도 1회로 센다.'
+steps:
+  - title: 위치 0
+    body: 0=0 일치, 1≠0 불일치로 2회다.
+    why: 불일치하면 바로 다음 위치로 옮긴다.
+  - title: 위치 1, 2
+    body: 위치 1은 1≠0으로 1회, 위치 2는 001이 모두 일치해 3회다.
+    why: 일치하면 패턴 끝까지 비교한다.
+  - title: 합계
+    body: $2+1+3=6$회이므로 ④다.
+    why: 찾은 뒤에는 멈춘다.
+pitfalls:
+  - 일치한 위치의 3회만 세거나 불일치 비교를 빼먹는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

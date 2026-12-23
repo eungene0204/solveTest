@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.864, 0.4959, 0.9815 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-16
+  passageOnly: true
+  body: HMAC에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - IP 보안에서 메시지 인증 목적으로 사용된다.
+    - MD5, SHA-1, RIPEMD-160과 같은 해시 함수를 내장하고 있다.
+    - 비밀키를 적용한 블록 암호화와 해시 함수를 사용해서 결과를 산출한다.
+    - IEEE 802.11i의 의사 난수 생성 과정에 사용된다.
+format: choice
+answer:
+  value: 비밀키를 적용한 블록 암호화와 해시 함수를 사용해서 결과를 산출한다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: HMAC
+    course2015: 네트워크 보안
+  - label: 메시지 인증
+    course2015: 네트워크 보안
+related: []
+hint: HMAC의 계산 구조를 직접 적어 보고 각 문장과 대조해 보자.
+firstIdea: HMAC은 비밀키와 해시 함수만으로 만드는 MAC이다.
+steps:
+  - title: HMAC의 구조
+    body: HMAC은 비밀키를 두 가지 패드(ipad, opad)와 섞어 해시 함수를 두 번 적용한다. 블록 암호화는 사용하지 않으므로 ③이 옳지 않다.
+    why: 블록 암호를 쓰는 MAC은 CMAC, CBC-MAC 계열이다.
+  - title: 나머지
+    body: IPSec의 AH·ESP 메시지 인증에 쓰이고(①), MD5·SHA-1·RIPEMD-160 등의 해시를 끼워 쓸 수 있으며(②), 802.11i의 의사 난수 함수는 HMAC-SHA-1에 기반한다(④).
+    why: 해시 함수를 교체할 수 있는 것이 HMAC의 설계 장점이다.
+pitfalls:
+  - 「비밀키를 쓴다 = 암호화한다」로 읽지 않는다. 키는 해시 입력에 섞일 뿐이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 힌트가 ③(암호 연산)을 집어 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

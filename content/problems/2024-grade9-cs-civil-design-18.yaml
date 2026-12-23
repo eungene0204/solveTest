@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.2091, 0.4963, 0.4529 ]
+problem:
+  passage: 2024-grade9-cs-civil-design-18
+  passageOnly: true
+  body: 콘크리트구조의 해석과 설계에 사용하는 탄성계수에 대한 설명으로 옳지 않은 것은? (단, $f_{cm}$[MPa]은 콘크리트의 평균압축강도이다)
+  choices:
+    - 콘크리트의 할선탄성계수는 콘크리트의 단위질량 $m_c$의 값이 1,450 ～ 2,500 kg/m³인 콘크리트의 경우 $E_c=0.077m_c^{1.5}\sqrt[3]{f_{cm}}$ (MPa)이다.
+    - 보통중량골재를 사용한 콘크리트(단위질량 $m_c=2,300$ kg/m³)의 경우 $E_c=8,500\sqrt[3]{f_{cm}}$ (MPa)이다.
+    - 크리프 변형을 계산할 때 사용하는 탄성계수는 콘크리트 할선탄성계수와 동일하게 사용한다.
+    - 철근의 탄성계수는 $E_s=200,000$ (MPa)을 표준으로 하여야 한다.
+format: choice
+answer:
+  value: 크리프 변형을 계산할 때 사용하는 탄성계수는 콘크리트 할선탄성계수와 동일하게 사용한다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 콘크리트 탄성계수
+    course2015: 토목설계
+related: []
+hint: "탄성계수의 종류와 각 식이 쓰이는 상황을 하나씩 확인하자."
+firstIdea: 크리프 계산의 기준 탄성계수가 무엇인지 떠올린다.
+steps:
+  - title: 두 계수
+    body: 탄성 해석에는 할선탄성계수 $E_c$를, 크리프 변형 계산에는 초기접선탄성계수 $E_{ci}=1.18E_c$를 쓴다(KDS 14 20 10).
+    why: 크리프계수는 초기접선 기준의 탄성변형에 대한 비로 정의된다.
+  - title: 판정
+    body: 동일하게 쓴다는 ③이 옳지 않다. ①·②는 할선탄성계수 식, ④는 철근 탄성계수 표준값이다.
+    why: 두 값은 18% 차이가 난다.
+pitfalls:
+  - ②의 8,500 식을 다른 식과 혼동해 틀린 것으로 고르는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: Ec·Eci=1.18Ec·Es KDS 14 20 10(답을 드러내던 힌트 수정)"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

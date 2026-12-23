@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.212 ]
+problem:
+  passage: 2024-grade9-cs-computer-15
+  passageOnly: true
+  body: 다음 설명에 해당하는 모듈의 결합도는? 한 모듈이 다른 모듈의 내부 기능 및 자료를 직접 참조하거나 사용하는 경우로, 한 모듈에서 다른 모듈의 내부로 제어가 이동하는 경우도 이에 해당한다.
+  choices:
+    - 공통 결합도(common coupling)
+    - 내용 결합도(content coupling)
+    - 외부 결합도(external coupling)
+    - 자료 결합도(data coupling)
+format: choice
+answer:
+  value: 내용 결합도(content coupling)
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 결합도
+    course2015: 컴퓨터일반
+related: []
+hint: '설명 속 ‘다른 모듈의 내부를 직접’이라는 대목이 어느 수준의 의존인지 생각해 보자.'
+firstIdea: '결합도 유형마다 모듈이 무엇을 공유하는지 비교한다.'
+steps:
+  - title: 유형 비교
+    body: 자료 결합도는 필요한 값만 매개변수로, 공통 결합도는 전역 데이터를, 외부 결합도는 외부에서 선언한 데이터·형식·프로토콜을 공유한다.
+    why: 공유 대상이 유형을 가른다.
+  - title: 설명 대응
+    body: 다른 모듈의 내부 기능·자료를 직접 참조하거나 내부로 분기하는 것은 내용 결합도이므로 ②이다.
+    why: 모듈 경계를 넘어 내부에 손대는 가장 강한 결합이다.
+pitfalls:
+  - 전역 변수를 함께 쓰는 공통 결합도와 상대 모듈 내부를 직접 쓰는 내용 결합도를 구별한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

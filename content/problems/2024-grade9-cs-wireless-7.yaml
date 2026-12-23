@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.6066, 0.9823, 0.7174 ]
+problem:
+  passage: 2024-grade9-cs-wireless-7
+  passageOnly: true
+  body: 아날로그 신호를 평탄 표본화한 PAM(pulse amplitude modulation) 신호의 스펙트럼 변형을 보상하기 위해 사용되는 것은?
+  choices:
+    - 등화기
+    - 미분기
+    - 상관기
+    - 양자화기
+format: choice
+answer:
+  value: 등화기
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: PAM
+    course2015: 무선공학개론
+  - label: 구경 효과
+    course2015: 무선공학개론
+  - label: 등화기
+    course2015: 무선공학개론
+related: []
+hint: 평탄 표본화가 스펙트럼에 곱하는 함수가 무엇인지, 그 영향을 되돌리려면 어떤 장치가 필요한지 생각해 보자.
+firstIdea: 평탄 표본화는 sinc 모양의 감쇠(구경 효과)를 만든다.
+steps:
+  - title: 왜곡의 원인
+    body: 평탄 표본화는 표본값을 일정 시간 유지하므로 스펙트럼에 sinc 함수가 곱해져 고주파가 감쇠하는 구경 효과가 생긴다.
+    why: 유지 펄스의 푸리에 변환이 sinc 모양이다.
+  - title: 보상 장치
+    body: 복원 필터 뒤에 역특성을 가진 등화기(①)를 두어 보상한다. 미분기(②)는 고주파를 키우지만 sinc의 역특성이 아니고, 상관기(③)는 신호 검출, 양자화기(④)는 진폭 이산화 장치다.
+    why: 왜곡 함수의 역수를 곱하면 원래 스펙트럼이 된다.
+pitfalls:
+  - 표본화율을 높이는 것과 달리 구경 효과 보상은 등화로 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

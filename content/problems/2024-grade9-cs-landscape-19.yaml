@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-landscape
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.3407, 0.9821, 0.4781 ]
+problem:
+  passage: 2024-grade9-cs-landscape-19
+  passageOnly: true
+  body: 한 지점에서 15분 동안 15 mm의 비가 왔다면 평균 강우강도 [mm/hr]는?
+  choices:
+    - '40'
+    - '60'
+    - '80'
+    - '100'
+format: choice
+answer:
+  value: '60'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 강우강도
+    course2015: 조경학
+related: []
+hint: 15분 동안의 강우량을 1시간 기준으로 환산하자.
+firstIdea: 1시간은 15분의 몇 배인지 본다.
+steps:
+  - title: 단위 환산
+    body: 평균 강우강도는 강우량을 지속시간(시간)으로 나눈 값이다. 15분은 0.25시간이다.
+    why: 단위가 mm/hr이므로 시간 단위로 바꿔야 한다.
+  - title: 계산
+    body: |-
+      $$
+      I=\frac{15}{0.25}=60\ \text{mm/hr}
+      $$
+
+      답은 ②다.
+    why: 같은 세기로 1시간 내리면 4배가 된다.
+pitfalls:
+  - 15 mm를 그대로 쓰거나 분 단위 값을 환산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 15mm/0.25h=60 검산 일치, 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

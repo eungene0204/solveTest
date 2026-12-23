@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.8463, 0.4957, 0.98 ]
+problem:
+  passage: 2024-grade9-cs-system-sec-14
+  passageOnly: true
+  body: 신뢰 플랫폼 모듈(Trusted Platform Module)의 구성 요소로 옳지 않은 것은?
+  choices:
+    - 난수 발생기
+    - 암복호화 엔진
+    - RSA 키 발생기
+    - MD5 해시값 생성기
+format: choice
+answer:
+  value: MD5 해시값 생성기
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: TPM
+    course2015: 정보시스템 보안
+  - label: 암호 하드웨어
+    course2015: 정보시스템 보안
+related: []
+hint: TPM이 칩 안에서 제공하는 암호 기능을 알고리즘 이름까지 정리해 보자.
+firstIdea: TPM은 키 생성·난수·암호 연산·해시를 갖춘 보안 칩이다.
+steps:
+  - title: 구성 요소
+    body: TPM에는 난수 발생기, RSA 키 생성기, RSA 암복호화 엔진, SHA 해시 엔진과 키·플랫폼 상태를 담는 저장 공간이 있다.
+    why: 키를 칩 안에서 만들고 사용해 외부 노출을 막는 것이 목적이다.
+  - title: 틀린 구성
+    body: 해시는 SHA-1(TPM 1.2), SHA-256(TPM 2.0) 계열을 사용한다. MD5 해시값 생성기(④)는 구성 요소가 아니다. 난수 발생기(①), 암복호화 엔진(②), RSA 키 발생기(③)는 모두 포함된다.
+    why: MD5는 충돌 취약점이 알려져 신뢰 기반 장치의 해시로 쓰지 않는다.
+pitfalls:
+  - 「해시 생성기는 있어야 한다」는 생각에 ④를 지나치지 말고 알고리즘 이름을 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 힌트가 ④(해시)를 드러내 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

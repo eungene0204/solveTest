@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.6687, 0.4957, 0.8454 ]
+problem:
+  passage: 2024-grade9-cs-database-4
+  passageOnly: true
+  body: 데이터베이스 및 DBMS에 대한 설명으로 옳은 것은?
+  choices:
+    - 개념적 데이터 모델(conceptual data model)은 데이터가 컴퓨터의 저장 장치에 어떻게 저장되는가에 대한 세부 사항을 명시하는 개념을 제공한다.
+    - 데이터 정의어(DDL)를 이용하면 개념 스키마를 정의할 수 있다.
+    - 데이터 조작어(DML)는 무결성 제약 조건을 정의하는 명령어를 포함한다.
+    - DBMS는 데이터베이스 관리자나 일반 사용자가 아닌 응용 프로그래머를 위한 모듈은 제공하지 않는다.
+format: choice
+answer:
+  value: 데이터 정의어(DDL)를 이용하면 개념 스키마를 정의할 수 있다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 데이터 모델
+    course2015: 데이터베이스
+  - label: DDL과 DML
+    course2015: 데이터베이스
+related: []
+hint: '개념·논리·물리 수준이 각각 무엇을 다루는지와 언어의 역할을 연결해 보자.'
+firstIdea: '저장 세부 사항, 스키마 정의, 제약 조건, 모듈 제공 대상을 각각 확인한다.'
+steps:
+  - title: 데이터 모델
+    body: 저장 장치에 어떻게 저장되는지를 다루는 것은 물리적 데이터 모델이므로 ①은 틀렸다.
+    why: 개념적 모델은 개체와 관계처럼 사용자 관점의 구조를 다룬다.
+  - title: 언어
+    body: 스키마와 무결성 제약 조건의 정의는 DDL이 담당하므로 ②는 옳고 ③은 틀렸다.
+    why: DML은 정의된 구조 안의 데이터를 검색·삽입·삭제·갱신한다.
+  - title: DBMS 모듈
+    body: DBMS는 응용 프로그래머용 인터페이스뿐 아니라 DBA의 DDL 처리, 일반 사용자의 질의 처리 모듈도 제공하므로 ④는 틀렸다. 정답은 ②이다.
+    why: 사용자 유형마다 접근 경로가 마련돼 있다.
+pitfalls:
+  - 제약 조건을 ‘데이터를 다루는 명령’으로 보아 DML에 넣기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

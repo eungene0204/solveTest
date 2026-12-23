@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.4217, 0.9823, 0.6193 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-18
+  passageOnly: true
+  body: 철근콘크리트 연속 휨부재의 모멘트 재분배에 대한 설명으로 옳지 않은 것은? (단, $\varepsilon_t$는 공칭축강도에서 최외단 인장철근의 순인장 변형률이다)
+  choices:
+    - 경간 내의 단면에 대한 휨모멘트의 계산은 수정된 부모멘트를 사용하여야 한다.
+    - 근사해법에 의해 휨모멘트를 계산한 경우를 제외하고, 탄성이론에 의하여 산정한 연속 휨부재 받침부의 부모멘트는 20 % 이내에서 $1{,}000\varepsilon_t$ %만큼 증가 또는 감소시킬 수 있다.
+    - 휨모멘트 재분배 이후에도 정적 평형은 유지되어야 한다.
+    - 휨모멘트의 재분배는 휨모멘트를 감소시킬 단면에서 $\varepsilon_t$가 0.0075 미만인 경우에만 가능하다.
+format: choice
+answer:
+  value: 휨모멘트의 재분배는 휨모멘트를 감소시킬 단면에서 $\varepsilon_t$가 0.0075 미만인 경우에만 가능하다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 휨모멘트 재분배
+    course2015: 건축구조
+related: []
+hint: 모멘트 재분배의 허용 조건, 허용 범위, 평형 조건을 차례로 확인해 보자.
+firstIdea: $\varepsilon_t$와 재분배 허용률의 관계를 떠올린다.
+steps:
+  - title: 재분배 조건
+    body: 휨모멘트를 감소시킬 단면의 순인장변형률이 0.0075 이상일 때만 재분배할 수 있다.
+    why: 소성회전 능력이 있어야 모멘트가 옮겨 갈 수 있다.
+  - title: 틀린 진술 찾기
+    body: ④는 $\varepsilon_t$가 0.0075 미만인 경우에만 가능하다고 해 정반대다. ④가 옳지 않다.
+    why: 변형률이 작으면 취성적이라 재분배가 어렵다.
+  - title: 나머지 확인
+    body: ① 수정된 부모멘트로 경간 내 모멘트 계산, ② 20% 이내에서 $1000\varepsilon_t$% 증감, ③ 정적 평형 유지는 모두 기준 내용이다.
+    why: 허용률은 변형률에 비례하되 상한이 있다.
+pitfalls:
+  - 0.0075 이상·미만의 방향을 뒤집는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음(KDS 수치는 검수자 지식과 대조, 원문 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

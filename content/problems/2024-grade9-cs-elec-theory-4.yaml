@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.0483, 0.9823, 0.1591 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-4
+  passageOnly: true
+  body: 정지해 있는 두 점전하 사이에 작용하는 정전기력에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 두 전하량의 곱에 비례한다.
+    - 주위 매질에 영향을 받지 않는다.
+    - 두 전하 사이의 거리 제곱에 반비례한다.
+    - 두 전하를 연결하는 직선을 따라 작용한다.
+format: choice
+answer:
+  value: 주위 매질에 영향을 받지 않는다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 쿨롱 법칙
+    course2015: 전기이론
+related: []
+hint: '쿨롱 법칙 식에 들어가는 양과 힘의 방향을 선택지마다 하나씩 대조해 보세요.'
+firstIdea: '$F=\frac{Q_1Q_2}{4\pi\varepsilon r^2}$의 각 기호를 선택지와 맞춘다.'
+steps:
+  - title: 식의 구성
+    body: 힘의 크기는 $F=\frac{1}{4\pi\varepsilon}\frac{Q_1Q_2}{r^2}$이고 방향은 두 전하를 잇는 직선 방향입니다.
+    why: 전하량·거리·방향에 관한 설명은 이 식에서 그대로 읽힙니다.
+  - title: 매질의 영향
+    body: 유전율 $\varepsilon=\varepsilon_0\varepsilon_r$이 분모에 있어 매질에 따라 힘이 달라집니다. 따라서 ②가 틀립니다.
+    why: 비유전율이 큰 매질에서는 분극이 전기장을 약화시켜 힘이 $1/\varepsilon_r$배가 됩니다.
+pitfalls:
+  - ①(전하량의 곱에 비례), ③(거리 제곱에 반비례), ④(작용선 방향)는 모두 옳은 설명입니다.
+  - 옳지 않은 것을 고르는 문제입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인; 힌트가 ②(매질)를 가리켜 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

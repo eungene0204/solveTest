@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.5389, 0.4957, 0.664 ]
+problem:
+  passage: 2024-grade9-cs-computer-3
+  passageOnly: true
+  body: 암호화 및 복호화를 위하여 개인키와 공개키가 필요한 비대칭키 암호화 기법은?
+  choices:
+    - AES
+    - DES
+    - RSA
+    - SEED
+format: choice
+answer:
+  value: RSA
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 공개키 암호
+    course2015: 컴퓨터일반
+  - label: 대칭키 암호
+    course2015: 컴퓨터일반
+related: []
+hint: '각 알고리즘이 암호화와 복호화에 같은 키를 쓰는지 다른 키를 쓰는지 구분해 보자.'
+firstIdea: '선택지를 대칭키(블록 암호)와 비대칭키로 나눈다.'
+steps:
+  - title: 대칭키 암호 가려내기
+    body: AES, DES는 미국 표준 블록 암호이고 SEED는 국내에서 개발한 블록 암호로, 셋 다 암호화와 복호화에 같은 비밀키를 쓴다.
+    why: 블록 암호는 대칭키 방식이라 공개키·개인키 쌍이 없다.
+  - title: 비대칭키 확인
+    body: RSA는 큰 수의 소인수분해가 어렵다는 성질에 기반해 공개키와 개인키 한 쌍을 쓰므로 ③이다.
+    why: 문제의 조건인 서로 다른 두 키를 쓰는 방식은 RSA뿐이다.
+pitfalls:
+  - SEED는 국산 알고리즘이라는 점 때문에 헷갈릴 수 있지만 128비트 대칭키 블록 암호다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

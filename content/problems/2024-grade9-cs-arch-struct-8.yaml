@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.6818, 0.9822, 0.8943 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-8
+  passageOnly: true
+  body: 긴 변의 순경간($\ell_n$)이 5 m이며, 테두리보를 제외하고 슬래브 주변에 보가 없는 2방향 슬래브의 최소 두께에 대한 설명으로 옳지 않은 것은? (단, 제시된 조건 외에 비교되는 슬래브의 조건은 동일하며, 슬래브의 두께는 120 mm를 초과한다)
+  choices:
+    - 철근의 설계기준항복강도가 증가할수록 슬래브 최소 두께는 감소한다.
+    - 외부 슬래브의 경우 테두리보가 없는 슬래브보다 테두리보가 있는 슬래브의 최소 두께가 작다.
+    - 지판이 있는 경우 테두리보가 없는 외부 슬래브보다 내부 슬래브의 최소 두께가 작다.
+    - 내부 슬래브의 경우 지판이 없는 슬래브보다 지판이 있는 슬래브의 최소 두께가 작다.
+format: choice
+answer:
+  value: 철근의 설계기준항복강도가 증가할수록 슬래브 최소 두께는 감소한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 2방향 슬래브 최소두께
+    course2015: 건축구조
+related: []
+hint: 최소 두께 표에서 항복강도, 지판, 테두리보가 각각 두께를 늘리는지 줄이는지 보자.
+firstIdea: KDS의 $\ell_n/33$ 같은 분모 값의 변화를 떠올린다.
+steps:
+  - title: 항복강도의 영향
+    body: 지판이 없는 내부 슬래브의 최소 두께는 $f_y=300$ MPa에서 $\ell_n/35$, 400 MPa에서 $\ell_n/33$처럼 항복강도가 클수록 분모가 작아져 두께가 커진다.
+    why: 고강도 철근은 사용하중에서 변형이 커 처짐이 늘기 때문이다.
+  - title: 틀린 진술 찾기
+    body: ①은 항복강도가 증가하면 두께가 감소한다고 했으므로 옳지 않다.
+    why: 방향이 반대다.
+  - title: 나머지 확인
+    body: ② 테두리보, ③ 내부 슬래브, ④ 지판은 모두 강성을 높이거나 조건을 유리하게 해 최소 두께를 줄인다.
+    why: 구속과 강성이 클수록 처짐이 작다.
+pitfalls:
+  - 강도가 크면 단면이 작아도 된다는 강도 관점을 처짐 규정에 적용한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 직접 풀이 ① 일치. 지판 없는 내부 슬래브 fy=300 값 ln/36을 ln/35로 수정(학술 PDF 표 참고, KDS 원문은 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

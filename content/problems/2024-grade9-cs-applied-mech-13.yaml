@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 13
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.5226, 0.4959, 0.8633 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-13
+  passageOnly: true
+  body: |-
+    그림과 같이 바닥틀을 지지하는 거더에서 D ～ E구간 전단력 $V_{D\sim E}$의 정성적인 영향선으로 옳은 것은? (단, 거더의 휨강성은 일정하다)
+    (그림: A(힌지)와 F(롤러)로 지지된 거더 위 A, B, C, D, E, F에 가로보가 있고 그 위로 세로보가 하중을 전달한다. 선택지는 네 가지 영향선 그림이다.)
+  choices:
+    - "①: A~D는 0, D에서 음(−)으로 뛰었다가 F까지 직선으로 0"
+    - "②: A에서 D까지 음(−)으로 커지고 D에서 양(+)으로 뛴 뒤 F에서 0"
+    - "③: A에서 E까지 양(+)으로 커졌다가 F에서 0"
+    - "④: A에서 D까지 음(−)으로 커지고, D~E에서 직선으로 올라 E에서 양(+), F에서 0"
+format: choice
+answer:
+  value: "④: A에서 D까지 음(−)으로 커지고, D~E에서 직선으로 올라 E에서 양(+), F에서 0"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 영향선
+    course2015: 응용역학개론
+  - label: 바닥틀
+    course2015: 응용역학개론
+related: []
+hint: 하중이 세로보를 거쳐 가로보 위치에서만 거더에 전달된다는 점을 생각해 보자.
+firstIdea: 단순보 전단 영향선을 그린 뒤, 해당 격간 안은 직선으로 잇는다.
+steps:
+  - title: 격간 바깥
+    body: 단위하중이 A~D에 있으면 $V_{DE}=-R_F$, E~F에 있으면 $V_{DE}=R_A$다.
+    why: 격간 밖의 하중에 대해서는 한쪽 반력만 보면 전단력이 정해진다.
+  - title: 격간 안
+    body: D~E 사이의 하중은 D, E의 가로보로 나뉘어 전달되므로 영향선은 D의 음의 값에서 E의 양의 값까지 직선이다. 이 모양이 ④다. ①·②는 D에서 수직으로 뛰는 형태라 간접하중의 특성에 맞지 않고, ③은 모멘트 영향선처럼 부호가 바뀌지 않는다.
+    why: 간접하중에서는 영향선에 불연속이 생기지 않는다.
+pitfalls:
+  - 직접 재하되는 단순보처럼 D에서 수직으로 뛰는 영향선을 고르는 실수
+  - 휨모멘트 영향선 모양과 혼동하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 간접하중 영향선 그림 대조"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

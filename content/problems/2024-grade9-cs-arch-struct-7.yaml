@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.5422, 0.9822, 0.6661 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-7
+  passageOnly: true
+  body: 평지붕설하중에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 기본지붕설하중계수 $C_b$는 일반적으로 0.7로 한다.
+    - 건축물의 중요도가 1등급일 때 중요도 계수는 1.1이다.
+    - 모든 면의 주변이 바람막이가 없이 노출된 지붕이고, 거센바람이 부는 지역의 노출계수는 0.8이다.
+    - 난방 이외 동일한 조건일 경우 비난방구조물은 난방구조물에 비해 평지붕설하중이 감소된다.
+format: choice
+answer:
+  value: 난방 이외 동일한 조건일 경우 비난방구조물은 난방구조물에 비해 평지붕설하중이 감소된다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 평지붕설하중
+    course2015: 건축구조
+related: []
+hint: 설하중 식을 이루는 계수가 각각 어떤 조건에서 커지고 작아지는지 따져 보자.
+firstIdea: $p_f=C_b C_e C_t I_s S_g$의 계수별 값을 떠올린다.
+steps:
+  - title: 설하중 식
+    body: 평지붕설하중은 기본계수 $C_b$, 노출계수 $C_e$, 온도계수 $C_t$, 중요도계수 $I_s$, 지상적설하중 $S_g$의 곱이다.
+    why: 각 계수가 영향 요인을 하나씩 반영한다.
+  - title: 온도계수 판정
+    body: 난방구조물은 $C_t=1.0$, 비난방구조물은 $C_t=1.2$다. 비난방이면 눈이 덜 녹아 하중이 증가하므로 ④가 옳지 않다.
+    why: 열이 지붕으로 전달되지 않으면 눈이 쌓인 채 남는다.
+  - title: 나머지 확인
+    body: ① $C_b=0.7$, ② 중요도 1등급 1.1, ③ 거센바람 지역의 완전노출 지붕 $C_e=0.8$은 기준값이다.
+    why: 바람이 강하고 막힘이 없을수록 노출계수가 작다.
+pitfalls:
+  - 비난방 건물은 열이 없어 하중 관리가 쉽다고 착각해 계수 방향을 뒤집는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음(KDS 수치는 검수자 지식과 대조, 원문 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

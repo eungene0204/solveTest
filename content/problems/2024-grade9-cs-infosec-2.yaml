@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.2572, 0.4957, 0.3896 ]
+problem:
+  passage: 2024-grade9-cs-infosec-2
+  passageOnly: true
+  body: 원본 파일에 숨기고자 하는 정보를 삽입하고 숨겨진 정보의 존재 여부를 알기 어렵게 하는 기술은?
+  choices:
+    - 퍼징(Fuzzing)
+    - 스캐닝(Scanning)
+    - 크립토그래피(Cryptography)
+    - 스테가노그래피(Steganography)
+format: choice
+answer:
+  value: 스테가노그래피(Steganography)
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 스테가노그래피
+    course2015: 정보보호론
+  - label: 암호
+    course2015: 정보보호론
+related: []
+hint: '문제가 요구하는 목표를 한 구절로 뽑은 뒤 네 기술의 목적과 차례로 비교해 보자.'
+firstIdea: '‘존재 여부를 알기 어렵게’라는 목표를 가진 기술을 고른다.'
+steps:
+  - title: 용어 구분
+    body: 크립토그래피는 내용을 암호화해 읽지 못하게 하지만 암호문이 있다는 것은 드러난다. 퍼징은 결함 탐지, 스캐닝은 대상 탐색 기법이다.
+    why: 각 기술의 목적이 다르다.
+  - title: 결론
+    body: 원본 파일에 정보를 삽입해 존재 자체를 감추는 것은 스테가노그래피, ④다.
+    why: 이미지·음성 파일의 하위 비트에 숨기는 방식이 대표적이다.
+pitfalls:
+  - 숨긴다는 말만 보고 암호화(③)를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

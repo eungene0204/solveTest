@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.419, 0.4957, 0.6105 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-4
+  passageOnly: true
+  body: |-
+    접근 제어 방식에 대한 다음 설명의 (가)와 (나)에 들어갈 내용을 바르게 연결한 것은?
+
+    (가)는 사용자 ID가 아닌 시스템에서 정의한 사용자의 역할을 바탕으로 접근 권한을 정의한다. 각 사용자는 (나) 정적 또는 동적으로 할당될 수 있다.
+  choices:
+    - (가) DAC, (나) 하나의 역할에만
+    - (가) DAC, (나) 여러 개의 역할에
+    - (가) RBAC, (나) 하나의 역할에만
+    - (가) RBAC, (나) 여러 개의 역할에
+format: choice
+answer:
+  value: (가) RBAC, (나) 여러 개의 역할에
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: RBAC
+    course2015: 네트워크 보안
+  - label: 접근통제
+    course2015: 네트워크 보안
+related: []
+hint: 권한을 사람에게 직접 주는지, 직무에 주는지를 구분하고 한 사람이 맡을 수 있는 직무 수를 생각해 보자.
+firstIdea: 「역할」 기반 접근통제의 사용자–역할 관계를 묻는다.
+steps:
+  - title: 방식 판별
+    body: 역할을 기준으로 권한을 정의하는 방식은 RBAC이다. DAC는 객체 소유자가 사용자 ID를 기준으로 권한을 준다.
+    why: 역할에 권한을 묶으면 인사 이동 때 역할 배정만 바꾸면 된다.
+  - title: 할당 관계
+    body: RBAC에서 사용자와 역할은 다대다 관계이므로 한 사용자는 여러 역할에 할당될 수 있다. 따라서 ④다.
+    why: 한 사람이 여러 직무를 겸하는 현실을 반영한다.
+pitfalls:
+  - ③은 역할을 직급처럼 하나만 갖는다고 본 경우다. 다만 직무 분리 규칙으로 특정 역할의 동시 할당은 제한할 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 4번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

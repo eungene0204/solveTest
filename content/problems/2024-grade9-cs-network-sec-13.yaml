@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.1849, 0.4959, 0.418 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-13
+  passageOnly: true
+  body: |-
+    (가)와 (나)에 들어갈 내용을 바르게 연결한 것은?
+
+    스위치 환경에서 공격자의 스위치 재밍을 통해 스위치의 매핑 테이블의 최대 저장 개수보다 더 많은 정보가 추가되어 스위치가 (가) 모드로 동작하여, 같은 스위치 내에 위치한 공격자는 네트워크 인터페이스 카드를 (나) 모드로 설정하여 스니핑이 가능하다.
+  choices:
+    - (가) Broadcast, (나) Full-duplex
+    - (가) Broadcast, (나) Promiscuous
+    - (가) Unicast, (나) Full-duplex
+    - (가) Unicast, (나) Promiscuous
+format: choice
+answer:
+  value: (가) Broadcast, (나) Promiscuous
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 스위치 재밍
+    course2015: 네트워크 보안
+  - label: 스니핑
+    course2015: 네트워크 보안
+related: []
+hint: MAC 테이블을 쓸 수 없게 된 스위치가 프레임을 어떻게 내보내는지, 그리고 남의 프레임을 받으려면 NIC가 어떻게 동작해야 하는지 생각해 보자.
+firstIdea: 테이블 포화 → 모든 포트 전송 → 무차별 수신의 흐름이다.
+steps:
+  - title: 스위치의 상태
+    body: MAC 테이블이 가득 차면 새 목적지를 학습하지 못해 프레임을 모든 포트로 내보내는 Broadcast(허브처럼 동작) 모드가 된다.
+    why: 목적지 포트를 모르면 전부에게 보낼 수밖에 없다.
+  - title: NIC 설정
+    body: 자신이 목적지가 아닌 프레임까지 받아들이려면 NIC를 Promiscuous(무차별) 모드로 설정해야 한다. 따라서 ②다.
+    why: 기본 상태의 NIC는 자기 MAC 주소가 아닌 프레임을 버린다.
+pitfalls:
+  - Full-duplex는 송수신 방식일 뿐 수신 필터와 무관하다(①, ③).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 2번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

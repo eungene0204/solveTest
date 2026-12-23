@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.3357 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-9
+  passageOnly: true
+  body: |-
+    그림과 같은 부재에서 초기 축방향 변형률은 스트레인 게이지에 의해 0으로 측정되었다. 이후로 B점의 하중 P와 주변 온도 변화 ΔT = −30 °C으로 인하여 축방향 변형률이 $+2400\times10^{-6}$으로 측정되었다면, 이때 부재의 축방향 응력[MPa]은? (단, 탄성계수 E = 100 GPa, 열팽창계수 $\alpha=20\times10^{-6}$/°C이며, 부재의 자중은 무시한다)
+    (그림: 상단 A가 고정되고 하단 B가 자유로운 연직 부재에 B에서 아래로 P가 작용한다.)
+  choices:
+    - "120"
+    - "180"
+    - "240"
+    - "300"
+format: choice
+answer:
+  value: "300"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 축변형률
+    course2015: 응용역학개론
+  - label: 온도변형
+    course2015: 응용역학개론
+related: []
+hint: 게이지가 읽는 값에는 어떤 원인의 변형이 함께 들어 있는지 나눠 보자.
+firstIdea: 측정 변형률은 응력에 의한 변형률과 온도에 의한 자유 변형률의 합이다.
+steps:
+  - title: 온도 변형률
+    body: $\varepsilon_T=\alpha\Delta T=20\times10^{-6}\times(-30)=-600\times10^{-6}$. 하단이 자유라 온도 수축은 응력을 만들지 않는다.
+    why: 구속이 없으면 온도 변화는 변형만 일으킨다.
+  - title: 응력 변형률 분리
+    body: $\varepsilon_\sigma=2400\times10^{-6}-(-600\times10^{-6})=3000\times10^{-6}$, $\sigma=E\varepsilon_\sigma=100{,}000\times0.003=300$ MPa. ④다. ③ 240은 온도 영향을 무시한 값, ②는 부호를 반대로 뺀 값이다.
+    why: 훅의 법칙은 응력이 만든 변형률에만 적용한다.
+pitfalls:
+  - 측정 변형률에 E를 바로 곱하는 실수
+  - 온도 하강의 음의 부호를 놓쳐 2400에서 600을 빼는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 온도·응력 변형률 분리"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

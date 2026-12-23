@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.0992, 0.4957, 0.1535 ]
+problem:
+  passage: 2024-grade9-cs-network-sec-1
+  passageOnly: true
+  body: 공격자가 ARP 스푸핑 공격으로 위조하려는 것은?
+  choices:
+    - Port 번호
+    - ICMP 에코 요청 패킷
+    - MAC 주소
+    - DNS 응답 메시지
+format: choice
+answer:
+  value: MAC 주소
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: ARP 스푸핑
+    course2015: 네트워크 보안
+related: []
+hint: ARP가 어떤 주소를 어떤 주소로 바꿔 주는 프로토콜인지부터 확인해 보자.
+firstIdea: ARP는 IP 주소에 대응하는 물리 주소를 알려 준다.
+steps:
+  - title: ARP의 기능
+    body: ARP는 IP 주소에 대응하는 MAC 주소를 알아내는 프로토콜이며, 응답을 검증하지 않고 ARP 캐시에 반영한다.
+    why: 인증 절차가 없어 가짜 응답이 그대로 받아들여진다.
+  - title: 공격 대상
+    body: "공격자는 자신의 MAC 주소를 다른 IP(예: 게이트웨이)의 MAC 주소인 것처럼 속인다. 따라서 ③이다. Port 번호(①), ICMP 에코 요청(②), DNS 응답(④)은 ARP가 다루는 정보가 아니다."
+    why: 트래픽이 공격자를 거치게 만드는 것이 목적이다.
+pitfalls:
+  - DNS 스푸핑은 도메인 응답을, ARP 스푸핑은 IP–MAC 대응을 속인다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 3번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.37, 0.4957, 0.4866 ]
+problem:
+  passage: 2024-grade9-cs-forest-mgmt-3
+  passageOnly: true
+  body: 벌채목의 재적측정 방법 중 중앙단면적에 가중치를 부여하여 계산하는 재적공식은?
+  choices:
+    - Brereton 식
+    - Newton 식
+    - Smalian 식
+    - Huber 식
+format: choice
+answer:
+  value: Newton 식
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 벌채목의 구적식
+    course2015: 임업경영
+related: []
+hint: 각 구적식이 원구·중앙·말구 단면적 중 무엇을 쓰는지 적어 보자.
+firstIdea: 중앙단면적 앞에 계수가 붙는 식을 찾는다.
+steps:
+  - title: 식 비교
+    body: Huber식은 $V=g_m l$, Smalian식은 $V=\dfrac{g_0+g_n}{2}l$이다.
+    why: 단면적을 어디서 재는지가 식을 구분하는 기준이다.
+  - title: 가중치 확인
+    body: Newton식은 $V=\dfrac{g_0+4g_m+g_n}{6}l$로 중앙단면적에 4의 가중치를 준다. 답은 ②다.
+    why: 세 단면을 쓰면서 중앙을 강조해 정확도가 높다.
+pitfalls:
+  - 중앙단면적만 쓰는 Huber식과 '가중치를 주는' Newton식을 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 전체·직접 풀이 정답 일치, 본문·해설 대조; 본문 줄바꿈 공백 수정; paperCrop 한 줄 형식
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

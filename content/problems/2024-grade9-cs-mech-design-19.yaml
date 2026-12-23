@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.7846, 0.9823, 0.8638 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-19
+  passageOnly: true
+  body: 잇수가 30개인 스프로킷 휠이 500 rpm으로 회전할 때, 피치가 20 mm인 롤러 체인의 평균속도[m/s]는?
+  choices:
+    - "5"
+    - "10"
+    - "15"
+    - "20"
+format: choice
+answer:
+  value: "5"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 체인 전동
+    course2015: 기계설계
+  - label: 평균속도
+    course2015: 기계설계
+related: []
+hint: 스프로킷이 한 바퀴 돌 때 체인이 이동하는 길이를 생각하자.
+firstIdea: 한 회전에 잇수×피치만큼 체인이 나간다.
+steps:
+  - title: 속도식
+    body: $v=\dfrac{zpN}{60\times1000}$ (p는 mm).
+    why: 피치원 둘레를 잇수와 피치의 곱으로 본다.
+  - title: 계산
+    body: $v=\dfrac{30\times20\times500}{60000}=5$ m/s (①). ②~④는 배수를 잘못 잡은 값이다.
+    why: rpm을 초당 회전수로 바꾼다.
+pitfalls:
+  - 분을 초로 바꾸지 않는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 체인 속도"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

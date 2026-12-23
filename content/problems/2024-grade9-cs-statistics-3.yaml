@@ -1,0 +1,61 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.578, 0.4958, 0.6891 ]
+problem:
+  passage: 2024-grade9-cs-statistics-3
+  passageOnly: true
+  body: 확률변수 $X$, $Y$에 대하여 $E[X(Y+1)]=9$, $E[Y(X+1)]=10$, $E(X+Y)=7$일 때, 공분산 $Cov(X,Y)$의 값은?
+  choices:
+    - －6
+    - －5
+    - '5'
+    - '6'
+format: choice
+answer:
+  value: －6
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 공분산
+    course2015: 통계학개론
+  - label: 기댓값의 선형성
+    course2015: 통계학개론
+related: []
+hint: '두 식을 전개해 기댓값들의 관계를 만들어 보세요.'
+firstIdea: '$Cov(X,Y)=E(XY)-E(X)E(Y)$'
+steps:
+  - title: 전개
+    body: $E(XY)+E(X)=9$, $E(XY)+E(Y)=10$
+    why: 기댓값은 합에 대해 나눌 수 있습니다.
+  - title: 세 값
+    body: 더하면 $2E(XY)+7=19$, $E(XY)=6$, $E(X)=3$, $E(Y)=4$
+    why: 합이 주어져 있어 E(XY)가 먼저 풀립니다.
+  - title: 공분산
+    body: $6-3\times4=-6$
+    why: 공분산 정의에 대입합니다.
+pitfalls:
+  - $E(XY)=6$을 그대로 공분산으로 고르면 6이 됩니다.
+  - $E(X)E(Y)-E(XY)$처럼 거꾸로 빼면 부호가 바뀌어 6이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인; 어색한 pitfall 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

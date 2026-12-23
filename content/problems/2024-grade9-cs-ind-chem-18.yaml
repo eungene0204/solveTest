@@ -1,0 +1,57 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-ind-chem
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5047, 0.1905, 0.9828, 0.3765 ]
+problem:
+  passage: 2024-grade9-cs-ind-chem-18
+  passageOnly: true
+  body: 25 °C 수용액에서 $A^{2+}(aq)+2e^-\to A(s)$, $E^\circ_{red}=-1.6$ V vs. SHE이고 $B^+(aq)+e^-\to B(s)$, $E^\circ_{red}=-0.2$ V vs. SHE인 전극 A, B로 구성된 전지의 기전력[V]은?
+  choices:
+    - '0.6'
+    - '1.2'
+    - '1.4'
+    - '1.8'
+format: choice
+answer:
+  value: '1.4'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 표준 환원 전위
+    course2015: 공업화학
+  - label: 전지 기전력
+    course2015: 공업화학
+related: []
+hint: '어느 전극이 환원 전극이 되는지 정한 뒤 전위차를 구한다.'
+firstIdea: '$E^\circ_{cell}=E^\circ_{cathode}-E^\circ_{anode}$'
+steps:
+  - title: 전극 결정
+    body: 환원 전위가 큰 B가 환원 전극, A가 산화 전극이다.
+    why: 자발적 전지는 기전력이 양수여야 한다.
+  - title: 기전력
+    body: $E^\circ=(-0.2)-(-1.6)=1.4$ V
+    why: 전위는 세기 성질이라 전자 수를 맞추려고 B의 반응을 2배 해도 값은 곱하지 않는다.
+pitfalls:
+  - $-0.2\times2$를 해 1.2 V로 계산하거나 두 값을 더해 1.8 V로 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 기전력 재계산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

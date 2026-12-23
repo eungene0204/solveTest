@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.4246 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-7
+  passageOnly: true
+  body: |-
+    그림과 같이 단면이 비대칭인 앵글(angle)의 측면필릿 용접이음에서, 앵글의 도심(G)으로부터 편위되어 부재에 인장하중(P)이 작용할 때 용접길이비($l_1/l_2$)는? (단, 용접부 목두께는 같고, $x_1$, $x_2$에 비해 충분히 작다)
+    (그림: 도심 G를 지나는 하중선에서 용접선 l₁까지 거리 x₁, 용접선 l₂까지 거리 x₂.)
+  choices:
+    - $\dfrac{x_1}{x_2}$
+    - $\dfrac{x_2}{x_1}$
+    - $\dfrac{(x_1+x_2)}{x_1}$
+    - $\dfrac{(x_1+x_2)}{x_2}$
+format: choice
+answer:
+  value: $\dfrac{x_2}{x_1}$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 필릿 용접
+    course2015: 기계설계
+  - label: 편심하중
+    course2015: 기계설계
+related: []
+hint: 두 용접선이 나눠 받는 힘이 도심에 대해 비틀림을 만들지 않으려면 어떤 조건이 필요한지 생각하자.
+firstIdea: 각 용접선의 힘은 길이에 비례하므로, 도심에 대한 모멘트를 같게 둔다.
+steps:
+  - title: 힘의 분담
+    body: 목두께가 같으므로 각 용접선의 저항력은 $F_1\propto l_1$, $F_2\propto l_2$다.
+    why: 허용응력과 목두께가 같으면 저항력은 길이만의 함수다.
+  - title: 모멘트 평형
+    body: 도심에 대해 $l_1x_1=l_2x_2$ 이므로 $\dfrac{l_1}{l_2}=\dfrac{x_2}{x_1}$ (②). ①은 거리에 비례하게 배분한 것이고, ③·④는 전체 폭과 한쪽 거리의 비로 각 용접선의 하중 분담률을 뒤섞은 값이다.
+    why: 도심에 가까운 용접선이 더 길어야 한다.
+pitfalls:
+  - 거리에 비례해 용접 길이를 배분하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 용접 길이 모멘트 평형"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

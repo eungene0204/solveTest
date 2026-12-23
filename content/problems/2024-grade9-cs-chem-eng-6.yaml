@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.3373, 0.9823, 0.4859 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-6
+  passageOnly: true
+  body: |-
+    반지름이 $10\,\mu m$이고 밀도가 $1.1\,g\,cm^{-3}$인 구형 입자가 정지하고 있는 물 속에서 자유침강(free settling)할 때의 종말속도 $[cm\,s^{-1}]$는?
+    (단, 구형 입자에는 부력, 항력, 중력만이 작용하며, 물의 밀도는 $1.0\,g\,cm^{-3}$, 물의 점도는 $0.001\,Pa\,s$, 중력가속도는 $9\,m\,s^{-2}$이다)
+  choices:
+    - '0.001'
+    - '0.002'
+    - '0.004'
+    - '0.008'
+format: choice
+answer:
+  value: '0.002'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 자유침강
+    course2015: 화학공학일반
+  - label: Stokes 법칙
+    course2015: 화학공학일반
+  - label: 종말속도
+    course2015: 화학공학일반
+related: []
+hint: '입자가 아주 작으므로 층류 영역의 항력식을 쓰고, 단위를 통일한다.'
+firstIdea: 'Stokes 영역의 종말속도는 $v_t=\dfrac{2r^2(\rho_p-\rho)g}{9\mu}$이다.'
+steps:
+  - title: SI 단위로 정리
+    body: $r=10^{-5}\,m$, $\rho_p-\rho=100\,kg\,m^{-3}$, $\mu=0.001\,Pa\,s$, $g=9\,m\,s^{-2}$.
+    why: 점도가 Pa s로 주어졌으므로 모두 SI로 맞추는 것이 안전하다.
+  - title: 대입
+    body: $v_t=\dfrac{2\times10^{-10}\times100\times9}{9\times0.001}=2\times10^{-5}\,m\,s^{-1}$
+    why: 중력에서 부력을 뺀 힘이 Stokes 항력 $6\pi\mu r v$와 같아지는 조건이다.
+  - title: 단위 환산과 검토
+    body: $2\times10^{-5}\,m\,s^{-1}=0.002\,cm\,s^{-1}$. 입자 Reynolds 수는 $4\times10^{-4}$ 정도로 1보다 훨씬 작다.
+    why: 묻는 단위가 cm s⁻¹이고, Stokes 식 적용 가능 여부도 확인해야 한다.
+pitfalls:
+  - 반지름 식에 지름을 넣거나, 지름 식 $d^2/18$의 분모와 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. Stokes 종말속도·Re 재계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

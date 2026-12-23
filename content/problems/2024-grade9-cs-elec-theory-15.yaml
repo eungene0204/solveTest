@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 15
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.0485, 0.4959, 0.3203 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-15
+  passageOnly: true
+  body: "그림의 회로에서 스위치 S는 $t=0$일 때 개방된다. 스위치 S가 닫혀 있을 때 회로의 시정수 $\\tau_1$ [sec]과 $t>0$에서 스위치 S가 개방된 회로의 시정수 $\\tau_2$ [sec]는? 회로: 전원 $V$–S–2 [Ω]–마디, 마디에서 아래로 2 [Ω], 오른쪽으로 1 [Ω]과 2 [F] 직렬."
+  choices:
+    - $\tau_1=4$, $\tau_2=4$
+    - $\tau_1=4$, $\tau_2=6$
+    - $\tau_1=6$, $\tau_2=4$
+    - $\tau_1=6$, $\tau_2=6$
+format: choice
+answer:
+  value: $\tau_1=4$, $\tau_2=6$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: RC 시정수
+    course2015: 전기이론
+  - label: 테브난 저항
+    course2015: 전기이론
+related: []
+hint: '두 경우 각각 커패시터 단자에서 본 저항이 무엇인지 따로 구해 보세요.'
+firstIdea: '$\tau=R_{th}C$이며 전압원은 단락하고 열린 스위치는 끊어 본다.'
+steps:
+  - title: 스위치 닫힘
+    body: 전원을 단락하면 $R_{th}=1+(2\parallel2)=2\,\Omega$, $\tau_1=4$ s
+    why: 커패시터에서 보면 두 2 Ω이 병렬이 됩니다.
+  - title: 스위치 개방
+    body: 왼쪽 가지가 끊겨 $R_{th}=1+2=3\,\Omega$, $\tau_2=6$ s
+    why: 개방된 가지에는 전류가 흐를 수 없어 저항에서 제외됩니다.
+pitfalls:
+  - 닫힌 상태에서 두 2 [Ω]을 직렬로 더하지 마세요.
+  - 시정수 순서를 바꿔 읽지 않도록 주의하세요.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

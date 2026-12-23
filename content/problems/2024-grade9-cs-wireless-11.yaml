@@ -1,0 +1,64 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.6852, 0.4957, 0.8231 ]
+problem:
+  passage: 2024-grade9-cs-wireless-11
+  passageOnly: true
+  body: 시간 영역에서 연속인 신호 $g(t)=\mathrm{sinc}(2t)$의 에너지는? (단, $\mathrm{sinc}(t)$는 $t\neq0$이면 $\frac{\sin(\pi t)}{\pi t}$, $t=0$이면 1이다)
+  choices:
+    - "0.5"
+    - "1"
+    - "2"
+    - "4"
+format: choice
+answer:
+  value: "0.5"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: sinc 함수
+    course2015: 무선공학개론
+  - label: 에너지
+    course2015: 무선공학개론
+  - label: Parseval 정리
+    course2015: 무선공학개론
+related: []
+hint: 시간 영역 적분이 까다로우면 주파수 영역의 모양을 이용해 보자.
+firstIdea: sinc의 푸리에 변환은 사각 함수이고 Parseval 정리를 쓴다.
+steps:
+  - title: 푸리에 변환
+    body: $\mathrm{sinc}(2t)$의 변환은 $|f|<1$에서 크기 $\frac12$인 사각 함수다.
+    why: 시간에서 2배 압축하면 주파수에서는 2배 넓어지고 높이는 절반이 된다.
+  - title: 에너지
+    body: |-
+      Parseval 정리로
+      $$
+      E=\int_{-1}^{1}\left(\tfrac12\right)^2df=\tfrac12
+      $$
+      이므로 0.5(①)다.
+    why: 시간 영역 에너지와 주파수 영역 에너지는 같다.
+pitfalls:
+  - $\mathrm{sinc}(t)$의 에너지 1을 그대로 고르면 ②다. 시간 압축 비율만큼 에너지가 줄어든다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·블라인드 풀이 1번 일치. 해설·힌트 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

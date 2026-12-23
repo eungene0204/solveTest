@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0179, 0.4656, 0.4959, 0.6309 ]
+problem:
+  passage: 2024-grade9-cs-elec-machines-16
+  passageOnly: true
+  body: 단자전압 220 [V], 전기자저항 0.2 [Ω]인 직류분권발전기의 회전수가 1,200 [rpm]일 때, 전기자전류는 100 [A]이다. 이 발전기의 단자전압과 전기자전류를 기존과 동일한 값으로 하여 전동기로 운전할 때의 회전수 [rpm]는? (단, 전기자반작용에 의한 전압강하와 브러시의 접촉에 의한 전압강하는 무시한다)
+  choices:
+    - 1,000
+    - 1,100
+    - 1,200
+    - 1,440
+format: choice
+answer:
+  value: 1,000
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 직류기 발전·전동 변환
+    course2015: 전기기기
+related: []
+hint: '발전기일 때와 전동기일 때 전기자 전압방정식의 부호가 어떻게 다른지 확인하세요.'
+firstIdea: '발전기 $E=V+I_aR_a$, 전동기 $E=V-I_aR_a$이며 자속이 같으면 $E\propto N$이다.'
+steps:
+  - title: 두 기전력
+    body: 발전기 $E_g=220+100\times0.2=240$ V, 전동기 $E_m=220-20=200$ V
+    why: 전류 방향이 반대라 전압강하의 부호가 바뀝니다.
+  - title: 속도
+    body: 단자전압이 같은 분권기라 계자전류와 자속이 같으므로 $N=1200\times\dfrac{200}{240}=1000$ rpm
+    why: 기전력은 자속과 속도의 곱에 비례합니다.
+pitfalls:
+  - 전동기에서도 $E=V+I_aR_a$로 두면 1,200 rpm이 그대로 나옵니다.
+  - 비를 거꾸로 곱하면 1,440 rpm이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

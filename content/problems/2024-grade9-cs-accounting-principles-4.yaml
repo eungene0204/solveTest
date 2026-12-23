@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.3386, 0.9821, 0.4494 ]
+problem:
+  passage: 2024-grade9-cs-accounting-principles-4
+  passageOnly: true
+  body: 사채에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 사채발행 시 시장이자율이 액면이자율보다 높은 경우 할인발행 된다.
+    - 사채를 할인발행한 경우 매년 인식할 이자비용은 증가한다.
+    - 사채할증발행차금 잔액은 매년 감소한다.
+    - 사채할인발행차금 상각액은 매년 감소한다.
+format: choice
+answer:
+  value: 사채할인발행차금 상각액은 매년 감소한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 사채의 발행과 상각
+    course2015: 회계원리
+  - label: 유효이자율법
+    course2015: 회계원리
+related: []
+hint: '할인발행과 할증발행 각각에서 장부금액이 만기까지 어느 방향으로 움직이는지 그려 보세요.'
+firstIdea: '유효이자율법에서는 이자비용이 장부금액에 비례하고, 상각액은 이자비용과 표시이자의 차이다.'
+steps:
+  - title: 장부금액의 방향
+    body: 시장이자율이 액면이자율보다 높으면 사채는 액면보다 낮게 발행된다(① 옳음). 할인발행 사채는 장부금액이 액면까지 커지므로 이자비용(장부금액 × 유효이자율)도 매년 증가한다(② 옳음).
+    why: 장부금액의 증감이 이자비용의 증감을 결정한다.
+  - title: 상각액의 방향
+    body: 할증발행차금 잔액은 상각되면서 매년 감소한다(③ 옳음). 상각액은 할인발행이든 할증발행이든 매년 증가한다. 할인발행차금 상각액은 이자비용 − 표시이자인데 이자비용이 늘고 표시이자는 고정이므로 커진다. 따라서 ④가 옳지 않다.
+    why: 잔액과 상각액은 서로 다른 값이라 방향을 따로 판단해야 한다.
+pitfalls:
+  - 할인발행차금의 "잔액"은 감소하지만 "상각액"은 증가한다. 두 말을 바꿔 읽기 쉽다.
+  - 할증발행에서는 이자비용이 감소하지만 상각액은 역시 증가한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 일치·본문/선택지 PDF 텍스트 대조. 유효이자율법 상각 방향 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

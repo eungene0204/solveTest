@@ -1,0 +1,56 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 17
+paperType: ga
+paperPage: 4
+paperCrop: [ 0.0179, 0.0483, 0.4958, 0.3021 ]
+problem:
+  passage: 2024-grade9-cs-applied-mech-17
+  passageOnly: true
+  body: 그림과 같이 일정 길이의 봉 부재 양단에 휨모멘트 M = 50 N·m가 작용하여 곡률반경 $\rho=4$ m인 원호의 일부 형상으로 변형되었을 때, 봉 재료의 탄성계수 E[GPa]는? (단, 봉의 단면은 한 변의 길이가 10 mm인 정사각형 단면이고, 미소변형이론을 적용한다)
+  choices:
+    - "200"
+    - "220"
+    - "240"
+    - "260"
+format: choice
+answer:
+  value: "240"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 곡률과 휨모멘트
+    course2015: 응용역학개론
+related: []
+hint: 곡률과 휨모멘트를 잇는 기본식을 떠올리고, 단위를 먼저 통일하자.
+firstIdea: 모멘트-곡률 관계 1/ρ = M/(EI)를 E에 대해 푼다.
+steps:
+  - title: 단면2차모멘트
+    body: $I=\dfrac{(0.01)^4}{12}=\dfrac{1}{12}\times10^{-8}$ m⁴.
+    why: 정사각형이므로 bh³/12에서 b=h다.
+  - title: 탄성계수
+    body: $E=\dfrac{M\rho}{I}=\dfrac{50\times4}{(1/12)\times10^{-8}}=2.4\times10^{11}$ Pa $=240$ GPa. ③이다. 다른 선택지는 I의 계수나 단위를 어긋나게 잡으면 맞지 않는 값이다.
+    why: 순수휨에서는 곡률이 일정하다.
+pitfalls:
+  - mm와 m를 섞어 I의 10의 거듭제곱을 틀리는 실수
+  - bh³/12 대신 bh³/6(단면계수 식)을 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: E=240 GPa"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

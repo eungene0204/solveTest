@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5043, 0.5104, 0.9823, 0.9319 ]
+problem:
+  passage: 2024-grade9-cs-chem-eng-20
+  passageOnly: true
+  body: |-
+    두께($d$)가 10 mm인 평면 유리 창문의 바깥 온도는 －10 °C, 방 안 온도는 20 °C이다. 방 안의 열전달계수 $h_1=10\,W\,m^{-2}K^{-1}$, 바깥의 열전달계수 $h_2=40\,W\,m^{-2}K^{-1}$이다. 유리의 전도 열저항이 바깥의 대류 열저항보다는 크고 방 안의 대류 열저항보다는 작게 되는 유리의 열전도도 $k\,[W\,m^{-1}K^{-1}]$의 범위는? (단, 두께 방향의 열전달만 고려하고 복사는 무시한다)
+  choices:
+    - $0.01<k<0.05$
+    - $0.05<k<0.10$
+    - $0.10<k<0.40$
+    - $0.40<k<0.80$
+format: choice
+answer:
+  value: $0.10<k<0.40$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 열저항
+    course2015: 화학공학일반
+  - label: 대류와 전도
+    course2015: 화학공학일반
+related: []
+hint: '단위 면적당 열저항 세 개를 각각 식으로 써서 부등식을 세운다.'
+firstIdea: '대류 저항은 $1/h$, 전도 저항은 $d/k$이다.'
+steps:
+  - title: 저항 계산
+    body: 바깥 $1/40=0.025$, 방 안 $1/10=0.10$, 유리 $0.01/k$ (단위 $m^2K\,W^{-1}$)
+    why: 두께를 0.01 m로 바꿔야 한다.
+  - title: 부등식
+    body: $0.025<0.01/k<0.10$에서 $0.10<k<0.40$
+    why: $k$가 분모에 있으므로 역수를 취할 때 부등호 방향이 바뀐다. 온도 값은 필요 없다.
+pitfalls:
+  - mm를 m로 바꾸지 않거나 역수를 취하며 부등호를 뒤집지 않는 실수를 주의한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 직접 풀이 공식 정답 일치. 열저항 부등식 재계산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

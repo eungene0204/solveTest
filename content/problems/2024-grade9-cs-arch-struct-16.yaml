@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5043, 0.049, 0.9823, 0.1827 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-16
+  passageOnly: true
+  body: 보통중량 콘크리트의 설계기준압축강도($f_{ck}$)가 30 MPa일 때 콘크리트의 할선탄성계수($E_c$, MPa)는? (단, 콘크리트의 평균 압축강도($f_{cm}$)에 대한 충분한 시험자료는 없는 상태이다)
+  choices:
+    - $8{,}500\sqrt[3]{30}$
+    - $8{,}500\sqrt[3]{33}$
+    - $8{,}500\sqrt[3]{34}$
+    - $8{,}500\sqrt[3]{35}$
+format: choice
+answer:
+  value: $8{,}500\sqrt[3]{34}$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 콘크리트 탄성계수
+    course2015: 건축구조
+related: []
+hint: 탄성계수 식에는 설계기준강도가 아니라 평균 압축강도가 들어간다.
+firstIdea: $f_{cm}=f_{ck}+\Delta f$에서 $\Delta f$를 정한다.
+steps:
+  - title: 평균강도 보정
+    body: 시험자료가 없으면 $f_{cm}=f_{ck}+\Delta f$이고 $f_{ck}\le 40$ MPa에서 $\Delta f=4$ MPa다. $f_{cm}=34$ MPa다.
+    why: 강도에 따라 $\Delta f$는 4~6 MPa로 보간한다.
+  - title: 할선탄성계수
+    body: $E_c=8500\sqrt[3]{f_{cm}}=8500\sqrt[3]{34}$이므로 ③이다.
+    why: 보통중량 콘크리트의 식이다.
+  - title: 오답 확인
+    body: 30은 $f_{ck}$를 그대로 넣은 값, 33·35는 $\Delta f$를 잘못 잡은 값이다.
+    why: 평균강도 변환을 먼저 해야 한다.
+pitfalls:
+  - $f_{ck}$를 그대로 세제곱근에 넣는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음(KDS 수치는 검수자 지식과 대조, 원문 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

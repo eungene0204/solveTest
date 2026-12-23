@@ -1,0 +1,63 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0194, 0.4392, 0.4958, 0.6846 ]
+problem:
+  passage: 2024-grade9-cs-arch-struct-3
+  passageOnly: true
+  body: |-
+    다음은 철근콘크리트 구조의 인장지배단면에 관한 내용이다. (가) ～ (다)에 들어갈 내용을 바르게 연결한 것은?
+
+    압축연단 콘크리트가 가정된 극한변형률에 도달할 때 최외단 인장철근의 순인장변형률 $\varepsilon_t$가 (가)의 인장지배변형률 한계 (나)인 단면을 인장지배단면이라고 한다. 다만, 철근의 항복강도가 400 MPa을 초과하는 경우에는 인장지배변형률 한계를 철근 항복변형률의 (다)배로 한다.
+  choices:
+    - (가) 0.004, (나) 이상, (다) 2.0
+    - (가) 0.004, (나) 이하, (다) 2.0
+    - (가) 0.005, (나) 이상, (다) 2.5
+    - (가) 0.005, (나) 이하, (다) 2.5
+format: choice
+answer:
+  value: (가) 0.005, (나) 이상, (다) 2.5
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 인장지배단면
+    course2015: 건축구조
+  - label: 순인장변형률
+    course2015: 건축구조
+related: []
+hint: 인장철근이 충분히 늘어난 단면을 정의하는 문장이다. 한계값의 방향(이상·이하)부터 정해 보자.
+firstIdea: KDS 14 20 20의 지배단면 구분을 떠올린다.
+steps:
+  - title: 지배단면 구분
+    body: 최외단 인장철근의 순인장변형률 $\varepsilon_t$가 압축지배 한계 이하면 압축지배, 인장지배 한계 이상이면 인장지배다.
+    why: 변형률이 클수록 연성 거동이므로 인장지배는 이상 조건이다.
+  - title: 수치 적용
+    body: $f_y \le 400$ MPa이면 인장지배변형률 한계는 0.005 이상이고, 400 MPa를 초과하면 항복변형률의 2.5배다. 따라서 ③이다.
+    why: 고강도 철근은 항복변형률이 커서 배수로 규정한다.
+  - title: 오답 확인
+    body: 0.004는 휨부재의 최소 허용변형률(400 MPa 이하)과 관련된 값이고, 2.0배는 그 최소 허용변형률 쪽 배수다. ‘이하’는 방향이 반대다.
+    why: 최소 허용변형률과 인장지배 한계는 다른 기준이다.
+pitfalls:
+  - 최소 허용변형률(0.004)과 인장지배 한계(0.005)를 혼동한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·본문·정답을 직접 풀이로 대조, 해설·힌트 확인, 이상 없음(KDS 수치는 검수자 지식과 대조, 원문 미열람)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

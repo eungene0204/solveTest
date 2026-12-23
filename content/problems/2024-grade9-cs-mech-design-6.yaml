@@ -1,0 +1,60 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.742, 0.4957, 0.983 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-6
+  passageOnly: true
+  body: |-
+    사각나사를 조일 때, 유효지름의 원주에서 접선방향으로 가해지는 회전력(P)이 축방향 하중(Q)을 받는 너트를 밀어 올리는 것으로 해석할 경우, P는? (단, 접촉면의 마찰계수는 $\mu$, 리드각(나선각)은 $\alpha$이다)
+    (그림: 나사산 경사면 위의 너트에 연직 아래로 Q, 수평으로 P가 작용한다.)
+  choices:
+    - $Q\dfrac{\mu\sin\alpha-\cos\alpha}{\sin\alpha+\mu\cos\alpha}$
+    - $Q\dfrac{\mu\cos\alpha-\sin\alpha}{\cos\alpha+\mu\sin\alpha}$
+    - $Q\dfrac{\mu\cos\alpha+\sin\alpha}{\cos\alpha-\mu\sin\alpha}$
+    - $Q\dfrac{\mu\sin\alpha+\cos\alpha}{\sin\alpha-\mu\cos\alpha}$
+format: choice
+answer:
+  value: $Q\dfrac{\mu\cos\alpha+\sin\alpha}{\cos\alpha-\mu\sin\alpha}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 사각나사
+    course2015: 기계설계
+  - label: 마찰각
+    course2015: 기계설계
+related: []
+hint: 나사면을 펼치면 경사면 위의 물체가 된다. 올라갈 때 마찰력이 어느 방향인지부터 정하자.
+firstIdea: 경사면에 평행·수직 방향으로 P와 Q를 분해해 평형식을 세운다.
+steps:
+  - title: 경사면 평형
+    body: 수직항력 $N=Q\cos\alpha+P\sin\alpha$, 경사 방향 $P\cos\alpha=Q\sin\alpha+\mu N$.
+    why: 올리는 중이므로 마찰력은 경사면 아래로 작용한다.
+  - title: 정리
+    body: $P=Q\dfrac{\mu\cos\alpha+\sin\alpha}{\cos\alpha-\mu\sin\alpha}$ (③). 이는 $Q\tan(\alpha+\rho)$, $\tan\rho=\mu$와 같다. ②는 $Q\tan(\rho-\alpha)$로 풀 때의 식이고, ①·④는 분자·분모의 삼각함수가 뒤바뀌었다.
+    why: 마찰각을 쓰면 조임과 풀림의 부호 차이가 분명해진다.
+pitfalls:
+  - 풀 때의 식 tan(ρ−α)를 조일 때에 적용하는 실수
+  - P의 수직 성분을 N에서 빠뜨리는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 경사면 평형식"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

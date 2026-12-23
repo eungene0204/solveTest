@@ -1,0 +1,68 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9821, 0.3008 ]
+problem:
+  passage: 2024-grade9-cs-database-6
+  passageOnly: true
+  body: |-
+    다음은 각 트랜잭션에서 구매된 물건들을 나타내는 장바구니 분석(market basket analysis) 데이터이다. 연관 규칙 기법으로 이 데이터를 분석할 때 옳지 않은 것은?
+
+    Transaction ID : Items
+    - 1 : a, b, c
+    - 2 : a, c
+    - 3 : a, b, c, d
+    - 4 : c, d
+    - 5 : a, b, d
+  choices:
+    - 연관 규칙 {a, c} ⇒ {b}의 지지도(support)는 40 %이다.
+    - 연관 규칙 {c} ⇒ {d}의 지지도(support)는 50 %이다.
+    - 연관 규칙 {c} ⇒ {a, b}의 신뢰도(confidence)는 50 %이다.
+    - 연관 규칙 {a} ⇒ {b}의 신뢰도(confidence)는 75 %이다.
+format: choice
+answer:
+  value: 연관 규칙 {c} ⇒ {d}의 지지도(support)는 50 %이다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 연관 규칙
+    course2015: 데이터베이스
+  - label: 지지도와 신뢰도
+    course2015: 데이터베이스
+related: []
+hint: '규칙마다 전체 거래 수 대비 비율인지, 조건부 비율인지 분모를 먼저 정해 보자.'
+firstIdea: '지지도는 전체 5건, 신뢰도는 전건을 포함한 거래 수를 분모로 센다.'
+steps:
+  - title: 지지도
+    body: $\{a,b,c\}$를 포함하는 거래는 1, 3번으로 ①의 지지도는 40%다. $\{c,d\}$는 3, 4번뿐이라 40%다.
+    why: 지지도는 전건과 후건이 함께 나타난 거래의 비율이다.
+  - title: 신뢰도
+    body: c를 포함한 거래 4건 중 a, b도 포함한 것은 2건이라 50%, a를 포함한 4건 중 b가 있는 것은 3건이라 75%다.
+    why: 분모가 전건을 포함한 거래 수다.
+  - title: 판정
+    body: ②는 40%를 50%로 적었으므로 옳지 않다.
+    why: 나머지 세 값은 계산과 일치한다.
+pitfalls:
+  - $\{c\}⇒\{d\}$의 지지도에 신뢰도 분모(c가 있는 4건)를 써서 50%로 계산하면 ②를 옳다고 착각한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

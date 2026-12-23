@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.8847, 0.4957, 0.9802 ]
+problem:
+  passage: 2024-grade9-cs-computer-14
+  passageOnly: true
+  body: IPv4 주소를 클래스별로 분류했을 때, B 클래스에 해당하는 것은?
+  choices:
+    - 12.23.34.45
+    - 111.111.11.11
+    - 128.128.128.128
+    - 222.111.222.111
+format: choice
+answer:
+  value: 128.128.128.128
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: IPv4 주소 클래스
+    course2015: 컴퓨터일반
+related: []
+hint: '첫 번째 옥텟의 범위만 확인하면 클래스가 정해진다.'
+firstIdea: 'B 클래스는 첫 비트가 10으로 시작한다.'
+steps:
+  - title: 범위 확인
+    body: A 클래스는 첫 옥텟 0∼127, B 클래스는 128∼191, C 클래스는 192∼223이다.
+    why: 상위 비트가 각각 0, 10, 110이다.
+  - title: 대응
+    body: 첫 옥텟이 128인 ③이 B 클래스다. 12와 111은 A 클래스, 222는 C 클래스다.
+    why: 나머지 옥텟은 클래스 판별에 쓰지 않는다.
+pitfalls:
+  - 127과 128의 경계를 틀리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

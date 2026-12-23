@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0179, 0.829, 0.4959, 0.9804 ]
+problem:
+  passage: 2024-grade9-cs-mech-design-15
+  passageOnly: true
+  body: 원추각이 15°, 원추 접촉면의 평균지름이 200 mm인 원추 클러치에 축방향 힘 440 N이 작용할 때, 원추 클러치의 최대 전달토크[N·m]는? (단, 접촉면은 균일마모조건이고, 마찰계수는 0.2이며, sin 15° = 0.25, cos 15° = 0.95이다)
+  choices:
+    - "10"
+    - "15"
+    - "20"
+    - "25"
+format: choice
+answer:
+  value: "20"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 원추 클러치
+    course2015: 기계설계
+  - label: 균일마모
+    course2015: 기계설계
+related: []
+hint: 축방향 힘이 접촉면의 수직력으로 바뀔 때, 접촉면을 따라 생기는 마찰의 영향까지 따져 보자.
+firstIdea: 결합할 때 축방향 힘은 수직력의 축성분과 마찰력의 축성분을 함께 이겨야 한다.
+steps:
+  - title: 수직력
+    body: $F_a=Q(\sin\alpha+\mu\cos\alpha)$ 이므로 $Q=\dfrac{440}{0.25+0.2\times0.95}=1000$ N.
+    why: 원추를 밀어 넣는 동안 마찰력이 축방향으로도 저항한다.
+  - title: 토크
+    body: $T=\mu Q\dfrac{D_m}{2}=0.2\times1000\times0.1=20$ N·m (③). 마찰 항을 빼고 $Q=F_a/\sin\alpha$로 두면 35.2 N·m가 되어 선택지에 없다.
+    why: 주어진 cos 값이 마찰 항을 쓰라는 단서다.
+pitfalls:
+  - 마찰 항 μcosα를 빠뜨리는 실수
+  - 평균지름을 반지름으로 착각하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭 대조, 직접 푼 답이 YAML 정답과 일치; 확인: 원추 클러치 마찰 항 포함"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

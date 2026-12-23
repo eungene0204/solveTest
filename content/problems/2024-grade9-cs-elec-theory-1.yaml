@@ -1,0 +1,58 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.1004, 0.4959, 0.3275 ]
+problem:
+  passage: 2024-grade9-cs-elec-theory-1
+  passageOnly: true
+  body: "그림의 회로에서 저항 $R$ [Ω]과 전압원 $V_x$ [V]는? 회로: 왼쪽에 36 [V] 전압원, 병렬로 $R$과 12 [Ω], 오른쪽 가지에 10 [Ω]과 $V_x$가 직렬. 왼쪽 전원 쪽 윗선 전류 8 [A](왼쪽 방향), 10 [Ω]을 지나는 전류 13 [A](왼쪽 방향)."
+  choices:
+    - $R=12$, $V_x=94$
+    - $R=12$, $V_x=166$
+    - $R=18$, $V_x=94$
+    - $R=18$, $V_x=166$
+format: choice
+answer:
+  value: $R=18$, $V_x=166$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 키르히호프 전류법칙
+    course2015: 전기이론
+  - label: 옴의 법칙
+    course2015: 전기이론
+related: []
+hint: '위쪽 선의 전위는 왼쪽 전압원이 정해 줍니다. 그 마디에서 들어오고 나가는 전류를 따져 보세요.'
+firstIdea: '세 병렬 가지의 윗마디는 전위가 같고, 그 값은 왼쪽 전원 전압이다.'
+steps:
+  - title: 마디에서 KCL
+    body: 윗마디 전위는 36 [V]입니다. 들어오는 전류는 13 [A], 나가는 전류는 $8+\frac{36}{R}+\frac{36}{12}$이므로 $13=11+\frac{36}{R}$, $R=18\,\Omega$입니다.
+    why: 전위가 알려진 마디가 하나 있으면 KCL 식 하나로 미지 저항이 결정됩니다.
+  - title: 오른쪽 가지의 전압
+    body: 13 [A]가 $V_x$에서 마디 쪽으로 흐르므로 $V_x=36+10\times13=166$ [V]입니다.
+    why: 전류가 흘러가는 방향으로 저항에서 전압이 떨어지므로 전원 쪽 전위가 더 높아야 합니다.
+pitfalls:
+  - $V_x=36-130=-94$처럼 10 [Ω]의 전압강하 부호를 거꾸로 잡으면 94가 든 선택지를 고르게 됩니다.
+  - 12 [Ω]에 흐르는 3 [A]를 KCL에서 빠뜨리면 $R$이 달라집니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조(번호~선택지 완결)·직접 풀이 정답 일치·해설 확인; 이전 작업 스크립트에서 해설 일부를 먼저 봐 완전한 블라인드는 아님
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

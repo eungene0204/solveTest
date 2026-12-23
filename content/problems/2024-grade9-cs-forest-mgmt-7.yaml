@@ -1,0 +1,55 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5043, 0.0469, 0.9822, 0.1803 ]
+problem:
+  passage: 2024-grade9-cs-forest-mgmt-7
+  passageOnly: true
+  body: 잣나무 동령림의 400 m² 표준지 조사 결과가 흉고직경 20 cm, 수고 10 m인 입목이 20본일 때, 형수법으로 계산한 이 임분의 ha당 재적[m³/ha]은? (단, 형수는 0.5이다)
+  choices:
+    - "39.3"
+    - "78.5"
+    - "117.6"
+    - "157.2"
+format: choice
+answer:
+  value: "78.5"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 형수법 재적 계산
+    course2015: 임업경영
+related: []
+hint: 입목 1본의 재적을 구한 뒤 표준지 면적을 1 ha로 환산하자.
+firstIdea: $V=g\times h\times f$ 를 적용한다.
+steps:
+  - title: 1본 재적
+    body: 흉고단면적 $g=\pi\times0.1^2\approx0.0314\,\text{m}^2$이므로 $V=0.0314\times10\times0.5\approx0.157\,\text{m}^3$이다.
+    why: 형수는 원기둥 부피를 실제 수간 부피로 줄이는 계수다.
+  - title: ha당 환산
+    body: 20본이면 약 $3.14\,\text{m}^3/400\,\text{m}^2$이고 $10{,}000\div400=25$를 곱해 약 $78.5\,\text{m}^3/\text{ha}$다. 답은 ②다.
+    why: 표준지 값은 면적비만큼 확대해야 임분 값이 된다.
+pitfalls:
+  - 직경 20 cm를 반지름으로 쓰면 값이 4배가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 전체·직접 풀이 정답 일치, 본문·해설 대조; 78.5 ㎥/ha 재계산; paperCrop 한 줄 형식
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

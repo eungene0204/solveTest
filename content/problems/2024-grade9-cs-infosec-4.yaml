@@ -1,0 +1,59 @@
+exam:
+  year: 2024
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.026, 0.6486, 0.4957, 0.8485 ]
+problem:
+  passage: 2024-grade9-cs-infosec-4
+  passageOnly: true
+  body: 블록 암호의 운영 모드 중 ECB 모드와 CBC 모드에 대한 설명으로 옳은 것은?
+  choices:
+    - ECB 모드는 블록의 변화가 다른 블록에 영향을 주지 않아 안전하다.
+    - ECB 모드는 암호화할 때, 같은 데이터 블록에 대해 같은 암호문 블록을 생성한다.
+    - CBC 모드는 블록의 변화가 이전 블록에 영향을 주므로 패턴을 추적하기 어렵다.
+    - CBC 모드는 암호화할 때, 이전 블록의 결과가 필요하지 않다.
+format: choice
+answer:
+  value: ECB 모드는 암호화할 때, 같은 데이터 블록에 대해 같은 암호문 블록을 생성한다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 블록 암호 운영 모드
+    course2015: 정보보호론
+  - label: ECB
+    course2015: 정보보호론
+  - label: CBC
+    course2015: 정보보호론
+related: []
+hint: '두 모드에서 한 블록의 암호화에 이전 블록이 관여하는지 그림을 그려 보자.'
+firstIdea: 'ECB는 블록 독립, CBC는 이전 암호문과 XOR 후 암호화한다.'
+steps:
+  - title: ECB
+    body: 각 블록을 같은 키로 독립 암호화하므로 같은 평문 블록은 같은 암호문이 된다. 이 때문에 패턴이 드러나 ①의 안전하다는 말은 틀렸고 ②는 옳다.
+    why: 독립성이 병렬 처리에는 좋지만 보안에는 약점이다.
+  - title: CBC
+    body: 평문 블록을 이전 암호문 블록과 XOR해 암호화하므로 앞 블록의 변화가 ‘이후’ 블록에 전파되고 이전 결과가 필요하다. ③은 영향의 방향이, ④는 필요 여부가 틀렸다. 정답은 ②다.
+    why: 첫 블록에는 IV를 쓴다.
+pitfalls:
+  - ③은 패턴 추적이 어렵다는 뒷부분이 맞아 보여도 ‘이전 블록에 영향’이 틀렸다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2024년 3월 23일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 확인·해설 보기 전 직접 풀이 정답 일치, 숨은 본문·해설 대조. 숨은 선택지 ①의 줄바꿈 공백(안전 하다) 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
