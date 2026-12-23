@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio1, part: elective }
+number: 11
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.3457, 0.908, 0.6231]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "서로 다른 종 동물(2n=?) A~C의 세포 (가)~(라)의 모든 염색체. 2개는 A의 세포, A와 B의 성은 다르다. (가)는 염색 분체가 둘인 염색체 6개(크기가 같은 3쌍), (나)는 염색 분체가 둘인 염색체 3개, (다)는 분체가 하나인 염색체 6개(한 쌍은 크기가 다름), (라)는 3개(㉠ 포함)."
+  - "보기. ㄱ. (가)는 C의 세포이다. ㄴ. ㉠은 상염색체이다. ㄷ. (다)의 성염색체 수 / (나)의 염색 분체 수 = 2/3이다."
+  passage: 2022-suneung-sci-bio1-11
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "핵형과 성염색체"
+  course2015: "생명과학Ⅰ"
+hint: "같은 종은 모양과 크기가 같은 염색체 구성을 갖습니다. 색도 함께 보세요."
+firstIdea: "n인 두 세포 (나), (라)를 비교해 성염색체를 찾는다."
+steps:
+- title: "같은 종"
+  body: "(나)와 (라)는 회색과 검은색 염색체의 모양·크기가 대응하고 흰색만 크기가 다르다. 두 세포는 수컷 A의 것으로 흰색이 성염색체(X, Y)이고 검은색 ㉠은 상염색체이다."
+  why: "수컷의 생식세포는 X 또는 Y를 갖는다."
+- title: "나머지"
+  body: "(다)는 크기가 다른 짝이 있어 수컷, (가)는 모두 짝이 같아 암컷이다. A와 성이 다른 B가 (가), C가 (다)이다."
+  why: "B는 암컷이다."
+- title: "비"
+  body: "(다)의 성염색체는 2개, (나)의 염색 분체는 6개로 비는 1/3이다. 옳은 것은 ㄴ뿐이므로 정답은 ②."
+  why: "(나)는 염색체 3개가 각각 분체 2개다."
+pitfalls:
+- "(가)를 A의 세포로 보지 않는다. 염색체 크기가 (나), (라)와 다르다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조함. 지적한 4·7·13·16·19번의 설명·근거를 고침. 선택지는 크롭 영역 텍스트와 번호별로 대조."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

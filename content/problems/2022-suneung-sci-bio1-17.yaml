@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio1, part: elective }
+number: 17
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1285, 0.497, 0.5798]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) A/a, (나) B/b, (다) D/d 유전자는 서로 다른 2개의 상염색체에 있다. P는 AaBbDd, Q는 AabbDd. 표의 ㉠~㉢은 0, 1, 2(순서 없음). P의 세포 Ⅰ: A 0, a 1, b ㉢, D 0, d ㉡. Ⅱ: A ㉠, a ㉡, B ㉠, D ㉠. Ⅲ: a ㉡, B 0, b ㉢, D ㉢, d ㉡. Q의 Ⅳ: A ㉢, b 2, D ㉢, d ㉢. Ⅴ: A ㉡, a ㉢, B 0, b ㉠, D ㉢. Ⅵ: A ㉠, b ㉠, D ㉡, d ㉠. ⓐ, ⓑ 중 하나는 일부가 결실, 하나는 염색체 비분리로 생긴 세포이며 ⓐ는 Ⅰ~Ⅲ, ⓑ는 Ⅳ~Ⅵ 중 하나."
+  - "보기. ㄱ. (가)의 유전자와 (다)의 유전자는 같은 염색체에 있다. ㄴ. Ⅳ는 염색체 수가 비정상적인 세포이다. ㄷ. ⓐ에서 a의 DNA 상대량은 ⓑ에서 d의 DNA 상대량과 같다."
+  passage: 2022-suneung-sci-bio1-17
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "돌연변이와 DNA 상대량"
+  course2015: "생명과학Ⅰ"
+hint: "Q는 bb이므로 Ⅳ의 b=2가 어떤 세포에서 가능한지부터 따지세요."
+firstIdea: "㉢에 0, 1, 2를 넣어 정상 세포가 4개 남는 경우만 고른다."
+steps:
+- title: "값"
+  body: "㉢=0이나 2로 두면 비정상 세포가 둘 이상이 된다. ㉢=1, ㉠=2, ㉡=0일 때만 조건이 맞는다."
+  why: "돌연변이 세포는 P, Q에 각각 하나뿐이다."
+- title: "연관"
+  body: "P의 정상 세포 Ⅱ(A·B·D), Ⅲ(A·b·D)에서 (가)와 (나)는 연관되지 않고 (가)·(다)는 A-D, a-d로 연관된다. Q는 A-d, a-D이다."
+  why: "Ⅲ은 a가 0이므로 A를 1개 갖는다."
+- title: "판정"
+  body: "Ⅰ은 D와 d가 모두 없어 결실 세포 ⓐ(a 1), Ⅴ는 b가 2개인 비분리 세포 ⓑ(d 0), Ⅳ는 정상(G1기 체세포)이다. 옳은 것은 ㄱ뿐이므로 정답은 ①."
+  why: "Ⅳ의 값은 A 1, D 1, d 1, b 2이다."
+pitfalls:
+- "b가 2라고 Ⅳ를 비정상 세포로 단정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조함. 지적한 4·7·13·16·19번의 설명·근거를 고침. 선택지는 크롭 영역 텍스트와 번호별로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

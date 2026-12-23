@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio1, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.4538, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "형질 ㉠(A/a), ㉡(B/b), ㉢(대립유전자 D, E, F). 표: ㉠에서 AA와 aa, Aa와 aa는 표현형 불일치, ㉡에서 BB와 bb, Bb와 bb는 불일치. ㉢의 표현형은 4가지이며 DE와 EE, DF와 FF의 표현형이 같다. 여자 P와 남자 Q는 ㉠~㉢ 표현형이 모두 같다. P는 A·D, a·F가 각각 같은 염색체에 있고 B·b는 다른 염색체에 있다. ⓐ의 ㉠~㉢ 표현형 중 한 가지만 부모와 같을 확률은 3/8."
+  - "보기. ㄱ. ㉡의 표현형은 BB인 사람과 Bb인 사람이 서로 다르다. ㄴ. Q에서 A, B, D를 모두 갖는 정자가 형성될 수 있다. ㄷ. ⓐ에게서 나타날 수 있는 표현형은 최대 12가지이다."
+  passage: 2022-suneung-sci-bio1-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "사람의 유전"
+  course2015: "생명과학Ⅰ"
+hint: "㉠과 ㉢은 연관, ㉡은 독립입니다. 확률을 둘로 나눠 보세요."
+firstIdea: "㉡이 같을 확률 q로 3/8 조건을 식으로 쓰고 우열 관계를 가려낸다."
+steps:
+- title: "㉢"
+  body: "E는 D에, F는 D에 완전 우성이고 E와 F는 함께 나타난다. P(DF)의 표현형은 F형이므로 Q는 DF 또는 FF이다."
+  why: "4가지 표현형은 D, E, F, EF형이다."
+- title: "확률"
+  body: "㉠·㉢이 모두 같지 않을 확률을 x, 하나만 같을 확률을 y라 하면 qx+(1−q)y=3/8이다. ㉠, ㉡의 우열 관계와 Q의 유전자형·연관 상태를 나눠 대입하면 3/8이 되는 경우는 하나뿐이다. ㉠과 ㉡은 모두 불완전 우성(유전자형 3가지의 표현형이 서로 다름)이고, Q는 Aa·Bb·DF이며 A와 F, a와 D가 같은 염색체에 있다. 이때 x=0, y=3/4, q=1/2이다."
+  why: "㉠이나 ㉡을 완전 우성으로 두면 3/8을 만족하는 경우가 없다."
+- title: "판정"
+  body: "BB와 Bb의 표현형은 다르다. Q에는 A와 D가 함께 있는 염색체가 없다. ⓐ의 ㉠·㉢ 조합은 4가지, ㉡은 3가지로 12가지이다. 옳은 것은 ㄱ, ㄷ이므로 정답은 ⑤."
+  why: "교차는 고려하지 않는다."
+pitfalls:
+- "Q의 A·D 연관을 P와 같다고 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조함. 지적한 4·7·13·16·19번의 설명·근거를 고침. 선택지는 크롭 영역 텍스트와 번호별로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

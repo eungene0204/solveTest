@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-bio1, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.1285, 0.908, 0.5271]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) H/h, (나) T/t. H, T가 우성. 가계도: 1 (가) 발현 남자, 2 (나) 발현 여자, 3 정상 남자, 4 (가)(나) 발현 여자, 5 (가) 발현 여자, 6 (가)(나) 발현 여자, 7 (가)(나) 발현 남자. 1·2의 자녀 5, 6, 3·4의 자녀 ⓐ, 7. 6과 ⓐ 사이의 아이. ㉠(H 또는 h)+㉡(T 또는 t) DNA 상대량 합: 1은 1, 3은 0, 6은 3, ⓐ는 1."
+  - "보기. ㄱ. (나)의 유전자는 X염색체에 있다. ㄴ. 4에서 체세포 1개당 ㉡의 DNA 상대량은 1이다. ㄷ. 6과 ⓐ 사이에서 아이가 태어날 때, 이 아이에게서 (가)와 (나)가 모두 발현될 확률은 1/2이다."
+  passage: 2022-suneung-sci-bio1-19
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "가계도 분석"
+  course2015: "생명과학Ⅰ"
+hint: "3의 값이 0이라는 것에서 ㉠과 ㉡을 정할 수 있습니다."
+firstIdea: "3은 ㉠, ㉡을 하나도 갖지 않는다. 정상인 3에게 없는 대립유전자부터 정한다."
+steps:
+- title: "㉠, ㉡"
+  body: "3은 정상인데 ㉠, ㉡이 없으므로 ㉠, ㉡은 각각 (가), (나)를 발현시키는 대립유전자이다. 1은 (가) 발현이라 ㉠을 갖고 합이 1이므로 ㉡은 없다. 6은 합이 3이고 1에게서 ㉡을 받지 못해 ㉡ 1개, ㉠ 2개이다. ㉡ 1개로 (나)가 발현되므로 ㉡=T(우성)이다. 2는 (가) 정상인데 6에게 ㉠을 주었으므로 ㉠=h(열성)이고, 1은 h 1개로 발현되므로 (가)는 X염색체에 있다."
+  why: "발현 여부와 DNA 상대량을 함께 만족해야 한다."
+- title: "(나)"
+  body: "(나)가 X 연관이면 2에게서 h를 함께 받은 5와 6의 (나) 표현형이 같아야 하는데 다르다. 따라서 (나)는 상염색체 우성이다."
+  why: "2는 (가) 정상이라 H를 갖는다."
+- title: "판정"
+  body: "4는 Tt, ⓐ는 (가)만 발현한 X^hY tt 남자이다. 6(X^hX^h Tt)과의 아이는 (가)는 항상 발현, (나)는 1/2이다. 옳은 것은 ㄴ, ㄷ이므로 정답은 ④."
+  why: "ⓐ의 합 1은 h 1개이다."
+pitfalls:
+- "두 형질을 모두 X 연관으로 두지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조함. 지적한 4·7·13·16·19번의 설명·근거를 고침. 선택지는 크롭 영역 텍스트와 번호별로 대조."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
