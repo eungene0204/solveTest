@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-econ
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6268, 0.497, 0.905 ]
+problem:
+  body: 다음 자료에 대한 분석으로 옳은 것은? [3점] X재 가격 1달러, 생산량 300억 개. Y재 2달러, 200억 개. Z재 5달러, 200억 개. A기업은 X재, B기업은 Y재, C기업은 Z재만 생산한다. X재는 Y재의, Y재는 Z재의 중간재로만 쓰이고 Z재는 최종재로만 소비된다. X재는 노동만으로, Y재와 Z재는 중간재와 노동만으로 생산된다. 각 기업의 임금은 그 기업이 창출한 부가 가치의 50%이다. 생산물은 그해 모두 판매되고 다른 나라와의 교역은 없다.
+  passage: 2025-sept-soc-econ-18
+  passageOnly: true
+  choices:
+    - 갑국의 GDP는 1,700억 달러이다.
+    - B기업이 창출한 부가 가치는 갑국 GDP의 40%이다.
+    - A기업이 지불한 임금은 C기업이 지불한 임금보다 크다.
+    - B기업 생산 비용은 A기업 생산 비용의 2배이다.
+    - C기업의 이윤은 A기업과 B기업의 이윤을 합한 것보다 크다.
+format: choice
+answer:
+  choice: 5
+  value: C기업의 이윤은 A기업과 B기업의 이윤을 합한 것보다 크다.
+status: published
+difficulty: standard
+concepts:
+  - label: 국내 총생산
+    course2015: 경제
+hint: 기업별로 판매액에서 중간재 구입액을 뺀 값을 먼저 표로 만들어 보자.
+firstIdea: 세 재화가 차례로 중간재가 되므로 각 기업의 판매액, 중간재비, 임금을 순서대로 정리한다.
+steps:
+  - title: 부가 가치 계산
+    body: 판매액은 X재 300억, Y재 400억, Z재 1,000억 달러이므로 부가 가치는 A 300억, B 100억, C 600억 달러이고 GDP는 1,000억 달러이다.
+    why: GDP는 부가 가치의 합, 또는 최종재의 가치이다.
+  - title: 임금·비용·이윤
+    body: 임금은 A 150억, B 50억, C 300억 달러이고, 이윤도 같은 크기이다. B의 생산 비용은 300+50=350억 달러로 A의 150억 달러의 2배가 아니다.
+    why: 생산 비용은 중간재비와 임금의 합이다.
+  - title: 선택지 판정
+    body: C의 이윤 300억 달러는 A와 B의 이윤 합 200억 달러보다 크므로 ⑤가 옳다. B의 부가 가치는 GDP의 10%이다.
+    why: 부가 가치에서 임금을 빼면 이윤이다.
+pitfalls:
+  - 세 재화의 판매액을 모두 더한 1,700억 달러는 중간재가 중복 계산된 값이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 문항 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답(정답표), 숨은 본문의 수치, 계산, 힌트 노출, 함정 서술을 점검했다. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

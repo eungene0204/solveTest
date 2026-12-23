@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-law
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.3253, 0.497, 0.5678 ]
+problem:
+  body: "우리나라 헌법 기관 A～E에 대한 설명으로 옳은 것은? [3점] (자료: 현행 헌법은 A에 대한 B의 통제를 강화하기 위해 A의 비상 조치권을 폐지하고, 긴급 명령권을 A에게 주면서 B가 승인권을 갖도록 하였다. 행정 각부를 통할하는 C에 대한 해임 의결권이 해임 건의권으로 바뀌었다. D가 최초로 구성되었고, E가 명령·규칙의 위헌·위법 여부를 최종 심사한다는 조항은 두고 법률의 위헌 심판권은 D에 부여하였다.)"
+  passage: 2025-sept-soc-law-7
+  passageOnly: true
+  choices:
+    - B는 국무 위원과 행정 각부의 장에 대한 임명 제청권을 가진다.
+    - C는 국가 안위에 관한 중요 정책을 국민 투표에 부칠 수 있는 권한을 가진다.
+    - E는 법률의 위헌 여부 심판을 D에 제청할 수 있는 권한을 가진다.
+    - A는 D의 장(長), E의 장(長)의 임명에 대한 동의권을 가진다.
+    - D는 E의 장(長), A, C에 대한 탄핵의 소추를 의결할 수 있다.
+format: choice
+answer:
+  choice: 3
+  value: E는 법률의 위헌 여부 심판을 D에 제청할 수 있는 권한을 가진다.
+status: published
+difficulty: standard
+concepts:
+  - label: 헌법 기관
+    course2015: 정치와 법
+hint: 긴급 명령의 승인, 행정 각부 통할, 최종 심사권이 각각 어느 기관의 일인지 하나씩 맞춰 보자.
+firstIdea: 현행 헌법에서 바뀐 권한을 단서로 A~E를 먼저 모두 정한다.
+steps:
+  - title: 기관 판별
+    body: A는 대통령, B는 국회, C는 국무총리, D는 헌법 재판소, E는 대법원이다.
+    why: 긴급 명령은 대통령, 승인은 국회, 명령·규칙 최종 심사는 대법원의 권한이다.
+  - title: 선택지 판정
+    body: 대법원을 포함한 법원은 법률의 위헌 여부가 재판의 전제가 되면 헌법 재판소에 심판을 제청할 수 있다. 답은 ③이다.
+    why: 임명 제청권은 국무총리, 국민 투표 부의권은 대통령, 임명 동의권과 탄핵 소추권은 국회의 권한이다.
+pitfalls:
+  - 헌법 재판소는 탄핵을 심판할 뿐 소추하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 정치와 법 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML·.src를 대조해 크롭 범위, 발문 요약·선택지·정답, 법리, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

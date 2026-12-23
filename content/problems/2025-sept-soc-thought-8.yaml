@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-thought
+  part: elective
+number: 8
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.3988 ]
+problem:
+  body: 중국 유교 사상가 갑, 을의 입장으로 옳은 것은? [3점]
+  passage: 2025-sept-soc-thought-8
+  passageOnly: true
+  choices:
+    - "갑: 성은 마음의 본체이므로 그 작용인 정을 포괄하고 통솔한다."
+    - "갑: 인욕을 제거하기 위해 본연지성의 차이를 바로잡아야 한다."
+    - "을: 내 마음의 양지가 내린 판단은 의식적 추론 과정의 결과이다."
+    - "을: 치지는 양지를 각각의 사물마다 온전하게 실현하는 것이다."
+    - "갑과 을: 마음을 벗어나 외부에 객관적으로 존재하는 이치는 없다."
+format: choice
+answer:
+  choice: 4
+  value: "을: 치지는 양지를 각각의 사물마다 온전하게 실현하는 것이다."
+status: published
+difficulty: hard
+concepts:
+  - label: 동양 윤리 사상
+    course2015: 윤리와 사상
+hint: 두 사람이 마음과 성·정 또는 마음과 양지의 관계를 어떻게 말하는지 살펴보자.
+firstIdea: 두 사상가를 정한 뒤, 선택지의 주어(성, 마음, 양지)가 제시문의 관계와 맞는지 확인한다.
+steps:
+  - title: 사상가 판별
+    body: 갑은 마음이 성과 정을 거느린다(심통성정)고 본 주희이고, 을은 본연의 양지를 말한 왕수인이다.
+    why: 성체정용과 양지 개념이 단서이다.
+  - title: 갑에 관한 선택지
+    body: 정을 거느리는 것은 성이 아니라 마음이다. 또 본연지성은 누구나 같은 것이어서 차이를 바로잡는다는 말은 성립하지 않는다(기질의 차이를 바로잡는다).
+    why: ①과 ②의 주어와 대상이 뒤바뀌었다.
+  - title: 을과 공통 선택지
+    body: 양지는 배우거나 추론하지 않고도 아는 마음이며, 치지는 내 마음의 양지를 일마다, 사물마다 온전히 실현하는 것이다. 마음 밖에 이치가 없다는 주장은 주희가 받아들이지 않는다. 답은 ④이다.
+    why: 주희는 사물에 이치가 있다고 보아 격물을 말한다.
+pitfalls:
+  - 왕수인의 치지를 주희처럼 지식을 넓히는 것으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 윤리와 사상 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성 자료를 열지 않고 public/passages 크롭 축소본만 보고 풀어 ④을 얻었고, 이후 YAML 정답과 일치를 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

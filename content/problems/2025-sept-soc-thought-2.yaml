@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-thought
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.5236, 0.497, 0.905 ]
+problem:
+  body: "(가)의 현대 서양 사상가 갑, 을의 입장을 (나) 그림으로 탐구하고자 할 때, A∼C에 들어갈 적절한 질문만을 <보기>에서 고른 것은? [3점] <보기> ㄱ. A: 미리 정해진 보편적 원리에 따라 행동을 결정해야 하는가? ㄴ. B: 자유에서 비롯된 불안은 실존 회복의 계기가 되는가? ㄷ. B: 인간은 자유롭기에 항상 주체적 선택과 결정을 하는가? ㄹ. C: 도덕적 인간은 선해지는 방향으로 성장해 가는 사람인가?"
+  passage: 2025-sept-soc-thought-2
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 현대 서양 윤리 사상
+    course2015: 윤리와 사상
+hint: 두 사람이 각각 인간의 삶과 선을 고정된 것으로 보는지, 만들어 가는 것으로 보는지 살펴보자.
+firstIdea: (가)의 두 입장을 정한 뒤, ‘예’ 방향의 질문에는 해당 사상가가 긍정할 것만 넣는다. A는 갑은 긍정하고 을은 부정해야 한다.
+steps:
+  - title: 사상가 판별
+    body: 갑은 실존이 본질에 앞선다고 본 사르트르이고, 을은 창조적 지성으로 상황을 개선하려는 듀이이다.
+    why: ‘실존주의의 제1원칙’과 ‘개선론, 창조적 지성’이 단서이다.
+  - title: A와 B 판정
+    body: 두 사람 모두 미리 정해진 보편 원리를 거부하므로 ㄱ은 A가 될 수 없다. 사르트르는 자유에서 오는 불안을 자각하는 것이 실존을 회복하는 계기라고 보므로 ㄴ은 B에 알맞다. 인간은 자유를 외면하는 자기기만에 빠질 수 있으므로 늘 주체적으로 결정하는 것은 아니어서 ㄷ은 알맞지 않다.
+    why: 자유롭게 태어났다는 것과 항상 주체적으로 산다는 것은 다르다.
+  - title: C 판정
+    body: 듀이는 도덕적 인간을 고정된 선에 이른 사람이 아니라 더 나아지는 방향으로 성장해 가는 사람으로 본다. ㄹ은 알맞다. 답은 ④이다.
+    why: 듀이에게 성장 자체가 도덕적 목적이다.
+pitfalls:
+  - ㄷ의 ‘항상 주체적’이라는 표현에 주의한다. 사르트르는 자기기만의 가능성을 인정한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 윤리와 사상 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성 자료를 열지 않고 public/passages 크롭 축소본만 보고 풀어 ④을 얻었고, 이후 YAML 정답과 일치를 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

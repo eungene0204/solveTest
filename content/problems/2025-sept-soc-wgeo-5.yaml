@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-wgeo
+  part: elective
+number: 5
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.359 ]
+problem:
+  body: 표의 (가)～(다)에 해당하는 지역을 지도의 A～D에서 고른 것은? (가) 연 강수량 1,292.5mm, 1월 강수량 187.3mm, 최한월 평균 기온 22.8℃. (나) 1,750.1mm, 28.8mm, 24.6℃. (다) 401.3mm, 0.0mm, 20.9℃. 지도의 A～D는 아프리카 서쪽 해안의 지점이다.
+  passage: 2025-sept-soc-wgeo-5
+  passageOnly: true
+  choices:
+    - (가) A, (나) C, (다) D
+    - (가) B, (나) C, (다) A
+    - (가) B, (나) D, (다) A
+    - (가) C, (나) B, (다) A
+    - (가) C, (나) B, (다) D
+format: choice
+answer:
+  choice: 4
+  value: (가) C, (나) B, (다) A
+status: published
+difficulty: hard
+concepts:
+  - label: 아프리카의 기후
+    course2015: 세계지리
+hint: 네 지점이 적도의 어느 쪽인지 보고, 1월 강수량과 최한월 기온을 견주어 보자.
+firstIdea: 1월에 비가 많은지 적은지로 반구와 위치를 좁힌 뒤, 열대인지 아닌지를 최한월 기온으로 확인한다.
+steps:
+  - title: 열대 여부
+    body: 세 지역 모두 최한월 평균 기온이 18℃ 이상이다. 남아프리카 끝의 D는 최한월 기온이 이보다 낮은 온대이므로 빠진다.
+    why: D는 위도가 높은 지중해성 기후 지역이다.
+  - title: 계절 배치
+    body: 1월 강수가 많은 (가)는 적도 남쪽의 C이다. 1월에 비가 전혀 없고 연 강수량이 적은 (다)는 사헬 부근의 A이다. 연 강수량이 많고 1월이 건조한 (나)는 적도 북쪽 기니만의 B이다. 답은 ④이다.
+    why: 적도 수렴대는 1월에 남쪽으로, 7월에 북쪽으로 이동한다.
+pitfalls:
+  - 연 강수량이 가장 많은 (나)를 적도에 가까운 C로만 정하면 1월 강수량이 적다는 조건을 놓친다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 세계지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답·src·data를 열기 전에 public/passages 크롭 축소본만 보고 풀어 ④을 얻었고, 이후 대조한 정답과 일치했다.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 대조해 크롭 범위, 발문·선택지·정답, 자료 값, 힌트 노출, 함정 서술을 점검했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

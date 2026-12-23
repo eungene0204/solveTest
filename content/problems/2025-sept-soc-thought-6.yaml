@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-thought
+  part: elective
+number: 6
+paperPage: 2
+paperCrop: [ 0.092, 0.1275, 0.497, 0.6712 ]
+problem:
+  body: "(가)의 고대 서양 사상가 갑, 을의 입장을 (나) 그림으로 표현할 때, A∼C에 해당하는 적절한 진술만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. A: 본래 비이성적이지만 이성에 따를 수 있는 영혼의 부분이 있다. ㄴ. B: 정치적 공동체 없이는 개인의 자족적 삶은 불가능하다. ㄷ. B: 좋음이 무엇인지 아는 덕은 철학자만이 지닌 지혜이다. ㄹ. C: 개별적 좋음만 있을 뿐 이것과 독립된 보편적 좋음은 없다."
+  passage: 2025-sept-soc-thought-6
+  passageOnly: true
+  choices:
+    - ㄱ, ㄷ
+    - ㄱ, ㄹ
+    - ㄴ, ㄹ
+    - ㄱ, ㄴ, ㄷ
+    - ㄴ, ㄷ, ㄹ
+format: choice
+answer:
+  choice: 3
+  value: ㄴ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 고대 서양 윤리 사상
+    course2015: 윤리와 사상
+hint: 동굴의 비유와 ‘인간적인 좋음’을 말한 두 사람이 좋음을 어디에서 찾는지 견주어 보자.
+firstIdea: 두 사람을 정한 뒤, 각 진술을 한 사람만 긍정하는지 둘 다 긍정하는지 나누어 A, B, C의 위치와 맞춘다.
+steps:
+  - title: 사상가 판별
+    body: 갑은 동굴의 비유를 말한 플라톤이고, 을은 행복을 덕에 따른 영혼의 활동으로 본 아리스토텔레스이다.
+    why: ‘태양 자체’는 좋음의 이데아를, ‘인간적인 좋음’은 현실의 최고선을 가리킨다.
+  - title: A와 B 판정
+    body: 본래 비이성적이지만 이성을 따를 수 있는 영혼의 부분은 아리스토텔레스도 인정하므로 A(갑만)가 될 수 없어 ㄱ은 틀리다. 두 사람 모두 정치 공동체 없이는 자족적 삶이 불가능하다고 보므로 ㄴ은 맞다. 좋음을 아는 지혜를 철학자만 지닌다는 것은 공통 입장이 아니므로 ㄷ은 틀리다.
+    why: A는 갑만, B는 둘 다 긍정해야 한다.
+  - title: C 판정
+    body: 아리스토텔레스는 개별적 좋음과 떨어져 독립적으로 존재하는 좋음의 이데아를 비판한다. ㄹ은 맞다. 따라서 ㄴ, ㄹ이다. 답은 ③이다.
+    why: 을만의 입장은 플라톤이 부정해야 한다.
+pitfalls:
+  - A에는 갑만의 입장이 들어간다. 을도 긍정하는 진술을 A에 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 윤리와 사상 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성 자료를 열지 않고 public/passages 크롭 축소본만 보고 풀어 ③을 얻었고, 이후 YAML 정답과 일치를 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

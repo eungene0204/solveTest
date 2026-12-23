@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-thought
+  part: elective
+number: 14
+paperPage: 3
+paperCrop: [ 0.503, 0.1275, 0.908, 0.5234 ]
+problem:
+  body: "한국 불교 사상가 갑, 을의 입장으로 적절한 것만을 <보기>에서 있는 대로 고른 것은? [3점] <보기> ㄱ. 갑: 다양한 종파 간 갈등을 화해하여 단일한 교리로 통합해야 한다. ㄴ. 을: 사물의 실상을 파악하기 위해 지혜 아닌 선정만이 요구된다. ㄷ. 을: 부처의 마음[禪]은 마음으로 전하므로 스승[祖師]이 필요하다. ㄹ. 갑과 을: 깨달음을 위해 언어 자체에 대한 집착을 버려야 한다."
+  passage: 2025-sept-soc-thought-14
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+    - ㄱ, ㄴ, ㄷ
+    - ㄱ, ㄷ, ㄹ
+format: choice
+answer:
+  choice: 3
+  value: ㄷ, ㄹ
+status: published
+difficulty: hard
+concepts:
+  - label: 한국 불교 사상
+    course2015: 윤리와 사상
+hint: 갑은 둘이 아님과 마음을, 을은 선정과 지혜의 관계를 어떻게 말하는지 살펴보자.
+firstIdea: 두 사상가를 정한 뒤, <보기>의 진술을 제시문이 말하는 관계와 하나씩 비교한다.
+steps:
+  - title: 사상가 판별
+    body: 갑은 일심을 말한 원효이고, 을은 정혜쌍수를 말한 지눌이다.
+    why: ‘참과 거짓이 둘이 아니다’와 ‘선정과 지혜는 서로 떠나지 않는다’가 단서이다.
+  - title: 보기 판정
+    body: 원효의 화쟁은 종파를 하나의 교리로 합치는 것이 아니라 각 주장의 일면성을 넘어 화합시키는 것이므로 ㄱ은 틀리다. 지눌은 선정과 지혜를 함께 닦으므로 ㄴ은 틀리다. 지눌은 부처의 마음을 전하는 선과 조사의 가르침을 중시하므로 ㄷ은 맞고, 두 사람 모두 언어에 집착해서는 깨달을 수 없다고 본다(ㄹ). 답은 ③이다.
+    why: 언어를 버리라는 것이 아니라 언어에 대한 집착을 버리라는 것이다.
+pitfalls:
+  - 화쟁을 획일적 통합으로 이해하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 윤리와 사상 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답표·작성 자료를 열지 않고 public/passages 크롭 축소본만 보고 풀어 ③을 얻었고, 이후 YAML 정답과 일치를 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검. 첫 발상의 선택지 노출 표현을 고치고 ㄷ 판정을 명시했다.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

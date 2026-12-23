@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-kgeo
+  part: elective
+number: 3
+paperPage: 1
+paperCrop: [ 0.503, 0.2095, 0.908, 0.6179 ]
+problem:
+  body: 다음 자료는 온라인 게시판의 일부이다. (가), (나)에서 주로 나타나는 지형을 A～D에서 고른 것은? (단, A～D는 각각 사빈, 석호, 파식대, 해식동 중 하나임.)
+  passage: 2025-sept-soc-kgeo-3
+  passageOnly: true
+  choices:
+    - (가) A, B, (나) C, D
+    - (가) A, C, (나) B, D
+    - (가) A, D, (나) B, C
+    - (가) B, C, (나) A, D
+    - (가) C, D, (나) A, B
+format: choice
+answer:
+  choice: 5
+  value: (가) C, D, (나) A, B
+status: published
+difficulty: standard
+concepts:
+  - label: 해안 지형의 형성
+    course2015: 한국지리
+hint: 파랑 에너지 화살표가 모이는 곳과 퍼지는 곳을 구분하고, 육지가 어느 쪽인지부터 확인하자.
+firstIdea: 그림에서 바다 쪽을 확인해 (가), (나)를 곶과 만으로 나눈 뒤 각 사진의 지형을 침식 지형과 퇴적 지형으로 분류한다.
+steps:
+  - title: 위치 판별
+    body: 화살표가 그려진 회색 부분이 바다이다. (가)는 파랑 에너지가 분산되는 만, (나)는 에너지가 집중되는 곶이다.
+    why: 바다가 육지 쪽으로 들어간 곳이 만이다.
+  - title: 지형 분류
+    body: A(깎인 평탄면)는 파식대, B(동굴)는 해식동으로 침식 지형이다. C(백사장)는 사빈, D(사주로 막힌 호수)는 석호로 만에서 발달한다.
+    why: 곶에서는 침식, 만에서는 퇴적이 활발하다.
+  - title: 짝짓기
+    body: (가)는 C, D이고 (나)는 A, B이다. 답은 ⑤이다.
+    why: 석호는 만의 입구를 사주가 막아 생긴다.
+pitfalls:
+  - 화살표가 있는 바다 부분을 육지로 보면 곶과 만이 뒤바뀐다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한국지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 원고·YAML을 대조해 크롭 범위, 선택지·정답, 자료 값, 해설의 사실, 힌트 노출, 함정 서술을 점검. 바다·곶·만 위치는 확대해 확인.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

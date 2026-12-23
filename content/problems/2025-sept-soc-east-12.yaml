@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-east
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.4101, 0.497, 0.6806 ]
+problem:
+  body: 밑줄 친 ‘변란’ 중에 볼 수 있는 모습으로 가장 적절한 것은? [3점]
+  passage: 2025-sept-soc-east-12
+  passageOnly: true
+  choices:
+    - 조선으로 파병된 청 군인
+    - 우창 봉기를 일으키는 신식 군대
+    - 태평천국군을 진압하는 한인 관료
+    - 독립 협회 설립에 참여하는 조선 지식인
+    - 대일본 제국 헌법의 공포식에 참석하는 대신
+format: choice
+answer:
+  choice: 1
+  value: 조선으로 파병된 청 군인
+status: published
+difficulty: hard
+concepts:
+  - label: 근대 동아시아의 국제 관계
+    course2015: 동아시아사
+hint: 미국이 일본에 군대 철수를 요청하며 ‘화약으로 진정된 변란’이라고 한 상황이 언제인지 찾아보자.
+firstIdea: 편지의 작성 시점을 정한 뒤, ‘변란’이 진행되던 때에 가능한 모습을 고른다.
+steps:
+  - title: 사건 판별
+    body: 화약으로 진정된 뒤에도 일본이 군대를 철수하지 않고 내정 개혁을 요구한 것은 1894년 동학 농민 운동 직후이다. ‘변란’은 동학 농민 운동이다.
+    why: 전주 화약 뒤 일본이 철병을 거부하고 개혁을 강요하였다.
+  - title: 선택지 판정
+    body: 동학 농민 운동 때 조선 정부의 요청으로 청군이 파병되었다. 태평천국 운동은 1864년에 끝났고, 대일본 제국 헌법 공포는 1889년, 독립 협회 설립은 1896년, 우창 봉기는 1911년이다. 답은 ①이다.
+    why: ‘변란 중’이라는 조건에 맞아야 한다.
+pitfalls:
+  - 발문은 편지를 쓴 시점이 아니라 ‘변란’이 일어나던 때를 묻는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 동아시아사 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: YAML·정답키·작성 자료를 보기 전에 public/passages 이미지 축소본만 보고 풀어 ①를 골랐고, 이후 정답과 일치함을 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·연도, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

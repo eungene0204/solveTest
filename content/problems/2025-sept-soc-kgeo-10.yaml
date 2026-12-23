@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: sept
+  subject: soc-kgeo
+  part: elective
+number: 10
+paperPage: 2
+paperCrop: [ 0.503, 0.664, 0.908, 0.905 ]
+problem:
+  body: 지도는 네 구(區)의 주간 인구 지수를 나타낸 것이다. A～D에 대한 설명으로 옳은 것은? [3점] 서울 지도에서 A(321)는 도심부, B(86)는 북동쪽 끝의 구이고, 부산 지도에서 C(93)는 남서부의 구, D(169)는 그 동쪽의 작은 구이다. 2020년 통계청 자료이다.
+  passage: 2025-sept-soc-kgeo-10
+  passageOnly: true
+  choices:
+    - A는 B보다 상주인구가 많다.
+    - B는 A보다 통근․통학 유입 인구가 많다.
+    - C는 D보다 제조업 사업체 수가 많다.
+    - D는 A보다 금융 및 보험업 사업체 수가 많다.
+    - D는 C보다 초등학교 학생 수가 많다.
+format: choice
+answer:
+  choice: 3
+  value: C는 D보다 제조업 사업체 수가 많다.
+status: published
+difficulty: standard
+concepts:
+  - label: 도심과 주변 지역의 특성
+    course2015: 한국지리
+hint: 주간 인구 지수가 100보다 큰지 작은지로 각 구의 성격을 나눈 뒤 업종과 상주인구를 견주자.
+firstIdea: 지수가 높은 구는 업무·상업 기능, 낮은 구는 주거 기능이 강하고, 부산에서는 공업 입지도 함께 본다.
+steps:
+  - title: 구의 성격
+    body: A(서울 중구, 321)와 D(부산 중구, 169)는 도심이고, B(서울 북동부 외곽의 구, 86)는 주거 지역, C(사하, 93)는 공업 단지와 주거지가 있는 지역이다.
+    why: 주간 인구 지수는 주간 인구를 상주인구로 나눈 값이다.
+  - title: 선택지 판정
+    body: 상주인구는 B가 A(중구)보다 많고, 통근·통학 유입은 도심인 A가 많다. 금융·보험업은 서울 도심인 A가, 초등학생은 상주인구가 많은 C가 많다.
+    why: 도심은 인구 공동화가 나타난다.
+  - title: 제조업
+    body: C(사하)는 산업 단지가 있어 D(부산 중구)보다 제조업 사업체 수가 많다. 답은 ③이다.
+    why: 제조업은 넓은 부지가 있는 외곽에 입지한다.
+pitfalls:
+  - 주간 인구 지수가 높다고 상주인구까지 많다고 보지 않는다. 지수는 비율이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 9월 모의평가 한국지리 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 원고·YAML을 대조해 크롭 범위, 선택지·정답, 자료 값, 해설의 사실, 힌트 노출, 함정 서술을 점검. B 구의 이름 단정을 빼고 위치로 서술.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
