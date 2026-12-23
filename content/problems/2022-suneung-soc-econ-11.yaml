@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: soc-econ, part: elective }
+number: 11
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.1275, 0.497, 0.405]
+problem:
+  body: "다음 자료에 대한 옳은 설명만을 <보기>에서 고른 것은?"
+  conditions:
+  - "갑은 ○○학원의 인기 영어 회화 강좌를 듣기 위해 학원을 ㉠직접 방문 수강하는 것과 ㉡온라인 수강하는 것 중 하나를 합리적으로 선택한다. 표는 갑의 수강 방법에 따른 편익과 수강료를 나타낸다. 단, 제시된 자료 외에 다른 조건은 고려하지 않는다. 직접 방문 수강: 편익 38만 원, 수강료 25만 원. 온라인 수강: 편익 36만 원, 수강료 (가)만 원."
+  - "ㄱ. ㉠을 선택한 경우 기회비용은 38만 원보다 크다. ㄴ. ㉠을 선택한 경우 명시적 비용은 암묵적 비용보다 크다. ㄷ. ㉡을 선택한 경우 명시적 비용에서 암묵적 비용을 뺀 값은 10만 원보다 크다. ㄹ. (가)가 23보다 작은 경우 ㉡을 선택한다."
+  passage: 2022-suneung-soc-econ-11
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄴ, ㄹ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "합리적 선택과 기회비용"
+  course2015: "경제"
+hint: "각 방법의 순편익을 (가)로 나타내고 암묵적 비용을 정하세요."
+firstIdea: "'선택했다'는 조건을 (가)의 범위로 바꿔 보기를 판정한다."
+steps:
+- title: "순편익"
+  body: "직접 방문의 순편익은 13, 온라인은 36-(가)이다. 두 값이 같아지는 (가)는 23이다."
+  why: "합리적 선택은 순편익이 더 큰 쪽이다."
+- title: "㉠ 선택"
+  body: "(가)가 23 이상이라 암묵적 비용 36-(가)는 13 이하이다. 명시적 비용 25가 더 크고, 기회비용은 38 이하이므로 ㄴ만 옳다."
+  why: "기회비용 = 명시적 비용 + 암묵적 비용."
+- title: "㉡ 선택"
+  body: "(가)<23이면 ㉡을 선택하므로 ㄹ이 옳다. 이때 (가)-13은 10보다 작아 ㄷ은 틀렸다. 정답은 ④."
+  why: "㉡의 암묵적 비용은 포기한 ㉠의 순편익 13이다."
+pitfalls:
+- "암묵적 비용에 포기한 대안의 편익 전체를 넣지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 20문항의 숨은 자료·힌트·첫 발상·계산을 문항 크롭과 대조. 지적 6건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: soc-culture, part: elective }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.6222, 0.497, 0.899]
+problem:
+  body: "다음 자료에 대한 옳은 분석만을 <보기>에서 고른 것은?"
+  conditions:
+  - "그림은 갑국의 정보 분야 남성과 여성의 임금 지수를 비교한 것이다. 정보 분야 남성(여성)의 임금 지수는 정보 분야 남성의 평균 임금과 여성의 평균 임금을 합한 값을 100으로 하여 남성(여성)의 평균 임금을 나타낸 것이다. 그래프 ‘정보 분야 남성과 여성의 임금 지수’(남성, 여성): t년 65, 35 / t+10년 60, 40 / t+20년 55, 45."
+  - "ㄱ. t년, t+10년, t+20년 모두에서 정보 분야 남성의 평균 임금이 정보 분야 여성의 평균 임금보다 많다. ㄴ. t년 대비 t+10년에 정보 분야 남성의 임금 지수와 정보 분야 여성의 임금 지수 간 격차는 10% 감소하였다. ㄷ. 정보 분야 여성의 임금 지수의 경우, t년 대비 t+10년의 증가율은 t+10년 대비 t+20년의 증가율보다 크다. ㄹ. t년 대비 t+20년에 정보 분야 남성의 임금 지수 감소율과 정보 분야 여성의 임금 지수 증가율 크기는 동일하다."
+  passage: 2022-suneung-soc-culture-7
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "자료 분석"
+  course2015: "사회·문화"
+hint: "지수의 합은 해마다 100입니다. %와 %p를 구분해 계산하세요."
+firstIdea: "보기마다 비교 대상과 증감률의 분모를 정한다."
+steps:
+- title: "비교"
+  body: "세 해 모두 남성 지수가 여성보다 커서 ㄱ은 옳다."
+  why: "같은 해에는 합이 100이라 지수 비교가 임금 비교이다."
+- title: "증감률"
+  body: "격차는 30에서 20으로 약 33% 줄어 ㄴ은 틀렸다. 여성 지수 증가율은 14.3%, 12.5%라 ㄷ은 옳다."
+  why: "증가율 = 증가량 ÷ 처음 값."
+- title: "ㄹ"
+  body: "남성은 10/65 ≈ 15.4% 감소, 여성은 10/35 ≈ 28.6% 증가라 틀렸다. 정답은 ②."
+  why: "감소량이 같아도 분모가 다르다."
+pitfalls:
+- "격차가 10 줄었다고 10% 감소로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 20문항의 숨은 자료·힌트·첫 발상·풀이·계산을 문항 크롭과 대조. 지적 9건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

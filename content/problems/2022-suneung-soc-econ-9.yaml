@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: soc-econ, part: elective }
+number: 9
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.1275, 0.908, 0.4532]
+problem:
+  body: "다음 자료에 대한 설명으로 옳은 것은?"
+  conditions:
+  - "그림은 2020년 갑국의 경상 수지 수취액과 지급액을 나타낸 표의 일부로, A~C는 각각 상품 수지, 서비스 수지, 본원 소득 수지 중 하나이다. 경상 수지 각 항목의 수취액 대비 지급액의 비는 동일하며, 2020년 갑국은 경상 수지 항목 중 상품 수지의 흑자액이 가장 크고 본원 소득 수지의 흑자액이 가장 작다. 표(억 달러): 경상 수지 수취액 100, 지급액 ㉠. 이전 소득 수지 수취액 20, 지급액 10. A, B, C의 수취액과 지급액은 가려져 있다. B의 수취액 ÷ A의 수취액 = 4, C의 수취액 ÷ A의 수취액 = 3."
+  passage: 2022-suneung-soc-econ-9
+  passageOnly: true
+  choices:
+  - "㉠은 90이다."
+  - "A는 상품 수지이다."
+  - "B의 수취액은 10억 달러이다."
+  - "C에는 외국인 노동자가 자국으로 송금한 임금이 포함된다."
+  - "A~C 중 해외 지식 재산권 사용료를 포함하는 항목은 15억 달러 흑자이다."
+format: choice
+answer:
+  value: "A~C 중 해외 지식 재산권 사용료를 포함하는 항목은 15억 달러 흑자이다."
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "경상 수지"
+  course2015: "경제"
+hint: "모든 항목의 비가 같으니 값이 다 있는 이전 소득 수지에서 비를 구하세요."
+firstIdea: "공통 비를 구해 수취액을 나눈 뒤 A~C의 정체를 정한다."
+steps:
+- title: "비"
+  body: "이전 소득 수지가 20 대 10이므로 모든 항목의 지급액은 수취액의 절반이다. ㉠은 50이다."
+  why: "각 항목의 비가 같으면 전체 합계의 비도 같다."
+- title: "항목"
+  body: "A+B+C 수취액은 80이고 1 : 4 : 3이므로 A 10, B 40, C 30, 흑자는 5, 20, 15이다. B가 상품, A가 본원 소득, C가 서비스 수지이다."
+  why: "흑자액 크기 순서로 항목을 정한다."
+- title: "선택지"
+  body: "지식 재산권 사용료는 서비스 수지이고 C의 흑자는 15억 달러이다. 정답은 ⑤."
+  why: "외국인 노동자의 임금 송금은 본원 소득 수지에 들어간다."
+pitfalls:
+- "흑자액과 수취액을 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 20문항의 숨은 자료·힌트·첫 발상·계산을 문항 크롭과 대조. 지적 6건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

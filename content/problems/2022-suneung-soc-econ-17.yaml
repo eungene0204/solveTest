@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: soc-econ, part: elective }
+number: 17
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.4046, 0.497, 0.5842]
+problem:
+  body: "표는 갑국의 연도별 고용 관련 자료를 나타낸다. 이에 대한 분석으로 옳은 것은? (단, 갑국의 경제 활동 인구는 변함이 없다.)"
+  conditions:
+  - "2018년: 실업률 15%, 실업자 수 12만 명, 15세 이상 인구 85만 명. 2019년: 실업률 10%, 실업자 수 ㉠, 15세 이상 인구 100만 명. 2020년: 실업률 15%, 실업자 수 12만 명, 15세 이상 인구 100만 명."
+  passage: 2022-suneung-soc-econ-17
+  passageOnly: true
+  choices:
+  - "㉠은 10이다."
+  - "2018년 취업자 수는 73만 명이다."
+  - "2019년 고용률은 72%이다."
+  - "2020년 비경제 활동 인구는 전년에 비해 증가했다."
+  - "2019년과 2020년 취업자 수는 모두 전년에 비해 증가했다."
+format: choice
+answer:
+  value: "2019년 고용률은 72%이다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "고용 지표"
+  course2015: "경제"
+hint: "실업률과 실업자 수로 경제 활동 인구를 먼저 구하세요."
+firstIdea: "경제 활동 인구 → 취업자·비경제 활동 인구 순으로 채운다."
+steps:
+- title: "경활"
+  body: "12 ÷ 0.15 = 80만 명이며 해마다 같다. ㉠은 8이다."
+  why: "실업률 = 실업자 ÷ 경제 활동 인구."
+- title: "지표"
+  body: "취업자는 68, 72, 68만 명이고 2019년 고용률은 72 ÷ 100 = 72%이다. 정답은 ③."
+  why: "고용률 = 취업자 ÷ 15세 이상 인구. 2019·2020년 비경제 활동 인구는 20만 명으로 같다."
+pitfalls:
+- "고용률의 분모는 경제 활동 인구가 아니라 15세 이상 인구이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 20문항의 숨은 자료·힌트·첫 발상·계산을 문항 크롭과 대조. 지적 6건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

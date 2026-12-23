@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: soc-econ, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.5926, 0.908, 0.899]
+problem:
+  body: "다음 자료에 대한 옳은 분석 및 추론만을 <보기>에서 고른 것은?"
+  conditions:
+  - "X재 시장에는 각각 5명의 소비자와 생산자가 있다. 소비자 D1~D5는 각각 X재를 1개만 구매하려고 하고, 각 소비자의 X재 1개당 최대 지불 용의 금액(원)은 D1 20, D2 30, D3 40, D4 50, D5 60이다. 생산자 S1~S5는 각각 X재를 1개만 판매하려고 하고, 각 생산자의 X재 1개당 최소 요구 금액(원)은 S1 10, S2 20, S3 30, S4 40, S5 50이다."
+  - "ㄱ. 가격이 20원이면 수요량이 공급량보다 2개 많다. ㄴ. 균형에서 총잉여는 90원이다. ㄷ. 소비자에게 1개당 10원의 보조금을 지급하더라도 균형 가격은 변함이 없다. ㄹ. 생산자에게 1개당 10원의 판매세를 부과하더라도 균형 거래량은 변함이 없다."
+  passage: 2022-suneung-soc-econ-15
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄴ, ㄹ"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "시장 균형과 잉여"
+  course2015: "경제"
+hint: "가격별로 사려는 사람과 팔려는 사람의 수를 세어 보세요."
+firstIdea: "지불 용의 금액은 큰 순서, 요구 금액은 작은 순서로 짝짓는다."
+steps:
+- title: "균형"
+  body: "60-10, 50-20, 40-30까지 3개가 거래된다. 균형 가격은 30원과 40원 사이이다."
+  why: "지불 용의가 요구 금액 이상인 짝만 거래된다."
+- title: "잉여"
+  body: "총잉여는 50+30+10 = 90원이므로 ㄴ이 옳다. 20원에서는 수요 5개, 공급 2개라 ㄱ은 틀렸다."
+  why: "총잉여는 짝마다 두 금액의 차를 더한 값이다."
+- title: "정책"
+  body: "보조금이 있으면 균형이 40원·4개로 바뀌어 ㄷ은 틀렸다. 판매세가 있으면 요구 금액이 20~60원이 되어도 3개가 거래되어 ㄹ은 옳다. 정답은 ④."
+  why: "보조금은 지불 용의를, 세금은 요구 금액을 10원씩 올린다."
+pitfalls:
+- "판매세를 부과하면 거래량이 반드시 준다고 외우면 ㄹ을 놓친다. 사람 수가 정해진 수요·공급은 직접 센다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 20문항의 숨은 자료·힌트·첫 발상·계산을 문항 크롭과 대조. 지적 6건을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

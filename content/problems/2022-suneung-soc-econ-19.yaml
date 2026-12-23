@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: soc-econ, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.1275, 0.908, 0.4842]
+problem:
+  body: "다음 자료에 대한 분석으로 옳은 것은?"
+  conditions:
+  - "그림은 갑국의 X재 시장 상황을 나타낸다. 현재 갑국은 자유 무역을 통해 국제 가격 20달러에 X재를 수입하고 있다. 갑국 정부는 국내 생산자를 보호하기 위해 수입량이 20개가 되도록 정책 (가), (나) 중 하나의 시행을 고려하고 있다. 단, 국제 가격은 정책 시행 후에도 변하지 않는다. (가) 수입되는 X재 1개당 관세 T를 부과한다. (나) 국내 생산자에게 X재 1개당 보조금 S를 지급한다. 그림: 국내 수요는 (0, 120)과 (120, 0)을 잇는 직선, 국내 공급은 원점과 (120, 120)을 잇는 직선, 국제 가격은 20달러의 수평선(가로축 수량, 세로축 가격)."
+  passage: 2022-suneung-soc-econ-19
+  passageOnly: true
+  choices:
+  - "T는 10달러이다."
+  - "S는 20달러이다."
+  - "(가)의 경우 국내 생산량은 50개이다."
+  - "(가)의 경우 관세 수입은 1,000달러이다."
+  - "(나)의 경우 정부가 지출하는 보조금 총액은 5,400달러이다."
+format: choice
+answer:
+  value: "(가)의 경우 국내 생산량은 50개이다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "무역 정책"
+  course2015: "경제"
+hint: "수입량은 국내 수요량에서 국내 생산량을 뺀 값입니다."
+firstIdea: "정책마다 국내 가격이 바뀌는지부터 구분해 수입량 20개 식을 세운다."
+steps:
+- title: "관세"
+  body: "수요 120-p, 공급 p이므로 수입량 120-2p = 20에서 국내 가격은 50달러, T = 30달러, 생산량은 50개이다. 정답은 ③."
+  why: "관세는 국내 가격을 올린다."
+- title: "확인"
+  body: "관세 수입은 30 × 20 = 600달러이다. 보조금은 국내 가격을 20달러로 둔 채 생산량을 80개로 늘리므로 S = 60달러, 총액 4,800달러이다."
+  why: "보조금은 소비자 가격을 바꾸지 않는다."
+pitfalls:
+- "보조금 정책에서도 국내 가격이 오른다고 두면 S와 총액이 틀어진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 20문항의 숨은 자료·힌트·첫 발상·계산을 문항 크롭과 대조. 지적 6건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
