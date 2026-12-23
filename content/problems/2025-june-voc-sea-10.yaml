@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 10
+paperPage: 3
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4223 ]
+problem:
+  body: 다음 수업 장면에서 알 수 있는 선박에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? <보기> ㄱ. 상선에 속한다. ㄴ. 선체에 램프(ramp)가 설치되어 있다. ㄷ. 돌핀(dolphin)을 계류 시설로 이용한다. ㄹ. 자체 추진력이 없어 예인선에 의해 운항된다.
+  passage: 2025-june-voc-sea-10
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 선박의 종류
+    course2015: 수산·해운 산업 기초
+hint: 그림과 대화에서 화물을 싣고 내리는 방식과 배가 오가는 구간을 살펴보자.
+firstIdea: 하역 방식으로 선박의 종류를 정하고 <보기>의 분류·설비를 확인한다.
+steps:
+  - title: 선박 판별
+    body: 크레인 없이 자동차가 화물을 실은 채 드나들고 제주와 목포를 오가므로 RO-RO 방식의 카페리선이다.
+    why: 차량이 직접 오르내리는 하역 방식이 단서이다.
+  - title: 보기 판정
+    body: 여객과 화물을 운송해 운임을 받는 상선이며(ㄱ), 차량이 드나들도록 램프가 설치되어 있다(ㄴ). 돌핀은 주로 대형 유조선 등의 계류에 쓰고, 이 배는 자체 추진력이 있다. 답은 ①이다.
+    why: 차량 하역에는 램프를 걸칠 수 있는 접안 시설이 필요하다.
+pitfalls:
+  - 화물을 실은 차가 보인다고 부선으로 보지 않는다. 연돌이 있고 스스로 항해하는 배이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검. 힌트가 <보기>의 램프를 풀어 쓴 표현이라 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

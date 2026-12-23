@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 12
+paperPage: 3
+paperCrop: [ 0.092, 0.6593, 0.497, 0.905 ]
+problem:
+  body: 다음 상황에서 L군의 실습이 이루어질 컨테이너 터미널의 시설로 가장 적절한 것은? [3점] L군은 컨테이너 터미널에서 빈 컨테이너에 화물을 적입하는 업무를 실습한다. 그림은 A·B·C·D 네 화주의 화물을 컨테이너 하나에 함께 적입하는 모습이다.
+  passage: 2025-june-voc-sea-12
+  passageOnly: true
+  choices:
+    - 에이프런
+    - 마셜링 야드
+    - 컨테이너 장치장
+    - 컨테이너 정비 공장
+    - 컨테이너 화물 조작장
+format: choice
+answer:
+  choice: 5
+  value: 컨테이너 화물 조작장
+status: published
+difficulty: hard
+concepts:
+  - label: 컨테이너 터미널 시설
+    course2015: 수산·해운 산업 기초
+hint: 그림에서 한 컨테이너에 몇 사람의 화물이 들어가는지와 실습 업무를 연결해 보자.
+firstIdea: 업무 내용(화물을 컨테이너에 넣는 일)이 이루어지는 장소를 터미널 시설의 기능별로 가른다.
+steps:
+  - title: 업무 파악
+    body: 여러 화주의 소량 화물(LCL)을 모아 빈 컨테이너 하나에 적입하는 업무이다.
+    why: 그림에 네 화주의 화물이 한 컨테이너에 담겨 있다.
+  - title: 시설 고르기
+    body: 화물을 컨테이너에 넣거나 꺼내는 곳은 컨테이너 화물 조작장(CFS)이다. 답은 ⑤이다.
+    why: 에이프런은 안벽의 하역 작업 공간, 마셜링 야드는 선적 대기 장소, 장치장은 보관 장소이다.
+pitfalls:
+  - ‘컨테이너를 둔다’는 시설과 ‘화물을 넣는다’는 시설을 구분한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답·YAML을 보지 않고 public/passages 크롭만으로 다시 풀어 ⑤로 판단, 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

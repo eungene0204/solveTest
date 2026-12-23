@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [ 0.092, 0.1275, 0.497, 0.4471 ]
+problem:
+  body: "다음 기사에서 농촌진흥청이 개발한 △△설비의 기능에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? 기사: 배추 저장 기간을 늘리는 팰릿 단위 설비로, 이산화 탄소와 질소를 저온 저장실(0℃) 안의 기밀식 저장 상자에 공급하고 상자별로 가스 농도와 습도를 제어한다. <보기> ㄱ. 농산물을 동결 처리하여 장기간 저장할 수 있다. ㄴ. 상자별 농산물의 저장 기간을 유연하게 조절할 수 있다. ㄷ. 수확 후 선별, 예냉, 예건 작업을 동시에 진행할 수 있다. ㄹ. 이산화탄소 농도에 따라 농산물의 호흡량을 조절할 수 있다."
+  passage: 2025-june-voc-agri-16
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄹ
+status: published
+difficulty: standard
+concepts:
+  - label: 농산물 저장
+    course2015: 농업 기초 기술
+hint: 그림의 장치가 조절하는 항목을 적어 보고, 각 설명이 그 항목으로 할 수 있는 일인지 견주어 봅니다.
+firstIdea: 온도 0℃, 가스 공급, 제습 장치, 상자별 제어를 확인합니다.
+steps:
+  - title: 설비 판별
+    body: 저온에서 상자 안의 가스 농도를 바꾸는 것은 CA 저장 방식입니다.
+    why: 공기 조성을 조절해 호흡을 억제합니다.
+  - title: <보기> 판정
+    body: 상자별로 조건을 따로 정하므로 ㄴ이, 이산화 탄소 농도로 호흡량을 조절하므로 ㄹ이 옳아 답은 ④입니다. 동결하지 않으며 선별·예건 장치는 없습니다.
+    why: 기사에 나온 기능 범위 안에서 판단합니다.
+pitfalls:
+  - 저온 저장을 동결 저장과 혼동하지 않습니다. 0℃에서 배추를 얼려 보관하는 설비가 아닙니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

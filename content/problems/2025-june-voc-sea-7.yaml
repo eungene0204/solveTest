@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 7
+paperPage: 2
+paperCrop: [ 0.092, 0.6587, 0.497, 0.905 ]
+problem:
+  body: 다음 기사에 나타난 유영 동물에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? [3점] <보기> ㄱ. 부레가 없다. ㄴ. 연골 어류이다. ㄷ. 허파로 호흡한다. ㄹ. 젖을 먹여 새끼를 키운다.
+  passage: 2025-june-voc-sea-7
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ, ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 유영 동물의 분류
+    course2015: 수산·해운 산업 기초
+hint: 기사 속 어류의 크기, 턱과 이빨, 영화 이름으로 어떤 무리인지 짐작해 보자.
+firstIdea: 어류의 종류를 정한 뒤 뼈의 성질, 부레, 호흡, 번식 특징을 차례로 확인한다.
+steps:
+  - title: 생물 판별
+    body: 영화 ‘죠스’로 알려졌고 사람을 공격할 수 있는 대형 어류는 상어(백상아리)이다.
+    why: 기사에서 ‘어류’라고 밝혔고 영화 제목이 단서이다.
+  - title: 보기 판정
+    body: 상어는 뼈가 물렁뼈인 연골 어류이며 부레가 없다(ㄱ, ㄴ). 어류이므로 아가미로 호흡하고 젖을 먹이지 않는다. 답은 ①이다.
+    why: 허파 호흡과 수유는 고래 같은 해산 포유류의 특징이다.
+pitfalls:
+  - 상어 중에 새끼를 낳는 종이 있어도 젖을 먹여 키우지는 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검. 숨은 본문 <보기>의 마침표 뒤 공백을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

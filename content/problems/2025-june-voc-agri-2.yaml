@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.5564, 0.497, 0.905 ]
+problem:
+  body: "다음 사례에서 학생 A가 정리한 수경 재배 방식 (가)와 (나)의 특징에 대한 설명으로 적절한 것만을 <보기>에서 있는 대로 고른 것은? [3점] 자료: (가) 베드 내 공기 중에 노출된 작물 뿌리에 일정 시간 간격으로 노즐이 양액을 분사하는 방식. (나) 베드 내에 심어진 작물 뿌리가 양액 속에 완전히 잠기도록 양액을 공급하는 방식. <보기> ㄱ. (가)에는 산소 공급 장치가 필요하다. ㄴ. (가)는 (나)보다 베드 내의 습도 변화가 크다. ㄷ. (나)는 (가)보다 뿌리 주변의 온도 변화가 작다."
+  passage: 2025-june-voc-agri-2
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 수경 재배 방식
+    course2015: 농업 기초 기술
+hint: 두 방식에서 뿌리를 둘러싼 것이 무엇인지 먼저 비교하고, 그 차이가 산소, 습도, 온도에 어떤 영향을 줄지 따져 봅니다.
+firstIdea: 한쪽 뿌리는 공기 중에 드러나 있고, 다른 쪽 뿌리는 액체에 완전히 잠겨 있습니다.
+steps:
+  - title: 방식 판별
+    body: (가)는 뿌리에 양액을 간헐적으로 뿜어 주는 분무경, (나)는 뿌리를 양액에 담그는 담액 수경입니다.
+    why: 뿌리 주변의 환경이 공기인지 액체인지가 핵심입니다.
+  - title: <보기> 판정
+    body: 분무경의 뿌리는 공기에 노출되어 산소를 쉽게 얻으므로 ㄱ은 틀립니다. 간헐 분사로 습도가 오르내려 ㄴ은 옳고, 물은 공기보다 온도가 천천히 변해 ㄷ도 옳습니다. 답은 ④입니다.
+    why: 산소 부족은 뿌리가 물에 잠긴 방식에서 문제가 됩니다.
+pitfalls:
+  - 산소 공급 장치가 필요한 쪽은 뿌리가 잠긴 방식입니다. 양액 탱크와 펌프가 있다고 (가)에도 필요하다고 판단하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 상태에서 public/passages 크롭 축소본만 보고 풀어 ④. 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

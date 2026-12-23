@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 18
+paperPage: 4
+paperCrop: [ 0.092, 0.6296, 0.497, 0.905 ]
+problem:
+  body: 다음 글에서 알 수 있는 선박 추진력의 발생 원리가 적용된 사례로 옳은 것은? [3점]
+  passage: 2025-june-voc-sea-18
+  passageOnly: true
+  choices:
+    - 염분 차를 이용하여 전기를 생산한다.
+    - 무거운 물체를 지렛대로 들어 올린다.
+    - 수중익선이 고속 운항할 때 부상한다.
+    - 유압 크레인을 이용하여 화물을 하역한다.
+    - 수상 오토바이를 급출발시킬 때 몸이 뒤로 쏠린다.
+format: choice
+answer:
+  choice: 3
+  value: 수중익선이 고속 운항할 때 부상한다.
+status: published
+difficulty: standard
+concepts:
+  - label: 선박 추진의 원리
+    course2015: 수산·해운 산업 기초
+hint: 글에서 양력이 생기는 까닭이 유체의 어떤 차이인지 찾아보자.
+firstIdea: 흐름의 속도 차 → 압력 차 → 힘의 순서를 정리하고 같은 과정이 있는 사례를 고른다.
+steps:
+  - title: 원리 정리
+    body: 유체 흐름의 속도가 다르면 압력 차가 생기고, 그 차이로 양력이 발생한다.
+    why: 베르누이의 원리이다.
+  - title: 사례 고르기
+    body: 수중익선은 물속 날개 위아래의 흐름 속도 차로 생긴 양력 때문에 선체가 떠오른다. 답은 ③이다.
+    why: 지렛대는 지레의 원리, 유압 크레인은 파스칼의 원리, 급출발 때 쏠림은 관성이다.
+pitfalls:
+  - 빠르게 달린다는 공통점만 보고 수상 오토바이를 고르지 않는다. 몸이 쏠리는 것은 관성 때문이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

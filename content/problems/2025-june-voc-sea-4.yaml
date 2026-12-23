@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.6437, 0.908, 0.905 ]
+problem:
+  body: 다음 기사에서 알 수 있는 해양 에너지 발전 방식에 대한 설명으로 가장 적절한 것은? [3점]
+  passage: 2025-june-voc-sea-4
+  passageOnly: true
+  choices:
+    - 댐의 설치가 필요하다.
+    - 발전량은 일조량에 비례한다.
+    - 시화호 발전소가 대표적인 예이다.
+    - 수면의 상하 운동 에너지를 이용한다.
+    - 작동 유체에 따른 분류상 폐쇄 사이클 방식에 해당한다.
+format: choice
+answer:
+  choice: 4
+  value: 수면의 상하 운동 에너지를 이용한다.
+status: published
+difficulty: standard
+concepts:
+  - label: 해양 에너지 발전
+    course2015: 수산·해운 산업 기초
+hint: 기사에서 발전기가 어디에 있고, 바다의 어떤 움직임이 전기를 만드는지 찾아보자.
+firstIdea: 에너지원으로 발전 방식을 정한 뒤 각 선택지가 어느 발전 방식의 설명인지 가른다.
+steps:
+  - title: 발전 방식 판별
+    body: 물 위에 떠서 파도의 힘으로 전기를 만드는 장치이므로 파력 발전이다.
+    why: 파도가 에너지원이라고 직접 밝혔다.
+  - title: 선택지 판정
+    body: 파도에 따라 수면이 오르내리는 상하 운동 에너지를 이용한다. 댐과 시화호는 조력 발전, 작동 유체의 폐쇄 사이클은 해수 온도 차 발전의 설명이다. 답은 ④이다.
+    why: 에너지원이 다르면 필요한 시설도 다르다.
+pitfalls:
+  - 바다에서 하는 발전이라고 시화호를 연결하지 않는다. 시화호 발전소는 조차를 이용하는 조력 발전소이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

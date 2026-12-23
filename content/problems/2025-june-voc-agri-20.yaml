@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.6259, 0.908, 0.83 ]
+problem:
+  body: "위 실습 안내서의 [도면]에 대한 해석으로 옳은 것만을 <보기>에서 고른 것은? (단, 치수선의 치수는 건축 제도 통칙에 따른다.) [3점] 도면: 가로 4,000(2,000+1,500+500), 세로 3,000(1,000+2,000). 오른쪽의 폭 500, 길이 3,000 구역은 ‘24. 사철나무 H0.8×W0.3’, 왼쪽 아래는 ‘1. 왕벚나무 H2.5×B10’이고, (가), (나)는 초화 구역이다. <보기> ㄱ. 관목 식재 면적은 1.5m²이다. ㄴ. 사철나무의 수고는 0.8m이다. ㄷ. 왕벚나무의 근원직경은 10cm이다. ㄹ. 낙엽수종의 식재 수량은 총 24주이다."
+  passage: 2025-june-voc-agri-19
+  questionImage: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 1
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 조경 도면 해석
+    course2015: 농업 기초 기술
+hint: 치수의 단위를 확인하고, 인출선의 숫자와 영문 기호가 무엇을 뜻하는지 하나씩 풀어 봅니다.
+firstIdea: 건축 제도의 치수는 mm이고, 인출선에는 수량, 수종, 규격이 적혀 있습니다.
+steps:
+  - title: 면적과 수고
+    body: 관목인 사철나무 구역은 0.5m×3m=1.5m²이고, H0.8은 수고 0.8m이므로 ㄱ, ㄴ이 옳습니다.
+    why: 치수선의 숫자는 mm 단위입니다.
+  - title: 기호와 수량
+    body: B는 흉고직경이고 근원직경은 R로 씁니다. 낙엽수는 왕벚나무 1주이며 24주인 사철나무는 상록수이므로 ㄷ, ㄹ은 틀립니다. 답은 ①입니다.
+    why: 규격 기호와 수종의 성질을 함께 봅니다.
+pitfalls:
+  - B10을 근원직경으로 읽지 않습니다. 사철나무는 이름처럼 늘 푸른 상록 관목입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 상태에서 public/passages 크롭 축소본만 보고 풀어 ①. 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

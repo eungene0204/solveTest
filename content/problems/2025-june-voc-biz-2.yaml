@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-biz
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.4302, 0.497, 0.6712 ]
+problem:
+  body: 다음은 생성형 인공 지능(AI) 프로그램을 활용한 질문과 답변 내용이다. 답변은 (가)가 첫째, 기업 집중 형태 중 결합의 강도가 가장 강하고, 둘째, 시장 독점을 위해 동종 기업을 신설·흡수 합병하는 형태로 결합되며, 셋째, 결합된 기업은 법률적 독립성과 경제적 독립성을 상실한다고 설명한다. (가)에 들어갈 기업 집중의 형태로 옳은 것은?
+  passage: 2025-june-voc-biz-2
+  passageOnly: true
+  choices:
+    - 카르텔
+    - 콘체른
+    - 트러스트
+    - 콤비나트
+    - 컨글로머릿
+format: choice
+answer:
+  choice: 3
+  value: 트러스트
+status: published
+difficulty: basic
+concepts:
+  - label: 기업 집중
+    course2015: 상업 경제
+hint: 결합된 기업에 법률적 독립성과 경제적 독립성이 각각 남는지를 기준으로 선택지의 형태들을 비교해 보자.
+firstIdea: 기업 집중의 형태는 독립성이 얼마나 남는지로 갈리므로 답변의 셋째 특징부터 본다.
+steps:
+  - title: 기준 세우기
+    body: 카르텔은 법률적·경제적 독립성이 유지되고, 콘체른은 법률적 독립성만 유지된다.
+    why: 결합이 강할수록 잃는 독립성이 많다.
+  - title: 형태 판별
+    body: 동종 기업이 합병하여 두 독립성을 모두 잃는 형태는 트러스트이다. 콤비나트는 생산 기술상의 결합, 컨글로머릿은 서로 다른 업종의 결합이다. 답은 ③이다.
+    why: 답변의 세 특징이 모두 트러스트와 맞는다.
+pitfalls:
+  - 지주 회사 등 자본으로 지배하는 콘체른과 혼동하기 쉽다. 콘체른은 각 기업의 법인격이 남는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공식 PDF 크롭 타일(발문·자료·선택지, 옆 문항 섞임 없음)과 YAML의 발문·선택지·정답, 사실·계산, 힌트·첫 발상·개념의 정답 노출, 함정 서술을 대조. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

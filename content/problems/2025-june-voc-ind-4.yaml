@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-ind
+  part: elective
+number: 4
+paperPage: 1
+paperCrop: [ 0.503, 0.5749, 0.908, 0.905 ]
+problem:
+  body: "다음은 ○○시 연계 산업 우수 사례이다. A∼C기업에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? 자료: A기업은 △△ 농장에서 딸기를 공급받아 딸기 가공품을 생산해 B기업에 납품한다. B기업은 도매 업체로서 딸기 가공품에 전자 태그를 부착하여 무선으로 입·출고 현황을 파악한다. C기업은 숙박 업체로서 △△ 농장 체험 관광객에게 숙박 서비스를 제공한다. <보기> ㄱ. A기업의 생산품은 호프만(Hoffman, W.)의 산업 분류 방식에 따르면 생산재 산업의 생산품에 해당한다. ㄴ. B기업은 무선 식별 시스템(RFID)을 활용하고 있다. ㄷ. B, C기업이 속한 업종은 한국표준산업분류의 대분류 항목이 같다."
+  passage: 2025-june-voc-ind-4
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: 산업의 분류
+    course2015: 공업 일반
+hint: 제품이 어디에 쓰이는지, B기업이 쓰는 기술이 무엇인지, 두 업종의 분류 항목이 무엇인지 차례로 따져 보자.
+firstIdea: 호프만 분류는 제품이 소비 생활에 쓰이는지 생산에 쓰이는지로 나누고, 표준산업분류는 업종 이름을 대분류에 대응시킨다.
+steps:
+  - title: 호프만 분류
+    body: 딸기 가공품은 직접 소비하는 식료품이므로 소비재 산업의 생산품이다. ㄱ은 틀리다.
+    why: 생산재는 생산 활동에 다시 쓰이는 재화이다.
+  - title: 기술 확인
+    body: 전자 태그를 붙여 무선으로 입·출고를 파악하는 것은 RFID이다. ㄴ은 옳다.
+    why: 바코드와 달리 접촉 없이 읽는다.
+  - title: 표준산업분류
+    body: 도매는 ‘도매 및 소매업’, 숙박은 ‘숙박 및 음식점업’으로 대분류가 다르다. ㄷ은 틀리다. 답은 ②(ㄴ)이다.
+    why: 같은 서비스 산업이라도 대분류는 나뉜다.
+pitfalls:
+  - 도매와 숙박이 모두 서비스업이라는 이유로 같은 대분류라고 보지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 공업 일반 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 대조해 크롭 범위·발문·선택지·정답, 해설의 사실·계산, 힌트의 정답 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

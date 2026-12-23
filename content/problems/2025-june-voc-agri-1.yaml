@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 1
+paperPage: 1
+paperCrop: [ 0.092, 0.2095, 0.497, 0.5554 ]
+problem:
+  body: "다음 사례에서 학생 A가 준비한 [실습 기구] ㉠∼㉣을 [실습 과정]에 따라 순서대로 옳게 배열한 것은? 사례: 심비디움 계대 배양용 하이포넥스 액체 배지 만들기. 기구: ㉠ 교반기, ㉡ 전자저울, ㉢ 메스실린더, ㉣ pH 미터. 과정: 재료를 각각 칭량한다 → 증류수 500mL에 넣어 섞는다 → 증류수를 추가해 1L로 정량한다 → 산도를 측정해 5.8로 조정한다."
+  passage: 2025-june-voc-agri-1
+  passageOnly: true
+  choices:
+    - ㉠—㉡—㉢—㉣
+    - ㉠—㉣—㉡—㉢
+    - ㉡—㉠—㉢—㉣
+    - ㉡—㉠—㉣—㉢
+    - ㉢—㉣—㉠—㉡
+format: choice
+answer:
+  choice: 3
+  value: ㉡—㉠—㉢—㉣
+status: published
+difficulty: basic
+concepts:
+  - label: 조직 배양 실습
+    course2015: 농업 기초 기술
+hint: 실습 과정의 각 단계에서 하는 일을 동사로 끊어 읽고, 기구마다 어느 동작에 쓰이는지 견주어 봅니다.
+firstIdea: 칭량, 섞기, 정량, 산도 측정이라는 네 동작에 기구를 하나씩 짝짓습니다.
+steps:
+  - title: 기구의 쓰임 정리
+    body: 전자저울은 질량 칭량, 교반기는 용액 섞기, 메스실린더는 부피 재기, pH 미터는 산도 측정에 씁니다.
+    why: 기구 이름과 기능을 먼저 짝지어야 순서를 놓치지 않습니다.
+  - title: 과정에 배열
+    body: 칭량(㉡) → 섞기(㉠) → 1L 정량(㉢) → 산도 조정(㉣) 순서이므로 답은 ③입니다.
+    why: 배지는 최종 부피를 맞춘 뒤 산도를 조정합니다.
+pitfalls:
+  - 처음에 증류수 500mL가 나온다고 메스실린더를 맨 앞에 두지 않습니다. 과정의 첫 단계는 재료 칭량입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

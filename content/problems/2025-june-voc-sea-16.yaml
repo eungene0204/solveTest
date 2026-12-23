@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 16
+paperPage: 4
+paperCrop: [ 0.092, 0.3776, 0.497, 0.5303 ]
+problem:
+  body: "위 [조사 보고서]에서 알 수 있는 어구·어법에 대한 설명으로 옳은 것만을 <보기>에서 고른 것은? [3점] 조사 보고서: 멸치 기선 권현망 어업. 조업 순서는 어군 탐색→투망 준비→투망→예망→양망→어획물 인양→자루 끝 양망. 모식도에는 여러 척의 배와 그물이 그려져 있다. 자루 그물에 모인 멸치는 피시 펌프로 가공선에 옮겨 바로 삶은 뒤 육상 건조장에서 햇볕에 말린다. <보기> ㄱ. 선단 조업을 한다. ㄴ. 두릿그물 어법으로 분류된다. ㄷ. 그물은 날개 그물과 자루 그물로 구성된다. ㄹ. 어획 효율을 높이기 위한 집어 방법으로 유집을 사용한다."
+  passage: 2025-june-voc-sea-16
+  questionImage: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 2
+  value: ㄱ, ㄷ
+status: published
+difficulty: hard
+concepts:
+  - label: 어구·어법
+    course2015: 수산·해운 산업 기초
+hint: 조업 순서와 모식도에서 배와 그물이 어떻게 쓰이는지 살펴보자.
+firstIdea: 그물의 구조와 조업 순서로 어법을 분류한 뒤 <보기>를 확인한다.
+steps:
+  - title: 어법 파악
+    body: 그물을 끄는 배 두 척과 어군 탐색선, 가공선이 함께 조업하고, 긴 날개 그물과 자루 그물을 끌어(예망) 멸치를 잡는다.
+    why: 조업 순서에 예망이 있고 모식도에 그물 구조가 보인다.
+  - title: 보기 판정
+    body: 여러 배가 역할을 나누므로 선단 조업이고(ㄱ), 그물은 날개와 자루로 이루어진다(ㄷ). 어군을 둘러싸는 두릿그물이 아니라 끄는 방식이며, 빛이나 미끼로 모으는 유집은 쓰지 않는다. 답은 ②이다.
+    why: 권현망은 어군을 찾아 날개 그물로 자루 쪽에 몰아넣는다.
+pitfalls:
+  - 배가 여러 척이라고 두릿그물(선망)로 분류하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답·YAML을 보지 않고 public/passages 크롭만으로 다시 풀어 ②로 판단, 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검. 힌트와 숨은 본문이 <보기> ㄴ·ㄷ 판정을 드러내 수정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
+passageCrops:
+  - [ 4, 0.092, 0.128, 0.497, 0.376 ]

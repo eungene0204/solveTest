@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 20
+paperPage: 4
+paperCrop: [ 0.503, 0.4348, 0.908, 0.83 ]
+problem:
+  body: 다음 [실습 절차]에서 B실습생의 조작에 의해 작동되는 선박 자동화 시스템의 주된 기능으로 옳은 것은? [3점]
+  passage: 2025-june-voc-sea-20
+  passageOnly: true
+  choices:
+    - 선박의 침로를 제어한다.
+    - 선박의 트림을 조절한다.
+    - 선박의 발전량을 조절한다.
+    - 선박의 복원력을 조절한다.
+    - 선박의 감시 경보를 제어한다.
+format: choice
+answer:
+  choice: 1
+  value: 선박의 침로를 제어한다.
+status: published
+difficulty: standard
+concepts:
+  - label: 선박 자동화 시스템
+    course2015: 수산·해운 산업 기초
+hint: B실습생이 조작한 장치와, 명령을 확인할 때 보는 계기가 무엇인지 살펴보자.
+firstIdea: 조타륜을 돌리면 배의 무엇이 바뀌는지 정하고 그것을 맡는 기능을 고른다.
+steps:
+  - title: 조작 파악
+    body: B실습생은 조타수로서 “port ten” 명령에 따라 조타륜을 돌려 타를 왼쪽으로 10도 움직인다.
+    why: 타각 지시기로 조작 결과를 확인한다.
+  - title: 기능 고르기
+    body: 타를 움직이면 선수 방향, 곧 침로가 바뀌므로 이 시스템의 주된 기능은 선박의 침로 제어이다. 답은 ①이다.
+    why: 트림과 복원력은 주로 화물·평형수 배치로, 발전량은 발전기로 조절한다.
+pitfalls:
+  - 배가 기우는 것과 침로가 바뀌는 것을 혼동하지 않는다. 조타의 목적은 진행 방향 조절이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

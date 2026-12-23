@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-agri
+  part: elective
+number: 15
+paperPage: 3
+paperCrop: [ 0.503, 0.5239, 0.908, 0.905 ]
+problem:
+  body: "다음 종자 발아 실습 보고서의 [실습 결과]를 해석한 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? 자료: 열무와 유채 종자를 각각 50립 치상했다. 일자별(1∼9일) 발아 종자 수는 열무 0, 0, 1, 11, 29, 6, 1, 0, 0이고 유채 0, 1, 1, 10, 28, 8, 1, 0, 0이다. <보기> ㄱ. 열무의 발아율은 48%이다. ㄴ. 발아율은 유채가 열무보다 높았다. ㄷ. 치상 후 5일 기준으로 유채의 발아세는 56%이다."
+  passage: 2025-june-voc-agri-15
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 종자 발아 조사
+    course2015: 농업 기초 기술
+hint: 표의 숫자가 그날 발아한 수라는 점을 확인하고, 치상한 종자 수에 대한 비율을 구합니다.
+firstIdea: 발아율은 전체 기간의 합, 발아세는 정해진 날까지의 합으로 계산합니다.
+steps:
+  - title: 발아율 계산
+    body: 열무는 48개, 유채는 49개가 발아해 발아율이 각각 96%, 98%입니다. ㄱ은 틀리고 ㄴ은 옳습니다.
+    why: 분모는 치상한 50립입니다.
+  - title: 발아세 계산
+    body: 유채의 5일째까지 발아 수는 1+1+10+28=40개이므로 발아세는 80%입니다. ㄷ은 틀려 답은 ②입니다.
+    why: 발아세는 누적값입니다.
+pitfalls:
+  - 발아한 개수 48을 백분율로 착각하지 않습니다. 56%는 5일째 하루의 28개만 계산한 값입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 농업 기초 기술 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 상태에서 public/passages 크롭 축소본만 보고 풀어 ②. 이후 대조한 정답과 일치.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 크롭 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실·계산, 힌트 노출, 함정 서술을 점검. 수정 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

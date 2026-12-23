@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-biz
+  part: elective
+number: 9
+paperPage: 2
+paperCrop: [ 0.503, 0.1275, 0.908, 0.5342 ]
+problem:
+  body: 다음은 A, B국의 고용 지표 산출을 위한 자료이다. 총인구는 A국 100만 명, B국 200만 명이다. 경제 활동 인구, 비경제 활동 인구, 취업자, 실업자는 A국이 40, 40, 30, 10만 명, B국이 100, 20, 60, 40만 명이다. 옳은 것만을 <보기>에서 고른 것은? [3점] <보기> ㄱ. A국의 경제 활동 참가율은 40%이다. ㄴ. B국의 실업률은 40%이다. ㄷ. A, B국의 고용률은 같다. ㄹ. 노동 가능 인구는 A국이 80만 명, B국은 120만 명이다.
+  passage: 2025-june-voc-biz-9
+  passageOnly: true
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  choice: 4
+  value: ㄴ, ㄹ
+status: published
+difficulty: standard
+concepts:
+  - label: 고용 지표
+    course2015: 상업 경제
+hint: 지표마다 분모가 총인구, 노동 가능 인구, 경제 활동 인구 중 무엇인지 구분해 보자.
+firstIdea: 세 비율 모두 분모가 핵심이므로 노동 가능 인구를 먼저 구한다.
+steps:
+  - title: 노동 가능 인구
+    body: 경제 활동 인구와 비경제 활동 인구를 합하면 A국 80만 명, B국 120만 명이다.
+    why: 총인구와 노동 가능 인구는 다르다.
+  - title: 지표 계산
+    body: A국 참가율은 $40/80=50\%$, B국 실업률은 $40/100=40\%$이다. 고용률은 A국 $30/80=37.5\%$, B국 $60/120=50\%$이다.
+    why: 실업률의 분모는 경제 활동 인구, 참가율과 고용률의 분모는 노동 가능 인구이다.
+  - title: 보기 판정
+    body: 옳은 것은 ㄴ, ㄹ이므로 답은 ④이다.
+    why: ㄱ은 총인구를 분모로 쓴 값이다.
+pitfalls:
+  - 총인구를 분모로 놓으면 A국 참가율이 40%로 보인다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 상업 경제 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 공식 PDF 크롭 타일(발문·자료·선택지, 옆 문항 섞임 없음)과 YAML의 발문·선택지·정답, 사실·계산, 힌트·첫 발상·개념의 정답 노출, 함정 서술을 대조. 고칠 곳 없음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

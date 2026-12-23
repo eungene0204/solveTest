@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: june
+  subject: voc-sea
+  part: elective
+number: 2
+paperPage: 1
+paperCrop: [ 0.092, 0.6324, 0.497, 0.905 ]
+problem:
+  body: 다음 문서에서 알 수 있는 컨테이너 운임의 할증료로 옳은 것은? (단, 제시된 사항 이외의 것은 고려하지 않는다.) [3점] ○○해운의 화물 운송 견적 안내. 특수 장비를 활용해 컨테이너에 단독 적입하며, 화물 길이가 본사 기준인 35ft를 초과하여 할증료가 발생한다.
+  passage: 2025-june-voc-sea-2
+  passageOnly: true
+  choices:
+    - 유류 할증료
+    - 장척 할증료
+    - 중량 할증료
+    - 체화 할증료
+    - 통화 할증료
+format: choice
+answer:
+  choice: 2
+  value: 장척 할증료
+status: published
+difficulty: basic
+concepts:
+  - label: 컨테이너 운임 할증료
+    course2015: 수산·해운 산업 기초
+hint: 견적서의 특이 사항에서 화물의 어떤 점이 기준을 넘었는지 확인해 보자.
+firstIdea: 추가 요금이 붙는 직접적인 원인을 찾고, 그 원인에 대응하는 할증료 이름을 고른다.
+steps:
+  - title: 할증 원인 찾기
+    body: 특이 사항에는 화물 길이가 본사 기준인 35ft를 초과하여 할증료가 발생한다고 적혀 있다.
+    why: 할증의 기준이 무게나 시간이 아니라 길이이다.
+  - title: 할증료 고르기
+    body: 길이가 기준을 넘는 화물에 붙는 것은 장척 할증료이다. 답은 ②이다.
+    why: 유류는 연료 가격, 중량은 무게, 체화는 항만 혼잡에 따른 지체, 통화는 환율 변동 때문에 붙는다.
+pitfalls:
+  - ‘특수 장비’, ‘단독 적입’만 보고 중량 할증료를 고르지 않는다. 문서가 밝힌 기준은 길이이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025학년도 6월 모의평가 수산·해운 산업 기초 평가원 정답표 PDF를 텍스트 층에서 행 순서로 읽어 번호·배점 합 50점을 스크립트로 확인하고, 해설을 쓴 풀이의 답과 일치 확인.
+  - step: solution-review
+    by: Claude(작성과 분리된 새 맥락 검수 에이전트)
+    date: 2026-12-23
+    note: 원문 타일과 YAML을 대조해 크롭 범위, 발문·선택지·정답, 사실, 힌트 노출, 함정 서술을 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
