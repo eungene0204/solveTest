@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 6
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.6711, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "밀폐 진공 용기에 H2O(l)를 넣은 후 H2O(g)의 양: t1에서 a mol, t2에서 b mol, t3는 비어 있다. 0<t1<t2<t3이고 t2에 동적 평형에 도달하였다."
+  - "보기. ㄱ. b > a이다. ㄴ. 응축 속도/증발 속도는 t2일 때가 t1일 때보다 크다. ㄷ. 용기 내 H2O(l)의 양은 t2일 때와 t3일 때가 같다."
+  passage: 2022-suneung-sci-chem1-6
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "동적 평형"
+  course2015: "화학Ⅰ"
+hint: "평형 전과 후의 증발·응축 속도를 비교하세요."
+firstIdea: "평형 전에는 증발이 응축보다 빠르다."
+steps:
+- title: "평형 전"
+  body: "t1은 평형 전이므로 수증기가 늘어나는 중이고 b > a이다. 응축/증발 속도비는 1보다 작다가 평형에서 1이 된다."
+  why: "온도가 일정하면 증발 속도는 일정하다."
+- title: "평형 후"
+  body: "평형 이후 액체와 기체의 양은 일정하므로 t2와 t3의 H2O(l) 양은 같다. ㄱ, ㄴ, ㄷ 모두 옳으므로 정답은 ⑤."
+  why: "동적 평형에서는 두 속도가 같다."
+pitfalls:
+- "평형에서 반응이 멈춘다고 생각하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

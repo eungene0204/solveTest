@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.1285, 0.908, 0.3419]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) CO + 2H2 → CH3OH. (나) CO + H2O → CO2 + H2. (다) a MnO4⁻ + b SO3²⁻ + H2O → a MnO2 + b SO4²⁻ + c OH⁻."
+  - "보기. ㄱ. (가)에서 CO는 환원된다. ㄴ. (나)에서 CO는 산화제이다. ㄷ. (다)에서 a + b + c = 4이다."
+  passage: 2022-suneung-sci-chem1-16
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "산화 환원 반응"
+  course2015: "화학Ⅰ"
+hint: "탄소의 산화수를 비교하세요."
+firstIdea: "산화수 변화로 계수를 맞춘다."
+steps:
+- title: "(가),(나)"
+  body: "C의 산화수는 (가) +2 → −2로 감소, (나) +2 → +4로 증가한다. (나)의 CO는 환원제이다."
+  why: "산화되는 물질이 환원제다."
+- title: "(다)"
+  body: "Mn은 3 감소, S는 2 증가하므로 a = 2, b = 3이고 전하를 맞추면 c = 2로 합은 7이다. 옳은 것은 ㄱ뿐이므로 정답은 ①."
+  why: "전체 전하 −8 = −6 − c."
+pitfalls:
+- "산화되는 물질을 산화제라고 하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

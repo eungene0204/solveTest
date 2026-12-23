@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 12
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.6492, 0.908, 0.899]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "수용액 (가), (나)는 각각 NaOH(aq), HCl(aq) 중 하나. 몰 농도는 (가) a M, (나) a/10 M, pH는 (가) 2x, (나) x."
+  - "보기. ㄱ. (나)는 HCl(aq)이다. ㄴ. x = 4.0이다. ㄷ. 10a M NaOH(aq)에서 [Na+]/[H3O+] = 1×10^8이다."
+  passage: 2022-suneung-sci-chem1-12
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "pH"
+  course2015: "화학Ⅰ"
+hint: "두 수용액의 pH를 각각 a로 나타내 보세요."
+firstIdea: "pH 식 두 개를 세워 x를 구한다."
+steps:
+- title: "식"
+  body: "pH가 2x로 큰 (가)가 NaOH, (나)가 HCl이다. 2x = 14 + log a, x = −log(a/10) = 1 − log a이므로 3x = 15, x = 5.0, a = 1×10^-4이다."
+  why: "반대로 두면 염기의 pH가 7보다 작아져 모순이다."
+- title: "ㄷ"
+  body: "10a = 1×10^-3 M NaOH에서 [H3O+] = 1×10^-11 M이므로 비는 1×10^8이다. 옳은 것은 ㄱ, ㄷ이므로 정답은 ④."
+  why: "Kw = [H3O+][OH−] = 1×10^-14이다."
+pitfalls:
+- "염기의 pH는 14에서 pOH를 뺀다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1285, 0.497, 0.4279]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "(가) XY2, YZ4 혼합 55w g, X/Z 원자 수 3/16, 단위 질량당 Y 원자 수(상댓값) 23. (나) XY2, X2Z4 혼합 23w g, X/Z 원자 수 5/8, 상댓값 11. (나)에서 X의 질량/Y의 질량 = 15/16."
+  - "보기. ㄱ. (가)에서 X의 질량/Y의 질량 = 1/2이다. ㄴ. (나)의 전체 분자 수/(가)의 전체 분자 수 = 3/7이다. ㄷ. X의 원자량/(Y의 원자량 + Z의 원자량) = 4/17이다."
+  passage: 2022-suneung-sci-chem1-18
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "몰과 화학식량"
+  course2015: "화학Ⅰ"
+hint: "원자 수 비로 분자 수 비를 먼저 정하세요."
+firstIdea: "단위 질량당 Y 원자 수로 (가)와 (나)의 몰수를 연결한다."
+steps:
+- title: "분자 수"
+  body: "(가) XY2 : YZ4 = 3 : 4, (나) XY2 : X2Z4 = 1 : 2이다. 상댓값 비에서 (가)를 3k, 4k라 하면 (나)는 k, 2k이므로 분자 수 비는 3/7이다."
+  why: "(10k/55w) : (2m/23w) = 23 : 11에서 m = k."
+- title: "원자량"
+  body: "(나)에서 5X/2Y = 15/16이므로 X : Y = 3 : 8이다. 질량 55w, 23w의 식에서 Z = 4.75t (X, Y의 원자량을 3t, 8t라 함)이다."
+  why: "k(3X+10Y+16Z) = 55w, k(5X+2Y+8Z) = 23w."
+- title: "판정"
+  body: "(가)의 X/Y 질량은 9/80이라 ㄱ은 틀렸고, X/(Y+Z) = 3/12.75 = 4/17이다. 옳은 것은 ㄴ, ㄷ이므로 정답은 ⑤."
+  why: "ㄱ은 (가)의 X와 Y 원자 수 3 : 10에 원자량비를 곱해 확인한다."
+pitfalls:
+- "(가)와 (나)의 비례 상수를 같다고 가정하지 않고 Y 원자 수 조건에서 구한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

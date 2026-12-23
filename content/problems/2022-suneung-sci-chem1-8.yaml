@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 8
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.392, 0.497, 0.6701]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "원자가 전자 수: X는 a, Y는 a+3. 루이스 전자점식 (가) Y−X≡W (Y는 비공유 전자쌍 3, W는 1). (나) X를 중심으로 Z와 2중 결합(Z 비공유 전자쌍 2), Y 둘과 단일 결합(각각 비공유 전자쌍 3). W~Z는 C, N, O, F 중 하나이다."
+  - "보기. ㄱ. a = 4이다. ㄴ. Z는 N이다. ㄷ. 비공유 전자쌍 수는 (나)가 (가)의 8/3배이다."
+  passage: 2022-suneung-sci-chem1-8
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "루이스 전자점식"
+  course2015: "화학Ⅰ"
+hint: "Y가 몇 개의 결합을 하는지 보세요."
+firstIdea: "Y를 F로 정하면 a가 정해진다."
+steps:
+- title: "원소"
+  body: "Y는 단일 결합 하나에 비공유 전자쌍 셋이므로 F(원자가 전자 7)이고 a = 4, X = C이다. (가)의 W는 3중 결합에 비공유 전자쌍 1개이므로 N, (나)의 Z는 O이다."
+  why: "옥텟 규칙으로 원소를 정한다."
+- title: "비공유"
+  body: "(가) FCN은 4쌍, (나) COF2는 8쌍으로 2배이다. 옳은 것은 ㄱ뿐이므로 정답은 ①."
+  why: "F 하나에 3쌍씩이다."
+pitfalls:
+- "F의 비공유 전자쌍을 빠뜨려 세지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

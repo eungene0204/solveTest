@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 14
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.4112, 0.497, 0.6314]
+problem:
+  body: "이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "바닥상태 원자 W~Z는 각각 O, F, P, S 중 하나. 원자가 전자 수 W > X, 원자 반지름 W > Y, 제1 이온화 에너지 Z > Y > W."
+  - "보기. ㄱ. Y는 P이다. ㄴ. W와 X는 같은 주기 원소이다. ㄷ. 원자가 전자가 느끼는 유효 핵전하는 Y > Z이다."
+  passage: 2022-suneung-sci-chem1-14
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+- label: "원소의 주기적 성질"
+  course2015: "화학Ⅰ"
+hint: "원자가 전자가 가장 적은 P가 어디에 올 수 있는지 보세요."
+firstIdea: "W를 먼저 정한다."
+steps:
+- title: "W, X"
+  body: "P는 원자가 전자가 가장 적어 W가 될 수 없고, W는 Y, Z보다 이온화 에너지가 작고 반지름이 Y보다 크므로 S이다. X는 원자가 전자가 6보다 적은 P이다."
+  why: "이온화 에너지는 F > O > P > S이다."
+- title: "Y, Z"
+  body: "Z = F, Y = O이다. S와 P는 3주기이고, 유효 핵전하는 F가 O보다 크다. 옳은 것은 ㄴ뿐이므로 정답은 ②."
+  why: "같은 주기에서 원자 번호가 클수록 유효 핵전하가 크다."
+pitfalls:
+- "P와 S의 이온화 에너지 순서가 예외라는 점을 확인한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

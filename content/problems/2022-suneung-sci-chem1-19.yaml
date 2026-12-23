@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 19
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.6749, 0.497, 0.899]
+problem:
+  body: "a×x는?"
+  conditions:
+  - "aA(g) + B(g) → 2C(g). B x g이 든 실린더에 A를 w, 2w, 3w, 4w g 넣고 반응(실험 Ⅰ~Ⅳ). 반응 후 생성물의 양/전체 기체의 부피(상댓값)는 Ⅰ 4/7, Ⅱ 8/9, Ⅳ 5/8. Ⅱ에서 남은 B의 질량은 Ⅲ에서 남은 A의 질량의 1/4배."
+  passage: 2022-suneung-sci-chem1-19
+  passageOnly: true
+  choices:
+  - "3w/8"
+  - "5w/8"
+  - "3w/4"
+  - "5w/4"
+  - "5w/2"
+format: choice
+answer:
+  value: "5w/4"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "화학 반응의 양적 관계"
+  course2015: "화학Ⅰ"
+hint: "Ⅰ, Ⅱ는 A, Ⅳ는 B가 한계 반응물인지 가정해 보세요."
+firstIdea: "B를 1 mol, w g의 A가 반응시키는 B를 u mol로 둔다."
+steps:
+- title: "u"
+  body: "A가 모두 반응하면 생성물/부피는 Ⅰ 2u/(1+u), Ⅱ 4u/(1+2u)이다. 비 4/7 : 8/9에서 u = 0.4, 비례 상수는 1이다."
+  why: "2u < 1이라 가정과 맞다."
+- title: "a"
+  body: "Ⅳ에서 B가 모두 반응하면 2/(4au − a + 2) = 5/8이므로 a = 2이다."
+  why: "부피는 전체 몰수에 비례."
+- title: "x"
+  body: "Ⅱ의 남은 B는 0.2 mol(0.2x g)이다. Ⅲ은 A 3w g(2.4 mol)이 B 1.2 mol과 반응할 수 있어 B가 모두 반응하고, A는 2 mol이 반응해 0.4 mol이 남는다. w g이 0.8 mol이므로 0.4 mol은 0.5w g이다. 0.2x = 0.125w에서 x = 5w/8, a×x = 5w/4이다. 정답은 ④."
+  why: "B 1 mol의 질량이 x g이다."
+pitfalls:
+- "Ⅲ부터 한계 반응물이 바뀐다는 점을 놓치지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

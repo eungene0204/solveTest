@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: sci-chem1, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.1285, 0.908, 0.4399]
+problem:
+  body: "x×b는?"
+  conditions:
+  - "x M H2X, 0.2 M YOH, 0.3 M Z(OH)2를 섞은 용액. 부피(mL)는 Ⅰ V, 20, 0 / Ⅱ 2V, 4a, 2a / Ⅲ 2V, a, 5a. 모든 음이온의 몰 농도 합(상댓값)은 Ⅰ 5, Ⅱ 4, Ⅲ b. Ⅰ은 산성, Ⅱ의 양이온 양/음이온 양 = 3/2, Ⅱ와 Ⅲ의 부피는 각각 100 mL."
+  passage: 2022-suneung-sci-chem1-20
+  passageOnly: true
+  choices:
+  - "1"
+  - "2"
+  - "3"
+  - "4"
+  - "5"
+format: choice
+answer:
+  value: "2"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+- label: "중화 반응"
+  course2015: "화학Ⅰ"
+hint: "Ⅱ가 산성인지 염기성인지 가정해 확인하세요."
+firstIdea: "Ⅱ의 이온 비로 xV와 a의 관계를 구한다."
+steps:
+- title: "Ⅱ"
+  body: "OH− 양은 0.8a + 1.2a = 2a mmol이다. 산성이라면 음이온은 X²⁻ 2xV, 양이온은 4xV − 0.6a이고 비 3/2에서 xV = 0.6a이다. 염기성 가정은 OH−가 음수가 되어 모순이다."
+  why: "H+ 4xV = 2.4a > 2a."
+- title: "V"
+  body: "Ⅰ/Ⅱ = [xV/(V+20)]/[2xV/100] = 5/4에서 V = 20, a = 10, x = 0.3이다."
+  why: "Ⅰ은 산성이므로 음이온은 X²⁻뿐."
+- title: "Ⅲ"
+  body: "X²⁻ 12 mmol, OH− 32 − 24 = 8 mmol로 0.2 M이다. Ⅱ는 0.12 M이 4이므로 b = 20/3, x×b = 2이다. 정답은 ②."
+  why: "염기성이라 OH−가 남는다."
+pitfalls:
+- "Z(OH)2는 OH−를 2개 낸다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 Claude 에이전트가 문항 크롭과 해설을 20문항 전부 대조하고 계산을 재확인함. 지적한 4번 원소 판정 오류(C는 F가 아니라 Cl, 정답 불변)와 5·11·12·17·18·19번 설명·힌트를 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
