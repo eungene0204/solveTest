@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.6328, 0.4959, 0.9444 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-16
+  passageOnly: true
+  body: |-
+    그림과 같이 원판 마찰차를 사용한 무단변속장치가 미끄럼 없이 10 W의 동력을 전달하고 있다. 구동축 원판의 지름 $D_A$는 100 mm, 종동축 원판의 지름 $D_B$는 20 mm이고, 종동축 원판은 구동축 원판의 중심으로부터 20 mm인 X만큼 떨어져 있다. 구동축 원판이 50 rpm으로 회전하고 있을 때, 종동축에 작용하는 토크 [N·mm]는? (단, $\pi=3$이다)
+  choices:
+    - '250'
+    - '500'
+    - 1,000
+    - 2,000
+format: choice
+answer:
+  value: 1,000
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 원판 마찰차 변속
+    course2015: 기계설계
+related: []
+hint: '접촉점의 속도를 정하는 것은 구동 원판의 바깥지름이 아니라 접촉 위치의 반지름이다.'
+firstIdea: '접촉속도 $v=\omega_A X$에서 종동축 각속도를 구해 $T=P/\omega_B$를 쓴다.'
+steps:
+  - title: 접촉점 속도
+    body: $\omega_A=\dfrac{2\times3\times50}{60}=5$ rad/s, $v=5\times20=100$ mm/s
+    why: 접촉점은 A 중심에서 $X$만큼 떨어져 있다.
+  - title: 종동축 토크
+    body: |-
+      $\omega_B=\dfrac{v}{D_B/2}=\dfrac{100}{10}=10$ rad/s
+
+      $T_B=\dfrac{10}{10}=1$ N·m $=1000$ N·mm
+    why: 미끄럼이 없으면 동력과 원주속도가 보존된다.
+pitfalls:
+  - $D_A/2=50$ mm를 접촉 반지름으로 쓰는 실수
+  - $D_B$를 반지름으로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 토크 1000 N·mm 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

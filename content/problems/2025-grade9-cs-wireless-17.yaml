@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.3677, 0.4959, 0.4972 ]
+problem:
+  passage: 2025-grade9-cs-wireless-17
+  passageOnly: true
+  body: 자유공간에서 이상적인 두 개의 등방성 안테나 사이의 거리가 1.25 [km]이고 전파의 주파수가 1 [GHz]일 때, 경로손실[dB]은? (단, $\pi=3.0$, $\log5=0.7$, 전파의 속도는 $3\times10^8$ [m/s]이다)
+  choices:
+    - '92'
+    - '94'
+    - '96'
+    - '98'
+format: choice
+answer:
+  value: '94'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 자유공간 경로손실
+    course2015: 무선공학개론
+related: []
+hint: '먼저 파장을 구하고, 거리와 파장의 비를 $5$와 $10$의 거듭제곱으로 정리해 보세요.'
+firstIdea: '$L=20\log_{10}\dfrac{4\pi d}{\lambda}$.'
+steps:
+  - title: 파장과 비
+    body: $\lambda=0.3$ m, $\dfrac{4\pi d}{\lambda}=\dfrac{4\times3\times1250}{0.3}=5\times10^4$
+    why: 주어진 $\pi=3$을 씁니다.
+  - title: dB
+    body: $L=20(\log5+4)=20\times4.7=94$ dB이므로 ②입니다.
+    why: 전계·거리 비의 제곱이 전력비라 $20\log$를 씁니다.
+pitfalls:
+  - $10\log$를 쓰면 47 dB가 됩니다.
+  - $d$를 km 그대로 넣지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 경로손실 94 dB 검산, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

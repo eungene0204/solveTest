@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.4826, 0.9821, 0.692 ]
+problem:
+  passage: 2025-grade9-cs-electronics-19
+  passageOnly: true
+  body: |-
+    다음 카르노 맵(Karnaugh map)과 일치하는 논리식은?
+
+    행 $AB$(00, 01, 11, 10) × 열 $CD$(00, 01, 11, 10)의 값: 00행 1 0 1 1 / 01행 1 1 0 1 / 11행 1 1 0 1 / 10행 1 0 0 1.
+  choices:
+    - $AB\overline{C}+BC+\overline{D}$
+    - $A\overline{B}C+B\overline{C}+D$
+    - $A\overline{B}C+B\overline{C}+\overline{D}$
+    - $\overline{A}\,\overline{B}C+B\overline{C}+\overline{D}$
+format: choice
+answer:
+  value: $\overline{A}\,\overline{B}C+B\overline{C}+\overline{D}$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 카르노 맵
+    course2015: 전자공학개론
+  - label: 논리식 간소화
+    course2015: 전자공학개론
+related: []
+hint: '가장 큰 묶음부터 찾으세요. 첫째 열과 넷째 열은 서로 이웃합니다.'
+firstIdea: '양 끝 열 8칸을 묶고, 남는 1을 덮는 항을 찾습니다.'
+steps:
+  - title: 8칸과 4칸
+    body: $CD=00,10$ 두 열이 모두 1이므로 $\overline D$. $AB=01,11$이고 $CD=00,01$인 4칸은 $B\overline C$
+    why: 2의 거듭제곱 크기로 인접 칸을 묶습니다.
+  - title: 남은 1
+    body: $AB=00$, $CD=11$만 남습니다. 옆 칸 $CD=10$과 묶어 $\overline A\,\overline BC$. 따라서 ④입니다.
+    why: 이미 덮인 1도 다시 사용해 항을 줄일 수 있습니다.
+pitfalls:
+  - 남은 칸의 행은 $AB=00$이므로 $A\overline B C$가 아닙니다.
+  - 열 순서가 00, 01, 11, 10(그레이 코드)임에 주의합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 카르노 맵 16칸 코드 검산, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

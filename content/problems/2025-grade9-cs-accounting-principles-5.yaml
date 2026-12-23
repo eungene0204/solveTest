@@ -1,0 +1,70 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.4308, 0.9821, 0.6266 ]
+problem:
+  passage: 2025-grade9-cs-accounting-principles-5
+  passageOnly: true
+  body: |-
+    (주)한국의 자산과 부채에 대한 자료는 다음과 같으며, (주)한국은 기중에 ￦ 2,000의 주식배당을 실시하였다. (주)한국의 당기순이익이 ￦ 5,000인 경우, 당기의 기타포괄손익은?
+
+    ○ 자산: 기초잔액 ￦ 30,000, 기말잔액 ￦ 40,000
+
+    ○ 부채: 기초잔액 ￦ 15,000, 기말잔액 ￦ 20,000
+  choices:
+    - ￦ 0
+    - ￦ 2,000
+    - ￦ 3,000
+    - ￦ 5,000
+format: choice
+answer:
+  value: ￦ 0
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 자본변동
+    course2015: 회계원리
+  - label: 총포괄손익
+    course2015: 회계원리
+related: []
+hint: '주식배당은 자본 총액을 바꿀까요? 자본 총액의 변화를 먼저 구하세요.'
+firstIdea: '자본 = 자산 − 부채. 기초·기말 차이를 당기순이익과 기타포괄손익으로 설명한다.'
+steps:
+  - title: 자본 증가액
+    body: 기초자본 $30{,}000-15{,}000=15{,}000$, 기말자본 $40{,}000-20{,}000=20{,}000$. 증가액은 $5{,}000$이다.
+    why: 자본은 잔여지분이다.
+  - title: 증가 원인 분해
+    body: |-
+      주식배당은 이익잉여금이 자본금으로 옮겨 가는 것이라 총자본에 영향이 없다. 따라서
+
+      $$
+      \begin{aligned}5{,}000&=\text{당기순이익}(5{,}000)\\&\quad+\text{기타포괄손익}\end{aligned}
+      $$
+
+      이므로 기타포괄손익은 0이다.
+    why: 현금 유출이 없는 자본 내부 대체이기 때문이다.
+pitfalls:
+  - 주식배당 2,000원을 자본 감소로 보면 2,000원을 고르게 된다.
+  - 현금배당이었다면 자본이 줄어 계산이 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 원문·정답 대조, 해설 전 풀이 일치. 기타포괄손익 0 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

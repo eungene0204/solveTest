@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4959, 0.1591 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-9
+  passageOnly: true
+  body: 다항적 시간 복잡도를 갖는 탐욕(greedy) 알고리즘으로 최적의 해를 구할 수 없는 것은?
+  choices:
+    - 부분 배낭(fractional knapsack) 문제
+    - 한 정점에서 다른 정점으로의 최단 경로 탐색 문제
+    - 이진 트리의 최대합 경로 찾기 문제
+    - 최소 신장 트리(MST, Minimum Spanning Tree) 생성 문제
+format: choice
+answer:
+  value: 이진 트리의 최대합 경로 찾기 문제
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 탐욕 알고리즘
+    course2015: 알고리즘
+  - label: 동적 계획법
+    course2015: 알고리즘
+related: []
+hint: '눈앞에서 가장 좋은 선택이 전체 최적을 보장하는 문제인지 반례를 떠올려 보자.'
+firstIdea: '각 문제에 알려진 탐욕 해법(분할 배낭, 다익스트라, 크루스칼)이 있는지 확인한다.'
+steps:
+  - title: 탐욕이 통하는 문제
+    body: 분할 배낭은 단위 무게당 가치가 큰 순, 최단 경로는 (음수 가중치가 없을 때) 다익스트라, 최소 신장 트리는 크루스칼·프림으로 최적해를 얻는다.
+    why: 탐욕 선택 속성이 증명되어 있다.
+  - title: 반례
+    body: 이진 트리의 최대합 경로는 현재 더 큰 자식만 따라가면 더 깊은 곳의 큰 값을 놓칠 수 있다. 모든 경로를 고려하는 동적 계획법이 필요하다.
+    why: 지역 최선이 전체 최선을 보장하지 않는다.
+pitfalls:
+  - 최단 경로는 음수 간선이 있으면 다익스트라가 실패하지만, 이 문항은 일반적인 탐욕 해법 존재를 묻는 것이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

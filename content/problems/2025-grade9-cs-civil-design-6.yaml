@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.7081, 0.9823, 0.9578 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-6
+  passageOnly: true
+  body: |-
+    그림과 같은 철근콘크리트보 단면의 균열휨모멘트 $M_{cr}$ [kN·m]은? (단, 콘크리트의 파괴계수 $f_r$은 4 MPa이다) (그림: 폭 300 mm, 전체 높이 600 mm, 유효깊이 500 mm)
+  choices:
+    - '36'
+    - '54'
+    - '72'
+    - '90'
+format: choice
+answer:
+  value: '72'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 균열휨모멘트
+    course2015: 토목설계
+related: []
+hint: '균열 전에는 어떤 깊이를 가진 단면이 저항하는지 생각하자.'
+firstIdea: '$M_{cr}=f_r I_g/y_t$를 철근을 무시한 총단면으로 계산한다.'
+steps:
+  - title: 총단면의 단면계수
+    body: $\dfrac{I_g}{y_t}=\dfrac{bh^2}{6}=\dfrac{300\times600^2}{6}=18\times10^6\ \text{mm}^3$
+    why: 균열 직전까지는 콘크리트 전 높이가 유효하다.
+  - title: 균열모멘트
+    body: $M_{cr}=4\times18\times10^6=72\times10^6$ N·mm $=72$ kN·m
+    why: 인장연단 응력이 파괴계수에 이를 때 균열이 생긴다.
+pitfalls:
+  - 유효깊이 500 mm를 높이로 써서 작게 계산하는 실수
+  - $bh^2/12$ 등 단면계수 식을 잘못 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. Mcr=72 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

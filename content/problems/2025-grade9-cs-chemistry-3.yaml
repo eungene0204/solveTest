@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.3659, 0.4959, 0.4915 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-3
+  passageOnly: true
+  body: 일정한 온도와 부피에서 5.0 mol의 이상기체 A와 10.0 mol의 이상기체 B를 혼합하여 전체압력이 6.0 atm이 되었을 때, A의 부분압력[atm]은? (단, 혼합 기체는 반응하지 않는다)
+  choices:
+    - "1.0"
+    - "2.0"
+    - "3.0"
+    - "4.0"
+format: choice
+answer:
+  value: '2.0'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 부분압력
+    course2015: 화학
+  - label: 몰분율
+    course2015: 화학
+related: []
+hint: 혼합 기체에서 한 성분의 압력은 전체에서 차지하는 몰 비율을 따른다.
+firstIdea: A의 몰분율을 구해 전체압력에 곱한다.
+steps:
+  - title: 몰분율
+    body: $x_A=\dfrac{5.0}{5.0+10.0}=\dfrac13$
+    why: 분모는 섞인 기체 전체의 몰수다.
+  - title: 부분압력
+    body: $P_A=x_AP=\dfrac13\times6.0=2.0$ atm
+    why: 돌턴의 부분압력 법칙에서 이상기체의 부분압력은 몰분율에 비례한다.
+pitfalls:
+  - 몰비 5:10을 그대로 몰분율 1/2로 잡으면 3.0 atm(③)이 된다.
+  - 4.0 atm(④)은 B의 부분압력이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

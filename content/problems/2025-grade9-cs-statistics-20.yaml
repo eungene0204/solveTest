@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.7031, 0.9821, 0.9649 ]
+problem:
+  passage: 2025-grade9-cs-statistics-20
+  passageOnly: true
+  body: '어느 극장에서 월요일부터 금요일까지 관람객 수의 비율이 $1:1:1:1:2$인지를 검정하고자 평일 관람객 1,200명을 조사하여 다음 표와 같이 정리했다. 카이제곱검정에서 $a$의 값이 0부터 600까지 증가할 때, 유의확률에 대한 설명으로 옳은 것은?
+
+
+    월 170, 화 210, 수 220, 목 $a$, 금 $600-a$ (계 1,200)'
+  choices:
+    - 유의확률은 증가하다가 감소한다.
+    - 유의확률은 감소하다가 증가한다.
+    - 유의확률은 지속적으로 증가한다.
+    - 유의확률은 지속적으로 감소한다.
+format: choice
+answer:
+  value: 유의확률은 증가하다가 감소한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 카이제곱 적합도 검정
+    course2015: 통계학개론
+  - label: 유의확률
+    course2015: 통계학개론
+related: []
+hint: '통계량을 $a$의 함수로 쓰고, 유의확률은 통계량이 커지면 어떻게 되는지 생각해 보자.'
+firstIdea: '기대도수를 구해 $\chi^2(a)$의 증감을 파악한다.'
+steps:
+  - title: 통계량
+    body: 기대도수는 200, 200, 200, 200, 400이므로 $\chi^2 = 7 + \dfrac{(a-200)^2}{200} + \dfrac{(200-a)^2}{400}$이다.
+    why: 앞의 세 요일 항의 합이 7이다.
+  - title: 증감
+    body: $\chi^2$은 $a$가 200까지 감소하다가 그 뒤 증가한다.
+    why: 두 제곱항이 $a=200$에서 0이 된다.
+  - title: 유의확률
+    body: 유의확률은 $P(\chi^2_4 \ge \text{관측값})$으로 통계량과 반대로 움직이므로 증가하다가 감소한다.
+    why: 통계량이 클수록 오른쪽 꼬리 넓이가 작다.
+pitfalls:
+  - 통계량의 변화(감소 후 증가)를 유의확률의 변화로 그대로 답하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 카이제곱 최소점 a=200 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

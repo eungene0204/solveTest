@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.7492, 0.4959, 0.8396 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-5
+  passageOnly: true
+  body: 단열된 용기 안에 있는 20 °C의 A($l$) 200 g에 70 °C의 B($s$) 100 g을 넣어 열평형에 도달하였을 때, 온도[°C]는? (단, A와 B의 비열은 각각 $2\ \mathrm{J\,g^{-1}\,{}^\circ C^{-1}}$과 $1\ \mathrm{J\,g^{-1}\,{}^\circ C^{-1}}$이다)
+  choices:
+    - "30"
+    - "40"
+    - "50"
+    - "60"
+format: choice
+answer:
+  value: '30'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 비열
+    course2015: 화학
+  - label: 열평형
+    course2015: 화학
+related: []
+hint: 단열 용기에서는 한쪽이 잃은 열이 그대로 다른 쪽이 얻은 열이다.
+firstIdea: 각 물질의 열용량(질량×비열)을 먼저 구해 비교한다.
+steps:
+  - title: 열용량
+    body: A는 $200\times2=400$ J/°C, B는 $100\times1=100$ J/°C이다.
+    why: 온도 변화량은 열용량에 반비례한다.
+  - title: 열량 보존
+    body: $400(T-20)=100(70-T)$에서 $T=30$ °C이다.
+    why: 상변화가 없는 단열 계라 현열 교환만 있다.
+pitfalls:
+  - 질량만으로 가중 평균하면 약 37 °C가 되어 틀린다. 비열까지 곱해야 한다.
+  - 단순 평균 45 °C 근처의 값을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 열평형 30 °C 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

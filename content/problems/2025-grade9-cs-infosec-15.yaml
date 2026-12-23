@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.7527, 0.4957, 0.8681 ]
+problem:
+  passage: 2025-grade9-cs-infosec-15
+  passageOnly: true
+  body: S/MIME(RFC 8551)의 데이터 콘텐트 유형(data content type) 중 데이터의 기밀성만을 제공하는 것은?
+  choices:
+    - Signed-Data
+    - Enveloped-Data
+    - Auth-Enveloped-Data
+    - Compressed-Data
+format: choice
+answer:
+  value: Enveloped-Data
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: S/MIME
+    course2015: 정보보호론
+related: []
+hint: '네 유형이 각각 서명·암호화·압축 중 무엇을 하는지 정리하고, "만"이라는 조건에 주목하자.'
+firstIdea: '콘텐트 유형별로 서명·암호화·압축 중 무엇을 제공하는지 구분한다.'
+steps:
+  - title: 유형별 기능
+    body: Signed-Data는 서명(무결성·인증), Enveloped-Data는 암호화(기밀성), Auth-Enveloped-Data는 인증 암호(기밀성+무결성), Compressed-Data는 압축을 수행한다.
+    why: 유형 이름이 적용하는 처리를 나타낸다.
+  - title: 조건 적용
+    body: 기밀성"만" 제공해야 하므로 ②다. ③은 AES-GCM 같은 인증 암호를 써 무결성까지 제공한다.
+    why: '"만"이라는 조건 때문에 ③이 탈락한다.'
+pitfalls:
+  - 이름에 Enveloped가 들어간 것이 둘이므로 Auth 접두어의 의미를 놓치지 말자.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

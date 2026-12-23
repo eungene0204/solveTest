@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 18
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.159 ]
+problem:
+  passage: 2025-grade9-cs-computer-18
+  passageOnly: true
+  body: 힙(Heap)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 삽입 시간 복잡도는 $O(1)$이다.
+    - 힙은 우선순위 큐의 한 종류이다.
+    - 힙은 완전 이진 트리를 사용한다.
+    - 최대 힙(Max Heap)은 부모노드의 키값이 자식노드의 키값보다 크거나 같다.
+format: choice
+answer:
+  value: 삽입 시간 복잡도는 $O(1)$이다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 힙
+    course2015: 컴퓨터일반
+  - label: 시간 복잡도
+    course2015: 컴퓨터일반
+related: []
+hint: '힙의 모양, 용도, 순서 조건, 연산 비용을 하나씩 나눠 확인해 보자.'
+firstIdea: '완전 이진 트리의 높이와 삽입 과정(위로 올리기)을 연결한다.'
+steps:
+  - title: 삽입 비용
+    body: 새 원소를 마지막 위치에 두고 부모와 비교하며 올린다. 최악의 경우 트리 높이 $\lfloor \log_2 n \rfloor$만큼 이동하므로 삽입은 $O(\log n)$이다.
+    why: 완전 이진 트리의 높이는 원소 수의 로그에 비례한다.
+  - title: 나머지 확인
+    body: 힙은 우선순위 큐를 구현하는 구조이고, 완전 이진 트리를 쓰며, 최대 힙은 부모 키가 자식 키 이상이다.
+    why: 힙의 정의 그대로이다.
+pitfalls:
+  - $O(1)$은 최댓값(루트)을 조회할 때의 비용이다. 삽입·삭제와 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 힌트 완화(삽입 비용 직접 지목)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

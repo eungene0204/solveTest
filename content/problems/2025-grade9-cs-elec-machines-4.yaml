@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.6585, 0.4957, 0.8496 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-4
+  passageOnly: true
+  body: 권선비가 $a=\dfrac{N_1}{N_2}$인 단상변압기 3대를 Y−Δ결선할 때, 선간전압의 비 $\left(\dfrac{V_1}{V_2}\right)$는?
+  choices:
+    - $\sqrt3 a$
+    - $\frac{a}{\sqrt3}$
+    - $\frac{\sqrt3}{a}$
+    - $\frac{1}{\sqrt3 a}$
+format: choice
+answer:
+  value: $\sqrt3 a$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 3상 변압기 결선
+    course2015: 전기기기
+related: []
+hint: '권선비는 상전압의 비입니다. 각 결선에서 선간전압과 상전압의 관계를 적어 보세요.'
+firstIdea: '1차 Y: $V_1=\sqrt3V_{p1}$, 2차 Δ: $V_2=V_{p2}$.'
+steps:
+  - title: 상·선간 관계
+    body: $V_1=\sqrt3 V_{p1}$, $V_2=V_{p2}$
+    why: Y는 선간전압이 상전압의 $\sqrt3$배, Δ는 같습니다.
+  - title: 비
+    body: $\dfrac{V_1}{V_2}=\dfrac{\sqrt3V_{p1}}{V_{p2}}=\sqrt3a$이므로 ①입니다.
+    why: 변압기 한 대의 $V_{p1}/V_{p2}=a$입니다.
+pitfalls:
+  - $a/\sqrt3$(②)은 Δ−Y결선의 값입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. Y-Δ 선간전압비 √3a 확인, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

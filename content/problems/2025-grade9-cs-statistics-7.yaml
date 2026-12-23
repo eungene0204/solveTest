@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.6519, 0.9822, 0.9829 ]
+problem:
+  passage: 2025-grade9-cs-statistics-7
+  passageOnly: true
+  body: |-
+    두 확률변수 $X$와 $Y$의 결합확률분포가 다음 표와 같다. $X$의 기댓값이 0일 때, 옳은 것은?
+
+    $Y=-1$: $X=-1$에서 $\frac38$, $X=1$에서 (　)
+    $Y=0$: $X=-1$에서 $\frac18$, $X=1$에서 $\frac14$
+    $Y=1$: $X=-1$에서 (　), $X=1$에서 $\frac18$
+  choices:
+    - $Var(X)=\frac14$
+    - $E(Y)=\frac38$
+    - $E(XY)=\frac14$
+    - $P(X+Y=0)=\frac18$
+format: choice
+answer:
+  value: $P(X+Y=0)=\frac18$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 결합확률분포
+    course2015: 통계학개론
+  - label: 기댓값
+    course2015: 통계학개론
+related: []
+hint: '$E(X)=0$이고 $X$가 $-1$, $1$만 가지면 두 값의 확률은?'
+firstIdea: '주변확률로 빈칸 두 개를 채운 뒤 각 보기를 계산한다.'
+steps:
+  - title: 빈칸
+    body: $P(X=-1)=P(X=1)=1/2$이다. 따라서 $(X,Y)=(-1,1)$은 $1/2-3/8-1/8=0$, $(1,-1)$은 $1/2-1/4-1/8=1/8$이다.
+    why: $E(X)=0$에서 두 확률이 같아야 한다.
+  - title: 보기 점검
+    body: $Var(X)=1$, $E(Y)=1\cdot\tfrac18 - 1\cdot\tfrac12 = -\tfrac38$, $E(XY)=\tfrac38-\tfrac18+\tfrac18=\tfrac38$이다.
+    why: 각 칸의 $xy$와 확률을 곱해 더한다.
+  - title: 정답 확인
+    body: $X+Y=0$은 $(-1,1)$과 $(1,-1)$이므로 확률은 $0+1/8=1/8$이다.
+    why: 합이 0이 되는 칸만 모은다.
+pitfalls:
+  - $E(Y)$의 부호를 놓치면 $3/8$을 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 결합분포 기댓값 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

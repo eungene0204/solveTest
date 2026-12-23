@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 13
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.6745, 0.4957, 0.9521 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-13
+  passageOnly: true
+  body: "그림과 같이 단순보 AB에 하중이 작용하여 전단력도가 아래와 같이 도식되었다면, 등분포하중의 크기 [kN/m]는? (단, 자중은 무시한다) (전단력도: 왼쪽 5 m는 +20 kN 일정, 다음 10 m 구간에서 직선으로 감소해 −10 kN, 다음 5 m는 −10 kN 일정, 마지막 5 m는 −20 kN)"
+  choices:
+    - '1.0'
+    - '2.0'
+    - '3.0'
+    - '30.0'
+format: choice
+answer:
+  value: '3.0'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 전단력도와 하중
+    course2015: 응용역학개론
+related: []
+hint: '전단력도가 기울어진 구간만 보면 된다.'
+firstIdea: '분포하중의 크기는 전단력도의 기울기 $w=-dV/dx$이다.'
+steps:
+  - title: 하중이 있는 구간 찾기
+    body: 전단력이 직선으로 변하는 구간은 10 m이며 $+20$ kN에서 $-10$ kN으로 바뀐다.
+    why: 수평 구간은 분포하중이 없고, 수직 점프는 집중하중이다.
+  - title: 기울기
+    body: $w=\dfrac{20-(-10)}{10}=3$ kN/m
+    why: 전단력의 총 감소량이 그 구간의 총하중이다.
+pitfalls:
+  - 감소량을 $20-10=10$ kN으로 잡아 1.0을 고르는 실수
+  - 총하중 30 kN을 분포하중의 크기로 답하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. SFD 기울기 3 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

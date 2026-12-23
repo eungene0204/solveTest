@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5344, 0.4957, 0.7046 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-15
+  passageOnly: true
+  body: 다음에서 설명하는 윈도 운영체제의 레지스트리 루트키는? 현재 시스템에 로그온하고 있는 사용자에 대한 구성 정보를 저장한다.
+  choices:
+    - HKEY_CLASSES_ROOT
+    - HKEY_CURRENT_USER
+    - HKEY_LOCAL_MACHINE
+    - HKEY_CURRENT_CONFIG
+format: choice
+answer:
+  value: HKEY_CURRENT_USER
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 윈도 레지스트리
+    course2015: 정보시스템 보안
+related: []
+hint: '지문이 말하는 설정의 대상이 컴퓨터 전체인지, 특정한 누구인지 가려 보자.'
+firstIdea: '루트키 이름이 가리키는 범위를 비교한다.'
+steps:
+  - title: 범위 확인
+    body: 지문은 시스템 전체가 아니라 지금 로그온한 사용자의 설정을 말한다.
+    why: 사용자별 정보와 컴퓨터 전체 정보는 루트키가 다르다.
+  - title: 루트키 대응
+    body: HKEY_CURRENT_USER이므로 ②다. HKCR(①)은 파일 연결·COM 정보, HKLM(③)은 컴퓨터 전체의 하드웨어·소프트웨어 설정, HKCC(④)는 현재 하드웨어 프로필 정보다.
+    why: CURRENT가 붙은 두 키는 대상이 사용자인지 하드웨어 구성인지로 구별한다.
+pitfalls:
+  - HKEY_CURRENT_CONFIG의 "현재 구성"에 끌리기 쉽지만 사용자 정보가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

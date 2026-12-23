@@ -1,0 +1,71 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9823, 0.3551 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-4
+  passageOnly: true
+  body: "그림과 같이 하중을 받는 라멘구조에서 C점의 휨모멘트가 0이 되기 위한 집중하중 P [kN]는? (단, 휨강성 EI는 일정하고, 자중은 무시한다) (그림: A는 힌지 지점, AB 기둥 높이 6 m, 수평재 BD는 B–C 4 m, C–D 2 m, D에서 아래로 내려온 기둥 끝 E는 롤러 지점(DE 길이 3 m). BC에 16 kN/m 등분포하중, D에서 아래 2 m(E에서 위 1 m) 점에 왼쪽 방향 P)"
+  choices:
+    - '8.4'
+    - '9.6'
+    - '10.8'
+    - '12.8'
+format: choice
+answer:
+  value: '12.8'
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 라멘의 반력과 휨모멘트
+    course2015: 응용역학개론
+related: []
+hint: 'C점의 오른쪽 부분만 떼어 보면 관여하는 힘이 몇 개 안 된다.'
+firstIdea: 'E의 수직반력을 A점 모멘트 평형으로 P에 관해 나타내고, C 오른쪽 자유물체의 모멘트를 0으로 놓는다.'
+steps:
+  - title: 좌표와 지점 조건 정리
+    body: A를 원점으로 하면 C는 $(4,6)$, E는 $(6,3)$, P의 작용점은 $(6,4)$이다. E는 롤러이므로 수직반력 $R_E$만 있다. 등분포하중의 합력은 $64$ kN이고 작용선은 $x=2$이다.
+    why: 두 기둥의 높이가 달라 작용점의 높이가 모멘트팔이 된다.
+  - title: A점 모멘트 평형
+    body: |-
+      $6R_E+4P-64\times2=0$
+
+      $R_E=\dfrac{128-4P}{6}$
+    why: A의 두 반력 성분을 한 번에 소거할 수 있다.
+  - title: C점 휨모멘트 조건
+    body: |-
+      C 오른쪽에는 $R_E$(팔 2 m)와 $P$(팔 $6-4=2$ m)만 있고 서로 반대로 돈다.
+
+      $M_C=2R_E-2P=0\Rightarrow R_E=P$
+
+      $6P=128-4P$에서 $P=12.8$ kN이다.
+    why: 분포하중이 없는 쪽을 택하면 식이 가장 짧다.
+pitfalls:
+  - E점의 높이를 A와 같다고 보고 P의 모멘트팔을 1 m로 잡는 실수
+  - C 오른쪽 부분에서 P의 모멘트를 빠뜨리는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 라멘 반력·C점 모멘트 P=12.8 검산
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

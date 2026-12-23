@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.5449, 0.4958, 0.835 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-8
+  passageOnly: true
+  body: "그림과 같이 강재 표면에 변형률 로제트 게이지를 붙여 평면변형률을 측정한 결과 $\\varepsilon_a=2\\times10^{-7}$, $\\varepsilon_b=4\\times10^{-7}$, $\\varepsilon_c=6\\times10^{-7}$이었다. 최대 주변형률 $\\varepsilon_1$은? (그림: a는 $x$축, b는 $x$축에서 45°, c는 $y$축 방향)"
+  choices:
+    - $2\times10^{-7}$
+    - $4\times10^{-7}$
+    - $6\times10^{-7}$
+    - $8\times10^{-7}$
+format: choice
+answer:
+  value: $6\times10^{-7}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 45° 변형률 로제트
+    course2015: 응용역학개론
+related: []
+hint: '45° 게이지 값으로 전단변형률부터 알아내 보자.'
+firstIdea: '$\varepsilon_x=\varepsilon_a$, $\varepsilon_y=\varepsilon_c$, $\gamma_{xy}=2\varepsilon_b-\varepsilon_a-\varepsilon_c$를 구한 뒤 주변형률을 판단한다.'
+steps:
+  - title: 전단변형률
+    body: $\gamma_{xy}=2(4)-2-6=0$ (단위 $10^{-7}$)
+    why: 45° 방향의 수직변형률은 평균값에 $\gamma_{xy}/2$를 더한 값이다.
+  - title: 주변형률
+    body: 전단변형률이 0이면 $x$, $y$축이 곧 주축이다. 따라서 $\varepsilon_1=\max(2,6)\times10^{-7}=6\times10^{-7}$이다.
+    why: 주방향에서는 전단변형률이 0이기 때문이다.
+pitfalls:
+  - $\varepsilon_b$를 전단변형률로 착각하는 실수
+  - 세 측정값을 더하거나 평균해 주변형률로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 로제트 γ=0 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

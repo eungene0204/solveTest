@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9823, 0.2122 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-16
+  passageOnly: true
+  body: CIDR(Classless Inter-Domain Routing)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - IP 주소 고갈 문제를 해결하기 위해 도입되었다.
+    - IP 주소를 클래스 구분 없이 지정할 수 있게 해 준다.
+    - IPv4 주소체계에서만 지원하며, IPv6 주소체계에서는 지원하지 않는다.
+    - 슬래시(slash, ‘/’)를 사용하여 네트워크 프리픽스(prefix)의 길이를 표시한다.
+format: choice
+answer:
+  value: IPv4 주소체계에서만 지원하며, IPv6 주소체계에서는 지원하지 않는다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: CIDR
+    course2015: 네트워크 보안
+related: []
+hint: 'CIDR의 핵심인 "프리픽스 길이로 네트워크를 나누는 방식"을 기준으로 각 선지를 검토하자.'
+firstIdea: 'CIDR의 프리픽스 표기가 어느 주소 체계에서 쓰이는지 확인한다.'
+steps:
+  - title: CIDR의 목적
+    body: CIDR은 A·B·C 클래스 구분 대신 임의 길이의 프리픽스를 써 주소를 효율적으로 할당하고 라우팅 정보를 집약한다. ①②④는 옳다.
+    why: 고갈 완화와 라우팅 테이블 축소가 도입 배경이다.
+  - title: IPv6 적용 여부
+    body: IPv6도 2001:db8::/32처럼 프리픽스 길이로 네트워크를 표현하는 CIDR 방식을 사용한다. "IPv4에서만 지원"이라는 ③이 옳지 않다.
+    why: IPv6는 처음부터 클래스 없는 프리픽스 구조다.
+pitfalls:
+  - IPv6는 주소가 충분하므로 CIDR이 필요 없다고 추측하면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

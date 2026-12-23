@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 17
+paperType: na
+paperPage: 4
+paperCrop: [ 0.0179, 0.0486, 0.4958, 0.2332 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-17
+  passageOnly: true
+  body: 계수전단력 $V_u=100$ kN이 작용하는 직사각형 철근콘크리트보 단면에서 최소 전단철근의 배치가 필요 없는 단면의 유효깊이 $d$의 최솟값 [mm]은? (단, 콘크리트 공칭전단강도 $V_c=\dfrac16\lambda\sqrt{f_{ck}}bd$이고, 콘크리트의 설계기준압축강도 $f_{ck}$는 25 MPa, 단면의 폭 $b$는 500 mm, 경량콘크리트 계수 $\lambda$는 1.0이다)
+  choices:
+    - '540'
+    - '640'
+    - '720'
+    - '800'
+format: choice
+answer:
+  value: '640'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 최소 전단철근 생략
+    course2015: 토목설계
+related: []
+hint: '전단철근이 아예 없어도 되려면 계수전단력이 설계강도의 얼마 이하여야 할까?'
+firstIdea: '$V_u\le\dfrac12\phi V_c$, $\phi=0.75$를 $d$에 대해 푼다.'
+steps:
+  - title: 조건식
+    body: $V_u\le\dfrac12\phi V_c$이면 최소 전단철근이 필요 없다.
+    why: $\tfrac12\phi V_c<V_u\le\phi V_c$ 구간은 최소 전단철근을 둔다.
+  - title: 대입
+    body: $\dfrac12\times0.75\times\dfrac16\times5\times500\times d=156.25d\ge100{,}000$에서 $d\ge640$ mm
+    why: 단위를 N, mm로 통일했다.
+pitfalls:
+  - $V_u\le\phi V_c$로 두어 절반인 320을 얻거나 $\phi$를 빼는 실수
+  - 전단의 $\phi$를 휨의 0.85로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. d=640 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

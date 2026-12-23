@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.263, 0.4957, 0.4362 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-2
+  passageOnly: true
+  body: 전기자저항이 0.5 [Ω]인 분권직류전동기가 단자전압 220 [V], 전기자 전류 20 [A], 토크 $T_o$ [N·m]로 운전 중이다. 동일한 단자전압에서 전기자전류가 40 [A]로 증가했을 때, 토크[N·m]는? (단, 자속은 일정하다)
+  choices:
+    - $\frac{T_o}{2}$
+    - $T_o$
+    - $2T_o$
+    - $4T_o$
+format: choice
+answer:
+  value: $2T_o$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 직류전동기 토크
+    course2015: 전기기기
+related: []
+hint: '직류기의 토크는 무엇과 무엇의 곱에 비례할까요?'
+firstIdea: '$T=K\phi I_a$에서 $\phi$가 일정합니다.'
+steps:
+  - title: 비례 관계
+    body: $T=K\phi I_a$이고 $\phi$ 일정이므로 $T\propto I_a$
+    why: 전기자 도체가 받는 힘은 자속과 전류에 비례합니다.
+  - title: 계산
+    body: 전류가 20 A에서 40 A로 2배이므로 토크는 $2T_o$, ③입니다.
+    why: 저항과 전압 값은 속도 계산에만 필요합니다.
+pitfalls:
+  - $T\propto I_a^2$은 직권전동기(비포화)의 관계입니다.
+  - 역기전력 변화까지 반영해 토크를 고치지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. T∝Ia 확인, ③ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

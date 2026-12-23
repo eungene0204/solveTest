@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.5793, 0.9821, 0.7672 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-9
+  passageOnly: true
+  body: |-
+    Land 공격을 위한 IPv4 데이터그램 헤더에서 같은 값을 저장하는 필드로만 묶인 것은?
+
+    [그림] IPv4 헤더(20바이트 + option). 1행: (가) 4비트, (나) 4비트, type of service, (다) 16비트 / 2행: (라) 16비트, flag, 13-bit fragment offset / 3행: (마) 8비트, (바) 8비트, 16-bit header checksum / 4행: (사) 32비트 / 5행: (아) 32비트
+  choices:
+    - (가), (나)
+    - (다), (라)
+    - (마), (바)
+    - (사), (아)
+format: choice
+answer:
+  value: (사), (아)
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: Land 공격
+    course2015: 네트워크 보안
+  - label: IPv4 헤더
+    course2015: 네트워크 보안
+related: []
+hint: 'Land 공격이 패킷에서 무엇과 무엇을 똑같이 만드는지 먼저 떠올리고, 헤더 빈칸을 앞에서부터 채워 보자.'
+firstIdea: 'IPv4 헤더의 필드 순서를 채운 뒤, Land 공격이 일치시키는 값을 고른다.'
+steps:
+  - title: 헤더 빈칸 채우기
+    body: (가) 버전, (나) 헤더 길이, (다) 전체 길이, (라) 식별자, (마) TTL, (바) 프로토콜, (사) 출발지 IP 주소, (아) 목적지 IP 주소다.
+    why: 필드 위치를 알아야 공격이 조작하는 칸을 짚을 수 있다.
+  - title: Land 공격의 조작
+    body: Land 공격은 출발지 IP 주소를 공격 대상의 주소, 즉 목적지 주소와 같게 위조한다(TCP에서는 포트도 같게 한다). 대상은 자기 자신에게 응답하며 자원을 낭비한다. 따라서 (사), (아)인 ④다.
+    why: '"Local Area Network Denial"의 핵심이 자기 자신을 향한 순환이다.'
+  - title: 다른 묶음 확인
+    body: (가)·(나), (다)·(라), (마)·(바)는 서로 뜻이 다른 필드라 같은 값이어야 할 이유가 없다.
+    why: Land 공격과 무관한 칸임을 확인하면 혼동이 없다.
+pitfalls:
+  - Teardrop처럼 fragment offset을 조작하는 공격과 혼동하지 말자. Land는 주소 일치가 핵심이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 헤더 그림 필드 순서 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

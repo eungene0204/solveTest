@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 10
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.7123, 0.9821, 0.8566 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-10
+  passageOnly: true
+  body: 2021년에 발표된 OWASP Top 10의 항목 중, 서버가 적절한 검증 절차를 거치지 않은 요청을 처리하여, 접근통제를 우회하는 방식으로 서버의 내부 데이터가 탈취될 수 있는 취약점은?
+  choices:
+    - XXE
+    - SSRF
+    - Cryptographic Failures
+    - Insufficient Logging & Monitoring
+format: choice
+answer:
+  value: SSRF
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: OWASP Top 10
+    course2015: 정보시스템 보안
+related: []
+hint: '검증 없이 처리한 요청이 어디에서 출발해 내부 데이터에 닿는지 생각해 보자.'
+firstIdea: '"서버 측에서 검증 없이 요청을 처리"하는 항목을 찾는다.'
+steps:
+  - title: 취약점 분석
+    body: 공격자가 지정한 주소 등을 서버가 검증 없이 요청하면, 외부에서 못 가는 내부 자원에 서버를 통해 접근할 수 있다.
+    why: 접근통제를 우회할 수 있는 이유가 서버의 위치다.
+  - title: 항목 대응
+    body: Server-Side Request Forgery(SSRF)는 2021년 Top 10의 A10이므로 ②다. XXE(①)는 XML 외부 엔티티 처리, Cryptographic Failures(③)는 암호화 실패, Insufficient Logging & Monitoring(④)은 2017년판의 로깅 항목이다.
+    why: 지문은 "요청"을 처리하는 과정의 문제다.
+pitfalls:
+  - XXE로도 내부 자원에 접근할 수 있지만 XML 파서 문제이며, 2021년판에서는 보안 설정 오류에 통합되었다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

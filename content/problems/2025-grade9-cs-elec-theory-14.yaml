@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.6793, 0.9768, 0.9032 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-14
+  passageOnly: true
+  body: 그림의 회로에서 커패시턴스 $C$ [μF]는? (단, 회로는 정상상태이다)
+
+
+    [회로] 12.5 [V] 직류전원에, $C$와 10 [μF]의 병렬 묶음(양단 전압 5 [V])이 10 [μF] 커패시터와 직렬로 연결되어 있다.
+  choices:
+    - '2.5'
+    - '5'
+    - '7.5'
+    - '10'
+format: choice
+answer:
+  value: '5'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 커패시터 직·병렬
+    course2015: 전기이론
+  - label: 전하 보존
+    course2015: 전기이론
+related: []
+hint: '직렬로 이어진 두 부분에는 같은 양의 전하가 저장됩니다.'
+firstIdea: '남은 커패시터의 전압을 구한 뒤 $Q=CV$를 두 부분에 같게 둡니다.'
+steps:
+  - title: 전압 분배
+    body: 직렬 10 μF의 전압은 $12.5-5=7.5$ V이고 전하는 $10\times7.5=75\ \mu$C입니다.
+    why: 직렬 전압의 합은 전원전압입니다.
+  - title: 병렬 묶음
+    body: $(C+10)\times5=75$에서 $C=5\ \mu$F이므로 ②입니다.
+    why: 병렬 용량은 더해지고, 직렬 연결부의 전하는 같습니다.
+pitfalls:
+  - $C$ 하나만 75 μC를 저장한다고 두면 병렬 10 μF를 빠뜨립니다.
+  - 커패시터 직렬 분압은 용량에 반비례합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 전하 보존 C=5 검산, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

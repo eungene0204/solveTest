@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-ind-chem
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5047, 0.7339, 0.983, 0.8597 ]
+problem:
+  passage: 2025-grade9-cs-ind-chem-19
+  passageOnly: true
+  body: 착물의 중심 금속 전자 배치가 결정장 이론을 따르고 바닥 상태일 때, 홀전자 수가 가장 큰 것은? (단, Co와 Ni의 원자번호는 각각 27과 28이다)
+  choices:
+    - 사면체 착물의 Ni²⁺
+    - 사각 평면 착물의 Ni²⁺
+    - 고스핀 팔면체 착물의 Co²⁺
+    - 저스핀 팔면체 착물의 Co³⁺
+format: choice
+answer:
+  value: 고스핀 팔면체 착물의 Co²⁺
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+  - label: 결정장 이론
+    course2015: 공업화학
+  - label: 홀전자 수
+    course2015: 공업화학
+related: []
+hint: 이온의 d 전자 수를 먼저 구하고, 기하 구조별 갈라짐에 채운다.
+firstIdea: Ni²⁺, Co²⁺, Co³⁺의 d 전자 수를 적는다.
+steps:
+  - title: d 전자 수
+    body: $\mathrm{Ni^{2+}}$ $d^8$, $\mathrm{Co^{2+}}$ $d^7$, $\mathrm{Co^{3+}}$ $d^6$
+    why: 이온화할 때 4s 전자가 먼저 빠진다.
+  - title: 채우기
+    body: "사면체 $d^8$: $e^4t_2^4$ → 2개. 사각 평면 $d^8$: 0개. 고스핀 팔면체 $d^7$: $t_{2g}^5e_g^2$ → 3개. 저스핀 팔면체 $d^6$: $t_{2g}^6$ → 0개."
+    why: 갈라진 준위의 순서와 짝지음 에너지에 따라 채운다.
+  - title: 비교
+    body: 가장 큰 것은 고스핀 팔면체 Co²⁺(3개)다.
+    why: 네 경우의 값은 2, 0, 3, 0이다.
+pitfalls:
+  - 사면체는 갈라짐 순서가 팔면체와 반대다.
+  - Co³⁺가 d 전자가 많다고 착각하지 않는다. d⁶이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: "작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 작성자 미확인분: 홀전자 2·0·3·0 확인, 정답 ③"
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 3번 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

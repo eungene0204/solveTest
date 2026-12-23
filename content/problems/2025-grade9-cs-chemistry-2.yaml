@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.2399, 0.4959, 0.3507 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-2
+  passageOnly: true
+  body: |-
+    이산화 탄소($\mathrm{CO_2}$) 2.2 g에 포함된 산소 원자(O)의 질량[g]은? (단, C와 O의 원자량은 각각 12와 16이다)
+  choices:
+    - "0.8"
+    - "1.6"
+    - "2.4"
+    - "3.2"
+format: choice
+answer:
+  value: '1.6'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 몰과 질량
+    course2015: 화학
+  - label: 화합물의 조성
+    course2015: 화학
+related: []
+hint: $\mathrm{CO_2}$ 1 mol 안에 산소 원자가 몇 mol 들어 있는지부터 따진다.
+firstIdea: 화합물의 질량을 몰수로 바꾼 뒤 원소의 몰수로 옮긴다.
+steps:
+  - title: $\mathrm{CO_2}$의 몰수
+    body: 몰질량은 $12+2\times16=44$ g/mol이므로 $2.2/44=0.050$ mol이다.
+    why: 원소의 양은 분자 수를 기준으로 따져야 한다.
+  - title: 산소의 질량
+    body: O 원자는 $2\times0.050=0.10$ mol이고 질량은 $0.10\times16=1.6$ g이다.
+    why: 분자 하나에 산소 원자가 두 개 들어 있다.
+pitfalls:
+  - 산소 원자 수 2를 빠뜨리면 0.8 g(①)이 나온다.
+  - O₂ 분자의 몰질량 32를 원자 몰수 0.10에 곱하면 3.2 g(④)이 되는데, 원자의 몰수에는 16을 곱해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

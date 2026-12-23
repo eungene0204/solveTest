@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 16
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.8862, 0.4957, 0.9826 ]
+problem:
+  passage: 2025-grade9-cs-infosec-16
+  passageOnly: true
+  body: 리눅스 /etc/shadow 파일에 포함되지 않는 것은?
+  choices:
+    - 사용자 계정명
+    - 솔트(salt)
+    - 대칭키 암호 알고리즘의 종류
+    - 기준일(epoch)부터 패스워드가 최종 수정된 날까지의 일수
+format: choice
+answer:
+  value: 대칭키 암호 알고리즘의 종류
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 리눅스 shadow 파일
+    course2015: 정보보호론
+related: []
+hint: 'shadow 파일 한 줄을 콜론으로 나눠 필드를 적고, 패스워드 필드 안이 무엇으로 이루어지는지 살펴보자.'
+firstIdea: 'shadow 파일의 필드 구성과 패스워드 저장 방식을 떠올린다.'
+steps:
+  - title: 필드 확인
+    body: 각 줄은 계정명, 암호화(해시)된 패스워드, 마지막 변경일(1970-01-01부터의 일수), 최소·최대 사용 기간 등으로 구성된다. 패스워드 필드는 알고리즘 식별자, 솔트, 해시값을 담는다. ①②④는 포함된다.
+    why: 필드 구성을 알면 직접 대조할 수 있다.
+  - title: 알고리즘의 종류
+    body: 식별자(`$1$`, `$5$`, `$6$`, `$y$` 등)가 나타내는 것은 MD5, SHA-256, SHA-512, yescrypt 같은 일방향 해시 방식이지 대칭키 암호 알고리즘이 아니다. 답은 ③이다.
+    why: 패스워드는 복호화할 필요가 없어 해시로 저장한다.
+pitfalls:
+  - '"암호화된 패스워드"라는 표현 때문에 대칭키 알고리즘 정보가 있다고 오해하기 쉽다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 깨진 해시 식별자 코드 표기 수정; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

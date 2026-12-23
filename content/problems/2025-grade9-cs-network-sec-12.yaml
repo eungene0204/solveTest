@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.326, 0.4957, 0.4308 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-12
+  passageOnly: true
+  body: SSL/TLS 프로토콜 구조에 속하지 않는 것은?
+  choices:
+    - Record Protocol
+    - Handshake Protocol
+    - Change Cipher Spec Protocol
+    - Authentication Header Protocol
+format: choice
+answer:
+  value: Authentication Header Protocol
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: SSL/TLS 구조
+    course2015: 네트워크 보안
+related: []
+hint: '선지 중 하나는 다른 보안 프로토콜 모음에 속한 이름이다.'
+firstIdea: 'TLS의 하위 프로토콜(Record, Handshake, Change Cipher Spec, Alert)을 떠올린다.'
+steps:
+  - title: TLS 구성 확인
+    body: TLS는 하위의 Record Protocol 위에 Handshake, Change Cipher Spec, Alert 프로토콜(및 응용 데이터)이 올라가는 2계층 구조다. ①②③은 모두 속한다.
+    why: 구성 요소 목록을 알면 소거할 수 있다.
+  - title: 외부 요소 판별
+    body: Authentication Header(AH)는 IPSec에서 IP 패킷의 인증·무결성을 제공하는 프로토콜이다. 따라서 ④가 속하지 않는다.
+    why: AH와 ESP는 네트워크 계층 보안인 IPSec의 짝이다.
+pitfalls:
+  - TLS의 Handshake와 IPSec의 인증 기능이 비슷해 보여도 소속 계층이 다르다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.5329, 0.9823, 0.8895 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-16
+  passageOnly: true
+  body: "그림과 같은 인장재 ㄱ형강의 블록전단강도 산정 시, 전단파단에 대한 전단저항 순단면적 $A_{nv}$ [mm²]는? (단, 볼트구멍의 직경 $d_h$는 24 mm이고, 부재의 두께 $t$는 10 mm이다) (그림: 부재 끝에서 첫 구멍까지 50 mm, 볼트 간격 100 mm 2개, 볼트열에서 아래 연단까지 60 mm, 인장력 T는 끝 반대쪽)"
+  choices:
+    - 1,700
+    - 1,800
+    - 1,900
+    - 2,000
+format: choice
+answer:
+  value: 1,900
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 블록전단 순단면적
+    course2015: 토목설계
+related: []
+hint: '전단 파단선이 지나는 길이와 그 위의 구멍 수(반 개 포함)를 세어 보자.'
+firstIdea: '부재 끝에서 가장 먼 볼트 중심까지의 전단길이에서 구멍 2.5개를 뺀다.'
+steps:
+  - title: 전단 파단선 길이
+    body: 끝에서 마지막 볼트 중심까지 $L=50+100+100=250$ mm
+    why: 블록은 볼트열을 따라 전단되고 직각 방향 60 mm에서 인장 파단된다.
+  - title: 순단면적
+    body: |-
+      선 위에는 구멍 2개와 끝 구멍의 절반이 있다.
+
+      $A_{nv}=(250-2.5\times24)\times10=1900\ \text{mm}^2$
+    why: 마지막 구멍은 중심에서 선이 꺾이므로 반만 뺀다.
+pitfalls:
+  - 구멍 3개를 모두 빼는 실수
+  - 인장 파단면(60 mm)을 전단면적에 포함하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. Anv=1900 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

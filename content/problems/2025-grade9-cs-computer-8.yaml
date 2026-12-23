@@ -1,0 +1,70 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.7338, 0.9823, 0.9463 ]
+problem:
+  passage: 2025-grade9-cs-computer-8
+  passageOnly: true
+  body: |-
+    다음 TCP와 UDP의 공통 설명으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 연결 지향 프로토콜이다.
+
+    ㄴ. 헤더에 근원지(source)와 목적지(destination) 포트 번호가 존재한다.
+
+    ㄷ. 네트워크에서 손실된 패킷에 대한 재전송 기능이 있다.
+
+    ㄹ. 체크섬(checksum)이 헤더에 존재한다.
+
+    ㅁ. 헤더 크기가 동일하다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+    - ㄹ, ㅁ
+format: choice
+answer:
+  value: ㄴ, ㄹ
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: TCP
+    course2015: 컴퓨터일반
+  - label: UDP
+    course2015: 컴퓨터일반
+  - label: 전송 계층
+    course2015: 컴퓨터일반
+related: []
+hint: '두 프로토콜 모두의 헤더에 공통으로 있는 필드를 먼저 떠올려 보자.'
+firstIdea: '신뢰성 기능(연결, 재전송)은 한쪽에만 있는지 확인한다.'
+steps:
+  - title: 공통 헤더 필드
+    body: TCP와 UDP 헤더에는 모두 출발지 포트, 목적지 포트, 체크섬이 있다. 따라서 ㄴ과 ㄹ이 공통 설명이다.
+    why: 전송 계층은 어느 프로세스의 데이터인지(포트)와 손상 여부(체크섬)를 확인해야 한다.
+  - title: 차이점 제외
+    body: ㄱ 연결 지향과 ㄷ 손실 재전송은 TCP만의 특징이고, ㅁ 헤더 크기는 TCP가 최소 20바이트, UDP가 8바이트로 다르다.
+    why: UDP는 비연결형이며 부가 기능을 줄여 가볍게 만든 프로토콜이다.
+pitfalls:
+  - UDP에도 체크섬이 있다. "UDP는 오류 검사를 전혀 하지 않는다"로 오해하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

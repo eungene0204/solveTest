@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0486, 0.4959, 0.2708 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-8
+  passageOnly: true
+  body: $L_1=L_2=2$ [mH]인 두 코일을 (a), (b)와 같이 접속했을 때의 합성 인덕턴스 $L_a$ [mH], $L_b$ [mH]에 대한 설명으로 옳은 것은? (단, 두 접속 회로에서 결합 계수는 0.5이다)
+
+
+    [그림] (a)는 직렬 연결된 두 코일의 점(dot)이 모두 왼쪽 단자에 있고, (b)는 $L_1$의 점이 왼쪽, $L_2$의 점이 오른쪽에 있다.
+  choices:
+    - $L_a$는 $L_b$의 $\frac14$배다.
+    - $L_a$는 $L_b$의 $\frac13$배다.
+    - $L_a$는 $L_b$의 3배다.
+    - $L_a$는 $L_b$의 4배다.
+format: choice
+answer:
+  value: $L_a$는 $L_b$의 3배다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 상호 인덕턴스
+    course2015: 전기이론
+  - label: 가동·차동 접속
+    course2015: 전기이론
+related: []
+hint: '점의 위치로 두 코일의 자속이 더해지는지 상쇄되는지부터 가리세요.'
+firstIdea: '$M=k\sqrt{L_1L_2}$를 구한 뒤 $L_1+L_2\pm2M$을 적용합니다.'
+steps:
+  - title: 상호 인덕턴스
+    body: $M=0.5\sqrt{2\times2}=1$ mH
+    why: 결합계수의 정의입니다.
+  - title: 접속 판별
+    body: (a)는 전류가 두 코일 모두 점 있는 쪽으로 들어가므로 가동접속 $L_a=2+2+2=6$ mH. (b)는 한쪽은 점으로, 다른 쪽은 반대 단자로 들어가므로 차동접속 $L_b=2+2-2=2$ mH
+    why: 점으로 들어가는 방향이 같으면 자속이 더해집니다.
+  - title: 비교
+    body: $L_a/L_b=3$이므로 ③입니다. ②는 비를 거꾸로 본 것입니다.
+    why: 묻는 것은 $L_b$에 대한 $L_a$의 배수입니다.
+pitfalls:
+  - $2M$이 아니라 $M$만 더하면 비가 달라집니다.
+  - (a)와 (b)의 가동·차동을 뒤바꾸면 ②를 고르게 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 점 표시 가동·차동 6/2 mH 확인, ③ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

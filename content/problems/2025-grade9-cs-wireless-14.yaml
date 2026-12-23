@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.7918, 0.9821, 0.9385 ]
+problem:
+  passage: 2025-grade9-cs-wireless-14
+  passageOnly: true
+  body: OFDM(orthogonal frequency division multiplexing)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 단일 반송파 전송 방식보다 등화기 구조가 간단하다.
+    - CP(cyclic prefix)의 길이가 길어질수록 심볼 전송률이 증가한다.
+    - CP의 길이를 최대 지연 시간보다 길게 설정하면 부반송파들 간의 직교성이 깨지는 현상을 방지할 수 있다.
+    - 심볼에 보호구간을 삽입하여 다중경로 채널에 의해 발생하는 인접 심볼 간 간섭 문제를 해결할 수 있다.
+format: choice
+answer:
+  value: CP(cyclic prefix)의 길이가 길어질수록 심볼 전송률이 증가한다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: OFDM
+    course2015: 무선공학개론
+  - label: 순환 전치
+    course2015: 무선공학개론
+related: []
+hint: "OFDM 심볼의 시간축 구조를 그리고, 각 설명을 다중경로 지연과 전송 효율 관점에서 확인하세요."
+firstIdea: '심볼 길이 $T_u+T_{CP}$와 전송률의 관계를 봅니다.'
+steps:
+  - title: 틀린 설명
+    body: CP가 길수록 심볼 하나에 걸리는 시간이 늘어 전송률은 감소합니다. ②가 틀립니다.
+    why: CP는 오버헤드입니다.
+  - title: 나머지
+    body: ① 부반송파별 1탭 등화로 간단하고, ③④ 지연확산보다 긴 CP는 ISI와 부반송파 간 간섭을 막습니다.
+    why: CP가 선형 합성곱을 순환 합성곱처럼 만듭니다.
+pitfalls:
+  - CP가 성능에 도움이 된다고 전송률까지 늘지는 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. CP와 전송률 관계 확인, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

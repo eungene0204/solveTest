@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.6355, 0.9822, 0.8003 ]
+problem:
+  passage: 2025-grade9-cs-database-6
+  passageOnly: true
+  body: SQL에서 UNION과 UNION ALL에 대한 설명으로 옳은 것은?
+  choices:
+    - UNION은 UNION ALL과 달리 ORDER BY 절을 자동으로 추가한다.
+    - UNION은 UNION ALL보다 연산 결과 릴레이션의 속성 개수가 크다.
+    - UNION은 중복된 투플을 제거하며, UNION ALL은 중복된 투플을 포함한다.
+    - UNION은 두 릴레이션에서 서로 대응되는 속성의 도메인(domain)이 다를 때만 사용할 수 있다.
+format: choice
+answer:
+  value: UNION은 중복된 투플을 제거하며, UNION ALL은 중복된 투플을 포함한다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: SQL 집합 연산
+    course2015: 데이터베이스론
+related: []
+hint: 'ALL이 붙으면 무엇을 그대로 남기는지 생각해 보자.'
+firstIdea: '두 연산의 차이가 중복 처리에 있는지 속성 구성에 있는지 확인한다.'
+steps:
+  - title: 중복 처리
+    body: UNION은 합집합 결과에서 중복 투플을 제거하고, UNION ALL은 두 결과를 중복까지 모두 이어 붙인다.
+    why: UNION은 수학의 집합처럼 동작한다.
+  - title: 틀린 설명
+    body: ORDER BY를 자동으로 추가하지 않고, 결과 속성 개수는 두 연산이 같으며, 두 릴레이션은 대응 속성의 도메인이 호환되어야 사용할 수 있다.
+    why: 합집합 연산의 전제는 합병 가능성이다.
+pitfalls:
+  - UNION 결과가 정렬되어 보일 수 있지만 이는 중복 제거 구현의 부수 효과일 뿐 보장되지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

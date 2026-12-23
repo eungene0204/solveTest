@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.3819, 0.9823, 0.5042 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-9
+  passageOnly: true
+  body: 순수 반경방향 하중 $P$를 받고 있는 롤러베어링과 볼베어링의 수명이 동일한 경우, 롤러베어링의 기본 동정격하중이 $C_1$일 때, 볼베어링의 기본 동정격하중은? (단, 두 베어링의 회전속도는 동일하다)
+  choices:
+    - $P^{-\frac{1}{10}}C_1^{\frac{9}{10}}$
+    - $P^{\frac{1}{10}}C_1^{\frac{9}{10}}$
+    - $P^{-\frac19}C_1^{\frac{10}{9}}$
+    - $P^{\frac19}C_1^{\frac{10}{9}}$
+format: choice
+answer:
+  value: $P^{-\frac19}C_1^{\frac{10}{9}}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 베어링 수명
+    course2015: 기계설계
+related: []
+hint: '볼과 롤러의 수명지수가 다르다.'
+firstIdea: '$(C/P)^3=(C_1/P)^{10/3}$을 $C$에 대해 푼다.'
+steps:
+  - title: 수명 등식
+    body: 볼베어링 $L=(C/P)^3$, 롤러베어링 $L=(C_1/P)^{10/3}$을 같게 둔다.
+    why: 회전속도가 같아 시간수명 대신 총회전수 수명을 비교하면 된다.
+  - title: 정리
+    body: $\dfrac CP=\left(\dfrac{C_1}{P}\right)^{10/9}$이므로 $C=P^{-1/9}C_1^{10/9}$
+    why: 지수를 3으로 나누면 10/9가 된다.
+pitfalls:
+  - 볼과 롤러의 지수를 뒤바꿔 $9/10$을 쓰는 실수
+  - $P$의 지수 부호를 틀리는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 수명지수 3, 10/3 식 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

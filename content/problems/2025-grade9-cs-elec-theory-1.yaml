@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 1
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.0997, 0.4959, 0.1561 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-1
+  passageOnly: true
+  body: 유효전력 800 [W], 무효전력 600 [VAR]인 단상 교류 회로의 역률은?
+  choices:
+    - '0.3'
+    - '0.4'
+    - '0.6'
+    - '0.8'
+format: choice
+answer:
+  value: '0.8'
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 전력 삼각형
+    course2015: 전기이론
+  - label: 역률
+    course2015: 전기이론
+related: []
+hint: '유효전력과 무효전력은 서로 직각인 성분입니다. 역률은 어느 전력에 대한 어느 전력의 비일까요?'
+firstIdea: '피상전력 $S$를 두 전력의 제곱합에서 구한 뒤 $\cos\theta=P/S$를 씁니다.'
+steps:
+  - title: 피상전력 구하기
+    body: $S=\sqrt{P^2+Q^2}=\sqrt{800^2+600^2}=1000\ \mathrm{[VA]}$
+    why: $P$와 $Q$는 위상이 90° 다른 성분이라 산술합이 아니라 벡터합입니다.
+  - title: 역률 구하기
+    body: $\cos\theta=P/S=800/1000=0.8$. 따라서 ④입니다. ③ 0.6은 $Q/S$, 즉 무효율입니다.
+    why: 역률은 피상전력 가운데 실제 일을 하는 유효전력의 비율입니다.
+pitfalls:
+  - $Q/S=0.6$은 무효율이지 역률이 아닙니다.
+  - $800/(800+600)$처럼 전력을 산술적으로 더하면 안 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 역률 800/1000 재계산, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

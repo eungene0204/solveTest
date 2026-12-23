@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 17
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.8697, 0.4957, 0.9823 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-17
+  passageOnly: true
+  body: nmap 명령어의 옵션에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - -O 옵션은 운영체제를 확인한다.
+    - -R 옵션은 RPC 스캔을 실시한다.
+    - -n 옵션은 DNS Lookup을 하지 않는다.
+    - -v 옵션은 스캔 결과를 상세하게 출력한다.
+format: choice
+answer:
+  value: -R 옵션은 RPC 스캔을 실시한다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: nmap 옵션
+    course2015: 정보시스템 보안
+related: []
+hint: 'nmap 옵션은 대소문자와 앞에 붙는 글자에 따라 뜻이 달라진다. 옵션마다 정확한 용도를 확인하자.'
+firstIdea: '대문자·소문자와 접두어를 정확히 구분해 옵션의 뜻을 본다.'
+steps:
+  - title: 맞는 옵션 확인
+    body: -O는 운영체제 탐지, -n은 DNS 역조회 생략, -v는 상세 출력이다. ①③④는 옳다.
+    why: 기본 옵션의 뜻이다.
+  - title: -R의 뜻
+    body: -R은 모든 대상에 대해 DNS 역방향 조회를 항상 수행하라는 옵션으로 -n의 반대다. RPC 스캔은 -sR이므로 ②가 옳지 않다.
+    why: -n과 -R이 한 쌍이다.
+pitfalls:
+  - -sR(RPC 스캔)과 -R(DNS 조회)을 혼동하는 것이 함정이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

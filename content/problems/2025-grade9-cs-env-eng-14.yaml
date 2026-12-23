@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.3423, 0.4957, 0.4773 ]
+problem:
+  passage: 2025-grade9-cs-env-eng-14
+  passageOnly: true
+  body: 밀도가 0.2 ton/m³인 폐기물을 0.8 ton/m³로 압축하였을 때 부피 감소율[%]은? (단, 압축 전후 질량 변화는 없다)
+  choices:
+    - "25"
+    - "40"
+    - "75"
+    - "80"
+format: choice
+answer:
+  value: '75'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 압축과 부피 감소율
+    course2015: 환경공학개론
+  - label: 밀도
+    course2015: 환경공학개론
+related: []
+hint: 질량이 같으면 부피는 밀도에 반비례한다.
+firstIdea: 압축 후 부피가 원래의 몇 배인지부터 구한다.
+steps:
+  - title: 부피비
+    body: $V_2/V_1=\rho_1/\rho_2=0.2/0.8=0.25$
+    why: 질량 보존이다.
+  - title: 감소율
+    body: $(1-0.25)\times100=75$ %
+    why: 감소율은 줄어든 부피를 원래 부피로 나눈 값이다.
+pitfalls:
+  - 남은 비율 25 %를 감소율로 고르지 않는다.
+  - 압축비(4)와 감소율을 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.4162, 0.4958, 0.6071 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-3
+  passageOnly: true
+  body: 다음에서 설명하는 공격은? 게시판이나 이메일 등에 악의적인 스크립트를 삽입하여 게시글이나 이메일을 읽는 사용자의 쿠키를 탈취하는 공격 기법이다.
+  choices:
+    - XSS
+    - SQL Injection
+    - DNS Spoofing
+    - IP Spoofing
+format: choice
+answer:
+  value: XSS
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: XSS
+    course2015: 정보시스템 보안
+related: []
+hint: '삽입되는 것이 무엇이고 그것이 어디에서 실행되는지 지문에서 짚어 보자.'
+firstIdea: '삽입 대상(스크립트)과 피해(쿠키 탈취)를 확인한다.'
+steps:
+  - title: 지문 분석
+    body: 게시글·메일에 스크립트를 심고, 읽는 사람의 브라우저에서 실행돼 쿠키를 빼 간다.
+    why: 피해가 발생하는 곳이 사용자 브라우저라는 점이 중요하다.
+  - title: 공격 판정
+    body: 크로스 사이트 스크립팅(XSS)이므로 ①이다. SQL Injection(②)은 DB 질의 조작, DNS Spoofing(③)은 가짜 DNS 응답, IP Spoofing(④)은 출발지 IP 위조다.
+    why: 삽입하는 것이 SQL인지 스크립트인지로 갈린다.
+pitfalls:
+  - 쿠키에 HttpOnly 속성을 주면 스크립트의 접근을 막아 피해를 줄일 수 있다는 점도 함께 기억하자.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.7408, 0.9823, 0.9015 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-20
+  passageOnly: true
+  body: |-
+    지름($D$)이 3,600 mm이고, 두께($t$)와의 비 $\dfrac Dt\ge40$을 만족하는 얇은 벽 두께의 구형 압력용기를 설계하려 한다. 이 압력용기 소재의 허용인장응력은 450 MPa이다. 얇은 벽 두께의 구형 용기에 내압 1.5 MPa이 작용할 때, 파손되지 않기 위한 최소 벽 두께 [mm]는? (단, 지름은 내부 지름과 외부 지름의 평균값이고, 전단 파손은 고려하지 않는다)
+  choices:
+    - '1'
+    - '1.5'
+    - '2'
+    - '3'
+format: choice
+answer:
+  value: '3'
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 구형 압력용기
+    course2015: 기계설계
+related: []
+hint: '구형 용기의 막응력은 원통의 원주응력과 다르다.'
+firstIdea: '$\sigma=pD/(4t)$에 허용응력을 넣어 $t$를 구한다.'
+steps:
+  - title: 구의 막응력
+    body: 구형 용기는 모든 방향 응력이 $\sigma=\dfrac{pD}{4t}$이다.
+    why: 반구 절단면의 평형 $p\pi D^2/4=\sigma\pi Dt$에서 나온다.
+  - title: 두께
+    body: |-
+      $t\ge\dfrac{1.5\times3600}{4\times450}=3$ mm
+
+      $D/t=1200\ge40$이므로 얇은 벽 조건도 만족한다.
+    why: 계산값이 가정을 만족하는지 확인한다.
+pitfalls:
+  - 원통 식 $pD/(2t)$를 써서 6을 얻는 실수
+  - $D$를 반지름으로 착각하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 구형 용기 t=3 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

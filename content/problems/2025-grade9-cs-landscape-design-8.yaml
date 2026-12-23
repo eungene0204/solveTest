@@ -1,0 +1,71 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-landscape-design
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.4089, 0.9823, 0.6009 ]
+problem:
+  passage: 2025-grade9-cs-landscape-design-8
+  passageOnly: true
+  body: |-
+    다음 조건으로 소나무 1주를 이식할 때, 소요되는 순공사비는?
+
+    (단, 할증 및 운반비 등 기타 부대비용은 순공사비에 포함하지 않는다)
+
+    ○ 수목 단가: 소나무(H3.0 × R10) 1주 － 100,000원
+
+    ○ 노무비 단가: 조경공 － 200,000원, 보통인부 － 100,000원
+
+    ○ 굴취품: 조경공 － 0.5인, 보통인부 － 0.5인
+
+    ○ 식재품: 조경공 － 1.0인, 보통인부 － 0.5인
+  choices:
+    - 250,000원
+    - 350,000원
+    - 400,000원
+    - 500,000원
+format: choice
+answer:
+  value: 500,000원
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 품셈
+    course2015: 조경계획 및 설계
+  - label: 순공사비
+    course2015: 조경계획 및 설계
+related: []
+hint: 수목값에 굴취와 식재의 인건비를 모두 더해야 한다.
+firstIdea: 품(인)×노임 단가를 공정별로 계산한다.
+steps:
+  - title: 굴취 노무비
+    body: 조경공 $0.5\times200{,}000=100{,}000$, 보통인부 $0.5\times100{,}000=50{,}000$으로 합 150,000원.
+    why: 품은 인원수이므로 단가를 곱한다.
+  - title: 식재 노무비
+    body: 조경공 $1.0\times200{,}000=200{,}000$, 보통인부 $0.5\times100{,}000=50{,}000$으로 합 250,000원.
+    why: 굴취와 별도 공정이다.
+  - title: 합산
+    body: $100{,}000+150{,}000+250{,}000=500{,}000$원. 정답 ④.
+    why: 재료비와 노무비가 모두 순공사비다.
+pitfalls:
+  - 수목값을 빼거나(400,000원) 굴취 품을 빠뜨리는 실수.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·해설 전 재풀이 정답 일치. 순공사비 500,000원 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

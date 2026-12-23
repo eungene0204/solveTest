@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.332, 0.9821, 0.49 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-6
+  passageOnly: true
+  body: 다음과 같은 배열 A에서 A[0]부터 삽입 연산을 차례대로 적용하여 이진 탐색 트리 T를 생성한 후, T를 전위(preorder) 순회 방법으로 방문한 값들을 배열 B에 B[0]부터 순차적으로 저장한 결과는? A[] ＝ {40, 20, 30, 10}
+  choices:
+    - B[] ＝ {10, 20, 30, 40}
+    - B[] ＝ {10, 30, 20, 40}
+    - B[] ＝ {40, 20, 10, 30}
+    - B[] ＝ {40, 30, 20, 10}
+format: choice
+answer:
+  value: B[] ＝ {40, 20, 10, 30}
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 이진 탐색 트리
+    course2015: 알고리즘
+  - label: 전위 순회
+    course2015: 알고리즘
+related: []
+hint: '먼저 삽입한 40이 루트가 된다. 작은 값은 왼쪽, 큰 값은 오른쪽이다.'
+firstIdea: '트리를 그린 뒤 루트 → 왼쪽 → 오른쪽 순서로 방문한다.'
+steps:
+  - title: 트리 만들기
+    body: 40이 루트, 20은 40의 왼쪽, 30은 20의 오른쪽, 10은 20의 왼쪽이다.
+    why: 루트부터 크기를 비교하며 빈 자리를 찾는다.
+  - title: 전위 순회
+    body: 루트 40, 왼쪽 서브트리의 루트 20, 그 왼쪽 10, 오른쪽 30 순이다.
+    why: 전위 순회는 자신을 먼저 방문한다.
+pitfalls:
+  - "{10, 20, 30, 40}은 중위 순회 결과이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

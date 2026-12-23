@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.3856, 0.9821, 0.5505 ]
+problem:
+  passage: 2025-grade9-cs-computer-12
+  passageOnly: true
+  body: 파이프라이닝 기법에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 데이터 해저드는 앞의 명령 결과가 다음 명령의 입력으로 사용될 때 발생한다.
+    - 이론적으로는 파이프라인의 단계 수만큼 빨라지지만, 이것을 방해하는 요소인 해저드가 발생할 수 있다.
+    - 파이프라이닝은 명령어 하나를 여러 단계로 나누어 각각을 독립적인 장치에서 동시에 실행하는 기법이다.
+    - 제어 해저드는 서로 다른 단계에서 실행되는 명령이 컴퓨터 내의 장치 하나를 동시에 사용하려고 할 때 발생한다.
+format: choice
+answer:
+  value: 제어 해저드는 서로 다른 단계에서 실행되는 명령이 컴퓨터 내의 장치 하나를 동시에 사용하려고 할 때 발생한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 파이프라이닝
+    course2015: 컴퓨터일반
+  - label: 해저드
+    course2015: 컴퓨터일반
+related: []
+hint: '해저드는 구조적·데이터·제어 세 가지이다. 각 원인을 짝지어 보자.'
+firstIdea: '자원 충돌, 데이터 의존, 분기 가운데 어느 것을 설명하는지 확인한다.'
+steps:
+  - title: 해저드 분류
+    body: 서로 다른 명령이 같은 하드웨어 장치를 동시에 쓰려 해 생기는 것은 구조적 해저드이다. 제어 해저드는 분기 명령 때문에 다음에 가져올 명령이 정해지지 않아 생긴다.
+    why: 원인이 자원인지 실행 흐름인지에 따라 이름과 해결책이 다르다.
+  - title: 나머지 확인
+    body: 데이터 해저드는 앞 명령의 결과가 뒤 명령의 입력일 때 생기고, 이상적 속도 향상은 단계 수에 가까우며, 파이프라이닝은 단계를 겹쳐 실행한다.
+    why: 모두 파이프라인의 기본 정의와 일치한다.
+pitfalls:
+  - '"장치를 동시에 사용"이라는 말은 구조적 해저드의 표지이다. 해저드 이름만 바꿔 놓은 보기에 주의한다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

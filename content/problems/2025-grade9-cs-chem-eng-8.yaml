@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.3234, 0.4958, 0.416 ]
+problem:
+  passage: 2025-grade9-cs-chem-eng-8
+  passageOnly: true
+  body: 플러그흐름반응기(PFR)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 축 방향(axial direction)으로 농도가 변한다.
+    - 정상상태에서 운전된다.
+    - 반지름 방향(radial direction)으로 온도구배가 없다.
+    - 몰 수지식은 대수방정식이다.
+format: choice
+answer:
+  value: 몰 수지식은 대수방정식이다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: PFR
+    course2015: 화학공학일반
+  - label: 몰 수지
+    course2015: 화학공학일반
+related: []
+hint: "이상 PFR에서 단면 방향, 축 방향, 시간에 대해 무엇이 일정하고 무엇이 변하는지 정리한다."
+firstIdea: PFR의 이상화 가정과 설계식을 떠올린다.
+steps:
+  - title: 이상 PFR 가정
+    body: 정상상태, 반지름 방향 균일, 축 방향 농도 변화가 기본 가정이다. ①~③은 옳다.
+    why: 플러그 흐름은 단면 안이 완전 혼합이고 축 방향 혼합이 없다.
+  - title: 몰 수지
+    body: $dF_A/dV=r_A$인 미분방정식이다. ④가 옳지 않다.
+    why: 대수방정식은 내부가 균일한 정상상태 CSTR의 식이다.
+pitfalls:
+  - 정상상태라서 대수식이라고 판단하지 않는다. 공간에 대한 미분이 남는다.
+  - CSTR과 PFR의 설계식을 바꿔 외우지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 힌트가 몰 수지 선택지를 지목해 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

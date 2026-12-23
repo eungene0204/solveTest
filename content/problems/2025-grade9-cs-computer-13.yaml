@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.6941, 0.9821, 0.8227 ]
+problem:
+  passage: 2025-grade9-cs-computer-13
+  passageOnly: true
+  body: 원형 연결 리스트에 대한 설명으로 옳은 것은?
+  choices:
+    - 하나의 노드에서 모든 노드로의 접근이 가능하다.
+    - 하나의 노드에서 링크를 계속 따라가면 모든 노드를 거쳐도 자기 자신으로 되돌아올 수 없다.
+    - 마지막 노드의 링크 필드 값은 NULL이다.
+    - 리스트의 끝에 노드를 삽입하는 연산이 단순 연결 리스트보다 비효율적이다.
+format: choice
+answer:
+  value: 하나의 노드에서 모든 노드로의 접근이 가능하다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 원형 연결 리스트
+    course2015: 컴퓨터일반
+related: []
+hint: '마지막 노드의 링크가 어디를 가리키는지에서 출발해 보자.'
+firstIdea: '단순 연결 리스트와 다른 점, 즉 끝이 처음으로 이어진다는 점을 적용한다.'
+steps:
+  - title: 순환 구조
+    body: 원형 연결 리스트는 마지막 노드가 첫 노드를 가리킨다. 따라서 어느 노드에서 출발해도 링크를 따라가면 모든 노드에 닿는다.
+    why: 링크가 고리를 이루므로 앞쪽 노드로도 돌아갈 수 있다.
+  - title: 틀린 설명 고치기
+    body: 링크를 따라가면 자기 자신으로 되돌아오고, 마지막 링크는 NULL이 아니다. 끝 삽입은 마지막 노드를 가리키는 포인터를 두면 $O(1)$에 할 수 있어 단순 연결 리스트보다 비효율적이라고 할 수 없다.
+    why: 마지막 노드의 다음이 곧 첫 노드라 포인터 하나로 양 끝을 다룬다.
+pitfalls:
+  - NULL로 끝나는 것은 단순 연결 리스트의 성질이다. 원형 리스트 순회는 NULL이 아니라 시작 노드로 돌아왔는지로 끝낸다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

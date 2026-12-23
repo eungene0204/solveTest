@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5141, 0.4959, 0.6425 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-11
+  passageOnly: true
+  body: 함수 $f(n)$에 대한 점근 표기법으로 옳지 않은 것은?
+
+
+    $f(n) = 7n\log n + \log n - 20n + 6$
+  choices:
+    - $f(n) = \Omega(n^2)$
+    - $f(n) = O(n^2)$
+    - $f(n) = \Theta(n\log n)$
+    - $f(n) + n^2 = O(n^2)$
+format: choice
+answer:
+  value: $f(n) = \Omega(n^2)$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 점근 표기법
+    course2015: 알고리즘
+related: []
+hint: '$f(n)$에서 가장 빠르게 커지는 항을 먼저 찾자.'
+firstIdea: '최고차 항의 증가율과 $O$(상한), $\Omega$(하한), $\Theta$(동일)의 뜻을 적용한다.'
+steps:
+  - title: 지배항
+    body: $f(n) = 7n\log n + \log n - 20n + 6$의 지배항은 $7n\log n$이므로 $f(n) = \Theta(n\log n)$이다.
+    why: $n$이 커지면 $20n$은 $n\log n$보다 훨씬 작다.
+  - title: 상한과 하한
+    body: $n\log n$은 $n^2$보다 느리게 커지므로 $O(n^2)$은 맞지만 $\Omega(n^2)$은 틀렸다. $f(n) + n^2$은 $n^2$이 지배해 $O(n^2)$이다.
+    why: $\Omega(n^2)$이려면 $f$가 적어도 $n^2$의 상수배 이상이어야 한다.
+pitfalls:
+  - $-20n$ 때문에 $\Theta(n\log n)$이 아니라고 생각하지 않는다. 낮은 차수 항은 무시한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

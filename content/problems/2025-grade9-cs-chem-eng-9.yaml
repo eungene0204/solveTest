@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.5216, 0.4958, 0.6701 ]
+problem:
+  passage: 2025-grade9-cs-chem-eng-9
+  passageOnly: true
+  body: 내경 1 m인 수평 원형관 내부를 40 cm/s의 평균 유속으로 비압축성 뉴턴유체가 흐를 때, Fanning 마찰계수는? (단, 완전히 발달된 정상상태이며 밀도와 점도는 각각 0.8 g/cm³과 200 cP이다)
+  choices:
+    - "0.01"
+    - "0.05"
+    - "0.1"
+    - "0.5"
+format: choice
+answer:
+  value: '0.01'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 레이놀즈 수
+    course2015: 화학공학일반
+  - label: Fanning 마찰계수
+    course2015: 화학공학일반
+  - label: 층류
+    course2015: 화학공학일반
+related: []
+hint: 마찰계수 식을 고르기 전에 흐름이 층류인지 확인한다.
+firstIdea: 단위를 SI로 통일해 레이놀즈 수부터 구한다.
+steps:
+  - title: 레이놀즈 수
+    body: $Re=\dfrac{\rho uD}{\mu}=\dfrac{800\times0.40\times1}{0.20}=1600$
+    why: 200 cP는 0.2 Pa·s다.
+  - title: 마찰계수
+    body: 층류이므로 $f_F=16/Re=16/1600=0.01$
+    why: Re가 2100 미만이면 Hagen-Poiseuille 관계를 쓴다.
+pitfalls:
+  - Darcy 마찰계수 64/Re(=0.04)와 혼동하지 않는다. Fanning은 16/Re다.
+  - cP 환산(1 cP = 0.001 Pa·s)을 틀리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; Re=1600, f=0.01 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

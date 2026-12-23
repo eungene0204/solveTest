@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.6636, 0.4959, 0.9745 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-4
+  passageOnly: true
+  body: 그림의 평형 3상 회로에서 선간전압이 220 [V]이고 한 상의 임피던스가 $Z=4+j3$ [Ω]일 때, 선전류 $I$ [A]는? (단, 전압과 전류는 실횻값이다)
+
+
+    [회로] 세 임피던스 $Z$가 Y결선되어 있고, 두 선 사이 전압이 220 [V]이다.
+  choices:
+    - $\frac{11}{\sqrt3}$
+    - $\frac{14}{\sqrt3}$
+    - $\frac{22}{\sqrt3}$
+    - $\frac{44}{\sqrt3}$
+format: choice
+answer:
+  value: $\frac{44}{\sqrt3}$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 평형 3상 Y결선
+    course2015: 전기이론
+  - label: 상전압과 선간전압
+    course2015: 전기이론
+related: []
+hint: '임피던스 하나에 걸리는 전압이 220 V인지부터 결선 모양을 보고 확인하세요.'
+firstIdea: 'Y결선이므로 상전압은 선간전압의 $1/\sqrt3$이고, 선전류는 상전류와 같습니다.'
+steps:
+  - title: 상전압과 임피던스 크기
+    body: $V_p=\dfrac{220}{\sqrt3}\ \mathrm V$, $|Z|=\sqrt{4^2+3^2}=5\ \Omega$
+    why: Y결선에서는 한 상이 선과 중성점 사이에 연결됩니다.
+  - title: 선전류
+    body: $I=\dfrac{V_p}{|Z|}=\dfrac{220}{5\sqrt3}=\dfrac{44}{\sqrt3}\ \mathrm A$이므로 ④입니다.
+    why: Y결선은 선에 흐르는 전류가 그대로 상에 흐릅니다.
+pitfalls:
+  - $220/5=44$ A로 선간전압을 그대로 쓰면 안 됩니다.
+  - $|Z|$를 $4+3=7$로 더하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. Y결선 220/(5√3) 검산, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

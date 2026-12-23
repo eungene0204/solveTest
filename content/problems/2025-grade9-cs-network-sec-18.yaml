@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.4539, 0.9823, 0.5766 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-18
+  passageOnly: true
+  body: VPN(Virtual Private Network)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - VPN 구현을 위해 터널링 기술을 사용한다.
+    - 기밀성을 제공하기 위해 암호화 기술을 사용한다.
+    - VPN 구현을 위해 PPTP, L2TP 등을 사용할 수 있다.
+    - SSL VPN은 SA(Security Association)를 생성하기 위해 IKE (Internet Key Exchange)를 사용한다.
+format: choice
+answer:
+  value: SSL VPN은 SA(Security Association)를 생성하기 위해 IKE (Internet Key Exchange)를 사용한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: VPN
+    course2015: 네트워크 보안
+  - label: IPSec
+    course2015: 네트워크 보안
+related: []
+hint: 'VPN을 구현하는 방식마다 키를 협상하는 프로토콜이 무엇인지 짝지어 보자.'
+firstIdea: '터널링·암호화 일반 설명과, SSL VPN·IPSec VPN의 키 협상 방식을 구분한다.'
+steps:
+  - title: 일반 설명 확인
+    body: VPN은 공중망 위에 터널을 만들고 암호화로 기밀성을 확보한다. PPTP, L2TP는 2계층 터널링 프로토콜이다. ①②③은 옳다.
+    why: VPN의 기본 구성 요소다.
+  - title: SSL VPN의 키 협상
+    body: SSL VPN은 SSL/TLS의 Handshake 프로토콜로 인증과 키 합의를 한다. SA를 만들기 위해 IKE를 쓰는 것은 IPSec VPN이므로 ④가 옳지 않다.
+    why: SA와 IKE는 IPSec의 개념이다.
+pitfalls:
+  - L2TP 자체에는 암호화가 없어 보통 IPSec과 함께 쓴다. 그래도 "VPN 구현에 사용할 수 있다"는 ③은 옳다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

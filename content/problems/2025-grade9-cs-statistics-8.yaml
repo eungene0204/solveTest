@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0485, 0.4958, 0.3219 ]
+problem:
+  passage: 2025-grade9-cs-statistics-8
+  passageOnly: true
+  body: |-
+    확률변수 $X$에 대한 누적 확률 $P(X \le x)$가 다음과 같을 때, 옳지 않은 것은?
+
+    $$
+    P(X\le x)=\begin{cases}0, & x<0\\ \frac16x, & 0\le x<2\\ \frac12, & 2\le x<4\\ \frac16x, & 4\le x<6\\ 1, & x\ge6\end{cases}
+    $$
+  choices:
+    - $P(X\le a)=\frac14$을 만족시키는 $a$의 값은 $\frac32$이다.
+    - $P(X=3)=0$
+    - $P(X\ge5)=\frac23$
+    - $P(1<X\le4)=\frac12$
+format: choice
+answer:
+  value: $P(X\ge5)=\frac23$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 누적분포함수
+    course2015: 통계학개론
+related: []
+hint: '누적분포함수에 점프가 있는지 확인하고, 각 확률을 $P(X \le x)$의 값으로 바꿔 써 보자.'
+firstIdea: '$P(X \ge a) = 1 - P(X \lt a)$를 사용한다.'
+steps:
+  - title: 연속 구간
+    body: $x=5$에서 분포함수는 연속이므로 $P(X \ge 5) = 1 - F(5) = 1 - 5/6 = 1/6$이다. 따라서 $2/3$이라는 설명은 틀렸다.
+    why: 점프가 없으면 $P(X=5)=0$이다.
+  - title: 나머지 확인
+    body: $a/6 = 1/4$에서 $a=3/2$, $[2,4)$에서 일정하므로 $P(X=3)=0$, $P(1 \lt X \le 4) = F(4)-F(1) = 2/3 - 1/6 = 1/2$이다.
+    why: 구간 확률은 분포함수의 차이다.
+pitfalls:
+  - $F(4)$는 $4 \le x \lt 6$ 식을 써야 한다. $1/2$로 두면 ④를 틀렸다고 판단한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 힌트 완화(③ 직접 지목)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

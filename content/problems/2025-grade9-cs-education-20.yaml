@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-education
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.7846, 0.9821, 0.9816 ]
+problem:
+  passage: 2025-grade9-cs-education-20
+  passageOnly: true
+  body: |-
+    (가) ∼ (다)에 들어갈 말을 바르게 연결한 것은?
+
+    ○ (가) 는 편차를 그 분포의 표준편차로 나눈 값이다.
+
+    ○ (나) 는 평균을 50, 표준편차를 10으로 표준화한 점수이다.
+
+    ○ (다) 는 평균을 5, 표준편차를 2로 표준화한 점수이다.
+
+    (가) (나) (다)
+  choices:
+    - Z점수 T점수 스테나인점수
+    - Z점수 준거점수 NCE점수
+    - 사분편차 T점수 NCE점수
+    - 사분편차 준거점수 스테나인점수
+format: choice
+answer:
+  value: Z점수 T점수 스테나인점수
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 표준점수
+    course2015: 교육학개론
+related: []
+hint: 각 점수의 평균과 표준편차를 짝지어 기억해 보세요.
+firstIdea: 정의의 숫자(0·1, 50·10, 5·2)로 이름을 정합니다.
+steps:
+  - title: Z점수와 T점수
+    body: 편차 $X-M$을 표준편차로 나눈 값은 Z점수 $Z=\dfrac{X-M}{SD}$이고, 평균 50·표준편차 10인 점수는 $T=50+10Z$다.
+    why: T점수는 Z점수의 음수와 소수를 없앤 변환이다.
+  - title: 스테나인
+    body: 평균 5, 표준편차 2로 1부터 9까지 나타내는 점수는 스테나인이다. NCE점수는 평균 50, 표준편차 21.06이며 사분편차는 표준점수가 아니다.
+    why: 9개 구간(standard nine)이라는 이름이 붙은 까닭이다.
+pitfalls:
+  - NCE점수를 스테나인과 혼동하기 쉽다.
+  - 사분편차를 편차 점수로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이가 정답과 일치, 표준점수 평균·표준편차 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 7
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.0483, 0.4959, 0.1981 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-7
+  passageOnly: true
+  body: 큰 처짐에 의해 손상되기 쉬운 칸막이벽이나 기타 구조물을 지지하지 않는 1방향 캔틸레버 슬래브에서 처짐을 계산하지 않을 때, 슬래브의 최소 두께 [mm]는? (단, 슬래브의 길이 $l$은 3 m, 보통중량 콘크리트이고, 철근의 설계기준항복강도 $f_y$는 400 MPa이다)
+  choices:
+    - '200'
+    - '250'
+    - '300'
+    - '350'
+format: choice
+answer:
+  value: '300'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 처짐 검토 생략 최소 두께
+    course2015: 토목설계
+related: []
+hint: '지지조건별 최소 두께 표에서 캔틸레버 슬래브의 분모를 떠올리자.'
+firstIdea: '캔틸레버 1방향 슬래브의 최소 두께 $l/10$을 적용한다.'
+steps:
+  - title: 지지조건 확인
+    body: 1방향 슬래브의 최소 두께는 단순지지 $l/20$, 1단 연속 $l/24$, 양단 연속 $l/28$, 캔틸레버 $l/10$이다($f_y=400$ MPa 기준).
+    why: $f_y=400$ MPa이므로 보정계수가 필요 없다.
+  - title: 두께
+    body: $h_{min}=\dfrac{3000}{10}=300$ mm
+    why: 캔틸레버는 처짐이 가장 커서 가장 두껍게 요구한다.
+pitfalls:
+  - 보의 표 값($l/8$)과 혼동하는 실수
+  - 단순지지의 $l/20$을 적용하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 캔틸레버 l/10=300 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

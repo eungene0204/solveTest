@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.297, 0.9798, 0.5186 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-19
+  passageOnly: true
+  body: 빈칸에 들어갈 내용은?
+
+
+    프로그램을 실행시키기 위한 가상의 메모리 공간이 할당되면, 할당된 메모리 공간은 여러 영역으로 나뉘어 관리된다. 그중 [　　]은 프로세스 로직이 실행되는 데 필요한 파라미터, 지역변수, 반환 주소 등이 저장된다.
+  choices:
+    - 텍스트 영역
+    - 힙 영역
+    - 스택 영역
+    - 데이터 영역
+format: choice
+answer:
+  value: 스택 영역
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 프로세스 메모리 구조
+    course2015: 정보시스템 보안
+related: []
+hint: '함수를 호출할 때 생겼다가 반환하면 사라지는 것들이 모이는 곳은?'
+firstIdea: '저장되는 항목(파라미터·지역변수·반환 주소)으로 영역을 정한다.'
+steps:
+  - title: 저장 항목 확인
+    body: 파라미터, 지역변수, 반환 주소는 함수 호출마다 만들어지는 스택 프레임의 구성 요소다.
+    why: 호출과 반환의 순서가 후입선출이다.
+  - title: 영역 대응
+    body: 스택 영역이므로 ③이다. 텍스트 영역(①)은 실행 코드, 힙(②)은 동적 할당, 데이터 영역(④)은 전역·정적 변수를 담는다.
+    why: 영역별 저장 대상이 다르다.
+pitfalls:
+  - 지역변수와 전역변수의 저장 위치를 섞지 말자.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

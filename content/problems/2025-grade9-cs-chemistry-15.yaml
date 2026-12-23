@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.744, 0.4959, 0.9802 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-15
+  passageOnly: true
+  body: |-
+    25 °C, 0.10 M의 NaOH 수용액 1 L에 대한 설명으로 옳은 것만을 모두 고르면? (단, HCl과 NaOH는 물에서 완전히 해리된다)
+    ㄱ. pH < 7
+    ㄴ. 0.10 M의 HCl 수용액 2 L를 첨가하면 중성이 된다.
+    ㄷ. 0.05 M의 HCl 수용액 2 L를 첨가하면 중성이 된다.
+    ㄹ. 증류수를 첨가해서 전체 수용액의 양을 2 L로 만들면 NaOH 수용액의 농도는 0.05 M이 된다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄹ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄷ, ㄹ
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 산·염기 중화
+    course2015: 화학
+  - label: 희석
+    course2015: 화학
+  - label: pH
+    course2015: 화학
+related: []
+hint: 중화와 희석 모두 용질의 몰수를 기준으로 비교한다.
+firstIdea: NaOH의 몰수를 구해 두고 각 보기의 산 몰수와 맞춘다.
+steps:
+  - title: ㄱ
+    body: NaOH는 강염기이므로 pH는 13으로 7보다 크다. 틀리다.
+    why: 수산화 이온이 0.10 M이다.
+  - title: ㄴ, ㄷ
+    body: NaOH는 0.10 mol이다. ㄴ의 HCl은 0.20 mol이라 산이 남아 틀리고, ㄷ의 HCl은 0.10 mol이라 정확히 중화되어 옳다.
+    why: 강산-강염기는 1:1 몰비로 중화한다.
+  - title: ㄹ
+    body: $0.10\ \mathrm{mol}/2\ \mathrm L=0.05$ M로 옳다.
+    why: 희석해도 용질의 몰수는 변하지 않는다.
+pitfalls:
+  - 농도가 같다고 중화된다고 보면 ㄴ을 고른다. 부피까지 곱해야 한다.
+  - 중화점에서 부피가 늘어도 강산-강염기 염 수용액은 중성이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.3413, 0.4959, 0.6125 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-8
+  passageOnly: true
+  body: |-
+    그림과 같이 지간 중앙에 집중하중 $Q=50$ kN이 작용하는 프리스트레스트콘크리트 단순보의 지간 중앙에서 휨모멘트의 크기 [kN·m]는? (단, 프리스트레스 힘 P는 100 kN이고, $\sin\theta\simeq\tan\theta$이며, 보의 자중과 프리스트레스 손실은 무시한다) (그림: 지간 10 m, 긴장재는 양 단부 도심에서 중앙 편심 $e=0.5$ m로 꺾인 직선)
+  choices:
+    - '50'
+    - '75'
+    - '100'
+    - '125'
+format: choice
+answer:
+  value: '75'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 긴장재의 등가하중
+    course2015: 토목설계
+related: []
+hint: '꺾인 긴장재는 콘크리트를 어느 방향으로 얼마나 밀어 올릴까?'
+firstIdea: '중앙 꺾임점의 상향력 $2P\sin\theta$를 외력에서 빼서 순하중으로 단순보를 푼다.'
+steps:
+  - title: 등가 상향력
+    body: $\tan\theta=\dfrac{0.5}{5}=0.1$이므로 상향력은 $2P\sin\theta\approx2\times100\times0.1=20$ kN
+    why: 긴장재가 꺾이면서 방향이 바뀌는 만큼 콘크리트에 힘을 준다.
+  - title: 순하중 휨모멘트
+    body: 순하중 $50-20=30$ kN, $M=\dfrac{30\times10}{4}=75$ kN·m
+    why: 단부에서는 긴장재가 도심에 정착되어 단부 모멘트가 없다.
+pitfalls:
+  - 상향력을 $P\sin\theta=10$ kN으로 한쪽만 고려해 100을 고르는 실수
+  - 프리스트레스를 무시하고 $QL/4=125$를 고르는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 상향력 20 kN, M=75 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

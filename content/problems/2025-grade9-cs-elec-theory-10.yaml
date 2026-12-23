@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.6793, 0.4959, 0.9438 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-10
+  passageOnly: true
+  body: |-
+    그림의 회로에서 스위치 SW가 $t=0$에서 동작하여 닫힌 상태를 유지할 때, 초기 전류 $i(0^+)$ [A]와 정상 상태 전류 $i(\infty)$ [A]는? (단, 인덕터의 초기 전류는 0이다)
+
+    [회로] 10 [V] 직류전원, 스위치, 2 [Ω]이 직렬이고, 그 뒤에 3 [Ω]과 1 [mH]가 병렬로 연결되어 있다. $i(t)$는 전원에서 나가는 전류이다.
+  choices:
+    - $i(0^+)=0$, $i(\infty)=2$
+    - $i(0^+)=0$, $i(\infty)=5$
+    - $i(0^+)=2$, $i(\infty)=2$
+    - $i(0^+)=2$, $i(\infty)=5$
+format: choice
+answer:
+  value: $i(0^+)=2$, $i(\infty)=5$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: RL 과도현상
+    course2015: 전기이론
+  - label: 인덕터의 초기·정상 상태
+    course2015: 전기이론
+related: []
+hint: '스위치를 닫은 직후와 충분히 시간이 지난 뒤에 인덕터를 각각 무엇으로 바꿔 그릴 수 있을까요?'
+firstIdea: '인덕터 전류는 급변하지 않으므로 $0^+$에서는 개방, 직류 정상상태에서는 단락입니다.'
+steps:
+  - title: 직후
+    body: "인덕터가 개방이므로 2 Ω과 3 Ω이 직렬: $i(0^+)=10/5=2$ A"
+    why: 초기 전류 0은 순간적으로 유지됩니다.
+  - title: 정상상태
+    body: "인덕터가 단락이라 3 Ω은 바이패스됩니다: $i(\\infty)=10/2=5$ A. 따라서 ④입니다."
+    why: 직류에서 $v_L=L\,di/dt=0$입니다.
+pitfalls:
+  - $i$는 인덕터 전류가 아니라 전원 전류입니다. 그래서 $i(0^+)$가 0이 아닙니다.
+  - 정상상태에서도 3 Ω에 전류가 흐른다고 보면 틀립니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 초기 2 A·정상 5 A 확인, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

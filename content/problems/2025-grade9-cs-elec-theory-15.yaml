@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0486, 0.4958, 0.3165 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-15
+  passageOnly: true
+  body: 그림의 회로에서 단자 a-b의 테브난 등가 전압 $V_{Th}$ [V]와 테브난 등가 저항 $R_{Th}$ [Ω]는?
+
+
+    [회로] 100 [V] 전원, 15 [Ω], (25 [Ω]과 2 [A] 전류원의 병렬, 전류원은 a쪽 방향)이 직렬로 단자 a에 이어지고, a-b 사이에 10 [Ω]이 연결되어 있다.
+  choices:
+    - $V_{Th}=30$, $R_{Th}=8$
+    - $V_{Th}=30$, $R_{Th}=10$
+    - $V_{Th}=50$, $R_{Th}=8$
+    - $V_{Th}=50$, $R_{Th}=10$
+format: choice
+answer:
+  value: $V_{Th}=30$, $R_{Th}=8$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 테브난 정리
+    course2015: 전기이론
+  - label: 전원 변환
+    course2015: 전기이론
+related: []
+hint: '전류원과 병렬인 저항은 전압원 모양으로 바꿀 수 있습니다.'
+firstIdea: '2 A와 25 Ω의 병렬을 50 V와 25 Ω의 직렬로 바꿉니다.'
+steps:
+  - title: 전원 변환
+    body: $2\times25=50$ V, 극성은 전류 방향(a쪽)이 +이므로 100 V와 같은 방향으로 더해집니다. 총 150 V, 직렬 $15+25=40\ \Omega$입니다.
+    why: 전원 변환은 단자에서의 관계를 보존합니다.
+  - title: 등가값
+    body: $V_{Th}=150\times\dfrac{10}{40+10}=30$ V, $R_{Th}=40\parallel10=8\ \Omega$이므로 ①입니다.
+    why: $R_{Th}$는 전압원 단락, 전류원 개방으로 본 저항입니다.
+pitfalls:
+  - 50 V의 극성을 반대로 두면 $V_{Th}=10$ V가 됩니다.
+  - $R_{Th}$를 구할 때 10 Ω을 빼면 안 됩니다. 10 Ω은 단자 안쪽에 있습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 전원변환 30 V·8 Ω 검산, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

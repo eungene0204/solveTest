@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.7179, 0.4957, 0.8492 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-9
+  passageOnly: true
+  body: 8극, 60 [Hz], 3상 Y결선의 권선형 유도전동기가 855 [rpm]으로 정격운전 중이다. 회전자 각 상저항 $r_2$의 6배가 되는 저항을 2차측에 추가로 접속하여 동일한 정격토크로 운전할 때, 회전수[rpm]는?
+  choices:
+    - '585'
+    - '630'
+    - '675'
+    - '720'
+format: choice
+answer:
+  value: '585'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 비례추이
+    course2015: 전기기기
+  - label: 슬립
+    course2015: 전기기기
+related: []
+hint: '같은 토크를 낼 때 2차 저항과 슬립 사이에 어떤 비가 유지될까요?'
+firstIdea: '비례추이 $\dfrac{r_2}{s}=\dfrac{r_2+R}{s''}$를 씁니다.'
+steps:
+  - title: 처음 슬립
+    body: $N_s=120\times60/8=900$ rpm, $s=(900-855)/900=0.05$
+    why: 동기속도 기준입니다.
+  - title: 새 슬립과 속도
+    body: 총저항이 $r_2+6r_2=7r_2$이므로 $s'=0.35$, $N=900(1-0.35)=585$ rpm. ①입니다.
+    why: 토크가 같으면 $r_2/s$가 같습니다.
+pitfalls:
+  - '"6배를 추가"이므로 총저항은 7배입니다. 6배로 두면 630 rpm(②)이 됩니다.'
+  - 속도를 비례로 직접 줄이지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 비례추이 585 rpm 검산, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

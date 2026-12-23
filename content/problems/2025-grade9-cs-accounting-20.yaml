@@ -1,0 +1,75 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-accounting
+  part: elective
+number: 20
+paperType: na
+paperPage: 4
+paperCrop: [ 0.0179, 0.3504, 0.4957, 0.5287 ]
+problem:
+  passage: 2025-grade9-cs-accounting-20
+  passageOnly: true
+  body: |-
+    다음 자료를 이용한 제조간접원가는?
+
+    ○ 기초원가 ￦ 350,000
+
+    ○ 기초재공품 ￦ 150,000
+
+    ○ 기말재공품 ￦ 300,000
+
+    ○ 당기제품제조원가 ￦ 500,000
+  choices:
+    - ￦ 250,000
+    - ￦ 300,000
+    - ￦ 350,000
+    - ￦ 400,000
+format: choice
+answer:
+  value: ￦ 300,000
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 제조원가의 흐름
+    course2015: 회계학
+related: []
+hint: '당기제품제조원가에서 거꾸로 당기총제조원가를 구한 뒤 기초원가를 빼세요.'
+firstIdea: '재공품 T계정: 기초 + 당기총제조원가 = 당기제품제조원가 + 기말.'
+steps:
+  - title: 당기총제조원가
+    body: |-
+      $$
+      \begin{aligned}&500{,}000+300{,}000-150{,}000\\&=650{,}000\end{aligned}
+      $$
+    why: 재공품 계정의 차변과 대변이 일치해야 한다.
+  - title: 제조간접원가
+    body: |-
+      기초원가는 직접재료원가와 직접노무원가의 합이므로
+
+      $$
+      \begin{aligned}&650{,}000-350{,}000\\&=300{,}000\end{aligned}
+      $$
+
+      이다.
+    why: 당기총제조원가 = 기초원가 + 제조간접원가.
+pitfalls:
+  - 기초원가와 가공원가(직접노무 + 제조간접)를 혼동하지 않는다.
+  - 기초·기말 재공품의 더하고 빼는 방향을 바꾸면 당기총제조원가가 350,000원으로 나와, 이 금액을 제조간접원가로 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 원문·정답 대조, 해설 전 풀이 일치. 제조간접원가 300,000 검산. 틀린 pitfall 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

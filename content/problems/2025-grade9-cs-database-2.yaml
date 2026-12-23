@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.3648, 0.4959, 0.5297 ]
+problem:
+  passage: 2025-grade9-cs-database-2
+  passageOnly: true
+  body: 데이터를 구조 형태에 따라 구분할 때 이에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - XML 문서는 데이터를 교환하는 용도로 활용되고 있다.
+    - 정형 데이터(structured data)는 미리 정해진 구조에 따라 데이터를 저장하며 관계 데이터베이스에서 널리 사용된다.
+    - 비정형 데이터(unstructured data)에는 사전에 데이터 타입이 정해지지 않은 텍스트도 있다.
+    - 반정형 데이터(semi-structured data)는 데이터 구조와 내용을 별도의 파일 형태로 저장한다.
+format: choice
+answer:
+  value: 반정형 데이터(semi-structured data)는 데이터 구조와 내용을 별도의 파일 형태로 저장한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 정형·반정형·비정형 데이터
+    course2015: 데이터베이스론
+related: []
+hint: '정형·반정형·비정형을 구조 정보가 얼마나, 어떻게 정해져 있는지로 구분해 보자.'
+firstIdea: 'XML·JSON처럼 자기 서술적인 형식이 구조와 값을 어떻게 담는지 확인한다.'
+steps:
+  - title: 반정형 데이터
+    body: 반정형 데이터는 태그나 키 같은 구조 정보가 데이터 안에 함께 들어 있다. 구조와 내용을 별도 파일로 저장한다는 설명은 틀렸다.
+    why: 스스로 구조를 설명(self-describing)하는 것이 핵심이다.
+  - title: 나머지 확인
+    body: XML은 데이터 교환에 쓰이고, 정형 데이터는 정해진 스키마로 관계형 DB에 저장되며, 비정형 데이터에는 형식이 정해지지 않은 텍스트 등이 포함된다.
+    why: 일반적인 분류 설명이다.
+pitfalls:
+  - XML 스키마(XSD)를 따로 둘 수 있다고 해서 반정형 데이터가 구조를 항상 분리 저장하는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 힌트 완화(④ 직접 지목)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

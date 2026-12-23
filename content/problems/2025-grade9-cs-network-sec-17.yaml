@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 17
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.2336, 0.9823, 0.4328 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-17
+  passageOnly: true
+  body: |-
+    (가), (나)에 들어갈 내용을 바르게 연결한 것은?
+
+    [(가)] 랜(LAN) 통신 보안을 위해, [(나)]는 RC4 암호화 알고리즘을 기본으로 사용하며, 암호화 과정에서 24비트의 IV(Initial Vector)를 사용한다.
+  choices:
+    - 무선 WEP(Wired Equivalent Privacy)
+    - 무선 WPA2(Wi-Fi Protected Access 2)
+    - 유선 WEP
+    - 유선 WPA2
+format: choice
+answer:
+  value: 무선 WEP(Wired Equivalent Privacy)
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 무선 LAN 보안
+    course2015: 네트워크 보안
+related: []
+hint: 'RC4와 24비트 IV를 쓰는 보안 방식을 먼저 정하고, 그 이름이 무엇을 목표로 삼았는지 따져 보자.'
+firstIdea: '이름의 "Wired Equivalent"가 어떤 환경을 위한 것인지와 사용 알고리즘을 확인한다.'
+steps:
+  - title: 알고리즘으로 방식 식별
+    body: RC4와 24비트 IV를 쓰는 것은 WEP다. WPA2는 AES 기반의 CCMP를 사용한다.
+    why: 암호 알고리즘이 방식을 가르는 가장 분명한 단서다.
+  - title: 적용 환경 확인
+    body: WEP는 "유선과 동등한 수준의 프라이버시"를 무선 랜에 제공하려는 방식이다. 따라서 (가) 무선, (나) WEP인 ①이다.
+    why: 이름의 Wired는 목표 수준을 말할 뿐 적용 대상이 아니다.
+pitfalls:
+  - WEP의 "Wired"를 보고 (가)를 유선으로 고르기 쉽다.
+  - 24비트 IV는 짧아 재사용되기 쉬워 WEP는 쉽게 해독된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

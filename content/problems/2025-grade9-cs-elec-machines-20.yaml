@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.773, 0.9822, 0.9344 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-20
+  passageOnly: true
+  body: 무부하에서 유기기전력이 200 [V]인 타여자 직류발전기의 자속을 2배로 하고, 회전속도를 $\dfrac12$배로 하여 부하전류가 50 [A] 흐를 때, 단자전압[V]은? (단, 전기자저항은 0.1 [Ω], 브러시에 의한 전압강하는 2 [V]이고 전기자반작용은 무시한다)
+  choices:
+    - '192'
+    - '193'
+    - '194'
+    - '195'
+format: choice
+answer:
+  value: '193'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 직류발전기 유기기전력
+    course2015: 전기기기
+  - label: 단자전압
+    course2015: 전기기기
+related: []
+hint: '유기기전력은 자속과 속도의 곱에 비례합니다.'
+firstIdea: '$E=K\phi N$, $V=E-I_aR_a-e_b$.'
+steps:
+  - title: 기전력
+    body: $E'=200\times2\times\tfrac12=200$ V
+    why: 두 변화가 서로 상쇄됩니다.
+  - title: 단자전압
+    body: $V=200-50\times0.1-2=193$ V이므로 ②입니다.
+    why: 발전기는 내부 강하만큼 단자전압이 낮습니다.
+pitfalls:
+  - 브러시 강하 2 V를 빼지 않으면 195 V(④)가 됩니다.
+  - 발전기인데 강하를 더하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 193 V 검산, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

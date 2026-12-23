@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.5607, 0.9821, 0.6896 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-7
+  passageOnly: true
+  body: 30억 개의 정수를 갖는 배열에서 20개의 정수를 제외한 나머지가 모두 정렬되어 있다면, 이 배열을 가장 빠르게 정렬할 수 있는 알고리즘은?
+  choices:
+    - 퀵 정렬
+    - 선택 정렬
+    - 병합 정렬
+    - 삽입 정렬
+format: choice
+answer:
+  value: 삽입 정렬
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 삽입 정렬
+    course2015: 알고리즘
+  - label: 거의 정렬된 데이터
+    course2015: 알고리즘
+related: []
+hint: '어긋난 원소가 아주 적을 때, 이미 정렬된 부분을 거의 그대로 통과하는 정렬이 있다.'
+firstIdea: '입력의 정렬 상태에 따라 비용이 달라지는 알고리즘을 찾는다.'
+steps:
+  - title: 삽입 정렬의 비용
+    body: 삽입 정렬의 시간은 $O(n + d)$($d$는 역순 쌍 수)이다. 어긋난 원소가 20개뿐이면 $d$는 많아야 약 $20n$이므로 사실상 선형 시간이다.
+    why: 제자리에 있는 원소는 비교 한 번으로 끝난다.
+  - title: 다른 정렬
+    body: 병합 정렬은 항상 $n \log n$, 선택 정렬은 항상 $n^2$이고, 단순한 퀵 정렬은 거의 정렬된 입력에서 최악에 가까워진다.
+    why: 30억 개에서 $\log_2 n \approx 31.5$이며 $n^2$은 비현실적이다.
+pitfalls:
+  - 일반 입력에서 빠른 퀵 정렬이 특수한 입력에서도 가장 빠른 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

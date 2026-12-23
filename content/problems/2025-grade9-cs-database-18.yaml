@@ -1,0 +1,73 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 18
+paperType: na
+paperPage: 4
+paperCrop: [ 0.5047, 0.0484, 0.9828, 0.4102 ]
+problem:
+  passage: 2025-grade9-cs-database-18
+  passageOnly: true
+  body: |-
+    다음 릴레이션 R에 대한 SQL문의 실행 결과는?
+
+    R(A, B): (1,5), (1,7), (2,1), (2,3), (2,2), (3,12), (4,5), (4,4), (5,6), (5,5)
+
+    ```sql
+    SELECT COUNT(*) AS T
+    FROM (
+      SELECT A
+      FROM R
+      GROUP BY A
+      HAVING SUM(B) > 10
+    ) AS S;
+    ```
+  choices:
+    - 열 S, 값 3
+    - 열 S, 값 4
+    - 열 T, 값 3
+    - 열 T, 값 4
+format: choice
+answer:
+  value: '열 T, 값 3'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: GROUP BY
+    course2015: 데이터베이스론
+  - label: HAVING
+    course2015: 데이터베이스론
+related: []
+hint: '안쪽 질의에서 A별 B의 합을 구한 뒤, 바깥은 무엇을 세는지 확인하자.'
+firstIdea: '그룹별 합계 → HAVING으로 거르기 → 남은 행 수 순서로 처리한다.'
+steps:
+  - title: 그룹 합계
+    body: A=1은 12, A=2는 6, A=3은 12, A=4는 9, A=5는 11이다.
+    why: GROUP BY A가 A 값마다 한 그룹을 만든다.
+  - title: HAVING
+    body: 합이 10을 넘는 그룹은 A=1, 3, 5의 세 개이다.
+    why: HAVING은 그룹에 거는 조건이다.
+  - title: 바깥 질의
+    body: COUNT(*)로 남은 행 수를 세고 열 이름은 AS T이므로 열 T에 값 3이 나온다. S는 부질의의 별칭일 뿐이다.
+    why: 결과 열 이름은 SELECT 절의 별칭이 정한다.
+pitfalls:
+  - 열 이름을 S로 착각하지 않는다. 또 원본 행 중 B가 10보다 큰 행을 세는 것은 WHERE의 방식이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 그룹 합 12,6,12,9,11 → 3 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

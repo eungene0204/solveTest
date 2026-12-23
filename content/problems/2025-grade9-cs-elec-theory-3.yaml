@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.4076, 0.4959, 0.6292 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-3
+  passageOnly: true
+  body: 그림의 회로에서 $R_1$과 $R_2$ 저항값의 차[Ω]는? (단, $R_1+R_2=10$ [Ω]이다)
+
+
+    [회로] 42 [V] 직류전원에 $R_1$, $R_2$가 병렬 연결되어 있고, 전원에서 나가는 전체 전류는 20 [A]이다.
+  choices:
+    - '2'
+    - '4'
+    - '6'
+    - '8'
+format: choice
+answer:
+  value: '4'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 병렬 합성저항
+    course2015: 전기이론
+  - label: 옴의 법칙
+    course2015: 전기이론
+related: []
+hint: '전원이 보는 전체 저항을 먼저 구하면, 두 저항의 합이 주어졌으니 곱도 알 수 있습니다.'
+firstIdea: '$R_{eq}=V/I$와 병렬 합성저항 $\dfrac{R_1R_2}{R_1+R_2}$를 같게 둡니다.'
+steps:
+  - title: 합성저항과 곱
+    body: $R_{eq}=42/20=2.1\ \Omega$이고 $\dfrac{R_1R_2}{10}=2.1$이므로 $R_1R_2=21$입니다.
+    why: 병렬 합성저항은 곱을 합으로 나눈 값입니다.
+  - title: 두 저항 찾기
+    body: 합이 10, 곱이 21이므로 $x^2-10x+21=0$에서 $x=3,\ 7$입니다. 차는 $4\ \Omega$이므로 ②입니다.
+    why: 합과 곱이 정해지면 두 수는 이차방정식의 근입니다.
+pitfalls:
+  - $42/20$을 $R_1+R_2$로 착각하면 조건과 맞지 않습니다.
+  - $(R_1-R_2)^2=10^2-4\times21=16$에서 제곱근을 빠뜨리지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 곱 21·차 4 코드 검산, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

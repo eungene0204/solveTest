@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.7894, 0.4959, 0.9358 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-6
+  passageOnly: true
+  body: |-
+    회전토크 $T$를 전달하는, 직경이 $D$인 회전축에 폭과 높이가 $h$인 평행키(parallel key)가 설치되어 있다. 키 재료의 허용압축응력이 $\sigma_c$, 허용전단응력이 $\tau_s(=0.4\sigma_c)$일 때, 평행키의 필요한 최소 길이는? (단, 키의 묻힘 높이는 $0.5h$이며, 축 재료의 강도는 고려하지 않는다)
+  choices:
+    - $\dfrac{2T}{Dh\sigma_c}$
+    - $\dfrac{3T}{Dh\sigma_c}$
+    - $\dfrac{4T}{Dh\sigma_c}$
+    - $\dfrac{5T}{Dh\sigma_c}$
+format: choice
+answer:
+  value: $\dfrac{5T}{Dh\sigma_c}$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 평행키의 길이 설계
+    course2015: 기계설계
+related: []
+hint: '전단과 압축 두 조건을 따로 풀고 더 긴 쪽을 택해야 한다.'
+firstIdea: '접선력 $F=2T/D$에 대해 압축면적 $0.5hL$, 전단면적 $hL$을 각각 적용한다.'
+steps:
+  - title: 압축 조건
+    body: $\sigma_c\ge\dfrac{2T/D}{(h/2)L}$에서 $L\ge\dfrac{4T}{Dh\sigma_c}$
+    why: 키의 묻힌 높이만큼이 압축을 받는다.
+  - title: 전단 조건
+    body: $0.4\sigma_c\ge\dfrac{2T/D}{hL}$에서 $L\ge\dfrac{2T}{0.4Dh\sigma_c}=\dfrac{5T}{Dh\sigma_c}$
+    why: 전단면적은 폭($h$)×길이다.
+  - title: 지배 조건
+    body: 두 조건을 모두 만족해야 하므로 더 큰 $\dfrac{5T}{Dh\sigma_c}$이 필요하다.
+    why: 더 짧게 하면 전단에서 파손된다.
+pitfalls:
+  - 압축 조건만 보고 ③을 고르는 실수
+  - 두 값 중 작은 쪽을 택하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 압축 4T·전단 5T 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

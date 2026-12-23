@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.5068, 0.4959, 0.7338 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-4
+  passageOnly: true
+  body: |-
+    양자수 조합으로 가능한 것만을 모두 고르면? (단, $n$은 주양자수, $l$은 각운동량 양자수, $m_l$은 자기 양자수, $m_s$는 스핀 양자수이다)
+    ($n$, $l$, $m_l$, $m_s$) ㄱ. (1, 0, 1, 0) ㄴ. (2, 1, −1, +1/2) ㄷ. (3, 3, 2, −1/2) ㄹ. (4, 2, −1, +1/2)
+  choices:
+    - ㄱ, ㄷ
+    - ㄱ, ㄹ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+format: choice
+answer:
+  value: ㄴ, ㄹ
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 양자수
+    course2015: 화학
+  - label: 오비탈
+    course2015: 화학
+related: []
+hint: $l$, $m_l$, $m_s$가 각각 가질 수 있는 범위를 순서대로 검사한다.
+firstIdea: 각 조합에서 규칙을 하나라도 어기면 바로 제외한다.
+steps:
+  - title: 허용 범위
+    body: $l=0,\dots,n-1$, $m_l=-l,\dots,+l$, $m_s=\pm\frac12$
+    why: 앞의 양자수가 뒤의 양자수 범위를 정한다.
+  - title: 조합 검사
+    body: ㄱ은 $l=0$인데 $m_l=1$이고 $m_s=0$이라 불가능하다. ㄷ은 $n=3$에서 $l=3$이라 불가능하다. ㄴ(2p)과 ㄹ(4d)은 모든 범위를 만족한다.
+    why: 위반 조건이 하나라도 있으면 존재하지 않는 상태다.
+  - title: 정리
+    body: 가능한 것은 ㄴ, ㄹ이다.
+    why: ㄱ이나 ㄷ이 들어간 선택지는 모두 제외된다.
+pitfalls:
+  - $l$의 최댓값은 $n$이 아니라 $n-1$이다.
+  - $m_s$는 0이 될 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

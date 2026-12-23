@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 11
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.6799, 0.9823, 0.9386 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-11
+  passageOnly: true
+  body: |-
+    맞대기 용접에서 용접부 길이가 $l$, 용접 목두께가 $t$이며, 그림과 같이 굽힘모멘트 $M_z$가 작용할 때, 용접부에서 발생하는 최대 굽힘응력은? (단, 용접 덧붙임 부위는 연마공정으로 평평하게 다듬는다) (그림: 용접선(길이 $l$)은 $x$ 방향, 두께 $t$는 $z$ 방향, 모멘트 축은 $z$)
+  choices:
+    - $\dfrac{6M_z}{t^2l}$
+    - $\dfrac{6M_z}{tl^2}$
+    - $\dfrac{12M_z}{t^2l}$
+    - $\dfrac{12M_z}{tl^2}$
+format: choice
+answer:
+  value: $\dfrac{6M_z}{tl^2}$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 맞대기 용접의 굽힘응력
+    course2015: 기계설계
+related: []
+hint: '모멘트 벡터가 가리키는 축과 단면의 어느 변이 ''높이''가 되는지 확인하자.'
+firstIdea: '$M_z$는 판 평면 내 굽힘이므로 높이 $l$, 폭 $t$인 직사각형 단면계수를 쓴다.'
+steps:
+  - title: 굽힘 방향
+    body: $z$축 둘레의 모멘트는 용접선 방향($x$)을 따라 응력이 선형으로 변한다. 단면은 $x$ 방향 $l$, $z$ 방향 $t$이다.
+    why: 판을 위아래로 구부리는 $M_x$와 다르다.
+  - title: 단면계수와 응력
+    body: $Z=\dfrac{tl^2}{6}$, $\sigma=\dfrac{M_z}{Z}=\dfrac{6M_z}{tl^2}$
+    why: 덧붙임을 제거했으므로 목두께만 유효하다.
+pitfalls:
+  - 흔한 식 $6M/(t^2l)$을 방향 확인 없이 고르는 실수
+  - 단면 2차모멘트에서 최외단거리를 $l$ 전체로 잡아 12를 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. Mz 면내 굽힘 Z=tl²/6 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

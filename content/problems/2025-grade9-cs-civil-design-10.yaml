@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.2121 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-10
+  passageOnly: true
+  body: 프리스트레스트 콘크리트구조 설계기준에서 제시하는 긴장재의 긴장 시 허용 인장응력의 최댓값은? (단, $f_{pu}$는 긴장재의 설계기준인장강도, $f_{py}$는 긴장재의 설계기준항복강도이고, 긴장재나 정착장치 제조자가 제시하는 최댓값은 $f_{pu}$이다)
+  choices:
+    - $0.70f_{pu}$
+    - $0.90f_{py}$
+    - $0.74f_{pu}$와 $0.82f_{py}$ 중 작은 값
+    - $0.80f_{pu}$와 $0.94f_{py}$ 중 작은 값
+format: choice
+answer:
+  value: $0.80f_{pu}$와 $0.94f_{py}$ 중 작은 값
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 긴장재 허용응력
+    course2015: 토목설계
+related: []
+hint: '''긴장할 때''와 ''정착 직후''의 한계값은 서로 다르다.'
+firstIdea: '긴장 시, 정착 직후, 접착(정착부) 위치의 세 가지 제한값을 구분한다.'
+steps:
+  - title: 긴장 시 제한
+    body: 긴장할 때 긴장재의 인장응력은 $0.80f_{pu}$와 $0.94f_{py}$ 중 작은 값 이하여야 한다(제조자 제시 최댓값도 넘지 않는다).
+    why: 제조자 최댓값이 $f_{pu}$이므로 이 제한은 지배하지 않는다.
+  - title: 다른 값과 구분
+    body: $0.74f_{pu}$·$0.82f_{py}$는 프리스트레스 도입 직후의 값이고, $0.70f_{pu}$는 정착구·커플러 위치의 도입 직후 값이다.
+    why: 단계가 지날수록 허용값이 낮아진다.
+pitfalls:
+  - 도입 직후의 값을 긴장 시 값으로 고르는 실수
+  - 정착장치 위치의 $0.70f_{pu}$를 일반 값으로 착각하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. KDS 14 20 60:2022 4.2.2 조항 구성 확인(원문 수식은 이미지라 수치는 2차 자료·공식 정답으로 대조)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.3377, 0.4958, 0.5629 ]
+problem:
+  passage: 2025-grade9-cs-statistics-9
+  passageOnly: true
+  body: |-
+    확률변수의 성질에 대한 설명으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 확률변수 $X$가 정규분포를 따를 때 $5X+100$은 정규분포를 따른다.
+
+    ㄴ. 확률변수 $X$가 평균이 1이고 분산이 1인 정규분포를 따를 때 $(X-1)^2$은 자유도가 1인 카이제곱분포를 따른다.
+
+    ㄷ. 확률변수 $X$와 $Y$가 서로 독립이고 표준정규분포를 따를 때 $\frac{X}{Y}$는 분자와 분모의 자유도가 각각 1, 1인 $F$분포를 따른다.
+  choices:
+    - ㄱ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 정규분포
+    course2015: 통계학개론
+  - label: 카이제곱분포
+    course2015: 통계학개론
+  - label: F분포
+    course2015: 통계학개론
+related: []
+hint: '$F$분포는 카이제곱 변수(제곱 꼴)의 비이다. $X/Y$는 제곱되어 있는가?'
+firstIdea: '각 분포의 정의와 선형변환 성질을 적용한다.'
+steps:
+  - title: ㄱ, ㄴ
+    body: 정규변수의 선형변환 $5X+100$은 정규분포이다. $X-1$은 평균 0, 분산 1의 표준정규이므로 제곱은 자유도 1의 카이제곱분포를 따른다.
+    why: 카이제곱(1)은 표준정규의 제곱이다.
+  - title: ㄷ
+    body: 자유도 (1, 1)의 $F$분포를 따르는 것은 $X^2/Y^2$이다. $X/Y$는 음수도 가질 수 있는 코시분포($t$분포 자유도 1)이다.
+    why: $F$분포 값은 음수가 될 수 없다.
+pitfalls:
+  - 제곱을 빠뜨린 ㄷ을 옳다고 보기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

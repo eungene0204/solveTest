@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.5247, 0.9823, 0.9665 ]
+problem:
+  passage: 2025-grade9-cs-electronics-7
+  passageOnly: true
+  body: |-
+    다음 슈미트 트리거(Schmitt trigger) 회로의 입출력 전달특성 그래프로 옳은 것은? (단, 양의 포화전압 +12 [V], 음의 포화전압 −12 [V], 연산증폭기는 이상적이다)
+
+    [회로] 비반전형: $v_{in}$이 $R_1=500$ [Ω]을 거쳐 + 입력에, + 입력과 출력 사이에 $R_2=1.5$ [kΩ], − 입력은 접지.
+  choices:
+    - 문턱 전압 $\pm4$ [V]인 반시계방향 히스테리시스
+    - 문턱 전압 $\pm5$ [V]인 반시계방향 히스테리시스
+    - 문턱 전압 $\pm6$ [V]인 반시계방향 히스테리시스
+    - 문턱 전압 $\pm7$ [V]인 반시계방향 히스테리시스
+format: choice
+answer:
+  value: '문턱 전압 $\pm4$ [V]인 반시계방향 히스테리시스'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 슈미트 트리거
+    course2015: 전자공학개론
+  - label: 히스테리시스
+    course2015: 전자공학개론
+related: []
+hint: '출력이 바뀌는 순간은 + 입력 전압이 − 입력 전압(0 V)을 지나는 순간입니다.'
+firstIdea: '+ 단자 전압을 $v_{in}$과 $v_{out}$의 중첩으로 쓰고 0으로 둡니다.'
+steps:
+  - title: 전환 조건
+    body: $v_+=\dfrac{v_{in}R_2+v_{out}R_1}{R_1+R_2}=0$에서 $v_{in}=-\dfrac{R_1}{R_2}v_{out}$
+    why: 비교기는 $v_+-v_-$의 부호가 바뀔 때 전환합니다.
+  - title: 문턱값
+    body: $v_{out}=\mp12$ V를 넣으면 $v_{in}=\pm\dfrac{500}{1500}\times12=\pm4$ V입니다. 따라서 ①입니다.
+    why: 현재 출력 상태에 따라 문턱이 달라집니다.
+pitfalls:
+  - $R_1/(R_1+R_2)$는 반전형의 문턱식입니다. 그 식을 쓰면 $\pm3$ V가 됩니다.
+  - $R_2/R_1$로 뒤집지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 문턱 ±4 V·그래프 방향 확인, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

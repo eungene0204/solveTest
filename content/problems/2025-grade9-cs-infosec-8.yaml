@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.2776, 0.9821, 0.5268 ]
+problem:
+  passage: 2025-grade9-cs-infosec-8
+  passageOnly: true
+  body: 다음과 같은 과정으로 진행되는 공격은? 1. 공개키 암호 방법을 사용하는 A와 B의 통신에 C가 개입한다. 2. C는 A의 공개키를 가로채어 B에게 C의 공개키를 A의 공개키처럼 전송한다. 3. B는 C의 공개키로 메시지를 암호화하여 A에게 전송한다. 4. C는 B가 보낸 메시지를 가로채어 C의 개인키로 복호화한다. 5. C는 복호화한 메시지를 단계 2에서 가로챈 A의 공개키로 암호화하여 A에게 B가 보낸 것처럼 전송한다. 6. A는 자신의 개인키로 메시지를 복호화한다.
+  choices:
+    - Smurf
+    - 중간자(MITM)
+    - Sniffing
+    - Slowloris
+format: choice
+answer:
+  value: 중간자(MITM)
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 중간자 공격
+    course2015: 정보보호론
+related: []
+hint: 'C가 어느 위치에서 무엇을 하는지(엿보기만 하는지, 내용에 손을 대는지) 단계별로 정리해 보자.'
+firstIdea: '공격자의 위치와 행동(가로채고, 바꾸고, 다시 전달)을 본다.'
+steps:
+  - title: 과정 요약
+    body: C는 A의 공개키를 자기 것으로 바꿔 B에게 전달하고, B의 메시지를 복호화해 본 뒤 A의 공개키로 다시 암호화해 넘긴다.
+    why: 두 당사자가 눈치채지 못한 채 중간에서 중계한다는 것이 핵심이다.
+  - title: 공격 이름
+    body: 이는 중간자(MITM) 공격이므로 ②다. Smurf(①)는 ICMP 증폭 DoS, Sniffing(③)은 도청만 하는 수동적 공격, Slowloris(④)는 불완전한 HTTP 요청으로 연결을 점유하는 DoS다.
+    why: 키 바꿔치기와 재전송은 단순 도청을 넘는 행위다.
+pitfalls:
+  - 내용을 엿본다는 점만 보고 Sniffing을 고르지 말 것. 여기서는 공개키를 위조해 개입한다. 대책은 인증서(PKI)로 공개키를 검증하는 것이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

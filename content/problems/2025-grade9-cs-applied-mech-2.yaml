@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.2996, 0.4957, 0.5736 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-2
+  passageOnly: true
+  body: "그림과 같은 직사각형 단면의 $x$, $y$축에 대한 단면 상승모멘트 $I_{xy}$ [mm⁴]는? (그림: 폭 50 mm, 높이 100 mm 직사각형. 단면 오른쪽 변은 $y$축에서 왼쪽으로 20 mm, 아랫변은 $x$축에서 아래로 30 mm)"
+  choices:
+    - $4.5\times10^6$
+    - $-4.5\times10^6$
+    - $6.25\times10^6$
+    - $-6.25\times10^6$
+format: choice
+answer:
+  value: $-4.5\times10^6$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 단면 상승모멘트
+    course2015: 응용역학개론
+related: []
+hint: '직사각형 자체의 도심축에 대해서는 상승모멘트가 0이라는 점을 이용하자.'
+firstIdea: '도심 좌표를 부호까지 정확히 구한 뒤 평행축 정리 $I_{xy}=A\bar{x}\bar{y}$를 쓴다.'
+steps:
+  - title: 도심 좌표 읽기
+    body: 단면은 $y$축 왼쪽에 있어 $\bar{x}=-(20+25)=-45$ mm이다. 아랫변이 $x$축 아래 30 mm이므로 $\bar{y}=-30+50=20$ mm이다.
+    why: 상승모멘트는 좌표의 곱이라 부호가 결과에 그대로 반영된다.
+  - title: 평행축 정리 적용
+    body: |-
+      대칭 단면의 도심축 상승모멘트는 0이므로
+
+      $I_{xy}=0+A\bar{x}\bar{y}=(50\times100)(-45)(20)=-4.5\times10^6\ \text{mm}^4$
+    why: 도심이 제2사분면에 있으므로 음의 값이 나와야 한다.
+pitfalls:
+  - 거리를 모두 양수로 넣어 부호를 잃는 실수
+  - $\bar{y}$를 $30+50=80$으로 잡는 실수(30 mm는 아랫변이 축 아래에 있는 길이)
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. Ixy=-4.5e6 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

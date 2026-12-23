@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.5433, 0.9822, 0.9109 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-10
+  passageOnly: true
+  body: "그림과 같이 길이 L인 단순보에 집중하중 P, 등분포하중 w, 모멘트하중 M이 작용하고 있다. 지점 C에 작용하는 모멘트하중 $M=\\dfrac{PL}{2}$이고, 등분포하중 $w=\\dfrac{2P}{L}$일 때, 지점 A에서의 처짐각 크기는? (단, 휨강성 EI는 일정하고, 자중은 무시한다) (그림: P는 지간 중앙, M은 오른쪽 지점 C에 시계방향)"
+  choices:
+    - $\dfrac{PL^2}{16EI}$
+    - $\dfrac{5PL^2}{48EI}$
+    - $\dfrac{11PL^2}{48EI}$
+    - $\dfrac{7PL^2}{16EI}$
+format: choice
+answer:
+  value: $\dfrac{PL^2}{16EI}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 처짐각의 중첩
+    course2015: 응용역학개론
+related: []
+hint: '세 하중을 따로 생각하되, 모멘트하중이 A의 회전을 돕는지 방해하는지 그려 보자.'
+firstIdea: '표준 처짐각 $\dfrac{PL^2}{16EI}$, $\dfrac{wL^3}{24EI}$, $\dfrac{ML}{6EI}$를 부호를 정해 중첩한다.'
+steps:
+  - title: 중력 방향 하중의 처짐각
+    body: $\theta_P=\dfrac{PL^2}{16EI}$, $\theta_w=\dfrac{(2P/L)L^3}{24EI}=\dfrac{PL^2}{12EI}$이며 둘 다 A에서 시계방향이다.
+    why: 두 하중 모두 보를 아래로 처지게 한다.
+  - title: 끝 모멘트의 처짐각
+    body: C의 시계방향 모멘트는 보에 위로 볼록한(음의) 휨을 만든다. 먼 쪽 지점 A의 처짐각은 $\dfrac{ML}{6EI}=\dfrac{PL^2}{12EI}$이고 방향은 반시계이다.
+    why: 모멘트가 작용한 점의 처짐각 $ML/3EI$가 아니라 반대쪽 값을 써야 한다.
+  - title: 중첩
+    body: $\theta_A=\dfrac{PL^2}{EI}\left(\dfrac1{16}+\dfrac1{12}-\dfrac1{12}\right)=\dfrac{PL^2}{16EI}$
+    why: 방향이 반대인 성분은 빼야 한다.
+pitfalls:
+  - 세 값을 모두 더해 $\dfrac{11PL^2}{48EI}$로 고르는 실수
+  - A의 처짐각에 $ML/3EI$를 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 처짐각 중첩 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

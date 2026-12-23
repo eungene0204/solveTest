@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.7348, 0.4957, 0.8456 ]
+problem:
+  passage: 2025-grade9-cs-computer-4
+  passageOnly: true
+  body: 기억장치에 저장될 데이터 또는 기억장치로부터 읽은 데이터가 일시적으로 저장되는 CPU 내부 레지스터는?
+  choices:
+    - 프로그램 카운터
+    - 명령어 레지스터
+    - 메모리 주소 레지스터
+    - 메모리 버퍼 레지스터
+format: choice
+answer:
+  value: 메모리 버퍼 레지스터
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: CPU 레지스터
+    course2015: 컴퓨터일반
+related: []
+hint: '주소를 담는 곳과 데이터 자체를 담는 곳을 구분해 보자.'
+firstIdea: '저장하거나 읽은 "데이터"가 잠시 머무는 레지스터를 찾는다.'
+steps:
+  - title: 역할 나누기
+    body: 메모리 버퍼 레지스터(MBR)는 기억장치에 쓸 데이터나 읽어 온 데이터를 임시로 담는다. 메모리 주소 레지스터(MAR)는 접근할 위치의 주소를 담는다.
+    why: 데이터와 주소는 서로 다른 버스로 오가므로 담는 레지스터도 다르다.
+  - title: 나머지 제외
+    body: 프로그램 카운터는 다음에 실행할 명령어의 주소를, 명령어 레지스터는 지금 해독·실행 중인 명령어를 저장한다.
+    why: 둘은 명령어 흐름 제어용이며 기억장치 입출력 데이터의 통로가 아니다.
+pitfalls:
+  - MAR과 MBR을 바꿔 외우지 않는다. A는 Address, B는 Buffer(데이터)이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

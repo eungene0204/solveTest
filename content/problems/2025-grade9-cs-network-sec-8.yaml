@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.2083, 0.9821, 0.5536 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-8
+  passageOnly: true
+  body: |-
+    다음 랜(LAN)에서 ‘공격시스템’이 ARP 스푸핑(spoofing) 공격을 위해 (가), (나)에서 수행하는 작업을 ㄱ ～ ㄹ에서 찾아 바르게 연결한 것은? (단, MAC 주소는 24비트로 가정한다)
+
+    [그림] 시스템1(IP 192.168.0.5, MAC BB-BB-BB) ←(가)─ 공격 시스템(IP 192.168.0.4, MAC AA-AA-AA) ─(나)→ 시스템2(IP 192.168.0.6, MAC CC-CC-CC)
+
+    ㄱ. 시스템1의 MAC 주소를 AA-AA-AA라고 알린다.
+
+    ㄴ. 시스템2의 MAC 주소를 AA-AA-AA라고 알린다.
+
+    ㄷ. 시스템1의 MAC 주소를 CC-CC-CC라고 알린다.
+
+    ㄹ. 시스템2의 MAC 주소를 BB-BB-BB라고 알린다.
+  choices:
+    - ㄴ ㄱ
+    - ㄴ ㄷ
+    - ㄹ ㄱ
+    - ㄹ ㄷ
+format: choice
+answer:
+  value: ㄴ ㄱ
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: ARP 스푸핑
+    course2015: 네트워크 보안
+related: []
+hint: '공격자는 두 시스템의 통신이 자기를 거치게 만들고 싶다. 각 피해자는 "상대방의 MAC"을 무엇으로 믿어야 할까?'
+firstIdea: '(가)는 시스템1에게 보내는 위조 응답, (나)는 시스템2에게 보내는 위조 응답이다. 받는 쪽의 상대방 주소를 공격자 MAC으로 바꾼다.'
+steps:
+  - title: 공격 목표 설정
+    body: 시스템1이 시스템2에게 보내는 프레임과 그 반대 방향 프레임이 모두 공격 시스템(AA-AA-AA)에 도착해야 중간자가 된다.
+    why: ARP 스푸핑은 상대 IP에 대응하는 MAC을 거짓으로 알려 캐시를 오염시키는 공격이다.
+  - title: "(가): 시스템1을 속이기"
+    body: 시스템1의 통신 상대는 시스템2이므로, 시스템1에게 "시스템2(192.168.0.6)의 MAC은 AA-AA-AA"라고 알린다. 즉 ㄴ이다.
+    why: 시스템1의 ARP 캐시에 들어가는 것은 상대방의 주소다.
+  - title: "(나): 시스템2를 속이기"
+    body: 시스템2에게는 "시스템1(192.168.0.5)의 MAC은 AA-AA-AA"라고 알린다. 즉 ㄱ이다. 따라서 (가) ㄴ, (나) ㄱ인 ①이다. ㄷ·ㄹ은 피해자의 MAC을 서로 알려 주는 것이라 공격자를 거치지 않는다.
+    why: 양방향을 모두 속여야 왕복 트래픽을 가로챌 수 있다.
+pitfalls:
+  - (가) 화살표가 시스템1을 향하므로 "시스템1의 MAC을 알린다"고 착각해 ㄱ을 (가)에 넣기 쉽다. 알리는 내용은 상대방(시스템2)의 주소다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 그림의 IP·MAC 배치 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.4989, 0.9821, 0.6734 ]
+problem:
+  passage: 2025-grade9-cs-wireless-13
+  passageOnly: true
+  body: 대역폭이 $B$ [Hz]인 AWGN 채널을 통해 수신된 신호의 신호대 잡음비를 SNR이라고 할 때, 이 전송 채널을 통해 오류 없이 수신될 수 있는 섀넌(Shannon)의 최대 채널 용량[bps]은?
+  choices:
+    - $B\log_2(1+\mathrm{SNR})$
+    - $\dfrac1B\log_2(1+\mathrm{SNR})$
+    - $B\log_2\left(1+\dfrac{1}{\mathrm{SNR}}\right)$
+    - $\dfrac1B\log_2\left(1+\dfrac{1}{\mathrm{SNR}}\right)$
+format: choice
+answer:
+  value: $B\log_2(1+\mathrm{SNR})$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 섀넌 채널용량
+    course2015: 무선공학개론
+related: []
+hint: "샤논의 채널용량 정리에서 대역폭과 신호대잡음비가 각각 어떤 역할을 하는지 떠올려 보세요."
+firstIdea: '섀넌-하틀리 정리를 씁니다.'
+steps:
+  - title: 공식
+    body: $C=B\log_2(1+\mathrm{SNR})$이므로 ①입니다.
+    why: AWGN 채널의 용량 한계입니다.
+  - title: 점검
+    body: ②④는 대역폭이 커질수록 용량이 줄고, ③은 SNR이 커질수록 용량이 줄어 물리적으로 맞지 않습니다.
+    why: 단조성으로 검토합니다.
+pitfalls:
+  - SNR은 dB가 아니라 선형비를 넣습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 섀넌-하틀리 식 확인, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

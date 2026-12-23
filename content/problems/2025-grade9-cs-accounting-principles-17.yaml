@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.3912, 0.9822, 0.5674 ]
+problem:
+  passage: 2025-grade9-cs-accounting-principles-17
+  passageOnly: true
+  body: |-
+    다음 자료를 이용한 (주)한국의 20×1년 기말재고자산 금액은? (단, 회전율 계산 시 기초와 기말의 평균값을 이용한다)
+
+    ○ 20×1년 1월 1일 재고자산 잔액은 ￦ 0
+
+    ○ 재고자산평균처리기간: 60일(1년을 360일로 가정)
+
+    ○ 매출원가: ￦ 3,000,000
+  choices:
+    - ￦ 500,000
+    - ￦ 900,000
+    - ￦ 1,000,000
+    - ￦ 1,200,000
+format: choice
+answer:
+  value: ￦ 1,000,000
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 재고자산회전율
+    course2015: 회계원리
+  - label: 평균처리기간
+    course2015: 회계원리
+related: []
+hint: '평균처리기간을 회전율로 바꾸면 평균 재고를 구할 수 있습니다. 기초는 0입니다.'
+firstIdea: '회전율 = 360 ÷ 평균처리기간 = 매출원가 ÷ 평균재고.'
+steps:
+  - title: 평균 재고
+    body: 회전율 $=360/60=6$회. 평균재고 $=3{,}000{,}000/6=500{,}000$원.
+    why: 처리기간은 회전율의 역수에 일수를 곱한 값이다.
+  - title: 기말 재고
+    body: |-
+      $$
+      \frac{0+E}{2}=500{,}000\;\Rightarrow\;E=1{,}000{,}000
+      $$
+    why: 단서대로 기초·기말 평균을 사용한다.
+pitfalls:
+  - 평균재고 500,000원을 그대로 기말재고로 고르기 쉽다.
+  - 회전율을 곱셈·나눗셈 방향을 바꾸면 18,000,000 같은 값이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 원문·정답 대조, 해설 전 풀이 일치. 기말재고 1,000,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

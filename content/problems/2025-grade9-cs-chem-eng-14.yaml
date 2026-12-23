@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.6655, 0.9821, 0.9013 ]
+problem:
+  passage: 2025-grade9-cs-chem-eng-14
+  passageOnly: true
+  body: 다음 블록선도에서 $Y$의 식으로 옳은 것은? (입력 $X$가 합산점(+)으로 들어가 $G_1$, $G_2$를 직렬로 지나 $Y$가 되고, $Y$는 $G_5$, $G_4$, $G_3$을 직렬로 지나 합산점에 (−)로 되먹임된다)
+  choices:
+    - $\dfrac{G_1G_2G_3G_4G_5}{1+G_1G_2}X$
+    - $\dfrac{G_1G_2G_3G_4G_5}{1-G_1G_2}X$
+    - $\dfrac{G_1G_2}{1+G_1G_2G_3G_4G_5}X$
+    - $\dfrac{G_1G_2}{1-G_1G_2G_3G_4G_5}X$
+format: choice
+answer:
+  value: $\dfrac{G_1G_2}{1+G_1G_2G_3G_4G_5}X$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 블록선도
+    course2015: 화학공학일반
+  - label: 음의 되먹임
+    course2015: 화학공학일반
+related: []
+hint: 분자는 앞먹임 경로, 분모는 루프 전체와 부호에 달려 있다.
+firstIdea: 합산점 출력을 식으로 써서 Y를 정리한다.
+steps:
+  - title: 식 세우기
+    body: $Y=G_1G_2\,(X-G_3G_4G_5Y)$
+    why: 합산점에서 되먹임 신호는 빼진다.
+  - title: 정리
+    body: $Y=\dfrac{G_1G_2}{1+G_1G_2G_3G_4G_5}X$
+    why: Y를 한쪽으로 모은다.
+pitfalls:
+  - 음의 되먹임이면 분모는 1+루프 전달함수다.
+  - 되먹임 블록을 분자에 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

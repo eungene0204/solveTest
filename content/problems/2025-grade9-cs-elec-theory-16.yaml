@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.4023, 0.4958, 0.564 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-16
+  passageOnly: true
+  body: 저항 10 [Ω]에 비정현파 전류 $i_s(t)=3\sin(\omega t)+\sin(3\omega t)$ [A]가 흐를 때, 전류의 실횻값 $I_s$ [A]와 저항의 평균전력 $P$ [W]는? (단, $\omega$는 각주파수이다)
+  choices:
+    - $I_s=\sqrt5$, $P=50$
+    - $I_s=\sqrt5$, $P=100$
+    - $I_s=\sqrt{10}$, $P=50$
+    - $I_s=\sqrt{10}$, $P=100$
+format: choice
+answer:
+  value: $I_s=\sqrt5$, $P=50$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 비정현파의 실횻값
+    course2015: 전기이론
+  - label: 평균전력
+    course2015: 전기이론
+related: []
+hint: '3과 1은 진폭입니다. 주파수가 다른 성분의 실횻값은 어떻게 합칠까요?'
+firstIdea: '각 성분을 실횻값으로 바꾼 뒤 제곱합의 제곱근을 취합니다.'
+steps:
+  - title: 실횻값
+    body: $I_s=\sqrt{\left(\tfrac{3}{\sqrt2}\right)^2+\left(\tfrac{1}{\sqrt2}\right)^2}=\sqrt5$ A
+    why: 서로 다른 고조파의 곱은 평균이 0입니다.
+  - title: 평균전력
+    body: $P=I_s^2R=5\times10=50$ W이므로 ①입니다.
+    why: 저항의 평균전력은 실횻값 전류로 결정됩니다.
+pitfalls:
+  - 진폭을 그대로 제곱합하면 $\sqrt{10}$이 나옵니다.
+  - 실횻값끼리 산술합하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. √5 A·50 W 검산, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

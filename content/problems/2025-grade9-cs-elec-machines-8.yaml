@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.0483, 0.4957, 0.5203 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-8
+  passageOnly: true
+  body: 그림과 같은 구동회로와 상 역기전력, 상전류를 갖는 전동기에 대한 설명으로 옳지 않은 것은?
+
+
+    [그림] 3상 인버터(스위치 6개)로 구동하는 Y결선 전동기. 상 역기전력은 평평한 구간을 가진 사다리꼴, 상전류는 120° 구간의 구형파이다.
+  choices:
+    - 회전계자형 구조를 갖는다.
+    - 회전자 위치 정보가 필요하다.
+    - 공극 자속이 정현파 분포를 갖는다.
+    - 한 상은 개방되고 나머지 두 상은 직렬로 전원에 연결된다.
+format: choice
+answer:
+  value: 공극 자속이 정현파 분포를 갖는다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: BLDC 전동기
+    course2015: 전기기기
+  - label: 6스텝 구동
+    course2015: 전기기기
+related: []
+hint: "BLDC 전동기의 구조, 구동 방식, 파형 특성을 정현파 구동 동기기와 비교하며 확인하세요."
+firstIdea: '사다리꼴 역기전력과 120° 통전이면 BLDC 전동기입니다.'
+steps:
+  - title: 전동기 판별
+    body: 사다리꼴 $e$와 구형파 $i$의 조합은 BLDC 전동기입니다. 회전자에 영구자석을 둔 회전계자형이고 전류 전환을 위해 위치 정보가 필요합니다.
+    why: 브러시 대신 인버터가 정류를 맡습니다.
+  - title: 틀린 설명
+    body: 역기전력이 사다리꼴이므로 공극 자속도 사다리꼴(구형파에 가까운) 분포입니다. 정현파라는 ③이 틀립니다.
+    why: 정현파 분포는 PMSM의 특징입니다.
+  - title: 통전 방식
+    body: 파형에서 매 순간 한 상의 전류는 0이고 나머지 두 상이 직렬로 도통하므로 ④는 옳습니다.
+    why: 120° 통전 방식입니다.
+pitfalls:
+  - BLDC와 PMSM(정현파 역기전력)을 혼동하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 사다리꼴 역기전력 BLDC 확인, ③ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 8
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.3907, 0.9821, 0.5143 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-8
+  passageOnly: true
+  body: 리눅스에서 파일 시스템의 상태를 점검하고, 문제가 있을 때 복구하는 기능을 가진 명령어는?
+  choices:
+    - fdisk
+    - df
+    - fsck
+    - fstab
+format: choice
+answer:
+  value: fsck
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 리눅스 파일 시스템
+    course2015: 정보시스템 보안
+related: []
+hint: '각 항목이 파티션, 용량, 점검, 마운트 설정 가운데 무엇을 다루는지 정리해 보자.'
+firstIdea: '네 명령·파일의 역할을 구분한다.'
+steps:
+  - title: 기능 파악
+    body: 점검과 복구를 함께 하는 도구가 필요하다.
+    why: 단순 조회 명령과 구분하는 기준이다.
+  - title: 보기 대조
+    body: fsck는 파일 시스템 일관성을 검사하고 손상을 고치므로 ③이다. fdisk(①)는 파티션 관리, df(②)는 디스크 사용량 확인, fstab(④)은 명령이 아니라 마운트 설정 파일이다.
+    why: 역할이 서로 겹치지 않는다.
+pitfalls:
+  - fsck는 보통 마운트를 해제한 상태에서 실행해야 안전하다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

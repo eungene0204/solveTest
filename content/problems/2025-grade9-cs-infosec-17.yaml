@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 17
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9823, 0.1868 ]
+problem:
+  passage: 2025-grade9-cs-infosec-17
+  passageOnly: true
+  body: 소수 p를 선택하고, 위수가 p－1인 원시근을 사용하는 대신에 p－1의 소인수인 q를 위수로 갖는 원소를 이용해서 서명과 검증에 사용할 키를 생성하는 전자서명 구조는?
+  choices:
+    - RSA
+    - ElGamal
+    - ECDSA
+    - Schnorr
+format: choice
+answer:
+  value: Schnorr
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: Schnorr 전자서명
+    course2015: 정보보호론
+related: []
+hint: '큰 소수 $p$ 안에서 작은 소수 위수 $q$의 부분군을 써서 서명을 짧게 만든 방식은?'
+firstIdea: '원시근(위수 $p-1$)을 쓰는 방식과 소위수 부분군을 쓰는 방식을 구분한다.'
+steps:
+  - title: 기준이 되는 방식
+    body: ElGamal 서명은 $\mathbb{Z}_p^*$의 원시근(위수 $p-1$)을 사용한다.
+    why: 지문이 "대신에"라며 비교하는 대상이 ElGamal이다.
+  - title: 부분군 사용 방식
+    body: $p-1$의 소인수 $q$를 위수로 갖는 원소를 생성자로 써 서명 길이와 계산량을 줄인 것이 Schnorr 서명이므로 ④다. RSA는 소인수분해 기반이고, ECDSA는 타원곡선의 점 군을 사용한다.
+    why: 보기 중 이 설명에 해당하는 유한체 서명은 Schnorr다.
+pitfalls:
+  - ElGamal은 지문이 대체한다고 한 쪽이다.
+  - ECDSA도 소수 위수 부분군을 쓰지만 소수 $p$의 곱셈군 원소가 아니라 타원곡선의 점을 다룬다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

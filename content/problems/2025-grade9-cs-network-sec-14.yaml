@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.6016, 0.4957, 0.7595 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-14
+  passageOnly: true
+  body: 다음에서 설명하는 공격을 막는 방법으로 옳지 않은 것은? 공격자가 몰래 보관해둔 기존의 정상적인 MAC(Message Authentication Code) 값을 재사용하여 전송하는 공격이다.
+  choices:
+    - 비표(nonce) 사용
+    - 리다이렉션(redirection) 사용
+    - 타임스탬프(timestamp) 사용
+    - 순서 번호(sequence number) 사용
+format: choice
+answer:
+  value: 리다이렉션(redirection) 사용
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 재전송 공격
+    course2015: 네트워크 보안
+related: []
+hint: '지문의 공격은 "예전 메시지를 다시 보내기"다. 새 메시지와 옛 메시지를 구별하게 해 주지 않는 선지는?'
+firstIdea: '신선성(freshness)을 확인하는 장치인지 하나씩 본다.'
+steps:
+  - title: 공격 식별
+    body: 정상 MAC이 붙은 과거 메시지를 그대로 다시 보내는 재전송(replay) 공격이다. MAC 자체는 유효하므로 MAC 검증만으로는 못 막는다.
+    why: 왜 추가 장치가 필요한지가 풀이의 기준이 된다.
+  - title: 대응 수단 판별
+    body: 비표(①)는 일회용 값, 타임스탬프(③)는 시간, 순서 번호(④)는 전송 순서를 MAC 계산에 포함해 옛 메시지를 거른다. 리다이렉션(②)은 요청을 다른 곳으로 돌리는 것으로 신선성 확인과 무관하므로 답은 ②다.
+    why: 수신자가 "이미 본 것"인지 판단할 정보가 있어야 한다.
+pitfalls:
+  - 타임스탬프는 시각 동기화가 전제다. 그렇다고 대응 수단에서 빠지는 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

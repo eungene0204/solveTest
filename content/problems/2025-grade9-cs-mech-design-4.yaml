@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.5352, 0.4959, 0.6097 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-4
+  passageOnly: true
+  body: 잇수 20개, 모듈 10 mm인 구동 피니언이 잇수 80개인 기어와 맞물려 있을 때, 이 기어쌍의 속도비는?
+  choices:
+    - '0.25'
+    - '0.5'
+    - '2'
+    - '4'
+format: choice
+answer:
+  value: '0.25'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 기어 속도비
+    course2015: 기계설계
+related: []
+hint: '속도비는 회전수의 비이며 잇수와 반비례한다.'
+firstIdea: '$i=N_2/N_1=Z_1/Z_2$에 잇수를 넣는다.'
+steps:
+  - title: 회전수와 잇수
+    body: 맞물린 기어는 원주속도가 같으므로 $N_1Z_1=N_2Z_2$
+    why: 모듈이 같아 지름이 잇수에 비례한다.
+  - title: 속도비
+    body: $i=\dfrac{N_2}{N_1}=\dfrac{Z_1}{Z_2}=\dfrac{20}{80}=0.25$
+    why: 피니언(구동)에서 큰 기어로는 감속이다.
+pitfalls:
+  - 잇수비 80/20=4를 속도비로 답하는 실수
+  - 모듈을 식에 넣으려는 불필요한 계산
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 속도비 0.25 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

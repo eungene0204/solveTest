@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.3418, 0.9822, 0.5142 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-11
+  passageOnly: true
+  body: 콘크리트구조 정착 및 이음 설계기준에서 제시하는 표준갈고리를 갖는 인장 이형철근의 기본정착길이 $l_{hb}$ [mm]는? (단, 콘크리트의 설계기준압축강도 $f_{ck}$는 36 MPa, 철근의 설계기준항복강도 $f_y$는 300 MPa, 철근의 공칭지름 $d_b$는 25 mm이고, 아연도금 또는 도막되지 않은 철근이며, 보통중량 콘크리트이다)
+  choices:
+    - '275'
+    - '300'
+    - '325'
+    - '350'
+format: choice
+answer:
+  value: '300'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 표준갈고리 정착길이
+    course2015: 토목설계
+related: []
+hint: '갈고리 철근의 기본식 계수와 도막계수를 확인하자.'
+firstIdea: '$l_{hb}=\dfrac{0.24\beta d_b f_y}{\lambda\sqrt{f_{ck}}}$에 값을 넣는다.'
+steps:
+  - title: 계수 결정
+    body: 도막이 없으므로 $\beta=1.0$, 보통중량 콘크리트이므로 $\lambda=1.0$이다.
+    why: 계수를 먼저 확정해야 식에 오류가 없다.
+  - title: 대입
+    body: $l_{hb}=\dfrac{0.24\times1.0\times25\times300}{1.0\times\sqrt{36}}=300$ mm
+    why: 기본정착길이에는 보정계수가 아직 곱해지지 않는다.
+pitfalls:
+  - 직선 철근의 $0.6d_bf_y/\sqrt{f_{ck}}$ 식을 쓰는 실수
+  - $f_y=400$ MPa 보정($f_y/400$)을 기본정착길이에 다시 곱하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. lhb=300 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

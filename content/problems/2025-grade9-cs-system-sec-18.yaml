@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9798, 0.2701 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-18
+  passageOnly: true
+  body: |-
+    (가), (나)에 들어갈 내용을 바르게 연결한 것은?
+
+    TCP 포트 번호 [(가)]을 사용하는 [(나)]을/를 통해, 사용자는 전자우편 서버에 메일 박스 생성, 삭제 및 이름 변경이 가능하다.
+  choices:
+    - 110 SMTP
+    - 143 SMTP
+    - 110 IMAP
+    - 143 IMAP
+format: choice
+answer:
+  value: 143 IMAP
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 전자우편 프로토콜
+    course2015: 정보시스템 보안
+related: []
+hint: '서버에 보관한 메일함을 직접 관리할 수 있는 수신 프로토콜은?'
+firstIdea: '프로토콜을 먼저 정하고 포트 번호를 대응시킨다.'
+steps:
+  - title: 프로토콜 결정
+    body: SMTP는 메일 송신·전달용이다. 서버의 메일 박스를 만들고 지우고 이름을 바꾸는 것은 IMAP이다.
+    why: 메일을 서버에 두고 관리하는 것이 IMAP의 특징이다.
+  - title: 포트 결정
+    body: IMAP은 TCP 143번을 쓴다. 110번은 POP3, SMTP는 25번이다. 따라서 ④ 143, IMAP이다.
+    why: 보안 연결의 IMAPS는 993번으로 따로 있다.
+pitfalls:
+  - 110(POP3)과 143(IMAP)을 바꿔 외우기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

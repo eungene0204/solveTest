@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.4333, 0.9822, 0.6656 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-18
+  passageOnly: true
+  body: |-
+    다음은 $t$ °C에서 반응 $\mathrm A(g)+2\mathrm B(g)\to\mathrm C(g)$의 초기 반응속도를 측정한 결과이다. 속도법칙은? (단, $k$는 속도상수이고 농도의 단위는 M, 반응속도의 단위는 $\mathrm{M\,s^{-1}}$이다)
+    실험 1: [A] 0.1, [B] 0.1, 속도 0.01
+    실험 2: [A] 0.2, [B] 0.1, 속도 0.04
+    실험 3: [A] 0.1, [B] 0.2, 속도 0.02
+  choices:
+    - 속도 $=k[\mathrm A][\mathrm B]$
+    - 속도 $=k[\mathrm A]^2[\mathrm B]$
+    - 속도 $=k[\mathrm A][\mathrm B]^2$
+    - 속도 $=k[\mathrm A]^2[\mathrm B]^2$
+format: choice
+answer:
+  value: 속도 $=k[\mathrm A]^2[\mathrm B]$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 속도법칙
+    course2015: 화학
+  - label: 초기 속도법
+    course2015: 화학
+related: []
+hint: 한 물질의 농도만 바뀐 실험 두 개를 짝지어 비교한다.
+firstIdea: 반응차수는 반응식 계수가 아니라 실험값에서 정한다.
+steps:
+  - title: A의 차수
+    body: 실험 1→2에서 [A] 2배, 속도 4배이므로 2차다.
+    why: "[B]가 같아 A의 영향만 남는다."
+  - title: B의 차수
+    body: 실험 1→3에서 [B] 2배, 속도 2배이므로 1차다. 속도 $=k[\mathrm A]^2[\mathrm B]$
+    why: "[A]가 같아 B의 영향만 남는다."
+pitfalls:
+  - 반응식 계수를 그대로 차수로 쓰면 k[A][B]²(③)가 된다.
+  - 비교할 때 두 농도가 동시에 바뀐 쌍을 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

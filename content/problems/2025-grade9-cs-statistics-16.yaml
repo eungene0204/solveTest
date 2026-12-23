@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.4394, 0.4959, 0.7952 ]
+problem:
+  passage: 2025-grade9-cs-statistics-16
+  passageOnly: true
+  body: |-
+    다음은 반복 수가 같은 일원배치법으로부터 얻은 분산분석표의 일부이다. 처리 효과가 없다는 귀무가설을 유의수준 5%에서 검정하는 방법으로 옳은 것은? (단, $F_\alpha(k_1,k_2)$는 분자와 분모의 자유도가 각각 $k_1$, $k_2$인 $F$분포의 제$100\times(1-\alpha)$ 백분위수를 나타내고, $F_{0.95}(3,20)=0.12$, $F_{0.95}(20,3)=0.32$, $F_{0.05}(20,3)=8.66$이다)
+
+    처리: 자유도 3, 평균제곱 40, $F$-값 $F_0$
+    오차: 제곱합 1,000, 자유도 20
+  choices:
+    - $F_0=\frac54>0.12$이므로 귀무가설을 기각함
+    - $F_0=\frac54<8.66$이므로 귀무가설을 기각하지 못함
+    - $F_0=\frac45>\frac{1}{8.66}$이므로 귀무가설을 기각함
+    - $F_0=\frac45<\frac{1}{0.32}$이므로 귀무가설을 기각하지 못함
+format: choice
+answer:
+  value: $F_0=\frac45<\frac{1}{0.32}$이므로 귀무가설을 기각하지 못함
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 일원배치 분산분석
+    course2015: 통계학개론
+  - label: F분포
+    course2015: 통계학개론
+related: []
+hint: '오차 평균제곱을 먼저 구하고, 임계값 $F_{0.05}(3,20)$을 주어진 값들에서 만들어 보자.'
+firstIdea: '$F_{1-\alpha}(k_1,k_2) = 1/F_\alpha(k_2,k_1)$을 이용한다.'
+steps:
+  - title: F값
+    body: $MSE = 1000/20 = 50$이므로 $F_0 = 40/50 = 4/5$이다.
+    why: 처리 평균제곱을 오차 평균제곱으로 나눈다.
+  - title: 임계값
+    body: $F_{0.05}(3,20) = 1/F_{0.95}(20,3) = 1/0.32$이다.
+    why: 자유도를 뒤집으면 백분위수가 역수가 된다.
+  - title: 판정
+    body: $4/5 < 1/0.32 \approx 3.1$이므로 귀무가설을 기각하지 못한다.
+    why: 분산분석의 $F$검정은 오른쪽 꼬리 검정이다.
+pitfalls:
+  - $F_{0.95}(3,20)=0.12$는 왼쪽 꼬리 값이고 8.66은 자유도가 뒤집힌 값이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

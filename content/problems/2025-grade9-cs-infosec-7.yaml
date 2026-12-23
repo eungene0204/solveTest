@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.2612 ]
+problem:
+  passage: 2025-grade9-cs-infosec-7
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 기술은?
+
+    ○ 공인 IP 주소가 내부 사설 IP 주소보다 부족한 경우에 적용 가능한 방식이다.
+
+    ○ 내부 사설 IP 주소나 내부 네트워크 대역을 공인 IP로 자동 매핑하는 기능을 제공한다.
+
+    ○ 내부 IP 주소를 외부로부터 보호해 주는 기능을 제공하기도 한다.
+  choices:
+    - ARP
+    - IPS
+    - NAT
+    - VLAN
+format: choice
+answer:
+  value: NAT
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: NAT
+    course2015: 정보보호론
+related: []
+hint: '사설 주소를 공인 주소로 "바꿔 주는" 기능의 이름을 생각해 보자.'
+firstIdea: '주소 매핑 기능을 제공하는 기술을 고른다.'
+steps:
+  - title: 핵심 기능 파악
+    body: 사설 IP를 공인 IP에 매핑해 부족한 공인 주소를 나눠 쓰는 기술은 NAT(Network Address Translation)다. 내부 주소가 밖에 드러나지 않는 부수 효과도 있다. 답은 ③이다.
+    why: '"매핑"과 "공인 IP 부족"이 결정적 단서다.'
+  - title: 다른 보기 배제
+    body: ARP(①)는 IP를 MAC 주소로 바꾸는 프로토콜, IPS(②)는 침입방지시스템, VLAN(④)은 논리적 LAN 분할이다.
+    why: ARP도 주소 대응이지만 2계층 주소를 찾는 것이다.
+pitfalls:
+  - ARP의 "주소 변환"과 NAT의 주소 변환을 혼동하지 말자.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

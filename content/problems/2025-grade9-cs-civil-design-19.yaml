@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 19
+paperType: na
+paperPage: 4
+paperCrop: [ 0.0179, 0.6384, 0.4958, 0.8856 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-19
+  passageOnly: true
+  body: 콘크리트구조 휨 및 압축 설계기준에서 제시하는 휨부재 설계의 일반 원칙에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 인장철근이 설계기준항복강도 $f_y$에 대응하는 변형률에 도달하고 동시에 압축 콘크리트가 가정된 극한변형률에 도달할 때, 그 단면이 균형변형률 상태에 있다고 본다.
+    - 압축연단 콘크리트가 가정된 극한변형률에 도달할 때, 최외단 인장철근의 순인장변형률 $\varepsilon_t$가 압축지배변형률 한계 이하인 단면을 압축지배단면이라고 한다.
+    - 압축연단 콘크리트가 가정된 극한변형률에 도달할 때, 최외단 인장철근의 순인장변형률 $\varepsilon_t$가 0.005의 인장지배변형률 한계 미만인 단면을 인장지배단면이라고 한다.
+    - 프리스트레스를 가하지 않은 휨부재는 공칭강도 상태에서 순인장변형률 $\varepsilon_t$가 휨부재의 최소 허용변형률 이상이어야 한다.
+format: choice
+answer:
+  value: 압축연단 콘크리트가 가정된 극한변형률에 도달할 때, 최외단 인장철근의 순인장변형률 $\varepsilon_t$가 0.005의 인장지배변형률 한계 미만인 단면을 인장지배단면이라고 한다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 휨부재의 지배단면
+    course2015: 토목설계
+related: []
+hint: "각 지배단면과 변형률 상태의 정의를 순인장변형률의 범위로 정리해 보자."
+firstIdea: '지배단면 정의의 ''이상·이하'' 방향을 선택지마다 대조한다.'
+steps:
+  - title: 균형과 압축지배
+    body: ①은 균형변형률 상태의 정의이고, $\varepsilon_t$가 압축지배변형률 한계($\varepsilon_y$) 이하이면 압축지배단면이므로 ②도 옳다.
+    why: 압축지배는 철근 변형이 작은 취성적 파괴다.
+  - title: 인장지배
+    body: 인장지배단면은 $\varepsilon_t$가 인장지배변형률 한계(SD400 이하에서 0.005) 이상인 단면이다. ③은 '미만'이라 하여 옳지 않다.
+    why: 철근이 충분히 늘어나 연성 파괴를 보이는 단면이 인장지배다.
+  - title: 최소 허용변형률
+    body: 휨부재는 연성 확보를 위해 $\varepsilon_t$가 최소 허용변형률 이상이어야 하므로 ④는 옳다.
+    why: 과다 철근을 막는 규정이다.
+pitfalls:
+  - 한계 '이상'과 '미만'을 놓치는 실수
+  - 압축지배 한계와 최소 허용변형률을 혼동하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 지배단면 정의 확인; 정답을 암시하던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

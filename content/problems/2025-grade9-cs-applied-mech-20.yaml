@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 20
+paperType: na
+paperPage: 4
+paperCrop: [ 0.5043, 0.3791, 0.9823, 0.5892 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-20
+  passageOnly: true
+  body: |-
+    그림과 같은 부정정보의 C점에서 발생하는 부모멘트의 크기 [kN·m]는? (단, 휨강성 EI는 일정하고, 자중은 무시한다) (그림: A 롤러, B 롤러, C 고정단. AB 6 m에 8 kN/m, BC 8 m의 중앙(B에서 4 m)에 12 kN)
+  choices:
+    - '3'
+    - '6'
+    - '9'
+    - '12'
+format: choice
+answer:
+  value: '6'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 처짐각법(부정정보)
+    course2015: 응용역학개론
+related: []
+hint: '미지수를 지점 B의 회전각 하나로 줄일 수 있다.'
+firstIdea: 'A는 단순지지이므로 수정 처짐각법으로 B의 절점 방정식을 세우고 $M_{CB}$를 구한다.'
+steps:
+  - title: 고정단모멘트
+    body: |-
+      AB(타단 힌지): $\dfrac{wl^2}{8}=\dfrac{8\times6^2}{8}=36$
+
+      BC: $\dfrac{Pl}{8}=\dfrac{12\times8}{8}=12$
+    why: 단위는 kN·m이며 A의 힌지 조건을 미리 반영했다.
+  - title: B 절점 평형
+    body: |-
+      시계방향을 양으로 하면
+
+      $\begin{aligned}M_{BA}&=36+\tfrac{3EI}{6}\theta_B\\M_{BC}&=-12+\tfrac{4EI}{8}\theta_B\end{aligned}$
+
+      $M_{BA}+M_{BC}=0$에서 $EI\theta_B=-24$
+    why: 절점에 외부 모멘트가 없다.
+  - title: C의 모멘트
+    body: $M_{CB}=12+\dfrac{2EI}{8}\theta_B=12-6=6$ kN·m
+    why: 고정단에는 B 회전의 절반(전달모멘트)이 더해진다.
+pitfalls:
+  - B의 회전을 무시하고 고정단모멘트 12를 답하는 실수
+  - AB에 $wl^2/12$를 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 처짐각법 M_CB=6 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

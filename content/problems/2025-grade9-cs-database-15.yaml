@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.6265, 0.9828, 0.8558 ]
+problem:
+  passage: 2025-grade9-cs-database-15
+  passageOnly: true
+  body: |-
+    다음 트랜잭션 T1과 T2에서 발생하는 문제로 옳은 것은?
+
+    시간 순서:
+    1. T1: read(X), X = X + 100
+    2. T2: read(X), X = X * 2
+    3. T1: write(X)
+    4. T2: write(X)
+  choices:
+    - 모순성(inconsistency)
+    - 갱신 분실(lost update)
+    - 삽입 이상(insertion anomaly)
+    - 연쇄 복귀(cascading rollback)
+format: choice
+answer:
+  value: 갱신 분실(lost update)
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 동시성 제어
+    course2015: 데이터베이스론
+  - label: 갱신 분실
+    course2015: 데이터베이스론
+related: []
+hint: '두 트랜잭션이 같은 값을 읽은 뒤 차례로 쓰면 먼저 쓴 값은 어떻게 될까?'
+firstIdea: 'write(X)의 순서와 각 트랜잭션이 읽은 값을 확인한다.'
+steps:
+  - title: 흐름 추적
+    body: T2는 T1이 쓰기 전의 X를 읽는다. T1이 X를 쓴 뒤 T2가 자기 계산값을 덮어써 T1의 갱신이 사라진다.
+    why: T2의 계산에는 T1의 +100이 반영되지 않았다.
+  - title: 다른 문제와 구분
+    body: 연쇄 복귀는 롤백이 있어야 하고, 삽입 이상은 정규화 관련 문제이다. 모순성은 한 트랜잭션이 갱신 중인 여러 데이터를 일부만 갱신된 상태로 읽어 생긴다.
+    why: 여기서는 덮어쓰기가 핵심이다.
+pitfalls:
+  - 커밋 여부가 나오지 않았으므로 롤백 관련 문제를 끌어들이지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

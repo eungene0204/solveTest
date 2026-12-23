@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.4943, 0.9821, 0.6478 ]
+problem:
+  passage: 2025-grade9-cs-mech-general-9
+  passageOnly: true
+  body: 베어링의 윤활 영역에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 경계윤활과 혼합윤활 영역은 불완전윤활 영역으로 분류된다.
+    - 유체윤활 영역에서 윤활유의 점도가 작아지면 마찰계수는 증가한다.
+    - 경계윤활 영역에서는 접촉면 사이의 유막이 얇아서 표면의 작은 요철부가 직접 접촉한다.
+    - 혼합윤활 영역에서는 마찰계수가 베어링계수(bearing modulus)에 반비례하며 급격히 변화한다.
+format: choice
+answer:
+  value: 유체윤활 영역에서 윤활유의 점도가 작아지면 마찰계수는 증가한다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 베어링 윤활 영역
+    course2015: 기계일반
+related: []
+hint: "스트리벡 곡선에서 윤활 영역별로 마찰계수가 어떻게 움직이는지 그려 보자."
+firstIdea: '스트리벡 곡선에서 $\eta N/p$와 마찰계수의 관계를 떠올린다.'
+steps:
+  - title: 영역 분류
+    body: 경계·혼합윤활은 유막이 불완전한 영역(①)이며, 경계윤활에서는 돌기가 직접 접촉한다(③).
+    why: 유막 두께가 영역 기준이다.
+  - title: 점도의 영향
+    body: 유체윤활에서는 페트로프 식처럼 $f\propto\eta N/p$이므로 점도가 작아지면 마찰계수는 감소한다. ②가 옳지 않다.
+    why: 점성 전단저항이 줄기 때문이다.
+  - title: 혼합윤활
+    body: 혼합윤활에서는 베어링계수가 커질수록 마찰계수가 급격히 감소한다(④).
+    why: 스트리벡 곡선의 내려가는 구간이다.
+pitfalls:
+  - 점도가 낮으면 마찰이 커진다는 직관(경계윤활 영역)을 유체윤활에 적용하는 실수
+  - 혼합 영역과 유체 영역의 기울기를 혼동하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 윤활 영역·점도 관계 확인; 정답을 암시하던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

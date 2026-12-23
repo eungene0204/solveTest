@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.3953, 0.9768, 0.5972 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-13
+  passageOnly: true
+  body: 그림의 회로에서 전류 $I$ [A]는?
+
+
+    [회로] 7 [V] 전원과 2 [Ω]을 거쳐 전류 $I$가 윗마디로 들어간다. 윗마디와 아랫마디 사이에 2 [A] 전류원(위 방향), 종속전류원 $2I$(위 방향), 1 [Ω]이 병렬로 연결되어 있다.
+  choices:
+    - '0.4'
+    - '1'
+    - '1.4'
+    - '2'
+format: choice
+answer:
+  value: '1'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 종속전원
+    course2015: 전기이론
+  - label: 마디해석
+    course2015: 전기이론
+related: []
+hint: '윗마디의 전압 하나를 미지수로 두고, 그 전압을 $I$로 표현할 수 있는지 보세요.'
+firstIdea: '7 V 가지에서 마디전압 $v=7-2I$를 얻고 마디에서 전류법칙을 씁니다.'
+steps:
+  - title: 마디전압
+    body: $v=7-2I$
+    why: 2 Ω에서 $2I$만큼 전압이 떨어집니다.
+  - title: 전류법칙
+    body: $I+2+2I=\dfrac{v}{1}=7-2I$에서 $5I=5$, $I=1$ A. 따라서 ②입니다.
+    why: 마디로 들어오는 전류의 합이 1 Ω으로 나가는 전류와 같습니다.
+pitfalls:
+  - 종속전원 $2I$를 빠뜨리거나 방향을 반대로 두지 않습니다.
+  - 종속전원은 중첩할 때 끄면 안 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 종속전원 마디식 I=1 A 검산, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

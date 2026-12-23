@@ -3654,16 +3654,12 @@ export const EXAMS: Exam[] = [
         ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4461'
         : year === 2026
         ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5986'
-        : subject === 'cs-arch-plan' || subject === 'cs-arch-struct' || subject === 'cs-econ-intro'
-        ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4689'
-        : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EA%B5%AD%EC%96%B4-%EB%82%98%EC%B1%85%ED%98%95-%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf' : undefined,
+        : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EA%B5%AD%EC%96%B4-%EB%82%98%EC%B1%85%ED%98%95-%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf' : 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4689',
       answerKeyUrl: year === 2024
         ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4464'
         : year === 2026
         ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=5993'
-        : subject === 'cs-arch-plan' || subject === 'cs-arch-struct' || subject === 'cs-econ-intro'
-        ? 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4704'
-        : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EC%B5%9C%EC%A2%85%EC%A0%95%EB%8B%B5.pdf' : undefined,
+        : subject === 'korean' ? 'https://gosi24.com/wp-content/uploads/2026/09/2025-%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%909%EA%B8%89-%ED%95%84%EA%B8%B0-%EC%B5%9C%EC%A2%85%EC%A0%95%EB%8B%B5.pdf' : 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4704',
       rights: year === 2024 && subject === 'korean' ? { ...UNCHECKED, thirdPartyMaterial: true } : { ...UNCHECKED },
     }));
   }),

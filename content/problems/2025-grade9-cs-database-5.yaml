@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.3642, 0.9822, 0.5435 ]
+problem:
+  passage: 2025-grade9-cs-database-5
+  passageOnly: true
+  body: |-
+    ‘학생’ 테이블에 대한 검색 권한을 사용자 ‘홍길동’에게 부여하는 SQL 문을 완성할 때 (가)와 (나)에 들어갈 내용을 바르게 연결한 것은?
+
+    (가) (나) ON 학생 TO 홍길동;
+  choices:
+    - (가) SELECT, (나) REVOKE
+    - (가) SELECT, (나) GRANT
+    - (가) GRANT, (나) SELECT
+    - (가) REVOKE, (나) SELECT
+format: choice
+answer:
+  value: (가) GRANT, (나) SELECT
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: SQL 권한 부여
+    course2015: 데이터베이스론
+related: []
+hint: '권한을 "주는" 명령과 "빼앗는" 명령을 구분하고, 그 뒤에 오는 말의 순서를 떠올려 보자.'
+firstIdea: 'GRANT 권한 ON 객체 TO 사용자 구문에 맞춘다.'
+steps:
+  - title: 구문 형태
+    body: 권한 부여는 GRANT 권한 ON 객체 TO 사용자 순서로 쓴다. 검색 권한은 SELECT이므로 GRANT SELECT ON 학생 TO 홍길동이 된다.
+    why: 명령어가 문장 맨 앞에 오고 권한 종류가 뒤따른다.
+  - title: 다른 조합
+    body: REVOKE는 권한 회수이며 FROM을 사용한다.
+    why: 문장에 TO가 있고 목적이 부여이므로 REVOKE는 맞지 않는다.
+pitfalls:
+  - SELECT를 명령어 자리에 놓지 않는다. 여기서 SELECT는 부여할 권한의 이름이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

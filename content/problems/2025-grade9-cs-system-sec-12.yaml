@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.1841 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-12
+  passageOnly: true
+  body: 삽입된 악성 스크립트를 통해 사용자가 인지하지 못하는 상태에서 사용자의 권한으로 서버에 공격자가 의도한 요청을 하는 공격은?
+  choices:
+    - Slowloris
+    - CSRF
+    - Heartbleed
+    - DNS Cache Poisoning
+format: choice
+answer:
+  value: CSRF
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: CSRF
+    course2015: 정보시스템 보안
+related: []
+hint: '"사용자의 권한으로" 서버에 요청을 보낸다는 말에 주목하자.'
+firstIdea: '피해자의 인증 상태를 악용해 요청을 위조하는 공격을 찾는다.'
+steps:
+  - title: 핵심 파악
+    body: 사용자 모르게, 사용자의 권한으로, 공격자가 의도한 요청이 서버에 전달된다.
+    why: 서버는 정상 사용자의 요청으로 받아들인다.
+  - title: 공격 판정
+    body: CSRF이므로 ②다. Slowloris(①)는 연결을 붙잡는 DoS, Heartbleed(③)는 OpenSSL의 메모리 유출 취약점, DNS Cache Poisoning(④)은 DNS 캐시 오염이다.
+    why: 요청 위조라는 성질은 CSRF만 가진다.
+pitfalls:
+  - 지문의 "악성 스크립트 삽입"만 보면 XSS가 떠오르지만, 묻는 것은 사용자 권한의 요청을 일으키는 공격이며 XSS는 보기에 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

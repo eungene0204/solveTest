@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 12
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.2481, 0.4963, 0.9065 ]
+problem:
+  passage: 2025-grade9-cs-database-12
+  passageOnly: true
+  body: |-
+    다음 트랜잭션 T1과 T2에 대한 2단계 로킹 규약(2-phase locking protocol)을 준수하기 위해 (가)와 (나)에 적합한 코드는?
+
+    시간 순서:
+    1. T1: lock(X), read(X), X = X + 10, write(X)
+    2. T1: (가)
+    3. T2: lock(X), read(X), X = X * 20, write(X)
+    4. T1: read(Y), Y = Y + 100, write(Y), unlock(Y)
+    5. T2: (나)
+    6. T2: read(Y), Y = Y * 20, write(Y), unlock(Y)
+  choices:
+    - (가) lock(Y); unlock(X), (나) lock(Y); unlock(X)
+    - (가) lock(Y); unlock(X), (나) unlock(X); lock(Y)
+    - (가) unlock(X); lock(Y), (나) lock(Y); unlock(X)
+    - (가) unlock(X); lock(Y), (나) unlock(X); lock(Y)
+format: choice
+answer:
+  value: (가) lock(Y); unlock(X), (나) lock(Y); unlock(X)
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 2단계 로킹 규약
+    course2015: 데이터베이스론
+related: []
+hint: '2단계 로킹에서는 한 번이라도 unlock한 뒤에는 새 lock을 얻을 수 없다.'
+firstIdea: '각 트랜잭션에서 lock(Y)와 unlock(X)의 앞뒤 순서를 정한다.'
+steps:
+  - title: 규약 적용
+    body: 확장 단계에서 필요한 잠금을 모두 얻은 뒤 축소 단계에서 푼다. 따라서 T1은 X를 풀기 전에 Y를 잠가야 하므로 (가)는 lock(Y) 다음 unlock(X)이다.
+    why: unlock(X)를 먼저 하면 그 뒤의 lock(Y)가 규약 위반이다.
+  - title: (나) 확인
+    body: T2도 Y를 사용해야 하므로 같은 이유로 lock(Y)를 먼저 얻고 unlock(X)를 한다. T1이 앞서 unlock(Y)를 했으므로 T2는 Y를 잠글 수 있다.
+    why: 두 트랜잭션 모두 같은 규칙을 따라야 한다.
+pitfalls:
+  - T2가 X를 잠그려면 T1의 unlock(X)가 먼저여야 하지만, 그 unlock(X)는 lock(Y) 뒤에 놓아야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

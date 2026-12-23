@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.7727, 0.4957, 0.8835 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-16
+  passageOnly: true
+  body: 2차측 무부하전압이 220 [V]인 단상변압기에 10 [Ω]의 저항부하를 연결할 때, 전압변동률이 10 [%]이다. 이때, 2차측 전류[A]는?
+  choices:
+    - '10'
+    - '20'
+    - '30'
+    - '40'
+format: choice
+answer:
+  value: '20'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 전압변동률
+    course2015: 전기기기
+related: []
+hint: '전압변동률의 분모는 무부하전압일까요, 전부하전압일까요?'
+firstIdea: '$\varepsilon=\dfrac{V_0-V_n}{V_n}$에서 부하 시 전압 $V_n$을 구합니다.'
+steps:
+  - title: 부하 전압
+    body: $0.1=\dfrac{220-V_n}{V_n}$에서 $V_n=200$ V
+    why: 분모는 부하를 건 상태의 전압입니다.
+  - title: 전류
+    body: $I_2=200/10=20$ A이므로 ②입니다.
+    why: 옴의 법칙입니다.
+pitfalls:
+  - 분모를 220으로 두면 $V_n=198$ V가 되어 보기와 맞지 않습니다.
+  - 무부하전압으로 22 A를 구하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. Vn=200 V, 20 A 검산, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

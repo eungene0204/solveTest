@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.529, 0.9821, 0.8387 ]
+problem:
+  passage: 2025-grade9-cs-database-10
+  passageOnly: true
+  body: |-
+    다음 트랜잭션 T1과 T2를 수행한 후 X와 Y의 최종값은? (단, X와 Y의 초깃값은 각각 100, 200이다)
+
+    시간 순서:
+    T1: X = 20, write(X)
+    T2: read(X), X = X - 20, write(X), read(Y), Y = Y + 20, write(Y)
+  choices:
+    - X = 0, Y = 220
+    - X = 20, Y = 200
+    - X = 80, Y = 220
+    - X = 100, Y = 200
+format: choice
+answer:
+  value: X = 0, Y = 220
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 트랜잭션 스케줄
+    course2015: 데이터베이스론
+related: []
+hint: '시간 순서대로 X의 저장 값을 따라가 보자. T2는 누가 쓴 값을 읽는가?'
+firstIdea: 'write가 일어날 때마다 데이터베이스 값을 갱신해 적는다.'
+steps:
+  - title: X 추적
+    body: T1이 X에 20을 쓴 뒤 T2가 그 값 20을 읽고 20을 빼서 0을 쓴다.
+    why: T2의 read(X)는 T1의 write(X) 다음에 실행된다.
+  - title: Y 추적
+    body: T2는 Y의 초깃값 200을 읽고 20을 더해 220을 쓴다.
+    why: Y를 건드리는 트랜잭션은 T2뿐이다.
+pitfalls:
+  - T2가 초깃값 100을 읽었다고 보면 X를 80으로 잘못 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; X=0, Y=220 추적 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

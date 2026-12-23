@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.4498 ]
+problem:
+  passage: 2025-grade9-cs-electronics-11
+  passageOnly: true
+  body: 다음 555타이머 IC를 활용한 구형파 발생 회로가 정상동작할 때, 커패시터 $C_1$의 충전속도를 결정하는 시정수 $\tau_1$과 방전속도를 결정하는 시정수 $\tau_2$는? (단, 모든 소자는 이상적이다)
+
+
+    [회로] 555 비안정 회로. $V_{CC}$–$R_1$–7번 핀, 7번 핀과 2·6번 핀 사이에 $R_2$와 다이오드 $D_1$(7번 핀에서 $C_1$ 방향)이 병렬, 2·6번 핀과 접지 사이에 $C_1$. 7번 핀은 내부 방전 트랜지스터에 연결된다.
+  choices:
+    - $\tau_1=(R_1+R_2)C_1$, $\tau_2=R_2C_1$
+    - $\tau_1=R_2C_1$, $\tau_2=(R_1+R_2)C_1$
+    - $\tau_1=R_1C_1$, $\tau_2=R_2C_1$
+    - $\tau_1=(R_1+R_2)C_1$, $\tau_2=R_1C_1$
+format: choice
+answer:
+  value: $\tau_1=R_1C_1$, $\tau_2=R_2C_1$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 555 비안정 멀티바이브레이터
+    course2015: 전자공학개론
+  - label: 충방전 경로
+    course2015: 전자공학개론
+related: []
+hint: '다이오드가 충전할 때와 방전할 때 각각 켜지는지 확인하면 전류 경로가 보입니다.'
+firstIdea: '충전·방전 전류가 지나는 저항만 골라 $RC$를 씁니다.'
+steps:
+  - title: 충전
+    body: $V_{CC}\to R_1\to D_1\to C_1$. 이상적 다이오드가 $R_2$를 단락하므로 $\tau_1=R_1C_1$
+    why: 순방향 다이오드는 단락입니다.
+  - title: 방전
+    body: $C_1\to R_2\to$ 7번 핀 $\to$ 접지. 다이오드는 역방향이라 개방, $\tau_2=R_2C_1$. 따라서 ③입니다.
+    why: 방전 때는 내부 트랜지스터가 켜져 7번 핀이 접지됩니다.
+pitfalls:
+  - 다이오드가 없는 기본 회로의 $(R_1+R_2)C_1$(①)을 그대로 고르기 쉽습니다.
+  - 방전 경로에는 $R_1$이 포함되지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 다이오드 충·방전 경로 확인, ③ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

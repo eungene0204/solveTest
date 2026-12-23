@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.5066, 0.4957, 0.6878 ]
+problem:
+  passage: 2025-grade9-cs-infosec-4
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 보안 모델은?
+
+    ○ 상업 환경에서의 데이터의 무결성에 중점을 둔 것이다.
+
+    ○ 정형화된 트랜잭션의 처리 과정에서 직무를 분리하도록 한다.
+
+    ○ 제약을 받는(constrained) 데이터 항목에 대해 무결성 검증 절차를 거치도록 한다.
+  choices:
+    - Bell-LaPadula
+    - Biba
+    - Clark-Wilson
+    - Lattice
+format: choice
+answer:
+  value: Clark-Wilson
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 보안 모델
+    course2015: 정보보호론
+related: []
+hint: '"직무 분리"와 "잘 정형화된 트랜잭션"을 함께 내세운 무결성 모델은?'
+firstIdea: '기밀성 모델과 무결성 모델을 먼저 나누고, 상업용 특징을 확인한다.'
+steps:
+  - title: 모델의 목적 분류
+    body: Bell-LaPadula는 기밀성, Biba와 Clark-Wilson은 무결성 모델이다. Lattice는 등급 구조를 격자로 표현하는 접근통제 틀이다.
+    why: 무결성 조건으로 후보를 좁힌다.
+  - title: 특징 대조
+    body: CDI(제약 데이터 항목), 무결성 검증 절차(IVP), 정형화된 트랜잭션, 직무 분리는 Clark-Wilson의 요소이므로 ③이다. Biba는 무결성 등급에 따른 "하위 읽기 금지, 상위 쓰기 금지" 규칙을 쓴다.
+    why: Biba도 무결성 모델이라 구성 요소까지 봐야 한다.
+pitfalls:
+  - '"무결성"만 보고 Biba를 고르는 것이 대표적인 함정이다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 18
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.0485, 0.9821, 0.3521 ]
+problem:
+  passage: 2025-grade9-cs-statistics-18
+  passageOnly: true
+  body: '어떤 회사에서 생산하는 건전지의 평균 수명은 300일이라고 알려져 있다. 이를 확인하기 위하여 건전지 15개를 임의추출하여 구한 평균 수명(단위: 일)에 대한 95% 신뢰구간은 $(296, 308)$이었다. 귀무가설 “건전지의 평균 수명은 300일이다.”와 대립가설 “건전지의 평균 수명은 300일이 아니다.”에 대한 검정에서 $t$-검정통계량의 값과 같은 것은? (단, 건전지의 수명은 정규분포를 따른다고 하며, $t_\alpha(k)$는 자유도가 $k$인 $t$분포의 제$100\times(1-\alpha)$ 백분위수를 나타낸다)'
+  choices:
+    - $\frac13\times t_{0.025}(14)$
+    - $\frac23\times t_{0.025}(14)$
+    - $t_{0.025}(14)$
+    - $\frac43\times t_{0.025}(14)$
+format: choice
+answer:
+  value: $\frac13\times t_{0.025}(14)$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 신뢰구간
+    course2015: 통계학개론
+  - label: t검정
+    course2015: 통계학개론
+related: []
+hint: '신뢰구간의 중심과 반너비에서 표본평균과 표준오차를 알 수 있다.'
+firstIdea: '구간 (296, 308)을 $\bar x \pm t_{0.025}(14)\, s/\sqrt n$에 맞춘다.'
+steps:
+  - title: 분해
+    body: $\bar x = 302$, $t_{0.025}(14)\, s/\sqrt{15} = 6$이다.
+    why: 자유도는 $15-1=14$이다.
+  - title: 통계량
+    body: $t = \dfrac{302-300}{s/\sqrt{15}} = \dfrac{2}{6/t_{0.025}(14)} = \dfrac13 t_{0.025}(14)$이다.
+    why: 표준오차를 임계값으로 나타냈다.
+pitfalls:
+  - 반너비 6을 표준오차로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

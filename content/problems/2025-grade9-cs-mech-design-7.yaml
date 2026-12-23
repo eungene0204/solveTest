@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.0486, 0.9823, 0.2377 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-7
+  passageOnly: true
+  body: |-
+    다음 IT 기본공차표를 이용하여 직경 ϕ70의 축과 구멍을 끼워맞춤 하고자 한다. 구멍의 공차가 JS7이고 축의 공차가 h6일 때, 축과 구멍 사이의 최대 틈새 [mm]는? (표, 단위 μm: 30 초과 50 이하 IT5 11, IT6 16, IT7 25, IT8 39 / 50 초과 80 이하 IT5 13, IT6 19, IT7 30, IT8 46)
+  choices:
+    - '0.019'
+    - '0.034'
+    - '0.038'
+    - '0.060'
+format: choice
+answer:
+  value: '0.034'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: IT 공차와 끼워맞춤
+    course2015: 기계설계
+related: []
+hint: 'JS와 h의 공차역이 기준선에 대해 어떻게 놓이는지 그려 보자.'
+firstIdea: '최대 틈새 = 구멍 최대치수 − 축 최소치수이다.'
+steps:
+  - title: 허용차 결정
+    body: "70 mm는 50 초과 80 이하: IT7=30, IT6=19 μm. JS7 구멍은 $\\pm15$ μm, h6 축은 $0\\sim-19$ μm이다."
+    why: JS는 양쪽 대칭, h는 위치수허용차가 0이다.
+  - title: 최대 틈새
+    body: $15-(-19)=34\ \mu\text{m}=0.034$ mm
+    why: 구멍이 가장 크고 축이 가장 작을 때 틈새가 최대다.
+pitfalls:
+  - JS 공차를 $+30$까지로 잡는 실수
+  - 치수 구분을 30~50 행으로 잘못 읽는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. JS7/h6 최대 틈새 34μm 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

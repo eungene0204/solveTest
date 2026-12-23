@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.598, 0.9823, 0.7618 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-19
+  passageOnly: true
+  body: SNMP(Simple Network Management Protocol)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 네트워크 관리에 필요한 정보를 주고받기 위해 사용한다.
+    - 하위 계층 프로토콜로 UDP를 사용한다.
+    - 에이전트(agent)는 비정상적인 상황에 대한 경고 메시지를 관리자(manager)에게 보낼 수 있다.
+    - 관리자는 에이전트로부터 정보를 가져올 수 있으나, 에이전트에 있는 정보를 설정할 수 없다.
+format: choice
+answer:
+  value: 관리자는 에이전트로부터 정보를 가져올 수 있으나, 에이전트에 있는 정보를 설정할 수 없다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: SNMP
+    course2015: 네트워크 보안
+related: []
+hint: 'SNMP에서 관리자와 에이전트가 주고받는 메시지 종류를 방향별로 모두 적어 보자.'
+firstIdea: 'SNMP의 연산(Get, GetNext, Set, Trap)을 떠올린다.'
+steps:
+  - title: 맞는 설명 확인
+    body: SNMP는 네트워크 장비 관리 정보를 주고받는 프로토콜로 UDP(161, 162번 포트)를 쓰고, 에이전트는 Trap으로 이상 상황을 관리자에게 알린다. ①②③은 옳다.
+    why: 전송 계층과 비동기 알림은 SNMP의 기본 특징이다.
+  - title: 설정 기능 확인
+    body: 관리자는 GetRequest로 값을 읽을 뿐 아니라 SetRequest로 에이전트의 값을 바꿀 수 있다. "설정할 수 없다"는 ④가 옳지 않다.
+    why: 관리에는 감시와 제어가 모두 필요하다.
+pitfalls:
+  - Trap은 에이전트가 먼저 보내는 메시지이고, Get·Set은 관리자가 먼저 보낸다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

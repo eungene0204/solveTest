@@ -1,0 +1,74 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.6607, 0.9823, 0.9835 ]
+problem:
+  passage: 2025-grade9-cs-infosec-20
+  passageOnly: true
+  body: '다음 수식으로 나타낸 블록 암호 운용 모드에 대한 설명으로 옳은 것은?
+
+
+    $P_i$: 평문 블록, $C_i$: 암호문 블록, $E_K$: 암호화 함수, $K$: 키, $IV$: 초기벡터
+
+
+    $$
+
+    \begin{aligned}
+
+    C_1&=E_K(P_1\oplus IV)\\
+
+    C_i&=E_K(P_i\oplus C_{i-1}),\ i=2,3,\ldots,N
+
+    \end{aligned}
+
+    $$'
+  choices:
+    - 복호화 함수를 $D_K$이라고 하면, 평문 블록 $P_1=D_K(C_1)\oplus IV$이고, $P_i=D_K(C_i)\oplus C_{i-1}$, $i=2,3,\ldots,N$이다.
+    - 송신자와 수신자가 공유하는 $IV$는 반드시 제3자에게 비밀로 해야 한다.
+    - 암호문 블록 $C_j$ $(j=1,2,\ldots,N)$의 전송 도중에 비트 오류가 발생하면, 복호화된 $P_j$부터 $P_N$까지의 모든 평문 블록에 영향을 미친다.
+    - 여러 평문 블록에 대한 암호화 과정의 병렬처리가 가능하다.
+format: choice
+answer:
+  value: 복호화 함수를 $D_K$이라고 하면, 평문 블록 $P_1=D_K(C_1)\oplus IV$이고, $P_i=D_K(C_i)\oplus C_{i-1}$, $i=2,3,\ldots,N$이다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: CBC 운용 모드
+    course2015: 정보보호론
+related: []
+hint: '수식에서 각 블록이 어떤 값에 의존하는지 화살표로 그린 뒤 선지를 하나씩 검사해 보자.'
+firstIdea: 'CBC 식을 역으로 풀고, 각 선지를 데이터 의존 관계로 검사한다.'
+steps:
+  - title: 복호화 식 유도
+    body: $C_i=E_K(P_i\oplus C_{i-1})$에서 $D_K(C_i)=P_i\oplus C_{i-1}$이므로 $P_i=D_K(C_i)\oplus C_{i-1}$이다. 첫 블록은 $C_0$ 자리에 $IV$를 쓴다. ①이 옳다.
+    why: XOR은 같은 값을 다시 적용하면 상쇄되기 때문이다.
+  - title: 오류 전파와 병렬성
+    body: $C_j$의 오류는 $P_j$와 $P_{j+1}$의 복호화에만 쓰이므로 $P_N$까지 퍼지지 않는다(③). 암호화는 $C_{i-1}$이 있어야 다음 블록을 계산할 수 있어 병렬화할 수 없다(④). 병렬화는 복호화에서 가능하다.
+    why: 어떤 값이 어떤 블록 계산에 들어가는지만 보면 된다.
+  - title: IV의 성격
+    body: $IV$는 예측할 수 없고 변조되지 않아야 하지만 반드시 비밀일 필요는 없어 암호문과 함께 보내는 경우가 많다. ②는 틀리다.
+    why: 안전성은 비밀키 $K$에 의존한다.
+pitfalls:
+  - 암호화에서 오류나 변화가 뒤로 연쇄되는 성질을 전송 오류에도 그대로 적용해 ③을 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

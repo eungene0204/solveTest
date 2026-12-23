@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.4039 ]
+problem:
+  passage: 2025-grade9-cs-database-9
+  passageOnly: true
+  body: |-
+    다음 릴레이션에서 아래 SQL문을 실행하면 나오는 투플의 개수는?
+
+    사원(사원번호, 이름, 부서번호, 월급, 직책): (1, 홍길동, 10, 5000, 사원), (2, 이순신, 20, 3000, 대리), (3, 강감찬, 30, 4000, 과장), (4, 장보고, 20, 2000, 부장), (5, 홍길동, 20, 5000, 대리), (6, 안중근, 10, 2000, 과장)
+
+    ```sql
+    SELECT 사원번호, 월급, 부서번호
+    FROM 사원
+    WHERE 부서번호 IN (SELECT 부서번호
+                      FROM 사원
+                      WHERE 이름 = '홍길동');
+    ```
+  choices:
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+format: choice
+answer:
+  value: '5'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: SQL 부질의
+    course2015: 데이터베이스론
+  - label: IN
+    course2015: 데이터베이스론
+related: []
+hint: '안쪽 질의가 돌려주는 부서번호가 하나가 아닐 수 있다.'
+firstIdea: '부질의 결과를 먼저 구하고, 그 부서에 속한 모든 사원을 센다.'
+steps:
+  - title: 부질의
+    body: 이름이 홍길동인 사원은 두 명이며 부서번호는 10과 20이다.
+    why: 동명이인이 있어 결과가 여러 행이므로 IN을 쓴다.
+  - title: 바깥 질의
+    body: 부서번호가 10 또는 20인 사원은 사원번호 1, 2, 4, 5, 6이므로 5개이다.
+    why: 부서번호 30인 3번만 제외된다.
+pitfalls:
+  - 사원번호 1번의 홍길동만 보고 부서 10만 세거나, 홍길동 본인 행만 세지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 부질의 결과 5행 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

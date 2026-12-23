@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.3029 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-15
+  passageOnly: true
+  body: |-
+    다음 그래프에서 크루스칼(Kruskal) 알고리즘으로 최소 신장 트리(MST)를 생성할 때 다섯 번째로 추가되는 간선은? (단, 초기 MST는 공집합이다)
+
+    간선(가중치): a-b 2, a-c 3, b-c 3, b-f 9, c-d 8, c-e 5, d-e 6, d-f 15, d-g 10, e-g 12, f-g 10
+  choices:
+    - (b, f)
+    - (c, d)
+    - (d, e)
+    - (d, g)
+format: choice
+answer:
+  value: (b, f)
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 크루스칼 알고리즘
+    course2015: 알고리즘
+  - label: 최소 신장 트리
+    course2015: 알고리즘
+related: []
+hint: '간선을 가중치 순으로 보면서 사이클이 생기면 건너뛰자.'
+firstIdea: '가중치 오름차순 목록을 만들고 선택 여부를 차례로 판정한다.'
+steps:
+  - title: 앞의 선택
+    body: (a,b)2, 가중치 3인 (a,c)·(b,c) 중 하나, (c,e)5, (d,e)6 순으로 네 개를 고른다. 3짜리 두 간선 중 하나는 사이클이라 제외한다.
+    why: 어느 쪽을 골라도 a, b, c는 연결된다.
+  - title: 다섯 번째
+    body: (c,d)8은 c-e-d가 이미 연결되어 사이클이므로 건너뛰고, (b,f)9를 선택한다.
+    why: f는 아직 연결되지 않았다.
+pitfalls:
+  - 가중치 8인 (c,d)를 확인 없이 다섯 번째로 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 간선 가중치를 그림과 대조, 다섯 번째 (b,f) 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

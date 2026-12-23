@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.2245 ]
+problem:
+  passage: 2025-grade9-cs-computer-9
+  passageOnly: true
+  body: |-
+    다음과 같이 접근 시간이 주어졌을 때, 캐시 적중률은? (단, 캐시 적재 시간과 캐시 적중 여부 검사 시간은 제외한다)
+
+    ○ 평균 기억장치 접근 시간 ＝ 2.5 ms
+
+    ○ 주기억 장치 접근 시간 ＝ 11.5 ms
+
+    ○ 캐시 기억장치 접근 시간 ＝ 1.5 ms
+  choices:
+    - '0.8'
+    - '0.85'
+    - '0.9'
+    - '0.95'
+format: choice
+answer:
+  value: '0.9'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 캐시 적중률
+    course2015: 컴퓨터일반
+  - label: 평균 접근 시간
+    course2015: 컴퓨터일반
+related: []
+hint: '적중하면 캐시 시간만, 실패하면 주기억장치 시간이 걸린다고 두고 가중 평균을 세워 보자.'
+firstIdea: '적중률을 $h$로 두고 평균 접근 시간 식을 만든다.'
+steps:
+  - title: 식 세우기
+    body: 평균 접근 시간은 $T = h\,T_c + (1-h)\,T_m$이다. 여기서 $T_c = 1.5$, $T_m = 11.5$, $T = 2.5$(ms)이다.
+    why: 문제에서 적중 검사 시간과 적재 시간을 제외했으므로 실패 때는 주기억장치 시간만 든다.
+  - title: h 구하기
+    body: $2.5 = 1.5h + 11.5(1-h)$를 정리하면 $10h = 9$이므로 $h = 0.9$이다.
+    why: 미지수가 적중률 하나뿐인 일차방정식이다.
+  - title: 검산
+    body: $0.9 \times 1.5 + 0.1 \times 11.5 = 1.35 + 1.15 = 2.5$로 조건과 맞는다.
+    why: 구한 값을 원래 식에 넣어 확인한다.
+pitfalls:
+  - 실패 시간을 $11.5 + 1.5$로 두면 문제의 "검사 시간 제외" 조건과 어긋나 보기에 없는 값이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; h=0.9 계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

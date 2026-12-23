@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.3496, 0.4957, 0.5148 ]
+problem:
+  passage: 2025-grade9-cs-accounting-principles-8
+  passageOnly: true
+  body: (주)한국은 20×1년 초에 취득한 기계장치를 원가모형을 적용하여 연수합계법으로 감가상각하고 있다. (주)한국은 동 기계장치의 내용 연수를 4년, 잔존가치는 ￦ 50,000으로 추정하였다. (주)한국이 20×3년도에 인식한 감가상각비가 ￦ 10,000인 경우, 동 기계장치의 취득원가는? (단, 취득 이후 기계장치에 대한 손상은 없다)
+  choices:
+    - ￦ 100,000
+    - ￦ 200,000
+    - ￦ 300,000
+    - ￦ 400,000
+format: choice
+answer:
+  value: ￦ 100,000
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 연수합계법
+    course2015: 회계원리
+  - label: 감가상각
+    course2015: 회계원리
+related: []
+hint: '연수합계법은 해마다 상각률이 줄어듭니다. 3년차의 비율을 먼저 구하세요.'
+firstIdea: '분모는 1부터 내용연수까지의 합, 분자는 남은 연수다.'
+steps:
+  - title: 3년차 상각률
+    body: 내용연수 4년이므로 분모는 $1+2+3+4=10$. 3년차의 분자는 남은 연수 2이므로 상각률은 $\frac{2}{10}$이다.
+    why: 연수합계법의 분자는 해당 연도 초의 잔여 내용연수다.
+  - title: 취득원가 역산
+    body: |-
+      $$
+      \begin{aligned}&(C-50{,}000)\times\frac{2}{10}=10{,}000\\&\Rightarrow\; C=100{,}000\end{aligned}
+      $$
+
+      따라서 100,000원이다. 다른 선택지의 금액을 넣으면 3년차 상각비가 10,000원을 넘는다.
+    why: 감가상각 대상금액은 원가에서 잔존가치를 뺀 금액이다.
+pitfalls:
+  - 3년차 분자를 3으로 잡으면 다른 값이 나온다.
+  - 잔존가치를 빼지 않고 원가에 상각률을 곱하는 실수에 주의한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 원문·정답 대조, 해설 전 풀이 일치. 취득원가 100,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

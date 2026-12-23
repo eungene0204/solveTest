@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.3859, 0.4957, 0.4785 ]
+problem:
+  passage: 2025-grade9-cs-computer-15
+  passageOnly: true
+  body: 외부 인터럽트(External Interrupt)의 요인에 해당하지 않는 것은?
+  choices:
+    - 입ㆍ출력
+    - 오버플로
+    - 전원 이상
+    - 기계 오작동
+format: choice
+answer:
+  value: 오버플로
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 인터럽트
+    course2015: 컴퓨터일반
+related: []
+hint: 'CPU 바깥의 장치에서 오는 요인인지, 명령을 실행하다가 CPU 안에서 생기는 요인인지 나눠 보자.'
+firstIdea: '외부 인터럽트와 내부 인터럽트(트랩)의 구분 기준을 적용한다.'
+steps:
+  - title: 발생 위치 기준
+    body: 입출력 장치의 요청, 전원 이상, 기계 오작동(기계 착오)은 CPU 실행 명령 바깥의 하드웨어에서 오는 외부 인터럽트이다.
+    why: 실행 중인 명령과 무관하게 비동기적으로 발생한다.
+  - title: 내부 인터럽트 찾기
+    body: 오버플로는 연산 명령의 실행 결과로 CPU 내부에서 생기므로 내부 인터럽트이다.
+    why: 0으로 나누기, 잘못된 명령어와 같은 부류이다.
+pitfalls:
+  - '"하드웨어 이상처럼 보이면 모두 외부"라고 단순화하지 말고, 명령 실행 결과로 생기는 예외를 따로 구분한다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

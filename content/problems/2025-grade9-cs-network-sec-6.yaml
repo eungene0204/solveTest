@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.8699, 0.4957, 0.9834 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-6
+  passageOnly: true
+  body: 스니핑(sniffing) 공격에 대한 보안 대책으로 옳지 않은 것은?
+  choices:
+    - 원격 접속 시 SSH 사용
+    - 웹 환경에서 HTTPS 사용
+    - 스위치 대신 더미 허브 사용
+    - 이메일 환경에서 S/MIME 사용
+format: choice
+answer:
+  value: 스위치 대신 더미 허브 사용
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 스니핑 대응
+    course2015: 네트워크 보안
+related: []
+hint: '각 대책이 패킷 내용을 보호하는지, 패킷이 누구에게까지 전달되는지를 기준으로 따져 보자.'
+firstIdea: '각 대책이 도청 가능성을 줄이는지, 늘리는지 따져 본다.'
+steps:
+  - title: 암호화 대책 확인
+    body: SSH(①), HTTPS(②), S/MIME(④)은 각각 원격 접속, 웹 통신, 전자우편 내용을 암호화한다. 패킷을 가로채도 내용을 읽기 어렵다.
+    why: 스니핑은 엿보기이므로 암호화가 기본 대책이다.
+  - title: 장비의 전달 방식 비교
+    body: 더미 허브는 받은 신호를 모든 포트로 그대로 내보내므로, 연결된 누구나 무차별(promiscuous) 모드로 남의 패킷을 볼 수 있다. 스위치는 목적지 MAC에 해당하는 포트로만 보낸다. 스위치를 더미 허브로 바꾸는 ③은 옳지 않다.
+    why: 전달 범위가 넓을수록 도청 기회가 커진다.
+pitfalls:
+  - 스위치 환경이라고 스니핑이 완전히 막히는 것은 아니다. ARP 스푸핑, MAC flooding으로 우회할 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.3415, 0.4959, 0.5903 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-9
+  passageOnly: true
+  body: 그림의 회로에서 유효전력은 720 [W]이고 역률은 0.6일 때, 무효전력 $Q$ [VAR]와 인덕턴스 $L$ [mH]은? (단, $v(t)$의 주파수는 $\frac{1000}{\pi}$ [Hz]이다)
+
+
+    [회로] 교류전원에 인덕터 $L$과 60 [Ω] 저항이 직렬 연결되어 있다.
+  choices:
+    - $Q=540$, $L=40$
+    - $Q=540$, $L=80$
+    - $Q=960$, $L=40$
+    - $Q=960$, $L=80$
+format: choice
+answer:
+  value: $Q=960$, $L=40$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 역률
+    course2015: 전기이론
+  - label: 유도성 리액턴스
+    course2015: 전기이론
+related: []
+hint: '직렬회로에서는 전력 삼각형과 임피던스 삼각형이 닮은꼴입니다.'
+firstIdea: '$\tan\theta=Q/P=X_L/R$을 이용합니다.'
+steps:
+  - title: 무효전력
+    body: $\cos\theta=0.6$이면 $\tan\theta=\frac43$이므로 $Q=720\times\frac43=960$ VAR
+    why: $Q=P\tan\theta$입니다.
+  - title: 리액턴스
+    body: $X_L=R\tan\theta=60\times\frac43=80\ \Omega$
+    why: 직렬회로는 전류가 공통이라 $Q/P=X_L/R$입니다.
+  - title: 인덕턴스
+    body: $\omega=2\pi f=2000$ rad/s이므로 $L=80/2000=0.04$ H$=40$ mH. 따라서 ③입니다.
+    why: $X_L=\omega L$입니다.
+pitfalls:
+  - $\tan\theta$를 $\frac34$로 뒤집으면 $Q=540$이 됩니다.
+  - 리액턴스 80 Ω을 그대로 80 mH로 쓰면 ④를 고르게 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. Q=960, L=40 검산, ③ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.3036 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-11
+  passageOnly: true
+  body: |-
+    다음 Go-Back-N ARQ(Automatic Repeat reQuest)를 사용하는 송신기기와 수신기기 사이에 주고받은 통신 패킷 중 (가), (나)에 들어갈 내용을 바르게 연결한 것은? (단, 윈도 크기는 3이다)
+
+    [그림] 송신 순서: P0, P1, P2, ACK0 수신, P3, ACK1 수신, P4, NAK2 수신, (가), (나) … / 수신 측: P0 → ACK0, P1 → ACK1, P2(오류 발생) → NAK2, P3 폐기, P4 폐기 …
+  choices:
+    - P0 P1
+    - P1 P2
+    - P2 P3
+    - P3 P4
+format: choice
+answer:
+  value: P2 P3
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: Go-Back-N ARQ
+    course2015: 네트워크 보안
+related: []
+hint: 'Go-Back-N에서 수신기는 오류 뒤에 온 프레임을 버린다. 그렇다면 송신기는 어디부터 다시 보내야 할까?'
+firstIdea: 'NAK가 가리키는 번호부터 순서대로 재전송한다.'
+steps:
+  - title: 상황 읽기
+    body: P2에서 오류가 나 NAK2가 왔고, 뒤따른 P3, P4는 수신기가 폐기했다.
+    why: Go-Back-N 수신기는 순서에 맞는 프레임만 받는다.
+  - title: 재전송 순서
+    body: 송신기는 NAK2를 받으면 2번으로 되돌아가 P2, P3, P4를 차례로 다시 보낸다. 따라서 (가) P2, (나) P3인 ③이다.
+    why: 오류 난 프레임 하나만이 아니라 그 뒤에 보낸 것까지 모두 다시 보내야 수신기의 순서가 맞는다.
+pitfalls:
+  - 선택적 재전송(Selective Repeat)이라면 P2만 다시 보낸다. 두 방식을 섞지 말자.
+  - (가)에 아직 보내지 않은 새 프레임 P5를 넣지 말 것. NAK를 받으면 새 프레임보다 재전송이 먼저다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 함정 문장(P5) 다듬음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

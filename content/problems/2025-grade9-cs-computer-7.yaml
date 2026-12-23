@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.4475, 0.9823, 0.6781 ]
+problem:
+  passage: 2025-grade9-cs-computer-7
+  passageOnly: true
+  body: |-
+    다음 프로세스 메모리 배치에 대한 설명으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 전역 변수는 스택(stack) 영역에 할당된다.
+
+    ㄴ. 프로그램 코드는 텍스트(text) 영역에 적재된다.
+
+    ㄷ. 힙(heap) 영역은 프로세스 실행 중 동적으로 할당된 메모리이다.
+
+    ㄹ. 함수의 매개변수, 복귀 주소 및 지역변수는 데이터(data) 영역에 할당된다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄹ
+    - ㄴ, ㄷ
+    - ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄴ, ㄷ
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 프로세스 메모리 구조
+    course2015: 컴퓨터일반
+related: []
+hint: '컴파일 때 크기가 정해지는 것과 함수 호출 때마다 생기는 것이 어느 영역에 놓이는지 떠올려 보자.'
+firstIdea: '텍스트·데이터·힙·스택 영역에 담기는 대상을 하나씩 대응시킨다.'
+steps:
+  - title: 영역별 내용
+    body: 텍스트 영역에는 프로그램 코드, 데이터 영역에는 전역·정적 변수, 힙에는 실행 중 동적으로 할당한 메모리, 스택에는 매개변수·복귀 주소·지역 변수가 놓인다.
+    why: 수명이 다른 데이터를 따로 관리해야 하기 때문이다.
+  - title: 보기 판정
+    body: ㄴ과 ㄷ은 맞다. ㄱ은 전역 변수가 스택이 아닌 데이터 영역에 있으므로 틀렸고, ㄹ은 함수 호출 정보가 데이터 영역이 아닌 스택에 있으므로 틀렸다.
+    why: ㄱ과 ㄹ은 스택과 데이터 영역의 내용을 서로 바꿔 놓은 진술이다.
+pitfalls:
+  - 전역 변수(프로그램 전체 수명)와 지역 변수(함수 호출 동안만)의 저장 위치를 맞바꾼 보기에 주의한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

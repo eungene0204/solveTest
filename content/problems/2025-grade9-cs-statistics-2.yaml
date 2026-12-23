@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.214, 0.4958, 0.5342 ]
+problem:
+  passage: 2025-grade9-cs-statistics-2
+  passageOnly: true
+  body: 자료 $(x_i, y_i)$ $(i=1,2,\dots,n)$에 단순선형회귀모형 $y_i = \beta_0 + \beta_1 x_i + \epsilon_i$를 적합하여 분석하고자 한다. 다음 산점도 중 단순선형회귀모형의 결정계수가 가장 큰 것은?
+  choices:
+    - 약하게 우상향하며 넓게 흩어진 점들
+    - 좁은 띠 모양으로 뚜렷하게 우상향하는 점들
+    - 방향성 없이 사각형 영역에 흩어진 점들
+    - 원 둘레를 따라 놓인 점들
+format: choice
+answer:
+  value: '좁은 띠 모양으로 뚜렷하게 우상향하는 점들'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 결정계수
+    course2015: 통계학개론
+  - label: 산점도
+    course2015: 통계학개론
+related: []
+hint: '결정계수는 점들이 "직선"에 얼마나 가깝게 모였는지를 나타낸다.'
+firstIdea: '선형 관계의 강도를 산점도에서 비교한다.'
+steps:
+  - title: 판단 기준
+    body: 단순선형회귀의 $R^2$은 상관계수의 제곱이다. 직선 주위에 좁게 모일수록 크다.
+    why: 곡선이나 원 모양은 규칙이 있어도 직선 관계가 약하다.
+  - title: 비교
+    body: 가장 좁은 띠 모양으로 우상향하는 ②가 가장 크다. ①은 흩어짐이 더 크고, ③·④는 선형 경향이 거의 없다.
+    why: 잔차가 작을수록 $SSE$가 작다.
+pitfalls:
+  - 원형처럼 뚜렷한 패턴이 있다고 해서 $R^2$이 큰 것은 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

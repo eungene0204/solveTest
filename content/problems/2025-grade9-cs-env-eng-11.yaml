@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 11
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.8544, 0.9823, 0.9804 ]
+problem:
+  passage: 2025-grade9-cs-env-eng-11
+  passageOnly: true
+  body: BOD 200 mg/L인 폐수 1,000 m³/day를 처리하기 위한 폭기조의 적정 용적[m³]은? (단, BOD 용적부하는 0.5 kg/m³·day이다)
+  choices:
+    - "20"
+    - "40"
+    - "200"
+    - "400"
+format: choice
+answer:
+  value: '400'
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: BOD 용적부하
+    course2015: 환경공학개론
+  - label: 폭기조
+    course2015: 환경공학개론
+related: []
+hint: 하루에 유입되는 BOD 질량을 먼저 구한다.
+firstIdea: 용적부하의 정의(질량/부피·일)에 맞춰 단위를 바꾼다.
+steps:
+  - title: BOD 유입량
+    body: $200\ \mathrm{g/m^3}\times1000\ \mathrm{m^3/day}=200$ kg/day
+    why: mg/L는 g/m³와 같다.
+  - title: 용적
+    body: $V=200/0.5=400$ m³
+    why: 용적부하 = 유입 BOD량 / 용적이다.
+pitfalls:
+  - 부하에 0.5를 곱하면 100이 되어 틀린다.
+  - mg/L 환산에서 1000배를 놓치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 400 m³ 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

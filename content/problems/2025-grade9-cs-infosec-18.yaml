@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.2063, 0.9823, 0.3935 ]
+problem:
+  passage: 2025-grade9-cs-infosec-18
+  passageOnly: true
+  body: |-
+    TLS 핸드셰이크 프로토콜의 목적에 해당하는 것만을 모두 고르면?
+
+    ㄱ. 인증서 확인
+
+    ㄴ. 세션을 활성 상태로 유지
+
+    ㄷ. 세션키 생성 및 교환
+
+    ㄹ. 응용 데이터 전송
+  choices:
+    - ㄱ, ㄷ
+    - ㄱ, ㄹ
+    - ㄴ, ㄷ
+    - ㄴ, ㄹ
+format: choice
+answer:
+  value: ㄱ, ㄷ
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: TLS 핸드셰이크
+    course2015: 정보보호론
+related: []
+hint: '본격적인 통신 전에 끝내야 하는 일과, 통신이 시작된 뒤의 일을 나눠 보자.'
+firstIdea: '핸드셰이크의 역할(상대 인증, 알고리즘 협상, 키 합의)에 해당하는 항목을 고른다.'
+steps:
+  - title: 핸드셰이크의 역할
+    body: 암호 스위트를 협상하고, 인증서로 상대를 확인하며, 세션키의 재료를 교환해 키를 만든다. ㄱ, ㄷ이 해당한다.
+    why: 안전한 통신의 준비 단계다.
+  - title: 나머지 판정
+    body: 세션을 활성 상태로 유지하는 것(ㄴ)은 Heartbeat 확장의 역할이고, 응용 데이터 전송(ㄹ)은 Record 프로토콜이 보호해 나른다. 따라서 ① ㄱ, ㄷ이다.
+    why: TLS의 하위 프로토콜마다 담당이 다르다.
+pitfalls:
+  - 핸드셰이크가 TLS 전체를 가리킨다고 생각해 데이터 전송까지 넣기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

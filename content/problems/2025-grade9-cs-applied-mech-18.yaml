@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 18
+paperType: na
+paperPage: 4
+paperCrop: [ 0.0179, 0.5425, 0.4958, 0.9022 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-18
+  passageOnly: true
+  body: 그림과 같이 지름이 D인 원형단면을 가지는 일단 고정 타단 자유인 탄성좌굴 기둥부재(길이 L)에 압축력 P가 작용하고 있다. 이에 대한 설명으로 옳지 않은 것은? (단, E는 탄성계수, I는 단면 2차모멘트이고, 자중은 무시한다)
+  choices:
+    - 회전반경 $r=\dfrac{D}{4}$
+    - 유효세장비 $\lambda_e=\dfrac{4L}{D}$
+    - 탄성좌굴하중 $P_{cr}=\dfrac{\pi^2EI}{4L^2}$
+    - 탄성좌굴응력 $\sigma_{cr}=\dfrac{\pi^2ED^2}{64L^2}$
+format: choice
+answer:
+  value: 유효세장비 $\lambda_e=\dfrac{4L}{D}$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 오일러 좌굴
+    course2015: 응용역학개론
+related: []
+hint: '고정-자유 기둥의 유효길이계수를 빠뜨리지 말자.'
+firstIdea: '$r=\sqrt{I/A}$, $\lambda_e=KL/r$, $\sigma_{cr}=\pi^2E/\lambda_e^2$를 차례로 확인한다.'
+steps:
+  - title: 회전반경
+    body: $r=\sqrt{\dfrac{\pi D^4/64}{\pi D^2/4}}=\dfrac D4$이므로 ①은 옳다.
+    why: 원형단면의 기본값이다.
+  - title: 유효세장비
+    body: $K=2$이므로 $\lambda_e=\dfrac{2L}{D/4}=\dfrac{8L}{D}$이다. ②의 $4L/D$는 $K$를 빠뜨린 값이라 옳지 않다.
+    why: 자유단이 있으면 좌굴길이가 2배가 된다.
+  - title: 나머지 확인
+    body: $P_{cr}=\dfrac{\pi^2EI}{(2L)^2}$, $\sigma_{cr}=\dfrac{\pi^2E}{(8L/D)^2}=\dfrac{\pi^2ED^2}{64L^2}$이므로 ③④는 옳다.
+    why: 두 식 모두 유효길이 $2L$을 반영했다.
+pitfalls:
+  - 유효길이를 $L$로 두고 ②를 옳다고 보는 실수
+  - 좌굴길이를 $0.5L$(양단 고정)과 혼동하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. K=2 세장비 8L/D 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

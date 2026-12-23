@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 16
+paperType: na
+paperPage: 4
+paperCrop: [ 0.0179, 0.0483, 0.4958, 0.3267 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-16
+  passageOnly: true
+  body: "그림과 같이 3활절 아치에 등분포하중이 작용할 때, D점에 발생하는 휨모멘트의 크기 [kN·m]는? (단, 휨강성 EI와 축강성 EA는 일정하고, D점의 위치는 계산 편의를 위한 수치이며, 자중은 무시한다) (그림: 지간 16 m, 중앙 힌지 C 높이 5 m, D는 A에서 수평 3 m·높이 3 m, 20 kN/m 전 지간 재하)"
+  choices:
+    - '2'
+    - '4'
+    - '6'
+    - '8'
+format: choice
+answer:
+  value: '6'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 3활절 아치
+    course2015: 응용역학개론
+related: []
+hint: '중앙 힌지에서 휨모멘트가 0이라는 조건이 수평반력을 알려 준다.'
+firstIdea: '$V_A$를 대칭으로, $H$를 $M_C=0$으로 구한 뒤 D의 좌표를 넣는다.'
+steps:
+  - title: 반력
+    body: |-
+      $V_A=\dfrac{20\times16}{2}=160$ kN
+
+      $M_C=160\times8-20\times8\times4-5H=0$에서 $H=128$ kN
+    why: 힌지 C의 모멘트 조건이 네 번째 방정식이다.
+  - title: D점 휨모멘트
+    body: $M_D=160\times3-\dfrac{20\times3^2}{2}-128\times3=6$ kN·m
+    why: 수직 성분은 단순보 모멘트, 수평반력은 $H\cdot y$만큼 줄인다.
+pitfalls:
+  - D의 높이를 포물선식으로 다시 구해 그림의 3 m 대신 쓰는 실수
+  - $Hy$ 항의 부호를 더하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. H=128, MD=6 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

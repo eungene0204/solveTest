@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.2104, 0.4957, 0.3461 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-13
+  passageOnly: true
+  body: TLS에 속한 프로토콜 중 세션을 활성 상태로 유지하는 목적으로 사용하는 것은?
+  choices:
+    - Alert Protocol
+    - Connection Protocol
+    - Heartbeat Protocol
+    - Application Data Protocol
+format: choice
+answer:
+  value: Heartbeat Protocol
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: TLS Heartbeat
+    course2015: 정보시스템 보안
+related: []
+hint: '실제 데이터를 보내거나 오류를 알리는 일과, 쉬는 동안 상대를 확인하는 일을 구분해 보자.'
+firstIdea: '각 프로토콜의 목적을 구분한다.'
+steps:
+  - title: 목적 확인
+    body: 통신이 없어도 상대가 살아 있는지 확인해 연결을 유지하는 기능을 찾는다.
+    why: keep-alive 용도다.
+  - title: 대응
+    body: Heartbeat Protocol(RFC 6520)이 그 역할이므로 ③이다. Alert(①)는 경고·오류 통지, Connection Protocol(②)은 SSH의 구성 요소, Application Data(④)는 실제 데이터 전달이다.
+    why: 이름의 비유가 기능과 같다.
+pitfalls:
+  - Heartbleed는 이 Heartbeat를 구현한 OpenSSL의 버그이지 프로토콜 이름이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

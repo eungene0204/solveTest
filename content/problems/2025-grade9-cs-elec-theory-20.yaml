@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.7632, 0.9821, 0.9801 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-20
+  passageOnly: true
+  body: 그림의 회로에서 부하 저항 $R_L$의 평균전력 $P$ [kW]는? (단, 변압기는 이상적이고 전압은 실횻값이다)
+
+
+    [회로] 100 [V] 전원과 1 [Ω]이 직렬로 1차측에 연결되고, 권선비 1:10 이상변압기의 2차측에 $R_L=100$ [Ω]이 있다.
+  choices:
+    - '2.5'
+    - '5'
+    - '7.5'
+    - '10'
+format: choice
+answer:
+  value: '2.5'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 이상변압기
+    course2015: 전기이론
+  - label: 임피던스 변환
+    course2015: 전기이론
+related: []
+hint: '2차측 저항이 1차측에서는 얼마로 보이는지부터 구하세요.'
+firstIdea: '1차 환산저항 $R_L/n^2$($n=10$)을 써서 1차 회로만 풉니다.'
+steps:
+  - title: 1차 환산
+    body: $R_L'=100/10^2=1\ \Omega$
+    why: 전압은 $n$배, 전류는 $1/n$배이므로 저항은 $n^2$으로 나뉩니다.
+  - title: 전력
+    body: $I_1=100/(1+1)=50$ A, $P=50^2\times1=2500$ W$=2.5$ kW. 따라서 ①입니다.
+    why: 이상변압기는 손실이 없어 환산저항의 전력이 부하 전력입니다.
+pitfalls:
+  - 점 표시 극성은 위상만 바꾸며 전력에는 영향이 없습니다.
+  - 환산에서 $n^2$이 아니라 $n$으로 나누지 않습니다.
+  - 1 Ω 손실까지 더해 5 kW로 답하면 안 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 환산저항 1 Ω, 2.5 kW 검산, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.2298, 0.9821, 0.4952 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-19
+  passageOnly: true
+  body: |-
+    다음 그래프에서 A부터 깊이 우선 탐색(depth first search)을 수행하는 경우, 가능한 정점의 방문 순서로 옳지 않은 것은?
+
+    간선: A-B, A-C, A-D, B-D, C-D, C-F, C-G, D-E, D-F, F-G, F-H, G-H
+  choices:
+    - A → B → D → E → C → F → G → H
+    - A → C → F → H → G → E → D → B
+    - A → C → G → H → F → D → E → B
+    - A → D → B → E → C → G → H → F
+format: choice
+answer:
+  value: A → C → F → H → G → E → D → B
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 깊이 우선 탐색
+    course2015: 알고리즘
+related: []
+hint: 'DFS는 현재 정점에서 갈 수 있는 미방문 이웃이 있는 동안은 되돌아가지 않는다.'
+firstIdea: '각 순서에서 다음 정점이 현재(또는 되돌아간 가장 최근) 정점의 이웃인지 확인한다.'
+steps:
+  - title: 규칙
+    body: 다음 방문 정점은 스택 맨 위 정점의 미방문 이웃이어야 한다. 미방문 이웃이 없을 때만 되돌아간다.
+    why: 깊이 우선이므로 가장 최근에 방문한 정점부터 확장한다.
+  - title: 위반 찾기
+    body: A→C→F→H→G까지는 가능하다. G와 H의 미방문 이웃이 없으므로 F로 돌아가는데, F에는 미방문 이웃 D가 있다. 그런데 D를 건너뛰고 D의 이웃인 E로 갔으므로 불가능하다.
+    why: E는 D하고만 연결되어 있다.
+  - title: 나머지
+    body: 다른 세 순서는 이 규칙을 지키며 따라갈 수 있다.
+    why: 이웃을 고르는 순서는 자유이므로 여러 DFS 순서가 가능하다.
+pitfalls:
+  - 알파벳 순서로만 탐색해야 한다고 가정하면 여러 선택지를 틀렸다고 판단하게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 간선과 DFS 가능 순서 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

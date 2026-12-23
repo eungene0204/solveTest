@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 13
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5047, 0.0484, 0.9828, 0.2134 ]
+problem:
+  passage: 2025-grade9-cs-database-13
+  passageOnly: true
+  body: 데이터베이스 접근제어(access control)에 대한 설명으로 옳은 것은?
+  choices:
+    - 강제 접근제어는 정보를 유출 시키는 트로이 목마 공격에 대하여 임의 접근제어보다 취약하다.
+    - 임의 접근제어는 데이터 소유자가 데이터에 대한 접근 권한을 제어하며, 주체 간 권한 위임이 가능하다.
+    - 역할 기반 접근제어는 역할의 권한 변경 시 사용자마다 변경된 권한을 적용해야 한다.
+    - Bell-LaPadula 모델은 허가 등급이 높은 주체가 허가 등급이 낮은 객체를 기록할 수 있다.
+format: choice
+answer:
+  value: 임의 접근제어는 데이터 소유자가 데이터에 대한 접근 권한을 제어하며, 주체 간 권한 위임이 가능하다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 접근제어
+    course2015: 데이터베이스론
+  - label: MAC·DAC·RBAC
+    course2015: 데이터베이스론
+related: []
+hint: '임의·강제·역할 기반 접근제어에서 권한을 누가, 무엇을 기준으로 정하는지 비교해 보자.'
+firstIdea: '각 모델의 결정 주체와 Bell-LaPadula의 읽기·쓰기 규칙을 확인한다.'
+steps:
+  - title: 임의 접근제어
+    body: 임의 접근제어(DAC)는 객체 소유자가 재량으로 권한을 부여·회수하며 다른 주체에게 위임할 수 있다. 이 설명이 옳다.
+    why: GRANT의 WITH GRANT OPTION이 대표적 예이다.
+  - title: 틀린 설명
+    body: 강제 접근제어는 등급 규칙을 시스템이 강제해 트로이 목마에 DAC보다 강하다. RBAC는 역할의 권한만 바꾸면 소속 사용자에게 적용된다. Bell-LaPadula는 낮은 등급 객체에 쓰기를 금지(no write down)한다.
+    why: 각 모델의 장점과 규칙을 반대로 서술했다.
+pitfalls:
+  - Bell-LaPadula는 "위로 읽기 금지, 아래로 쓰기 금지"이다. 무결성 모델인 Biba와 방향이 반대다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

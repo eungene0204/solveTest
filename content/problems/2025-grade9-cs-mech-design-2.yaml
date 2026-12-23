@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.2268, 0.4959, 0.3012 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-2
+  passageOnly: true
+  body: 지름이 10 mm, 피치가 3 mm인 2줄 나사를 3회전 하였을 때, 나사의 축방향 진행거리[mm]는?
+  choices:
+    - '6'
+    - '9'
+    - '18'
+    - '30'
+format: choice
+answer:
+  value: '18'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 나사의 리드
+    course2015: 기계설계
+related: []
+hint: '한 바퀴에 나아가는 거리는 피치만으로 정해지지 않는다.'
+firstIdea: '리드 $l=np$를 구해 회전수를 곱한다.'
+steps:
+  - title: 리드
+    body: 2줄 나사의 리드는 $l=2\times3=6$ mm
+    why: 줄 수만큼 한 회전당 진행거리가 늘어난다.
+  - title: 진행거리
+    body: 3회전이면 $6\times3=18$ mm
+    why: 지름 10 mm는 진행거리에 영향을 주지 않는다.
+pitfalls:
+  - 줄 수를 무시해 9를 고르는 실수
+  - 지름을 곱해 30을 고르는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 리드 6, 18 mm 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

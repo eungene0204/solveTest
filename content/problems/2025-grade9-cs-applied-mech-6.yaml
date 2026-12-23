@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.6622, 0.9823, 0.9645 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-6
+  passageOnly: true
+  body: |-
+    그림과 같은 T형 단면의 수평 소성중립축에 대한 소성모멘트 $M_p$는? (단, 단면은 탄성－완전소성 재료로 구성되어 있으며, 인장과 압축의 항복응력은 $\sigma_y$이다) (그림: 플랜지 폭 $5b$, 두께 $b$, 그 아래 복부 폭 $b$, 높이 $5b$)
+  choices:
+    - $5b^3\sigma_y$
+    - $10b^3\sigma_y$
+    - $15b^3\sigma_y$
+    - $20b^3\sigma_y$
+format: choice
+answer:
+  value: $15b^3\sigma_y$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 소성모멘트와 소성중립축
+    course2015: 응용역학개론
+related: []
+hint: '소성중립축은 도심이 아니라 면적을 어떻게 나누는 위치인지 생각하자.'
+firstIdea: '상하 면적이 같아지는 축을 먼저 찾고, 그 축에 대한 두 면적의 1차모멘트를 더한다.'
+steps:
+  - title: 소성중립축 위치
+    body: 플랜지 면적은 $5b^2$, 복부 면적도 $5b^2$이다. 따라서 면적을 이등분하는 축은 플랜지와 복부의 경계이다.
+    why: 전 단면이 $\pm\sigma_y$이므로 축력이 0이려면 인장·압축 면적이 같아야 한다.
+  - title: 소성모멘트
+    body: |-
+      플랜지 도심은 축에서 $b/2$, 복부 도심은 $5b/2$ 떨어져 있다.
+
+      $M_p=\sigma_y\left(5b^2\cdot\dfrac{b}{2}+5b^2\cdot\dfrac{5b}{2}\right)=15b^3\sigma_y$
+    why: 각 면적의 합력 $\sigma_yA$에 도심까지의 거리를 곱한다.
+pitfalls:
+  - 탄성중립축(도심)을 소성중립축으로 쓰는 실수
+  - 한쪽 면적의 모멘트만 계산하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 소성중립축·Mp=15b³σy 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

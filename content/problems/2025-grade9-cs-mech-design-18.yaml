@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 18
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.2447, 0.9823, 0.3738 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-18
+  passageOnly: true
+  body: 양면에 동일한 패드가 삽입된 캘리퍼형 디스크 브레이크를 19.2 kW의 동력이 가해지는 축에 설치하였다. 회전속도가 600 rpm인 축의 회전을 멈추기 위해 한쪽 마찰패드가 원판에 작용해야 하는 최소 마찰력 [kN]은? (단, 접촉면은 균일마모조건이며, 원판 중심으로부터 패드 중심까지의 거리는 80 mm이고, $\pi=3$이다)
+  choices:
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+format: choice
+answer:
+  value: '2'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 디스크 브레이크
+    course2015: 기계설계
+related: []
+hint: '패드가 두 면에서 토크를 나누어 맡는다.'
+firstIdea: '$T=P/\omega$를 구하고 $T=2FR$로 푼다.'
+steps:
+  - title: 제동토크
+    body: $\omega=\dfrac{2\times3\times600}{60}=60$ rad/s, $T=\dfrac{19200}{60}=320$ N·m
+    why: 축에 가해지는 토크 이상을 내야 멈춘다.
+  - title: 한쪽 마찰력
+    body: $2F\times0.08=320$에서 $F=2000$ N $=2$ kN
+    why: 양면의 마찰력이 같은 반지름에서 작용한다.
+pitfalls:
+  - 패드 한쪽만 계산해 4를 고르는 실수
+  - 마찰계수를 가정해 누르는 힘을 구하는 실수(묻는 것은 마찰력)
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. F=2 kN 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

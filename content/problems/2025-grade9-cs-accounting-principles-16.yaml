@@ -1,0 +1,74 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.2789 ]
+problem:
+  passage: 2025-grade9-cs-accounting-principles-16
+  passageOnly: true
+  body: |-
+    다음은 (주)한국의 건설계약 관련 자료이다. (주)한국이 20×1년도에 인식할 공사수익은?
+
+    ○ 20×1년 1월 1일 건설공사 시작
+
+    ○ 건설계약 기간: 3년
+
+    ○ 공사계약금액: ￦ 100억
+
+    ○ 총예상원가: ￦ 80억
+
+    ○ 20×1년 당기 발생원가: ￦ 40억
+
+    ○ 진행률(투입법)에 따라 수익과 비용 인식
+  choices:
+    - ￦ 10억
+    - ￦ 20억
+    - ￦ 50억
+    - ￦ 60억
+format: choice
+answer:
+  value: ￦ 50억
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 건설계약
+    course2015: 회계원리
+  - label: 진행률
+    course2015: 회계원리
+related: []
+hint: '투입법 진행률은 당기까지 발생한 원가를 총예상원가로 나눈 값입니다.'
+firstIdea: '진행률을 구해 계약금액에 곱한다.'
+steps:
+  - title: 진행률
+    body: |-
+      $$
+      \frac{40}{80}=50\%
+      $$
+    why: 첫해이므로 누적 발생원가가 당기 발생원가다.
+  - title: 수익 인식
+    body: 공사수익 $=100\times 0.5=50$억 원이다. 참고로 공사원가 40억을 빼면 공사이익은 10억이다(①은 이익을 고른 값).
+    why: 누적 수익에서 전기까지 인식액을 빼는데 첫해에는 전기분이 없다.
+pitfalls:
+  - 문제는 공사수익이지 공사이익이 아니다.
+  - 진행률 분모에 계약금액을 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 원문·정답 대조, 해설 전 풀이 일치. 공사수익 50억 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.584, 0.9821, 0.8601 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-20
+  passageOnly: true
+  body: |-
+    다음 함수는 0보다 큰 자연수 n이 입력될 때, 1 2 3 4 … n 순서로 출력하는 재귀 함수이다. (가) ～ (다)에 들어갈 내용을 바르게 연결한 것은?
+
+    ```c
+    void fun(int n) {
+        if ( (가) ) {
+            (나)
+        }
+        (다)
+    }
+    ```
+  choices:
+    - (가) n > 0, (나) printf("%d ", n); (다) fun(n-1);
+    - (가) n > 0, (나) fun(n-1); (다) printf("%d ", n);
+    - (가) n > 1, (나) printf("%d ", n); (다) fun(n-1);
+    - (가) n > 1, (나) fun(n-1); (다) printf("%d ", n);
+format: choice
+answer:
+  value: (가) n > 1, (나) fun(n-1); (다) printf("%d ", n);
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 재귀 함수
+    course2015: 알고리즘
+related: []
+hint: '(다)는 if 블록 바깥이라 조건이 거짓일 때도 실행된다. n=0으로 호출되면 무엇이 출력될까?'
+firstIdea: '출력 순서를 정한 뒤, 가장 깊은 호출까지 직접 따라가 본다.'
+steps:
+  - title: 출력 순서
+    body: 1부터 출력하려면 작은 n의 처리가 끝난 뒤 현재 n을 출력해야 하므로 (나)는 fun(n-1), (다)는 printf이다.
+    why: 호출에서 돌아오는 순서가 작은 수부터이다.
+  - title: 조건 결정
+    body: (다)는 항상 실행된다. 조건이 n > 0이면 fun(0)까지 호출되어 0도 출력된다. n > 1이면 n=1에서 재귀 없이 1만 출력하므로 1 2 … n이 된다.
+    why: 가장 작은 호출이 n=1이어야 한다.
+  - title: 검산
+    body: n=2이면 fun(1)이 1을 출력하고 돌아온 뒤 2를 출력한다.
+    why: 작은 입력으로 순서와 범위를 확인한다.
+pitfalls:
+  - n > 0을 고르면 출력 맨 앞에 0이 붙는다. (다)가 if 밖에 있다는 점이 핵심이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

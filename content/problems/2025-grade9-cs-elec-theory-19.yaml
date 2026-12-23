@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.4024, 0.9821, 0.728 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-19
+  passageOnly: true
+  body: |-
+    그림의 회로에서 교류 전류의 진폭 $I_m$ [A]이 최소가 되는 주파수 $f$ [Hz]와 이 주파수에서 전류의 진폭 $I_m$ [A]은? (단, $v(t)=100\sin(2\pi ft)$ [V]이고, $i(t)=I_m\sin(2\pi ft+\theta)$ [A]이다)
+
+    [회로] 전원에 1 [Ω]이 직렬로 있고, 그 뒤에 4 [Ω], 0.1 [H], 0.4 [F]가 병렬로 연결되어 있다.
+  choices:
+    - $f=\frac{1}{0.4\pi}$, $I_m=20$
+    - $f=\frac{1}{0.4\pi}$, $I_m=100$
+    - $f=\frac{1}{0.2\pi}$, $I_m=20$
+    - $f=\frac{1}{0.2\pi}$, $I_m=100$
+format: choice
+answer:
+  value: $f=\frac{1}{0.4\pi}$, $I_m=20$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 병렬공진
+    course2015: 전기이론
+  - label: 임피던스
+    course2015: 전기이론
+related: []
+hint: '전류가 가장 작다는 것은 전원에서 본 임피던스가 가장 크다는 뜻입니다. 병렬 LC 부분이 언제 그렇게 될까요?'
+firstIdea: '병렬공진 $\omega_0=1/\sqrt{LC}$에서 L과 C의 전류가 상쇄됩니다.'
+steps:
+  - title: 공진 주파수
+    body: $\omega_0=1/\sqrt{0.1\times0.4}=5$ rad/s이므로 $f=\dfrac{5}{2\pi}=\dfrac{1}{0.4\pi}$ Hz
+    why: 공진에서 병렬부의 어드미턴스는 컨덕턴스만 남아 최소입니다.
+  - title: 전류 진폭
+    body: 병렬부는 4 Ω만 남아 전체 $1+4=5\ \Omega$, $I_m=100/5=20$ A. 따라서 ①입니다.
+    why: 공진 시 LC 병렬부는 개방처럼 보입니다.
+pitfalls:
+  - 공진에서 LC 병렬부를 단락으로 보면 $I_m=100$이 됩니다.
+  - $\omega_0$와 $f$를 혼동하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. ω0=5, Im=20 검산, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

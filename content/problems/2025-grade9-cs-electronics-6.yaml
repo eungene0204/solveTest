@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.1952, 0.9823, 0.4904 ]
+problem:
+  passage: 2025-grade9-cs-electronics-6
+  passageOnly: true
+  body: |-
+    다음 BJT 증폭회로에서 컬렉터 전류 $I_C$ [mA]에 가장 가까운 값은? (단, 다이오드의 순방향 전압강하는 0.7 [V], 직류 전류이득 $\beta_{DC}=100$이고, 저항성분은 무시한다)
+
+    [회로] 컬렉터 귀환 바이어스. $V_{CC}=+10$ [V]에서 $R_C=2$ [kΩ]($I_B+I_C$가 흐름)을 거쳐 컬렉터에 연결되고, 컬렉터와 베이스 사이에 $R_B=100$ [kΩ], 이미터는 접지이다.
+  choices:
+    - '2.1'
+    - '3.1'
+    - '4.1'
+    - '5.1'
+format: choice
+answer:
+  value: '3.1'
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 컬렉터 귀환 바이어스
+    course2015: 전자공학개론
+  - label: KVL
+    course2015: 전자공학개론
+related: []
+hint: '$R_C$에 흐르는 전류는 $I_C$만이 아닙니다. 전원에서 $R_C$, $R_B$, 베이스-이미터를 거치는 루프를 따라가 보세요.'
+firstIdea: '$V_{CC}=(I_B+I_C)R_C+I_BR_B+0.7$을 $I_B$에 대해 풉니다.'
+steps:
+  - title: 루프 방정식
+    body: $10=101I_B\times2\,\mathrm k+I_B\times100\,\mathrm k+0.7$
+    why: $I_C=\beta I_B$이므로 $R_C$ 전류는 $(\beta+1)I_B$입니다.
+  - title: 전류
+    body: $I_B=9.3/302\,\mathrm{k\Omega}\approx30.8\ \mu$A, $I_C=100I_B\approx3.08$ mA이므로 ②(3.1)입니다.
+    why: 가장 가까운 보기를 고릅니다.
+pitfalls:
+  - 고정 바이어스처럼 $I_B=9.3/100\,\mathrm k$로 두면 9.3 mA가 나와 보기에 없습니다.
+  - $R_C$ 전압강하를 무시하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. IC≈3.08 mA 검산, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

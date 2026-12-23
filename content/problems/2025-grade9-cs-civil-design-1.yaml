@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 1
+paperType: na
+paperPage: 1
+paperCrop: [ 0.0194, 0.161, 0.4958, 0.2926 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-1
+  passageOnly: true
+  body: 양단이 힌지로 지지된 콘크리트 압축부재의 장주효과를 무시할 수 있는 비지지길이 $l_u$의 최댓값 [mm]은? (단, 압축부재 단면의 최소 회전반경 $r$은 200 mm이고, 비횡구속 골조의 압축부재이다)
+  choices:
+    - 1,100
+    - 2,200
+    - 3,300
+    - 4,400
+format: choice
+answer:
+  value: 4,400
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 장주효과 무시 조건
+    course2015: 토목설계
+related: []
+hint: '비횡구속 골조에 적용하는 세장비 한계값과 양단 힌지의 유효길이계수를 떠올리자.'
+firstIdea: '$\dfrac{kl_u}{r}\le22$에 $k$와 $r$을 넣어 $l_u$를 푼다.'
+steps:
+  - title: 세장비 제한
+    body: 콘크리트구조 설계기준에서 비횡구속 골조의 압축부재는 $kl_u/r\le22$이면 장주효과를 무시할 수 있다.
+    why: 횡구속 골조의 $34-12(M_1/M_2)$ 식과 구분해야 한다.
+  - title: 비지지길이
+    body: 양단 힌지는 $k=1.0$이므로 $l_u\le\dfrac{22\times200}{1.0}=4400$ mm
+    why: 문제가 제시한 지지조건의 유효길이계수를 쓴다.
+pitfalls:
+  - 횡구속 골조의 한계값(34 또는 40)을 적용하는 실수
+  - 유효길이계수를 2로 잡아 절반인 2,200을 고르는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. klu/r≤22, lu=4400 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

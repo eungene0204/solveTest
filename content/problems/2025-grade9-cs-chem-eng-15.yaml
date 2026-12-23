@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 15
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.2071 ]
+problem:
+  passage: 2025-grade9-cs-chem-eng-15
+  passageOnly: true
+  body: 다음 가역반응이 평형상태에 있을 때, 화학평형이 오른쪽으로 이동하지 않는 조작은? (단, 정반응은 흡열반응이다)
+
+    $\mathrm{As_4O_6}(s)+6\mathrm C(s)\rightleftharpoons\mathrm{As_4}(g)+6\mathrm{CO}(g)$
+  choices:
+    - 반응기 부피 증가
+    - 반응기 온도 증가
+    - $\mathrm{CO}(g)$를 반응기로부터 제거
+    - $\mathrm{As_4O_6}(s)$를 반응기에 첨가
+format: choice
+answer:
+  value: $\mathrm{As_4O_6}(s)$를 반응기에 첨가
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 르샤틀리에 원리
+    course2015: 화학공학일반
+  - label: 불균일 평형
+    course2015: 화학공학일반
+related: []
+hint: "조작마다 반응지수 $Q$나 평형상수 $K$가 달라지는지 따져 본다."
+firstIdea: 반응지수 Q를 변화시키는 조작인지 따진다.
+steps:
+  - title: 평형식
+    body: $K=P_{\mathrm{As_4}}P_{\mathrm{CO}}^6$
+    why: 순수한 고체의 활동도는 1이라 식에 나타나지 않는다.
+  - title: 조작 판정
+    body: 부피 증가는 기체 몰수가 많은 생성물 쪽, 흡열 반응의 온도 증가와 CO 제거도 정방향이다. 고체 첨가는 Q를 바꾸지 않아 이동이 없다.
+    why: ④만 평형식에 영향이 없다.
+pitfalls:
+  - 반응물을 넣으면 무조건 오른쪽이라고 판단하지 않는다. 고체는 예외다.
+  - 부피 증가는 압력 감소이므로 기체 몰수가 늘어나는 방향이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 힌트의 고체 단서 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.8385, 0.9822, 0.9818 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-20
+  passageOnly: true
+  body: 질량 $6.6\times10^{-24}$ g인 입자가 $2.0\times10^{8}\ \mathrm{m\,s^{-1}}$의 속력으로 움직일 때, 드브로이(de Broglie) 파장[nm]은? (단, 플랑크 상수는 $6.6\times10^{-34}$ J·s이다)
+  choices:
+    - $5.0\times10^{-7}$
+    - $5.0\times10^{-6}$
+    - $5.0\times10^{-5}$
+    - $5.0\times10^{-4}$
+format: choice
+answer:
+  value: $5.0\times10^{-7}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 드브로이 파장
+    course2015: 화학
+  - label: 물질파
+    course2015: 화학
+related: []
+hint: J·s와 맞추려면 질량 단위를 무엇으로 바꿔야 하는지 확인한다.
+firstIdea: $\lambda=h/mv$에 SI 단위로 대입한 뒤 마지막에 nm로 바꾼다.
+steps:
+  - title: 단위 변환
+    body: $m=6.6\times10^{-27}$ kg
+    why: $1\ \mathrm J=1\ \mathrm{kg\,m^2\,s^{-2}}$이므로 kg을 써야 한다.
+  - title: 파장
+    body: $\lambda=\dfrac{6.6\times10^{-34}}{6.6\times10^{-27}\times2.0\times10^{8}}=5.0\times10^{-16}$ m
+    why: 드브로이 관계식이다.
+  - title: nm 환산
+    body: $5.0\times10^{-16}\times10^{9}=5.0\times10^{-7}$ nm
+    why: $1\ \mathrm m=10^9$ nm이다.
+pitfalls:
+  - g을 kg으로 바꾸지 않으면 1000배 틀려 지수가 어긋난다.
+  - m에서 nm로 바꿀 때 지수의 부호를 거꾸로 적용하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 파장 5.0e-7 nm 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.4294, 0.9822, 0.6902 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-19
+  passageOnly: true
+  body: 그림과 같은 동기발전기의 페이서도에 대한 설명으로 옳지 않은 것은?
+
+
+    [페이서도] $\tilde{E}_a=\tilde{V}_s+jX_s\tilde{I}_a$, $\tilde{I}_a$는 $\tilde{V}_s$보다 $\theta$ 뒤지고, $\tilde{E}_a$는 $\tilde{V}_s$보다 $\delta$ 앞선다. $jX_sI_a$의 수평 성분은 $X_sI_a\sin\theta$, 수직 성분은 $X_sI_a\cos\theta$이다.
+  choices:
+    - $E_a\cos\delta=V_s$이면 무효전력은 0이 된다.
+    - 최대출력전력은 부하각 $\delta=90^\circ$에서 발생한다.
+    - $\tilde{I}_a$가 $\tilde{V}_s$보다 위상이 뒤지면 양의 무효전력 값을 갖는다.
+    - $X_sI_a\sin\theta$와 $X_sI_a\cos\theta$는 각각 유효전력과 무효전력에 비례한다.
+format: choice
+answer:
+  value: $X_sI_a\sin\theta$와 $X_sI_a\cos\theta$는 각각 유효전력과 무효전력에 비례한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 동기발전기 페이서도
+    course2015: 전기기기
+  - label: 유효·무효전력
+    course2015: 전기기기
+related: []
+hint: "한 상의 페이저도에서 유효전력과 무효전력의 식을 직접 세운 뒤 각 설명을 대조하세요."
+firstIdea: '$X_sI_a\cos\theta=E_a\sin\delta$, $X_sI_a\sin\theta=E_a\cos\delta-V_s$.'
+steps:
+  - title: 성분 해석
+    body: $X_sI_a\cos\theta\propto P$, $X_sI_a\sin\theta\propto Q$입니다. ④는 둘을 바꿔 썼으므로 틀립니다.
+    why: $V_s$가 일정할 때 $I\cos\theta$가 유효성분입니다.
+  - title: 나머지
+    body: ① $E_a\cos\delta=V_s$면 $\sin\theta=0$, ② $P=\dfrac{E_aV_s}{X_s}\sin\delta$는 90°에서 최대, ③ 지상전류에서 발전기는 $Q>0$을 공급합니다.
+    why: 원통형 동기기의 출력식입니다.
+pitfalls:
+  - 수평 성분이라고 유효전력으로 보면 안 됩니다. 기준은 전류의 위상각입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 페이서 유효·무효 성분 확인, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

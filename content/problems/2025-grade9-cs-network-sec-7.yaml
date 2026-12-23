@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.1826 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-7
+  passageOnly: true
+  body: 블록체인에서 보유한 자산에 대한 지분율에 비례하여 의사결정 권한을 주는 합의 알고리즘은?
+  choices:
+    - PoS(Proof of Stake)
+    - PoW(Proof of Work)
+    - PRNG(Pseudo-Random Number Generator)
+    - PBFT(Practical Byzantine Fault Tolerance)
+format: choice
+answer:
+  value: PoS(Proof of Stake)
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 블록체인 합의 알고리즘
+    course2015: 네트워크 보안
+related: []
+hint: '합의 방식마다 "무엇을 많이 가진 참여자에게 힘이 실리는가"를 비교해 보자.'
+firstIdea: '의사결정 권한의 기준이 무엇인지(지분·연산력·투표)에 따라 합의 방식을 구분한다.'
+steps:
+  - title: 권한의 기준 확인
+    body: 보유 자산의 지분에 비례해 블록 생성·검증 권한을 주는 방식은 지분증명, PoS(Proof of Stake)다. 답은 ①이다.
+    why: stake가 곧 지분이다.
+  - title: 다른 보기 배제
+    body: PoW(②)는 연산 작업량(해시 퍼즐)에 따라 권한을 얻고, PBFT(④)는 검증 노드 간 메시지 교환과 다수 동의로 합의한다. PRNG(③)는 의사난수 생성기로 합의 알고리즘이 아니다.
+    why: 권한 배분 기준이 서로 다르다.
+pitfalls:
+  - PoS와 PoW를 약자만 보고 바꿔 고르지 않도록 S(Stake)와 W(Work)를 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

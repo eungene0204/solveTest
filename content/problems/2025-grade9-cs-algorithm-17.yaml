@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.7842, 0.4957, 0.8768 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-17
+  passageOnly: true
+  body: 백트래킹(backtracking)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 스택(stack)을 이용하여 구현할 수 있다.
+    - 재귀적(recursive)으로 구현할 수 있다.
+    - 제약 충족(constraint satisfaction) 문제에 유용하다.
+    - 균형 탐색 트리(balanced search tree) 구조를 유지한다.
+format: choice
+answer:
+  value: 균형 탐색 트리(balanced search tree) 구조를 유지한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 백트래킹
+    course2015: 알고리즘
+related: []
+hint: '백트래킹이 해를 찾는 절차(탐색, 조건 검사, 되돌아가기)를 떠올려 보자.'
+firstIdea: '백트래킹의 동작(깊이 우선 탐색과 가지치기)에 맞는지 확인한다.'
+steps:
+  - title: 동작 원리
+    body: 상태 공간 트리를 깊이 우선으로 탐색하고 조건에 어긋나면 되돌아간다. 균형 탐색 트리를 유지하는 것은 AVL·레드-블랙 트리의 일이다.
+    why: 탐색 기법과 자료구조는 다른 개념이다.
+  - title: 나머지 확인
+    body: 재귀 또는 명시적 스택으로 구현하며, N-Queen 같은 제약 충족 문제에 유용하다.
+    why: 되돌아갈 지점을 후입선출로 기억한다.
+pitfalls:
+  - 상태 공간 "트리"라는 말에 균형 트리를 연결하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 힌트 완화(④ 직접 지목)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

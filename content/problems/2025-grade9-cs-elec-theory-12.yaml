@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.2298, 0.9768, 0.3244 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-12
+  passageOnly: true
+  body: 평형 3상 회로의 Δ결선 부하에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 각 선전류의 위상차는 $120^\circ$이다.
+    - 상전압과 선간전압의 크기가 같다.
+    - 상전류 크기는 선전류 크기의 $\sqrt3$배이다.
+    - 상전류와 선전류 사이의 위상차가 존재한다.
+format: choice
+answer:
+  value: 상전류 크기는 선전류 크기의 $\sqrt3$배이다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: Δ결선
+    course2015: 전기이론
+  - label: 선전류와 상전류
+    course2015: 전기이론
+related: []
+hint: "Δ결선의 회로와 페이저도를 그려 상의 양과 선의 양을 표시한 뒤, 네 설명을 하나씩 대조하세요."
+firstIdea: '$I_l=\sqrt3 I_p\angle-30^\circ$, $V_l=V_p$를 떠올립니다.'
+steps:
+  - title: 전류 관계
+    body: 선전류 크기는 상전류의 $\sqrt3$배이므로, 상전류는 선전류의 $1/\sqrt3$배입니다. ③이 거꾸로 쓴 설명입니다.
+    why: 한 선전류는 120° 차이 나는 두 상전류의 벡터차입니다.
+  - title: 나머지 확인
+    body: ① 평형이므로 선전류끼리 120°, ② 각 상이 두 선 사이에 연결되어 $V_p=V_l$, ④ 선전류는 상전류보다 30° 뒤집니다. 모두 옳습니다.
+    why: Δ결선의 기본 성질입니다.
+pitfalls:
+  - $\sqrt3$배의 방향(선전류가 크다)을 확인하지 않으면 놓칩니다.
+  - Y결선의 전압 관계와 섞지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. Δ결선 선·상전류 관계 확인, ③ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

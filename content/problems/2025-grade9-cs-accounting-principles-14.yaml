@@ -1,0 +1,74 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 14
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.3931, 0.4958, 0.5904 ]
+problem:
+  passage: 2025-grade9-cs-accounting-principles-14
+  passageOnly: true
+  body: |-
+    다음 자료를 이용한 수정분개가 당기순이익에 미치는 영향은?
+
+    계정과목: 수정전시산표 잔액 → 수정후시산표 잔액
+
+    ○ 선급비용 ￦ 2,000 → ￦ 1,000
+
+    ○ 미지급비용 ￦ 2,000 → ￦ 3,000
+
+    ○ 선수수익 ￦ 1,500 → ￦ 2,500
+
+    ○ 미수수익 ￦ 3,000 → ￦ 4,000
+  choices:
+    - ￦ 1,000 감소
+    - ￦ 2,000 감소
+    - ￦ 3,000 감소
+    - ￦ 4,000 감소
+format: choice
+answer:
+  value: ￦ 2,000 감소
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 수정분개
+    course2015: 회계원리
+  - label: 당기순이익
+    course2015: 회계원리
+related: []
+hint: '각 계정의 잔액 증감이 수익과 비용 중 어느 쪽에 영향을 주는지 부호를 붙여 보세요.'
+firstIdea: '선급·선수는 현금이 먼저, 미지급·미수는 발생이 먼저인 계정으로 분개를 복원한다.'
+steps:
+  - title: 계정별 영향
+    body: 선급비용 1,000 감소 → 비용 +1,000 (이익 −1,000). 미지급비용 1,000 증가 → 비용 +1,000 (이익 −1,000). 선수수익 1,000 **증가** → 수익에서 부채로 이연 (이익 −1,000). 미수수익 1,000 증가 → 수익 +1,000 (이익 +1,000).
+    why: 자산·부채 변동의 상대계정이 손익이다.
+  - title: 합계
+    body: |-
+      $$
+      \begin{aligned}&-1{,}000-1{,}000-1{,}000+1{,}000\\&=-2{,}000\end{aligned}
+      $$
+
+      당기순이익은 2,000원 감소한다. 선수수익의 증가를 수익 증가로 보면 방향이 틀린다.
+    why: 선수수익 증가는 아직 벌지 않은 몫이 늘었다는 뜻이다.
+pitfalls:
+  - 선수수익 증가를 수익 증가로 착각하면 0원이 된다.
+  - 잔액 차이의 부호를 계정 성격(자산·부채)에 맞춰 해석한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 원문·정답 대조, 해설 전 풀이 일치. 당기순이익 -2,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

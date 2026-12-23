@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.3859, 0.4957, 0.7847 ]
+problem:
+  passage: 2025-grade9-cs-computer-10
+  passageOnly: true
+  body: |-
+    다음 그림은 TCP 기반 서버와 클라이언트 간 소켓 통신을 위한 함수 호출 관계를 나타낸다. (가) ～ (다)에 들어갈 내용을 바르게 연결한 것은?
+
+    서버: socket() → bind() → (가) → (나) → read()/write() → close()
+    클라이언트: socket() → connect() → read()/write() → close()
+    클라이언트의 connect()에서 서버의 (가)와 (나) 사이로 '연결요청', 양쪽 read()/write() 사이에 (다), close() 사이에 '연결종료' 화살표가 있다.
+  choices:
+    - (가) request( ), (나) accept( ), (다) 연결 종료 요청
+    - (가) accept( ), (나) connect( ), (다) 연결 종료 요청
+    - (가) listen( ), (나) accept( ), (다) 데이터 송수신
+    - (가) request( ), (나) connect( ), (다) 데이터 송수신
+format: choice
+answer:
+  value: (가) listen( ), (나) accept( ), (다) 데이터 송수신
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 소켓 프로그래밍
+    course2015: 컴퓨터일반
+  - label: TCP 연결
+    course2015: 컴퓨터일반
+related: []
+hint: '서버는 bind 뒤에 연결을 "기다릴 준비"를 하고, 요청이 오면 "받아들인다".'
+firstIdea: '서버 쪽 호출 순서 socket → bind → (가) → (나)를 채운다.'
+steps:
+  - title: 서버 함수 순서
+    body: 서버는 socket(), bind() 후 listen()으로 연결 대기 상태가 되고, accept()로 클라이언트의 connect() 요청을 수락한다. 따라서 (가)는 listen(), (나)는 accept()이다.
+    why: accept()는 대기열에 들어온 연결 요청을 꺼내므로 listen()이 먼저여야 한다.
+  - title: (다) 확인
+    body: (다)는 양쪽의 read()/write() 사이를 잇는 화살표이므로 데이터 송수신이다. 연결 종료는 그 아래 close()가 담당한다.
+    why: 읽기·쓰기는 연결이 수립된 뒤의 데이터 교환이다.
+pitfalls:
+  - connect()는 클라이언트가 호출하는 함수이므로 서버 쪽 칸에 넣지 않는다. request()는 소켓 API 함수가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

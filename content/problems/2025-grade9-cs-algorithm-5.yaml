@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9821, 0.2614 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-5
+  passageOnly: true
+  body: 그림과 같은 과정을 포함하여 정렬을 실행하는 알고리즘은?
+
+
+    30 20 95 25 40 50 55 10 70 90 60 45 75 80 15를 두 개씩 묶어 정렬한 뒤, 정렬된 묶음 두 개씩을 차례로 이어 4개·8개 단위의 정렬된 구간을 만들고 마지막에 전체가 10 15 20 … 95로 정렬된다.
+  choices:
+    - 퀵 정렬
+    - 셸 정렬(shell sort)
+    - 기수 정렬(radix sort)
+    - 병합 정렬(merge sort)
+format: choice
+answer:
+  value: 병합 정렬(merge sort)
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 병합 정렬
+    course2015: 알고리즘
+related: []
+hint: '작은 정렬된 묶음 두 개를 합쳐 더 큰 정렬된 묶음을 만드는 모습을 보자.'
+firstIdea: '그림의 화살표가 "나누기"인지 "합치기"인지 확인한다.'
+steps:
+  - title: 그림 읽기
+    body: 2개씩 짝을 지어 정렬한 뒤 4개, 8개, 전체로 정렬된 구간을 차례로 합친다. 이는 병합 정렬이다.
+    why: 정렬된 두 부분을 하나로 병합하는 과정이 반복된다.
+  - title: 다른 정렬
+    body: 퀵 정렬은 피벗으로 분할하고, 셸 정렬은 간격을 둔 삽입 정렬, 기수 정렬은 자릿수별 분류이다.
+    why: 그림에는 피벗, 간격, 자릿수 분류가 없다.
+pitfalls:
+  - 그림이 아래로 모이는 모양이라는 점이 상향식 병합의 표지이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

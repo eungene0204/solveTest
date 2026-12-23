@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 1
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.0997, 0.4957, 0.1924 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-1
+  passageOnly: true
+  body: 마찰력에 대한 일반적인 설명으로 옳지 않은 것은?
+  choices:
+    - 마찰력은 접촉면의 크기에 상관없다.
+    - 최대정지마찰력은 운동마찰력보다 작다.
+    - 마찰력은 항상 움직이는 방향의 반대 방향으로 작용한다.
+    - 마찰력이 최대정지마찰력에 도달했을 때 마찰각도 최댓값을 갖는다.
+format: choice
+answer:
+  value: 최대정지마찰력은 운동마찰력보다 작다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 마찰력의 성질
+    course2015: 응용역학개론
+related: []
+hint: "정지해 있는 물체와 미끄러지는 물체의 마찰, 그리고 마찰각의 정의를 선택지마다 대 보자."
+firstIdea: '정지마찰, 최대정지마찰, 운동마찰의 크기 관계와 마찰각의 정의를 선택지 하나하나에 대 본다.'
+steps:
+  - title: 마찰력의 기본 성질 확인
+    body: 쿨롱 마찰 법칙에서 마찰력의 한계값은 $F=\mu N$이며 겉보기 접촉 면적과 무관하다. 따라서 ①은 옳다. 마찰력은 상대 운동(또는 운동하려는 경향)을 방해하는 방향으로 작용하므로 일반적 설명으로 ③도 옳게 본다.
+    why: 마찰계수와 수직항력만으로 한계 마찰력이 정해진다는 것이 판단 기준이다.
+  - title: 정지와 운동 마찰 비교
+    body: 일반적으로 $\mu_s>\mu_k$이므로 최대정지마찰력은 운동마찰력보다 크다. ②는 대소 관계를 뒤집었으므로 옳지 않다.
+    why: 움직이기 시작한 뒤에는 접촉면의 맞물림이 약해져 저항이 줄어든다.
+  - title: 마찰각 확인
+    body: 마찰각은 수직항력과 전체 접촉 반력이 이루는 각으로 $\tan\phi=F/N$이다. $F$가 최대정지마찰력에 이르면 $\tan\phi_s=\mu_s$로 최대가 되므로 ④는 옳다.
+    why: 마찰각은 마찰력에 따라 0에서 정지마찰각까지 변한다.
+pitfalls:
+  - 정지마찰계수와 운동마찰계수의 대소를 반대로 외우는 실수
+  - "'접촉 면적에 상관없다'를 틀린 설명으로 고르는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 마찰 일반 성질 확인; 정답을 암시하던 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

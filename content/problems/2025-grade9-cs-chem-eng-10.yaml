@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.7772, 0.4958, 0.9108 ]
+problem:
+  passage: 2025-grade9-cs-chem-eng-10
+  passageOnly: true
+  body: 탈거탑에서 Murphree 효율($\eta_M$)과 총괄 효율($\eta_O$)이 같고 평형선과 조작선이 직선일 때, 평형선의 기울기는? (단, 액체유량과 증기유량은 각각 300 kg/h과 15 kg/h이고, $\eta_M\ne1$이다)
+  choices:
+    - "0.05"
+    - "0.5"
+    - "2"
+    - "20"
+format: choice
+answer:
+  value: '20'
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 탈거탑
+    course2015: 화학공학일반
+  - label: Murphree 효율
+    course2015: 화학공학일반
+  - label: 총괄 효율
+    course2015: 화학공학일반
+related: []
+hint: 두 효율을 잇는 식에서 로그 안과 밖이 같아지는 조건을 찾는다.
+firstIdea: 평형선과 조작선의 기울기 비(탈거인자)를 변수로 둔다.
+steps:
+  - title: 효율 관계
+    body: $\eta_O=\dfrac{\ln[1+\eta_M(\lambda-1)]}{\ln\lambda}$, $\lambda=\dfrac{mV}{L}$
+    why: 평형선과 조작선이 직선일 때 성립하는 식이다.
+  - title: 같아지는 조건
+    body: $\lambda\to1$에서 극한값이 $\eta_O=\eta_M$이다. $\eta_M\ne1$이면 두 효율은 $\lambda=1$일 때 같다.
+    why: 평형선과 조작선이 평행하면 단마다 추진력이 같다.
+  - title: 기울기
+    body: $m=L/V=300/15=20$
+    why: $\lambda=1$을 풀면 된다.
+pitfalls:
+  - V/L = 0.05(①)로 뒤집지 않는다.
+  - 효율이 1이면 언제나 같아지므로 문제에서 그 경우를 제외했다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; λ=1, m=20 검산
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

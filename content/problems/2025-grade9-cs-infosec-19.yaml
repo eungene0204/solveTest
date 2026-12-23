@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 19
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.4128, 0.9823, 0.6409 ]
+problem:
+  passage: 2025-grade9-cs-infosec-19
+  passageOnly: true
+  body: |-
+    다음 수식으로 표현된 HMAC에 대한 설명으로 옳지 않은 것은?
+
+    (단, $K$는 키, $M$은 메시지, $H$는 해시 함수, $\oplus$는 XOR, $\|$는 연결(concatenation)이다)
+
+    $$
+    \begin{aligned}
+    \mathrm{HMAC}(K,M)=H\big(&(K^+\oplus opad)\\
+    &\|\,H((K^+\oplus ipad)\,\|\,M)\big)
+    \end{aligned}
+    $$
+  choices:
+    - HMAC 구조는 해시 함수 H로 MD5, SHA-1, SHA-512 등 가용한 것을 선택할 수 있도록 되어 있다.
+    - K는 HMAC를 주고받는 사용자가 공유하는 비밀키이다.
+    - $K^+$는 K의 왼쪽에 0을 패딩해서 전체 비트 수가 해시 함수 출력의 크기와 같게 되도록 한 것이다.
+    - ipad와 opad는 각각 16진수 36과 5C가 반복된 것으로, 해시 함수에 입력되는 블록의 크기와 같다.
+format: choice
+answer:
+  value: $K^+$는 K의 왼쪽에 0을 패딩해서 전체 비트 수가 해시 함수 출력의 크기와 같게 되도록 한 것이다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: HMAC
+    course2015: 정보보호론
+related: []
+hint: '각 선지를 수식의 기호(H, K, ipad·opad)에 대응시키고, 값들의 길이 관계를 하나씩 확인하자.'
+firstIdea: '$K^+$, ipad, opad가 어느 길이에 맞춰지는지 확인한다.'
+steps:
+  - title: 일반 설명 확인
+    body: HMAC은 해시 함수를 교체해 쓸 수 있도록 설계되었고(①), $K$는 송수신자가 공유하는 비밀키다(②).
+    why: HMAC은 키를 사용하는 메시지 인증 코드다.
+  - title: 길이 맞추기
+    body: ipad(0x36 반복)와 opad(0x5C 반복)는 해시의 입력 블록 길이 $b$와 같다(④). $K$를 이들과 XOR해야 하므로 $K^+$도 0을 채워 $b$비트로 만든다. 출력 크기에 맞춘다는 ③이 옳지 않다.
+    why: 예를 들어 SHA-256은 블록 512비트, 출력 256비트로 서로 다르다.
+pitfalls:
+  - 블록 크기와 출력(다이제스트) 크기를 바꿔 쓴 것이 함정이다.
+  - 0을 붙이는 방향은 자료마다 다르게 표현된다(RFC 2104는 뒤에 붙인다). 이 선지의 명백한 오류는 목표 길이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

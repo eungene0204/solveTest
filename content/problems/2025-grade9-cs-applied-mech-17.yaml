@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 17
+paperType: na
+paperPage: 4
+paperCrop: [ 0.0179, 0.3792, 0.4958, 0.5082 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-17
+  passageOnly: true
+  body: 안지름이 420 mm인 얇은 벽으로 된 원통형 압력용기가 3 MPa의 내부압력을 받고 있다. 원주방향의 허용응력이 90 MPa일 경우 필요한 최소 두께[mm]는?
+  choices:
+    - '5'
+    - '7'
+    - '9'
+    - '11'
+format: choice
+answer:
+  value: '7'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 얇은 원통의 원주응력
+    course2015: 응용역학개론
+related: []
+hint: '원주방향 응력 식에 들어가는 것이 반지름인지 지름인지 확인하자.'
+firstIdea: '$\sigma_h=\dfrac{pr}{t}\le\sigma_a$를 두께에 대해 푼다.'
+steps:
+  - title: 원주응력 식
+    body: $\sigma_h=\dfrac{pD}{2t}=\dfrac{3\times420}{2t}$
+    why: 내압 용기에서 원주응력이 축응력의 2배로 지배적이다.
+  - title: 최소 두께
+    body: $\dfrac{630}{t}\le90$에서 $t\ge7$ mm
+    why: 허용응력을 넘지 않는 가장 작은 두께이다.
+pitfalls:
+  - 축방향 응력식 $pD/4t$를 써서 절반 값을 얻는 실수
+  - 지름을 반지름 자리에 넣어 2배 값을 얻는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. t=7 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

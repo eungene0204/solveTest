@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0485, 0.9823, 0.3989 ]
+problem:
+  passage: 2025-grade9-cs-statistics-12
+  passageOnly: true
+  body: 자료 $(x_i, y_i)$ $(i=1,2,\dots,20)$에 절편이 없는 단순선형회귀모형 $y_i=\beta x_i+\epsilon_i$를 적합하려고 한다. $\beta$에 대한 최소제곱추정량은? (단, $x_i$는 서로 다르다)
+  choices:
+    - $\dfrac{\sum x_iy_i}{\sum x_i^2}$
+    - $\dfrac{\sum x_iy_i}{\sum (x_i-\bar x)^2}$
+    - $\dfrac{\sum (x_i-\bar x)(y_i-\bar y)}{\sum x_i^2}$
+    - $\dfrac{\sum (x_i-\bar x)(y_i-\bar y)}{\sum (x_i-\bar x)^2}$
+format: choice
+answer:
+  value: $\dfrac{\sum x_iy_i}{\sum x_i^2}$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 원점회귀
+    course2015: 통계학개론
+  - label: 최소제곱법
+    course2015: 통계학개론
+related: []
+hint: '절편이 없으므로 $\sum (y_i - \beta x_i)^2$을 $\beta$로 미분해 0으로 놓아 보자.'
+firstIdea: '정규방정식을 직접 유도한다.'
+steps:
+  - title: 미분
+    body: $-2\sum x_i (y_i - \beta x_i) = 0$이므로 $\sum x_i y_i = \beta \sum x_i^2$이다.
+    why: 최소점에서 도함수가 0이다.
+  - title: 추정량
+    body: $\hat\beta = \dfrac{\sum x_i y_i}{\sum x_i^2}$이다.
+    why: 평균을 빼는 중심화는 절편이 있을 때 나타난다.
+pitfalls:
+  - 절편이 있는 모형의 공식(편차곱/편차제곱)을 그대로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

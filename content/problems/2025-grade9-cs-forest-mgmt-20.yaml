@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.7956, 0.9821, 0.9821 ]
+problem:
+  passage: 2025-grade9-cs-forest-mgmt-20
+  passageOnly: true
+  body: 제1회 수입은 $m$년 후에, 제2회부터는 $n$년마다 $R$원씩 영구히 얻을 수 있는 이자의 전가합계식은? (단, $p$는 연이율이다)
+  choices:
+    - $\frac{R(1+p)^{n-m}}{(1+p)^{n}-1}$
+    - $\frac{R\{(1+p)^{mn}-1\}}{(1+p)^{m}-1}$
+    - $\frac{R\{(1+p)^{m-n}-1\}}{(1+p)^{mn}\{(1+p)^{m}-1\}}$
+    - $\frac{R\{(1+p)^{n-m}-1\}}{(1+p)^{n}\{(1+p)^{m}-1\}}$
+format: choice
+answer:
+  value: $\frac{R(1+p)^{n-m}}{(1+p)^{n}-1}$
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: "산림평가"
+    course2015: 임업경영
+  - label: "전가합계"
+    course2015: 임업경영
+related: []
+hint: "첫 수입을 현재가치로 옮긴 뒤, 그 뒤로 $n$년 간격의 영구 수입을 어떻게 묶을지 생각해 보세요."
+firstIdea: "$m$년 뒤에 시작해 $n$년마다 이어지는 영구 수입의 현재가를 등비급수로 쓴다."
+steps:
+  - title: "급수 세우기"
+    body: |-
+      현재가는 $\dfrac{R}{(1+p)^{m}} + \dfrac{R}{(1+p)^{m+n}} + \cdots$ 이다.
+      첫 항은 $\dfrac{R}{(1+p)^m}$, 공비는 $\dfrac{1}{(1+p)^n}$이다.
+    why: "각 수입을 현재 시점으로 할인해 더한다."
+  - title: "합 구하기"
+    body: |-
+      $$
+      \begin{aligned}S &= \frac{R}{(1+p)^m} \cdot \frac{1}{1-(1+p)^{-n}} \\ &= \frac{R(1+p)^{n-m}}{(1+p)^{n}-1}\end{aligned}
+      $$
+    why: "무한등비급수의 합 공식 $\\frac{a}{1-r}$을 적용하고 분모·분자에 $(1+p)^n$을 곱한다."
+pitfalls:
+  - "분자의 지수를 $m-n$으로 뒤집어 쓰기 쉽다. $m=n$일 때 $\\frac{R}{(1+p)^n-1}$이 되는지 확인하면 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. PDF 텍스트 레이어로 발문·선택지 대조, 해설 전 풀이 후 등록 정답 확인, 해설 점검. 크롭 이미지로 수식 대조, 급수 합 검산.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 1번 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

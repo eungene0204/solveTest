@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.4667, 0.4957, 0.7727 ]
+problem:
+  passage: 2025-grade9-cs-electronics-9
+  passageOnly: true
+  body: 다음 저역통과필터 회로에서 차단 주파수 $f_c$ [Hz]는? (단, 연산증폭기는 이상적이다)
+
+
+    [회로] 단위이득 2차 Sallen-Key 저역통과필터. $R_1=R_2=1$ [kΩ], $C_1=C_2=2$ [μF].
+  choices:
+    - $\frac{250}{\pi}$
+    - $\frac{500}{\pi}$
+    - $\frac{750}{\pi}$
+    - $\frac{1000}{\pi}$
+format: choice
+answer:
+  value: $\frac{250}{\pi}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: Sallen-Key 필터
+    course2015: 전자공학개론
+  - label: 차단 주파수
+    course2015: 전자공학개론
+related: []
+hint: '2차 능동필터의 차단(고유) 주파수는 두 저항과 두 커패시터의 곱으로 정해집니다.'
+firstIdea: '$f_c=\dfrac{1}{2\pi\sqrt{R_1R_2C_1C_2}}$를 씁니다.'
+steps:
+  - title: 값 대입
+    body: $\sqrt{R_1R_2C_1C_2}=10^3\times2\times10^{-6}=2\times10^{-3}$ s
+    why: 두 $R$, 두 $C$가 같아 곱이 $(RC)^2$입니다.
+  - title: 주파수
+    body: $f_c=\dfrac{1}{2\pi\times2\times10^{-3}}=\dfrac{250}{\pi}$ Hz이므로 ①입니다.
+    why: 여기서 차단 주파수는 설계식의 $\omega_c=1/RC$를 Hz로 바꾼 값입니다.
+pitfalls:
+  - $2\pi$의 2를 빠뜨리면 $500/\pi$(②)가 됩니다.
+  - 각주파수 500 rad/s를 그대로 답하지 않습니다.
+  - 이 회로($C_1=C_2$)는 $f_c$에서 이득이 $0.5$($-6$ dB)입니다. 이득이 $1/\sqrt2$($-3$ dB)가 되는 주파수는 약 $0.64f_c$(약 51 Hz)로 보기에 없으며, 문제는 $1/(2\pi RC)$를 차단 주파수로 봅니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 250/π 검산(①). C1=C2라 엄밀한 -3 dB는 약 51 Hz로 보기에 없어, 설계식 1/(2πRC) 관례임을 why·pitfall에 명시
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

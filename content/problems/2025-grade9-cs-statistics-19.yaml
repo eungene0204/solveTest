@@ -1,0 +1,75 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 19
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.3797, 0.9821, 0.6761 ]
+problem:
+  passage: 2025-grade9-cs-statistics-19
+  passageOnly: true
+  body: |-
+    정규분포 $N(\mu,\sigma^2)$을 따르는 모집단에서 추출한 25개의 확률표본 $X_1,\dots,X_{25}$의 표본평균을 $\bar X$라고 하자. $X_1$이 다음 조건을 만족한다.
+
+    $P(X_1\le4)+P(X_1\le6)=1$, $E(X_1^2)=34$
+
+    다음 중 옳은 것만을 모두 고르면?
+
+    ㄱ. $P(\bar X\le4)=P(\bar X\ge6)$
+
+    ㄴ. $P(\bar X\ge6)=P(X_1\ge10)$
+
+    ㄷ. $P(X_1\ge8)+P(\bar X\ge4.4)=1$
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 정규분포
+    course2015: 통계학개론
+  - label: 표본평균의 분포
+    course2015: 통계학개론
+related: []
+hint: '두 확률의 합이 1이라는 조건에서 평균을, $E(X_1^2)$에서 분산을 찾자.'
+firstIdea: '모수를 구한 뒤 모든 확률을 표준화해 비교한다.'
+steps:
+  - title: 모수
+    body: 대칭성에 의해 $P(X_1 \le 4) + P(X_1 \le 6) = 1$이면 4와 6이 평균에 대칭이므로 $\mu = 5$, $\sigma^2 = 34 - 25 = 9$이다.
+    why: $P(X_1 \le 6) = P(X_1 \ge 4)$여야 한다.
+  - title: 표본평균
+    body: $\bar X \sim N(5, 9/25)$, 표준편차 0.6이다. ㄱ은 4와 6이 5에 대칭이라 참, ㄴ은 양쪽이 모두 $P(Z \ge 5/3)$라 참이다.
+    why: 표본평균의 분산은 $\sigma^2/n$이다.
+  - title: ㄷ
+    body: $P(X_1 \ge 8) = P(Z \ge 1)$, $P(\bar X \ge 4.4) = P(Z \ge -1)$이고 두 값의 합은 1이다.
+    why: 표준정규분포의 대칭성이다.
+pitfalls:
+  - $\bar X$를 표준화할 때 $\sigma = 3$을 그대로 쓰면 ㄴ, ㄷ 판정이 어긋난다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 표준화 값 코드 검산
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-23
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

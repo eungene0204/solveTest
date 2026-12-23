@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 14
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.2479, 0.4957, 0.3584 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-14
+  passageOnly: true
+  body: 변압기에 대한 설명으로 옳은 것은?
+  choices:
+    - 철심이 포화되면 여자전류가 급격히 증가한다.
+    - 전압변동률은 부하의 역률에 따라 변하지 않는다.
+    - 철심의 저항률을 낮추어 와전류 손실을 저감시킬 수 있다.
+    - 변압기의 온도가 최대 155 °C까지 상승한다면 E종 절연재를 사용하여야 한다.
+format: choice
+answer:
+  value: 철심이 포화되면 여자전류가 급격히 증가한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 여자전류
+    course2015: 전기기기
+  - label: 와전류손
+    course2015: 전기기기
+  - label: 절연등급
+    course2015: 전기기기
+related: []
+hint: '각 문장의 방향(커지는지 작아지는지, 어떤 등급인지)을 하나씩 확인하세요.'
+firstIdea: '자화곡선의 포화, 전압변동률 식, 와전류손, 절연종류별 허용온도를 점검합니다.'
+steps:
+  - title: 옳은 설명
+    body: 철심이 포화되면 같은 자속 증가에 훨씬 큰 전류가 필요해 여자전류가 급증합니다. ①입니다.
+    why: B-H 곡선의 기울기가 작아집니다.
+  - title: ② ③
+    body: 전압변동률 $\varepsilon\approx p\cos\theta+q\sin\theta$는 역률에 따라 변합니다. 와전류손은 저항률을 높여(규소강판, 성층) 줄입니다.
+    why: 와전류는 저항이 클수록 작습니다.
+  - title: ④
+    body: E종의 허용최고온도는 120 °C이고 155 °C는 F종입니다.
+    why: Y 90, A 105, E 120, B 130, F 155, H 180 °C입니다.
+pitfalls:
+  - ③은 "낮추어"가 틀린 부분입니다.
+  - E종과 F종의 온도를 혼동하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 포화·와전류·절연등급(E 120, F 155) 확인, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

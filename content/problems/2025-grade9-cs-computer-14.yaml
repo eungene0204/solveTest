@@ -1,0 +1,79 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 14
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.2971 ]
+problem:
+  passage: 2025-grade9-cs-computer-14
+  passageOnly: true
+  body: 다음 파이썬(Python) 프로그램의 출력 결과는?
+
+
+    ```python
+
+    a = [1, 3, 5, 7]
+
+    b = {1, 3, 5, 7}
+
+    c = (1, 3, 5, 7)
+
+
+    a.append(3)
+
+    b.add(3)
+
+
+    print(len(a) + len(b) + len(c))
+
+    ```
+  choices:
+    - '10'
+    - '12'
+    - '13'
+    - '14'
+format: choice
+answer:
+  value: '13'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 파이썬 자료형
+    course2015: 컴퓨터일반
+  - label: 집합
+    course2015: 컴퓨터일반
+related: []
+hint: '리스트, 집합, 튜플 가운데 중복을 허용하지 않는 것이 있다.'
+firstIdea: '추가 연산을 한 뒤 세 자료의 원소 수를 각각 센다.'
+steps:
+  - title: 리스트 a
+    body: append(3)은 중복과 상관없이 뒤에 붙이므로 a는 [1, 3, 5, 7, 3], 길이 5이다.
+    why: 리스트는 순서 있는 자료형이라 같은 값을 여러 번 담는다.
+  - title: 집합 b와 튜플 c
+    body: b는 이미 3을 가지고 있어 add(3) 후에도 길이 4이고, 튜플 c는 변하지 않아 길이 4이다.
+    why: 집합은 중복 원소를 저장하지 않는다.
+  - title: 합
+    body: 출력값은 $5 + 4 + 4 = 13$이다.
+    why: print가 세 길이의 합을 출력한다.
+pitfalls:
+  - b.add(3)으로 원소가 늘었다고 보면 14를 고르게 된다. { }로 만든 것은 집합이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 출력 13 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

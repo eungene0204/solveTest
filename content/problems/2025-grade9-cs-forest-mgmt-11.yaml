@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.215, 0.4957, 0.3416 ]
+problem:
+  passage: 2025-grade9-cs-forest-mgmt-11
+  passageOnly: true
+  body: 전임분의 표준연벌채량 500 m³/년과 윤벌기 40년을 폰만텔법에 적용할 때, 현실임분 축적량[m³]은?
+  choices:
+    - 8,000
+    - 10,000
+    - 13,500
+    - 20,000
+format: choice
+answer:
+  value: 10,000
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "폰만텔법"
+    course2015: 임업경영
+  - label: "수확조절"
+    course2015: 임업경영
+related: []
+hint: "폰만텔법은 현실축적과 윤벌기만으로 연벌채량을 정합니다. 식을 거꾸로 풀어 보세요."
+firstIdea: "폰만텔법의 식 $Y = \\dfrac{2V}{R}$에서 $V$를 구한다."
+steps:
+  - title: "식 세우기"
+    body: "표준연벌채량 $Y$, 현실축적 $V$, 윤벌기 $R$에 대해 $Y = \\dfrac{2V}{R}$이다."
+    why: "법정축적 $V_n = \\dfrac{R}{2} \\times$ 연생장량이라는 관계에서 나온 식이다."
+  - title: "축적 구하기"
+    body: "$V = \\dfrac{Y R}{2} = \\dfrac{500 \\times 40}{2} = 10{,}000\\ \\text{m}^3$"
+    why: "식에 값을 대입해 $V$에 대해 정리한다."
+pitfalls:
+  - "2를 빠뜨리고 $500 \\times 40 = 20{,}000$으로 답하기 쉽다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. PDF 텍스트 레이어로 발문·선택지 대조, 해설 전 풀이 후 등록 정답 확인, 해설 점검.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

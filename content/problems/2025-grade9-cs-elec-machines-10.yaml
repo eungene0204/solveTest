@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.3982 ]
+problem:
+  passage: 2025-grade9-cs-elec-machines-10
+  passageOnly: true
+  body: 그림과 같은 컨버터가 정상상태로 동작하고 있을 때, 전압전달비 $\left(\dfrac{V_o}{V_i}\right)$를 듀티비 $D$로 나타내면? (단, 모든 소자는 이상적으로 동작하고 인덕터의 전류는 연속이다)
+
+
+    [회로] 직렬 스위치 $S$(다이오드 $D_1$이 역병렬) 뒤에 병렬 인덕터 $L$, 그 뒤에 다이오드 $D_2$와 $C$, $R$. 출력전압 $V_o$의 극성은 입력과 반대로 정의되어 있다.
+  choices:
+    - $D$
+    - $\frac{1}{1-D}$
+    - $\frac{2}{1-D}$
+    - $\frac{D}{1-D}$
+format: choice
+answer:
+  value: $\frac{D}{1-D}$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 벅-부스트 컨버터
+    course2015: 전기기기
+  - label: 볼트-초 평형
+    course2015: 전기기기
+related: []
+hint: '인덕터가 어느 위치에 있는지로 컨버터 종류를 판별할 수 있습니다.'
+firstIdea: '스위치–병렬 인덕터–다이오드 구조는 벅-부스트입니다. 볼트-초 평형을 씁니다.'
+steps:
+  - title: 두 구간의 인덕터 전압
+    body: "ON: $v_L=V_i$. OFF: $v_L=-V_o$"
+    why: ON 때는 전원에, OFF 때는 출력에 연결됩니다.
+  - title: 평형
+    body: $V_iD=V_o(1-D)$에서 $V_o/V_i=D/(1-D)$. ④입니다.
+    why: 정상상태의 인덕터 평균전압은 0입니다.
+pitfalls:
+  - $1/(1-D)$(②)은 부스트, $D$(①)는 벅 컨버터입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 벅-부스트 D/(1-D) 확인, ④ 일치. 숨은 본문에 역병렬 D1 추가
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

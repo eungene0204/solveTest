@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.785, 0.4957, 0.8958 ]
+problem:
+  passage: 2025-grade9-cs-computer-17
+  passageOnly: true
+  body: NoSQL의 특징으로 옳지 않은 것은?
+  choices:
+    - 동적 스키마를 지원할 수 있다.
+    - 다양한 형태의 비정형 데이터들도 다룬다.
+    - 빠른 속도로 증가하는 대용량 데이터를 처리하는 데 적합하지 않다.
+    - 관계형 데이터베이스보다는 ACID 특성을 중요시하지 않는다.
+format: choice
+answer:
+  value: 빠른 속도로 증가하는 대용량 데이터를 처리하는 데 적합하지 않다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: NoSQL
+    course2015: 컴퓨터일반
+related: []
+hint: 'NoSQL이 등장한 배경이 어떤 데이터 환경이었는지 떠올려 보자.'
+firstIdea: '확장성·유연성·일관성 완화라는 NoSQL의 방향과 각 설명을 비교한다.'
+steps:
+  - title: 등장 배경
+    body: NoSQL은 빠르게 늘어나는 대용량 데이터를 여러 서버에 나눠 저장(수평 확장)하기 좋게 설계되었다. 적합하지 않다는 설명은 반대이다.
+    why: 관계형 DB의 확장 한계를 보완하려는 목적이 크다.
+  - title: 나머지 확인
+    body: 고정 스키마가 없어 동적 스키마와 비정형 데이터를 다룰 수 있고, ACID 대신 가용성과 최종 일관성(BASE)을 택하는 경우가 많다.
+    why: 유연성과 확장성을 위해 일관성 요건을 완화한다.
+pitfalls:
+  - '"ACID를 덜 중요시한다"는 설명은 NoSQL의 일반적 경향으로 옳다. ACID를 지원하는 제품이 있다고 해서 틀린 보기로 고르지 않는다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 1
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.0997, 0.4957, 0.2366 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-1
+  passageOnly: true
+  body: 정보보안 3대 요소 중 서비스 거부(Denial of Service) 공격의 침해 대상은?
+  choices:
+    - 가용성
+    - 기밀성
+    - 무결성
+    - 익명성
+format: choice
+answer:
+  value: 가용성
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 정보보안 3요소
+    course2015: 네트워크 보안
+related: []
+hint: '서비스 거부 공격이 성공하면 정상 사용자가 겪는 불편이 무엇인지 떠올려 보자.'
+firstIdea: '공격의 결과를 3요소의 정의에 하나씩 대응시킨다.'
+steps:
+  - title: 공격의 결과 파악
+    body: DoS 공격은 대량 요청이나 취약점 악용으로 서버 자원·대역폭을 소진시켜 정상 사용자가 서비스를 쓰지 못하게 한다.
+    why: 정보를 훔치거나 바꾸는 것이 아니라 "못 쓰게" 만드는 공격임을 먼저 확정해야 한다.
+  - title: 3요소에 대응
+    body: 필요할 때 정당한 사용자가 접근·이용할 수 있어야 한다는 성질은 가용성이다. 기밀성(②)은 비인가 노출 방지, 무결성(③)은 비인가 변경 방지이며, 익명성(④)은 3대 요소에 들지 않는다. 답은 ①이다.
+    why: 각 요소의 정의가 침해 유형(노출·변조·중단)과 일대일로 대응하기 때문이다.
+pitfalls:
+  - 서버가 다운되는 것을 "데이터가 손상됨"으로 여겨 무결성을 고르기 쉽다. 내용 변경이 없으면 무결성 침해가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

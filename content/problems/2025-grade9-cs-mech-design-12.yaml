@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 12
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.0483, 0.4959, 0.1447 ]
+problem:
+  passage: 2025-grade9-cs-mech-design-12
+  passageOnly: true
+  body: |-
+    중실축이 1,000 rpm으로 30 kW의 동력을 전달한다. 축에서 전단응력이 100 MPa를 초과하지 않기 위한 축의 최소 지름 [mm]은? (단, $\pi=3$이다)
+  choices:
+    - $\sqrt[3]{12{,}000}$
+    - $\sqrt[3]{13{,}500}$
+    - $\sqrt[3]{15{,}000}$
+    - $\sqrt[3]{16{,}000}$
+format: choice
+answer:
+  value: $\sqrt[3]{16{,}000}$
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 동력과 축지름
+    course2015: 기계설계
+related: []
+hint: '동력에서 토크를 얻은 뒤 비틀림 공식을 쓰자.'
+firstIdea: '$T=P/\omega$, $\tau=16T/(\pi d^3)$에서 $d$를 구한다.'
+steps:
+  - title: 토크
+    body: $\omega=\dfrac{2\times3\times1000}{60}=100$ rad/s, $T=\dfrac{30000}{100}=300$ N·m $=3\times10^5$ N·mm
+    why: 응력이 MPa이므로 단위를 N·mm로 맞춘다.
+  - title: 지름
+    body: |-
+      $d^3=\dfrac{16T}{\pi\tau}=\dfrac{16\times3\times10^5}{3\times100}=16000$
+
+      $d=\sqrt[3]{16{,}000}$ mm
+    why: 중실축의 극단면계수는 $\pi d^3/16$이다.
+pitfalls:
+  - 토크 단위를 N·m 그대로 넣는 실수
+  - 굽힘의 $32$를 비틀림에 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. d³=16000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

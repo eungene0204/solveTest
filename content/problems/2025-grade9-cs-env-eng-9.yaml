@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.529, 0.9823, 0.6878 ]
+problem:
+  passage: 2025-grade9-cs-env-eng-9
+  passageOnly: true
+  body: |-
+    25 °C에서 pH 9.0인 물속의 $\mathrm{NH_4^+}$와 $\mathrm{NH_3}$의 비 $[\mathrm{NH_4^+}]/[\mathrm{NH_3}]$는? (단, $K_a=5.6\times10^{-10}$이며, 소수점 둘째 자리에서 반올림한다)
+  choices:
+    - "1.8"
+    - "3.8"
+    - "6.4"
+    - "9.3"
+format: choice
+answer:
+  value: '1.8'
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 산 해리 평형
+    course2015: 환경공학개론
+  - label: 암모니아 평형
+    course2015: 환경공학개론
+related: []
+hint: 산 해리 상수 식을 원하는 비가 나오도록 정리한다.
+firstIdea: $K_a=[\mathrm{H^+}][\mathrm{NH_3}]/[\mathrm{NH_4^+}]$에서 출발한다.
+steps:
+  - title: 식 정리
+    body: $\dfrac{[\mathrm{NH_4^+}]}{[\mathrm{NH_3}]}=\dfrac{[\mathrm{H^+}]}{K_a}$
+    why: 두 화학종은 짝산·짝염기다.
+  - title: 대입
+    body: $[\mathrm{H^+}]=10^{-9}$이므로 $10^{-9}/(5.6\times10^{-10})=1.79\approx1.8$
+    why: pH에서 수소 이온 농도를 구한다.
+pitfalls:
+  - 비를 뒤집으면 0.56이 된다.
+  - Kb로 착각해 pOH를 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 비 1.79 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

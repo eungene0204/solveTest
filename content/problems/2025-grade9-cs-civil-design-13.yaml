@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 13
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.4273 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-13
+  passageOnly: true
+  body: 그림과 같이 중심축하중 P가 작용하는 철근콘크리트 기둥에서 철근과 콘크리트가 각각 부담하는 축하중의 비는? (단, 콘크리트의 단면적 $A_c$는 종방향 철근의 전체단면적 $A_{st}$의 13배, 철근의 탄성계수 $E_s$는 콘크리트의 탄성계수 $E_c$의 8배이고, 작용하중은 단면 전체에 균등하게 작용하며, 철근콘크리트 기둥은 철근과 콘크리트가 완전부착되어 선형탄성의 일체거동을 하는 단주이다)
+  choices:
+    - "철근 10 : 콘크리트 11"
+    - "철근 8 : 콘크리트 13"
+    - "철근 6 : 콘크리트 15"
+    - "철근 4 : 콘크리트 17"
+format: choice
+answer:
+  value: "철근 8 : 콘크리트 13"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 기둥의 하중 분담
+    course2015: 토목설계
+related: []
+hint: '강체판이 누르면 두 재료의 무엇이 같아지는지 생각하자.'
+firstIdea: '변형률이 같으므로 하중은 축강성 $EA$의 비로 나뉜다.'
+steps:
+  - title: 적합조건
+    body: $\varepsilon_s=\varepsilon_c=\varepsilon$이므로 $P_s=E_sA_{st}\varepsilon$, $P_c=E_cA_c\varepsilon$
+    why: 완전부착과 일체거동 조건 때문이다.
+  - title: 강성비
+    body: $P_s:P_c=8E_c\cdot A_{st}:E_c\cdot13A_{st}=8:13$
+    why: 공통 인자는 약분된다.
+pitfalls:
+  - "면적비만으로 1 : 13으로 나누는 실수"
+  - 콘크리트 면적에서 철근 면적을 한 번 더 빼는 실수($A_c$는 콘크리트 면적으로 주어졌다)
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 8:13 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

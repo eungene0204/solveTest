@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.611, 0.9821, 0.8208 ]
+problem:
+  passage: 2025-grade9-cs-computer-20
+  passageOnly: true
+  body: |-
+    다음 제시된 표에서 (가) ～ (라)에 들어갈 애플리케이션 계층 프로토콜 및 하위 전송 계층 프로토콜을 바르게 연결한 것은?
+
+    전자메일: 애플리케이션 계층 프로토콜 (가), 전송 계층 프로토콜 (나)
+    원격접속: 애플리케이션 계층 프로토콜 (다), 전송 계층 프로토콜 (라)
+  choices:
+    - (가) SMTP, (나) TCP, (다) Telnet, (라) TCP
+    - (가) SNMP, (나) UDP, (다) DNS, (라) UDP
+    - (가) SNMP, (나) TCP, (다) Telnet, (라) UDP
+    - (가) SMTP, (나) UDP, (다) DNS, (라) TCP
+format: choice
+answer:
+  value: (가) SMTP, (나) TCP, (다) Telnet, (라) TCP
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 응용 계층 프로토콜
+    course2015: 컴퓨터일반
+  - label: TCP
+    course2015: 컴퓨터일반
+related: []
+hint: '메일 전송과 원격 접속은 데이터가 빠지면 안 되는 서비스이다.'
+firstIdea: '서비스별 대표 응용 프로토콜을 고르고, 신뢰성이 필요한지로 전송 계층을 정한다.'
+steps:
+  - title: 응용 계층
+    body: 전자메일 전송 프로토콜은 SMTP이고, 원격 접속 프로토콜은 Telnet이다. SNMP는 네트워크 관리, DNS는 이름 해석용이다.
+    why: 서비스의 목적에 맞는 프로토콜을 대응시킨다.
+  - title: 전송 계층
+    body: 메일과 원격 접속은 순서와 손실 없는 전달이 필요하므로 둘 다 TCP를 사용한다.
+    why: UDP는 재전송을 보장하지 않는다.
+pitfalls:
+  - SNMP와 SMTP는 글자가 비슷하지만 SNMP는 네트워크 관리 프로토콜(주로 UDP)이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.7197, 0.4959, 0.8531 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-9
+  passageOnly: true
+  body: 콘크리트의 설계기준압축강도 $f_{ck}$가 20 MPa인 단철근 직사각형 보 단면의 균형철근비가 0.03이다. 동일한 보 단면에 대하여 콘크리트의 설계기준압축강도 $f_{ck}$만 40 MPa로 변경되었을 때, 균형철근비는?
+  choices:
+    - '0.03'
+    - '0.04'
+    - '0.05'
+    - '0.06'
+format: choice
+answer:
+  value: '0.06'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 균형철근비
+    course2015: 토목설계
+related: []
+hint: '균형철근비 식에서 $f_{ck}$가 40 MPa 이하일 때 함께 변하는 계수가 있는지 확인하자.'
+firstIdea: '$\rho_b=\dfrac{\eta(0.85f_{ck})\beta_1}{f_y}\cdot\dfrac{\varepsilon_{cu}}{\varepsilon_{cu}+\varepsilon_y}$에서 $f_{ck}$에 따라 달라지는 것을 살핀다.'
+steps:
+  - title: 계수의 변화 확인
+    body: 현행 설계기준에서 $f_{ck}\le40$ MPa이면 $\eta=1.0$, $\beta_1=0.80$, $\varepsilon_{cu}=0.0033$으로 일정하다.
+    why: 20과 40 MPa는 같은 구간에 있다.
+  - title: 비례 관계
+    body: $\rho_b\propto f_{ck}$이므로 $0.03\times\dfrac{40}{20}=0.06$
+    why: 단면·철근이 같으면 다른 값은 변하지 않는다.
+pitfalls:
+  - 예전 기준의 $\beta_1$ 감소를 적용해 0.05 부근을 고르는 실수
+  - 철근비가 강도와 무관하다고 보고 0.03을 고르는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. fck≤40 계수 일정, ρb=0.06 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

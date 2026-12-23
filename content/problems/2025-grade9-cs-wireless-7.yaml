@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 7
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.4625, 0.9822, 0.6541 ]
+problem:
+  passage: 2025-grade9-cs-wireless-7
+  passageOnly: true
+  body: 반송파 억압 양측파대(DSB-SC, double sideband-suppressed carrier) 방식으로 변조된 신호 $m(t)\cos(2\pi f_ct)$를 복조하여 메시지 신호 $m(t)$를 얻었을 때, 복조 과정에서 사용된 반송파는? (단, $m(t)$의 주파수는 $f_c$보다 매우 작고, 복조 시 통과대역의 이득이 1인 이상적인 저역통과필터를 사용한다)
+  choices:
+    - $2\cos(2\pi f_ct)$
+    - $\cos(2\pi f_ct)\sin(2\pi f_ct)$
+    - $\sin(2\pi f_ct)$
+    - $\frac12\cos(2\pi f_ct)\sin(2\pi f_ct)$
+format: choice
+answer:
+  value: $2\cos(2\pi f_ct)$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: DSB-SC
+    course2015: 무선공학개론
+  - label: 동기 검파
+    course2015: 무선공학개론
+related: []
+hint: '곱한 뒤 저역통과필터에 남는 것은 주파수 0 부근의 성분뿐입니다.'
+firstIdea: '$\cos^2x=\tfrac12(1+\cos2x)$로 크기와 위상을 맞춥니다.'
+steps:
+  - title: 곱하기
+    body: $m\cos\omega_ct\cdot2\cos\omega_ct=m(1+\cos2\omega_ct)$
+    why: 동기 검파는 같은 위상의 반송파를 곱합니다.
+  - title: 필터링
+    body: LPF가 $2f_c$ 성분을 제거해 $m(t)$가 남으므로 ①입니다. $\sin$류를 곱하면 저역 성분이 0입니다.
+    why: $\cos$와 $\sin$은 직교합니다.
+pitfalls:
+  - 크기 2가 필요한 이유는 곱셈에서 $\tfrac12$이 생기기 때문입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 동기검파 2cos 및 다른 보기 확인, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

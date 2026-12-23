@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 10
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.8618, 0.4957, 0.9722 ]
+problem:
+  passage: 2025-grade9-cs-electronics-10
+  passageOnly: true
+  body: 귀환발진기(feedback oscillator)에 대한 설명으로 옳은 것은?
+  choices:
+    - 발진시키는 데 외부 입력신호는 필요치 않다.
+    - 발진을 시작하기 위해서는 루프 이득이 1이어야 한다.
+    - 발진을 유지하기 위해서는 루프 이득이 1보다 커야 한다.
+    - 발진하기 위해서는 피드백 루프의 위상 천이(phase-shift)가 180 °이어야 한다.
+format: choice
+answer:
+  value: 발진시키는 데 외부 입력신호는 필요치 않다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 발진 조건
+    course2015: 전자공학개론
+  - label: 바크하우젠 기준
+    course2015: 전자공학개론
+related: []
+hint: '발진의 시작 조건과 유지 조건에서 루프 이득이 어떻게 다른지 구분하세요.'
+firstIdea: '바크하우젠 조건: 루프 위상 0°(360°), 유지 시 $|A\beta|=1$, 기동 시 $|A\beta|>1$.'
+steps:
+  - title: 옳은 설명
+    body: 발진기는 잡음을 씨앗으로 정궤환이 신호를 키우므로 외부 입력신호가 필요 없습니다. ①이 옳습니다.
+    why: 직류 전원만으로 교류를 만듭니다.
+  - title: 틀린 설명
+    body: ② 시작하려면 루프 이득이 1보다 커야 하고, ③ 유지할 때는 1이어야 하며, ④ 루프 전체 위상은 0° 또는 360°여야 합니다.
+    why: 1보다 크게 유지되면 진폭이 계속 커져 왜곡됩니다.
+pitfalls:
+  - ②와 ③은 기동 조건과 유지 조건을 맞바꾼 것입니다.
+  - 180°는 증폭기 하나의 위상일 수 있지만 루프 전체 위상이 아닙니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 발진 기동·유지·위상 조건 확인, ① 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

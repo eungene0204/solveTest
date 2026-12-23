@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 20
+paperType: na
+paperPage: 4
+paperCrop: [ 0.5047, 0.6754, 0.9828, 0.888 ]
+problem:
+  passage: 2025-grade9-cs-database-20
+  passageOnly: true
+  body: |-
+    다음 뷰(view)에 대한 설명으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 실체화된 뷰(materialized view)는 뷰 정의 쿼리 결과를 물리적으로 저장해 두고 일정 주기로 갱신할 수 있다.
+
+    ㄴ. 뷰는 데이터 보안 강화, 복잡한 쿼리 단순화를 위해 사용할 수 있다.
+
+    ㄷ. 뷰에 GROUP BY 절을 포함하는 경우에는 뷰를 갱신할 수 있다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 뷰
+    course2015: 데이터베이스론
+  - label: 실체화 뷰
+    course2015: 데이터베이스론
+related: []
+hint: '집계된 한 행을 수정하면 원본의 어느 행을 바꿔야 할지 정할 수 있을까?'
+firstIdea: '일반 뷰·실체화 뷰의 특성과 뷰 갱신 가능 조건을 확인한다.'
+steps:
+  - title: ㄱ과 ㄴ
+    body: 실체화 뷰는 질의 결과를 저장해 두고 주기적으로 새로 고칠 수 있다. 뷰는 노출 열·행을 제한해 보안을 높이고 복잡한 질의를 단순하게 쓰게 한다.
+    why: 뷰의 대표적 용도이다.
+  - title: ㄷ 판정
+    body: GROUP BY가 있는 뷰는 뷰의 행과 기본 테이블 행이 일대일로 대응하지 않아 갱신할 수 없다.
+    why: 어느 원본 행을 바꿀지 정할 수 없다.
+pitfalls:
+  - 조회할 수 있다고 갱신도 가능한 것은 아니다. 집계·DISTINCT·GROUP BY 뷰는 갱신이 제한된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

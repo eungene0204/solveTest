@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.5455, 0.9798, 0.6938 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-20
+  passageOnly: true
+  body: 다음 명령을 수행한 후 ‘/directory’에 부여된 권한은?
+
+
+    `chmod 1111 /directory`
+  choices:
+    - Read
+    - SetGID
+    - SetUID
+    - Sticky Bit
+format: choice
+answer:
+  value: Sticky Bit
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 리눅스 특수 권한
+    course2015: 정보시스템 보안
+related: []
+hint: '네 자리 중 맨 앞 숫자는 일반 rwx가 아닌 특수 권한을 뜻한다.'
+firstIdea: '첫 자리는 특수 권한(4·2·1), 뒤 세 자리는 소유자·그룹·기타 권한으로 나눠 읽는다.'
+steps:
+  - title: 일반 권한 해석
+    body: 뒤의 111은 소유자, 그룹, 기타 모두 실행(x) 권한만 뜻한다. 읽기(4)는 없으므로 ①은 아니다.
+    why: 8진수 1은 실행 비트다.
+  - title: 특수 권한 해석
+    body: 앞자리는 4가 SetUID, 2가 SetGID, 1이 Sticky Bit다. 첫 자리가 1이므로 Sticky Bit가 설정된다. 답은 ④다.
+    why: 디렉터리에 Sticky Bit가 있으면 파일 삭제가 파일 소유자, 디렉터리 소유자, root로 제한된다.
+pitfalls:
+  - 첫 자리의 1을 실행 권한으로 읽거나 SetUID(4)와 혼동하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

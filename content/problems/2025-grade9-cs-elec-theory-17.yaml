@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 17
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.7631, 0.4958, 0.983 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-17
+  passageOnly: true
+  body: 그림의 회로에서 스위치 SW를 $t=0$에서 닫았을 때, 전류 $i(t)$ [A]의 자연 응답 특성은?
+
+
+    [회로] 초기전압 100 [V]로 충전된 0.1 [μF] 커패시터, 1 [kΩ] 저항, 100 [mH] 인덕터의 직렬 회로.
+  choices:
+    - 무감쇠
+    - 과감쇠
+    - 부족감쇠
+    - 임계감쇠
+format: choice
+answer:
+  value: 부족감쇠
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: RLC 직렬회로
+    course2015: 전기이론
+  - label: 감쇠 판별
+    course2015: 전기이론
+related: []
+hint: '감쇠 형태는 초기전압 크기가 아니라 $R$, $L$, $C$ 값의 관계로 정해집니다.'
+firstIdea: '$\alpha=R/2L$과 $\omega_0=1/\sqrt{LC}$를 비교합니다.'
+steps:
+  - title: 두 값
+    body: $\alpha=\dfrac{1000}{2\times0.1}=5000$, $\omega_0=\dfrac{1}{\sqrt{0.1\times10^{-7}}}=10^4$ rad/s
+    why: 직렬 RLC 특성방정식 $s^2+2\alpha s+\omega_0^2=0$의 계수입니다.
+  - title: 판별
+    body: $\alpha<\omega_0$이므로 근이 복소수인 부족감쇠, ③입니다. $R=2\sqrt{L/C}=2$ kΩ이면 임계감쇠인데, 1 kΩ은 그보다 작습니다.
+    why: 판별식이 음이면 진동하며 감쇠합니다.
+pitfalls:
+  - 병렬 RLC 식 $\alpha=1/2RC$를 쓰면 틀립니다.
+  - 무감쇠는 $R=0$일 때만입니다.
+  - mH, μF 환산을 정확히 합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. α=5000<ω0=1e4 검산, ③ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

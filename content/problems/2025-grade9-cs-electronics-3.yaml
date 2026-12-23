@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.6374, 0.4957, 0.7302 ]
+problem:
+  passage: 2025-grade9-cs-electronics-3
+  passageOnly: true
+  body: 10진수 2025를 16진수로 표현하면?
+  choices:
+    - $789_{16}$
+    - $\mathrm{7D7}_{16}$
+    - $\mathrm{7E8}_{16}$
+    - $\mathrm{7E9}_{16}$
+format: choice
+answer:
+  value: $\mathrm{7E9}_{16}$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 진법 변환
+    course2015: 전자공학개론
+related: []
+hint: '16으로 반복해서 나누며 나머지를 모으거나, 256의 자리부터 채워 보세요.'
+firstIdea: '$2025=a\cdot256+b\cdot16+c$로 분해합니다.'
+steps:
+  - title: 자리 분해
+    body: $2025=7\times256+233$, $233=14\times16+9$
+    why: 16진수의 각 자리는 $16^2,16^1,16^0$입니다.
+  - title: 표기
+    body: 14는 E이므로 $\mathrm{7E9}_{16}$, ④입니다.
+    why: 10~15는 A~F로 씁니다.
+pitfalls:
+  - 나머지를 적는 순서를 뒤집지 않습니다.
+  - 14를 D로 쓰면 안 됩니다(D=13).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 2025=0x7E9 코드 검산, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 20
+paperType: na
+paperPage: 4
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.1978 ]
+problem:
+  passage: 2025-grade9-cs-civil-design-20
+  passageOnly: true
+  body: 콘크리트구조 휨 및 압축 설계기준에서 제시하는 등가 직사각형 압축응력블록의 등가 압축영역에 등분포하는 콘크리트 응력이 $\eta(0.85f_{ck})$일 때, $\eta$는? (단, 콘크리트의 설계기준압축강도 $f_{ck}$는 50 MPa이다)
+  choices:
+    - '0.91'
+    - '0.94'
+    - '0.97'
+    - '1.0'
+format: choice
+answer:
+  value: '0.97'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 등가응력블록 계수
+    course2015: 토목설계
+related: []
+hint: '고강도 콘크리트에서 $\eta$가 1보다 작아지는 표를 떠올리자.'
+firstIdea: '설계기준 표의 강도별 $\eta$, $\beta_1$ 값을 찾는다.'
+steps:
+  - title: 강도별 값
+    body: $\eta$는 $f_{ck}\le40$ MPa에서 1.00, 50 MPa에서 0.97, 60 MPa에서 0.95, 70 MPa에서 0.91이다.
+    why: 강도가 높을수록 응력-변형률 곡선이 뾰족해져 응력블록을 줄인다.
+  - title: 선택
+    body: $f_{ck}=50$ MPa이므로 $\eta=0.97$이다.
+    why: 표의 해당 강도 값을 그대로 쓴다.
+pitfalls:
+  - 70 MPa의 값 0.91이나 $\beta_1$ 값과 혼동하는 실수
+  - 40 MPa 이하의 1.0을 그대로 적용하는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. η(50MPa)=0.97 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

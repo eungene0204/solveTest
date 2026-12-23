@@ -1,0 +1,59 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 14
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.3681 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-14
+  passageOnly: true
+  body: 그림과 같이 등분포하중을 받는 외팔보의 고정단 A, 자유단 B 및 중앙점 C에서의 곡률반경을 각각 $\rho_A$, $\rho_B$, $\rho_C$라고 할 때, 곡률반경 비 $\dfrac{\rho_C}{\rho_A}$와 $\dfrac{\rho_C}{\rho_B}$는? (단, 휨강성 EI는 일정하고, 자중은 무시한다)
+  choices:
+    - 4, 0
+    - 4, 1/2
+    - 8, 0
+    - 8, 1/2
+format: choice
+answer:
+  value: 4, 0
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 곡률반경과 휨모멘트
+    course2015: 응용역학개론
+related: []
+hint: '곡률반경과 휨모멘트는 어떤 관계인지 떠올리자.'
+firstIdea: '$\rho=EI/M$이므로 세 단면의 휨모멘트를 구해 역비를 취한다.'
+steps:
+  - title: 세 점의 휨모멘트
+    body: 크기는 $M_A=\dfrac{wL^2}{2}$, $M_C=\dfrac{w(L/2)^2}{2}=\dfrac{wL^2}{8}$, $M_B=0$이다.
+    why: 자유단 쪽 길이에 실린 하중만으로 구할 수 있다.
+  - title: 비 계산
+    body: |-
+      $\dfrac{\rho_C}{\rho_A}=\dfrac{M_A}{M_C}=4$, $\dfrac{\rho_C}{\rho_B}=\dfrac{M_B}{M_C}=0$
+
+      B에서는 $M=0$이라 곡률반경이 무한대이다.
+    why: 곡률반경은 모멘트에 반비례한다.
+pitfalls:
+  - 곡률반경을 모멘트에 비례한다고 놓는 실수
+  - $\rho_B=0$으로 착각하는 실수(직선에 가까우면 반경은 무한대)
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 곡률비 4, 0 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

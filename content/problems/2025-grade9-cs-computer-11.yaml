@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.2132 ]
+problem:
+  passage: 2025-grade9-cs-computer-11
+  passageOnly: true
+  body: 프로세스 간 통신에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 파이프(pipe)는 두 프로세스가 통신할 수 있게 하는 전달자로서 동작한다.
+    - 지명 파이프(named pipe)는 서로 통신하는 프로세스 간 부모－자식 관계가 반드시 필요하다.
+    - 신호(signal)는 알려 줄 사건의 근원지나 이유에 따라 비동기식으로도 전달될 수 있다.
+    - 공유 메모리를 사용하는 프로세스 간 통신에서 프로세스들은 동시에 동일한 위치에 쓰지 않도록 책임져야 한다.
+format: choice
+answer:
+  value: 지명 파이프(named pipe)는 서로 통신하는 프로세스 간 부모－자식 관계가 반드시 필요하다.
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 프로세스 간 통신
+    course2015: 컴퓨터일반
+related: []
+hint: '각 통신 수단이 어떤 프로세스끼리, 어떤 책임 아래 쓰이는지 하나씩 확인해 보자.'
+firstIdea: '익명 파이프와 지명 파이프의 차이를 떠올린다.'
+steps:
+  - title: 지명 파이프의 특징
+    body: 지명 파이프(FIFO)는 파일 시스템에 이름을 가진 객체로 존재해, 부모-자식 관계가 아닌 프로세스끼리도 이름으로 열어 통신한다. 따라서 관계가 반드시 필요하다는 설명은 틀렸다.
+    why: 부모-자식 관계가 필요한 쪽은 파일 디스크립터를 상속해 쓰는 일반(익명) 파이프이다.
+  - title: 나머지 확인
+    body: 파이프는 두 프로세스의 전달 통로이고, 신호는 원인에 따라 동기·비동기로 전달될 수 있으며, 공유 메모리의 동시 쓰기 방지는 프로세스가 책임진다.
+    why: 공유 메모리는 운영체제가 접근 순서까지 관리해 주지 않는다.
+pitfalls:
+  - '"옳지 않은 것"을 묻는다. 지명 파이프와 익명 파이프의 조건을 뒤바꾼 진술을 놓치지 않는다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 힌트 완화(지명 파이프 직접 지목), 본문 띄어쓰기(비동기식으로도) 교정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.637, 0.4959, 0.8886 ]
+problem:
+  passage: 2025-grade9-cs-database-3
+  passageOnly: true
+  body: |-
+    다음 릴레이션(relation) R과 S의 카티션 프로덕트(cartesian product) 연산 시 결과 릴레이션의 차수(degree)와 카디널리티(cardinality) 값은?
+
+    R(번호, 이름): (100, 강감찬), (200, 이순신), (300, 한용운)
+    S(번호, 나이): (100, 82), (101, 53), (102, 66)
+  choices:
+    - 차수 3, 카디널리티 6
+    - 차수 4, 카디널리티 6
+    - 차수 3, 카디널리티 9
+    - 차수 4, 카디널리티 9
+format: choice
+answer:
+  value: 차수 4, 카디널리티 9
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 카티션 프로덕트
+    course2015: 데이터베이스론
+  - label: 차수
+    course2015: 데이터베이스론
+  - label: 카디널리티
+    course2015: 데이터베이스론
+related: []
+hint: '카티션 프로덕트는 열은 이어 붙이고, 행은 모든 쌍을 만든다.'
+firstIdea: '차수는 속성 수, 카디널리티는 투플 수임을 적용한다.'
+steps:
+  - title: 차수
+    body: R의 속성 2개(번호, 이름)와 S의 속성 2개(번호, 나이)를 이어 붙이므로 차수는 $2 + 2 = 4$이다.
+    why: 이름이 같은 속성도 R.번호와 S.번호로 구분되어 모두 남는다.
+  - title: 카디널리티
+    body: R의 투플 3개 각각이 S의 투플 3개와 짝을 이루므로 $3 \times 3 = 9$이다.
+    why: 조건 없이 모든 조합을 만든다.
+pitfalls:
+  - 번호 열을 하나로 합치는 것은 자연 조인이다. 카티션 프로덕트에서는 차수가 3이 되지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 차수 4·카디널리티 9 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

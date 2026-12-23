@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 7
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.0483, 0.4958, 0.4737 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-7
+  passageOnly: true
+  body: "그림과 같은 부정정 구조물에서 정성적인 축력도로 옳은 것은? (단, 휨강성 EI와 축강성 EA는 일정하고, 자중은 무시한다) (그림: A, B는 힌지 지점, 기둥 AC(8 m)에 오른쪽 방향 20 kN/m, 보 CB(8 m)에 아래 방향 20 kN/m)"
+  choices:
+    - '축력도 ①: 두 부재에서 곡선으로 변하며 부호가 바뀌는 모양'
+    - '축력도 ②: 두 부재 모두 곡선 모양의 인장(+)'
+    - '축력도 ③: 두 부재에서 직선으로 변하며 부호가 바뀌는 모양'
+    - '축력도 ④: 두 부재 모두 크기가 일정한 압축(−)'
+format: choice
+answer:
+  value: '축력도 ④: 두 부재 모두 크기가 일정한 압축(−)'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 부정정 라멘의 축력도
+    course2015: 응용역학개론
+related: []
+hint: '각 부재에 작용하는 분포하중이 부재 축과 어떤 방향인지 먼저 보자.'
+firstIdea: '부재 축에 직각인 하중은 축력을 변화시키지 않는다는 점으로 도형의 모양부터 거른다.'
+steps:
+  - title: 축력도의 모양 판별
+    body: 기둥의 하중은 수평, 보의 하중은 수직으로 모두 부재 축에 직각이다. $dN/dx=0$이므로 각 부재의 축력은 일정하다. 곡선이나 경사 직선인 ①②③은 제외된다.
+    why: 축력의 변화율은 축방향 분포하중과 같다.
+  - title: 부호 확인
+    body: 아래로 누르는 보 하중은 A의 수직반력을 통해 기둥을 압축한다. 오른쪽으로 미는 기둥 하중은 B의 수평반력(왼쪽 방향)을 통해 보를 압축한다. 따라서 두 부재 모두 일정한 압축력인 ④이다.
+    why: 대칭 배치라 두 부재의 부호가 같게 나온다.
+pitfalls:
+  - 휨모멘트도의 곡선 모양을 축력도로 착각하는 실수
+  - 모서리에서 축력이 전단력으로 바뀌어 전달되는 것을 놓치는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 축력 일정·압축 부호 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

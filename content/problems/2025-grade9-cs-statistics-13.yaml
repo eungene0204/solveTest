@@ -1,0 +1,65 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.4204, 0.9823, 0.7377 ]
+problem:
+  passage: 2025-grade9-cs-statistics-13
+  passageOnly: true
+  body: |-
+    다음은 자료 $(x_i, y_i)$ $(i=1,2,\dots,12)$에 단순선형회귀모형 $y_i=\beta_0+\beta_1x_i+\epsilon_i$를 최소제곱법으로 적합하여 얻은 분산분석표의 일부이다. 이 단순선형회귀모형에서 잔차제곱합의 자유도와 결정계수의 합은? (단, $\epsilon_i$는 정규분포 $N(0,\sigma^2)$을 따르고 서로 독립이다)
+
+    회귀: $F$-값 10
+    잔차: 평균제곱 13
+    (나머지 칸은 빈칸)
+  choices:
+    - $\frac{17}{2}$
+    - $\frac{19}{2}$
+    - $\frac{21}{2}$
+    - $\frac{23}{2}$
+format: choice
+answer:
+  value: $\frac{21}{2}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 회귀 분산분석표
+    course2015: 통계학개론
+  - label: 결정계수
+    course2015: 통계학개론
+related: []
+hint: '잔차 자유도는 자료 수와 추정한 계수 수로 정해진다. $F$값에서 회귀 평균제곱을 구하자.'
+firstIdea: '자유도 → 제곱합 → $R^2$ 순으로 빈칸을 채운다.'
+steps:
+  - title: 자유도
+    body: 회귀 1, 잔차 $12-2=10$이다.
+    why: 절편과 기울기 두 모수를 추정했다.
+  - title: 제곱합
+    body: $SSE = 13 \times 10 = 130$, $MSR = 10 \times 13 = 130$이므로 $SSR = 130$이다.
+    why: $F = MSR/MSE$이고 회귀 자유도가 1이다.
+  - title: 합
+    body: $R^2 = 130/260 = 1/2$이므로 $10 + \tfrac12 = \tfrac{21}{2}$이다.
+    why: $R^2 = SSR/SST$이다.
+pitfalls:
+  - 잔차 자유도를 11로 잡지 않는다. 11은 총제곱합의 자유도이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; df 10, R² 0.5 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

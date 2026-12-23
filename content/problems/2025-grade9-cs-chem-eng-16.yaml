@@ -1,0 +1,69 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 16
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.314, 0.4957, 0.6355 ]
+problem:
+  passage: 2025-grade9-cs-chem-eng-16
+  passageOnly: true
+  body: |-
+    닫힌 계에서 기체가 4단계의 열역학적 가역공정 사이클을 거칠 때, (가)~(다)의 값[J]을 바르게 연결한 것은? (단, $\Delta U^t$는 계의 총 내부에너지 변화이고, 계로 유입되는 Q와 W는 양의 값이다)
+    1→2: $\Delta U=-100$, $Q=Q_{12}$, $W=-4000$
+    2→3(단열): $\Delta U=$(가), $Q=Q_{23}$, $W=W_{23}$
+    3→4(일정부피): $\Delta U=\Delta U_{34}$, $Q=-400$, $W=W_{34}$
+    4→1: $\Delta U=3000$, $Q=$(나), $W=5000$
+    전체: $\Delta U=\Delta U_{cycle}$, $Q=1500$, $W=$(다)
+  choices:
+    - (가) −400, (나) 800, (다) −1,800
+    - (가) −400, (나) −2,000, (다) −1,800
+    - (가) −2,500, (나) 800, (다) −1,500
+    - (가) −2,500, (나) −2,000, (다) −1,500
+format: choice
+answer:
+  value: (가) −2,500, (나) −2,000, (다) −1,500
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 열역학 제1법칙
+    course2015: 화학공학일반
+  - label: 순환 과정
+    course2015: 화학공학일반
+  - label: 단열·정적 과정
+    course2015: 화학공학일반
+related: []
+hint: 상태함수는 한 바퀴 돌면 어떻게 되는지, 단열과 정적 조건이 무엇을 0으로 만드는지 본다.
+firstIdea: 행마다 ΔU = Q + W를 적용하고, 전체 열은 사이클 식에 쓴다.
+steps:
+  - title: 4→1과 3→4
+    body: (나) $=3000-5000=-2000$. 정적 과정은 $W_{34}=0$이므로 $\Delta U_{34}=-400$.
+    why: ΔU = Q + W를 그대로 쓴다.
+  - title: 2→3
+    body: $-100+\text{(가)}-400+3000=0$에서 (가) $=-2500$
+    why: 사이클의 내부에너지 변화는 0이다.
+  - title: 전체 일
+    body: $\Delta U_{cycle}=0=1500+\text{(다)}$에서 (다) $=-1500$
+    why: 전체에도 제1법칙이 성립한다.
+pitfalls:
+  - 부호 규약(들어오면 +)을 거꾸로 쓰면 값이 뒤집힌다.
+  - 단열 구간은 Q=0이지 ΔU=0이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 사이클 수지 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

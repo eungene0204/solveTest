@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 20
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.7833, 0.9823, 0.979 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-20
+  passageOnly: true
+  body: |-
+    터널 모드로 동작하는 IPSec의 ESP(Encapsulating Security Payload) 프로토콜에서 사용하는 다음 패킷의 구조 (가) ～ (다)에 들어갈 내용을 바르게 연결한 것은? (단, 패킷의 버전은 IPv4이다)
+
+    [그림] 앞에서부터 (가) | (나) | (다) | TCP | 데이터 | …
+  choices:
+    - ESP 헤더 기존 IP 헤더 새 IP 헤더
+    - ESP 헤더 새 IP 헤더 기존 IP 헤더
+    - 새 IP 헤더 기존 IP 헤더 ESP 헤더
+    - 새 IP 헤더 ESP 헤더 기존 IP 헤더
+format: choice
+answer:
+  value: 새 IP 헤더 ESP 헤더 기존 IP 헤더
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: IPSec ESP
+    course2015: 네트워크 보안
+  - label: 터널 모드
+    course2015: 네트워크 보안
+related: []
+hint: '터널 모드는 원래 IP 패킷을 통째로 감싼다. 감싼 것 바깥에서 라우터가 읽을 수 있는 것은 무엇이어야 할까?'
+firstIdea: '바깥에서 안쪽으로 헤더 순서를 쌓아 본다.'
+steps:
+  - title: 터널 모드의 원리
+    body: 원본 패킷(기존 IP 헤더+TCP+데이터) 전체를 ESP의 페이로드로 넣고 암호화한다. 따라서 TCP 바로 앞은 기존 IP 헤더다.
+    why: 전송 모드와 달리 원래 IP 헤더까지 보호 대상이다.
+  - title: 바깥 헤더 붙이기
+    body: 그 앞에 ESP 헤더를 두고, 암호화된 패킷을 전달할 새 IP 헤더를 맨 앞에 붙인다. 순서는 새 IP 헤더 → ESP 헤더 → 기존 IP 헤더이므로 ④다.
+    why: 라우팅을 하려면 맨 앞에 평문 IP 헤더가 있어야 한다.
+pitfalls:
+  - 전송 모드(IP 헤더 → ESP 헤더 → TCP)와 헷갈리지 말자.
+  - ESP 헤더를 맨 앞에 두면 중간 라우터가 목적지를 알 수 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 터널 모드 패킷 순서 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

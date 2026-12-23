@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-algorithm
+  part: elective
+number: 18
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9821, 0.141 ]
+problem:
+  passage: 2025-grade9-cs-algorithm-18
+  passageOnly: true
+  body: 문자열 매칭을 위한 알고리즘으로 옳지 않은 것은?
+  choices:
+    - 라빈－카프(Rabin-Karp)
+    - 벨만－포드(Bellman-Ford)
+    - 보이어－무어(Boyer-Moore)
+    - KMP(Knuth-Morris-Pratt)
+format: choice
+answer:
+  value: 벨만－포드(Bellman-Ford)
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 문자열 매칭
+    course2015: 알고리즘
+related: []
+hint: '네 알고리즘이 각각 어떤 입력에서 무엇을 찾는지 떠올려 보자.'
+firstIdea: '각 알고리즘이 해결하는 문제를 떠올린다.'
+steps:
+  - title: 그래프 알고리즘
+    body: 벨만-포드는 음수 간선이 있을 수 있는 그래프의 단일 출발점 최단 경로 알고리즘이다.
+    why: 문자열 매칭과 관계없다.
+  - title: 매칭 알고리즘
+    body: 라빈-카프는 해시, 보이어-무어는 뒤에서부터 비교하며 건너뛰기, KMP는 실패 함수를 이용한다.
+    why: 세 가지 모두 패턴 위치를 찾는다.
+pitfalls:
+  - '"옳지 않은 것"을 묻는 문항이므로 문자열 알고리즘이 아닌 것을 고른다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 힌트 완화(그래프 알고리즘 직접 지목)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

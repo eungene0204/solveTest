@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.2611, 0.4957, 0.3567 ]
+problem:
+  passage: 2025-grade9-cs-infosec-2
+  passageOnly: true
+  body: 전자서명이 제공하는 보안 요소가 아닌 것은?
+  choices:
+    - 메시지 무결성
+    - 서명자 인증
+    - 서명 부인 방지
+    - 메시지 기밀성
+format: choice
+answer:
+  value: 메시지 기밀성
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 전자서명
+    course2015: 정보보호론
+related: []
+hint: '서명을 만들 때 쓰는 키와 확인할 때 쓰는 키가 각각 누구에게 있는지부터 따져 보자.'
+firstIdea: '전자서명의 생성·검증 구조에서 얻는 성질과 암호화에서 얻는 성질을 구분한다.'
+steps:
+  - title: 서명이 주는 성질
+    body: 서명은 송신자의 개인키로 만들고 공개키로 검증하므로 서명자 인증, 부인 방지, 그리고 내용이 바뀌면 검증이 실패하는 무결성을 제공한다. ①②③은 해당한다.
+    why: 개인키는 서명자만 가지고 있다는 점이 근거다.
+  - title: 제공하지 않는 것
+    body: 메시지는 그대로 전달되고 검증에 쓰는 키는 공개키이므로 내용을 감추지 못한다. 기밀성(④)은 별도의 암호화가 필요하다.
+    why: 누구나 검증할 수 있다는 성질은 비밀 유지와 방향이 다르다.
+pitfalls:
+  - '"개인키로 암호화한다"는 설명 때문에 기밀성도 생긴다고 착각하기 쉽다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

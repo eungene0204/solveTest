@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 12
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.4091, 0.4957, 0.622 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-12
+  passageOnly: true
+  body: "그림과 같은 내민보에서 지점 B의 상향 수직반력이 3P일 때, 길이 비 $\\dfrac{b}{a}$는? (단, 자중은 무시한다) (그림: A–B 길이 a, B에서 오른쪽으로 b 내민 끝에 하향 P)"
+  choices:
+    - '0.5'
+    - '1.0'
+    - '2.0'
+    - '3.0'
+format: choice
+answer:
+  value: '2.0'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 내민보 반력
+    course2015: 응용역학개론
+related: []
+hint: '모멘트 중심을 어디에 두면 A의 반력이 식에서 사라질지 생각하자.'
+firstIdea: 'A점 모멘트 평형 한 식으로 $R_B$를 $a$, $b$로 나타낸다.'
+steps:
+  - title: A점 모멘트 평형
+    body: $R_B\,a=P(a+b)$이므로 $R_B=P\left(1+\dfrac{b}{a}\right)$
+    why: 하중의 팔은 A에서 잰 전체 길이 $a+b$이다.
+  - title: 비 구하기
+    body: $1+\dfrac{b}{a}=3$에서 $\dfrac{b}{a}=2.0$이다.
+    why: 주어진 반력 3P를 식에 대입한다.
+pitfalls:
+  - 하중의 모멘트팔을 $b$로만 잡아 3.0을 고르는 실수
+  - $a/b$를 구해 0.5를 고르는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. b/a=2 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

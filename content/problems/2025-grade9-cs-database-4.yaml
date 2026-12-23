@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.0483, 0.9822, 0.2132 ]
+problem:
+  passage: 2025-grade9-cs-database-4
+  passageOnly: true
+  body: 트랜잭션에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 커밋된 후에도 해당 트랜잭션은 롤백(rollback)을 사용하여 취소가 가능하다.
+    - 현재 수행 중인 트랜잭션을 롤백하면 트랜잭션에서 SQL 문에 의해 수행된 모든 갱신이 취소(undo)된다.
+    - 현재 수행 중인 트랜잭션을 커밋하면 트랜잭션이 수행한 갱신을 데이터베이스에 영구적으로 반영한다.
+    - 트랜잭션은 데이터베이스 관리 시스템(database management system)에서 데이터를 다루는 논리적인 작업의 단위이다.
+format: choice
+answer:
+  value: 커밋된 후에도 해당 트랜잭션은 롤백(rollback)을 사용하여 취소가 가능하다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 트랜잭션
+    course2015: 데이터베이스론
+  - label: 커밋과 롤백
+    course2015: 데이터베이스론
+related: []
+hint: 'COMMIT과 ROLLBACK이 트랜잭션의 갱신에 각각 어떤 일을 하는지 시점을 나눠 생각해 보자.'
+firstIdea: '커밋의 의미(영구 반영)와 롤백의 적용 범위를 확인한다.'
+steps:
+  - title: 커밋 이후
+    body: 커밋한 트랜잭션은 결과가 확정되어 ROLLBACK으로 취소할 수 없다. 되돌리려면 반대 작업을 하는 새 트랜잭션(보상 트랜잭션)이 필요하다.
+    why: 지속성 때문에 커밋된 갱신은 보존된다.
+  - title: 나머지 확인
+    body: 진행 중 트랜잭션의 롤백은 갱신을 모두 취소하고, 커밋은 갱신을 영구 반영하며, 트랜잭션은 논리적 작업 단위이다.
+    why: 정의와 일치한다.
+pitfalls:
+  - 롤백은 아직 커밋하지 않은 변경에만 적용된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 힌트 완화(① 직접 지목)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

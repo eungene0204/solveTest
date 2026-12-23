@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.4532, 0.4957, 0.5793 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-13
+  passageOnly: true
+  body: 암호학적 해시 함수(cryptographic hash function)의 성질 또는 특징으로 옳지 않은 것은?
+  choices:
+    - 양방향성
+    - 충돌 저항성(resistance)
+    - 역상(preimage) 저항성
+    - 제2(second) 역상 저항성
+format: choice
+answer:
+  value: 양방향성
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 해시 함수 성질
+    course2015: 네트워크 보안
+related: []
+hint: '해시 함수의 입력과 출력 중 어느 쪽에서 어느 쪽으로 가는 계산이 쉬워야 하는지 생각해 보자.'
+firstIdea: '암호학적 해시의 세 가지 저항성과 일방향성을 기준으로 판단한다.'
+steps:
+  - title: 해시의 방향성
+    body: 해시 함수는 입력에서 고정 길이 출력을 쉽게 계산하지만, 출력에서 입력을 찾기는 계산상 어려운 일방향 함수다. "양방향성"인 ①이 옳지 않다.
+    why: 복호가 가능하면 암호화이지 해시가 아니다.
+  - title: 저항성 확인
+    body: 역상 저항성(③)은 해시값에 맞는 입력 찾기, 제2 역상 저항성(④)은 주어진 입력과 같은 해시를 갖는 다른 입력 찾기, 충돌 저항성(②)은 해시가 같은 임의의 두 입력 찾기가 어렵다는 성질이다.
+    why: 세 저항성은 공격자에게 무엇이 주어지는지가 다르다.
+pitfalls:
+  - 제2 역상 저항성과 충돌 저항성의 차이(한쪽 입력이 고정되는지)를 구분해 두자.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

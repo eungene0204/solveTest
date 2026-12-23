@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-env-eng
+  part: elective
+number: 10
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.7082, 0.9823, 0.834 ]
+problem:
+  passage: 2025-grade9-cs-env-eng-10
+  passageOnly: true
+  body: 기체연료 프로판($\mathrm{C_3H_8}$) 1 Sm³를 공기비 2.0으로 완전연소시킬 때 실제공기량[Sm³]은? (단, 공기 중 산소의 부피비는 0.2로 가정한다)
+  choices:
+    - "10.0"
+    - "20.0"
+    - "40.0"
+    - "50.0"
+format: choice
+answer:
+  value: '50.0'
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 연소 공기량
+    course2015: 환경공학개론
+  - label: 공기비
+    course2015: 환경공학개론
+related: []
+hint: 먼저 완전연소 반응식에서 필요한 산소량을 구한다.
+firstIdea: 이론산소량 → 이론공기량 → 실제공기량 순서다.
+steps:
+  - title: 이론산소량
+    body: $\mathrm{C_3H_8}+5\mathrm{O_2}\to3\mathrm{CO_2}+4\mathrm{H_2O}$이므로 5 Sm³
+    why: 기체의 부피비는 계수비와 같다.
+  - title: 실제공기량
+    body: 이론공기량 $5/0.2=25$, 실제공기량 $2.0\times25=50$ Sm³
+    why: 공기비는 이론공기량에 대한 배수다.
+pitfalls:
+  - 산소량 5를 공기량으로 착각하면 10이 된다.
+  - 산소 비율을 문제에서 준 0.2 대신 0.21로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 50 Sm³ 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

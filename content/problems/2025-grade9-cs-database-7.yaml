@@ -1,0 +1,68 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 7
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.0483, 0.4959, 0.6655 ]
+problem:
+  passage: 2025-grade9-cs-database-7
+  passageOnly: true
+  body: |-
+    다음 두 릴레이션 학생과 수강에서 아래 관계대수에 의해 생성된 결과로 옳은 것은? (단, 수강 릴레이션의 SID는 학생 릴레이션의 SID를 참조하는 외래키(foreign key)이다)
+
+    학생(SID, Name, Dept): (101, 홍길동, 컴퓨터공학), (102, 이몽룡, 경영학), (103, 성춘향, 컴퓨터공학), (104, 장보고, 경영학)
+    수강(SID, CID, Grade): (101, CS101, A), (101, CS102, B), (102, MG201, C), (103, CS101, B), (104, MG202, A)
+
+    $$
+    \begin{aligned}&\pi_{\text{Name, CID}}\big(\sigma_{\text{Dept='컴퓨터공학'} \lor \text{Grade='B'}}\\&\quad(\text{학생} \bowtie_N \text{수강})\big)\end{aligned}
+    $$
+  choices:
+    - "(Name, CID): (홍길동, CS101), (홍길동, CS102), (성춘향, CS101)"
+    - "(Name, CID): (홍길동, CS102), (성춘향, CS101)"
+    - "(Name, CID): (이몽룡, MG201), (장보고, MG202)"
+    - "(Name, CID): (홍길동, CS102)"
+format: choice
+answer:
+  value: "(Name, CID): (홍길동, CS101), (홍길동, CS102), (성춘향, CS101)"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 관계대수
+    course2015: 데이터베이스론
+  - label: 자연 조인
+    course2015: 데이터베이스론
+related: []
+hint: '선택 조건이 "또는(∨)"이라는 점을 놓치지 말자.'
+firstIdea: '자연 조인 결과에서 조건 둘 중 하나라도 만족하는 투플을 고른 뒤 이름과 과목만 남긴다.'
+steps:
+  - title: 자연 조인
+    body: SID가 같은 투플을 이으면 (홍길동, 컴퓨터공학, CS101, A), (홍길동, 컴퓨터공학, CS102, B), (이몽룡, 경영학, MG201, C), (성춘향, 컴퓨터공학, CS101, B), (장보고, 경영학, MG202, A)의 5개가 된다.
+    why: 공통 속성 SID를 기준으로 결합한다.
+  - title: 선택
+    body: Dept가 컴퓨터공학이거나 Grade가 B인 투플은 홍길동의 두 건과 성춘향의 한 건이다.
+    why: 논리합이므로 한 조건만 맞아도 포함된다.
+  - title: 추출
+    body: Name, CID만 남기면 (홍길동, CS101), (홍길동, CS102), (성춘향, CS101)이다.
+    why: 프로젝션은 지정한 속성만 남긴다.
+pitfalls:
+  - ∨를 ∧로 읽으면 홍길동 CS102와 성춘향 CS101의 두 건만 남는 표를 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; 조인·선택 결과 손계산 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

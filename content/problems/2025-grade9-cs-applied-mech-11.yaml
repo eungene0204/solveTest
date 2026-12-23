@@ -1,0 +1,64 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 11
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.0483, 0.4957, 0.3564 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-11
+  passageOnly: true
+  body: "그림과 같이 트러스에 집중하중이 작용할 때, EF 부재의 부재력 [kN]은? (단, 자중은 무시한다) (그림: 하현 A–B–C–D 간격 12 m, 트러스 높이 9 m, F는 B 위, E는 C 위. A에 2 kN, F와 E에 각각 4 kN 하향. B는 롤러, D는 지점(30° 표시))"
+  choices:
+    - $\dfrac45$ (압축)
+    - $\dfrac45$ (인장)
+    - $\dfrac43$ (압축)
+    - $\dfrac43$ (인장)
+format: choice
+answer:
+  value: $\dfrac43$ (압축)
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 트러스 단면법
+    course2015: 응용역학개론
+related: []
+hint: 'EF를 지나는 단면을 자르고, 함께 잘리는 다른 두 부재가 만나는 점을 찾자.'
+firstIdea: 'D의 수직반력을 구한 뒤 C점에 대한 모멘트 평형으로 EF만 남긴다.'
+steps:
+  - title: D의 수직반력
+    body: |-
+      B에 대한 모멘트에서 D의 수평 성분은 작용선이 B를 지나 빠진다.
+
+      $24V_D+2\times12-4\times12=0\Rightarrow V_D=1$ kN
+    why: 지점 D의 반력 방향 표시와 무관하게 수직 성분이 정해진다.
+  - title: 단면법
+    body: |-
+      EF, FC, BC를 자른 오른쪽 부분에서 C에 대해 모멘트를 취하면 FC, BC, E의 하중, D의 수평반력은 모두 팔이 0이다. EF를 인장 $T$로 두면
+
+      $12V_D+9T=0\Rightarrow T=-\dfrac43$ kN
+
+      음수이므로 압축 $\dfrac43$ kN이다.
+    why: 미지 부재 두 개가 지나는 점을 모멘트 중심으로 잡으면 식 하나로 끝난다.
+pitfalls:
+  - 단면 왼쪽과 오른쪽 하중을 섞어 넣는 실수
+  - 인장으로 가정한 뒤 음의 결과를 인장으로 읽는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. D 수직반력·단면법 -4/3 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

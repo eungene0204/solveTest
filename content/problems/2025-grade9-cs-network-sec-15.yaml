@@ -1,0 +1,67 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 15
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.7818, 0.4957, 0.9812 ]
+problem:
+  passage: 2025-grade9-cs-network-sec-15
+  passageOnly: true
+  body: |-
+    다음 SSH의 전송 계층 프로토콜 작업을 순서대로 나열한 것은?
+
+    (가) 서비스 요청(service request)
+
+    (나) 키 교환 종료(end of key exchange)
+
+    (다) 알고리즘 협상(algorithm negotiation)
+
+    (라) 식별 문자열 교환(identification string exchange)
+  choices:
+    - (가) → (나) → (다) → (라)
+    - (가) → (다) → (나) → (라)
+    - (라) → (나) → (다) → (가)
+    - (라) → (다) → (나) → (가)
+format: choice
+answer:
+  value: (라) → (다) → (나) → (가)
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: SSH 전송 계층
+    course2015: 네트워크 보안
+related: []
+hint: '서로 어떤 버전인지 모르면 협상을 시작할 수 없다. 서비스 요청은 언제 안전하게 보낼 수 있을까?'
+firstIdea: '연결 직후 → 알고리즘 결정 → 키 확정 → 상위 서비스 요청의 흐름으로 배열한다.'
+steps:
+  - title: 시작 단계
+    body: TCP 연결 뒤 양측은 먼저 식별 문자열(프로토콜·소프트웨어 버전)을 교환한다. (라)가 첫 번째다.
+    why: 서로의 버전을 알아야 이후 패킷 형식을 맞출 수 있다.
+  - title: 협상과 키 교환
+    body: 다음으로 지원 알고리즘 목록을 주고받아 협상하고(다), 정해진 방식으로 키 교환을 한 뒤 이를 마친다(나).
+    why: 어떤 키 교환 방식을 쓸지 정해져야 키 교환을 할 수 있다.
+  - title: 서비스 요청
+    body: 암호화 통신이 준비된 뒤 클라이언트가 사용자 인증 등의 서비스를 요청한다(가). (라)→(다)→(나)→(가)이므로 ④다.
+    why: 인증 정보는 보호된 채널 위에서 보내야 한다.
+pitfalls:
+  - ③처럼 키 교환 종료를 협상보다 앞에 두면, 무엇으로 키를 교환할지 정하지 않은 채 교환을 끝내는 셈이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

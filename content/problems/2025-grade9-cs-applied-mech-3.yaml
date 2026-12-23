@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 3
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.6624, 0.4957, 0.9637 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-3
+  passageOnly: true
+  body: "그림과 같이 원점에 작용하는 세 힘이 정적 평형 상태에 있기 위해서 필요한 힘 F의 크기 [kN]와 $x$축과 이루는 각 $\\theta$ [°]는? (그림: 3 kN은 $-x$ 방향, 5 kN은 오른쪽 아래 방향으로 수평 3 : 수직 4의 기울기, F는 $x$축에서 $\\theta$만큼 위)"
+  choices:
+    - F = 3, θ = 30
+    - F = 3, θ = 60
+    - F = 4, θ = 60
+    - F = 4, θ = 90
+format: choice
+answer:
+  value: F = 4, θ = 90
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 평면력의 평형
+    course2015: 응용역학개론
+related: []
+hint: '5 kN의 힘을 수평·수직 성분으로 나누어 보자.'
+firstIdea: '$\sum F_x=0$, $\sum F_y=0$에서 F의 두 성분을 직접 구한다.'
+steps:
+  - title: 알려진 힘의 성분 분해
+    body: 5 kN은 3-4-5 비율이므로 $(3,\,-4)$ kN이고, 3 kN은 $(-3,\,0)$ kN이다.
+    why: 기울기 삼각형이 주어지면 삼각함수 없이 성분을 바로 얻는다.
+  - title: 평형조건으로 F 결정
+    body: 두 힘의 합은 $(0,\,-4)$ kN이므로 $F=(0,\,4)$ kN이다. 따라서 $F=4$ kN, $\theta=90^\circ$이다.
+    why: 평형이려면 F가 나머지 합력과 크기가 같고 방향이 반대여야 한다.
+pitfalls:
+  - 그림의 F 화살표 모양만 보고 $\theta$를 90°보다 작다고 단정하는 실수(그림은 개략도이다)
+  - 5 kN의 수평·수직 성분 3과 4를 바꾸는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 성분 평형 F=4, 90° 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

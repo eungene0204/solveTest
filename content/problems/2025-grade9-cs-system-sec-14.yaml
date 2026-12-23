@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 14
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.3724, 0.4957, 0.5082 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-14
+  passageOnly: true
+  body: 프로세스에서 사용하는 메모리 영역의 위치를 랜덤하게 배치하는 기법은?
+  choices:
+    - X.509
+    - PAM
+    - ASLR
+    - ASBR
+format: choice
+answer:
+  value: ASLR
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: ASLR
+    course2015: 정보시스템 보안
+related: []
+hint: '네 약어를 각각 풀어 쓰고, 메모리 배치와 관련 있는지 확인해 보자.'
+firstIdea: '"위치를 랜덤하게"를 뜻하는 약어를 고른다.'
+steps:
+  - title: 기법 확인
+    body: 스택, 힙, 라이브러리의 시작 주소를 실행할 때마다 바꿔 공격자가 주소를 맞히기 어렵게 하는 기법이 필요하다.
+    why: 버퍼 오버플로 대응책의 하나다.
+  - title: 보기 대조
+    body: ASLR이므로 ③이다. X.509(①)는 인증서 표준, PAM(②)은 리눅스의 인증 모듈 체계, ASBR(④)은 OSPF의 자율 시스템 경계 라우터다.
+    why: ASBR은 철자가 비슷한 오답이다.
+pitfalls:
+  - ASLR과 ASBR의 철자를 헷갈리지 말자.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

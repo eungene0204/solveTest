@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 9
+paperType: na
+paperPage: 2
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.351 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-9
+  passageOnly: true
+  body: "그림과 같이 직사각형 단면의 단순보에 집중하중과 등분포하중이 작용하고 있다. C점에 발생하는 휨응력($\\sigma$)과 전단응력($\\tau$)의 크기 [MPa]는? (단, 휨강성 EI는 일정하고, 자중은 무시한다) (그림: 지간 10 m, A에서 3 m와 7 m에 집중하중 P, 전 지간에 $w=1$ kN/m, C는 지간 중앙의 단면 높이 중앙, 단면 100 mm × 200 mm)"
+  choices:
+    - σ = 0, τ = 0
+    - σ = 0, τ = 1.125
+    - σ = 63.7, τ = 0
+    - σ = 63.7, τ = 1.125
+format: choice
+answer:
+  value: σ = 0, τ = 0
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 보의 휨응력과 전단응력
+    course2015: 응용역학개론
+related: []
+hint: '값을 계산하기 전에 C점이 단면의 어디에 있고 지간의 어디에 있는지 보자.'
+firstIdea: '중립축 위의 점인지, 하중 대칭으로 전단력이 어떻게 되는 단면인지 확인한다.'
+steps:
+  - title: 휨응력
+    body: C는 위아래에서 각각 100 mm인 곳, 즉 중립축에 있다. $\sigma=My/I$에서 $y=0$이므로 $\sigma=0$이다.
+    why: P의 값이 주어지지 않아도 되는 이유다.
+  - title: 전단응력
+    body: 하중이 대칭이므로 반력은 $R_A=P+5$ kN이다. 중앙 단면 전단력은 $V=(P+5)-P-1\times5=0$이므로 $\tau=0$이다.
+    why: 대칭 하중의 중앙 단면에는 전단력이 없다.
+pitfalls:
+  - 직사각형 중립축에서 전단응력이 최대라는 공식만 떠올려 $V$를 확인하지 않는 실수
+  - 최외단 휨응력을 C점의 값으로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 중립축·V=0 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

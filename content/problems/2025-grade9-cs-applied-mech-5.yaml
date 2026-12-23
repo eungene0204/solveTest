@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 5
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.4076, 0.9823, 0.5981 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-5
+  passageOnly: true
+  body: 그림과 같이 길이가 1 m, 지름이 50 mm인 강봉에 인장력 P가 단면의 도심에 작용하여 강봉의 길이는 1,005 mm, 지름은 49.9 mm가 되었다. 강봉의 푸아송비는?
+  choices:
+    - '0.25'
+    - '0.3'
+    - '0.35'
+    - '0.4'
+format: choice
+answer:
+  value: '0.4'
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 푸아송비
+    course2015: 응용역학개론
+related: []
+hint: '축방향 변형률과 가로방향 변형률을 각각 무차원량으로 만들자.'
+firstIdea: '$\nu=|\varepsilon_{lat}/\varepsilon_{axial}|$에 두 변형률을 넣는다.'
+steps:
+  - title: 두 방향 변형률
+    body: 축변형률은 $\varepsilon=5/1000=0.005$, 지름 방향은 $\varepsilon_d=-0.1/50=-0.002$이다.
+    why: 변화량은 각 방향의 원래 치수로 나눠야 한다.
+  - title: 푸아송비
+    body: $\nu=-\dfrac{\varepsilon_d}{\varepsilon}=\dfrac{0.002}{0.005}=0.4$
+    why: 인장에서 지름은 줄어드므로 음의 부호를 붙여 양수로 만든다.
+pitfalls:
+  - 변화량의 비 $0.1/5$를 그대로 쓰는 실수
+  - 길이 1 m를 mm로 환산하지 않는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 푸아송비 0.4 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

@@ -1,0 +1,63 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 18
+paperType: na
+paperPage: 3
+paperCrop: [ 0.5043, 0.0483, 0.9822, 0.2317 ]
+problem:
+  passage: 2025-grade9-cs-chem-eng-18
+  passageOnly: true
+  body: 등온 정압 플러그흐름반응기(PFR)에서 이산화탄소 가스($\mathrm{CO_2}$)를 이용한 메테인 가스($\mathrm{CH_4}$)의 비가역 개질 반응으로 수소 가스($\mathrm{H_2}$)와 일산화탄소 가스(CO)가 생성된다. 유입되는 반응유체의 부피 조성은 20 vol% $\mathrm{CH_4}$, 70 vol% $\mathrm{CO_2}$, 10 vol% $\mathrm{N_2}$이다. 한계반응물의 전환율이 50 %일 때, 출구의 $\mathrm{CO_2}$ 부피 조성[vol%]은? (단, 모든 기체는 이상기체이고 부반응은 없다)
+  choices:
+    - "20"
+    - "30"
+    - "50"
+    - "60"
+format: choice
+answer:
+  value: '50'
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 한계반응물
+    course2015: 화학공학일반
+  - label: 메테인 건식 개질
+    course2015: 화학공학일반
+  - label: 조성 계산
+    course2015: 화학공학일반
+related: []
+hint: 반응 후 총 몰수가 변한다는 점을 반영한다.
+firstIdea: 100 mol 기준으로 물질수지 표를 만든다.
+steps:
+  - title: 반응식
+    body: $\mathrm{CH_4}+\mathrm{CO_2}\to2\mathrm{CO}+2\mathrm{H_2}$. 한계반응물은 $\mathrm{CH_4}$다.
+    why: 1:1 반응에서 더 적은 쪽이 먼저 소진된다.
+  - title: 출구 몰수
+    body: "10 mol 반응: $\\mathrm{CH_4}$ 10, $\\mathrm{CO_2}$ 60, CO 20, $\\mathrm{H_2}$ 20, $\\mathrm{N_2}$ 10, 합 120 mol"
+    why: N₂는 비활성이라 그대로다.
+  - title: 조성
+    body: $60/120=50$ vol%
+    why: 이상기체의 부피분율은 몰분율과 같다.
+pitfalls:
+  - 총 몰수 증가를 빼먹고 60/100으로 계산하면 60(④)이 된다.
+  - N₂를 총량에서 빼지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인; 50 vol% 검산, 본문 원문대로
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

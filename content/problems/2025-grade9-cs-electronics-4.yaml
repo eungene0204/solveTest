@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 4
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.7647, 0.4957, 0.9733 ]
+problem:
+  passage: 2025-grade9-cs-electronics-4
+  passageOnly: true
+  body: 다음 회로를 고역통과필터로 구성하기 위한 소자 $Z_1$, $Z_2$는?
+
+
+    [회로] 입력과 출력 사이에 $Z_1$이 직렬로, 출력 단자 사이에 $Z_2$가 병렬(접지 방향)로 있다.
+  choices:
+    - $Z_1=R$, $Z_2=C$
+    - $Z_1=C$, $Z_2=R$
+    - $Z_1=L$, $Z_2=C$
+    - $Z_1=L$, $Z_2=R$
+format: choice
+answer:
+  value: $Z_1=C$, $Z_2=R$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 수동 필터
+    course2015: 전자공학개론
+  - label: 리액턴스의 주파수 특성
+    course2015: 전자공학개론
+related: []
+hint: '아주 낮은 주파수와 아주 높은 주파수에서 각 소자가 개방에 가까운지 단락에 가까운지 생각하세요.'
+firstIdea: '출력은 $Z_2/(Z_1+Z_2)$ 분압입니다. 고주파에서 1에 가까워야 합니다.'
+steps:
+  - title: 조건
+    body: 저주파에서는 입력이 차단되고 고주파에서는 통과해야 합니다. 직렬 $C$는 저주파를 막고 고주파를 통과시킵니다.
+    why: $X_C=1/\omega C$는 주파수가 높을수록 작습니다.
+  - title: 보기 비교
+    body: $Z_1=C$, $Z_2=R$인 ②가 고역통과입니다. ①(RC)과 ④(LR)는 저역통과, ③(LC)은 2차 저역통과입니다.
+    why: $L$은 직렬이면 고주파를 막습니다.
+pitfalls:
+  - RC 저역통과와 소자 위치가 반대임을 기억합니다.
+  - $L$과 $C$의 주파수 특성을 뒤바꾸지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 직렬 C·병렬 R 고역통과 확인, ② 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

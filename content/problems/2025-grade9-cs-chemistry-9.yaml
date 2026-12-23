@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 9
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.3502, 0.9822, 0.4708 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-9
+  passageOnly: true
+  body: 2 mol의 이상기체 X가 초기 상태 800 K, 1 atm에서 차지하는 부피가 V이다. 닫힌 계(closed system)에서 X가 초기 상태로부터 400 K, 2 atm으로 변화했을 때 부피는?
+  choices:
+    - $\frac18$V
+    - $\frac14$V
+    - $\frac12$V
+    - V
+format: choice
+answer:
+  value: $\frac14$V
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 이상기체 상태 방정식
+    course2015: 화학
+  - label: 결합 기체 법칙
+    course2015: 화학
+related: []
+hint: 닫힌 계라 몰수는 그대로다. 부피가 온도와 압력에 어떻게 비례하는지 본다.
+firstIdea: $V\propto T/P$ 관계로 배수만 계산한다.
+steps:
+  - title: 비례식
+    body: $V=nRT/P$에서 $n$이 일정하므로 $\dfrac{V_2}{V}=\dfrac{T_2}{T_1}\cdot\dfrac{P_1}{P_2}$
+    why: 기체 상수와 몰수는 약분된다.
+  - title: 대입
+    body: $\dfrac{400}{800}\times\dfrac12=\dfrac14$
+    why: 온도 절반과 압력 2배가 각각 부피를 절반으로 줄인다.
+pitfalls:
+  - 온도나 압력 중 하나만 반영하면 V/2(③)가 된다.
+  - 압력 비를 거꾸로 곱하면 V(④)가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

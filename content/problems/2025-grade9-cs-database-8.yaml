@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-database
+  part: elective
+number: 8
+paperType: na
+paperPage: 2
+paperCrop: [ 0.026, 0.7562, 0.4959, 0.9032 ]
+problem:
+  passage: 2025-grade9-cs-database-8
+  passageOnly: true
+  body: NoSQL 데이터베이스에 대한 설명으로 옳은 것은?
+  choices:
+    - 문서 기반(document-based) 데이터베이스는 주로 노드(node)와 간선(edge)을 사용하여 데이터를 관리한다.
+    - 키－값(key-value) 데이터베이스는 분산하여 저장하는 시스템 환경에 적용하기에는 적합하지 않다.
+    - 트랜잭션을 지원하여 ACID(Atomicity Consistency Isolation Durability)를 필수적으로 보장한다.
+    - 문서 기반 데이터베이스는 반정형 데이터 형식을 지원한다.
+format: choice
+answer:
+  value: 문서 기반 데이터베이스는 반정형 데이터 형식을 지원한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: NoSQL 데이터 모델
+    course2015: 데이터베이스론
+related: []
+hint: '문서 DB, 그래프 DB, 키-값 DB가 각각 데이터를 어떤 모양으로 저장하는지 구분해 보자.'
+firstIdea: '데이터 모델 이름과 설명이 서로 맞게 짝지어졌는지 본다.'
+steps:
+  - title: 문서 기반
+    body: 문서 기반 DB는 JSON, XML 같은 반정형 문서를 저장 단위로 삼으므로 반정형 데이터 형식을 지원한다.
+    why: 문서마다 구조가 달라도 저장할 수 있다.
+  - title: 틀린 설명
+    body: 노드와 간선을 쓰는 것은 그래프 DB이고, 키-값 DB는 키로 나눠 저장하기 쉬워 분산 환경에 적합하며, NoSQL이 ACID를 필수로 보장하는 것은 아니다.
+    why: 많은 NoSQL은 확장성을 위해 일관성을 완화한다.
+pitfalls:
+  - 문서 기반과 그래프 기반의 설명을 바꿔 놓는 함정이 자주 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

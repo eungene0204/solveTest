@@ -1,0 +1,60 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.4451, 0.9822, 0.6288 ]
+problem:
+  passage: 2025-grade9-cs-statistics-6
+  passageOnly: true
+  body: |-
+    세 자료 A, B, C의 변동계수를 각각 $a$, $b$, $c$라 할 때, 옳은 것은?
+
+    ○ 자료 A: 10, 20, 30, 40, 50
+    ○ 자료 B: 5, 15, 25, 35, 45
+    ○ 자료 C: 5, 10, 15, 20, 25
+  choices:
+    - $a=c$이고 $a<b$
+    - $a=c$이고 $b<a$
+    - $a<b<c$
+    - $c<b<a$
+format: choice
+answer:
+  value: $a=c$이고 $a<b$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 변동계수
+    course2015: 통계학개론
+related: []
+hint: '자료 B는 A를 평행이동한 것, C는 A를 상수배한 것으로 볼 수 있다.'
+firstIdea: '평행이동과 상수배가 평균·표준편차에 주는 영향을 쓴다.'
+steps:
+  - title: 관계 파악
+    body: $C = A/2$이므로 평균과 표준편차가 함께 절반이 되어 $c = a$이다. $B = A - 5$이므로 표준편차는 같고 평균은 30에서 25로 줄어든다.
+    why: 평행이동은 산포를 바꾸지 않는다.
+  - title: 비교
+    body: 분모만 작아진 B의 변동계수가 더 크므로 $a = c < b$이다.
+    why: 변동계수는 표준편차 ÷ 평균이다.
+pitfalls:
+  - 표준편차가 같다고 변동계수도 같다고 판단하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; CV 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

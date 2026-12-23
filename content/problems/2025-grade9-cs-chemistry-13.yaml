@@ -1,0 +1,66 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-chemistry
+  part: elective
+number: 13
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.2347, 0.4959, 0.443 ]
+problem:
+  passage: 2025-grade9-cs-chemistry-13
+  passageOnly: true
+  body: |-
+    다음은 어떤 반응의 반응메커니즘이다. 이에 대한 설명으로 옳은 것은? (단, $k$는 속도상수이고, 두 단계 중 하나는 다른 단계보다 매우 느리다)
+    1단계: $2\mathrm{NO_2}(g)\to\mathrm{NO}(g)+\mathrm{NO_3}(g)$
+    2단계: $\mathrm{NO_3}(g)+\mathrm{CO}(g)\to\mathrm{NO_2}(g)+\mathrm{CO_2}(g)$
+  choices:
+    - 중간체는 $\mathrm{NO_2}$이다.
+    - 1단계는 일분자 반응이고, 2단계는 이분자 반응이다.
+    - 실험으로 측정한 전체반응의 속도법칙이 속도 $=k[\mathrm{NO_2}]^2$라면 속도결정단계는 1단계이다.
+    - 전체반응은 $\mathrm{NO_2}+\mathrm{NO_3}+\mathrm{CO}\to\mathrm{NO}+\mathrm{CO_2}$이다.
+format: choice
+answer:
+  value: 실험으로 측정한 전체반응의 속도법칙이 속도 $=k[\mathrm{NO_2}]^2$라면 속도결정단계는 1단계이다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 반응메커니즘
+    course2015: 화학
+  - label: 속도결정단계
+    course2015: 화학
+  - label: 중간체
+    course2015: 화학
+related: []
+hint: 두 식을 더해 상쇄되는 물질과, 각 단계에서 충돌하는 분자 수를 확인한다.
+firstIdea: 중간체·분자도·전체반응·속도식을 차례로 판정한다.
+steps:
+  - title: 중간체와 전체반응
+    body: $\mathrm{NO_3}$는 1단계에서 생기고 2단계에서 없어지는 중간체다. 두 식을 더하면 $\mathrm{NO_2}+\mathrm{CO}\to\mathrm{NO}+\mathrm{CO_2}$이므로 ①, ④는 틀리다.
+    why: 중간체는 전체반응식에 남지 않는다.
+  - title: 분자도
+    body: 1단계는 $\mathrm{NO_2}$ 두 분자가, 2단계는 두 분자가 반응하므로 둘 다 이분자 반응이다. ②는 틀리다.
+    why: 분자도는 단위 단계의 반응물 입자 수다.
+  - title: 속도법칙
+    body: 1단계가 느리면 속도 $=k_1[\mathrm{NO_2}]^2$가 되어 실험식과 일치하므로 ③이 옳다.
+    why: 속도결정단계의 반응물이 속도식의 차수를 만든다.
+pitfalls:
+  - 2NO₂를 물질 한 종류라 해서 일분자 반응으로 보면 안 된다.
+  - 1단계에서 소모되는 NO₂는 2단계에서 일부 재생될 뿐 중간체가 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 대조, 해설 보기 전 직접 푼 답이 정답과 일치, 힌트·단계·함정 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

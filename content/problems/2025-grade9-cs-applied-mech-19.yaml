@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 19
+paperType: na
+paperPage: 4
+paperCrop: [ 0.5043, 0.0483, 0.9823, 0.3189 ]
+problem:
+  passage: 2025-grade9-cs-applied-mech-19
+  passageOnly: true
+  body: "그림과 같은 게르버보의 C점에서 수직처짐은? (단, 휨강성 EI는 일정하고, 자중은 무시한다) (그림: A 고정단, C 내부힌지, B 롤러. A–C = L/2, C–하중점 = L/2, 하중점–B = L/2, 하중점에 하향 6P)"
+  choices:
+    - $\dfrac{PL^3}{8EI}$
+    - $\dfrac{3PL^3}{8EI}$
+    - $\dfrac{5PL^3}{8EI}$
+    - $\dfrac{7PL^3}{8EI}$
+format: choice
+answer:
+  value: $\dfrac{PL^3}{8EI}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 게르버보의 처짐
+    course2015: 응용역학개론
+related: []
+hint: '힌지를 끊어 단순보와 캔틸레버로 나눠 보자.'
+firstIdea: 'CB의 힌지 반력을 구해 캔틸레버 AC의 끝에 하중으로 옮긴다.'
+steps:
+  - title: 매달린 부분의 반력
+    body: CB는 지간 $L$의 단순보이고 6P가 중앙에 있으므로 C의 반력은 $3P$이다.
+    why: 힌지는 모멘트를 전달하지 않는다.
+  - title: 캔틸레버 끝 처짐
+    body: $\delta_C=\dfrac{3P\,(L/2)^3}{3EI}=\dfrac{PL^3}{8EI}$
+    why: C의 처짐은 AC의 휨에 의해서만 결정된다.
+pitfalls:
+  - 6P 전부를 C에 옮기는 실수
+  - 캔틸레버 길이를 $L$로 잡는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. 게르버 처짐 PL³/8EI 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

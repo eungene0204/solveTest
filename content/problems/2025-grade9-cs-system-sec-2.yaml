@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.258, 0.4958, 0.391 ]
+problem:
+  passage: 2025-grade9-cs-system-sec-2
+  passageOnly: true
+  body: 침입자에게 거짓 자원을 실제 자원처럼 보이도록 하여 공격을 유도하고, 침입자에 대한 정보를 얻기 위한 시스템은?
+  choices:
+    - IPS
+    - DMZ
+    - Firewall
+    - Honeypot
+format: choice
+answer:
+  value: Honeypot
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 허니팟
+    course2015: 정보시스템 보안
+related: []
+hint: '각 시스템이 공격자를 막으려는 것인지, 다른 목적이 있는 것인지 구분해 보자.'
+firstIdea: '공격을 막는 장비와 일부러 끌어들이는 장비를 구분한다.'
+steps:
+  - title: 목적 파악
+    body: 공격을 차단하는 것이 아니라 가짜 자원으로 유인해 공격자를 관찰하는 것이 목적이다.
+    why: 유인·정보 수집이 다른 보안 장비와의 차이다.
+  - title: 대응
+    body: Honeypot이 해당하므로 ④다. IPS(①)는 침입 차단, DMZ(②)는 외부 공개 서버를 두는 완충 구역, Firewall(③)은 접근 통제 장치다.
+    why: 나머지는 모두 방어선을 만드는 것이지 유인하지 않는다.
+pitfalls:
+  - DMZ에 노출 서버를 둔다는 점 때문에 유인용으로 오해하지 말자.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 범위·PDF 텍스트 대조, 해설 전 직접 풀이 정답 일치, 단계·오답 설명 확인; 정답이 드러나거나 선택지를 좁히던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

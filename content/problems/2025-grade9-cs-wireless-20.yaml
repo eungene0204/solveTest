@@ -1,0 +1,57 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 20
+paperType: na
+paperPage: 3
+paperCrop: [ 0.0179, 0.8405, 0.4959, 0.951 ]
+problem:
+  passage: 2025-grade9-cs-wireless-20
+  passageOnly: true
+  body: GPS(global positioning system)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - GNSS(global navigation satellite system)의 일종이다.
+    - GPS 위성과 수신기 사이의 전파시간으로부터 거리를 결정한다.
+    - 지상으로부터 약 20,000 [km] 높이의 중궤도 위성으로 구성된다.
+    - GPS 수신기는 2개의 위성 신호만으로 지구상에서 자신의 위치를 파악할 수 있다.
+format: choice
+answer:
+  value: GPS 수신기는 2개의 위성 신호만으로 지구상에서 자신의 위치를 파악할 수 있다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: GPS
+    course2015: 무선공학개론
+  - label: 위성항법
+    course2015: 무선공학개론
+related: []
+hint: "GPS의 위성 배치와 거리 측정 원리, 위치 계산에 필요한 조건을 차례로 확인하세요."
+firstIdea: '미지수 $x,y,z$와 수신기 시계오차를 셉니다.'
+steps:
+  - title: 틀린 설명
+    body: 미지수가 4개이므로 최소 4개 위성 신호가 필요합니다. 2개로 위치를 안다는 ④가 틀립니다.
+    why: 수신기 시계는 위성 원자시계만큼 정확하지 않습니다.
+  - title: 나머지
+    body: ① GPS는 GNSS의 하나, ② 전파 도달시간으로 거리를 구하고, ③ 고도 약 20,000 km의 MEO 위성군입니다.
+    why: 삼변측량의 기본입니다.
+pitfalls:
+  - '"3차원이니 3개"로 생각해도 시계오차 때문에 4개가 필요합니다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. GPS 최소 4기 확인, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

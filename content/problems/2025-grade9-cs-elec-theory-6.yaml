@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 6
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5124, 0.2849, 0.9821, 0.5335 ]
+problem:
+  passage: 2025-grade9-cs-elec-theory-6
+  passageOnly: true
+  body: |-
+    그림의 직렬회로에서 저항 $R$ [Ω]과 리액턴스 $X$ [Ω]는? (단, $v(t)=40\sin(120\pi t)$ [V]이고, $i(t)=2\sin(120\pi t-30^\circ)$ [A]이다)
+
+    [회로] 전원 $v(t)$에 저항 $R$과 유도성 리액턴스 $X$가 직렬 연결되어 있다.
+  choices:
+    - $R=5\sqrt3$, $X=5$
+    - $R=5\sqrt3$, $X=5\sqrt3$
+    - $R=10\sqrt3$, $X=10$
+    - $R=10\sqrt3$, $X=10\sqrt3$
+format: choice
+answer:
+  value: $R=10\sqrt3$, $X=10$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 임피던스
+    course2015: 전기이론
+  - label: 위상차
+    course2015: 전기이론
+related: []
+hint: '전압과 전류의 진폭비는 임피던스의 크기를, 위상차는 임피던스의 각을 알려 줍니다.'
+firstIdea: '$Z=V_m/I_m\angle(\theta_v-\theta_i)$를 직각좌표로 바꿉니다.'
+steps:
+  - title: 임피던스
+    body: $|Z|=40/2=20\ \Omega$이고 전류가 30° 뒤지므로 $Z=20\angle30^\circ$
+    why: 임피던스의 각은 전압 위상에서 전류 위상을 뺀 값입니다.
+  - title: 직각좌표
+    body: $R=20\cos30^\circ=10\sqrt3$, $X=20\sin30^\circ=10\ \Omega$이므로 ③입니다.
+    why: $Z=R+jX$의 실수부가 저항, 허수부가 리액턴스입니다.
+pitfalls:
+  - $\sin30^\circ$와 $\cos30^\circ$를 바꾸면 $R$과 $X$가 뒤바뀝니다.
+  - 진폭비가 20인데 절반인 10을 $|Z|$로 쓰면 ①을 고르게 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 20∠30° 검산, ③ 일치. pitfall의 '①, ②'를 '①'로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

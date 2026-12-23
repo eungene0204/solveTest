@@ -1,0 +1,56 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 11
+paperType: na
+paperPage: 1
+paperCrop: [ 0.5043, 0.8272, 0.9821, 0.9825 ]
+problem:
+  passage: 2025-grade9-cs-mech-general-11
+  passageOnly: true
+  body: 단면적 500 mm², 길이 50 mm의 재료에 50 kN의 하중이 작용하였을 때, 탄성영역에서 늘어난 길이가 0.1 mm인 경우 이 재료의 탄성계수 [GPa]는?
+  choices:
+    - '25'
+    - '50'
+    - '75'
+    - '100'
+format: choice
+answer:
+  value: '50'
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 탄성계수
+    course2015: 기계일반
+related: []
+hint: '응력과 변형률을 각각 구한 뒤 나누자.'
+firstIdea: '$E=\sigma/\varepsilon$'
+steps:
+  - title: 응력과 변형률
+    body: $\sigma=\dfrac{50000}{500}=100$ MPa, $\varepsilon=\dfrac{0.1}{50}=0.002$
+    why: 하중을 N, 면적을 mm²로 두면 MPa가 된다.
+  - title: 탄성계수
+    body: $E=\dfrac{100}{0.002}=50000$ MPa $=50$ GPa
+    why: 탄성영역에서는 후크의 법칙이 성립한다.
+pitfalls:
+  - MPa를 GPa로 바꾸지 않거나 자릿수를 틀리는 실수
+  - 늘어난 길이를 변형률로 그대로 쓰는 실수
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 답 일치, 숨은 본문·선택지 대조. E=50 GPa 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

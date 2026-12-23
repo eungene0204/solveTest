@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 11
+paperType: na
+paperPage: 2
+paperCrop: [ 0.0179, 0.7989, 0.4958, 0.9828 ]
+problem:
+  passage: 2025-grade9-cs-statistics-11
+  passageOnly: true
+  body: |-
+    다음은 자료 $(x_i, y_i)$ $(i=1,2,\dots,n)$에 단순선형회귀모형 $y_i=\beta_0+\beta_1x_i+\epsilon_i$를 최소제곱법으로 적합하여 얻은 결과이다. 이 단순선형회귀모형의 잔차제곱합(SSE)은? (단, $\hat\beta_1$은 $\beta_1$의 최소제곱추정량이다)
+
+    $$
+    \begin{aligned}&\sum(x_i-\bar x)^2=30,\quad \sum(y_i-\bar y)^2=360,\\&\hat\beta_1=2\end{aligned}
+    $$
+  choices:
+    - "90"
+    - "120"
+    - "240"
+    - "270"
+format: choice
+answer:
+  value: "240"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 단순선형회귀
+    course2015: 통계학개론
+  - label: 제곱합 분해
+    course2015: 통계학개론
+related: []
+hint: '회귀제곱합은 기울기와 $x$의 제곱합만으로 구할 수 있다.'
+firstIdea: '$SST = SSR + SSE$를 이용한다.'
+steps:
+  - title: SSR
+    body: $SSR = \hat\beta_1^2 \sum (x_i-\bar x)^2 = 4 \times 30 = 120$이다.
+    why: 적합값의 편차가 $\hat\beta_1(x_i-\bar x)$이기 때문이다.
+  - title: SSE
+    body: $SSE = SST - SSR = 360 - 120 = 240$이다.
+    why: 총변동은 설명된 부분과 잔차로 나뉜다.
+pitfalls:
+  - 120(SSR)을 고르지 않는다. 기울기를 제곱하지 않으면 SSR이 60이 되어 SSE를 잘못 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이 후 공식 정답 일치, 숨은 본문·힌트·단계·함정 대조; SSE 240 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개

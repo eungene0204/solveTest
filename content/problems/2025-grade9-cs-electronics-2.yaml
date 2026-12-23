@@ -1,0 +1,61 @@
+exam:
+  year: 2025
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 2
+paperType: na
+paperPage: 1
+paperCrop: [ 0.026, 0.4076, 0.4957, 0.6031 ]
+problem:
+  passage: 2025-grade9-cs-electronics-2
+  passageOnly: true
+  body: 다음 논리 회로에서 출력 $F$의 논리식은?
+
+
+    [회로] 입력 $A$, $B$의 NAND 출력과 OR 출력을 AND 게이트에 넣는다.
+  choices:
+    - $\overline{AB}$
+    - $A+B$
+    - $AB+\overline{AB}$
+    - $\overline{A}B+A\overline{B}$
+format: choice
+answer:
+  value: $\overline{A}B+A\overline{B}$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 불 대수
+    course2015: 전자공학개론
+  - label: 배타적 논리합
+    course2015: 전자공학개론
+related: []
+hint: '두 중간 출력을 식으로 쓰고 곱해 보세요. 드모르간 법칙이 쓰입니다.'
+firstIdea: '$F=\overline{AB}\,(A+B)$를 전개합니다.'
+steps:
+  - title: 식 세우기
+    body: $F=\overline{AB}\cdot(A+B)=(\overline A+\overline B)(A+B)$
+    why: NAND는 AND의 부정이고, 마지막 게이트가 AND입니다.
+  - title: 전개
+    body: $\overline AA=\overline BB=0$이므로 $F=\overline AB+A\overline B$(XOR). 따라서 ④입니다.
+    why: 보수와의 곱은 0입니다.
+pitfalls:
+  - NAND의 작은 원을 놓치면 $AB$가 됩니다.
+  - ③ $AB+\overline{AB}$는 항상 1입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-23
+    note: 2025년 4월 5일 시행 국가직 9급 공식 최종정답표(나책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-23
+    note: 작성과 분리한 새 맥락에서 검수. NAND·OR·AND = XOR 확인, ④ 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-23
+    note: 375px 헤드리스 Chrome 자동 검사에서 문항 이미지 로드·가로 넘침 없음·힌트와 풀이 접기·단계 링크·정답 표기·자바스크립트 및 리소스 오류 없음을 확인. 문항 이미지는 작성·검수 때 눈으로 확인.
+changelog:
+  - date: 2026-12-23
+    note: 최초 공개
