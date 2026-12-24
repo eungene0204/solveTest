@@ -1,0 +1,58 @@
+exam: { year: 2022, kind: suneung, subject: voc-ind, part: elective }
+number: 20
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.6696, 0.908, 0.8389]
+problem:
+  body: "위 생산 계획을 다음 [조건]에 따라 수행할 경우 8월 1일 첫 번째 의자가 생산될 때까지 걸리는 최소 시간으로 옳은 것은? (단, 제시된 생산 계획만으로 생산한다고 가정하고, 주어진 [조건] 외의 것은 고려하지 않는다.)"
+  conditions:
+  - "공통 자료의 생산 공정(작업, 선행 작업, 시간, 작업자): A 다리 프레임 2개 결합(없음, 4분, 갑), B 바퀴 4개·좌판 조립(A, 6분, 갑), C 등받이·등받이 프레임 결합(없음, 3분, 을), D 최종 조립(B·C, 7분, 을), E 검사 및 포장(D, 10분, 병)."
+  - "[조건] A~E의 모든 작업을 거쳐 의자가 1개씩 생산됨. B, D, E는 선행 작업 완료 후 시작하며, 작업이 2개인 작업자는 한 작업이 끝난 뒤 다음 작업 수행. 작업 간 이동 시간 없음."
+  passage: 2022-suneung-voc-ind-19
+  questionImage: true
+  choices:
+  - "23분"
+  - "24분"
+  - "26분"
+  - "27분"
+  - "30분"
+format: choice
+answer:
+  value: "27분"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "공정 일정"
+  course2015: "공업 일반"
+hint: "동시에 할 수 있는 작업과 순서대로 해야 하는 작업을 선으로 그려 보세요."
+firstIdea: "D를 시작하려면 B와 C가 모두 끝나야 한다."
+steps:
+- title: "선행 작업"
+  body: "갑은 A(0~4분) 뒤 B(4~10분), 을은 C(0~3분)를 한다."
+  why: "서로 다른 작업자는 동시에 일한다."
+- title: "후속 작업"
+  body: "D는 B와 C 중 늦게 끝나는 10분에 시작해 17분에 끝나고, E는 17~27분이므로 27분이 걸린다. 정답은 ④."
+  why: "가장 긴 경로 A-B-D-E가 전체 시간을 정한다."
+pitfalls:
+- "모든 작업 시간을 더해 30분으로 계산하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 검수 에이전트가 원문 크롭과 20문항 풀이를 처음부터 대조. 지적(힌트 정답 노출, 함정 문장)은 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

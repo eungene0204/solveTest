@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: voc-ind, part: elective }
+number: 15
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.6396, 0.908, 0.899]
+problem:
+  body: "다음 보고서를 통해 알 수 있는 ○○공장의 생산 관리에 대한 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "○○공장 증설 결과 보고서: 생산 공정 — 정지하지 않고 일정한 속도로 움직이는 자동 이동식 조립 라인 구축. 품질 관리 — 계획-실행-검토-조치 단계의 순환으로 불량률 개선. 생산 자동화 — 반복적이고 단순한 작업 공정에 시퀀스 로봇 도입."
+  - "보기 ㄱ. 컨베이어 시스템을 구축하였다. ㄴ. 데밍 사이클을 활용하여 불량률을 개선하였다. ㄷ. 도입한 로봇은 미리 설정된 순서·조건 등의 정보에 따라 순차적으로 실행하는 로봇이다."
+  passage: 2022-suneung-voc-ind-15
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "생산 시스템과 로봇"
+  course2015: "공업 일반"
+hint: "칸마다 설명하는 장치나 기법의 이름을 붙여 보세요."
+firstIdea: "설명과 용어가 일치하는지 하나씩 확인한다."
+steps:
+- title: "공정·품질"
+  body: "일정 속도의 자동 이동 조립 라인은 컨베이어 시스템이고, PDCA 순환은 데밍 사이클이므로 ㄱ, ㄴ은 옳다."
+  why: "정의가 그대로 대응한다."
+- title: "로봇"
+  body: "시퀀스 로봇은 정해 둔 순서와 조건에 따라 동작하므로 ㄷ은 옳다. 정답은 ⑤."
+  why: "반복·단순 작업에 알맞다."
+pitfalls:
+- "시퀀스 로봇을 학습하여 판단하는 지능 로봇과 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 검수 에이전트가 원문 크롭과 20문항 풀이를 처음부터 대조. 지적(힌트 정답 노출, 함정 문장)은 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

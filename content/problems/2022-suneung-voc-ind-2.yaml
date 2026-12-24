@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: voc-ind, part: elective }
+number: 2
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.549, 0.497, 0.899]
+problem:
+  body: "다음 보고서를 통해 분석할 수 있는 ○○기업에 대한 내용으로 옳은 것만을 <보기>에서 고른 것은?"
+  conditions:
+  - "공장입지 선정 보고서: 생산품 아이스크림. 공장부지 구입비는 A 지역 낮음, B 지역 높음. 그래프는 원료 산지에서 시장 쪽으로 갈수록 원료 운송비는 늘고 제품 운송비는 줄며 총 운송비는 줄어든다. A 지역은 원료 산지 가까이, B 지역은 시장 가까이 있다. 선정 결과: B 지역에 입지하고 공장부지를 구입함."
+  - "보기 ㄱ. B 지역은 A 지역보다 총 운송비가 낮다. ㄴ. 평가 항목은 경제적 입지 조건에 해당한다. ㄷ. 선정 결과 구입한 것은 유동 자본에 해당한다. ㄹ. 생산품은 내구성에 따라 분류하면 내구재에 해당한다."
+  passage: 2022-suneung-voc-ind-2
+  passageOnly: true
+  choices:
+  - "ㄱ, ㄴ"
+  - "ㄱ, ㄷ"
+  - "ㄴ, ㄷ"
+  - "ㄴ, ㄹ"
+  - "ㄷ, ㄹ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "공장 입지"
+  course2015: "공업 일반"
+hint: "총 운송비 선(실선)만 따라 A와 B의 높이를 비교해 보세요."
+firstIdea: "그래프의 선 종류를 구분해 읽고 자본·재화의 분류를 확인한다."
+steps:
+- title: "운송비"
+  body: "총 운송비 실선은 시장 쪽으로 갈수록 낮아지므로 ㄱ은 옳다."
+  why: "A는 원료 산지 쪽, B는 시장 쪽이다."
+- title: "평가·분류"
+  body: "부지 구입비와 운송비는 비용에 관한 경제적 입지 조건이므로 ㄴ은 옳다. 토지는 고정 자본이고 아이스크림은 비내구재이므로 ㄷ, ㄹ은 틀리다. 정답은 ①."
+  why: "고정 자본은 여러 생산 과정에 걸쳐 쓰인다."
+pitfalls:
+- "원료 운송비 선을 총 운송비로 잘못 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 검수 에이전트가 원문 크롭과 20문항 풀이를 처음부터 대조. 지적(힌트 정답 노출, 함정 문장)은 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

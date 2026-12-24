@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: voc-ind, part: elective }
+number: 6
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.3683, 0.497, 0.5898]
+problem:
+  body: "다음은 기업의 생산 혁신 사례이다. A, B 기업이 구축한 생산 정보 시스템으로 가장 적절한 것은?"
+  conditions:
+  - "A 기업(로봇 청소기 생산): 부품 공급 업체, 유통 업체, 고객에 이르는 거래 관계 기업의 정보를 공유해 제품이 원활히 공급되도록 함. B 기업(반도체): 생산 현장의 기계·설비·작업자·작업 등 각 지점의 정보를 수집·처리해 실시간으로 현장 관리자에게 제공함."
+  passage: 2022-suneung-voc-ind-6
+  passageOnly: true
+  choices:
+  - "A 기업 CRM, B 기업 MRP"
+  - "A 기업 MRP, B 기업 CRM"
+  - "A 기업 MRP, B 기업 POP"
+  - "A 기업 SCM, B 기업 CRM"
+  - "A 기업 SCM, B 기업 POP"
+format: choice
+answer:
+  value: "A 기업 SCM, B 기업 POP"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "생산 정보 시스템"
+  course2015: "공업 일반"
+hint: "A는 정보가 오가는 범위를, B는 정보를 모으는 장소를 보세요."
+firstIdea: "각 약어가 관리하는 대상을 떠올려 대응시킨다."
+steps:
+- title: "A 기업"
+  body: "공급 업체부터 고객까지의 정보를 공유하는 것은 공급망 관리(SCM)이다."
+  why: "공급 사슬 전체를 연결한다."
+- title: "B 기업"
+  body: "현장에서 발생하는 정보를 실시간으로 수집·제공하는 것은 생산 시점 관리(POP)이다. 정답은 ⑤."
+  why: "MRP는 자재 소요량 계획, CRM은 고객 관계 관리이다."
+pitfalls:
+- "고객이라는 말만 보고 CRM을 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 검수 에이전트가 원문 크롭과 20문항 풀이를 처음부터 대조. 지적(힌트 정답 노출, 함정 문장)은 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

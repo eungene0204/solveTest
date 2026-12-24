@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: voc-ind, part: elective }
+number: 12
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.6464, 0.497, 0.899]
+problem:
+  body: "다음 견학 보고서를 통해 파악할 수 있는 ○○기업에 대한 내용으로 가장 적절한 것은?"
+  conditions:
+  - "견학 보고서: 제품 블루투스 무선 키보드, IEC 표준 적용. 주요 실적: 2001년까지 △△기업이 설계한 도면대로 유선 키보드를 생산해 △△기업 상표를 붙여 납품. 공정 관리: 후 공정의 요구를 받아 전 공정에서 후 공정으로 부품 공급. 작업 관리: 작업을 세분화해 분야별로 전담시켜 숙련도·능률 향상. 재고 관리: 수요 변화에 대처하고 주문 증가에 따른 제품 부족을 예방하기 위한 재고 보유."
+  passage: 2022-suneung-voc-ind-12
+  passageOnly: true
+  choices:
+  - "‘안전 재고’에 해당하는 제품 재고를 보유하고 있다."
+  - "공정 관리 방식은 푸시(push) 생산 방식에 해당한다."
+  - "2001년까지 ODM 방식으로 유선 키보드를 생산하였다."
+  - "작업 관리에는 생산 합리화의 원칙 중 ‘표준화’가 적용되었다."
+  - "적용된 표준은 적용 범위에 따라 분류하면 ‘단체 표준’에 해당한다."
+format: choice
+answer:
+  value: "‘안전 재고’에 해당하는 제품 재고를 보유하고 있다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "생산 관리"
+  course2015: "공업 일반"
+hint: "보고서의 각 칸이 생산 관리의 어떤 용어를 풀어 쓴 것인지 정하세요."
+firstIdea: "칸마다 용어를 붙인 뒤 선택지와 대조한다."
+steps:
+- title: "재고"
+  body: "수요 변동에 대비해 부족을 막으려고 보유하는 재고는 안전 재고이다."
+  why: "재고의 목적이 이름을 정한다."
+- title: "오답"
+  body: "후 공정 요구에 따른 공급은 당기기(pull) 방식, 남의 설계와 상표로 생산하는 것은 OEM, 세분화해 전담하는 것은 전문화, IEC는 국제 표준이다. 정답은 ①."
+  why: "ODM은 생산자가 설계·개발까지 한다."
+pitfalls:
+- "OEM과 ODM은 설계를 누가 하는지로 구분한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 검수 에이전트가 원문 크롭과 20문항 풀이를 처음부터 대조. 지적(힌트 정답 노출, 함정 문장)은 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
