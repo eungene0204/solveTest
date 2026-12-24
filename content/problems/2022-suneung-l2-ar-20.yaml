@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: l2-ar, part: elective }
+number: 20
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.3334, 0.497, 0.6003]
+problem:
+  body: "대화의 내용으로 보아 A가 이용하는 교통 수단은?"
+  conditions:
+  - "A: كَيْفَ تَذْهَبُ إِلَى الْمَنْزِلِ؟"
+  - "B: أَذْهَبُ إِلَيْهِ بِالْمِتْرُو، وَأَنْتَ؟"
+  - "A: بِالْأُوتُوبِيس."
+  - "선택지 그림: ① 버스 ② 승용차 ③ 비행기 ④ 배 ⑤ 지하철"
+  passage: 2022-suneung-l2-ar-20
+  passageOnly: true
+  choices:
+  - "버스"
+  - "승용차"
+  - "비행기"
+  - "배"
+  - "지하철"
+format: choice
+answer:
+  value: "버스"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "교통수단"
+  course2015: "아랍어Ⅰ"
+hint: "누구의 교통수단을 묻는지 확인해 보세요."
+firstIdea: "전치사 بِ 뒤의 낱말이 수단이다."
+steps:
+- title: "A의 말"
+  body: "A는 بِالْأُوتُوبِيس라고 답한다."
+  why: "بِـ는 '~으로'이다."
+- title: "판정"
+  body: "A가 이용하는 것은 버스이다. 정답은 ①."
+  why: "지하철(مترو)은 B의 수단이다."
+pitfalls:
+- "B의 지하철을 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 원문 크롭과 눈으로 대조(숨은 텍스트·정답·풀이·힌트 노출). 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

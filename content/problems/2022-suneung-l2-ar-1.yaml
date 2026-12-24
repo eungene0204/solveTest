@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: l2-ar, part: elective }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2102, 0.497, 0.3097]
+problem:
+  body: "밑줄 친 부분에 공통으로 사용된 글자는?"
+  conditions:
+  - "هُنَا بَحْرٌ. (밑줄: بَحْرٌ)"
+  - "هُنَاكَ جَبَلٌ. (밑줄: جَبَلٌ)"
+  passage: 2022-suneung-l2-ar-1
+  passageOnly: true
+  choices:
+  - "ب"
+  - "ص"
+  - "ع"
+  - "ك"
+  - "م"
+format: choice
+answer:
+  value: "ب"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "아랍 문자 식별"
+  course2015: "아랍어Ⅰ"
+hint: "두 낱말을 글자 단위로 나눠 겹치는 것을 찾아보세요."
+firstIdea: "이어 쓰면 모양이 달라지므로 낱글자로 풀어 본다."
+steps:
+- title: "분해"
+  body: "بحر는 ب, ح, ر이고 جبل은 ج, ب, ل이다."
+  why: "글자는 위치에 따라 모양이 바뀐다."
+- title: "공통"
+  body: "두 낱말에 함께 있는 글자는 ب이다. 정답은 ①."
+  why: "ب는 아래에 점 하나가 있다."
+pitfalls:
+- "점의 수와 위치가 다른 비슷한 글자와 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 원문 크롭과 눈으로 대조(숨은 텍스트·정답·풀이·힌트 노출). 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

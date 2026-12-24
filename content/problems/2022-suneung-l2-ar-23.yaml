@@ -1,0 +1,57 @@
+exam: { year: 2022, kind: suneung, subject: l2-ar, part: elective }
+number: 23
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.2851, 0.908, 0.4703]
+problem:
+  body: "대화의 내용으로 보아 기차가 도착하는 시각은?"
+  conditions:
+  - "A: مَتَى يَصِلُ الْقِطَارُ إِلَى مَحَطَّةِ بُوسَان؟"
+  - "B: بَعْدَ سَاعَةٍ."
+  - "A: كَمِ السَّاعَةُ الْآنَ؟"
+  - "B: اَلسَّاعَةُ الْخَامِسَةُ."
+  - "선택지 시계: ① 5시 ② 5시 30분 ③ 6시 ④ 6시 30분 ⑤ 7시"
+  passage: 2022-suneung-l2-ar-23
+  passageOnly: true
+  choices:
+  - "5시"
+  - "5시 30분"
+  - "6시"
+  - "6시 30분"
+  - "7시"
+format: choice
+answer:
+  value: "6시"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "시각 표현"
+  course2015: "아랍어Ⅰ"
+hint: "도착까지 남은 시간과 지금 시각을 각각 확인해 보세요."
+firstIdea: "서수로 말한 시각을 숫자로 바꾼다."
+steps:
+- title: "정보"
+  body: "도착은 한 시간 뒤이고 지금은 5시이다."
+  why: "الْخَامِسَة는 '다섯 번째', 즉 5시이다."
+- title: "계산"
+  body: "5시에 한 시간을 더하면 6시이다. 정답은 ③."
+  why: "بَعْدَ سَاعَةٍ은 '한 시간 뒤'이다."
+pitfalls:
+- "지금 시각을 도착 시각으로 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 원문 크롭과 눈으로 대조(숨은 텍스트·정답·풀이·힌트 노출). 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

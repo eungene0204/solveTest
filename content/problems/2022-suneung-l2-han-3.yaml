@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: l2-han, part: elective }
+number: 3
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.2095, 0.908, 0.3717]
+problem:
+  body: "그림과 대화의 내용으로 보아 ㉠에 들어갈 것은?"
+  conditions:
+  - "그림: 네 학생이 한 글자를 설명한다."
+  - "“이 한자의 음은 ‘志’와/과 같아.” “총획은 ‘竹’과 같지.” “부수는 ‘均’과 같아.” “이 글자 앞에 ‘農’을 결합하면 ‘농사짓는 땅’을 뜻하는 말로 쓰여.”"
+  passage: 2022-suneung-l2-han-3
+  passageOnly: true
+  choices:
+  - "里"
+  - "作"
+  - "池"
+  - "至"
+  - "地"
+format: choice
+answer:
+  value: "地"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "한자의 음·획·부수"
+  course2015: "한문Ⅰ"
+hint: "음, 총획, 부수, 낱말 네 조건을 차례로 적용해 후보를 줄여 보세요."
+firstIdea: "한 조건만으로 정하지 않는다."
+steps:
+- title: "조건"
+  body: "음은 志와 같은 '지', 총획은 竹과 같은 6획, 부수는 均과 같은 土이다."
+  why: "均의 부수는 土이다."
+- title: "판정"
+  body: "農地(농지)를 만드는 地가 모든 조건을 만족한다. 정답은 ⑤."
+  why: "池는 부수가 水, 至는 至이다."
+pitfalls:
+- "음이 같은 글자를 부수 확인 없이 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 원문 크롭과 눈으로 대조(숨은 텍스트·정답·풀이·힌트 노출). 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
