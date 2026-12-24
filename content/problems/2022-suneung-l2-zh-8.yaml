@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: l2-zh, part: elective }
+number: 8
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.7186, 0.908, 0.899]
+problem:
+  body: "SNS에서 대답을 찾을 수 없는 질문은?"
+  conditions:
+  - "小李의 게시글: 卖我的运动鞋! 还没上脚的新鞋 39号(245 mm) 600元买的, 300元卖"
+  passage: 2022-suneung-l2-zh-8
+  passageOnly: true
+  choices:
+  - "运动鞋多少号?"
+  - "运动鞋是谁的?"
+  - "运动鞋卖多少钱?"
+  - "多少钱买的运动鞋?"
+  - "在哪儿能取到运动鞋?"
+format: choice
+answer:
+  value: "在哪儿能取到运动鞋?"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "판매 게시글 읽기"
+  course2015: "중국어Ⅰ"
+hint: "게시글의 각 정보가 어느 질문의 답이 되는지 하나씩 짝지어 보세요."
+firstIdea: "치수, 주인, 파는 값, 산 값은 있고 전달 장소는 없는지 확인한다."
+steps:
+- title: "확인되는 정보"
+  body: "39号는 치수, 卖我的运动鞋와 글쓴이 小李는 주인, 300元卖는 파는 값, 600元买的는 산 값을 알려 준다."
+  why: "①~④는 모두 답할 수 있다."
+- title: "없는 정보"
+  body: "운동화를 어디에서 받을 수 있는지는 적혀 있지 않다. 정답은 ⑤."
+  why: "글에 없는 내용은 답을 찾을 수 없다."
+pitfalls:
+- "600元과 300元을 바꿔 읽지 않는다. 买的가 붙은 600元이 산 값이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 숨은 자료·정답·풀이를 전 문항 대조(지적 3건 수정 반영)."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

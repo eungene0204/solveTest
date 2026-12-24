@@ -1,0 +1,62 @@
+exam: { year: 2022, kind: suneung, subject: l2-zh, part: elective }
+number: 30
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.6801, 0.908, 0.7814]
+problem:
+  body: "문장 표현이 옳은 것만을 있는 대로 고른 것은?"
+  conditions:
+  - "a. 我是在商店见到的他。"
+  - "b. 你哥哥哪一年回的国?"
+  - "c. 我来学汉语的, 不来玩的。"
+  passage: 2022-suneung-l2-zh-30
+  passageOnly: true
+  choices:
+  - "b"
+  - "c"
+  - "a, b"
+  - "b, c"
+  - "a, b, c"
+format: choice
+answer:
+  value: "b"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "是…的 강조 구문"
+  course2015: "중국어Ⅰ"
+hint: "的의 위치와 목적어의 종류, 부정형의 모양을 따로 확인해 보세요."
+firstIdea: "목적어가 인칭대명사이면 的는 목적어 뒤에 두고, 부정은 不是~的로 한다."
+steps:
+- title: "a"
+  body: "목적어가 인칭대명사 他이므로 我是在商店见到他的라고 해야 한다. 틀리다."
+  why: "的를 목적어 앞에 두는 형식은 명사 목적어에 쓴다."
+- title: "b"
+  body: "回国처럼 동사와 명사 목적어가 결합한 경우 哪一年回的国라고 할 수 있다. 바르다."
+  why: "是는 긍정문에서 생략할 수 있다."
+- title: "c"
+  body: "부정형은 是를 생략할 수 없어 不是来玩的라고 해야 한다. 옳은 것은 b뿐이며 정답은 ①."
+  why: "是…的의 부정은 不是…的이다."
+pitfalls:
+- "b에서 是가 없다고 틀렸다고 판단하지 않는다. 생략할 수 없는 것은 부정문의 是이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭과 숨은 자료·정답·풀이를 전 문항 대조(지적 3건 수정 반영)."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트 두 번. 1차는 ③(a, b)으로 불일치(a의 인칭대명사 목적어 제약을 놓침), 2차는 ① 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
