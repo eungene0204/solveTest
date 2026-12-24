@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: l2-ja, part: elective }
+number: 14
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.501, 0.908, 0.7137]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것을 <보기>에서 찾아 순서대로 바르게 배열한 것은?"
+  conditions:
+  - "A: ゆりの たんじょうび プレゼント、___。"
+  - "B: いいね。それなら かるそうだし、大きさも ちょうど いいし、___。"
+  - "A: じゃ、___。私が カードで はらうね。"
+  - "B: うん。じゃ、あとで 半分 わたすよ。"
+  - "보기 a. 使いやすそう b. これに しよう c. この かばんは どうかな"
+  passage: 2022-suneung-l2-ja-14
+  passageOnly: true
+  choices:
+  - "a - b - c"
+  - "a - c - b"
+  - "b - a - c"
+  - "c - a - b"
+  - "c - b - a"
+format: choice
+answer:
+  value: "c - a - b"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "대화 배열"
+  course2015: "일본어Ⅰ"
+hint: "제안하는 말, 평가하는 말, 결정하는 말이 각각 어느 빈칸에 맞는지 보세요."
+firstIdea: "각 빈칸 앞뒤의 말(いいね, し, じゃ)이 어떤 기능의 말을 요구하는지 본다."
+steps:
+- title: "첫 빈칸"
+  body: "생일 선물을 꺼내는 말이므로 c의 '이 가방은 어떨까'이다."
+  why: "B가 いいね로 받는다."
+- title: "둘째와 셋째"
+  body: "B는 가볍고 크기가 알맞다는 말에 이어 a의 '쓰기 편할 것 같아'를 덧붙인다. A는 b의 '이걸로 하자'로 결정한다."
+  why: "し는 이유를 나열하는 말이다."
+- title: "판정"
+  body: "순서는 c-a-b이다. 정답은 ④."
+  why: "결정 뒤에 계산 이야기가 이어진다."
+pitfalls:
+- "し로 이어 온 좋은 점의 나열 뒤에는 결정이 아니라 또 하나의 평가가 온다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "새 맥락의 Claude 에이전트가 해설 요약과 문항 크롭을 대조해 30문항의 숨은 텍스트·정답·풀이·힌트 노출을 검수. 지적한 2번 오류 유형, 28번 설명, 힌트·첫 발상 노출 등을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
