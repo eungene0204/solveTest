@@ -1,0 +1,58 @@
+exam: { year: 2022, kind: suneung, subject: voc-sea, part: elective }
+number: 7
+paperType: odd
+paperPage: 2
+paperCrop: [0.09, 0.5192, 0.497, 0.899]
+problem:
+  body: "다음 상황에서 연구 보조원 K 씨가 제공받은 [사육 기록표]에 근거하여 분석한 내용으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?"
+  conditions:
+  - "○○수산연구소의 연구 보조원 K 씨는 양성 시설에 따른 참돔의 사료 효율성을 알아보기 위해 [사육 기록표]를 제공받았다. 사육 조건: 육상 수조식 양식장과 해상 가두리식 양식장에 각각 총중량 100 kg의 참돔 치어를 넣고 12개월 동안 동일한 건조 사료 총 300 kg씩을 공급함. 사육 결과: 육상 수조식 300 kg, 해상 가두리식 250 kg의 참돔을 생산함."
+  - "보기 ㄱ. 육상 수조식 양식장의 사료 계수는 1.5이다. ㄴ. 해상 가두리식 양식장의 사료 효율은 50%이다. ㄷ. 육상 수조식 양식장의 증육량이 해상 가두리식 양식장보다 많다."
+  passage: 2022-suneung-voc-sea-7
+  passageOnly: true
+  choices:
+  - "ㄱ"
+  - "ㄷ"
+  - "ㄱ, ㄴ"
+  - "ㄴ, ㄷ"
+  - "ㄱ, ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄱ, ㄴ, ㄷ"
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "사료 계수"
+  course2015: "수산·해운 산업 기초"
+hint: "최종 무게와 늘어난 무게를 구별해 먼저 계산해 보세요."
+firstIdea: "늘어난 무게가 사료 계수와 사료 효율의 분모·분자이다."
+steps:
+- title: "증육량"
+  body: "수조식은 300-100=200 kg, 가두리식은 250-100=150 kg 늘었다. ㄷ은 옳다."
+  why: "처음 넣은 치어의 무게를 빼야 한다."
+- title: "계수·효율"
+  body: "수조식 사료 계수는 300/200=1.5, 가두리식 사료 효율은 150/300×100=50%이므로 ㄱ, ㄴ은 옳다. 정답은 ⑤."
+  why: "사료 계수는 사료량/증육량, 사료 효율은 증육량/사료량×100이다."
+pitfalls:
+- "최종 생산량으로 사료 계수를 계산하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭·공통 자료와 해설·숨은 텍스트를 대조함. 지적한 힌트·첫 발상(16번), 숨은 자료 누락(2번), 원인 서술(6번)을 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

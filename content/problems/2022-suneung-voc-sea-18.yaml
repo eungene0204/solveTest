@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: voc-sea, part: elective }
+number: 18
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.6228, 0.497, 0.897]
+problem:
+  body: "다음 글에서 소개하는 '바다호'의 선박 종류와 열기관 형식으로 옳은 것은?"
+  conditions:
+  - "'바다호'는 -162℃ 부근에서 액화시킨 화물을 운반하기 위해 극저온에도 견딜 수 있는 특수 합금강으로 화물창을 제작한다. 화물창은 보냉재로 열 이동을 최소화하며 모양에 따라 모스형과 멤브레인형으로 구분된다. '바다호'에는 연료를 실린더 내부에서 연소시킬 때 발생하는 힘으로 피스톤을 움직여 추진 동력을 얻는 열기관이 장착되어 있다."
+  passage: 2022-suneung-voc-sea-18
+  passageOnly: true
+  choices:
+  - "선박 종류 원유 운반선, 열기관 형식 증기 터빈 기관"
+  - "선박 종류 원유 운반선, 열기관 형식 왕복형 내연 기관"
+  - "선박 종류 LNG 운반선, 열기관 형식 가스 터빈 기관"
+  - "선박 종류 LNG 운반선, 열기관 형식 왕복형 내연 기관"
+  - "선박 종류 LPG 운반선, 열기관 형식 증기 터빈 기관"
+format: choice
+answer:
+  value: "선박 종류 LNG 운반선, 열기관 형식 왕복형 내연 기관"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "선박과 열기관"
+  course2015: "수산·해운 산업 기초"
+hint: "액화 온도와, 실린더와 피스톤이라는 말을 각각 확인해 보세요."
+firstIdea: "화물의 온도로 선종을, 연소 위치와 운동 방식으로 기관을 정한다."
+steps:
+- title: "선종"
+  body: "-162℃에서 액화하는 화물은 액화 천연가스이다."
+  why: "LPG는 그보다 훨씬 높은 온도에서 액화한다."
+- title: "기관"
+  body: "실린더 안에서 연소해 피스톤을 움직이면 왕복형 내연 기관이다. 정답은 ④."
+  why: "터빈은 피스톤 왕복이 아니라 회전 날개를 쓴다."
+pitfalls:
+- "LNG 운반선이라는 이유로 증기·가스 터빈이라고 단정하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭·공통 자료와 해설·숨은 텍스트를 대조함. 지적한 힌트·첫 발상(16번), 숨은 자료 누락(2번), 원인 서술(6번)을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
