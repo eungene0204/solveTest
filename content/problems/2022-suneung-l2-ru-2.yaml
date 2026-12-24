@@ -1,0 +1,58 @@
+exam: { year: 2022, kind: suneung, subject: l2-ru, part: elective }
+number: 2
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.4249, 0.497, 0.5625]
+problem:
+  body: "밑줄 친 부분과 발음이 같은 것은?"
+  conditions:
+  - "Извини, это моя ошибка! (밑줄: б)"
+  - "① Хлеб – всему голова. (밑줄: б)"
+  - "② Мы танцевали в клубе. (밑줄: б)"
+  - "③ Я заказал обратный билет. (밑줄: б)"
+  - "④ Зубной врач принимает до семи. (밑줄: б)"
+  - "⑤ Корабль ушёл в далёкое плавание. (밑줄: б)"
+  passage: 2022-suneung-l2-ru-2
+  passageOnly: true
+  choices:
+  - "Хлеб – всему голова."
+  - "Мы танцевали в клубе."
+  - "Я заказал обратный билет."
+  - "Зубной врач принимает до семи."
+  - "Корабль ушёл в далёкое плавание."
+format: choice
+answer:
+  value: "Хлеб – всему голова."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "자음의 무성음화"
+  course2015: "러시아어Ⅰ"
+hint: "밑줄의 자음이 무성 자음 앞이나 낱말 끝에 있는지 확인하세요."
+firstIdea: "뒤따르는 소리에 따라 발음이 달라진다."
+steps:
+- title: "ошибка"
+  body: "б가 무성음 к 앞에 있어 [п]로 난다."
+  why: "유성 자음은 무성 자음 앞에서 무성음이 된다."
+- title: "선택지"
+  body: "Хлеб의 끝 б도 [п]이다. 나머지는 모음, р, н, л 앞이라 [б]이다. 정답은 ①."
+  why: "낱말 끝의 유성 자음도 무성음이 된다."
+pitfalls:
+- "р, л, н은 앞 자음을 바꾸지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구와 어색한 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

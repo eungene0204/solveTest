@@ -1,0 +1,55 @@
+exam: { year: 2022, kind: suneung, subject: l2-fr, part: elective }
+number: 18
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.6988, 0.908, 0.899]
+problem:
+  body: "식당 안내문을 이해한 내용으로 알맞은 것은?"
+  conditions:
+  - "Restaurant L'île"
+  - "Ouvert: en semaine (12h-15h / 18h-22h), samedi et dimanche (18h-22h)"
+  - "Fermé: le 1er dimanche de chaque mois, du 20 juillet au 20 août"
+  passage: 2022-suneung-l2-fr-18
+  passageOnly: true
+  choices:
+  - "Le restaurant ouvre tous les dimanches."
+  - "Le restaurant ouvre tous les jours le matin."
+  - "Le restaurant ouvre le vendredi soir en juin."
+  - "Le restaurant ferme le samedi toute l'année."
+  - "Le restaurant ferme seulement au mois d'août."
+format: choice
+answer:
+  value: "Le restaurant ouvre le vendredi soir en juin."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "영업 안내 읽기"
+  course2015: "프랑스어Ⅰ"
+hint: "영업하는 요일과 시간, 쉬는 날을 두 줄로 정리한 뒤 선택지를 대조하세요."
+firstIdea: "영업 시간과 휴무일을 나눠 적는다."
+steps:
+- title: "정리"
+  body: "평일은 12~15시와 18~22시, 주말은 18~22시이며 매월 첫 일요일과 7월 20일~8월 20일은 쉰다."
+  why: "금요일은 평일이다."
+- title: "판정"
+  body: "6월 금요일 저녁에는 영업한다. 정답은 ③."
+  why: "첫 일요일은 쉬고, 아침에는 열지 않으며, 토요일 저녁에는 영업하고, 휴업 기간은 7월에도 걸친다."
+pitfalls:
+- "tous les dimanches에는 매월 첫 일요일 휴무가 걸린다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구, 빠진 오답 설명, 문법 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

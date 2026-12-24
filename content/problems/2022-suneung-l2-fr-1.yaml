@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: l2-fr, part: elective }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2095, 0.497, 0.3574]
+problem:
+  body: "밑줄 친 부분과 발음이 같은 것은?"
+  conditions:
+  - "그림 속 낱말: un, deux(밑줄: eu), trois"
+  passage: 2022-suneung-l2-fr-1
+  passageOnly: true
+  choices:
+  - "rue"
+  - "demi"
+  - "quai"
+  - "queue"
+  - "beurre"
+format: choice
+answer:
+  value: "queue"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "모음 eu의 발음"
+  course2015: "프랑스어Ⅰ"
+hint: "밑줄의 eu가 음절 끝에 있는지, 뒤에 소리 나는 자음이 있는지 살펴보세요."
+firstIdea: "밑줄의 eu 앞뒤 소리를 선택지와 하나씩 비교한다."
+steps:
+- title: "deux"
+  body: "deux의 eu는 입술을 둥글게 오므린 [ø]이다. x는 소리 나지 않는다."
+  why: "음절이 모음으로 끝나면 닫힌 [ø]가 난다."
+- title: "선택지"
+  body: "queue [kø]의 eue가 같은 [ø]이다. beurre는 열린 [œ], demi의 e는 [ə], rue는 [y], quai는 [ɛ]이다. 정답은 ④."
+  why: "뒤에 r처럼 소리 나는 자음이 오면 eu는 [œ]가 된다."
+pitfalls:
+- "beurre도 eu 철자라 같은 소리로 착각하기 쉽다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구, 빠진 오답 설명, 문법 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

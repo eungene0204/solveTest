@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: l2-es, part: elective }
+number: 2
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.374, 0.497, 0.4534]
+problem:
+  body: "두 낱말의 겹쳐진 부분에 공통으로 들어갈 글자는?"
+  conditions:
+  - "첫째 낱말: l e n + 빈칸 세 칸, 둘째 낱말: 빈칸 세 칸 + n t e (빈칸 세 칸은 서로 겹친다)"
+  passage: 2022-suneung-l2-es-2
+  passageOnly: true
+  choices:
+  - "gua"
+  - "gue"
+  - "gui"
+  - "geo"
+  - "gio"
+format: choice
+answer:
+  value: "gua"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "기초 어휘의 철자"
+  course2015: "스페인어Ⅰ"
+hint: "선택지의 세 글자를 len 뒤와 nte 앞에 각각 붙여 낱말이 되는지 확인해 보세요."
+firstIdea: "두 낱말이 모두 성립해야 한다."
+steps:
+- title: "낱말"
+  body: "len에 gua를 붙이면 lengua(혀, 언어), 앞에 붙이면 guante(장갑)가 된다."
+  why: "겹친 칸은 두 낱말에 똑같이 들어간다."
+- title: "판정"
+  body: "두 낱말이 모두 되는 것은 gua이다. 정답은 ①."
+  why: "gui로 만든 guinte 같은 낱말은 없다."
+pitfalls:
+- "한쪽 낱말만 맞춰 보고 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구와 설명 오류를 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

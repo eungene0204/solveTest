@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: l2-ru, part: elective }
+number: 12
+paperType: odd
+paperPage: 2
+paperCrop: [0.507, 0.3375, 0.908, 0.5069]
+problem:
+  body: "대화의 내용으로 보아 Оля가 입으려는 복장은?"
+  conditions:
+  - "Соня: Оля, в чём ты пойдёшь на концерт?"
+  - "Оля: Я буду в блузке и брюках. А ты?"
+  - "Соня: Ещё не решила. Может быть, в платье или юбке."
+  - "선택지 그림: ① 블라우스와 치마 ② 긴 코트 ③ 블라우스와 바지 ④ 원피스 ⑤ 체크 셔츠와 치마"
+  passage: 2022-suneung-l2-ru-12
+  passageOnly: true
+  choices:
+  - "블라우스와 치마"
+  - "긴 코트"
+  - "블라우스와 바지"
+  - "원피스"
+  - "체크 셔츠와 치마"
+format: choice
+answer:
+  value: "블라우스와 바지"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "옷 이름"
+  course2015: "러시아어Ⅰ"
+hint: "Оля의 대답에서 옷 두 가지를 찾아 그림과 맞춰 보세요."
+firstIdea: "누구의 옷을 묻는지 먼저 확인한다."
+steps:
+- title: "옷"
+  body: "Оля는 블라우스(блузка)와 바지(брюки)를 입겠다고 한다."
+  why: "в + 전치격은 '~을 입고'이다."
+- title: "판정"
+  body: "블라우스에 바지를 입은 그림이다. 정답은 ③."
+  why: "원피스(платье)와 치마(юбка)는 Соня의 이야기이다."
+pitfalls:
+- "Соня의 옷을 Оля의 옷으로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구와 어색한 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

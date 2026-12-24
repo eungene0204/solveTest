@@ -1,0 +1,55 @@
+exam: { year: 2022, kind: suneung, subject: l2-ru, part: elective }
+number: 23
+paperType: odd
+paperPage: 4
+paperCrop: [0.09, 0.1274, 0.497, 0.3644]
+problem:
+  body: "구인 광고문을 이해한 내용으로 알맞지 않은 것은?"
+  conditions:
+  - "ПРИГЛАШАЕМ НА РАБОТУ активных людей моложе 30 лет со знанием корейского языка и компьютера."
+  - "- Работа по Интернету - Выбор удобного времени работы - Зарплата до ста тысяч рублей в месяц"
+  - "* зарплата: 급료"
+  passage: 2022-suneung-l2-ru-23
+  passageOnly: true
+  choices:
+  - "월급은 10만 루블 이상이다."
+  - "근무 시간을 선택할 수 있다."
+  - "인터넷으로 해야 하는 업무이다."
+  - "30세 미만의 적극적인 사람을 구한다."
+  - "한국어와 컴퓨터에 대한 지식이 있어야 한다."
+format: choice
+answer:
+  value: "월급은 10만 루블 이상이다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "광고 읽기"
+  course2015: "러시아어Ⅰ"
+hint: "선택지마다 광고에서 근거를 찾아 대조하세요."
+firstIdea: "광고의 조건을 빠짐없이 확인한다."
+steps:
+- title: "조건"
+  body: "30세 미만, 한국어·컴퓨터 지식, 인터넷 근무, 시간 선택이다."
+  why: "моложе는 '더 젊은'이다."
+- title: "판정"
+  body: "до ста тысяч는 '최대 10만 루블'이므로 '이상'이 틀렸다. 정답은 ①."
+  why: "до + 생격은 '~까지'이다."
+pitfalls:
+- "до를 '이상'으로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구와 어색한 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

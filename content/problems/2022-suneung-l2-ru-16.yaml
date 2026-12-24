@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: l2-ru, part: elective }
+number: 16
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.2858, 0.497, 0.455]
+problem:
+  body: "대화의 내용으로 보아 두 사람이 만날 시각은?"
+  conditions:
+  - "А: Сделаем перерыв на пятнадцать минут и соберёмся в половине пятого."
+  - "Б: Мы можем отдохнуть тридцать минут?"
+  - "А: Ладно, договорились."
+  - "선택지 시계: ① 4:15 ② 4:30 ③ 4:45 ④ 5:00 ⑤ 5:15"
+  passage: 2022-suneung-l2-ru-16
+  passageOnly: true
+  choices:
+  - "4:15"
+  - "4:30"
+  - "4:45"
+  - "5:00"
+  - "5:15"
+format: choice
+answer:
+  value: "4:45"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "시각 표현"
+  course2015: "러시아어Ⅰ"
+hint: "처음 정한 휴식 시간과 모이는 시각을 적은 뒤, 휴식이 늘어난 만큼 더해 보세요."
+firstIdea: "в половине пятого는 4시 30분이다."
+steps:
+- title: "처음 계획"
+  body: "15분 쉬고 4시 30분에 모이기로 했다. 쉬기 시작하는 시각은 4시 15분이다."
+  why: "половина пятого는 다섯 번째 시간(4~5시)의 절반, 곧 4:30이다."
+- title: "변경"
+  body: "휴식이 30분이 되면 4시 45분에 모인다. 정답은 ③."
+  why: "늘어난 15분을 더한다."
+pitfalls:
+- "половине пятого를 5시 30분으로 읽지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구와 어색한 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

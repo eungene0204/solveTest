@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: l2-fr, part: elective }
+number: 20
+paperType: odd
+paperPage: 3
+paperCrop: [0.09, 0.2719, 0.497, 0.4462]
+problem:
+  body: "대화의 내용으로 보아 밑줄 친 부분과 의미가 가까운 것은?"
+  conditions:
+  - "A: Combien coûte ce pantalon ?"
+  - "B: C'est 50 euros."
+  - "A: Je le prends. La carte de cette banque, vous l'acceptez ? (밑줄: La carte de cette banque, vous l'acceptez)"
+  - "B: Bien entendu, madame."
+  passage: 2022-suneung-l2-fr-20
+  passageOnly: true
+  choices:
+  - "Je vous dois combien"
+  - "Vous prenez à la carte"
+  - "Vous ne pouvez pas payer"
+  - "Vous voulez offrir une carte"
+  - "Je peux payer avec cette carte"
+format: choice
+answer:
+  value: "Je peux payer avec cette carte"
+  choice: 5
+status: published
+difficulty: standard
+concepts:
+- label: "결제 묻기"
+  course2015: "프랑스어Ⅰ"
+hint: "누가 누구에게, 무엇을 하려는 상황에서 이 말을 했는지 앞뒤 대사로 확인하세요."
+firstIdea: "대화가 이루어지는 장소와 상황을 먼저 정한다."
+steps:
+- title: "원문"
+  body: "'이 은행 카드를 받으시나요?'라는 뜻이다."
+  why: "la carte가 앞에 나오고 l'이 다시 받는다."
+- title: "바꿔 쓰기"
+  body: "Je peux payer avec cette carte ?가 같은 뜻이다. 정답은 ⑤."
+  why: "à la carte는 요리를 낱개로 주문한다는 말이다."
+pitfalls:
+- "carte를 '식단표'나 '카드 선물'로 해석하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구, 빠진 오답 설명, 문법 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

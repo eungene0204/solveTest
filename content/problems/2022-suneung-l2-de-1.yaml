@@ -1,0 +1,53 @@
+exam: { year: 2022, kind: suneung, subject: l2-de, part: elective }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2095, 0.497, 0.296]
+problem:
+  body: "밑줄 친 부분과 같은 발음이 들어 있는 것은?"
+  conditions:
+  - "Essen Sie bitte viel Obst! (밑줄: st)"
+  passage: 2022-suneung-l2-de-1
+  passageOnly: true
+  choices:
+  - "Fenster"
+  - "Bleistift"
+  - "Frühstück"
+  - "Hauptstadt"
+  - "Angestellte"
+format: choice
+answer:
+  value: "Fenster"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+- label: "철자 st의 발음"
+  course2015: "독일어Ⅰ"
+hint: "st가 낱말이나 음절의 첫머리에 있는지, 그 밖의 자리에 있는지 나눠 보세요."
+firstIdea: "합성어는 낱말 경계를 먼저 끊어야 st의 위치가 보인다."
+steps:
+- title: "Obst"
+  body: "Obst의 st는 끝소리이므로 [st]로 읽는다."
+  why: "[ʃt]는 낱말·어간의 첫머리에서 난다."
+- title: "선택지"
+  body: "Blei·stift, Früh·stück, Haupt·stadt, An·ge·stellte의 st는 어간 첫소리 [ʃt]이고, Fenster의 st만 [st]이다. 정답은 ①."
+  why: "합성어와 접두사 뒤의 st는 새 어간의 첫소리이다."
+pitfalls:
+- "An-ge-stellte처럼 낱말 가운데 있어도 stell-의 첫소리이면 [ʃt]이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 좁히던 문구와 29번 문법 설명 등을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

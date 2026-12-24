@@ -1,0 +1,54 @@
+exam: { year: 2022, kind: suneung, subject: l2-ru, part: elective }
+number: 1
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.2096, 0.497, 0.4129]
+problem:
+  body: "□에 들어갈 글자를 순서대로 조합하여 만들 수 있는 낱말에 해당하는 그림은?"
+  conditions:
+  - "Москва – сто□ица России. Это большой и красивый г□род. Не только □ители Москвы, но и иностранцы любят та□ие места, как Кремль и Красная площ□дь."
+  - "선택지 그림: ① 가방 ② 포크 ③ 전등 ④ 숟가락 ⑤ 고양이"
+  passage: 2022-suneung-l2-ru-1
+  passageOnly: true
+  choices:
+  - "가방"
+  - "포크"
+  - "전등"
+  - "숟가락"
+  - "고양이"
+format: choice
+answer:
+  value: "숟가락"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "기초 어휘의 철자"
+  course2015: "러시아어Ⅰ"
+hint: "낱말을 하나씩 완성해 빠진 글자를 차례대로 적어 보세요."
+firstIdea: "글자의 순서를 바꾸지 않는다."
+steps:
+- title: "빈칸"
+  body: "столица의 л, город의 о, жители의 ж, такие의 к, площадь의 а가 빠졌다."
+  why: "문장의 뜻으로 낱말을 확정한다."
+- title: "낱말"
+  body: "순서대로 모으면 ложка(숟가락)이다. 정답은 ④."
+  why: "вилка는 포크, сумка는 가방이다."
+pitfalls:
+- "글자를 모은 뒤 순서를 바꾸어 다른 낱말을 만들지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구와 어색한 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

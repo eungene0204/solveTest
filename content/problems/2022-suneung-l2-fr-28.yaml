@@ -1,0 +1,60 @@
+exam: { year: 2022, kind: suneung, subject: l2-fr, part: elective }
+number: 28
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.3105, 0.908, 0.4983]
+problem:
+  body: "<보기>의 낱말들을 모두 사용하여 대화를 완성할 때, 빈칸 (a)에 들어갈 말로 알맞은 것은?"
+  conditions:
+  - "Inès: Tiens, dimanche, c'est l'anniversaire de Léa. Qu'est-ce qu'on lui offre ?"
+  - "Camille: Peut-être une robe. Pourquoi ne(n') ___ ___ (a) ___ ___ ?"
+  - "Inès: Bonne idée !"
+  - "<보기> en, lui, pas, une, acheter"
+  passage: 2022-suneung-l2-fr-28
+  passageOnly: true
+  choices:
+  - "en"
+  - "lui"
+  - "pas"
+  - "une"
+  - "acheter"
+format: choice
+answer:
+  value: "en"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+- label: "대명사의 어순"
+  course2015: "프랑스어Ⅰ"
+hint: "원형 부정사를 부정할 때 ne pas의 위치와, 두 대명사의 순서를 차례로 정해 보세요."
+firstIdea: "동사의 형태를 정한 뒤 부정어와 대명사의 자리를 차례로 채운다."
+steps:
+- title: "부정"
+  body: "원형을 부정하면 ne pas가 함께 원형 앞에 놓인다."
+  why: "Pourquoi ne pas ~ ?는 '~하는 게 어때?'이다."
+- title: "대명사"
+  body: "lui(Léa에게)가 en(원피스를)보다 앞이며, 수량 une는 원형 뒤에 온다. Pourquoi ne pas lui en acheter une ?이므로 (a)는 en이다. 정답은 ①."
+  why: "대명사 순서는 me·te → le·la·les → lui·leur → y → en이다."
+pitfalls:
+- "ne와 pas 사이에 대명사를 끼워 넣지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구, 빠진 오답 설명, 문법 설명을 고쳐 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

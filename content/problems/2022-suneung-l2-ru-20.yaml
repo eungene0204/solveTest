@@ -1,0 +1,56 @@
+exam: { year: 2022, kind: suneung, subject: l2-ru, part: elective }
+number: 20
+paperType: odd
+paperPage: 3
+paperCrop: [0.507, 0.2829, 0.908, 0.5124]
+problem:
+  body: "빈칸에 들어갈 말로 알맞은 것만을 <보기>에서 고른 것은?"
+  conditions:
+  - "Экзамен по английскому языку будет в пятницу в 10 часов."
+  - "Не опаздывайте! ___!"
+  - "Понятно. / До пятницы."
+  - "<보기> a. Вы ошиблись b. Всего хорошего c. До скорой встречи d. Разрешите представиться"
+  passage: 2022-suneung-l2-ru-20
+  passageOnly: true
+  choices:
+  - "a, b"
+  - "a, d"
+  - "b, c"
+  - "b, d"
+  - "c, d"
+format: choice
+answer:
+  value: "b, c"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+- label: "작별 인사"
+  course2015: "러시아어Ⅰ"
+hint: "공지를 마치며 붙일 수 있는 말인지 보기마다 따져 보세요."
+firstIdea: "뒤에 '금요일에 보자'는 답이 온다."
+steps:
+- title: "상황"
+  body: "시험 공지를 보내고 늦지 말라고 한 뒤 인사한다."
+  why: "학생들은 이해했다고 답한다."
+- title: "선택"
+  body: "Всего хорошего(잘 지내요), До скорой встречи(곧 봐요)가 맞다. 정답은 ③."
+  why: "Вы ошиблись는 '착각하셨어요', Разрешите представиться는 '자기소개 하겠습니다'이다."
+pitfalls:
+- "Всего хорошего는 축하가 아니라 작별 인사이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "문항 크롭과 숨은 본문 대조, 정답표·풀이 검수(작성과 분리한 Claude 에이전트). 힌트·첫 발상이 정답을 드러내던 문구와 어색한 설명을 고쳐 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
