@@ -1,0 +1,55 @@
+exam: { year: 2022, kind: suneung, subject: korean, part: common }
+number: 12
+paperType: odd
+paperPage: 4
+paperCrop: [0.507, 0.654, 0.908, 0.8525]
+problem:
+  body: "미국을 포함한 세 국가가 존재하고 각각 다른 통화를 사용할 때, ㉠～㉢에 대한 설명으로 적절한 것은?"
+  passage: 2022-suneung-korean-10
+  questionImage: true
+  choices:
+  - "㉠에서 자동적으로 결정되는 환율의 가짓수는 금에 자국 통화의 가치를 고정한 국가 수보다 하나 적다."
+  - "㉡이 붕괴된 이후에도 여전히 달러화가 기축 통화라면 ㉡에 비해 교차 환율의 가짓수는 적어진다."
+  - "㉢에서 국가 수가 하나씩 증가할 때마다 환율의 전체 가짓수도 하나씩 증가한다."
+  - "㉠에서 ㉡으로 바뀌면 자동적으로 결정되는 환율의 가짓수가 많아진다."
+  - "㉡에서 교차 환율의 가짓수는 ㉢에서 생기는 환율의 가짓수보다 적다."
+format: choice
+answer:
+  value: "㉡에서 교차 환율의 가짓수는 ㉢에서 생기는 환율의 가짓수보다 적다."
+  choice: 5
+status: published
+difficulty: hard
+concepts:
+- label: "독서"
+  course2015: "국어"
+hint: "세 국가의 통화를 A, B, C로 두고 체제별로 통화 쌍을 직접 적어 보자."
+firstIdea: "각 체제에서 환율이 어떻게 정해지는지와 교차 환율이 몇 개인지 센다."
+steps:
+- title: "체제별 가짓수"
+  body: "세 통화 사이의 환율은 통화 쌍의 수이다. ㉡에서는 달러 대 다른 두 통화의 환율이 고정되고, 달러를 뺀 두 통화 사이의 교차 환율은 1가지이다. ㉢에서는 기축 통화가 없으므로 세 쌍, 3가지가 생긴다."
+  why: "교차 환율은 기축 통화를 제외한 통화 간 환율이다."
+- title: "판정"
+  body: "㉡의 교차 환율 가짓수 1은 ㉢의 환율 가짓수 3보다 적으므로 ⑤가 옳다. 정답은 ⑤."
+  why: "㉠은 금에 고정한 나라 3곳이면 환율이 3가지이고, 국가가 늘면 ㉢의 가짓수는 하나씩이 아니라 기존 국가 수만큼 늘어난다."
+pitfalls:
+- "교차 환율과 전체 환율을 섞어 세지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 검수 에이전트가 원문 크롭과 대조해 정답 근거·인용·숨은 자료·힌트 노출을 검수하고, 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam: { year: 2022, kind: suneung, subject: korean, part: common }
+number: 16
+paperType: odd
+paperPage: 6
+paperCrop: [0.09, 0.3818, 0.497, 0.7204]
+problem:
+  body: "윗글을 바탕으로 <보기>를 탐구한 내용으로 가장 적절한 것은?"
+  conditions:
+  - "<보기> 그림은 장치가 장착된 차량의 운전자에게 제공된 영상에서 전방 부분만 보여 준 것이다. 차량 전방의 바닥에 그려진 네 개의 도형이 영상에서 각각 A, B, C, D로 나타나 있고, C와 D는 직사각형이고 크기는 같다. p와 q는 각각 영상 속 임의의 한 점이다."
+  - "그림: 위가 차량 전진 방향이다. 왼쪽 위에 짧은 선분 A(그 위의 점 p), 왼쪽 아래에 더 긴 선분 B(그 위의 점 q), 오른쪽에 위·아래로 같은 크기의 직사각형 C와 D가 있다."
+  passage: 2022-suneung-korean-14
+  questionImage: true
+  choices:
+  - "원근 효과가 제거되기 전의 영상에서 C는 윗변이 아랫변보다 긴 사다리꼴 모양이다."
+  - "시점 변환 전의 영상에서 D는 C보다 더 작은 크기로 영상의 더 아래쪽에 위치한다."
+  - "A와 B는 p와 q 간의 대응 관계를 이용하여 바닥에 그려진 도형을 크기가 유지되도록 한 평면에 놓은 것이다."
+  - "B에 대한 A의 상대적 크기는 가상의 좌표계를 이용하여 시점을 변환하기 전의 영상에서보다 더 커진 것이다."
+  - "p가 A 위의 한 점이라면 A는 p에 대응하는 실세계의 점이 시점 변환을 통해 선으로 나타난 것이다."
+format: choice
+answer:
+  value: "B에 대한 A의 상대적 크기는 가상의 좌표계를 이용하여 시점을 변환하기 전의 영상에서보다 더 커진 것이다."
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+- label: "독서"
+  course2015: "국어"
+hint: "시점 변환 전의 카메라 영상에서 차량에서 먼 도형과 가까운 도형이 어떻게 보였을지 먼저 그려 보자."
+firstIdea: "제공된 영상(변환 후)에서 거꾸로 변환 전 모습을 추론한다."
+steps:
+- title: "변환 전 모습"
+  body: "전방 카메라 영상에서는 차량에서 먼 것일수록 작게 보이고, 직사각형은 먼 윗변이 짧은 사다리꼴이 된다. A와 C는 B와 D보다 먼 위치이다."
+  why: "원근 효과의 성질이다."
+- title: "판정"
+  body: "시점 변환으로 원근 효과가 없어지면 멀리 있어 작게 보이던 A가 상대적으로 더 커지고, B에 대한 A의 상대적 크기는 변환 전보다 크다. ④가 옳다. 정답은 ④."
+  why: "먼 도형이 가까운 도형보다 많이 확대되기 때문이다."
+pitfalls:
+- "사다리꼴의 긴 변이 가까운 쪽(아래)임을 거꾸로 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-24
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-24
+    note: "작성과 분리된 새 맥락의 Claude 검수 에이전트가 원문 크롭과 대조해 정답 근거·인용·숨은 자료·힌트 노출을 검수하고, 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-24
+    note: "해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만 보고 재풀이, 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-24
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-24
+    note: 최초 공개
