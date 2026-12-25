@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math
+  part: common
+number: 21
+paperType: shared
+format: short
+answer:
+  value: "55"
+status: published
+difficulty: hard
+concepts:
+  - label: 구간별 함수의 근과 극값
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 이음점에서 연속이 되려면 원래 함수에 어떤 근이 있어야 하는지 확인하세요.
+firstIdea: 이음점에서의 연속 조건으로 원래 함수의 근 하나를 더 찾을 수 있어요.
+steps:
+  - title: 근의 합으로 인수 정하기
+    body: 연속성에서 $f(p)=0$이므로 $f(x)=x(x-p)(x-r)$입니다. $r<0$이면 $g$의 서로 다른 근은 $r,0,p,2p$여서 $r+3p=2p$에서 $r=-p$입니다. $r=0$ 또는 $r=p$이면 합은 $3p$입니다. $0<r<p$이면 기본 세 근 $0,p,2p$에 $r,p+r$가, $r>p$이면 $p+r$가 추가되어 합이 더 커집니다.
+    why: 왼쪽 조각에서는 $p$ 미만의 근만 남고, 오른쪽 조각에는 원래 함수의 음이 아닌 근을 $p$만큼 옮긴 값이 남습니다.
+  - title: 미분가능 조건과 극값 구하기
+    body: $f(x)=x^3-p^2x$이므로 이음점에서 $2p^2=-kp^2$이고 $k=-2$입니다. 왼쪽 조각의 극댓값은 $M=2p^3/(3\sqrt3)$입니다. 오른쪽 조각은 $f$의 양의 쪽 극솟값 $-M$을 $-2$배 한 $2M$이 극댓값입니다.
+    why: 도함수의 영점은 원래 함수에서 $x=pm p/sqrt3$입니다. 이음점의 공통 기울기는 양수여서 극값이 생기지 않습니다.
+  - title: 함숫값 계산하기
+    body: $2M=3\sqrt3/2$에서 $p^3=27/8$, $p=3/2$입니다. 따라서 $f(4)=64-9=55$입니다.
+    why: 오른쪽 조각의 양의 극댓값이 왼쪽보다 두 배 크므로 주어진 가장 큰 극값에 대응합니다.
+pitfalls:
+  - 오른쪽 조각의 근으로 음의 근을 옮기면 해당 조각의 정의역을 벗어나요.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 2026년 5월 고3 수학 공식 정답표의 공통 문항 정답과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 이음점 조건과 세 번째 근의 위치별 근의 합 및 극값 검산.
+  - step: independent-resolve
+    by: Codex 독립 검수
+    date: 2026-12-26
+    note: 새 맥락에서 공식 문제 이미지로만 다시 풀어 정답 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px 가로 넘침, 힌트·풀이 펼치기, 정답 표시 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

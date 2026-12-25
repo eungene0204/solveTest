@@ -66,7 +66,7 @@ export default function ExamView({ params }: { params: ExamParams }) {
       )}
       {isSchoolSeptExam(exam.kind) && (
         <p className="muted small">
-          {`출처: ${exam.kind === 'grade2-june' ? '부산광역시교육청' : '인천광역시교육청'} · EBSi ${examYearTitle(exam)} ${areaLabel(exam)}`}
+          {`출처: ${exam.kind === 'grade2-june' ? '부산광역시교육청' : exam.kind === 'grade3-may' ? '경기도교육청' : '인천광역시교육청'} · EBSi ${examYearTitle(exam)} ${areaLabel(exam)}`}
         </p>
       )}
       {exam.solutionOnly && <p>공식 문제지에서 문항을 확인한 뒤 번호를 누르면 다풀어의 힌트와 풀이를 볼 수 있습니다.</p>}

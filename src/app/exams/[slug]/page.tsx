@@ -10,10 +10,11 @@ const skkuSlug = '2027-skku-mock-essay';
 const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
 const grade9Years = new Map([['2025-grade9', '2025'], ['2024-grade9', '2024'], ['2023-grade9', '2023'], ['2022-grade9', '2022']]);
 const gedHighSlug = '2026-ged-high-1';
+const grade3MaySlug = '2026-05-grade3';
 const septYears = new Map([['2027-sept', '2027'], ['2025-sept', '2025']]);
 
 export function generateStaticParams() {
-  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }, ...Array.from(grade9Years.keys(), (slug) => ({ slug }))];
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }, { slug: grade3MaySlug }, ...Array.from(grade9Years.keys(), (slug) => ({ slug }))];
 }
 
 type Props = { params: Promise<{ slug: string }> };
@@ -46,6 +47,9 @@ export async function generateMetadata({ params }: Props) {
   }
   if (slug === gedHighSlug) {
     return pageMeta({ title: '2026년도 제1회 고졸 검정고시', path: '/ged-high-1/2026/', noindex: true });
+  }
+  if (slug === grade3MaySlug) {
+    return pageMeta({ title: '2026년 5월 고3 전국연합학력평가', path: '/grade3-may/2026/', noindex: true });
   }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
@@ -80,6 +84,9 @@ export default async function ExamIntro({ params }: Props) {
   }
   if (slug === gedHighSlug) {
     return <ExamYear params={Promise.resolve({ kind: 'ged-high-1', year: '2026' })} />;
+  }
+  if (slug === grade3MaySlug) {
+    return <ExamYear params={Promise.resolve({ kind: 'grade3-may', year: '2026' })} />;
   }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();

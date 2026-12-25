@@ -1,0 +1,47 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math
+  part: common
+number: 13
+paperType: shared
+format: choice
+answer:
+  value: ②
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 평균변화율과 연속
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 길이 12인 구간에서의 함숫값 변화량부터 구해 보세요.
+firstIdea: 시작점에 상관없이 평균변화율이 일정하므로, 12만큼 떨어진 두 함숫값은 일정한 차이를 가져요.
+steps:
+  - title: 12만큼 이동하기
+    body: $f(k+12)=f(k)+6$이므로 $f(28)=f(4)+12$입니다.
+    why: 평균변화율에 두 점 사이의 간격 12를 곱하면 변화량이 됩니다.
+  - title: 구간 안의 함수 정리하기
+    body: $0<x\le12$에서 $f(x)=a(\sqrt{2x+1}+1)/2$입니다. 따라서 연속성에 의해 $f(0)=a$이고 $f(12)=3a$입니다.
+    why: 켤레식을 사용하면 분모의 $x$가 소거되고, 0에서의 값은 오른쪽 극한으로 결정됩니다.
+  - title: 상수 구하기
+    body: $3a-a=6$에서 $a=3$이고 $f(4)=6$이므로 답은 18입니다.
+    why: $k=0$에서도 같은 12 간격 조건을 사용할 수 있습니다.
+pitfalls:
+  - 원래 식에 $x=0$만 넣으면 양변이 0이어서 $f(0)$을 직접 구할 수 없어요.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 2026년 5월 고3 수학 공식 정답표의 공통 문항 정답과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 원문 조건에 풀이의 식과 계산을 다시 대조하고 힌트의 정답 노출 여부를 확인.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px 가로 넘침, 힌트·풀이 펼치기, 정답 표시 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,7 +1,7 @@
 import ExamDirectory from '../components/ExamDirectory';
 import SearchForm from '../components/SearchForm';
 import JsonLd from '../components/JsonLd';
-import { examYearPath, examYears, examYearTitle, isGedExam, isHistExam, yearLabel } from '../lib/exams';
+import { examYearPath, examYears, examYearTitle, isGedExam, isHistExam, isSchoolSeptExam, yearLabel } from '../lib/exams';
 import { pageMeta, SITE_URL } from '../lib/meta';
 import { titleOnlyExamGroups } from '../lib/planned-exams';
 import { SITE_NAME } from '../site';
@@ -50,7 +50,7 @@ export default function Home() {
     {
       title: '전국연합학력평가',
       links: years
-        .filter((exam) => exam.kind === 'grade1-sept' || exam.kind === 'grade2-sept' || exam.kind === 'grade2-june' || exam.kind === 'grade3-july')
+        .filter((exam) => isSchoolSeptExam(exam.kind))
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
     },
     {

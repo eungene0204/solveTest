@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -22,6 +22,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'grade1-sept': '9월 고1 전국연합학력평가',
   'grade2-sept': '9월 고2 전국연합학력평가',
   'grade2-june': '6월 고2 전국연합학력평가',
+  'grade3-may': '5월 고3 전국연합학력평가',
   'grade3-july': '7월 고3 전국연합학력평가',
   'hanyang-mock': '한양대 모의논술',
   'sookmyung-mock': '숙명여대 모의논술',
@@ -250,7 +251,7 @@ export const AREA_LABEL: Record<Subject, string> = {
   'cs-accounting': '국가직 9급 전문과목 회계학',
 };
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
-export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july';
+export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july' || kind === 'grade3-may';
 
 export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? (e.subject === 'math' ? '자연계열' : '인문계열') : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
@@ -376,6 +377,50 @@ function areas2026(
     },
   }));
 }
+
+// 2026년 5월 고3 학력평가의 EBSi 자료. 문제지·정답표는 목록에서 링크한다.
+const MAY_2026_GRADE3_BASE = 'https://wdown.ebsi.co.kr/W61001/01exam/20260507/';
+const MAY_2026_GRADE3_SOURCES: [Subject, number, string, string, number?][] = [
+  ['korean', 34, 'go3/kor_main_mun_1W1UXV11.pdf', 'go3/kor_main_hsj_232A4XZA.pdf'],
+  ['korean-speech', 11, 'go3/kor_main_mun_1W1UXV11.pdf', 'go3/korA_hsj_4T33HF88_2.pdf', 35],
+  ['korean-lang', 11, 'go3/kor_main_mun_1W1UXV11.pdf', 'go3/korB_hsj_746K9I7M_2.pdf', 35],
+  ['math', 22, 'go3/math_main_mun_7BD118K8.pdf', 'go3/math_main_hsj_34LZIX33_1.pdf'],
+  ['math-prob', 8, 'go3/math_main_mun_7BD118K8.pdf', 'go3/math_main_hsj_34LZIX33_1.pdf', 23],
+  ['math-calc', 8, 'go3/math_main_mun_7BD118K8.pdf', 'go3/math_main_hsj_34LZIX33_1.pdf', 23],
+  ['math-geom', 8, 'go3/math_main_mun_7BD118K8.pdf', 'go3/math_main_hsj_34LZIX33_1.pdf', 23],
+  ['english', 45, 'go3/eng_mun_16N8SJ4S.pdf', 'go3/eng_main_hsj_R8QUQ83B.pdf'],
+  ['history', 20, 'go3/s_his_mun_73SPRGSA.pdf', 'mobile/h3_m_s_his_ans_98NC7LOQ.png'],
+  ['soc-econ', 20, 'go3/s_eco_mun_2HC74X83.pdf', 'mobile/h3_m_s_eco_ans_525OV7K7.png'],
+  ['soc-east', 20, 'go3/s_easta_mun_93LQ76LM.pdf', 'mobile/h3_m_s_easta_ans_JBVC9G42.png'],
+  ['soc-culture', 20, 'go3/s_samun_mun_JU6E749G.pdf', 'mobile/h3_m_s_samun_ans_4G7W7BM9.png'],
+  ['soc-ethics', 20, 'go3/s_ssnyr_mun_45998D84.pdf', 'mobile/h3_m_s_ssnyr_ans_8H64W317.png'],
+  ['soc-whist', 20, 'go3/s_sks_mun_7636P969.pdf', 'mobile/h3_m_s_sks_ans_O4415893.png'],
+  ['soc-wgeo', 20, 'go3/s_saeji_mun_28976T56.pdf', 'mobile/h3_m_s_saeji_ans_OF9MO1LS.png'],
+  ['soc-thought', 20, 'go3/s_yrnss_mun_2YJM4H95.pdf', 'mobile/h3_m_s_yrnss_ans_O969ZR3R.png'],
+  ['soc-law', 20, 'go3/s_bnj_mun_C21R1V97.pdf', 'mobile/h3_m_s_bnj_ans_453THS32.png'],
+  ['soc-kgeo', 20, 'go3/s_hanji_mun_RDLAU7HX.pdf', 'mobile/h3_m_s_hanji_ans_7H234784.png'],
+  ['sci-phys1', 20, 'go3/g_phy1_mun_R4JUXN5Q.pdf', 'mobile/h3_m_g_phy1_ans_6YN79LOG.png'],
+  ['sci-chem1', 20, 'go3/g_che1_mun_A43348W7.pdf', 'mobile/h3_m_g_che1_ans_PD6VANP4.png'],
+  ['sci-bio1', 20, 'go3/g_bio1_mun_3OF45U32.pdf', 'mobile/h3_m_g_bio1_ans_8Q2C5598.png'],
+  ['sci-earth1', 20, 'go3/g_ear1_mun_HORAY472.pdf', 'mobile/h3_m_g_ear1_ans_BB84K2HM.png'],
+  ['sci-phys2', 20, 'go3/g_phy2_mun_3H33P213.pdf', 'mobile/h3_m_g_phy2_ans_A54L2P4Y.png'],
+  ['sci-chem2', 20, 'go3/g_che2_mun_6T15D1X2.pdf', 'mobile/h3_m_g_che2_ans_6N4G72MX.png'],
+  ['sci-bio2', 20, 'go3/g_bio2_mun_6X1392A7.pdf', 'mobile/h3_m_g_bio2_ans_7U1VZ938.png'],
+  ['sci-earth2', 20, 'go3/g_ear2_mun_WRX5684G.pdf', 'mobile/h3_m_g_ear2_ans_NU955NS6.png'],
+];
+const MAY_2026_GRADE3_EXAMS = MAY_2026_GRADE3_SOURCES.map(([subject, count, paper, key, first]): Exam => ({
+  year: 2026,
+  kind: 'grade3-may',
+  subject,
+  part: first === undefined && (subject === 'math' || subject === 'korean' || subject === 'english' || subject === 'history') ? 'common' : 'elective',
+  count,
+  first,
+  curriculum: '2015',
+  paperUrl: MAY_2026_GRADE3_BASE + paper,
+  answerKeyUrl: MAY_2026_GRADE3_BASE + key,
+  solutionOnly: true,
+  rights: { ...UNCHECKED, checkedAt: '2026-12-26' },
+}));
 
 export const EXAMS: Exam[] = [
   {
@@ -3610,6 +3655,7 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260708/mobile/h3_m_g_ear2_ans_7E67UN32.png',
     rights: UNCHECKED,
   },
+  ...MAY_2026_GRADE3_EXAMS,
   {
     year: 2026,
     kind: 'grade1-sept',

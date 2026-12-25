@@ -100,6 +100,15 @@ describe('공개 조건', () => {
     expect(problemSchema.safeParse({ ...english, hint: undefined }).success).toBe(false);
     expect(problemSchema.safeParse({ ...english, reviews: [] }).success).toBe(false);
   });
+  it('자체 해설 전용 수학 단답형은 선택지 번호 없이 공개한다', () => {
+    const { problem: _, ...rest } = base;
+    const math = {
+      ...rest,
+      exam: { year: 2026, kind: 'grade3-may', subject: 'math', part: 'common' },
+    };
+    expect(problemSchema.safeParse(math).success).toBe(true);
+    expect(problemSchema.safeParse({ ...math, answer: { ...math.answer, choice: 1 } }).success).toBe(false);
+  });
   it('정답 값과 정답 번호 선택지가 다르면 공개 불가', () => {
     const choices = ['$\\dfrac{11}{4}$', '3', '$\\dfrac{13}{4}$', '$\\dfrac{7}{2}$', '$\\dfrac{15}{4}$'];
     const ok = problemFields.parse({ ...base, format: 'choice', answer: { value: '\\frac{7}{2}', choice: 4 }, problem: { body: '문제', choices } });

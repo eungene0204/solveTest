@@ -1,0 +1,47 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math
+  part: common
+number: 11
+paperType: shared
+format: choice
+answer:
+  value: ④
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 수열의 귀납적 정의
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 첫째항의 부호와 둘째항의 부호가 달라지는 경계를 찾아 보세요.
+firstIdea: 세 번째 항까지 가려면 같은 규칙을 두 번 적용하므로, 두 번의 입력이 각각 어느 구간에 있는지 봐야 해요.
+steps:
+  - title: 음수인 첫째항 다루기
+    body: $u=a_1<0$이면 $a_2=-2u>0$이어서 $a_3=-2u-3$입니다. $-2u-3=u+4$에서 $u=-7/3$입니다.
+    why: 두 번째 적용에서는 양수 쪽의 규칙을 사용합니다.
+  - title: 0 이상인 첫째항 다루기
+    body: $0\le u<3$이면 $a_2=u-3<0$이므로 $a_3=6-2u$에서 $u=2/3$입니다. $u\ge3$이면 $a_3=u-6$이어서 조건을 만족하지 않습니다.
+    why: 둘째항의 부호가 바뀌는 경계가 3입니다.
+  - title: 합 구하기
+    body: $-7/3+2/3=-5/3$입니다.
+    why: 구한 두 값은 각각 계산에 사용한 범위에 속합니다.
+pitfalls:
+  - 첫째항이 0 이상이어도 둘째항은 음수가 될 수 있어요.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 2026년 5월 고3 수학 공식 정답표의 공통 문항 정답과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 첫째항과 둘째항의 부호별 범위 및 경계값 대조.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px 가로 넘침, 힌트·풀이 펼치기, 정답 표시 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

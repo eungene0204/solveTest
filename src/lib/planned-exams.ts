@@ -29,7 +29,7 @@ const plannedExamGroups: { title: string; exams: PlannedExam[] }[] = [
       { slug: '2026-07-grade3', kind: 'grade3-july', year: 2026, title: '2026년 7월 고3 전국연합학력평가' },
       { slug: '2026-06-grade2', kind: 'grade2-june', year: 2026, title: '2026년 6월 고2 전국연합학력평가' },
       { slug: '2026-06-grade1', title: '2026년 6월 고1 전국연합학력평가' },
-      { slug: '2026-05-grade3', title: '2026년 5월 고3 전국연합학력평가' },
+      { slug: '2026-05-grade3', kind: 'grade3-may', year: 2026, title: '2026년 5월 고3 전국연합학력평가' },
       { slug: '2026-03-grade3', title: '2026년 3월 고3 전국연합학력평가' },
       { slug: '2026-03-grade2', title: '2026년 3월 고2 전국연합학력평가' },
       { slug: '2026-03-grade1', title: '2026년 3월 고1 전국연합학력평가' },

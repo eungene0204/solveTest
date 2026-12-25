@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math
+  part: common
+number: 22
+paperType: shared
+format: short
+answer:
+  value: "9"
+status: published
+difficulty: hard
+concepts:
+  - label: 지수함수와 로그함수의 대칭
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 점의 가로 좌표 차이를 먼저 구하고, 중점과 세 번째 꼭짓점이 놓인 직선을 살펴보세요.
+firstIdea: 기울기와 변의 길이가 첫 두 점의 좌표 차이를 정하고, 정삼각형의 높이가 중점에서 나머지 꼭짓점까지의 거리를 정해요.
+steps:
+  - title: 중점 좌표 정리하기
+    body: A의 가로 좌표를 $a$라고 하면 기울기와 길이에서 B의 가로 좌표는 $a+2$입니다. 높이 차가 2이므로 $3\cdot2^{a+1}=2$입니다. 중점 $M$을 아래로 1만큼 옮긴 $M'$의 좌표는 $(a+1,2^{a+1}+k)$입니다.
+    why: 중점의 세로 좌표는 A의 세로 좌표보다 1 큽니다.
+  - title: 대칭점으로 꼭짓점 결정하기
+    body: C도 아래로 1만큼 옮기면 $C'$은 $y=\log_2(x-k)$ 위에 있습니다. $M'$은 그 역함수의 그래프 위에 있으므로 $M'$의 좌표를 맞바꾼 점이 $C'$입니다. 따라서 $2^{a+1}+k-(a+1)=\pm\sqrt3$입니다.
+    why: 중점과 꼭짓점을 잇는 직선의 기울기는 $-1$입니다. 증가하는 로그 그래프와 이 직선은 한 점에서 만나며, 좌표를 맞바꾼 점은 그 직선 위에 있습니다. 정삼각형 높이는 $sqrt6$이므로 가로 성분의 크기는 $sqrt3$입니다.
+  - title: 두 절편의 합 대입하기
+    body: $S=2(a+1)-4/3$입니다. 따라서 $-S+2/3=-2(a+1)+2$이고, $2^{a+1}=2/3$을 사용하면 $2^{-S+2/3}=4(3/2)^2=9$입니다.
+    why: 높이의 두 방향에 해당하는 두 값은 서로 다른 절편을 주며, 합에서 $sqrt3$ 항이 소거됩니다.
+pitfalls:
+  - 중점과 꼭짓점을 같은 방향으로 같은 거리만큼 옮겨야 두 점을 잇는 직선의 기울기가 유지돼요.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 2026년 5월 고3 수학 공식 정답표의 공통 문항 정답과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 정삼각형의 두 방향과 역함수 대칭으로 얻은 절편의 합 검산.
+  - step: independent-resolve
+    by: Codex 독립 검수
+    date: 2026-12-26
+    note: 새 맥락에서 공식 문제 이미지로만 다시 풀어 정답 일치.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px 가로 넘침, 힌트·풀이 펼치기, 정답 표시 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개
