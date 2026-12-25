@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: english, part: common }
+number: 6
+paperType: odd
+paperPage: 1
+paperCrop: [0.09, 0.8581, 0.497, 0.899]
+problem:
+  body: "6. 대화를 듣고, 여자가 지불할 금액을 고르시오. [3점]"
+  passage: 2022-suneung-english-6
+  passageOnly: true
+  choices:
+  - "$36"
+  - "$45"
+  - "$50"
+  - "$54"
+  - "$60"
+format: choice
+answer:
+  value: "$54"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "듣기 금액"
+  course2015: "영어"
+hint: "품목별 단가와 주문 수량, 마지막에 붙는 할인 조건을 차례로 적자."
+firstIdea: "(단가 × 수량)의 합을 구한 다음 할인을 마지막에 적용한다."
+steps:
+- title: "근거 확인"
+  body: "새우 파스타 \\$20 두 개, 치킨 샐러드 \\$10 한 개, 미니 치즈 케이크 \\$5 두 개를 주문한다."
+  why: "합계는 40 + 10 + 10 = 60이다."
+- title: "판정"
+  body: "생일 쿠폰으로 총액의 10%를 할인받아 60 × 0.9 = 54이다. 정답은 ④."
+  why: "할인은 총액 전체에 적용된다."
+pitfalls:
+- "할인 전 금액인 60달러를 답으로 고르지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 45문항의 해설을 문항 크롭·듣기평가 대본과 대조해 검수하고, 지적(첫 발상·힌트의 정답 암시, 29·37·21번 풀이 문구 등)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-25
+    note: 최초 공개

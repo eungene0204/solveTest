@@ -1,0 +1,51 @@
+exam: { year: 2022, kind: suneung, subject: english, part: common }
+number: 10
+paperType: odd
+paperPage: 1
+paperCrop: [0.507, 0.4986, 0.908, 0.6558]
+problem:
+  body: "다음 표를 보면서 대화를 듣고, 두 사람이 예약할 스터디 룸을 고르시오."
+  passage: 2022-suneung-english-10
+  passageOnly: true
+  choices:
+  - "Room A (2-3명, 9 a.m.–11 a.m., $10, 프로젝터 없음)"
+  - "Room B (4-6명, 9 a.m.–11 a.m., $16, 프로젝터 있음)"
+  - "Room C (4-6명, 2 p.m.–4 p.m., $14, 프로젝터 없음)"
+  - "Room D (6-8명, 2 p.m.–4 p.m., $19, 프로젝터 있음)"
+  - "Room E (6-9명, 4 p.m.–6 p.m., $21, 프로젝터 없음)"
+format: choice
+answer:
+  value: "Room D (6-8명, 2 p.m.–4 p.m., $19, 프로젝터 있음)"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+- label: "듣기 표"
+  course2015: "영어"
+hint: "조건이 하나 나올 때마다 표에서 맞지 않는 줄을 지우자."
+firstIdea: "인원, 시간, 예산, 장비의 네 조건을 순서대로 적용한다."
+steps:
+- title: "근거 확인"
+  body: "여섯 명이 들어가야 하므로 정원이 2~3명인 A는 제외된다. 오후 1시 이후에 만나므로 오전 방 B도 빠지고, 시간당 20달러를 넘는 E(\\$21)도 빠진다."
+  why: "조건마다 맞지 않는 방을 지워 나간다."
+- title: "판정"
+  body: "남은 C와 D 중 프로젝터가 있는 D를 예약하므로 정답은 ④."
+  why: "발표 연습에 프로젝터가 필요하다고 했다."
+pitfalls:
+- "정원 '4-6'은 여섯 명도 가능하다는 점을 놓치지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: "작성과 분리한 새 맥락의 Claude 에이전트가 45문항의 해설을 문항 크롭·듣기평가 대본과 대조해 검수하고, 지적(첫 발상·힌트의 정답 암시, 29·37·21번 풀이 문구 등)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+changelog:
+  - date: 2026-12-25
+    note: 최초 공개
