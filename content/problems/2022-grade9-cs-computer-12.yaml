@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.1981, 0.9821, 0.3241 ]
+problem:
+  passage: 2022-grade9-cs-computer-12
+  passageOnly: true
+  body: 운영체제에서 프로세스의 정보를 관리하는 프로세스 제어블록 (Process Control Block)의 포함 요소로 옳지 않은 것은?
+  choices:
+    - 프로세스 식별자
+    - 인터럽트 정보
+    - 프로세스의 우선순위
+    - 프로세스의 상태
+format: choice
+answer:
+  value: 인터럽트 정보
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 프로세스 제어 블록
+    course2015: 컴퓨터일반
+related: []
+hint: 운영체제가 프로세스를 중단했다가 다시 실행할 때 프로세스별로 저장해 두어야 하는 항목을 떠올려 보세요.
+firstIdea: PCB의 대표 구성 항목을 나열해 대조한다.
+steps:
+  - title: PCB 구성을 정리한다
+    body: PCB에는 프로세스 식별자, 상태, 프로그램 카운터, 레지스터 값, 스케줄링 정보(우선순위), 메모리 관리 정보, 입출력 상태, 계정 정보 등이 담긴다.
+    why: 문맥 교환 뒤 같은 지점에서 재개하려면 프로세스 고유 정보가 필요하다.
+  - title: 보기를 대조한다
+    body: 식별자(①), 우선순위(③), 상태(④)는 대표 항목이다. 인터럽트 정보(②)는 PCB의 대표 구성 요소로 꼽지 않으므로 답이다.
+    why: 인터럽트의 처리 방법은 프로세스별이 아니라 시스템의 인터럽트 벡터·처리 루틴이 관리한다.
+pitfalls:
+  - 교재에 따라 레지스터 저장 항목에 인터럽트 마스크 등을 함께 적기도 하지만, 보기 중에서는 대표 항목이 아닌 ②를 고른다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. PCB 구성 항목 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

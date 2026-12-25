@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 20
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.8555, 0.9821, 0.9815 ]
+problem:
+  passage: 2022-grade9-cs-arch-struct-20
+  passageOnly: true
+  body: 막재를 구조내력상 주요한 부분에 사용할 경우, 기준에 적합하지 않은 것은?
+  choices:
+    - 막재의 인장강도가 폭 1 cm당 320 N인 경우
+    - 막재의 두께가 0.6 mm인 경우
+    - 막재의 인장크리프에 따른 신장률이 14 %인 경우
+    - 막재의 파단신율이 37 %인 경우
+format: choice
+answer:
+  value: 막재의 파단신율이 37 %인 경우
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 막구조의 막재 기준
+    course2015: 건축구조
+related: []
+hint: '막재 기준의 수치마다 ''이상''인지 ''이하''인지 방향을 확인하자.'
+firstIdea: '두께·인장강도·파단신율·크리프 신장률의 한계를 각각 대조한다.'
+steps:
+  - title: 강도와 두께
+    body: 구조내력상 주요 부분의 막재는 두께 0.5 mm 이상, 인장강도 폭 1 cm당 300 N 이상이어야 한다. ①②는 적합하다.
+    why: 찢어짐과 장기 하중에 견딜 최소 성능을 정한 것이다.
+  - title: 신율
+    body: 인장크리프에 따른 신장률은 15 %(합성섬유 직포는 25 %) 이하여서 14 %는 적합하고, 파단신율은 35 % 이하여야 하므로 37 %는 부적합하다. 정답은 ④이다.
+    why: 지나치게 늘어나면 막의 장력이 풀려 물이 고이거나 펄럭인다.
+pitfalls:
+  - 신율은 클수록 연성이 좋다고 생각해 상한 규정이라는 것을 놓치기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 막재 기준(0.5mm·300N·35%·15/25%)을 KDS 발췌 2차 자료로 확인(공식 원문 미대조)
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-25
+    note: "해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치. 막구조 막재 기준: 파단신율 35% 이하여야 하므로 37%는 부적합(나머지는 300N/cm·0.5mm·15% 기준 충족)"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.0524, 0.4957, 0.3568 ]
+problem:
+  passage: 2022-grade9-cs-civil-design-17
+  passageOnly: true
+  body: |-
+    그림과 같은 프리스트레스트 콘크리트 단순보의 지간 중앙에서 프리스트레스 힘 $P=500$ kN에 의한 상향력과 평형을 이루는 등분포하중 $w$ [kN/m]는? (단, 자중과 프리스트레스 손실은 무시한다)
+
+    (그림: 지간 8 m, 포물선 긴장재, 중앙 편심 e = 200 mm, 지점에서 편심 0)
+  choices:
+    - "12.5"
+    - "13.0"
+    - "13.5"
+    - "14.0"
+format: choice
+answer:
+  value: "12.5"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 하중평형법
+    course2015: 토목설계
+  - label: 프리스트레스
+    course2015: 토목설계
+related: []
+hint: 포물선 긴장재가 만드는 등분포 상향력의 크기를 생각해 보세요.
+firstIdea: $w_p = 8Pe/L^2$입니다.
+steps:
+  - title: 등가하중
+    body: 포물선 긴장재의 상향력은 $w_p = \dfrac{8Pe}{L^2}$입니다.
+    why: 중앙 모멘트 $w L^2/8 = Pe$와 같게 둡니다.
+  - title: 대입
+    body: $w = \dfrac{8\times500\times0.2}{8^2} = 12.5$ kN/m입니다.
+    why: e는 m 단위입니다.
+pitfalls:
+  - L을 반지간 4 m로 두면 50 kN/m가 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

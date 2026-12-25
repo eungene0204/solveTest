@@ -1,0 +1,70 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-econ-intro
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.4397, 0.9821, 0.7343 ]
+problem:
+  passage: 2022-grade9-cs-econ-intro-7
+  passageOnly: true
+  body: |-
+    어떤 상품에 대해 다음과 같은 관계식을 가정하자. 이러한 상황에서 기업이 이윤 극대화를 추구할 경우, 완전경쟁시장에서 발생하는 사회적 잉여와 독점시장에서 발생하는 사회적 잉여의 차이는?
+
+    (단, $P$는 가격, $Q$는 수요량이고, 사회적 잉여는 소비자 잉여와 생산자 잉여의 합이다)
+
+    ○ 수요: $P=100-2Q$
+    ○ 총수입: $TR=100Q-2Q^2$
+    ○ 한계수입: $MR=100-4Q$
+    ○ 한계비용: $MC=20$
+  choices:
+    - '100'
+    - '200'
+    - '300'
+    - '400'
+format: choice
+answer:
+  value: '400'
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 독점과 사회적 잉여
+    course2015: 경제학개론
+related: []
+hint: '두 시장에서 생산량이 어떻게 결정되는지 먼저 구해 보자.'
+firstIdea: '완전경쟁은 $P=MC$, 독점은 $MR=MC$로 생산량이 정해지고 잉여 차이는 자중손실이다.'
+steps:
+  - title: 두 생산량
+    body: 완전경쟁은 $100-2Q=20$에서 $Q=40$, 독점은 $100-4Q=20$에서 $Q=20$이고 가격은 $60$이다.
+    why: 독점기업은 한계수입과 한계비용이 같은 곳에서 생산량을 줄인다.
+  - title: 자중손실
+    body: |
+      줄어든 거래에서 생기던 잉여는 삼각형 넓이다.
+
+      $$
+      \frac12\times(60-20)\times(40-20)=400
+      $$
+
+      따라서 정답은 ④이다.
+    why: 가격 상승분은 소비자에서 생산자로 옮겨갈 뿐이고, 거래가 사라진 부분만 사회적 손실이다.
+pitfalls:
+  - 독점이윤 $40\times20=800$이나 소비자잉여 감소분을 차이로 답하기 쉽다. 이전분은 사회적 잉여를 줄이지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 생산량 40·20, 자중손실 400 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.6783, 0.4959, 0.87 ]
+problem:
+  passage: 2022-grade9-cs-arch-struct-5
+  passageOnly: true
+  body: |-
+    그림과 같은 정정보에 집중하중 14 kN이 작용할 때, C점에서 휨모멘트의 크기[kN·m]는? (단, 보의 자중은 무시하며, 보의 전 길이에 걸쳐 재질 및 단면의 성질은 동일하다)
+
+    (그림: 회전단 A와 이동단 B를 가진 길이 7 m 단순보, A에서 4 m(B에서 3 m)인 C점에 하향 14 kN)
+  choices:
+    - '20'
+    - '22'
+    - '24'
+    - '26'
+format: choice
+answer:
+  value: '24'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 단순보의 반력과 휨모멘트
+    course2015: 건축구조
+related: []
+hint: '한쪽 지점의 반력을 먼저 구한 뒤 C점에서 잘라 보자.'
+firstIdea: '모멘트 평형으로 반력을 구하고, C점 왼쪽 자유물체에서 휨모멘트를 구한다.'
+steps:
+  - title: 반력
+    body: B점에 대한 모멘트 평형에서 $R_A\times7=14\times3$이므로 $R_A=6$ kN이다.
+    why: 하중이 B 쪽에 가까우므로 A의 분담은 하중에서 B까지의 거리 비율이다.
+  - title: C점 휨모멘트
+    body: $M_C=R_A\times4=6\times4=24$ kN·m이므로 정답은 ③이다.
+    why: C의 왼쪽에는 반력 $R_A$만 있으므로 팔 길이 4 m를 곱하면 된다.
+pitfalls:
+  - $R_A$에 3 m를 곱하거나 $R_A$와 $R_B$를 바꾸면 다른 값이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 반력·M_C=24 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.3245, 0.9821, 0.4871 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-14
+  passageOnly: true
+  body: 자극의 세기 $5\times10^{-5}$ [Wb], 길이 50 [cm]의 막대자석이 200 [A/m]의 평등 자계와 30° 각도로 놓여있을 때, 막대자석이 받는 회전력[N·m]은?
+  choices:
+    - $2.5\times10^{-3}$
+    - $5\times10^{-3}$
+    - $25\times10^{-3}$
+    - $50\times10^{-3}$
+format: choice
+answer:
+  value: $2.5\times10^{-3}$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 자기 모멘트
+    course2015: 전기이론
+  - label: 회전력
+    course2015: 전기이론
+related: []
+hint: 자기 쌍극자 모멘트를 먼저 구하고 각도를 어떤 삼각함수에 넣을지 생각해 보세요.
+firstIdea: $T = mlH\sin\theta$입니다.
+steps:
+  - title: 자기 모멘트
+    body: $M = ml = 5\times10^{-5}\times0.5 = 2.5\times10^{-5}$ Wb·m입니다.
+    why: 길이는 m 단위로 바꿔야 합니다.
+  - title: 회전력
+    body: $T = MH\sin30^\circ = 2.5\times10^{-5}\times200\times0.5 = 2.5\times10^{-3}$ N·m입니다.
+    why: 자석이 자계와 나란하면 회전력이 0이므로 사인 관계입니다.
+pitfalls:
+  - $\sin30^\circ$를 빠뜨리면 $5\times10^{-3}$이 됩니다.
+  - 길이를 cm 그대로 넣으면 100배 커집니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

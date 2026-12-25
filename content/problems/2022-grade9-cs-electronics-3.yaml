@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.4195, 0.5024, 0.7112 ]
+problem:
+  passage: 2022-grade9-cs-electronics-3
+  passageOnly: true
+  body: "다음 회로에서 각 MOSFET $M_1$, $M_2$, $M_3$의 채널길이 비가 $L_1:L_2:L_3 = 1:2:4$이고 채널 폭의 비가 $W_1:W_2:W_3 = 2:8:16$일 때, 드레인 전류비 $I_{D1}:I_{D2}:I_{D3}$는? (단, 모든 MOSFET은 채널길이변조효과와 몸체효과는 무시하고 문턱전압 $V_{tn}=1$ [V], $V_D=5$ [V]이다. 회로: 게이트를 +2 [V]에 공통 연결하고 소스는 접지, 드레인은 $V_D$)"
+  choices:
+    - '1 : 1 : 1'
+    - '1 : 2 : 2'
+    - '2 : 1 : 1'
+    - '2 : 2 : 1'
+format: choice
+answer:
+  value: "1 : 2 : 2"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: MOSFET 포화영역
+    course2015: 전자공학개론
+  - label: W/L
+    course2015: 전자공학개론
+related: []
+hint: 세 소자의 게이트·드레인·소스 조건이 같은지 먼저 확인하세요. 그러면 전류를 가르는 것은 형상비뿐입니다.
+firstIdea: 세 MOSFET의 동작 영역을 확인하고 $I_D \propto W/L$을 쓴다.
+steps:
+  - title: 동작 영역
+    body: $V_{GS}=2$ V, $V_{tn}=1$ V이므로 $V_{ov}=1$ V이고 $V_{DS}=5$ V $> V_{ov}$라 셋 다 포화다.
+    why: 같은 전압 조건이다.
+  - title: 형상비
+    body: "$I_D \\propto W/L$이므로 $\\dfrac21 : \\dfrac82 : \\dfrac{16}{4} = 2:4:4 = 1:2:2$ (②)."
+    why: 나머지 파라미터는 모두 같다.
+pitfalls:
+  - 폭의 비만 쓰거나 길이의 비만 쓰면 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 2번 일치, 해설·힌트 확인, 코드 검산(전류비 1:2:2)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

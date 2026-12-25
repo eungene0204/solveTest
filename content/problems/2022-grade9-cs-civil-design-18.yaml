@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.3759, 0.4957, 0.5744 ]
+problem:
+  passage: 2022-grade9-cs-civil-design-18
+  passageOnly: true
+  body: "계수전단력 $V_u=50$ kN이 작용하는 직사각형 단면의 철근콘크리트 휨부재에서 전단철근을 배근하지 않아도 되는 단면의 최소폭[mm]은? (단, 보통중량 콘크리트, $f_{ck}=25$ MPa, $d=500$ mm이며, KDS 14 20 22 : 2022를 따른다)"
+  choices:
+    - "160"
+    - "320"
+    - "380"
+    - "480"
+format: choice
+answer:
+  value: "320"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 전단철근 배근 조건
+    course2015: 토목설계
+related: []
+hint: 전단철근이 필요 없는 조건이 $V_u$와 $\phi V_c$의 어느 비율까지인지 확인하세요.
+firstIdea: $V_u \le \tfrac12\phi V_c$이면 최소 전단철근도 불필요합니다.
+steps:
+  - title: 조건
+    body: $V_u \le \tfrac12\times0.75\times\tfrac16\sqrt{25}\,b\times500$입니다.
+    why: 이 범위 초과 시 최소 전단철근을 둡니다.
+  - title: 폭
+    body: 우변은 $156.25b$ N이므로 $b \ge 50000/156.25 = 320$ mm입니다.
+    why: 부등식을 b에 대해 풉니다.
+pitfalls:
+  - 1/2를 빠뜨리면 160 mm가 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. b=320 mm 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.4262, 0.4957, 0.5025 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-14
+  passageOnly: true
+  body: 공격 대상이 되는 서버에서 먼저 공격자 PC로 연결하게 하여 방화벽 보안 정책을 우회하는 공격은?
+  choices:
+    - 리버스 텔넷
+    - 쿠키 변조
+    - 명령 삽입
+    - 파일 업로드
+format: choice
+answer:
+  value: 리버스 텔넷
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 리버스 텔넷
+    course2015: 정보시스템 보안
+  - label: 방화벽 우회
+    course2015: 정보시스템 보안
+related: []
+hint: 방화벽은 보통 바깥에서 안으로 들어오는 연결을 더 엄격히 막습니다. 연결을 거는 방향을 뒤집으면 어떻게 되는지 생각해 보세요.
+firstIdea: 서버 쪽에서 공격자에게 접속하는 기법의 이름을 찾는다.
+steps:
+  - title: 방향의 역전
+    body: 서버가 공격자 PC로 먼저 연결하게 하면, 내부에서 나가는 트래픽을 허용하는 방화벽 정책을 지나갈 수 있다. 이것이 **리버스 텔넷**(①)이다.
+    why: 아웃바운드 규칙이 느슨한 점을 이용한다.
+  - title: 다른 보기
+    body: 쿠키 변조는 클라이언트 쪽 값을 바꾸는 것, 명령 삽입과 파일 업로드는 서버에 코드를 실행시키는 수단이다. 서버가 먼저 접속하게 하는 연결 방식 자체를 가리키지는 않는다.
+    why: 질문의 핵심은 연결 방향이다.
+pitfalls:
+  - 리버스 연결을 유발하기 위해 파일 업로드를 쓸 수 있지만, 방화벽 우회 기법 이름은 리버스 텔넷이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 1번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

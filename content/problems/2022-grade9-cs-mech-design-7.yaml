@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.2891 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-7
+  passageOnly: true
+  body: |-
+    그림과 같이 4개의 스프링에 의해 지지되는 강체의 중앙에 600 N의 하중을 가하여 강체가 60 mm 내려갈 때, 스프링상수 $k_3$ [N/mm]의 값은? (단, 스프링상수 값은 $k_1=2k_3$, $k_2=4k_3$의 관계를 가지며, 스프링과 강체의 무게는 무시한다)
+    [그림] 천장–$k_1$–$k_2$–강체 중앙이 직렬로 이어지고, 강체 아래 중앙에서 좌우로 $a$만큼 떨어진 두 곳에 $k_3$ 스프링이 바닥과 연결된다. 600 N은 강체 중앙에 아래로 작용한다.
+  choices:
+    - "2"
+    - "2.5"
+    - "3"
+    - "3.5"
+format: choice
+answer:
+  value: "3"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 스프링의 직렬·병렬 연결
+    course2015: 기계설계
+related: []
+hint: 강체가 내려갈 때 위아래 스프링이 각각 얼마나 변형되는지부터 보고 직렬과 병렬을 가른다.
+firstIdea: 하중이 중앙이고 좌우 대칭이라 강체는 기울지 않고 평행하게 내려간다.
+steps:
+  - title: 위쪽 직렬 합성
+    body: $k_1$과 $k_2$는 직렬이므로 $\dfrac{k_1k_2}{k_1+k_2}=\dfrac{2k_3 \cdot 4k_3}{6k_3}=\dfrac{4}{3}k_3$.
+    why: 직렬 스프링은 같은 힘을 받고 변형량이 더해진다.
+  - title: 전체 병렬 합성
+    body: 위 합성 스프링과 아래 $k_3$ 두 개는 모두 변형량이 60 mm로 같아 병렬이다. $k_{eq}=\dfrac{4}{3}k_3+2k_3=\dfrac{10}{3}k_3$.
+    why: 위쪽은 늘어나고 아래쪽은 눌리지만 모두 위 방향으로 강체를 받친다.
+  - title: 상수 계산
+    body: $600=\dfrac{10}{3}k_3 \times 60 = 200k_3$이므로 $k_3=3$ N/mm. 정답은 ③이다.
+    why: 힘의 평형에 합성 상수를 대입한다.
+pitfalls:
+  - 위아래에 나뉘어 있다고 직렬로 보면 안 된다. 변형량이 같으면 병렬이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; k3=3 N/mm 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

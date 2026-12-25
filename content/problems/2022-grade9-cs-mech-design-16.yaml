@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.7057, 0.4957, 0.9801 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-16
+  passageOnly: true
+  body: |-
+    길이가 각각 $l_1$, $l_2$, $l_3$이고 극관성모멘트가 각각 $I_{P1}$, $I_{P2}$, $I_{P3}$인 축들이 그림과 같이 연결되어 있다. 축의 양 끝단에 비틀림 모멘트 $T$가 작용할 때 전체 비틀림각을 구하는 식은? (단, 축 재료의 횡탄성계수는 $G$이고 극관성모멘트는 축 단면의 중심에서 계산한 값이다)
+    [그림] 지름이 다른 세 원형축이 일렬로 이어지고 양 끝에 서로 반대 방향의 $T$가 작용한다.
+  choices:
+    - $\dfrac{G}{T}\left(\dfrac{l_1}{I_{P1}}+\dfrac{l_2}{I_{P2}}+\dfrac{l_3}{I_{P3}}\right)$
+    - $\dfrac{T}{G}\left(\dfrac{I_{P1}}{l_1}+\dfrac{I_{P2}}{l_2}+\dfrac{I_{P3}}{l_3}\right)$
+    - $\dfrac{G}{T}\left(\dfrac{I_{P1}}{l_1}+\dfrac{I_{P2}}{l_2}+\dfrac{I_{P3}}{l_3}\right)$
+    - $\dfrac{T}{G}\left(\dfrac{l_1}{I_{P1}}+\dfrac{l_2}{I_{P2}}+\dfrac{l_3}{I_{P3}}\right)$
+format: choice
+answer:
+  value: $\dfrac{T}{G}\left(\dfrac{l_1}{I_{P1}}+\dfrac{l_2}{I_{P2}}+\dfrac{l_3}{I_{P3}}\right)$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 비틀림각
+    course2015: 기계설계
+  - label: 직렬 축
+    course2015: 기계설계
+related: []
+hint: 한 구간의 비틀림각 식을 쓰고, 일렬로 이어진 구간들에서 무엇이 같고 무엇이 더해지는지 본다.
+firstIdea: 각 구간에 같은 토크가 걸리고 비틀림각은 더해진다.
+steps:
+  - title: 구간별 각
+    body: $\theta_i=\dfrac{T l_i}{G I_{Pi}}$.
+    why: 길이가 길수록 많이, 강성이 클수록 적게 비틀린다.
+  - title: 합
+    body: $\theta=\dfrac{T}{G}\displaystyle\sum\dfrac{l_i}{I_{Pi}}$. 정답은 ④다.
+    why: 직렬 연결은 내부 토크가 모두 T로 같다.
+pitfalls:
+  - 차원을 확인하면 분자에 길이와 토크, 분모에 강성이 와야 함을 알 수 있다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.1201, 0.4957, 0.1745 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-1
+  passageOnly: true
+  body: CPU에서 실행되는 머신 코드가 위치하는 시스템 메모리 영역은?
+  choices:
+    - 스택
+    - 힙
+    - 텍스트
+    - 데이터
+format: choice
+answer:
+  value: 텍스트
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 프로세스 메모리 구조
+    course2015: 정보시스템 보안
+related: []
+hint: 프로세스 메모리의 네 영역에 각각 무엇이 담기는지 한 줄씩 적어 보세요.
+firstIdea: 실행할 명령어 자체가 저장되는 영역을 찾는다.
+steps:
+  - title: 영역별 내용
+    body: 스택은 함수 호출의 지역 변수·반환 주소, 힙은 동적 할당, 데이터 영역은 전역·정적 변수를 담는다. 실행할 **머신 코드**는 **텍스트(code) 영역**에 있다(③).
+    why: 텍스트 영역은 CPU가 명령어를 읽어 가는 곳이다.
+  - title: 보호 특성
+    body: 텍스트 영역은 보통 읽기 전용·실행 가능으로 설정해 코드 변조를 막는다.
+    why: 코드와 데이터의 권한을 분리하는 것이 메모리 보호의 기본이다.
+pitfalls:
+  - "'텍스트'를 문자열 데이터가 저장되는 곳으로 오해하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,62 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-accounting
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop:
+  - 0.0178
+  - 0.2268
+  - 0.4959
+  - 0.3976
+problem:
+  passage: 2022-grade9-cs-accounting-1
+  passageOnly: true
+  body: (주)한국은 보험료 지급 시 전액을 자산으로 회계처리하며 20×1년 재무상태표상 기초와 기말 선급보험료는 각각 ￦200,000과 ￦310,000이다. 20×1년 중 보험료를 지급하면서 자산으로 회계처리한 금액이 ￦1,030,000이라면, 20×1년 포괄손익계산서상 보험료 비용은?
+  choices:
+    - ￦520,000
+    - ￦920,000
+    - ￦1,030,000
+    - ￦1,140,000
+format: choice
+answer:
+  value: ￦920,000
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 선급비용
+    course2015: 회계학
+  - label: 발생주의
+    course2015: 회계학
+related: []
+hint: 선급보험료 계정의 기초잔액, 당기 증가액, 기말잔액을 T계정으로 놓아 보세요.
+firstIdea: 비용은 선급보험료 계정에서 기말까지 남지 않고 소멸한 금액이다.
+steps:
+  - title: 계정 흐름
+    body: 기초 선급보험료 200,000에 당기 자산 처리액 1,030,000을 더하면 1,230,000이다.
+    why: 지급 시 전액을 자산으로 잡았으므로 모든 지급액이 선급보험료를 거친다.
+  - title: 비용 계산
+    body: 기말에 남은 310,000을 빼면 1,230,000 − 310,000 = 920,000이다.
+    why: 남은 금액은 아직 보장기간이 지나지 않은 자산이고 나머지만 당기 비용이다.
+pitfalls:
+  - 기초와 기말을 거꾸로 더하고 빼면 1,140,000이 된다.
+  - 지급액 1,030,000을 그대로 비용으로 보면 현금주의가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답이 공식 정답과 일치, 숨은 본문·해설 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

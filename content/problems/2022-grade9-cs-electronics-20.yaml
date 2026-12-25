@@ -1,0 +1,63 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5042, 0.7124, 0.9849, 0.983 ]
+problem:
+  passage: 2022-grade9-cs-electronics-20
+  passageOnly: true
+  body: |-
+    다음 회로에서 부하 저항 $R_L$이 최대 전력 전달 조건을 만족하는 저항값을 가질 때, $R_L$에 전달되는 최대 전력[W]은?
+
+    20 [V] 전원과 20 [Ω]이 직렬로 한 노드에 연결되고, 그 노드에 0.5 [A] 전류원(위 방향)과 30 [Ω]이 접지로 병렬이며, 노드에서 3 [Ω]을 거쳐 $R_L$이 접지에 연결된다.
+  choices:
+    - '5.4'
+    - '6.5'
+    - '7.8'
+    - '12.3'
+format: choice
+answer:
+  value: "5.4"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 테브난 정리
+    course2015: 전자공학개론
+  - label: 최대 전력 전달
+    course2015: 전자공학개론
+related: []
+hint: 부하를 떼고 나머지를 테브난 등가회로로 바꾸세요.
+firstIdea: $V_{th}$는 노드 방정식으로, $R_{th}$는 전원을 끄고 구한다.
+steps:
+  - title: 테브난 전압
+    body: 부하를 떼면 3 Ω에 전류가 없다. $\dfrac{V-20}{20}+\dfrac{V}{30}=0.5$에서 $V_{th}=18$ V.
+    why: 노드로 나가는 전류의 합이 전류원과 같다.
+  - title: 테브난 저항
+    body: 전압원 단락·전류원 개방으로 $R_{th}=20\parallel30+3=15$ Ω.
+    why: 내부 전원을 0으로 둔다.
+  - title: 최대 전력
+    body: $R_L=15$ Ω일 때 $P=\dfrac{V_{th}^2}{4R_{th}}=\dfrac{324}{60}=5.4$ W (①).
+    why: 정합 시 부하 전압은 $V_{th}/2$다.
+pitfalls:
+  - $R_{th}$에 3 Ω을 빠뜨리면 다른 값이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 1번 일치, 해설·힌트 확인, 코드 검산(Vth 18 V·P 5.4 W)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

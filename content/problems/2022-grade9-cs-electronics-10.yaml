@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.4109, 0.4957, 0.695 ]
+problem:
+  passage: 2022-grade9-cs-electronics-10
+  passageOnly: true
+  body: "다음 연산증폭기 회로에서 $\\dfrac{V_{out}}{I_S}$ [V/A]은? (단, $R_1=4$ [kΩ], $R_S=2$ [kΩ], $R_f=30$ [kΩ], $R_L=6$ [kΩ]이고, 연산증폭기는 이상적이다. 회로: 전류원 $I_S$와 $R_S$가 병렬, $R_1$을 거쳐 반전 입력, $R_f$ 귀환, 비반전 입력 접지)"
+  choices:
+    - −1,500
+    - −5,000
+    - −7,500
+    - −10,000
+format: choice
+answer:
+  value: −10,000
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 연산증폭기
+    course2015: 전자공학개론
+  - label: 전류 분배
+    course2015: 전자공학개론
+related: []
+hint: 반전 단자가 가상접지라는 점을 이용해 전류원의 전류가 두 저항으로 어떻게 나뉘는지 먼저 구하세요.
+firstIdea: $R_S$와 $R_1$은 가상접지에 대해 병렬이므로 전류 분배를 쓴다.
+steps:
+  - title: 전류 분배
+    body: $R_1$을 흐르는 전류는 $I_1 = I_S\dfrac{R_S}{R_S+R_1} = \dfrac{I_S}{3}$.
+    why: 반전 단자 전위가 0이라 $R_1$은 $R_S$와 병렬이다.
+  - title: 출력
+    body: $I_1$이 $R_f$로 흘러 $V_{out}=-I_1R_f = -\dfrac{30000}{3}I_S$, 즉 $-10{,}000$ (④).
+    why: 입력 단자에는 전류가 들어가지 않으며, $R_L$은 이상 증폭기의 출력 전압을 바꾸지 않는다.
+pitfalls:
+  - $R_S$를 무시하고 $-R_f$로 두거나 $R_L$을 계산에 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인, 코드 검산(-10000 V/A)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

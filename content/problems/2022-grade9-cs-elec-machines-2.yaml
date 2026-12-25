@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.2429, 0.4957, 0.3466 ]
+problem:
+  passage: 2022-grade9-cs-elec-machines-2
+  passageOnly: true
+  body: 변압기의 유도기전력과 비례하지 않는 것은?
+  choices:
+    - 권선수
+    - 철손저항
+    - 쇄교자속의 최댓값
+    - 전원주파수
+format: choice
+answer:
+  value: 철손저항
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 변압기 유도기전력
+    course2015: 전기기기
+related: []
+hint: 변압기 유도기전력의 실횻값 식에 어떤 양이 들어가는지 써 보세요.
+firstIdea: $E = 4.44fN\Phi_m$입니다.
+steps:
+  - title: 기전력 식
+    body: $E = 4.44 f N \Phi_m$이므로 주파수, 권선수, 최대 자속에 비례합니다.
+    why: 패러데이 법칙에서 정현파 자속을 미분해 얻습니다.
+  - title: 나머지 판별
+    body: 철손저항은 등가회로에서 철손을 나타내는 소자일 뿐 기전력 식에 없습니다.
+    why: 철손저항은 손실 성분이지 자속 변화의 크기를 정하지 않습니다.
+pitfalls:
+  - 쇄교자속의 최댓값은 식의 $\Phi_m$에 해당하므로 비례합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

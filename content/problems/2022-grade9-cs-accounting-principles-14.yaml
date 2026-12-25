@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 14
+paperType: ga
+paperPage: 3
+paperCrop:
+  - 0.5042
+  - 0.0524
+  - 0.9821
+  - 0.3058
+problem:
+  passage: 2022-grade9-cs-accounting-principles-14
+  passageOnly: true
+  body: |-
+    기말재무상태표에 현금및현금성자산으로 보고될 금액은?
+    ○ 우표 ￦4,000 ○ 당좌차월 ￦50,000 ○ 당좌예금 ￦10,000 ○ 타인발행 수표 ￦20,000 ○ 지폐와 주화 ￦12,000 ○ 우편환증서 ￦5,000 ○ 수입인지 ￦8,000 ○ 환매채(취득 당시 60일 이내 환매조건) ￦40,000 ○ 보통예금 ￦16,000
+  choices:
+    - ￦98,000
+    - ￦103,000
+    - ￦116,000
+    - ￦166,000
+format: choice
+answer:
+  value: ￦103,000
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 현금및현금성자산
+    course2015: 회계원리
+related: []
+hint: 통화·통화대용증권·요구불예금·만기가 짧은 투자만 고르고, 우표나 부채는 빼 보세요.
+firstIdea: 항목을 현금, 현금성자산, 그 밖으로 분류한다.
+steps:
+  - title: 포함 항목
+    body: 지폐와 주화 12,000, 당좌예금 10,000, 보통예금 16,000, 타인발행 수표 20,000, 우편환증서 5,000, 취득 당시 만기 3개월 이내인 환매채 40,000이다.
+    why: 즉시 현금처럼 쓰거나 가치 변동 위험이 작은 단기 투자다.
+  - title: 제외 항목
+    body: 우표·수입인지는 선급비용 성격이고 당좌차월은 부채이다.
+    why: 결제수단이 아니거나 갚아야 할 돈이다.
+  - title: 합계
+    body: 12,000 + 10,000 + 16,000 + 20,000 + 5,000 + 40,000 = 103,000이다.
+    why: 포함 항목만 더한다.
+pitfalls:
+  - 우표나 수입인지를 넣거나 당좌차월을 빼고 더하지 않도록 주의한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답이 공식 정답과 일치, 숨은 본문·해설 대조. 현금성자산 103,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.1201, 0.4957, 0.2495 ]
+problem:
+  passage: 2022-grade9-cs-infosec-1
+  passageOnly: true
+  body: 사용자의 신원을 검증하고 전송된 메시지의 출처를 확인하는 정보보호 개념은?
+  choices:
+    - 무결성
+    - 기밀성
+    - 인증성
+    - 가용성
+format: choice
+answer:
+  value: 인증성
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 정보보호 목표
+    course2015: 정보보호론
+  - label: 인증성
+    course2015: 정보보호론
+related: []
+hint: 지문의 "신원 검증"과 "출처 확인"이 각각 무엇을 보장하려는 것인지 생각해 보세요.
+firstIdea: 각 정보보호 목표가 지키려는 대상을 구분한다.
+steps:
+  - title: 목표를 구분한다
+    body: 기밀성은 비인가자의 열람 방지, 무결성은 비인가 변경 방지, 가용성은 필요할 때 사용 가능함을 뜻한다.
+    why: 각 목표는 내용 노출, 변조, 서비스 중단이라는 서로 다른 위협에 대응한다.
+  - title: 지문에 대응시킨다
+    body: 사용자가 누구인지, 메시지가 누구에게서 왔는지 확인하는 것은 인증성(authenticity)이다.
+    why: 대상이 주장하는 신원이 진짜인지를 다루기 때문이다.
+pitfalls:
+  - 메시지 인증 코드처럼 무결성과 함께 제공되는 경우가 많아 ①과 헷갈리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 인증성 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

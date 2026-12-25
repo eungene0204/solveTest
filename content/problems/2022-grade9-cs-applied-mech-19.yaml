@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.3761 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-19
+  passageOnly: true
+  body: |-
+    그림과 같이 집중하중과 등분포하중을 받는 보의 전단력선도가 주어졌을 때, B점에서 부모멘트($M_B$)의 크기[kN·m]는? (단, 구조물의 자중은 무시한다)
+
+    (그림: A 힌지, B 롤러, C 고정. AB 8 m, 전단력은 A에서 5 kN, 4 m까지 −3 kN으로 직선 감소, 이후 B까지 −3 kN)
+  choices:
+    - "8"
+    - "12"
+    - "18.8"
+    - "21.2"
+format: choice
+answer:
+  value: "8"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 전단력도
+    course2015: 응용역학개론
+  - label: 휨모멘트
+    course2015: 응용역학개론
+related: []
+hint: 휨모멘트의 변화량은 전단력선도의 어떤 값과 같을까요?
+firstIdea: A의 모멘트가 0이므로 A~B의 전단력도 면적이 $M_B$입니다.
+steps:
+  - title: 첫 구간 면적
+    body: "0~4 m: $\\tfrac12(5 + (-3))\\times4 = 4$ kN·m입니다."
+    why: 직선 변화이므로 사다리꼴 면적을 부호 포함해 계산합니다.
+  - title: 둘째 구간
+    body: "4~8 m: $-3\\times4 = -12$ kN·m이므로 $M_B = 4 - 12 = -8$ kN·m입니다."
+    why: A는 힌지 지점이라 시작 모멘트가 0입니다.
+pitfalls:
+  - B 오른쪽의 전단력(4.7 kN)은 $M_B$ 계산에 필요하지 않습니다.
+  - 음의 면적을 더하지 않고 절댓값을 합치면 16이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

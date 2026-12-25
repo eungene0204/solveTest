@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.685, 0.4957, 0.786 ]
+problem:
+  passage: 2022-grade9-cs-mech-general-14
+  passageOnly: true
+  body: NC 공작기계에서 사용하는 코드에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - "F 코드: 주축모터 각속도 지령"
+    - "M 코드: 주축모터 on/off 제어 지령"
+    - "T 코드: 공구교환 등 공구 기능 지령"
+    - "G 코드: 직선 및 원호 등 공구이송 운동을 위한 지령"
+format: choice
+answer:
+  value: "F 코드: 주축모터 각속도 지령"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: NC 프로그램 코드
+    course2015: 기계일반
+related: []
+hint: 주소 문자 G, M, T, F, S가 각각 무엇의 약자인지 떠올린다.
+firstIdea: 속도와 관련된 코드가 두 가지(F와 S)라는 점을 구분한다.
+steps:
+  - title: G·M·T 코드
+    body: G는 이송 준비기능, M은 주축 on/off 같은 보조기능, T는 공구기능이다. ②, ③, ④는 옳다.
+    why: 각 주소가 담당하는 기능이 표준으로 정해져 있다.
+  - title: F와 S 코드
+    body: F는 공구의 이송속도(Feed)를 지령한다. 주축 회전속도는 S 코드가 지령한다. ①이 옳지 않다.
+    why: F는 Feed, S는 Spindle speed에서 왔다.
+pitfalls:
+  - F(이송)와 S(주축 회전)를 뒤바꾸기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

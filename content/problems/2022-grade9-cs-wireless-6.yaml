@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0524, 0.9822, 0.229 ]
+problem:
+  passage: 2022-grade9-cs-wireless-6
+  passageOnly: true
+  body: 이동통신에서 사용하는 FDD(frequency division duplex)와 TDD(time division duplex) 방식에 대한 설명으로 옳은 것은?
+  choices:
+    - FDD는 기지국의 송수신 주파수 채널을 분리하지 않는다.
+    - FDD는 상향 링크와 하향 링크의 주파수 대역폭을 비대칭으로 설계한다.
+    - TDD는 상향 링크와 하향 링크 간 보호 주파수 대역이 필요하므로 주파수 효율성이 떨어진다.
+    - TDD는 송수신기 간에 시각을 동기시켜야 한다.
+format: choice
+answer:
+  value: TDD는 송수신기 간에 시각을 동기시켜야 한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: FDD
+    course2015: 무선공학개론
+  - label: TDD
+    course2015: 무선공학개론
+  - label: 동기화
+    course2015: 무선공학개론
+related: []
+hint: 상·하향을 '주파수'로 나누는 방식과 '시간'으로 나누는 방식 각각에 필요한 보호 구간과 조건을 비교해 보세요.
+firstIdea: 선택지마다 FDD와 TDD의 성질이 뒤바뀌었는지 확인한다.
+steps:
+  - title: TDD의 동기
+    body: TDD는 같은 주파수를 시간으로 나눠 쓰므로 송수신 시점이 어긋나면 상·하향이 충돌한다. **시각 동기**가 필요하다(④).
+    why: 시간 분할의 전제 조건이다.
+  - title: 틀린 설명
+    body: ① FDD는 송수신 주파수를 분리한다. ② FDD는 보통 상·하향 대역폭을 **대칭**으로 배정한다(비대칭 설정은 TDD의 장점). ③ 보호 **주파수** 대역이 필요한 것은 FDD이며, TDD는 보호 **시간**이 필요하다.
+    why: 보호 구간의 종류가 방식마다 다르다.
+pitfalls:
+  - 보호 주파수 대역과 보호 시간을 바꿔 쓰는 함정이 잦다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

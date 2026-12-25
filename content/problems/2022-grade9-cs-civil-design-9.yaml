@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.0508, 0.4985, 0.3055 ]
+problem:
+  passage: 2022-grade9-cs-civil-design-9
+  passageOnly: true
+  body: "직사각형 철근콘크리트 단면의 계수전단력 $V_u=350$ kN일 때, 수직 배근된 전단철근의 최대간격 $s$ [mm]는? (단, $b=400$ mm, $d=600$ mm, 보통중량 콘크리트, $f_{ck}=25$ MPa, $f_y=400$ MPa, $A_v=200$ mm$^2$이며, KDS 14 20 22 : 2022를 따른다)"
+  choices:
+    - "120"
+    - "180"
+    - "240"
+    - "300"
+format: choice
+answer:
+  value: "180"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 전단철근 간격
+    course2015: 토목설계
+  - label: 전단강도
+    course2015: 토목설계
+related: []
+hint: 콘크리트가 부담하는 몫을 빼고 전단철근이 필요로 하는 강도를 구한 뒤, 최대간격 제한도 확인하세요.
+firstIdea: $V_u \le \phi(V_c+V_s)$, $\phi = 0.75$입니다.
+steps:
+  - title: 콘크리트 강도
+    body: $V_c = \tfrac16\sqrt{25}\times400\times600 = 200$ kN입니다.
+    why: 간편식입니다.
+  - title: 필요 $V_s$
+    body: $V_s = 350/0.75 - 200 = 266.7$ kN입니다.
+    why: $\phi V_n \ge V_u$입니다.
+  - title: 간격
+    body: $s = \dfrac{A_vf_yd}{V_s} = \dfrac{200\times400\times600}{266667} = 180$ mm입니다. $V_s \le \tfrac13\sqrt{f_{ck}}b_wd = 400$ kN이라 제한은 $d/2 = 300$ mm여서 180 mm가 지배합니다.
+    why: 필요강도와 최대간격 중 작은 값입니다.
+pitfalls:
+  - $\phi$를 곱하지 않고 $V_s = V_u - V_c = 150$ kN으로 계산하면 320 mm가 되어 $d/2$의 300 mm를 고르게 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. s=180 mm 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

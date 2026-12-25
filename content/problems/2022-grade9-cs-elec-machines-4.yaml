@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.5294, 0.4957, 0.6332 ]
+problem:
+  passage: 2022-grade9-cs-elec-machines-4
+  passageOnly: true
+  body: 유도기에 대한 설명으로 옳은 것은?
+  choices:
+    - 회전자가 정지하면 슬립은 0이다.
+    - 유도발전기에서 슬립은 양수이다.
+    - 회전자 주파수는 슬립에 비례한다.
+    - 회전자계의 속도와 동일하게 회전하는 속도를 비동기속도라 한다.
+format: choice
+answer:
+  value: 회전자 주파수는 슬립에 비례한다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 슬립
+    course2015: 전기기기
+  - label: 회전자 주파수
+    course2015: 전기기기
+related: []
+hint: 슬립의 정의식에 정지 상태와 동기속도 이상을 대입해 보세요.
+firstIdea: $s = (N_s - N)/N_s$, $f_2 = sf_1$입니다.
+steps:
+  - title: 슬립 정의
+    body: 정지하면 N=0이어서 s=1이고, 발전기는 $N>N_s$라 s<0입니다. ①·②는 틀립니다.
+    why: 슬립의 부호가 운전 영역을 나타냅니다.
+  - title: 회전자 주파수
+    body: 회전자 도체가 자계를 끊는 상대속도는 $sN_s$이므로 $f_2 = sf_1$입니다. ③이 옳습니다.
+    why: 상대속도에 비례해 유기 주파수가 정해집니다.
+  - title: 속도 용어
+    body: 회전자계와 같은 속도는 동기속도이므로 ④는 틀립니다.
+    why: 유도기를 비동기기라 부르는 것은 회전자가 이 속도와 다르기 때문입니다.
+pitfalls:
+  - 슬립 0은 정지가 아니라 동기속도 회전입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.7104, 0.4957, 0.9777 ]
+problem:
+  passage: 2022-grade9-cs-electronics-11
+  passageOnly: true
+  body: 다음 직렬 $RC$ 회로에 대한 설명으로 옳은 것은? (단, $\omega$는 교류 입력전압의 각주파수이다. 저항 $R$ 직렬, 커패시터 $C$ 양단이 출력 $V_{out}$)
+  choices:
+    - 저역통과 필터로 사용될 수 있다.
+    - 전압이득 $H(\omega)=\dfrac{V_{out}(\omega)}{V_{in}(\omega)}=\dfrac{1}{1-j\dfrac{R}{\omega C}}$이다.
+    - 교류 입력전압과 출력전압의 위상차는 $\tan^{-1}\left(\dfrac{\omega C}{R}\right)$이다.
+    - 입력에 직류 전압 신호만 인가할 때 전압이득은 0이다.
+format: choice
+answer:
+  value: 저역통과 필터로 사용될 수 있다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: RC 저역통과 필터
+    course2015: 전자공학개론
+related: []
+hint: 커패시터의 임피던스가 주파수가 0일 때와 매우 클 때 어떻게 되는지부터 확인하세요.
+firstIdea: $H = \dfrac{1}{1+j\omega RC}$를 직접 세운다.
+steps:
+  - title: 전달함수
+    body: $H = \dfrac{1/j\omega C}{R+1/j\omega C} = \dfrac{1}{1+j\omega RC}$. 주파수가 낮으면 1, 높으면 0에 가까우므로 **저역통과**다(①).
+    why: 커패시터는 저주파에서 개방에 가깝다.
+  - title: 나머지
+    body: ② 분모가 다르다. ③ 위상차의 크기는 $\tan^{-1}(\omega RC)$다. ④ 직류($\omega=0$)에서 이득은 1이다.
+    why: 식에 $\omega=0$을 대입하면 확인된다.
+pitfalls:
+  - 출력을 $R$ 양단에서 뽑는 고역통과와 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 1번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

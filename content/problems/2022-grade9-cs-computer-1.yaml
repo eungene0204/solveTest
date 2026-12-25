@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.1201, 0.4957, 0.2711 ]
+problem:
+  passage: 2022-grade9-cs-computer-1
+  passageOnly: true
+  body: 대표적인 반도체 메모리인 DRAM과 SRAM에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - DRAM은 휘발성이지만 SRAM은 비휘발성이어서 전원이 공급되지 않아도 기억을 유지할 수 있다.
+    - DRAM은 축전기(Capacitor)의 충전상태로 비트를 저장한다.
+    - SRAM은 주로 캐시 메모리로 사용된다.
+    - 일반적으로 SRAM의 접근속도가 DRAM보다 빠르다.
+format: choice
+answer:
+  value: DRAM은 휘발성이지만 SRAM은 비휘발성이어서 전원이 공급되지 않아도 기억을 유지할 수 있다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: DRAM과 SRAM
+    course2015: 컴퓨터일반
+  - label: 휘발성 메모리
+    course2015: 컴퓨터일반
+related: []
+hint: "DRAM과 SRAM의 저장 소자, 전원 의존성, 속도, 용도를 나란히 놓고 비교해 보세요."
+firstIdea: 저장 방식(축전기인지 플립플롭인지)과 전원 의존성을 나누어 확인한다.
+steps:
+  - title: 저장 소자를 구분한다
+    body: DRAM은 축전기에 충전된 전하로, SRAM은 플립플롭 회로의 상태로 1비트를 저장한다.
+    why: 저장 소자가 속도·집적도·재충전 필요 여부를 모두 좌우하기 때문이다.
+  - title: 휘발성을 판단한다
+    body: 플립플롭도 전원이 있어야 상태가 유지된다. 따라서 SRAM과 DRAM은 모두 휘발성이고, SRAM이 비휘발성이라는 ①이 틀렸다.
+    why: SRAM의 "Static"은 재충전이 필요 없다는 뜻이지 전원이 없어도 유지된다는 뜻이 아니다.
+  - title: 나머지를 확인한다
+    body: ②는 DRAM의 저장 원리, ③④는 SRAM이 빠르고 비싸서 캐시에 쓰인다는 설명으로 모두 옳다.
+    why: 속도와 용도는 저장 소자의 구조 차이에서 따라 나오기 때문이다.
+pitfalls:
+  - SRAM의 정적(Static)이라는 말을 비휘발성으로 오해하기 쉽다.
+  - 비휘발성 메모리는 ROM·플래시 계열이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 전원 유지(①)를 짚어 비교 안내로 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

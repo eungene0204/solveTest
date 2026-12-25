@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.528, 0.4957, 0.854 ]
+problem:
+  passage: 2022-grade9-cs-arch-struct-14
+  passageOnly: true
+  body: '그림과 같은 x–x 도심축에 대해 동일한 크기의 휨모멘트($M$)가 작용할 때, 단면 A와 단면 B에 각각 작용하는 최대 휨응력의 비 $\sigma_A:\sigma_B$는? (단, 부재의 자중은 무시하며, 재료는 선형 탄성으로 거동하는 것으로 가정한다)
+
+
+    (그림: 단면 A는 폭 $a$, 높이 $2a$, 단면 B는 폭 $2a$, 높이 $a$인 직사각형)'
+  choices:
+    - "1 : 2"
+    - "1 : 4"
+    - "1 : 8"
+    - "1 : 16"
+format: choice
+answer:
+  value: "1 : 2"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 휨응력과 단면계수
+    course2015: 건축구조
+related: []
+hint: '두 단면의 면적은 같다. 휨응력을 결정하는 것이 면적이 아니라 무엇인지 생각해 보자.'
+firstIdea: '최대 휨응력은 $\sigma=M/Z$이고 직사각형의 $Z=bh^2/6$이다.'
+steps:
+  - title: 단면계수
+    body: $Z_A=\dfrac{a(2a)^2}{6}=\dfrac{2a^3}{3}$, $Z_B=\dfrac{2a\cdot a^2}{6}=\dfrac{a^3}{3}$이다.
+    why: 높이가 제곱으로 들어가므로 세워 놓은 단면이 유리하다.
+  - title: 응력비
+    body: $M$이 같으므로 $\sigma_A:\sigma_B=\dfrac{1}{Z_A}:\dfrac{1}{Z_B}=1:2$다. 정답은 ①이다.
+    why: 응력은 단면계수에 반비례한다.
+pitfalls:
+  - 단면2차모멘트의 비(4배)를 그대로 응력비로 써서 1 대 4를 고르기 쉽다. 연단거리도 달라진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 단면계수·응력비 1:2 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

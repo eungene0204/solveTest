@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.8103, 0.4957, 0.9797 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-5
+  passageOnly: true
+  body: 스위치 재밍(switch jamming)에 대한 설명으로 옳은 것은?
+  choices:
+    - 스위치 MAC 테이블의 저장 용량을 넘으면 더미 허브(dummy hub)처럼 브로드캐스트(broadcast) 한다.
+    - 방어대책은 게이트웨이 MAC 주소를 동적으로 설정한다.
+    - 공격자는 클라이언트가 DNS 서버로 전송하는 DNS Query 패킷을 중간에 가로챈다.
+    - MAC flooding은 스위치에 이상이 있을 때 자동으로 모든 보안 기능을 차단하는 것이다.
+format: choice
+answer:
+  value: 스위치 MAC 테이블의 저장 용량을 넘으면 더미 허브(dummy hub)처럼 브로드캐스트(broadcast) 한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 스위치 재밍
+    course2015: 네트워크 보안
+  - label: MAC 플러딩
+    course2015: 네트워크 보안
+related: []
+hint: "스위치가 MAC 주소 표를 만들고 쓰는 방식을 먼저 떠올린 뒤, 각 선택지가 어떤 공격이나 대책을 말하는지 구분해 보세요."
+firstIdea: 모르는 목적지 MAC의 프레임을 스위치가 어떻게 처리하는지 확인한다.
+steps:
+  - title: 테이블 넘침의 결과
+    body: 위조한 출발지 MAC을 대량으로 보내 MAC 테이블을 가득 채우면, 스위치는 목적지를 찾지 못한 프레임을 모든 포트로 내보낸다. 더미 허브처럼 동작하므로 ①이 옳다.
+    why: 플러딩이 일어나면 공격자가 다른 호스트의 트래픽을 엿볼 수 있다.
+  - title: 나머지 선택지
+    body: ② 방어에는 게이트웨이 MAC을 **정적**으로 설정하거나 포트 보안을 쓴다. ③ DNS 질의를 가로채는 것은 DNS 스푸핑 설명이다. ④ MAC flooding은 보안 기능을 자동 차단하는 기능이 아니라 테이블을 넘치게 하는 공격이다.
+    why: 각 문장이 다른 공격이나 반대의 대책을 설명한다.
+pitfalls:
+  - MAC flooding을 스위치의 보호 기능 이름으로 오해하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 1번 일치, 해설·힌트 확인; 답이 좁혀지는 힌트를 접근 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

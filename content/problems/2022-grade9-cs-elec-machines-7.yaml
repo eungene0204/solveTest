@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.8553, 0.4957, 0.9812 ]
+problem:
+  passage: 2022-grade9-cs-elec-machines-7
+  passageOnly: true
+  body: 2극 직류전동기가 60 [N·m]의 토크를 발생하고 500 [rpm]의 속도로 부하를 구동 중일 때, 실제 부하로 공급되는 전력이 4 [hp]라고 하면 기계적 손실[W]은? (단, 1 [hp]는 746 [W]이고, 다른 손실은 무시하며, π는 3.14이다)
+  choices:
+    - "118"
+    - "139"
+    - "156"
+    - "172"
+format: choice
+answer:
+  value: "156"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 토크와 출력
+    course2015: 전기기기
+  - label: 기계손
+    course2015: 전기기기
+related: []
+hint: 발생 토크와 속도에서 기계 출력을 먼저 구해 보세요.
+firstIdea: $P = T\omega$, $\omega = 2\pi N/60$입니다.
+steps:
+  - title: 발생 기계전력
+    body: $P = 60\times\dfrac{2\times3.14\times500}{60} = 3140$ W입니다.
+    why: 토크와 각속도의 곱이 회전 전력입니다.
+  - title: 손실
+    body: 부하 전력은 $4\times746 = 2984$ W이므로 손실은 $3140 - 2984 = 156$ W입니다.
+    why: 발생 전력에서 축에 전달된 전력을 뺀 값이 기계손입니다.
+pitfalls:
+  - 극수는 이 계산에 필요하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 3140−2984=156 W 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

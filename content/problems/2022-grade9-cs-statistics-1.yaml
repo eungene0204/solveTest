@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop:
+  - 0.0178
+  - 0.1202
+  - 0.4957
+  - 0.428
+problem:
+  passage: 2022-grade9-cs-statistics-1
+  passageOnly: true
+  body: |-
+    두 지역 $A$, $B$의 소득에 대한 상자 그림(box plot)은 다음과 같다. 이에 대한 설명으로 옳은 것만을 모두 고르면?
+    (그림: 세로축 소득. $A$의 상자 그림은 최솟값·중앙값이 $B$보다 높은 위치에 있고, 위아래 수염 끝의 간격이 $B$보다 넓다.)
+    ㄱ. 최솟값은 $A$ 지역이 $B$ 지역보다 크다.
+    ㄴ. 중앙값은 $A$ 지역이 $B$ 지역보다 크다.
+    ㄷ. 범위는 $A$ 지역이 $B$ 지역보다 작다.
+  choices:
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 상자 그림
+    course2015: 통계학개론
+  - label: 범위
+    course2015: 통계학개론
+related: []
+hint: 상자 그림에서 아래 수염 끝, 상자 안의 선, 위 수염 끝이 각각 어떤 통계량인지 먼저 짚어 보자.
+firstIdea: 두 상자 그림의 같은 위치를 높이끼리 비교한다.
+steps:
+  - title: 최솟값과 중앙값 비교
+    body: 아래 수염의 끝이 최솟값, 상자 안의 굵은 선이 중앙값이다. 두 위치 모두 $A$가 $B$보다 위에 있으므로 ㄱ, ㄴ은 옳다.
+    why: 세로축이 소득이므로 위에 있을수록 값이 크다.
+  - title: 범위 비교
+    body: 범위는 최댓값에서 최솟값을 뺀 값, 즉 두 수염 끝 사이의 길이다. $A$의 길이가 $B$보다 길므로 ㄷ은 틀렸다. 따라서 옳은 것은 ㄱ, ㄴ이다.
+    why: 범위는 상자의 길이(사분위범위)가 아니라 수염 끝까지 전체 폭이다.
+pitfalls:
+  - 범위를 사분위범위와 혼동하거나, 위치(최솟값)가 높다는 이유로 폭도 작다고 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. 상자 그림 최솟값·중앙값·범위를 크롭 그림과 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

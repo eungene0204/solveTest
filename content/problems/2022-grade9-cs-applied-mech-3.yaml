@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.5465, 0.4957, 0.7992 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-3
+  passageOnly: true
+  body: |-
+    그림 (a) 장주의 좌굴하중이 20 kN일 때, 그림 (b) 장주의 좌굴하중[kN]은? (단, 두 기둥의 길이, 재료 및 단면 특성은 모두 같다)
+
+    (그림: (a)는 양단 힌지, (b)는 하단 고정·상단 자유)
+  choices:
+    - "5"
+    - "20"
+    - "40"
+    - "80"
+format: choice
+answer:
+  value: "5"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 좌굴하중
+    course2015: 응용역학개론
+  - label: 유효길이
+    course2015: 응용역학개론
+related: []
+hint: 두 기둥의 지지조건에 따른 유효길이를 비교해 보세요.
+firstIdea: $P_{cr} = \pi^2EI/(KL)^2$입니다.
+steps:
+  - title: 유효길이계수
+    body: (a) 양단 힌지는 K=1, (b) 일단 고정 타단 자유는 K=2입니다.
+    why: 캔틸레버 기둥은 좌굴 반파장이 길이의 두 배입니다.
+  - title: 하중 비
+    body: 좌굴하중은 $K^2$에 반비례하므로 $20/4 = 5$ kN입니다.
+    why: EI와 L은 같습니다.
+pitfalls:
+  - 상단에 지점이 없는데 고정-고정이나 고정-힌지로 보면 80 kN 또는 약 40 kN이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

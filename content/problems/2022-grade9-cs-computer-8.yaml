@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 8
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.0524, 0.4957, 0.322 ]
+problem:
+  passage: 2022-grade9-cs-computer-8
+  passageOnly: true
+  body: 자료 흐름의 방향과 동시성 여부에 따라 분류한 통신 방식 중 다음에서 설명하는 통신 방식으로 옳은 것은? (단, DTE(Data Terminal Equipment)는 컴퓨터, 휴대폰, 단말기 등과 같이 통신망에서 네트워크의 끝에 연결된 장치들을 총칭하는 용어이다) 통신하는 두 DTE가 시간적으로 교대로 데이터를 교환하는 방식의 통신으로, 한 DTE가 명령을 전송하면 다른 DTE가 이를 처리하여 그에 대한 응답을 전송하는 트랜잭션 (Transaction) 처리 시스템에서 볼 수 있다.
+  choices:
+    - 단방향 통신
+    - 반이중 통신
+    - 전이중 통신
+    - 원거리 통신
+format: choice
+answer:
+  value: 반이중 통신
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 통신 방식
+    course2015: 컴퓨터일반
+  - label: 반이중 통신
+    course2015: 컴퓨터일반
+related: []
+hint: 데이터가 양쪽 방향으로 흐르는지, 동시에 흐르는지를 지문에서 각각 찾아보세요.
+firstIdea: 방향성과 동시성 두 기준으로 분류한다.
+steps:
+  - title: 방향을 확인한다
+    body: 한쪽이 명령을 보내고 상대가 응답을 보내므로 양방향 통신이다. 단방향은 제외된다.
+    why: 응답이 되돌아오려면 반대 방향 전송이 가능해야 한다.
+  - title: 동시성을 확인한다
+    body: '"시간적으로 교대로" 교환하므로 한 번에 한 방향만 쓰는 반이중(half-duplex) 통신이다.'
+    why: 동시에 양방향이면 전이중이고, 교대로면 반이중이다.
+  - title: 원거리 통신을 배제한다
+    body: 원거리 통신은 거리에 따른 표현이라 방향·동시성 분류가 아니다.
+    why: 문제의 분류 기준과 다른 축이다.
+pitfalls:
+  - 요청-응답이 양방향이라는 이유로 전이중을 고르기 쉽다. "교대로"가 핵심이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 반이중 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

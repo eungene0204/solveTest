@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.3943, 0.4957, 0.5651 ]
+problem:
+  passage: 2022-grade9-cs-wireless-13
+  passageOnly: true
+  body: 송신전력이 −10 [dBm]인 마이크로파 신호를 전송하는 경우, 송수신안테나의 이득이 각각 10 [dB]이고 경로 손실이 30 [dB]일 때, 수신전력[mW]은?
+  choices:
+    - '1'
+    - '0.1'
+    - '0.01'
+    - '0.001'
+format: choice
+answer:
+  value: "0.01"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 링크 버짓
+    course2015: 무선공학개론
+  - label: dBm
+    course2015: 무선공학개론
+related: []
+hint: dBm과 dB를 그대로 더하고 빼면 수신 전력이 dBm으로 나옵니다. 마지막에 mW로 바꾸세요.
+firstIdea: $P_r = P_t + G_t + G_r - L$ [dBm].
+steps:
+  - title: 링크 예산
+    body: $P_r = -10 + 10 + 10 - 30 = -20$ dBm.
+    why: 이득은 더하고 손실은 뺀다.
+  - title: 환산
+    body: $-20$ dBm $= 10^{-2}$ mW $= 0.01$ mW (③).
+    why: 0 dBm은 1 mW다.
+pitfalls:
+  - 안테나 이득을 한 번만 더하면 0.001 mW(④)가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인, 코드 검산(수신 0.01 mW)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

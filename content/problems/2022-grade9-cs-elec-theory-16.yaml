@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.7463, 0.9821, 0.9811 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-16
+  passageOnly: true
+  body: |-
+    이상적인 변압기를 포함한 그림의 회로에서 정현파 전압원이 공급하는 평균 전력[W]은?
+
+    (그림: $v_s(t)=24\sin 3t$ V, 1차 직렬 2 Ω, 권선비 1:5, 2차 직렬 14 Ω 뒤에 60 Ω ∥ 90 Ω)
+  choices:
+    - "24"
+    - "48"
+    - "72"
+    - "96"
+format: choice
+answer:
+  value: "72"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 이상 변압기
+    course2015: 전기이론
+  - label: 임피던스 환산
+    course2015: 전기이론
+  - label: 평균 전력
+    course2015: 전기이론
+related: []
+hint: 2차 쪽 저항을 1차 쪽으로 옮길 때 권선비를 어떻게 적용하는지 생각해 보세요.
+firstIdea: 2차 합성저항을 $n^2$으로 나눠 1차에 환산합니다.
+steps:
+  - title: 2차 합성저항
+    body: $14 + (60\parallel90) = 14 + 36 = 50$ Ω입니다.
+    why: 변압기 뒤를 하나의 저항으로 묶습니다.
+  - title: 1차 환산
+    body: 권선비 1:5이므로 $50/25 = 2$ Ω, 전원에서 본 저항은 $2+2 = 4$ Ω입니다.
+    why: 이상 변압기의 임피던스는 권선비의 제곱으로 변환됩니다.
+  - title: 평균 전력
+    body: 실횻값은 $24/\sqrt{2}$이므로 $P = \dfrac{24^2/2}{4} = 72$ W입니다.
+    why: 최댓값을 실횻값으로 바꿔야 평균 전력이 됩니다.
+pitfalls:
+  - 최댓값 24 V를 그대로 쓰면 144 W가 됩니다.
+  - 점 표시의 극성은 저항 부하의 전력에는 영향이 없습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 임피던스 환산 4 Ω, 72 W 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

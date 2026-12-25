@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.5147, 0.9821, 0.6775 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-8
+  passageOnly: true
+  body: 유체의 열확산계수(thermal diffusivity)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - $\mathrm{m^2\,s^{-1}}$을 단위로 사용할 수 있다.
+    - 유체의 열전도도, 밀도, 점도를 이용하여 계산할 수 있다.
+    - 다른 조건이 같을 때, 유체의 밀도가 클수록 열확산계수는 더 작다.
+    - 유체 운동이 없을 때의 열확산식(heat diffusion equation)에서 계수로 사용된다.
+format: choice
+answer:
+  value: 유체의 열전도도, 밀도, 점도를 이용하여 계산할 수 있다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 열확산계수
+    course2015: 화학공학일반
+related: []
+hint: 열확산계수의 정의식을 쓰고 어떤 물성이 들어가는지 하나씩 대조한다.
+firstIdea: $\alpha=k/(\rho C_p)$
+steps:
+  - title: 정의와 단위
+    body: $\alpha=\dfrac{k}{\rho C_p}$이고 단위는 m²/s다. ①, ③은 옳다.
+    why: 분모가 부피당 열용량이다.
+  - title: 필요 물성
+    body: 필요한 값은 열전도도, 밀도, 비열이다. 점도는 들어가지 않으므로 ②가 옳지 않다. 정지 매질의 전도식 $\partial T/\partial t=\alpha\nabla^2T$에 쓰므로 ④는 옳다.
+    why: 점도는 운동량 확산(동점도)에 관계한다.
+pitfalls:
+  - 프란틀 수에는 점도가 들어가지만 열확산계수 자체에는 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

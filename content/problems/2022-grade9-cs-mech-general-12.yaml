@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.4676, 0.4957, 0.5685 ]
+problem:
+  passage: 2022-grade9-cs-mech-general-12
+  passageOnly: true
+  body: 역학적 물리량을 SI 단위로 나타낸 것으로 옳지 않은 것은?
+  choices:
+    - 일 − $[\mathrm{N \cdot m}]$
+    - 힘 − $[\mathrm{kg \cdot m/s^2}]$
+    - 동력 − $[\mathrm{N \cdot m/s}]$
+    - 에너지 − $[\mathrm{N \cdot m/s^2}]$
+format: choice
+answer:
+  value: 에너지 − $[\mathrm{N \cdot m/s^2}]$
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: SI 유도단위
+    course2015: 기계일반
+  - label: 일과 동력
+    course2015: 기계일반
+related: []
+hint: 힘의 정의에서 출발해 거리와 시간을 차례로 곱하거나 나누어 본다.
+firstIdea: 각 물리량의 정의식을 쓰면 단위가 그대로 나온다.
+steps:
+  - title: 정의식으로 확인
+    body: 힘은 $F=ma$이므로 $\mathrm{kg\cdot m/s^2}$(N), 일은 힘×거리이므로 $\mathrm{N\cdot m}$(J), 동력은 일÷시간이므로 $\mathrm{N\cdot m/s}$(W)다.
+    why: 유도단위는 정의식의 곱셈·나눗셈을 그대로 따른다.
+  - title: 에너지 단위
+    body: 에너지는 일과 같은 차원이므로 $\mathrm{N\cdot m}$여야 한다. $\mathrm{N\cdot m/s^2}$로 적은 ④가 옳지 않다.
+    why: 에너지는 일을 할 수 있는 능력이라 일과 같은 단위를 쓴다.
+pitfalls:
+  - 동력에만 시간의 나눗셈이 들어간다. 에너지(J)와 동력(W)을 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

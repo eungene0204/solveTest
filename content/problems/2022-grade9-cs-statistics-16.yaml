@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+paperCrop:
+  - 0.0178
+  - 0.0524
+  - 0.4957
+  - 0.1812
+problem:
+  passage: 2022-grade9-cs-statistics-16
+  passageOnly: true
+  body: 모평균과 모분산이 알려지지 않고 서로 독립인 두 개의 정규 모집단에서 각각 25개씩 표본을 임의추출한 후, 두 모집단의 모분산을 비교할 때 사용하는 분포는?
+  choices:
+    - 표준정규분포
+    - 자유도가 24인 $t$ 분포
+    - 자유도가 24인 카이제곱분포
+    - 자유도가 $(24, 24)$인 $F$ 분포
+format: choice
+answer:
+  value: 자유도가 $(24, 24)$인 $F$ 분포
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 분산비
+    course2015: 통계학개론
+  - label: F 분포
+    course2015: 통계학개론
+related: []
+hint: 모분산 한 개와 두 개를 다룰 때 쓰는 통계량이 각각 무엇인지 구별하자.
+firstIdea: 두 표본분산을 어떤 형태로 비교하는지 떠올린다.
+steps:
+  - title: 통계량
+    body: 정규모집단에서 $(n_i-1)S_i^2/\sigma_i^2\sim\chi^2(n_i-1)$이고 두 표본이 독립이므로 $\dfrac{S_1^2/\sigma_1^2}{S_2^2/\sigma_2^2}\sim F(n_1-1,n_2-1)$이다.
+    why: F 분포는 독립인 두 카이제곱변수를 자유도로 나눈 비의 분포이다.
+  - title: 자유도
+    body: $n_1=n_2=25$이므로 자유도는 $(24,24)$인 $F$ 분포이다. 카이제곱분포는 모분산 하나에 대한 추론에, $t$ 분포는 평균에 대한 추론에 쓴다.
+    why: 모평균을 표본평균으로 추정해 자유도가 하나씩 준다.
+pitfalls:
+  - 분산이라는 말만 보고 카이제곱분포를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. F(24,24) 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 12
+paperType: ga
+paperPage: 3
+paperCrop:
+  - 0.0178
+  - 0.3709
+  - 0.4957
+  - 0.5975
+problem:
+  passage: 2022-grade9-cs-accounting-principles-12
+  passageOnly: true
+  body: (주)한국은 20×1년 1월 1일에 토지와 토지 위의 건물을 일괄하여 ￦1,000,000에 취득하고 토지와 건물을 계속 사용하였다. 취득시점 토지의 공정가치는 ￦750,000이며 건물의 공정가치는 ￦500,000이다. 건물의 내용연수는 5년, 잔존가치는 ￦100,000이며, 정액법을 적용하여 건물을 감가상각한다(월할 상각, 원가모형 적용). 20×3년 1월 1일 (주)한국은 더 이상 건물을 사용할 수 없어 해당 건물을 철거하였다. 건물의 철거와 관련하여 철거비용이 발생하지 않았을 경우, 20×3년 1월 1일에 인식하는 손실은?
+  choices:
+    - ￦120,000
+    - ￦280,000
+    - ￦360,000
+    - ￦400,000
+format: choice
+answer:
+  value: ￦280,000
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 일괄취득
+    course2015: 회계원리
+  - label: 유형자산 제거
+    course2015: 회계원리
+related: []
+hint: 일괄 취득가는 각 자산의 공정가치 비율로 나눕니다. 철거 시점의 건물 장부금액을 구해 보세요.
+firstIdea: 철거비가 없으면 손실은 건물의 남은 장부금액이다.
+steps:
+  - title: 원가 배분
+    body: 건물 원가 = 1,000,000 × 500,000/1,250,000 = 400,000이다.
+    why: 계속 사용할 목적의 일괄 취득은 상대적 공정가치로 배분한다.
+  - title: 감가상각
+    body: 연 (400,000 − 100,000)/5 = 60,000, 2년 120,000이다.
+    why: 20×1년과 20×2년 만 2년을 사용했다.
+  - title: 제거손실
+    body: 400,000 − 120,000 = 280,000이다. 대가가 없으므로 전액 손실이다.
+    why: 사용할 수 없어 철거하면 장부금액을 제거한다.
+pitfalls:
+  - 공정가치 500,000을 그대로 원가로 쓰면 340,000처럼 어긋난다.
+  - 감가상각누계액 120,000을 손실로 답하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답이 공식 정답과 일치, 숨은 본문·해설 대조. 제거손실 280,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

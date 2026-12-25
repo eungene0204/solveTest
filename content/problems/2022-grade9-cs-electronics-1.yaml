@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.1201, 0.5024, 0.2251 ]
+problem:
+  passage: 2022-grade9-cs-electronics-1
+  passageOnly: true
+  body: 반송파의 진폭과 위상을 동시에 변화시켜 전송하는 디지털 변조 방식은?
+  choices:
+    - PSK(phase shift keying)
+    - FSK(frequency shift keying)
+    - ASK(amplitude shift keying)
+    - QAM(quadrature amplitude modulation)
+format: choice
+answer:
+  value: QAM(quadrature amplitude modulation)
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 디지털 변조
+    course2015: 전자공학개론
+  - label: QAM
+    course2015: 전자공학개론
+related: []
+hint: 디지털 변조 방식 이름에서 반송파의 어떤 성질을 바꾸는지 읽어 보세요.
+firstIdea: 진폭과 위상 두 가지를 모두 바꾸는 방식을 찾는다.
+steps:
+  - title: 방식별 변화량
+    body: ASK는 진폭, FSK는 주파수, PSK는 위상만 바꾼다.
+    why: 이름 그대로 한 성질만 다룬다.
+  - title: QAM
+    body: QAM은 직교하는 두 반송파의 진폭을 조절해 결과적으로 **진폭과 위상**을 함께 바꾼다(④).
+    why: 성상도의 점이 진폭·위상이 모두 다르다.
+pitfalls:
+  - QAM의 'amplitude'만 보고 진폭만 바꾼다고 생각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.5066, 0.4958, 0.6568 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-14
+  passageOnly: true
+  body: 피드백(feedback) 제어에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 비례(P) 제어기에서는 잔류편차(offset)가 존재한다.
+    - 비례−적분(PI) 제어기에서는 정상상태에서 잔류편차가 없어진다.
+    - 비례−미분(PD) 제어기에서 미분 동작은 빠른 시간 내에 잔류편차를 제거한다.
+    - 비례−적분−미분(PID) 제어기는 느린 제어 공정인 온도 및 농도 제어에 널리 이용된다.
+format: choice
+answer:
+  value: 비례−미분(PD) 제어기에서 미분 동작은 빠른 시간 내에 잔류편차를 제거한다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: PID 제어
+    course2015: 화학공학일반
+related: []
+hint: 각 동작이 오차의 무엇(현재 크기, 누적, 변화율)에 반응하는지 본다.
+firstIdea: 잔류편차는 변하지 않는 오차다. 어떤 동작이 그것을 감지하는지 따진다.
+steps:
+  - title: P와 I
+    body: P만으로는 오차가 있어야 출력이 유지되므로 잔류편차가 남고, 적분 동작이 누적 오차로 이를 없앤다. ①, ②는 옳다.
+    why: 적분은 오차가 0이 될 때까지 출력을 바꾼다.
+  - title: D 동작
+    body: 미분 동작은 오차의 변화율에 반응해 응답을 안정화·신속화하지만, 일정한 편차에는 출력이 0이라 잔류편차를 없애지 못한다. ③이 옳지 않다. 느린 공정에 PID를 쓴다는 ④는 옳다.
+    why: 상수의 미분은 0이다.
+pitfalls:
+  - '"빠르게"라는 D 동작의 특징을 편차 제거와 연결하지 않는다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

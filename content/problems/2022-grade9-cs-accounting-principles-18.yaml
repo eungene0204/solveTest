@@ -1,0 +1,68 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 18
+paperType: ga
+paperPage: 4
+paperCrop:
+  - 0.0178
+  - 0.6292
+  - 0.4957
+  - 0.9114
+problem:
+  passage: 2022-grade9-cs-accounting-principles-18
+  passageOnly: true
+  body: |-
+    다음 (주)한국의 20×1년 자료를 이용한 매출총이익과 영업이익을 바르게 연결한 것은?
+    ○ 기초상품재고액 ￦10,000 ○ 기말상품재고액 ￦12,000 ○ 당기상품총매입액 ￦20,000 ○ 매입운임 ￦2,000 ○ 매입에누리 ￦1,000 ○ 매입환출 ￦600 ○ 매입할인 ￦400 ○ 당기상품총매출액 ￦27,000 ○ 판매운임 ￦2,500 ○ 매출에누리 ￦1,800 ○ 매출환입 ￦1,200 ○ 매출할인 ￦500 ○ 판매사원 급여 ￦1,000
+  choices:
+    - 매출총이익 ￦5,500, 영업이익 ￦2,000
+    - 매출총이익 ￦5,500, 영업이익 ￦4,500
+    - 매출총이익 ￦8,000, 영업이익 ￦4,500
+    - 매출총이익 ￦8,000, 영업이익 ￦7,000
+format: choice
+answer:
+  value: 매출총이익 ￦5,500, 영업이익 ￦2,000
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 매출총이익
+    course2015: 회계원리
+  - label: 영업이익
+    course2015: 회계원리
+  - label: 순매입·순매출
+    course2015: 회계원리
+related: []
+hint: 에누리·환출·할인과 운임이 각각 매입과 매출 중 어디에 붙는지, 판매비는 어디서 빼는지 나눠 보세요.
+firstIdea: 순매입, 매출원가, 순매출 순으로 계산한다.
+steps:
+  - title: 순매입과 매출원가
+    body: 순매입 = 20,000 + 2,000 − 1,000 − 600 − 400 = 20,000, 매출원가 = 10,000 + 20,000 − 12,000 = 18,000이다.
+    why: 매입운임은 취득원가에 더한다.
+  - title: 매출총이익
+    body: 순매출 = 27,000 − 1,800 − 1,200 − 500 = 23,500이고 총이익은 5,500이다.
+    why: 에누리·환입·할인은 매출에서 뺀다.
+  - title: 영업이익
+    body: 5,500 − 판매운임 2,500 − 급여 1,000 = 2,000이다.
+    why: 판매운임은 판매비와관리비다.
+pitfalls:
+  - 판매운임을 매입원가에 넣거나 영업이익에서 빼지 않으면 4,500이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답이 공식 정답과 일치, 숨은 본문·해설 대조. 5,500·2,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

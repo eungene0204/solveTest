@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.0524, 0.4957, 0.1692 ]
+problem:
+  passage: 2022-grade9-cs-infosec-11
+  passageOnly: true
+  body: IPv6에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - IP주소 부족 문제를 해결하기 위하여 등장하였다.
+    - 128 bit 주소공간을 제공한다.
+    - 유니캐스트는 단일 인터페이스를 정의한다.
+    - 목적지 주소는 유니캐스트, 애니캐스트, 브로드캐스트 주소로 구분된다.
+format: choice
+answer:
+  value: 목적지 주소는 유니캐스트, 애니캐스트, 브로드캐스트 주소로 구분된다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: IPv6
+    course2015: 정보보호론
+  - label: 주소 유형
+    course2015: 정보보호론
+related: []
+hint: "IPv6의 등장 배경, 주소 길이, 주소 유형을 IPv4와 비교해 보세요."
+firstIdea: IPv6의 세 가지 주소 유형을 확인한다.
+steps:
+  - title: 등장 배경과 크기
+    body: IPv6는 IPv4 주소 고갈을 해결하려고 128비트 주소를 쓴다(①②).
+    why: 32비트 주소 공간이 부족해졌기 때문이다.
+  - title: 주소 유형
+    body: IPv6 주소는 유니캐스트, 애니캐스트, 멀티캐스트로 나눈다. 브로드캐스트는 없고 멀티캐스트가 그 역할을 대신하므로 ④가 틀렸다. 유니캐스트는 단일 인터페이스를 식별한다(③).
+    why: 필요 없는 노드까지 처리하게 하는 브로드캐스트를 없애기 위해서다.
+pitfalls:
+  - IPv4의 브로드캐스트를 그대로 옮겨 생각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 ④를 지목해 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

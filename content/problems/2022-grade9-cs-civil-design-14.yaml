@@ -1,0 +1,56 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.3169, 0.9821, 0.5041 ]
+problem:
+  passage: 2022-grade9-cs-civil-design-14
+  passageOnly: true
+  body: "처짐을 계산하지 않는 경우, 단순지지된 리브가 없는 1방향 슬래브의 최소두께[mm]는? (단, 큰 처짐에 의해 손상되기 쉬운 칸막이벽이나 기타 구조물을 지지 또는 부착하지 않고, 부재의 길이 $l=8$ m, 보통중량 콘크리트와 $f_y=400$ MPa 철근을 사용하며, KDS 14 20 30 : 2021을 따른다)"
+  choices:
+    - "286"
+    - "333"
+    - "400"
+    - "500"
+format: choice
+answer:
+  value: "400"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 처짐 최소두께
+    course2015: 토목설계
+related: []
+hint: 지지조건별 최소두께 비율표에서 1방향 슬래브와 보의 값을 구분해 보세요.
+firstIdea: 단순지지 1방향 슬래브는 $l/20$입니다.
+steps:
+  - title: 비율 선택
+    body: 단순지지 1방향 슬래브의 최소두께는 $l/20$입니다.
+    why: 표의 값은 $f_y=400$ MPa, 보통콘크리트 기준이라 보정이 필요 없습니다.
+  - title: 계산
+    body: $8000/20 = 400$ mm입니다.
+    why: 길이를 mm로 바꿉니다.
+pitfalls:
+  - 보의 단순지지 $l/16$을 쓰면 500 mm가 됩니다.
+  - 1단 연속 $l/24$는 333 mm, 양단 연속 $l/28$은 286 mm입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-safety-mgmt
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop:
+  - 0.0178
+  - 0.1535
+  - 0.4957
+  - 0.2362
+problem:
+  passage: 2022-grade9-cs-safety-mgmt-12
+  passageOnly: true
+  body: 하인리히(H. W. Heinrich)의 이론에 따라 재해발생비율을 구분할 때 사망 또는 중상이 2건 발생하였다면, 경상의 발생 건수는?
+  choices:
+    - "10"
+    - "29"
+    - "58"
+    - "600"
+format: choice
+answer:
+  value: "58"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 하인리히 법칙
+    course2015: 안전관리론
+related: []
+hint: 하인리히의 중상·경상·무상해 비율을 기억하고 비례 관계를 세우자.
+firstIdea: 비율의 첫 항을 2배 한다.
+steps:
+  - title: 비율
+    body: "하인리히의 법칙은 사망·중상 : 경상 : 무상해 = $1:29:300$이다."
+    why: 330건 사고를 분석한 경험적 비율이다.
+  - title: 비례
+    body: 중상이 2건이면 경상은 $29\times2=58$건이다.
+    why: 비율은 같은 배수로 늘어난다.
+pitfalls:
+  - 600은 무상해 사고 건수이고, 버드의 1:10:30:600과도 섞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. 1:29:300, 2배 58 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

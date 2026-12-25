@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.2477, 0.4957, 0.4917 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-2
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 네트워크 도구는?
+
+    ○ IP 헤더에 있는 TTL의 특성을 이용한다.
+
+    ○ TTL 값은 IP 패킷이 전송될 수 있는 최대 hop 수이다.
+
+    ○ 최종 목적지까지의 라우터에 대한 경로 및 응답속도를 표시해 준다.
+
+    ○ 특정 사이트와의 접속이 느릴 경우 네트워크의 어느 구간에서 느린지 확인할 수 있다.
+  choices:
+    - wireshark
+    - tcpdump
+    - traceroute
+    - netstat
+format: choice
+answer:
+  value: traceroute
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: TTL
+    course2015: 네트워크 보안
+  - label: 경로 추적
+    course2015: 네트워크 보안
+related: []
+hint: 설명의 중심 단서는 TTL을 일부러 바꿔 가며 쓰는 방식입니다. 이 방식으로 무엇을 알아낼 수 있는지 생각해 보세요.
+firstIdea: TTL이 0이 된 라우터가 무엇을 돌려보내는지 떠올린다.
+steps:
+  - title: TTL을 이용한 경로 확인
+    body: TTL을 1, 2, 3…으로 늘려 패킷을 보내면 TTL이 0이 된 라우터가 ICMP Time Exceeded를 돌려보낸다. 이를 모으면 목적지까지의 라우터 경로와 구간별 응답 시간을 알 수 있다. 이 도구가 **traceroute**(③)이다.
+    why: 라우터를 하나씩 드러내는 원리가 '어느 구간이 느린가'라는 설명과 연결된다.
+  - title: 나머지 도구
+    body: wireshark와 tcpdump는 패킷을 캡처해 분석하는 도구이고, netstat은 자기 호스트의 연결·포트·통계를 보여 준다. 어느 것도 TTL로 경로를 추적하지 않는다.
+    why: 패킷 캡처와 경로 추적은 목적이 다르다.
+pitfalls:
+  - 패킷 분석 도구(wireshark)도 TTL 필드를 볼 수 있지만, 경로를 능동적으로 알아내는 도구는 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

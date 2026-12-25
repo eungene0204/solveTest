@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.7502, 0.4957, 0.9821 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-18
+  passageOnly: true
+  body: |-
+    그림과 같이 케이블 AB에 의해 지지되고 있는 보 구조물의 B점에 수직하중 P가 작용하고 있다. 케이블의 최대 허용축력이 30 kN일 때, C 지점에 발생할 수 있는 최대 수평반력의 크기[kN]는? (단, 구조물의 자중은 무시한다)
+
+    (그림: 케이블 기울기 수평 4 : 수직 3, B–C는 수평보, C는 힌지)
+  choices:
+    - "12"
+    - "18"
+    - "24"
+    - "30"
+format: choice
+answer:
+  value: "24"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 케이블
+    course2015: 응용역학개론
+  - label: 지점 반력
+    course2015: 응용역학개론
+related: []
+hint: 보에 작용하는 수평력은 케이블 장력의 어느 성분과 C의 반력뿐입니다.
+firstIdea: 수평 평형 $H_C = T\cos\alpha$입니다.
+steps:
+  - title: 케이블 방향
+    body: 기울기 3/4이므로 $\cos\alpha = 4/5$입니다.
+    why: 수평 4, 수직 3, 빗변 5입니다.
+  - title: 수평 평형
+    body: $H_C = 30\times4/5 = 24$ kN입니다.
+    why: 수직하중 P는 수평 평형에 들어가지 않습니다.
+pitfalls:
+  - 수직 성분(3/5)을 쓰면 18 kN이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

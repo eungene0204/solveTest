@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 20
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.8012, 0.9821, 0.9807 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-20
+  passageOnly: true
+  body: 다음의 설명에서 옳지 않은 것은?
+  choices:
+    - '스턱스넷(stuxnet): 사용자가 키보드로 입력하는 내용을 몰래 가로채어 기록한다.'
+    - '랜섬웨어(ransomware): 시스템의 폴더 또는 파일 등을 암호화하여 금전을 요구한다.'
+    - '트로이 목마(trojan horse): 겉으로는 정상적인 프로그램으로 보이지만 악성코드가 숨겨져 있다.'
+    - '스파이웨어(spyware): 사용자 정보를 무단으로 수집하여 동의 없이 다른 곳으로 보낸다.'
+format: choice
+answer:
+  value: "스턱스넷(stuxnet): 사용자가 키보드로 입력하는 내용을 몰래 가로채어 기록한다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 악성코드 분류
+    course2015: 네트워크 보안
+  - label: 키로거
+    course2015: 네트워크 보안
+related: []
+hint: 각 악성코드의 이름 뒤에 붙은 행동 설명이 그 이름의 대표 특징과 맞는지 하나씩 대조해 보세요.
+firstIdea: 키 입력을 가로채는 프로그램의 이름이 무엇인지 떠올린다.
+steps:
+  - title: 설명과 이름 대조
+    body: 키보드 입력을 가로채 기록하는 것은 **키로거**다. 스턱스넷은 산업 제어 시스템(PLC)을 노린 웜이므로 ①이 옳지 않다.
+    why: 이름과 행동 설명이 어긋난다.
+  - title: 옳은 설명
+    body: 랜섬웨어는 파일을 암호화해 금전을 요구하고, 트로이 목마는 정상 프로그램으로 위장하며, 스파이웨어는 정보를 동의 없이 수집·전송한다.
+    why: 각각의 정의와 일치한다.
+pitfalls:
+  - 스턱스넷이 유명하다고 해서 어떤 설명이든 맞다고 넘기지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 1번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

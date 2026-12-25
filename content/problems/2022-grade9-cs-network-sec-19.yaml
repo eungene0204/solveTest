@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.662, 0.9821, 0.7834 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-19
+  passageOnly: true
+  body: IPSec의 보안 연관(security association)을 식별하기 위한 매개변수로 옳지 않은 것은?
+  choices:
+    - 보안 매개변수 색인(security parameters index)
+    - 발신지 IP 주소
+    - 수신지 IP 주소
+    - 보안 프로토콜 식별자(security protocol identifier)
+format: choice
+answer:
+  value: 발신지 IP 주소
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: IPSec
+    course2015: 네트워크 보안
+  - label: 보안 연관
+    course2015: 네트워크 보안
+related: []
+hint: "IPSec 패킷이 도착했을 때 저장된 SA 가운데 해당 항목을 찾아내는 과정을 떠올려 보세요."
+firstIdea: 수신 패킷의 어떤 필드로 SAD를 검색하는지 생각한다.
+steps:
+  - title: SA의 식별자
+    body: SA는 **SPI, 수신지 IP 주소, 보안 프로토콜 식별자(AH/ESP)**의 세 값으로 구별한다.
+    why: 수신 측이 이 조합으로 해당 SA를 찾는다.
+  - title: 결론
+    body: 발신지 IP 주소는 이 식별 매개변수에 들지 않으므로 ②가 옳지 않다.
+    why: SA는 단방향이고 식별은 목적지 쪽 정보를 기준으로 한다.
+pitfalls:
+  - 송수신이 쌍이므로 양쪽 주소가 모두 필요하다고 생각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 2번 일치, 해설·힌트 확인; 답이 좁혀지는 힌트를 접근 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

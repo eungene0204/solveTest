@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.2567, 0.9821, 0.3831 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-18
+  passageOnly: true
+  body: Stokes 법칙이 적용되는 밀도 1 $\mathrm{kg\,m^{-3}}$, 점도 $2\times10^{-5}$ $\mathrm{kg\,m^{-1}\,s^{-1}}$의 유체 내 구형 단일입자가 중력에 의해 자유침강(free settling)하고 있다. 구형입자의 종말속도는 $2\times10^{-3}$ $\mathrm{m\,s^{-1}}$이고 항력계수(drag coefficient)가 1,000일 때, 입자의 지름[mm]은?
+  choices:
+    - "0.24"
+    - "0.48"
+    - "2.4"
+    - "4.8"
+format: choice
+answer:
+  value: "0.24"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 스토크스 영역
+    course2015: 화학공학일반
+  - label: 항력계수와 레이놀즈 수
+    course2015: 화학공학일반
+related: []
+hint: 스토크스 영역에서 항력계수와 레이놀즈 수의 관계를 쓰면 입자 밀도는 필요 없다.
+firstIdea: $C_D=24/Re_p$
+steps:
+  - title: 레이놀즈 수
+    body: $Re_p=24/1000=0.024$.
+    why: Re < 1 정도라 스토크스 법칙과 모순이 없다.
+  - title: 지름
+    body: $d=\dfrac{Re_p\,\mu}{\rho v}=\dfrac{0.024\times2\times10^{-5}}{1\times2\times10^{-3}}=2.4\times10^{-4}$ m = 0.24 mm. 정답은 ①이다.
+    why: 레이놀즈 수의 정의를 지름에 대해 푼다.
+pitfalls:
+  - m를 mm로 바꿀 때 자릿수를 틀리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; d=0.24 mm 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

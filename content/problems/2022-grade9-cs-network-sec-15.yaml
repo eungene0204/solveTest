@@ -1,0 +1,62 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.2265 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-15
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 서비스 거부(denial of service) 공격은?
+
+    ○ ICMP 패킷과 네트워크에 존재하는 임의의 시스템을 이용해 패킷을 확장함으로써 서비스 거부 공격 수행
+
+    ○ 다이렉트 브로드캐스트(direct broadcast) 악용
+  choices:
+    - 티어드롭 공격(teardrop attack)
+    - 스머프 공격(smurf attack)
+    - 죽음의 핑 공격(ping of death attack)
+    - SYN 플러딩 공격(SYN flooding attack)
+format: choice
+answer:
+  value: 스머프 공격(smurf attack)
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: DoS
+    course2015: 네트워크 보안
+  - label: 스머프 공격
+    course2015: 네트워크 보안
+related: []
+hint: 브로드캐스트를 이용해 응답을 여러 배로 늘리는 구조에 주목하세요.
+firstIdea: ICMP 요청의 출발지를 피해자로 위조하면 응답이 누구에게 몰리는지 따져 본다.
+steps:
+  - title: 증폭 원리
+    body: 공격자가 출발지를 피해자 IP로 위조한 ICMP Echo Request를 다이렉트 브로드캐스트 주소로 보내면, 그 네트워크의 많은 호스트가 Echo Reply를 피해자에게 보낸다. 이것이 **스머프 공격**(②)이다.
+    why: 중간 네트워크가 증폭기 역할을 한다.
+  - title: 다른 공격
+    body: 티어드롭은 단편 오프셋을 겹치게 조작하고, 죽음의 핑은 규정보다 큰 ICMP 패킷을 보내며, SYN 플러딩은 연결 요청만 쌓아 대기 큐를 고갈시킨다. 브로드캐스트 증폭은 쓰지 않는다.
+    why: 공격 수단이 서로 다르다.
+pitfalls:
+  - ICMP라는 말만 보고 죽음의 핑을 고르기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 2번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

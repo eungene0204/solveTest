@@ -1,0 +1,56 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.3992, 0.4957, 0.5141 ]
+problem:
+  passage: 2022-grade9-cs-forest-mgmt-3
+  passageOnly: true
+  body: 계통적 표본추출에서 조사면적이 400 ha이며, 표본점 개수를 25개로 하였을 때 표본점 추출 간격(m)은?
+  choices:
+    - '40'
+    - '50'
+    - '400'
+    - '500'
+format: choice
+answer:
+  value: '400'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 계통적 표본추출
+    course2015: 임업경영
+related: []
+hint: '표본점 하나가 대표하는 면적을 먼저 구하고, 정사각형 격자라고 생각한다.'
+firstIdea: '간격 $d$에 대해 $d^2$ = 전체 면적 ÷ 표본점 수이다. ha를 m²로 바꾼다.'
+steps:
+  - title: 대표 면적
+    body: $400$ ha는 $4{,}000{,}000\,\mathrm{m^2}$이고 표본점 25개이므로 하나당 $160{,}000\,\mathrm{m^2}$이다.
+    why: 정방형 격자에서는 표본점마다 같은 면적을 대표한다.
+  - title: 간격 계산
+    body: $d=\sqrt{160{,}000}=400\,\mathrm{m}$이므로 ③이다.
+    why: 격자 한 칸의 한 변이 표본점 간격이다.
+pitfalls:
+  - $400\div25=16$ ha를 거리로 바로 착각하지 않는다.
+  - ha를 m²로 환산하지 않으면 단위가 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이=공식 정답, 숨은 본문·선택지·해설 대조. 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

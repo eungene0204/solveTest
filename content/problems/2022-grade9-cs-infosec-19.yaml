@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.5543, 0.9821, 0.6905 ]
+problem:
+  passage: 2022-grade9-cs-infosec-19
+  passageOnly: true
+  body: 스니핑 공격에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 스위치에서 ARP 스푸핑 기법을 이용하면 스니핑 공격이 불가능하다.
+    - 모니터링 포트를 이용하여 스니핑 공격을 한다.
+    - 스니핑 공격 방지책으로는 암호화하는 방법이 있다.
+    - 스위치 재밍을 이용하여 위조한 MAC 주소를 가진 패킷을 계속 전송하여 스니핑 공격을 한다.
+format: choice
+answer:
+  value: 스위치에서 ARP 스푸핑 기법을 이용하면 스니핑 공격이 불가능하다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 스니핑
+    course2015: 정보보호론
+  - label: ARP 스푸핑
+    course2015: 정보보호론
+related: []
+hint: "허브와 스위치의 전달 방식 차이를 바탕으로 스니핑 기법과 대책을 떠올려 보세요."
+firstIdea: 스위치 환경 스니핑 기법과 방어책을 정리한다.
+steps:
+  - title: 스위치의 특성
+    body: 스위치는 MAC 주소를 보고 해당 포트로만 전달해 단순 스니핑이 어렵다. 공격자는 이를 우회한다.
+    why: 허브처럼 모든 포트에 뿌리지 않기 때문이다.
+  - title: 우회 기법
+    body: ARP 스푸핑으로 상대의 ARP 테이블을 속이면 트래픽이 공격자를 거치므로 스니핑이 가능하다. "불가능하다"는 ①이 틀렸다. 모니터링(미러링) 포트 악용(②)과 MAC 주소 테이블을 넘치게 하는 스위치 재밍(④)도 방법이다.
+    why: 테이블이 가득 차면 스위치가 허브처럼 프레임을 널리 보낼 수 있다.
+  - title: 방어
+    body: 암호화하면 패킷을 가로채도 내용을 읽기 어렵다(③).
+    why: 스니핑은 도청이므로 내용 보호가 유효한 대책이다.
+pitfalls:
+  - '"스위치는 스니핑을 막는다"는 인상 때문에 ①을 옳게 읽기 쉽다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 ①을 지목해 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-cultivation
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.3543, 0.4958, 0.4721 ]
+problem:
+  passage: 2022-grade9-cs-cultivation-2
+  passageOnly: true
+  body: '10 a의 논에 질소 성분 10 kg을 시비할 경우, 복합비료(20－10－12)의 시비량[kg]은?'
+  choices:
+    - '20'
+    - '30'
+    - '50'
+    - '80'
+format: choice
+answer:
+  value: '50'
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 시비량 계산
+    course2015: 재배학개론
+related: []
+hint: '복합비료의 표시 숫자 중 첫 번째가 무엇의 함량(%)인지 확인한다.'
+firstIdea: '필요 성분량을 비료의 성분 함량 비율로 나눈다.'
+steps:
+  - title: 성분 함량 읽기
+    body: 20-10-12는 질소 20 %, 인산 10 %, 칼리 12 %라는 뜻이다. 질소 시비량을 맞추려면 질소 함량 20 %만 쓴다.
+    why: 세 숫자는 차례로 N, P, K 함량이다.
+  - title: 비료량 계산
+    body: 비료량 $x$는 $0.2x=10$을 만족하므로 $x=50$ kg이다. 답은 ③이다.
+    why: 비료 전체 중 20 %만 질소이므로 성분량보다 5배가 필요하다.
+pitfalls:
+  - 세 성분 함량을 합한 42 %로 나누지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이=공식 정답, 숨은 본문·선택지·해설 대조. 본문의 깨진 대시(20○10○12)를 20－10－12로 복원, 50 kg 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

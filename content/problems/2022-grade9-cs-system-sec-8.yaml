@@ -1,0 +1,62 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.2029, 0.9821, 0.5802 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-8
+  passageOnly: true
+  body: |-
+    (가), (나)에 들어갈 용어를 바르게 연결한 것은?
+
+    다중 프로그래밍 정도에 따른 CPU 이용률은 처음에 증가하다가 일정 정도를 넘으면 스래싱으로 급격히 떨어진다(그림: 증가 후 급락하는 곡선). 스래싱은 (가) 페이지 교체 알고리즘을 사용하면 제한할 수 있고, 각 프로세스에 최소한의 (나) 개수를 보장해야 한다.
+  choices:
+    - (가) 전역, (나) 프레임
+    - (가) 전역, (나) 페이지
+    - (가) 지역, (나) 프레임
+    - (가) 지역, (나) 페이지
+format: choice
+answer:
+  value: (가) 지역, (나) 프레임
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 스래싱
+    course2015: 정보시스템 보안
+  - label: 페이지 교체
+    course2015: 정보시스템 보안
+  - label: 프레임 할당
+    course2015: 정보시스템 보안
+related: []
+hint: 한 프로세스의 페이지 부재가 다른 프로세스에게 번지는지 여부와, 메모리를 나눠 주는 단위가 무엇인지 생각해 보세요.
+firstIdea: 스래싱의 확산을 막는 교체 범위와 할당 단위를 정한다.
+steps:
+  - title: (가) 지역 교체
+    body: 지역(local) 교체는 프로세스가 **자기에게 할당된 프레임** 안에서만 교체하므로, 한 프로세스의 스래싱이 다른 프로세스의 프레임을 빼앗지 않는다.
+    why: 전역 교체는 스래싱을 다른 프로세스로 퍼뜨릴 수 있다.
+  - title: (나) 프레임
+    body: 스래싱을 막으려면 프로세스마다 작업 집합을 담을 최소 **프레임** 수를 보장해야 한다. 따라서 ③(지역, 프레임)이다.
+    why: 페이지는 가상 메모리의 조각이고, 할당하는 물리 단위는 프레임이다.
+pitfalls:
+  - "'페이지 개수'와 '프레임 개수'를 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.3007, 0.9821, 0.6672 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-18
+  passageOnly: true
+  body: 마찰각이 $\rho$, 리드각이 $\beta$, 유효지름이 $d_m$인 사각나사를 이용하여 축하중 $Q$인 물체를 들어올리기 위해 나사 유효지름의 원주에서 접선방향으로 가하는 회전력 $P_1=Q\tan(\rho+\beta)$, 토크 $T_1=Q\dfrac{d_m}{2}\tan(\rho+\beta)$이다. 동일한 사각나사를 이용하여 축하중 $Q$인 물체를 내리기 위해 나사 유효지름의 원주에서 접선방향으로 가하는 회전력 $P_2$와 토크 $T_2$를 구하는 식은? (단, 자리면 마찰은 무시한다)
+  choices:
+    - $P_2=Q\tan(\rho-\beta)$, $T_2=Q\dfrac{d_m}{2}\tan(\rho-\beta)$
+    - $P_2=Q\tan(\beta-\rho)$, $T_2=Q\dfrac{d_m}{2}\tan(\rho-\beta)$
+    - $P_2=Q\tan(\rho-\beta)$, $T_2=Q\dfrac{d_m}{2}\tan(\beta-\rho)$
+    - $P_2=Q\tan(\beta-\rho)$, $T_2=Q\dfrac{d_m}{2}\tan(\beta-\rho)$
+format: choice
+answer:
+  value: $P_2=Q\tan(\rho-\beta)$, $T_2=Q\dfrac{d_m}{2}\tan(\rho-\beta)$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 나사의 역학
+    course2015: 기계설계
+  - label: 자립 조건
+    course2015: 기계설계
+related: []
+hint: 경사면 위 물체를 내릴 때 마찰력의 방향이 올릴 때와 어떻게 달라지는지 생각한다.
+firstIdea: 내릴 때는 마찰력이 반대로 작용해 $\rho$와 $\beta$의 부호 관계가 바뀐다.
+steps:
+  - title: 내릴 때의 힘
+    body: 마찰력이 경사면 위쪽으로 작용하므로 힘의 평형에서 $P_2=Q\tan(\rho-\beta)$.
+    why: 나사산을 펼치면 경사각 β인 경사면이 된다.
+  - title: 토크
+    body: 접선력에 유효 반지름을 곱해 $T_2=Q\dfrac{d_m}{2}\tan(\rho-\beta)$. 정답은 ①이다.
+    why: 토크와 회전력의 관계는 올릴 때와 같다.
+pitfalls:
+  - $\rho>\beta$이면 $P_2>0$, 즉 힘을 가해야 내려가는 자립 상태다. 부호를 뒤집지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

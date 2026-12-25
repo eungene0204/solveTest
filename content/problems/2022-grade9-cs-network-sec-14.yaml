@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.7438, 0.4957, 0.9787 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-14
+  passageOnly: true
+  body: 침입탐지시스템(intrusion detection system)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 침입탐지 유형에는 비정상행위 탐지(anomaly detection)와 오용 탐지(misuse detection) 등으로 구분된다.
+    - 비정상행위 탐지는 알려지지 않은 공격을 탐지하기에 효과적이지만 False Positive가 높아질 수 있다.
+    - 오용 탐지는 알려진 공격 패턴을 기반으로 공격을 탐지하므로 알려지지 않은 공격 탐지에는 효과적이지 못하다.
+    - 전문가 시스템 모델은 비정상행위 탐지에 널리 사용되는 기법이다.
+format: choice
+answer:
+  value: 전문가 시스템 모델은 비정상행위 탐지에 널리 사용되는 기법이다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 침입탐지시스템
+    course2015: 네트워크 보안
+  - label: 오용 탐지
+    course2015: 네트워크 보안
+  - label: 비정상행위 탐지
+    course2015: 네트워크 보안
+related: []
+hint: 두 탐지 방식이 각각 '정상의 기준'과 '공격의 서명' 중 무엇을 저장해 두는지에 따라 기법들을 분류해 보세요.
+firstIdea: 전문가 시스템의 규칙이 무엇을 기술하는지 생각한다.
+steps:
+  - title: 두 탐지 유형
+    body: 비정상행위 탐지는 정상 프로파일에서 벗어난 행위를 찾아 새 공격도 잡지만 오탐이 늘 수 있다. 오용 탐지는 알려진 패턴과 대조하므로 새 공격에 약하다. ①②③은 옳다.
+    why: 무엇을 기준으로 삼는지에 따라 장단점이 갈린다.
+  - title: 전문가 시스템
+    body: 전문가 시스템은 알려진 공격 시나리오를 if-then 규칙으로 만들어 대조하는 **오용 탐지** 기법이다. 비정상행위 탐지에는 통계적 방법·신경망 등을 쓴다. 따라서 ④가 옳지 않다.
+    why: 규칙은 알려진 지식을 담는다.
+pitfalls:
+  - "'전문가'라는 말 때문에 새 공격까지 지능적으로 탐지한다고 여기기 쉽다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인; 숨은 본문의 줄바꿈 띄어쓰기 오류 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

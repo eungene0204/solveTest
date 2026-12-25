@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.3722, 0.9821, 0.4959 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-7
+  passageOnly: true
+  body: 단면적이 일정한 원통형 수평관을 흐르는 유체에 Hagen-Poiseuille 식이 적용될 때, 관의 반지름, 관의 길이, 압력차($\Delta P$)가 각각 2배로 커지면 부피 유량은 몇 배로 커지는가? (단, 유체의 점도는 일정하다)
+  choices:
+    - "2"
+    - "4"
+    - "8"
+    - "16"
+format: choice
+answer:
+  value: "16"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 하겐-푸아죄유 식
+    course2015: 화학공학일반
+related: []
+hint: 유량식에서 반지름의 지수를 확인한다.
+firstIdea: $Q=\dfrac{\pi r^4 \Delta P}{8\mu L}$
+steps:
+  - title: 지수 확인
+    body: $Q\propto r^4\,\Delta P/L$.
+    why: 층류에서 반지름의 영향이 가장 크다.
+  - title: 배수 계산
+    body: $2^4\times2/2=16$배. 정답은 ④다.
+    why: 압력차와 길이의 2배는 서로 상쇄된다.
+pitfalls:
+  - 지름과 반지름 어느 쪽이든 배수는 같지만 지수는 4다. 2나 3으로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 16배 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

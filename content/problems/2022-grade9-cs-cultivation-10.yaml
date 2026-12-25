@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-cultivation
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.492, 0.9821, 0.7331 ]
+problem:
+  passage: 2022-grade9-cs-cultivation-10
+  passageOnly: true
+  body: "다음 그림의 게놈 돌연변이에 해당하는 것은? (그림: 정상 게놈은 2n = 6으로 상동염색체 3쌍. 돌연변이 게놈은 2쌍과 짝 없는 염색체 1개로 모두 5개)"
+  choices:
+    - 3배체
+    - 반수체
+    - 1염색체
+    - 3염색체
+format: choice
+answer:
+  value: 1염색체
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 염색체 수 돌연변이
+    course2015: 재배학개론
+related: []
+hint: '정상과 비교해 염색체 전체 세트가 달라졌는지, 특정 한 쌍의 수만 달라졌는지 센다.'
+firstIdea: '$2n$에서 하나가 모자라거나 남는 것은 이수체, 세트 단위 변화는 배수체·반수체이다.'
+steps:
+  - title: 염색체 수 세기
+    body: 돌연변이는 3쌍 중 2쌍은 정상이고 나머지 한 쌍에서 한 개가 없다. 총 5개로 $2n-1$이다.
+    why: 염색체 조성을 정상과 쌍별로 비교한다.
+  - title: 명칭 판정
+    body: $2n-1$은 1염색체(monosomic)이므로 ③이다. 3배체는 9개, 반수체는 3개, 3염색체는 7개여야 한다.
+    why: 각 명칭의 염색체 수가 다르다.
+pitfalls:
+  - 전체 세트가 줄어든 반수체와 하나만 없는 1염색체를 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이=공식 정답, 숨은 본문·선택지·해설 대조. 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

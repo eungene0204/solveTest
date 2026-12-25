@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.2829, 0.4958, 0.4466 ]
+problem:
+  passage: 2022-grade9-cs-wireless-2
+  passageOnly: true
+  body: 레이더에서 펄스가 발사된 후 목표물에 반사되어 되돌아오기까지 총 2 [ms]의 시간이 소요되었을 때, 레이더에서 목표물까지의 거리[km]는? (단, 레이더 전파의 속도는 $3\times10^8$ [m/s]이다)
+  choices:
+    - '30'
+    - '60'
+    - '300'
+    - '600'
+format: choice
+answer:
+  value: "300"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 레이더 거리 측정
+    course2015: 무선공학개론
+related: []
+hint: 측정된 시간이 전파가 어디까지 다녀온 시간인지 먼저 확인하세요.
+firstIdea: 왕복 거리와 편도 거리를 구분해 $d = \dfrac{c\,\Delta t}{2}$를 쓴다.
+steps:
+  - title: 왕복 거리
+    body: 2 ms 동안 전파가 간 거리는 $3\times10^8 \times 2\times10^{-3} = 6\times10^5$ m, 즉 600 km다.
+    why: 송신에서 수신까지의 시간은 갔다가 돌아온 시간이다.
+  - title: 편도 거리
+    body: 목표물까지는 그 절반인 300 km다(③).
+    why: 거리는 편도를 묻는다.
+pitfalls:
+  - 2로 나누지 않으면 600(④)이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인, 코드 검산(거리 300 km)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

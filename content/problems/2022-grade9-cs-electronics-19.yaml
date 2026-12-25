@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5042, 0.3278, 0.9849, 0.6857 ]
+problem:
+  passage: 2022-grade9-cs-electronics-19
+  passageOnly: true
+  body: 다음 BJT 증폭기 회로에 대한 설명으로 옳지 않은 것은? (단, BJT는 활성영역에서 동작한다. 분압 바이어스 공통 이미터 증폭기이며, 결합 커패시터 $C_1$, $C_2$와 이미터 바이패스 커패시터 $C_3$가 있다)
+  choices:
+    - $R_C$가 증가하면 중간주파수 대역의 전압이득이 증가한다.
+    - 바이패스 커패시터는 중간주파수 대역의 전압이득을 증가시킨다.
+    - 중간주파수 대역에서 커패시터의 영향을 무시할 때 출력전압 $V_{out}$은 입력전압 $V_{in}$과 180°의 위상차가 난다.
+    - 결합 커패시터와 바이패스 커패시터에 의해서 고주파 대역 응답특성과 상측 차단주파수가 결정된다.
+format: choice
+answer:
+  value: 결합 커패시터와 바이패스 커패시터에 의해서 고주파 대역 응답특성과 상측 차단주파수가 결정된다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 공통 이미터 증폭기
+    course2015: 전자공학개론
+  - label: 주파수 응답
+    course2015: 전자공학개론
+related: []
+hint: "선택지를 중간주파수 소신호 해석으로 판단할 것과 주파수 대역별로 따질 것으로 나눠 하나씩 확인해 보세요."
+firstIdea: 큰 용량의 커패시터가 문제가 되는 대역을 떠올린다.
+steps:
+  - title: 대역별 커패시터
+    body: 결합·바이패스 커패시터는 **저주파** 응답과 하측 차단주파수를 정한다. 상측 차단주파수는 트랜지스터의 접합 커패시턴스 등이 정한다. ④가 옳지 않다.
+    why: 큰 커패시터는 고주파에서 사실상 단락이다.
+  - title: 옳은 설명
+    body: 바이패스는 이미터 저항을 교류적으로 단락시켜 이득을 키우고, 이득은 $R_C$에 비례하며, 공통 이미터의 출력은 반전된다.
+    why: ①②③은 중간주파수 소신호 해석 결과다.
+pitfalls:
+  - "'바이패스'가 고주파를 다룬다고 생각해 상측 차단과 연결하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인; 답이 좁혀지는 힌트를 접근 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

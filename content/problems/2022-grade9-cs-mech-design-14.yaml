@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.4058, 0.4957, 0.5189 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-14
+  passageOnly: true
+  body: 축방향 하중 $P=45$ $\mathrm{kg_f}$를 지지하는 칼라(collar) 베어링에서 칼라의 안지름이 5 mm, 바깥지름이 10 mm이고, 칼라 베어링의 허용 압력이 0.2 $\mathrm{kg_f/mm^2}$일 때, 필요한 칼라의 최소 개수는? (단, $\pi=3$이다)
+  choices:
+    - "2"
+    - "4"
+    - "6"
+    - "8"
+format: choice
+answer:
+  value: "4"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 칼라 저널의 베어링 압력
+    course2015: 기계설계
+related: []
+hint: 칼라 한 개의 고리 모양 접촉면이 감당할 수 있는 하중을 먼저 구한다.
+firstIdea: 전체 하중을 칼라 1개의 허용하중으로 나눈다.
+steps:
+  - title: 접촉 면적
+    body: $A=\dfrac{\pi}{4}(d_2^2-d_1^2)=\dfrac{3}{4}(100-25)=56.25\ \mathrm{mm^2}$.
+    why: 하중을 받는 면은 안지름 바깥의 원환이다.
+  - title: 개수
+    body: 1개의 허용하중은 $0.2\times56.25=11.25\ \mathrm{kg_f}$, $45/11.25=4$개. 정답은 ②다.
+    why: 칼라마다 하중을 나눠 받는다고 가정한다.
+pitfalls:
+  - 바깥지름만으로 원 전체 면적을 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 칼라 4개 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

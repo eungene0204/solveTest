@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 11
+paperType: ga
+paperPage: 3
+paperCrop:
+  - 0.0178
+  - 0.0524
+  - 0.4957
+  - 0.2812
+problem:
+  passage: 2022-grade9-cs-accounting-principles-11
+  passageOnly: true
+  body: |-
+    (주)한국은 휴대전화 판매를 영위하는 회사이며, 다음의 거래를 누락한 상태에서 당기순이익을 ￦40,000으로 산정하였다. 다음 거래를 추가로 반영할 경우 포괄손익계산서상 당기순이익은?
+    미수이자수익 발생 ￦10,000 / 선수수익의 수익실현 ￦40,000 / 매출채권의 현금회수 ￦20,000 / 매입채무의 현금상환 ￦7,000 / 미지급이자비용 발생 ￦3,000
+  choices:
+    - ￦50,000
+    - ￦87,000
+    - ￦100,000
+    - ￦110,000
+format: choice
+answer:
+  value: ￦87,000
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 발생주의
+    course2015: 회계원리
+  - label: 당기순이익
+    course2015: 회계원리
+related: []
+hint: 각 거래가 수익·비용을 새로 만드는지, 자산·부채끼리 바꾸는 것인지 나눠 보세요.
+firstIdea: 현금이 오갔는지가 아니라 수익·비용이 발생했는지를 본다.
+steps:
+  - title: 손익 거래
+    body: 미수이자수익 +10,000, 선수수익의 수익실현 +40,000, 미지급이자비용 −3,000이다.
+    why: 발생주의에서는 현금과 무관하게 수익·비용을 인식한다.
+  - title: 손익이 없는 거래
+    body: 매출채권 회수와 매입채무 상환은 자산·부채의 교환이라 손익이 없다.
+    why: 매출과 매입은 이미 발생 시점에 인식했다.
+  - title: 당기순이익
+    body: 40,000 + 10,000 + 40,000 − 3,000 = 87,000이다.
+    why: 누락분만 가감한다.
+pitfalls:
+  - 현금 회수 20,000과 상환 7,000을 가감하면 100,000이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답이 공식 정답과 일치, 숨은 본문·해설 대조. 87,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

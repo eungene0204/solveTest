@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.4539, 0.9821, 0.7123 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-6
+  passageOnly: true
+  body: |-
+    그림과 같은 세 개의 단면에 동일한 휨모멘트가 작용할 때, 최대 휨응력의 비율 $\sigma_{(a)}:\sigma_{(b)}:\sigma_{(c)}$는?
+
+    (그림: (a) 폭 10×높이 10 cm, (b) 폭 20×높이 10 cm, (c) 폭 10×높이 20 cm)
+  choices:
+    - $1:2:4$
+    - $1:2:8$
+    - $4:2:1$
+    - $8:2:1$
+format: choice
+answer:
+  value: $4:2:1$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 단면계수
+    course2015: 응용역학개론
+  - label: 휨응력
+    course2015: 응용역학개론
+related: []
+hint: 최대 휨응력은 어떤 단면 성질에 반비례하는지 생각해 보세요.
+firstIdea: $\sigma_{max} = M/Z$, $Z = bh^2/6$입니다.
+steps:
+  - title: 단면계수 비
+    body: $Z \propto bh^2$이므로 (a):(b):(c) = 1:2:4입니다.
+    why: 높이는 제곱으로 작용합니다.
+  - title: 응력 비
+    body: "응력은 Z에 반비례하므로 $1 : \\tfrac12 : \\tfrac14 = 4:2:1$입니다."
+    why: 모멘트가 같습니다.
+pitfalls:
+  - 단면계수 비를 그대로 응력 비로 쓰면 ①이 됩니다.
+  - 단면2차모멘트(h³)로 비교하면 8:4:1 같은 값이 나옵니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.2733, 0.9821, 0.5169 ]
+problem:
+  passage: 2022-grade9-cs-forest-mgmt-18
+  passageOnly: true
+  body: "프레슬러(Pressler)식에 의한 임령 5년에서 10년 사이의 성장률(%)은? (표: 임령 5년 총성장량 0.0000 m³, 10년 총성장량 0.0012 m³, 15년 총성장량 0.0104 m³)"
+  choices:
+    - '40.0'
+    - '17.4'
+    - '11.5'
+    - '10.3'
+format: choice
+answer:
+  value: '40.0'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 프레슬러 성장률식
+    course2015: 임업경영
+related: []
+hint: '프레슬러식은 두 시점 재적의 차를 합으로 나누고 기간을 이용해 계산한다. 필요한 값은 총성장량 두 개뿐이다.'
+firstIdea: '$p=\dfrac{V-v}{V+v}\times\dfrac{200}{n}$.'
+steps:
+  - title: 값 선택
+    body: 5년의 총성장량 $v=0$, 10년의 $V=0.0012$, 기간 $n=5$이다.
+    why: 다른 열(평균성장량 등)은 필요 없다.
+  - title: 대입
+    body: $p=\dfrac{0.0012-0}{0.0012+0}\times\dfrac{200}{5}=40.0$ %이므로 ①이다.
+    why: 처음 재적이 0이어도 분모가 합이어서 계산된다.
+pitfalls:
+  - 분모를 처음 재적만으로 잡는 단리식과 혼동하면 계산이 불가능해진다.
+  - 15년 값을 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이=공식 정답, 숨은 본문·선택지·해설 대조. 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

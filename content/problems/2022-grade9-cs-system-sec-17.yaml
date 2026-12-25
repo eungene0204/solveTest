@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 17
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.2601 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-17
+  passageOnly: true
+  body: SQL 뷰에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 사용자가 뷰를 통해서만 데이터에 접근하게 함으로써 기본 테이블에 대한 보안성을 높일 수 있다.
+    - 뷰가 정의된 기본 테이블이 확장되거나 뷰가 속해 있는 데이터베이스에 테이블이 늘어난다고 하더라도 기존의 뷰를 사용하는 프로그램이나 사용자는 영향을 받지 않는다.
+    - 필요한 데이터만 뷰로 정의해서 처리할 수 있기 때문에 사용자 권한 관리가 용이하다.
+    - 대부분의 경우 삽입, 삭제, 갱신 연산에 많은 제한이 따르며 질의문이 복잡해지는 단점이 있다.
+format: choice
+answer:
+  value: 대부분의 경우 삽입, 삭제, 갱신 연산에 많은 제한이 따르며 질의문이 복잡해지는 단점이 있다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: SQL 뷰
+    course2015: 정보시스템 보안
+  - label: 논리적 데이터 독립성
+    course2015: 정보시스템 보안
+related: []
+hint: 뷰가 '가상 테이블'이라는 점에서 장점과 단점을 따로 정리해 보세요.
+firstIdea: 뷰가 질의를 어떻게 만드는지(복잡하게/단순하게) 확인한다.
+steps:
+  - title: 장점
+    body: 뷰만 접근하게 하면 기본 테이블을 감출 수 있고, 테이블이 확장돼도 뷰를 쓰는 프로그램은 영향이 적으며, 필요한 데이터만 보여 권한 관리가 쉽다. ①②③은 옳다.
+    why: 보안·독립성·편의가 뷰의 목적이다.
+  - title: 단점
+    body: 뷰는 삽입·삭제·갱신에 제약이 많다. 하지만 복잡한 조인과 조건을 미리 정의해 두므로 **질의문은 오히려 간결해진다**. ④는 옳지 않다.
+    why: 문장의 앞부분은 맞고 뒷부분이 틀렸다.
+pitfalls:
+  - ④의 앞 절(갱신 제한)이 맞아서 문장 전체를 맞다고 여기기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

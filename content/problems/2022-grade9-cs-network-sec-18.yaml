@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.5427, 0.9821, 0.6441 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-18
+  passageOnly: true
+  body: IKE 키 결정 알고리즘의 특징에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 방해 공격을 방지하기 위해 비표(nonce)를 사용한다.
+    - 두 당사자가 군(group)을 협상할 수 있다.
+    - Diffie-Hellman 공개키 값의 교환이 가능하다.
+    - 중간자 공격을 방지하기 위해 Diffie-Hellman 교환을 인증한다.
+format: choice
+answer:
+  value: 방해 공격을 방지하기 위해 비표(nonce)를 사용한다.
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: IKE
+    course2015: 네트워크 보안
+  - label: Diffie-Hellman
+    course2015: 네트워크 보안
+  - label: 쿠키
+    course2015: 네트워크 보안
+related: []
+hint: IKE의 키 결정 절차(Oakley)가 Diffie-Hellman의 약점을 어떤 장치로 하나씩 보완하는지 짝지어 보세요.
+firstIdea: 방해(clogging) 공격, 재전송 공격, 중간자 공격의 대응책을 구분한다.
+steps:
+  - title: 장치와 목적
+    body: Oakley는 **쿠키**로 방해 공격을 막고, **비표(nonce)**로 재전송 공격을 막으며, 교환을 **인증**해 중간자 공격을 막는다. ①은 방해 공격의 대응책을 비표라 했으므로 옳지 않다.
+    why: 비표는 메시지의 신선성을 보장하는 값이다.
+  - title: 옳은 설명
+    body: 두 당사자는 사용할 군(group)을 협상하고 Diffie-Hellman 공개값을 교환한다. ②③④는 옳다.
+    why: IKE가 지원하는 기본 기능이다.
+pitfalls:
+  - 쿠키와 비표의 목적을 서로 바꿔 외우기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 1번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

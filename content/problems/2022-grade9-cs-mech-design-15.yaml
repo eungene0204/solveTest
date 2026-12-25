@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.531, 0.4957, 0.6936 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-15
+  passageOnly: true
+  body: 내접원통마찰차에서 축간거리가 450 mm, 원동차의 회전속도가 300 rpm, 종동차의 회전속도가 100 rpm일 때, 원동차 지름 $D_A$ [mm]와 종동차 지름 $D_B$ [mm]는? (단, 마찰차 간 미끄럼은 없다고 가정한다)
+  choices:
+    - $D_A=450$, $D_B=1{,}350$
+    - $D_A=900$, $D_B=2{,}700$
+    - $D_A=1{,}350$, $D_B=450$
+    - $D_A=2{,}700$, $D_B=900$
+format: choice
+answer:
+  value: $D_A=450$, $D_B=1{,}350$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 마찰차의 속도비
+    course2015: 기계설계
+  - label: 내접 축간거리
+    course2015: 기계설계
+related: []
+hint: 접촉점의 원주속도가 같다는 식과 내접일 때의 중심거리 식을 연립한다.
+firstIdea: 내접이면 중심거리는 반지름의 합이 아니라 차다.
+steps:
+  - title: 속도비
+    body: $D_A N_A = D_B N_B$에서 $D_B=3D_A$.
+    why: 미끄럼이 없으면 원주속도가 같다.
+  - title: 축간거리
+    body: $\dfrac{D_B-D_A}{2}=450$에서 $D_B-D_A=900$. 따라서 $D_A=450$, $D_B=1350$. 정답은 ①이다.
+    why: 작은 차가 큰 차 안쪽에 접한다.
+pitfalls:
+  - 외접 공식(지름 합의 절반)을 쓰지 않는다.
+  - 느리게 도는 종동차가 더 크다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 지름 450·1350 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

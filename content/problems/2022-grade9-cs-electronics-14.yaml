@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 14
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.5712, 0.9821, 0.9822 ]
+problem:
+  passage: 2022-grade9-cs-electronics-14
+  passageOnly: true
+  body: |-
+    다음 상승에지 JK 플립플롭 회로에서 입력신호 $CP$, $J$, $K$가 인가되었을 때 출력 $Q$는? (단, 출력 $Q$는 1로 초기화되어 있고, 게이트에서 전파지연은 없다고 가정한다)
+
+    상승에지 $t_1$~$t_6$에서 $(J,K)$는 (0,1), (1,1), (0,0), (1,0), (1,1), (1,1)이다.
+  choices:
+    - $t_1$~$t_6$ 직후 $Q$ = 0,1,0,1,0,1
+    - $t_1$~$t_6$ 직후 $Q$ = 0,0,1,1,0,1
+    - $t_1$~$t_6$ 직후 $Q$ = 0,0,1,1,0,0
+    - $t_1$~$t_6$ 직후 $Q$ = 0,1,1,1,0,1
+format: choice
+answer:
+  value: $t_1$~$t_6$ 직후 $Q$ = 0,1,1,1,0,1
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: JK 플립플롭
+    course2015: 전자공학개론
+  - label: 타이밍도
+    course2015: 전자공학개론
+related: []
+hint: 상승에지 순간의 $J$, $K$ 값만 읽고, 특성표에 따라 $Q$를 한 칸씩 갱신하세요.
+firstIdea: $t_1$~$t_6$에서 $(J,K)$를 표로 적는다.
+steps:
+  - title: 특성표
+    body: (0,0) 유지, (0,1) 리셋, (1,0) 셋, (1,1) 토글이다. 값은 상승에지에서만 읽는다.
+    why: 에지 트리거 소자이기 때문이다.
+  - title: 순차 계산
+    body: 초기 1에서 $t_1$ 리셋 0, $t_2$ 토글 1, $t_3$ 유지 1, $t_4$ 셋 1, $t_5$ 토글 0, $t_6$ 토글 1. 즉 0,1,1,1,0,1 (④).
+    why: 직전 상태에 다음 입력을 적용한다.
+pitfalls:
+  - 에지 사이에서 $J$, $K$가 바뀐 것을 즉시 반영하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인, 코드 검산(t1~t6 상태 0,1,1,1,0,1)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

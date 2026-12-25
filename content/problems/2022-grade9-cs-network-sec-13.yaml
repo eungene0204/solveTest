@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.6007, 0.4957, 0.718 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-13
+  passageOnly: true
+  body: 네트워크 서비스의 기본 포트 번호로 옳지 않은 것은?
+  choices:
+    - 'SMTP(Simple Message Transfer Protocol): 25'
+    - 'DNS(Domain Name Service): 53'
+    - 'RPC(Remote Procedure Call): 111'
+    - 'SNMP(Simple Network Management Protocol): 143'
+format: choice
+answer:
+  value: "SNMP(Simple Network Management Protocol): 143"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 잘 알려진 포트
+    course2015: 네트워크 보안
+related: []
+hint: 자주 쓰는 서비스의 포트를 떠올리되, 번호가 비슷한 다른 서비스와 바뀌지 않았는지 살펴보세요.
+firstIdea: 143번이 어떤 서비스의 포트인지 확인한다.
+steps:
+  - title: 옳은 연결
+    body: SMTP 25, DNS 53, RPC(portmapper) 111은 기본 포트가 맞다.
+    why: 널리 등록된 값이다.
+  - title: SNMP의 포트
+    body: SNMP는 UDP **161**(에이전트)과 162(트랩)를 쓴다. 143은 IMAP의 포트이므로 ④가 옳지 않다.
+    why: 143과 161을 바꿔 놓은 오답 유형이다.
+pitfalls:
+  - IMAP(143)과 SNMP(161)를 혼동하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

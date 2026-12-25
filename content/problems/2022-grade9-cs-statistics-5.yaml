@@ -1,0 +1,68 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop:
+  - 0.5042
+  - 0.0524
+  - 0.9821
+  - 0.2912
+problem:
+  passage: 2022-grade9-cs-statistics-5
+  passageOnly: true
+  body: |-
+    코로나바이러스 감염 상황과 진단키트의 진단 확률이 다음과 같을 때, 한 사람의 진단키트 결과가 음성이라면 이 사람이 실제 음성일 확률은?
+    ○ 전체 인구 중 코로나바이러스 양성은 20 %이다.
+    ○ 진단키트에서 실제 음성인 사람을 음성으로 판단할 확률이 70 %이다.
+    ○ 진단키트에서 실제 양성인 사람을 양성으로 판단할 확률이 80 %이다.
+  choices:
+    - $\dfrac{13}{15}$
+    - $\dfrac{9}{10}$
+    - $\dfrac{14}{15}$
+    - $\dfrac{29}{30}$
+format: choice
+answer:
+  value: $\dfrac{14}{15}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 조건부확률
+    course2015: 통계학개론
+  - label: 베이즈 정리
+    course2015: 통계학개론
+related: []
+hint: 결과가 음성으로 나오는 모든 경로를 나눠 확률을 구한 뒤 조건부확률을 세워 보자.
+firstIdea: 실제 상태 × 판정 결과의 확률 표를 만든다.
+steps:
+  - title: 음성 판정의 두 경로
+    body: |-
+      실제 음성이고 음성 판정: $0.8\times0.7=0.56$.
+      실제 양성이고 음성 판정: $0.2\times(1-0.8)=0.04$.
+    why: 음성 결과에는 옳은 음성과 놓친 양성이 섞여 있다.
+  - title: 조건부확률
+    body: $P(\text{실제 음성}\mid\text{음성 판정})=\dfrac{0.56}{0.56+0.04}=\dfrac{14}{15}$
+    why: 조건이 '판정 음성'이므로 분모는 음성 판정 전체이다.
+pitfalls:
+  - 70 %(민감도·특이도)를 그대로 답으로 쓰면 조건의 방향이 뒤바뀐다.
+  - 문제의 80 %는 양성을 양성으로 판정할 확률이므로 놓칠 확률은 20 %이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. 베이즈 0.56/0.60=14/15 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

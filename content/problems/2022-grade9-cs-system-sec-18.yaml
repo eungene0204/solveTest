@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.2814, 0.9821, 0.4683 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-18
+  passageOnly: true
+  body: 리눅스에서 제공하는 특수 권한에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 숫자로 나타내면 접근 권한의 맨 앞자리에 Set-UID는 4, Set-GID는 2, Sticky-Bit는 1로 표현된다.
+    - Set-UID를 설정하면 소유자 실행 권한 자리에, Set-GID를 설정하면 그룹 실행 권한 자리에 s 혹은 S가 표시된다.
+    - Sticky-Bit는 공유를 목적으로 파일에 설정하는 특수 권한으로, 설정 시 소유자 실행 권한 자리에 t 혹은 T가 표시된다.
+    - Set-UID가 설정된 파일이 실행되는 동안에는 파일을 실행한 사용자의 권한이 아니라 파일 소유자의 권한이 적용된다.
+format: choice
+answer:
+  value: Sticky-Bit는 공유를 목적으로 파일에 설정하는 특수 권한으로, 설정 시 소유자 실행 권한 자리에 t 혹은 T가 표시된다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 리눅스 특수 권한
+    course2015: 정보시스템 보안
+  - label: Sticky bit
+    course2015: 정보시스템 보안
+related: []
+hint: SetUID·SetGID·Sticky 비트가 각각 어떤 대상에, 어느 실행 권한 자리에 표시되는지 표로 정리해 보세요.
+firstIdea: t 표시가 붙는 자리와 대상(파일/디렉터리)을 확인한다.
+steps:
+  - title: Sticky bit
+    body: Sticky bit는 `/tmp` 같은 **공유 디렉터리**에 설정해 자기 파일만 지우게 하며, **기타(other) 실행 권한** 자리에 t/T로 표시된다. ③은 '파일'·'소유자 자리'라 옳지 않다.
+    why: 8진수 1이 붙는 특수 권한이다.
+  - title: 나머지
+    body: ① 8진수 4·2·1, ② s/S는 소유자·그룹 실행 자리, ④ SetUID 실행 중에는 파일 소유자의 유효 권한을 가진다. 모두 옳다.
+    why: 특수 권한의 표준 동작이다.
+pitfalls:
+  - 대문자 S·T는 해당 자리에 실행 권한이 없는 상태를 뜻한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

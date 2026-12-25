@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop:
+  - 0.0178
+  - 0.5548
+  - 0.4957
+  - 0.9835
+problem:
+  passage: 2022-grade9-cs-statistics-18
+  passageOnly: true
+  body: |-
+    다음은 서로 독립인 두 지역 $A$와 $B$에서 실시하는 복지 프로그램 수혜자의 평균연령을 비교하기 위하여 두 지역의 복지 프로그램 수혜자 중에서 $A$ 지역에서 100명, $B$ 지역에서 200명을 임의추출하여 연령을 조사한 결과이다.
+    (표: 표본평균 $A$ 38, $B$ 41 / 표본표준편차 $A$ 8, $B$ 10)
+    $A$ 지역에서 복지 혜택을 받는 사람의 평균 연령을 $\mu_A$라고 하고, $B$ 지역에서 복지 혜택을 받는 사람의 평균 연령을 $\mu_B$라고 할 때, 가설 $H_0:\mu_A=\mu_B$ 대 $H_1:\mu_A\ne\mu_B$를 검정하기 위한 $p$-값(유의확률)은? (단, $Z$는 표준정규분포를 따르는 확률변수이다)
+  choices:
+    - $P\left(|Z|\ge\left|\dfrac{41-38}{\sqrt{\frac{10^2}{200}+\frac{8^2}{100}}}\right|\right)$
+    - $P\left(Z\ge\left|\dfrac{41-38}{\sqrt{\frac{10^2}{200}+\frac{8^2}{100}}}\right|\right)$
+    - $P\left(|Z|\le\dfrac{41-38}{\sqrt{\frac{10^2}{200}+\frac{8^2}{100}}}\right)$
+    - $P\left(Z\le\dfrac{41-38}{\sqrt{\frac{10^2}{200}+\frac{8^2}{100}}}\right)$
+format: choice
+answer:
+  value: $P\left(|Z|\ge\left|\dfrac{41-38}{\sqrt{\frac{10^2}{200}+\frac{8^2}{100}}}\right|\right)$
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 두 모평균 차의 검정
+    course2015: 통계학개론
+  - label: 유의확률
+    course2015: 통계학개론
+related: []
+hint: 대립가설의 모양(한쪽·양쪽)이 유의확률의 꼬리를 결정한다.
+firstIdea: 검정통계량을 만들고 대립가설에 맞는 꼬리를 고른다.
+steps:
+  - title: 검정통계량
+    body: 두 표본이 크고 독립이므로 $z=\dfrac{41-38}{\sqrt{10^2/200+8^2/100}}$을 근사 표준정규 통계량으로 쓴다.
+    why: 두 표본평균 차의 분산은 각 분산의 합이며 모분산은 표본분산으로 대신한다.
+  - title: 양측 p-값
+    body: $H_1:\mu_A\ne\mu_B$는 양쪽 검정이므로 $p=P(|Z|\ge|z|)$이다. ②는 한쪽 꼬리, ③은 가운데 확률, ④는 왼쪽 누적확률이다.
+    why: 유의확률은 귀무가설에서 관측값 이상으로 극단인 결과가 나올 확률이다.
+pitfalls:
+  - 양측검정인데 한쪽 꼬리만 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. 양측 p-값과 표준오차 식 대조
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

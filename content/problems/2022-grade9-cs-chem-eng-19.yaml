@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.4023, 0.9821, 0.7735 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-19
+  passageOnly: true
+  body: |-
+    그림 (가), (나)와 같이 2개의 단열재가 직렬로 연결된 평면 벽을 통한 정상상태 열전도가 있다. (가)와 (나)에서 벽의 두께 방향으로의 열흐름속도 및 열흐름면적이 같을 때, (가)의 온도구배 $\Delta T_1$과 (나)의 온도구배 $\Delta T_2$의 비($\dfrac{\Delta T_1}{\Delta T_2}$)는? (단, $d$와 $k$는 각각 임의의 벽 두께와 열전도도 값이다)
+    [그림] (가): 열전도도 $2k$·두께 $d$ 층과 $k$·두께 $d$ 층. (나): $k$·두께 $2d$ 층과 $2k$·두께 $d/2$ 층. $\Delta T$는 벽 전체의 온도차다.
+  choices:
+    - $\dfrac13$
+    - $\dfrac12$
+    - $\dfrac23$
+    - $\dfrac34$
+format: choice
+answer:
+  value: $\dfrac23$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 직렬 열저항
+    course2015: 화학공학일반
+related: []
+hint: 각 층의 열저항을 두께와 열전도도로 쓰고 직렬이면 어떻게 합치는지 떠올린다.
+firstIdea: 열흐름이 같으면 전체 온도차는 총 열저항에 비례한다.
+steps:
+  - title: (가)의 저항
+    body: $R_1=\dfrac1A\left(\dfrac{d}{2k}+\dfrac{d}{k}\right)=\dfrac{3d}{2kA}$.
+    why: 직렬 저항은 더한다.
+  - title: (나)의 저항
+    body: $R_2=\dfrac1A\left(\dfrac{2d}{k}+\dfrac{d/2}{2k}\right)=\dfrac{9d}{4kA}$.
+    why: 층마다 두께를 열전도도로 나눈다.
+  - title: 비
+    body: $\dfrac{\Delta T_1}{\Delta T_2}=\dfrac{R_1}{R_2}=\dfrac{3/2}{9/4}=\dfrac23$. 정답은 ③이다.
+    why: $q=\Delta T/R$에서 q가 같다.
+pitfalls:
+  - "전체 두께의 비(2 : 2.5)만으로 판단하지 않는다."
+  - $d/2$를 $2k$로 나누면 $d/(4k)$다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 2/3 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

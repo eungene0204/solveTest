@@ -1,0 +1,63 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop:
+  - 0.0178
+  - 0.3718
+  - 0.4958
+  - 0.6123
+problem:
+  passage: 2022-grade9-cs-statistics-10
+  passageOnly: true
+  body: |-
+    세 가지 필터의 성능을 비교하기 위해 일원배치 분산분석법(one-way analysis of variance)을 실시하여 얻은 분산분석표의 일부가 다음과 같을 때 (가)의 값은?
+    (표: 처리 제곱합 50, $F$-값 (가) / 오차 제곱합 20, 자유도 6 / 계 제곱합 70)
+  choices:
+    - "2.5"
+    - "5.0"
+    - "7.5"
+    - "15.0"
+format: choice
+answer:
+  value: "7.5"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 일원배치 분산분석
+    course2015: 통계학개론
+  - label: F 통계량
+    course2015: 통계학개론
+related: []
+hint: 처리의 자유도는 비교하는 수준의 수에서 정해진다.
+firstIdea: 처리와 오차의 평균제곱을 구해 비를 만든다.
+steps:
+  - title: 평균제곱
+    body: 필터가 3종류이므로 처리 자유도는 2이다. 처리 평균제곱은 $50/2=25$, 오차 평균제곱은 $20/6=10/3$이다.
+    why: 자유도는 수준 수에서 1을 뺀 값이다.
+  - title: F 값
+    body: (가)$=25\div\dfrac{10}{3}=7.5$이다.
+    why: $F$는 처리 평균제곱을 오차 평균제곱으로 나눈 비이다.
+pitfalls:
+  - 제곱합의 비 $50/20=2.5$를 그대로 답하면 자유도를 빠뜨린 것이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. F=25/(20/6)=7.5 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.2922, 0.4957, 0.4217 ]
+problem:
+  passage: 2022-grade9-cs-computer-2
+  passageOnly: true
+  body: 정렬 알고리즘 중 최악의 경우를 가정할 때 시간복잡도가 다른 것은?
+  choices:
+    - 삽입 정렬(Insertion sort)
+    - 쉘 정렬(Shell sort)
+    - 버블 정렬(Bubble sort)
+    - 힙 정렬(Heap sort)
+format: choice
+answer:
+  value: 힙 정렬(Heap sort)
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 정렬 알고리즘
+    course2015: 컴퓨터일반
+  - label: 최악 시간복잡도
+    course2015: 컴퓨터일반
+related: []
+hint: 각 정렬이 원소를 비교하는 구조를 떠올려 평균이 아니라 최악의 경우를 따로 따져 보세요.
+firstIdea: 단순 비교 정렬 계열과 트리 구조를 이용하는 정렬을 나눈다.
+steps:
+  - title: 단순 정렬의 최악
+    body: 삽입 정렬과 버블 정렬은 역순 입력에서 비교·이동이 $n(n-1)/2$번 일어나 $O(n^2)$이다.
+    why: 인접 원소를 하나씩 옮기는 방식이라 역전 쌍의 수만큼 일을 해야 한다.
+  - title: 쉘 정렬의 최악
+    body: 쉘 정렬은 간격을 두고 삽입 정렬을 반복한다. 평균은 더 좋지만 기본 간격열($n/2, n/4, \ldots$)의 최악은 $O(n^2)$이다.
+    why: 간격이 서로 나누어지면 마지막 단계까지 정렬되지 않는 원소가 남을 수 있다.
+  - title: 힙 정렬의 최악
+    body: 힙 정렬은 최대 원소를 꺼낼 때마다 트리 높이 $\log n$만큼만 재정렬하므로 항상 $O(n\log n)$이다. 다른 하나는 ④이다.
+    why: 완전 이진 트리의 높이가 입력 배치와 무관하게 $\log n$이기 때문이다.
+pitfalls:
+  - 쉘 정렬이 평균적으로 빠르다는 점 때문에 ②를 고르기 쉽다. 문제는 최악의 경우를 묻는다.
+  - 간격열에 따라 쉘 정렬의 최악이 달라질 수 있지만, 일반 교과 기준은 $O(n^2)$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 삽입·버블·쉘 O(n²), 힙 O(n log n) 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

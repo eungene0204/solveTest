@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.4577, 0.4957, 0.5749 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-12
+  passageOnly: true
+  body: 대칭키 암호화 알고리즘으로 옳지 않은 것은?
+  choices:
+    - ARIA
+    - SEED
+    - DES
+    - ECC
+format: choice
+answer:
+  value: ECC
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 대칭키 암호
+    course2015: 네트워크 보안
+  - label: 타원곡선 암호
+    course2015: 네트워크 보안
+related: []
+hint: 암호화와 복호화에 같은 키를 쓰는 방식인지, 어떤 수학 문제에 기대는 방식인지로 나눠 보세요.
+firstIdea: 목록 가운데 타원곡선을 쓰는 것이 있는지 본다.
+steps:
+  - title: 대칭키 알고리즘
+    body: DES는 대표적인 블록 암호이고 SEED와 ARIA는 국내 표준 블록 암호다. 모두 하나의 비밀키로 암·복호화한다.
+    why: 블록 암호는 대칭키 방식이다.
+  - title: ECC
+    body: ECC(타원곡선 암호)는 타원곡선 이산대수 문제에 바탕을 둔 **공개키** 방식이므로 ④가 대칭키가 아니다.
+    why: 공개키와 개인키 쌍을 사용한다.
+pitfalls:
+  - 국산 알고리즘 이름이 낯설어 대칭키가 아니라고 판단하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

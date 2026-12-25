@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.8632, 0.4957, 0.9816 ]
+problem:
+  passage: 2022-grade9-cs-infosec-16
+  passageOnly: true
+  body: 접근제어 모델에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 접근제어 모델은 강제적 접근제어, 임의적 접근제어, 역할기반 접근제어로 구분할 수 있다.
+    - 임의적 접근제어 모델에는 Biba 모델이 있다.
+    - 강제적 접근제어 모델에는 Bell-LaPadula 모델이 있다.
+    - 역할기반 접근제어 모델은 사용자의 역할에 권한을 부여한다.
+format: choice
+answer:
+  value: 임의적 접근제어 모델에는 Biba 모델이 있다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 접근통제 모델
+    course2015: 정보보호론
+  - label: Biba 모델
+    course2015: 정보보호론
+related: []
+hint: "각 접근제어 방식에서 권한을 누가 어떤 기준으로 정하는지 먼저 정리해 보세요."
+firstIdea: 각 모델을 DAC·MAC·RBAC 중 하나로 분류한다.
+steps:
+  - title: 세 가지 접근통제
+    body: 접근통제는 강제적(MAC), 임의적(DAC), 역할기반(RBAC)으로 나눈다(①). RBAC는 역할에 권한을 주고 사용자를 역할에 배정한다(④).
+    why: 권한을 누가 어떤 기준으로 부여하는가에 따른 분류다.
+  - title: 대표 모델을 분류한다
+    body: Bell-LaPadula(기밀성, ③)와 Biba(무결성)는 모두 보안 등급에 따라 시스템이 강제하는 MAC 모델이다. Biba를 임의적 모델이라 한 ②가 틀렸다.
+    why: DAC는 객체 소유자가 재량으로 권한을 주는 방식이다.
+pitfalls:
+  - Biba가 무결성 모델이라 BLP와 다른 분류라고 착각하기 쉽다.
+  - '"역할에 권한을 부여"는 옳은 표현이다. 사용자에게 직접 부여하는 것이 아니다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 Biba(②)를 지목해 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

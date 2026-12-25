@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.8747, 0.4957, 0.9817 ]
+problem:
+  passage: 2022-grade9-cs-arch-struct-15
+  passageOnly: true
+  body: 구조용 강재의 재료정수로 옳지 않은 것은?
+  choices:
+    - 탄성계수 200,000 MPa
+    - 전단탄성계수 81,000 MPa
+    - 푸아송비 0.3
+    - 선팽창계수 0.000012/°C
+format: choice
+answer:
+  value: 탄성계수 200,000 MPa
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 강재의 재료정수
+    course2015: 건축구조
+related: []
+hint: '구조용 강재의 재료정수 네 가지를 하나씩 떠올려 보기와 대조해 보자.'
+firstIdea: '강구조 기준의 탄성계수, 전단탄성계수, 푸아송비, 선팽창계수를 떠올린다.'
+steps:
+  - title: 강재 정수
+    body: 구조용 강재는 탄성계수 210,000 MPa, 전단탄성계수 81,000 MPa, 푸아송비 0.3, 선팽창계수 $0.000012/^\circ\text{C}$를 쓴다. ②③④는 옳다.
+    why: $G=E/\{2(1+\nu)\}$에 210,000과 0.3을 넣으면 약 81,000이 된다.
+  - title: 옳지 않은 값
+    body: ①의 200,000 MPa는 철근콘크리트 설계에서 철근에 쓰는 값이다. 정답은 ①이다.
+    why: 강구조와 콘크리트구조 기준이 적용하는 값이 다르다.
+pitfalls:
+  - 철근 탄성계수 200,000 MPa를 강재에도 그대로 적용하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. G=E/2(1+ν) 검산, 정답을 암시하던 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

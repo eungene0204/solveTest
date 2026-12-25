@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.6897, 0.4957, 0.9822 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-10
+  passageOnly: true
+  body: |-
+    그림과 같이 하중 P가 단순보에 작용할 때, C점에서의 처짐은? (단, 보의 자중은 무시하고, 휨강성 EI는 일정하다)
+
+    (그림: 지간 L, 중앙에 P, C는 B에서 L/4)
+  choices:
+    - $\dfrac{11PL^3}{768EI}$
+    - $\dfrac{19PL^3}{768EI}$
+    - $\dfrac{29PL^3}{768EI}$
+    - $\dfrac{37PL^3}{768EI}$
+format: choice
+answer:
+  value: $\dfrac{11PL^3}{768EI}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 처짐
+    course2015: 응용역학개론
+  - label: 단순보
+    course2015: 응용역학개론
+related: []
+hint: 중앙 집중하중 단순보의 반쪽 구간 처짐곡선을 이용해 보세요.
+firstIdea: 대칭이므로 C의 처짐은 A에서 L/4인 점과 같습니다.
+steps:
+  - title: 처짐곡선
+    body: $0 \le x \le L/2$에서 $y = \dfrac{Px(3L^2-4x^2)}{48EI}$입니다.
+    why: 중앙 집중하중의 표준 처짐식입니다.
+  - title: 대입
+    body: $x = L/4$이면 $y = \dfrac{P(L/4)(3L^2 - L^2/4)}{48EI} = \dfrac{11PL^3}{768EI}$입니다.
+    why: B에서의 거리를 x로 두어도 대칭입니다.
+pitfalls:
+  - x를 3L/4로 두고 같은 식에 넣으면 적용 구간을 벗어납니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

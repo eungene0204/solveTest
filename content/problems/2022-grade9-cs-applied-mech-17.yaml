@@ -1,0 +1,67 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.5033, 0.4957, 0.739 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-17
+  passageOnly: true
+  body: |-
+    그림과 같이 게르버보에 집중하중과 선형 분포하중이 작용할 때, D점에서 부모멘트($M_D$)의 크기[kN·m]는? (단, 구조물의 자중은 무시하고, C점은 내부힌지이다)
+
+    (그림: A–C 4 m에 A에서 3 kN/m, C에서 0인 삼각형 하중. C에서 3 m에 4 kN, 4 m에 지점 D, D에서 3 m에 4 kN, 그 2 m 뒤 지점 B)
+  choices:
+    - "8"
+    - "10"
+    - "12"
+    - "16"
+format: choice
+answer:
+  value: "12"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 게르버보
+    course2015: 응용역학개론
+  - label: 휨모멘트
+    course2015: 응용역학개론
+related: []
+hint: 내부힌지에서 보를 나눠, 왼쪽 부분이 힌지에 전달하는 힘부터 구해 보세요.
+firstIdea: AC를 단순보로 보고 C의 반력을 구한 뒤 D 왼쪽 단면의 모멘트를 계산합니다.
+steps:
+  - title: AC 구간
+    body: 합력 $\tfrac12\times4\times3 = 6$ kN이 A에서 4/3 m에 작용하므로 C가 받는 힘은 $6\times(4/3)/4 = 2$ kN입니다.
+    why: 힌지에서 모멘트가 0입니다.
+  - title: D점 모멘트
+    body: |-
+      C에 2 kN이 하향으로 작용하므로 D 왼쪽에서
+
+      $$
+      M_D = -(2\times4 + 4\times1) = -12
+      $$
+
+      kN·m입니다.
+    why: D 왼쪽의 하중만으로 결정됩니다.
+pitfalls:
+  - 삼각형 도심을 C 쪽에서 4/3 m로 두면 C의 힘이 4 kN이 되어 틀립니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,69 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.4714, 0.4959, 0.6679 ]
+problem:
+  passage: 2022-grade9-cs-arch-struct-4
+  passageOnly: true
+  body: |-
+    그림과 같은 하중이 작용할 때, O점에 대한 모멘트 합의 크기 [kN·m]는?
+
+    (그림: 수평선 위의 O점 왼쪽 5 m에 상향 2 kN, 왼쪽 3 m에 하향 3 kN, 오른쪽 1 m에 상향 2 kN, 오른쪽 3 m에 하향 1 kN이 수직으로 작용)
+  choices:
+    - '2'
+    - '4'
+    - '6'
+    - '8'
+format: choice
+answer:
+  value: '2'
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 힘의 모멘트
+    course2015: 건축구조
+related: []
+hint: '각 힘이 O점을 시계방향으로 돌리는지 반시계방향으로 돌리는지 먼저 표시하자.'
+firstIdea: '모멘트는 힘 × O점까지의 수직거리이고, 회전 방향에 따라 부호를 정한다.'
+steps:
+  - title: 거리 읽기
+    body: 왼쪽 힘의 거리는 $2+3=5$ m와 $3$ m, 오른쪽 힘의 거리는 $1$ m와 $1+2=3$ m다.
+    why: 그림의 치수는 힘 사이의 간격이므로 O점까지의 거리로 더해야 한다.
+  - title: 부호를 붙여 합산
+    body: |
+      반시계방향을 $+$로 두면
+
+      $$
+      \begin{aligned}
+      \sum M_O &= -2(5)+3(3) \\
+      &\quad +2(1)-1(3) \\
+      &= -2\ \text{kN·m}
+      \end{aligned}
+      $$
+
+      이므로 크기는 $2$ kN·m, 정답은 ①이다.
+    why: 상향 힘은 왼쪽에 있으면 시계방향, 오른쪽에 있으면 반시계방향으로 돌린다.
+pitfalls:
+  - 왼쪽 첫 힘의 거리를 2 m로 읽거나, 상향·하향의 부호를 위치와 상관없이 정하면 다른 값이 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 모멘트 코드 검산(-2), 그림 설명 대조
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

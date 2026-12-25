@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.0525, 0.4957, 0.3891 ]
+problem:
+  passage: 2022-grade9-cs-electronics-9
+  passageOnly: true
+  body: 다음 RLC 병렬공진회로의 전달함수 $H(\omega)=\dfrac{V(\omega)}{I(\omega)}$는? (단, $\omega$는 각주파수이다. 전류원 $i(t)$와 $R$, $L$, $C$가 모두 병렬)
+  choices:
+    - $H(\omega)=\dfrac{R}{1+jR\sqrt{\dfrac{L}{C}}\left(\dfrac{\omega}{\sqrt{LC}}-\dfrac{\sqrt{LC}}{\omega}\right)}$
+    - $H(\omega)=\dfrac{R}{1+jR\sqrt{\dfrac{C}{L}}\left(\dfrac{\omega}{\sqrt{LC}}-\dfrac{\sqrt{LC}}{\omega}\right)}$
+    - $H(\omega)=\dfrac{R}{1+jR\sqrt{\dfrac{C}{L}}\left(\omega\sqrt{LC}-\dfrac{1}{\omega\sqrt{LC}}\right)}$
+    - $H(\omega)=\dfrac{R}{1+jR\sqrt{\dfrac{L}{C}}\left(\omega\sqrt{LC}-\dfrac{1}{\omega\sqrt{LC}}\right)}$
+format: choice
+answer:
+  value: $H(\omega)=\dfrac{R}{1+jR\sqrt{\dfrac{C}{L}}\left(\omega\sqrt{LC}-\dfrac{1}{\omega\sqrt{LC}}\right)}$
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: RLC 병렬공진
+    course2015: 전자공학개론
+  - label: 전달함수
+    course2015: 전자공학개론
+related: []
+hint: 병렬 회로는 어드미턴스를 더하는 쪽이 편합니다. 그 뒤 $\sqrt{LC}$가 나오도록 묶어 보세요.
+firstIdea: $H = 1/Y$, $Y = \dfrac1R + j\omega C + \dfrac{1}{j\omega L}$.
+steps:
+  - title: 임피던스
+    body: $H = \dfrac{R}{1+jR\left(\omega C-\dfrac{1}{\omega L}\right)}$.
+    why: 병렬 어드미턴스의 합을 뒤집고 $R$을 곱해 정리한 것이다.
+  - title: 모양 바꾸기
+    body: $\omega C-\dfrac{1}{\omega L} = \sqrt{\dfrac CL}\left(\omega\sqrt{LC}-\dfrac{1}{\omega\sqrt{LC}}\right)$ (③).
+    why: 공진 $\omega_0=1/\sqrt{LC}$에서 괄호가 0이 되어야 한다.
+pitfalls:
+  - 공진 조건($\omega\sqrt{LC}=1$)을 대입해 괄호가 0인지 확인하면 ①②를 거를 수 있다. 앞의 계수는 $\sqrt{C/L}$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

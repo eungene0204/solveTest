@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.2518, 0.9822, 0.4079 ]
+problem:
+  passage: 2022-grade9-cs-wireless-7
+  passageOnly: true
+  body: 위상속도가 $2\times10^8$ [m/s]인 무손실 전송선로의 단위 길이당 등가 인덕턴스가 1 [μH/m]일 때, 단위 길이당 등가 커패시턴스[pF/m]는?
+  choices:
+    - '15'
+    - '20'
+    - '25'
+    - '30'
+format: choice
+answer:
+  value: "25"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 전송선로
+    course2015: 무선공학개론
+  - label: 위상속도
+    course2015: 무선공학개론
+related: []
+hint: 무손실 선로의 위상속도는 $L$과 $C$로만 정해집니다. 그 식을 $C$에 대해 풀어 보세요.
+firstIdea: $v_p = \dfrac{1}{\sqrt{LC}}$에서 $C = \dfrac{1}{v_p^2 L}$.
+steps:
+  - title: 식 세우기
+    body: $v_p = 1/\sqrt{LC}$이므로 $C = \dfrac{1}{v_p^2 L}$.
+    why: 무손실 선로의 위상속도 식이다.
+  - title: 대입
+    body: $C = \dfrac{1}{(2\times10^8)^2 \times 10^{-6}} = 2.5\times10^{-11}$ F/m $= 25$ pF/m (③).
+    why: μH는 $10^{-6}$ H, pF는 $10^{-12}$ F다.
+pitfalls:
+  - 속도를 제곱하지 않거나 μH의 지수를 빠뜨리기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인, 코드 검산(C=25 pF/m)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.5229, 0.9821, 0.8007 ]
+problem:
+  passage: 2022-grade9-cs-civil-design-15
+  passageOnly: true
+  body: |-
+    그림과 같이 맞댐용접을 한 두께 12 mm의 강재판에 축방향 인장력 $P=300$ kN이 작용할 때, 용접부에 발생하는 인장응력[MPa]은? (단, 용접 시점 및 종점부의 크레이터 영향은 무시하고, KDS 14 30 25 : 2019를 따른다)
+
+    (그림: 판 폭 200 mm, 60° 기울어진 맞댐용접)
+  choices:
+    - "110"
+    - "115"
+    - "120"
+    - "125"
+format: choice
+answer:
+  value: "125"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 맞댐용접
+    course2015: 토목설계
+  - label: 유효길이
+    course2015: 토목설계
+related: []
+hint: 경사 맞댐용접의 유효길이를 어느 방향으로 잡는지 확인해 보세요.
+firstIdea: 유효길이는 응력에 직각인 방향의 투영길이입니다.
+steps:
+  - title: 유효길이
+    body: 경사 용접의 유효길이는 하중 직각방향 투영길이인 200 mm입니다.
+    why: 설계기준에서 맞댐용접의 유효길이를 그렇게 정의합니다.
+  - title: 응력
+    body: $\sigma = \dfrac{300000}{200\times12} = 125$ MPa입니다.
+    why: 유효 목두께는 판두께 12 mm입니다.
+pitfalls:
+  - 실제 용접길이 $200/\sin60^\circ$를 쓰면 약 108 MPa가 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

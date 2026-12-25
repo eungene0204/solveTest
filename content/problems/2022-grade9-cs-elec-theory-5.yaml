@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.7674, 0.4957, 0.9816 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-5
+  passageOnly: true
+  body: |-
+    그림의 L-C 직렬회로에서 전류 $I_{rms}$의 크기[A]는?
+
+    (그림: $X_L$ = 5 Ω, $X_C$ = 25 Ω, 전원 $V_{rms}$ = 100 V)
+  choices:
+    - "5"
+    - "10"
+    - "15"
+    - "20"
+format: choice
+answer:
+  value: "5"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: LC 직렬회로
+    course2015: 전기이론
+  - label: 임피던스
+    course2015: 전기이론
+related: []
+hint: 유도성 리액턴스와 용량성 리액턴스의 전압 위상 관계를 생각해 보세요.
+firstIdea: 직렬 L-C의 합성 리액턴스는 두 리액턴스의 차입니다.
+steps:
+  - title: 합성 임피던스
+    body: $Z = j(X_L - X_C) = -j20$ Ω이므로 크기는 20 Ω입니다.
+    why: L과 C의 전압은 위상이 180° 달라 서로 상쇄합니다.
+  - title: 전류
+    body: $I_{rms} = 100/20 = 5$ A입니다.
+    why: 크기만 묻기 때문에 실횻값을 임피던스 크기로 나눕니다.
+pitfalls:
+  - 두 리액턴스를 더해 30 Ω으로 계산하지 않습니다.
+  - 한쪽 리액턴스만 쓰면 20 A(5 Ω) 또는 4 A(25 Ω)가 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

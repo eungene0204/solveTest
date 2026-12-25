@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 10
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.3366, 0.4957, 0.6116 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-10
+  passageOnly: true
+  body: |-
+    그림과 같이 4개의 전하가 정사각형의 형태로 배치되어 있다. 꼭짓점 C에서의 전계강도가 0 [V/m]일 때, 전하량 Q [C]는?
+
+    (그림: 한 변 1 m 정사각형 ABCD. A에 Q, B에 1 C, C에 Q, D에 1 C)
+  choices:
+    - $-2\sqrt{2}$
+    - $-2$
+    - $2$
+    - $2\sqrt{2}$
+format: choice
+answer:
+  value: $-2\sqrt{2}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 점전하의 전계
+    course2015: 전기이론
+  - label: 벡터 합성
+    course2015: 전기이론
+related: []
+hint: C점 전계에 기여하는 전하가 어느 것인지, 각 전계의 방향을 벡터로 그려 보세요.
+firstIdea: B와 D가 만드는 전계의 합은 대각선 방향이므로 A의 전하가 이를 상쇄해야 합니다.
+steps:
+  - title: B·D의 합성
+    body: 각각 크기 $k\cdot1/1^2 = k$이고 서로 수직이므로 합은 A에서 C를 향하는 방향으로 $\sqrt{2}k$입니다.
+    why: C에 놓인 전하 자신은 자기 위치의 전계에 넣지 않습니다.
+  - title: A의 전계
+    body: A까지 거리는 $\sqrt{2}$ m이므로 크기는 $k|Q|/2$이고 대각선 위에 있습니다.
+    why: 거리의 제곱이 2가 됩니다.
+  - title: 상쇄 조건
+    body: $\sqrt{2}k + kQ/2 = 0$에서 $Q = -2\sqrt{2}$ C입니다.
+    why: 방향이 반대여야 하므로 Q는 음수입니다.
+pitfalls:
+  - A까지의 거리를 1 m로 두면 크기가 달라집니다.
+  - 부호를 양수로 하면 세 전계가 같은 쪽으로 더해져 0이 될 수 없습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

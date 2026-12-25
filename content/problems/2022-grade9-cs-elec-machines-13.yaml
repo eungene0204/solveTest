@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.1681, 0.4957, 0.2526 ]
+problem:
+  passage: 2022-grade9-cs-elec-machines-13
+  passageOnly: true
+  body: 1차측 유도기전력 $E_1=1{,}000$ [V], 2차측 유도기전력 $E_2=100$ [V]인 단상변압기의 2차측 저항 2 [Ω]을 1차측으로 환산한 저항[Ω]은?
+  choices:
+    - "20"
+    - "50"
+    - "100"
+    - "200"
+format: choice
+answer:
+  value: "200"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 권수비
+    course2015: 전기기기
+  - label: 저항 환산
+    course2015: 전기기기
+related: []
+hint: 저항 환산에는 권수비를 몇 번 곱하는지 떠올려 보세요.
+firstIdea: $r_2' = a^2 r_2$입니다.
+steps:
+  - title: 권수비
+    body: $a = E_1/E_2 = 10$입니다.
+    why: 유도기전력 비는 권수비와 같습니다.
+  - title: 환산
+    body: $r_2' = 10^2\times2 = 200$ Ω입니다.
+    why: 전압은 a배, 전류는 1/a배가 되어 저항은 a²배입니다.
+pitfalls:
+  - a를 한 번만 곱하면 20 Ω이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

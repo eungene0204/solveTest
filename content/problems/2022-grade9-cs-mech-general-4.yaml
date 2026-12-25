@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-general
+  part: elective
+number: 4
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.6094, 0.4957, 0.7731 ]
+problem:
+  passage: 2022-grade9-cs-mech-general-4
+  passageOnly: true
+  body: 단면적 500 mm², 길이 100 mm의 금속시편에 축방향으로 인장하중 75 kN이 작용했을 때, 늘어난 길이[mm]는? (단, 탄성계수는 40 GPa, 항복강도는 250 MPa이다)
+  choices:
+    - "0.125"
+    - "0.25"
+    - "0.375"
+    - "0.5"
+format: choice
+answer:
+  value: "0.375"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 훅의 법칙
+    course2015: 기계일반
+  - label: 축하중 변형량
+    course2015: 기계일반
+related: []
+hint: 응력이 탄성 범위인지 확인한 뒤 훅의 법칙을 쓴다. 단위를 N, mm, MPa로 맞춘다.
+firstIdea: 늘어난 길이는 하중·길이에 비례하고 단면적·탄성계수에 반비례한다.
+steps:
+  - title: 탄성 범위 확인
+    body: 응력은 $\sigma = 75000/500 = 150\,\text{MPa}$로 항복강도 250 MPa보다 작다.
+    why: 항복 이후라면 훅의 법칙을 그대로 쓸 수 없다.
+  - title: 변형량 계산
+    body: $\delta = \dfrac{PL}{AE} = \dfrac{75000 \times 100}{500 \times 40000} = 0.375\,\text{mm}$. 정답은 ③이다.
+    why: 40 GPa를 40000 MPa로 바꿔야 N·mm 단위계가 맞는다.
+pitfalls:
+  - GPa를 MPa로 환산하지 않으면 자릿수가 1000배 어긋난다.
+  - 항복강도는 계산식에 넣는 값이 아니라 탄성 범위 확인용이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; σ=150 MPa·δ=0.375 mm 코드 검산, 본문 mm2→mm²
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.2511 ]
+problem:
+  passage: 2022-grade9-cs-wireless-16
+  passageOnly: true
+  body: |-
+    민간용 GPS(global positioning system)를 사용할 때 위치 측정의 오차가 발생하는 원인으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 위성들의 근접한 배치 형태
+
+    ㄴ. 대기층에서의 전파 지연
+
+    ㄷ. DGPS(differential GPS)의 사용
+
+    ㄹ. 위성의 제한적 선택 사용
+  choices:
+    - ㄱ, ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄹ
+    - ㄱ, ㄷ, ㄹ
+    - ㄴ, ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄹ
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: GPS 오차
+    course2015: 무선공학개론
+  - label: DGPS
+    course2015: 무선공학개론
+related: []
+hint: "각 항목이 위성까지의 거리 측정값이나 위성 배치 조건에 어떤 영향을 주는지 하나씩 따져 보세요."
+firstIdea: DGPS의 목적을 확인하면 선택지가 크게 줄어든다.
+steps:
+  - title: 오차 원인
+    body: ㄱ. 위성이 한쪽에 몰리면 DOP가 커진다. ㄴ. 전리층·대류권 지연은 거리 오차를 만든다. ㄹ. 골라 쓸 수 있는 위성이 제한되면 좋은 배치를 택하기 어려워 오차가 커진다.
+    why: 측정 거리나 기하에 영향을 준다.
+  - title: DGPS
+    body: DGPS는 기준국의 보정 정보로 오차를 **줄이는** 기술이다. 따라서 ㄱ, ㄴ, ㄹ(②)이다.
+    why: 원인이 아니라 대책이다.
+pitfalls:
+  - ㄹ의 '제한적 선택'을 좋은 위성만 골라 오차를 줄인다는 뜻으로 읽지 않는다. 고를 위성이 적을수록 측위 조건이 나빠진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 2번 일치, 해설·힌트 확인; 답이 좁혀지는 힌트를 접근 안내로 수정, 해설 ㄹ의 SA 단정 설명과 pitfalls 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

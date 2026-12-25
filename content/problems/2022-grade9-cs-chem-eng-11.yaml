@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.0524, 0.4958, 0.2257 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-11
+  passageOnly: true
+  body: 대형 개방 탱크 바닥에 연결된 2개의 소형 노즐 A, B를 통하여 물을 동시에 배출시킨다. 노즐 A의 단면적이 노즐 B의 단면적의 2배일 때, 노즐 출구의 유속[$\mathrm{m\,s^{-1}}$]과 유량[$\mathrm{m^3\,s^{-1}}$]에 대한 설명으로 옳은 것은? (단, 마찰손실은 무시한다)
+  choices:
+    - 노즐 A와 노즐 B의 출구 유속은 같다.
+    - 노즐 A와 노즐 B의 출구 유량은 같다.
+    - 노즐 출구의 유속은 중력가속도와 무관하다.
+    - 노즐 B의 출구 유속은 노즐 A의 출구 유속의 2배이다.
+format: choice
+answer:
+  value: 노즐 A와 노즐 B의 출구 유속은 같다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 토리첼리 정리
+    course2015: 화학공학일반
+  - label: 베르누이 식
+    course2015: 화학공학일반
+related: []
+hint: 수면과 노즐 출구에 베르누이 식을 적용해 유속에 어떤 변수가 남는지 본다.
+firstIdea: 유속은 수면 높이만으로 정해지고 유량은 면적에 비례한다.
+steps:
+  - title: 유속
+    body: $v=\sqrt{2gh}$. 두 노즐은 같은 수심에 있어 유속이 같다. ①이 옳고 ③, ④는 틀렸다.
+    why: 압력은 양 끝이 모두 대기압이고 수면 속도는 0으로 본다.
+  - title: 유량
+    body: $Q=Av$이므로 A의 유량이 B의 2배다. ②는 틀렸다. 정답은 ①이다.
+    why: 면적 차이는 유량에만 반영된다.
+pitfalls:
+  - 좁은 노즐이 더 빠르다는 연속방정식 직관은 같은 유량이 지날 때만 성립한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

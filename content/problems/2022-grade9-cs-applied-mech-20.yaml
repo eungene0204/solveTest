@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5042, 0.3897, 0.9821, 0.6825 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-20
+  passageOnly: true
+  body: |-
+    그림 (a)~(d)와 같은 구조물 중 불안정 구조물의 개수는?
+
+    (그림: (a) 반력 작용선이 한 점에 모이는 세 롤러의 보, (b) 양단 힌지와 가운데 내부힌지가 일직선인 보, (c) 한 칸은 X 사재, 다른 한 칸은 사재가 없는 트러스, (d) 양 기둥 하단 힌지이고 가새로 연결된 뼈대)
+  choices:
+    - "0"
+    - "1"
+    - "2"
+    - "3"
+format: choice
+answer:
+  value: "3"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 구조물 안정성
+    course2015: 응용역학개론
+related: []
+hint: 반력·부재 수만 세지 말고, 각 구조가 실제로 움직일 수 있는지 확인해 보세요.
+firstIdea: 기하학적 불안정(반력 작용선 교점, 일직선 3힌지, 사각형 패널)을 찾습니다.
+steps:
+  - title: (a)
+    body: 세 롤러 반력의 작용선이 한 점에서 만나 그 점 둘레의 회전을 막지 못합니다. 불안정입니다.
+    why: 세 반력은 그 점에 대한 모멘트를 만들 수 없습니다.
+  - title: (b)
+    body: 두 지점 힌지와 내부힌지가 일직선이라 순간 가동이 가능합니다. 불안정입니다.
+    why: 수직하중에 저항할 반력 성분을 만들 수 없습니다.
+  - title: (c)
+    body: 부재 총수는 맞아도 사재가 없는 사각 칸이 찌그러질 수 있어 불안정입니다. 다른 칸의 X는 남는 부재입니다.
+    why: 사각형은 사재 없이는 형상을 유지하지 못합니다.
+  - title: (d)
+    body: 보·가새·기둥이 삼각형을 이뤄 하나의 강체처럼 되고 두 힌지로 지지되어 안정입니다. 불안정은 3개입니다.
+    why: 가새가 모서리의 회전을 구속합니다.
+pitfalls:
+  - (c)는 판별식 값만 보면 정정처럼 보이지만 부재 배치가 잘못되었습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. (a)~(c) 불안정, (d) 안정 판정 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

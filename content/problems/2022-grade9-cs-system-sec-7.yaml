@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.1899 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-7
+  passageOnly: true
+  body: 다음에서 설명하는 윈도시스템 인증 구성 요소는? 사용자의 계정과 패스워드가 일치하는 경우 해당 사용자에게 고유의 SID(Security Identifier)를 부여하며, 파일이나 폴더에 대한 접근 허용 여부를 결정하고 이에 대한 감사 메시지를 생성한다.
+  choices:
+    - SAM
+    - LSA
+    - SRM
+    - SPI
+format: choice
+answer:
+  value: SRM
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 윈도 인증 구조
+    course2015: 정보시스템 보안
+  - label: SRM
+    course2015: 정보시스템 보안
+related: []
+hint: 윈도 인증에서 계정 정보를 저장·확인하는 것, 로그인 절차를 총괄하는 것, 실제 접근 결정과 감사를 맡는 것을 나눠 보세요.
+firstIdea: SID 부여 이후의 접근 허용 판단과 감사 메시지 생성 주체를 찾는다.
+steps:
+  - title: 구성 요소의 분담
+    body: SAM은 계정·패스워드 DB를 관리하고, LSA는 로컬 보안 정책과 로그인 처리를 총괄한다. **SRM**(Security Reference Monitor)은 인증된 사용자에게 SID를 부여하고, 객체 접근 허용 여부를 결정하며 감사 메시지를 만든다(③).
+    why: 지문의 '접근 허용 결정 + 감사'가 참조 모니터의 역할이다.
+  - title: SPI
+    body: SPI(Security Parameter Index)는 IPSec SA를 식별하는 값으로, 윈도 인증 구성 요소가 아니다.
+    why: 다른 분야의 약어다.
+pitfalls:
+  - "'LSA가 감사 로그를 기록한다'는 설명 때문에 LSA를 고르기 쉽다. 접근 판단과 감사 메시지 생성은 SRM이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

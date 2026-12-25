@@ -1,0 +1,63 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 16
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.2705, 0.4957, 0.4921 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-16
+  passageOnly: true
+  body: |-
+    그림과 같은 트러스에서 부재력이 0인 부재의 개수는? (단, 구조물의 자중은 무시한다)
+
+    (그림: 4개 칸의 평행현 트러스, 상현 5절점에 각각 하향 P, 상현 우단에 오른쪽 P. 하현 좌단 힌지, 우단 롤러. 사재는 칸마다 하나씩 W형)
+  choices:
+    - 2개
+    - 3개
+    - 4개
+    - 5개
+format: choice
+answer:
+  value: 3개
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 영부재
+    course2015: 응용역학개론
+  - label: 절점법
+    course2015: 응용역학개론
+related: []
+hint: 하중이 없는 절점과 두 부재가 직각으로 만나는 절점부터 살펴보세요.
+firstIdea: 절점 평형에서 직선 방향 두 부재와 직각 부재 하나만 있으면 직각 부재는 0입니다.
+steps:
+  - title: 하현 중간 절점
+    body: 하중이 없는 하현 2번·4번 절점에서 수직재는 0입니다(2개).
+    why: 좌우 하현재가 일직선이라 수직 성분을 받을 것은 수직재뿐입니다.
+  - title: 좌상 절점
+    body: 좌상 절점은 수직재와 상현재가 직각이고 하중 P가 수직이므로 상현재는 0입니다(1개).
+    why: 수평력이 없습니다.
+  - title: 나머지
+    body: 우상 절점은 P가 두 방향으로 작용해 부재력이 생기고, 다른 부재도 0이 아니므로 모두 3개입니다.
+    why: 중앙 상현 절점의 수직재는 하중 P를 받습니다.
+pitfalls:
+  - 좌상 절점의 하중이 수직이므로 수직재까지 0으로 세지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 영부재 3개 절점 평형으로 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

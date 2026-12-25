@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 20
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.8492, 0.9821, 0.984 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-20
+  passageOnly: true
+  body: 축각(shaft angle)이 $90^\circ$인 원추 마찰차가 있다. 원동차의 평균 지름이 600 mm이고 회전수가 100 rpm이다. 회전속도비가 1이고 마찰계수가 0.2일 때, 3 kW의 동력을 전달하기 위하여 원동축에 가해야 할 축방향 하중[N]은? (단, $\pi=3$, $\sin45^\circ=0.7$이다)
+  choices:
+    - 2,000
+    - 2,500
+    - 3,000
+    - 3,500
+format: choice
+answer:
+  value: 3,500
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 원추 마찰차
+    course2015: 기계설계
+  - label: 전달동력
+    course2015: 기계설계
+related: []
+hint: 동력에서 접선력, 접선력에서 접촉면 수직력, 수직력에서 축방향 성분의 순서로 간다.
+firstIdea: 속도비 1, 축각 90°이므로 원추 반각은 45°다.
+steps:
+  - title: 접선력
+    body: $v=\dfrac{\pi D N}{60}=\dfrac{3\times0.6\times100}{60}=3$ m/s, $F=3000/3=1000$ N.
+    why: 동력은 접선력×원주속도다.
+  - title: 수직력
+    body: $F=\mu Q$에서 $Q=1000/0.2=5000$ N.
+    why: 전달력은 접촉면의 마찰력이다.
+  - title: 축방향 하중
+    body: $P=Q\sin45^\circ=5000\times0.7=3500$ N. 정답은 ④다.
+    why: 원추 반각 방향의 성분이 축방향으로 필요하다.
+pitfalls:
+  - 축각 90°를 그대로 원추각으로 넣지 않는다.
+  - 수직력 5000 N에서 멈추지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 3500 N 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

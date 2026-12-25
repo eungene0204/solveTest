@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.4347 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-5
+  passageOnly: true
+  body: |-
+    그림과 같이 정사각형에 4개의 하중이 작용하는 평면력계에서 합력이 작용하는 위치 x, y [m]로 옳은 것은?
+
+    (그림: 한 변 10 m. (0,6)에 10 kN(3:4 방향, 오른쪽 아래), (8,10)에 $2\sqrt{2}$ kN(45°, 왼쪽 아래), (10,4)에 왼쪽 6 kN, (2,0)에 위쪽 8 kN)
+  choices:
+    - x = 0, y = 0
+    - x = 4, y = 0
+    - x = 0, y = 4
+    - x = 4, y = 4
+format: choice
+answer:
+  value: x = 0, y = 4
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 합력
+    course2015: 응용역학개론
+  - label: 바리농 정리
+    course2015: 응용역학개론
+related: []
+hint: 합력의 크기·방향과 원점에 대한 모멘트를 함께 구하면 작용선이 정해집니다.
+firstIdea: 바리농 정리로 작용선의 식을 세웁니다.
+steps:
+  - title: 합력 성분
+    body: $\sum F_x = 6-2-6 = -2$ kN, $\sum F_y = -8-2+8 = -2$ kN입니다.
+    why: 경사력은 비율대로 분해합니다.
+  - title: 원점 모멘트
+    body: 반시계를 +로 하면 $-36 + 4 + 24 + 16 = 8$ kN·m입니다.
+    why: 각 힘의 $xF_y - yF_x$를 더합니다.
+  - title: 작용선
+    body: $x(-2) - y(-2) = 8$에서 $y = x + 4$입니다. 선택지 중 이 직선 위의 점은 (0, 4)입니다.
+    why: 합력의 모멘트는 분력 모멘트의 합과 같습니다.
+pitfalls:
+  - (4, 0)은 모멘트 부호가 반대일 때의 값입니다.
+  - 작용점은 작용선 위의 어느 점이든 가능하므로 선택지 중 선 위의 점을 고릅니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 원점 모멘트 8 kN·m, y=x+4 재풀이 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

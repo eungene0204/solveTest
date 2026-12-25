@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 20
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.792, 0.9821, 0.9802 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-20
+  passageOnly: true
+  body: 비반응속도가 1 $\mathrm{h^{-1}}$인 1차 비가역 액상반응 A → B가 일어나는 연속교반 탱크 반응기(CSTR)를 등온의 정상상태에서 4 h의 공간시간으로 운전하고 있다. 기존 반응기와 같은 전환율을 얻을 수 있는 신규 CSTR을 설계할 때 새로운 촉매를 사용하여 비반응속도를 2.5 $\mathrm{h^{-1}}$로 증가시켰다면, 기존 반응기 대비 신규 반응기의 부피 비는? (단, 반응물, 공급 유량, 운전 온도는 기존 반응기와 신규 반응기에서 같다)
+  choices:
+    - "0.4"
+    - "0.5"
+    - "0.6"
+    - "0.7"
+format: choice
+answer:
+  value: "0.4"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: CSTR 설계식
+    course2015: 화학공학일반
+  - label: 담쾰러 수
+    course2015: 화학공학일반
+related: []
+hint: 1차 반응 CSTR의 전환율이 어떤 무차원 곱 하나로 정해지는지 본다.
+firstIdea: $X=\dfrac{k\tau}{1+k\tau}$
+steps:
+  - title: 같은 전환율
+    body: $k\tau$가 같아야 한다. 기존 $k\tau=1\times4=4$, 신규 $\tau=4/2.5=1.6$ h.
+    why: 전환율이 kτ의 단조함수다.
+  - title: 부피비
+    body: 유량이 같으므로 $V\propto\tau$, $1.6/4=0.4$. 정답은 ①이다.
+    why: $\tau=V/v_0$다.
+pitfalls:
+  - 공간시간 1.6 h를 답하지 말고 기존 대비 비율로 바꾼다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 0.4 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

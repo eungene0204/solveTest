@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.2707, 0.4957, 0.3786 ]
+problem:
+  passage: 2022-grade9-cs-infosec-2
+  passageOnly: true
+  body: TCP에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 비연결 지향 프로토콜이다.
+    - 3-Way Handshaking을 통해 서비스를 연결 설정한다.
+    - 포트 번호를 이용하여 서비스들을 구별하여 제공할 수 있다.
+    - SYN Flooding 공격은 TCP 취약점에 대한 공격이다.
+format: choice
+answer:
+  value: 비연결 지향 프로토콜이다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: TCP
+    course2015: 정보보호론
+  - label: 3-way handshake
+    course2015: 정보보호론
+related: []
+hint: "TCP의 연결 방식, 서비스 구분, 알려진 공격을 UDP와 비교하며 정리해 보세요."
+firstIdea: TCP와 UDP의 성격을 대비한다.
+steps:
+  - title: 연결 방식을 확인한다
+    body: TCP는 3-way handshaking(SYN, SYN+ACK, ACK)으로 연결을 만든 뒤 전송하는 연결 지향 프로토콜이다. ①이 틀렸고 ②는 옳다.
+    why: 비연결 지향은 UDP의 특징이다.
+  - title: 식별과 취약점
+    body: 포트 번호로 서비스를 구별하고(③), 반쪽 연결을 대량으로 만드는 SYN Flooding은 연결 설정 절차의 약점을 노린다(④).
+    why: 서버가 ACK를 기다리며 자원을 잡아 두기 때문이다.
+pitfalls:
+  - '"옳지 않은 것"을 묻는데 익숙한 ④를 의심하기 쉽다. SYN Flooding은 TCP의 구조적 약점을 이용한다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 연결 설정(①②)을 지목해 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

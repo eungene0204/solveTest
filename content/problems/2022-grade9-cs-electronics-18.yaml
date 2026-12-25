@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 18
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5042, 0.0508, 0.9849, 0.3005 ]
+problem:
+  passage: 2022-grade9-cs-electronics-18
+  passageOnly: true
+  body: N 채널 MOSFET의 포화영역에서의 전류−전압 특성이 $I_D=\dfrac12 k_n(V_{GS}-V_{tn})^2$일 때, 소신호 등가회로의 전달컨덕턴스 $g_m$은? (단, $k_n$은 전달컨덕턴스 파라미터, $V_{tn}$은 문턱전압이다)
+  choices:
+    - $\sqrt{k_nI_D}$
+    - $\dfrac{I_D}{V_{GS}-V_{tn}}$
+    - $k_n(V_{GS}-V_{tn})$
+    - $\dfrac{2k_n(V_{GS}-V_{tn})}{I_D}$
+format: choice
+answer:
+  value: $k_n(V_{GS}-V_{tn})$
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: MOSFET 소신호 모델
+    course2015: 전자공학개론
+  - label: 전달컨덕턴스
+    course2015: 전자공학개론
+related: []
+hint: 전달컨덕턴스는 동작점에서 드레인 전류를 게이트 전압으로 미분한 값입니다.
+firstIdea: $g_m = \partial I_D/\partial V_{GS}$.
+steps:
+  - title: 미분
+    body: $g_m = \dfrac{dI_D}{dV_{GS}} = k_n(V_{GS}-V_{tn})$ (③).
+    why: $\frac12$과 지수 2가 약분된다.
+  - title: 다른 표현
+    body: 같은 값은 $2I_D/(V_{GS}-V_{tn})$ 또는 $\sqrt{2k_nI_D}$로도 쓴다. ①②는 2가 빠졌다.
+    why: $I_D$ 식을 대입하면 확인된다.
+pitfalls:
+  - $\sqrt{2k_nI_D}$와 $\sqrt{k_nI_D}$를 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

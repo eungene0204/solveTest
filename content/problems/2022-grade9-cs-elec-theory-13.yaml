@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.0508, 0.9821, 0.303 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-13
+  passageOnly: true
+  body: |-
+    그림의 회로에서 t = 0인 순간에 스위치 S를 접점 a에서 접점 b로 이동하였다. 충분한 시간이 흐른 후에 전류 $i_L$ [A]은?
+
+    (그림: 6 A 전류원과 10 Ω 직렬, 접점 a는 10 Ω을 거쳐 아래 도선에 연결. 접점 b 쪽에는 10 Ω 병렬 가지와 20 Ω + 0.2 H 가지)
+  choices:
+    - "0"
+    - "2"
+    - "4"
+    - "6"
+format: choice
+answer:
+  value: "2"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: RL 과도현상
+    course2015: 전기이론
+  - label: 전류 분배
+    course2015: 전기이론
+related: []
+hint: 충분한 시간이 지난 직류 회로에서 인덕터는 어떻게 동작할까요?
+firstIdea: b로 옮긴 뒤의 회로에서 인덕터를 단락으로 보고 전류분배를 합니다.
+steps:
+  - title: 정상상태 등가
+    body: 인덕터는 단락이므로 10 Ω과 20 Ω이 병렬이 됩니다.
+    why: 전류가 일정하면 인덕터 전압이 0입니다.
+  - title: 전류분배
+    body: $i_L = 6\times\dfrac{10}{10+20} = 2$ A입니다.
+    why: 전류원과 직렬인 10 Ω은 분배 비율에 영향을 주지 않습니다.
+pitfalls:
+  - 반대편 저항 비율을 거꾸로 쓰면 4 A가 됩니다.
+  - 0 A는 전원과 끊긴 a 위치에서의 값입니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

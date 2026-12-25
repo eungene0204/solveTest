@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 2
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.3849, 0.4957, 0.5264 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-2
+  passageOnly: true
+  body: 부재 단면의 주축에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 주축에 대한 관성모멘트는 0이다.
+    - 주축에 대한 단면2차 모멘트는 최대 및 최소가 된다.
+    - 주축의 방향 $\theta_p$는 $\tan 2\theta_p = -\dfrac{2I_{xy}}{I_x-I_y}$로 구할 수 있다.
+    - 대칭축은 항상 주축이 되며, 그 축에 직교하는 축도 주축이 된다.
+format: choice
+answer:
+  value: 주축에 대한 관성모멘트는 0이다.
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 주축
+    course2015: 응용역학개론
+  - label: 단면상승모멘트
+    course2015: 응용역학개론
+related: []
+hint: 주축을 정의하는 조건을 떠올리고, 그 축에서 단면의 각 성질이 어떤 값을 갖는지 정리해 보세요.
+firstIdea: 주축은 단면상승모멘트가 0이고 단면2차모멘트가 극값인 축입니다.
+steps:
+  - title: 주축의 정의
+    body: 주축에서는 단면2차모멘트가 최대·최소이고 단면상승모멘트 $I_{xy}$가 0입니다.
+    why: 회전각으로 미분해 극값을 찾으면 $I_{xy}=0$이 됩니다.
+  - title: 틀린 설명
+    body: ①은 관성모멘트(단면2차모멘트) 자체가 0이라고 해 틀렸습니다. 면적이 있는 단면의 단면2차모멘트는 0이 될 수 없습니다.
+    why: 0인 것은 상승모멘트이지 2차모멘트가 아닙니다.
+  - title: 나머지 확인
+    body: ③의 각도 식과 ④의 대칭축 성질은 옳습니다.
+    why: 대칭 단면에서는 상승모멘트가 서로 상쇄됩니다.
+pitfalls:
+  - '"관성모멘트"와 "상승(관성곱)모멘트"를 구별해야 합니다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 답 일치. 힌트가 ①(0이 되는 양)을 겨냥해 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

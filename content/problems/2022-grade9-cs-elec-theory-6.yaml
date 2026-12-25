@@ -1,0 +1,63 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0508, 0.9821, 0.3157 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-6
+  passageOnly: true
+  body: |-
+    그림의 회로에서 전압 E [V]를 a-b 양단에 인가하고, 스위치 S를 닫았을 때의 전류 I [A]가 닫기 전 전류의 2배가 되었다면 저항 R [Ω]은?
+
+    (그림: 6 Ω과 (스위치 S + R)이 병렬이고, 그 뒤에 2 Ω이 직렬)
+  choices:
+    - "1"
+    - "3"
+    - "6"
+    - "12"
+format: choice
+answer:
+  value: "3"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 합성저항
+    course2015: 전기이론
+  - label: 직병렬 회로
+    course2015: 전기이론
+related: []
+hint: 전원 전압이 같을 때 전류가 두 배라면 전체 저항은 어떻게 변해야 할까요?
+firstIdea: 닫기 전과 후의 합성저항을 각각 식으로 씁니다.
+steps:
+  - title: 닫기 전
+    body: S가 열려 있으면 R 가지에는 전류가 없어 합성저항은 $6+2 = 8$ Ω입니다.
+    why: 개방된 가지는 회로에서 제외됩니다.
+  - title: 닫은 후
+    body: 전류가 2배이므로 합성저항은 4 Ω, 따라서 병렬 부분은 2 Ω이어야 합니다.
+    why: 같은 전압에서 전류는 저항에 반비례합니다.
+  - title: R 계산
+    body: $\dfrac{6R}{6+R} = 2$에서 $R = 3$ Ω입니다.
+    why: 병렬 합성저항 식입니다.
+pitfalls:
+  - 병렬 부분만 절반이 되게 3 Ω으로 두면 R = 6 Ω이 됩니다. 직렬 2 Ω까지 포함한 전체 저항이 절반이어야 합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

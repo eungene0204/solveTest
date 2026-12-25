@@ -1,0 +1,67 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-accounting-principles
+  part: elective
+number: 13
+paperType: ga
+paperPage: 3
+paperCrop:
+  - 0.0178
+  - 0.6686
+  - 0.4957
+  - 0.9062
+problem:
+  passage: 2022-grade9-cs-accounting-principles-13
+  passageOnly: true
+  body: |-
+    (주)한국의 20×1년 12월 31일 재고자산 관련 자료는 다음과 같다.
+    ○ 장부상 재고수량 5,000개
+    ○ 실지재고 조사수량 4,500개
+    ○ 재고자산 단위당 취득원가 ￦500
+    ○ 재고자산 단위당 순실현가능가치 ￦350
+    (주)한국이 20×1년 12월 31일에 인식해야 할 재고자산감모손실과 재고자산평가손실을 바르게 연결한 것은?
+  choices:
+    - 감모손실 ￦175,000, 평가손실 ￦175,000
+    - 감모손실 ￦175,000, 평가손실 ￦750,000
+    - 감모손실 ￦250,000, 평가손실 ￦675,000
+    - 감모손실 ￦250,000, 평가손실 ￦750,000
+format: choice
+answer:
+  value: 감모손실 ￦250,000, 평가손실 ￦675,000
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 재고자산감모손실
+    course2015: 회계원리
+  - label: 재고자산평가손실
+    course2015: 회계원리
+related: []
+hint: 수량 차이와 단가 차이를 차례로 계산해 보세요. 평가손실은 어느 수량에 적용하나요?
+firstIdea: 감모는 원가로, 평가손실은 실제 수량으로 계산한다.
+steps:
+  - title: 감모손실
+    body: (5,000 − 4,500) × 500 = 250,000이다.
+    why: 없어진 수량을 취득원가로 잃은 것이다.
+  - title: 평가손실
+    body: 4,500 × (500 − 350) = 675,000이다.
+    why: 실제로 남은 재고만 순실현가능가치로 낮춘다.
+pitfalls:
+  - 평가손실을 장부수량 5,000개에 적용하면 750,000이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답이 공식 정답과 일치, 숨은 본문·해설 대조. 감모 250,000·평가 675,000 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

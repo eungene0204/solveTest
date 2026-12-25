@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 11
+paperType: ga
+paperPage: 2
+paperCrop:
+  - 0.0178
+  - 0.6328
+  - 0.4958
+  - 0.9836
+problem:
+  passage: 2022-grade9-cs-statistics-11
+  passageOnly: true
+  body: |-
+    다음은 어느 확률변수의 확률밀도함수이다. 이에 대한 설명으로 옳은 것만을 모두 고르면? (단, 함수는 0을 기준으로 좌우 대칭이다)
+    (그림: 0을 사이에 두고 좌우에 같은 높이의 봉우리가 하나씩 있고, 0에서는 골을 이루는 쌍봉 분포)
+    ㄱ. 평균은 0이다.
+    ㄴ. 중앙값은 0이다.
+    ㄷ. 최빈값의 절댓값은 중앙값보다 크다.
+  choices:
+    - ㄱ
+    - ㄱ, ㄴ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  value: ㄱ, ㄴ, ㄷ
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 대푯값
+    course2015: 통계학개론
+  - label: 대칭분포
+    course2015: 통계학개론
+related: []
+hint: 대칭성이 평균·중앙값에 주는 정보와, 최빈값이 그림의 어디인지를 따로 생각하자.
+firstIdea: 대칭축과 봉우리의 위치를 그림에서 읽는다.
+steps:
+  - title: 평균과 중앙값
+    body: 그래프가 0에 대해 대칭이고 양 꼬리가 빠르게 줄어 평균이 존재하므로 평균은 0이다. 0의 왼쪽과 오른쪽 넓이가 각각 $1/2$이므로 중앙값도 0이다. ㄱ, ㄴ은 옳다.
+    why: 대칭분포에서는 균형점과 넓이 이등분점이 대칭축에 온다.
+  - title: 최빈값
+    body: 최빈값은 밀도가 가장 큰 두 봉우리의 위치 $\pm m$ ($m>0$)이다. $|\pm m|=m>0$이 중앙값 0보다 크므로 ㄷ도 옳다. 따라서 ㄱ, ㄴ, ㄷ 모두 옳다.
+    why: 쌍봉 분포의 최빈값은 가운데가 아니라 봉우리에 있다.
+pitfalls:
+  - 대칭이면 평균=중앙값=최빈값이라고 외운 것은 봉우리가 하나일 때의 이야기이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. 쌍봉 대칭분포 확인, 평균 존재 근거 문장 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

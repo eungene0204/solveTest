@@ -1,0 +1,65 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-accounting
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop:
+  - 0.5042
+  - 0.0507
+  - 0.9821
+  - 0.2417
+problem:
+  passage: 2022-grade9-cs-accounting-3
+  passageOnly: true
+  body: (주)한국은 20×1년 1월 1일 액면금액 ￦1,000,000, 액면이자율 연 10%, 만기 3년, 매년말 이자지급조건의 사채를 ￦951,980에 발행하였다. 사채의 발행차금에 대한 회계처리는 유효이자율법을 적용하고 있으며, 사채발행일의 시장이자율은 연 12%이다. 사채발행일의 시장이자율과 유효이자율이 일치한다고 할 때, (주)한국이 사채의 만기일까지 3년간 인식할 총 이자비용은?
+  choices:
+    - ￦300,000
+    - ￦348,020
+    - ￦360,000
+    - ￦368,020
+format: choice
+answer:
+  value: ￦348,020
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 사채 할인발행
+    course2015: 회계학
+  - label: 유효이자율법
+    course2015: 회계학
+related: []
+hint: 3년 동안의 이자비용 합계는 현금으로 나가는 이자 외에 무엇이 더해지는지 생각해 보세요.
+firstIdea: 할인발행차금은 만기까지 모두 이자비용이 되므로 연도별 상각표가 필요 없다.
+steps:
+  - title: 현금이자
+    body: 1,000,000 × 10% × 3 = 300,000이다.
+    why: 액면이자는 매년 현금으로 지급한다.
+  - title: 할인액
+    body: 1,000,000 − 951,980 = 48,020이다.
+    why: 만기에 액면을 갚으므로 덜 받은 금액도 이자 성격의 비용이다.
+  - title: 총이자비용
+    body: 300,000 + 48,020 = 348,020이다.
+    why: 유효이자율법은 기간 배분만 바꿀 뿐 합계는 같다.
+pitfalls:
+  - 시장이자율 12%를 액면금액에 곱해 360,000으로 계산하기 쉽다. 유효이자는 장부금액에 곱한다.
+  - 할인액을 빼서 251,980처럼 계산하면 방향이 반대다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 선풀이 답이 공식 정답과 일치, 숨은 본문·해설 대조. 300,000+48,020 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 15
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.5083, 0.9821, 0.724 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-15
+  passageOnly: true
+  body: |-
+    그림의 회로에서 인덕터에 흐르는 평균 전류[A]는? (단, 교류의 평균값은 전주기에 대한 순시값의 평균이다)
+
+    (그림: $v_s(t)=10\sin 2t$ V와 5 Ω 직렬 가지, 가운데 10 H 인덕터, 10 Ω과 직류 14 V 직렬 가지가 병렬)
+  choices:
+    - $0$
+    - $1.4$
+    - $\dfrac{1}{\pi}+1.4$
+    - $\dfrac{2}{\pi}+1.4$
+format: choice
+answer:
+  value: $1.4$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 중첩의 원리
+    course2015: 전기이론
+  - label: 평균값
+    course2015: 전기이론
+related: []
+hint: 직류 전원과 교류 전원의 영향을 따로 구해 합쳐 보세요. 한 주기 평균에서 정현파는 어떻게 되나요?
+firstIdea: 중첩의 원리를 쓰면 평균 전류는 직류 전원 성분만 남습니다.
+steps:
+  - title: 교류 성분
+    body: 정현파 전원이 만드는 정상상태 전류는 정현파이므로 한 주기 평균이 0입니다.
+    why: 선형 회로의 정상응답은 전원과 같은 주파수의 정현파입니다.
+  - title: 직류 성분
+    body: 교류원을 단락하고 인덕터를 단락으로 보면 14 V 전류는 모두 인덕터로 흘러 $14/10 = 1.4$ A입니다.
+    why: 인덕터가 단락이면 병렬인 5 Ω에는 전류가 흐르지 않습니다.
+pitfalls:
+  - 교류를 반주기 평균(2/π 배)으로 계산해 더하면 안 됩니다. 문제는 전주기 평균으로 정의했습니다.
+  - 직류 계산에서 5 Ω과 10 Ω을 직렬로 더하지 않습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

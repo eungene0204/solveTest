@@ -1,0 +1,68 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 1
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.1201, 0.4957, 0.3616 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-1
+  passageOnly: true
+  body: |-
+    중첩의 원리를 이용한 회로해석 방법에 대한 설명으로 옳은 것만을 모두 고르면?
+
+    ㄱ. 중첩의 원리는 선형 소자에서는 적용이 불가능하다.
+
+    ㄴ. 중첩의 원리는 키르히호프의 법칙을 기본으로 적용한다.
+
+    ㄷ. 전압원은 단락, 전류원은 개방 상태에서 해석해야 한다.
+
+    ㄹ. 다수의 전원에 의한 전류는 각각 단독으로 존재했을 때 흐르는 전류의 합과 같다.
+  choices:
+    - ㄱ, ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄹ
+    - ㄱ, ㄷ, ㄹ
+    - ㄴ, ㄷ, ㄹ
+format: choice
+answer:
+  value: ㄴ, ㄷ, ㄹ
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 중첩의 원리
+    course2015: 전기이론
+related: []
+hint: 중첩의 원리가 성립하는 회로의 조건과, 해석에서 제외하는 전원을 어떻게 처리하는지 떠올려 보세요.
+firstIdea: 중첩의 원리는 응답이 전원에 비례해 더해지는 선형 회로에서 성립합니다.
+steps:
+  - title: 적용 조건 확인
+    body: 중첩의 원리는 선형 회로에 적용합니다. 선형 소자에 적용할 수 없다는 ㄱ은 반대로 말한 것입니다.
+    why: 선형 회로의 KCL·KVL 방정식은 선형 연립방정식이므로 전원별 해를 더할 수 있습니다.
+  - title: 해석 절차 확인
+    body: 전원 하나만 남기고 각 경우를 KCL·KVL로 푼 뒤 결과를 더합니다. ㄴ과 ㄹ은 옳습니다.
+    why: 각 부분 회로도 키르히호프 법칙을 그대로 만족합니다.
+  - title: 제외 전원 처리
+    body: 제외하는 전압원은 0 V이므로 단락, 전류원은 0 A이므로 개방합니다. ㄷ이 옳아 답은 ㄴ, ㄷ, ㄹ입니다.
+    why: 전원을 끈다는 것은 그 전원의 값을 0으로 둔다는 뜻입니다.
+pitfalls:
+  - 전압원을 개방하고 전류원을 단락하면 처리가 뒤바뀝니다.
+  - 전력은 전류의 제곱에 비례하므로 전원별 전력을 그대로 더할 수 없습니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

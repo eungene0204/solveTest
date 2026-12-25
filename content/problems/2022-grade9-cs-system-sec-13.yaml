@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 13
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.3354, 0.4957, 0.4118 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-13
+  passageOnly: true
+  body: 인증을 받은 사용자가 여러 정보 시스템에 재인증 절차 없이 반복해서 접근할 수 있도록 해주는 것은?
+  choices:
+    - OTP
+    - SSO
+    - Challenge & Response
+    - CAPTCHA
+format: choice
+answer:
+  value: SSO
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 인증
+    course2015: 정보시스템 보안
+  - label: SSO
+    course2015: 정보시스템 보안
+related: []
+hint: "보기의 용어를 풀어 써 보고, 각각 인증의 어느 측면을 다루는지 구분해 보세요."
+firstIdea: 약어들의 목적을 나눠 본다.
+steps:
+  - title: SSO
+    body: Single Sign-On은 한 번 인증받으면 연계된 여러 시스템에 재인증 없이 접근하게 한다(②).
+    why: 지문의 '재인증 없이 반복 접근'이 정의 그 자체다.
+  - title: 다른 보기
+    body: OTP는 일회용 비밀번호, Challenge & Response는 서버의 도전값에 응답하는 인증 방식, CAPTCHA는 사람과 자동 프로그램을 구별한다.
+    why: 모두 한 번의 로그인 절차나 확인에 관한 기술이다.
+pitfalls:
+  - OTP의 'One'을 '한 번만 로그인'으로 읽지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 2번 일치, 해설·힌트 확인; 답이 좁혀지는 힌트를 접근 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

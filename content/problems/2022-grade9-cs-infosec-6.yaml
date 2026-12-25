@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.1795 ]
+problem:
+  passage: 2022-grade9-cs-infosec-6
+  passageOnly: true
+  body: 블록암호 카운터 운영모드에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 암호화와 복호화는 같은 구조로 구성되어 있다.
+    - 병렬로 처리할 수 있는 능력에 따라 처리속도가 결정된다.
+    - 카운터를 암호화하고 평문블록과 XOR하여 암호블록을 생성한다.
+    - 블록을 순차적으로 암호화·복호화 한다.
+format: choice
+answer:
+  value: 블록을 순차적으로 암호화·복호화 한다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 블록암호 운영모드
+    course2015: 정보보호론
+  - label: CTR 모드
+    course2015: 정보보호론
+related: []
+hint: "CTR 모드의 암호화·복호화 흐름을 직접 그려 보고 보기와 대조해 보세요."
+firstIdea: CTR 모드의 데이터 흐름에서 블록 사이의 의존 관계를 찾는다.
+steps:
+  - title: CTR의 동작
+    body: 블록마다 다른 카운터 값을 암호화해 만든 키스트림을 평문과 XOR한다(③). 복호화도 같은 키스트림을 XOR하므로 구조가 같다(①).
+    why: XOR는 두 번 적용하면 원래 값이 된다.
+  - title: 의존성을 확인한다
+    body: 카운터 값은 미리 알 수 있어 블록끼리 독립이다. 따라서 병렬 처리가 가능하고 장비의 병렬 능력이 속도를 좌우한다(②).
+    why: 이전 암호블록을 입력으로 쓰지 않기 때문이다.
+  - title: ④를 판정한다
+    body: 순차적으로만 처리해야 하는 것은 CBC 암호화처럼 연쇄가 있는 모드의 특징이다. ④가 틀렸다.
+    why: CTR은 임의의 블록만 따로 처리할 수도 있다.
+pitfalls:
+  - CBC·CFB·OFB의 연쇄 특성을 CTR에 적용하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 ④(블록 의존)를 지목해 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

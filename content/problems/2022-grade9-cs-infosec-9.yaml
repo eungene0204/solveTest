@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.5155, 0.9821, 0.6621 ]
+problem:
+  passage: 2022-grade9-cs-infosec-9
+  passageOnly: true
+  body: SET에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 인터넷에서 신용카드를 지불수단으로 이용하기 위한 기술이다.
+    - 인증기관은 SET에 참여하는 모든 구성원의 정당성을 보장한다.
+    - 고객등록에서는 지불 게이트웨이를 통하여 고객의 등록과 인증서의 처리가 이루어진다.
+    - 상점등록에서는 인증 허가 기관에 등록하여 자신의 인증서를 만들어야 한다.
+format: choice
+answer:
+  value: 고객등록에서는 지불 게이트웨이를 통하여 고객의 등록과 인증서의 처리가 이루어진다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: SET
+    course2015: 정보보호론
+  - label: 전자상거래 보안
+    course2015: 정보보호론
+related: []
+hint: "SET 참여자(고객, 상점, 인증기관, 지불 게이트웨이)가 각각 맡는 일을 정리해 대조해 보세요."
+firstIdea: SET 참여자(고객, 상점, 인증기관, 지불 게이트웨이)의 역할을 나눈다.
+steps:
+  - title: SET과 참여자
+    body: SET은 인터넷 신용카드 결제를 위한 보안 규격이고(①), 인증기관(CA)이 고객·상점 등 참여자에게 인증서를 발급해 정당성을 보증한다(②).
+    why: 서로 모르는 당사자 사이의 신뢰는 인증서에서 나온다.
+  - title: 등록 절차를 본다
+    body: 고객 등록과 상점 등록은 모두 인증기관을 통해 이루어진다(④). 지불 게이트웨이는 결제 승인과 매입 요청을 금융망과 중계한다. 따라서 ③이 틀렸다.
+    why: 등록·인증서 처리와 지불 처리는 담당 주체가 다르다.
+pitfalls:
+  - 지불 게이트웨이를 거쳐 모든 처리가 일어난다고 생각하기 쉽다.
+  - SET의 이중서명(주문정보와 지불정보 분리)도 함께 기억해 둔다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 ③을 지목해 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

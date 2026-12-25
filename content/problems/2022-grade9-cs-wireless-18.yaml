@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.4957, 0.9821, 0.6355 ]
+problem:
+  passage: 2022-grade9-cs-wireless-18
+  passageOnly: true
+  body: QPSK(quadrature phase shift keying) 변조 방식을 사용하는 통신시스템의 비트에러율(BER, bit error rate)이 $10^{-6}$이고, 데이터 전송률이 200 [Mbps]일 때, 매 초당 발생하는 에러 비트 수의 평균값은?
+  choices:
+    - '10'
+    - '20'
+    - '100'
+    - '200'
+format: choice
+answer:
+  value: "200"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: BER
+    course2015: 무선공학개론
+related: []
+hint: 비트에러율은 '비트 하나가 틀릴 확률'입니다. 1초 동안 몇 비트가 지나가는지 확인하세요.
+firstIdea: 평균 오류 수 = 전송률 × BER.
+steps:
+  - title: 1초의 비트 수
+    body: 200 Mbps는 1초에 $2\times10^8$ 비트다.
+    why: BER은 비트 단위 확률이다.
+  - title: 평균 오류
+    body: $2\times10^8 \times 10^{-6} = 200$ (④).
+    why: QPSK라는 정보는 이미 비트 전송률이 주어져 필요하지 않다.
+pitfalls:
+  - QPSK라서 심볼 수(100 Msps)로 곱하면 100(③)이 된다. BER은 비트 기준이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인, 코드 검산(오류 200비트)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

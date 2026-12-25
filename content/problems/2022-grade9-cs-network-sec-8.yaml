@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.5547, 0.9821, 0.7714 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-8
+  passageOnly: true
+  body: |-
+    IPSec의 ESP 터널 모드에서 암호화 범위로 옳은 것은?
+
+    그림: New IP Header · ESP Header · Original IP Header · TCP · Data · ESP Trailer · ESP ICV. ㉠은 New IP Header부터, ㉡은 ESP Header부터, ㉢은 Original IP Header부터, ㉣은 TCP부터 각각 ESP Trailer까지이다.
+  choices:
+    - ㉠
+    - ㉡
+    - ㉢
+    - ㉣
+format: choice
+answer:
+  value: ㉢
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: IPSec ESP
+    course2015: 네트워크 보안
+  - label: 터널 모드
+    course2015: 네트워크 보안
+related: []
+hint: 터널 모드는 원래 IP 패킷 전체를 안에 넣는 방식입니다. 그림의 어느 부분이 '바깥에 남아야' 라우팅이 가능한지 생각해 보세요.
+firstIdea: 암호화되면 안 되는 헤더와, 암호화와 인증의 범위 차이를 나눠 본다.
+steps:
+  - title: 바깥에 남는 부분
+    body: New IP Header는 라우터가 읽어야 하고, ESP Header(SPI·순서 번호)는 수신 측이 SA를 찾는 데 필요해 암호화하지 않는다.
+    why: 복호화 전에 필요한 정보는 평문이어야 한다.
+  - title: 암호화 범위
+    body: 터널 모드는 원래 IP 헤더까지 감추므로 **Original IP Header부터 ESP Trailer까지**(㉢, ③)를 암호화한다. ICV는 ESP Header부터 Trailer까지를 인증한 결과값이다.
+    why: 암호화 범위와 인증 범위는 ESP Header 포함 여부가 다르다.
+pitfalls:
+  - ㉡은 인증 범위다. 암호화 범위와 혼동하지 않는다.
+  - ㉣은 전송 모드처럼 상위 계층만 보호하는 모양이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

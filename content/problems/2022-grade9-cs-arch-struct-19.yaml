@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.6793, 0.9821, 0.8347 ]
+problem:
+  passage: 2022-grade9-cs-arch-struct-19
+  passageOnly: true
+  body: 강구조 설계에서 적용되는 강도감소계수가 가장 작은 것은?
+  choices:
+    - 중심축 인장력을 받는 인장재 설계인장강도에서 총단면 항복한계상태의 $\phi_t$
+    - 중심축 인장력을 받는 인장재 설계인장강도에서 유효순단면 파단한계상태의 $\phi_t$
+    - 중심축 압축력을 받는 압축재 설계압축강도의 $\phi_c$
+    - 휨부재 설계휨강도의 $\phi_b$
+format: choice
+answer:
+  value: 중심축 인장력을 받는 인장재 설계인장강도에서 유효순단면 파단한계상태의 $\phi_t$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 강구조 강도감소계수
+    course2015: 건축구조
+related: []
+hint: '각 한계상태에서 부재가 어떤 방식으로 거동하고 파괴되는지 비교해 보자.'
+firstIdea: '항복·좌굴·휨 계수와 파단 계수의 값을 비교한다.'
+steps:
+  - title: 계수 값
+    body: 인장재 총단면 항복 $\phi_t=0.90$, 압축재 $\phi_c=0.90$, 휨부재 $\phi_b=0.90$이다.
+    why: 항복·좌굴 등은 예측이 비교적 안정적이라 같은 값을 쓴다.
+  - title: 파단
+    body: 유효순단면 파단은 $\phi_t=0.75$로 가장 작다. 정답은 ②이다.
+    why: 파단은 예고 없이 일어나는 취성적 파괴라 안전 여유를 더 크게 둔다.
+pitfalls:
+  - 인장은 좌굴이 없어 계수가 크다고만 생각해 순단면 파단의 0.75를 놓치기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 강도감소계수 0.90/0.75 확인, 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

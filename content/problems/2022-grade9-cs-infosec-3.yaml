@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.3998, 0.4957, 0.5492 ]
+problem:
+  passage: 2022-grade9-cs-infosec-3
+  passageOnly: true
+  body: 암호 알고리즘에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 일반적으로 대칭키 암호 알고리즘은 비대칭키 암호 알고리즘에 비하여 빠르다.
+    - 대칭키 암호 알고리즘에는 Diffie-Hellman 알고리즘이 있다.
+    - 비대칭키 암호 알고리즘에는 타원 곡선 암호 알고리즘이 있다.
+    - 인증서는 비대칭키 암호 알고리즘에서 사용하는 공개키 정보를 포함하고 있다.
+format: choice
+answer:
+  value: 대칭키 암호 알고리즘에는 Diffie-Hellman 알고리즘이 있다.
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 대칭키와 비대칭키
+    course2015: 정보보호론
+  - label: Diffie-Hellman
+    course2015: 정보보호론
+related: []
+hint: 각 알고리즘이 암호화·복호화에 같은 키를 쓰는지, 공개키 방식인지 분류해 보세요.
+firstIdea: 보기의 알고리즘 이름을 대칭키와 비대칭키로 나눈다.
+steps:
+  - title: Diffie-Hellman의 성격
+    body: Diffie-Hellman은 공개값을 교환해 공유 비밀키를 만드는 공개키(비대칭) 방식의 키 합의 알고리즘이다. ②가 틀렸다.
+    why: 결과로 대칭키를 얻지만 그 과정은 이산대수 기반의 공개키 암호 기법이다.
+  - title: 나머지를 확인한다
+    body: 대칭키는 비대칭키보다 빠르고(①), ECC는 비대칭키이며(③), 인증서는 공개키와 소유자 정보를 인증기관이 서명한 것이다(④).
+    why: 비대칭키는 큰 수 연산이 필요해 느리다.
+pitfalls:
+  - Diffie-Hellman이 대칭키를 만들어 낸다는 이유로 대칭키 알고리즘으로 분류하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. DH가 비대칭 키 합의임을 확인, 수정 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.7374, 0.9821, 0.9815 ]
+problem:
+  passage: 2022-grade9-cs-electronics-8
+  passageOnly: true
+  body: "다음 PNP BJT 증폭회로에 대한 설명으로 옳지 않은 것은? (단, BJT는 활성영역에서 동작하며, BJT의 직류전류이득($\\beta_{DC}$)은 100이고, PN접합 다이오드의 순방향 전압은 0.7 [V]로 가정한다. 회로: 이미터 +5.7 [V], 베이스는 500 [kΩ]으로 접지, 컬렉터는 $R_C$로 접지)"
+  choices:
+    - $V_B = 5$ [V]이다.
+    - 컬렉터 직류 전류 $I_C = 1$ [mA]이다.
+    - $V_C$가 4 [V] 되기 위해 필요한 $R_C$는 2 [kΩ]이다.
+    - 베이스−컬렉터 접합에는 역방향 전압이 걸려 있다.
+format: choice
+answer:
+  value: $V_C$가 4 [V] 되기 위해 필요한 $R_C$는 2 [kΩ]이다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: PNP 바이어스
+    course2015: 전자공학개론
+  - label: 활성영역
+    course2015: 전자공학개론
+related: []
+hint: PNP의 전압 방향을 따라 $V_B$부터 구하고, 베이스 전류에서 컬렉터 전류를 계산하세요.
+firstIdea: $V_B = V_E - 0.7$, $I_B = V_B/500\,\text{k}\Omega$.
+steps:
+  - title: 바이어스
+    body: $V_B = 5.7-0.7 = 5$ V, $I_B = 5/500\text{k} = 10\ \mu$A, $I_C = 100 I_B = 1$ mA. ①②는 옳다.
+    why: 이미터-베이스 접합이 0.7 V다.
+  - title: 저항값
+    body: $V_C = I_C R_C = 4$ V이므로 $R_C = 4$ kΩ이다. 2 kΩ이라는 ③이 옳지 않다. PNP에서 $V_C=4 < V_B=5$이면 베이스-컬렉터는 역바이어스이므로 ④는 옳다.
+    why: 컬렉터 저항은 접지 쪽에 있다.
+pitfalls:
+  - NPN처럼 $V_{CC}-I_C R_C$로 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인, 코드 검산(IC 1 mA·RC 4 kΩ)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

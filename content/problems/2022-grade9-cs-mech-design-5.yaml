@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.7305, 0.4957, 0.8577 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-5
+  passageOnly: true
+  body: 기준치수가 동일한 구멍과 축에서 구멍의 공차역이 H7일 때, 헐거운 끼워맞춤에 해당하는 축의 공차역은?
+  choices:
+    - g6
+    - js6
+    - k6
+    - m6
+format: choice
+answer:
+  value: g6
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 끼워맞춤 공차
+    course2015: 기계설계
+  - label: 구멍 기준식
+    course2015: 기계설계
+related: []
+hint: 축의 공차역 기호가 알파벳 순서상 어디에 있을 때 축이 작아지는지 생각한다.
+firstIdea: H 구멍 기준에서 항상 틈새가 생기는 축을 찾는다.
+steps:
+  - title: 기준 구멍
+    body: H7 구멍의 아래 치수허용차는 0이므로, 축의 최대치가 0보다 작아야 항상 틈새가 생긴다.
+    why: H는 최소치수가 기준치수와 같은 공차역이다.
+  - title: 축 공차역
+    body: h보다 앞선 기호(a~g)는 축이 기준치수보다 작아 헐거운 끼워맞춤이 되고, js·k·m 쪽은 중간 끼워맞춤이 된다. 정답은 ① g6이다.
+    why: 알파벳이 뒤로 갈수록 축 치수가 커진다.
+pitfalls:
+  - js, k, m은 조합에 따라 틈새와 죔새가 모두 가능한 중간 끼워맞춤이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

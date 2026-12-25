@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 20
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.2899 ]
+problem:
+  passage: 2022-grade9-cs-computer-20
+  passageOnly: true
+  body: |-
+    디스크 큐에 다음과 같이 I/O 요청이 들어와 있다. 최소탐색시간 우선(SSTF) 스케줄링 적용 시 발생하는 총 헤드 이동 거리는? (단, 추가 I/O 요청은 없다고 가정한다. 디스크 헤드는 0부터 150까지 이동 가능하며, 현재 위치는 50이다)
+
+    큐: 80, 20, 100, 30, 70, 130, 40
+  choices:
+    - '100'
+    - '140'
+    - '180'
+    - '430'
+format: choice
+answer:
+  value: "140"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 디스크 스케줄링
+    course2015: 컴퓨터일반
+  - label: SSTF
+    course2015: 컴퓨터일반
+related: []
+hint: 매 단계에서 현재 위치에 가장 가까운 남은 요청을 다시 고르며 거리를 누적해 보세요.
+firstIdea: 요청을 크기순으로 놓고 현재 위치의 양옆 거리를 비교한다.
+steps:
+  - title: 요청을 정렬한다
+    body: 20, 30, 40, 70, 80, 100, 130이고 헤드는 50에 있다.
+    why: 정렬해 두면 가장 가까운 후보가 양옆 두 개뿐이다.
+  - title: 가까운 쪽부터 처리한다
+    body: 방문 순서는 $50\to40\to30\to20\to70\to80\to100\to130$이다.
+    why: 처음에는 40(거리 10)이 70(거리 20)보다 가깝고, 이후에도 왼쪽이 거리 10이라 20까지 먼저 처리한다.
+  - title: 거리를 더한다
+    body: $10+10+10+50+10+20+30=140$이다.
+    why: SSTF의 총 이동 거리는 방문 순서의 인접 차이를 모두 합한 값이다.
+pitfalls:
+  - 끝(0)까지 갔다가 돌아오는 SCAN과 혼동하지 않는다.
+  - 큐에 들어온 순서대로 처리하면 FCFS가 되어 값이 훨씬 커진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 숨은 본문 원문대로 교체, SSTF 140 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

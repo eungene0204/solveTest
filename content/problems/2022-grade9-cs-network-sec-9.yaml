@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-network-sec
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.7916, 0.9821, 0.9803 ]
+problem:
+  passage: 2022-grade9-cs-network-sec-9
+  passageOnly: true
+  body: TLS에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - TLS는 SSL을 기반으로 만들어진 인터넷 표준이다.
+    - TLS의 의사난수 함수(pseudorandom function)는 데이터 확장 함수(data-expansion function)를 활용한다.
+    - TLS의 의사난수 함수는 비밀(secret), 식별용 라벨(label), 종자(seed)를 입력받는다.
+    - TLS의 마스터 비밀(master secret) 생성을 위해 데이터 확장 함수는 사전 마스터 비밀(pre-master secret), ‘master secret’ 문자, 2개의 임의의 수를 입력받는다.
+format: choice
+answer:
+  value: TLS의 마스터 비밀(master secret) 생성을 위해 데이터 확장 함수는 사전 마스터 비밀(pre-master secret), ‘master secret’ 문자, 2개의 임의의 수를 입력받는다.
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: TLS
+    course2015: 네트워크 보안
+  - label: 의사난수 함수
+    course2015: 네트워크 보안
+  - label: 마스터 비밀
+    course2015: 네트워크 보안
+related: []
+hint: TLS의 키 유도는 '데이터 확장 함수'와 '의사난수 함수(PRF)' 두 층으로 나뉩니다. 어느 함수가 어떤 입력을 받는지 구분해 보세요.
+firstIdea: 라벨 문자열을 입력으로 받는 함수가 어느 층인지 확인한다.
+steps:
+  - title: 두 함수의 층
+    body: 데이터 확장 함수 `P_hash`는 **비밀(secret)과 종자(seed)**를 받아 HMAC을 반복해 원하는 길이를 만든다. PRF는 **secret, label, seed**를 받고, label과 seed를 이어 붙여 `P_hash`의 종자로 쓴다. ②③은 옳다.
+    why: 라벨을 별도 입력으로 받는 쪽은 PRF다.
+  - title: 마스터 비밀 생성
+    body: '`master_secret = PRF(pre_master_secret, "master secret", ClientHello.random + ServerHello.random)`이다. 사전 마스터 비밀·라벨·두 난수를 입력으로 받는 것은 데이터 확장 함수가 아니라 **PRF**이므로 ④가 옳지 않다.'
+    why: 입력 목록은 맞지만 주어가 되는 함수가 바뀌었다.
+  - title: 표준성
+    body: TLS는 SSL 3.0을 바탕으로 IETF가 표준화했다. ①은 옳다.
+    why: 출발점이 SSL임은 표준 문서의 설명이다.
+pitfalls:
+  - ④의 입력값들이 마스터 비밀 생성과 일치해서 그대로 맞다고 넘기기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-25
+    note: "해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치. 확신 중하: 데이터 확장함수 P_hash 입력은 secret·seed뿐이고 label 등을 받는 것은 PRF"
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

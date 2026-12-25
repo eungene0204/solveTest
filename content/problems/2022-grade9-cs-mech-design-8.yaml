@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.3043, 0.9821, 0.4315 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-8
+  passageOnly: true
+  body: 지름 2 cm인 회전하는 중실축이 30 $\mathrm{kg_f \cdot cm}$의 굽힘모멘트와 40 $\mathrm{kg_f \cdot cm}$의 비틀림모멘트를 동시에 받고 있을 때, 발생하는 최대 굽힘응력[$\mathrm{kg_f/cm^2}$]은? (단, $\pi=3.2$이고, 최대 주응력 이론을 적용한다)
+  choices:
+    - "20"
+    - "30"
+    - "40"
+    - "50"
+format: choice
+answer:
+  value: "50"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 상당 굽힘모멘트
+    course2015: 기계설계
+  - label: 최대 주응력설
+    course2015: 기계설계
+related: []
+hint: 굽힘과 비틀림을 하나의 굽힘모멘트로 환산하는 식을 떠올린다.
+firstIdea: 최대 주응력설에서는 상당 굽힘모멘트를 굽힘 공식에 넣는다.
+steps:
+  - title: 상당 굽힘모멘트
+    body: $M_e=\dfrac{1}{2}\left(M+\sqrt{M^2+T^2}\right)=\dfrac{30+50}{2}=40\ \mathrm{kg_f\cdot cm}$.
+    why: 굽힘과 비틀림을 합친 최대 주응력과 같은 응력을 내는 모멘트다.
+  - title: 굽힘응력
+    body: $\sigma=\dfrac{32M_e}{\pi d^3}=\dfrac{32\times 40}{3.2\times 2^3}=50\ \mathrm{kg_f/cm^2}$. 정답은 ④다.
+    why: 원형 단면의 단면계수는 $\pi d^3/32$다.
+pitfalls:
+  - 상당 비틀림모멘트 $\sqrt{M^2+T^2}$은 최대 전단응력설에 쓰는 값이다.
+  - 굽힘모멘트 30만 대입하면 비틀림의 영향이 빠진다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; σ=50 코드 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

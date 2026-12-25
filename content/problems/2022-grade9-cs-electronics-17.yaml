@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.6457, 0.4957, 0.983 ]
+problem:
+  passage: 2022-grade9-cs-electronics-17
+  passageOnly: true
+  body: 다음 스피커와 증폭기의 정합을 위한 이상적인 임피던스 정합 변압기 회로에서 스피커에 최대 전력 전달을 위한 권선수비($n$)가 0.2라면, 스피커 내부 저항 $R_L$ [Ω]은? (단, 증폭기 내부 저항 $R_S=200$ [Ω]이고, 변압기 권선비는 1:$n$이다)
+  choices:
+    - '8'
+    - '40'
+    - '1000'
+    - '5000'
+format: choice
+answer:
+  value: "8"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 임피던스 정합
+    course2015: 전자공학개론
+  - label: 이상 변압기
+    course2015: 전자공학개론
+related: []
+hint: 이상적인 변압기에서 2차 측 저항이 1차 측에서 어떻게 보이는지 권선비로 쓰세요.
+firstIdea: 1:$n$이면 1차에서 본 저항은 $R_L/n^2$.
+steps:
+  - title: 반영 저항
+    body: 1차에서 본 저항은 $R_L/n^2$이며, 최대 전력 전달에는 $R_L/n^2 = R_S$여야 한다.
+    why: 전압은 $n$배, 전류는 $1/n$배가 된다.
+  - title: 계산
+    body: $R_L = 200\times0.2^2 = 8$ Ω (①).
+    why: 조건식에 값을 넣는다.
+pitfalls:
+  - 권선비 방향을 반대로 두면 5000 Ω(④), 제곱을 빼면 40 Ω(②)이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 1번 일치, 해설·힌트 확인, 코드 검산(RL 8 Ω)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

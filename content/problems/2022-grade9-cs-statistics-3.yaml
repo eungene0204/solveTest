@@ -1,0 +1,61 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-statistics
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop:
+  - 0.0178
+  - 0.7492
+  - 0.4957
+  - 0.8455
+problem:
+  passage: 2022-grade9-cs-statistics-3
+  passageOnly: true
+  body: 통계적 가설검정에서 제1종 오류확률에 대한 설명으로 옳은 것은?
+  choices:
+    - 귀무가설이 참일 때 귀무가설을 기각할 확률
+    - 귀무가설이 참일 때 귀무가설을 기각하지 않을 확률
+    - 귀무가설이 거짓일 때 귀무가설을 기각할 확률
+    - 귀무가설이 거짓일 때 귀무가설을 기각하지 않을 확률
+format: choice
+answer:
+  value: 귀무가설이 참일 때 귀무가설을 기각할 확률
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 가설검정
+    course2015: 통계학개론
+  - label: 제1종 오류
+    course2015: 통계학개론
+related: []
+hint: 귀무가설의 참·거짓과 기각 여부를 2×2 표로 놓고 어느 칸이 '잘못된 결정'인지 살펴보자.
+firstIdea: 네 가지 경우를 표로 정리하고 이름을 붙인다.
+steps:
+  - title: 네 칸에 이름 붙이기
+    body: 귀무가설이 참인데 기각하면 제1종 오류(확률 $\alpha$), 참이고 기각하지 않으면 옳은 결정($1-\alpha$)이다. 귀무가설이 거짓인데 기각하면 검정력($1-\beta$), 기각하지 않으면 제2종 오류($\beta$)이다.
+    why: 오류는 사실과 결정이 어긋나는 두 칸뿐이다.
+  - title: 대응
+    body: 제1종 오류확률은 귀무가설이 참일 때 기각할 확률이다. ②는 $1-\alpha$, ③은 검정력, ④는 제2종 오류확률이다.
+    why: 조건(참/거짓)과 결정(기각/미기각)을 모두 확인해야 구별된다.
+pitfalls:
+  - ③의 검정력과 ①을 혼동하지 않는다. 둘 다 '기각할 확률'이지만 조건이 반대이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. 제1종 오류 정의와 4칸 구분 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

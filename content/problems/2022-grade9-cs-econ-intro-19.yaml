@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-econ-intro
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.5206, 0.4957, 0.7556 ]
+problem:
+  passage: 2022-grade9-cs-econ-intro-19
+  passageOnly: true
+  body: |-
+    갑은 작년 4월에 연 2 % 금리가 적용되는 정기예금에 가입했다. 소비자물가지수(CPI)의 변화가 다음과 같을 때, 해당 정기예금의 실질금리는? (단, 물가상승률은 전년동월대비로 계산한다)
+
+    ○ 현재는 2022년 4월로 간주한다.
+    ○ CPI(Consumer Price Index)
+    – 2021년 4월: 110, 2022년 4월: 111.1
+  choices:
+    - 0.5 %
+    - 1.0 %
+    - 1.5 %
+    - 2.0 %
+format: choice
+answer:
+  value: 1.0 %
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 실질금리와 물가상승률
+    course2015: 경제학개론
+related: []
+hint: '지수의 차이가 아니라 변화''율''을 먼저 구하자.'
+firstIdea: '피셔 방정식에서 실질금리는 명목금리에서 물가상승률을 뺀 값이다.'
+steps:
+  - title: 물가상승률
+    body: $\dfrac{111.1-110}{110}\times100=1\%$다.
+    why: 지수 차이 1.1을 기준 시점의 지수로 나눠야 비율이 된다.
+  - title: 실질금리
+    body: $2\%-1\%=1\%$이므로 정답은 ②이다.
+    why: 이자로 늘어난 돈 중 물가 상승분을 빼야 구매력 증가분이 남는다.
+pitfalls:
+  - 지수 차이 1.1을 물가상승률로 써서 $2-1.1=0.9$로 계산하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 물가상승률 1%·실질금리 1% 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

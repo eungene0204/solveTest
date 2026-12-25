@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.5934, 0.4957, 0.7684 ]
+problem:
+  passage: 2022-grade9-cs-civil-design-19
+  passageOnly: true
+  body: 정사각형 독립기초의 상부기둥에 축방향으로 고정하중 $D=1{,}000$ kN, 활하중 $L=500$ kN이 작용하고 있으며, 기초의 자중이 300 kN일 때, 독립기초 한 변의 최소길이[m]는? (단, 기초 밑면의 허용지지력 $q_a=200$ kN/m$^2$이다)
+  choices:
+    - "2.4"
+    - "3.0"
+    - "3.4"
+    - "4.0"
+format: choice
+answer:
+  value: "3.0"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 독립기초
+    course2015: 토목설계
+  - label: 허용지지력
+    course2015: 토목설계
+related: []
+hint: 허용지지력과 비교할 때 하중에 계수를 곱해야 하는지 판단해 보세요.
+firstIdea: 기초 크기는 사용하중(계수 없음)과 허용지지력으로 정합니다.
+steps:
+  - title: 총 사용하중
+    body: $1000+500+300 = 1800$ kN입니다.
+    why: 지반 지지력 검토는 사용하중을 씁니다.
+  - title: 면적과 변
+    body: $A = 1800/200 = 9$ m$^2$이므로 한 변은 3 m입니다.
+    why: 정사각형입니다.
+pitfalls:
+  - 1.2D+1.6L 계수하중을 쓰면 더 크게 나와 틀립니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

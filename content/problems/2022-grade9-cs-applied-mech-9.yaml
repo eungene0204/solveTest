@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.3346, 0.4957, 0.6702 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-9
+  passageOnly: true
+  body: |-
+    그림과 같은 휨모멘트도를 나타내는 단순보의 휨 변형에 의한 최대처짐각($\theta_{max}$)의 크기는? (단, 휨강성 EI는 일정하다)
+
+    (그림: 지간 2L, 중앙에서 최대 PL/4인 삼각형 휨모멘트도)
+  choices:
+    - $\dfrac{PL^2}{8EI}$
+    - $\dfrac{PL^2}{16EI}$
+    - $\dfrac{PL^2}{24EI}$
+    - $\dfrac{5PL^2}{48EI}$
+format: choice
+answer:
+  value: $\dfrac{PL^2}{8EI}$
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: 공액보법
+    course2015: 응용역학개론
+  - label: 처짐각
+    course2015: 응용역학개론
+related: []
+hint: 휨모멘트도 면적을 이용하면 지점의 처짐각을 바로 구할 수 있습니다.
+firstIdea: 공액보에서 지점 처짐각은 M/EI 도의 반력입니다.
+steps:
+  - title: M/EI 면적
+    body: 면적 $= \dfrac12\times2L\times\dfrac{PL}{4} = \dfrac{PL^2}{4}$ (÷EI)입니다.
+    why: 삼각형 넓이입니다.
+  - title: 지점 처짐각
+    body: 대칭이므로 절반씩 나뉘어 $\theta_A = \dfrac{PL^2}{8EI}$입니다. 최대처짐각은 지점에서 생깁니다.
+    why: 공액보의 반력이 실제 보의 처짐각입니다.
+pitfalls:
+  - 지간이 L이 아니라 2L입니다. 공식 $PL^2/16EI$를 그대로 쓰면 ②가 됩니다. 이 그림의 하중은 지간 2L 중앙의 P/2에 해당합니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

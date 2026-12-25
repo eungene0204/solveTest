@@ -1,0 +1,63 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 3
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.4428, 0.4957, 0.6137 ]
+problem:
+  passage: 2022-grade9-cs-computer-3
+  passageOnly: true
+  body: 기계 학습에서 지도 학습과 비지도 학습에 대한 설명으로 옳은 것은?
+  choices:
+    - 지도 학습의 대표적인 기법에는 군집화가 있다.
+    - 비지도 학습의 기법에는 분류와 회귀분석 등이 있다.
+    - 지도 학습은 학습 알고리즘이 수행한 행동에 대해 보상을 받는 학습 방식이다.
+    - 비지도 학습은 정답이 없는 데이터를 보고 유용한 패턴을 추출하는 학습 방식이다.
+format: choice
+answer:
+  value: 비지도 학습은 정답이 없는 데이터를 보고 유용한 패턴을 추출하는 학습 방식이다.
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: 지도 학습
+    course2015: 컴퓨터일반
+  - label: 비지도 학습
+    course2015: 컴퓨터일반
+  - label: 강화 학습
+    course2015: 컴퓨터일반
+related: []
+hint: "각 설명이 어떤 학습 방식의 특징인지, 학습에 쓰는 데이터와 피드백의 형태로 나누어 보세요."
+firstIdea: 지도·비지도·강화 학습의 입력과 피드백 방식을 구분한다.
+steps:
+  - title: 레이블 유무로 나눈다
+    body: 지도 학습은 정답이 붙은 데이터로 학습하고, 비지도 학습은 정답 없이 데이터의 구조를 찾는다.
+    why: 두 방식의 구분 기준이 정답의 존재 여부이기 때문이다.
+  - title: 기법을 대응시킨다
+    body: 분류·회귀는 지도 학습, 군집화는 비지도 학습이다. 따라서 ①②는 둘을 뒤바꾼 설명이다.
+    why: 분류와 회귀는 맞혀야 할 목표값이 있어야 성립한다.
+  - title: 보상 학습을 분리한다
+    body: 행동에 대한 보상으로 배우는 것은 강화 학습이므로 ③도 틀렸다. 정답 없는 데이터에서 패턴을 뽑는 ④가 옳다.
+    why: 보상은 정답 레이블과 다른 피드백이라 별도 범주로 분류된다.
+pitfalls:
+  - 강화 학습의 정의를 지도 학습으로 착각하기 쉽다.
+  - 군집화(clustering)와 분류(classification)를 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트의 레이블 표현(④와 직결)을 일반 분류 안내로 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

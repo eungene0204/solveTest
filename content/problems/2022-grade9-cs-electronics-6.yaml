@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.2541, 0.9821, 0.42 ]
+problem:
+  passage: 2022-grade9-cs-electronics-6
+  passageOnly: true
+  body: |-
+    다음 논리 회로에서 출력 $F$의 논리식은?
+
+    왼쪽: NAND($A$, 1), NOR($B$, 1), AND($C$, 1). 이 셋의 출력이 3입력 NOR에 들어가고, 그 출력과 AND의 출력이 마지막 NAND의 입력이다.
+  choices:
+    - $0$
+    - $1$
+    - $\overline{A}+\overline{B}$
+    - $A\cdot B$
+format: choice
+answer:
+  value: $1$
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 부울 대수
+    course2015: 전자공학개론
+  - label: 논리 게이트
+    course2015: 전자공학개론
+related: []
+hint: 게이트 입력에 붙은 상수 1이 각 게이트의 출력을 어떻게 단순하게 만드는지부터 적어 보세요.
+firstIdea: 왼쪽 세 게이트를 먼저 간단히 한 뒤 뒤쪽을 계산한다.
+steps:
+  - title: 앞단
+    body: $\overline{A\cdot1}=\overline A$, $\overline{B+1}=0$, $C\cdot1=C$.
+    why: OR에 1이 있으면 항상 1이다.
+  - title: 뒷단
+    body: 3입력 NOR는 $\overline{\overline A+0+C}=A\overline C$. 마지막 NAND는 $\overline{(A\overline C)\cdot C}=\overline{0}=1$ (②).
+    why: $C\overline C=0$이다.
+pitfalls:
+  - NOR($B$,1)을 $\overline B$로 잘못 두지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 2번 일치, 해설·힌트 확인, 코드 검산(F=1)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

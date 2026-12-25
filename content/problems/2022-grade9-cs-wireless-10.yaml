@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.8059, 0.9822, 0.9826 ]
+problem:
+  passage: 2022-grade9-cs-wireless-10
+  passageOnly: true
+  body: 양자화(quantization)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 표본화된 신호의 아날로그 레벨 값을 유한한 디지털 레벨 값으로 분류하는 과정이다.
+    - 비균일 양자화 방식은 균일 양자화 방식에 비해 특정 진폭 구간을 더 세분화 할 수 있다.
+    - 균일 양자화 방식에서 양자화 레벨에 할당되는 이진 부호가 1비트 증가하면 신호 대 양자화잡음비가 약 3 [dB] 개선된다.
+    - μ-law와 A-law는 비균일 양자화에 사용된다.
+format: choice
+answer:
+  value: 균일 양자화 방식에서 양자화 레벨에 할당되는 이진 부호가 1비트 증가하면 신호 대 양자화잡음비가 약 3 [dB] 개선된다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 양자화
+    course2015: 무선공학개론
+  - label: SQNR
+    course2015: 무선공학개론
+  - label: 압신
+    course2015: 무선공학개론
+related: []
+hint: "선택지를 양자화의 정의, 비균일 방식, 부호 비트 수의 효과로 나눠 보고 수치가 나오는 문장은 직접 계산해 확인하세요."
+firstIdea: $SQNR \approx 6.02n + 1.76$ dB를 쓴다.
+steps:
+  - title: 비트와 SQNR
+    body: 비트 1개가 늘면 간격이 절반이 되어 잡음 전력이 1/4이 된다. SQNR은 약 **6 dB** 개선된다. 3 dB라는 ③이 옳지 않다.
+    why: $10\log_{10}4 \approx 6$ dB다.
+  - title: 옳은 설명
+    body: ① 양자화는 표본값을 유한한 레벨로 바꾸는 과정, ② 비균일 양자화는 특정 구간을 촘촘히 하고, ④ μ-law·A-law는 비균일 양자화(압신) 방식이다.
+    why: 작은 신호의 품질을 높이기 위한 방법이다.
+pitfalls:
+  - 전력비 2배가 3 dB라는 사실과 혼동하기 쉽다. 잡음 전력은 4배 차이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인; 답이 좁혀지는 힌트를 접근 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

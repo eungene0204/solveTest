@@ -1,0 +1,67 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.4467, 0.9821, 0.6873 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-9
+  passageOnly: true
+  body: |-
+    지름 20 mm인 봉을 강판에 필릿용접하고 토크 $T=65{,}000$ $\mathrm{kg_f\cdot mm}$를 가할 때, 용접부에 발생하는 최대 전단응력[$\mathrm{kg_f/mm^2}$]은? (단, $f=\dfrac{10}{\sqrt2}$ mm, $\pi=3.2$이고, 봉의 무게는 무시한다)
+    [그림] 지름 20 mm 봉의 끝 둘레를 강판에 필릿용접했고 두 다리 길이가 모두 $f$다. 봉에 비틀림 토크 $T$가 작용한다.
+  choices:
+    - "6"
+    - "9"
+    - "12"
+    - "15"
+format: choice
+answer:
+  value: "15"
+  choice: 4
+status: published
+difficulty: hard
+concepts:
+  - label: 필릿용접의 목두께
+    course2015: 기계설계
+  - label: 원환 단면의 비틀림
+    course2015: 기계설계
+related: []
+hint: 파괴를 따지는 단면의 두께(목두께)를 먼저 구하고, 그만큼 바깥으로 두꺼워진 고리 단면의 비틀림으로 본다.
+firstIdea: 다리 길이 $f$의 필릿 목두께는 $f\cos45^\circ$다.
+steps:
+  - title: 목두께
+    body: $a=f\cos45^\circ=\dfrac{10}{\sqrt2}\cdot\dfrac{1}{\sqrt2}=5$ mm. 용접 단면을 안지름 20 mm, 바깥지름 $20+2\times5=30$ mm의 원환으로 본다.
+    why: 필릿용접의 강도는 가장 얇은 목단면을 기준으로 한다.
+  - title: 극단면계수
+    body: $Z_p=\dfrac{\pi(D^4-d^4)}{16D}=\dfrac{3.2\,(30^4-20^4)}{16\times30}=\dfrac{13000}{3}\ \mathrm{mm^3}$.
+    why: 원환의 극관성모멘트를 바깥 반지름으로 나눈 값이다.
+  - title: 최대 전단응력
+    body: $\tau=\dfrac{T}{Z_p}=\dfrac{65000}{13000/3}=15\ \mathrm{kg_f/mm^2}$. 정답은 ④다.
+    why: 비틀림 전단응력은 반지름이 가장 큰 바깥 둘레에서 최대다.
+pitfalls:
+  - 얇은 고리 근사 $T/(2\pi r^2 a)$에 $r=10$을 넣으면 약 20이 되어 선택지에 없다.
+  - 다리 길이 $f$를 목두께로 그대로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 원환 단면 τ=15 코드 검산
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-25
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 4번 일치. 외경 30/내경 20 중공단면 비틀림 τ=65000/4333=15 (목두께식 2T/πad²는 20.3으로 보기 없음)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

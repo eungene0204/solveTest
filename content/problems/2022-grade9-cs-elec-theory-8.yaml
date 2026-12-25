@@ -1,0 +1,83 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.6535, 0.9821, 0.9809 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-8
+  passageOnly: true
+  body: |-
+    그림의 회로에서 병렬로 연결된 부하의 수전단 전압 $V_r$이 2,000 [V]일 때, 부하의 합성역률과 송전단 전압 $V_s$ [V]는?
+
+    (그림: 선로 9 Ω과 −j3 Ω 직렬, 부하 10 kVA 역률 1.0과 8 kW 역률 0.8 지상의 병렬)
+  choices:
+    - 부하합성역률 0.9, $V_s$ 2,060 [V]
+    - 부하합성역률 0.9, $V_s$ 2,090 [V]
+    - 부하합성역률 $\dfrac{3\sqrt{10}}{10}$, $V_s$ 2,060 [V]
+    - 부하합성역률 $\dfrac{3\sqrt{10}}{10}$, $V_s$ 2,090 [V]
+format: choice
+answer:
+  value: 부하합성역률 0.9, $V_s$ 2,060 [V]
+  choice: 1
+  additionalChoices:
+    - 2
+    - 3
+    - 4
+status: published
+difficulty: standard
+concepts:
+  - label: 복소전력
+    course2015: 전기이론
+  - label: 합성역률
+    course2015: 전기이론
+  - label: 선로 전압강하
+    course2015: 전기이론
+related: []
+hint: 두 부하의 유효전력과 무효전력을 따로 더한 뒤, 선로 임피던스의 리액턴스 부호를 그림에서 확인하세요.
+firstIdea: 복소전력을 합해 부하 전류를 구하고 $V_s = V_r + IZ$를 계산합니다.
+steps:
+  - title: 합성 부하
+    body: 10 kVA(역률 1)는 10 kW, 8 kW(0.8 지상)는 무효 6 kvar입니다. 합계 $P=18$ kW, $Q=6$ kvar이고 역률은 $\dfrac{18}{\sqrt{18^2+6^2}} = \dfrac{3\sqrt{10}}{10}$입니다.
+    why: 유효·무효전력은 각각 더할 수 있지만 피상전력은 크기끼리 더할 수 없습니다.
+  - title: 부하 전류
+    body: $V_r$을 기준으로 $I = (18000 - j6000)/2000 = 9 - j3$ A입니다.
+    why: 지상 부하의 전류는 전압보다 뒤집니다.
+  - title: 송전단 전압
+    body: |-
+      그림대로 $Z = 9 - j3$ Ω이면
+
+      $$
+      \begin{aligned}
+      V_s &= 2000 + (9-j3)(9-j3) \\
+      &= 2072 - j54
+      \end{aligned}
+      $$
+
+      이고 $|V_s| \approx 2072.7$ V입니다. 선택지의 2,060, 2,090 어느 것도 아닙니다.
+    why: 선로가 용량성으로 그려져 있어 그대로 계산해야 합니다.
+  - title: 공식 처리
+    body: 공식 최종정답은 이 문항을 정답 없음으로 처리해 ①~④를 모두 정답으로 인정했습니다. 선로가 $9 + j3$ Ω이었다면 $V_s = 2000 + 90 = 2090$ V로 ④가 되지만, 그림은 $-j3$ Ω입니다.
+    why: 조건과 일치하는 선택지가 없기 때문입니다.
+pitfalls:
+  - −j3 Ω을 +j3 Ω으로 읽으면 2,090 V가 나옵니다.
+  - 10 kVA와 8 kW를 그대로 더해 피상전력을 구하면 역률이 틀립니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형)에서 정답 없음 처리를 확인하고 모든 선택지를 인정 답으로 기록했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 재풀이 |Vs|≈2072.7 V로 맞는 선택지 없음 확인, 합성역률 3√10/10, 공식 정답 없음(additionalChoices 유지)·해설 일치
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

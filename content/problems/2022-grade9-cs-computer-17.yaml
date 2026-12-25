@@ -1,0 +1,60 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 17
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.0524, 0.4957, 0.2453 ]
+problem:
+  passage: 2022-grade9-cs-computer-17
+  passageOnly: true
+  body: 블록체인(Block Chain)에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 블록에는 트랜잭션(Transaction)이 저장되어 있다.
+    - 스마트 컨트랙트(Smart Contract)는 실세계의 계약이 블록체인에서 이루어질 수 있도록 하는 기술이다.
+    - 중앙 서버를 통해 전파된 블록은 네트워크에 참가한 개별 노드에서 유효성을 검증받은 후, 중앙 서버로 다시 전송된다.
+    - 블록체인은 공개범위에 따라 Public 블록체인과 Private 블록체인으로 나눌 수 있다.
+format: choice
+answer:
+  value: 중앙 서버를 통해 전파된 블록은 네트워크에 참가한 개별 노드에서 유효성을 검증받은 후, 중앙 서버로 다시 전송된다.
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 블록체인
+    course2015: 컴퓨터일반
+  - label: 분산 원장
+    course2015: 컴퓨터일반
+related: []
+hint: "블록체인의 저장 내용, 운영 구조, 응용 기술, 유형을 차례로 떠올려 보기와 대조해 보세요."
+firstIdea: 중앙 관리자가 있는 구조인지 P2P 구조인지 확인한다.
+steps:
+  - title: 구조를 확인한다
+    body: 블록체인은 거래를 담은 블록을 참여 노드들이 P2P 방식으로 전파하고 각자 검증·보관하는 분산 원장이다(① 옳음).
+    why: 중앙 기관 없이 신뢰를 만드는 것이 목적이다.
+  - title: ③을 판정한다
+    body: 블록은 중앙 서버를 거치지 않고 노드 사이에 직접 전파되며, 검증 뒤 중앙 서버로 되돌려 보내지도 않는다. ③이 틀렸다.
+    why: 중앙 서버가 있으면 분산 합의 구조가 아니다.
+  - title: 나머지를 확인한다
+    body: 스마트 컨트랙트는 계약 조건을 코드로 실행하는 기술이고(②), 공개 범위에 따라 Public·Private으로 나눌 수 있다(④).
+    why: 컨소시엄 블록체인은 그 중간 형태로 함께 소개되기도 한다.
+pitfalls:
+  - '"개별 노드에서 유효성 검증" 부분만 보고 옳다고 판단하기 쉽다. 앞뒤의 중앙 서버가 오류다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 ③(전파 주체)을 지목해 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

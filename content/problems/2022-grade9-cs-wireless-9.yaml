@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-wireless
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.6291, 0.9822, 0.7836 ]
+problem:
+  passage: 2022-grade9-cs-wireless-9
+  passageOnly: true
+  body: 증폭기의 입력신호가 15 [mW]이고 입력잡음이 0.3 [mW], 출력신호가 240 [mW]이고 출력잡음이 48 [mW]일 때, 잡음지수(NF, noise figure)[dB]는?
+  choices:
+    - −20
+    - −10
+    - "10"
+    - "20"
+format: choice
+answer:
+  value: "10"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 잡음지수
+    course2015: 무선공학개론
+  - label: SNR
+    course2015: 무선공학개론
+related: []
+hint: 잡음지수는 입력과 출력에서의 신호 대 잡음비를 비교한 값입니다. 신호와 잡음의 증폭률이 같은지 확인해 보세요.
+firstIdea: $NF = 10\log_{10}\dfrac{SNR_{in}}{SNR_{out}}$를 계산한다.
+steps:
+  - title: 두 SNR
+    body: $SNR_{in} = 15/0.3 = 50$, $SNR_{out} = 240/48 = 5$.
+    why: 잡음지수는 SNR의 저하 정도다.
+  - title: dB 변환
+    body: $F = 50/5 = 10$, $NF = 10\log_{10}10 = 10$ dB (③).
+    why: 전력비이므로 10을 곱한 로그를 쓴다.
+pitfalls:
+  - 비를 거꾸로 놓으면 $-10$ dB, 20log를 쓰면 20 dB가 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인, 코드 검산(NF 10 dB)
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,73 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.5217 ]
+problem:
+  passage: 2022-grade9-cs-computer-6
+  passageOnly: true
+  body: |-
+    C 언어에서 함수 호출 시 매개변수 전달 방법에는 값에 의한 호출(Call by Value)과 참조에 의한 호출(Call by Reference)이 있다. C 프로그램 코드가 다음과 같을 때 설명으로 옳지 않은 것은?
+
+    `int get_average(int score[], int n) {`
+    `int i, sum;`
+    `for(i = 0; i < n; i++)`
+    `sum += score[i];`
+    `return sum / n;`
+    `}`
+    `void main(void) {`
+    `int score[3] = { 1, 2, 5 };`
+    `printf("%d\n", get_average(score, 3));`
+    `}`
+  choices:
+    - 전달할 데이터의 양이 많을 경우에는 참조에 의한 호출이 효율적이다.
+    - 값에 의한 호출로 전달된 데이터는 호출된 함수에서 값을 변경하더라도 함수 종료 후 해당 함수를 호출한 상위 함수에 반영되지 않는다.
+    - 값에 의한 호출은 함수 호출 시 데이터 복사가 발생한다.
+    - 위의 프로그램에서 함수 get_average()를 호출하는 데 사용한 매개변수 score는 값에 의한 호출로 처리된다.
+format: choice
+answer:
+  value: 위의 프로그램에서 함수 get_average()를 호출하는 데 사용한 매개변수 score는 값에 의한 호출로 처리된다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 매개변수 전달
+    course2015: 컴퓨터일반
+  - label: 배열과 포인터
+    course2015: 컴퓨터일반
+related: []
+hint: "두 전달 방식의 차이를 정리한 뒤, 코드에서 함수에 건네는 인자의 타입을 확인해 보세요."
+firstIdea: 매개변수 선언 `int score[]` 가 어떤 타입으로 해석되는지 확인한다.
+steps:
+  - title: 배열 인자의 실체를 본다
+    body: 함수 인자로 쓴 배열 이름 `score` 는 첫 원소의 주소로 바뀌고, 매개변수 `int score[]` 는 `int *score` 와 같다.
+    why: C는 배열 전체를 복사해 넘기지 않기 때문이다.
+  - title: ④를 판정한다
+    body: 원소를 복사하지 않고 주소를 넘기므로 함수 안에서 `score[i]` 를 바꾸면 `main` 의 배열이 바뀐다. 시험에서는 이를 참조에 의한 호출(효과)로 보므로 "값에 의한 호출"이라는 ④가 틀렸다.
+    why: 호출한 쪽 원본에 접근할 수 있는지가 두 방식의 구분 기준이다.
+  - title: 나머지를 확인한다
+    body: 값에 의한 호출은 데이터를 복사하고(③), 함수 안의 변경이 원본에 반영되지 않는다(②). 데이터가 많으면 복사를 피하는 참조 전달이 효율적이다(①).
+    why: 복사 비용은 데이터 크기에 비례한다.
+pitfalls:
+  - C에는 엄밀히는 주소값을 복사해 넘기는 방식만 있지만, 배열 전달은 원본을 바꿀 수 있어 참조에 의한 호출로 다룬다.
+  - 코드의 `sum` 이 초기화되지 않은 점은 이 문제의 판단 대상이 아니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 요약된 숨은 본문을 원문 발문·코드로 교체, 힌트의 배열 인자 지목 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

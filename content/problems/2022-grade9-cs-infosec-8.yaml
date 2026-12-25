@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-infosec
+  part: elective
+number: 8
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.3681, 0.9821, 0.4953 ]
+problem:
+  passage: 2022-grade9-cs-infosec-8
+  passageOnly: true
+  body: 비트코인 블록 헤더의 구조에서 머클 루트에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 머클 트리 루트의 해시값이다.
+    - 머클 트리는 이진트리 형태이다.
+    - SHA-256으로 해시값을 계산한다.
+    - 필드의 크기는 64바이트이다.
+format: choice
+answer:
+  value: 필드의 크기는 64바이트이다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 비트코인 블록 헤더
+    course2015: 정보보호론
+  - label: 머클 트리
+    course2015: 정보보호론
+related: []
+hint: "머클 루트가 만들어지는 과정과 블록 헤더에 저장되는 값의 형태를 떠올려 보세요."
+firstIdea: 머클 루트가 어떤 함수의 출력인지 확인한다.
+steps:
+  - title: 머클 트리
+    body: 거래들의 해시를 둘씩 묶어 다시 해시하는 과정을 반복한 이진 트리이며, 꼭대기 값이 머클 루트다(①②).
+    why: 한 값으로 모든 거래의 변조 여부를 확인하기 위한 구조다.
+  - title: 해시와 크기
+    body: 비트코인은 SHA-256을 두 번 적용해 계산한다(③). 출력은 256비트, 즉 32바이트이므로 64바이트라는 ④가 틀렸다.
+    why: $256 \div 8 = 32$이며 16진수로 적으면 64자리가 된다.
+pitfalls:
+  - 16진수 문자열 64자리를 64바이트로 착각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 힌트가 ④(바이트 환산)를 지목해 교체, 32바이트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

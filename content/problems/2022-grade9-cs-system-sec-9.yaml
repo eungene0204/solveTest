@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 9
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.5932, 0.9821, 0.807 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-9
+  passageOnly: true
+  body: S/MIME에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 서명된 데이터(signed data)의 디지털 서명은 메시지 다이제스트를 서명자의 개인키로 암호화한 것으로, 서명과 함께 메시지 내용은 base64로 부호화된다.
+    - 서명과 봉인된 데이터(signed and enveloped data)는 서명만 하거나 암호화만 한 개체들이 중첩된 것으로, 암호화한 데이터를 서명하거나 서명한 데이터를 암호화할 수 있다.
+    - 디지털 서명만을 base64로 부호화한 클리어 서명 데이터 (clear-signed data)의 경우, S/MIME 기능을 갖추지 않은 수신자도 서명을 검증하고 메시지의 내용을 볼 수 있도록 지원한다.
+    - X.509의 버전 3을 따르는 공개키 인증서를 사용한다.
+format: choice
+answer:
+  value: 디지털 서명만을 base64로 부호화한 클리어 서명 데이터 (clear-signed data)의 경우, S/MIME 기능을 갖추지 않은 수신자도 서명을 검증하고 메시지의 내용을 볼 수 있도록 지원한다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: S/MIME
+    course2015: 정보시스템 보안
+  - label: 클리어 서명
+    course2015: 정보시스템 보안
+related: []
+hint: "S/MIME의 데이터 유형마다 무엇이 부호화되는지와, 받는 쪽에 어떤 처리 능력이 필요한지를 함께 정리해 보세요."
+firstIdea: 검증에 필요한 연산을 수행하려면 어떤 기능이 있어야 하는지 따진다.
+steps:
+  - title: 클리어 서명
+    body: clear-signed data는 서명만 base64로 부호화하고 본문은 평문으로 둔다. 그래서 S/MIME 기능이 없어도 **내용은 볼 수 있지만 서명은 검증할 수 없다**. ③은 검증까지 된다고 했으므로 옳지 않다.
+    why: 서명 검증에는 S/MIME 처리 능력이 필요하다.
+  - title: 옳은 설명
+    body: signed data는 서명과 내용을 base64로 부호화하고, signed and enveloped data는 서명과 암호화를 중첩할 수 있으며, 인증서는 X.509 v3를 쓴다. ①②④는 옳다.
+    why: S/MIME의 데이터 유형 정의와 일치한다.
+pitfalls:
+  - "'볼 수 있다'와 '검증할 수 있다'를 한 문장에 묶은 함정이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인; 답이 좁혀지는 힌트를 접근 안내로 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

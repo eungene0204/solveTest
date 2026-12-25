@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-arch-struct
+  part: elective
+number: 18
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.5104, 0.9821, 0.6584 ]
+problem:
+  passage: 2022-grade9-cs-arch-struct-18
+  passageOnly: true
+  body: 철근의 정착에 대한 설명으로 옳지 않은 것은?
+  choices:
+    - 정착길이는 위험단면에서 철근의 설계기준항복강도를 발휘하는 데 필요한 최소한의 묻힘길이를 말한다.
+    - 인장 이형철근의 정착길이는 항상 300 mm 이상이어야 한다.
+    - 압축 이형철근의 정착길이는 항상 200 mm 이상이어야 한다.
+    - 단부에 표준갈고리가 있는 인장 이형철근의 정착길이는 항상 $4d_b$ 이상, 또한 100 mm 이상이어야 한다.
+format: choice
+answer:
+  value: 단부에 표준갈고리가 있는 인장 이형철근의 정착길이는 항상 $4d_b$ 이상, 또한 100 mm 이상이어야 한다.
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 철근의 정착길이
+    course2015: 건축구조
+related: []
+hint: '정착길이의 정의를 먼저 확인하고, 철근의 응력 상태와 단부 조건별 최소 길이를 나누어 정리해 보자.'
+firstIdea: '인장 300 mm, 압축 200 mm, 표준갈고리의 하한을 각각 확인한다.'
+steps:
+  - title: 정의와 직선철근
+    body: 정착길이는 위험단면에서 설계기준항복강도를 발휘하는 데 필요한 최소 묻힘길이이고(①), 인장 이형철근은 300 mm 이상(②), 압축 이형철근은 200 mm 이상(③)이다.
+    why: 압축은 균열 영향이 적고 단부 지압이 도와 하한이 더 짧다.
+  - title: 표준갈고리
+    body: 표준갈고리 인장철근의 정착길이는 $8d_b$ 이상이고 150 mm 이상이어야 한다. ④는 $4d_b$, 100 mm라고 했으므로 옳지 않다. 정답은 ④이다.
+    why: 갈고리가 있어도 굽힘부 앞의 콘크리트 파쇄를 막을 최소 길이가 필요하다.
+pitfalls:
+  - 갈고리가 있으면 하한도 아주 작아진다고 여겨 ④를 맞는 설명으로 넘기기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 갈고리 8db·150mm 확인, 띄어쓰기 수정, 힌트 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

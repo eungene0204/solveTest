@@ -1,0 +1,71 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 7
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.3403, 0.9821, 0.6268 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-7
+  passageOnly: true
+  body: |-
+    그림의 회로에서 저항 $R_L$이 변화함에 따라 저항 3 [Ω]에 전달되는 전력에 대한 설명으로 옳은 것은?
+
+    (그림: 200 V 전원·5 Ω·5 Ω의 왼쪽 회로가 4 A 전류원을 통해 오른쪽에 연결. 전류원 출력 마디에 5 Ω이 접지로, 1 Ω이 직렬로 이어지고 그 끝에 $R_L$과 3 Ω이 병렬)
+  choices:
+    - 저항 $R_L$ = 3 [Ω]일 때 저항 3 [Ω]에 최대전력이 전달된다.
+    - 저항 $R_L$ = 6 [Ω]일 때 저항 3 [Ω]에 최대전력이 전달된다.
+    - 저항 $R_L$의 값이 클수록 저항 3 [Ω]에 전달되는 전력이 커진다.
+    - 저항 $R_L$의 값이 작을수록 저항 3 [Ω]에 전달되는 전력이 커진다.
+format: choice
+answer:
+  value: 저항 $R_L$의 값이 클수록 저항 3 [Ω]에 전달되는 전력이 커진다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 전류 분배
+    course2015: 전기이론
+  - label: 최대전력 전달
+    course2015: 전기이론
+related: []
+hint: 전력을 받는 저항이 어느 것인지, 변하는 저항이 그 저항과 어떻게 연결되어 있는지 보세요.
+firstIdea: 전류원 왼쪽 회로는 오른쪽 전류에 영향을 주지 않으므로 4 A 전류원부터 오른쪽만 봅니다.
+steps:
+  - title: 회로 단순화
+    body: 전류원과 직렬인 왼쪽 부분은 제외하고, 4 A가 5 Ω과 $1 + (R_L\parallel3)$ Ω 두 경로로 나뉜다고 봅니다.
+    why: 전류원이 가지 전류를 4 A로 고정하기 때문입니다.
+  - title: 3 Ω 전류
+    body: |-
+      전류분배를 두 번 적용하면
+
+      $$
+      I_3 = \dfrac{20R_L}{9R_L+18}
+      $$
+
+      입니다.
+    why: 1 Ω 전류를 먼저 구하고 $R_L$과 3 Ω 사이에서 다시 나눕니다.
+  - title: 증감 판단
+    body: $I_3 = \dfrac{20}{9+18/R_L}$이므로 $R_L$이 커질수록 계속 증가하고, 전력 $3I_3^2$도 커집니다.
+    why: 극대점이 없는 단조 증가라서 특정 값에서 최대가 되지 않습니다.
+pitfalls:
+  - 최대전력 전달 조건은 전력을 받는 저항 자체를 바꿀 때 쓰는 조건입니다. 여기서는 3 Ω이 고정이고 $R_L$이 변하므로 ①·②처럼 특정 값에서 최대가 되지 않습니다.
+  - $R_L$이 작으면 전류가 $R_L$ 쪽으로 빠져 3 Ω의 전력이 줄어듭니다(④).
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. I3=20RL/(9RL+18) 유도 확인, 단조증가 일치
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

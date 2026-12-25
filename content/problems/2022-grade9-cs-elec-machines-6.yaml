@@ -1,0 +1,58 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-machines
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.775, 0.4957, 0.8379 ]
+problem:
+  passage: 2022-grade9-cs-elec-machines-6
+  passageOnly: true
+  body: 여자전류와 철손을 구할 수 있는 변압기 시험은?
+  choices:
+    - 극성 시험
+    - 단락 시험
+    - 무부하 시험
+    - 온도 상승 시험
+format: choice
+answer:
+  value: 무부하 시험
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 무부하 시험
+    course2015: 전기기기
+  - label: 철손
+    course2015: 전기기기
+related: []
+hint: 철손과 동손이 각각 전압과 전류 중 무엇에 좌우되는지 생각하고, 시험마다 무엇을 정격값으로 주는지 비교해 보세요.
+firstIdea: 철손은 전압에, 동손은 전류에 의해 결정됩니다.
+steps:
+  - title: 무부하 상태
+    body: 2차를 개방하고 1차에 정격전압을 가하면 흐르는 전류는 여자전류이고 입력은 거의 철손입니다.
+    why: 부하전류가 없어 동손이 매우 작습니다.
+  - title: 다른 시험
+    body: 단락 시험은 임피던스 전압과 동손(임피던스 와트)을 구합니다.
+    why: 낮은 전압으로 정격전류를 흘리므로 철손은 무시됩니다.
+pitfalls:
+  - 단락 시험(②)은 동손·권선 임피던스를 구하는 시험입니다.
+  - 극성 시험과 온도 상승 시험은 손실 분리용이 아닙니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 답 일치. 힌트가 "부하 전류가 흐르지 않는"으로 무부하를 바로 드러내 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 15
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.0524, 0.4957, 0.2594 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-15
+  passageOnly: true
+  body: |-
+    그림과 같이 부정정보에 집중하중과 등분포하중이 작용할 때, B 지점에서 반력의 크기[kN]는? (단, 보의 자중은 무시한다)
+
+    (그림: A 고정, B 롤러, 지간 10 m, 중앙에 8 kN, 전 구간 2 kN/m)
+  choices:
+    - "5"
+    - "6.5"
+    - "7.5"
+    - "10"
+format: choice
+answer:
+  value: "10"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: 부정정보
+    course2015: 응용역학개론
+  - label: 변위일치법
+    course2015: 응용역학개론
+related: []
+hint: 일단 고정 타단 이동 보의 두 하중 반력을 각각 구해 더해 보세요.
+firstIdea: B의 처짐이 0인 적합조건(변위일치)입니다.
+steps:
+  - title: 등분포하중
+    body: $R_{B1} = \dfrac{3wL}{8} = \dfrac{3\times2\times10}{8} = 7.5$ kN입니다.
+    why: 캔틸레버 처짐 $wL^4/8EI$를 $R L^3/3EI$로 되돌립니다.
+  - title: 중앙 집중하중
+    body: $R_{B2} = \dfrac{5P}{16} = 2.5$ kN입니다.
+    why: 중앙 하중에 의한 자유단 처짐 $5PL^3/48EI$를 되돌립니다.
+  - title: 합
+    body: $R_B = 7.5 + 2.5 = 10$ kN입니다.
+    why: 선형이므로 중첩합니다.
+pitfalls:
+  - 집중하중 반력을 빠뜨리면 7.5 kN입니다.
+  - 단순보로 착각하면 14 kN이 나옵니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

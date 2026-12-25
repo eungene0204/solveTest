@@ -1,0 +1,66 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 6
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.0178, 0.7851, 0.4957, 0.9807 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-6
+  passageOnly: true
+  body: |-
+    다음에서 설명하는 전자우편 보안 기술은?
+
+    ○ 종단 사용자에게 투명한 인증 기술을 제공하도록 설계되었다.
+
+    ○ 전자우편 메시지는 전자우편 발신지 관리 도메인의 개인키에 의해 서명된다.
+
+    ○ 서명은 메시지 내용 전체와 메시지 헤더의 일부를 대상으로 한다.
+
+    ○ 수신 측의 MDA(Mail Delivery Agent)는 DNS를 통해 해당 공개키에 접근하여 서명을 검증할 수 있다.
+  choices:
+    - PGP
+    - PEM
+    - MIME
+    - DKIM
+format: choice
+answer:
+  value: DKIM
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: DKIM
+    course2015: 정보시스템 보안
+  - label: 전자우편 보안
+    course2015: 정보시스템 보안
+related: []
+hint: 서명의 주체가 개인 사용자가 아니라 '도메인'이고, 공개키를 어디에서 조회하는지에 주목하세요.
+firstIdea: DNS를 이용한 도메인 단위 서명 기술을 떠올린다.
+steps:
+  - title: DKIM의 특징
+    body: 발신 도메인의 개인키로 본문과 일부 헤더에 서명하고, 수신 측은 **DNS**에 게시된 공개키로 검증한다. 사용자에게는 투명하다. 이는 **DKIM**(④)이다.
+    why: 키의 주인이 도메인이고 조회 경로가 DNS다.
+  - title: 다른 보기
+    body: PGP와 PEM은 종단 사용자 간 서명·암호화 방식이고, MIME은 메일의 내용 형식을 확장하는 규격으로 보안 기능이 아니다.
+    why: 도메인 서명과 DNS 조회를 설명하지 않는다.
+pitfalls:
+  - "'투명한 인증'을 PGP의 종단간 서명과 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 4번 일치, 해설·힌트 확인; 숨은 본문의 줄바꿈 띄어쓰기 오류 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

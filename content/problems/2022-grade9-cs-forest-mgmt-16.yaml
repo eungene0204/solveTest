@@ -1,0 +1,59 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-forest-mgmt
+  part: elective
+number: 16
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.7767, 0.4957, 0.9781 ]
+problem:
+  passage: 2022-grade9-cs-forest-mgmt-16
+  passageOnly: true
+  body: 산림수확조절 방법 중 한즈릭(Hanzlik) 공식에 대한 설명으로 옳은 것은?
+  choices:
+    - 축적을 조정하는 것이 아니라 과숙 임분만이 변하는 것으로 가정하여 전체 윤벌기 동안의 벌채량을 산정하는 것이다.
+    - 표준벌채량 산정을 위한 이용률은 법정림의 생장비율을 의미하며 수확표로부터 구할 수 있다.
+    - 장래 $n$년 후의 임목축적은 $n$년 동안의 벌채량을 공제한 현실재적과 같다는 근거에서 고안된 것이다.
+    - 매년의 벌채량을 추정하기 위해 요구되는 것은 총재적과 윤벌기이다.
+format: choice
+answer:
+  value: 축적을 조정하는 것이 아니라 과숙 임분만이 변하는 것으로 가정하여 전체 윤벌기 동안의 벌채량을 산정하는 것이다.
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: 한즈릭 공식
+    course2015: 임업경영
+related: []
+hint: '한즈릭 공식이 어떤 임분(과숙림)을 대상으로 무엇을 더해 벌채량을 정하는지 떠올린다.'
+firstIdea: '과숙 임분의 재적을 윤벌기에 걸쳐 나누고 생장을 더하는 구조이다.'
+steps:
+  - title: 공식의 구조
+    body: Hanzlik 공식은 $E=\dfrac{V_m}{R}+I$ 꼴로, 과숙 임분의 재적 $V_m$을 윤벌기 $R$에 나누어 벌채하고 미성숙 임분의 연간 생장량 $I$를 더해 연간 벌채량을 정한다. 축적 자체를 조정하지 않고 과숙 임분만 줄어든다고 가정해 전체 윤벌기의 벌채량을 정한다. ①이 옳다.
+    why: 과숙림이 많은 지역을 순차적으로 정리하기 위한 식이다.
+  - title: 나머지 판정
+    body: ② 이용률을 법정림 생장비율로 쓰는 것은 훈데스하겐 계열의 방식이고, ③은 벌채량만 빼고 그동안의 생장을 빼놓아 장래 축적 관계가 맞지 않는다. ④는 총재적이 아니라 과숙 임분 재적을 써야 하고 미성숙 임분의 생장량도 빠졌다.
+    why: 과숙 재적, 윤벌기, 생장량이 함께 필요하다.
+pitfalls:
+  - '"총재적과 윤벌기만"이라고 하면 생장량이 빠진다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 직접 풀이=공식 정답, 숨은 본문·선택지·해설 대조. 선택지 ③의 깨진 글자(n) 복원, 해설의 생장량 정의·③④ 판정 정정
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-25
+    note: 해설·정답을 보지 않은 새 맥락에서 크롭만 보고 재풀이, 정답 1번 일치. 한즐릭은 과숙임분만 변한다고 가정; ②는 훈데스하겐, ④는 만텔
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

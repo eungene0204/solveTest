@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.6913, 0.9821, 0.826 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-19
+  passageOnly: true
+  body: 일반적인 사각형 맞물림 클러치의 턱(claw) 뿌리에 작용하는 굽힘응력에 영향을 주지 않는 것은?
+  choices:
+    - 턱의 높이
+    - 턱의 개수
+    - 접촉 마찰계수
+    - 클러치 바깥지름
+format: choice
+answer:
+  value: 접촉 마찰계수
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 맞물림 클러치
+    course2015: 기계설계
+  - label: 턱의 굽힘응력
+    course2015: 기계설계
+related: []
+hint: 턱 하나를 외팔보로 보고, 힘·팔 길이·단면계수를 정하는 값을 나열한다.
+firstIdea: 맞물림 클러치는 마찰이 아니라 턱의 걸림으로 토크를 전달한다.
+steps:
+  - title: 외팔보 모델
+    body: 턱 뿌리의 굽힘모멘트는 접선력×(턱 높이에 따른 팔 길이)다. 접선력은 토크를 평균 반지름과 턱의 개수로 나눈 값이다.
+    why: 턱이 많을수록 하나가 받는 힘이 준다.
+  - title: 영향 인자
+    body: 턱 높이는 모멘트에, 개수는 하중 분담과 단면에, 바깥지름은 반지름과 단면계수에 영향을 준다. 접촉 마찰계수는 식에 없으므로 정답은 ③이다.
+    why: 힘이 접촉면의 수직력으로 전달된다.
+pitfalls:
+  - 마찰 클러치와 혼동하지 않는다. 마찰계수는 마찰 클러치의 전달 토크에 들어간다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.704, 0.9821, 0.8031 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-10
+  passageOnly: true
+  body: 지름 10 mm 리벳 20개로 강판에 1줄 겹치기 리벳이음을 한 후, 이 강판에 60 kN의 인장력을 가하였다. 이때 리벳 1개에 발생하는 전단응력[MPa]은? (단, $\pi=3$이다)
+  choices:
+    - "30"
+    - "40"
+    - "50"
+    - "60"
+format: choice
+answer:
+  value: "40"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 리벳이음의 전단응력
+    course2015: 기계설계
+related: []
+hint: 리벳 하나가 받는 힘과 리벳 하나에서 잘리려는 면의 수를 확인한다.
+firstIdea: 겹치기 이음은 리벳 하나당 전단면이 한 개다.
+steps:
+  - title: 리벳 1개의 하중
+    body: $60000/20=3000$ N.
+    why: 하중이 리벳에 고르게 나뉜다고 본다.
+  - title: 전단응력
+    body: 단면적 $A=\dfrac{\pi d^2}{4}=\dfrac{3\times100}{4}=75\ \mathrm{mm^2}$, $\tau=3000/75=40$ MPa. 정답은 ②다.
+    why: N/mm²는 MPa와 같다.
+pitfalls:
+  - 겹치기 이음을 양쪽 덮개판 맞대기처럼 2면 전단으로 계산하지 않는다.
+  - 리벳 수로 나누는 것을 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; τ=40 MPa 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-chem-eng
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.8606, 0.9821, 0.9843 ]
+problem:
+  passage: 2022-grade9-cs-chem-eng-10
+  passageOnly: true
+  body: 지열을 이용하는 카르노 열펌프(Carnot heat pump)로 온실을 난방하고 있다. 지열의 열원 온도가 280 K이고 온실의 열손실이 6 kW일 때, 온실 온도를 300 K으로 유지하기 위해 열펌프를 가동하는 데 필요한 최소 동력의 양[W]은?
+  choices:
+    - "375"
+    - "400"
+    - "425"
+    - "450"
+format: choice
+answer:
+  value: "400"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 카르노 열펌프
+    course2015: 화학공학일반
+  - label: 성능계수
+    course2015: 화학공학일반
+related: []
+hint: 정상 온도를 유지하려면 공급열이 얼마여야 하는지부터 정하고, 가역 열펌프의 성능계수를 쓴다.
+firstIdea: 난방용 성능계수는 $T_H/(T_H-T_C)$다.
+steps:
+  - title: 성능계수
+    body: $\mathrm{COP}=\dfrac{300}{300-280}=15$.
+    why: 열펌프의 목적은 고온부에 열을 주는 것이다.
+  - title: 동력
+    body: 열손실 6 kW를 보충해야 하므로 $W=6000/15=400$ W. 정답은 ②다.
+    why: 가역 사이클일 때 동력이 최소다.
+pitfalls:
+  - 냉동기의 $T_C/(T_H-T_C)=14$를 쓰면 약 429 W가 되어 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; 400 W 검산
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

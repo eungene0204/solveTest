@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-system-sec
+  part: elective
+number: 10
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.82, 0.9821, 0.9799 ]
+problem:
+  passage: 2022-grade9-cs-system-sec-10
+  passageOnly: true
+  body: HTTP 버전 1.1에서 정의된 요청 메시지의 메소드에 대한 설명으로 옳은 것은?
+  choices:
+    - GET이 요청하는 웹페이지의 위치는 헤더 라인 안에 명시된다.
+    - 서버가 보내온 쿠키를 저장했다가 반환하는 GET의 경우, 쿠키 정보는 메시지 몸체(body)에 포함된다.
+    - HEAD는 서버로부터 웹페이지 자체가 아닌 웹페이지에 대한 일부 정보를 요청하기 위한 것이다.
+    - PUT은 요구 메시지가 서버에 의해 제대로 처리되는가를 검사하기 위한 에코 반환 용도로 사용된다.
+format: choice
+answer:
+  value: HEAD는 서버로부터 웹페이지 자체가 아닌 웹페이지에 대한 일부 정보를 요청하기 위한 것이다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: HTTP 메소드
+    course2015: 정보시스템 보안
+  - label: 쿠키
+    course2015: 정보시스템 보안
+related: []
+hint: 요청 메시지의 구조(요청 라인·헤더·본문)에서 각 정보가 어디에 놓이는지, 메소드마다 목적이 무엇인지 확인하세요.
+firstIdea: GET의 URL 위치, 쿠키의 위치, HEAD·PUT·TRACE의 역할을 구분한다.
+steps:
+  - title: HEAD
+    body: HEAD는 GET과 같은 응답 헤더만 받고 본문(웹페이지 자체)은 받지 않는다. 페이지의 메타 정보를 확인하는 데 쓰므로 ③이 옳다.
+    why: 본문 전송 없이 정보를 얻는 메소드다.
+  - title: 나머지 선택지
+    body: ① 요청 자원의 위치는 **요청 라인**에 쓴다. ② 쿠키는 `Cookie` **헤더**에 담긴다. ④ 에코 반환으로 처리 과정을 검사하는 메소드는 **TRACE**이고, PUT은 자원을 저장·교체한다.
+    why: 위치와 메소드 이름이 바뀌어 있다.
+pitfalls:
+  - 쿠키를 데이터라서 본문에 싣는다고 생각하기 쉽다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 3번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

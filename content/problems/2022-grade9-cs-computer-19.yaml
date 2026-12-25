@@ -1,0 +1,63 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-computer
+  part: elective
+number: 19
+paperType: ga
+paperPage: 3
+paperCrop: [ 0.0178, 0.7214, 0.4957, 0.9826 ]
+problem:
+  passage: 2022-grade9-cs-computer-19
+  passageOnly: true
+  body: |-
+    (가)에 들어갈 어드레싱 모드로 옳은 것은?
+
+    (가) 는 명령어가 피연산자의 주소를 가지고 있는 레지스터를 지정한다. 즉, 선택된 레지스터는 피연산자 그 자체가 아니라 피연산자의 주소이다. 일반적으로 이 모드를 사용할 때에 프로그래머는 이전의 명령어에서 레지스터가 피연산자의 주소를 가졌는지를 확인해 보아야 한다.
+  choices:
+    - 레지스터 간접 모드(Register Indirect mode)
+    - 레지스터 모드(Register mode)
+    - 간접 주소 모드(Indirect Addressing mode)
+    - 인덱스 어드레싱 모드(Indexed Addressing mode)
+format: choice
+answer:
+  value: 레지스터 간접 모드(Register Indirect mode)
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: 주소 지정 방식
+    course2015: 컴퓨터일반
+  - label: 레지스터 간접
+    course2015: 컴퓨터일반
+related: []
+hint: 명령어가 지정한 곳에 무엇이 들어 있고, 실제 데이터는 어디에 있는지를 따라가 보세요.
+firstIdea: 명령어 → 레지스터 → 메모리의 경로를 확인한다.
+steps:
+  - title: 경로를 그린다
+    body: 명령어는 레지스터를 가리키고, 레지스터에는 주소가 있으며, 피연산자는 그 주소의 메모리에 있다.
+    why: 지문이 레지스터 값이 피연산자가 아니라 주소라고 말한다.
+  - title: 이름을 대응시킨다
+    body: 레지스터를 거쳐 메모리를 참조하므로 레지스터 간접 모드다. 레지스터 모드는 레지스터 값 자체가 피연산자다.
+    why: 간접의 매개가 레지스터인지가 기준이다.
+  - title: 다른 방식과 구분한다
+    body: 간접 주소 모드는 명령어의 주소 필드가 가리키는 메모리에 유효 주소가 있고, 인덱스 모드는 인덱스 레지스터 값에 주소 필드를 더한다.
+    why: 유효 주소를 얻는 방법이 서로 다르다.
+pitfalls:
+  - '"간접"이라는 말만 보고 ③을 고르기 쉽다. 주소를 담은 곳이 레지스터인지 메모리인지 확인한다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭 대조·독립 풀이 답 일치. 숨은 지문을 원문대로 교체
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-safety-mgmt
+  part: elective
+number: 19
+paperType: ga
+paperPage: 2
+paperCrop:
+  - 0.5042
+  - 0.5469
+  - 0.9821
+  - 0.765
+problem:
+  passage: 2022-grade9-cs-safety-mgmt-19
+  passageOnly: true
+  body: |-
+    산업재해율 평가 방법 중 Safe-T-Score를 산출하는 다음 식에서 (가) ~ (다)에 들어갈 내용을 바르게 연결한 것은?
+    $$
+    \text{Safe-T-Score}=\frac{\text{(가)}-\text{(나)}}{\sqrt{\dfrac{\text{(다)}}{\text{현재근로총시간수}}\times10^6}}
+    $$
+  choices:
+    - (가) 현재빈도율, (나) 과거빈도율, (다) 현재빈도율
+    - (가) 현재빈도율, (나) 과거빈도율, (다) 과거빈도율
+    - (가) 현재강도율, (나) 과거강도율, (다) 현재강도율
+    - (가) 현재강도율, (나) 과거강도율, (다) 과거강도율
+format: choice
+answer:
+  value: (가) 현재빈도율, (나) 과거빈도율, (다) 과거빈도율
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: Safe-T-Score
+    course2015: 안전관리론
+  - label: 빈도율
+    course2015: 안전관리론
+related: []
+hint: "이 지표가 무엇과 무엇을 비교하는지, 식의 단위가 어떤 재해율의 정의에 맞는지 생각해 보자."
+firstIdea: 통계 검정처럼 (관측−기준)/표준오차 꼴로 읽는다.
+steps:
+  - title: 빈도율을 쓰는 이유
+    body: $10^6$시간 기준의 지표는 도수(빈도)율이다. 강도율은 1,000시간당 손실일수라서 이 식과 맞지 않는다.
+    why: 분모의 $10^6$은 빈도율의 단위를 맞춘 것이다.
+  - title: 표준오차의 기준
+    body: 분자는 (현재 빈도율 − 과거 빈도율)이고, 분모의 표준오차는 '과거와 같은 수준'이라는 가정 아래 계산하므로 과거 빈도율을 쓴다.
+    why: 귀무가설(과거와 동일)의 분산을 기준으로 변화를 판단한다.
+pitfalls:
+  - 분모에 현재 빈도율을 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문 대조, 해설 전 풀이 일치. Safe-T-Score 식 확인, 힌트 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

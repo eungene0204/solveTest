@@ -1,0 +1,64 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-elec-theory
+  part: elective
+number: 9
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.0516, 0.4957, 0.3094 ]
+problem:
+  passage: 2022-grade9-cs-elec-theory-9
+  passageOnly: true
+  body: |-
+    그림의 회로에서 스위치 S가 충분히 긴 시간 동안 닫혀있다가 t = 0에서 개방된 직후의 커패시터 전압 $V_C(0^+)$ [V]는?
+
+    (그림: 10 V 전원과 1 Ω 직렬, 2 Ω 병렬, 스위치 S 오른쪽에 3 F 커패시터와 20 A 전류원이 병렬)
+  choices:
+    - "10"
+    - "15"
+    - "20"
+    - "25"
+format: choice
+answer:
+  value: "20"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: 커패시터 초기조건
+    course2015: 전기이론
+  - label: 직류 정상상태
+    course2015: 전기이론
+related: []
+hint: 스위칭 직후에도 커패시터에서 변하지 않는 양이 무엇인지 생각해 보세요.
+firstIdea: $V_C(0^+) = V_C(0^-)$이므로 열기 전 정상상태를 풉니다.
+steps:
+  - title: 정상상태 등가
+    body: S가 닫힌 지 오래되면 커패시터는 개방으로 봅니다.
+    why: 직류 정상상태에서는 커패시터 전류가 0입니다.
+  - title: 마디 방정식
+    body: 윗마디 전압 V에 대해 $\dfrac{10-V}{1} + 20 = \dfrac{V}{2}$이므로 $V = 20$ V입니다.
+    why: 전압원 가지와 전류원이 넣는 전류가 2 Ω으로 빠집니다.
+  - title: 연속성
+    body: 커패시터 전압은 순간적으로 바뀌지 않으므로 $V_C(0^+) = 20$ V입니다.
+    why: 전압이 불연속으로 뛰려면 무한대 전류가 필요합니다.
+pitfalls:
+  - 스위치를 연 뒤의 회로로 초기값을 구하면 안 됩니다. 개방 후 전류원은 전압을 계속 올릴 뿐입니다.
+  - 10 V 전원만 고려하면 20/3 V가 되어 전류원의 기여가 빠집니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

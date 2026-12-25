@@ -1,0 +1,63 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-applied-mech
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.2965, 0.9821, 0.5121 ]
+problem:
+  passage: 2022-grade9-cs-applied-mech-12
+  passageOnly: true
+  body: |-
+    그림과 같이 내민보에 집중 모멘트와 선형 분포하중이 작용하여 A 지점의 수직반력($V_A$)의 크기가 0일 때, B 지점의 수직반력($V_B$)의 크기[kN]는? (단, 보의 자중은 무시하고, w는 선형 분포하중의 최대 크기이다)
+
+    (그림: A에 60 kN·m 모멘트, AB 6 m, B 오른쪽 3 m 내민 구간에 B에서 0, 끝에서 w인 삼각형 분포하중)
+  choices:
+    - "15"
+    - "30"
+    - "45"
+    - "60"
+format: choice
+answer:
+  value: "30"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: 내민보 반력
+    course2015: 응용역학개론
+  - label: 분포하중
+    course2015: 응용역학개론
+related: []
+hint: A 반력이 0이라는 조건을 B점 모멘트 평형에 사용해 보세요.
+firstIdea: 삼각형 하중의 합력과 작용점을 먼저 구합니다.
+steps:
+  - title: 분포하중 합력
+    body: 합력 $= \tfrac12\times3\times w = 1.5w$, B에서 2 m 위치입니다.
+    why: 삼각형의 도심은 큰 쪽에서 1/3 지점입니다.
+  - title: B점 모멘트
+    body: $V_A=0$이므로 $60 = 1.5w\times2 = 3w$, $w = 20$ kN/m입니다.
+    why: A의 모멘트가 분포하중 모멘트와 균형을 이룹니다.
+  - title: 수직 평형
+    body: $V_B = 1.5w = 30$ kN입니다.
+    why: 수직력은 V_A와 V_B뿐이며 V_A=0입니다.
+pitfalls:
+  - 삼각형 도심을 B에서 1 m로 두면 w = 40, V_B = 60이 됩니다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 열람 전 풀이가 정답과 일치, 힌트·해설 이상 없음
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

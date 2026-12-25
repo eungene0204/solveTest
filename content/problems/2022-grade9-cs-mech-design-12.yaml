@@ -1,0 +1,57 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-mech-design
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.0178, 0.0524, 0.4957, 0.1592 ]
+problem:
+  passage: 2022-grade9-cs-mech-design-12
+  passageOnly: true
+  body: 평벨트 전동에서 벨트에 작용하는 긴장측 장력 900 N, 벨트의 허용인장응력 2 N/mm², 두께 2 mm, 이음효율이 90 %일 때, 벨트의 최소 폭[mm]은? (단, 벨트에 작용하는 원심력 및 굽힘응력은 무시한다)
+  choices:
+    - "125"
+    - "250"
+    - "375"
+    - "500"
+format: choice
+answer:
+  value: "250"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 벨트의 허용장력
+    course2015: 기계설계
+  - label: 이음효율
+    course2015: 기계설계
+related: []
+hint: 벨트 단면이 실제로 견딜 수 있는 힘을 식으로 쓴다. 이음부가 약하다는 점을 반영한다.
+firstIdea: 긴장측 장력이 가장 크므로 이를 기준으로 폭을 정한다.
+steps:
+  - title: 강도식
+    body: $T_t=\sigma_a\, t\, b\, \eta$.
+    why: 이음효율만큼 허용할 수 있는 장력이 줄어든다.
+  - title: 폭 계산
+    body: $b=\dfrac{900}{2\times2\times0.9}=250$ mm. 정답은 ②다.
+    why: 응력 N/mm²와 길이 mm를 그대로 쓴다.
+pitfalls:
+  - 이음효율은 분모에 곱한다. 분자에 곱하면 폭이 작게 나온다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭·숨은 본문·선택지 대조, 해설 전 직접 풀이 정답 일치, 힌트·단계 확인; b=250 mm 검산, 본문 N/mm2→N/mm²
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

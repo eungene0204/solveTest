@@ -1,0 +1,55 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-electronics
+  part: elective
+number: 12
+paperType: ga
+paperPage: 2
+paperCrop: [ 0.5042, 0.0525, 0.9821, 0.2307 ]
+problem:
+  passage: 2022-grade9-cs-electronics-12
+  passageOnly: true
+  body: 입력 $X$와 $Y$의 합 $S$(sum)와 캐리 $C$(carry)를 출력하는 반가산기 회로에서 출력 $C$와 $S$의 논리식은? (단, 입력 $X$와 $Y$는 1비트 2진 입력이다)
+  choices:
+    - $C=X+Y$, $S=X\oplus Y$
+    - $C=X\cdot Y$, $S=X\oplus Y$
+    - $C=X\oplus Y$, $S=X+Y$
+    - $C=X\oplus Y$, $S=X\cdot Y$
+format: choice
+answer:
+  value: $C=X\cdot Y$, $S=X\oplus Y$
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: 반가산기
+    course2015: 전자공학개론
+related: []
+hint: 두 비트를 더한 네 가지 경우를 표로 만들고 합과 올림을 따로 읽어 보세요.
+firstIdea: (0,0),(0,1),(1,0),(1,1)의 합을 적는다.
+steps:
+  - title: 진리표
+    body: 합의 결과는 00, 01, 01, 10(이진)이다.
+    why: 상위 비트가 캐리다.
+  - title: 논리식
+    body: 캐리는 둘 다 1일 때만 1이므로 $X\cdot Y$, 합은 서로 다를 때 1이므로 $X\oplus Y$ (②).
+    why: 각각 AND와 XOR의 진리표다.
+pitfalls:
+  - 캐리를 OR로 두면 (0,1)에서 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 크롭과 본문·선택지 대조, 해설 열람 전 풀이 답 2번 일치, 해설·힌트 확인
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

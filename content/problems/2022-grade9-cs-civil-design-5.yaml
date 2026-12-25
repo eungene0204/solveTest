@@ -1,0 +1,62 @@
+exam:
+  year: 2022
+  kind: grade9
+  subject: cs-civil-design
+  part: elective
+number: 5
+paperType: ga
+paperPage: 1
+paperCrop: [ 0.5042, 0.0524, 0.9821, 0.1976 ]
+problem:
+  passage: 2022-grade9-cs-civil-design-5
+  passageOnly: true
+  body: 복철근 직사각형보에서 압축철근을 배근하는 이유로 옳지 않은 것은?
+  choices:
+    - 전단철근 등 철근의 조립이 편리하다.
+    - 파괴 시 중립축의 깊이가 감소하며 부재의 연성이 증가한다.
+    - 인장철근의 변형률 증가를 억제함으로써 탄성처짐을 감소시킨다.
+    - 지진하중과 같이 하중의 작용 방향이 달라질 경우에 압축철근이 인장철근의 역할을 할 수 있다.
+format: choice
+answer:
+  value: 인장철근의 변형률 증가를 억제함으로써 탄성처짐을 감소시킨다.
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: 압축철근
+    course2015: 토목설계
+  - label: 연성
+    course2015: 토목설계
+  - label: 처짐
+    course2015: 토목설계
+related: []
+hint: 압축측에 철근을 더했을 때 단면의 힘 평형, 시공, 하중 방향 변화에서 각각 어떤 일이 생기는지 정리해 보세요.
+firstIdea: 압축철근은 압축력의 일부를 분담해 중립축을 올립니다.
+steps:
+  - title: 연성
+    body: 중립축 깊이 c가 줄면 인장철근의 변형률은 커져 연성이 좋아집니다. ②는 옳습니다.
+    why: $\varepsilon_t = \varepsilon_{cu}(d-c)/c$입니다.
+  - title: ③의 오류
+    body: 압축철근은 인장철근 변형률을 억제하지 않고 오히려 늘립니다. 처짐 감소 효과는 주로 크리프·건조수축에 의한 장기처짐에서 나타납니다.
+    why: 탄성처짐은 인장측 강성이 지배합니다.
+  - title: 나머지
+    body: 스터럽 고정(조립), 정·부 모멘트 반복 대응은 압축철근의 실용적 이유입니다.
+    why: 철근 배치상 필요합니다.
+pitfalls:
+  - '"처짐 감소"라는 말만 보고 옳다고 판단하지 말고 원인과 처짐 종류를 확인합니다.'
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-25
+    note: 2022년 4월 2일 시행 국가직 9급 공식 최종정답표(가책형) 해당 과목 행과 정답 번호를 스크립트로 대조했다.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-25
+    note: 작성과 분리한 새 맥락에서 검수. 답 일치. 힌트가 ③(처짐)을 겨냥해 수정
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-25
+    note: 375px Chrome에서 이미지 로드, 힌트·풀이와 단계 링크 및 정답 표시, 가로 넘침과 오류 여부를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개
