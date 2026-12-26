@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math-calc
+  part: elective
+number: 28
+paperType: shared
+paperPage: 15
+paperCrop:
+  - 0.503
+  - 0.137
+  - 0.906
+  - 0.435
+format: choice
+answer:
+  choice: 3
+  value: ③
+status: published
+difficulty: hard
+concepts:
+  - label: 수열의 극한과 교점
+    course2015: 미적분
+hint: 절댓값이 5인 지점을 기준으로 극한함수를 나누세요.
+firstIdea: $(0,5)$에서의 교점을 따로 세고 나머지는 $(0,5)$와 각 점을 잇는 직선의 기울기 범위로 셉니다.
+steps:
+  - title: 극한함수와 연속 조건 구하기
+    body: $|f(x)|>5$에서는 $h=f$, $|f(x)|<5$에서는 $h=g$입니다. $f(x)-5=x^2(x-3)/2$이고 $f(x)+5=(x+2)(x^2-5x+10)/2$입니다. 이차인수는 항상 양수이므로 경계는 $-2,0,3$입니다. $g(-2)=f(-2)=-5$에서 $q=2p+10$을 얻습니다.
+    why: 절댓값이 5인 곳에서 극한은 두 함수값의 평균입니다. 0과 3에서는 두 값이 이미 5입니다.
+  - title: 교점이 생기는 기울기 범위 찾기
+    body: $(0,5)$는 항상 교점입니다. $x<-2$ 또는 $x>3$에서 $(h(x)-5)/x=x(x-3)/2$입니다. 이 식의 값은 왼쪽에서 5보다 크고, 오른쪽에서는 모든 양수를 각각 한 번씩 가집니다. $-2<x<0$에서는 $(px+q)/2$이고 값의 범위는 $(5,p+5)$입니다. $0<x\le3$에서는 기울기가 0입니다.
+    why: 양의 기울기에서 서로 다른 네 교점을 얻으려면 음수 쪽 두 구간에서도 각각 하나씩 만나야 합니다. 경계 $x=-2$는 기울기 5에서 교점 하나만 추가합니다.
+  - title: 정수 조건 적용하기
+    body: $k-1/2^n$은 $k$에 아래에서 접근하므로 $k=6,7,\ldots,p+5$일 때 교점이 네 개입니다. 해당 정수가 $p$개이므로 $p=7$, $q=24$입니다. $h(4)=f(4)=13$이어서 합은 44입니다.
+    why: 상한에 해당하는 $k=p+5$도 충분히 큰 $n$에서 기울기가 상한보다 작습니다.
+pitfalls:
+  - $k-1/2^n$을 처음부터 $k$로 바꾸면 상한에 해당하는 정수를 놓칩니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-27
+    note: EBSi 수학 공식 정답표의 미적분 난과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-27
+    note: 별도 검수에서 공식 문제지 크롭의 조건·도형·선택지와 단계별 계산을 대조했다.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-27
+    note: 해설과 정답표를 보지 않고 연속 조건 및 구간별 교점으로 44를 구했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-27
+    note: 375px에서 원본 PDF 크롭, 정답 표시, 힌트·풀이 접기와 펼치기, 단계 이동 및 가로 넘침을 확인했다.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

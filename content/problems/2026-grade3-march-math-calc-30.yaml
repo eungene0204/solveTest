@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math-calc
+  part: elective
+number: 30
+paperType: shared
+paperPage: 16
+paperCrop:
+  - 0.503
+  - 0.137
+  - 0.906
+  - 0.296
+format: short
+answer:
+  value: "57"
+status: published
+difficulty: hard
+concepts:
+  - label: 등비수열의 극한과 정수 조건
+    course2015: 미적분
+hint: 첫 번째 극한이 0이 되는 경우를 $a=0$과 $a\ne0$으로 나눠 보세요.
+firstIdea: $t=a+b$를 고정하면 두 수열의 밑이 정해지고, 왼쪽 식의 앞 계수만 $a$에 따라 바뀝니다.
+steps:
+  - title: 첫 극한이 0인 경우 세기
+    body: $a=0$이면 $|2t-20|<k$, 즉 $|t-10|<k/2$여야 합니다. 이 범위의 정수 $t$는 $k$가 홀수면 $k$개, 짝수면 $k-1$개입니다. $a\ne0$일 때 첫 극한이 0이려면 정수 밑 $t=0$이어야 하지만, 이때 두 번째 수열의 밑은 $20/k\ge1$입니다.
+    why: 밑의 절댓값이 1보다 작아야 거듭제곱이 0으로 수렴합니다.
+  - title: 양의 극한이 일치하는 경우 세기
+    body: $a\ne0$이고 첫 극한이 양수려면 $t=1$입니다. 이때 오른쪽의 밑은 $18/k$이므로 $k=18$에서만 양의 유한한 극한 1을 얻습니다. 따라서 $|a|=1$인 두 순서쌍이 추가됩니다.
+    why: 정수 밑 $-1$은 계수가 0이 아니면 진동하고, 절댓값이 2 이상인 밑은 유한한 극한을 주지 않습니다.
+  - title: 개수가 19인 경우 합하기
+    body: $k=18$에서는 $17+2=19$개, $k=19,20$에서는 각각 19개입니다. 그보다 작은 $k$에서는 최대 17개입니다. 따라서 $18+19+20=57$입니다.
+    why: 정해진 $a$와 $t$에 대해 $b=t-a$가 유일하게 결정됩니다.
+pitfalls:
+  - 오른쪽 밑이 1일 때의 극한은 0이 아니라 1입니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-27
+    note: EBSi 수학 공식 정답표의 미적분 난과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-27
+    note: 별도 검수에서 공식 문제지 크롭의 조건·도형·선택지와 단계별 계산을 대조했다.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-27
+    note: 해설과 정답표를 보지 않고 두 거듭제곱의 유한 극한 조건을 분류해 57을 구했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-27
+    note: 375px에서 원본 PDF 크롭, 정답 표시, 힌트·풀이 접기와 펼치기, 단계 이동 및 가로 넘침을 확인했다.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

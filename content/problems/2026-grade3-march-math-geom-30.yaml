@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math-geom
+  part: elective
+number: 30
+paperType: shared
+paperPage: 20
+paperCrop:
+  - 0.503
+  - 0.137
+  - 0.906
+  - 0.5
+format: short
+answer:
+  value: "52"
+status: published
+difficulty: hard
+concepts:
+  - label: 타원과 쌍곡선의 초점
+    course2015: 기하
+hint: 점 $H$로 장축 길이를 먼저 표현하고 $Q$에서는 두 초점 거리의 차를 쓰세요.
+firstIdea: 두 이차곡선의 초점 거리 관계를 더하면 $a$에 대한 식이 나옵니다.
+steps:
+  - title: 장축 길이를 $a$로 표현하기
+    body: $c=\sqrt3 a$이고 $P=(-\sqrt3 a,2a)$입니다. 따라서 $PF=4a$이고 $\cos\angle PFA=\sqrt3/2$입니다. $AF=(1+\sqrt3)a$를 직각삼각형 $AFH$에 적용하면 $FH=(3+\sqrt3)a/2$, $AH=(1+\sqrt3)a/2$입니다. 장축 길이 $AH+FH$는 $(2+\sqrt3)a$입니다.
+    why: $H$는 $PF$ 위의 수선의 발이므로 $AF$를 사영하여 $FH$를 얻습니다.
+  - title: 점 $Q$에서 $a$를 결정하기
+    body: 오른쪽 가지 위에서 $F'Q-FQ=2a$입니다. 따라서 $AQ+F'Q=(AQ+FQ)+2a=(4+\sqrt3)a$입니다. 이 값이 $6+8\sqrt3$이므로 $a=2\sqrt3$입니다.
+    why: $AQ+FQ$는 $Q$가 놓인 타원의 장축 길이입니다.
+  - title: 유리수 계수 비교하기
+    body: 장축은 $(2+\sqrt3)2\sqrt3=6+4\sqrt3$입니다. 따라서 $p^2+q^2=36+16=52$입니다.
+    why: $1$과 $\sqrt3$은 유리수 계수를 각각 비교할 수 있습니다.
+pitfalls:
+  - $Q$가 오른쪽 가지에 있으므로 왼쪽 초점 $F'$까지의 거리가 더 깁니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-27
+    note: EBSi 수학 공식 정답표의 기하 난과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-27
+    note: 별도 검수에서 공식 문제지 크롭의 조건·도형·선택지와 단계별 계산을 대조했다.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-27
+    note: 해설과 정답표를 보지 않고 정사영과 초점 거리차를 이용해 52를 구했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-27
+    note: 375px에서 원본 PDF 크롭, 정답 표시, 힌트·풀이 접기와 펼치기, 단계 이동 및 가로 넘침을 확인했다.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

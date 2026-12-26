@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math-calc
+  part: elective
+number: 29
+paperType: shared
+paperPage: 16
+paperCrop:
+  - 0.098
+  - 0.17
+  - 0.495
+  - 0.442
+format: short
+answer:
+  value: "11"
+status: published
+difficulty: hard
+concepts:
+  - label: 도형과 수열의 극한
+    course2015: 미적분
+hint: 각의 조건을 이용해 $R$이 어느 선분의 중점인지 찾으세요.
+firstIdea: 중점 연결 정리로 각을 옮기면 삼각형 $CQR$에서 같은 길이 두 개를 찾을 수 있습니다.
+steps:
+  - title: 중점과 밑변의 절반 구하기
+    body: $PQ$는 $AC$와 평행하므로 $\angle QRC=\angle CAB$입니다. $\angle QCR=\angle BCA$이고 $AC=BC$이므로 $\angle CQR=\angle CAB$도 성립합니다. 따라서 $CR=CQ=2n+1$입니다. 직각삼각형 $ACP$에서 $AP^2=(4n+2)^2-CP^2=n^2$이므로 $AP=n$입니다.
+    why: 삼각형 $CQR$의 밑각은 원래 이등변삼각형의 밑각과 같습니다.
+  - title: 코사인 법칙으로 길이 구하기
+    body: $d=DR$, $s=CR$로 놓습니다. $\angle DRC$는 $\angle CAB$의 보각이므로 코사인은 $-n/(4n+2)$입니다. $DC=2d$에 코사인 법칙을 적용하면 $4d^2=d^2+s^2+nd$입니다. 양의 해는 $d=(n+\sqrt{49n^2+48n+12})/6$입니다.
+    why: 코사인 법칙의 교차항에서 $2s=4n+2$가 약분됩니다.
+  - title: 켤레식을 곱해 극한 구하기
+    body: $d-4n/3=\dfrac{48n+12}{6(\sqrt{49n^2+48n+12}+7n)}$입니다. 분자와 분모를 $n$으로 나누면 극한이 $4/7$이므로 $p+q=11$입니다.
+    why: 서로 가까운 두 항을 빼는 식은 유리화하면 차이가 드러납니다.
+pitfalls:
+  - 코사인 법칙에 쓰는 $\angle DRC$는 밑각의 보각이라 코사인 값의 부호가 바뀝니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-27
+    note: EBSi 수학 공식 정답표의 미적분 난과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-27
+    note: 별도 검수에서 공식 문제지 크롭의 조건·도형·선택지와 단계별 계산을 대조했다.
+  - step: independent-resolve
+    by: Codex
+    date: 2026-12-27
+    note: 해설과 정답표를 보지 않고 중점 연결과 코사인 법칙으로 11을 구했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-27
+    note: 375px에서 원본 PDF 크롭, 정답 표시, 힌트·풀이 접기와 펼치기, 단계 이동 및 가로 넘침을 확인했다.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
