@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math-prob
+  part: elective
+number: 25
+paperType: shared
+paperPage: 10
+paperCrop:
+  - 0.098
+  - 0.138
+  - 0.495
+  - 0.237
+format: choice
+answer:
+  choice: 1
+  value: ①
+status: published
+difficulty: standard
+concepts:
+  - label: 같은 것이 있는 순열
+    course2015: 확률과 통계
+hint: 합이 4인 두 끝 숫자의 조합을 먼저 찾으세요.
+firstIdea: 양 끝을 정하면 가운데에는 남은 다섯 장만 배열하면 됩니다.
+steps:
+  - title: 끝이 1과 3인 경우
+    body: 가운데에는 1, 1, 2, 2, 3이 남습니다. 가운데 배열은 $5!/(2!2!)=30$가지이고, 끝의 순서가 두 가지이므로 60가지입니다.
+    why: 두 끝의 숫자가 다르면 왼쪽과 오른쪽을 바꾼 배열도 따로 셉니다.
+  - title: 양 끝이 모두 2인 경우
+    body: 가운데에는 1, 1, 1, 3, 3이 남으므로 $5!/(3!2!)=10$가지입니다. 두 경우를 더하면 70가지입니다.
+    why: 양 끝이 모두 2인 경우 끝끼리 바꾸어도 배열이 같습니다.
+pitfalls:
+  - 1과 3의 순서를 한 가지만 세면 30가지가 빠집니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 2026년 3월 고3 수학 공식 정답표의 확률과 통계 난과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 공식 PDF에서 발문·배점·조건·선택지와 30번 그림을 대조했다. 원문 조건의 배열 전수 열거 또는 조합 계산으로 정답을 검산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px에서 PDF 크롭과 그림, 문서·수식 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 정답 표시를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

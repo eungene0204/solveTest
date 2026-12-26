@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math-prob
+  part: elective
+number: 27
+paperType: shared
+paperPage: 11
+paperCrop:
+  - 0.098
+  - 0.138
+  - 0.495
+  - 0.26
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+status: published
+difficulty: standard
+concepts:
+  - label: 교집합과 경우의 수
+    course2015: 확률과 통계
+hint: 교집합부터 정하고 그 밖의 원소가 어디에 속할 수 있는지 보세요.
+firstIdea: 절댓값이 가장 큰 원소가 합에 미치는 영향으로 합이 0인 교집합의 형태를 제한합니다.
+steps:
+  - title: 교집합의 가능한 형태 구하기
+    body: 교집합에 4 또는 −4가 한쪽만 있으면, 나머지가 만들 수 있는 합의 절댓값은 최대 3이라 상쇄할 수 없습니다. 두 수를 함께 넣거나 모두 빼고 나면, 같은 이유로 2와 −2도 함께 넣거나 빼야 합니다. 1과 −1도 마찬가지입니다.
+    why: 각 절댓값은 더 작은 양의 절댓값을 모두 더한 값보다 큽니다. 따라서 교집합은 세 부호 쌍 중 한 쌍 이상을 고른 집합입니다.
+  - title: 교집합 밖의 원소 배정하기
+    body: 교집합 밖의 원소는 A에만, B에만, 둘 다 아닌 곳에 놓일 수 있습니다. 한 쌍, 두 쌍, 세 쌍을 골랐을 때를 합하면 $3\cdot3^4+3\cdot3^2+1=271$입니다.
+    why: 교집합에 속하는 원소는 두 집합 모두에 들어가므로 선택이 없습니다.
+pitfalls:
+  - 교집합에 들어가지 않는 원소에도 두 집합에 모두 속하는 경우를 허용하면 교집합이 달라집니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 2026년 3월 고3 수학 공식 정답표의 확률과 통계 난과 대조.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 공식 PDF에서 발문·배점·조건·선택지와 30번 그림을 대조했다. 원문 조건의 배열 전수 열거 또는 조합 계산으로 정답을 검산했다.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px에서 PDF 크롭과 그림, 문서·수식 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 정답 표시를 확인했다.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개
