@@ -1,0 +1,46 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math
+  part: common
+number: 17
+paperType: shared
+paperPage: 6
+paperCrop:
+  - 0.503
+  - 0.498
+  - 0.906
+  - 0.536
+format: short
+answer:
+  value: "15"
+status: published
+difficulty: basic
+concepts:
+  - label: 부정적분과 정적분
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 부정적분의 두 함수값을 빼면 적분상수가 어떻게 되는지 생각해 보세요.
+firstIdea: 한 점에서의 함수값을 이미 알므로 $F(2)-F(1)$만 구하면 됩니다.
+steps:
+  - title: 부정적분의 증가량 구하기
+    body: $F(x)=x^4-x^3+2x+C$입니다. $x=2$일 때 $F(2)=12+C$, $x=1$일 때 $F(1)=2+C$이므로 증가량은 10입니다. 따라서 $F(2)=5+10=15$입니다.
+    why: 같은 부정적분의 두 함수값을 빼면 적분상수가 소거됩니다.
+pitfalls:
+  - $x^4-x^3+2x$에 2를 대입한 12에는 적분상수가 반영되어 있지 않습니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 공식 정답표 공통 영역과 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 공식 문제지의 발문·조건·선택지와 풀이를 대조하고 SymPy로 계산을 별도 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px에서 공식 PDF 범위, 수식과 문서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

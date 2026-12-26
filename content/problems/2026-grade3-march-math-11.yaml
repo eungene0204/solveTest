@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math
+  part: common
+number: 11
+paperType: shared
+paperPage: 4
+paperCrop:
+  - 0.098
+  - 0.138
+  - 0.497
+  - 0.32
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+status: published
+difficulty: standard
+concepts:
+  - label: 정적분과 운동
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 속도가 0이 되는 시각을 찾아 그 전후의 부호를 비교해 보세요.
+firstIdea: 위치는 속도의 적분으로 구합니다. 이동 거리는 방향이 바뀌는 시각에서 구간을 나누어 구할 수 있습니다.
+steps:
+  - title: 위치와 방향 구하기
+    body: 위치 함수는 $P(t)=t^3-12t^2+36t$입니다. 따라서 $P(1)=25$이므로 ㄱ은 옳습니다. 속도를 $3(t-2)(t-6)$으로 인수분해하면 $t=2,6$에서 부호가 모두 바뀌므로 ㄴ도 옳습니다.
+    why: 원점에서 출발하므로 적분상수는 0이고, 속도의 부호가 움직이는 방향을 정합니다.
+  - title: 방향이 바뀌는 곳에서 거리 나누기
+    body: $P(2)=32$, $P(3)=27$입니다. $t=2$까지 32만큼 전진하고, 이후 5만큼 되돌아오므로 이동 거리는 37입니다. ㄷ까지 옳습니다.
+    why: 이동 거리는 방향과 관계없이 각 구간에서 움직인 양을 더합니다.
+pitfalls:
+  - 처음과 끝의 위치만 빼면 변위 27을 얻게 됩니다. 이동 거리를 구할 때는 방향이 바뀌는 곳에서 구간을 나누세요.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 공식 정답표 공통 영역과 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 공식 문제지의 발문·조건·선택지와 풀이를 대조하고 SymPy로 계산을 별도 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px에서 공식 PDF 범위, 수식과 문서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

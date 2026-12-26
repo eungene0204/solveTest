@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math
+  part: common
+number: 19
+paperType: shared
+paperPage: 7
+paperCrop:
+  - 0.098
+  - 0.495
+  - 0.497
+  - 0.547
+format: short
+answer:
+  value: "14"
+status: published
+difficulty: basic
+concepts:
+  - label: 극대와 극소
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 극대인 점에서 도함수가 얼마인지 먼저 써 보세요.
+firstIdea: 극대가 되는 위치에서 $a$를 구하고, 극소가 되는 위치에서 함수값을 써서 $b$를 정합니다.
+steps:
+  - title: 도함수로 극값의 위치 구하기
+    body: $f'(1)=3-12+a=0$에서 $a=9$입니다. 따라서 $f'(x)=3(x-1)(x-3)$이고, $x=3$에서 도함수의 부호가 음수에서 양수로 바뀝니다.
+    why: 감소하다 증가하는 지점이 극소입니다.
+  - title: 극솟값으로 상수항 구하기
+    body: $f(3)=27-54+27+b=b$이므로 $b=5$입니다. 따라서 $a+b=14$입니다.
+    why: 극솟값은 극소가 되는 위치에서의 함수값입니다.
+pitfalls:
+  - 극솟값이 5라는 조건을 $f(5)=0$이나 $f'(5)=0$으로 해석하면 안 됩니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 공식 정답표 공통 영역과 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 공식 문제지의 발문·조건·선택지와 풀이를 대조하고 SymPy로 계산을 별도 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px에서 공식 PDF 범위, 수식과 문서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개

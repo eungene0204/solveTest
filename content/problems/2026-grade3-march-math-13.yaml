@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade3-march
+  subject: math
+  part: common
+number: 13
+paperType: shared
+paperPage: 5
+paperCrop:
+  - 0.098
+  - 0.138
+  - 0.497
+  - 0.237
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+status: published
+difficulty: standard
+concepts:
+  - label: 접선의 방정식
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 점 P에서의 접선을 먼저 구하고 곡선의 식과 연립해 보세요.
+firstIdea: 두 그래프가 만나는 곳은 함수값이 같은 점입니다. 먼저 P에서의 접선과 곡선의 교점을 찾으면 Q에서의 접선을 구할 수 있습니다.
+steps:
+  - title: 접선과 곡선의 나머지 교점 찾기
+    body: $f'(x)=3x^2-8x+6$이므로 $f'(1)=1$이고, P에서의 접선은 $y=x-6$입니다. $f(x)-(x-6)=(x-1)^2(x-2)$이므로 Q는 $(2,-4)$입니다.
+    why: 접선과 곡선이 만나는 곳에서는 두 식의 차가 0입니다.
+  - title: Q에서의 접선으로 삼각형 구하기
+    body: $f'(2)=2$이므로 Q에서의 접선은 $y=2x-8$입니다. 두 절편은 $4,-8$이고 삼각형의 넓이는 $\frac12\cdot4\cdot8=16$입니다.
+    why: 두 좌표축 위에 놓인 변의 길이는 절편의 절댓값입니다.
+pitfalls:
+  - P에서의 접선은 Q를 찾는 데 쓰고, 넓이는 Q에서의 접선으로 구합니다.
+reviews:
+  - step: answer-check
+    by: Codex
+    date: 2026-12-26
+    note: EBSi 공식 정답표 공통 영역과 대조해 일치 확인.
+  - step: solution-review
+    by: Codex
+    date: 2026-12-26
+    note: 공식 문제지의 발문·조건·선택지와 풀이를 대조하고 SymPy로 계산을 별도 검산.
+  - step: mobile-preview
+    by: Codex
+    date: 2026-12-26
+    note: 375px에서 공식 PDF 범위, 수식과 문서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 이동, 정답 표시를 확인.
+changelog:
+  - date: 2026-12-26
+    note: 최초 공개
