@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'grade3-march', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -23,6 +23,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'grade1-sept': '9월 고1 전국연합학력평가',
   'grade2-sept': '9월 고2 전국연합학력평가',
   'grade2-june': '6월 고2 전국연합학력평가',
+  'grade3-march': '3월 고3 전국연합학력평가',
   'grade3-may': '5월 고3 전국연합학력평가',
   'grade3-july': '7월 고3 전국연합학력평가',
   'hanyang-mock': '한양대 모의논술',
@@ -252,7 +253,7 @@ export const AREA_LABEL: Record<Subject, string> = {
   'cs-accounting': '국가직 9급 전문과목 회계학',
 };
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
-export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-june' || kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july' || kind === 'grade3-may';
+export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-june' || kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july' || kind === 'grade3-may' || kind === 'grade3-march';
 
 export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? (e.subject === 'math' ? '자연계열' : '인문계열') : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
@@ -419,6 +420,37 @@ const MAY_2026_GRADE3_EXAMS = MAY_2026_GRADE3_SOURCES.map(([subject, count, pape
   curriculum: '2015',
   paperUrl: MAY_2026_GRADE3_BASE + paper,
   answerKeyUrl: MAY_2026_GRADE3_BASE + key,
+  solutionOnly: true,
+  rights: { ...UNCHECKED, checkedAt: '2026-12-26' },
+}));
+
+// EBSi는 영어 문제지·듣기 자료와 탐구 문제지를 영역별 ZIP으로 제공한다.
+const MARCH_2026_GRADE3_BASE = 'https://wdown.ebsi.co.kr/W61001/01exam/20260324/go3/';
+const MARCH_2026_GRADE3_SOURCES: ReadonlyArray<readonly [Subject, number, string, string, number?]> = [
+  ['korean', 34, 'kor_main_mun_AS73HX15_1.pdf', 'kor_main_ans_B34B5BZB_1.png'],
+  ['korean-speech', 11, 'kor_main_mun_AS73HX15_1.pdf', 'kor_main_ans_B34B5BZB_1.png', 35],
+  ['korean-lang', 11, 'kor_main_mun_AS73HX15_1.pdf', 'kor_main_ans_B34B5BZB_1.png', 35],
+  ['math', 22, 'math_main_mun_MQ748REX_1.pdf', 'math_main_ans_8U122DL9_1.png'],
+  ['math-prob', 8, 'math_main_mun_MQ748REX_1.pdf', 'math_main_ans_8U122DL9_1.png', 23],
+  ['math-calc', 8, 'math_main_mun_MQ748REX_1.pdf', 'math_main_ans_8U122DL9_1.png', 23],
+  ['math-geom', 8, 'math_main_mun_MQ748REX_1.pdf', 'math_main_ans_8U122DL9_1.png', 23],
+  ['english', 45, 'eng_mun_929R79TK.zip', 'eng_main_ans_KQ1T26HW.png'],
+  ['history', 20, 'his_main_mun_11FJ72VL.pdf', 'his_main_ans_6A9X4XU3.png'],
+  ...(['soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture'] as const)
+    .map((subject) => [subject, 20, 'sat_mun_54866985.zip', 'sat_main_ans_416YV53F.png'] as const),
+  ...(['sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1'] as const)
+    .map((subject) => [subject, 20, 'gat_mun_ZCA5621H.zip', 'gat_main_ans_4OS8LQUU.png'] as const),
+];
+const MARCH_2026_GRADE3_EXAMS = MARCH_2026_GRADE3_SOURCES.map(([subject, count, paper, key, first]): Exam => ({
+  year: 2026,
+  kind: 'grade3-march',
+  subject,
+  part: subject.startsWith('soc-') || subject.startsWith('sci-') || first !== undefined ? 'elective' : 'common',
+  count,
+  first,
+  curriculum: '2015',
+  paperUrl: MARCH_2026_GRADE3_BASE + paper,
+  answerKeyUrl: MARCH_2026_GRADE3_BASE + key,
   solutionOnly: true,
   rights: { ...UNCHECKED, checkedAt: '2026-12-26' },
 }));
@@ -3723,6 +3755,7 @@ export const EXAMS: Exam[] = [
     rights: UNCHECKED,
   },
   ...MAY_2026_GRADE3_EXAMS,
+  ...MARCH_2026_GRADE3_EXAMS,
   {
     year: 2026,
     kind: 'grade1-sept',
