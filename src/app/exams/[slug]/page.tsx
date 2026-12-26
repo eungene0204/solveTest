@@ -11,10 +11,11 @@ const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
 const grade9Years = new Map([['2025-grade9', '2025'], ['2024-grade9', '2024'], ['2023-grade9', '2023'], ['2022-grade9', '2022']]);
 const gedHighSlug = '2026-ged-high-1';
 const grade3MaySlug = '2026-05-grade3';
+const grade1JuneSlug = '2026-06-grade1';
 const septYears = new Map([['2027-sept', '2027'], ['2025-sept', '2025']]);
 
 export function generateStaticParams() {
-  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }, { slug: grade3MaySlug }, ...Array.from(grade9Years.keys(), (slug) => ({ slug }))];
+  return [...exams.map(({ slug }) => ({ slug })), { slug: skkuSlug }, { slug: sogangSlug }, ...Array.from(juneYears.keys(), (slug) => ({ slug })), ...Array.from(septYears.keys(), (slug) => ({ slug })), { slug: gedHighSlug }, { slug: grade3MaySlug }, { slug: grade1JuneSlug }, ...Array.from(grade9Years.keys(), (slug) => ({ slug }))];
 }
 
 type Props = { params: Promise<{ slug: string }> };
@@ -51,6 +52,9 @@ export async function generateMetadata({ params }: Props) {
   if (slug === grade3MaySlug) {
     return pageMeta({ title: '2026년 5월 고3 전국연합학력평가', path: '/grade3-may/2026/', noindex: true });
   }
+  if (slug === grade1JuneSlug) {
+    return pageMeta({ title: '2026년 6월 고1 전국연합학력평가', path: '/grade1-june/2026/', noindex: true });
+  }
   const exam = exams.find((entry) => entry.slug === slug);
   if (!exam) notFound();
   return pageMeta({ title: exam.title, path: `/exams/${slug}/`, noindex: true });
@@ -58,6 +62,9 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function ExamIntro({ params }: Props) {
   const { slug } = await params;
+  if (slug === grade1JuneSlug) {
+    return <ExamYear params={Promise.resolve({ kind: 'grade1-june', year: '2026' })} />;
+  }
   if (slug === sogangSlug) {
     return <ExamYear params={Promise.resolve({ kind: 'sogang-mock', year: '2027' })} />;
   }

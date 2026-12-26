@@ -263,6 +263,9 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 </ol>
               )}
             </div>
+            {d.exam.kind === 'grade1-june' && (
+              <p className="problem-source">출처: 부산광역시교육청 · EBSi {examYearTitle(d.exam)} {areaLabel(d.exam)}</p>
+            )}
             {!isSchoolSeptExam(d.exam.kind) && (
               <p className="problem-source">
               {essayUniversity
