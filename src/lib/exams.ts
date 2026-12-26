@@ -452,7 +452,11 @@ const MARCH_2026_GRADE3_EXAMS = MARCH_2026_GRADE3_SOURCES.map(([subject, count, 
   paperUrl: MARCH_2026_GRADE3_BASE + paper,
   answerKeyUrl: MARCH_2026_GRADE3_BASE + key,
   solutionOnly: true,
-  rights: { ...UNCHECKED, checkedAt: '2026-12-26' },
+  rights: {
+    ...UNCHECKED,
+    thirdPartyMaterial: subject.startsWith('korean') ? true : null,
+    checkedAt: '2026-12-26',
+  },
 }));
 
 export const EXAMS: Exam[] = [
