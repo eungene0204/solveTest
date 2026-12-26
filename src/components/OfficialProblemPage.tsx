@@ -6,18 +6,20 @@ import type { ProblemData } from '../lib/schema';
 
 type Props = {
   url: string;
+  zipEntry?: string;
   page: number;
   number: string;
   crop?: ProblemData['paperCrop'];
   passages?: ProblemData['passageCrops'];
 };
 
-export default function OfficialProblemPage({ url, page, number, crop, passages }: Props) {
+export default function OfficialProblemPage({ url, zipEntry, page, number, crop, passages }: Props) {
   const scroll = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
 
   useEffect(() => {
     let active = true;
+    const abort = new AbortController();
     let document: PDFDocumentLoadingTask | undefined;
     let drawing: RenderTask | undefined;
 
@@ -25,7 +27,18 @@ export default function OfficialProblemPage({ url, page, number, crop, passages 
       const pdf = await import('pdfjs-dist');
       if (!active || !scroll.current) return;
       pdf.GlobalWorkerOptions.workerSrc = new URL('pdfjs-dist/build/pdf.worker.min.mjs', import.meta.url).href;
-      document = pdf.getDocument({ url, enableXfa: false });
+      let input: { url: string } | { data: Uint8Array } = { url };
+      if (zipEntry) {
+        const { unzipSync } = await import('fflate');
+        const response = await fetch(url, { signal: abort.signal });
+        if (!response.ok) throw new Error('공식 문제지 압축 파일을 받지 못했습니다.');
+        const archive = new Uint8Array(await response.arrayBuffer());
+        const data = unzipSync(archive, { filter: ({ name }) => name === zipEntry })[zipEntry];
+        if (!data) throw new Error('압축 파일에 지정한 문제지가 없습니다.');
+        input = { data };
+      }
+      if (!active) return;
+      document = pdf.getDocument({ ...input, enableXfa: false });
       const source = await document.promise;
       if (!active || !scroll.current) return;
       const canvases = scroll.current.querySelectorAll('canvas');
@@ -53,10 +66,11 @@ export default function OfficialProblemPage({ url, page, number, crop, passages 
 
     return () => {
       active = false;
+      abort.abort();
       drawing?.cancel();
       void document?.destroy().catch(() => {});
     };
-  }, [url, page, crop, passages]);
+  }, [url, zipEntry, page, crop, passages]);
 
   return (
     <section className="problem official-problem-page" aria-label="문제">

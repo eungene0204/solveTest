@@ -288,6 +288,7 @@ export interface Exam {
   paperUrl?: string;
   /** 상세 화면에 해당 쪽을 표시할 때 사용하는 공식 PDF 주소 */
   inlinePaperUrl?: string;
+  inlinePaperZipEntry?: string;
   /** 공식 문제지 주소를 구하지 못해 문제지 링크 없이 공개하는 회차(사용자 결정 2026-12-01). 공개 조건에서 paperUrl을 면제한다. */
   noOfficialPaper?: true;
   /** 공식 정답표 위치 */
@@ -450,6 +451,10 @@ const MARCH_2026_GRADE3_EXAMS = MARCH_2026_GRADE3_SOURCES.map(([subject, count, 
   first,
   curriculum: '2015',
   paperUrl: MARCH_2026_GRADE3_BASE + paper,
+  ...(subject === 'english' ? {
+    inlinePaperUrl: MARCH_2026_GRADE3_BASE + paper,
+    inlinePaperZipEntry: '3월_고3_영어_문제지.pdf',
+  } : {}),
   answerKeyUrl: MARCH_2026_GRADE3_BASE + key,
   solutionOnly: true,
   rights: {
