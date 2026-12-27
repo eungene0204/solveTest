@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+paperCrop: [0.095, 0.5192, 0.497, 0.908]
+problem:
+  body: 두 점 $A(-1,4)$, $B(2,3)$을 지나는 직선과 두 점 $C(-2,2)$, $D(1,a)$를 지나는 직선이 서로 평행하다. 두 점 C, D를 지나는 직선의 $x$절편이 $b$일 때, 두 상수 $a$, $b$에 대하여 $a+b$의 값은? [3점]
+  passage: 2026-grade1-march-math-9
+  passageOnly: true
+  choices:
+    - $1$
+    - $2$
+    - $3$
+    - $4$
+    - $5$
+format: choice
+answer:
+  choice: 5
+  value: $5$
+status: published
+difficulty: standard
+concepts:
+  - label: 두 직선의 평행과 x절편
+    course2015: 중학교 수학
+hint: 평행한 두 직선에서 같아지는 것이 무엇인지 떠올려 보자.
+firstIdea: 기울기가 같다는 조건으로 $a$를 구한 뒤 직선의 식을 만든다.
+steps:
+  - title: a 구하기
+    body: 직선 AB의 기울기는 $\dfrac{3-4}{2-(-1)}=-\dfrac13$, 직선 CD의 기울기는 $\dfrac{a-2}{3}$이다. 두 값이 같으므로 $a=1$이다.
+    why: 평행한 직선은 기울기가 같다.
+  - title: x절편
+    body: 직선 CD는 $y-2=-\dfrac13(x+2)$이다. $y=0$을 넣으면 $x=4$이므로 $b=4$, $a+b=5$, 답은 ⑤이다.
+    why: x절편은 y=0일 때의 x값이다.
+pitfalls:
+  - 기울기의 분모를 $1-2$처럼 잘못 잡지 않는다. $x$의 변화량은 $1-(-2)=3$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

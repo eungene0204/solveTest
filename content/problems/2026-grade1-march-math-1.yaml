@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 1
+paperPage: 1
+paperCrop: [0.095, 0.2107, 0.497, 0.2647]
+problem:
+  body: $\left\{\dfrac43-\left(-\dfrac13\right)\right\}\div\left(-\dfrac19\right)$의 값은? [2점]
+  passage: 2026-grade1-march-math-1
+  passageOnly: true
+  choices:
+    - $-15$
+    - $-12$
+    - $-9$
+    - $-6$
+    - $-3$
+format: choice
+answer:
+  choice: 1
+  value: $-15$
+status: published
+difficulty: basic
+concepts:
+  - label: 유리수의 혼합 계산
+    course2015: 중학교 수학
+hint: 중괄호 안을 먼저 계산하고, 나눗셈은 무엇으로 바꿀 수 있는지 떠올려 보자.
+firstIdea: 괄호 안 계산 → 나눗셈을 역수의 곱셈으로 바꾸는 순서로 처리한다.
+steps:
+  - title: 괄호 안 계산
+    body: $\dfrac43-\left(-\dfrac13\right)=\dfrac43+\dfrac13=\dfrac53$이다.
+    why: 음수를 빼는 것은 양수를 더하는 것과 같다.
+  - title: 나눗셈
+    body: $\dfrac53\div\left(-\dfrac19\right)=\dfrac53\times(-9)=-15$이므로 답은 ①이다.
+    why: 나눗셈은 나누는 수의 역수를 곱해 계산한다.
+pitfalls:
+  - $-\left(-\dfrac13\right)$의 부호를 바꾸지 않으면 괄호 안이 $1$이 되어 ③을 고르게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

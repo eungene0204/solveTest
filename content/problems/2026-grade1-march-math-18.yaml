@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 18
+paperPage: 7
+paperCrop: [0.502, 0.1411, 0.915, 0.908]
+problem:
+  body: 그림과 같이 $\overline{AB}=7$인 삼각형 ABC의 내심을 I라 할 때, 점 I에서 선분 AC에 내린 수선의 발을 D라 하자. $\overline{AD}=2$, $\angle AIB=120^\circ$일 때, 삼각형 ABC의 둘레의 길이는? [4점]
+  passage: 2026-grade1-march-math-18
+  passageOnly: true
+  choices:
+    - $18$
+    - $19$
+    - $20$
+    - $21$
+    - $22$
+format: choice
+answer:
+  choice: 3
+  value: $20$
+status: published
+difficulty: standard
+concepts:
+  - label: 삼각형의 내심과 접선의 길이
+    course2015: 중학교 수학
+hint: $\angle AIB$로 알 수 있는 삼각형의 각은 무엇일까? $\overline{AD}$는 내접원의 접선의 길이다.
+firstIdea: $\angle C$를 구하고 접선의 길이로 세 변을 한 문자로 나타낸다.
+steps:
+  - title: 각 C
+    body: 내심에서 $\angle AIB=90^\circ+\dfrac12\angle C$이므로 $\angle C=60^\circ$이다.
+    why: 내심은 세 내각의 이등분선의 교점이다.
+  - title: 세 변
+    body: A에서 그은 접선의 길이는 $2$, B에서는 $7-2=5$이다. C에서의 접선의 길이를 $t$라 하면 $\overline{AC}=t+2$, $\overline{BC}=t+5$이다.
+    why: 한 꼭짓점에서 내접원에 그은 두 접선의 길이는 같다.
+  - title: t 구하기
+    body: A에서 $\overline{BC}$에 내린 수선의 발을 H라 하면 $\overline{CH}=\dfrac{t+2}{2}$, $\overline{AH}=\dfrac{\sqrt3(t+2)}{2}$, $\overline{BH}=\dfrac{t+8}{2}$이다. $\overline{AB}^2=\overline{AH}^2+\overline{BH}^2$에서 $49=\dfrac{3(t+2)^2+(t+8)^2}{4}$, $t^2+7t-30=0$, $t=3$이다.
+    why: $60^\circ$가 있으면 수선을 내려 특수각 직각삼각형을 만든다.
+  - title: 둘레
+    body: 둘레는 $2(2+5+3)=20$이므로 답은 ③이다.
+    why: 둘레는 접선의 길이의 합의 2배이다.
+pitfalls:
+  - $\angle AIB=2\angle C$(외심의 성질)로 착각하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

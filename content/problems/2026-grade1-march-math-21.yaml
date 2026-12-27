@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 21
+paperPage: 9
+paperCrop: [0.095, 0.1369, 0.497, 0.908]
+problem:
+  body: 그림과 같이 $\angle B=90^\circ$인 직각삼각형 ABC에서 선분 AB 위의 점 D와 선분 AC 위의 점 E에 대하여 $\overline{BC}=\overline{BE}=\overline{BD}$이다. 삼각형 EAD의 넓이가 $16$이고 삼각형 CED의 넓이가 $4$일 때, 삼각형 CEB의 둘레의 길이는? (단, 점 E는 점 C가 아니다.) [4점]
+  passage: 2026-grade1-march-math-21
+  passageOnly: true
+  choices:
+    - $\sqrt5+2\sqrt{10}$
+    - $3\sqrt2+2\sqrt5$
+    - $2\sqrt5+2\sqrt{10}$
+    - $2\sqrt2+4\sqrt5$
+    - $4\sqrt5+\sqrt{10}$
+format: choice
+answer:
+  choice: 4
+  value: $2\sqrt2+4\sqrt5$
+status: published
+difficulty: hard
+concepts:
+  - label: 넓이의 비와 닮음
+    course2015: 중학교 수학
+hint: 높이가 같은 두 삼각형의 넓이의 비는 무엇의 비와 같을까?
+firstIdea: 넓이의 비로 $\overline{AE}:\overline{EC}$를 구하고, B를 원점으로 좌표를 잡는다.
+steps:
+  - title: 비
+    body: $\overline{AE}:\overline{EC}=16:4=4:1$이다.
+    why: 두 삼각형은 꼭짓점 D가 같고 밑변이 직선 AC 위에 있다.
+  - title: 좌표
+    body: $B(0,0)$, $C(0,r)$, $A(-a,0)$, $D(-r,0)$이라 하면 $E\left(-\dfrac a5,\dfrac{4r}{5}\right)$이다. $\overline{BE}=r$에서 $\dfrac{a^2}{25}+\dfrac{16r^2}{25}=r^2$이므로 $a=3r$이다.
+    why: BE의 길이가 반지름 r이다.
+  - title: r
+    body: 삼각형 CAD의 넓이는 $16+4=20$이고 $\dfrac12\times(3r-r)\times r=r^2$이므로 $r=2\sqrt5$이다.
+    why: AD = a − r, 높이는 BC이다.
+  - title: 둘레
+    body: $\overline{EC}=\dfrac15\overline{AC}=\dfrac{\sqrt{10}\,r}{5}=2\sqrt2$이므로 둘레는 $2r+2\sqrt2=4\sqrt5+2\sqrt2$, 답은 ④이다.
+    why: CE, BE, BC를 더한다.
+pitfalls:
+  - 넓이의 비 $16:4$를 $\overline{AD}:\overline{DB}$의 비로 쓰지 않는다.
+reviews:
+  - step: independent-resolve
+    by: Claude 독립 검수 에이전트
+    date: 2026-12-27
+    note: 해설·정답표를 보지 않은 새 맥락에서 문제 크롭 이미지만으로 재풀이. 공식 정답과 일치.
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

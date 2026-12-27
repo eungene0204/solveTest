@@ -57,6 +57,16 @@ const HIGH_GED_SUBJECT_SECTIONS = [
   { key: 'art', label: '미술' },
 ];
 
+// 3월 고1 학력평가는 중학교 과정이라 사회·과학으로 나눈다.
+const MARCH_GRADE1_SUBJECT_SECTIONS = [
+  { key: 'korean', label: '국어' },
+  { key: 'math', label: '수학' },
+  { key: 'english', label: '영어' },
+  { key: 'history', label: '한국사' },
+  { key: 'social', label: '사회' },
+  { key: 'science', label: '과학' },
+];
+
 // 인사혁신처 2023년도 나책형 문제지·최종정답표에 실린 과목.
 const GRADE9_2023_SUBJECTS = [
   'korean', 'english', 'history', 'cs-arch-plan', 'cs-arch-struct',
@@ -137,7 +147,8 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
   const showHighGedSubjects = examYear.kind === 'ged-high-1' && examYear.year === 2026;
   const subjectSections = showHighGedSubjects ? HIGH_GED_SUBJECT_SECTIONS
-    : examYear.kind === 'ged-middle-1' ? MIDDLE_GED_SUBJECT_SECTIONS : SUBJECT_SECTIONS;
+    : examYear.kind === 'ged-middle-1' ? MIDDLE_GED_SUBJECT_SECTIONS
+      : examYear.kind === 'grade1-march' ? MARCH_GRADE1_SUBJECT_SECTIONS : SUBJECT_SECTIONS;
 
   return (
     <>

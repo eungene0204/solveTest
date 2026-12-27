@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 11
+paperPage: 4
+paperCrop: [0.095, 0.1369, 0.497, 0.908]
+problem:
+  body: 그림과 같이 $\angle B=90^\circ$, $\overline{AB}=10$인 삼각형 ABC의 넓이가 $30$이고, 선분 BC 위의 점 D에 대하여 $\overline{BD}=4$이다. 직선 AB를 회전축으로 하여 삼각형 ADC를 $1$회전시킬 때 생기는 회전체의 부피는? [3점]
+  passage: 2026-grade1-march-math-11
+  passageOnly: true
+  choices:
+    - $\dfrac{200}{3}\pi$
+    - $70\pi$
+    - $\dfrac{220}{3}\pi$
+    - $\dfrac{230}{3}\pi$
+    - $80\pi$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{200}{3}\pi$
+status: published
+difficulty: standard
+concepts:
+  - label: 회전체의 부피
+    course2015: 중학교 수학
+hint: 색칠한 삼각형을 돌린 모양은 큰 입체에서 무엇을 뺀 것일까?
+firstIdea: 삼각형 ABC를 돌린 원뿔에서 삼각형 ABD를 돌린 원뿔을 뺀다.
+steps:
+  - title: BC
+    body: $\dfrac12\times10\times\overline{BC}=30$에서 $\overline{BC}=6$이다.
+    why: 직각삼각형의 넓이로 밑변을 구한다.
+  - title: 부피
+    body: $\dfrac13\pi\times6^2\times10-\dfrac13\pi\times4^2\times10=\dfrac{200}{3}\pi$이므로 답은 ①이다.
+    why: 두 원뿔은 높이가 같고 밑면의 반지름만 다르다.
+pitfalls:
+  - 반지름을 $\overline{DC}=2$로 두고 원뿔 하나를 계산하면 안 된다. 회전축에서 떨어진 도형이라 두 원뿔의 차로 구한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

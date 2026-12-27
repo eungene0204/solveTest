@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 3
+paperPage: 1
+paperCrop: [0.502, 0.1757, 0.915, 0.233]
+problem:
+  body: $\sin 30^\circ\times\tan 60^\circ$의 값은? [2점]
+  passage: 2026-grade1-march-math-3
+  passageOnly: true
+  choices:
+    - $\dfrac{\sqrt3}{6}$
+    - $\dfrac12$
+    - $\dfrac{\sqrt3}{2}$
+    - $\dfrac32$
+    - $\dfrac{3\sqrt3}{2}$
+format: choice
+answer:
+  choice: 3
+  value: $\dfrac{\sqrt3}{2}$
+status: published
+difficulty: basic
+concepts:
+  - label: 특수각의 삼각비
+    course2015: 중학교 수학
+hint: $30^\circ$, $60^\circ$인 직각삼각형의 변의 비를 떠올려 보자.
+firstIdea: 변의 비가 $1:\sqrt3:2$인 직각삼각형에서 두 삼각비를 각각 구한다.
+steps:
+  - title: 삼각비
+    body: $\sin30^\circ=\dfrac12$, $\tan60^\circ=\sqrt3$이다.
+    why: 특수각의 삼각비는 직각삼각형의 변의 비에서 나온다.
+  - title: 곱하기
+    body: $\dfrac12\times\sqrt3=\dfrac{\sqrt3}{2}$이므로 답은 ③이다.
+    why: 두 값을 그대로 곱한다.
+pitfalls:
+  - $\tan60^\circ$를 $\dfrac{\sqrt3}{3}$($\tan30^\circ$)으로 착각하면 ①이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

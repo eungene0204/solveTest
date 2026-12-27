@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 30
+paperPage: 12
+paperCrop: [0.502, 0.1369, 0.915, 0.845]
+problem:
+  body: 그림과 같이 $\overline{AB}=16$, $\overline{BC}=15$, $\angle B<90^\circ$인 평행사변형 ABCD의 변 CD 위에 $\overline{CE}=6$인 점 E가 있다. 직선 BC와 직선 AE의 교점을 F라 할 때, $\overline{EF}=9$이다. 삼각형 ABF의 내심을 I, 선분 DF의 수직이등분선과 직선 CD의 교점을 J라 할 때, 선분 AE 위의 점 K는 $\overline{IJ}=\overline{KJ}$를 만족시킨다. $\tan(\angle FKD)=\dfrac{q\sqrt2}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]
+  passage: 2026-grade1-march-math-30
+  passageOnly: true
+format: short
+answer:
+  value: "25"
+status: published
+difficulty: hard
+concepts:
+  - label: 닮음, 내심, 원의 성질
+    course2015: 중학교 수학
+hint: J에서 D, F, I, K까지의 거리를 비교해 보자.
+firstIdea: 닮음으로 삼각형 ABF의 세 변을 구하고, 좌표를 잡아 J를 정한다.
+steps:
+  - title: 세 변
+    body: 삼각형 ECF와 ABF는 닮음이고 $\overline{CE}:\overline{BA}=3:8$이다. 따라서 $\overline{CF}=9$, $\overline{BF}=24$, $\overline{AF}=24$이다.
+    why: 평행사변형이라 CE와 AB가 평행하다.
+  - title: 좌표
+    body: $B(0,0)$, $F(24,0)$, $C(15,0)$이면 $A\left(\dfrac{16}{3},\dfrac{32\sqrt2}{3}\right)$, $D\left(\dfrac{61}{3},\dfrac{32\sqrt2}{3}\right)$이고 내심은 $I(8,4\sqrt2)$이다.
+    why: AB=16, AF=24, BF=24로 A와 I가 정해진다.
+  - title: J
+    body: 직선 CD 위의 점을 $J(15+s,\,2\sqrt2s)$라 하면 $\overline{JD}=\overline{JF}$에서 $s=\dfrac{175}{78}$이다. 또 $\overline{IJ}^2=9s^2-18s+81=\overline{FJ}^2$이므로 D, F, I, K는 J를 중심으로 한 같은 원 위에 있다.
+    why: KJ=IJ=FJ=DJ이므로 K는 그 원과 선분 AE의 교점이다.
+  - title: K
+    body: F에서 A 방향의 단위벡터는 $u=\left(-\dfrac79,\dfrac{4\sqrt2}{9}\right)$이고, $K=F+tu$가 원 위에 있으면 $t=2\,u\cdot(J-F)=2(s+7)=\dfrac{721}{39}$이다.
+    why: 원 위의 현 FK의 길이는 중심에서 내린 수선의 발까지 거리의 2배이다.
+  - title: tan
+    body: 점 D에서 직선 AF에 내린 수선의 발을 H라 하면 $\overline{FH}=\dfrac{37}{3}$, $\overline{DH}=\dfrac{20\sqrt2}{3}$, $\overline{KH}=t-\dfrac{37}{3}=\dfrac{80}{13}$이다. $\tan(\angle FKD)=\dfrac{\overline{DH}}{\overline{KH}}=\dfrac{13\sqrt2}{12}$이므로 $p=12$, $q=13$, $p+q=25$이다.
+    why: 직각삼각형 DHK에서 탄젠트를 구한다.
+pitfalls:
+  - $\overline{IJ}=\overline{KJ}$만 보고 K를 직접 계산하기 전에, J가 D와 F에서도 같은 거리라는 점을 함께 써야 한다.
+reviews:
+  - step: independent-resolve
+    by: Claude 독립 검수 에이전트
+    date: 2026-12-27
+    note: 해설·정답표를 보지 않은 새 맥락에서 문제 크롭 이미지만으로 재풀이. 공식 정답과 일치.
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

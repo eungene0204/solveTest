@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 7
+paperPage: 2
+paperCrop: [0.502, 0.1369, 0.915, 0.908]
+problem:
+  body: 그림과 같이 $\angle C=\angle D=90^\circ$인 사각형 ABCD가 있다. $\overline{BC}=\overline{AD}+\dfrac32$, $\overline{CD}=4$이고 사각형 ABCD의 넓이가 $17$일 때, 선분 AD의 길이는? [3점]
+  passage: 2026-grade1-march-math-7
+  passageOnly: true
+  choices:
+    - $\dfrac{11}{4}$
+    - $3$
+    - $\dfrac{13}{4}$
+    - $\dfrac72$
+    - $\dfrac{15}{4}$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac72$
+status: published
+difficulty: basic
+concepts:
+  - label: 사다리꼴의 넓이
+    course2015: 중학교 수학
+hint: 두 직각이 있으면 어떤 두 변이 평행한지 생각해 보자.
+firstIdea: 사각형이 사다리꼴이므로 $\overline{AD}=x$로 두고 넓이 식을 세운다.
+steps:
+  - title: 식 세우기
+    body: $\overline{AD}=x$라 하면 $\overline{BC}=x+\dfrac32$이다. $\overline{AD}\parallel\overline{BC}$이므로 넓이는 $\dfrac12\left(x+x+\dfrac32\right)\times4=17$이다.
+    why: 두 밑각이 직각이라 CD가 사다리꼴의 높이가 된다.
+  - title: 풀기
+    body: $4x+3=17$에서 $x=\dfrac72$, 답은 ④이다.
+    why: 일차방정식을 푼다.
+pitfalls:
+  - $\overline{BC}=x+\dfrac32$를 $x$의 자리에 넣어 구한 $5$를 답으로 착각하지 않는다. 묻는 것은 $\overline{AD}$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

@@ -1,0 +1,47 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 24
+paperPage: 10
+paperCrop: [0.095, 0.1369, 0.497, 0.2032]
+problem:
+  body: 두 자연수 $a$, $b$에 대하여 $(2^a\times4^a\times3^b)^n=2^{72}\times3^{36}$을 만족시키는 자연수 $n$의 최댓값을 구하시오. [3점]
+  passage: 2026-grade1-march-math-24
+  passageOnly: true
+format: short
+answer:
+  value: "12"
+status: published
+difficulty: standard
+concepts:
+  - label: 지수법칙과 최대공약수
+    course2015: 중학교 수학
+hint: $4^a$를 밑이 $2$인 거듭제곱으로 바꿔 보자.
+firstIdea: 좌변의 2와 3의 지수를 각각 우변과 비교한다.
+steps:
+  - title: 지수 비교
+    body: 좌변은 $2^{3an}\times3^{bn}$이므로 $an=24$, $bn=36$이다.
+    why: 4=2²이므로 2의 지수는 a+2a=3a이다.
+  - title: 최댓값
+    body: $n$은 $24$와 $36$의 공약수이므로 최댓값은 $12$이다.
+    why: a, b가 자연수여야 한다.
+pitfalls:
+  - $2^a\times4^a$를 $8^{2a}$처럼 합치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

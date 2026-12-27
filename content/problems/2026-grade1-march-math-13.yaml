@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 13
+paperPage: 5
+paperCrop: [0.095, 0.1369, 0.497, 0.908]
+problem:
+  body: "사진 편집 기능을 제공하는 어느 애플리케이션에는 두 가지 요금제가 있다. 요금제 A: 가입비 $15000$원, 가입 시 추가 요금 없이 무제한 편집 가능. 요금제 B: 가입비 $10000$원, 가입 시 추가 요금 없이 $50$장까지 편집 가능, $51$장부터는 추가 $1$장당 $150$원. 요금제 A에 가입하여 사진 $n$장을 편집할 때 지불하는 전체 금액이 요금제 B에 가입하여 사진 $n$장을 편집할 때 지불하는 전체 금액보다 더 적게 되도록 하는 자연수 $n$의 최솟값은? [3점]"
+  passage: 2026-grade1-march-math-13
+  passageOnly: true
+  choices:
+    - $83$
+    - $84$
+    - $85$
+    - $86$
+    - $87$
+format: choice
+answer:
+  choice: 2
+  value: $84$
+status: published
+difficulty: standard
+concepts:
+  - label: 일차부등식의 활용
+    course2015: 중학교 수학
+hint: $n$이 $50$ 이하일 때 두 요금을 먼저 비교해 보자.
+firstIdea: $n>50$일 때 B의 요금을 식으로 쓰고 부등식을 세운다.
+steps:
+  - title: 식 세우기
+    body: $n\le50$이면 B는 $10000$원이라 A가 더 비싸다. $n>50$이면 B는 $10000+150(n-50)$원이다.
+    why: 50장을 넘는 장수에만 추가 요금이 붙는다.
+  - title: 부등식
+    body: $15000<10000+150(n-50)$에서 $n-50>\dfrac{100}{3}$, $n>83.3\cdots$이므로 최솟값은 $84$, 답은 ②이다.
+    why: 자연수이므로 경계보다 큰 첫 정수를 택한다.
+pitfalls:
+  - $150n$으로 계산하면 안 된다. $150$원은 $51$장째부터 붙는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

@@ -1,0 +1,47 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 26
+paperPage: 10
+paperCrop: [0.502, 0.1369, 0.915, 0.908]
+problem:
+  body: "다음은 어느 날 $6$개 지역의 일일 최저 기온을 조사하여 나타낸 자료이다. (단위: ℃) $-2,\\ 1,\\ 7,\\ 6,\\ -3,\\ a$. 이 자료의 중앙값이 $2$일 때, 분산을 구하시오. (단, $a$는 실수이다.) [4점]"
+  passage: 2026-grade1-march-math-26
+  passageOnly: true
+format: short
+answer:
+  value: "14"
+status: published
+difficulty: standard
+concepts:
+  - label: 중앙값과 분산
+    course2015: 중학교 수학
+hint: $a$를 뺀 다섯 값을 먼저 크기순으로 놓고, $a$의 위치에 따라 중앙값이 어떻게 되는지 보자.
+firstIdea: 자료가 $6$개이므로 중앙값은 가운데 두 값의 평균이다.
+steps:
+  - title: a
+    body: $-3,-2,1,6,7$에 $a$를 넣을 때 중앙값이 $2$가 되려면 가운데 두 값이 $1$과 $a$여야 한다. $\dfrac{1+a}{2}=2$에서 $a=3$이다.
+    why: a≤1이면 중앙값은 1 이하이고, a≥6이면 3.5이다.
+  - title: 분산
+    body: 평균은 $2$이고 편차의 제곱의 합은 $16+1+25+16+25+1=84$이다. 분산은 $\dfrac{84}{6}=14$이다.
+    why: 분산은 편차의 제곱의 평균이다.
+pitfalls:
+  - 편차의 제곱의 합을 6이 아니라 5로 나누지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

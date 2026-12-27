@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 20
+paperPage: 8
+paperCrop: [0.502, 0.1369, 0.915, 0.908]
+problem:
+  body: 그림과 같이 제$4$사분면에 있는 점 A를 꼭짓점으로 하고 원점 O를 지나는 이차함수 $y=f(x)$의 그래프가 있다. 점 A에서 $x$축에 내린 수선의 발을 B라 하자. 최고차항의 계수가 음수인 이차함수 $y=g(x)$의 그래프는 꼭짓점 C가 $y$축 위에 있고 점 B를 지난다. 이차함수 $y=g(x)$의 그래프가 $x$축과 만나는 점 중 B가 아닌 점을 D라 할 때, 점 D의 $x$좌표는 $-2$이다. 두 직선 BC, OA는 점 E에서 만나고, 점 E에서 $x$축에 내린 수선의 발은 D이다. 사각형 OABC의 넓이가 $9$일 때, $f(-4)+g(-4)$의 값은? [4점]
+  passage: 2026-grade1-march-math-20
+  passageOnly: true
+  choices:
+    - $33$
+    - $35$
+    - $37$
+    - $39$
+    - $41$
+format: choice
+answer:
+  choice: 4
+  value: $39$
+status: published
+difficulty: hard
+concepts:
+  - label: 이차함수의 그래프
+    course2015: 중학교 수학
+hint: 꼭짓점이 $y$축 위에 있는 포물선의 $x$절편은 서로 어떤 관계일까?
+firstIdea: B의 좌표부터 정하고, E의 $x$좌표 $-2$를 두 직선의 식에 함께 쓴다.
+steps:
+  - title: 점 정하기
+    body: $g$의 축이 $y$축이므로 B는 $(2,0)$이다. $A(2,-k)$ $(k>0)$, $C(0,c)$ $(c>0)$라 하면 $g(x)=c-\dfrac c4x^2$이다.
+    why: 두 x절편은 축에 대해 대칭이다.
+  - title: E
+    body: 직선 BC는 $y=-\dfrac c2x+c$, 직선 OA는 $y=-\dfrac k2x$이다. $x=-2$에서 $2c=k$이다.
+    why: E에서 내린 수선의 발이 D이므로 E의 x좌표는 -2이다.
+  - title: 넓이
+    body: 사각형 OABC의 넓이는 삼각형 OAB $k$와 삼각형 OBC $c$의 합이다. $k+c=9$와 $k=2c$에서 $c=3$, $k=6$이다.
+    why: 선분 OB가 두 삼각형의 공통 밑변이다.
+  - title: 함숫값
+    body: $f(x)=p(x-2)^2-6$이 원점을 지나므로 $p=\dfrac32$이다. $g(x)=3-\dfrac34x^2$이다. $f(-4)+g(-4)=48+(-9)=39$이므로 답은 ④이다.
+    why: 꼭짓점과 한 점으로 이차함수가 정해진다.
+pitfalls:
+  - $g(-4)$는 음수이다. 부호를 놓치면 $57$처럼 선택지에 없는 값이 된다.
+reviews:
+  - step: independent-resolve
+    by: Claude 독립 검수 에이전트
+    date: 2026-12-27
+    note: 해설·정답표를 보지 않은 새 맥락에서 문제 크롭 이미지만으로 재풀이. 공식 정답과 일치.
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

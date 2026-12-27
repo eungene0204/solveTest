@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 16
+paperPage: 6
+paperCrop: [0.502, 0.1369, 0.915, 0.908]
+problem:
+  body: 그림과 같이 한 변의 길이가 $1$인 두 정육각형 ABCDEF, AGHIJK가 있다. 점 G가 정육각형 ABCDEF의 내부에 있고 $\angle BAG=45^\circ$일 때, 사각형 AGEF의 넓이는? [4점]
+  passage: 2026-grade1-march-math-16
+  passageOnly: true
+  choices:
+    - $\dfrac{2+\sqrt3}{4}$
+    - $\dfrac{\sqrt3+\sqrt6}{4}$
+    - $\dfrac{2+\sqrt6}{4}$
+    - $\dfrac{2\sqrt2+\sqrt3}{4}$
+    - $\dfrac{2\sqrt2+\sqrt6}{4}$
+format: choice
+answer:
+  choice: 2
+  value: $\dfrac{\sqrt3+\sqrt6}{4}$
+status: published
+difficulty: standard
+concepts:
+  - label: 정육각형과 삼각형의 넓이
+    course2015: 중학교 수학
+hint: 사각형을 대각선 $\overline{AE}$로 나누면 어떤 두 삼각형이 될까?
+firstIdea: 삼각형 AFE는 정육각형의 일부이고, 삼각형 AEG는 두 변과 끼인각으로 넓이를 구한다.
+steps:
+  - title: 삼각형 AFE
+    body: $\overline{AF}=\overline{FE}=1$, $\angle AFE=120^\circ$이므로 $\overline{AE}=\sqrt3$, $\angle FAE=30^\circ$이고 넓이는 $\dfrac{\sqrt3}{4}$이다.
+    why: 정육각형의 한 내각은 120°이다.
+  - title: 삼각형 AEG
+    body: $\angle EAB=120^\circ-30^\circ=90^\circ$이므로 $\angle EAG=90^\circ-45^\circ=45^\circ$이다. 넓이는 $\dfrac12\times\sqrt3\times1\times\sin45^\circ=\dfrac{\sqrt6}{4}$이다.
+    why: $\overline{AG}$는 다른 정육각형의 한 변이라 길이가 $1$이다.
+  - title: 합
+    body: 사각형의 넓이는 $\dfrac{\sqrt3+\sqrt6}{4}$이므로 답은 ②이다.
+    why: 두 삼각형은 겹치지 않는다.
+pitfalls:
+  - $\angle BAG=45^\circ$를 $\angle EAG$로 바로 쓸 수 있는 것은 $\angle EAB=90^\circ$를 확인한 뒤이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

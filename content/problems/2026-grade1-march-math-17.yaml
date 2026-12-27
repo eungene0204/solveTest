@@ -1,0 +1,60 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 17
+paperPage: 7
+paperCrop: [0.095, 0.1411, 0.497, 0.908]
+problem:
+  body: 그림과 같이 직선 $y=\dfrac23x-5$가 $y$축과 만나는 점을 A, 직선 $y=-x$와 만나는 점을 B라 하자. 원점 O와 제$3$사분면에 있는 점 C에 대하여 사각형 OCAB가 사다리꼴이고 넓이가 $\dfrac{25}{2}$가 되도록 하는 모든 점 C의 $y$좌표의 곱은? (단, 점 C의 $y$좌표는 $-5$보다 크다.) [4점]
+  passage: 2026-grade1-march-math-17
+  passageOnly: true
+  choices:
+    - $\dfrac83$
+    - $3$
+    - $\dfrac{10}{3}$
+    - $\dfrac{11}{3}$
+    - $4$
+format: choice
+answer:
+  choice: 5
+  value: $4$
+status: published
+difficulty: standard
+concepts:
+  - label: 일차함수와 도형의 넓이
+    course2015: 중학교 수학
+hint: 사각형을 $\overline{OA}$로 나누면 넓이 조건이 C의 어느 좌표를 정해 주는지 보자.
+firstIdea: 넓이로 C의 $x$좌표를 먼저 정하고, 어느 두 변이 평행한지 경우를 나눈다.
+steps:
+  - title: 교점
+    body: $A(0,-5)$이고 $\dfrac23x-5=-x$에서 $B(3,-3)$이다.
+    why: 사각형의 꼭짓점을 먼저 정한다.
+  - title: x좌표
+    body: 삼각형 OAB의 넓이는 $\dfrac12\times5\times3=\dfrac{15}{2}$이므로 삼각형 OCA의 넓이는 $5$이다. $\dfrac12\times5\times|x|=5$에서 $x=-2$이다.
+    why: $\overline{OA}$가 두 삼각형의 공통 밑변이다.
+  - title: 평행 조건
+    body: $\overline{OC}\parallel\overline{AB}$이면 $y=\dfrac23x$에서 $C\left(-2,-\dfrac43\right)$이고, $\overline{CA}\parallel\overline{OB}$이면 $y=-x-5$에서 $C(-2,-3)$이다. $\overline{OA}\parallel\overline{BC}$는 $C$의 $x$좌표가 $3$이어야 해서 불가능하다.
+    why: 사다리꼴은 적어도 한 쌍의 대변이 평행하다.
+  - title: 곱
+    body: $y$좌표의 곱은 $\left(-\dfrac43\right)\times(-3)=4$이므로 답은 ⑤이다.
+    why: 두 점 모두 y좌표가 -5보다 크다.
+pitfalls:
+  - 평행한 변의 쌍을 하나만 생각하면 C를 하나만 찾게 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

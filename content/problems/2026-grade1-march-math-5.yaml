@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 5
+paperPage: 2
+paperCrop: [0.095, 0.1369, 0.497, 0.3688]
+problem:
+  body: 그림과 같이 $\overline{AB}=13$, $\overline{BC}=14$인 예각삼각형 ABC에 대하여 점 A에서 변 BC에 내린 수선의 발을 H라 하자. $\overline{AH}=12$일 때, 선분 AC의 길이는? [3점]
+  passage: 2026-grade1-march-math-5
+  passageOnly: true
+  choices:
+    - $14$
+    - $15$
+    - $16$
+    - $17$
+    - $18$
+format: choice
+answer:
+  choice: 2
+  value: $15$
+status: published
+difficulty: basic
+concepts:
+  - label: 피타고라스 정리
+    course2015: 중학교 수학
+hint: 수선이 만든 두 직각삼각형 중 두 변의 길이를 아는 쪽부터 보자.
+firstIdea: 직각삼각형 ABH에서 $\overline{BH}$를 구하면 $\overline{HC}$가 정해진다.
+steps:
+  - title: BH 구하기
+    body: $\overline{BH}=\sqrt{13^2-12^2}=5$
+    why: 직각삼각형 ABH에서 빗변과 한 변을 알고 있다.
+  - title: AC 구하기
+    body: $\overline{HC}=14-5=9$이므로 $\overline{AC}=\sqrt{12^2+9^2}=15$, 답은 ②이다.
+    why: 직각삼각형 AHC에 피타고라스 정리를 다시 쓴다.
+pitfalls:
+  - $\overline{HC}$ 대신 $\overline{BC}=14$를 그대로 써서 $\sqrt{12^2+14^2}$을 계산하지 않도록 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

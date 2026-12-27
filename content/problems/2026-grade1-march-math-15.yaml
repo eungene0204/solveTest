@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+paperCrop: [0.095, 0.1369, 0.497, 0.908]
+problem:
+  body: 둘레의 길이가 $400\,\mathrm{m}$인 원 모양의 산책로를 두 학생 A, B가 각자 일정한 속력으로 뛰려고 한다. 두 학생 A, B가 같은 지점에서 동시에 출발하여 서로 반대 방향으로 뛰면 출발한 시각으로부터 $1$분 $30$초 후에 처음으로 다시 만나고, 서로 같은 방향으로 뛰면 출발한 시각으로부터 $12$분 후에 처음으로 다시 만난다. 학생 A의 속력이 학생 B의 속력보다 클 때, 학생 A가 산책로를 한 바퀴 뛰는 데 걸리는 시간은? [4점]
+  passage: 2026-grade1-march-math-15
+  passageOnly: true
+  choices:
+    - $2$분 $10$초
+    - $2$분 $20$초
+    - $2$분 $30$초
+    - $2$분 $40$초
+    - $2$분 $50$초
+format: choice
+answer:
+  choice: 4
+  value: $2$분 $40$초
+status: published
+difficulty: standard
+concepts:
+  - label: 연립방정식의 활용
+    course2015: 중학교 수학
+hint: 두 경우에 처음 만날 때 두 사람이 뛴 거리의 합과 차는 각각 얼마일까?
+firstIdea: 반대 방향은 거리의 합, 같은 방향은 거리의 차가 한 바퀴가 된다.
+steps:
+  - title: 식 세우기
+    body: A, B의 속력을 초속 $a$ m, $b$ m라 하면 $90(a+b)=400$, $720(a-b)=400$이다.
+    why: 시간 단위를 초로 통일한다.
+  - title: 풀기
+    body: $a+b=\dfrac{40}{9}$, $a-b=\dfrac59$에서 $a=\dfrac52$이다. 한 바퀴에 $400\div\dfrac52=160$초, 즉 $2$분 $40$초이므로 답은 ④이다.
+    why: 두 식을 더하면 b가 사라진다.
+pitfalls:
+  - 분과 초를 섞어 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

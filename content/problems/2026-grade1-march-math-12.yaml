@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 12
+paperPage: 4
+paperCrop: [0.502, 0.1369, 0.915, 0.908]
+problem:
+  body: 그림과 같이 반지름의 길이가 $5$인 원 위의 네 점 A, B, C, D에 대하여 두 직선 AD, BC는 서로 평행하고 $\angle DCB=110^\circ$이다. 점 A를 포함하지 않는 두 호 BC, CD의 길이의 비가 $4:3$일 때, 점 B를 포함하지 않는 호 DA의 길이는? [3점]
+  passage: 2026-grade1-march-math-12
+  passageOnly: true
+  choices:
+    - $\dfrac{38}{9}\pi$
+    - $\dfrac{13}{3}\pi$
+    - $\dfrac{40}{9}\pi$
+    - $\dfrac{41}{9}\pi$
+    - $\dfrac{14}{3}\pi$
+format: choice
+answer:
+  choice: 3
+  value: $\dfrac{40}{9}\pi$
+status: published
+difficulty: standard
+concepts:
+  - label: 원주각과 호의 길이
+    course2015: 중학교 수학
+hint: 원주각 $\angle DCB$가 어느 호를 보고 있는지, 평행한 두 현 사이의 호는 어떤 관계인지 생각해 보자.
+firstIdea: 원 전체 360°를 호별 중심각으로 나눈다.
+steps:
+  - title: 호 BCD
+    body: $\angle DCB=110^\circ$는 점 C를 포함하지 않는 호 BD(호 BAD)의 원주각이므로 그 중심각은 $220^\circ$이다. 나머지 호 BCD의 중심각은 $140^\circ$이고, $4:3$으로 나누면 호 BC는 $80^\circ$, 호 CD는 $60^\circ$이다.
+    why: 중심각은 원주각의 2배이고, 호의 길이는 중심각에 비례한다.
+  - title: 호 DA
+    body: 평행한 두 현 사이의 호는 같으므로 호 AB도 $60^\circ$이다. 호 DA는 $220^\circ-60^\circ=160^\circ$이고, 길이는 $2\pi\times5\times\dfrac{160}{360}=\dfrac{40}{9}\pi$, 답은 ③이다.
+    why: AD∥BC이면 엇각이 같아 두 호 AB, CD의 원주각이 같다.
+pitfalls:
+  - $110^\circ$가 보는 호를 호 BCD로 착각하면 모든 호가 뒤바뀐다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

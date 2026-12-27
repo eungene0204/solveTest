@@ -1,0 +1,64 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 19
+paperPage: 8
+paperCrop: [0.095, 0.1369, 0.497, 0.908]
+problem:
+  body: 한 변의 길이가 $4\,\mathrm{cm}$인 정사각형 모양의 종이 ABCD를 차례로 접는다. 먼저 선분 AD의 중점 M, 선분 BC의 중점 N을 잡고, 선분 AM의 중점 E, 선분 BN의 중점 F를 잡는다. 그다음 선분 AB 위의 한 점 G에 대하여 선분 CG를 접는 선으로 하여 점 B가 선분 EF 위에 놓이도록 접는다. 선분 CG의 길이가 $a\,\mathrm{cm}$일 때, $a$의 값은? (단, 종이의 두께는 고려하지 않는다.) [4점]
+  passage: 2026-grade1-march-math-19
+  passageOnly: true
+  choices:
+    - $\dfrac{8\sqrt{14}}{7}$
+    - $\dfrac{17\sqrt{14}}{14}$
+    - $\dfrac{9\sqrt{14}}{7}$
+    - $\dfrac{19\sqrt{14}}{14}$
+    - $\dfrac{10\sqrt{14}}{7}$
+format: choice
+answer:
+  choice: 1
+  value: $\dfrac{8\sqrt{14}}{7}$
+status: published
+difficulty: hard
+concepts:
+  - label: 종이접기와 피타고라스 정리
+    course2015: 중학교 수학
+hint: 접은 도형은 원래 도형과 합동이다. 점 B가 옮겨 간 점과 C 사이의 거리는 얼마일까?
+firstIdea: 좌표를 잡아 B가 옮겨 간 점 B′의 위치를 구하고 $\overline{GB}=\overline{GB'}$을 쓴다.
+steps:
+  - title: 좌표
+    body: $B(0,0)$, $C(4,0)$으로 두면 $\overline{BF}=1$이므로 선분 EF는 직선 $x=1$ 위에 있다.
+    why: 두 번 접어 생긴 F는 B에서 1만큼 떨어진 점이다.
+  - title: B′
+    body: B가 옮겨 간 점을 $B'(1,y)$라 하면 $\overline{CB'}=\overline{CB}=4$이므로 $3^2+y^2=16$, $y=\sqrt7$이다.
+    why: 접어도 길이는 변하지 않는다.
+  - title: G
+    body: $G(0,g)$라 하면 $\overline{GB}=\overline{GB'}$에서 $g^2=1+(g-\sqrt7)^2$이므로 $g=\dfrac{4}{\sqrt7}$이다.
+    why: 접는 선 위의 점은 두 점에서 같은 거리에 있다.
+  - title: CG
+    body: $\overline{CG}=\sqrt{4^2+\dfrac{16}{7}}=\sqrt{\dfrac{128}{7}}=\dfrac{8\sqrt{14}}{7}$이므로 답은 ①이다.
+    why: 직각삼각형 GBC의 빗변이다.
+pitfalls:
+  - $\overline{BF}$를 $2$로 잡지 않는다. F는 선분 BN의 중점이라 $\overline{BF}=1$이다.
+reviews:
+  - step: independent-resolve
+    by: Claude 독립 검수 에이전트
+    date: 2026-12-27
+    note: 해설·정답표를 보지 않은 새 맥락에서 문제 크롭 이미지만으로 재풀이. 공식 정답과 일치.
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: math
+  part: common
+number: 27
+paperPage: 11
+paperCrop: [0.095, 0.1369, 0.497, 0.908]
+problem:
+  body: 그림과 같이 정육각형 ABCDEF에 대하여 변 AB를 한 변으로 하는 정사각형과 변 EF를 한 변으로 하는 정오각형이 있다. 이 정사각형에서 꼭짓점 A와 이웃한 꼭짓점 중 B가 아닌 점을 G, 이 정오각형에서 꼭짓점 F와 이웃한 꼭짓점 중 E가 아닌 점을 H라 하자. 두 선분 AH, FG가 만나는 점을 I라 할 때, $\angle AIF=x^\circ$이다. $x$의 값을 구하시오. (단, 점 G와 점 H는 정육각형 ABCDEF의 외부에 있다.) [4점]
+  passage: 2026-grade1-march-math-27
+  passageOnly: true
+format: short
+answer:
+  value: "141"
+status: published
+difficulty: standard
+concepts:
+  - label: 정다각형의 내각
+    course2015: 중학교 수학
+hint: 한 변의 길이가 모두 같아서 생기는 이등변삼각형 두 개를 찾아보자.
+firstIdea: 삼각형 AFG와 FAH의 꼭지각을 각각 구해 밑각을 얻는다.
+steps:
+  - title: 삼각형 AFG
+    body: $\angle GAF=360^\circ-120^\circ-90^\circ=150^\circ$이고 $\overline{AG}=\overline{AF}$이므로 $\angle AFG=15^\circ$이다.
+    why: 점 A 둘레의 각의 합은 360°이다.
+  - title: 삼각형 FAH
+    body: $\angle AFH=360^\circ-120^\circ-108^\circ=132^\circ$이고 $\overline{FA}=\overline{FH}$이므로 $\angle FAH=24^\circ$이다.
+    why: 정오각형의 한 내각은 108°이다.
+  - title: 각 AIF
+    body: 삼각형 AIF에서 $x=180-15-24=141$이다.
+    why: 삼각형의 내각의 합을 쓴다.
+pitfalls:
+  - 정육각형 바깥의 각을 360°에서 두 내각을 빼서 구해야 한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 수학 정답표 이미지를 읽고, 해설을 쓰기 전에 문제를 직접 풀어 얻은 답 30개와 번호별로 대조해 30/30 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭을 줄인 사본으로 보고 숫자·조건·선택지를 대조한 뒤 단계별 계산을 다시 확인함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
