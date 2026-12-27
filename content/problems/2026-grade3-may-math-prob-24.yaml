@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-prob
+  part: elective
+number: 24
+paperType: shared
+paperPage: 9
+paperCrop: [0.503, 0.175, 0.905, 0.305]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - { label: 배반사건과 여사건의 확률, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  배반사건이면 합사건의 확률은 두 확률의 합이다. 여기서 $\mathrm P(B)$를 먼저 구한다.
+firstIdea: |
+  $\mathrm P(B)=\mathrm P(A\cup B)-\mathrm P(A)$이고 $\mathrm P(B^C)=1-\mathrm P(B)$이다.
+steps:
+  - title: "P(B)를 구한다"
+    body: |
+      $$
+      \mathrm P(B)=\frac58-\frac38=\frac14
+      $$
+    why: |
+      $A\cap B=\varnothing$이므로 $\mathrm P(A\cup B)=\mathrm P(A)+\mathrm P(B)$이다.
+  - title: "여사건의 확률로 바꾼다"
+    body: |
+      $$
+      \mathrm P(B^C)=1-\frac14=\frac34
+      $$
+      정답은 ④.
+    why: |
+      $B$와 $B^C$의 확률의 합은 $1$이다.
+pitfalls:
+  - |
+    $\mathrm P(B)=\dfrac14$을 답으로 고르는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 직접 풀고(27번까지는 손 계산, 28~30번은 파이썬 전수 열거 포함) EBSi 정답 및 해설 PDF의 확률과 통계 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답을 대조하고 풀이 중간값을 파이썬으로 다시 계산함. 29번 표시 영역 하단 잘림 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

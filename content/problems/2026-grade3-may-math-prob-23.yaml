@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-prob
+  part: elective
+number: 23
+paperType: shared
+paperPage: 9
+paperCrop: [0.095, 0.218, 0.497, 0.295]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - { label: 같은 것이 있는 순열, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  같은 문자끼리는 자리를 바꿔도 새로운 나열이 생기지 않는다.
+firstIdea: |
+  전체 $7!$을 같은 문자의 개수의 계승으로 나눈다.
+steps:
+  - title: "같은 것이 있는 순열을 쓴다"
+    body: |
+      $$
+      \frac{7!}{3!\,3!\,1!}=\frac{5040}{36}=140
+      $$
+      정답은 ③.
+    why: |
+      $a$ $3$개끼리, $b$ $3$개끼리 순서를 바꾼 것은 같은 나열이다.
+pitfalls:
+  - |
+    $3!$을 한 번만 나누어 $840$을 얻는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 직접 풀고(27번까지는 손 계산, 28~30번은 파이썬 전수 열거 포함) EBSi 정답 및 해설 PDF의 확률과 통계 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답을 대조하고 풀이 중간값을 파이썬으로 다시 계산함. 29번 표시 영역 하단 잘림 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

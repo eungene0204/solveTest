@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-prob
+  part: elective
+number: 25
+paperType: shared
+paperPage: 10
+paperCrop: [0.095, 0.136, 0.497, 0.205]
+format: choice
+answer:
+  choice: 1
+  value: ①
+concepts:
+  - { label: 이항정리, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  뒤의 괄호에서 $x$를 고르는 경우와 $-\dfrac{1}{2x}$를 고르는 경우로 나누자.
+firstIdea: |
+  $x^5$이 되려면 $\left(2x^2+1\right)^4$에서 $x^4$ 항 또는 $x^6$ 항을 골라야 한다.
+steps:
+  - title: "필요한 두 항의 계수를 구한다"
+    body: |
+      $\left(2x^2+1\right)^4$에서
+      - $x^4$의 계수: ${}_4\mathrm C_2\times2^2=24$
+      - $x^6$의 계수: ${}_4\mathrm C_3\times2^3=32$
+    why: |
+      일반항은 ${}_4\mathrm C_r\,(2x^2)^r$이므로 지수가 $2r$이다.
+  - title: "짝을 지어 더한다"
+    body: |
+      $$
+      \begin{aligned}
+      24\times1+32\times\left(-\frac12\right)&=24-16\\
+      &=8
+      \end{aligned}
+      $$
+      정답은 ①.
+    why: |
+      $x^4\cdot x=x^5$이고 $x^6\cdot\dfrac1x=x^5$이다.
+pitfalls:
+  - |
+    $-\dfrac{1}{2x}$ 쪽 항을 빠뜨리거나 부호를 놓쳐 $24$, $40$을 얻는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 직접 풀고(27번까지는 손 계산, 28~30번은 파이썬 전수 열거 포함) EBSi 정답 및 해설 PDF의 확률과 통계 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답을 대조하고 풀이 중간값을 파이썬으로 다시 계산함. 29번 표시 영역 하단 잘림 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-prob
+  part: elective
+number: 27
+paperType: shared
+paperPage: 11
+paperCrop: [0.095, 0.133, 0.497, 0.262]
+format: choice
+answer:
+  choice: 2
+  value: ②
+concepts:
+  - { label: 중복조합, course2015: 확률과 통계, course2022: 확률과 통계 }
+hint: |
+  단조증가하는 함수는 각 함숫값을 몇 번 쓰는지만 정하면 하나로 결정된다.
+firstIdea: |
+  $1$과 $3$을 한 번씩 먼저 쓰고, 남은 $3$개의 함숫값을 $Y$에서 중복을 허락해 고른다.
+steps:
+  - title: "함숫값의 개수 문제로 바꾼다"
+    body: |
+      $1$, $2$, $3$, $4$를 함숫값으로 쓰는 횟수를 차례로 $x_1$, $x_2$, $x_3$, $x_4$라 하면
+      $$
+      x_1+x_2+x_3+x_4=5
+      $$
+      이고 $x_1\ge1$, $x_3\ge1$이다.
+    why: |
+      대소 순서가 정해져 있어 각 값의 사용 횟수가 함수를 하나 정한다.
+  - title: "중복조합으로 센다"
+    body: |
+      $x_1$, $x_3$에서 $1$씩 빼면 합이 $3$인 음이 아닌 정수해이다.
+      $$
+      {}_4\mathrm H_3={}_6\mathrm C_3=20
+      $$
+      정답은 ②.
+    why: |
+      $1$과 $3$이 치역에 있어야 하므로 그만큼을 미리 배정한다.
+pitfalls:
+  - |
+    $2$, $4$가 치역에 없어야 한다고 잘못 읽는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 직접 풀고(27번까지는 손 계산, 28~30번은 파이썬 전수 열거 포함) EBSi 정답 및 해설 PDF의 확률과 통계 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답을 대조하고 풀이 중간값을 파이썬으로 다시 계산함. 29번 표시 영역 하단 잘림 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
