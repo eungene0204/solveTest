@@ -443,6 +443,22 @@ const MARCH_2026_GRADE3_SOURCES: ReadonlyArray<readonly [Subject, number, string
   ...(['sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1'] as const)
     .map((subject) => [subject, 20, 'gat_mun_ZCA5621H.zip', 'gat_main_ans_4OS8LQUU.png'] as const),
 ];
+const MARCH_2026_GRADE3_PAPER_ENTRIES = new Map<Subject, string>([
+  ['english', '3월_고3_영어_문제지.pdf'],
+  ['soc-ethics', '01.3월_고3_사회(생활과윤리).pdf'],
+  ['soc-thought', '02.3월_고3_사회(윤리와사상).pdf'],
+  ['soc-kgeo', '03.3월_고3_사회(한국지리).pdf'],
+  ['soc-wgeo', '04.3월_고3_사회(세계지리).pdf'],
+  ['soc-east', '05.3월_고3_사회(동아시아사).pdf'],
+  ['soc-whist', '06.3월_고3_사회(세계사).pdf'],
+  ['soc-econ', '07.3월_고3_사회(경제).pdf'],
+  ['soc-law', '08.3월_고3_사회(정치와법).pdf'],
+  ['soc-culture', '09.3월_고3_사회(사회문화).pdf'],
+  ['sci-phys1', '01.3월_고3_과학(물리학1).pdf'],
+  ['sci-chem1', '02.3월_고3_과학(화학1).pdf'],
+  ['sci-bio1', '03.3월_고3_과학(생명과학1).pdf'],
+  ['sci-earth1', '04.3월_고3_과학(지구과학1).pdf'],
+]);
 const MARCH_2026_GRADE3_EXAMS = MARCH_2026_GRADE3_SOURCES.map(([subject, count, paper, key, first]): Exam => ({
   year: 2026,
   kind: 'grade3-march',
@@ -452,13 +468,9 @@ const MARCH_2026_GRADE3_EXAMS = MARCH_2026_GRADE3_SOURCES.map(([subject, count, 
   first,
   curriculum: '2015',
   paperUrl: MARCH_2026_GRADE3_BASE + paper,
-  ...(subject === 'english' ? {
+  ...(MARCH_2026_GRADE3_PAPER_ENTRIES.has(subject) ? {
     inlinePaperUrl: MARCH_2026_GRADE3_BASE + paper,
-    inlinePaperZipEntry: '3월_고3_영어_문제지.pdf',
-  } : {}),
-  ...(subject === 'soc-ethics' ? {
-    inlinePaperUrl: MARCH_2026_GRADE3_BASE + paper,
-    inlinePaperZipEntry: '01.3월_고3_사회(생활과윤리).pdf',
+    inlinePaperZipEntry: MARCH_2026_GRADE3_PAPER_ENTRIES.get(subject),
   } : {}),
   answerKeyUrl: MARCH_2026_GRADE3_BASE + key,
   solutionOnly: true,
