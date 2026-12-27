@@ -33,7 +33,20 @@ export default function OfficialProblemPage({ url, zipEntry, page, number, crop,
         const response = await fetch(url, { signal: abort.signal });
         if (!response.ok) throw new Error('공식 문제지 압축 파일을 받지 못했습니다.');
         const archive = new Uint8Array(await response.arrayBuffer());
-        const data = unzipSync(archive, { filter: ({ name }) => name === zipEntry })[zipEntry];
+        const legacyNames = new TextDecoder('euc-kr', { fatal: true });
+        const entries = unzipSync(archive, {
+          filter: ({ name }) => {
+            if (name === zipEntry) return true;
+            // EBSi의 일부 ZIP은 CP949 파일명에 UTF-8 플래그를 붙이지 않는다.
+            if (Array.from(name).some((char) => char.charCodeAt(0) > 255)) return false;
+            try {
+              return legacyNames.decode(Uint8Array.from(name, (char) => char.charCodeAt(0))) === zipEntry;
+            } catch {
+              return false;
+            }
+          },
+        });
+        const data = entries[zipEntry] ?? Object.values(entries)[0];
         if (!data) throw new Error('압축 파일에 지정한 문제지가 없습니다.');
         input = { data };
       }

@@ -456,6 +456,10 @@ const MARCH_2026_GRADE3_EXAMS = MARCH_2026_GRADE3_SOURCES.map(([subject, count, 
     inlinePaperUrl: MARCH_2026_GRADE3_BASE + paper,
     inlinePaperZipEntry: '3월_고3_영어_문제지.pdf',
   } : {}),
+  ...(subject === 'soc-ethics' ? {
+    inlinePaperUrl: MARCH_2026_GRADE3_BASE + paper,
+    inlinePaperZipEntry: '01.3월_고3_사회(생활과윤리).pdf',
+  } : {}),
   answerKeyUrl: MARCH_2026_GRADE3_BASE + key,
   solutionOnly: true,
   rights: {
