@@ -1,0 +1,47 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: soc-culture
+  part: elective
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.505, 0.625, 0.905, 0.908]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - { label: "세대 간 사회 이동과 계층 구조", course2015: 사회·문화 }
+hint: "자녀 세대 각 계층의 인원 중 부모와 계층이 같은 사람의 비율을 A, B, C마다 구해 보세요."
+firstIdea: "‘자녀 세대 계층 대비’이므로 대각선 값을 행의 합계로 나눕니다."
+steps:
+  - title: "A, B, C 정하기"
+    body: "일치 비율은 A가 10/30, B가 15/50, C가 5/20으로 A가 가장 높고 C가 가장 낮습니다. 따라서 A는 중층, C는 상층, B는 하층입니다."
+    why: "분모를 부모 세대 합계나 전체로 잡으면 순서가 달라집니다."
+  - title: "이동 비율 계산하기"
+    body: "상승 이동은 하→중 10, 하→상 5, 중→상 10으로 25%입니다. 하강 이동은 상→중 10, 중→하 30, 상→하 5로 45%입니다. 따라서 ④가 옳습니다."
+    why: "표의 열이 부모, 행이 자녀이므로 칸마다 ‘부모 계층 → 자녀 계층’ 방향을 읽습니다."
+  - title: "나머지 확인하기"
+    body: "대물림은 10+15+5=30%입니다. 부모 세대는 상층 20%, 중층 50%, 하층 30%인 다이아몬드형이고, 자녀 세대는 상층 20%, 중층 30%, 하층 50%인 피라미드형입니다. 정답은 ④입니다."
+    why: "계층 구조는 A, B, C 순서를 상·중·하 순서로 다시 배열해 판단합니다."
+pitfalls:
+  - "A, B, C를 표에 적힌 순서대로 상층·중층·하층이라고 두지 않도록 합니다."
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 사회·문화 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭만 보고 답을 먼저 정해 20문항 일치를 확인하고 풀이·힌트의 사실과 크롭 범위를 대조함. 지적된 4·6·7·8·10·15번 문장을 수정함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

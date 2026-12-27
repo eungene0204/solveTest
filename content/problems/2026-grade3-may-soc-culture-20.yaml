@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: soc-culture
+  part: elective
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.505, 0.488, 0.905, 0.79]
+format: choice
+answer:
+  choice: 2
+  value: ②
+concepts:
+  - { label: "노령화 지수와 부양비", course2015: 사회·문화 }
+hint: "t년 전체 노령화 지수를 이용해 두 지역 유소년 인구의 비를 먼저 구해 보세요."
+firstIdea: "지역별 유소년 인구를 미지수로 두면 전체 노령화 지수는 노년 인구 합 ÷ 유소년 인구 합입니다."
+steps:
+  - title: "t년의 인구 정하기"
+    body: "t년에 A·B 지역 유소년을 a, b라 하면 (0.2a+0.8b)/(a+b)=0.5에서 a=b입니다. 둘 다 100으로 두면 노년 인구는 A 20, B 80입니다."
+    why: "지수는 비율이므로 한 값을 100으로 두면 계산이 간단합니다."
+  - title: "t+50년의 인구 정하기"
+    body: "A 유소년은 100으로 같아 노년 75입니다. B 유소년을 c라 하면 (75+1.5c)/(100+c)=1에서 c=50이고 노년은 75입니다. 따라서 t+50년 두 지역의 노년 인구가 같아 ②가 옳습니다."
+    why: "전체 지수 100은 전체 노년 인구와 유소년 인구가 같다는 뜻입니다."
+  - title: "나머지 확인하기"
+    body: "갑국 유소년은 200에서 150으로 줄었습니다. A는 유소년이 같은데 부양 인구가 늘어 유소년 부양비가 감소했고, B는 부양 인구가 같은데 노년이 80에서 75로 줄어 노년 부양비가 감소했습니다. 갑국의 유소년과 노년의 합은 300으로 같고 부양 인구는 늘었으므로 부양 인구 비율과 경제 성장 동력은 커졌습니다. 정답은 ②입니다."
+    why: "부양비는 분자와 분모 가운데 무엇이 변했는지만 보면 증감을 알 수 있습니다."
+pitfalls:
+  - "t+50년 B 지역 유소년 인구가 t년과 같다고 가정하지 않도록 합니다."
+  - "두 지역의 노령화 지수를 단순 평균해 전체 지수를 구하지 않도록 합니다."
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 사회·문화 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭만 보고 답을 먼저 정해 20문항 일치를 확인하고 풀이·힌트의 사실과 크롭 범위를 대조함. 지적된 4·6·7·8·10·15번 문장을 수정함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
