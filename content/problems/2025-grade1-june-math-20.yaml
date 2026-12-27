@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 20
+paperPage: 8
+paperCrop: [0.502, 0.1367, 0.915, 0.3574]
+problem:
+  body: $x$에 대한 연립부등식 $ax^2+(a+b)x+a+b+1<0$, $(a+b)x^2+(a+b+1)x+a<0$의 해가 $x<p$일 때 옳은 것만을 고른 것은? <보기> ㄱ. $a=-1$일 때 $p=-1$이다. ㄴ. $b>0$ ㄷ. $a^3\le-1$ [4점]
+  passage: 2025-grade1-june-math-20
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄱ, ㄴ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+    - ㄱ, ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄱ, ㄴ
+status: published
+difficulty: hard
+concepts:
+  - label: 연립이차부등식
+    course2015: 수학
+    course2022: 공통수학1
+hint: 해가 한쪽으로만 뻗으려면 최고차항이 어떠해야 할까?
+firstIdea: 두 식이 모두 이차식이면 해가 $x<p$ 꼴이 될 수 없음을 먼저 본다.
+steps:
+  - title: 일차식 조건
+    body: 둘 다 이차식이면 해는 유한 구간이거나 양쪽으로 뻗는다. 따라서 한 식이 일차식이어야 한다. $a=0$이면 둘째 식의 좌변이 첫째 식 좌변의 $x$배이므로 함께 만족하려면 $x>0$이어야 해 $x<p$ 꼴이 될 수 없다. 따라서 $a+b=0$이다.
+    why: 최고차항의 계수가 0이 되는 경우를 둘 다 확인한다.
+  - title: 해 구하기
+    body: $x<-a$이고 $ax^2+1<0$이다. $a<0$이어야 하며 $|x|>\dfrac1{\sqrt{-a}}$이다.
+    why: $a>0$이면 $ax^2+1<0$을 만족하는 실수가 없다.
+  - title: 조건
+    body: $x<p$가 되려면 $-a\le\dfrac1{\sqrt{-a}}$, 즉 $-1\le a<0$이고 $b=-a>0$이다. $a=-1$이면 $p=-1$. ㄱ, ㄴ은 옳고 ㄷ은 틀리므로 답은 ②이다.
+    why: 오른쪽 구간 $\left(\dfrac1{\sqrt{-a}},-a\right)$가 비어야 한다.
+pitfalls:
+  - 오른쪽 구간이 남는 $a<-1$을 놓치지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-27
+    note: 작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

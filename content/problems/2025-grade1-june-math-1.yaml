@@ -1,0 +1,52 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 1
+paperPage: 1
+paperCrop: [0.095, 0.213, 0.497, 0.258]
+problem:
+  body: $(1+2i)-5i$의 값은? (단, $i=\sqrt{-1}$) [2점]
+  passage: 2025-grade1-june-math-1
+  passageOnly: true
+  choices:
+    - $1-i$
+    - $1-2i$
+    - $1-3i$
+    - $1-4i$
+    - $1-5i$
+format: choice
+answer:
+  choice: 3
+  value: $1-3i$
+status: published
+difficulty: basic
+concepts:
+  - label: 복소수의 사칙연산
+    course2015: 수학
+    course2022: 공통수학1
+hint: 실수 부분과 허수 부분을 따로 모아 보자.
+firstIdea: $i$를 문자처럼 보고 동류항끼리 계산한다.
+steps:
+  - title: 동류항 정리
+    body: $(1+2i)-5i=1+(2-5)i=1-3i$이므로 답은 ③이다.
+    why: 복소수의 덧셈·뺄셈은 실수부와 허수부를 따로 계산한다.
+pitfalls:
+  - 실수 1과 허수 부분을 섞어 계산하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

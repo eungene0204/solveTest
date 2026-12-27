@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 8
+paperPage: 3
+paperCrop: [0.095, 0.1367, 0.497, 0.2076]
+problem:
+  body: 이차방정식 $x^2-3x+5=0$의 두 근을 $\alpha$, $\beta$라 할 때, $\alpha^2\beta+\alpha\beta^2-\alpha\beta$의 값은? [3점]
+  passage: 2025-grade1-june-math-8
+  passageOnly: true
+  choices:
+    - $5$
+    - $\dfrac{15}2$
+    - $10$
+    - $\dfrac{25}2$
+    - $15$
+format: choice
+answer:
+  choice: 3
+  value: $10$
+status: published
+difficulty: standard
+concepts:
+  - label: 근과 계수의 관계
+    course2015: 수학
+    course2022: 공통수학1
+hint: 식을 $\alpha\beta$로 묶어 보자.
+firstIdea: 두 근을 직접 구하지 않고 합과 곱을 쓴다.
+steps:
+  - title: 합과 곱
+    body: $\alpha+\beta=3$, $\alpha\beta=5$이다.
+    why: 근과 계수의 관계이다.
+  - title: 식 변형
+    body: $\alpha\beta(\alpha+\beta-1)=5\times2=10$, 답은 ③이다.
+    why: 공통 인수로 묶으면 합과 곱만 남는다.
+pitfalls:
+  - $\alpha+\beta$의 부호를 $-3$으로 적지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

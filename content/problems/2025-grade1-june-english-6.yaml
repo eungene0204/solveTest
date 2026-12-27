@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: english
+  part: common
+number: 6
+paperPage: 1
+paperCrop: [0.095, 0.8664, 0.497, 0.908]
+problem:
+  body: 대화를 듣고, 여자가 지불할 금액을 고르시오. [3점]
+  passage: 2025-grade1-june-english-6
+  passageOnly: true
+  choices:
+    - $80
+    - $90
+    - $100
+    - $110
+    - $120
+format: choice
+answer:
+  choice: 4
+  value: $110
+status: published
+difficulty: standard
+concepts:
+  - label: 듣기 · 금액
+    course2015: 영어
+hint: 어른 2명, 아이 1명의 표와 간식 값을 계산해 보자.
+firstIdea: 일몰 표 가격과 1인당 간식 가격을 적는다.
+steps:
+  - title: 표 값
+    body: 성인 $30×2, 어린이 $20×1로 $80이다.
+    why: 일몰 표 가격이다.
+  - title: 간식
+    body: 1인당 $10씩 3명이 $30이므로 합계 $110, 답은 ④이다.
+    why: 간식은 세 사람 모두 산다.
+pitfalls:
+  - 간식 값을 빠뜨리면 $80이 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭·듣기 대본·공식 해설과 대조함(정답 오류 없음). 지적된 힌트의 정답 노출, 사실 오류, 함정 문장을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

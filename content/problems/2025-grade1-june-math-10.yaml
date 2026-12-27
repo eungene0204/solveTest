@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 10
+paperPage: 3
+paperCrop: [0.502, 0.1426, 0.915, 0.1943]
+problem:
+  body: $\dfrac{2026^3+1}{2025^2+2026}$의 값은? [3점]
+  passage: 2025-grade1-june-math-10
+  passageOnly: true
+  choices:
+    - $2024$
+    - $2025$
+    - $2026$
+    - $2027$
+    - $2028$
+format: choice
+answer:
+  choice: 4
+  value: $2027$
+status: published
+difficulty: standard
+concepts:
+  - label: 인수분해를 이용한 수의 계산
+    course2015: 수학
+    course2022: 공통수학1
+hint: $2026=n$으로 놓아 보자.
+firstIdea: 분자는 세제곱의 합, 분모는 그 인수와 닮았다.
+steps:
+  - title: 치환
+    body: $n=2026$이면 분모는 $(n-1)^2+n=n^2-n+1$이다.
+    why: $2025=n-1$로 바꾸면 분모가 정리된다.
+  - title: 약분
+    body: $\dfrac{(n+1)(n^2-n+1)}{n^2-n+1}=n+1=2027$, 답은 ④이다.
+    why: $n^3+1=(n+1)(n^2-n+1)$이다.
+pitfalls:
+  - $n^3+1=(n+1)(n^2-n+1)$에서 가운데 항의 부호를 $+n$으로 쓰지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

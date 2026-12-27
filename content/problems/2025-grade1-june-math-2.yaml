@@ -1,0 +1,52 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 2
+paperPage: 1
+paperCrop: [0.095, 0.5394, 0.497, 0.5836]
+problem:
+  body: 다항식 $x^2-2x+6$을 $x+1$로 나눈 나머지는? [2점]
+  passage: 2025-grade1-june-math-2
+  passageOnly: true
+  choices:
+    - $5$
+    - $6$
+    - $7$
+    - $8$
+    - $9$
+format: choice
+answer:
+  choice: 5
+  value: $9$
+status: published
+difficulty: basic
+concepts:
+  - label: 나머지정리
+    course2015: 수학
+    course2022: 공통수학1
+hint: 나누는 식이 0이 되는 $x$를 넣어 보자.
+firstIdea: 일차식으로 나눈 나머지는 나머지정리로 바로 구한다.
+steps:
+  - title: 대입
+    body: $P(x)=x^2-2x+6$이라 하면 나머지는 $P(-1)=1+2+6=9$이다. 답은 ⑤이다.
+    why: $P(x)=(x+1)Q(x)+R$에 $x=-1$을 넣으면 $R$만 남는다.
+pitfalls:
+  - $x=1$을 넣지 않는다. $x+1=0$은 $x=-1$이다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

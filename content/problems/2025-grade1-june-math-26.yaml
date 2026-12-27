@@ -1,0 +1,51 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 26
+paperPage: 10
+paperCrop: [0.502, 0.1367, 0.915, 0.216]
+problem:
+  body: 부등식 $2x+1\le 2x+a\le x^2-2x+24$의 해가 모든 실수가 되도록 하는 실수 $a$의 최댓값과 최솟값의 합을 구하시오. [4점]
+  passage: 2025-grade1-june-math-26
+  passageOnly: true
+format: short
+answer:
+  value: "21"
+status: published
+difficulty: standard
+concepts:
+  - label: 절대부등식
+    course2015: 수학
+    course2022: 공통수학1
+hint: 두 부등식을 따로 생각하자.
+firstIdea: 각각이 모든 실수에서 성립할 조건을 구한다.
+steps:
+  - title: 왼쪽
+    body: $2x+1\le2x+a$에서 $a\ge1$이다.
+    why: $x$가 지워진다.
+  - title: 오른쪽
+    body: $x^2-4x+24-a\ge0$이 항상 성립하려면 $\dfrac D4=4-(24-a)\le0$, $a\le20$이다.
+    why: 그래프가 $x$축 아래로 내려가면 안 된다.
+  - title: 합
+    body: 최솟값 1, 최댓값 20의 합은 21.
+    why: 양 끝이 모두 포함된다.
+pitfalls:
+  - 판별식 조건에 등호를 포함한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

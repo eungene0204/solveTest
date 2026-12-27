@@ -1,0 +1,52 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 3
+paperPage: 1
+paperCrop: [0.502, 0.1807, 0.915, 0.2391]
+problem:
+  body: 이차부등식 $x^2-5x+4<0$을 만족시키는 모든 $x$의 값의 범위가 $1<x<a$일 때, $a$의 값은? [2점]
+  passage: 2025-grade1-june-math-3
+  passageOnly: true
+  choices:
+    - $4$
+    - $5$
+    - $6$
+    - $7$
+    - $8$
+format: choice
+answer:
+  choice: 1
+  value: $4$
+status: published
+difficulty: basic
+concepts:
+  - label: 이차부등식
+    course2015: 수학
+    course2022: 공통수학1
+hint: 좌변을 인수분해해 보자.
+firstIdea: 부등식의 해는 이차식이 0이 되는 두 값 사이이다.
+steps:
+  - title: 인수분해
+    body: $x^2-5x+4=(x-1)(x-4)<0$이므로 $1<x<4$이다. $a=4$이고 답은 ①이다.
+    why: 아래로 볼록한 그래프가 $x$축 아래에 있는 구간이다.
+pitfalls:
+  - 부등호 방향에 따라 ‘사이’인지 ‘바깥’인지 확인한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

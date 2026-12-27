@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 7
+paperPage: 2
+paperCrop: [0.502, 0.1367, 0.915, 0.3532]
+problem:
+  body: 축전기의 에너지 $U$, 전기용량 $C$, 전압 $V$에 대하여 $U=\dfrac12CV^2$이다. 축전기 $A$의 전기용량은 $B$의 3배, 전압은 $B$의 $\dfrac23$배일 때 $\dfrac{U_A}{U_B}$의 값은? [3점]
+  passage: 2025-grade1-june-math-7
+  passageOnly: true
+  choices:
+    - $\dfrac13$
+    - $\dfrac23$
+    - $1$
+    - $\dfrac43$
+    - $\dfrac53$
+format: choice
+answer:
+  choice: 4
+  value: $\dfrac43$
+status: published
+difficulty: standard
+concepts:
+  - label: 식의 대입
+    course2015: 수학
+    course2022: 공통수학1
+hint: $B$의 값을 $C$, $V$로 두고 $A$를 나타내 보자.
+firstIdea: 비를 구하므로 $B$의 값을 문자로 놓으면 약분된다.
+steps:
+  - title: $A$ 나타내기
+    body: $U_B=\dfrac12CV^2$, $U_A=\dfrac12(3C)\left(\dfrac23V\right)^2$이다.
+    why: 전압은 제곱되므로 $\dfrac49$배가 된다.
+  - title: 비
+    body: $\dfrac{U_A}{U_B}=3\times\dfrac49=\dfrac43$, 답은 ④이다.
+    why: 공통 인수 $\dfrac12CV^2$이 약분된다.
+pitfalls:
+  - $\dfrac23$을 제곱하지 않고 곱하면 2가 되어 틀린다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

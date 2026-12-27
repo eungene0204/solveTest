@@ -1,0 +1,54 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: english
+  part: common
+number: 10
+paperPage: 1
+paperCrop: [0.502, 0.516, 0.915, 0.6593]
+problem:
+  body: 다음 표를 보면서 대화를 듣고, 두 사람이 구매할 책가방을 고르시오.
+  passage: 2025-grade1-june-english-10
+  passageOnly: true
+  choices:
+    - A $50 Round Black ×
+    - B $55 Square Black ×
+    - C $60 Square White ○
+    - D $65 Square Black ○
+    - E $75 Round White ○
+format: choice
+answer:
+  choice: 4
+  value: D $65 Square Black ○
+status: published
+difficulty: standard
+concepts:
+  - label: 듣기 · 도표 선택
+    course2015: 영어
+hint: 예산, 모양, 색, 방수 순으로 지워 보자.
+firstIdea: 조건을 하나씩 적용해 후보를 줄인다.
+steps:
+  - title: 가격과 모양
+    body: $70 미만이며 사각형인 B, C, D가 남는다.
+    why: E는 예산을 넘고 A는 원형이다.
+  - title: 색과 방수
+    body: 검은색이며 방수가 되는 것은 D이므로 답은 ④이다.
+    why: B는 방수가 안 되고 C는 흰색이다.
+pitfalls:
+  - 흰색은 때가 잘 탄다고 하여 제외한다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리한 새 맥락의 Claude 에이전트가 문항 크롭·듣기 대본·공식 해설과 대조함(정답 오류 없음). 지적된 힌트의 정답 노출, 사실 오류, 함정 문장을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

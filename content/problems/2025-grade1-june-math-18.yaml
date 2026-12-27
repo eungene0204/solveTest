@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 18
+paperPage: 7
+paperCrop: [0.502, 0.1367, 0.915, 0.2538]
+problem:
+  body: $x$에 대한 연립부등식 $|ax-1|<21$, $2x+3>5$를 만족시키는 자연수 $x$의 개수가 2일 때, 모든 정수 $a$의 값의 합은? [4점]
+  passage: 2025-grade1-june-math-18
+  passageOnly: true
+  choices:
+    - $1$
+    - $2$
+    - $3$
+    - $4$
+    - $5$
+format: choice
+answer:
+  choice: 2
+  value: $2$
+status: published
+difficulty: hard
+concepts:
+  - label: 절댓값 부등식
+    course2015: 수학
+    course2022: 공통수학1
+hint: $2x+3>5$를 먼저 풀고, $a$의 부호를 나누자.
+firstIdea: 자연수 $x$가 2, 3이 되어야 한다.
+steps:
+  - title: 범위
+    body: $x>1$이고 $-20<ax<22$이다. 해가 되는 자연수는 $2,3$뿐이어야 한다.
+    why: 자연수 해는 2부터 연속이다. $a=0$이면 무수히 많다.
+  - title: $a>0$
+    body: $x<\dfrac{22}a$에서 $3<\dfrac{22}a\le4$, $a=6,7$이다.
+    why: 3은 포함하고 4는 제외한다.
+  - title: $a<0$과 합
+    body: $x<\dfrac{20}{-a}$에서 $3<\dfrac{20}{-a}\le4$, $a=-5,-6$. 합은 2, 답은 ②이다.
+    why: 음수로 나누면 부등호가 바뀐다.
+pitfalls:
+  - $a<0$인 경우를 빠뜨리지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-27
+    note: 작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

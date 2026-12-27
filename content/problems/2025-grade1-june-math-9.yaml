@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+paperCrop: [0.095, 0.4939, 0.497, 0.599]
+problem:
+  body: 연립방정식 $x-y=3$, $2x^2+y^2=6$의 해를 $x=\alpha$, $y=\beta$라 할 때, $\alpha+\beta$의 값은? [3점]
+  passage: 2025-grade1-june-math-9
+  passageOnly: true
+  choices:
+    - $-2$
+    - $-1$
+    - $0$
+    - $1$
+    - $2$
+format: choice
+answer:
+  choice: 2
+  value: $-1$
+status: published
+difficulty: standard
+concepts:
+  - label: 연립이차방정식
+    course2015: 수학
+    course2022: 공통수학1
+hint: 일차식을 한 문자에 대해 풀어 대입하자.
+firstIdea: 일차방정식이 있으므로 대입법으로 한 문자를 없앤다.
+steps:
+  - title: 대입
+    body: $y=x-3$을 대입하면 $2x^2+(x-3)^2=6$, 즉 $3(x-1)^2=0$이다.
+    why: 이차방정식이 하나 남는다.
+  - title: 값
+    body: $x=1$, $y=-2$이므로 $\alpha+\beta=-1$, 답은 ②이다.
+    why: 중근이라 해가 한 쌍이다.
+pitfalls:
+  - $y=3-x$로 잘못 바꾸지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

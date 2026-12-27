@@ -1,0 +1,55 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 6
+paperPage: 2
+paperCrop: [0.095, 0.4911, 0.497, 0.5941]
+problem:
+  body: 연립부등식 $3x\ge x-3$, $2x+1\le 11$을 만족시키는 모든 정수 $x$의 값의 합은? [3점]
+  passage: 2025-grade1-june-math-6
+  passageOnly: true
+  choices:
+    - $10$
+    - $11$
+    - $12$
+    - $13$
+    - $14$
+format: choice
+answer:
+  choice: 5
+  value: $14$
+status: published
+difficulty: standard
+concepts:
+  - label: 연립일차부등식
+    course2015: 수학
+    course2022: 공통수학1
+hint: 두 부등식을 각각 풀어 겹치는 범위를 찾자.
+firstIdea: 공통 범위의 정수를 모두 적어 본다.
+steps:
+  - title: 각각 풀기
+    body: 첫째에서 $x\ge-\dfrac32$, 둘째에서 $x\le5$이다.
+    why: 계수가 양수이므로 부등호 방향은 그대로이다.
+  - title: 합
+    body: 정수는 $-1,0,1,2,3,4,5$이고 합은 14이다. 답은 ⑤이다.
+    why: $-\dfrac32$보다 큰 첫 정수는 $-1$이다.
+pitfalls:
+  - $-2$를 넣지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

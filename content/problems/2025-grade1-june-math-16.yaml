@@ -1,0 +1,58 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 16
+paperPage: 6
+paperCrop: [0.502, 0.1367, 0.915, 0.6964]
+problem:
+  body: $a>2$인 실수 $a$와 실수 $b$에 대하여 $y=x^2-(a+1)x+a$와 직선 $y=bx-b$가 점 $A(1,0)$에서만 만난다. $B$, $C$는 포물선이 $x$축($A$ 아닌 점), $y$축과 만나는 점, $D$는 직선이 $y$축과 만나는 점이다. $\triangle OAD$의 넓이 $S_1=f(a)$, 사각형 $ABCD$의 넓이 $S_2=g(a)$이고 $S_1:S_2=2:7$이 되는 $a=p$일 때 $f(5)+g(5)+p$의 값은? [4점]
+  passage: 2025-grade1-june-math-16
+  passageOnly: true
+  choices:
+    - $\dfrac{27}2$
+    - $\dfrac{29}2$
+    - $\dfrac{31}2$
+    - $\dfrac{33}2$
+    - $\dfrac{35}2$
+format: choice
+answer:
+  choice: 3
+  value: $\dfrac{31}2$
+status: published
+difficulty: standard
+concepts:
+  - label: 이차함수와 도형의 넓이
+    course2015: 수학
+    course2022: 공통수학1
+hint: 접선 조건에서 $b$를 $a$로 나타내자.
+firstIdea: 모든 점의 좌표를 $a$로 표현한다.
+steps:
+  - title: $b$와 점
+    body: 접점이 $x=1$이므로 $b=1-a$이다. $B(a,0)$, $C(0,a)$, $D(0,a-1)$.
+    why: 한 점에서만 만나면 접한다.
+  - title: 넓이
+    body: $S_1=\dfrac{a-1}2$, $S_2=\triangle OBC-\triangle OAD=\dfrac{a^2-a+1}2$.
+    why: 사각형은 큰 삼각형에서 작은 삼각형을 뺀다.
+  - title: $a$와 값
+    body: $7(a-1)=2(a^2-a+1)$에서 $a=3$ 또는 $\dfrac32$, $a>2$이므로 $p=3$. $f(5)+g(5)+p=2+\dfrac{21}2+3=\dfrac{31}2$, 답은 ③이다.
+    why: 조건 $a>2$로 하나를 버린다.
+pitfalls:
+  - $a=\dfrac32$는 조건에 맞지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

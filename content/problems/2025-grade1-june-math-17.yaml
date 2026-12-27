@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 17
+paperPage: 7
+paperCrop: [0.095, 0.1367, 0.497, 0.2104]
+problem:
+  body: 최고차항의 계수가 1인 삼차다항식 $P(x)$를 $x^2-1$로 나눈 몫과 나머지는 서로 같다. $(x+1)P(x)$가 $x^2-1$로 나누어떨어질 때 $P(4)$의 값은? [4점]
+  passage: 2025-grade1-june-math-17
+  passageOnly: true
+  choices:
+    - $48$
+    - $52$
+    - $56$
+    - $60$
+    - $64$
+format: choice
+answer:
+  choice: 1
+  value: $48$
+status: published
+difficulty: hard
+concepts:
+  - label: 다항식의 나눗셈
+    course2015: 수학
+    course2022: 공통수학1
+hint: 몫과 나머지를 같은 일차식 $x+c$로 놓자.
+firstIdea: 삼차식을 이차식으로 나누면 몫은 일차식이다.
+steps:
+  - title: 식 놓기
+    body: $P(x)=(x^2-1)(x+c)+(x+c)=x^2(x+c)$이다.
+    why: 몫의 최고차항 계수는 1이다.
+  - title: 조건
+    body: $(x+1)P(x)$가 $x-1$로도 나누어떨어져야 하므로 $P(1)=0$, $c=-1$이다.
+    why: $x+1$은 이미 곱해져 있다.
+  - title: 값
+    body: $P(4)=16\times3=48$, 답은 ①이다.
+    why: $P(x)=x^2(x-1)$이다.
+pitfalls:
+  - $P(-1)=0$은 필요 없다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-27
+    note: 작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

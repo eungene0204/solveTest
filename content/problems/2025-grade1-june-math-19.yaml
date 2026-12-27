@@ -1,0 +1,62 @@
+exam:
+  year: 2025
+  kind: grade1-june
+  subject: math
+  part: common
+number: 19
+paperPage: 8
+paperCrop: [0.095, 0.1367, 0.497, 0.2342]
+problem:
+  body: 이차다항식 $P(x)=x^2-ax+7-a$에 대하여 $\sqrt{P(1)}+\sqrt{-P(1)}-\sqrt{P(0)-4}$의 값이 실수일 때, 모든 $P(-4)$의 값의 합은? (단, $a$는 실수) [4점]
+  passage: 2025-grade1-june-math-19
+  passageOnly: true
+  choices:
+    - $60$
+    - $64$
+    - $68$
+    - $72$
+    - $76$
+format: choice
+answer:
+  choice: 4
+  value: $72$
+status: published
+difficulty: hard
+concepts:
+  - label: 음수의 제곱근
+    course2015: 수학
+    course2022: 공통수학1
+hint: $\sqrt{P(1)}$과 $\sqrt{-P(1)}$ 중 하나는 허수가 될 수 있다.
+firstIdea: 허수 부분이 지워지는 조건을 따진다.
+steps:
+  - title: 식 정리
+    body: $P(1)=8-2a$, $P(0)-4=3-a$이다.
+    why: 세 근호 속을 $a$로 쓴다.
+  - title: 허수부
+    body: $a\le3$이면 $P(1)\ne0$이라 허수가 남는다. $a>3$이면 $\sqrt{|8-2a|}\,i$와 $\sqrt{a-3}\,i$가 상쇄되어야 하므로 $|8-2a|=a-3$이다.
+    why: $P(1)$의 부호와 상관없이 두 근호 중 하나의 허수부는 $\sqrt{|P(1)|}$이다.
+  - title: 값
+    body: $a=5,\ \dfrac{11}3$. $P(-4)=23+3a$이므로 합은 $38+34=72$, 답은 ④이다.
+    why: 두 값 모두 조건을 만족한다.
+pitfalls:
+  - $a=4$는 $\sqrt{-1}$만 남아 안 된다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 공식 정답 및 해설 PDF의 정답 표와 번호별로 기계 대조해 일치함. 정답 표는 공식 정답표 이미지와도 대조함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭·공식 해설과 대조해 전 문항을 검토함하고 직접 검산함(정답 오류 없음). 지적된 수식 표기 손상, 20·29·30번의 근거, 함정 문장, 24번 크롭을 고침.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-27
+    note: 작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
