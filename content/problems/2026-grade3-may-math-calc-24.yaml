@@ -1,0 +1,57 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-calc
+  part: elective
+number: 24
+paperType: shared
+paperPage: 13
+paperCrop: [0.503, 0.182, 0.905, 0.298]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - { label: 급수의 수렴과 수열의 극한, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  급수가 수렴하면 일반항은 어디로 가는가?
+firstIdea: |
+  $\displaystyle\lim_{n\to\infty}\frac{a_n}{3^n}=0$이므로 분모와 분자를 $3^n$으로 나눈다.
+steps:
+  - title: "일반항의 극한을 구한다"
+    body: |
+      $\displaystyle\sum_{n=1}^{\infty}\frac{a_n}{3^n}$이 수렴하므로
+      $$
+      \lim_{n\to\infty}\frac{a_n}{3^n}=0
+      $$
+    why: |
+      수렴하는 급수의 일반항은 $0$으로 수렴한다.
+  - title: "분모와 분자를 나눈다"
+    body: |
+      $$
+      \lim_{n\to\infty}\frac{\dfrac{a_n}{3^n}+3}{\dfrac{a_n}{3^n}+\dfrac13}=\frac{0+3}{0+\dfrac13}=9
+      $$
+      정답은 ⑤.
+    why: |
+      $3^{n+1}=3\cdot3^n$, $3^{n-1}=\dfrac13\cdot3^n$이다.
+pitfalls:
+  - |
+    $\displaystyle\lim_{n\to\infty}a_n=0$이라고 쓰는 실수. $0$으로 가는 것은 $\dfrac{a_n}{3^n}$이다.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 원문 크롭만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 4쪽의 미적분 정답표와 번호별로 대조해 8문항 일치를 확인함. 25·29번과 28번의 급수는 파이썬으로 수치 검산함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답·표시 영역을 대조하고 식 변형과 경우 나눔을 다시 계산함. 29번 문자 표기, 30번 b<0 제외 근거, 28번 함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인하고 별도 줄 수식 4곳을 aligned로 나눔. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

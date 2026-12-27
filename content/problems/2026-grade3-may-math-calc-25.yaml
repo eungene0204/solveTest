@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-calc
+  part: elective
+number: 25
+paperType: shared
+paperPage: 14
+paperCrop: [0.095, 0.14, 0.497, 0.262]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - { label: 삼각함수의 극한, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  직선 OP의 기울기를 구하고, 수직인 직선의 방정식에 $y=0$을 넣어 보자.
+firstIdea: |
+  $\overline{\mathrm{OQ}}$를 $t$와 $\sin 2t$로 나타내면 $\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1$을 쓸 수 있다.
+steps:
+  - title: "점 Q의 좌표를 구한다"
+    body: |
+      직선 OP의 기울기는 $\dfrac{\sin 2t}{t}$이므로 P를 지나고 OP에 수직인 직선은
+      $$
+      y-\sin 2t=-\frac{t}{\sin 2t}(x-t)
+      $$
+      이다. $y=0$을 넣으면
+      $$
+      x=t+\frac{\sin^2 2t}{t}
+      $$
+    why: |
+      수직인 두 직선의 기울기의 곱은 $-1$이다.
+  - title: "극한값을 구한다"
+    body: |
+      $$
+      \begin{aligned}
+      \lim_{t\to0+}\frac{\overline{\mathrm{OQ}}}{t}
+      &=\lim_{t\to0+}\left\{1+\left(\frac{\sin 2t}{t}\right)^2\right\}\\
+      &=1+2^2=5
+      \end{aligned}
+      $$
+      정답은 ③.
+    why: |
+      $\dfrac{\sin 2t}{t}=2\cdot\dfrac{\sin 2t}{2t}\to2$이다.
+pitfalls:
+  - |
+    $\dfrac{\sin 2t}{t}$의 극한을 $1$로 두어 $2$를 얻는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 원문 크롭만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 4쪽의 미적분 정답표와 번호별로 대조해 8문항 일치를 확인함. 25·29번과 28번의 급수는 파이썬으로 수치 검산함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답·표시 영역을 대조하고 식 변형과 경우 나눔을 다시 계산함. 29번 문자 표기, 30번 b<0 제외 근거, 28번 함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인하고 별도 줄 수식 4곳을 aligned로 나눔. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

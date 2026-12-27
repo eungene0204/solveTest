@@ -1,0 +1,87 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-calc
+  part: elective
+number: 30
+paperType: shared
+paperPage: 16
+paperCrop: [0.503, 0.142, 0.905, 0.295]
+format: short
+answer:
+  value: "31"
+concepts:
+  - { label: 역함수의 미분법, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $x=f(u)$, 곧 $u=g(x)$로 바꾸어 $x=k$ 근처의 $h(x)$를 살펴보자. 먼저 연속이어야 한다.
+firstIdea: |
+  $h(x)-|g(x)|$가 $x=k$에서 연속일 조건으로 $k$를, 미분가능할 조건으로 $f(x)$의 일차항 계수를 정한다.
+steps:
+  - title: "연속 조건으로 k를 정한다"
+    body: |
+      $f$는 증가하는 삼차함수이고 $k=f(0)$이다. $x\ne k$에서 $u=g(x)$라 하면
+      $$
+      h(x)=\frac{f(u)\ln(1+3|u|)}{u}
+      $$
+      $u\to0+$이면 $h\to3f(0)$, $u\to0-$이면 $h\to-3f(0)$이다. $|g(x)|$는 연속이므로 $h$도 $x=k$에서 연속이어야 한다. 따라서 $f(0)=0$, $k=0$이다.
+    why: |
+      미분가능하면 연속이므로 좌우 극한이 같아야 한다.
+  - title: "미분가능 조건으로 일차항을 정한다"
+    body: |
+      $f(x)=x^3+ax^2+bx$라 하면 $x=0$에서 $g(x)=0$, $h(0)=0$이고, $x\ne0$에서
+      $$
+      \begin{aligned}
+      &h(x)-|g(x)|\\
+      &=(u^2+au+b)\ln(1+3|u|)-|u|
+      \end{aligned}
+      $$
+      $f$가 증가하므로 $b=f'(0)\ge0$이다.
+
+      - $b>0$이면 $0$ 근처에서 $x\approx bu$이고, 위 식은 $(3b-1)|u|$에 더 작은 항을 더한 꼴이다. 미분가능하려면 $b=\dfrac13$이다.
+      - $b=0$이면 $f$가 증가하므로 $a=0$, $x=u^3$이다. 이때 $\dfrac{-|u|}{x}$가 발산해 미분가능하지 않다.
+
+      따라서 $b=\dfrac13$이다.
+    why: |
+      $\ln(1+3|u|)\approx3|u|$이고, $|u|$ 항이 남으면 좌우 미분계수가 달라진다.
+  - title: "(나)로 a를 정한다"
+    body: |
+      $f(1)=\dfrac43+a$, $f'(1)=\dfrac{10}3+2a$이고 $g'(f(1))=\dfrac1{f'(1)}$이므로
+      $$
+      \frac{4}{\dfrac{10}{3}+2a}=3a
+      $$
+      $3a^2+5a-2=0$에서 $a=\dfrac13$ 또는 $-2$이다.
+    why: |
+      역함수의 미분계수는 원래 함수의 미분계수의 역수이다.
+  - title: "증가 조건을 확인한다"
+    body: |
+      $f'(x)=3x^2+2ax+\dfrac13\ge0$이려면 $-1\le a\le1$이므로 $a=\dfrac13$이다.
+      $$
+      f(3)=27+9\cdot\frac13+3\cdot\frac13=31
+      $$
+    why: |
+      역함수를 가지려면 $f$가 실수 전체에서 증가해야 한다.
+pitfalls:
+  - |
+    $a=-2$를 버리지 않는 실수. 이때 $f$는 역함수를 갖지 않는다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 원문 크롭만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 4쪽의 미적분 정답표와 번호별로 대조해 8문항 일치를 확인함. 25·29번과 28번의 급수는 파이썬으로 수치 검산함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-27
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고(파이썬 수치 검산 포함) 공식 정답과 같은 값이 나옴.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답·표시 영역을 대조하고 식 변형과 경우 나눔을 다시 계산함. 29번 문자 표기, 30번 b<0 제외 근거, 28번 함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인하고 별도 줄 수식 4곳을 aligned로 나눔. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

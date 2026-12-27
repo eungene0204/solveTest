@@ -1,0 +1,83 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-calc
+  part: elective
+number: 28
+paperType: shared
+paperPage: 15
+paperCrop: [0.503, 0.14, 0.905, 0.385]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - { label: 등비급수, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  (가)는 각 $b_n$이 $a_n$ 또는 $|a_n|$이라는 뜻이다. (나)가 가능하려면 $a_1$의 부호가 무엇이어야 하는가?
+firstIdea: |
+  $a_{2n+1}$과 $b_{2n+1}$의 합이 $0$이 되는 경우를 따져 $a_1$의 부호와 홀수 번째 $b_n$을 정한다.
+steps:
+  - title: "a₁의 부호를 정한다"
+    body: |
+      $a_1=a$라 하면 $a_{2n+1}=\dfrac{a}{4^n}$이고, 이 값들의 부호는 $a$와 같다. $a=0$이면 모든 $k$에서 (나)의 등식이 성립해 최솟값이 $1$이다. $a>0$이면 $b_{2n+1}=a_{2n+1}$이라 합이 양수이다. 따라서 $a<0$이다.
+    why: |
+      (나)를 만족시키는 $k$가 있고 그 최솟값이 $2$여야 한다.
+  - title: "홀수 번째 b를 정한다"
+    body: |
+      $a<0$이면 $a_{2n+1}+b_{2n+1}$은 $2a_{2n+1}<0$ 또는 $0$이다. $0$ 이하인 항의 합이 $0$이려면 모든 항이 $0$이어야 한다. $k=2$에서 성립하고 $k=1$에서 성립하지 않으므로
+      $$
+      \begin{gathered}
+      b_3=a_3\\
+      b_{2n+1}=|a_{2n+1}|\quad(n\ge2)
+      \end{gathered}
+      $$
+    why: |
+      $k=1$과 $k=2$의 합은 $n=1$인 항만 다르다.
+  - title: "a를 구한다"
+    body: |
+      $b_1-b_3=3a_3+5$에서
+      $$
+      b_1=4a_3+5=a+5
+      $$
+      이다. $b_1=a$이면 모순이므로 $b_1=-a$이고, $-a=a+5$에서 $a=-\dfrac52$이다.
+    why: |
+      $a_3=\dfrac a4$이고 $b_1$은 $a$ 또는 $|a|=-a$이다.
+  - title: "급수의 합을 구한다"
+    body: |
+      짝수 번째 $a_n$은 양수이므로 $b_n=a_n$이다.
+      $$
+      \sum_{m=1}^{\infty}b_{2m}=\frac{\dfrac54}{1-\dfrac14}=\frac53
+      $$
+      홀수 번째는 $b_3=-\dfrac58$만 음수이므로
+      $$
+      \sum_{m=1}^{\infty}b_{2m-1}=\frac{\dfrac52}{1-\dfrac14}-2\cdot\frac58=\frac{25}{12}
+      $$
+      따라서 합은 $\dfrac53+\dfrac{25}{12}=\dfrac{15}4$이고 정답은 ⑤.
+    why: |
+      모두 $|a_n|$으로 더한 뒤 $b_3$의 부호를 바로잡으면 $2|a_3|$을 빼면 된다.
+pitfalls:
+  - |
+    (나)는 $a_3$, $b_3$부터의 항만 다루므로 $b_1$은 (나)로 정해지지 않는다. $b_1=a_1$로 단정하지 말고 $b_1-b_3=3a_3+5$에 $a_1$과 $|a_1|$을 각각 넣어 확인해야 한다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 원문 크롭만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 4쪽의 미적분 정답표와 번호별로 대조해 8문항 일치를 확인함. 25·29번과 28번의 급수는 파이썬으로 수치 검산함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-27
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고(파이썬 수치 검산 포함) 공식 정답과 같은 값이 나옴.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답·표시 영역을 대조하고 식 변형과 경우 나눔을 다시 계산함. 29번 문자 표기, 30번 b<0 제외 근거, 28번 함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인하고 별도 줄 수식 4곳을 aligned로 나눔. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-calc
+  part: elective
+number: 23
+paperType: shared
+paperPage: 13
+paperCrop: [0.095, 0.215, 0.497, 0.29]
+format: choice
+answer:
+  choice: 1
+  value: ①
+concepts:
+  - { label: 로그함수의 이계도함수, course2015: 미적분, course2022: 미적분Ⅱ }
+hint: |
+  $\ln x$를 한 번 미분한 식을 한 번 더 미분한다.
+firstIdea: |
+  $f''(x)$를 구한 다음 $x=2$를 대입한다.
+steps:
+  - title: "두 번 미분한다"
+    body: |
+      $$
+      f'(x)=\frac4x,\qquad f''(x)=-\frac4{x^2}
+      $$
+      따라서 $f''(2)=-1$이고 정답은 ①.
+    why: |
+      $\dfrac4x=4x^{-1}$이므로 다시 미분하면 $-4x^{-2}$이다.
+pitfalls:
+  - |
+    $f'(2)=2$를 구하고 부호만 바꾸거나, $f''(x)$의 음의 부호를 빠뜨리는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 원문 크롭만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 4쪽의 미적분 정답표와 번호별로 대조해 8문항 일치를 확인함. 25·29번과 28번의 급수는 파이썬으로 수치 검산함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭과 문항 조건·배점·정답·표시 영역을 대조하고 식 변형과 경우 나눔을 다시 계산함. 29번 문자 표기, 30번 b<0 제외 근거, 28번 함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 힌트·풀이를 연 상태로 가로 넘침·수식 스크롤·오류를 scripts/check-overflow.mjs로 확인하고 별도 줄 수식 4곳을 aligned로 나눔. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
