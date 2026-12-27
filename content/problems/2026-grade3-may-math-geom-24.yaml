@@ -1,0 +1,56 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-geom
+  part: elective
+number: 24
+paperType: shared
+paperPage: 17
+paperCrop: [0.503, 0.18, 0.905, 0.29]
+format: choice
+answer:
+  choice: 2
+  value: ②
+concepts:
+  - { label: 벡터의 평행, course2015: 기하, course2022: 기하 }
+hint: |
+  두 벡터를 각각 $\vec a$, $\vec b$에 대해 정리해 보자.
+firstIdea: |
+  $\vec a$, $\vec b$가 평행하지 않으므로, 평행한 두 벡터는 $\vec a$, $\vec b$의 계수가 비례한다.
+steps:
+  - title: "첫째 벡터를 정리한다"
+    body: |
+      $$
+      \vec a+2(\vec b-\vec a)=-\vec a+2\vec b
+      $$
+    why: |
+      같은 벡터끼리 모아야 계수를 비교할 수 있다.
+  - title: "실수배 관계로 k를 구한다"
+    body: |
+      $$
+      -2\vec a+k\vec b=t(-\vec a+2\vec b)
+      $$
+      인 실수 $t$가 있다. $\vec a$, $\vec b$가 영벡터가 아니고 서로 평행하지 않으므로 $-2=-t$, $k=2t$이다. 따라서 $t=2$, $k=4$. 정답은 ②.
+    why: |
+      한 벡터가 다른 벡터의 실수배일 때 평행하다.
+pitfalls:
+  - |
+    괄호를 풀지 않고 $\vec a$의 계수를 $1$로 두는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 문제지 크롭·텍스트만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 6쪽의 기하 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭 합본과 조건·정답을 대조하고 식 변형과 경우 나눔을 다시 계산함. 27~30번 설명·함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·오류를 확인하고 28번 긴 수식을 aligned로 나눔. 공식 PDF 표시 영역은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인하고, 25·29번은 화면에서 PDF 렌더링을 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

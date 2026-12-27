@@ -1,0 +1,50 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-geom
+  part: elective
+number: 23
+paperType: shared
+paperPage: 17
+paperCrop: [0.095, 0.228, 0.497, 0.31]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - { label: 타원의 방정식과 초점, course2015: 기하, course2022: 기하 }
+hint: |
+  타원 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\;(a>b>0)$의 초점을 정하는 관계식을 떠올리자.
+firstIdea: |
+  분모가 $x^2$ 쪽이 더 크므로 초점은 $x$축 위에 있고 $c^2=10-7$이다.
+steps:
+  - title: "초점의 좌표를 구한다"
+    body: |
+      $10>7$이므로 초점은 $(\pm c,\,0)$이고
+      $$
+      c^2=10-7=3
+      $$
+      $c>0$이므로 $c=\sqrt3$. 정답은 ③.
+    why: |
+      타원의 초점은 $c^2=a^2-b^2$을 만족한다.
+pitfalls:
+  - |
+    쌍곡선처럼 $c^2=10+7$로 더하는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 문제지 크롭·텍스트만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 6쪽의 기하 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭 합본과 조건·정답을 대조하고 식 변형과 경우 나눔을 다시 계산함. 27~30번 설명·함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·오류를 확인하고 28번 긴 수식을 aligned로 나눔. 공식 PDF 표시 영역은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인하고, 25·29번은 화면에서 PDF 렌더링을 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

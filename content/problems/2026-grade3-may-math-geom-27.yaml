@@ -1,0 +1,72 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-geom
+  part: elective
+number: 27
+paperType: shared
+paperPage: 19
+paperCrop: [0.095, 0.14, 0.497, 0.47]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - { label: 쌍곡선의 점근선, course2015: 기하, course2022: 기하 }
+  - { label: 원주각과 지름, course2015: 기하, course2022: 기하 }
+hint: |
+  $\angle\mathrm{F'PF}=\dfrac\pi2$인 점 $\mathrm P$는 선분 $\mathrm{F'F}$를 지름으로 하는 원 위에 있다.
+firstIdea: |
+  $\mathrm P$의 좌표를 점근선의 기울기로 나타낸 뒤 $\overline{\mathrm{OP}}=c$를 쓰면 점근선의 기울기가 정해진다.
+steps:
+  - title: "점 P의 좌표를 구한다"
+    body: |
+      쌍곡선을 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$이라 하면 $l:y=\dfrac bax$이고, $\mathrm F$를 지나 $m$에 평행한 직선은 $y=-\dfrac ba(x-c)$이다. 두 직선을 연립하면
+      $$
+      \mathrm P\left(\frac c2,\ \frac{bc}{2a}\right)
+      $$
+    why: |
+      $m$의 기울기는 $-\dfrac ba$이다.
+  - title: "직각 조건을 쓴다"
+    body: |
+      $\overline{\mathrm{OP}}=c$이므로
+      $$
+      \frac{c^2}4\left(1+\frac{b^2}{a^2}\right)=c^2
+      $$
+      에서 $b=\sqrt3a$이고, $c^2=a^2+b^2$에서 $c=2a$이다. 따라서 $\mathrm P(a,\,\sqrt3a)$이다.
+    why: |
+      직각삼각형 $\mathrm{F'PF}$의 빗변의 중점 $\mathrm O$에서 세 꼭짓점까지의 거리는 모두 같다.
+  - title: "점 Q를 구한다"
+    body: |
+      $y=-\sqrt3(x-2a)$를 $\dfrac{x^2}{a^2}-\dfrac{y^2}{3a^2}=1$에 대입하면
+      $$
+      x^2-(x-2a)^2=a^2
+      $$
+      에서 $x=\dfrac54a$이다. 직선의 기울기가 $-\sqrt3$이므로
+      $$
+      \overline{\mathrm{PQ}}=2\left(\frac54a-a\right)=\frac a2=2
+      $$
+      따라서 $a=4$, $c=2a=8$. 정답은 ⑤.
+    why: |
+      기울기가 $-\sqrt3$인 직선에서 길이는 $x$좌표 차의 $2$배이다.
+pitfalls:
+  - |
+    $\overline{\mathrm{PQ}}$를 $x$좌표의 차 $\dfrac a4$로 두는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 문제지 크롭·텍스트만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 6쪽의 기하 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭 합본과 조건·정답을 대조하고 식 변형과 경우 나눔을 다시 계산함. 27~30번 설명·함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·오류를 확인하고 28번 긴 수식을 aligned로 나눔. 공식 PDF 표시 영역은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인하고, 25·29번은 화면에서 PDF 렌더링을 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

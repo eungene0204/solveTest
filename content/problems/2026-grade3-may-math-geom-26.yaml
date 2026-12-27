@@ -1,0 +1,59 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-geom
+  part: elective
+number: 26
+paperType: shared
+paperPage: 18
+paperCrop: [0.503, 0.14, 0.905, 0.427]
+format: choice
+answer:
+  choice: 1
+  value: ①
+concepts:
+  - { label: 포물선의 접선, course2015: 기하, course2022: 기하 }
+  - { label: 포물선의 정의, course2015: 기하, course2022: 기하 }
+hint: |
+  $\mathrm A(x_1,y_1)$로 놓고 접선의 기울기와 직선 $\mathrm{OA}$의 기울기를 각각 써 보자.
+firstIdea: |
+  두 기울기의 곱은 $y_1$이 약분되어 $x_1$과 $p$만 남고, $\overline{\mathrm{AF}}$는 준선까지의 거리이다.
+steps:
+  - title: "기울기의 곱을 정리한다"
+    body: |
+      $\mathrm A(x_1,y_1)\;(x_1>0,\;y_1>0)$에서의 접선 $y_1y=2p(x+x_1)$의 기울기는 $\dfrac{2p}{y_1}$이다. 직선 $\mathrm{OA}$의 기울기는 $\dfrac{y_1}{x_1}$이므로
+      $$
+      \frac{2p}{y_1}\cdot\frac{y_1}{x_1}=\frac{2p}{x_1}=\frac32
+      $$
+      따라서 $x_1=\dfrac43p$이다.
+    why: |
+      곱을 만들면 $y_1$을 구할 필요가 없다.
+  - title: "초점까지의 거리를 쓴다"
+    body: |
+      $$
+      \overline{\mathrm{AF}}=x_1+p=\frac73p=14
+      $$
+      이므로 $p=6$. 정답은 ①.
+    why: |
+      포물선 위의 점에서 초점까지의 거리는 준선 $x=-p$까지의 거리와 같다.
+pitfalls:
+  - |
+    $\overline{\mathrm{AF}}$를 $x_1-p$로 두는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 문제지 크롭·텍스트만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 6쪽의 기하 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭 합본과 조건·정답을 대조하고 식 변형과 경우 나눔을 다시 계산함. 27~30번 설명·함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·오류를 확인하고 28번 긴 수식을 aligned로 나눔. 공식 PDF 표시 영역은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인하고, 25·29번은 화면에서 PDF 렌더링을 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

@@ -1,0 +1,67 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: math-geom
+  part: elective
+number: 29
+paperType: shared
+paperPage: 20
+paperCrop: [0.095, 0.18, 0.497, 0.477]
+format: short
+answer:
+  value: "9"
+concepts:
+  - { label: 벡터의 덧셈과 크기의 최댓값, course2015: 기하, course2022: 기하 }
+hint: |
+  $\mathrm Q$를 중심 $\mathrm B$와 반지름 벡터로 나누어 $\overrightarrow{\mathrm{DP}}+\overrightarrow{\mathrm{MQ}}$를 다시 써 보자.
+firstIdea: |
+  좌표를 잡으면 합벡터는 정사각형 위의 점을 평행이동한 벡터와 길이 $1$인 벡터의 합이 된다.
+steps:
+  - title: "좌표로 나타낸다"
+    body: |
+      $\mathrm B(0,0)$, $\mathrm C(1,0)$, $\mathrm A(0,1)$, $\mathrm D(1,1)$, $\mathrm M\left(\dfrac12,1\right)$로 놓는다. $\mathrm B$를 원점으로 한 점 $\mathrm P$, $\mathrm Q$, $\mathrm D$, $\mathrm M$의 위치벡터를 $\vec p$, $\vec u$, $\vec d$, $\vec m$이라 하면 $|\vec u|=1$이고, $\vec u$의 방향각은 $90^\circ$부터 $360^\circ$까지이다. 그러면
+      $$
+      \overrightarrow{\mathrm{DP}}+\overrightarrow{\mathrm{MQ}}=(\vec p-\vec d-\vec m)+\vec u
+      $$
+      여기서 $\vec d+\vec m=\left(\dfrac32,2\right)$이고, $\vec w=\vec p-\vec d-\vec m$이라 하자.
+    why: |
+      움직이는 두 점의 영향을 $\vec w$와 $\vec u$로 분리할 수 있다.
+  - title: "최댓값을 구한다"
+    body: |
+      $|\vec w+\vec u|\le|\vec w|+1$이다. $|\vec w|$는 $\mathrm P$가 점 $\left(\dfrac32,2\right)$에서 가장 먼 $\mathrm B$일 때 최대이고
+      $$
+      |\vec w|=\sqrt{\left(\frac32\right)^2+2^2}=\frac52
+      $$
+      이때 $\vec w=\left(-\dfrac32,-2\right)$의 방향은 제3사분면이므로 $\vec u$를 같은 방향으로 잡을 수 있다. 따라서 최댓값은 $\dfrac72$이다.
+    why: |
+      등호는 $\vec u$가 $\vec w$와 같은 방향일 때 성립하므로 그 방향이 호에 있는지 확인해야 한다.
+  - title: "답을 구한다"
+    body: |
+      $p=2$, $q=7$이므로 $p+q=9$.
+    why: |
+      $\dfrac72$은 기약분수이다.
+pitfalls:
+  - |
+    $|\overrightarrow{\mathrm{DP}}|$와 $|\overrightarrow{\mathrm{MQ}}|$의 최댓값을 따로 구해 더하는 실수. 두 벡터의 방향이 다르면 합의 크기는 그보다 작다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: 문제지 크롭·텍스트만 보고 직접 푼 뒤 EBSi 정답 및 해설 PDF 6쪽의 기하 정답표와 번호별로 대조해 8문항 일치를 확인함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-27
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고(파이썬 수치 검산 포함) 공식 정답과 같은 값이 나옴.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-27
+    note: 원문 크롭 합본과 조건·정답을 대조하고 식 변형과 경우 나눔을 다시 계산함. 27~30번 설명·함정 문장 지적을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·오류를 확인하고 28번 긴 수식을 aligned로 나눔. 공식 PDF 표시 영역은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인하고, 25·29번은 화면에서 PDF 렌더링을 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
