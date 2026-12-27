@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: science
+  part: common
+number: 25
+paperPage: 6
+paperCrop: [0.502, 0.4778, 0.915, 0.83]
+problem:
+  body: "ABO식 혈액형 가계도: 아버지 A형, 어머니 B형, 자녀 1(남) AB형, 자녀 2(여) O형. 아버지의 염색체에는 A와 O가 있다. <보기> ㄱ. A는 O에 대해 열성이다. ㄴ. 자녀 1은 어머니에게서 B를 물려받았다. ㄷ. 자녀 2의 동생이 태어날 때 혈액형이 아버지와 같을 확률은 1/2이다. 옳은 것만을 고른 것은? [2.5점]"
+  passage: 2026-grade1-march-science-25
+  passageOnly: true
+  choices:
+    - ㄱ
+    - ㄴ
+    - ㄷ
+    - ㄱ, ㄷ
+    - ㄴ, ㄷ
+format: choice
+answer:
+  choice: 2
+  value: ㄴ
+status: published
+difficulty: standard
+concepts:
+  - label: ABO식 혈액형 유전
+    course2015: 중학교 과학
+hint: 자녀 2가 O형이면 어머니의 유전자형은?
+firstIdea: 부모의 유전자형을 먼저 확정한다.
+steps:
+  - title: 유전자형
+    body: 아버지는 AO이고 A형이므로 A가 O에 대해 우성이다. 자녀 2(OO) 때문에 어머니는 BO이다. ㄱ은 틀리다.
+    why: O형 자녀는 부모 모두에게서 O를 받는다.
+  - title: ㄴ, ㄷ
+    body: 자녀 1은 아버지에게서 A, 어머니에게서 B를 받았다. AO×BO에서 A형(AO)이 나올 확률은 1/4이므로 ㄷ은 틀리고 답은 ②이다.
+    why: 가능한 조합은 AB, AO, BO, OO이다.
+pitfalls:
+  - A형이 나올 확률을 A를 물려받을 확률 1/2과 혼동하지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi에 게시된 2026학년도 3월 고1 학평 과학탐구 정답표 이미지를 읽고, 해설 작성 전에 직접 푼 답 25개와 번호별로 대조해 25/25 일치 확인.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 공식 문제지 크롭의 줄인 사본과 PDF 텍스트 레이어로 자료·보기·선택지를 대조함. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
