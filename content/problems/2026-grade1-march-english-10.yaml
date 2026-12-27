@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: english
+  part: common
+number: 10
+paperPage: 1
+paperCrop: [0.502, 0.5246, 0.915, 0.6607]
+problem:
+  body: 다음 표를 보면서 대화를 듣고, 여자가 예약할 수업을 고르시오.
+  passage: 2026-grade1-march-english-10
+  passageOnly: true
+  choices:
+    - Cake Baking, Beginner, 6 people, $30
+    - Cake Baking, Intermediate, 4 people, $40
+    - Cookie Baking, Beginner, 10 people, $30
+    - Cookie Baking, Advanced, 7 people, $50
+    - Soap Making, Intermediate, 5 people, $30
+format: choice
+answer:
+  choice: 2
+  value: Cake Baking, Intermediate, 4 people, $40
+status: published
+difficulty: standard
+concepts:
+  - label: 듣기 · 표의 정보 선택
+    course2015: 영어
+hint: 조건은 종류, 수준, 인원, 가격 순으로 나온다.
+firstIdea: 조건이 나올 때마다 맞지 않는 줄을 지운다.
+steps:
+  - title: 조건으로 지우기
+    body: 케이크·쿠키 만들기 중에서 고르므로 ⑤를 지우고, 고급은 빼므로 ④를, 8명 미만이어야 하므로 ③을 지운다.
+    why: 남는 것은 ①과 ②이다.
+  - title: 가격 비교
+    body: 더 비싼 것을 고른다고 했으므로 40달러인 ②이다.
+    why: ①은 30달러이다.
+pitfalls:
+  - 인원 조건을 “8명 이하”가 아니라 “8명 미만”으로 정확히 듣는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 정답표 이미지(h1_m_eng_ans)를 눈으로 읽고 정답 및 해설 PDF의 정답표 텍스트와 45/45 대조. 정답표를 먼저 읽고 각 문항의 근거를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성한 해설을 문항 크롭과 대조해 결론과 근거 구절이 일치함을 확인. 듣기는 공식 대본 PDF로 확인. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-march
+  subject: english
+  part: common
+number: 6
+paperPage: 1
+paperCrop: [0.095, 0.8665, 0.497, 0.908]
+problem:
+  body: 대화를 듣고, 여자가 지불할 금액을 고르시오. [3점]
+  passage: 2026-grade1-march-english-6
+  passageOnly: true
+  choices:
+    - $25
+    - $30
+    - $45
+    - $50
+    - $55
+format: choice
+answer:
+  choice: 3
+  value: $45
+status: published
+difficulty: standard
+concepts:
+  - label: 듣기 · 금액 계산
+    course2015: 영어
+hint: 잠옷과 양말의 개수를 확인한 뒤 할인을 적용한다.
+firstIdea: (단가 × 개수)의 합에서 10%를 뺀다.
+steps:
+  - title: 합계
+    body: 잠옷 20달러짜리 두 벌은 40달러, 양말 5달러짜리 두 켤레는 10달러로 합계 50달러이다.
+    why: 두 품목 모두 두 개씩 산다.
+  - title: 할인 적용
+    body: 쿠폰으로 전체 금액의 10%를 할인받으면 50 × 0.9 = 45(달러)이다. 답은 ③이다.
+    why: “10 percent off of the total price”이다.
+pitfalls:
+  - 할인 전 금액 50달러(④)를 고르지 않는다.
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-27
+    note: EBSi 정답표 이미지(h1_m_eng_ans)를 눈으로 읽고 정답 및 해설 PDF의 정답표 텍스트와 45/45 대조. 정답표를 먼저 읽고 각 문항의 근거를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-27
+    note: 작성한 해설을 문항 크롭과 대조해 결론과 근거 구절이 일치함을 확인. 듣기는 공식 대본 PDF로 확인. 작성과 같은 Claude 맥락에서 한 검토임.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-27
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-27
+    note: 최초 공개
