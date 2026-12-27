@@ -1,0 +1,75 @@
+# 누락 문항 작업 목록
+
+2026-12-27 기준 미작성 655문항, 검수 보류 15문항. 기준 커밋은 `6b16d327`이다. 조사 범위와 배포 상태는 [전수 조사 결과](problem-coverage-2026-12-27.md)를 참고한다.
+
+## 새 세션에서 이어서 작업하기
+
+1. 작업 목록에서 한 회차·과목을 고르고 `content/problems/<문항 ID>.yaml`의 현재 상태와 대조한다. 이미 완료한 번호는 건너뛴다.
+2. [저토큰 검수 스킬](../.claude/skills/low-token-verification/SKILL.md)과 [발행 스킬](../.agents/skills/solvetest-publish-problems/SKILL.md)을 적용한다. 원자료 주소는 `src/lib/exams.ts`에서 찾는다.
+3. 새 문항은 작성·검수하고, 보류 문항은 기존 YAML과 검수 기록에서 보류 사유를 확인한다. 작업 후 이 목록에 남은 문항 번호, 검증 결과와 커밋을 갱신한다.
+
+이어서 시작할 과목으로는 공식 PDF 연결 방식이 등록된 2026년 5월 고3 학평 확률과 통계 23~30번을 먼저 잡는다. 6월 고1 학평 수학 자료에는 문제지 재배포 금지 안내가 있어 원문 표시 방식을 확인해야 한다.
+
+## 미작성 655문항
+
+접두어 뒤에 `-<번호>`를 붙이면 문항 ID가 된다.
+
+### 2026년 5월 고3 학평
+
+| 과목 | 문항 ID 접두어 | 번호 | 수 |
+| --- | --- | --- | ---: |
+| 국어 | `2026-grade3-may-korean` | 1~34 | 34 |
+| 국어(화법과 작문) | `2026-grade3-may-korean-speech` | 35~45 | 11 |
+| 국어(언어와 매체) | `2026-grade3-may-korean-lang` | 35~45 | 11 |
+| 수학(확률과 통계) | `2026-grade3-may-math-prob` | 23~30 | 8 |
+| 수학(미적분) | `2026-grade3-may-math-calc` | 23~30 | 8 |
+| 수학(기하) | `2026-grade3-may-math-geom` | 23~30 | 8 |
+| 영어 | `2026-grade3-may-english` | 1~45 | 45 |
+| 한국사 | `2026-grade3-may-history` | 1~20 | 20 |
+| 경제 | `2026-grade3-may-soc-econ` | 1~20 | 20 |
+| 동아시아사 | `2026-grade3-may-soc-east` | 1~20 | 20 |
+| 사회·문화 | `2026-grade3-may-soc-culture` | 1~20 | 20 |
+| 생활과 윤리 | `2026-grade3-may-soc-ethics` | 1~20 | 20 |
+| 세계사 | `2026-grade3-may-soc-whist` | 1~20 | 20 |
+| 세계지리 | `2026-grade3-may-soc-wgeo` | 1~20 | 20 |
+| 윤리와 사상 | `2026-grade3-may-soc-thought` | 1~20 | 20 |
+| 정치와 법 | `2026-grade3-may-soc-law` | 1~20 | 20 |
+| 한국지리 | `2026-grade3-may-soc-kgeo` | 1~20 | 20 |
+| 물리학Ⅰ | `2026-grade3-may-sci-phys1` | 1~20 | 20 |
+| 화학Ⅰ | `2026-grade3-may-sci-chem1` | 1~20 | 20 |
+| 생명과학Ⅰ | `2026-grade3-may-sci-bio1` | 1~20 | 20 |
+| 지구과학Ⅰ | `2026-grade3-may-sci-earth1` | 1~20 | 20 |
+| 물리학Ⅱ | `2026-grade3-may-sci-phys2` | 1~20 | 20 |
+| 화학Ⅱ | `2026-grade3-may-sci-chem2` | 1~20 | 20 |
+| 생명과학Ⅱ | `2026-grade3-may-sci-bio2` | 1~20 | 20 |
+| 지구과학Ⅱ | `2026-grade3-may-sci-earth2` | 1~20 | 20 |
+
+### 2026년 6월 고1 학평
+
+| 과목 | 문항 ID 접두어 | 번호 | 수 |
+| --- | --- | --- | ---: |
+| 국어 | `2026-grade1-june-korean` | 1~45 | 45 |
+| 수학 | `2026-grade1-june-math` | 1~30 | 30 |
+| 영어 | `2026-grade1-june-english` | 1~45 | 45 |
+| 통합사회 | `2026-grade1-june-integrated-social` | 1~25 | 25 |
+| 통합과학 | `2026-grade1-june-integrated-science` | 1~25 | 25 |
+
+## 검수 보류 15문항
+
+아래는 기존 초안이다. 공식 정답과 독립 재풀이가 어긋난 기록은 근거를 재확인한다.
+
+- [ ] `2022-grade9-cs-silviculture-18`
+- [ ] `2022-suneung-voc-sea-10`
+- [ ] `2023-grade9-cs-food-crops-7`
+- [ ] `2024-grade9-cs-forest-mgmt-12`
+- [ ] `2024-grade9-cs-landscape-10`
+- [ ] `2025-grade9-cs-computer-6`
+- [ ] `2025-sept-voc-life-3`
+- [ ] `2026-grade2-sept-integrated-social-16`
+- [ ] `2026-grade9-cs-silviculture-16`
+- [ ] `2026-grade9-cs-silviculture-17`
+- [ ] `2026-grade9-cs-silviculture-2`
+- [ ] `2026-grade9-cs-silviculture-6`
+- [ ] `2026-grade9-cs-silviculture-8`
+- [ ] `2027-sept-korean-8`
+- [ ] `2027-sept-voc-ind-20`
