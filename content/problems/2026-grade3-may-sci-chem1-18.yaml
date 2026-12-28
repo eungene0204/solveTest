@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-chem1
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.097, 0.5707, 0.492, 0.9067]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - label: 기체의 양과 원자량
+    course2015: 화학Ⅰ
+hint: 같은 온도와 압력에서 부피가 같으면 두 실린더의 기체 분자 수가 어떤 관계인지 생각해 보세요.
+firstIdea: 실린더마다 분자의 몰수를 문자로 두고 X, Y의 질량 보존과 원자 수 비를 연립합니다.
+steps:
+  - title: 몰수 관계
+    body: (가)의 분자를 $n$ mol이라 하면 (나)도 $n$ mol입니다. X의 질량이 같으므로 (가)의 X 원자 $2n$ mol과 (나)의 $\mathrm{X_3Y}_b$ $m$ mol에서 $3m=2n$입니다. 따라서 $\mathrm{X_3Y}_b$는 $\dfrac{2n}{3}$ mol, $\mathrm{Z_2}$는 $\dfrac{n}{3}$ mol입니다.
+    why: 아보가드로 법칙에 의해 부피가 같으면 분자 수가 같습니다.
+  - title: a 구하기
+    body: Y의 질량이 같으므로 $an=\dfrac{2n}{3}b$, $b=\dfrac{3a}{2}$입니다. 전체 원자 수의 비는 $(2+a)n:\left(\dfrac{8}{3}+a\right)n=9:10$이므로 $a=4$입니다.
+    why: (나)의 원자 수는 (3+b)·2n/3 + 2·n/3입니다.
+  - title: 원자량 비
+    body: X 원자 $2n$ mol이 18 g, Z 원자 $\dfrac{2n}{3}$ mol이 8 g이므로 $\dfrac{M_\mathrm{Z}}{M_\mathrm{X}}=\dfrac{4}{3}$입니다. $a\times\dfrac{4}{3}=\dfrac{16}{3}$이므로 정답은 ⑤입니다.
+    why: 원자량의 비는 (질량/몰수)의 비입니다.
+pitfalls:
+  - (나)의 $\mathrm{X_3Y}_b$가 $n$ mol이라고 두면 X 원자가 $3n$ mol이 되어 두 실린더의 X 질량이 같다는 조건과 어긋납니다. $n$ mol은 (나)의 전체 분자 수입니다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 화학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·첫 발상·함정·수식을 대조함. 지적 사항(4·17·19·20번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보지 않고 원문 크롭만으로 다시 풀어 20문항 답 번호 일치. 3번 결합 모형은 확대해 X=Cl(껍질 2·8·7)로 확정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

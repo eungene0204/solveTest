@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-chem1
+  part: elective
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.509, 0.139, 0.903, 0.3615]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - label: 동위 원소와 평균 원자량
+    course2015: 화학Ⅰ
+hint: 두 가지 동위 원소의 존재 비율의 합이 얼마여야 하는지 먼저 따져 보세요.
+firstIdea: 존재 비율의 합이 100%인 두 가지를 X로 잡고 평균 원자량으로 확인합니다.
+steps:
+  - title: X의 두 동위 원소 찾기
+    body: X는 동위 원소가 2가지이므로 비율의 합이 100%여야 합니다. (가)와 (나) 또는 (가)와 (다)가 후보이며 $63\times0.7+65\times0.3=63.6$이므로 (가)와 (나)가 X입니다. 따라서 (다)는 Y입니다.
+    why: 원자량 66을 쓰면 평균이 63.9가 되어 조건에 맞지 않습니다.
+  - title: a와 b 연결하기
+    body: $a>b$이므로 원자량이 큰 (나)가 ${}^a\mathrm{X}$, (가)가 ${}^b\mathrm{X}$입니다. (가)~(다)는 ${}^b\mathrm{X}$, ${}^a\mathrm{X}$, ${}^c\mathrm{Y}$이고 정답은 ③입니다.
+    why: 질량수가 클수록 원자량이 큽니다.
+pitfalls:
+  - 표의 위쪽부터 $a$, $b$ 순서로 붙이면 ①을 고르게 됩니다. $a>b$를 원자량에 적용해야 합니다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 화학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·첫 발상·함정·수식을 대조함. 지적 사항(4·17·19·20번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보지 않고 원문 크롭만으로 다시 풀어 20문항 답 번호 일치. 3번 결합 모형은 확대해 X=Cl(껍질 2·8·7)로 확정.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
