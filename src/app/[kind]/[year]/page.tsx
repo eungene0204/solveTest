@@ -145,9 +145,9 @@ export default async function Page({ params }: { params: Promise<Params> }) {
               ? [...SEPT_2026_GRADE2_SUBJECTS]
               : [];
   const pendingSubjects = listedSubjects.filter((subject) => !areas.some(({ exam }) => exam.subject === subject));
-  const showHighGedSubjects = examYear.kind === 'ged-high-1' && examYear.year === 2026;
+  const showHighGedSubjects = examYear.kind.startsWith('ged-high-') && examYear.year === 2026;
   const subjectSections = showHighGedSubjects ? HIGH_GED_SUBJECT_SECTIONS
-    : examYear.kind === 'ged-middle-1' ? MIDDLE_GED_SUBJECT_SECTIONS
+    : examYear.kind.startsWith('ged-middle-') ? MIDDLE_GED_SUBJECT_SECTIONS
       : examYear.kind === 'grade1-march' ? MARCH_GRADE1_SUBJECT_SECTIONS : SUBJECT_SECTIONS;
 
   return (

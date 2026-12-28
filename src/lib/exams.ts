@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-march', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'grade3-march', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-march', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'grade3-march', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'ged-elem-1', 'ged-elem-2', 'ged-middle-2', 'ged-high-2', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -34,6 +34,10 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'dongguk-mock': '동국대 모의논술',
   'ged-high-1': '제1회 고졸 검정고시',
   'ged-middle-1': '제1회 중졸 검정고시',
+  'ged-elem-1': '제1회 초졸 검정고시',
+  'ged-elem-2': '제2회 초졸 검정고시',
+  'ged-middle-2': '제2회 중졸 검정고시',
+  'ged-high-2': '제2회 고졸 검정고시',
   grade9: '국가직 9급 공채 필기시험',
   hist81: '제81회 한국사능력검정시험 심화',
   hist80: '제80회 한국사능력검정시험 심화',
@@ -481,7 +485,30 @@ const MARCH_2026_GRADE3_EXAMS = MARCH_2026_GRADE3_SOURCES.map(([subject, count, 
   },
 }));
 
+/** 검정고시: 평가원 게시판의 과목별 fileSeq. 제1회 글의 파일명도 '2차시험'으로 적혀 있어 회차는 PDF 표지로 확인했다. */
+const gedExams = (kind: ExamKind, key: string, papers: [Subject, string][]): Exam[] => papers.map(([subject, paper]) => ({
+  year: 2026,
+  kind,
+  subject,
+  part: 'common',
+  count: subject === 'math' ? 20 : 25,
+  curriculum: '2015',
+  paperUrl: `https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=${paper}`,
+  answerKeyUrl: `https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=${key}`,
+  rights: { ...UNCHECKED, thirdPartyMaterial: subject === 'math' ? null : true },
+}));
+
 export const EXAMS: Exam[] = [
+  ...gedExams('ged-high-2', '8a9c7f5025d64042878af07a070412e2', [
+    ['social', 'b8eab3fb56c876739ab50a9e18370d56'],
+    ['science', 'ae768a5027e7628b64d98743f2ace57d'],
+    ['history', '201ccca8d834f4d7700f82137e394ebd'],
+    ['ethics', 'a083390002db4c2b88f28ae67d7266f6'],
+    ['technology', '6b6e5b8b776bcc190f0b0f2394105ec8'],
+    ['pe', 'ebb26035b7d92abf9f7c2d226817dc1e'],
+    ['music', '48b826a9c6f2c6cc6e27fc041cb9ac3e'],
+    ['art', '8d58903fa328926ae4baa4728dd7198e'],
+  ]),
   {
     year: 2026,
     kind: 'ged-middle-1',
@@ -6539,7 +6566,7 @@ export const problemId = (e: ExamKey, n: number) => `${e.year}-${e.kind}-${e.sub
 export const examYearPath = (e: ExamYearKey) => `/${e.kind}/${e.year}/`;
 export const examPath = (e: ExamKey) => `${examYearPath(e)}${e.subject}/`;
 export const problemPath = (e: ExamKey, n: number) => `${examPath(e)}${n}/`;
-export const isGedExam = (kind: ExamKind) => kind === 'ged-middle-1' || kind === 'ged-high-1';
+export const isGedExam = (kind: ExamKind) => kind.startsWith('ged-');
 
 /** 학년도가 아니라 연도로 부르는 시험(공무원, 한국사능력검정시험) */
 export const isHistExam = (kind: ExamKind) => kind.startsWith('hist');

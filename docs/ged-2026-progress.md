@@ -1,0 +1,26 @@
+# 2026년도 검정고시 추가 업로드 진행 (2026-12-29 시작)
+
+우리에게 있던 것은 제1회 중졸·고졸뿐이었다. 사용자 요청: 나머지도 모두 올린다.
+
+| 묶음 | 상태 |
+|---|---|
+| 제2회 고졸: 사회·과학·한국사·도덕·기술가정·체육·음악·미술 (200문항) | 완료 |
+| 제2회 고졸: 국어·영어·수학 (70문항) | 남음 |
+| 제2회 중졸 11과목 (270문항) | 남음 |
+| 제1회 초졸 10과목 (245문항) | 남음 |
+| 제2회 초졸 10과목 (245문항) | 남음 |
+
+## 원자료
+
+평가원 게시판 `boardID=1500211`(m=030305). 4월에 올린 제1회 글도 파일명이 "2차시험"이라 회차는 PDF 표지로 확인한다. 4월 글이 제1회(초졸 1회 포함), 8월 13일 글이 제2회다.
+PDF는 `.cache/papers/2026-<kind>-<과목>.pdf`에 둔다.
+
+## 절차 (과목 묶음마다)
+
+1. `python3 -I scripts/ged/segment.py <high|middle|elem> <1|2> <과목> <정답표.pdf>`
+2. `swift scripts/ged/pages.swift <pdf> .cache/ged/pages/<이름>` 후 `npm run view -- --max 1200 …`로 쪽을 한 번 읽고 정답을 먼저 판단한다.
+3. 원고 `.cache/ged/<kind>-<과목>.content.json`을 쓰고 `python3 -I scripts/ged/build.py <level> <회> <과목> <날짜>`
+4. `src/lib/exams.ts`의 `gedExams(...)`에 과목 추가 → `npm run crop -- <id …>` → `node scripts/ged/sheet.mjs <접두어>`로 전 문항 확인
+5. 네 가지 검사와 375px 넘침 검사 후 커밋
+
+새 kind(`ged-elem-*`, `ged-middle-2`)를 처음 올릴 때 `src/lib/query.ts`에 검색 패턴을 더한다. 초졸은 과목 `practical`(실과)과 과목 구성(`[kind]/[year]/page.tsx`)을 추가해야 한다.
