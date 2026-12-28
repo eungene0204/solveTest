@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-chem2
+  part: elective
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.097, 0.5867, 0.492, 0.905]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - label: "실린더에서의 평형 이동"
+    course2015: 화학Ⅱ
+hint: "A의 질량비 $4w:3w$는 (나)와 (다)에서 A의 양(mol)의 비입니다."
+firstIdea: "(나)와 (다)는 온도가 같아 평형 상수가 같으므로, A의 양을 미지수로 두고 두 식을 같게 놓습니다."
+steps:
+  - title: "미지수 놓기"
+    body: "(나)의 A를 $m$ mol이라 하면 C는 $3-m$ mol입니다. (다)의 A는 $\\frac34m$ mol, C는 $3-\\frac34m$ mol입니다."
+    why: "A와 B는 같은 양으로 넣고 같은 양으로 반응합니다."
+  - title: "평형 상수 같게 놓기"
+    body: "$\\frac{(3-m)\\cdot 2V}{m^2}=\\frac{(3-\\frac34m)\\cdot V}{(\\frac34m)^2}$를 풀면 $m=1$입니다."
+    why: "K는 농도로 정의되므로 부피 2V와 V를 구분합니다."
+  - title: "(다)로 압력 단위 정하기"
+    body: "(다)는 A, B가 각각 $\\frac34$ mol, C가 $\\frac94$ mol로 전체 $\\frac{15}{4}$ mol이고 1 atm, $V$ L입니다. 따라서 $\\frac{RT}{V}=\\frac{4}{15}$입니다."
+    why: "온도가 일정하므로 이 값을 (나)에도 쓸 수 있습니다."
+  - title: "(나)의 C"
+    body: "(나)의 C는 2 mol, 부피는 $2V$이므로 $P_C=2\\times\\frac12\\times\\frac{4}{15}=\\frac4{15}$ atm입니다. 정답은 ④입니다."
+    why: "$P=\\frac{nRT}{2V}$입니다."
+pitfalls:
+  - "(나)의 A의 양 1 mol을 C의 양으로 잘못 쓰면 $\\frac{2}{15}$가 되어 ②를 고르게 됩니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 화학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보지 않고 원문 크롭만 보고 다시 풀어 공식 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

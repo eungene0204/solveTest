@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-chem2
+  part: elective
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.097, 0.685, 0.492, 0.9083]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - label: "반응 지수와 화학 평형"
+    course2015: 화학Ⅱ
+hint: "Q는 양(mol)이 아니라 몰 농도로 계산해야 합니다."
+firstIdea: "Q와 K의 대소로 반응 방향을 정하고, 그 방향으로 변화량을 놓아 평형식을 풉니다."
+steps:
+  - title: "반응 지수"
+    body: "$[\\mathrm A]=0.05$ M, $[\\mathrm B]=0.3$ M이므로 $Q=\\frac{0.3^2}{0.05}=1.8$입니다. $Q>K$이므로 역반응이 우세하게 일어납니다."
+    why: "Q가 K보다 크면 생성물을 줄이는 방향으로 진행합니다."
+  - title: "평형의 양"
+    body: "A가 $y$ mol 늘면 B는 $2y$ mol 줄어듭니다. $\\frac{(3-2y)^2}{10(0.5+y)}=0.4$에서 $y=0.5$($y=3.5$는 B가 음수라 불가)입니다."
+    why: "계수비만큼 양이 변합니다."
+  - title: "전체 양"
+    body: "A 1 mol, B 2 mol이므로 $n=3$입니다. 정답은 ⑤입니다."
+    why: "역반응이 일어나면 기체의 전체 양이 3.5 mol에서 줄어듭니다."
+pitfalls:
+  - "이차방정식의 두 근 가운데 B의 양이 음수가 되는 근은 버려야 합니다."
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 화학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보지 않고 원문 크롭만 보고 다시 풀어 공식 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-chem2
+  part: elective
+number: 17
+paperType: shared
+paperPage: 3
+paperCrop: [0.509, 0.6233, 0.903, 0.9042]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - label: "화학 반응의 양적 관계와 부분 압력"
+    course2015: 화학Ⅱ
+hint: "강철 용기에서 온도가 일정하면 부분 압력을 그대로 양(mol)처럼 셈할 수 있습니다."
+firstIdea: "실험 Ⅰ의 He 몰 분율로 반응 후 남은 반응물의 압력을 구해 x와 b를 정합니다."
+steps:
+  - title: "Ⅰ의 반응 후"
+    body: "He는 $x$, C는 $x$이고 남은 반응물을 $r$이라 하면 $\\frac{x}{2x+r}=\\frac27$에서 $r=\\frac32x$입니다."
+    why: "부피와 온도가 일정하면 몰 분율은 부분 압력의 비입니다."
+  - title: "x와 b 구하기"
+    body: "B가 모두 반응하면 $r=1-\\frac x2=\\frac32x$에서 $x=\\frac12$이고, $\\frac{bx}{2}=1-x$에서 $b=2$입니다. A가 모두 반응하는 경우는 $\\frac x2=1$이 되어 B의 압력이 음수라 불가능합니다."
+    why: "C가 $x$만큼 생기면 A는 $\\frac x2$, B는 $\\frac{bx}{2}$만큼 줄어듭니다."
+  - title: "Ⅱ의 반응 후"
+    body: "He $\\frac12$, C $\\frac32$입니다. He의 몰 분율이 $\\frac14$이므로 전체 압력은 2이고, $2-\\frac12-\\frac32=0$이므로 남은 반응물은 없습니다."
+    why: "전체 압력에서 He와 C의 부분 압력을 빼면 남은 반응물의 압력이 나옵니다."
+  - title: "Ⅱ의 반응 전"
+    body: "A는 $\\frac34$, B는 $\\frac32$, He는 $\\frac12$이므로 전체 압력은 $\\frac{11}{4}$ atm입니다. 정답은 ④입니다."
+    why: "C 2에 대해 A는 1, B는 2가 반응합니다."
+pitfalls:
+  - "He의 압력을 빼고 A와 B만 더하면 $\\frac94$가 되어 ②를 고르게 됩니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 화학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적된 이유 설명을 고침."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보지 않고 원문 크롭만 보고 다시 풀어 공식 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
