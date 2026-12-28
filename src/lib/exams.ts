@@ -500,6 +500,9 @@ const gedExams = (kind: ExamKind, key: string, papers: [Subject, string][]): Exa
 
 export const EXAMS: Exam[] = [
   ...gedExams('ged-middle-2', '07e203b7b04888315c0030f5d15225be', [
+    ['korean', 'c1e724cfcebc8cf790f113f34577856b'],
+    ['math', '950e65df32ed247442a57e9067cc23cf'],
+    ['english', 'ac187a766d58538cff28d00c9d61084c'],
     ['social', '3e735c63bf8d21090a2bdc60defb8f56'],
     ['science', '59500c11fac552a905276469302ffc7e'],
     ['ethics', '7f291527b58cd5f542be657ecc81da62'],

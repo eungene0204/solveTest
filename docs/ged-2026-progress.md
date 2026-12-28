@@ -7,7 +7,7 @@
 | 제2회 고졸: 사회·과학·한국사·도덕·기술가정·체육·음악·미술 (200문항) | 완료 |
 | 제2회 고졸: 국어·영어·수학 (70문항) | 완료 |
 | 제2회 중졸: 사회·과학·도덕·기술가정·체육·음악·미술·정보 (200문항) | 완료 |
-| 제2회 중졸: 국어·영어·수학 (70문항) | 남음 |
+| 제2회 중졸: 국어·영어·수학 (70문항) | 완료 |
 | 제1회 초졸 10과목 (245문항) | 남음 |
 | 제2회 초졸 10과목 (245문항) | 남음 |
 
@@ -17,9 +17,7 @@
 문제지·정답표의 `fileSeq`는 `view.do?boardID=1500211&boardSeq=<글번호>&lev=0&m=030305&s=kice`의 `fn_fileDown('…')`에서 얻는다(고졸 2회는 5100926~5100935). 고졸 2회 정답표는 `.cache/papers/2026-ged-high-2-key.pdf`.
 PDF는 `.cache/papers/2026-<kind>-<과목>.pdf`에 둔다.
 
-제2회 중졸: 문제지·정답표(`.cache/papers/2026-ged-middle-2-*.pdf`, `-key.pdf`)는 내려받았고 국어·영어·수학의 `segment.py`와 쪽 이미지(`.cache/ged/pages/m2-{korean,math,english}-*.png`)까지 만들었다.
-fileSeq: 정답표 `07e203b7b04888315c0030f5d15225be`, 국어 `c1e724cfcebc8cf790f113f34577856b`, 수학 `950e65df32ed247442a57e9067cc23cf`, 영어 `ac187a766d58538cff28d00c9d61084c`.
-수학 8·9·10·18번은 `segment.py`가 선택지 4개를 못 읽어 원고의 `choices`로 넣는다. `query.ts` 검색 패턴은 추가했다.
+공통 지문이 두 단(왼쪽 아래→오른쪽 위)에 걸치면 `segment.py`가 첫 단만 잡는다. `build.py` 뒤에 첫 문항의 `passageCrops`에 오른쪽 단 영역을 더한다(중졸 2회 국어 11·17번).
 375px 검사는 `PLAYWRIGHT_MODULE=/Users/eugene/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/index.mjs npm run overflow -- <id …>` (build:preview 뒤).
 
 ## 절차 (과목 묶음마다)
