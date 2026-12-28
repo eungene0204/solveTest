@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys1
+  part: elective
+number: 13
+paperType: shared
+paperPage: 3
+paperCrop: [0.097, 0.3621, 0.492, 0.6419]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - label: 전반사와 굴절
+    course2015: 물리학Ⅰ
+hint: (가)에서 C의 굴절 모습으로 A와 C를, 두 경계면에서의 반사 차이로 B와 C를 비교해 굴절률의 순서를 세워 보세요.
+firstIdea: 같은 각 $\theta$로 입사해도 B에서는 전반사, C에서는 일부 굴절하므로 굴절률의 대소를 정할 수 있습니다.
+steps:
+  - title: 굴절률의 순서
+    body: (가)에서 C로 굴절각이 입사각보다 크므로 $n_A>n_C$이고, 속력은 A에서가 작습니다(ㄱ 옳음). A와 B, A와 C의 경계면에서 입사각이 같은데 B 쪽만 전반사하므로 $n_C>n_B$입니다. 따라서 $n_A>n_C>n_B$입니다.
+    why: 임계각은 상대 매질의 굴절률이 작을수록 작아집니다.
+  - title: X, Y 정하기
+    body: (나)에서 X–C 경계면에서 전반사하므로 X의 굴절률이 C보다 큽니다. 따라서 X는 A이고 Y는 B입니다(ㄴ 옳음).
+    why: 전반사는 굴절률이 큰 매질에서 작은 매질로 갈 때만 일어납니다.
+  - title: X–Y 경계면
+    body: C와의 경계면에서 반사한 빛은 Y와의 세로 경계면에 입사각 $45^\circ$로 들어갑니다. X(A)–Y(B) 경계의 임계각은 $\sin i_c=n_B/n_A<n_C/n_A<\sin45^\circ$이므로 $45^\circ$는 임계각보다 큽니다. 따라서 전반사합니다(ㄷ 옳음). 정답은 ⑤입니다.
+    why: 수평 경계와 세로 경계의 법선이 서로 수직이므로 입사각이 $90^\circ-45^\circ$가 됩니다.
+pitfalls:
+  - B와 C의 굴절률을 비교하지 않으면 ㄴ, ㄷ을 정할 수 없습니다. 반대로 $n_B>n_C$로 잘못 정하면 ㄷ의 임계각 비교도 틀립니다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 물리학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적 사항(5·6·10·11·12·14·16·17번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys1
+  part: elective
+number: 14
+paperType: shared
+paperPage: 3
+paperCrop: [0.097, 0.6663, 0.492, 0.9073]
+format: choice
+answer:
+  choice: 2
+  value: ②
+concepts:
+  - label: 전류에 의한 자기장
+    course2015: 물리학Ⅰ
+hint: 지면에서 나오는 방향을 (+)로 정하고, A, B, C가 O에 만드는 자기장을 부호를 가진 값으로 놓아 보세요.
+firstIdea: 방향을 바꾸면 부호만 바뀌므로, 세 줄의 표를 A, B의 부호가 바뀐 식 세 개로 옮길 수 있습니다.
+steps:
+  - title: 식 세우기
+    body: 지면에서 나오는 방향을 (+)로 두고 A의 세기를 $a$, B의 세기를 $b$, C의 값을 $c$(부호 포함)라 합니다. A에 $+y$ 전류가 흐르면 O에서 지면으로 들어가므로 $-a$, B가 시계 반대 방향이면 $+b$입니다. $|-a+b+c|=0$, $|a+b+c|=3B_0$, $|-a-b+c|=B_0$입니다.
+    why: 직선 전류와 원형 전류의 자기장 방향은 각각 오른손 법칙으로 정합니다.
+  - title: 연립해 풀기
+    body: 첫 식에서 $c=a-b$입니다. 둘째 식은 $|2a|=3B_0$이므로 $a=1.5B_0$, 셋째 식은 $|-2b|=B_0$이므로 $b=0.5B_0$입니다. $c=B_0$이므로 $\dfrac{B_\mathrm{B}}{B_\mathrm{C}}=\dfrac{1}{2}$입니다. 정답은 ②입니다.
+    why: 첫 식이 정확히 0이어서 C의 값을 a, b로 나타낼 수 있습니다.
+pitfalls:
+  - A가 $+y$ 방향일 때 O에서의 자기장 방향을 반대로 잡으면 C의 세기를 $2B_0$으로 구해 ①을 고르게 됩니다. A는 O의 왼쪽에 있으므로 $+y$ 전류의 자기장은 O에서 지면으로 들어갑니다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 물리학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적 사항(5·6·10·11·12·14·16·17번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

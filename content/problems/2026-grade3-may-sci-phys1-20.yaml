@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys1
+  part: elective
+number: 20
+paperType: shared
+paperPage: 4
+paperCrop: [0.509, 0.5359, 0.903, 0.7764]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - label: 역학적 에너지와 마찰
+    course2015: 물리학Ⅰ
+hint: Ⅰ에서 등속도라면 감소한 역학적 에너지는 무엇의 감소량과 같은지 생각해 보세요.
+firstIdea: Ⅰ의 손실은 등속도이므로 중력 퍼텐셜 에너지 감소량이고, Ⅰ의 시작 높이는 q와 같은 $H+\dfrac{5}{2}h$입니다.
+steps:
+  - title: 손실 나타내기
+    body: Ⅰ의 손실은 $W=mg\left(H+\dfrac{5}{2}h-4h\right)=mg(H-1.5h)$이고 Ⅱ의 손실은 $2W$입니다.
+    why: 속력이 일정하면 운동 에너지는 변하지 않고 퍼텐셜 에너지 감소만 마찰로 빠집니다.
+  - title: 두 번의 에너지 식
+    body: "q에서: $mg\\left(H+\\dfrac{5}{2}h\\right)=mgH+\\dfrac12 m(2v)^2-2W$, 즉 $mv^2=\\dfrac54 mgh+W$입니다. p에서: $mgH+2mv^2=6mgh+\\dfrac12mv^2-W$, 즉 $mgH+\\dfrac32 mv^2=6mgh-W$입니다."
+    why: 처음 상태에서 p까지는 Ⅰ의 손실만, p에서 q까지는 Ⅱ의 손실만 있습니다.
+  - title: H 구하기
+    body: $mv^2$을 대입하면 $H+\dfrac32\left(\dfrac54h+H-1.5h\right)=6h-(H-1.5h)$입니다. 정리하면 $\dfrac72H=\dfrac{63}{8}h$이므로 $H=\dfrac94 h$입니다. 정답은 ④입니다.
+    why: 미지수가 $H$ 하나로 줄어듭니다.
+pitfalls:
+  - Ⅰ의 시작 높이를 $6h$로 두면 Ⅰ의 손실이 $2mgh$가 되어 틀립니다. 문제에서 Ⅰ의 시작점은 q와 높이가 같습니다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 물리학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적 사항(5·6·10·11·12·14·16·17번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

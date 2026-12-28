@@ -1,0 +1,53 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys1
+  part: elective
+number: 10
+paperType: shared
+paperPage: 2
+paperCrop: [0.509, 0.139, 0.903, 0.5608]
+format: choice
+answer:
+  choice: 1
+  value: ①
+concepts:
+  - label: 특수 상대성 이론
+    course2015: 물리학Ⅰ
+hint: A의 관성계에서 동시인 두 사건은 서로 떨어져 있으므로, B의 관성계에서는 어느 쪽이 먼저인지 따져 보세요.
+firstIdea: 동시성의 상대성으로 B의 관성계에서 두 빛의 방출 순서를 정한 뒤, 검출기에 동시에 도달하려면 거리가 어떠해야 하는지 봅니다.
+steps:
+  - title: A의 관성계에서 시간 비교하기
+    body: A의 관성계에서 검출기와 P는 속력 $v$로 왼쪽(Q에서 P 방향)으로 움직이고 P와 검출기 사이 거리는 $L_1$보다 짧게 수축합니다. P에서 나온 빛은 오른쪽으로 가고 검출기가 마주 오므로 걸린 시간은 $\dfrac{(\text{수축 거리})}{c+v}<\dfrac{L_1}{c}$입니다(ㄱ 옳음).
+    why: 거리가 짧아지고 검출기가 빛 쪽으로 다가와 두 가지 모두 시간을 줄입니다.
+  - title: B의 관성계에서 순서 정하기
+    body: A의 관성계에서 동시인 두 사건(뒤가 P를 지남, 앞이 Q를 지남)은 B의 관성계에서는 우주선의 운동 방향 뒤쪽인 P의 사건이 먼저 일어납니다. 즉 뒤가 P를 지난 뒤에 앞이 Q를 지납니다(ㄴ 틀림).
+    why: 움직이는 관성계에서 동시인 사건은, 정지한 관성계에서는 운동 방향 뒤쪽 사건이 먼저입니다.
+  - title: 거리 비교하기
+    body: P의 빛이 먼저 출발했는데 동시에 도착하므로 더 먼 거리를 갔습니다. 따라서 $L_1>L_2$입니다(ㄷ 틀림). 정답은 ①입니다.
+    why: 두 빛의 속력은 같으므로 먼저 출발한 빛의 이동 거리가 깁니다.
+pitfalls:
+  - B의 관성계에서도 두 빛이 동시에 방출된다고 보면 $L_1=L_2$라고 잘못 판단하게 됩니다. B의 관성계에서는 P의 빛이 먼저 방출됩니다.
+  - 동시성의 순서를 반대로 잡으면 ㄴ, ㄷ을 옳다고 보아 ⑤를 고르게 됩니다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 물리학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적 사항(5·6·10·11·12·14·16·17번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

@@ -1,0 +1,53 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys1
+  part: elective
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.097, 0.139, 0.492, 0.5272]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - label: p-n 접합 다이오드
+    course2015: 물리학Ⅰ
+hint: a와 b에서 전원의 (+)극이 어느 쪽인지 확인하고, 불이 켜질 때 전류가 지나는 닫힌 길을 각각 그려 보세요.
+firstIdea: 전원의 극이 바뀌면 c, d에 연결된 다이오드의 도통 여부가 바뀝니다. 전구를 지나는 길에 있는 다이오드의 방향이 모두 순방향이어야 합니다.
+steps:
+  - title: c, d 다이오드의 방향
+    body: a에서는 (+)극이 $S_2$ 쪽입니다. a–c가 켜지므로 c 다이오드는 아래 방향이 순방향입니다. b에서는 (+)극이 $S_1$ 쪽입니다. b–d가 켜지려면 전류가 d 다이오드를 위로 지나 $S_2$로 돌아와야 하므로 d 다이오드는 위 방향이 순방향입니다. b–c에서는 c 다이오드가 역방향이라 꺼집니다(ㄴ 옳음).
+    why: $S_2$ 쪽의 다이오드는 전원과 직렬이라 역방향이면 회로 전체에 전류가 흐르지 않습니다.
+  - title: X와 A 정하기
+    body: a–c에서 전류는 c 다이오드, 전구를 지나 X 다이오드를 아래에서 위로 흘러 위쪽 도선으로 갑니다. p에서 n으로 흐르는 것이 순방향이므로 위쪽 X는 n형입니다(ㄱ 옳음). b–d에서는 위쪽 도선에서 A를 아래로 흘러 전구를 지난 뒤 d 다이오드로 갑니다. A는 순방향입니다.
+    why: 켜진 경우의 전류 경로에 있는 다이오드는 순방향으로 연결된 것입니다.
+  - title: ㄷ 판단
+    body: b–d에서 A는 순방향이므로 n형의 전자는 접합면 쪽으로 이동합니다(ㄷ 틀림). 정답은 ③입니다.
+    why: 순방향 전압에서는 전자와 양공이 접합면으로 모입니다.
+pitfalls:
+  - 전원 기호의 긴 선이 (+)극입니다. a, b의 극을 바꾸어 읽으면 X의 종류를 반대로 정해 ㄱ을 틀렸다고 판단하게 됩니다.
+  - 순방향인 A에서 전자가 접합면에서 멀어진다고 보면 ㄷ을 옳다고 판단합니다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 물리학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적 사항(5·6·10·11·12·14·16·17번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

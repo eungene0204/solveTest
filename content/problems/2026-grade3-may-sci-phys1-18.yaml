@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys1
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.097, 0.6663, 0.492, 0.9073]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - label: 운동량 보존과 충돌
+    course2015: 물리학Ⅰ
+hint: (나)의 기울기가 바뀌는 시각마다 누가 누구와 충돌했는지 먼저 정해 보세요.
+firstIdea: 기울기는 A와 C의 상대 속도입니다. A, C 중 하나만 속도가 바뀌므로 B가 먼저 A와, 나중에 C와 충돌합니다.
+steps:
+  - title: 첫 번째 충돌
+    body: B의 처음 속력을 $u$라 하면 A의 속력은 $3u$입니다. C의 속력을 $w$라 하면 $0\sim2t_0$의 기울기에서 $3u-w=\dfrac{d}{t_0}$입니다. $2t_0$일 때 A와 B가 충돌하고, 이후 거리가 일정하므로 A의 속도는 $w$입니다. $3t_0$에서 B의 속력은 $3w$입니다.
+    why: B는 C와 처음에 서로 멀어지므로 먼저 만나는 것은 A입니다.
+  - title: 속력 정하기
+    body: 운동량 보존에서 $2m(3u)-mu=2mw+m(3w)$, 즉 $5u=5w$이므로 $u=w$입니다. 따라서 $2u=\dfrac{d}{t_0}$, $u=w=\dfrac{d}{2t_0}$입니다.
+    why: 오른쪽을 (+)로 두고 충돌 전후의 운동량 합을 같게 놓습니다.
+  - title: 두 번째 충돌
+    body: $5t_0$에 B가 C와 충돌합니다. 그 뒤 거리 기울기가 $\dfrac{d}{2t_0}=u$이고 A의 속도는 $u$이므로 C의 속도는 $2u$입니다. $m(3u)+mu=mv_\mathrm{B}+m(2u)$에서 $v_\mathrm{B}=2u=\dfrac{d}{t_0}$입니다. 정답은 ⑤입니다.
+    why: 충돌 전 B와 C의 속도는 각각 $3u$와 $u$입니다.
+pitfalls:
+  - $5t_0$ 이후 C의 속도를 (나)의 기울기 $d/2t_0$ 자체로 읽으면 A의 속도를 빠뜨립니다. 기울기는 C의 속도에서 A의 속도를 뺀 값입니다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 2026년 5월 고3 물리학Ⅰ 공식 정답표 이미지와 번호별 대조.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적 사항(5·6·10·11·12·14·16·17번)은 반영함.
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: 해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
