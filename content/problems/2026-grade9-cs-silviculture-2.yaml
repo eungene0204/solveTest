@@ -20,13 +20,13 @@ format: choice
 answer:
   value: 소나무림에서 낙엽 분해과정 동안 발생하는 유기산은 활엽수의 침입을 용이하게 한다.
   choice: 4
-status: draft
+status: published
 difficulty: standard
 concepts:
 - label: 우리나라 숲의 유형과 특성
   course2015: 조림
-hint: 소나무 낙엽이 쌓이면 토양 환경이 산성으로 변한다. 이 변화가 활엽수 침입에 유리한지 불리한지 생각하자.
-firstIdea: 소나무림의 낙엽 분해 산물이 토양에 미치는 영향과 천이 방향을 연결해 ④를 점검한다.
+hint: '각 선택지를 숲의 구조, 분포, 산불, 천이로 나눠 인과 방향이 맞는지 확인해 보세요.'
+firstIdea: '"옳지 않은 것"을 묻고 있으므로, 원인과 결과의 방향이 뒤집힌 서술이 있는지 살핀다.'
 steps:
 - title: 핵심 개념을 정리한다
   body: 소나무 낙엽이 분해될 때 생기는 유기산은 토양을 산성화시켜 활엽수 치수의 침입과 정착을 어렵게 하는 방향으로 작용한다.
@@ -55,4 +55,17 @@ reviews:
   by: Codex
   date: '2026-12-01'
   note: 2026 원문 PDF 1쪽 PNG를 직접 열어 해당 문항의 본문·조건·선지를 행별로 확인하고, 추출 텍스트 전수 대조 결과와 교차 검증. 표·첨자·괄호 및 가책형 확인. 공식 정답 대조 기존 기록과 함께 확인.
-changelog: []
+- step: solution-review
+  by: Claude
+  date: 2026-12-28
+  note: '작성과 분리된 새 맥락 검수 에이전트가 원문 크롭과 본문·선택지·정답·힌트·풀이·함정을 대조. 지적한 힌트 노출·문장을 반영함.'
+- step: independent-resolve
+  by: Claude
+  date: 2026-12-28
+  note: '해설·정답표를 보지 않은 새 맥락에서 문항 크롭만으로 재풀이, 공식 정답과 일치.'
+- step: mobile-preview
+  by: Claude
+  date: 2026-12-28
+  note: '375px Chrome에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음을 확인.'
+changelog:
+  - { date: 2026-12-28, note: 최초 공개 }

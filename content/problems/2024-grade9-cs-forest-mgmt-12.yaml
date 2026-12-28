@@ -20,14 +20,14 @@ format: choice
 answer:
   value: 조림비는 조림 초년도에 지출되는 것으로 보고 전가합계로 계산한다.
   choice: 1
-status: draft
+status: published
 difficulty: hard
 concepts:
   - label: 산림평가의 경영요소(조림비·관리비·수익)
     course2015: 임업경영
 related: []
 hint: 조림비·관리비·수익의 정의와 계산 시점을 각각 확인하자.
-firstIdea: 관리비의 정의에서 빠지는 항목이 무엇인지 확인한다.
+firstIdea: 선택지를 조림비·관리비·수익으로 나눠 각각의 정의와 계산 시점을 대조한다.
 steps:
   - title: 조림비
     body: 조림비는 식재·풀베기 등 여러 해에 걸쳐 들지만 조림 초년도에 지출한 것으로 보고 전가합계(초년도 가치로 환산한 합)로 계산한다. ①이 옳다. 대부분은 묘목대가 아니라 노임 등 작업비다(③).
@@ -37,5 +37,22 @@ steps:
     why: 재적당 단가는 굵은 목재일수록 높다.
 pitfalls:
   - 관리비의 정의에서 채취비를 빠뜨린 ②를 옳게 보기 쉽다.
-reviews: []
-changelog: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: '2024년도 국가직 9급 최종정답표 PDF에서 임업경영 가책형 12번 ① 대조.'
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: '작성과 분리된 새 맥락 검수 에이전트가 원문 크롭과 본문·선택지·정답·힌트·풀이·함정을 대조. 지적한 힌트 노출·문장을 반영함.'
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: '해설·정답표를 보지 않은 새 맥락에서 문항 크롭만으로 재풀이, 공식 정답과 일치.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: '375px Chrome에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음을 확인.'
+changelog:
+  - { date: 2026-12-28, note: 최초 공개 }

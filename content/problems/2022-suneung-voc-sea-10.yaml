@@ -19,7 +19,7 @@ format: choice
 answer:
   value: "관할 수역에서 연간 60일 이상 조업해야 어업권이 유지된다."
   choice: 5
-status: draft
+status: published
 difficulty: hard
 concepts:
 - label: "어업 제도"
@@ -40,3 +40,17 @@ reviews:
     by: Claude
     date: 2026-12-24
     note: "평가원 홀수형 정답표 PDF의 문항 번호·정답을 좌표로 읽어 대조함."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: '작성과 분리된 새 맥락 검수 에이전트가 원문 크롭과 본문·선택지·정답·힌트·풀이·함정을 대조. 지적한 힌트 노출·문장을 반영함.'
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: '해설·정답표를 보지 않은 새 맥락에서 문항 크롭만으로 재풀이, 공식 정답과 일치.'
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: '375px Chrome에서 scripts/check-overflow.mjs로 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음을 확인.'
+changelog:
+  - { date: 2026-12-28, note: 최초 공개 }
