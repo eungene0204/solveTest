@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 9
+paperPage: 3
+paperCrop: [0.095, 0.5069, 0.497, 0.5879]
+problem:
+  body: "$x$에 대한 이차함수 $y=x^2-2mx+m^2+3m$의 그래프와 직선 $y=ax+b$가 실수 $m$의 값에 관계없이 항상 한 점에서 만날 때, 두 상수 $a,b$에 대하여 $a+b$의 값은? [3점]"
+  passage: 2026-grade1-june-math-9
+  passageOnly: true
+  choices:
+    - "$\\dfrac14$"
+    - "$\\dfrac12$"
+    - "$\\dfrac34$"
+    - "$1$"
+    - "$\\dfrac54$"
+format: choice
+answer:
+  choice: 3
+  value: "$\\dfrac34$"
+status: published
+difficulty: standard
+concepts:
+  - label: "이차함수의 그래프와 직선의 위치 관계"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "한 점에서 만나는 조건을 식으로 쓴 뒤, $m$에 대해 정리해 보자."
+firstIdea: "접하는 조건은 판별식이 0이고, 이것이 $m$에 대한 항등식이어야 한다."
+steps:
+  - title: "판별식"
+    body: "$x^2-(2m+a)x+m^2+3m-b=0$의 판별식은 $D=(2m+a)^2-4(m^2+3m-b)$이다."
+    why: "교점의 $x$좌표가 하나뿐이므로 $D=0$이다."
+  - title: "$m$에 대해 정리"
+    body: "$D=4(a-3)m+a^2+4b=0$이다."
+    why: "$m$에 관계없이 성립해야 하므로 $m$에 대한 항등식이다."
+  - title: "상수 구하기"
+    body: "$a=3$, $b=-\\dfrac94$이므로 $a+b=\\dfrac34$이고 답은 ③이다."
+    why: "항등식은 각 계수가 0이다."
+pitfalls:
+  - "$b$의 부호가 음수라는 점에 주의한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

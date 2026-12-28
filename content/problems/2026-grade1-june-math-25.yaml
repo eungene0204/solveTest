@@ -1,0 +1,51 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 25
+paperPage: 10
+paperCrop: [0.095, 0.492, 0.497, 0.5841]
+problem:
+  body: "복소수 $z=1-i$에 대하여 $\\left(\\dfrac{\\overline z}{z}\\right)^{2n}+\\left(\\dfrac{z}{\\sqrt2}\\right)^{2n}=0$을 만족시키는 10 이하의 모든 자연수 $n$의 값의 합을 구하시오. (단, $i=\\sqrt{-1}$이고, $\\overline z$는 $z$의 켤레복소수이다.) [3점]"
+  passage: 2026-grade1-june-math-25
+  passageOnly: true
+format: short
+answer:
+  value: "18"
+status: published
+difficulty: standard
+concepts:
+  - label: "복소수의 거듭제곱"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "두 밑을 먼저 간단히 하거나 제곱해 보자."
+firstIdea: "거듭제곱의 밑을 제곱하면 $i$의 거듭제곱으로 바뀐다."
+steps:
+  - title: "밑 정리"
+    body: "$\\dfrac{\\overline z}{z}=\\dfrac{1+i}{1-i}=i$, $\\left(\\dfrac{z}{\\sqrt2}\\right)^2=\\dfrac{(1-i)^2}{2}=-i$이다."
+    why: "지수가 $2n$이므로 제곱한 값을 쓰면 편하다."
+  - title: "식 변형"
+    body: "$i^{2n}+(-i)^n=(-1)^n+(-1)^ni^n=(-1)^n(1+i^n)=0$이므로 $i^n=-1$이다."
+    why: "공통인수 $(-1)^n$으로 묶는다."
+  - title: "합"
+    body: "$i^n=-1$인 $n$은 $2,6,10$이므로 합은 $18$이다."
+    why: "$i^n$은 주기가 4이다."
+pitfalls:
+  - "$n$이 짝수라고 모두 되는 것은 아니다. $4$의 배수이면 $i^n=1$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

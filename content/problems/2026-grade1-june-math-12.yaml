@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 12
+paperPage: 4
+paperCrop: [0.502, 0.1388, 0.906, 0.3356]
+problem:
+  body: "$\\angle B=90^\\circ$인 직각삼각형 ABC가 있다. 점 B에서 선분 AC에 내린 수선의 발을 H라 하고, 선분 AB, 선분 BC의 중점을 각각 M, N이라 하자. 삼각형 ABC의 넓이가 10이고 $\\overline{AC}=2\\sqrt{14}$일 때, $\\overline{MH}^3+\\overline{NH}^3$의 값은? [3점]"
+  passage: 2026-grade1-june-math-12
+  passageOnly: true
+  choices:
+    - "$16\\sqrt6$"
+    - "$17\\sqrt6$"
+    - "$18\\sqrt6$"
+    - "$19\\sqrt6$"
+    - "$20\\sqrt6$"
+format: choice
+answer:
+  choice: 3
+  value: "$18\\sqrt6$"
+status: published
+difficulty: standard
+concepts:
+  - label: "곱셈 공식의 변형"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "삼각형 ABH와 BCH는 어떤 삼각형이고, M과 N은 그 삼각형의 어디에 있을까?"
+firstIdea: "직각삼각형의 빗변의 중점은 세 꼭짓점에서 같은 거리에 있으므로 $\\overline{MH}$, $\\overline{NH}$를 두 변의 길이로 나타낼 수 있다."
+steps:
+  - title: "MH와 NH"
+    body: "$\\overline{AB}=p$, $\\overline{BC}=q$라 하면 $\\overline{MH}=\\dfrac p2$, $\\overline{NH}=\\dfrac q2$이다."
+    why: "직각삼각형 ABH, BCH의 빗변이 각각 AB, BC이다."
+  - title: "두 식"
+    body: "$pq=20$, $p^2+q^2=56$이므로 $(p+q)^2=96$, $p+q=4\\sqrt6$이다."
+    why: "넓이와 피타고라스 정리를 쓴다."
+  - title: "세제곱의 합"
+    body: "$p^3+q^3=(p+q)^3-3pq(p+q)=384\\sqrt6-240\\sqrt6=144\\sqrt6$. 따라서 $\\overline{MH}^3+\\overline{NH}^3=\\dfrac{144\\sqrt6}{8}=18\\sqrt6$이고 답은 ③이다."
+    why: "$p$, $q$를 각각 구하지 않고 합과 곱으로 계산할 수 있다."
+pitfalls:
+  - "길이가 $\\dfrac p2$이므로 세제곱의 합은 8로 나누어야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

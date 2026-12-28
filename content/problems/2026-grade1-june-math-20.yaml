@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 20
+paperPage: 8
+paperCrop: [0.502, 0.1388, 0.906, 0.2606]
+problem:
+  body: "$1\\le|m|\\le5$, $1\\le n\\le10$인 두 정수 $m,n$에 대하여 $x$에 대한 연립부등식 $(mx-3)(x+m)\\ge0$, $(x-n)(x-3)<0$을 만족시키는 정수 $x$의 개수가 1이 되도록 하는 $m,n$의 모든 순서쌍 $(m,n)$의 개수는? [4점]"
+  passage: 2026-grade1-june-math-20
+  passageOnly: true
+  choices:
+    - "$17$"
+    - "$20$"
+    - "$23$"
+    - "$26$"
+    - "$29$"
+format: choice
+answer:
+  choice: 2
+  value: "$20$"
+status: published
+difficulty: hard
+concepts:
+  - label: "연립이차부등식의 정수해"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "둘째 부등식의 정수해를 $n$에 따라 먼저 적어 보고, $m$의 부호로 나누어 보자."
+firstIdea: "둘째 부등식의 정수 후보는 $n=1$이면 $x=2$, $n\\ge5$이면 $4$부터 $n-1$까지이다."
+steps:
+  - title: "후보"
+    body: "$n=1$이면 $x=2$뿐이고, $n=2,3,4$이면 정수 후보가 없다. $n\\ge5$이면 $x=4,5,\\dots,n-1$이다."
+    why: "두 근 $n$과 $3$ 사이의 정수이다."
+  - title: "$m>0$"
+    body: "첫째 해는 $x\\le-m$ 또는 $x\\ge\\dfrac3m$이다. $n=1$이면 $m\\ge2$의 4개이다. $n\\ge5$이면 후보가 모두 해이므로 $n=5$, $m=1,\\dots,5$의 5개이다."
+    why: "후보가 모두 양수이므로 $x\\ge\\dfrac3m$만 확인한다."
+  - title: "$m<0$"
+    body: "$m=-k$라 하면 첫째 해는 $-\\dfrac3k\\le x\\le k$이다. $n=1$이면 $k\\ge2$의 4개이다. $n\\ge5$이면 $k=4$, $n=5,\\dots,10$의 6개와 $k=5$, $n=5$의 1개이다."
+    why: "$m$이 음수이면 부등호 방향이 바뀌어 해가 유계가 된다."
+  - title: "합"
+    body: "$9+11=20$이므로 답은 ②이다."
+    why: "두 경우는 겹치지 않는다."
+pitfalls:
+  - "$m<0$일 때 부등호의 방향을 바꾸지 않으면 개수가 틀어진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: "작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

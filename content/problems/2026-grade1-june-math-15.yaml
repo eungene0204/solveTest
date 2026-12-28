@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+paperCrop: [0.095, 0.1388, 0.497, 0.2457]
+problem:
+  body: "$x$에 대한 연립부등식 $|x-6|\\le3$, $x^2-(4a+1)x+3a^2+a\\le0$을 만족시키는 정수 $x$의 개수가 2일 때, 모든 정수 $a$의 값의 합은? [4점]"
+  passage: 2026-grade1-june-math-15
+  passageOnly: true
+  choices:
+    - "$1$"
+    - "$3$"
+    - "$5$"
+    - "$7$"
+    - "$9$"
+format: choice
+answer:
+  choice: 5
+  value: "$9$"
+status: published
+difficulty: standard
+concepts:
+  - label: "연립부등식과 정수해"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "둘째 부등식의 좌변을 인수분해해 두 근을 $a$로 나타내 보자."
+firstIdea: "$(x-a)(x-3a-1)\\le0$이므로 두 구간의 겹치는 부분에서 정수를 센다."
+steps:
+  - title: "각 부등식"
+    body: "첫째는 $3\\le x\\le9$, 둘째는 $(x-a)(x-3a-1)\\le0$이다."
+    why: "상수항 $a(3a+1)$과 일차항의 계수로 인수분해한다."
+  - title: "$a$의 부호"
+    body: "$a<0$인 정수이면 둘째 해가 음수 범위라 겹치지 않는다. $a\\ge0$이면 $a\\le x\\le3a+1$이다."
+    why: "두 근의 대소를 정해야 해를 쓸 수 있다."
+  - title: "정수 2개"
+    body: "$a=0$이면 $0\\le x\\le1$이라 겹치는 정수가 없다. $a=1$이면 $x=3,4$로 2개이다. $a=2,3$이면 5개, 7개이다. $a\\ge4$이면 겹치는 범위가 $a\\le x\\le9$이므로 $10-a=2$에서 $a=8$이다."
+    why: "$a$가 커지면 왼쪽 끝이 3을 넘어 경계가 바뀐다."
+  - title: "합"
+    body: "$1+8=9$이므로 답은 ⑤이다."
+    why: "가능한 정수를 모두 더한다."
+pitfalls:
+  - "$a=8$ 쪽의 경우를 빠뜨리지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

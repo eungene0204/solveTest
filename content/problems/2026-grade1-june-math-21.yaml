@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 21
+paperPage: 9
+paperCrop: [0.095, 0.1388, 0.497, 0.2931]
+problem:
+  body: "삼차다항식 $A(x)$와 이차다항식 $B(x)$는 최고차항의 계수가 모두 1이고 다음 조건을 만족시킨다. (가) $A(x)B(x)$는 $x^2-2x+1$로 나누어떨어진다. (나) $(B(x))^2$을 $x^2-3x+2$로 나눈 몫은 $Q(x)$이고 나머지는 $16x-16$이다. (다) $B(2)>0$. $A(x)$는 $Q(x)$로 나누어떨어질 때, $A(3)$의 값은? [4점]"
+  passage: 2026-grade1-june-math-21
+  passageOnly: true
+  choices:
+    - "$68$"
+    - "$70$"
+    - "$72$"
+    - "$74$"
+    - "$76$"
+format: choice
+answer:
+  choice: 1
+  value: "$68$"
+status: published
+difficulty: hard
+concepts:
+  - label: "나머지정리와 인수정리"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "조건 (나)의 등식에 나누는 식을 0으로 만드는 값을 넣어 보자."
+firstIdea: "$(B(x))^2=(x-1)(x-2)Q(x)+16x-16$에 $x=1,2$를 넣으면 $B(x)$가 정해진다."
+steps:
+  - title: "$B(x)$"
+    body: "$x=1$에서 $B(1)=0$, $x=2$에서 $B(2)^2=16$이고 (다)에 의해 $B(2)=4$이다. 따라서 $B(x)=(x-1)(x+2)$이다."
+    why: "나누는 식이 0이 되는 값을 넣으면 나머지만 남는다."
+  - title: "$Q(x)$"
+    body: "$(x-1)^2(x+2)^2-16(x-1)=(x-1)(x-2)(x^2+5x+10)$이므로 $Q(x)=x^2+5x+10$이다."
+    why: "식을 인수분해해 $(x-1)(x-2)$를 떼어 낸다."
+  - title: "$A(x)$"
+    body: "$B(x)$에는 $x-1$이 한 번만 있으므로 (가)에서 $A(1)=0$이다. $Q(1)\\ne0$이므로 $A(x)=(x-1)(x^2+5x+10)$이다."
+    why: "$A(x)$는 $Q(x)$를 인수로 갖는 삼차식이다."
+  - title: "값"
+    body: "$A(3)=2\\times34=68$이므로 답은 ①이다."
+    why: "$x=3$을 대입한다."
+pitfalls:
+  - "(다)를 빠뜨리면 $B(2)=-4$인 경우까지 남는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: "작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

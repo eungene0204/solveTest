@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 8
+paperPage: 3
+paperCrop: [0.095, 0.1388, 0.497, 0.1937]
+problem:
+  body: "$a\\le x\\le a+3$에서 이차함수 $y=x^2-6x+10$의 최솟값이 5가 되도록 하는 모든 실수 $a$의 값의 합은? [3점]"
+  passage: 2026-grade1-june-math-8
+  passageOnly: true
+  choices:
+    - "$1$"
+    - "$3$"
+    - "$5$"
+    - "$7$"
+    - "$9$"
+format: choice
+answer:
+  choice: 2
+  value: "$3$"
+status: published
+difficulty: standard
+concepts:
+  - label: "제한된 범위에서 이차함수의 최솟값"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "꼭짓점이 범위 안에 있을 때와 밖에 있을 때를 나누어 보자."
+firstIdea: "$y=(x-3)^2+1$이므로 최솟값이 1보다 크려면 범위가 축 $x=3$을 포함하지 않아야 한다."
+steps:
+  - title: "꼭짓점의 위치"
+    body: "$y=(x-3)^2+1$이다. 범위가 $x=3$을 포함하면 최솟값은 1이므로 조건에 맞지 않는다."
+    why: "축이 범위 안에 있으면 꼭짓점에서 최솟값을 갖는다."
+  - title: "범위가 왼쪽인 경우"
+    body: "$a+3<3$이면 $x=a+3$에서 최소이다. $a^2+1=5$이고 $a<0$이므로 $a=-2$이다."
+    why: "축의 왼쪽에서는 함수가 감소한다."
+  - title: "범위가 오른쪽인 경우"
+    body: "$a>3$이면 $x=a$에서 최소이다. $(a-3)^2+1=5$에서 $a=5$이다."
+    why: "축의 오른쪽에서는 함수가 증가한다."
+  - title: "합"
+    body: "$-2+5=3$이므로 답은 ②이다."
+    why: "가능한 $a$를 모두 더한다."
+pitfalls:
+  - "각 경우의 범위 조건을 확인하지 않으면 $a=2$나 $a=1$까지 넣게 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

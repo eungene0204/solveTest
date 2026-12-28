@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 14
+paperPage: 5
+paperCrop: [0.502, 0.1388, 0.906, 0.5917]
+problem:
+  body: "다음은 양수 $a$와 다항식 $P(x)=x^4-4x^2-a^4+4a^2$에 대하여 방정식 $P(x)=0$의 서로 다른 실근의 개수가 2가 되도록 하는 모든 $a$의 값의 범위를 구하는 과정이다. $P(x)=(x+a)(x-a)\\{x^2-(\\text{(가)})\\}$이고, $Q(x)=x^2-(\\text{(가)})$라 하면 $P(x)=(x+a)(x-a)Q(x)$이다. $a\\ne0$이므로 $a,-a$는 방정식 $P(x)=0$의 서로 다른 두 실근이다. $Q(x)=0$이 중근을 갖는 경우에는 $\\text{(가)}=0$이므로 $P(x)=0$은 서로 다른 세 실근 $-a,0,a$를 갖는다. 따라서 실근의 개수가 2가 되는 경우는 다음 두 가지이다. (ⅰ) $Q(x)=0$이 서로 다른 두 실근을 갖는 경우, 두 실근은 $a,-a$이므로 $a=\\text{(나)}$이다. (ⅱ) $Q(x)=0$이 실근을 갖지 않는 경우, $\\text{(가)}<0$이므로 $a>\\text{(다)}$이다. 구하는 범위는 $a=\\text{(나)}$ 또는 $a>\\text{(다)}$이다. (가)에 알맞은 식을 $f(a)$, (나), (다)에 알맞은 수를 각각 $p,q$라 할 때, $f(p)\\times q$의 값은? [4점]"
+  passage: 2026-grade1-june-math-14
+  passageOnly: true
+  choices:
+    - "$1$"
+    - "$2$"
+    - "$3$"
+    - "$4$"
+    - "$5$"
+format: choice
+answer:
+  choice: 4
+  value: "$4$"
+status: published
+difficulty: hard
+concepts:
+  - label: "사차식의 인수분해와 실근의 개수"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "$x^4-a^4$과 나머지 항을 따로 묶어 공통인수를 찾아보자."
+firstIdea: "(가)를 구하면 (나), (다)는 $Q(x)=0$의 근의 조건에서 차례로 나온다."
+steps:
+  - title: "(가)"
+    body: "$P(x)=(x^4-a^4)-4(x^2-a^2)=(x^2-a^2)(x^2+a^2-4)$이므로 (가)는 $f(a)=4-a^2$이다."
+    why: "공통인수 $x^2-a^2$으로 묶는다."
+  - title: "(나)"
+    body: "$x^2=4-a^2$의 두 실근이 $\\pm a$이려면 $a^2=4-a^2$이므로 $a=\\sqrt2$이다. 즉 $p=\\sqrt2$이다."
+    why: "근이 $\\pm a$와 겹쳐야 서로 다른 실근이 2개이다."
+  - title: "(다)"
+    body: "$4-a^2<0$이고 $a>0$이므로 $a>2$, 즉 $q=2$이다."
+    why: "$Q(x)=0$의 실근이 없으면 $\\pm a$만 남는다."
+  - title: "값"
+    body: "$f(p)\\times q=(4-2)\\times2=4$이므로 답은 ④이다."
+    why: "구한 값을 대입한다."
+pitfalls:
+  - "$f(p)$는 $p$가 아니라 $4-p^2$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: "작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 7
+paperPage: 2
+paperCrop: [0.502, 0.1388, 0.906, 0.1949]
+problem:
+  body: "이차방정식 $x^2-6x+k=0$이 서로 다른 두 허근 $\\alpha,\\beta$를 가진다. $\\alpha i+\\beta=0$일 때, 실수 $k$의 값은? (단, $i=\\sqrt{-1}$) [3점]"
+  passage: 2026-grade1-june-math-7
+  passageOnly: true
+  choices:
+    - "$16$"
+    - "$17$"
+    - "$18$"
+    - "$19$"
+    - "$20$"
+format: choice
+answer:
+  choice: 3
+  value: "$18$"
+status: published
+difficulty: standard
+concepts:
+  - label: "켤레복소수인 두 근"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "계수가 실수인 이차방정식의 두 허근은 서로 어떤 관계일까?"
+firstIdea: "두 허근은 켤레복소수이고 합이 6이므로 $3+qi$, $3-qi$로 놓을 수 있다."
+steps:
+  - title: "두 근 놓기"
+    body: "$\\alpha=3+qi$, $\\beta=3-qi$ ($q$는 0이 아닌 실수)로 놓는다."
+    why: "계수가 실수이면 두 허근은 켤레이고, 근과 계수의 관계에서 합이 6이다."
+  - title: "조건 적용"
+    body: "$\\alpha i+\\beta=(3+qi)i+3-qi=(3-q)+(3-q)i=0$이므로 $q=3$이다."
+    why: "복소수가 0이려면 실수부분과 허수부분이 모두 0이어야 한다."
+  - title: "상수항"
+    body: "$k=\\alpha\\beta=9+q^2=18$이므로 답은 ③이다."
+    why: "두 근의 곱이 상수항이다."
+pitfalls:
+  - "$\\alpha\\beta=(3+3i)(3-3i)$는 $9-9$가 아니라 $9+9$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

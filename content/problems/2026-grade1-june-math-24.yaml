@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 24
+paperPage: 10
+paperCrop: [0.095, 0.1388, 0.497, 0.189]
+problem:
+  body: "이차함수 $y=x^2+ax+5$의 그래프가 $x$축과 만나는 서로 다른 두 점의 $x$좌표를 각각 $\\alpha,\\beta$라 하자. $(\\alpha-1)(\\beta-1)=12$일 때, 상수 $a$의 값을 구하시오. [3점]"
+  passage: 2026-grade1-june-math-24
+  passageOnly: true
+format: short
+answer:
+  value: "6"
+status: published
+difficulty: standard
+concepts:
+  - label: "근과 계수의 관계"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "좌변을 전개하면 어떤 값들이 필요한지 보자."
+firstIdea: "$\\alpha,\\beta$는 $x^2+ax+5=0$의 두 근이므로 합과 곱을 쓸 수 있다."
+steps:
+  - title: "합과 곱"
+    body: "$\\alpha+\\beta=-a$, $\\alpha\\beta=5$이다."
+    why: "근을 직접 구하지 않아도 된다."
+  - title: "식에 대입"
+    body: "$\\alpha\\beta-(\\alpha+\\beta)+1=6+a=12$이므로 $a=6$이다. 이때 판별식 $36-20>0$이라 두 점에서 만난다."
+    why: "서로 다른 두 점이라는 조건도 확인한다."
+pitfalls:
+  - "$\\alpha+\\beta=-a$의 부호를 바꿔 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

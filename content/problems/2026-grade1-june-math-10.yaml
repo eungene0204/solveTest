@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 10
+paperPage: 3
+paperCrop: [0.502, 0.1388, 0.906, 0.1937]
+problem:
+  body: "$x$에 대한 이차부등식 $x^2-2x-a<0$을 만족시키는 모든 정수 $x$의 개수가 5가 되도록 하는 실수 $a$의 최댓값은? [3점]"
+  passage: 2026-grade1-june-math-10
+  passageOnly: true
+  choices:
+    - "$8$"
+    - "$9$"
+    - "$10$"
+    - "$11$"
+    - "$12$"
+format: choice
+answer:
+  choice: 1
+  value: "$8$"
+status: published
+difficulty: standard
+concepts:
+  - label: "이차부등식과 정수해"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "그래프의 축을 기준으로 정수해가 어떻게 놓이는지 그려 보자."
+firstIdea: "$(x-1)^2<a+1$이므로 해는 1을 중심으로 대칭이다."
+steps:
+  - title: "식 바꾸기"
+    body: "$x^2-2x-a<0$은 $(x-1)^2<a+1$이다."
+    why: "완전제곱식으로 만들면 중심이 보인다."
+  - title: "정수해 5개"
+    body: "중심 1에 대해 대칭이므로 정수해는 $-1,0,1,2,3$이다."
+    why: "대칭이면 1과 양쪽 두 개씩이 해이다."
+  - title: "$a$의 범위"
+    body: "$x=3$은 해이고 $x=4$는 해가 아니어야 하므로 $4<a+1\\le9$, 즉 $3<a\\le8$이다. 최댓값은 8이므로 답은 ①이다."
+    why: "부등호에 등호가 없어 $a+1=9$일 때 $x=4$는 해가 아니다."
+pitfalls:
+  - "경계에서 등호를 잘못 처리하면 $a$의 최댓값이 달라진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

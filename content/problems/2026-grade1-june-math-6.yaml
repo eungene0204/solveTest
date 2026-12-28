@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 6
+paperPage: 2
+paperCrop: [0.095, 0.5028, 0.497, 0.5812]
+problem:
+  body: "다항식 $P(x)$가 모든 실수 $x$에 대하여 $P(x+1)-P(x)=2x+3$을 만족시킨다. $P(0)=1$일 때, $P(2)$의 값은? [3점]"
+  passage: 2026-grade1-june-math-6
+  passageOnly: true
+  choices:
+    - "$7$"
+    - "$9$"
+    - "$11$"
+    - "$13$"
+    - "$15$"
+format: choice
+answer:
+  choice: 2
+  value: "$9$"
+status: published
+difficulty: standard
+concepts:
+  - label: "항등식과 대입"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "식이 모든 $x$에서 성립하므로 원하는 값을 골라 넣을 수 있다."
+firstIdea: "$P(0)$을 알고 있으므로 $x$에 작은 수를 차례로 넣어 $P(2)$까지 간다."
+steps:
+  - title: "$x=0$ 대입"
+    body: "$P(1)-P(0)=3$이므로 $P(1)=4$이다."
+    why: "모든 실수에서 성립하는 식이므로 $x=0$을 넣을 수 있다."
+  - title: "$x=1$ 대입"
+    body: "$P(2)-P(1)=5$이므로 $P(2)=9$이고 답은 ②이다."
+    why: "$P(x)$의 식을 구하지 않아도 값이 이어진다."
+pitfalls:
+  - "$x=2$를 대입하면 $P(3)-P(2)$가 되어 필요한 값이 아니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

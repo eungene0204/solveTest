@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 11
+paperPage: 4
+paperCrop: [0.095, 0.1388, 0.497, 0.2754]
+problem:
+  body: "최고차항의 계수가 1인 삼차다항식 $P(x)$가 다음 조건을 만족시킨다. (가) $P(x)$를 $(x-2)^2$으로 나눈 몫을 $Q(x)$라 할 때, 나머지는 $2Q(x)$이다. (나) $P(x)$는 $x-1$로 나누어떨어진다. $P(3)$의 값은? [3점]"
+  passage: 2026-grade1-june-math-11
+  passageOnly: true
+  choices:
+    - "$6$"
+    - "$7$"
+    - "$8$"
+    - "$9$"
+    - "$10$"
+format: choice
+answer:
+  choice: 1
+  value: "$6$"
+status: published
+difficulty: standard
+concepts:
+  - label: "다항식의 나눗셈"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "조건 (가)를 식으로 쓰고 공통인 식으로 묶어 보자."
+firstIdea: "$P(x)=(x-2)^2Q(x)+2Q(x)$이므로 $Q(x)$로 묶인다."
+steps:
+  - title: "식 세우기"
+    body: "$P(x)=(x-2)^2Q(x)+2Q(x)=(x^2-4x+6)Q(x)$이다."
+    why: "몫과 나머지로 다항식을 나타낼 수 있다."
+  - title: "몫 정하기"
+    body: "$Q(x)$는 최고차항의 계수가 1인 일차식이다. $P(1)=3Q(1)=0$이므로 $Q(x)=x-1$이다."
+    why: "$P(x)$가 삼차식이고 $x^2-4x+6$은 $x=1$에서 0이 아니다."
+  - title: "값 구하기"
+    body: "$P(3)=(9-12+6)\\times2=6$이므로 답은 ①이다."
+    why: "구한 식에 대입한다."
+pitfalls:
+  - "삼차식을 이차식으로 나눈 몫 $Q(x)$는 일차식이므로 $2Q(x)$는 나머지가 될 수 있다. $Q(x)$를 상수로 놓지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 18
+paperPage: 7
+paperCrop: [0.502, 0.1388, 0.906, 0.4869]
+problem:
+  body: "그림과 같이 한 변의 길이가 2인 정사각형 ABCD에서 선분 BC의 연장선 위에 $\\overline{BF}=\\overline{CG}$가 되도록 두 점 F, G를 잡는다. 선분 FG를 한 변으로 하고 점 E를 꼭짓점으로 갖는 정삼각형 EFG가 선분 AD와 두 점에서 만난다. 선분 EF가 선분 AD, 선분 AB와 만나는 점을 각각 H, I라 하고, 선분 EG가 선분 AD, 선분 CD와 만나는 점을 각각 J, K라 하자. 삼각형 EHJ의 넓이와 삼각형 AIH의 넓이의 합의 최솟값은? (단, $\\dfrac{2\\sqrt3}{3}-1<\\overline{BF}<\\dfrac{2\\sqrt3}{3}$) [4점]"
+  passage: 2026-grade1-june-math-18
+  passageOnly: true
+  choices:
+    - "$\\dfrac{\\sqrt3}{6}$"
+    - "$\\dfrac{\\sqrt3}{3}$"
+    - "$\\dfrac{\\sqrt3}{2}$"
+    - "$\\dfrac{2\\sqrt3}{3}$"
+    - "$\\dfrac{5\\sqrt3}{6}$"
+format: choice
+answer:
+  choice: 2
+  value: "$\\dfrac{\\sqrt3}{3}$"
+status: published
+difficulty: hard
+concepts:
+  - label: "이차함수의 최솟값과 도형"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "두 삼각형의 넓이를 하나의 길이로 나타낼 수 있는지 살펴보자."
+firstIdea: "정삼각형의 각이 $60^\\circ$이므로 선분 AH의 길이를 문자로 놓으면 두 넓이가 모두 정해진다."
+steps:
+  - title: "문자 놓기"
+    body: "$\\overline{AH}=h$라 하면 좌우 대칭이므로 $\\overline{HJ}=2-2h$이다."
+    why: "$\\overline{JD}$도 $h$와 같다."
+  - title: "두 넓이"
+    body: "삼각형 EHJ는 정삼각형이므로 넓이는 $\\sqrt3(1-h)^2$이다. 삼각형 AIH는 $\\angle AHI=60^\\circ$인 직각삼각형이라 $\\overline{AI}=\\sqrt3h$, 넓이는 $\\dfrac{\\sqrt3}{2}h^2$이다."
+    why: "맞꼭지각과 평행선 때문에 EF가 AD와 이루는 각은 $60^\\circ$이다."
+  - title: "범위"
+    body: "$\\overline{BF}=t$라 하면 $h=\\dfrac{2\\sqrt3}{3}-t$이고, 주어진 조건에서 $0<h<1$이다."
+    why: "직선 EF가 $y=2$와 만나는 점을 계산하면 된다."
+  - title: "최솟값"
+    body: "합은 $\\sqrt3\\left(\\dfrac32h^2-2h+1\\right)$이고 $h=\\dfrac23$에서 최솟값 $\\dfrac{\\sqrt3}{3}$을 갖는다. 답은 ②이다."
+    why: "꼭짓점이 범위 안에 있으므로 그 값이 최솟값이다."
+pitfalls:
+  - "$\\overline{HJ}$를 $2-h$로 두지 않는다. 양쪽에서 $h$씩 빠진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: "작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

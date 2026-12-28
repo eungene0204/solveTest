@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 13
+paperPage: 5
+paperCrop: [0.095, 0.1388, 0.497, 0.2217]
+problem:
+  body: "이차함수 $f(x)=x^2-2(m+1)x+m^2-4$의 그래프와 직선 $y=x$가 서로 다른 두 점에서 만날 때, 두 교점의 $x$좌표를 각각 $a,b$라 하자. $f(a)+f(b)<16$을 만족시키는 모든 정수 $m$의 개수는? [3점]"
+  passage: 2026-grade1-june-math-13
+  passageOnly: true
+  choices:
+    - "$3$"
+    - "$5$"
+    - "$7$"
+    - "$9$"
+    - "$11$"
+format: choice
+answer:
+  choice: 4
+  value: "$9$"
+status: published
+difficulty: standard
+concepts:
+  - label: "근과 계수의 관계"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "교점이 직선 $y=x$ 위에 있다는 점을 이용해 보자."
+firstIdea: "교점에서는 $f(a)=a$, $f(b)=b$이므로 $f(a)+f(b)$는 두 근의 합이다."
+steps:
+  - title: "서로 다른 두 점"
+    body: "$x^2-(2m+3)x+m^2-4=0$에서 $D=12m+25>0$이므로 $m>-\\dfrac{25}{12}$이다."
+    why: "교점이 두 개이려면 판별식이 양수여야 한다."
+  - title: "부등식"
+    body: "$f(a)+f(b)=a+b=2m+3<16$에서 $m<\\dfrac{13}{2}$이다."
+    why: "근과 계수의 관계로 두 근의 합을 구한다."
+  - title: "개수"
+    body: "정수 $m$은 $-2$부터 $6$까지 9개이므로 답은 ④이다."
+    why: "두 조건의 공통 범위에서 센다."
+pitfalls:
+  - "판별식 조건을 빠뜨리면 $m$의 아래쪽 경계가 없어진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

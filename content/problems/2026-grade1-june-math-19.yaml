@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 19
+paperPage: 8
+paperCrop: [0.095, 0.1388, 0.497, 0.2652]
+problem:
+  body: "이차함수 $y=x^2$의 그래프 위의 두 점 $A(-t,t^2)$, $B(t,t^2)$ $(t>0,t\\ne2)$에 대하여 선분 AB를 한 변으로 하고 두 점 C, D를 꼭짓점으로 갖는 정사각형 ACDB가 있다. 삼각형 AOB의 넓이를 $S_1$, 삼각형 COD의 넓이를 $S_2$라 하자. $S_1:S_2=5:1$을 만족시키는 모든 실수 $t$의 값의 합은? (단, O는 원점이다.) [4점]"
+  passage: 2026-grade1-june-math-19
+  passageOnly: true
+  choices:
+    - "$\\dfrac{25}{6}$"
+    - "$\\dfrac{13}{3}$"
+    - "$\\dfrac92$"
+    - "$\\dfrac{14}{3}$"
+    - "$\\dfrac{29}{6}$"
+format: choice
+answer:
+  choice: 1
+  value: "$\\dfrac{25}{6}$"
+status: published
+difficulty: hard
+concepts:
+  - label: "이차함수의 그래프와 넓이"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "두 삼각형의 밑변의 길이를 비교하고 높이에 주목하자."
+firstIdea: "$\\overline{AB}=\\overline{CD}=2t$로 밑변이 같으므로 넓이의 비는 높이의 비이다."
+steps:
+  - title: "높이"
+    body: "$S_1$의 높이는 $t^2$이다. 정사각형의 한 변이 $2t$이므로 직선 CD는 $y=t^2-2t$ 또는 $y=t^2+2t$이다."
+    why: "정사각형은 선분 AB의 위쪽이나 아래쪽에 놓일 수 있다."
+  - title: "위쪽인 경우"
+    body: "$t^2:(t^2+2t)=5:1$을 만족시키는 양수 $t$는 없다."
+    why: "높이가 $t^2$보다 커서 $S_2>S_1$이다."
+  - title: "아래쪽인 경우"
+    body: "$t^2=5|t^2-2t|$에서 $t=5|t-2|$이므로 $t=\\dfrac52$ 또는 $t=\\dfrac53$이다."
+    why: "직선 CD는 원점의 위나 아래에 있을 수 있어 절댓값을 쓴다."
+  - title: "합"
+    body: "$\\dfrac52+\\dfrac53=\\dfrac{25}{6}$이므로 답은 ①이다."
+    why: "두 값 모두 조건을 만족시킨다."
+pitfalls:
+  - "CD가 원점보다 위에 있는지 아래에 있는지를 한 가지로만 정하면 근 하나를 잃는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: "작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

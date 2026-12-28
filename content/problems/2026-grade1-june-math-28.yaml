@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 28
+paperPage: 11
+paperCrop: [0.502, 0.1388, 0.906, 0.244]
+problem:
+  body: "다항식 $A(x)$와 최고차항의 계수가 1인 일차다항식 $B(x)$가 다음 조건을 만족시킨다. (가) $A(x)=(B(x))^4-2(B(x))^3-(B(x))^2+2B(x)$ (나) $A(1)=24$, $A(2)=0$. $A(x)$를 $x^2-7x-1$로 나눈 나머지를 구하시오. [4점]"
+  passage: 2026-grade1-june-math-28
+  passageOnly: true
+format: short
+answer:
+  value: "143"
+status: published
+difficulty: hard
+concepts:
+  - label: "다항식의 인수분해와 나머지"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "$B(x)$를 한 문자로 보고 (가)의 우변을 인수분해해 보자."
+firstIdea: "$t=B(x)$라 하면 우변은 연속한 네 수의 곱이 된다."
+steps:
+  - title: "인수분해"
+    body: "$t=B(x)$라 하면 $A=(t+1)t(t-1)(t-2)$이다."
+    why: "두 항씩 묶으면 $t(t-2)(t^2-1)$이다."
+  - title: "$B(x)$"
+    body: "$B(1)=s$라 하면 $B(2)=s+1$이다. $A(1)=24$에서 $s=3$ 또는 $-2$이고, $A(2)=0$에서 $s+1$이 $-1,0,1,2$ 중 하나이므로 $s=-2$이다. 따라서 $B(x)=x-3$이다."
+    why: "최고차항의 계수가 1인 일차식은 $x$가 1 늘면 값도 1 늘어난다."
+  - title: "식 정리"
+    body: "$t^2-t=x^2-7x+12$이므로 $A=(t^2-t)(t^2-t-2)=(x^2-7x+12)(x^2-7x+10)$이다."
+    why: "$(t^2-t)$를 만들면 나누는 식과 닮은 꼴이 된다."
+  - title: "나머지"
+    body: "$u=x^2-7x-1$이라 하면 $A=(u+13)(u+11)$이므로 나머지는 $13\\times11=143$이다."
+    why: "$u$가 곱해진 항은 모두 나누어떨어진다."
+pitfalls:
+  - "$A(1)=24$만 보고 $B(1)=3$으로 정하면 안 된다. $A(2)=0$까지 확인해야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: "작성 해설과 정답표를 주지 않은 새 맥락의 Claude 에이전트가 문제 크롭 이미지만 보고 다시 풀어 같은 답을 얻음."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

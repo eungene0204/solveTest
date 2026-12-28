@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 1
+paperPage: 1
+paperCrop: [0.095, 0.2151, 0.497, 0.2709]
+problem:
+  body: "$(4+i)+(1-2i)$의 값은? (단, $i=\\sqrt{-1}$) [2점]"
+  passage: 2026-grade1-june-math-1
+  passageOnly: true
+  choices:
+    - "$1-3i$"
+    - "$3-3i$"
+    - "$5-3i$"
+    - "$3-i$"
+    - "$5-i$"
+format: choice
+answer:
+  choice: 5
+  value: "$5-i$"
+status: published
+difficulty: basic
+concepts:
+  - label: "복소수의 덧셈"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "실수부분과 허수부분을 따로 계산해 보자."
+firstIdea: "복소수의 덧셈은 실수부분끼리, 허수부분끼리 더한다."
+steps:
+  - title: "실수부분과 허수부분"
+    body: "실수부분은 $4+1=5$, 허수부분은 $1+(-2)=-1$이다."
+    why: "복소수는 $i$를 문자처럼 보고 동류항끼리 모아 더한다."
+  - title: "답"
+    body: "따라서 $(4+i)+(1-2i)=5-i$이므로 답은 ⑤이다."
+    why: "두 부분을 합치면 하나의 복소수가 된다."
+pitfalls:
+  - "$-2i$의 부호를 놓치면 허수부분을 잘못 구하게 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

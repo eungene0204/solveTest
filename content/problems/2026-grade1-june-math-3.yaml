@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: math
+  part: common
+number: 3
+paperPage: 1
+paperCrop: [0.502, 0.1828, 0.906, 0.2377]
+problem:
+  body: "이차부등식 $x^2-kx+3<0$의 해가 $1<x<3$일 때, 상수 $k$의 값은? [2점]"
+  passage: 2026-grade1-june-math-3
+  passageOnly: true
+  choices:
+    - "$1$"
+    - "$2$"
+    - "$3$"
+    - "$4$"
+    - "$5$"
+format: choice
+answer:
+  choice: 4
+  value: "$4$"
+status: published
+difficulty: basic
+concepts:
+  - label: "이차부등식"
+    course2015: 수학
+    course2022: 공통수학1
+hint: "해의 양 끝 값이 이차방정식에서 어떤 의미인지 생각해 보자."
+firstIdea: "부등식의 해의 경계 $1$, $3$은 이차방정식 $x^2-kx+3=0$의 두 근이다."
+steps:
+  - title: "해에서 식 만들기"
+    body: "최고차항의 계수가 1이고 해가 $1<x<3$인 이차부등식은 $(x-1)(x-3)<0$이다."
+    why: "이차항의 계수가 양수이면 두 근 사이에서 식의 값이 음수이다."
+  - title: "계수 비교"
+    body: "$(x-1)(x-3)=x^2-4x+3$이므로 $k=4$이고 답은 ④이다."
+    why: "두 식이 같아야 해가 같다."
+pitfalls:
+  - "$x$의 계수는 $-k$이므로 $-k=-4$로 놓아야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi에 게시된 2026학년도 6월 고1 학평 수학 정답표 이미지와 번호별로 대조함. 해설 작성 때의 풀이 답 30개가 모두 일치함(정답표를 먼저 읽은 상태에서 작성함)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: "작성과 분리된 새 맥락의 Claude 에이전트가 문제 크롭과 30문항 해설을 대조·검산함(정답 오류 없음). 지적된 5·11·14·15·17·27·28번의 문장·누락을 고침."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
