@@ -499,6 +499,16 @@ const gedExams = (kind: ExamKind, key: string, papers: [Subject, string][]): Exa
 }));
 
 export const EXAMS: Exam[] = [
+  ...gedExams('ged-middle-2', '07e203b7b04888315c0030f5d15225be', [
+    ['social', '3e735c63bf8d21090a2bdc60defb8f56'],
+    ['science', '59500c11fac552a905276469302ffc7e'],
+    ['ethics', '7f291527b58cd5f542be657ecc81da62'],
+    ['technology', '0e5814436be02bacfe1c7afa7e6a6590'],
+    ['pe', '8c335f8ad85995a7857ab5ceef280912'],
+    ['music', '0cff783424fc686fba07750652a8581f'],
+    ['art', '5de2f2feb49004fa2cb0041fbd47e8f2'],
+    ['info', '2aa80c2619eb6aee49767f6f238e2dd3'],
+  ]),
   ...gedExams('ged-high-2', '8a9c7f5025d64042878af07a070412e2', [
     ['korean', '84dde18ab07a684677ac36e37a496e40'],
     ['math', 'ec16999d8f88d4176784d7263547c687'],
