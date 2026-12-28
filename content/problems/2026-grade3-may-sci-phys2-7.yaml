@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 7
+paperType: shared
+paperPage: 2
+paperCrop: [0.097, 0.1417, 0.492, 0.4292]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - label: "수평으로 던진 물체의 운동"
+    course2015: 물리학Ⅱ
+hint: "q에서의 속력과, 처음부터 변하지 않는 수평 성분의 관계에서 연직 성분을 구해 보세요."
+firstIdea: "수평 성분은 $v$로 일정하므로 $\\sqrt2 v$에서 연직 성분을 구합니다."
+steps:
+  - title: "걸린 시간"
+    body: "수평 방향은 속력 $v$로 등속 운동하므로 $t=d/v$입니다. ㄱ은 옳습니다."
+    why: "수평 방향에는 힘이 작용하지 않습니다."
+  - title: "연직 속도"
+    body: "$v^2+v_y^2=(\\sqrt2 v)^2$이므로 $v_y=v$입니다. ㄴ은 옳습니다."
+    why: "속도의 크기는 두 성분의 제곱 합의 제곱근입니다."
+  - title: "높이"
+    body: "연직 방향은 0에서 $v$까지 등가속도 운동하므로 높이는 $\\frac{0+v}{2}\\times\\frac{d}{v}=\\frac{d}{2}$입니다. ㄷ은 옳고 정답은 ⑤입니다."
+    why: "평균 속도에 시간을 곱하면 $g$를 쓰지 않고 거리를 구할 수 있습니다."
+pitfalls:
+  - "높이를 $v\\times t=d$로 계산하면 ㄷ을 틀렸다고 보게 됩니다. 연직 속도는 0에서 시작하므로 평균은 $v/2$입니다."
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적된 힌트를 고침."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

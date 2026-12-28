@@ -1,0 +1,49 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 2
+paperType: shared
+paperPage: 1
+paperCrop: [0.097, 0.3608, 0.492, 0.6]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - label: "등속 원운동"
+    course2015: 물리학Ⅱ
+hint: "지구본에 함께 고정된 두 점이 한 바퀴 도는 데 걸리는 시간부터 비교해 보세요."
+firstIdea: "각속도가 같은 원운동이므로 반지름에 비례하는 양과 반지름에 무관한 양을 나눕니다."
+steps:
+  - title: "같은 것 확인하기"
+    body: "p, q는 같은 각속도 $\\omega$로 회전하므로 주기 $T=2\\pi/\\omega$는 같습니다. ㄱ은 p가 더 크지 않습니다."
+    why: "한 물체에 고정된 점들은 같은 시간에 같은 각을 돕니다."
+  - title: "반지름에 비례하는 양"
+    body: "속력 $v=r\\omega$, 구심 가속도 $a=r\\omega^2$는 모두 반지름에 비례합니다. $r_p>r_q$이므로 p가 더 큽니다. 따라서 ㄴ, ㄷ이고 정답은 ⑤입니다."
+    why: "$\\omega$가 같을 때는 $r$이 큰 점이 더 긴 거리를 같은 시간에 돕니다."
+pitfalls:
+  - "$a=v^2/r$만 보고 반지름이 크면 가속도가 작다고 판단하면 안 됩니다. $v$도 $r$에 따라 달라지므로 $a=r\\omega^2$를 씁니다."
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

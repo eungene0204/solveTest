@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.509, 0.4042, 0.903, 0.6383]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - label: "케플러 법칙"
+    course2015: 물리학Ⅱ
+hint: "가속도가 가장 작은 곳은 행성에서 가장 먼 지점입니다. 그 거리를 긴반지름과 $R$로 나타내 보세요."
+firstIdea: "주기 비로 긴반지름 비를, 가속도 최솟값 비로 가장 먼 거리의 비를 구합니다."
+steps:
+  - title: "긴반지름과 먼 거리"
+    body: "$a^3\\propto T^2$이므로 $a_B=4a_A$입니다. 가속도는 거리의 제곱에 반비례하므로 최솟값이 25배 차이면 가장 먼 거리는 B가 A의 5배입니다."
+    why: "두 위성은 같은 행성을 돕니다."
+  - title: "R로 정하기"
+    body: "가장 먼 거리는 $2a-R$이므로 $8a_A-R=5(2a_A-R)$에서 $a_A=2R$, $a_B=8R$입니다. ㄷ은 옳습니다."
+    why: "가까운 거리와 먼 거리의 합은 긴지름입니다."
+  - title: "ㄱ, ㄴ"
+    body: "p는 행성에서 가장 가까우므로 A의 중력은 p에서 가장 큽니다(ㄱ 옳음). p에서 q까지는 궤도 길이로는 $\\frac14$이지만 행성에 가까운 빠른 구간이 포함되고, 행성에서 본 쓸고 지나간 넓이가 타원의 $\\frac14$보다 작아 걸린 시간은 $\\frac{8T}{4}=2T$보다 짧습니다. ㄴ은 틀립니다. 정답은 ③입니다."
+    why: "면적 속도가 일정하므로 시간은 쓸고 지나간 넓이에 비례합니다."
+pitfalls:
+  - "p에서 q까지를 주기의 $\\frac14$로 보면 ⑤를 고르게 됩니다. $\\frac14$은 타원 중심에서 본 넓이이고, 면적 속도 일정 법칙은 초점에서 본 넓이에 적용합니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

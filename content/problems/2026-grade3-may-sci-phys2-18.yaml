@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.097, 0.6083, 0.492, 0.9083]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - label: "점전하의 전기장과 전기력"
+    course2015: 물리학Ⅱ
+hint: "세 점전하에서 p까지의 거리를 비교하면 전기장을 방향별로 간단히 더할 수 있습니다."
+firstIdea: "$x$성분의 합이 0, $y$성분이 양수라는 두 조건으로 부호와 $C$의 전하량을 정합니다."
+steps:
+  - title: "성분 조건 세우기"
+    body: "세 전하는 모두 p에서 $\\sqrt2 d$ 떨어져 있습니다. A, B, C의 부호를 포함한 전하량을 $2s_Aq$, $sq$, $scq$라 하면 $x$성분에서 $2s_A-s+sc=0$, $y$성분에서 $-2s_A+s+sc>0$입니다."
+    why: "B와 C는 같은 부호이므로 같은 $s$를 씁니다."
+  - title: "부호와 크기"
+    body: "두 식을 더하면 $2sc>0$이므로 $s=+1$입니다. $s_A=\\frac{1-c}{2}$에서 $c>0$이 되려면 $s_A=-1$, $c=3$입니다. A는 음(-)전하(ㄱ 옳음), C는 $3q$(ㄴ 틀림)입니다."
+    why: "A의 전하량 크기가 $2q$이므로 $s_A$는 $\\pm1$뿐입니다."
+  - title: "C가 받는 힘"
+    body: "$E=\\frac{6}{\\sqrt2}\\cdot\\frac{kq}{2d^2}$이므로 $\\frac{kq}{d^2}=\\frac{\\sqrt2}{3}E$입니다. C는 A에서 $+y$로 $\\frac{3kq^2}{2d^2}$, B에서 $-x$로 $\\frac{3kq^2}{4d^2}$를 받아 합력은 $\\frac{3\\sqrt5}{4}\\cdot\\frac{kq^2}{d^2}=\\frac{\\sqrt{10}}{4}qE$입니다. ㄷ은 옳고 정답은 ③입니다."
+    why: "A, B와 C 사이의 거리는 $2d$이고 두 힘은 서로 수직입니다."
+pitfalls:
+  - "C를 A와 같은 $2q$라고 어림하면 $x$성분이 상쇄되지 않습니다. 성분식을 세워 $c$를 구해야 합니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적된 함정 서술을 고침."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

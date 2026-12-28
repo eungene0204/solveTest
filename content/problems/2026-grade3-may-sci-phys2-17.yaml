@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 17
+paperType: shared
+paperPage: 4
+paperCrop: [0.097, 0.1417, 0.492, 0.3708]
+format: choice
+answer:
+  choice: 2
+  value: ②
+concepts:
+  - label: "돌림힘의 평형"
+    course2015: 물리학Ⅱ
+hint: "실은 당기기만 합니다. 이 조건에서 막대 A를 위로 받쳐 주는 것이 무엇인지 먼저 찾아보세요."
+firstIdea: "E는 A를 받치고 B를 누릅니다. A의 평형에서 실 q의 장력을 구한 뒤 B로 넘어갑니다."
+steps:
+  - title: "A의 평형"
+    body: "q의 장력을 $T$라 하면 p의 장력은 $\\frac{T}{2}$입니다. A는 E에서 위로 힘을 받으므로 E 위치를 회전축으로 하면 $\\frac{T}{2}\\cdot 6L+2mg\\cdot L=T\\cdot 4L$, $T=2mg$입니다."
+    why: "받침점을 회전축으로 잡으면 모르는 수직항력이 식에서 빠집니다."
+  - title: "E가 B를 누르는 힘"
+    body: "A가 E를 누르는 힘은 $\\frac{T}{2}+2mg+T=5mg$이므로 E가 B를 누르는 힘은 $5mg+mg=6mg$입니다."
+    why: "E는 A의 누르는 힘에 자기 무게를 더해 B에 전달합니다."
+  - title: "B의 평형"
+    body: "받침점(B의 왼쪽 끝에서 $6L$)을 축으로 하면 $6mg\\cdot 4L+2mg\\cdot L=Mg\\cdot 4L$입니다. q는 축 위치에 있어 돌림힘이 0입니다. $M=\\frac{13}{2}m$이고 정답은 ②입니다."
+    why: "B의 무게중심은 왼쪽 끝에서 $5L$이므로 받침점에서 $L$ 왼쪽입니다."
+pitfalls:
+  - "E가 A와 닿지 않는다고 보고 B에 E의 무게만 반영하면 A의 평형이 성립하지 않습니다. 실은 밀 수 없으므로 A는 E가 받쳐야 합니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

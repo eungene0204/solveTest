@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 19
+paperType: shared
+paperPage: 4
+paperCrop: [0.509, 0.1417, 0.903, 0.325]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - label: "포물선 운동"
+    course2015: 물리학Ⅱ
+hint: "두 물체가 r까지 가는 시간이 같다는 사실로 수평·연직 식을 각각 세워 두 속력을 비교해 보세요."
+firstIdea: "A는 같은 높이로 돌아오므로 r까지의 시간 $t$에 대해 $gt=v_A$입니다."
+steps:
+  - title: "두 식 세우기"
+    body: "A의 속력 $v_A$, B의 속력 $v_B$, 걸린 시간 $t$라 하면 수평: $(v_A+v_B)t\\cos30^\\circ=4\\sqrt3h$에서 $(v_A+v_B)t=8h$. B의 높이: $\\frac{v_B}{2}t-\\frac12gt^2=h$이고 $gt=v_A$이므로 $(v_B-v_A)t=2h$입니다."
+    why: "A는 p에서 r까지 높이가 같아 비행시간이 $2v_A\\sin30^\\circ/g$입니다."
+  - title: "속력과 시간"
+    body: "$v_At=3h$, $v_Bt=5h$이므로 $v_B=\\frac53v_A$입니다. B가 최고점에 도달하는 시간은 $\\frac{v_B\\sin30^\\circ}{g}=\\frac56t$입니다."
+    why: "최고점에서 연직 속도가 0입니다."
+  - title: "A의 높이"
+    body: "$y_A=h+\\frac{v_A}{2}\\cdot\\frac56t-\\frac12g\\left(\\frac56t\\right)^2$이고 $gt^2=v_At=3h$이므로 $y_A=h+\\frac54h-\\frac{25}{24}h=\\frac{29}{24}h$입니다. 정답은 ④입니다."
+    why: "A는 p에서의 높이 $h$에서 출발합니다."
+pitfalls:
+  - "A의 처음 높이 $h$를 빼고 변위 $\\frac{5}{24}h$만 답으로 생각하지 않도록 합니다. 묻는 것은 수평면에서의 높이입니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

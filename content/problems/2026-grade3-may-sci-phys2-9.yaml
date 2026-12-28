@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 9
+paperType: shared
+paperPage: 2
+paperCrop: [0.509, 0.1417, 0.903, 0.39]
+format: choice
+answer:
+  choice: 3
+  value: ③
+concepts:
+  - label: "원운동의 구심력"
+    course2015: 물리학Ⅱ
+hint: "각 물체의 회전 방향을 화살표로 확인하고, 가속도가 $+x$방향인 위치가 어디인지 찾아보세요."
+firstIdea: "구심 가속도는 중심을 향하므로 $+x$방향이면 물체는 원의 왼쪽 끝에 있습니다."
+steps:
+  - title: "주기 구하기"
+    body: "A, B의 가속도가 처음 $+x$방향이 되는 것은 각각 $(-3d, 0)$, $(-d, 0)$에 왔을 때입니다. A는 시계 방향으로 반 바퀴, B는 반시계 방향으로 $\\frac14$바퀴이므로 $T_A=2t_0$, $T_B=4t_0$입니다."
+    why: "출발 위치와 회전 방향이 달라 같은 시간에 돈 각이 다릅니다."
+  - title: "ㄱ, ㄴ"
+    body: "$3t_0=1.5T_A$이므로 A는 $(-3d,0)$에 있어 구심력은 $+x$방향입니다(ㄱ 옳음). $v=2\\pi r/T$에서 $v_A:v_B=\\frac{3d}{2}:\\frac{d}{4}=6:1$이므로 ㄴ은 틀립니다."
+    why: "속력은 반지름에 비례하고 주기에 반비례합니다."
+  - title: "ㄷ 질량"
+    body: "$F=mr\\omega^2$에서 $\\frac{F_A}{F_B}=\\frac{m_A\\times3\\times2^2}{m_B}=12\\frac{m_A}{m_B}=3$이므로 $\\frac{m_A}{m_B}=\\frac14$입니다. ㄷ은 옳고 정답은 ③입니다."
+    why: "각속도는 A가 B의 2배입니다."
+pitfalls:
+  - "반지름 비만 보고 속력이 3배라고 하면 ㄴ을 옳다고 판단하게 됩니다. 주기가 서로 다르므로 $2\\pi r/T$로 비교합니다."
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

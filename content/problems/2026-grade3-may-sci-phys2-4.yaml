@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-phys2
+  part: elective
+number: 4
+paperType: shared
+paperPage: 1
+paperCrop: [0.509, 0.2067, 0.903, 0.465]
+format: choice
+answer:
+  choice: 5
+  value: ⑤
+concepts:
+  - label: "평면에서의 등가속도 운동"
+    course2015: 물리학Ⅱ
+hint: "$x$-시간 그래프의 모양과 $v_y$-시간 그래프의 기울기에서 두 방향의 가속도를 따로 구해 보세요."
+firstIdea: "$x$방향과 $y$방향을 독립된 등가속도 직선 운동으로 나누어 분석합니다."
+steps:
+  - title: "$x$방향"
+    body: "$x$는 0초에 정지 상태로 출발해 1초에 1m, 2초에 4m이므로 $x=t^2$입니다. $a_x=2\\,\\mathrm{m/s^2}$이고 1초일 때 $v_x=2\\,\\mathrm{m/s}$이므로 ㄱ은 옳습니다."
+    why: "등가속도 운동의 $x$-시간 그래프는 포물선이고, 처음 기울기가 0이면 $x=\\frac12 a_x t^2$입니다."
+  - title: "$y$방향"
+    body: "$v_y=2t$이므로 $a_y=2\\,\\mathrm{m/s^2}$이고, 0초부터 2초까지 $y$변위는 그래프 아래 넓이 4m입니다."
+    why: "$v$-시간 그래프의 기울기는 가속도, 넓이는 변위입니다."
+  - title: "합성하기"
+    body: "변위의 크기는 $\\sqrt{4^2+4^2}=4\\sqrt2$ m(ㄴ 옳음), 가속도의 크기는 $\\sqrt{2^2+2^2}=2\\sqrt2\\,\\mathrm{m/s^2}$(ㄷ 옳음)입니다. 정답은 ⑤입니다."
+    why: "수직인 두 성분은 피타고라스 정리로 합칩니다."
+pitfalls:
+  - "$x$-시간 그래프에서 $4\\div 2=2$를 2초의 속도로 읽으면 안 됩니다. 그것은 평균 속도이고, 순간 속도는 접선의 기울기입니다."
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 물리학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보기 전에 원문 크롭만 보고 다시 풀어 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
