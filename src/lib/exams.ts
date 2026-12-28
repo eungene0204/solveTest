@@ -12,7 +12,7 @@ export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-march', 'grade1-ju
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
-export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'integrated-social', 'integrated-science', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han', 'cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting', 'social', 'science', 'ethics', 'technology', 'pe', 'music', 'art', 'info'] as const;
+export const SUBJECTS = ['math', 'math-prob', 'math-calc', 'math-geom', 'english', 'korean', 'korean-speech', 'korean-lang', 'history', 'integrated-social', 'integrated-science', 'soc-ethics', 'soc-thought', 'soc-kgeo', 'soc-wgeo', 'soc-east', 'soc-whist', 'soc-econ', 'soc-law', 'soc-culture', 'sci-phys1', 'sci-chem1', 'sci-bio1', 'sci-earth1', 'sci-phys2', 'sci-chem2', 'sci-bio2', 'sci-earth2', 'voc-life', 'voc-agri', 'voc-ind', 'voc-biz', 'voc-sea', 'voc-human', 'l2-de', 'l2-fr', 'l2-es', 'l2-zh', 'l2-ja', 'l2-ru', 'l2-ar', 'l2-vi', 'l2-han', 'cs-arch-plan', 'cs-arch-struct', 'cs-econ-intro', 'cs-ind-chem', 'cs-election-law', 'cs-customs-law', 'cs-education', 'cs-corrections', 'cs-intl-law', 'cs-mech-design', 'cs-mech-general', 'cs-network-sec', 'cs-labor-law', 'cs-database', 'cs-wireless', 'cs-social-welfare', 'cs-tax-law', 'cs-food-crops', 'cs-safety-mgmt', 'cs-algorithm', 'cs-applied-mech', 'cs-forest-mgmt', 'cs-disaster-mgmt', 'cs-cultivation', 'cs-elec-machines', 'cs-elec-theory', 'cs-electronics', 'cs-infosec', 'cs-system-sec', 'cs-landscape-design', 'cs-landscape', 'cs-silviculture', 'cs-career-psych', 'cs-computer', 'cs-civil-design', 'cs-statistics', 'cs-admin-law', 'cs-public-admin', 'cs-criminal-law', 'cs-criminal-general', 'cs-crim-procedure', 'cs-crim-procedure-intro', 'cs-criminology', 'cs-chemistry', 'cs-chem-eng', 'cs-env-eng', 'cs-accounting-principles', 'cs-accounting', 'social', 'science', 'ethics', 'technology', 'pe', 'music', 'art', 'info', 'practical'] as const;
 export type Subject = (typeof SUBJECTS)[number];
 
 export const PARTS = ['common', 'elective'] as const;
@@ -62,6 +62,7 @@ export const SUBJECT_LABEL: Record<Subject, string> = {
   music: '음악',
   art: '미술',
   info: '정보',
+  practical: '실과',
   math: '수학',
   'math-prob': '수학(확률과 통계)',
   'math-calc': '수학(미적분)',
@@ -165,6 +166,7 @@ export const AREA_LABEL: Record<Subject, string> = {
   music: '음악',
   art: '미술',
   info: '정보',
+  practical: '실과',
   math: '수학 공통',
   'math-prob': '수학 확률과 통계',
   'math-calc': '수학 미적분',
@@ -491,7 +493,7 @@ const gedExams = (kind: ExamKind, key: string, papers: [Subject, string][]): Exa
   kind,
   subject,
   part: 'common',
-  count: subject === 'math' ? 20 : 25,
+  count: subject === 'math' || kind.startsWith('ged-elem-') ? 20 : 25,
   curriculum: '2015',
   paperUrl: `https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=${paper}`,
   answerKeyUrl: `https://www.kice.re.kr/boardCnts/fileDown.do?fileSeq=${key}`,
@@ -499,6 +501,18 @@ const gedExams = (kind: ExamKind, key: string, papers: [Subject, string][]): Exa
 }));
 
 export const EXAMS: Exam[] = [
+  ...gedExams('ged-elem-1', 'fda5df40e045b34ccc551201333cf74b', [
+    ['korean', 'de7ef001da18e06e6588aed0cad46c0e'],
+    ['math', '1f7487109556488a9c8927ebf518027d'],
+    ['english', 'f8cefb9f208c45c94a24658ac04eccad'],
+    ['social', '551e34f2ef9b5ff992cb1d43d2f60a2c'],
+    ['science', '8b2fc1da29bfe709024788d5241e5a94'],
+    ['ethics', 'dd8fd7e02c1c3bde74a64edf040704fa'],
+    ['practical', '6ec8dae34b035455f0734b6562430828'],
+    ['pe', '80cabc388178d41bd8c9ac596277cfd2'],
+    ['music', '684d506d5198d6dc5cf9c69e2e3fe519'],
+    ['art', '2cf657427b4dbe404864d38ba7b64bf0'],
+  ]),
   ...gedExams('ged-middle-2', '07e203b7b04888315c0030f5d15225be', [
     ['korean', 'c1e724cfcebc8cf790f113f34577856b'],
     ['math', '950e65df32ed247442a57e9067cc23cf'],
