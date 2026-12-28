@@ -1,0 +1,52 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-bio2
+  part: elective
+number: 15
+paperType: shared
+paperPage: 3
+paperCrop: [0.509, 0.139, 0.903, 0.418]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - label: "피루브산의 전환"
+    course2015: 생명과학Ⅱ
+hint: "피루브산이 아세틸 CoA, 에탄올, 젖산이 될 때 $\\mathrm{CO_2}$와 $\\mathrm{NAD^+}$가 몇 분자 생기는지 먼저 적으세요."
+firstIdea: "표에는 두 과정씩 더한 값만 있으므로, 세 전환에서 생기는 분자 수를 먼저 정한 뒤 조합을 맞춥니다."
+steps:
+  - title: "세 전환의 값"
+    body: "($\\mathrm{CO_2}$, $\\mathrm{NAD^+}$)는 젖산 $(0,1)$, 에탄올 $(1,1)$, 아세틸 CoA $(1,0)$입니다."
+    why: "발효는 NADH를 $\\mathrm{NAD^+}$로 되돌리고, 아세틸 CoA 생성은 $\\mathrm{NAD^+}$를 씁니다."
+  - title: "표에 맞추기"
+    body: "Ⅱ와 Ⅲ의 $\\mathrm{NAD^+}$ 합이 1이므로 둘 중 하나가 아세틸 CoA입니다. $\\mathrm{CO_2}$ 합 ⓐ가 2이면 Ⅱ, Ⅲ은 에탄올과 아세틸 CoA이고 Ⅰ은 젖산입니다. Ⅰ과 Ⅱ의 $\\mathrm{NAD^+}$ 합도 ⓐ(2)이므로 Ⅱ는 에탄올, Ⅲ은 아세틸 CoA입니다."
+    why: "ⓐ와 ⓑ가 1, 2 중 서로 다른 값이라는 조건으로 확인합니다."
+  - title: "확인"
+    body: "Ⅰ과 Ⅲ의 합은 $\\mathrm{CO_2}$ 1, $\\mathrm{NAD^+}$ 1이라 ⓑ=1로 맞습니다. 따라서 ⓐ=2로 ㄱ은 옳고, ㉢은 아세틸 CoA라 ㄴ은 틀립니다. Ⅱ(에탄올 생성)에서는 $\\mathrm{CO_2}$가 떨어지므로 ㄷ은 옳습니다. 정답은 ④입니다."
+    why: "ⓐ=1이면 Ⅱ, Ⅲ은 젖산과 아세틸 CoA이고 Ⅰ은 에탄올입니다. Ⅰ과 Ⅱ의 $\\mathrm{CO_2}$ 합이 1이려면 Ⅱ가 젖산인데, 그러면 Ⅰ과 Ⅱ의 $\\mathrm{NAD^+}$ 합이 2가 되어 모순입니다."
+pitfalls:
+  - "발효에서 $\\mathrm{NAD^+}$가 소모된다고 거꾸로 세면 표를 만족하는 배치를 찾을 수 없습니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 생명과학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적된 설명·함정 문구를 고침."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보지 않고 원문 크롭만 보고 다시 풀어 공식 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

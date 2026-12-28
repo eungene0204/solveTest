@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-bio2
+  part: elective
+number: 11
+paperType: shared
+paperPage: 2
+paperCrop: [0.509, 0.612, 0.903, 0.908]
+format: choice
+answer:
+  choice: 4
+  value: ④
+concepts:
+  - label: "DNA의 구조와 염기 조성"
+    course2015: 생명과학Ⅱ
+hint: "그림에서 고리 수와 수소 결합(점선) 수로 ㉠~㉣을 구별한 뒤, 염기쌍 수를 문자로 두세요."
+firstIdea: "퓨린은 고리가 두 개이고, A-T는 2개, G-C는 3개의 수소 결합을 합니다."
+steps:
+  - title: "㉠~㉣ 정하기"
+    body: "㉠은 고리 두 개(퓨린)이고 점선 2개이므로 A, ㉡은 T입니다. ㉢은 고리 하나(피리미딘)이고 점선 3개이므로 C, ㉣은 G입니다. ㄱ은 옳습니다."
+    why: "고리 수와 수소 결합 수만으로 네 염기가 모두 정해집니다."
+  - title: "Ⅰ의 조성"
+    body: "Ⅱ의 A가 20개이므로 Ⅰ의 T는 20개이고, Ⅱ의 C가 24개이므로 Ⅰ의 G는 24개입니다. Ⅰ의 A를 $a$, C를 $c$라 하면 $\\dfrac{c+20}{a+24}=\\dfrac45$입니다."
+    why: "상보적인 가닥에서는 짝 염기의 수가 같습니다."
+  - title: "수소 결합"
+    body: "$2(a+20)+3(c+24)=180$, 즉 $2a+3c=68$입니다. $5c+100=4a+96$과 함께 풀면 $a=16$, $c=12$입니다. Ⅰ의 ㉢(C)은 12개이므로 ㄴ은 틀립니다."
+    why: "A-T 쌍 수와 G-C 쌍 수로 수소 결합 총수를 나타낼 수 있습니다."
+  - title: "염기쌍 수"
+    body: "염기쌍은 $(16+20)+(12+24)=72$개이므로 ㄷ은 옳습니다. 정답은 ④입니다."
+    why: "Ⅰ의 염기 수가 곧 염기쌍 수입니다."
+pitfalls:
+  - "20개, 24개를 Ⅰ의 A, C 개수로 읽으면 수소 결합 조건을 만족하는 정수해가 없습니다. 이 값은 Ⅰ의 T, G 개수입니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 생명과학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적된 설명·함정 문구를 고침."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보지 않고 원문 크롭만 보고 다시 풀어 공식 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

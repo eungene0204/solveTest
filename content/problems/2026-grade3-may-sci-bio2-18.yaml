@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-may
+  subject: sci-bio2
+  part: elective
+number: 18
+paperType: shared
+paperPage: 4
+paperCrop: [0.097, 0.481, 0.492, 0.908]
+format: choice
+answer:
+  choice: 2
+  value: ②
+concepts:
+  - label: "DNA 복제와 프라이머"
+    course2015: 생명과학Ⅱ
+hint: "먼저 Ⅱ의 피리미딘·퓨린 비로 ㉠의 계열을 정하고, 프라이머가 15염기 구간의 어느 끝에 붙는지 가설을 세워 보세요."
+firstIdea: "프라이머의 수소 결합 14개와 ‘피리미딘이 더 많다’는 조건이 주형, 방향, 길이를 함께 정합니다."
+steps:
+  - title: "㉠의 계열"
+    body: "Ⅱ에서 피리미딘과 퓨린 수가 같으므로 Ⅰ도 각각 15개입니다. Ⅰ의 정해진 염기는 퓨린 11개, 피리미딘 15개이므로 네 곳의 ㉠은 모두 퓨린(A 또는 G)입니다."
+    why: "상보 가닥에서는 퓨린과 피리미딘의 수가 뒤바뀝니다."
+  - title: "주형과 방향"
+    body: "먼저 Ⅰ이 주형이고 ⓑ가 3′ 말단이라고 가정합니다. 프라이머는 각 15염기 구간(1~15, 16~30)의 ⓑ 쪽 끝에 붙습니다. 16~30 구간의 프라이머는 4염기(GGCC)면 수소 결합이 12개, 6염기 이상이면 16개 이상이므로 5염기여야 합니다. 이 프라이머는 $5\\prime$-GGCC+(㉠의 상보 염기)-$3\\prime$이며, 수소 결합은 ㉠=A이면 14개, G이면 15개입니다. 1~15 구간의 프라이머는 $5\\prime$-GCGUC-$3\\prime$로 14개입니다."
+    why: "G·C는 3개, A·U는 2개의 수소 결합을 합니다."
+  - title: "확인"
+    body: "두 프라이머 GCGUC와 GGCCU는 피리미딘 3개, 퓨린 2개로 조건을 만족합니다. 다른 배치는 안 됩니다. Ⅰ이 주형이고 ⓐ가 3′ 말단이면 1~15 구간에서 수소 결합이 14개인 프라이머 UAACGA는 퓨린이 더 많습니다. Ⅱ가 주형이고 ⓑ가 Ⅰ의 3′ 말단이면 조건을 만족하는 프라이머는 AUUGCU(6염기)와 GUCGC(5염기)라 길이가 다릅니다. Ⅱ가 주형이고 ⓐ가 Ⅰ의 3′ 말단이면 30번 쪽 프라이머 CCGG㉠은 퓨린이 더 많습니다. 따라서 ㉠은 A이고 ㄱ은 틀리며, ㄴ은 옳습니다."
+    why: "가능한 배치를 모두 따져야 하나로 정해집니다."
+  - title: "(가)의 위치"
+    body: "지연 가닥에서는 주형의 5′ 말단 쪽 구간(1~15)이 먼저 합성됩니다. 따라서 X는 $5\\prime$-GCGUC-$3\\prime$이므로 ㄷ은 틀립니다. 정답은 ②입니다."
+    why: "복제 분기점이 주형의 3′ 방향으로 진행하므로 5′ 쪽이 먼저 풀립니다."
+pitfalls:
+  - "16~30 구간의 프라이머 GGCCU를 X로 잡으면 ㄷ을 옳다고 판단합니다. 먼저 만든 조각이 어느 쪽인지 확인해야 합니다."
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 5월 고3 생명과학Ⅱ 공식 정답표 이미지와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "원문 크롭과 풀이·힌트·함정·선택지 번호를 대조함. 지적된 설명·함정 문구를 고침."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답을 보지 않고 원문 크롭만 보고 다시 풀어 공식 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 scripts/check-overflow.mjs로 가로 넘침·오류를 확인함. 공식 PDF 표시 영역은 축소본으로 번호부터 마지막 선택지까지 확인함."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
