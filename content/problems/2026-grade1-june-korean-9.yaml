@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: korean
+  part: common
+number: 9
+paperPage: 3
+paperCrop: [0.503, 0.138, 0.905, 0.3988]
+problem:
+  body: "<보기>의 ㉠과 ㉡의 예로 바르게 짝지어진 것은?"
+  passage: 2026-grade1-june-korean-9
+  passageOnly: true
+  choices:
+    - "㉠ 기르다, ㉡ 기쁘다"
+    - "㉠ 치솟다, ㉡ 견주다"
+    - "㉠ 구기다, ㉡ 휘감다"
+    - "㉠ 알리다, ㉡ 새롭다"
+    - "㉠ 맞바꾸다, ㉡ 되살리다"
+format: choice
+answer:
+  choice: 3
+  value: "㉠ 구기다, ㉡ 휘감다"
+status: published
+difficulty: hard
+concepts:
+  - label: "어근과 어간"
+    course2015: 국어
+hint: "단어마다 접사가 붙었는지 먼저 확인해 보세요. 어간은 ‘-다’ 앞 전체이고, 어근은 거기서 접사를 뺀 부분입니다."
+firstIdea: "접사가 없는 용언은 어근과 어간이 같고, 파생 접사가 있으면 달라집니다. 두 칸의 조건을 모두 만족하는 짝을 찾습니다."
+steps:
+  - title: "접사 확인하기"
+    body: "‘구기다’는 접사 없이 어근과 어간이 ‘구기-’로 같습니다. ‘휘감다’는 접두사 ‘휘-’가 붙어 어간은 ‘휘감-’, 어근은 ‘감-’입니다."
+    why: "㉠은 일치, ㉡은 불일치여야 합니다."
+  - title: "다른 짝 거르기"
+    body: "②의 ‘치솟다’, ④의 ‘알리다’, ⑤의 ‘맞바꾸다’는 접사가 붙어 ㉠이 될 수 없습니다. ①의 ‘기쁘다’는 오늘날 분석에서 ㉡의 예로 보기 어렵습니다. 따라서 ③입니다."
+    why: "㉠ 자리에 접사가 있는 단어가 오면 바로 제외할 수 있습니다."
+pitfalls:
+  - "‘구기다’의 ‘기’를 피동·사동 접사로 보지 않아야 합니다. ‘구기-’ 자체가 하나의 어근입니다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: "EBSi 2026년 6월 고1 국어 공식 정답 및 해설의 정답표 45개와 번호별 대조."
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "YAML을 보기 전에 문제지 텍스트만으로 답을 정해 일치를 확인한 뒤 풀이·힌트·함정·숨은 텍스트를 대조함. 지적된 정답 노출·설명·띄어쓰기를 수정함."
+  - step: independent-resolve
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-28
+    note: "해설·정답표를 보지 않은 맥락에서 문제지 텍스트와 문항 크롭만으로 풀어 정답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: "Chrome 375px에서 가로 넘침·JS 오류·실패 리소스 검사. 문항·지문 크롭은 줄인 합본으로 45문항 확인."
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
