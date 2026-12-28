@@ -1,0 +1,54 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: integrated-science
+  part: common
+number: 5
+paperPage: 2
+paperCrop: [ 0.095, 0.137, 0.497, 0.362 ]
+problem:
+  body: "다음은 DNA에 대해 학생 A, B, C가 나눈 대화이다. 학생 A: DNA를 구성하는 당은 디옥시라이보스야. 학생 B: DNA를 구성하는 염기의 종류는 4가지야. 학생 C: DNA의 단위체는 인산, 당, 염기가 1:1:1로 결합한 물질이야. 제시한 내용이 옳은 학생만을 있는 대로 고른 것은? [1.5점]"
+  passage: 2026-grade1-june-integrated-science-5
+  passageOnly: true
+  choices:
+    - "A"
+    - "C"
+    - "A, B"
+    - "B, C"
+    - "A, B, C"
+format: choice
+answer:
+  value: "A, B, C"
+  choice: 5
+status: published
+difficulty: basic
+concepts:
+  - label: "DNA의 구성"
+    course2015: 통합과학
+hint: "DNA의 단위체가 무엇으로 이루어지는지 그려 보자."
+firstIdea: "뉴클레오타이드의 구성 성분을 떠올려 세 학생의 말을 하나씩 확인한다."
+steps:
+  - title: "당과 염기 확인하기"
+    body: "DNA의 당은 디옥시라이보스이고, 염기는 아데닌(A), 타이민(T), 구아닌(G), 사이토신(C)의 4가지이다. A, B는 옳다."
+    why: "RNA는 당이 라이보스이고 타이민 대신 유라실을 가진다."
+  - title: "단위체 확인하기"
+    body: "DNA의 단위체인 뉴클레오타이드는 인산, 당, 염기가 1:1:1로 결합한다. C도 옳으므로 답은 ⑤이다."
+    why: "핵산은 뉴클레오타이드가 반복해서 연결된 물질이다."
+pitfalls:
+  - "DNA의 당(디옥시라이보스)과 RNA의 당(라이보스)을 바꿔 외우지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 공식 정답표 이미지·정답 및 해설 PDF와 번호별로 대조해 25문항 일치함. 해설을 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만으로 다시 푼 답도 25문항 일치함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: 작성과 분리된 Claude 에이전트가 문항 크롭·공식 해설 텍스트와 대조해 25문항을 검토함. 지적된 힌트의 판단 노출, 본문의 조건 누락·해석 문장, 표현 3건을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade1-june
+  subject: integrated-science
+  part: common
+number: 22
+paperPage: 6
+paperCrop: [ 0.095, 0.137, 0.497, 0.604 ]
+problem:
+  body: "DNA X는 9쌍의 염기로 이루어진 상보적인 두 가닥 Ⅰ, Ⅱ로 구성된다. 왼쪽부터 Ⅰ의 염기는 □, T, T, □, □, C, □, □, □이고 Ⅱ의 염기는 A, □, □, G, □, □, □, T, A이다(□는 가려진 염기). ㉠은 Ⅰ의 1~3번째, ㉡은 Ⅰ의 5~7번째, ㉢은 Ⅱ의 3~5번째, ㉣은 Ⅱ의 7~9번째 영역이다. 영역에서 동일한 염기가 연속되면 연속된 개수를, 연속되지 않으면 1을 적으면 ㉠은 3, ㉡은 3, ㉢은 2, ㉣은 ⓐ이다. 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [2.5점] <보기> ㄱ. ⓐ는 2이다. ㄴ. ㉢과 ㉣에서 아데닌(A)의 개수는 같다. ㄷ. 가닥 Ⅰ에서 타이민(T)의 개수는 3개이다."
+  passage: 2026-grade1-june-integrated-science-22
+  passageOnly: true
+  choices:
+    - "ㄱ"
+    - "ㄴ"
+    - "ㄷ"
+    - "ㄱ, ㄴ"
+    - "ㄴ, ㄷ"
+format: choice
+answer:
+  value: "ㄴ"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: "DNA의 상보적 결합"
+    course2015: 통합과학
+hint: "개수가 3인 영역은 세 염기가 모두 같다는 뜻이다. 그런 영역부터 채워 보자."
+firstIdea: "A–T, G–C가 짝을 이룬다는 규칙으로 두 가닥의 보이는 염기를 서로 옮겨 적는다."
+steps:
+  - title: "㉠, ㉡ 채우기"
+    body: "Ⅰ의 1번은 Ⅱ의 A와 짝이므로 T이고, ㉠은 TTT이다. ㉡은 개수가 3이므로 Ⅰ의 5~7번이 모두 C이다."
+    why: "세 칸 중 하나라도 알면 3인 영역 전체가 정해진다."
+  - title: "두 가닥 완성하기"
+    body: "짝을 맞추면 Ⅰ은 TTTCCCCAT, Ⅱ는 AAAGGGGTA이다. Ⅰ의 4번은 Ⅱ의 G와 짝이라 C, 8번은 A, 9번은 T이다."
+    why: "상보적 결합에서 A는 T, G는 C와만 짝을 이룬다."
+  - title: "보기 판단하기"
+    body: "㉢은 AGG로 2가 맞고, ㉣은 GTA로 연속이 없어 ⓐ=1이므로 ㄱ은 틀리다. ㉢과 ㉣의 A는 1개씩이라 ㄴ은 옳다. Ⅰ의 T는 4개라 ㄷ은 틀리므로 답은 ②이다."
+    why: "영역의 위치를 칸 번호로 정확히 세어야 한다."
+pitfalls:
+  - "영역의 점선 범위를 한 칸 밀려 읽으면 ⓐ가 달라진다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-28
+    note: EBSi 공식 정답표 이미지·정답 및 해설 PDF와 번호별로 대조해 25문항 일치함. 해설을 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만으로 다시 푼 답도 25문항 일치함.
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-28
+    note: 작성 해설·정답표를 보지 않은 새 맥락의 Claude 에이전트가 문항 크롭만으로 풀어 공식 정답과 일치함.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-28
+    note: 작성과 분리된 Claude 에이전트가 문항 크롭·공식 해설 텍스트와 대조해 25문항을 검토함. 지적된 힌트의 판단 노출, 본문의 조건 누락·해석 문장, 표현 3건을 고침.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-28
+    note: 375px Chrome 자동 검사(npm run overflow)에서 가로 넘침·JS 오류·실패 리소스가 없음을 확인함. 문항 크롭은 줄인 사본으로 확인함.
+changelog:
+  - date: 2026-12-28
+    note: 최초 공개
