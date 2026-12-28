@@ -30,6 +30,19 @@ function ExamLinks({ links }: { links: { href: string; label: string }[] }) {
   );
 }
 
+const popularExamPaths = [
+  '/suneung/2027/',
+  '/suneung/2026/',
+  '/sept/2027/',
+  '/june/2027/',
+  '/grade9/2026/',
+  '/hist81/2026/',
+  '/suneung/2025/',
+  '/sept/2026/',
+  '/june/2026/',
+  '/ged-high-1/2026/',
+];
+
 const searchExamples = ['2027 수능 수학 22번', '제81회 한능검 12번'];
 
 export default function Home() {
@@ -97,6 +110,9 @@ export default function Home() {
     return priorityA - priorityB || b.links.length - a.links.length;
   });
 
+  const linksByPath = new Map(examGroups.flatMap(({ links }) => links.map((link) => [link.href, link])));
+  const popularExams = popularExamPaths.map((path) => linksByPath.get(path)).filter((link) => link !== undefined);
+
   return (
     <div className="home">
       <JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: new URL('/', SITE_URL).href, inLanguage: 'ko' }} />
@@ -134,29 +150,42 @@ export default function Home() {
         </div>
       </section>
 
-      <nav id="exam-menu" className="home-browse" aria-labelledby="home-browse-heading">
-        <ExamDirectory titles={examGroups.map(({ title }) => title)}>
-          {examGroups.map(({ title, links }) => (
-            <section className="home-exam" key={title}>
-              <h3>{title}</h3>
-              <ExamLinks links={links.slice(0, visibleExamLimit)} />
-              {(links.length > visibleExamLimit || title === '국가직 9급') && (
-                <details className="home-exam-more">
-                  <summary>
-                    <span className="home-exam-expand">더 보기</span>
-                    <span className="home-exam-collapse">접기</span>
-                  </summary>
-                  {links.length > visibleExamLimit ? (
-                    <ExamLinks links={links.slice(visibleExamLimit)} />
-                  ) : (
-                    <p className="home-exam-empty">추가 회차가 없습니다.</p>
-                  )}
-                </details>
-              )}
-            </section>
-          ))}
-        </ExamDirectory>
-      </nav>
+      <div className="home-directory-layout">
+        <nav className="home-popular home-exam" aria-labelledby="home-popular-heading">
+          <h2 id="home-popular-heading">인기시험 TOP 10</h2>
+          <p>추천 순서</p>
+          <ol>
+            {popularExams.map(({ href, label }) => (
+              <li key={href}>
+                <a href={href}>{label}<span aria-hidden="true">›</span></a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <nav id="exam-menu" className="home-browse" aria-labelledby="home-browse-heading">
+          <ExamDirectory titles={examGroups.map(({ title }) => title)}>
+            {examGroups.map(({ title, links }) => (
+              <section className="home-exam" key={title}>
+                <h3>{title}</h3>
+                <ExamLinks links={links.slice(0, visibleExamLimit)} />
+                {(links.length > visibleExamLimit || title === '국가직 9급') && (
+                  <details className="home-exam-more">
+                    <summary>
+                      <span className="home-exam-expand">더 보기</span>
+                      <span className="home-exam-collapse">접기</span>
+                    </summary>
+                    {links.length > visibleExamLimit ? (
+                      <ExamLinks links={links.slice(visibleExamLimit)} />
+                    ) : (
+                      <p className="home-exam-empty">추가 회차가 없습니다.</p>
+                    )}
+                  </details>
+                )}
+              </section>
+            ))}
+          </ExamDirectory>
+        </nav>
+      </div>
     </div>
   );
 }
