@@ -379,7 +379,9 @@ body:has(.home) .site-header .wrap { min-height: 60px; }
   .home-hero p { font-size: 15px; letter-spacing: -0.02em; }
 }
 @media (min-width: 680px) {
-  .home-exams { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+  .home-exams { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-exams > .home-exam { display: flex; flex-direction: column; }
+  .home-exams .home-exam-more { margin-top: auto; }
 }
 
 .official-problem-page .official-problem-title { margin: 0 0 12px; font-size: 1rem; }
