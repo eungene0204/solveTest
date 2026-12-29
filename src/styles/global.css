@@ -337,41 +337,7 @@ body:has(.home) .site-header .wrap { min-height: 60px; }
   font-size: 0.95rem;
   text-decoration: none;
 }
-.home-exam-more[open] { display: flex; flex-direction: column; }
-.home-exam-more[open] summary { order: 1; }
-.home-exam-empty {
-  margin: 0;
-  padding: 10px 4px;
-  border-top: 1px solid var(--home-line);
-  color: #3d5248;
-  font-size: 0.95rem;
-}
-.home-exam-more summary {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  list-style: none;
-  border-top: 1px solid var(--home-line);
-  min-height: 44px;
-  padding: 10px 4px;
-  color: var(--text);
-  font-size: 0.95rem;
-  cursor: pointer;
-}
-.home-exam-more summary::-webkit-details-marker { display: none; }
-.home-exam-more summary::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border: solid currentColor;
-  border-width: 0 2px 2px 0;
-  transform: rotate(45deg);
-}
-.home-exam-more[open] summary::before { transform: rotate(225deg); }
-.home-exam-more summary:hover { background: var(--home-tint); }
-.home-exam-collapse,
-.home-exam-more[open] .home-exam-expand { display: none; }
-.home-exam-more[open] .home-exam-collapse { display: inline; }
+.home-exam .home-exam-more { border-top: 1px solid var(--home-line); }
 .home-exam a:hover { background: var(--home-tint); }
 .home-exam a span { font-size: 1.3rem; line-height: 1; }
 @media (max-width: 440px) {
