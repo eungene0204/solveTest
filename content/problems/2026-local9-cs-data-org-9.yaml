@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-data-org, part: elective}
+number: 9
+paperType: d
+paperPage: 1
+paperCrop: [0.508, 0.683, 0.985, 0.818]
+problem:
+  body: "더블린 코어(Dublin Core)에서 ‘W3CDTF’라는 인코딩 스킴(encoding scheme)을 적용할 수 있는 요소는?"
+  choices:
+    - "date"
+    - "type"
+    - "language"
+    - "identifier"
+  passage: 2026-local9-cs-data-org-9
+  passageOnly: true
+format: choice
+answer:
+  value: "date"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "더블린 코어 인코딩 스킴"
+    course2015: 자료조직개론
+related: []
+hint: "인코딩 스킴은 요소 값의 표기 방식을 정한다. 약어를 낱말로 풀어 본다."
+firstIdea: "스킴 이름을 풀어 쓰면 어떤 종류의 값을 적는 규칙인지 알 수 있다."
+steps:
+  - title: "약어를 풀어 본다"
+    body: "W3CDTF는 W3C Date and Time Formats로 YYYY-MM-DD 같은 날짜·시간 표기 형식이다."
+    why: "인코딩 스킴은 요소 값의 표기 방법을 지정한다."
+  - title: "요소를 연결한다"
+    body: "날짜를 값으로 갖는 요소는 date이므로 답은 ①이다."
+    why: "type에는 DCMI Type, language에는 ISO 639 계열, identifier에는 URI 같은 체계가 쓰인다."
+pitfalls:
+  - "W3C라는 말만 보고 URI를 쓰는 identifier를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 자료조직개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

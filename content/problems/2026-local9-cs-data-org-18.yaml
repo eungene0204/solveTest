@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-data-org, part: elective}
+number: 18
+paperType: d
+paperPage: 3
+paperCrop: [0.02, 0.188, 0.492, 0.64]
+problem:
+  body: "KORMARC 레코드의 저작 A는 Tyranny of merit(영어, 767 필드로 공정하다는 착각을 연결), 저작 B는 공정하다는 착각(함규진 옮김, 765 필드로 Tyranny of merit을 연결)이다. 틸렛(Tillett)이 정의한 서지적 관계유형 중 두 저작의 관계는?"
+  choices:
+    - "기술관계"
+    - "대등관계"
+    - "파생관계"
+    - "딸림자료관계"
+  passage: 2026-local9-cs-data-org-18
+  passageOnly: true
+format: choice
+answer:
+  value: "파생관계"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "틸렛의 서지적 관계유형"
+    course2015: 자료조직개론
+related: []
+hint: "765와 767 연관저록 필드가 각각 어떤 저작을 가리키는지, 그리고 245 필드의 책임표시를 살핀다."
+firstIdea: "두 레코드가 어떻게 만들어진 사이인지 먼저 말로 정리한 뒤 관계유형에 대응시킨다."
+steps:
+  - title: "두 자료의 사이를 읽는다"
+    body: "B의 옮긴이 표시와 765(원저저록), A의 767(번역저록)로 보아 B는 A의 번역서다."
+    why: "연관저록 필드가 관계를 직접 알려 준다."
+  - title: "관계유형에 대응시킨다"
+    body: "번역은 틸렛의 파생관계에 속하므로 답은 ③이다."
+    why: "대등관계는 복사·영인·복제처럼 내용이 그대로인 경우를 말한다."
+pitfalls:
+  - "번역은 내용이 같으므로 대등관계라고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 자료조직개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

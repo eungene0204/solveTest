@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-data-org, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.02, 0.768, 0.492, 0.988]
+problem:
+  body: "DDC 제23판의 Table 1을 적용하여 분류한 것만을 모두 고르면? ㄱ. 영문법 － 425, ㄴ. 교육이론 － 370.1, ㄷ. 예술인협회 － 700.6, ㄹ. 세계문학전집 － 808.8"
+  choices:
+    - "ㄱ, ㄴ"
+    - "ㄱ, ㄹ"
+    - "ㄴ, ㄷ"
+    - "ㄷ, ㄹ"
+  passage: 2026-local9-cs-data-org-5
+  passageOnly: true
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "DDC 표준세구분"
+    course2015: 자료조직개론
+related: []
+hint: "Table 1(표준세구분표)에 어떤 형식 기호가 있는지 -01부터 -09까지 차례로 떠올린다."
+firstIdea: "번호가 본표에 원래 있는 것인지, 기본번호에 형식 기호를 붙여 만든 것인지 구분한다."
+steps:
+  - title: "표준세구분의 기호를 확인한다"
+    body: "-01은 철학·이론, -06은 조직·경영이다. 370.1은 370에 -01을, 700.6은 700에 -06을 붙인 번호다."
+    why: "기본번호 뒤의 0은 표준세구분이 붙은 흔적이다."
+  - title: "본표 번호를 걸러낸다"
+    body: "425는 영어의 문법을 나타내는 본표 번호이고, 808.8은 여러 문학의 작품 모음에 주어진 문학류 번호로 Table 1을 붙인 것이 아니다. 해당하는 것은 ㄴ, ㄷ이며 답은 ③이다."
+    why: "형식처럼 보이는 주제라도 본표에 고유 번호가 있으면 표준세구분 적용이 아니다."
+pitfalls:
+  - "808.8의 끝자리 8을 표준세구분으로 붙인 기호로 착각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 자료조직개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-data-org, part: elective}
+number: 20
+paperType: d
+paperPage: 3
+paperCrop: [0.508, 0.044, 0.985, 0.372]
+problem:
+  body: "MODS 레코드의 (가) subject 안의 temporal(1994-)과 (나) classification authority=\"ddc\"에 해당하는 KORMARC 형식(통합서지용, 2023)의 표시기호를 바르게 연결한 것은?"
+  choices:
+    - "(가) 648, (나) 056"
+    - "(가) 648, (나) 082"
+    - "(가) 654, (나) 056"
+    - "(가) 654, (나) 082"
+  passage: 2026-local9-cs-data-org-20
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) 648, (나) 082"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "MODS와 KORMARC 대응"
+    course2015: 자료조직개론
+related: []
+hint: "KORMARC 6XX의 주제 접근점 종류와 분류기호 필드 052·056·082의 용도를 떠올린다."
+firstIdea: "(가)는 태그 이름, (나)는 authority 속성값을 보고 필드를 정한다."
+steps:
+  - title: "시대 주제 필드를 정한다"
+    body: "temporal은 시대를 나타내는 주제어이므로 시대주제명 필드 648에 해당한다."
+    why: "654는 패싯 주제어 필드다."
+  - title: "분류기호 필드를 정한다"
+    body: "DDC 번호는 082에 기술하므로 (가) 648, (나) 082이며 답은 ②이다."
+    why: "056은 KDC 분류기호 필드다."
+pitfalls:
+  - "분류기호라는 말만 보고 KDC 필드 056을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 자료조직개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

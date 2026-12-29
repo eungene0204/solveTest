@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-data-org, part: elective}
+number: 8
+paperType: d
+paperPage: 1
+paperCrop: [0.508, 0.454, 0.985, 0.665]
+problem:
+  body: "KCR 제4판을 적용하여 KORMARC 형식(통합서지용, 2023)으로 레코드를 작성할 때, 녹음자료의 표제와 책임표시사항을 기술한 것으로 옳은 것은? (단, 지시기호, 띄어쓰기, 줄바꿈은 고려하지 않음)"
+  choices:
+    - "245 00 ▾a고사소리▾h[녹음자료] =▾xKorean traditional music Kosasori"
+    - "245 00 ▾a고사소리 =▾xKorean traditional music Kosasori▾h[녹음자료]"
+    - "245 00 ▾a고사소리▾h(녹음자료) :▾xKorean traditional music Kosasori"
+    - "245 00 ▾a고사소리 :▾xKorean traditional music Kosasori▾h(녹음자료)"
+  passage: 2026-local9-cs-data-org-8
+  passageOnly: true
+format: choice
+answer:
+  value: "245 00 ▾a고사소리▾h[녹음자료] =▾xKorean traditional music Kosasori"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "KORMARC 245 필드 기술"
+    course2015: 자료조직개론
+related: []
+hint: "자료유형표시가 놓이는 자리와 묶는 부호, 대등표제 앞의 구두점을 차례로 떠올린다."
+firstIdea: "위치, 괄호, 구두점의 세 가지를 따로 점검한다."
+steps:
+  - title: "자료유형표시의 위치와 부호를 정한다"
+    body: "▾h는 본표제 바로 뒤에 오고 각괄호 [ ]로 묶는다."
+    why: "대등표제보다 앞서야 본표제의 자료 유형을 나타낸다."
+  - title: "대등표제의 구두점을 확인한다"
+    body: "다른 언어의 대등표제는 = 뒤에 적는다. 두 조건을 모두 갖춘 것은 ①이다."
+    why: ": 는 표제관련정보 앞에 쓰는 부호다."
+pitfalls:
+  - "▾h를 245 필드의 맨 끝에 붙이는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 자료조직개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

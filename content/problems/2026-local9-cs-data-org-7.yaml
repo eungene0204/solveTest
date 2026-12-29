@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-data-org, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.508, 0.193, 0.985, 0.44]
+problem:
+  body: "KORMARC 형식(전거통제용, 2023)에 따라 전거레코드를 작성할 때, (가)~(다)의 표목에 공통으로 적용되는 표시기호는? (단, 지시기호, 띄어쓰기, 줄바꿈은 고려하지 않음) (가) ▾a존바튼 교수의 세미나, (나) ▾a아시아문화학술대회, (다) ▾a평창동계올림픽▾n(제23회 :▾d2018 :▾c평창, 한국). ▾e조직위원회"
+  choices:
+    - "110"
+    - "111"
+    - "130"
+    - "150"
+  passage: 2026-local9-cs-data-org-7
+  passageOnly: true
+format: choice
+answer:
+  value: "111"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "KORMARC 전거 표목"
+    course2015: 자료조직개론
+related: []
+hint: "전거 표목의 1XX 필드가 개인명·단체명·회의명·통일표제·주제명으로 나뉘는 것을 떠올린다."
+firstIdea: "세 이름이 공통으로 어떤 종류의 명칭에서 출발하는지 본다."
+steps:
+  - title: "명칭의 성격을 파악한다"
+    body: "세미나, 학술대회, 올림픽은 모두 일정 기간 열리는 회의·행사의 이름이다. (다)의 조직위원회는 ▾e 하위단위로 붙어 있다."
+    why: "사람 이름이 들어 있어도 세미나의 이름이면 회의명이다. 첫 요소가 무엇인지가 필드를 정한다."
+  - title: "회의명 필드를 고른다"
+    body: "회의명 표목의 표시기호는 111이므로 답은 ②이다."
+    why: "110은 단체명, 130은 통일표제, 150은 주제명이다."
+pitfalls:
+  - "(다)의 조직위원회만 보고 단체명 110을 고르거나 (가)의 인명에 이끌리는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 자료조직개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
