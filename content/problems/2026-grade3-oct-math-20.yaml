@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 20
+paperPage: 7
+paperCrop: [0.51, 0.14, 0.915, 0.3]
+problem:
+  passage: 2026-grade3-oct-math-20
+  passageOnly: true
+  body: 상수 $a$ $(a>1)$에 대하여 두 함수 $f(x)=\sqrt3a^x$, $g(x)=\log_a\dfrac{x}{\sqrt3}$가 있다. 직선 $y=-x-\dfrac23$가 곡선 $y=f(x)$와 만나는 점을 A, 직선 $y=-x+\dfrac23$가 두 곡선 $y=f(x)$, $y=g(x)$와 만나는 점을 각각 B, C라 하자. 점 D$\left(-\dfrac23,0\right)$에 대하여 삼각형 CBA와 삼각형 BAD가 서로 닮음일 때, $a^2$의 값을 구하시오. [4점]
+format: short
+answer:
+  value: "27"
+concepts:
+  - label: 지수함수와 로그함수의 역함수
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 직선은 평행하다. 두 함수는 어떤 관계인지 확인하자.
+firstIdea: $f$와 $g$는 역함수이므로 B와 C는 $y=x$에 대해 대칭이다. 평행선 위의 각의 합부터 본다.
+steps:
+  - title: 위치 관계
+    body: $g=f^{-1}$이고 직선 $y=-x+\dfrac23$은 $y=x$에 대해 대칭이므로 B$(p,\frac23-p)$, C$(\frac23-p,p)$. A, D는 직선 $y=-x-\dfrac23$ 위에 있고 $\overrightarrow{BC}$, $\overrightarrow{AD}$의 방향이 같다. 따라서 $\angle ABC+\angle BAD=\pi$.
+    why: A는 D의 왼쪽 위, B는 C의 왼쪽 위에 있다.
+  - title: 직각 찾기
+    body: 닮음이면 $\pi-\angle ABC$가 삼각형 CBA의 한 각이어야 하므로 $\angle ABC=\angle BAD=\dfrac\pi2$.
+    why: 다른 각과 같으면 세 번째 각이 $0$이 된다.
+  - title: 길이 조건
+    body: 직각이므로 $\overrightarrow{AB}=\left(\frac23,\frac23\right)$, $\overline{AB}^2=\dfrac89$. $\overline{AD}=-\sqrt2p$, $\overline{BC}=\sqrt2\left(\dfrac23-2p\right)$. $p<0$이므로 $\overline{BC}\ne\overline{AD}$이고, 따라서 $\overline{AB}^2=\overline{AD}\cdot\overline{BC}$이다. 여기서 $9p^2-3p-2=0$, $p=-\dfrac13$.
+    why: 직각삼각형의 직각 낀 변의 비가 같아야 한다. $f(0)=\sqrt3>\dfrac23$이므로 $p<0$이다.
+  - title: a 구하기
+    body: B$(-\frac13,1)$이 $y=f(x)$ 위이므로 $\sqrt3a^{-\frac13}=1$, $a^{\frac13}=\sqrt3$. 즉 $a=3\sqrt3$이고 $a^2=27$. 이때 A$\left(-1,\frac13\right)$도 $f(-1)=\dfrac13$을 만족한다.
+    why: $a^{\frac13}=\sqrt3$의 양변을 세제곱한다.
+pitfalls:
+  - 대응 순서를 섣불리 정해 AB$=$BC로 두는 실수.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-29
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

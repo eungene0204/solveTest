@@ -1,0 +1,63 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 22
+paperPage: 8
+paperCrop: [0.51, 0.136, 0.915, 0.292]
+problem:
+  passage: 2026-grade3-oct-math-22
+  passageOnly: true
+  body: 모든 항이 자연수이고 다음 조건을 만족시키는 모든 수열 $\{a_n\}$에 대하여 $a_1$의 값의 합을 구하시오. (가) 모든 자연수 $n$에 대하여 $a_n$이 홀수이면 $a_{n+1}=\dfrac12(a_n+1)+n$, $a_n$이 짝수이면 $a_{n+1}=a_n+n$이다. (나) $a_3=a_6$ [4점]
+format: short
+answer:
+  value: "202"
+concepts:
+  - label: 귀납적으로 정의된 수열
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: $a_3$을 문자로 두고 홀짝을 나누며 $a_6$까지 따라가 보자. 그런 뒤 $a_3$에서 거꾸로 올라간다.
+firstIdea: $a_3=a_6$을 만드는 $a_3$을 먼저 찾고, 역추적으로 $a_1$을 모두 구한다.
+steps:
+  - title: a₃ 찾기
+    body: |-
+      $a_3=m$이라 하자. $m$이 짝수이면 $a_4=m+3$은 홀수, $a_5=\dfrac{m+12}{2}$이다. $a_5$가 홀수이면 $a_6=\dfrac{m+34}{4}=m$에서 $m$이 자연수가 아니고, 짝수이면 $a_6=a_5+5=m$에서 $m=22$인데 $a_5=17$이라 모순이다.
+
+      $m$이 홀수이면 $a_4=\dfrac{m+7}{2}$이다. $a_4$가 홀수이면 $a_5=\dfrac{m+25}{4}$이고, $a_6$은 $\dfrac{m+69}{8}$ 또는 $\dfrac{m+45}{4}$이다. $a_4$가 짝수이면 $a_5=\dfrac{m+15}{2}$이고, $a_6$은 $\dfrac{m+37}{4}$ 또는 $\dfrac{m+25}{2}$이다.
+
+      $a_6=m$과 홀짝 가정을 모두 만족하는 것은 $m=15$, $25$뿐이다. 실제로 $15\to11\to10\to15$, $25\to16\to20\to25$이다.
+    why: 홀수는 $\frac{m+1}2+n$, 짝수는 $m+n$이다.
+  - title: a₂ 찾기
+    body: "$n=2$: $a_3=15$이면 $a_2$는 홀수일 때 $a_2=25$, 짝수일 때 $a_2=13$(홀수라 제외)이므로 $25$. $a_3=25$이면 홀수에서 $a_2=45$, 짝수에서는 $23$이 홀수라 제외."
+    why: 짝수 갈래는 $a_2=a_3-2$, 홀수 갈래는 $a_2=2(a_3-2)-1$이다.
+  - title: a₁ 찾기
+    body: "$n=1$: $a_2=25$이면 $a_1=47$ 또는 $24$, $a_2=45$이면 $a_1=87$ 또는 $44$."
+    why: 홀수 갈래 $a_1=2(a_2-1)-1$, 짝수 갈래 $a_1=a_2-1$이다.
+  - title: 합
+    body: $24+44+47+87=202$.
+    why: 네 값 모두 조건을 만족한다.
+pitfalls:
+  - 역추적에서 구한 값의 홀짝이 갈래의 가정과 맞는지 확인하지 않는 실수.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-29
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

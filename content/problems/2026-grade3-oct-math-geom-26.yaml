@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-geom
+  part: elective
+number: 26
+paperPage: 10
+paperCrop: [0.51, 0.136, 0.915, 0.218]
+problem:
+  passage: 2026-grade3-oct-math-geom-26
+  passageOnly: true
+  body: 양수 $p$에 대하여 포물선 $y^2=4px$ 위의 점 P에서의 접선의 방정식이 $y=2x+1$일 때, 점 P와 이 포물선의 준선 사이의 거리는? [3점]
+  choices:
+    - $\dfrac52$
+    - "3"
+    - $\dfrac72$
+    - "4"
+    - $\dfrac92$
+format: choice
+answer:
+  value: $\dfrac52$
+  choice: 1
+concepts:
+  - label: 포물선의 접선
+    course2015: 기하
+    course2022: 기하
+hint: 기울기가 주어진 접선의 $y$절편을 이용해 $p$를 정하자.
+firstIdea: 접선 $y=mx+\dfrac pm$, 접점 $\left(\dfrac{p}{m^2},\dfrac{2p}{m}\right)$이다.
+steps:
+  - title: p와 P
+    body: $\dfrac p2=1$에서 $p=2$, P$\left(\dfrac12,2\right)$.
+    why: $m=2$이다.
+  - title: 거리
+    body: 준선 $x=-2$까지 $\dfrac52$. 정답은 ①.
+    why: 점과 세로 직선의 거리는 $x$좌표 차이다.
+pitfalls:
+  - 준선을 $x=2$로 두는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

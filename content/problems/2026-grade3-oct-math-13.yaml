@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 13
+paperPage: 5
+paperCrop: [0.085, 0.136, 0.49, 0.217]
+problem:
+  passage: 2026-grade3-oct-math-13
+  passageOnly: true
+  body: 다항함수 $f(x)$가 $f'(0)=1$이고 모든 실수 $x$에 대하여 $f(x)=(f'(x)+2)(f'(x)-2)$를 만족시킬 때, $f(4)$의 값은? [4점]
+  choices:
+    - "1"
+    - "3"
+    - "5"
+    - "7"
+    - "9"
+format: choice
+answer:
+  value: "5"
+  choice: 3
+concepts:
+  - label: 다항함수의 차수 비교
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 양변의 차수를 비교해 $f$의 차수를 먼저 정하자.
+firstIdea: $f$의 차수가 $n$이면 우변의 차수는 $2(n-1)$이다.
+steps:
+  - title: 차수 결정
+    body: $f'(0)=1$에서 $f$는 상수가 아니다. $n=2(n-1)$에서 $n=2$.
+    why: $f'$의 차수는 $n-1$이고 우변은 $\{f'\}^2-4$이다.
+  - title: 계수 비교
+    body: $f=px^2+qx+r$이라 하면 $p=4p^2$에서 $p=\dfrac14$, $q=f'(0)=1$, $r=q^2-4=-3$.
+    why: 상수항은 $x=0$을 대입한 값과 같다.
+  - title: 값
+    body: $f(4)=4+4-3=5$. 정답은 ③.
+    why: $f(x)=\frac14x^2+x-3$이다.
+pitfalls:
+  - $p=0$을 가능하다고 보는 것. 이차함수로 확정된 뒤에는 $p\ne0$이다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

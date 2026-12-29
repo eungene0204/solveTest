@@ -1,0 +1,61 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 14
+paperPage: 5
+paperCrop: [0.51, 0.136, 0.915, 0.628]
+problem:
+  passage: 2026-grade3-oct-math-14
+  passageOnly: true
+  body: 그림과 같이 반지름의 길이가 $3$인 원에 내접하는 사각형 ABCD에 대하여 $\overline{AB}=3\overline{AD}$, $\overline{CB}=\overline{CD}$, $\cos(\angle DCB)=\dfrac13$이다. 사각형 ABCD의 둘레의 길이를 구하는 과정에서 $\overline{BD}$는 (가), $\overline{AD}$는 (나), $\overline{CB}=\overline{CD}$는 (다)이다. (가), (나), (다)에 알맞은 수를 각각 $p$, $q$, $r$이라 할 때, $\dfrac{q\times r}{p}$의 값은? [4점]
+  choices:
+    - $\sqrt2$
+    - $\sqrt3$
+    - "2"
+    - $\sqrt5$
+    - $\sqrt6$
+format: choice
+answer:
+  value: $\sqrt2$
+  choice: 1
+concepts:
+  - label: 사인법칙과 코사인법칙
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 원에 내접하는 사각형의 마주 보는 두 각의 관계를 떠올리자.
+firstIdea: BD는 각 C와 외접원의 반지름으로 사인법칙에서 바로 나온다.
+steps:
+  - title: (가)
+    body: $\sin C=\dfrac{2\sqrt2}{3}$이므로 $\overline{BD}=2\cdot3\sin C=4\sqrt2$.
+    why: 삼각형 BCD의 외접원이 주어진 원이다.
+  - title: (나)
+    body: $\cos A=-\dfrac13$. $\overline{AD}=x$라 하면 $32=10x^2+2x^2=12x^2$, $x=\dfrac{2\sqrt6}{3}$.
+    why: 내접사각형에서 $A=\pi-C$이다.
+  - title: (다)
+    body: $\overline{CB}=y$라 하면 $32=2y^2-\dfrac23y^2$, $y=2\sqrt6$.
+    why: 두 변이 같으므로 미지수가 하나다.
+  - title: 값
+    body: $\dfrac{qr}{p}=\dfrac{(2\sqrt6/3)(2\sqrt6)}{4\sqrt2}=\sqrt2$. 정답은 ①.
+    why: $qr=8$이다.
+pitfalls:
+  - $\cos A=\dfrac13$로 부호를 바꾸지 않고 쓰는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

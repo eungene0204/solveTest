@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-geom
+  part: elective
+number: 28
+paperPage: 11
+paperCrop: [0.51, 0.136, 0.915, 0.501]
+problem:
+  passage: 2026-grade3-oct-math-geom-28
+  passageOnly: true
+  body: 두 초점이 F$(c,0)$, F$'(-c,0)$ $(c>0)$인 타원 $C$가 있다. 타원 $C$ 위에 있는 제$1$사분면 위의 점 P에 대하여 직선 F$'$P 위에 점 Q를 선분 F$'$Q의 길이와 타원 $C$의 장축의 길이가 같도록 잡을 때, 직선 FQ가 타원 $C$와 만나는 점 중 $y$좌표가 음수인 점을 R이라 하자. 직선 F$'$P의 기울기가 $\dfrac{\sqrt7}{3}$이고 $\angle$FF$'$P$=\angle$QFP이다. 삼각형 PFQ의 넓이가 $6\sqrt7$일 때, 삼각형 F$'$RQ의 둘레의 길이는? [4점]
+  choices:
+    - $20\sqrt2$
+    - $22\sqrt2$
+    - $24\sqrt2$
+    - $26\sqrt2$
+    - $28\sqrt2$
+format: choice
+answer:
+  value: $24\sqrt2$
+  choice: 3
+concepts:
+  - label: 타원의 정의
+    course2015: 기하
+    course2022: 기하
+hint: PF$'+$PF와 F$'$Q를 비교해 보자.
+firstIdea: $\overline{PQ}=\overline{PF}$이므로 삼각형 PFQ는 이등변삼각형이다.
+steps:
+  - title: 각
+    body: $\overline{PQ}=2a-\overline{PF'}=\overline{PF}$이므로 $\angle$PQF$=\angle$PFQ$=\theta$, $\cos\theta=\dfrac34$. 삼각형 F$'$FQ는 $\overline{FQ}=\overline{FF'}=2c$, F$'$Q$=2a=3c$.
+    why: $\tan\theta=\frac{\sqrt7}3$이다.
+  - title: 변의 길이
+    body: 삼각형 PF$'$F에서 $\overline{PF'}=\dfrac{5c}3$, $\overline{PF}=\overline{PQ}=\dfrac{4c}3$.
+    why: 코사인법칙 $(3c-x)^2=x^2+4c^2-3cx$이다.
+  - title: 넓이
+    body: $\dfrac12\left(\dfrac{4c}{3}\right)^2\sin(\pi-2\theta)=\dfrac{\sqrt7}3c^2=6\sqrt7$, $c=3\sqrt2$.
+    why: $\sin2\theta=\frac{3\sqrt7}{8}$이다.
+  - title: 둘레
+    body: R은 타원 위의 점이므로 $\overline{F'R}=2a-\overline{FR}$이고, F는 선분 QR 위에 있으므로 $\overline{RQ}=\overline{RF}+\overline{FQ}$. 둘레는 $\overline{F'Q}+\overline{QF}+2a=8c=24\sqrt2$. 정답은 ③.
+    why: $\overline{FR}$이 서로 지워진다.
+pitfalls:
+  - 둘레 계산에서 R의 좌표를 직접 구하려다 헤매는 것. 타원의 정의로 지워진다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-29
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 4
+paperPage: 1
+paperCrop: [0.51, 0.514, 0.915, 0.627]
+problem:
+  passage: 2026-grade3-oct-math-4
+  passageOnly: true
+  body: 함수 $$f(x)=\begin{cases}x^2-3x & (x<a)\\ x-4 & (x\ge a)\end{cases}$$ 가 실수 전체의 집합에서 연속일 때, 상수 $a$의 값은? [3점]
+  choices:
+    - $-2$
+    - $-1$
+    - "0"
+    - "1"
+    - "2"
+format: choice
+answer:
+  value: "2"
+  choice: 5
+concepts:
+  - label: 함수의 연속
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 각 구간의 식은 다항함수다. 연속성을 확인해야 하는 곳은 한 점뿐이다.
+firstIdea: 경계 $x=a$에서 두 식의 값이 같아야 한다.
+steps:
+  - title: 경계에서 같은 값
+    body: $a^2-3a=a-4$, 즉 $(a-2)^2=0$.
+    why: 좌극한은 위의 식, 함숫값과 우극한은 아래 식으로 정해진다.
+  - title: 결론
+    body: $a=2$. 정답은 ⑤.
+    why: 중근 하나뿐이다.
+pitfalls:
+  - 좌극한만 구하고 함숫값 $f(a)=a-4$와 비교하지 않는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

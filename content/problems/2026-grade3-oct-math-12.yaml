@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 12
+paperPage: 4
+paperCrop: [0.51, 0.136, 0.915, 0.24]
+problem:
+  passage: 2026-grade3-oct-math-12
+  passageOnly: true
+  body: 두 상수 $a$ $(a>1)$, $k$ $(k>0)$에 대하여 곡선 $y=a^x$이 두 직선 $x=k$, $x=k+2$와 만나는 점을 각각 A, B라 하고, 곡선 $y=a^{x-2}$이 두 직선 $x=k$, $x=k+2$와 만나는 점을 각각 C, D라 하자. $\overline{AC}=\overline{AD}$, $\overline{AC}+\overline{BD}=6$일 때, $a\times k$의 값은? [4점]
+  choices:
+    - "2"
+    - $2\sqrt2$
+    - "4"
+    - $4\sqrt2$
+    - "8"
+format: choice
+answer:
+  value: $4\sqrt2$
+  choice: 4
+concepts:
+  - label: 지수함수의 그래프
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 두 곡선은 평행이동 관계다. 점 D의 높이가 A의 높이와 같은지 먼저 보자.
+firstIdea: D의 $y$좌표는 $a^{k}$이므로 선분 AD는 가로 선분이다.
+steps:
+  - title: AC 정하기
+    body: D$(k+2,a^k)$이므로 $\overline{AD}=2$, 따라서 $\overline{AC}=2$.
+    why: $a^{(k+2)-2}=a^k$이다.
+  - title: a 구하기
+    body: $\overline{BD}=a^{k+2}-a^k=4$이고 $\overline{BD}=a^2\times\overline{AC}$이므로 $a^2=2$, $a=\sqrt2$.
+    why: $\overline{BD}=a^k(a^2-1)$, $\overline{AC}=a^k(1-a^{-2})$의 비가 $a^2$이다.
+  - title: k 구하기
+    body: $a^k(1-\tfrac12)=2$에서 $a^k=4$, $k=4$. $a\times k=4\sqrt2$. 정답은 ④.
+    why: $(\sqrt2)^4=4$이다.
+pitfalls:
+  - AD를 비스듬한 선분으로 보고 거리 공식을 복잡하게 쓰는 것. 두 점의 $y$좌표가 같다.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

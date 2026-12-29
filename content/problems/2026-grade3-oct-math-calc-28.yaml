@@ -1,0 +1,62 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-calc
+  part: elective
+number: 28
+paperPage: 11
+paperCrop: [0.51, 0.136, 0.915, 0.333]
+problem:
+  passage: 2026-grade3-oct-math-calc-28
+  passageOnly: true
+  body: 열린구간 $\left(0,\dfrac\pi2\right)$에서 정의된 함수 $f(x)=x\tan x-\ln(\sec x)$가 있다. $0<t<1$인 실수 $t$에 대하여 곡선 $y=f(x)$ 위의 점 $(s,f(s))$에서의 접선 $l$의 기울기가 $\dfrac st$가 되도록 하는 직선 $l$의 $y$절편을 $g(t)$라 하자. $g'\left(\dfrac12\right)$의 값은? [4점]
+  choices:
+    - $\dfrac{\pi^2+2\pi}{8}$
+    - $\dfrac{\pi^2+\pi}{4}$
+    - $\dfrac{\pi^2+2\pi}{4}$
+    - $\dfrac{\pi^2+\pi}{2}$
+    - $\dfrac{\pi^2+2\pi}{2}$
+format: choice
+answer:
+  value: $\dfrac{\pi^2+2\pi}{4}$
+  choice: 3
+concepts:
+  - label: 접선과 합성함수의 미분
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 접선의 기울기를 계산해 $t$와 $s$의 관계부터 찾자.
+firstIdea: 접선의 기울기는 $f'(s)$이므로, 조건 $f'(s)=\dfrac st$에서 $t$와 $s$의 관계부터 얻는다.
+steps:
+  - title: 관계식
+    body: $f'(x)=\tan x+x\sec^2x-\tan x=x\sec^2x$. $s\sec^2s=\dfrac st$에서 $t=\cos^2s$, $t=\dfrac12$이면 $s=\dfrac\pi4$.
+    why: $0<s<\frac\pi2$이다.
+  - title: y절편
+    body: $g=f(s)-sf'(s)$이므로 $\dfrac{dg}{ds}=-sf''(s)$.
+    why: $f'(s)$ 항은 서로 지워진다.
+  - title: 값
+    body: $f''\left(\dfrac\pi4\right)=2+\pi$, $\dfrac{dt}{ds}=-\sin2s=-1$. $g'\left(\dfrac12\right)=\dfrac\pi4(2+\pi)=\dfrac{\pi^2+2\pi}{4}$. 정답은 ③.
+    why: 연쇄법칙 $\frac{dg}{dt}=\frac{dg/ds}{dt/ds}$를 쓴다.
+pitfalls:
+  - $\dfrac{dt}{ds}$의 부호를 빠뜨리는 실수.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-29
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-march', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'grade3-march', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'ged-elem-1', 'ged-elem-2', 'ged-middle-2', 'ged-high-2', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-march', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'grade3-march', 'grade3-oct', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'ged-elem-1', 'ged-elem-2', 'ged-middle-2', 'ged-high-2', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -27,6 +27,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'grade3-march': '3월 고3 전국연합학력평가',
   'grade3-may': '5월 고3 전국연합학력평가',
   'grade3-july': '7월 고3 전국연합학력평가',
+  'grade3-oct': '10월 고3 전국연합학력평가',
   'hanyang-mock': '한양대 모의논술',
   'sookmyung-mock': '숙명여대 모의논술',
   'skku-mock': '성균관대 모의논술',
@@ -260,7 +261,7 @@ export const AREA_LABEL: Record<Subject, string> = {
   'cs-accounting': '국가직 9급 전문과목 회계학',
 };
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
-export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-march' || kind === 'grade1-june' || kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july' || kind === 'grade3-may' || kind === 'grade3-march';
+export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-march' || kind === 'grade1-june' || kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july' || kind === 'grade3-may' || kind === 'grade3-march' || kind === 'grade3-oct';
 
 export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? (e.subject === 'math' ? '자연계열' : '인문계열') : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
@@ -3637,6 +3638,53 @@ export const EXAMS: Exam[] = [
     paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/go2/g_sci_mun_TB11Z59F.pdf',
     answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20260604/mobile/h2_m_g_sci_ans_94W53669.png',
     rights: UNCHECKED,
+  },
+  {
+    year: 2026,
+    kind: 'grade3-oct',
+    subject: 'math',
+    part: 'common',
+    count: 22,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/go3/mathA_1_mun_DHD76M92.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/mobile/h3_m_mathA_1_ans_K4P6X47F.png',
+    rights: { ...UNCHECKED, checkedAt: '2026-12-29' },
+  },
+  {
+    year: 2026,
+    kind: 'grade3-oct',
+    subject: 'math-prob',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/go3/mathA_1_mun_DHD76M92.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/mobile/h3_m_mathA_1_ans_K4P6X47F.png',
+    rights: { ...UNCHECKED, checkedAt: '2026-12-29' },
+  },
+  {
+    year: 2026,
+    kind: 'grade3-oct',
+    subject: 'math-calc',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/go3/mathB_1_mun_9AAV9TSH.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/mobile/h3_m_mathB_1_ans_226NH2SZ.png',
+    rights: { ...UNCHECKED, checkedAt: '2026-12-29' },
+  },
+  {
+    year: 2026,
+    kind: 'grade3-oct',
+    subject: 'math-geom',
+    part: 'elective',
+    count: 8,
+    first: 23,
+    curriculum: '2015',
+    paperUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/go3/mathC_1_mun_OJHVA7A9.pdf',
+    answerKeyUrl: 'https://wdown.ebsi.co.kr/W61001/01exam/20261020/mobile/h3_m_mathC_1_ans_75R3AU59.png',
+    rights: { ...UNCHECKED, checkedAt: '2026-12-29' },
   },
   {
     year: 2026,

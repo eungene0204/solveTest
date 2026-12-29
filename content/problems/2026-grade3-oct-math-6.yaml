@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 6
+paperPage: 2
+paperCrop: [0.085, 0.514, 0.49, 0.576]
+problem:
+  passage: 2026-grade3-oct-math-6
+  passageOnly: true
+  body: $\dfrac{\pi}{2}<\theta<\pi$인 $\theta$에 대하여 $\tan^2\theta=2$일 때, $\cos\theta$의 값은? [3점]
+  choices:
+    - $-\dfrac{\sqrt3}{3}$
+    - $-\dfrac13$
+    - $-\dfrac16$
+    - $\dfrac13$
+    - $\dfrac{\sqrt3}{3}$
+format: choice
+answer:
+  value: $-\dfrac{\sqrt3}{3}$
+  choice: 1
+concepts:
+  - label: 삼각함수의 관계
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: $\tan$과 $\cos$을 잇는 항등식을 떠올리자. 부호는 각의 범위가 정한다.
+firstIdea: $1+\tan^2\theta=\dfrac{1}{\cos^2\theta}$를 쓴다.
+steps:
+  - title: 제곱값
+    body: $\dfrac1{\cos^2\theta}=3$이므로 $\cos^2\theta=\dfrac13$.
+    why: $\sin^2\theta+\cos^2\theta=1$의 양변을 $\cos^2\theta$로 나눈 식이다.
+  - title: 부호
+    body: 제2사분면이므로 $\cos\theta<0$, $\cos\theta=-\dfrac{\sqrt3}{3}$. 정답은 ①.
+    why: 제2사분면의 $x$좌표는 음수다.
+pitfalls:
+  - 범위를 보지 않고 양의 제곱근을 고르는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

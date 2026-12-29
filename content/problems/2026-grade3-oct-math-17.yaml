@@ -1,0 +1,48 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 17
+paperPage: 6
+paperCrop: [0.51, 0.495, 0.915, 0.534]
+problem:
+  passage: 2026-grade3-oct-math-17
+  passageOnly: true
+  body: 함수 $f(x)=3x^2+4x-1$의 한 부정적분 $F(x)$에 대하여 $F(0)=1$일 때, $F(2)$의 값을 구하시오. [3점]
+format: short
+answer:
+  value: "15"
+concepts:
+  - label: 부정적분
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 적분상수는 $F(0)$이 정한다.
+firstIdea: $F(x)=x^3+2x^2-x+C$로 쓴다.
+steps:
+  - title: 적분상수
+    body: $F(0)=C=1$.
+    why: 적분상수를 빼면 나머지 항은 $x=0$에서 $0$이다.
+  - title: 대입
+    body: $F(2)=8+8-2+1=15$.
+    why: $F(x)=x^3+2x^2-x+1$이다.
+pitfalls:
+  - 적분상수를 빠뜨리는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-prob
+  part: elective
+number: 27
+paperPage: 11
+paperCrop: [0.085, 0.136, 0.49, 0.3]
+problem:
+  passage: 2026-grade3-oct-math-prob-27
+  passageOnly: true
+  body: $8$개의 공과 비어 있는 하나의 주머니가 있다. 두 개의 주사위를 동시에 던져 나온 두 눈의 수의 곱이 홀수이면 주머니에 $1$개의 공을 넣고, 짝수이면 $2$개의 공을 넣는 시행을 $4$번 반복한 후 주머니에 들어 있는 공의 개수가 $5$ 이하일 확률은? [3점]
+  choices:
+    - $\dfrac{9}{256}$
+    - $\dfrac{5}{128}$
+    - $\dfrac{11}{256}$
+    - $\dfrac{3}{64}$
+    - $\dfrac{13}{256}$
+format: choice
+answer:
+  value: $\dfrac{13}{256}$
+  choice: 5
+concepts:
+  - label: 독립시행의 확률
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 네 번 중 $2$개를 넣은 횟수가 몇 번이어야 하는가?
+firstIdea: 곱이 홀수일 확률은 $\dfrac14$이다.
+steps:
+  - title: 개수
+    body: $2$개를 넣은 횟수를 $k$라 하면 공은 $4+k$개. $4+k\le5$에서 $k\le1$.
+    why: 매번 적어도 $1$개를 넣는다.
+  - title: 확률
+    body: $\left(\dfrac14\right)^4+{}_4\mathrm C_1\dfrac34\left(\dfrac14\right)^3=\dfrac{13}{256}$. 정답은 ⑤.
+    why: 곱이 홀수이려면 두 눈이 모두 홀수여야 한다.
+pitfalls:
+  - 곱이 홀수일 확률을 $\dfrac12$로 두는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

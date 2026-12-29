@@ -11,7 +11,7 @@ const skkuSlug = '2027-skku-mock-essay';
 const juneYears = new Map([['2027-june', '2027'], ['2026-june', '2026']]);
 const grade9Years = new Map([['2025-grade9', '2025'], ['2024-grade9', '2024'], ['2023-grade9', '2023'], ['2022-grade9', '2022']]);
 const gedHighSlug = '2026-ged-high-1';
-const grade3Slugs = new Map<string, ExamKind>([['2026-05-grade3', 'grade3-may'], ['2026-03-grade3', 'grade3-march'], ['2026-03-grade1', 'grade1-march']]);
+const grade3Slugs = new Map<string, ExamKind>([['2026-10-grade3', 'grade3-oct'], ['2026-05-grade3', 'grade3-may'], ['2026-03-grade3', 'grade3-march'], ['2026-03-grade1', 'grade1-march']]);
 const grade1JuneYears = new Map([['2026-06-grade1', '2026'], ['2025-06-grade1', '2025']]);
 const septYears = new Map([['2027-sept', '2027'], ['2025-sept', '2025']]);
 

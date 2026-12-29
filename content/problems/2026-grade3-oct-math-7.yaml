@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 7
+paperPage: 2
+paperCrop: [0.51, 0.14, 0.915, 0.437]
+problem:
+  passage: 2026-grade3-oct-math-7
+  passageOnly: true
+  body: 두 곡선 $y=\dfrac12x^2+2$, $y=-\dfrac14x^2-1$ 및 두 직선 $x=0$, $x=2$로 둘러싸인 부분의 넓이는? [3점]
+  choices:
+    - "7"
+    - $\dfrac{15}{2}$
+    - "8"
+    - $\dfrac{17}{2}$
+    - "9"
+format: choice
+answer:
+  value: "8"
+  choice: 3
+concepts:
+  - label: 두 곡선 사이의 넓이
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 그림에서 위아래 곡선이 어느 쪽인지 확인하고, 높이를 식으로 쓰자.
+firstIdea: (위) $-$ (아래)를 $0$부터 $2$까지 적분한다.
+steps:
+  - title: 높이 식
+    body: $\left(\dfrac12x^2+2\right)-\left(-\dfrac14x^2-1\right)=\dfrac34x^2+3$.
+    why: 구간 $[0,2]$에서 첫 곡선이 항상 위에 있다.
+  - title: 적분
+    body: $\displaystyle\int_0^2\left(\frac34x^2+3\right)dx=\left[\frac14x^3+3x\right]_0^2=8$. 정답은 ③.
+    why: 높이를 구간에서 모으면 넓이가 된다.
+pitfalls:
+  - 아래 곡선의 식을 뺄 때 부호를 바꾸지 않는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

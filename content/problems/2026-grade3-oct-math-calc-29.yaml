@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-calc
+  part: elective
+number: 29
+paperPage: 12
+paperCrop: [0.085, 0.171, 0.49, 0.356]
+problem:
+  passage: 2026-grade3-oct-math-calc-29
+  passageOnly: true
+  body: 어떤 자연수 $k$에 대하여 첫째항과 공차가 모두 정수인 등차수열 $\{a_n\}$과 첫째항이 $72$이고 공비가 $r$ $(r\ne0)$인 등비수열 $\{b_n\}$이 다음 조건을 만족시킨다. (가) $a_k=b_3$, $a_{k+27}=b_4$ (나) $\displaystyle\sum_{n=k}^{\infty}b_n=a_{k+15}$. $\displaystyle\sum_{n=1}^{\infty}\frac{b_n}{k^n}=\frac qp$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]
+format: short
+answer:
+  value: "155"
+concepts:
+  - label: 등비급수
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 급수가 수렴하므로 $|r|<1$이다. 공차를 $r$로 나타내고 정수 조건을 이용하자.
+firstIdea: (가) 두 식의 차로 공차를 구하고 $a_{k+15}$를 $r$의 식으로 만든다.
+steps:
+  - title: a_{k+15}
+    body: $d=\dfrac{72r^2(r-1)}{27}$이고 $a_{k+15}=a_k+15d=8r^2(4+5r)$.
+    why: $a_{k+27}-a_k=27d$이다.
+  - title: 급수 조건
+    body: $\dfrac{72r^{k-1}}{1-r}=8r^2(4+5r)$, 즉 $9r^{k-3}=(1-r)(4+5r)$.
+    why: 첫 항이 $b_k=72r^{k-1}$이다.
+  - title: 정수 조건
+    body: $72r^2$과 $d=\dfrac{8r^2(r-1)}{3}$이 정수이려면 $r=\dfrac mn$(기약분수)에서 $n$은 $6$의 약수. $|r|<1$인 값을 대입하면 $r=-\dfrac12$, $k=5$만 성립한다.
+    why: $r=\pm\frac13,\pm\frac23,\pm\frac12,\pm\frac16,\pm\frac56$을 확인한다.
+  - title: 합
+    body: $\displaystyle\sum\frac{72r^{n-1}}{5^n}=\frac{72/5}{1+1/10}=\frac{144}{11}$, $p+q=155$.
+    why: 공비가 $-\frac1{10}$인 등비급수이다.
+pitfalls:
+  - $a_1$, $d$의 정수 조건을 쓰지 않고 $r$을 추측하는 실수.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-29
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

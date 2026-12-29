@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-prob
+  part: elective
+number: 26
+paperPage: 10
+paperCrop: [0.51, 0.136, 0.915, 0.264]
+problem:
+  passage: 2026-grade3-oct-math-prob-26
+  passageOnly: true
+  body: 평균이 $m$이고 표준편차가 $\sigma$인 정규분포를 따르는 모집단에서 크기가 $196$인 표본을 임의추출하여 얻은 표본평균의 값이 $\bar x$일 때, 이를 이용하여 구한 모평균 $m$에 대한 신뢰도 $95\%$의 신뢰구간이 $a+82\le m\le a+84$이다. $\bar x=2a+80$일 때, $a\times\sigma$의 값은? (단, $Z$가 표준정규분포를 따르는 확률변수일 때, $\mathrm P(|Z|\le1.96)=0.95$로 계산한다.) [3점]
+  choices:
+    - $\dfrac{132}{7}$
+    - $\dfrac{138}{7}$
+    - $\dfrac{144}{7}$
+    - $\dfrac{150}{7}$
+    - $\dfrac{156}{7}$
+format: choice
+answer:
+  value: $\dfrac{150}{7}$
+  choice: 4
+concepts:
+  - label: 모평균의 신뢰구간
+    course2015: 확률과 통계
+    course2022: 확률과 통계
+hint: 신뢰구간의 가운데와 길이가 각각 무엇을 알려 주는지 보자.
+firstIdea: 가운데가 $\bar x$, 길이의 절반이 $1.96\dfrac{\sigma}{\sqrt{196}}$이다.
+steps:
+  - title: 길이
+    body: $1.96\dfrac{\sigma}{14}=0.14\sigma=1$에서 $\sigma=\dfrac{50}{7}$.
+    why: 구간의 길이가 $2$이다.
+  - title: 가운데
+    body: $2a+80=a+83$에서 $a=3$. $a\sigma=\dfrac{150}{7}$. 정답은 ④.
+    why: 신뢰구간은 $\bar x$에 대해 대칭이다.
+pitfalls:
+  - 표본 크기 $196$의 제곱근 대신 $196$으로 나누는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

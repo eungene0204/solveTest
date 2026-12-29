@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-geom
+  part: elective
+number: 24
+paperPage: 9
+paperCrop: [0.51, 0.181, 0.915, 0.245]
+problem:
+  passage: 2026-grade3-oct-math-geom-24
+  passageOnly: true
+  body: 쌍곡선 $\dfrac{x^2}{a^2}-\dfrac{y^2}{36}=1$의 한 점근선의 방정식이 $y=2x$일 때, 양수 $a$의 값은? [3점]
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+    - "5"
+format: choice
+answer:
+  value: "3"
+  choice: 3
+concepts:
+  - label: 쌍곡선의 점근선
+    course2015: 기하
+    course2022: 기하
+hint: 점근선의 기울기가 쌍곡선 식의 어느 값들로 정해지는지 떠올려 보자.
+firstIdea: $b=6$이다.
+steps:
+  - title: 기울기
+    body: $\dfrac6a=2$.
+    why: $\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$의 점근선은 $y=\pm\frac ba x$이다.
+  - title: 결론
+    body: $a=3$. 정답은 ③.
+    why: $a>0$이다.
+pitfalls:
+  - $b^2=36$을 $b=36$으로 쓰는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

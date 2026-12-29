@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 8
+paperPage: 3
+paperCrop: [0.085, 0.136, 0.49, 0.231]
+problem:
+  passage: 2026-grade3-oct-math-8
+  passageOnly: true
+  body: 두 양수 $a$ $(a\ne1)$, $b$가 $\log_ab=2$, $\log_2a+\log_4b=8$을 만족시킬 때, $\dfrac ba$의 값은? [3점]
+  choices:
+    - "2"
+    - "4"
+    - "8"
+    - "16"
+    - "32"
+format: choice
+answer:
+  value: "16"
+  choice: 4
+concepts:
+  - label: 로그의 성질
+    course2015: 수학Ⅰ
+    course2022: 대수
+hint: 첫 식으로 $b$를 $a$로 나타낼 수 있다.
+firstIdea: $b=a^2$을 둘째 식에 넣으면 $a$만 남는다.
+steps:
+  - title: b를 소거
+    body: $b=a^2$이므로 $\log_4b=\log_{2^2}a^2=\log_2a$.
+    why: 로그의 정의와 밑 변환을 쓴다.
+  - title: 값 구하기
+    body: $2\log_2a=8$에서 $a=16$, $\dfrac ba=a=16$. 정답은 ④.
+    why: $\dfrac ba=\dfrac{a^2}{a}$이다.
+pitfalls:
+  - $\log_4 a^2$를 $2\log_2a$로 두는 실수. 밑의 $2$제곱이 상쇄된다.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

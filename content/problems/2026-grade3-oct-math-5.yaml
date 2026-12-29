@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 5
+paperPage: 2
+paperCrop: [0.085, 0.14, 0.49, 0.184]
+problem:
+  passage: 2026-grade3-oct-math-5
+  passageOnly: true
+  body: 함수 $f(x)=(x+1)(x^2+3x+1)$에 대하여 $f'(2)$의 값은? [3점]
+  choices:
+    - "26"
+    - "28"
+    - "30"
+    - "32"
+    - "34"
+format: choice
+answer:
+  value: "32"
+  choice: 4
+concepts:
+  - label: 곱의 미분법
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: 전개하지 않고 곱의 미분법을 써도 된다.
+firstIdea: $(uv)'=u'v+uv'$에 $x=2$를 넣는다.
+steps:
+  - title: 곱의 미분
+    body: $f'(x)=(x^2+3x+1)+(x+1)(2x+3)$.
+    why: 두 인수를 번갈아 미분해 더한다.
+  - title: 대입
+    body: $f'(2)=11+3\cdot7=32$. 정답은 ④.
+    why: $x=2$를 그대로 대입한다.
+pitfalls:
+  - 각 인수의 도함수만 곱해 $1\cdot(2x+3)$으로 쓰지 않는다.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

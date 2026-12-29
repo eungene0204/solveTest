@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-geom
+  part: elective
+number: 30
+paperPage: 12
+paperCrop: [0.51, 0.136, 0.915, 0.268]
+problem:
+  passage: 2026-grade3-oct-math-geom-30
+  passageOnly: true
+  body: 좌표평면에서 $\overline{AB}=\overline{AC}=3$인 예각삼각형 ABC와 선분 AC 위의 점 P, 직선 BP 위의 점 Q가 $5\overrightarrow{BP}=2\overrightarrow{BA}+3\overrightarrow{BC}$, $\overrightarrow{AP}\cdot\overrightarrow{PQ}=\overrightarrow{CP}\cdot\overrightarrow{PB}$, $\overrightarrow{AP}\cdot\overrightarrow{BP}>0$을 만족시킨다. 삼각형 APQ의 넓이가 $\dfrac{4\sqrt5}{5}$일 때, $\overrightarrow{AQ}\cdot\overrightarrow{BC}=\dfrac qp$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.) [4점]
+format: short
+answer:
+  value: "43"
+concepts:
+  - label: 평면벡터의 내적
+    course2015: 기하
+    course2022: 기하
+hint: 첫 조건에서 P가 AC를 나누는 비를 읽자.
+firstIdea: $\overline{AP}=\dfrac35\overline{AC}$이고 $\overrightarrow{CP}$는 $\overrightarrow{AP}$의 실수배다.
+steps:
+  - title: P, Q
+    body: $\overline{AP}=\dfrac95$, $\overrightarrow{CP}=-\dfrac23\overrightarrow{AP}$. 둘째 식에서 $\overrightarrow{PQ}=\dfrac23\overrightarrow{BP}$.
+    why: $\overrightarrow{AP}\cdot\overrightarrow{BP}\ne0$이다.
+  - title: 각 A
+    body: 삼각형 APQ의 넓이는 ABC의 $\dfrac25$이므로 ABC의 넓이는 $2\sqrt5$, $\sin A=\dfrac{4\sqrt5}{9}$, 예각이므로 $\cos A=\dfrac19$.
+    why: $\frac12\cdot9\sin A=2\sqrt5$이다.
+  - title: AQ
+    body: $\overrightarrow{AQ}=\overrightarrow{AC}-\dfrac23\overrightarrow{AB}$, $\overrightarrow{AB}\cdot\overrightarrow{AC}=1$.
+    why: $\overrightarrow{AQ}=\overrightarrow{AP}+\frac23\overrightarrow{BP}$를 정리한다.
+  - title: 내적
+    body: $\overrightarrow{AQ}\cdot(\overrightarrow{AC}-\overrightarrow{AB})=9+6-\dfrac53=\dfrac{40}3$, $p+q=43$.
+    why: $|\overrightarrow{AB}|=|\overrightarrow{AC}|=3$이다.
+pitfalls:
+  - $\overrightarrow{PQ}$의 방향을 $\overrightarrow{PB}$ 쪽으로 착각하는 실수.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-29
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

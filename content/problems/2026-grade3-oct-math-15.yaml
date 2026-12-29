@@ -1,0 +1,65 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math
+  part: common
+number: 15
+paperPage: 6
+paperCrop: [0.085, 0.136, 0.49, 0.316]
+problem:
+  passage: 2026-grade3-oct-math-15
+  passageOnly: true
+  body: 사차함수 $f(x)=x^4-10x^3+ax^2+bx$가 다음 조건을 만족시킨다. (가) 모든 실수 $x$에 대하여 $f(4)-f(1)=f'(1)\times(x-1)-f'(4)\times(x-4)$이다. (나) 실수 $t$에 대하여 직선 $y=k(x-t)+f(t)$가 곡선 $y=f(x)$에 접하도록 하는 실수 $k$ 중에서 $|k|$의 최솟값을 $g(t)$라 하면 $g(0)=0$이다. $f\left(\dfrac72\right)<0$일 때, $f(5)$의 값은? (단, $a$, $b$는 상수이다.) [4점]
+  choices:
+    - "5"
+    - "10"
+    - "15"
+    - "20"
+    - "25"
+format: choice
+answer:
+  value: "20"
+  choice: 4
+concepts:
+  - label: 접선과 미분계수
+    course2015: 수학Ⅱ
+    course2022: 미적분Ⅰ
+hint: (가)의 우변은 $x$에 대한 일차식이다. 항상 상수가 되려면? (나)는 원점을 지나는 접선을 생각하자.
+firstIdea: (가)는 $x$에 대한 항등식이다. (나)는 $t=0$을 넣어 직선이 원점을 지날 때 $k=0$이 무엇을 뜻하는지부터 읽는다.
+steps:
+  - title: (가) 적용
+    body: $x$의 계수가 $0$이어야 하므로 $f'(1)=f'(4)$. $f'(x)=4x^3-30x^2+2ax+b$에서 $a=33$. 상수항 조건 $f(4)-f(1)=3f'(1)$은 $a=33$이면 항상 성립한다.
+    why: 항등식이므로 $x$의 계수와 상수항을 각각 비교한다.
+  - title: (나) 해석
+    body: $g(0)=0$이면 점 $(0,0)$을 지나며 기울기 $0$인 접선, 즉 $y=0$이 있다. $f(x)=x(x^3-10x^2+33x+b)$가 중근을 가진다.
+    why: $t=0$일 때 $f(0)=0$이므로 직선은 $y=kx$이다.
+  - title: 후보 정하기
+    body: $h(x)=x^3-10x^2+33x+b$라 하자. 중근이 $0$이면 $b=0$, $0$이 아니면 $h'(x)=0$의 근 $3$, $\dfrac{11}{3}$에서 $b=-36$ 또는 $-\dfrac{968}{27}$.
+    why: $x=0$ 자체가 중근일 수도 있다.
+  - title: 부등식으로 선택
+    body: $f\left(\dfrac72\right)=\dfrac72h\left(\dfrac72\right)$, $h\left(\dfrac72\right)=\dfrac{287}{8}+b<0$을 만족하는 것은 $b=-36$. $f(x)=x(x-3)^2(x-4)$, $f(5)=20$. 정답은 ④.
+    why: $b=-\frac{968}{27}$이면 $h(\frac72)>0$이다.
+pitfalls:
+  - (나)를 $f'(0)=0$만으로 해석해 $b=0$으로 끝내는 실수. 접점은 원점이 아닐 수 있다.
+status: published
+difficulty: hard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: independent-resolve
+    by: Claude(해설을 보지 않은 별도 맥락 에이전트)
+    date: 2026-12-29
+    note: 문항 크롭 이미지만 넘겨 새 맥락에서 풀게 했고 공식 정답과 같은 값이 나옴.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

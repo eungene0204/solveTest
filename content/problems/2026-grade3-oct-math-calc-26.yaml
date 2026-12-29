@@ -1,0 +1,58 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-calc
+  part: elective
+number: 26
+paperPage: 10
+paperCrop: [0.51, 0.135, 0.915, 0.404]
+problem:
+  passage: 2026-grade3-oct-math-calc-26
+  passageOnly: true
+  body: 곡선 $y=\sqrt{1+(\ln x)^2}$과 $x$축 및 두 직선 $x=1$, $x=e$로 둘러싸인 부분을 밑면으로 하는 입체도형을 $x$축에 수직인 평면으로 자른 단면이 모두 반원일 때, 이 입체도형의 부피는? [3점]
+  choices:
+    - $\dfrac{(e-1)\pi}{8}$
+    - $\dfrac{(4e-7)\pi}{16}$
+    - $\dfrac{(2e-3)\pi}{8}$
+    - $\dfrac{(4e-5)\pi}{16}$
+    - $\dfrac{(e-1)\pi}{4}$
+format: choice
+answer:
+  value: $\dfrac{(2e-3)\pi}{8}$
+  choice: 3
+concepts:
+  - label: 단면이 주어진 입체의 부피
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 단면 반원의 지름이 무엇인지부터 정하자.
+firstIdea: 지름이 $y$이면 넓이는 $\dfrac{\pi y^2}{8}$이다.
+steps:
+  - title: 단면 넓이
+    body: $S(x)=\dfrac\pi8\{1+(\ln x)^2\}$.
+    why: 반지름이 $\frac y2$인 반원이다.
+  - title: 적분
+    body: $\displaystyle\int_1^e(\ln x)^2dx=e-2$이므로 $\int_1^e\{1+(\ln x)^2\}dx=2e-3$.
+    why: 부분적분을 두 번 한다.
+  - title: 부피
+    body: $\dfrac{(2e-3)\pi}{8}$. 정답은 ③.
+    why: 넓이에 $\frac\pi8$이 곱해진다.
+pitfalls:
+  - 지름을 반지름으로 써서 넓이를 $\dfrac{\pi y^2}{2}$로 두는 실수.
+status: published
+difficulty: standard
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

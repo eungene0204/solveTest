@@ -1,0 +1,55 @@
+exam:
+  year: 2026
+  kind: grade3-oct
+  subject: math-calc
+  part: elective
+number: 24
+paperPage: 9
+paperCrop: [0.51, 0.177, 0.915, 0.268]
+problem:
+  passage: 2026-grade3-oct-math-calc-24
+  passageOnly: true
+  body: $\displaystyle\int_1^2\frac{x+1}{x^2}\,dx$의 값은? [3점]
+  choices:
+    - $\ln2+\dfrac12$
+    - $\ln2+1$
+    - $2\ln2+\dfrac12$
+    - $2\ln2+1$
+    - $2\ln2+\dfrac32$
+format: choice
+answer:
+  value: $\ln2+\dfrac12$
+  choice: 1
+concepts:
+  - label: 여러 가지 적분
+    course2015: 미적분
+    course2022: 미적분Ⅱ
+hint: 분수를 두 항으로 나눠 보자.
+firstIdea: $\dfrac1x+\dfrac1{x^2}$을 각각 적분한다.
+steps:
+  - title: 분리
+    body: $\displaystyle\int_1^2\left(\frac1x+x^{-2}\right)dx=\left[\ln x-\frac1x\right]_1^2$.
+    why: 각 항의 원시함수를 안다.
+  - title: 대입
+    body: $\ln2+\dfrac12$. 정답은 ①.
+    why: $-\frac12+1=\frac12$이다.
+pitfalls:
+  - $x^{-2}$의 적분 부호를 틀리는 실수.
+status: published
+difficulty: basic
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: EBSi 공식 정답표 이미지(2026-10-20 시행, 서울특별시교육청)와 번호별로 대조하고, 직접 풀어 같은 값이 나옴을 확인함.
+  - step: solution-review
+    by: Claude(작성과 분리된 별도 맥락 검수 에이전트)
+    date: 2026-12-29
+    note: 원문 크롭과 숨은 발문·조건·선택지·배점을 대조하고 풀이 단계를 다시 계산함. 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: Chrome 375px에서 문항 페이지의 가로 넘침을 수치로 확인함(scripts/check-overflow.mjs). 문항 크롭은 축소 합본으로 번호부터 마지막 선택지·그림까지 확인함.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
