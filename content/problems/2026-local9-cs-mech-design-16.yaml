@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.046, 0.990, 0.196]
+problem:
+  body: "바깥지름 120 mm, 안지름 80 mm인 단판 클러치에 2,000 N의 축방향 힘이 작용한다. 이 클러치가 600 rpm으로 회전할 때, 전달할 수 있는 최대 동력[W]은? (단, $\\pi=3$, 마찰계수는 0.25이고, 균일마모조건을 적용한다)"
+  choices:
+    - "1,500"
+    - "2,000"
+    - "4,000"
+    - "6,000"
+  passage: 2026-local9-cs-mech-design-16
+  passageOnly: true
+format: choice
+answer:
+  value: "1,500"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "원판 클러치의 전달 동력"
+    course2015: 기계설계
+related: []
+hint: "균일마모조건에서는 마찰력이 작용한다고 보는 반지름이 안팎 반지름의 평균이다."
+firstIdea: "토크를 구한 뒤 각속도를 곱한다."
+steps:
+  - title: "마찰 토크를 구한다"
+    body: "평균지름 $D_m=\\dfrac{120+80}{2}=100$ mm이므로 $T=\\mu P\\dfrac{D_m}{2}=0.25\\times2000\\times0.05=25$ N·m다."
+    why: "단판 클러치는 마찰면이 1개다."
+  - title: "동력을 구한다"
+    body: "$\\omega=\\dfrac{2\\pi\\times600}{60}=60$ rad/s($\\pi=3$)이므로 $H=T\\omega=25\\times60=1500$ W, ①이다."
+    why: "동력은 토크와 각속도의 곱이다."
+pitfalls:
+  - "반지름 대신 지름을 넣어 토크를 두 배로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

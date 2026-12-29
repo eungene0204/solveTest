@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.022, 0.407, 0.500, 0.578]
+problem:
+  body: "리드각 $\\alpha$, 마찰각 $\\rho$인 사각나사를 풀어 하중을 내리는 경우, 나사의 효율은? (단, 자리면 마찰은 무시한다)"
+  choices:
+    - "$\\dfrac{\\tan\\alpha}{\\tan(\\rho+\\alpha)}$"
+    - "$\\dfrac{\\tan(\\rho+\\alpha)}{\\tan\\alpha}$"
+    - "$\\dfrac{\\tan\\alpha}{\\tan(\\rho-\\alpha)}$"
+    - "$\\dfrac{\\tan(\\rho-\\alpha)}{\\tan\\alpha}$"
+  passage: 2026-local9-cs-mech-design-3
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\dfrac{\\tan\\alpha}{\\tan(\\rho-\\alpha)}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "사각나사의 효율"
+    course2015: 기계설계
+related: []
+hint: "나사를 경사면으로 펼쳐 힘의 평형을 생각한다. 효율은 마찰이 없을 때와 있을 때의 비다."
+firstIdea: "내릴 때 필요한 접선력을 먼저 쓰고, 마찰이 없을 때의 값과 비교한다."
+steps:
+  - title: "내릴 때의 토크를 구한다"
+    body: "유효반지름을 $r$, 하중을 $Q$라 하면 풀 때 필요한 토크는 $T=Qr\\tan(\\rho-\\alpha)$다."
+    why: "내려갈 때는 마찰력이 경사면 위쪽을 향하므로 각이 $\\rho-\\alpha$가 된다."
+  - title: "효율을 구한다"
+    body: "마찰이 없을 때의 토크 크기 $Qr\\tan\\alpha$를 실제 토크로 나누면 $\\eta=\\dfrac{\\tan\\alpha}{\\tan(\\rho-\\alpha)}$이고 답은 ③이다."
+    why: "효율은 이론 일과 실제 필요한 일의 비로 둔다."
+pitfalls:
+  - "올릴 때의 효율식 $\\tan\\alpha/\\tan(\\alpha+\\rho)$를 그대로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 12
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.210, 0.500, 0.402]
+problem:
+  body: "지름 $d$인 축에 폭 $b$인 평행키를 사용하여 축의 토크를 전달하고자 할 때, 필요한 키의 최소 길이는? (단, 키의 전단강도만을 고려하며, 축과 키의 허용전단응력은 모두 $\\tau$이다)"
+  choices:
+    - "$\\dfrac{\\pi d}{8b}$"
+    - "$\\dfrac{\\pi d}{4b}$"
+    - "$\\dfrac{\\pi d^{2}}{8b}$"
+    - "$\\dfrac{\\pi d^{2}}{4b}$"
+  passage: 2026-local9-cs-mech-design-12
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\dfrac{\\pi d^{2}}{8b}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "평행키의 길이 설계"
+    course2015: 기계설계
+related: []
+hint: "키는 축이 견딜 수 있는 토크를 그대로 전달할 수 있어야 한다. 축의 비틀림과 키의 전단을 각각 식으로 쓴다."
+firstIdea: "축의 허용토크와 키의 전단 토크를 같게 놓는다."
+steps:
+  - title: "두 토크를 쓴다"
+    body: "축의 허용토크는 $T=\\tau\\dfrac{\\pi d^{3}}{16}$, 키가 전달하는 토크는 $T=\\tau bl\\cdot\\dfrac{d}{2}$다."
+    why: "키의 전단면은 $b\\times l$이고 접선력은 축 표면(반지름 $d/2$)에 작용한다."
+  - title: "길이를 구한다"
+    body: "$\\tau bl\\dfrac{d}{2}=\\tau\\dfrac{\\pi d^{3}}{16}$에서 $l=\\dfrac{\\pi d^{2}}{8b}$이므로 ③이다."
+    why: "최소 길이는 두 토크가 같을 때다."
+pitfalls:
+  - "극단면계수를 $\\pi d^3/32$로 쓰거나 힘의 작용 반지름을 $d$로 두는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

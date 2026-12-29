@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.228, 0.990, 0.341]
+problem:
+  body: "마찰차에 대한 설명으로 옳은 것은?"
+  choices:
+    - "무단변속기구로의 이용이 어렵다."
+    - "2개의 회전체가 간접 접촉하여 동력을 전달한다."
+    - "마찰력의 한계로 인해 큰 회전력을 전달하기 어렵다."
+    - "원통마찰차는 동일 평면 내에서 교차하는 두 축 사이에 회전동력을 전달한다."
+  passage: 2026-local9-cs-mech-design-7
+  passageOnly: true
+format: choice
+answer:
+  value: "마찰력의 한계로 인해 큰 회전력을 전달하기 어렵다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "마찰차의 특징"
+    course2015: 기계설계
+related: []
+hint: "마찰차의 접촉 방식과 축 배치에 따른 종류(원통·원뿔·원판 마찰차)를 떠올린다."
+firstIdea: "전달 가능한 접선력을 마찰계수와 누르는 힘으로 나타낸다."
+steps:
+  - title: "전달력의 한계를 본다"
+    body: "전달할 수 있는 접선력은 $F=\\mu P$를 넘지 못하고, 넘으면 미끄러진다."
+    why: "누르는 힘 $P$를 키우면 베어링 하중이 커져 제한이 있다."
+  - title: "선택지를 판정한다"
+    body: "③이 옳다. 마찰차는 직접 접촉하고, 원판차 등은 무단변속에 쓰인다. 원통마찰차는 평행한 두 축에 쓴다."
+    why: "교차하는 두 축에는 원뿔마찰차를 쓴다."
+pitfalls:
+  - "원통마찰차와 원뿔마찰차의 축 배치를 바꿔 기억하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

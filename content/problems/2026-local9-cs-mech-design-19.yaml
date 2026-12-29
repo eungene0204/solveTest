@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.597, 0.990, 0.693]
+problem:
+  body: "공기스프링에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "측면 방향의 강성이 없다."
+    - "하중과 변형의 관계가 선형적이다."
+    - "공기량에 따라 스프링 상수의 조절이 가능하다."
+    - "공기탱크 및 압축기 등의 설치로 인해 구조가 복잡하다."
+  passage: 2026-local9-cs-mech-design-19
+  passageOnly: true
+format: choice
+answer:
+  value: "하중과 변형의 관계가 선형적이다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "공기스프링의 특성"
+    course2015: 기계설계
+related: []
+hint: "공기스프링의 구성(벨로스, 보조탱크, 압축기)과 압축공기의 성질을 떠올린다."
+firstIdea: "금속 코일스프링의 힘-변위 그래프와 비교한다."
+steps:
+  - title: "복원력의 원리를 본다"
+    body: "공기스프링은 압축 공기의 압력으로 하중을 받으며, 압력은 부피에 대해 $pV^{n}=$ 일정의 관계를 따른다."
+    why: "부피가 줄수록 압력이 더 가파르게 오른다."
+  - title: "선택지를 판정한다"
+    body: "하중-변형 관계는 비선형이므로 ②가 옳지 않다."
+    why: "측면 강성이 없어 별도 지지기구가 필요하고, 압축기 등 부속장치가 있어야 한다."
+pitfalls:
+  - "일반 스프링의 $F=kx$를 그대로 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

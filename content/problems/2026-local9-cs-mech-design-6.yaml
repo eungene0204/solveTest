@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.046, 0.990, 0.160]
+problem:
+  body: "모듈 4 mm, 피니언의 잇수 34개, 기어의 잇수 110개인 한 쌍의 평기어가 서로 맞물려 회전할 때, 중심거리[mm]는?"
+  choices:
+    - "72"
+    - "144"
+    - "288"
+    - "576"
+  passage: 2026-local9-cs-mech-design-6
+  passageOnly: true
+format: choice
+answer:
+  value: "288"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "평기어의 중심거리"
+    course2015: 기계설계
+related: []
+hint: "모듈은 피치원 지름과 잇수를 이어 주는 값이다."
+firstIdea: "두 기어의 피치원 지름을 모듈로 나타낸다."
+steps:
+  - title: "피치원 지름을 구한다"
+    body: "$D=mZ$이므로 $D_1=4\\times34=136$ mm, $D_2=4\\times110=440$ mm다."
+    why: "모듈은 피치원 지름을 잇수로 나눈 값이다."
+  - title: "중심거리를 구한다"
+    body: "$C=\\dfrac{D_1+D_2}{2}=\\dfrac{136+440}{2}=288$ mm이므로 ③이다."
+    why: "외접하는 두 기어의 중심거리는 피치원 반지름의 합이다."
+pitfalls:
+  - "2로 나누지 않아 576을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

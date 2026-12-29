@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.046, 0.500, 0.160]
+problem:
+  body: "나사에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "볼나사는 체결용 나사이다."
+    - "사각나사는 운동용 나사이다."
+    - "미터 보통나사의 나사산 각도는 $60^{\\circ}$이다."
+    - "피치가 2 mm인 2줄 나사의 2회전 시 축방향 이동 거리는 8 mm이다."
+  passage: 2026-local9-cs-mech-design-11
+  passageOnly: true
+format: choice
+answer:
+  value: "볼나사는 체결용 나사이다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "나사의 종류와 리드"
+    course2015: 기계설계
+related: []
+hint: "나사는 부품을 고정하는 용도와 운동·동력을 전달하는 용도로 나뉜다. 리드는 줄 수와 피치의 곱이다."
+firstIdea: "각 나사의 마찰 크기와 용도를 연결하고, 이동거리는 리드로 계산한다."
+steps:
+  - title: "이동거리를 확인한다"
+    body: "리드는 $l=np=2\\times2=4$ mm이고 2회전하면 8 mm다."
+    why: "한 바퀴에 리드만큼 전진한다."
+  - title: "용도를 판정한다"
+    body: "볼나사는 구름접촉으로 마찰이 작아 이송·운동 전달에 쓴다. 따라서 ①이 옳지 않다."
+    why: "체결용은 풀리지 않아야 하므로 마찰이 큰 삼각나사를 쓴다."
+pitfalls:
+  - "줄 수를 빠뜨려 이동거리를 4 mm로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

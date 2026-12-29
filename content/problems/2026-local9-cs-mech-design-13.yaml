@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.434, 0.500, 0.566]
+problem:
+  body: "기본 동 정격하중(C)이 20 kN인 볼 베어링에 작용하는 동 등가하중(P)이 10 kN에서 2 kN으로 감소하면 수명은 몇 배가 되는가? (단, 회전속도는 일정하다)"
+  choices:
+    - "5"
+    - "25"
+    - "125"
+    - "625"
+  passage: 2026-local9-cs-mech-design-13
+  passageOnly: true
+format: choice
+answer:
+  value: "125"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "볼 베어링의 수명"
+    course2015: 기계설계
+related: []
+hint: "구름베어링의 수명은 하중의 거듭제곱에 반비례하며, 지수는 전동체의 모양에 따라 다르다."
+firstIdea: "수명식에서 두 하중의 비만 남긴다."
+steps:
+  - title: "수명식을 쓴다"
+    body: "볼 베어링의 정격수명은 $L=\\left(\\dfrac{C}{P}\\right)^{3}\\times10^{6}$회전이다."
+    why: "볼 베어링의 수명 지수는 3이다."
+  - title: "수명비를 구한다"
+    body: "$C$가 같으므로 $\\dfrac{L_2}{L_1}=\\left(\\dfrac{10}{2}\\right)^{3}=125$이고 ③이다."
+    why: "회전속도가 같아 시간수명의 비도 같다."
+pitfalls:
+  - "롤러 베어링의 지수 $10/3$을 쓰거나 제곱으로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

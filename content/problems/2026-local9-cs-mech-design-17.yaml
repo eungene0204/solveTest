@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 17
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.210, 0.990, 0.360]
+problem:
+  body: "인장하중 550 kN이 작용하는 강판의 1줄 겹치기 리벳이음에서, 지름이 20 mm이고 허용전단응력이 500 N/mm²인 리벳을 사용할 때, 전단에 의해 파괴되지 않을 리벳의 최소 개수는? (단, 리벳의 전단파괴만을 고려하고, $\\pi=3$이다)"
+  choices:
+    - "3"
+    - "4"
+    - "5"
+    - "6"
+  passage: 2026-local9-cs-mech-design-17
+  passageOnly: true
+format: choice
+answer:
+  value: "4"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "겹치기 리벳이음의 전단"
+    course2015: 기계설계
+related: []
+hint: "겹치기 이음에서 리벳 하나에 생기는 전단면의 수를 먼저 확인한다."
+firstIdea: "리벳 1개의 허용 전단력을 구해 전체 하중과 비교한다."
+steps:
+  - title: "리벳 1개의 허용하중을 구한다"
+    body: "$F=\\tau\\dfrac{\\pi d^{2}}{4}=500\\times\\dfrac{3\\times20^{2}}{4}=150{,}000$ N=150 kN이다."
+    why: "겹치기 이음은 전단면이 1개다."
+  - title: "개수를 정한다"
+    body: "$\\dfrac{550}{150}\\approx3.67$이므로 4개가 필요하다. 답은 ②다."
+    why: "개수는 올림한다."
+pitfalls:
+  - "3.67을 내리거나, 전단면을 2개로 잡아 개수를 적게 구하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

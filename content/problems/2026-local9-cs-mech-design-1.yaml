@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.022, 0.098, 0.500, 0.212]
+problem:
+  body: "안전계수(안전율)에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "허용응력을 기준강도로 나눈 값이다."
+    - "설계 시 안전계수가 크면 재료비 및 가공비가 증가한다."
+    - "예상치 못한 재료 및 부품의 파손을 방지하기 위해 필요하다."
+    - "안전계수 계산 시 기준강도로 극한강도나 피로한도를 사용할 수 있다."
+  passage: 2026-local9-cs-mech-design-1
+  passageOnly: true
+format: choice
+answer:
+  value: "허용응력을 기준강도로 나눈 값이다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "안전계수의 정의"
+    course2015: 기계설계
+related: []
+hint: "안전계수는 재료와 하중의 불확실성에 대비해 두는 여유다. 기준강도와 허용응력의 뜻을 각각 떠올린다."
+firstIdea: "안전계수의 정의식을 분자와 분모까지 적어 본다."
+steps:
+  - title: "정의식을 세운다"
+    body: "안전계수 $S$는 기준강도를 허용응력으로 나눈 값이다. $S=\\dfrac{\\text{기준강도}}{\\text{허용응력}}$"
+    why: "허용응력은 기준강도보다 작게 잡으므로 $S$는 1보다 크다."
+  - title: "선택지를 대조한다"
+    body: "①은 분자와 분모가 뒤바뀌었다. 나머지는 여유를 크게 둘 때의 비용, 필요성, 기준강도의 선택에 대한 옳은 설명이다. 답은 ①이다."
+    why: "반복하중에는 피로한도, 정하중에는 극한강도나 항복강도를 기준으로 삼는다."
+pitfalls:
+  - "'나눈다'의 방향을 읽지 않고 익숙한 용어만 보고 옳다고 넘기는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

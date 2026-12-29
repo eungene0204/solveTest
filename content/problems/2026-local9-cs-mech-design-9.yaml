@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-design, part: elective}
+number: 9
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.571, 0.990, 0.733]
+problem:
+  body: "롤러 체인의 피치는 $P$[mm]이고 구동 스프로킷 휠의 피치원 지름은 $D$[mm], 회전수는 $N$[rpm]이라고 할 때, 체인의 평균속도[m/s]는? (단, 체인의 속도변화는 무시한다)"
+  choices:
+    - "$\\pi DN$"
+    - "$\\dfrac{\\pi DN}{1{,}000\\times60}$"
+    - "$\\pi PN$"
+    - "$\\dfrac{\\pi PN}{1{,}000\\times60}$"
+  passage: 2026-local9-cs-mech-design-9
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\dfrac{\\pi DN}{1{,}000\\times60}$"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "체인의 평균속도"
+    course2015: 기계설계
+related: []
+hint: "원주속도의 정의와 rpm, mm, m/s의 단위 관계를 떠올린다."
+firstIdea: "분당 이동거리를 쓴 뒤 m/s로 바꾼다."
+steps:
+  - title: "분당 이동거리를 구한다"
+    body: "한 바퀴에 $\\pi D$ mm를 가므로 1분에 $\\pi DN$ mm를 간다."
+    why: "속도변화를 무시하면 체인은 피치원의 원주를 따라 움직인다."
+  - title: "단위를 바꾼다"
+    body: "$v=\\dfrac{\\pi DN}{1{,}000\\times60}$ m/s이므로 ②다."
+    why: "mm는 1000으로, 분은 60으로 나눈다."
+pitfalls:
+  - "지름 자리에 피치를 넣거나 단위 환산을 빠뜨리는 실수. 잇수 $z$를 쓰면 $v=PzN/(1{,}000\\times60)$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
