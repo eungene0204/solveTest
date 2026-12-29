@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.505, 0.467, 0.985, 0.714]
+problem:
+  body: "국유림의 수확조절을 위해 다음 조건으로 산정한 표준벌채량[m³/ha]은? 평균생장량: 8 m³/ha, 현실축적: 160 m³/ha, 법정축적: 150 m³/ha, 갱정기: 20년, 조정계수: 0.75"
+  choices:
+    - "1.5"
+    - "3.5"
+    - "6.5"
+    - "9.5"
+  passage: 2026-local9-cs-forest-mgmt-19
+  passageOnly: true
+format: choice
+answer:
+  value: "6.5"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "표준벌채량"
+    course2015: 임업경영
+related: []
+hint: "조정계수가 어느 항에 곱해지는지 확인한다."
+firstIdea: "생장량에 따른 몫과 축적 차이를 정리하는 몫을 더한다."
+steps:
+  - title: "공식을 세운다"
+    body: "표준벌채량 = 평균생장량 × 조정계수 + (현실축적 − 법정축적) ÷ 갱정기이다."
+    why: "남는 축적은 갱정기 동안 나누어 베어 법정축적에 가까워지게 한다."
+  - title: "값을 대입한다"
+    body: "$8 \\times 0.75 + (160 - 150) \\div 20 = 6 + 0.5 = 6.5$ m³/ha이다. 답은 ③이다."
+    why: "조정계수는 생장량에만 곱한다."
+pitfalls:
+  - "전체 합에 조정계수를 곱하거나 계수를 빠뜨리는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 임업경영 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이한 뒤(1·3번은 재풀이 답이 달랐고, 자료 확인 후 정답표 답이 맞다고 판단) 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

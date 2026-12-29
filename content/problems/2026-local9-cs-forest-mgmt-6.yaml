@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.022, 0.845, 0.500, 0.986]
+problem:
+  body: "국유림경영계획의 산림조사에서 소반의 주 경사도 구분으로 옳지 않은 것은?"
+  choices:
+    - "완경사지(완): 15° 미만"
+    - "급경사지(급): 15°～20° 미만"
+    - "험준지(험): 25°～30° 미만"
+    - "절험지(절): 30° 이상"
+  passage: 2026-local9-cs-forest-mgmt-6
+  passageOnly: true
+format: choice
+answer:
+  value: "급경사지(급): 15°～20° 미만"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "산림조사의 경사도 구분"
+    course2015: 임업경영
+related: []
+hint: "구분은 다섯 단계이다. 선지에 빠진 단계를 채워 본다."
+firstIdea: "15°부터 5° 간격으로 단계 이름을 차례로 배열한다."
+steps:
+  - title: "다섯 단계를 배열한다"
+    body: "완경사지 15° 미만, 경사지 15~20° 미만, 급경사지 20~25° 미만, 험준지 25~30° 미만, 절험지 30° 이상이다."
+    why: "선지에는 ‘경사지’가 빠져 있다."
+  - title: "어긋난 구간을 고른다"
+    body: "15~20° 미만은 경사지이고, 급경사지는 20~25° 미만이다. 답은 ②이다."
+    why: "빠진 단계 때문에 구간이 하나 밀려 있다."
+pitfalls:
+  - "‘경사지’ 단계를 잊고 급경사지를 15°부터로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 임업경영 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이한 뒤(1·3번은 재풀이 답이 달랐고, 자료 확인 후 정답표 답이 맞다고 판단) 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

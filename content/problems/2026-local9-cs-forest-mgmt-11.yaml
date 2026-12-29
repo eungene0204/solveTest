@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 11
+paperType: d
+paperPage: 1
+paperCrop: [0.505, 0.787, 0.985, 0.981]
+problem:
+  body: "다음 조건을 적용한 임분의 단위면적당 벌기재적[m³/ha]은? 현실면적: 50 ha, 개위면적: 60 ha, 기준임분의 벌기재적: 300 m³/ha"
+  choices:
+    - "250"
+    - "270"
+    - "330"
+    - "360"
+  passage: 2026-local9-cs-forest-mgmt-11
+  passageOnly: true
+format: choice
+answer:
+  value: "360"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "개위면적"
+    course2015: 임업경영
+related: []
+hint: "개위면적이 현실면적보다 크면 생산력이 기준보다 높은지 낮은지 생각한다."
+firstIdea: "개위면적은 생산력 차이를 면적으로 바꾼 것이므로, 총생산량이 같다는 식을 세운다."
+steps:
+  - title: "총재적이 같다는 식을 세운다"
+    body: "개위면적 × 기준임분 벌기재적 = 현실면적 × 해당 임분 벌기재적이다."
+    why: "개위면적은 기준 생산력으로 환산한 면적이다."
+  - title: "벌기재적을 구한다"
+    body: "$V = 60 \\times 300 \\div 50 = 360$ m³/ha이다. 답은 ④이다."
+    why: "개위면적이 더 크므로 이 임분은 기준보다 생산력이 높아야 한다."
+pitfalls:
+  - "50 ÷ 60을 곱해 250으로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 임업경영 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이한 뒤(1·3번은 재풀이 답이 달랐고, 자료 확인 후 정답표 답이 맞다고 판단) 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

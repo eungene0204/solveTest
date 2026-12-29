@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 14
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.372, 0.500, 0.592]
+problem:
+  body: "지리정보시스템(GIS)의 래스터(raster) 정보에 대한 설명으로 옳은 것은?"
+  choices:
+    - "하나의 셀(cell)에는 1개의 속성정보만 입력할 수 있어 자료의 구조가 벡터(vector) 정보에 비하여 단순하다."
+    - "위치좌표를 갖고 있는 객체(object) 단위로 표현하여 도형의 위치정보를 보다 정확하게 표현할 수 있다."
+    - "정보의 구조가 복잡하여 정보처리에 많은 시간이 소요되고 해상도에 의하여 정도(precision)가 결정된다."
+    - "벡터 정보보다 도형을 정확히 표현할 수 있으며 도면의 축척에 의하여 정도가 결정된다."
+  passage: 2026-local9-cs-forest-mgmt-14
+  passageOnly: true
+format: choice
+answer:
+  value: "하나의 셀(cell)에는 1개의 속성정보만 입력할 수 있어 자료의 구조가 벡터(vector) 정보에 비하여 단순하다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "래스터와 벡터 자료"
+    course2015: 임업경영
+related: []
+hint: "격자로 나눈 자료와 점·선·면 객체 자료를 비교한다."
+firstIdea: "선지마다 래스터와 벡터 중 어느 쪽의 특징이 섞였는지 본다."
+steps:
+  - title: "벡터의 특징을 지운다"
+    body: "좌표를 가진 객체 단위의 정확한 표현, 복잡한 자료구조, 축척에 좌우되는 정밀도는 벡터의 설명이다."
+    why: "래스터의 정밀도는 셀 크기(해상도)가 정한다."
+  - title: "래스터의 구조를 확인한다"
+    body: "래스터는 격자의 각 셀에 값 하나를 저장하므로 구조가 단순하다. 답은 ①이다."
+    why: "여러 속성은 여러 층(레이어)으로 나누어 저장한다."
+pitfalls:
+  - "해상도라는 말만 보고 ③을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 임업경영 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이한 뒤(1·3번은 재풀이 답이 달랐고, 자료 확인 후 정답표 답이 맞다고 판단) 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

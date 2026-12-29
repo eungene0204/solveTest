@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 10
+paperType: d
+paperPage: 1
+paperCrop: [0.505, 0.608, 0.985, 0.767]
+problem:
+  body: "벌기령이 30년인 소나무림 경영을 통해 현재가합산액 기준으로 2,000만 원의 비용과 3,000만 원의 편익이 발생한다고 할 때, 편익ㆍ비용비율은?"
+  choices:
+    - "0.5"
+    - "1.0"
+    - "1.5"
+    - "2.0"
+  passage: 2026-local9-cs-forest-mgmt-10
+  passageOnly: true
+format: choice
+answer:
+  value: "1.5"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "편익비용비율"
+    course2015: 임업경영
+related: []
+hint: "두 금액이 이미 현재가라는 점에 주목한다."
+firstIdea: "비율은 편익의 현재가를 비용의 현재가로 나눈다."
+steps:
+  - title: "추가 할인이 필요 없음을 확인한다"
+    body: "두 금액 모두 현재가합산액이므로 벌기령 30년은 계산에 다시 쓰지 않는다."
+    why: "같은 시점의 값끼리 바로 비교할 수 있다."
+  - title: "비율을 계산한다"
+    body: "$B/C = 3000 \\div 2000 = 1.5$이다. 답은 ③이다."
+    why: "1보다 크므로 타당성이 있는 투자로 판단한다."
+pitfalls:
+  - "순편익 1,000만 원을 비용으로 나누어 0.5로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 임업경영 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이한 뒤(1·3번은 재풀이 답이 달랐고, 자료 확인 후 정답표 답이 맞다고 판단) 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
