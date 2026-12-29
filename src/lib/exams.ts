@@ -513,6 +513,18 @@ export const EXAMS: Exam[] = [
     ['music', '684d506d5198d6dc5cf9c69e2e3fe519'],
     ['art', '2cf657427b4dbe404864d38ba7b64bf0'],
   ]),
+  ...gedExams('ged-elem-2', 'bd01290b601ac95b9135f2c3cb98ce02', [
+    ['korean', '14bfc33bd12a1e427cec67587b2e6597'],
+    ['math', '782a9424b72ea4f1da7a4ad4c73e5b4d'],
+    ['english', 'a1b991393c9f56a4e76fe6cd2fe8aef4'],
+    ['social', '7b3b7ce9569c51e43636bd3454668127'],
+    ['science', '3740f66f65a6020542904b21b57936a2'],
+    ['ethics', '542047210f215ccd183aee49d172925a'],
+    ['practical', '9517a84b04aedd64fc84d782998b4ed1'],
+    ['pe', 'aa0728987341a9f87124e75962976698'],
+    ['music', '2183749f8b8086204e9574bc175a1af9'],
+    ['art', 'a4713860f694e39442d4a2880f048c72'],
+  ]),
   ...gedExams('ged-middle-2', '07e203b7b04888315c0030f5d15225be', [
     ['korean', 'c1e724cfcebc8cf790f113f34577856b'],
     ['math', '950e65df32ed247442a57e9067cc23cf'],
