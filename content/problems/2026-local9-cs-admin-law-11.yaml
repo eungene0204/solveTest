@@ -1,0 +1,53 @@
+exam: {year: 2026, kind: local9, subject: cs-admin-law, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.372, 0.99, 0.625]
+problem:
+  body: "행정기본법 상 법령등 시행일의 기간 계산에 대한 설명으로 옳은 것만을 모두 고르면? ㄱ. 대통령령을 공포한 날부터 시행하는 경우에는 공포한 날을 시행일로 한다. ㄴ. 부령을 공포한 날부터 일정 기간이 경과한 날부터 시행하는 경우 부령을 공포한 날을 첫날에 산입하지 아니한다. ㄷ. 부령을 공포한 날부터 일정 기간이 경과한 날부터 시행하는 경우 그 기간의 말일이 토요일 또는 공휴일인 때에는 그 말일의 다음 날로 기간이 만료한다."
+  choices:
+    - "ㄱ, ㄴ"
+    - "ㄱ, ㄷ"
+    - "ㄴ, ㄷ"
+    - "ㄱ, ㄴ, ㄷ"
+  passage: 2026-local9-cs-admin-law-11
+  passageOnly: true
+format: choice
+answer:
+  value: "ㄱ, ㄴ"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "행정기본법의 기간 계산"
+    course2015: 행정법총론
+  - label: "법령 시행일"
+    course2015: 행정법총론
+related: []
+hint: "공포 당일 시행, 첫날 산입 여부, 말일이 휴일인 경우를 따로따로 조문과 맞춰 보자."
+firstIdea: "공포 당일 시행, 첫날 산입, 말일 처리를 행정기본법 조문에서 각각 확인한다."
+steps:
+  - title: "공포일과 첫날을 확인한다"
+    body: "공포한 날부터 시행하면 공포한 날이 시행일이다(ㄱ 옳음). 일정 기간이 경과한 날부터 시행하면 공포한 날은 첫날에 산입하지 않는다(ㄴ 옳음)."
+    why: "행정기본법 제7조의 제1호와 제2호다."
+  - title: "말일이 휴일인 경우를 본다"
+    body: "그 기간의 말일이 토요일이나 공휴일이어도 그 말일로 기간이 만료한다. 다음 날 만료한다는 ㄷ은 틀리다. 정답은 ① ㄱ, ㄴ."
+    why: "시행일은 휴일에 따라 뒤로 밀리지 않는다."
+pitfalls:
+  - "민법의 ‘말일이 토요일·공휴일이면 그 다음 날 만료’ 규칙을 그대로 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: 2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 행정법총론 D책형 행과 대조해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: 작성과 분리한 새 Claude 맥락이 원문만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: 375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
