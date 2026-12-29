@@ -13,6 +13,7 @@ const examGroupPriority = new Map([
   ['수능', 0],
   ['평가원 모의평가', 1],
   ['전국연합학력평가', 2],
+  ['검정고시', Infinity],
 ]);
 
 function ExamLinks({ links }: { links: { href: string; label: string }[] }) {
@@ -88,7 +89,7 @@ export default function Home() {
       ],
     },
     {
-      title: '그 밖의 시험',
+      title: '검정고시',
       links: years
         .filter((exam) => isGedExam(exam.kind))
         .map((exam) => ({ href: examYearPath(exam), label: examYearTitle(exam) })),
