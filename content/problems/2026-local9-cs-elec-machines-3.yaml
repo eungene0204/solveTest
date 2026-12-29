@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.4632, 0.497, 0.6908]
+problem:
+  body: "다음은 3상 권선형 유도전동기의 토크발생 원리에 대한 설명이다. (가), (나)에 들어갈 용어를 바르게 연결한 것은?\n\n1차측 권선에 흐르는 전류에 의하여 발생한 (가)이 2차측 권선과 쇄교하여 (나)을 발생시킨다. 이로 인해 2차측 권선에 전류가 흐르고, 2차측 전류와 1차측 (가) 사이에 전자력이 발생되어, 토크가 발생한다."
+  choices:
+    - "(가) 교번자속, (나) 전자유도작용"
+    - "(가) 교번자속, (나) 정전유도작용"
+    - "(가) 회전자속, (나) 전자유도작용"
+    - "(가) 회전자속, (나) 정전유도작용"
+  passage: 2026-local9-cs-elec-machines-3
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) 회전자속, (나) 전자유도작용"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "3상 유도전동기의 토크 발생 원리"
+    course2015: 전기기기
+related: []
+hint: "공간적으로 120°씩 떨어진 세 권선에 위상이 120°씩 다른 전류를 흘리면 어떤 자계가 생기는지, 그 자속이 다른 권선에 어떻게 전압을 만드는지 떠올린다."
+firstIdea: "3상 전류가 만드는 자계의 형태부터 정한다."
+steps:
+  - title: "1차측 자속의 형태를 정한다"
+    body: "3상 권선에 3상 전류가 흐르면 크기가 일정하고 동기속도로 도는 회전자속(회전자계)이 생긴다. (가)는 회전자속이다."
+    why: "단상 권선 하나가 만드는 교번자속만으로는 일정한 방향의 기동토크가 생기지 않는다."
+  - title: "2차측 전압의 원인을 정한다"
+    body: "자속이 2차 권선과 쇄교하며 변하면 패러데이 법칙에 따라 기전력이 유도된다. (나)는 전자유도작용이고 답은 ③이다."
+    why: "정전유도는 전하 분포의 변화일 뿐 자속 쇄교로 전압을 만드는 현상이 아니다."
+pitfalls:
+  - "3상 유도전동기의 자계를 단상처럼 교번자속으로 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

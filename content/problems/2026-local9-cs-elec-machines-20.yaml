@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 20
+paperType: d
+paperPage: 3
+paperCrop: [0.503, 0.3539, 0.988, 0.7311]
+problem:
+  body: "그림은 서로 다른 형태의 전동기 회전자 구조이다. 마그네틱 토크와 릴럭턴스 토크가 함께 발생하는 회전자 구조는? (단, 고정자측에는 3상권선이 설치되어 있다) (가)는 철심 내부에 영구자석을 매입한 구조, (나)는 원형 철심 표면에 영구자석을 붙인 구조, (다)는 자석 없이 여러 겹의 자속 장벽을 둔 구조, (라)는 자석 없는 돌극형 철심이다."
+  choices:
+    - "(가)"
+    - "(나)"
+    - "(다)"
+    - "(라)"
+  passage: 2026-local9-cs-elec-machines-20
+  passageOnly: true
+format: choice
+answer:
+  value: "(가)"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "전동기 회전자 구조와 토크"
+    course2015: 전기기기
+related: []
+hint: "두 토크가 각각 생기려면 회전자에 무엇이 있어야 하는지 나눠 확인한다."
+firstIdea: "영구자석의 유무와 d·q축의 자기저항 차이를 함께 본다."
+steps:
+  - title: "두 토크의 조건을 정한다"
+    body: "마그네틱 토크에는 영구자석 같은 회전자 자속원이 필요하고, 릴럭턴스 토크에는 d축과 q축의 자기저항 차(돌극성)가 필요하다."
+    why: "두 조건을 모두 갖춘 구조를 골라야 한다."
+  - title: "구조를 대조한다"
+    body: "(가)는 매입형이라 자석이 있고 철심 안 배치로 돌극성도 생긴다. (나)는 표면부착형이라 돌극성이 거의 없고, (다)와 (라)는 자석이 없다. 답은 ①이다."
+    why: "영구자석의 투자율은 공기에 가까워 매입 위치가 자기저항 차를 만든다."
+pitfalls:
+  - "자석이 있으면 모두 두 토크가 생긴다고 보고 (나)를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 16
+paperType: d
+paperPage: 3
+paperCrop: [0.012, 0.0465, 0.497, 0.1802]
+problem:
+  body: "변압기의 철손에 대한 설명으로 옳은 것은?"
+  choices:
+    - "부하전류의 제곱에 비례하여 증가한다."
+    - "전압이 일정할 때 주파수에 반비례하여 와전류 손실이 변화한다."
+    - "철심의 규소 함유량을 높이면, 철심의 전기저항이 낮아져 와전류 손실이 감소한다."
+    - "2차권선을 개방하고 1차권선에 정격전압을 가할 때 측정되는 1차측 입력을 이용해서 구할 수 있다."
+  passage: 2026-local9-cs-elec-machines-16
+  passageOnly: true
+format: choice
+answer:
+  value: "2차권선을 개방하고 1차권선에 정격전압을 가할 때 측정되는 1차측 입력을 이용해서 구할 수 있다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "변압기 철손"
+    course2015: 전기기기
+related: []
+hint: "철손은 자속에 따라 정해지는 손실이며 히스테리시스손과 와전류손으로 나뉜다. 변압기 시험법이 각각 무엇을 재는지도 떠올린다."
+firstIdea: "손실이 전류에 좌우되는지 자속에 좌우되는지부터 가른다."
+steps:
+  - title: "철손의 성질을 확인한다"
+    body: "철손은 자속에 의해 생겨 부하전류와 거의 무관하다. 부하전류의 제곱에 비례하는 것은 동손이다."
+    why: "그래서 ①은 틀리다."
+  - title: "주파수와 재료를 본다"
+    body: "전압이 일정하면 $B_m$이 $1/f$에 비례해 와전류손($f^2B_m^2$)은 주파수와 무관하다. 규소를 넣으면 전기저항이 높아져 와전류손이 줄어든다."
+    why: "②와 ③은 각각 이 관계와 어긋난다."
+  - title: "시험법을 고른다"
+    body: "2차를 개방하고 정격전압을 가하는 무부하시험에서는 전류가 작아 입력이 대부분 철손이다. 답은 ④이다."
+    why: "단락시험은 동손을 구하는 시험이다."
+pitfalls:
+  - "전압이 일정할 때 주파수가 오르면 줄어드는 것은 히스테리시스손인데, 이를 와전류손과 혼동하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

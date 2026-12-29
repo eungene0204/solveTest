@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.0468, 0.988, 0.3271]
+problem:
+  body: "그림은 정류 중인 직류기 전기자 코일에서의 전류($I_a$) 변화를 나타낸다. 그림의 실선과 같이 전류가 변화할 때, 이에 대한 설명으로 옳은 것은? (단, $T$는 정류 주기이다) 실선은 $+I_a$에서 정류 초기에 급하게 떨어져 0을 일찍 지나고, $T$에서 완만하게 $-I_a$에 닿는다."
+  choices:
+    - "정류전압이 이상적인 경우에 나타난다."
+    - "정류전압이 리액턴스 전압보다 클 경우에 나타난다."
+    - "브러시 후단에서 전류의 변화가 높게 나타난다."
+    - "브러시 접촉면에 대한 전류밀도가 균일하다."
+  passage: 2026-local9-cs-elec-machines-13
+  passageOnly: true
+format: choice
+answer:
+  value: "정류전압이 리액턴스 전압보다 클 경우에 나타난다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "직류기 정류곡선"
+    course2015: 전기기기
+related: []
+hint: "직선정류를 기준으로, 전류가 정류 주기의 앞쪽과 뒤쪽 중 어디에서 급하게 바뀌는지 본다."
+firstIdea: "곡선이 직선정류보다 앞서는지 뒤지는지 판단한다."
+steps:
+  - title: "곡선의 종류를 읽는다"
+    body: "전류가 직선보다 먼저 떨어져 정류 초기에 급하게 변한다. 이는 과정류이다."
+    why: "직선정류라면 $+I_a$에서 $-I_a$까지 일정한 기울기로 변한다."
+  - title: "원인을 판단한다"
+    body: "보극 등이 만드는 정류전압이 리액턴스 전압보다 지나치게 크면 전류 반전이 앞당겨진다. ②가 옳다."
+    why: "정류전압은 리액턴스 전압을 상쇄하는 방향이라 남는 만큼 전류를 빨리 바꾼다."
+  - title: "다른 선지를 지운다"
+    body: "변화가 급한 곳은 정류 초기(브러시 전단)이고 전류밀도도 고르지 않다. ①③④는 틀리다."
+    why: "전류밀도가 균일한 것은 직선정류이다."
+pitfalls:
+  - "과정류와 부족정류의 급변 위치(전단과 후단)를 뒤바꾸는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

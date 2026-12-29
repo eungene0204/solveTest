@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 19
+paperType: d
+paperPage: 3
+paperCrop: [0.503, 0.0465, 0.988, 0.1792]
+problem:
+  body: "단상변압기 1차측 권수를 2배로 증가했을 때, 변압기 여자전류의 크기는 몇 배가 되는가? (단, 변압기 철심의 크기, 권선저항, 인가전압, 전원 주파수는 동일하며, 철심 포화는 없다)"
+  choices:
+    - "0.25"
+    - "0.50"
+    - "2.0"
+    - "4.0"
+  passage: 2026-local9-cs-elec-machines-19
+  passageOnly: true
+format: choice
+answer:
+  value: "0.25"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "변압기 여자전류"
+    course2015: 전기기기
+related: []
+hint: "여자 인덕턴스가 권수와 어떤 관계인지 자기회로로 생각한다."
+firstIdea: "인가전압이 같으면 자속이 어떻게 달라지는지, 그 자속에 필요한 기자력은 얼마인지 본다."
+steps:
+  - title: "자속 변화를 구한다"
+    body: "$V\\approx 4.44fN\\Phi_m$에서 전압과 주파수가 같으므로 권수가 2배면 $\\Phi_m$은 절반이다."
+    why: "인가전압이 유도기전력과 평형을 이룬다."
+  - title: "필요한 전류를 구한다"
+    body: "포화가 없으면 $NI=\\Phi\\mathcal{R}$이다. 기자력은 절반이 필요하고 권수는 2배이므로 전류는 $1/4$배이다. 답은 ①이다."
+    why: "같은 내용을 $L\\propto N^2$, $I=V/(\\omega L)$로도 확인할 수 있다."
+pitfalls:
+  - "자속이 절반이 되는 것만 반영해 0.50배로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

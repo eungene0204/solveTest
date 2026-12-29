@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.4094, 0.497, 0.507]
+problem:
+  body: "직류 분권발전기에 대한 설명으로 옳은 것은? (단, 회전수는 일정하다)"
+  choices:
+    - "계자저항의 크기를 임계저항보다 크게 한다."
+    - "부하전류가 증가할수록 단자전압은 상승한다."
+    - "계자저항을 크게 할수록 발생자속이 상승한다."
+    - "철심의 잔류자속이 없으면 단자전압은 발생하지 않는다."
+  passage: 2026-local9-cs-elec-machines-11
+  passageOnly: true
+format: choice
+answer:
+  value: "철심의 잔류자속이 없으면 단자전압은 발생하지 않는다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "직류 분권발전기 자여자"
+    course2015: 전기기기
+related: []
+hint: "분권발전기의 자여자 과정과 무부하 포화곡선·계자저항선의 관계를 떠올린다."
+firstIdea: "자여자로 전압이 쌓이는 조건을 하나씩 점검한다."
+steps:
+  - title: "전압 확립의 출발점을 본다"
+    body: "분권발전기는 잔류자속으로 생긴 작은 기전력이 계자전류를 흘리고, 그 전류가 자속을 키우며 전압이 확립된다. 잔류자속이 없으면 시작할 수 없어 ④가 옳다."
+    why: "계자를 따로 여자하는 전원이 없기 때문이다."
+  - title: "나머지 조건을 확인한다"
+    body: "전압이 확립되려면 계자저항이 임계저항보다 작아야 한다. 계자저항이 커지면 계자전류와 자속이 줄고, 부하가 늘면 전압강하로 단자전압이 낮아진다."
+    why: "①②③은 이 관계가 모두 반대로 되어 있다."
+pitfalls:
+  - "임계저항보다 큰 계자저항에서도 전압이 확립된다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

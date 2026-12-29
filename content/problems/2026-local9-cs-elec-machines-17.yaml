@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 17
+paperType: d
+paperPage: 3
+paperCrop: [0.012, 0.355, 0.497, 0.4876]
+problem:
+  body: "출력 100 [kW], 단자전압 100 [V]의 직류 타여자발전기가 있다. 전기자권선의 저항이 0.005 [Ω]일 때 전압변동률[%]은? (단, 전기자반작용과 브러시에 의한 전압강하는 무시한다)"
+  choices:
+    - "3"
+    - "4"
+    - "5"
+    - "6"
+  passage: 2026-local9-cs-elec-machines-17
+  passageOnly: true
+format: choice
+answer:
+  value: "5"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "직류 타여자발전기 전압변동률"
+    course2015: 전기기기
+related: []
+hint: "전압변동률은 무부하 전압과 정격 전압의 차를 정격 전압으로 나눈 값이다."
+firstIdea: "출력에서 정격전류를 먼저 구한다."
+steps:
+  - title: "정격전류를 구한다"
+    body: "$I=P/V=100{,}000/100=1000$ [A]이다. 타여자이므로 전기자전류도 1000 [A]이다."
+    why: "타여자발전기는 계자전류를 전기자에서 가져오지 않는다."
+  - title: "무부하 전압을 구한다"
+    body: "$V_0=E=V+I_aR_a=100+1000\\times 0.005=105$ [V]이다."
+    why: "무부하에서는 전압강하가 없어 단자전압이 기전력과 같다."
+  - title: "변동률을 계산한다"
+    body: "$(105-100)/100\\times 100=5$ [%]이다. 답은 ③이다."
+    why: "기준은 정격 단자전압 100 [V]이다."
+pitfalls:
+  - "분모를 무부하 전압 105 [V]로 잡는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

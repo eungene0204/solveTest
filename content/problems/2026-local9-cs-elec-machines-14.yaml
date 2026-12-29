@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 14
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.4662, 0.988, 0.6006]
+problem:
+  body: "부하가 저항인 단상 반파다이오드 정류기에 대한 설명으로 옳은 것은? (단, 입력전압은 $v=V_m\\sin\\omega t$이다)"
+  choices:
+    - "출력전압의 평균값은 $\\frac{V_m}{2}$이다."
+    - "반파정류기는 전파정류기에 비해 효율이 높다."
+    - "반파정류기의 출력전류는 입력전압의 반주기 동안만 흐른다."
+    - "반파정류기의 출력전압 주파수는 입력전압 주파수의 두 배이다."
+  passage: 2026-local9-cs-elec-machines-14
+  passageOnly: true
+format: choice
+answer:
+  value: "반파정류기의 출력전류는 입력전압의 반주기 동안만 흐른다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "단상 반파정류회로"
+    course2015: 전기기기
+related: []
+hint: "다이오드가 어느 극성에서 도통하는지 떠올리고 출력 파형을 한 주기 동안 그려 본다."
+firstIdea: "한 주기의 출력 파형을 그린다."
+steps:
+  - title: "파형을 그린다"
+    body: "다이오드는 순방향인 양의 반주기에만 도통하므로 저항 부하의 전류도 그 반주기에만 흐른다. ③이 옳다."
+    why: "음의 반주기에는 다이오드가 역바이어스되어 차단된다."
+  - title: "나머지를 계산한다"
+    body: "평균값은 $V_m/\\pi$이다. 출력 주파수는 입력과 같고, 정류효율은 반파가 약 40.6%, 전파가 약 81.2%이다."
+    why: "반주기만 사용하므로 평균과 효율이 모두 작다."
+pitfalls:
+  - "전파정류의 주파수 2배 특성을 반파에도 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

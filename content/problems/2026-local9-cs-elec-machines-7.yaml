@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.5172, 0.988, 0.6326]
+problem:
+  body: "직류 분권전동기의 부하가 증가할 때, 이에 대한 설명으로 옳은 것은? (단, 단자전압과 계자저항은 일정하다)"
+  choices:
+    - "전동기의 속도가 증가한다."
+    - "전동기의 전류가 증가한다."
+    - "전동기의 토크가 일정하다."
+    - "전동기의 역기전력이 일정하다."
+  passage: 2026-local9-cs-elec-machines-7
+  passageOnly: true
+format: choice
+answer:
+  value: "전동기의 전류가 증가한다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "직류 분권전동기 부하 특성"
+    course2015: 전기기기
+related: []
+hint: "토크 식 $T=k\\phi I_a$와 전압 식 $E=V-I_aR_a$를 함께 놓고 본다."
+firstIdea: "계자전류가 일정하면 자속이 일정하다는 점에서 출발한다."
+steps:
+  - title: "토크와 전류를 연결한다"
+    body: "단자전압과 계자저항이 일정하므로 자속이 일정하다. 부하가 늘면 필요한 토크가 커져 전기자전류가 늘어난다. ②가 옳고 ③은 틀리다."
+    why: "자속이 일정하면 토크는 전기자전류에 비례한다."
+  - title: "역기전력과 속도를 확인한다"
+    body: "전류가 늘면 $E=V-I_aR_a$가 줄고, 속도 $N=E/(k\\phi)$도 조금 줄어든다. ①과 ④는 틀리다."
+    why: "분권전동기는 속도 변화가 작을 뿐 일정하지는 않다."
+pitfalls:
+  - "정속도 특성이라는 말을 속도와 역기전력이 전혀 변하지 않는 것으로 받아들이는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

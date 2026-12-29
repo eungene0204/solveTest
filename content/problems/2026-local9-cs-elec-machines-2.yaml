@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.2818, 0.497, 0.3965]
+problem:
+  body: "주파수 60 [Hz], 슬립 5 [%], 회전수 855 [rpm]인 유도전동기의 극수는?"
+  choices:
+    - "6"
+    - "8"
+    - "10"
+    - "12"
+  passage: 2026-local9-cs-elec-machines-2
+  passageOnly: true
+format: choice
+answer:
+  value: "8"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "유도전동기 슬립과 동기속도"
+    course2015: 전기기기
+related: []
+hint: "회전자 속도는 동기속도보다 슬립 비율만큼 느리다."
+firstIdea: "회전수와 슬립으로 동기속도를 거꾸로 구한다."
+steps:
+  - title: "동기속도를 구한다"
+    body: "$N=(1-s)N_s$이므로 $N_s=855/0.95=900$ [rpm]이다."
+    why: "극수는 회전자 속도가 아니라 동기속도와 직접 연결된다."
+  - title: "극수를 구한다"
+    body: "$N_s=120f/P$에서 $P=120\\times 60/900=8$극이다. 답은 ②이다."
+    why: "주파수가 주어졌으므로 동기속도 식에서 극수만 남는다."
+pitfalls:
+  - "855 [rpm]을 동기속도로 그대로 넣어 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

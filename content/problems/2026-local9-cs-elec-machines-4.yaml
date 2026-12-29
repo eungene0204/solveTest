@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.7566, 0.497, 0.8722]
+problem:
+  body: "동기전동기의 역률 조정에 대한 설명으로 옳지 않은 것은? (단, 단자전압과 출력은 일정하며, 역률 1로 운전 중이다)"
+  choices:
+    - "계자전류를 증가시키면 부하각은 감소한다."
+    - "계자전류를 감소시키면 역기전력은 감소한다."
+    - "계자전류를 증가시키면 뒤진역률이 된다."
+    - "계자전류를 감소시키면 전기자전류는 점차 증가한다."
+  passage: 2026-local9-cs-elec-machines-4
+  passageOnly: true
+format: choice
+answer:
+  value: "계자전류를 증가시키면 뒤진역률이 된다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "동기전동기 위상특성(V곡선)"
+    course2015: 전기기기
+related: []
+hint: "동기전동기의 V곡선에서 역률 1 지점을 기준으로 여자를 늘리거나 줄일 때 전기자전류의 위상이 어떻게 바뀌는지 떠올린다."
+firstIdea: "부족여자와 과여자 중 어느 쪽인지 먼저 판단한다."
+steps:
+  - title: "기전력과 부하각의 관계를 본다"
+    body: "계자전류를 늘리면 역기전력 $E$가 커진다. 출력 $P=(VE/X_s)\\sin\\delta$가 일정하므로 $E$가 커지면 부하각 $\\delta$는 줄고, 줄이면 $E$가 작아진다."
+    why: "①과 ②는 이 관계로 옳음을 확인할 수 있다."
+  - title: "역률의 방향을 정한다"
+    body: "역률 1에서 계자를 늘리면 과여자가 되어 앞선 전류가 흐르고, 줄이면 부족여자로 뒤진 전류가 흐른다. 따라서 ③이 옳지 않다."
+    why: "V곡선의 오른쪽은 진상, 왼쪽은 지상 영역이다."
+  - title: "전류 크기를 확인한다"
+    body: "전기자전류는 역률 1에서 최소이므로 계자를 줄이면 다시 커진다. ④는 옳다."
+    why: "출력이 같을 때 무효분이 생기면 전류의 크기가 늘어난다."
+pitfalls:
+  - "발전기의 역률 특성과 방향을 뒤바꿔 기억하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

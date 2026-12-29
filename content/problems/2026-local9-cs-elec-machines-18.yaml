@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 18
+paperType: d
+paperPage: 3
+paperCrop: [0.012, 0.6706, 0.497, 0.8213]
+problem:
+  body: "4극 36슬롯, 3상 동기발전기의 기본파에 대한 단절계수가 $\\sin\\left(\\frac{7\\pi}{18}\\right)$일 때, 전기자 코일의 피치값은?"
+  choices:
+    - "$\\frac{7}{9}$"
+    - "3"
+    - "$\\frac{9}{2}$"
+    - "7"
+  passage: 2026-local9-cs-elec-machines-18
+  passageOnly: true
+format: choice
+answer:
+  value: "7"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "단절권 계수"
+    course2015: 전기기기
+related: []
+hint: "단절계수를 코일 간격과 극 간격의 비 $\\beta$로 나타내는 식을 떠올린다."
+firstIdea: "$\\beta$를 먼저 구하고, 문항이 묻는 피치가 무엇인지 확인한다."
+steps:
+  - title: "단절비를 구한다"
+    body: "$k_p=\\sin(\\beta\\pi/2)$와 비교하면 $\\beta\\pi/2=7\\pi/18$이므로 $\\beta=7/9$이다."
+    why: "$\\beta$는 코일 간격을 극 간격으로 나눈 값이다."
+  - title: "극 간격을 구한다"
+    body: "극 간격은 $36/4=9$슬롯이다."
+    why: "한 극이 차지하는 슬롯 수가 전절권의 코일 간격이다."
+  - title: "코일 피치를 구한다"
+    body: "코일 간격은 $9\\times 7/9=7$슬롯이다. 답은 ④이다."
+    why: "극수와 슬롯 수가 주어졌으므로 피치를 슬롯 수로 묻는 것으로 본다. $7/9$은 극 간격에 대한 비이다."
+pitfalls:
+  - "단절비 $7/9$에서 멈추는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

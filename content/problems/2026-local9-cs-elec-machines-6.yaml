@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.2813, 0.988, 0.3969]
+problem:
+  body: "변압기의 효율이 최대가 되는 조건으로 옳은 것은? (단, 2차측 단자전압은 일정하며, 부하는 전부하이다)"
+  choices:
+    - "역률이 1이고, 동손과 철손이 같을 때"
+    - "역률이 1이고, 동손이 철손의 0.5배일 때"
+    - "역률이 1이고, 철손이 동손의 0.5배일 때"
+    - "역률과는 상관없이 동손과 철손이 최대일 때"
+  passage: 2026-local9-cs-elec-machines-6
+  passageOnly: true
+format: choice
+answer:
+  value: "역률이 1이고, 동손과 철손이 같을 때"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "변압기 최대효율 조건"
+    course2015: 전기기기
+related: []
+hint: "손실을 부하와 무관한 고정손과 부하전류에 따라 변하는 가변손으로 나누고, 효율 식을 부하전류로 미분한 결과를 떠올린다."
+firstIdea: "고정손과 가변손의 관계, 그리고 출력과 역률의 관계를 함께 본다."
+steps:
+  - title: "손실 조건을 구한다"
+    body: "철손을 $P_i$, 동손을 $P_c$라 하면 효율은 $\\eta=P/(P+P_i+P_c)$이다. 분자와 분모를 전류 $I$로 나누면 $P_i/I$와 $P_c/I$의 합이 최소일 때 효율이 최대이고, 두 항의 곱이 일정하므로 $P_i=P_c$일 때이다."
+    why: "곱이 일정한 두 양의 합은 두 값이 같을 때 최소이다."
+  - title: "역률 조건을 더한다"
+    body: "손실이 같은 전류에서 출력 $V_2I_2\\cos\\theta$는 역률이 1일 때 가장 크다. 답은 ①이다."
+    why: "출력이 클수록 같은 손실의 비중이 작아진다."
+pitfalls:
+  - "손실이 클수록 출력도 크다고 보고 ‘손실 최대’ 조건을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

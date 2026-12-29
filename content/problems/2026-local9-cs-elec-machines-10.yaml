@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 10
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.228, 0.497, 0.3431]
+problem:
+  body: "변압기 1차권선에 유기되는 전압에 대한 설명으로 옳은 것은? (단, 1차측 인가전압의 크기는 일정하다)"
+  choices:
+    - "주파수와 권수에 비례한다."
+    - "주파수와 권수에 반비례한다."
+    - "주파수에 비례하고 권수에 반비례한다."
+    - "주파수에 반비례하고 권수에 비례한다."
+  passage: 2026-local9-cs-elec-machines-10
+  passageOnly: true
+format: choice
+answer:
+  value: "주파수와 권수에 비례한다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "변압기 유도기전력"
+    course2015: 전기기기
+related: []
+hint: "변압기의 유도기전력 실효값 식에 어떤 양들이 곱해지는지 떠올린다."
+firstIdea: "유도기전력 식의 형태를 그대로 확인한다."
+steps:
+  - title: "기전력 식을 쓴다"
+    body: "정현파에서 1차 유도기전력의 실효값은 $E_1=4.44fN_1\\Phi_m$이다."
+    why: "패러데이 법칙에서 정현파 자속의 시간 변화율이 주파수에 비례한다."
+  - title: "식의 비례 관계를 읽는다"
+    body: "자속 $\\Phi_m$을 같게 두고 읽으면 $E_1$은 주파수와 권수에 비례한다. 출제 의도에 따른 답은 ①이다."
+    why: "선지는 식에 들어 있는 $f$, $N_1$의 관계를 묻는다."
+  - title: "조건의 뜻을 짚는다"
+    body: "인가전압이 실제로 일정하면 $E_1$도 거의 일정하고, $f$나 $N_1$을 늘리면 그만큼 $\\Phi_m$이 줄어든다. 문항의 조건 표현은 이 점에서 엄밀하지 않다."
+    why: "19번처럼 인가전압이 고정된 상황에서는 자속이 따라 변한다는 점을 구분해야 한다."
+pitfalls:
+  - "인가전압이 일정한 상황에서 주파수를 올리면 1차 전압 자체가 커진다고 이해하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

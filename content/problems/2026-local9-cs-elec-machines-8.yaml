@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 8
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.7562, 0.988, 0.8533]
+problem:
+  body: "권선형 유도전동기에만 사용되는 속도 제어 방법은?"
+  choices:
+    - "전압 제어 방식"
+    - "주파수 제어 방식"
+    - "극수 변환 방식"
+    - "2차여자 제어 방식"
+  passage: 2026-local9-cs-elec-machines-8
+  passageOnly: true
+format: choice
+answer:
+  value: "2차여자 제어 방식"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "유도전동기 속도 제어"
+    course2015: 전기기기
+related: []
+hint: "농형과 권선형 유도전동기의 회전자 구조 차이를 떠올린다."
+firstIdea: "각 방법이 전동기의 어느 부분을 조작하는지 구분한다."
+steps:
+  - title: "제어 대상을 구분한다"
+    body: "전압과 주파수는 1차 전원에서 바꾸고, 극수 변환은 주로 농형에서 고정자 결선을 바꿔 쓴다."
+    why: "이 방법들은 2차 회로에 접근하지 않아도 된다."
+  - title: "2차 회로를 쓰는 방법을 고른다"
+    body: "2차여자법은 슬립링으로 2차 회로에 슬립 주파수의 전압을 넣어 속도를 바꾼다. 권선형에서만 가능하므로 답은 ④이다."
+    why: "농형 회전자는 도체가 단락되어 외부 전압을 넣을 단자가 없다."
+pitfalls:
+  - "극수 변환을 권선형 전용으로 착각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

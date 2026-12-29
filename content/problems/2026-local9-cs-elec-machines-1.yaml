@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.0979, 0.497, 0.2151]
+problem:
+  body: "전기자권선이 단중 중권으로 감긴 4극 직류전동기의 총전기자전류 $I_a$가 32 [A]라면, 각 병렬회로에 흐르는 전류 $i_a$ [A]는?"
+  choices:
+    - "2"
+    - "4"
+    - "8"
+    - "16"
+  passage: 2026-local9-cs-elec-machines-1
+  passageOnly: true
+format: choice
+answer:
+  value: "8"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "직류기 전기자권선"
+    course2015: 전기기기
+related: []
+hint: "전기자권선은 감는 방식에 따라 브러시 사이에 생기는 병렬회로 수가 정해지는 규칙이 있다."
+firstIdea: "권선 방식에서 병렬회로 수를 먼저 정한다."
+steps:
+  - title: "병렬회로 수를 정한다"
+    body: "단중 중권은 병렬회로 수 $a$가 극수 $P$와 같다. 따라서 $a=4$이다."
+    why: "파권은 극수와 상관없이 $a=2$이므로 권선 방식을 먼저 확인해야 한다."
+  - title: "전류를 나눈다"
+    body: "총전기자전류가 병렬회로에 고르게 나뉘므로 $i_a=I_a/a=32/4=8$ [A]이다. 답은 ③이다."
+    why: "병렬회로는 구성이 같아 전류가 균등하게 분담된다."
+pitfalls:
+  - "파권의 $a=2$를 적용해 16 [A]로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

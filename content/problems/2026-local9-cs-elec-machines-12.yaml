@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 12
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.5727, 0.497, 0.9168]
+problem:
+  body: "3상 동기발전기 두 대의 전기자 결선이 각각 (가), (나)와 같이 구성되어 있다. 하나의 코일에서 발생하는 기전압을 $E$라고 하면, (가)의 선간전압은 (나)의 선간전압에 비해 몇 배가 되는가? (가)는 각 변에 코일 2개를 직렬로 둔 Δ결선이고, (나)는 각 상에 코일 2개를 병렬로 둔 Y결선이다."
+  choices:
+    - "$\\frac{1}{\\sqrt{3}}$"
+    - "$\\frac{\\sqrt{2}}{2}$"
+    - "$\\frac{\\sqrt{3}}{2}$"
+    - "$\\frac{2}{\\sqrt{3}}$"
+  passage: 2026-local9-cs-elec-machines-12
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\frac{2}{\\sqrt{3}}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "동기발전기 전기자 결선"
+    course2015: 전기기기
+related: []
+hint: "각 상에서 코일이 직렬인지 병렬인지 먼저 읽고, 결선 방식에 따른 선간전압과 상전압의 관계를 적용한다."
+firstIdea: "두 그림의 상전압을 각각 구한 뒤 선간전압으로 바꾼다."
+steps:
+  - title: "(가)의 선간전압"
+    body: "Δ결선의 한 변에 코일 2개가 직렬이므로 상전압은 $2E$이다. Δ결선은 선간전압이 상전압과 같아 $2E$이다."
+    why: "직렬 코일의 기전압은 더해진다."
+  - title: "(나)의 선간전압"
+    body: "Y결선의 한 상에 코일 2개가 병렬이므로 상전압은 $E$이고 선간전압은 $\\sqrt{3}E$이다."
+    why: "병렬 코일은 전압이 늘지 않고 전류 용량만 늘어난다."
+  - title: "비를 구한다"
+    body: "$2E/(\\sqrt{3}E)=2/\\sqrt{3}$이다. 답은 ④이다."
+    why: "묻는 것은 (나)에 대한 (가)의 비이다."
+pitfalls:
+  - "병렬 코일의 전압까지 더해 (나)의 상전압을 $2E$로 잡는 실수."
+  - "분자와 분모를 바꾸는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

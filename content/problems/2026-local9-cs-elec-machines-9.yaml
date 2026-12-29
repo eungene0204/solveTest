@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-machines, part: elective}
+number: 9
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.0465, 0.497, 0.1612]
+problem:
+  body: "지하철 견인용으로 사용되는 유도전동기의 역상제동에 대한 슬립(s) 구간으로 옳은 것은?"
+  choices:
+    - "$s>1$"
+    - "$0<s<1$"
+    - "$s<0$"
+    - "$s=0$"
+  passage: 2026-local9-cs-elec-machines-9
+  passageOnly: true
+format: choice
+answer:
+  value: "$s>1$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "유도전동기 제동과 슬립"
+    course2015: 전기기기
+related: []
+hint: "슬립 정의 $s=(N_s-N)/N_s$에서 회전자계의 방향과 회전자의 회전 방향 관계를 따져 본다."
+firstIdea: "상 순서를 바꾼 직후 회전자계와 회전자의 방향을 비교한다."
+steps:
+  - title: "역상제동의 상태를 그린다"
+    body: "전원의 두 상을 바꾸면 회전자계가 반대로 돌지만 회전자는 관성으로 원래 방향으로 돈다."
+    why: "회전자와 자계가 서로 반대 방향이라 강한 제동토크가 생긴다."
+  - title: "슬립을 계산한다"
+    body: "자계 방향을 양으로 잡으면 $N<0$이므로 $s=(N_s-N)/N_s>1$이다. 답은 ①이다."
+    why: "$0<s<1$은 전동기, $s<0$은 발전기(회생제동) 영역이다."
+pitfalls:
+  - "역상제동을 회생제동의 $s<0$ 영역과 혼동하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기기기 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
