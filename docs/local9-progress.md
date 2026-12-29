@@ -27,5 +27,6 @@
 - [x] 2026 공업화학 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 과목 키 `cs-ind-chem`, 문제지 사본 `.cache/papers/2026-local9-cs-ind-chem.pdf`(2쪽)
 - [x] 2026 공중보건 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 새 과목 키 `cs-public-health`, 문제지 사본 `.cache/papers/2026-local9-cs-public-health.pdf`(2쪽)
 - [x] 2026 기계설계 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-mech-design.pdf`(2쪽)
+- [x] 2026 기계일반 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-mech-general.pdf`(2쪽)
 - [ ] 2026 나머지 전문과목: 정답표 연번(가나다) 순으로 진행
 - [ ] 2025년도 이전(공통과목 → 전문과목)

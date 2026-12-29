@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-general, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.022, 0.098, 0.500, 0.202]
+problem:
+  body: "전기저항 용접의 종류에 해당하지 않는 것은?"
+  choices:
+    - "점(spot) 용접"
+    - "심(seam) 용접"
+    - "테르밋(thermit) 용접"
+    - "프로젝션(projection) 용접"
+  passage: 2026-local9-cs-mech-general-1
+  passageOnly: true
+format: choice
+answer:
+  value: "테르밋(thermit) 용접"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "용접법의 분류"
+    course2015: 기계일반
+related: []
+hint: "전기저항 용접은 접합면에 전류를 흘려 생기는 저항열과 가압력으로 붙인다. 각 용접이 열을 어디에서 얻는지 떠올린다."
+firstIdea: "용접법을 열원에 따라 나눠 본다."
+steps:
+  - title: "저항 용접의 열원을 확인한다"
+    body: "전기저항 용접은 모재에 전류를 흘릴 때 생기는 저항열 $Q=I^2Rt$와 가압력을 이용한다."
+    why: "열원이 저항열인지가 분류 기준이다."
+  - title: "열원이 다른 것을 찾는다"
+    body: "점·심·프로젝션 용접은 저항 용접이다. 테르밋 용접은 알루미늄 분말과 산화철의 화학 반응열을 이용한다. 답은 ③이다."
+    why: "테르밋 반응은 전기를 쓰지 않는 발열 반응이라 철도 레일 접합 등에 쓴다."
+pitfalls:
+  - "용접이라는 이름만 보고 열원을 따지지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

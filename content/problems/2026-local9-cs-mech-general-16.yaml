@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-general, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.509, 0.500, 0.621]
+problem:
+  body: "고속가공을 위한 요구조건에 해당하지 않는 것은?"
+  choices:
+    - "높은 이송 속도"
+    - "낮은 주축 회전수"
+    - "고속 칩(chip) 처리장치"
+    - "고압 냉각유(coolant) 공급 장치"
+  passage: 2026-local9-cs-mech-general-16
+  passageOnly: true
+format: choice
+answer:
+  value: "낮은 주축 회전수"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "고속가공의 조건"
+    course2015: 기계일반
+related: []
+hint: "고속가공은 생산성과 표면 품질을 함께 높이려는 방식이다. 이때 기계에 필요한 성능을 점검한다."
+firstIdea: "고속가공에서 기계가 감당해야 할 것을 구동·칩·열로 나눠 본다."
+steps:
+  - title: "절삭 속도 식을 본다"
+    body: "$V=\\dfrac{\\pi DN}{1000}$이므로 절삭 속도를 높이려면 주축 회전수 $N$이 커야 한다."
+    why: "공구 지름이 같으면 회전수가 속도를 정한다."
+  - title: "나머지 조건을 확인한다"
+    body: "빠른 이송, 많은 칩의 신속한 배출, 고압 냉각이 함께 필요하다. 낮은 회전수는 조건에 반하므로 답은 ②이다."
+    why: "칩이 빠르게 많이 생겨 처리와 냉각이 중요해진다."
+pitfalls:
+  - "발문이 해당하지 않는 것을 묻는 점을 놓치는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-general, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.046, 0.500, 0.158]
+problem:
+  body: "금속의 2차원 직교 절삭 이론에 대한 설명으로 옳은 것은?"
+  choices:
+    - "칩의 속도는 절삭 속도보다 크다."
+    - "전단각이 커지면 절삭력이 감소한다."
+    - "절삭비(cutting ratio)는 항상 1보다 크다."
+    - "공구의 경사각이 감소하면 전단각은 커진다."
+  passage: 2026-local9-cs-mech-general-13
+  passageOnly: true
+format: choice
+answer:
+  value: "전단각이 커지면 절삭력이 감소한다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "직교 절삭과 전단각"
+    course2015: 기계일반
+related: []
+hint: "직교 절삭에서는 절삭 깊이, 칩 두께, 전단각, 경사각이 기하적으로 연결된다. 이 관계로 각 선지를 확인한다."
+firstIdea: "칩이 만들어지는 단면을 그리고 각 기호를 표시한다."
+steps:
+  - title: "절삭비와 칩 속도를 확인한다"
+    body: "칩 두께 $t_c$는 절삭 깊이 $t_0$보다 두꺼워지므로 $r=t_0/t_c<1$이고, $V_c=rV$라서 칩 속도는 절삭 속도보다 작다. 따라서 ①, ③은 틀리다."
+    why: "체적이 일정해 칩이 두꺼워지면 느리게 흐른다."
+  - title: "전단각의 영향을 본다"
+    body: "전단면 넓이는 $1/\\sin\\phi$에 비례하므로 전단각 $\\phi$가 커지면 전단면이 작아져 절삭력이 감소한다. 경사각이 감소하면 전단각도 작아지므로 ④는 틀리다. 답은 ②이다."
+    why: "전단해야 할 면적이 작을수록 필요한 힘이 작다."
+pitfalls:
+  - "절삭비를 $t_c/t_0$로 거꾸로 정의하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

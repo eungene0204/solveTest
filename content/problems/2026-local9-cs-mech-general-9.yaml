@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-general, part: elective}
+number: 9
+paperType: d
+paperPage: 1
+paperCrop: [0.502, 0.366, 0.988, 0.549]
+problem:
+  body: "평벨트로 연결된 원동축 풀리와 종동축 풀리가 각각 250 rpm, 500 rpm으로 회전하고 있다. 종동축 풀리의 지름이 200 mm일 때, 원동축 풀리의 지름[mm]은? (단, 벨트의 두께는 고려하지 않으며, 벨트와 풀리 사이의 미끄럼은 없다)"
+  choices:
+    - "100"
+    - "200"
+    - "250"
+    - "400"
+  passage: 2026-local9-cs-mech-general-9
+  passageOnly: true
+format: choice
+answer:
+  value: "400"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "벨트 전동의 속도비"
+    course2015: 기계일반
+related: []
+hint: "미끄럼이 없으면 벨트의 선속도는 두 풀리에서 같다."
+firstIdea: "두 풀리의 원주 속도를 같다고 놓는다."
+steps:
+  - title: "속도 관계를 세운다"
+    body: "$\\pi D_1N_1=\\pi D_2N_2$이므로 $D_1N_1=D_2N_2$이다."
+    why: "벨트가 미끄러지지 않아 두 풀리의 원주 속도가 벨트 속도와 같다."
+  - title: "값을 대입한다"
+    body: "$D_1\\times250=200\\times500$에서 $D_1=400$ mm이다. 답은 ④이다."
+    why: "느리게 도는 쪽의 풀리가 더 크다."
+pitfalls:
+  - "회전수와 지름을 비례로 놓아 100 mm를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

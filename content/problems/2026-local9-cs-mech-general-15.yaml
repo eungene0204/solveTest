@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-general, part: elective}
+number: 15
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.333, 0.500, 0.488]
+problem:
+  body: "스프링 A와 스프링 상수가 6 N/mm인 스프링 B를 직렬로 연결하여 180 N의 하중을 가하니 90 mm가 늘어났다. 스프링 A와 스프링 B를 병렬로 연결하여 같은 하중을 가하면 늘어나는 길이[mm]는?"
+  choices:
+    - "20"
+    - "30"
+    - "40"
+    - "50"
+  passage: 2026-local9-cs-mech-general-15
+  passageOnly: true
+format: choice
+answer:
+  value: "20"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "스프링의 직렬·병렬 연결"
+    course2015: 기계일반
+related: []
+hint: "직렬에서는 늘어난 길이가 더해지고, 병렬에서는 늘어난 길이가 같다."
+firstIdea: "직렬 조건에서 A의 스프링 상수를 먼저 구한다."
+steps:
+  - title: "직렬 합성 상수를 구한다"
+    body: "$k_s=\\dfrac{180}{90}=2$ N/mm이고 $\\dfrac{1}{2}=\\dfrac{1}{k_A}+\\dfrac{1}{6}$에서 $k_A=3$ N/mm이다."
+    why: "직렬은 두 스프링에 같은 하중이 걸려 변형량이 합해진다."
+  - title: "병렬 변형량을 구한다"
+    body: "$k_p=3+6=9$ N/mm이므로 $\\delta=\\dfrac{180}{9}=20$ mm이다. 답은 ①이다."
+    why: "병렬은 변형량이 같아 힘이 나뉘어 상수가 더해진다."
+pitfalls:
+  - "직렬과 병렬의 합성 공식을 바꿔 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

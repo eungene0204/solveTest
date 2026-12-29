@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-mech-general, part: elective}
+number: 17
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.642, 0.500, 0.753]
+problem:
+  body: "원심 펌프의 특성에 해당하지 않는 것은?"
+  choices:
+    - "유량은 펌프 회전수에 비례한다."
+    - "유량은 회전차 직경의 세제곱에 비례한다."
+    - "전양정은 펌프 회전수의 세제곱에 비례한다."
+    - "축동력은 펌프 회전수의 세제곱에 비례한다."
+  passage: 2026-local9-cs-mech-general-17
+  passageOnly: true
+format: choice
+answer:
+  value: "전양정은 펌프 회전수의 세제곱에 비례한다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "펌프의 상사법칙"
+    course2015: 기계일반
+related: []
+hint: "펌프의 상사법칙은 유량, 양정, 동력이 회전수와 직경의 몇 제곱에 비례하는지 정리한 것이다."
+firstIdea: "유량·양정·동력을 각각 회전수와 직경의 식으로 적는다."
+steps:
+  - title: "상사법칙을 쓴다"
+    body: "기하학적으로 닮은 펌프에서는 $Q\\propto ND^3$, $H\\propto N^2D^2$, $P\\propto N^3D^5$이다."
+    why: "속도가 $ND$에 비례한다는 데서 지수가 정해진다."
+  - title: "지수를 대조한다"
+    body: "전양정은 회전수의 제곱에 비례하므로 세제곱이라는 ③이 틀리다. 답은 ③이다."
+    why: "양정은 속도 수두라 속도의 제곱을 따른다."
+pitfalls:
+  - "회전수 지수 1, 2, 3의 순서를 섞는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 기계일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
