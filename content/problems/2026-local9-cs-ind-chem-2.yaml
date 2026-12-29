@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-ind-chem, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.26, 0.497, 0.372]
+problem:
+  body: "같은 조건에서 $\\mathrm{S_N2}$ 반응속도가 가장 빠른 것은?"
+  choices:
+    - "$\\mathrm{CH_3Br}$"
+    - "$\\mathrm{CH_3CH_2Br}$"
+    - "$\\mathrm{(CH_3)_2CHBr}$"
+    - "$\\mathrm{(CH_3)_3CBr}$"
+  passage: 2026-local9-cs-ind-chem-2
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\mathrm{CH_3Br}$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "SN2 반응의 입체 장애"
+    course2015: 공업화학
+related: []
+hint: "친핵체는 이탈기 반대쪽에서 탄소를 공격한다."
+firstIdea: "반응 탄소 주위가 덜 붐빌수록 빠르다."
+steps:
+  - title: "반응 방식을 떠올린다"
+    body: "$\\mathrm{S_N2}$는 친핵체가 뒤쪽에서 공격하고 이탈기가 동시에 떨어지는 한 단계 반응이다."
+    why: "전이 상태에 다섯 개의 결합이 모이므로 치환기가 많으면 불리하다."
+  - title: "입체 장애를 비교한다"
+    body: "속도는 메틸 > 1차 > 2차 > 3차 순이다. 메틸 브로마이드인 ①이 가장 빠르다."
+    why: "브롬이라는 이탈기가 같아 입체 장애만 비교하면 된다."
+pitfalls:
+  - "3차가 가장 빠른 것은 탄소 양이온을 거치는 $\\mathrm{S_N1}$이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 공업화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항 3건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

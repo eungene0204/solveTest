@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-ind-chem, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.098, 0.497, 0.245]
+problem:
+  body: "교대 공중합체의 구조로 옳은 것은? (단, A와 B는 서로 다른 반복 단위이다)"
+  choices:
+    - "A와 B가 불규칙한 순서로 이어진 사슬"
+    - "A와 B가 하나씩 번갈아 이어진 사슬"
+    - "A 블록 뒤에 B 블록이 이어진 사슬"
+    - "A 주사슬에 B 곁사슬이 붙은 사슬"
+  passage: 2026-local9-cs-ind-chem-1
+  passageOnly: true
+format: choice
+answer:
+  value: "A와 B가 하나씩 번갈아 이어진 사슬"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "공중합체의 구조"
+    course2015: 공업화학
+related: []
+hint: "'교대'는 두 단위가 어떤 순서로 놓이는지를 말한다."
+firstIdea: "A, B가 한 개씩 번갈아 나오는 배열을 찾는다."
+steps:
+  - title: "네 배열을 구분한다"
+    body: "①은 불규칙(랜덤), ②는 교대, ③은 블록, ④는 그라프트 공중합체다."
+    why: "이름은 반복 단위의 배열 방식으로 정해진다."
+  - title: "교대 배열을 고른다"
+    body: "-A-B-A-B-처럼 번갈아 이어진 ②가 정답이다."
+    why: "교대 공중합체는 A 옆에 항상 B가, B 옆에 항상 A가 온다."
+pitfalls:
+  - "①처럼 순서에 규칙이 없으면 랜덤 공중합체다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 공업화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항 3건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

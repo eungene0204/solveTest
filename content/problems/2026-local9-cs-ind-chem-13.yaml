@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-ind-chem, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.046, 0.497, 0.226]
+problem:
+  body: "카이랄 중심의 배열이 $R$인 분자는? 구조식은 ① 2-사이클로헥센-1-올(OH 점선 쐐기) ② 3-메틸-2-페닐-2-뷰탄올(OH 실선, 메틸 점선 쐐기) ③ 4-하이드록시-5-헥신-3-온(OH 실선 쐐기) ④ 2-플루오로-3-메틸-2-뷰탄올(F 실선 쐐기, OH 점선 쐐기)이다."
+  choices:
+    - "①의 분자"
+    - "②의 분자"
+    - "③의 분자"
+    - "④의 분자"
+  passage: 2026-local9-cs-ind-chem-13
+  passageOnly: true
+format: choice
+answer:
+  value: "④의 분자"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "카이랄 중심의 R/S 표시"
+    course2015: 공업화학
+related: []
+hint: "CIP 우선순위를 정하고 가장 낮은 치환기를 뒤로 보낸다."
+firstIdea: "원자 번호가 큰 원자부터 1, 2, 3 순위를 매긴다."
+steps:
+  - title: "①~③을 판정한다"
+    body: "① OH > 이중결합 쪽 탄소 > $\\mathrm{CH_2}$ > H이고, ② OH > 페닐 > 아이소프로필 > 메틸, ③ OH > C=O > C≡C > H이다. 우선순위를 따라 돌린 방향을 그림에서 읽으면 세 분자 모두 $S$다."
+    why: "①은 H가 앞을 향하므로 보이는 방향을 뒤집어 읽는다."
+  - title: "④를 확인한다"
+    body: "④는 F > OH > 아이소프로필 > 메틸이다. 그림에서 메틸은 종이면에 있으므로, 뒤를 향한 OH와 자리를 잠시 바꿔 읽는다. 이때 F → OH → 아이소프로필은 반시계 방향($S$)이고, 한 번 바꿨으므로 실제 배열은 $R$이다."
+    why: "F는 O보다 원자 번호가 커서 1순위다."
+  - title: "답을 고른다"
+    body: "$R$ 배열은 ④다."
+    why: "네 분자를 모두 확인하면 하나만 다르다."
+pitfalls:
+  - "가장 낮은 순위가 앞을 향하면 돌아가는 방향을 반대로 읽어야 한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 공업화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항 3건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

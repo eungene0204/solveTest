@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-ind-chem, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.046, 0.99, 0.192]
+problem:
+  body: "스타이렌 모노머 10,000개를 라디칼 중합하여 미반응 모노머 100개와 고분자 9개를 결과물로 얻었을 때 고분자들의 수평균중합도는?"
+  choices:
+    - "900"
+    - "1,000"
+    - "1,100"
+    - "1,200"
+  passage: 2026-local9-cs-ind-chem-7
+  passageOnly: true
+format: choice
+answer:
+  value: "1,100"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "수평균중합도"
+    course2015: 공업화학
+related: []
+hint: "고분자 안에 들어간 모노머 수를 고분자 개수로 나눈다."
+firstIdea: "미반응 모노머는 빼고 센다."
+steps:
+  - title: "반응한 모노머 수를 구한다"
+    body: "$$10000 - 100 = 9900$$"
+    why: "남은 모노머는 고분자의 일부가 아니다."
+  - title: "고분자 수로 나눈다"
+    body: "$$\\bar{X}_n = \\frac{9900}{9} = 1100$$\n따라서 ③이다."
+    why: "수평균중합도는 고분자 한 분자당 평균 반복 단위 수다."
+pitfalls:
+  - "미반응 모노머를 분자 수에 넣어 109로 나누면 안 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 공업화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항 3건을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
