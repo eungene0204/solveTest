@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 20
+paperType: d
+paperPage: 4
+paperCrop: [0.503, 0.4967, 0.985, 0.7517]
+problem:
+  body: "그림의 회로에서 $t=0$에서 스위치 SW가 A에서 B로 이동했다. $t>0$ 구간에서, 전류 $i(t)$ [A]는? (단, 스위치 SW는 충분히 긴 시간 동안 A 위치에 있었다) 32 [V] 전원(위가 ＋)에 6 [Ω]이 직렬, 그 뒤에 10 [Ω]이 병렬로 있고, 스위치의 공통 단자에는 100 [mF] 커패시터가 연결되어 있다. B쪽에는 10 [Ω]이 있고 $i(t)$는 이 저항을 위에서 아래로 흐른다."
+  choices:
+    - "$e^{-t}$"
+    - "$e^{-2t}$"
+    - "$2e^{-t}$"
+    - "$2e^{-2t}$"
+  passage: 2026-local9-cs-elec-theory-20
+  passageOnly: true
+format: choice
+answer:
+  value: "$2e^{-t}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "RC 회로의 방전"
+    course2015: 전기이론
+related: []
+hint: "커패시터의 전압은 스위칭 순간에 연속이며, 직류 정상상태에서 커패시터는 개방으로 볼 수 있다."
+firstIdea: "스위칭 직전의 커패시터 전압과 이후의 시정수를 구한다."
+steps:
+  - title: "초기 전압을 구한다"
+    body: "A 위치의 정상상태에서 커패시터는 개방이므로 $v_C(0)=32\\times\\dfrac{10}{6+10}=20$ [V]이다."
+    why: "커패시터 전압은 병렬인 10 [Ω]의 분압과 같다."
+  - title: "시정수를 구한다"
+    body: "B 위치에서는 커패시터가 10 [Ω]으로 방전하므로 $\\tau=RC=10\\times0.1=1$ [sec]이다."
+    why: "스위칭 후에는 전원 쪽이 분리된다."
+  - title: "전류를 구한다"
+    body: "$i(t)=\\dfrac{v_C(0)}{10}e^{-t/\\tau}=2e^{-t}$ [A]이다. 답은 ③이다."
+    why: "방전 전류는 커패시터 전압을 저항으로 나눈 값이다."
+pitfalls:
+  - "초기 전압을 전원전압 32 [V]로 두거나, 시정수에 A쪽 저항까지 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

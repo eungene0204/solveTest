@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 9
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.6483, 0.497, 0.8358]
+problem:
+  body: "단상 변압기 3대를 ∆－∆결선으로 운전하던 중에 한 대가 고장나서 V－V결선으로 운전하였다. 이 경우에 고장 전 출력에 대한 고장 후 출력의 비는?"
+  choices:
+    - "$\\dfrac12$"
+    - "$\\dfrac{\\sqrt3}{3}$"
+    - "$\\dfrac23$"
+    - "$\\dfrac{\\sqrt3}{2}$"
+  passage: 2026-local9-cs-elec-theory-9
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\dfrac{\\sqrt3}{3}$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "V결선의 출력"
+    course2015: 전기이론
+related: []
+hint: "변압기 한 대의 정격 용량을 기준으로 두 결선이 낼 수 있는 3상 출력을 각각 생각한다."
+firstIdea: "단상 변압기 1대 용량을 $P$로 두고 두 경우의 출력을 식으로 쓴다."
+steps:
+  - title: "고장 전후 출력을 구한다"
+    body: "∆－∆결선의 출력은 $3P$이고, V－V결선의 출력은 $\\sqrt3P$이다."
+    why: "V결선에서는 선전류가 변압기 한 대의 정격전류 $I$를 넘을 수 없으므로 출력은 $\\sqrt3VI=\\sqrt3P$이다."
+  - title: "비를 구한다"
+    body: "$\\dfrac{\\sqrt3P}{3P}=\\dfrac{\\sqrt3}{3}$ (약 57.7 %)이다. 답은 ②이다."
+    why: "문제는 고장 전 출력이 기준이므로 3대의 출력으로 나눈다."
+pitfalls:
+  - "남은 2대의 용량 $2P$에 대한 이용률 $\\sqrt3/2$를 출력비로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 17
+paperType: d
+paperPage: 4
+paperCrop: [0.012, 0.05, 0.497, 0.305]
+problem:
+  body: "그림의 $RL$ 회로에서 스위치 SW를 $t=0$에서 닫았을 때, 4초 후 회로에 흐르는 전류 $i$가 $2(1-e^{-2})$ [A]인 경우에 대한 설명으로 옳지 않은 것은? 3 [V] 직류전원, 스위치, $R$, $L$이 직렬이다."
+  choices:
+    - "저항 $R$은 1.5 [Ω]이다."
+    - "인덕턴스 $L$은 4 [H]이다."
+    - "회로의 시정수 $\\tau$는 2 [sec]이다."
+    - "인덕터에 흐르는 전류는 순간적으로 변할 수 없다."
+  passage: 2026-local9-cs-elec-theory-17
+  passageOnly: true
+format: choice
+answer:
+  value: "인덕턴스 $L$은 4 [H]이다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "RL 회로의 과도응답"
+    course2015: 전기이론
+related: []
+hint: "직류전원을 인가한 RL 회로의 전류는 최종값과 시정수 두 가지로 정해지는 지수함수 꼴이다."
+firstIdea: "일반해와 주어진 전류를 비교해 최종값과 시정수를 읽는다."
+steps:
+  - title: "일반해와 비교한다"
+    body: "$i(t)=\\dfrac{V}{R}\\left(1-e^{-t/\\tau}\\right)$, $\\tau=L/R$이다. $t=4$의 값이 $2(1-e^{-2})$이므로 $V/R=2$, $4/\\tau=2$이다."
+    why: "지수의 앞 계수는 최종 전류이고 지수는 경과시간을 시정수로 나눈 값이다."
+  - title: "소자값을 구한다"
+    body: "$R=3/2=1.5$ [Ω], $\\tau=2$ [sec], $L=\\tau R=3$ [H]이다."
+    why: "전압과 최종 전류에서 저항을, 시정수와 저항에서 인덕턴스를 구한다."
+  - title: "선지를 판정한다"
+    body: "인덕턴스는 4 [H]가 아니라 3 [H]이므로 답은 ②이다."
+    why: "인덕터 전류의 연속성 등 나머지 설명은 성립한다."
+pitfalls:
+  - "$\\tau=R/L$로 잘못 두어 인덕턴스를 구하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

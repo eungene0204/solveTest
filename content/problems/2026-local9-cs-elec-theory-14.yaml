@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 14
+paperType: d
+paperPage: 3
+paperCrop: [0.012, 0.6517, 0.497, 0.8458]
+problem:
+  body: "자유공간에서 선전하밀도가 4 [C/m]인 무한 길이의 직선도체의 중심점으로부터 3 [m]만큼 떨어진 위치에 2 [C]의 점전하가 있다. 이때, 점전하가 받는 힘의 크기 [N]는? (단, $\\varepsilon_0$는 진공 중의 유전율이다)"
+  choices:
+    - "$\\dfrac{1}{9\\pi\\varepsilon_0}$"
+    - "$\\dfrac{2}{9\\pi\\varepsilon_0}$"
+    - "$\\dfrac{2}{3\\pi\\varepsilon_0}$"
+    - "$\\dfrac{4}{3\\pi\\varepsilon_0}$"
+  passage: 2026-local9-cs-elec-theory-14
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\dfrac{4}{3\\pi\\varepsilon_0}$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "무한 선전하의 전계"
+    course2015: 전기이론
+related: []
+hint: "대칭성이 있는 전하 분포의 전계는 가우스 법칙으로 구할 수 있다."
+firstIdea: "선전하가 만드는 전계를 구한 뒤 점전하의 전하량을 곱한다."
+steps:
+  - title: "전계를 구한다"
+    body: "반지름 $r$, 길이 $l$인 원통면에 가우스 법칙을 적용하면 $E\\cdot2\\pi rl=\\lambda l/\\varepsilon_0$이므로 $E=\\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}=\\dfrac{4}{6\\pi\\varepsilon_0}=\\dfrac{2}{3\\pi\\varepsilon_0}$ [V/m]이다."
+    why: "전계가 원통 옆면에 수직이고 크기가 일정해 적분이 곱셈이 된다."
+  - title: "힘을 구한다"
+    body: "$F=qE=2\\times\\dfrac{2}{3\\pi\\varepsilon_0}=\\dfrac{4}{3\\pi\\varepsilon_0}$ [N]이다. 답은 ④이다."
+    why: "점전하가 받는 힘은 그 위치의 전계에 전하량을 곱한 값이다."
+pitfalls:
+  - "전계까지만 구하고 점전하 2 [C]을 곱하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

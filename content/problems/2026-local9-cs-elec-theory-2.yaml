@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.4275, 0.497, 0.5567]
+problem:
+  body: "1차 코일의 권선수가 100회, 2차 코일의 권선수가 200회인 이상적인 변압기에서 2차 측의 부하 임피던스가 400 [Ω]일 때, 1차에서 2차 측을 본 회로 임피던스 [Ω]는?"
+  choices:
+    - "100"
+    - "200"
+    - "300"
+    - "600"
+  passage: 2026-local9-cs-elec-theory-2
+  passageOnly: true
+format: choice
+answer:
+  value: "100"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "이상 변압기의 임피던스 변환"
+    course2015: 전기이론
+related: []
+hint: "이상 변압기에서 전압과 전류는 각각 권수비에 따라 서로 반대 방향으로 변한다."
+firstIdea: "권수비를 구하고 임피던스는 권수비의 제곱으로 환산한다."
+steps:
+  - title: "권수비를 구한다"
+    body: "$a=N_1/N_2=100/200=\\frac12$이다."
+    why: "1차 측으로 환산하므로 1차 권선수를 분자에 둔다."
+  - title: "임피던스를 환산한다"
+    body: "$Z_1=a^2Z_2=\\left(\\frac12\\right)^2\\times400=100$ [Ω]이다. 답은 ①이다."
+    why: "$V_1=aV_2$, $I_1=I_2/a$이므로 $V_1/I_1=a^2V_2/I_2$가 된다."
+pitfalls:
+  - "권수비를 제곱하지 않고 200으로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

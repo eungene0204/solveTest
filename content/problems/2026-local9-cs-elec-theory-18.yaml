@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 18
+paperType: d
+paperPage: 4
+paperCrop: [0.012, 0.5017, 0.497, 0.7433]
+problem:
+  body: "그림의 회로에서 전압 $V_o$ [V]는? 아래가 공통 기준선이다. 왼쪽 마디(전압 $V_o$)와 기준 사이에 2 [kΩ], 가운데 마디와 기준 사이에 12 [V] 전압원(위가 ＋)이 있고, 왼쪽-가운데, 가운데-오른쪽 마디 사이에 각각 2 [kΩ]이 있다. 왼쪽과 오른쪽 마디 사이 위쪽에 6 [V] 전압원(왼쪽이 ＋), 기준에서 오른쪽 마디로 6 [mA] 전류원이 있다."
+  choices:
+    - "12"
+    - "14"
+    - "16"
+    - "18"
+  passage: 2026-local9-cs-elec-theory-18
+  passageOnly: true
+format: choice
+answer:
+  value: "14"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "초마디 해석"
+    course2015: 전기이론
+related: []
+hint: "두 마디가 전압원으로 직접 이어지면 그 전원의 전류를 바로 알 수 없으므로 두 마디를 하나로 묶어 생각한다."
+firstIdea: "6 [V] 전원의 양쪽 마디를 초마디로 묶어 KCL을 세운다."
+steps:
+  - title: "마디전압 관계를 쓴다"
+    body: "가운데 마디는 12 [V]이고, 오른쪽 마디전압은 $V_o-6$ [V]이다."
+    why: "전압원은 연결된 두 마디의 전압 차를 정해 준다."
+  - title: "초마디에 KCL을 적용한다"
+    body: "초마디에서 나가는 전류의 합이 6 [mA]이므로(단위 mA)\n$$\n\\frac{V_o}{2}+\\frac{V_o-12}{2}+\\frac{(V_o-6)-12}{2}=6\n$$\n이다."
+    why: "초마디 안쪽을 흐르는 6 [V] 전원의 전류는 서로 상쇄된다."
+  - title: "방정식을 푼다"
+    body: "$3V_o-30=12$이므로 $V_o=14$ [V]이다. 답은 ②이다."
+    why: "저항을 kΩ으로 두면 전류가 mA 단위로 계산된다."
+pitfalls:
+  - "6 [V] 전원의 극성을 반대로 읽어 오른쪽 마디를 $V_o+6$으로 두는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

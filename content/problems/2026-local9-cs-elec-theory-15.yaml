@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 15
+paperType: d
+paperPage: 3
+paperCrop: [0.503, 0.05, 0.985, 0.2958]
+problem:
+  body: "그림의 $RLC$ 병렬회로에서 교류전원 $V$의 전압과 주파수를 3배씩 각각 증가시킬 때, 각 소자의 전류의 증가 배수를 바르게 연결한 것은? $R$, $L$, $C$ 세 가지가 전원에 병렬이며 선지는 $I_R$, $I_L$, $I_C$ 순이다."
+  choices:
+    - "3배, 1배, 9배"
+    - "3배, 3배, 3배"
+    - "9배, 3배, 1배"
+    - "9배, 9배, 9배"
+  passage: 2026-local9-cs-elec-theory-15
+  passageOnly: true
+format: choice
+answer:
+  value: "3배, 1배, 9배"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "RLC 병렬회로의 주파수 특성"
+    course2015: 전기이론
+related: []
+hint: "병렬회로에서는 모든 소자에 같은 전압이 걸리고, 리액턴스는 주파수에 따라 달라진다."
+firstIdea: "세 소자의 전류를 각각 전압과 주파수의 식으로 쓴다."
+steps:
+  - title: "전류 식을 쓴다"
+    body: "$I_R=\\dfrac{V}{R}$, $I_L=\\dfrac{V}{2\\pi fL}$, $I_C=2\\pi fCV$이다."
+    why: "병렬이므로 각 가지에 전원전압이 그대로 걸린다."
+  - title: "배수를 구한다"
+    body: "$V\\to3V$, $f\\to3f$이면 $I_R$은 3배, $I_L$은 $3/3=1$배, $I_C$는 $3\\times3=9$배이다. 답은 ①이다."
+    why: "분자와 분모에 생긴 배수를 함께 계산한다."
+pitfalls:
+  - "유도성 리액턴스와 용량성 리액턴스의 주파수 의존을 반대로 두는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

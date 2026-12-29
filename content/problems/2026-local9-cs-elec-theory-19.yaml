@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 19
+paperType: d
+paperPage: 4
+paperCrop: [0.503, 0.05, 0.985, 0.1792]
+problem:
+  body: "지상역률 0.6, 120 [kVA]인 부하를 지상역률 0.8로 개선하기 위한 진상용 커패시터의 무효전력 [kVAR]은? (단, 유효전력을 일정하게 유지한다)"
+  choices:
+    - "42"
+    - "48"
+    - "70"
+    - "96"
+  passage: 2026-local9-cs-elec-theory-19
+  passageOnly: true
+format: choice
+answer:
+  value: "42"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "역률 개선"
+    course2015: 전기이론
+related: []
+hint: "역률을 개선할 때 유효전력은 그대로이고 전원이 공급하는 무효전력이 달라진다. 전력 삼각형을 그려 본다."
+firstIdea: "개선 전후의 무효전력을 각각 구해 차를 낸다."
+steps:
+  - title: "개선 전 전력을 구한다"
+    body: "$P=120\\times0.6=72$ [kW], $Q_1=120\\times0.8=96$ [kVAR]이다."
+    why: "$\\cos\\theta=0.6$이면 $\\sin\\theta=0.8$이다."
+  - title: "개선 후 무효전력을 구한다"
+    body: "$Q_2=P\\tan\\theta_2=72\\times\\dfrac{0.6}{0.8}=54$ [kVAR]이다."
+    why: "유효전력이 일정하므로 72 [kW]를 그대로 쓴다."
+  - title: "차를 구한다"
+    body: "$Q_C=Q_1-Q_2=96-54=42$ [kVAR]이다. 답은 ①이다."
+    why: "커패시터의 진상 무효전력이 지상 무효전력의 일부를 상쇄한다."
+pitfalls:
+  - "피상전력 120 [kVA]가 그대로라고 보고 $96-72$ 등으로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

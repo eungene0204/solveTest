@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 12
+paperType: d
+paperPage: 3
+paperCrop: [0.012, 0.05, 0.497, 0.3067]
+problem:
+  body: "그림의 회로에서 저항 $R_L$에 흐르는 전류 $I_L$ [A]과 저항 $R_L$에서 소비되는 전력 $P_L$ [W]은? 48 [V] 전원(위가 ＋)에 6 [Ω]이 직렬로 있고, 12 [Ω] 가지와 9 [Ω]＋$R_L$＝3 [Ω] 직렬 가지가 병렬이다. $I_L$은 $R_L$을 위에서 아래로 흐른다. 선지는 $I_L$, $P_L$ 순이다."
+  choices:
+    - "1, 3"
+    - "1, 6"
+    - "2, 6"
+    - "2, 12"
+  passage: 2026-local9-cs-elec-theory-12
+  passageOnly: true
+format: choice
+answer:
+  value: "2, 12"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "저항의 직·병렬 회로"
+    course2015: 전기이론
+related: []
+hint: "부하 쪽 가지부터 직렬과 병렬을 차례로 합치면 전원에서 나오는 전류를 구할 수 있다."
+firstIdea: "합성저항으로 전체 전류를 구한 뒤 병렬 가지로 나눈다."
+steps:
+  - title: "합성저항을 구한다"
+    body: "오른쪽 가지는 $9+3=12$ [Ω]이고, 12 [Ω]과 병렬이면 6 [Ω]이다. 전체 저항은 $6+6=12$ [Ω]이다."
+    why: "두 가지의 저항이 같으면 병렬 합성값은 절반이다."
+  - title: "전류를 나눈다"
+    body: "전체 전류는 $48/12=4$ [A]이고, 두 가지의 저항이 같으므로 $I_L=2$ [A]이다."
+    why: "병렬 가지의 전류는 저항에 반비례해 나뉜다."
+  - title: "전력을 구한다"
+    body: "$P_L=I_L^2R_L=2^2\\times3=12$ [W]이다. 답은 ④이다."
+    why: "전력은 부하 저항 3 [Ω]만으로 계산한다."
+pitfalls:
+  - "전력을 구할 때 가지의 저항 12 [Ω]을 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

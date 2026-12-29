@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 7
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.05, 0.497, 0.1958]
+problem:
+  body: "전기회로를 해석하기 위한 기법에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "평형 3상 회로에서 Y결선과 ∆결선은 서로 변환가능하다."
+    - "중첩의 원리는 여러 개의 전원이 동시에 존재하는 선형회로에서 적용된다."
+    - "전압원과 직렬저항이 접속된 회로는 전류원과 병렬저항이 접속된 회로로 등가대체할 수 없다."
+    - "선형회로에서는 테브난(Thevenin) 등가회로 또는 노턴(Norton) 등가회로로 변환가능하다."
+  passage: 2026-local9-cs-elec-theory-7
+  passageOnly: true
+format: choice
+answer:
+  value: "전압원과 직렬저항이 접속된 회로는 전류원과 병렬저항이 접속된 회로로 등가대체할 수 없다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "회로 해석 기법"
+    course2015: 전기이론
+related: []
+hint: "각 해석 기법이 어떤 회로에서, 어떤 조건으로 성립하는지 하나씩 떠올려 본다."
+firstIdea: "각 기법이 성립하는 조건과 단자에서의 등가성을 하나씩 확인한다."
+steps:
+  - title: "등가의 기준을 세운다"
+    body: "두 회로가 같은 단자에서 같은 전압-전류 관계를 가지면 서로 대체할 수 있다. Y-∆ 변환과 테브난·노턴 등가회로가 이런 대체이다. 중첩의 원리는 선형회로에서 전원별 응답을 더하는 기법이다."
+    why: "해석 기법의 옳고 그름은 적용 조건으로 판단한다."
+  - title: "전원 변환을 확인한다"
+    body: "전압원 $V$와 직렬저항 $R$은 전류원 $V/R$과 병렬저항 $R$로 바꿀 수 있다. 따라서 대체할 수 없다고 한 ③이 옳지 않다."
+    why: "두 회로는 개방전압과 단락전류가 같아 단자 특성이 일치한다."
+pitfalls:
+  - "이상적 전압원 단독은 변환할 수 없다는 사실을, 직렬저항이 있는 경우에까지 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

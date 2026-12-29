@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.4275, 0.985, 0.54]
+problem:
+  body: "동일한 철심에 감긴 두 코일의 자기인덕턴스 $L_1$, $L_2$가 각각 4 [mH], 9 [mH]이고, 상호인덕턴스 $M$이 4.2 [mH]일 때, 결합계수 $k$는?"
+  choices:
+    - "0.3"
+    - "0.5"
+    - "0.7"
+    - "0.9"
+  passage: 2026-local9-cs-elec-theory-5
+  passageOnly: true
+format: choice
+answer:
+  value: "0.7"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "결합계수"
+    course2015: 전기이론
+related: []
+hint: "상호인덕턴스는 두 자기인덕턴스가 만들 수 있는 최댓값에 대해 어느 정도인지로 나타낼 수 있다."
+firstIdea: "두 자기인덕턴스의 기하평균을 먼저 구한다."
+steps:
+  - title: "기하평균을 구한다"
+    body: "$\\sqrt{L_1L_2}=\\sqrt{4\\times9}=6$ [mH]이다."
+    why: "완전 결합일 때의 상호인덕턴스가 $\\sqrt{L_1L_2}$이다."
+  - title: "비를 구한다"
+    body: "$k=\\dfrac{M}{\\sqrt{L_1L_2}}=\\dfrac{4.2}{6}=0.7$이다. 답은 ③이다."
+    why: "결합계수는 $M=k\\sqrt{L_1L_2}$로 정의한다."
+pitfalls:
+  - "$\\sqrt{L_1L_2}$ 대신 합 $L_1+L_2$로 나누는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

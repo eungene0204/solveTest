@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.7167, 0.497, 0.8458]
+problem:
+  body: "솔레노이드 구조를 갖는 자기회로에서 자기저항에 대한 설명으로 바르게 연결한 것은? 선지는 투자율, 단면적, 길이에 대한 비례 관계 순이다."
+  choices:
+    - "비례, 반비례, 반비례"
+    - "반비례, 비례, 비례"
+    - "비례, 비례, 반비례"
+    - "반비례, 반비례, 비례"
+  passage: 2026-local9-cs-elec-theory-3
+  passageOnly: true
+format: choice
+answer:
+  value: "반비례, 반비례, 비례"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "자기저항"
+    course2015: 전기이론
+related: []
+hint: "자기회로의 자기저항은 도선의 전기저항과 같은 꼴의 식으로 나타낼 수 있다."
+firstIdea: "전기저항 식에서 도전율 자리에 투자율을 놓는다."
+steps:
+  - title: "자기저항 식을 쓴다"
+    body: "자기저항은 $R_m=\\dfrac{l}{\\mu A}$이다. $l$은 자로의 길이, $\\mu$는 투자율, $A$는 단면적이다."
+    why: "전기저항 $R=l/(\\sigma A)$와 대응하는 관계다."
+  - title: "비례 관계를 읽는다"
+    body: "$R_m$은 투자율에 반비례, 단면적에 반비례, 길이에 비례한다. 답은 ④이다."
+    why: "분모에 있는 양은 반비례하고 분자에 있는 양은 비례한다."
+pitfalls:
+  - "자기저항을 인덕턴스와 혼동해 투자율과 단면적에 비례한다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

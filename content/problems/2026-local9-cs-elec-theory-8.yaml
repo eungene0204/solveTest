@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 8
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.3583, 0.497, 0.4875]
+problem:
+  body: "∆결선 평형 3상 부하의 각 상임피던스가 $15+j3$ [Ω]일 경우, 이와 등가인 Y결선의 상임피던스 [Ω]는?"
+  choices:
+    - "$5+j1$"
+    - "$45+j9$"
+    - "$\\dfrac{15}{\\sqrt{3}}+j\\sqrt{3}$"
+    - "$\\sqrt{3}(15+j3)$"
+  passage: 2026-local9-cs-elec-theory-8
+  passageOnly: true
+format: choice
+answer:
+  value: "$5+j1$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "∆-Y 등가 변환"
+    course2015: 전기이론
+related: []
+hint: "평형 부하의 ∆결선과 Y결선은 선간에서 본 임피던스가 같아지도록 서로 바꾼다."
+firstIdea: "평형 부하의 변환 계수를 적용한다."
+steps:
+  - title: "변환 관계를 쓴다"
+    body: "평형 부하에서는 $Z_Y=\\dfrac{Z_\\Delta}{3}$이다."
+    why: "∆의 한 선간 임피던스 $\\frac23 Z_\\Delta$와 Y의 선간 임피던스 $2Z_Y$를 같게 두면 얻는다."
+  - title: "값을 대입한다"
+    body: "$Z_Y=\\dfrac{15+j3}{3}=5+j1$ [Ω]이다. 답은 ①이다."
+    why: "실수부와 허수부를 각각 같은 수로 나눈다."
+pitfalls:
+  - "변환 방향을 거꾸로 해 3배를 하거나 $\\sqrt{3}$으로 나누는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

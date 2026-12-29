@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.1017, 0.497, 0.21]
+problem:
+  body: "초기 전류가 0 [A]인 2 [H]의 인덕터에 3 [A]의 전류가 흐를 때, 충분히 긴 시간이 지난 후 인덕터에 저장된 자기에너지 [J]는?"
+  choices:
+    - "3"
+    - "6"
+    - "9"
+    - "12"
+  passage: 2026-local9-cs-elec-theory-1
+  passageOnly: true
+format: choice
+answer:
+  value: "9"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "인덕터의 자기에너지"
+    course2015: 전기이론
+related: []
+hint: "인덕터는 전류가 흐르는 동안 자계의 형태로 에너지를 저장하며, 그 크기는 인덕턴스와 전류로 정해진다."
+firstIdea: "저장 에너지 식에 인덕턴스와 최종 전류를 넣는다."
+steps:
+  - title: "에너지 식을 세운다"
+    body: "인덕터에 저장되는 에너지는 $W=\\frac12 LI^2$이다."
+    why: "전류를 0에서 $I$까지 올리는 동안 공급한 일 $\\int_0^I Li\\,di$가 그대로 저장되기 때문이다."
+  - title: "값을 대입한다"
+    body: "$W=\\frac12\\times2\\times3^2=9$ [J]이다. 답은 ③이다."
+    why: "충분히 긴 시간이 지난 뒤의 전류는 3 [A]로 일정하므로 이 값을 쓴다."
+pitfalls:
+  - "$\\frac12$을 빠뜨려 $LI^2=18$로 계산하거나 전류를 제곱하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

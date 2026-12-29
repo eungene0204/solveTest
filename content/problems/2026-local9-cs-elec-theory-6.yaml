@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.7167, 0.985, 0.84]
+problem:
+  body: "임피던스 $Z=10+j5$ [Ω]에 대한 서셉턴스 [S]는?"
+  choices:
+    - "－0.2"
+    - "－0.04"
+    - "0.04"
+    - "0.2"
+  passage: 2026-local9-cs-elec-theory-6
+  passageOnly: true
+format: choice
+answer:
+  value: "－0.04"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "어드미턴스와 서셉턴스"
+    course2015: 전기이론
+related: []
+hint: "어드미턴스는 임피던스의 역수이고, 그 실수부와 허수부에 각각 이름이 있다."
+firstIdea: "임피던스의 역수를 켤레복소수를 곱해 직각좌표 형태로 바꾼다."
+steps:
+  - title: "어드미턴스를 구한다"
+    body: "$Y=\\dfrac{1}{10+j5}=\\dfrac{10-j5}{10^2+5^2}=0.08-j0.04$ [S]이다."
+    why: "분모를 실수로 만들어야 실수부와 허수부가 분리된다."
+  - title: "허수부를 읽는다"
+    body: "$Y=G+jB$이므로 서셉턴스는 $B=-0.04$ [S]이다. 답은 ②이다."
+    why: "서셉턴스는 어드미턴스의 허수부이며 부호를 포함한다."
+pitfalls:
+  - "리액턴스 5의 역수를 그대로 써서 $\\pm0.2$로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

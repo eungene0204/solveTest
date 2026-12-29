@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 13
+paperType: d
+paperPage: 3
+paperCrop: [0.012, 0.4125, 0.497, 0.5517]
+problem:
+  body: "자성체의 비투자율 $\\mu_r$에 대한 설명으로 옳은 것은? (단, $\\mu$는 자성체의 투자율이고, $\\mu_0$는 진공 중의 투자율이다)"
+  choices:
+    - "$\\mu_r=\\dfrac{\\mu}{\\mu_0}$이다."
+    - "자계의 세기에 비례한다."
+    - "자속밀도에 반비례한다."
+    - "기자력에 비례한다."
+  passage: 2026-local9-cs-elec-theory-13
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\mu_r=\\dfrac{\\mu}{\\mu_0}$이다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "비투자율"
+    course2015: 전기이론
+related: []
+hint: "투자율은 $B$와 $H$를 잇는 매질의 성질이다. $B=\\mu H$를 진공과 자성체에서 각각 생각해 본다."
+firstIdea: "비투자율의 정의식을 떠올린다."
+steps:
+  - title: "정의를 쓴다"
+    body: "투자율은 $\\mu=\\mu_0\\mu_r$로 나타내므로 $\\mu_r=\\mu/\\mu_0$이다."
+    why: "비투자율은 진공에 대한 투자율의 비로 정의한 무차원 값이다."
+  - title: "다른 선지를 가린다"
+    body: "비투자율은 매질의 성질을 나타내는 값이므로, 선형 자성체에서는 자계의 세기, 자속밀도, 기자력에 비례하거나 반비례하는 양이 아니다. 답은 ①이다."
+    why: "$B=\\mu H$에서 $B$와 $H$는 함께 변하고 그 비가 $\\mu$이다."
+pitfalls:
+  - "$B=\\mu H$를 $\\mu=B/H$로 바꿔 $\\mu$가 $H$에 반비례하는 양이라고 오해하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

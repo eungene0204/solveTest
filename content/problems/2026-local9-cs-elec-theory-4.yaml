@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-elec-theory, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.05, 0.985, 0.3233]
+problem:
+  body: "그림과 같이 코일의 권선수가 $N$인 토로이드의 내부 자계를 증가시키기 위한 방법으로 옳지 않은 것은? 그림에서 $r$은 중심에서 토로이드 내부 평균 원까지의 반지름이고 $I$는 코일 전류이다."
+  choices:
+    - "전류 $I$를 증가시킨다."
+    - "반지름 $r$을 작게 한다."
+    - "코일 권선수 $N$을 많게 한다."
+    - "전류 $I$의 방향을 반대로 흘린다."
+  passage: 2026-local9-cs-elec-theory-4
+  passageOnly: true
+format: choice
+answer:
+  value: "전류 $I$의 방향을 반대로 흘린다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "토로이드의 자계"
+    course2015: 전기이론
+related: []
+hint: "토로이드 내부의 자계는 앙페르의 주회 적분 법칙을 평균 원 경로에 적용해 구한다."
+firstIdea: "자계의 크기 식을 세우고 각 변수가 크기에 어떻게 작용하는지 본다."
+steps:
+  - title: "내부 자계를 구한다"
+    body: "반지름 $r$인 원 경로에 앙페르 법칙을 적용하면 $H\\cdot2\\pi r=NI$이므로 $H=\\dfrac{NI}{2\\pi r}$이다."
+    why: "경로를 지나는 전류의 합이 권선수와 전류의 곱이 된다."
+  - title: "크기에 영향을 주는 것을 가린다"
+    body: "$I$와 $N$을 키우거나 $r$을 줄이면 $H$가 커진다. 전류 방향을 바꾸면 자계의 방향만 반대가 되고 크기는 같다. 답은 ④이다."
+    why: "식의 크기에는 전류의 부호가 영향을 주지 않는다."
+pitfalls:
+  - "$r$이 분모에 있다는 것을 놓쳐 반지름을 작게 하는 것을 틀린 방법으로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전기이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
