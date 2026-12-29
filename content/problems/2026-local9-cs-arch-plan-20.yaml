@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-plan, part: elective}
+number: 20
+paperType: d
+paperPage: 2
+paperCrop: [0.505, 0.754, 0.99, 0.99]
+problem:
+  body: "그림과 같은 한옥에서, 외벽 중심선으로부터 처마선까지의 거리가 3m일 때의 건축면적[m²]은? (단, 다른 조건은 고려하지 않는다) 그림의 평면도에서 외벽 중심선은 가로 18m, 세로 8m의 직사각형이고 처마는 사방으로 3m 나와 있다."
+  choices:
+    - "144"
+    - "200"
+    - "264"
+    - "336"
+  passage: 2026-local9-cs-arch-plan-20
+  passageOnly: true
+format: choice
+answer:
+  value: "200"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "건축면적 산정"
+    course2015: 건축계획
+related: []
+hint: "한옥은 처마 끝에서 일정 거리만큼 후퇴한 선을 건축면적의 경계로 삼는다."
+firstIdea: "처마선에서 몇 m를 빼는지 법령의 한옥 기준을 먼저 정한다."
+steps:
+  - title: "산정 기준을 정한다"
+    body: "한옥의 처마는 그 끝부분에서 수평거리 2m 이하의 범위에서 후퇴한 선으로 둘러싸인 부분을 건축면적으로 한다. 처마 돌출이 3m이므로 외벽 중심선에서 3−2=1m 바깥이 경계다."
+    why: "일반 처마의 1m 후퇴와 달리 한옥은 2m를 후퇴한다."
+  - title: "면적을 계산한다"
+    body: "외벽 중심선 18m×8m의 양쪽에 1m씩 더하면 (18+2)×(8+2)=200m²이므로 ②다."
+    why: "처마가 사방으로 같은 거리만큼 나와 있어 양쪽을 모두 더한다."
+pitfalls:
+  - "일반 건축물처럼 1m만 후퇴시켜 264m²를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축계획 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

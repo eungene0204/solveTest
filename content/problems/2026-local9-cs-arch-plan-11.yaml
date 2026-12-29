@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-plan, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.046, 0.497, 0.304]
+problem:
+  body: "다음은 벽체 단면의 온도변화를 나타낸 그림이다. 결로가 발생할 수 있는 부위는? 그림은 실내 25℃에서 실외 -9℃까지 석고보드·단열재·콘크리트를 지나는 구조체 온도선(실선)과 노점온도선(점선)을 나타내며, 두 선 사이 빗금 친 부위가 (가)~(라)이다."
+  choices:
+    - "(가)"
+    - "(나)"
+    - "(다)"
+    - "(라)"
+  passage: 2026-local9-cs-arch-plan-11
+  passageOnly: true
+format: choice
+answer:
+  value: "(다)"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "벽체의 온도분포와 결로"
+    course2015: 건축계획
+related: []
+hint: "결로는 실제 온도가 노점온도보다 낮아지는 곳에서 생긴다."
+firstIdea: "두 온도선의 위아래 관계가 뒤집히는 구간을 찾는다."
+steps:
+  - title: "결로 조건을 정한다"
+    body: "어떤 위치의 온도가 그 위치 공기의 노점온도 이하가 되면 수증기가 응결한다."
+    why: "결로 판정은 온도의 절대값이 아니라 노점온도와의 비교로 한다."
+  - title: "그림에서 구간을 찾는다"
+    body: "구조체 온도선이 노점온도선보다 아래에 있는 부위는 (다)이므로 ③이다."
+    why: "다른 위치는 온도가 노점온도보다 높아 응결하지 않는다."
+pitfalls:
+  - "온도가 가장 낮은 외측 위치를 무조건 결로 부위로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축계획 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
