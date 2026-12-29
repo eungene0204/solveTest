@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.414, 0.497, 0.626]
+problem:
+  body: "(가) ~ (라)에 들어갈 용어를 바르게 연결한 것은? 메시지 인증 코드는 송신자가 (가)로 MAC값을 계산하고 수신자가 (다)로 MAC값을 계산한다. 전자서명은 송신자가 (나)로 서명을 작성하고 수신자가 (라)로 서명을 검증한다."
+  choices:
+    - "(가) 공유키, (나) 공개키, (다) 공유키, (라) 개인키"
+    - "(가) 개인키, (나) 공유키, (다) 공개키, (라) 공유키"
+    - "(가) 공유키, (나) 개인키, (다) 공유키, (라) 공개키"
+    - "(가) 개인키, (나) 공유키, (다) 공유키, (라) 공개키"
+  passage: 2026-local9-cs-infosec-3
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) 공유키, (나) 개인키, (다) 공유키, (라) 공개키"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "메시지 인증 코드와 전자서명"
+    course2015: 정보보호론
+related: []
+hint: "MAC과 전자서명이 각각 어떤 암호 방식에 바탕을 두는지 생각해 보자."
+firstIdea: "MAC 두 칸과 서명 두 칸을 따로 채운다."
+steps:
+  - title: "MAC의 키를 정한다"
+    body: "MAC은 송신자와 수신자가 같은 비밀키를 나눠 갖고 각자 MAC값을 계산해 비교한다. (가)와 (다)는 공유키다."
+    why: "대칭키 방식이라 양쪽이 같은 키를 쓴다."
+  - title: "전자서명의 키를 정한다"
+    body: "서명은 송신자만 가진 개인키로 만들고, 누구나 송신자의 공개키로 검증한다. (나)는 개인키, (라)는 공개키이므로 ③이다."
+    why: "개인키는 본인만 가지므로 부인방지가 된다."
+pitfalls:
+  - "암호화(공개키로 암호화)와 서명(개인키로 서명)의 키 방향을 바꾸는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

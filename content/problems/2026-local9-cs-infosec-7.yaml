@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.168, 0.99, 0.288]
+problem:
+  body: "사용자가 입력한 키보드 정보를 가로채는 방법은?"
+  choices:
+    - "피싱(phishing)"
+    - "파밍(pharming)"
+    - "스미싱(smishing)"
+    - "키로깅(keylogging)"
+  passage: 2026-local9-cs-infosec-7
+  passageOnly: true
+format: choice
+answer:
+  value: "키로깅(keylogging)"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "사회공학과 정보 탈취"
+    course2015: 정보보호론
+related: []
+hint: "각 용어가 무엇을 이용해 정보를 빼내는지 어원을 떠올려 보자."
+firstIdea: "'키보드 입력'을 직접 가로채는 기법을 찾는다."
+steps:
+  - title: "수법을 구분한다"
+    body: "피싱은 가짜 메일·사이트, 파밍은 DNS 등을 조작해 가짜 사이트로 유도, 스미싱은 문자메시지를 이용한다."
+    why: "세 수법은 사용자를 속여 정보를 입력하게 한다."
+  - title: "키 입력 탈취를 고른다"
+    body: "키로깅은 키보드 입력을 기록해 빼내므로 ④다."
+    why: "key(키)와 log(기록)의 합성어다."
+pitfalls:
+  - "파밍과 피싱처럼 가짜 사이트를 이용하는 수법을 키 입력 탈취로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

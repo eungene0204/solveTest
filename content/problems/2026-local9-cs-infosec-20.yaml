@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 20
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.61, 0.99, 0.805]
+problem:
+  body: "다음에서 설명하는 네트워크 공격 기술은? 신뢰 관계에 있는 두 개의 호스트 사이에서 하나의 시스템을 마비시킨 후 마치 자신이 신뢰관계에 있는 호스트인 것처럼 속이는 것이다."
+  choices:
+    - "DNS Spoofing"
+    - "IP Spoofing"
+    - "Switch Jamming"
+    - "Teardrop"
+  passage: 2026-local9-cs-infosec-20
+  passageOnly: true
+format: choice
+answer:
+  value: "IP Spoofing"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "스푸핑 공격"
+    course2015: 정보보호론
+related: []
+hint: "공격자가 누구인 척해야 접속이 허용되는지 순서대로 그려 보자."
+firstIdea: "'신뢰 호스트 행세'에 필요한 것이 무엇인지 본다."
+steps:
+  - title: "상황을 해석한다"
+    body: "신뢰 관계는 주로 상대의 IP 주소만으로 접속을 허용한다. 공격자는 신뢰받는 호스트를 마비시켜 응답하지 못하게 한 뒤 그 IP로 위장해 접속한다."
+    why: "원래 호스트가 살아 있으면 자신이 요청하지 않은 응답을 받고 RST를 보내 연결을 끊기 때문이다."
+  - title: "공격을 고른다"
+    body: "이것이 IP Spoofing이므로 ②다. DNS Spoofing은 이름 해석 결과를 속이고, Switch Jamming은 MAC 테이블을 넘치게 하며, Teardrop은 조각난 패킷을 겹치게 하는 DoS다."
+    why: "속이는 대상이 IP 주소다."
+pitfalls:
+  - "'속인다'는 말만 보고 DNS Spoofing을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

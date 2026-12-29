@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.015, 0.665, 0.497, 0.849]
+problem:
+  body: "CSRF(Cross-Site Request Forgery) 공격에 대한 설명으로 옳은 것은?"
+  choices:
+    - "쿠키를 변조한 후 불법적인 인증을 거쳐 권한을 획득하는 공격이다."
+    - "악성 URL을 보내서 클릭 시 피해자의 정보를 유출하는 공격이다."
+    - "입력 값에 대한 유효성을 검증하지 않고 그대로 사용할 때 발생할 수 있는 데이터베이스 공격이다."
+    - "로그인된 사용자가 자신의 의지와는 무관하게 공격자가 의도한 행위를 하는 공격이다."
+  passage: 2026-local9-cs-infosec-16
+  passageOnly: true
+format: choice
+answer:
+  value: "로그인된 사용자가 자신의 의지와는 무관하게 공격자가 의도한 행위를 하는 공격이다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "웹 취약점 CSRF"
+    course2015: 정보보호론
+related: []
+hint: "Request Forgery, 즉 '요청 위조'가 누구의 권한으로 실행되는지 생각해 보자."
+firstIdea: "누가 요청을 보내는지에 주목한다."
+steps:
+  - title: "핵심 조건을 잡는다"
+    body: "CSRF는 이미 로그인한 사용자의 브라우저가 공격자가 만든 요청을 사용자 모르게 서버로 보내게 한다. 서버는 정상 요청으로 처리한다."
+    why: "인증 쿠키가 자동으로 함께 전송된다."
+  - title: "다른 공격과 구분한다"
+    body: "①은 쿠키 변조, ②는 정보 탈취(XSS 등), ③은 SQL 삽입에 가까운 설명이다. 답은 ④다."
+    why: "CSRF의 목적은 정보 탈취가 아니라 원치 않는 행위 실행이다."
+pitfalls:
+  - "XSS와 CSRF를 혼동하는 실수. XSS는 악성 스크립트 실행, CSRF는 요청 위조다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

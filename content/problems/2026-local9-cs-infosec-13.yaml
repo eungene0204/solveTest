@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.015, 0.14, 0.497, 0.368]
+problem:
+  body: "버퍼 오버플로 공격에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "버퍼에 정해진 크기 이상의 데이터를 입력하여 프로그램을 공격하는 행위이다."
+    - "버퍼 오버플로에 취약한 함수(strcpy(), strcat() 등)는 사용하지 않는 것이 좋다."
+    - "메모리 공격을 방어하려고 주소 공간 배치를 난수화하는 기법을 스택 가드(stack guard)라 한다."
+    - "세그멘테이션 폴트(segmentation fault)가 발생했을 때 버퍼 오버플로 공격을 의심할 수 있다."
+  passage: 2026-local9-cs-infosec-13
+  passageOnly: true
+format: choice
+answer:
+  value: "메모리 공격을 방어하려고 주소 공간 배치를 난수화하는 기법을 스택 가드(stack guard)라 한다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "버퍼 오버플로 방어 기법"
+    course2015: 정보보호론
+related: []
+hint: "버퍼 오버플로의 원리, 징후, 대응 방법을 각각 확인해 보자."
+firstIdea: "'주소를 무작위로 바꾸는 것'의 정확한 이름을 떠올린다."
+steps:
+  - title: "방어 기법을 구분한다"
+    body: "주소 공간 배치를 난수화하는 기법은 ASLR(Address Space Layout Randomization)이다. 스택 가드는 복귀 주소 앞에 카나리 값을 두고 함수가 끝날 때 변조를 검사한다."
+    why: "③은 이름과 설명이 어긋난다."
+  - title: "나머지를 확인한다"
+    body: "버퍼 크기를 넘는 입력이 공격이고, 길이 검사가 없는 strcpy·strcat은 피하며, 잘못된 메모리 접근으로 생기는 세그멘테이션 폴트는 의심 신호가 된다. 답은 ③이다."
+    why: "나머지 설명은 옳다."
+pitfalls:
+  - "ASLR, 스택 가드, DEP(실행 방지)를 서로 바꿔 기억하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

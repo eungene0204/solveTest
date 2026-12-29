@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.296, 0.497, 0.414]
+problem:
+  body: "대칭키 암호 알고리즘에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "암호화/복호화 속도는 공개키 암호보다 빠르다."
+    - "키의 길이가 공개키 암호보다 상대적으로 짧다."
+    - "공개키는 암호화에 사용하고 개인키는 복호화에 사용한다."
+    - "사용자의 증가에 따라 관리해야 할 키의 수가 비례적으로 늘어난다."
+  passage: 2026-local9-cs-infosec-2
+  passageOnly: true
+format: choice
+answer:
+  value: "공개키는 암호화에 사용하고 개인키는 복호화에 사용한다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "대칭키와 공개키 암호"
+    course2015: 정보보호론
+related: []
+hint: "대칭키와 공개키 암호를 속도, 키 길이, 키 사용법, 키 관리 면에서 비교해 보자."
+firstIdea: "각 설명이 '같은 키 하나'를 쓰는 방식에도 성립하는지 본다."
+steps:
+  - title: "키의 구조를 확인한다"
+    body: "대칭키 암호는 암호화와 복호화에 같은 비밀키를 쓴다. 공개키와 개인키를 나누어 쓰는 것은 공개키(비대칭키) 암호다. 따라서 ③이 옳지 않다."
+    why: "공개키·개인키라는 말 자체가 비대칭 구조를 뜻한다."
+  - title: "나머지를 확인한다"
+    body: "대칭키는 연산이 빠르고 키가 짧다. 사용자가 늘면 관리할 키가 늘어난다. 모든 쌍이 키를 따로 쓰면 n(n−1)/2개로, 엄밀히는 사용자 수의 제곱에 비례해 늘어난다."
+    why: "④의 '비례'는 엄밀하지 않지만 키 수가 늘어난다는 뜻이며, ③은 명백히 틀렸다."
+pitfalls:
+  - "③은 공개키 암호의 설명으로는 맞는 말이라, 대칭키를 묻는다는 점을 놓치는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

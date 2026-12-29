@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 9
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.505, 0.99, 0.645]
+problem:
+  body: "공격자가 공격대상의 IP주소로 위장하여 브로드캐스팅 방식을 통해 ICMP echo request를 다수의 호스트에 전송하는 공격은?"
+  choices:
+    - "Smurf"
+    - "SYN Flooding"
+    - "ARP Spoofing"
+    - "ICMP Redirect"
+  passage: 2026-local9-cs-infosec-9
+  passageOnly: true
+format: choice
+answer:
+  value: "Smurf"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "서비스 거부 공격"
+    course2015: 정보보호론
+related: []
+hint: "응답이 어디로 몰리는지 생각해 보자."
+firstIdea: "출발지 위조, 브로드캐스트, ICMP echo 세 단서를 함께 본다."
+steps:
+  - title: "흐름을 그린다"
+    body: "출발지를 피해자 IP로 위조한 ICMP echo request를 브로드캐스트하면 많은 호스트의 echo reply가 피해자에게 몰린다."
+    why: "적은 요청으로 큰 트래픽을 만드는 증폭 공격이다."
+  - title: "이름을 고른다"
+    body: "이것이 Smurf 공격이므로 ①이다. SYN Flooding은 TCP 연결 요청 대량 전송, ARP Spoofing은 MAC 주소 속임, ICMP Redirect는 경로 변경 메시지 악용이다."
+    why: "나머지는 브로드캐스트 증폭을 쓰지 않는다."
+pitfalls:
+  - "ICMP라는 단어만 보고 ICMP Redirect를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

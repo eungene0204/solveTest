@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 10
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.644, 0.99, 0.784]
+problem:
+  body: "허니팟(honeypot)에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "허니팟은 공격자에게 쉽게 노출되어야 한다."
+    - "허니팟은 쉽게 해킹이 가능한 것처럼 취약해 보이게 한다."
+    - "허니넷(honeynet)은 여러 허니팟을 포함한 네트워크를 의미한다."
+    - "허니팟은 시스템을 통과하는 패킷에 대해 일부분만을 샘플링하여 감시한다."
+  passage: 2026-local9-cs-infosec-10
+  passageOnly: true
+format: choice
+answer:
+  value: "허니팟은 시스템을 통과하는 패킷에 대해 일부분만을 샘플링하여 감시한다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "허니팟"
+    course2015: 정보보호론
+related: []
+hint: "허니팟을 일부러 두는 이유가 무엇인지 떠올려 보자."
+firstIdea: "유인 장치가 감시를 얼마나 해야 하는지 생각한다."
+steps:
+  - title: "목적을 정리한다"
+    body: "허니팟은 공격자를 유인해 공격 방법과 행동을 수집하는 장치다. 그래서 눈에 띄고 취약해 보이게 하며, 여러 대를 묶으면 허니넷이 된다."
+    why: "①~③은 이 목적에 맞는다."
+  - title: "감시 범위를 본다"
+    body: "관찰이 목적이므로 허니팟으로 오가는 모든 활동을 빠짐없이 기록해야 한다. 일부만 샘플링한다는 ④가 옳지 않다."
+    why: "정상 사용자가 쓰지 않으므로 모든 트래픽이 조사 대상이다."
+pitfalls:
+  - "트래픽이 많으면 샘플링한다는 일반 감시 개념을 허니팟에 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

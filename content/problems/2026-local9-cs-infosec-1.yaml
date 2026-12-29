@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.1, 0.497, 0.296]
+problem:
+  body: "악성 코드(malware)에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "바이러스는 다른 프로그램에 자신을 복제하여 악의적 목적을 수행한다."
+    - "랜섬웨어는 사용자의 파일을 암호화하여 자료를 인질로 잡고 금전을 요구한다."
+    - "웜은 네트워크를 통해 자신을 복제하고 전파할 수 있는 악성 프로그램이다."
+    - "트로이목마는 정상적인 프로그램으로 위장하여 자기 복제를 통해 다른 시스템으로 확산한다."
+  passage: 2026-local9-cs-infosec-1
+  passageOnly: true
+format: choice
+answer:
+  value: "트로이목마는 정상적인 프로그램으로 위장하여 자기 복제를 통해 다른 시스템으로 확산한다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "악성 코드의 분류"
+    course2015: 정보보호론
+related: []
+hint: "각 악성 코드가 어떻게 동작하고 퍼지는지 종류별 정의와 맞춰 보자."
+firstIdea: "설명마다 '복제'와 '전파' 방식이 그 종류에 맞는지 확인한다."
+steps:
+  - title: "복제 방식을 비교한다"
+    body: "바이러스는 숙주 프로그램에 자신을 붙여 복제하고, 웜은 숙주 없이 네트워크로 스스로 퍼진다. 랜섬웨어는 파일을 암호화하고 대가를 요구한다."
+    why: "세 설명은 각 종류의 정의와 일치한다."
+  - title: "트로이목마를 확인한다"
+    body: "트로이목마는 정상 프로그램처럼 보이게 해 사용자가 실행하도록 속이지만 스스로 복제하지는 않는다. 따라서 ④가 옳지 않다."
+    why: "자기 복제를 하면 바이러스나 웜으로 분류한다."
+pitfalls:
+  - "트로이목마도 퍼진다고 생각해 자기 복제 능력까지 있다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-infosec, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.822, 0.497, 0.99]
+problem:
+  body: "암호화 알고리즘에 대한 설명으로 옳은 것은?"
+  choices:
+    - "DES는 56비트 키를 사용하는 대칭키 암호 알고리즘이다."
+    - "AES는 국내에서 개발된 블록 암호 알고리즘으로 국제 표준이 되었다."
+    - "SEED는 3개의 키값을 사용하고 DES의 3배인 168비트의 보안 강도를 제공한다."
+    - "RSA는 큰 소수의 곱을 인수분해하기 어렵다는 수학적 원리에 기반한 대칭키 암호 알고리즘이다."
+  passage: 2026-local9-cs-infosec-5
+  passageOnly: true
+format: choice
+answer:
+  value: "DES는 56비트 키를 사용하는 대칭키 암호 알고리즘이다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "블록 암호와 공개키 암호"
+    course2015: 정보보호론
+related: []
+hint: "각 알고리즘의 개발 주체, 키 길이, 대칭·비대칭 여부를 차례로 확인하자."
+firstIdea: "설명 속에서 다른 알고리즘의 특징이 섞였는지 본다."
+steps:
+  - title: "틀린 설명을 고른다"
+    body: "AES는 벨기에 연구자가 만든 Rijndael을 미국 NIST가 표준으로 채택한 것이다. 3개의 키로 168비트를 쓰는 것은 3DES이고 SEED는 국내에서 만든 128비트 블록 암호다. RSA는 공개키 암호다."
+    why: "②~④는 각각 개발국, 알고리즘, 방식이 바뀌었다."
+  - title: "DES를 확인한다"
+    body: "DES는 유효 키 길이 56비트의 대칭키 블록 암호이므로 ①이 옳다."
+    why: "64비트 중 8비트는 패리티다."
+pitfalls:
+  - "국내 개발 알고리즘(SEED·ARIA)과 AES를 혼동하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보보호론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
