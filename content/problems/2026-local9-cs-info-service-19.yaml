@@ -1,0 +1,47 @@
+exam: {year: 2026, kind: local9, subject: cs-info-service, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.461, 0.99, 0.652]
+problem:
+  body: "Cranfield 테스트－II의 결과로 옳지 않은 것은?"
+  choices:
+    - "통제어가 색인에 사용될 때, 협의어와 광의어의 포함은 성능을 저하시킨다."
+    - "초록으로부터 작성된 색인어는 표제로부터 작성된 색인어보다 검색성능이 우수하다."
+    - "개념이 색인에 사용될 때, 원래 개념의 상위, 하위, 동위 개념의 포함은 검색성능을 저하시킨다."
+    - "단일어가 색인에 사용될 때, 동일한 수준의 단어 특히 유사동의어의 포함은 검색성능을 저하시킨다."
+  passage: 2026-local9-cs-info-service-19
+  passageOnly: true
+format: choice
+answer:
+  value: "초록으로부터 작성된 색인어는 표제로부터 작성된 색인어보다 검색성능이 우수하다."
+  choice: 2
+status: draft
+difficulty: hard
+concepts:
+  - label: "Cranfield 테스트"
+    course2015: 정보봉사개론
+related: []
+hint: "Cranfield II가 비교한 색인 언어의 종류를 떠올린다."
+firstIdea: "색인어 종류(단일어·개념·통제어)마다 묶음을 넓힌 효과가 같았는지 나눠 본다."
+steps:
+  - title: "색인어 종류별 결과를 나눠 본다"
+    body: "Cranfield II에서는 자연어 단일어 색인이 가장 좋았다. 단일어는 유사동의어·계층까지 묶으면, 통제어는 광의어 등으로 묶음을 넓히면 성능이 떨어졌다(①④)."
+    why: "색인어 종류에 따라 확장의 효과가 달랐다."
+  - title: "공식 정답과 원자료를 비교한다"
+    body: "공식 정답은 ②이다. 다만 원보고서에서는 초록이 표제보다 약간 높았고, 개념 색인은 묶음을 넓히면 성능이 개선됐다. 원자료로는 ②가 옳은 서술, ③이 틀린 서술이어서 정답에 이견이 있다."
+    why: "Cleverdon·Keen(1966) 보고서 제2권 8장 253~259쪽의 결과다."
+pitfalls:
+  - "표제와 초록의 차이는 작았으므로, 초록이 크게 우수했다고 외우지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보봉사개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "공식 정답 ②가 Cranfield II 원보고서(제2권 8장)와 어긋남을 확인(원자료로는 ③). 발행 보류."
+changelog:
+  - date: 2026-12-30
+    note: "초안 작성. 정답 이견으로 공개 보류"

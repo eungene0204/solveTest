@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-info-service, part: elective}
+number: 20
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.663, 0.99, 0.989]
+problem:
+  body: "다음은 룬(Luhn)의 연구에서 단어의 출현빈도에 따른 특성을 나타낸 것이다. 종 모양 곡선 그래프에서 세로축이 (가), 가로축이 (나), 최고한계치와 최저한계치 사이의 곡선이 (다)이고 바깥은 고빈도 비주제어와 저빈도 비주제어이다. (가)～(다)에 들어갈 용어를 바르게 연결한 것은?"
+  choices:
+    - "(가) 단어의 문헌식별력 － (나) 단어빈도 － (다) 주제어의 문헌식별력"
+    - "(가) 문헌의 단어식별력 － (나) 단어빈도 － (다) 주제어의 문헌식별력"
+    - "(가) 문헌의 단어식별력 － (나) 단어빈도 순위 － (다) 단어의 문헌식별력"
+    - "(가) 단어의 문헌식별력 － (나) 단어빈도 순위 － (다) 주제어의 문헌식별력"
+  passage: 2026-local9-cs-info-service-20
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) 단어의 문헌식별력 － (나) 단어빈도 순위 － (다) 주제어의 문헌식별력"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "룬의 단어빈도 연구"
+    course2015: 정보봉사개론
+related: []
+hint: "가로축은 왼쪽이 고빈도, 오른쪽이 저빈도이다."
+firstIdea: "오른쪽으로 갈수록 빈도가 낮아지면 가로축은 빈도값이 아니라 순위다."
+steps:
+  - title: "가로축을 정한다"
+    body: "왼쪽에 고빈도어, 오른쪽에 저빈도어가 있으므로 오른쪽으로 갈수록 커지는 값은 단어빈도 순위다."
+    why: "빈도 자체라면 오른쪽이 고빈도여야 한다."
+  - title: "세로축과 곡선을 정한다"
+    body: "세로축은 단어가 문헌을 가려내는 힘, 즉 단어의 문헌식별력이고, 두 한계치 사이에서 높아지는 곡선은 주제어의 문헌식별력이다. 따라서 답은 ④이다."
+    why: "식별하는 주체는 단어이고 대상이 문헌이다."
+pitfalls:
+  - "가로축을 단어빈도로 읽거나 ‘문헌의 단어식별력’처럼 주체를 뒤집는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 정보봉사개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
