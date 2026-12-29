@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 17
+paperType: d
+paperPage: 2
+paperCrop: [0.015, 0.806, 0.497, 0.982]
+problem:
+  body: "딥러닝에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "딥러닝 모델은 2개 이상의 은닉층을 가질 수 있으며 음성 인식, 자연어 처리 등에 활용된다."
+    - "합성곱 계층(convolutional layer)은 이미지에 대한 특징 정보를 추출한다."
+    - "LSTM(Long Short-Term Memory)은 장기 및 단기 메모리 기능을 포함하는 합성곱 신경망(convolutional neural network)이다."
+    - "순환 신경망(recurrent neural network)은 시간적으로 연속성이 있는 데이터를 처리하기 위한 인공 신경망이다."
+  passage: 2026-local9-cs-computer-17
+  passageOnly: true
+format: choice
+answer:
+  value: "LSTM(Long Short-Term Memory)은 장기 및 단기 메모리 기능을 포함하는 합성곱 신경망(convolutional neural network)이다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "딥러닝 신경망"
+    course2015: 컴퓨터일반
+related: []
+hint: "합성곱 신경망과 순환 신경망이 각각 어떤 데이터를 위해 만들어졌는지 떠올려 보자."
+firstIdea: "각 신경망 이름이 어느 계열에 속하는지 정리한다."
+steps:
+  - title: "신경망 계열을 정리한다"
+    body: "CNN은 합성곱으로 공간 특징을 뽑고, RNN은 이전 상태를 이어받아 순서가 있는 데이터를 처리한다. LSTM은 게이트를 두어 RNN의 장기 의존성 문제를 줄인 구조다."
+    why: "선택지의 모델이 어느 계열인지가 판단 기준이다."
+  - title: "틀린 설명을 고른다"
+    body: "LSTM은 순환 신경망의 한 종류이지 합성곱 신경망이 아니므로 ③이 옳지 않다."
+    why: "이름의 메모리는 시간 흐름에 따라 상태를 유지하는 순환 구조에서 나온다."
+pitfalls:
+  - "장기·단기 메모리 설명이 맞다는 이유로 문장 끝의 신경망 종류를 확인하지 않는 실수."
+  - "은닉층이 2개면 딥러닝이 아니라고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

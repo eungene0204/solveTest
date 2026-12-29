@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.094, 0.497, 0.27]
+problem:
+  body: "다음 설명에 해당하는 문자 데이터 표현은? 설명: 전 세계 언어를 하나의 코드 체계 안으로 통합하기 위해 만들어진 코드로서 2바이트를 사용해서 각 국가의 언어를 표현할 수 있다."
+  choices:
+    - "Unicode"
+    - "ASCII 코드"
+    - "BCD 코드"
+    - "EBCDIC 코드"
+  passage: 2026-local9-cs-computer-1
+  passageOnly: true
+format: choice
+answer:
+  value: "Unicode"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "문자 코드"
+    course2015: 컴퓨터일반
+related: []
+hint: "문자 코드마다 한 글자에 몇 비트를 쓰는지 떠올려 보자."
+firstIdea: "설명에서 코드의 목적과 사용하는 바이트 수를 뽑아낸다."
+steps:
+  - title: "조건을 정리한다"
+    body: "설명의 조건은 두 가지다. 전 세계 언어를 하나의 체계로 통합하고, 2바이트를 쓴다."
+    why: "문자 코드는 표현 범위와 비트 수로 구별된다."
+  - title: "코드별 비트 수와 비교한다"
+    body: "ASCII는 7비트, BCD는 6비트, EBCDIC은 8비트 코드라 여러 나라의 문자를 모두 담을 수 없다. 조건에 맞는 것은 ① Unicode다."
+    why: "나머지 셋은 1바이트 이하이므로 “2바이트” 조건에서 바로 제외된다."
+pitfalls:
+  - "EBCDIC이 ASCII보다 비트가 많다는 이유로 다국어 코드라고 생각하는 실수. EBCDIC은 8비트다."
+  - "유니코드의 모든 인코딩이 2바이트라고 외우는 실수. UTF-8은 1~4바이트를 쓰며, 문제의 “2바이트”는 기본적인 16비트 체계를 말한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

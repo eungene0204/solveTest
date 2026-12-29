@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.808, 0.497, 0.975]
+problem:
+  body: "순차 탐색(sequential search)과 이진 탐색(binary search)에 대한 설명으로 옳은 것은?"
+  choices:
+    - "순차 탐색의 시간 복잡도는 '평균의 경우' $O(n^2)$이다."
+    - "이진 탐색은 재귀(recursive) 호출 방식으로 구현 가능하다."
+    - "순차 탐색은 입력 데이터가 정렬되어 있을 때 원하는 값을 효율적으로 탐색하는 알고리즘이다."
+    - "이진 탐색은 입력 데이터의 처음부터 끝까지 차례대로 비교하며 원하는 값을 탐색하는 알고리즘이다."
+  passage: 2026-local9-cs-computer-6
+  passageOnly: true
+format: choice
+answer:
+  value: "이진 탐색은 재귀(recursive) 호출 방식으로 구현 가능하다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "순차 탐색과 이진 탐색"
+    course2015: 컴퓨터일반
+related: []
+hint: "두 탐색이 데이터를 어떤 순서로 살펴보는지, 어떤 전제가 필요한지 떠올려 보자."
+firstIdea: "각 탐색의 동작 방식, 전제 조건, 시간 복잡도를 표처럼 정리한다."
+steps:
+  - title: "두 탐색을 정리한다"
+    body: "순차 탐색은 앞에서부터 하나씩 비교하며 정렬이 필요 없고 평균 $O(n)$이다. 이진 탐색은 정렬된 데이터에서 가운데 값과 비교해 범위를 절반씩 줄이며 $O(\\log n)$이다."
+    why: "선택지가 두 알고리즘의 특징을 서로 바꿔 놓았는지 확인할 기준이 된다."
+  - title: "선택지를 판정한다"
+    body: "이진 탐색은 줄어든 절반에 같은 일을 반복하므로 재귀로 구현할 수 있다. ②가 옳다. ①은 $O(n)$이어야 하고, ③은 이진 탐색의 전제, ④는 순차 탐색의 설명이다."
+    why: "같은 구조의 작은 문제로 줄어들면 재귀로 표현할 수 있다."
+pitfalls:
+  - "평균 비교 횟수 (n+1)/2를 보고 $O(n^2)$로 착각하는 실수."
+  - "순차 탐색도 정렬이 필수라고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

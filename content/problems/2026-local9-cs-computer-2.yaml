@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.282, 0.497, 0.39]
+problem:
+  body: "TELNET보다 안전한 원격 접속 기능을 제공하는 서비스는?"
+  choices:
+    - "SSH(Secure SHell)"
+    - "VoIP(Voice over IP)"
+    - "SMTP(Simple Mail Transfer Protocol)"
+    - "DHCP(Dynamic Host Configuration Protocol)"
+  passage: 2026-local9-cs-computer-2
+  passageOnly: true
+format: choice
+answer:
+  value: "SSH(Secure SHell)"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "원격 접속 보안"
+    course2015: 컴퓨터일반
+related: []
+hint: "TELNET은 주고받는 내용을 어떤 형태로 전송하는지 생각해 보자."
+firstIdea: "각 프로토콜이 무슨 일을 하는지 먼저 나눈다."
+steps:
+  - title: "TELNET의 약점을 확인한다"
+    body: "TELNET은 계정과 명령을 평문으로 보내므로 중간에서 엿보면 그대로 드러난다."
+    why: "“더 안전한”의 기준이 무엇인지 알아야 대안을 고를 수 있다."
+  - title: "용도를 비교한다"
+    body: "SSH는 암호화된 통신으로 원격 접속을 제공한다. VoIP는 음성 통화, SMTP는 메일 전송, DHCP는 IP 주소 자동 할당이다. 답은 ①이다."
+    why: "원격 접속을 하는 서비스는 SSH뿐이다."
+pitfalls:
+  - "이름에 Protocol이 붙은 것들을 원격 접속 서비스로 헷갈리는 실수."
+  - "SSH(22번)와 TELNET(23번)의 포트 번호를 뒤바꿔 외우는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

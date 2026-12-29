@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.046, 0.985, 0.108]
+problem:
+  body: "TCP/IP 프로토콜 계층 구조에서 응용 계층 프로토콜이 아닌 것은?"
+  choices:
+    - "FTP"
+    - "RIP"
+    - "HTTP"
+    - "SMTP"
+  passage: 2026-local9-cs-computer-7
+  passageOnly: true
+format: choice
+answer:
+  value: "RIP"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "TCP/IP 응용 계층"
+    course2015: 컴퓨터일반
+related: []
+hint: "TCP/IP의 각 계층이 어떤 일을 맡는지 떠올려 보자."
+firstIdea: "네 프로토콜의 하는 일을 먼저 분류한다."
+steps:
+  - title: "용도를 분류한다"
+    body: "FTP는 파일 전송, HTTP는 웹 문서 전송, SMTP는 메일 전송으로 모두 사용자 서비스를 제공한다. RIP은 라우터끼리 경로 정보를 교환하는 라우팅 프로토콜이다."
+    why: "응용 계층은 사용자가 쓰는 네트워크 서비스를 담당한다."
+  - title: "정답을 고른다"
+    body: "경로 결정은 인터넷 계층의 기능이므로 시험에서는 ② RIP을 응용 계층이 아닌 것으로 본다. 다만 RIP은 구현상 UDP 520번 포트 위에서 동작해 응용 계층 프로토콜로 분류하는 자료도 있다."
+    why: "나머지 셋은 어느 분류로 보아도 응용 계층이므로 가장 알맞은 답은 RIP이다."
+pitfalls:
+  - "SMTP를 메일 “전송”이라는 말 때문에 전송 계층으로 분류하는 실수."
+  - "UDP 위에서 동작한다는 점만 보고 RIP을 HTTP·FTP 같은 사용자 서비스와 같게 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 12
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.612, 0.985, 0.982]
+problem:
+  body: "다음 C 프로그램의 출력 결과는? 프로그램: stdio.h와 string.h를 포함하고, main에서 char s[] = \"COMPUTER\"; char* p = s + 2; *(p + 3) = 'X'; 를 실행한 뒤 printf(\"%s\\n\", s); 와 printf(\"%zu\\n\", strlen(p)); 를 차례로 호출한다. 각 선택지의 첫 값이 첫째 줄, 둘째 값이 둘째 줄이다."
+  choices:
+    - "COMXUTER, 5"
+    - "COMPUXER, 5"
+    - "COMXUTER, 6"
+    - "COMPUXER, 6"
+  passage: 2026-local9-cs-computer-12
+  passageOnly: true
+format: choice
+answer:
+  value: "COMPUXER, 6"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "C 포인터와 문자열"
+    course2015: 컴퓨터일반
+related: []
+hint: "포인터에 정수를 더하면 어느 위치를 가리키는지, strlen이 어디부터 어디까지 세는지 떠올려 보자."
+firstIdea: "문자 배열에 0번부터 번호를 붙이고 p의 위치를 표시한다."
+steps:
+  - title: "p의 위치를 찾는다"
+    body: "`s`는 0번 C, 1번 O, 2번 M, 3번 P, 4번 U, 5번 T, 6번 E, 7번 R이다. `p = s + 2`는 2번 M을 가리킨다."
+    why: "포인터 연산은 원소 단위로 이동한다."
+  - title: "문자를 바꾼다"
+    body: "`*(p + 3)`은 `s[5]`이므로 T가 X로 바뀌어 `s`는 `COMPUXER`가 된다."
+    why: "`p`를 기준으로 3칸이면 `s`에서는 2 + 3 = 5번이다."
+  - title: "길이를 센다"
+    body: "`strlen(p)`는 2번 M부터 널 문자 전까지 M, P, U, X, E, R의 6이다. 답은 ④다."
+    why: "`strlen`은 전달받은 주소부터 세며 배열 전체 길이를 돌려주지 않는다."
+pitfalls:
+  - "`p + 3`을 `s[3]`으로 계산해 `COMXUTER`를 고르는 실수."
+  - "`strlen(p)`를 `s` 전체 길이 8이나 널 문자까지 포함한 값으로 세는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

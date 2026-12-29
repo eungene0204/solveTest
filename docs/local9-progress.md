@@ -18,5 +18,6 @@
 - [x] 2026 교육학개론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-education.pdf`
 - [x] 2026 사회복지학개론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-social-welfare.pdf`. 목록 검색 API는 `gosi24.com`(www 없이)
 - [x] 2026 회계학 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-accounting.pdf`
+- [x] 2026 컴퓨터일반 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-computer.pdf`. 7번(RIP 계층)·5번(1의 보수 발문)은 해설에 분류·표현상의 주의를 적음
 - [ ] 2026 나머지 전문과목
 - [ ] 2025년도 이전(공통과목 → 전문과목)

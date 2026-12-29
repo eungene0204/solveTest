@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 10
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.354, 0.985, 0.46]
+problem:
+  body: "OSI 7 계층과 계층별로 사용하는 네트워크 장비를 옳게 짝지은 것은?"
+  choices:
+    - "전송 계층 － 허브(hub)"
+    - "데이터 링크 계층 － 라우터(router)"
+    - "데이터 링크 계층 － 브릿지(bridge)"
+    - "데이터 링크 계층 － 리피터(repeater)"
+  passage: 2026-local9-cs-computer-10
+  passageOnly: true
+format: choice
+answer:
+  value: "데이터 링크 계층 － 브릿지(bridge)"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "OSI 계층과 네트워크 장비"
+    course2015: 컴퓨터일반
+related: []
+hint: "각 장비가 신호, MAC 주소, IP 주소 가운데 무엇을 보고 동작하는지 떠올려 보자."
+firstIdea: "장비마다 다루는 정보를 확인해 계층을 정한다."
+steps:
+  - title: "장비의 계층을 정리한다"
+    body: "리피터와 허브는 신호를 증폭·전달하는 물리 계층, 브릿지와 스위치는 MAC 주소로 프레임을 거르는 데이터 링크 계층, 라우터는 IP 주소로 경로를 정하는 네트워크 계층 장비다."
+    why: "어떤 주소를 읽는지가 계층을 결정한다."
+  - title: "짝을 판정한다"
+    body: "옳은 짝은 ③ 데이터 링크 계층 – 브릿지다."
+    why: "허브·리피터는 물리, 라우터는 네트워크 계층이므로 나머지는 어긋난다."
+pitfalls:
+  - "허브와 스위치를 같은 계층 장비로 보는 실수."
+  - "라우터를 주소를 다룬다는 이유만으로 데이터 링크 계층에 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

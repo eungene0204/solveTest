@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.668, 0.497, 0.797]
+problem:
+  body: "10진수 +5를 1의 보수(1's complement)로 변환하면? (단, 저장 공간은 8비트로 한다)"
+  choices:
+    - "11111110"
+    - "11111101"
+    - "11111010"
+    - "11111011"
+  passage: 2026-local9-cs-computer-5
+  passageOnly: true
+format: choice
+answer:
+  value: "11111010"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "1의 보수"
+    course2015: 컴퓨터일반
+related: []
+hint: "1의 보수는 각 비트에 어떤 연산을 해서 얻는지 떠올려 보자."
+firstIdea: "먼저 5를 8비트 2진수로 쓴다."
+steps:
+  - title: "5를 8비트로 쓴다"
+    body: "+5 = `00000101`이다."
+    why: "8비트라는 저장 공간을 지켜야 앞의 0까지 뒤집을 수 있다."
+  - title: "모든 비트를 뒤집는다"
+    body: "0은 1로, 1은 0으로 바꾸면 `11111010`이므로 답은 ③이다."
+    why: "문제의 “1의 보수로 변환”은 `+5`의 1의 보수를 구하라는 뜻이다. 1의 보수 표현에서 `11111010`은 −5를 나타내고, +5 자체의 표현 `00000101`은 선택지에 없다."
+pitfalls:
+  - "2의 보수(`11111011`)를 고르는 실수. 2의 보수는 1의 보수에 1을 더한 값이다."
+  - "앞자리 0을 채우지 않고 101만 뒤집는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

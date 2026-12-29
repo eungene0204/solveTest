@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.015, 0.046, 0.497, 0.268]
+problem:
+  body: "(가), (나)에 들어갈 용어를 바르게 연결한 것은? 설명: (가) 시스템 호출은 실행 중인 프로세스로부터 새로운 프로세스를 복사하는 함수로 기존 프로세스는 부모 프로세스, 새로 생성된 프로세스는 자식 프로세스가 된다. (가)를 이용해 생성된 자식 프로세스에게는 (나)을 반환한다."
+  choices:
+    - "(가) exec(), (나) 0"
+    - "(가) exec(), (나) 1"
+    - "(가) fork(), (나) 0"
+    - "(가) fork(), (나) 1"
+  passage: 2026-local9-cs-computer-13
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) fork(), (나) 0"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "프로세스 생성"
+    course2015: 컴퓨터일반
+related: []
+hint: "UNIX 계열에서 프로세스를 만드는 시스템 호출과 그 반환값의 규칙을 떠올려 보자."
+firstIdea: "“복사”해서 새 프로세스를 만드는지, 기존 프로세스의 내용을 바꾸는지 구분한다."
+steps:
+  - title: "(가)를 정한다"
+    body: "현재 프로세스를 복사해 자식을 만드는 것은 `fork()`다. `exec()`는 새 프로세스를 만들지 않고 현재 프로세스의 내용을 다른 프로그램으로 바꾼다."
+    why: "설명의 핵심 낱말이 “복사”다."
+  - title: "(나)를 정한다"
+    body: "`fork()`는 자식에게 0을, 부모에게 자식의 PID를 돌려준다. 따라서 ③이다."
+    why: "반환값이 달라야 같은 코드에서 부모와 자식이 할 일을 나눌 수 있다."
+pitfalls:
+  - "부모에게 0이 반환된다고 반대로 외우는 실수."
+  - "`exec()`가 프로그램을 실행한다는 말 때문에 새 프로세스를 만든다고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

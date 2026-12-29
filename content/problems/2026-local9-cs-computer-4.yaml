@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.501, 0.497, 0.66]
+problem:
+  body: "다음 설명에 해당하는 캐시(cache) 기억장치의 교체 알고리즘은? 설명: 캐시 안에 가장 오래된 블록을 교체하는 방식으로 쉽게 구현할 수 있으나 적중률 면에서는 높은 효율을 보이지 않는다."
+  choices:
+    - "FIFO(First-In First-Out)"
+    - "LFU(Least Frequently Used)"
+    - "LRU(Least Recently Used)"
+    - "Random"
+  passage: 2026-local9-cs-computer-4
+  passageOnly: true
+format: choice
+answer:
+  value: "FIFO(First-In First-Out)"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "캐시 교체 알고리즘"
+    course2015: 컴퓨터일반
+related: []
+hint: "교체 알고리즘마다 무엇을 기준으로 내보낼 블록을 고르는지 정리해 보자."
+firstIdea: "“가장 오래된”이 들어온 시점을 말하는지, 마지막으로 쓴 시점을 말하는지 구분한다."
+steps:
+  - title: "기준을 읽는다"
+    body: "설명은 캐시 안에 가장 오래 머문 블록을 바꾸며 구현이 쉽다고 한다. 사용 기록은 언급하지 않는다."
+    why: "기준이 적재 시점인지 사용 이력인지에 따라 알고리즘이 갈린다."
+  - title: "알고리즘과 맞춘다"
+    body: "먼저 들어온 것을 먼저 내보내는 ① FIFO다. LRU는 가장 오랫동안 참조되지 않은 블록, LFU는 참조 횟수가 가장 적은 블록을 내보낸다."
+    why: "LRU와 LFU는 참조 기록을 관리해야 해서 구현이 더 복잡하다."
+pitfalls:
+  - "“가장 오래된”을 “가장 오랫동안 쓰지 않은”으로 읽고 LRU를 고르는 실수."
+  - "FIFO는 자주 쓰는 블록도 오래되면 내보낸다는 점을 놓치는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

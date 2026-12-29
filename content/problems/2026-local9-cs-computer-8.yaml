@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 8
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.118, 0.985, 0.236]
+problem:
+  body: "관계형 데이터 모델에서 릴레이션(relation)에 대한 설명으로 옳은 것은?"
+  choices:
+    - "한 릴레이션에서 튜플(tuple)의 중복을 허용한다."
+    - "속성(attribute)은 원자 값(atomic value)을 가진다."
+    - "한 릴레이션에 포함된 튜플 간의 순서는 의미가 있다."
+    - "한 릴레이션을 구성하는 속성 간의 순서는 의미가 있다."
+  passage: 2026-local9-cs-computer-8
+  passageOnly: true
+format: choice
+answer:
+  value: "속성(attribute)은 원자 값(atomic value)을 가진다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "릴레이션의 특성"
+    course2015: 컴퓨터일반
+related: []
+hint: "릴레이션은 수학의 집합 개념을 바탕으로 한다는 점을 떠올려 보자."
+firstIdea: "튜플과 속성에 대해 중복, 순서, 값의 형태를 하나씩 확인한다."
+steps:
+  - title: "릴레이션의 네 가지 특성을 떠올린다"
+    body: "튜플은 중복되지 않고, 튜플 사이와 속성 사이에는 순서가 없으며, 속성 값은 더 나눌 수 없는 원자 값이다."
+    why: "중복과 순서가 없는 것은 릴레이션이 집합이기 때문이고, 원자 값은 관계 데이터 모델이 따로 두는 기본 제약(제1정규형)이다."
+  - title: "선택지를 판정한다"
+    body: "②가 옳다. ①은 중복 불허, ③과 ④는 순서 무의미가 옳은 설명이다."
+    why: "특성 목록과 하나씩 맞춰 보면 뒤집힌 문장이 보인다."
+pitfalls:
+  - "SQL 결과에 중복 행이 나올 수 있다는 경험 때문에 ①을 옳다고 보는 실수."
+  - "표에서 열이 배치된 순서를 보고 속성 순서에 의미가 있다고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

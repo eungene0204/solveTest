@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 9
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.246, 0.985, 0.348]
+problem:
+  body: "중앙처리장치의 레지스터(register)가 아닌 것은?"
+  choices:
+    - "MBR(Memory Buffer Register)"
+    - "PC(Program Counter)"
+    - "IR(Instruction Register)"
+    - "ALU(Arithmetic and Logical Unit)"
+  passage: 2026-local9-cs-computer-9
+  passageOnly: true
+format: choice
+answer:
+  value: "ALU(Arithmetic and Logical Unit)"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "CPU 레지스터"
+    course2015: 컴퓨터일반
+related: []
+hint: "중앙처리장치를 이루는 장치를 저장하는 것과 처리하는 것으로 나눠 보자."
+firstIdea: "각 이름의 원어에서 저장 장치인지 처리 장치인지 읽는다."
+steps:
+  - title: "구성 요소를 나눈다"
+    body: "CPU는 크게 제어장치, 연산장치(ALU), 레지스터로 이루어진다."
+    why: "레지스터는 값을 잠시 저장하는 장치라는 점이 판단 기준이다."
+  - title: "정답을 고른다"
+    body: "MBR, PC, IR은 각각 데이터, 다음 명령어 주소, 실행 중인 명령어를 담는 레지스터다. ALU는 산술·논리 연산을 하는 장치이므로 답은 ④다."
+    why: "ALU는 값을 받아 계산하는 회로이지, 값을 보관해 두는 저장 장치가 아니다."
+pitfalls:
+  - "PC의 원어에 Register가 없다는 이유로 레지스터가 아니라고 고르는 실수."
+  - "ALU 안에서 레지스터를 쓴다는 이유로 ALU도 레지스터라고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

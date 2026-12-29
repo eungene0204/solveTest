@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 15
+paperType: d
+paperPage: 2
+paperCrop: [0.015, 0.436, 0.497, 0.566]
+problem:
+  body: "다음에서 설명하는 시스템 버스(bus) 중재 방식은? 설명: 버스 중재기가 각 버스 마스터들이 버스 사용을 요구하는지 주기적으로 검사하여 버스 사용 여부를 결정한다. 하드웨어 방식과 소프트웨어 방식으로 구분된다."
+  choices:
+    - "병렬"
+    - "직렬"
+    - "분산"
+    - "폴링"
+  passage: 2026-local9-cs-computer-15
+  passageOnly: true
+format: choice
+answer:
+  value: "폴링"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "버스 중재"
+    course2015: 컴퓨터일반
+related: []
+hint: "버스 중재 방식은 사용 요청을 어떻게 알아내고 우선순위를 어떻게 정하는지로 나뉜다."
+firstIdea: "설명에서 중재기가 먼저 하는 행동을 찾는다."
+steps:
+  - title: "핵심 동작을 찾는다"
+    body: "중재기가 각 마스터에게 사용을 원하는지 주기적으로 검사한다."
+    why: "요청 신호를 기다리는 방식과 구별되는 부분이다."
+  - title: "방식을 고른다"
+    body: "차례로 물어 확인하는 방식은 ④ 폴링이다. 폴링선으로 마스터 번호를 보내는 하드웨어 방식과, 프로그램으로 확인 순서를 정하는 소프트웨어 방식이 있다."
+    why: "병렬·직렬은 요청·승인 신호선의 연결 방식을 가리키고, 분산은 중재기를 여러 곳에 두는 방식이다."
+pitfalls:
+  - "마스터를 차례로 거친다는 인상 때문에 직렬(데이지 체인)을 고르는 실수."
+  - "폴링을 입출력 방식에서만 쓰는 용어로 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

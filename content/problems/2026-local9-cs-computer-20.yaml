@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-computer, part: elective}
+number: 20
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.802, 0.985, 0.982]
+problem:
+  body: "다음 설명에 해당하는 디자인 패턴은? 설명: 객체를 오직 하나만 생성한다. 외부에서 접근하는 것을 통제하기 위해 생성자를 private으로 선언한다."
+  choices:
+    - "Adapter 패턴"
+    - "Composite 패턴"
+    - "Singleton 패턴"
+    - "Factory method 패턴"
+  passage: 2026-local9-cs-computer-20
+  passageOnly: true
+format: choice
+answer:
+  value: "Singleton 패턴"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "디자인 패턴"
+    course2015: 컴퓨터일반
+related: []
+hint: "대표적인 디자인 패턴이 각각 객체의 생성과 구조 가운데 무엇을 다루는지 떠올려 보자."
+firstIdea: "설명이 요구하는 객체의 개수를 먼저 본다."
+steps:
+  - title: "요구 조건을 읽는다"
+    body: "인스턴스를 하나만 두고, 밖에서 `new`를 하지 못하게 생성자를 막는다."
+    why: "생성 개수를 제한하는 것이 목적이다."
+  - title: "패턴과 맞춘다"
+    body: "③ Singleton 패턴이다. Adapter는 인터페이스를 맞춰 주고, Composite는 부분과 전체를 같게 다루며, Factory method는 생성할 객체의 결정을 하위 클래스에 맡긴다."
+    why: "인스턴스를 하나로 제한하는 패턴은 Singleton뿐이다."
+pitfalls:
+  - "객체 생성과 관련 있다는 이유로 Factory method를 고르는 실수."
+  - "생성자를 private으로만 만들면 끝이라고 생각해, 하나뿐인 인스턴스를 돌려주는 정적 메서드가 필요함을 놓치는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 컴퓨터일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
