@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 9
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.477, 0.988, 0.712]
+problem:
+  body: "그림과 같은 직사각형 강체에 작용하는 4개의 힘이 평형을 이루는 상태이며, $P_1$의 값이 6 kN일 때 $P_4$의 값은? (단, 강체의 자중은 무시한다) 가로 10 m, 세로 6 m의 직사각형이다. P4는 왼쪽 위 꼭짓점에서 오른쪽, P1은 오른쪽 위 꼭짓점에서 위쪽, P2는 오른쪽 아래 꼭짓점에서 왼쪽, P3는 왼쪽 아래 꼭짓점에서 왼쪽 아래 비스듬히 작용한다."
+  choices:
+    - "3 kN"
+    - "5 kN"
+    - "7 kN"
+    - "10 kN"
+  passage: 2026-local9-cs-arch-struct-9
+  passageOnly: true
+format: choice
+answer:
+  value: "10 kN"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "힘의 평형"
+    course2015: 건축구조
+related: []
+hint: "미지수를 한꺼번에 지우려면 여러 힘의 작용선이 지나는 점을 모멘트 중심으로 고른다."
+firstIdea: "$P_2$와 $P_3$의 작용선이 함께 지나는 점을 찾는다."
+steps:
+  - title: "모멘트 중심을 고른다"
+    body: "$P_3$는 왼쪽 아래 꼭짓점을 지나고, $P_2$의 수평 작용선도 아래 변을 따라 그 점을 지난다."
+    why: "그 점에서 모멘트를 취하면 $P_1$과 $P_4$만 남는다."
+  - title: "모멘트 평형식을 세운다"
+    body: "$P_1$은 반시계, $P_4$는 시계 방향으로 돌린다.\n$$\n6 \\times 10 = P_4 \\times 6\n$$\n$P_4 = 10$ kN이므로 ④다."
+    why: "평형이면 임의의 점에 대한 모멘트 합이 0이다."
+pitfalls:
+  - "$P_3$의 방향각이 주어지지 않아 $x$, $y$ 힘의 평형식만으로는 $P_4$를 구할 수 없다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

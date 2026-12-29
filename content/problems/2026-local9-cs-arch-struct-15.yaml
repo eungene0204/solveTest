@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 15
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.681, 0.497, 0.985]
+problem:
+  body: "그림과 같이 등분포하중($w$)을 받는 단순보의 허용 휨인장 응력도($f_b$)가 10 MPa일 때, 이 보에 작용하는 허용 등분포하중($w$)의 값은? (단, 단면의 폭($b$)과 깊이($h$) 그리고 보의 길이($L$)의 단위는 mm이며, 보의 자중은 무시한다) 직사각형 단면의 폭은 b, 깊이는 h이고, 중립축에서 h/2 떨어진 하단의 휨응력이 10 MPa이다."
+  choices:
+    - "$\\dfrac{20}{3}\\dfrac{bh^3}{L^2}$"
+    - "$\\dfrac{20}{3}\\dfrac{bh^2}{L^2}$"
+    - "$\\dfrac{40}{3}\\dfrac{bh^2}{L^2}$"
+    - "$\\dfrac{40}{3}\\dfrac{bh}{L^2}$"
+  passage: 2026-local9-cs-arch-struct-15
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\dfrac{40}{3}\\dfrac{bh^2}{L^2}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "휨응력과 단면계수"
+    course2015: 건축구조
+related: []
+hint: "최대 휨응력은 최대 휨모멘트를 단면계수로 나눈 값이다."
+firstIdea: "단순보 중앙의 최대 모멘트와 직사각형 단면계수를 쓴다."
+steps:
+  - title: "모멘트와 단면계수를 쓴다"
+    body: "$$\nM_{\\max} = \\frac{wL^2}{8}, \\quad Z = \\frac{bh^2}{6}\n$$"
+    why: "휨응력은 모멘트가 가장 큰 중앙 단면의 가장자리에서 최대다."
+  - title: "허용응력과 같게 둔다"
+    body: "$$\n\\begin{aligned}\nf_b &= \\frac{M_{\\max}}{Z} = \\frac{3wL^2}{4bh^2} = 10 \\\\\nw &= \\frac{40}{3}\\frac{bh^2}{L^2}\n\\end{aligned}\n$$\n따라서 ③이다."
+    why: "응력이 허용값에 도달할 때의 하중이 허용하중이다."
+pitfalls:
+  - "단면2차모멘트 $bh^3/12$를 단면계수 대신 쓰지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

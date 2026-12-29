@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 8
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.361, 0.988, 0.462]
+problem:
+  body: "철근콘크리트 구조재료에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "철근과 콘크리트의 탄성계수는 같다."
+    - "철근과 콘크리트의 열팽창계수는 거의 같다."
+    - "철근과 콘크리트의 상호 부착력이 비교적 뛰어나다."
+    - "철근은 인장력, 콘크리트는 압축력에 효과적으로 저항한다."
+  passage: 2026-local9-cs-arch-struct-8
+  passageOnly: true
+format: choice
+answer:
+  value: "철근과 콘크리트의 탄성계수는 같다."
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "철근콘크리트의 성립 조건"
+    course2015: 건축구조
+related: []
+hint: "철근과 콘크리트의 역학적·물리적 성질을 각각 떠올린다."
+firstIdea: "철근콘크리트가 성립하는 이유를 떠올린다."
+steps:
+  - title: "성립 조건을 정리한다"
+    body: "부착이 좋아 함께 변형하고, 열팽창계수가 비슷해 온도 변화에 어긋남이 작으며, 인장과 압축을 나눠 맡는다."
+    why: "이 세 가지가 두 재료를 합쳐 쓸 수 있는 근거다."
+  - title: "강성을 비교한다"
+    body: "철근의 탄성계수는 200,000 MPa이고 콘크리트는 그 몇 분의 1 수준이다. 따라서 ①이 옳지 않다."
+    why: "두 값의 비를 탄성계수비 $n$으로 따로 다룰 만큼 차이가 크다."
+pitfalls:
+  - "'거의 같다'가 성립하는 것은 열팽창계수다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

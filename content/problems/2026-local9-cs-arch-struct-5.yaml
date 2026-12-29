@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.7, 0.497, 0.984]
+problem:
+  body: "그림과 같은 트러스에서 a 부재력[kN]의 절댓값은? (단, 부재의 자중은 무시한다) 높이 4 m, 3 m씩 네 칸인 트러스다. 하현 절점은 왼쪽부터 A·C·D·E·B, 상현 절점은 A'·C'·D'·E'·B'이며 각 위아래 절점은 수직재로 이어진다. 사재는 AC', CD', D'E, E'B이다. A는 이동지점, B는 회전지점이다. C'·D'·E'에 40 kN씩 연직하중이 작용하고, a는 상현재 C'D'이다."
+  choices:
+    - "40"
+    - "45"
+    - "50"
+    - "55"
+  passage: 2026-local9-cs-arch-struct-5
+  passageOnly: true
+format: choice
+answer:
+  value: "45"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "트러스의 절단법"
+    course2015: 건축구조
+related: []
+hint: "구하려는 부재를 지나도록 트러스를 자른 뒤, 나머지 잘린 부재들이 만나는 점에서 모멘트를 취한다."
+firstIdea: "지점 반력을 먼저 구하고, 사재와 하현재가 만나는 절점을 모멘트 중심으로 잡는다."
+steps:
+  - title: "지점 반력을 구한다"
+    body: "하중과 구조가 좌우 대칭이므로\n$$\nR_A = R_B = \\frac{3 \\times 40}{2} = 60\\ \\text{kN}\n$$"
+    why: "자른 뒤 남는 부분의 평형식에 반력이 필요하다."
+  - title: "절단법을 적용한다"
+    body: "a와 사재 CD', 하현재 CD를 지나게 자른다. 왼쪽 부분에서 점 C에 대해 모멘트를 취하면 C' 하중은 C의 바로 위라 팔길이가 0이다.\n$$\n60 \\times 3 = |N_a| \\times 4\n$$"
+    why: "C를 중심으로 잡으면 사재와 하현재의 힘이 식에서 빠진다."
+  - title: "값을 정한다"
+    body: "$|N_a| = 45$ kN이므로 ②다. 부재력은 압축이다."
+    why: "절댓값을 물었으므로 부호는 버린다."
+pitfalls:
+  - "모멘트 중심을 D'로 잡으면 구하려는 a의 팔길이가 0이 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

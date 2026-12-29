@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.245, 0.988, 0.346]
+problem:
+  body: "콘크리트구조 휨설계기준에서 보가 인장지배 한계상태일 때, 최외단 인장 주철근의 인장변형률($\\varepsilon_t$)의 값은? (단, 인장 주철근의 항복강도는 600 MPa이고, 철근의 탄성계수는 200,000 MPa이다)"
+  choices:
+    - "0.005"
+    - "0.006"
+    - "0.00625"
+    - "0.0075"
+  passage: 2026-local9-cs-arch-struct-7
+  passageOnly: true
+format: choice
+answer:
+  value: "0.0075"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "인장지배 변형률 한계"
+    course2015: 건축구조
+related: []
+hint: "인장지배 변형률 한계가 철근의 항복강도에 따라 어떻게 정해지는지 떠올린다."
+firstIdea: "먼저 철근의 항복변형률을 구한다."
+steps:
+  - title: "항복변형률을 구한다"
+    body: "$$\n\\varepsilon_y = \\frac{f_y}{E_s} = \\frac{600}{200000} = 0.003\n$$"
+    why: "한계값이 항복변형률의 배수로 주어진다."
+  - title: "인장지배 한계를 적용한다"
+    body: "인장지배 변형률 한계는 $f_y \\le 400$ MPa이면 0.005, 400 MPa를 넘으면 $2.5\\varepsilon_y$다.\n$$\n2.5 \\times 0.003 = 0.0075\n$$\n따라서 ④다."
+    why: "고강도 철근은 충분한 연성을 확보하려고 더 큰 변형률을 요구한다."
+pitfalls:
+  - "항복강도와 상관없이 0.005를 적용하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

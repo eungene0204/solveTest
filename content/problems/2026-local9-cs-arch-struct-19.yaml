@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.598, 0.988, 0.775]
+problem:
+  body: "강구조에서 압축재의 설계에 대한 설명으로 옳은 것은?"
+  choices:
+    - "폭두께비가 큰 부재의 경우 국부좌굴이 발생할 수 있다."
+    - "볼트를 사용하여 연결할 경우 접합부에서 블록전단파괴가 발생할 수 있다."
+    - "세장한 압축재의 내력 평가에 있어서 단부 지지조건을 고려할 필요는 없다."
+    - "압축재의 유효순단면적은 단면적에 폭두께비의 영향을 고려한 것이다."
+  passage: 2026-local9-cs-arch-struct-19
+  passageOnly: true
+format: choice
+answer:
+  value: "폭두께비가 큰 부재의 경우 국부좌굴이 발생할 수 있다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "강구조 압축재"
+    course2015: 건축구조
+related: []
+hint: "강재 압축재의 강도가 무엇에 의해 정해지는지 떠올린다."
+firstIdea: "압축력을 받는 강재 부재가 어떻게 한계에 이르는지부터 생각한다."
+steps:
+  - title: "용어의 소속을 나눈다"
+    body: "블록전단파괴는 주로 인장력을 받는 접합부나 보 단부 접합부에서, 유효순단면적은 인장재에서 다루는 개념이다. 폭두께비의 영향을 반영해 줄인 압축재 단면은 유효단면적이라 한다."
+    why: "주로 인장 쪽에서 쓰는 용어를 압축재 설계에 붙인 설명을 걸러낸다."
+  - title: "압축재의 거동을 판정한다"
+    body: "판이 얇아 폭두께비가 크면 전체좌굴 전에 국부좌굴이 생길 수 있으므로 ①이 옳다. 세장한 압축재의 좌굴강도는 유효좌굴길이를 정하는 단부 조건에 크게 좌우된다."
+    why: "압축강도는 국부좌굴과 전체좌굴을 모두 확인해야 한다."
+pitfalls:
+  - "유효순단면적과 유효단면적은 다른 개념이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

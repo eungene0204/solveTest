@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.503, 0.046, 0.988, 0.232]
+problem:
+  body: "그림과 같은 용접기호에 대한 설명으로 옳지 않은 것은? 화살표가 있는 기준선의 꺾인 점에 깃발이 있고, 기준선 위쪽에 삼각형 필릿 기호, 그 왼쪽에 8, 오른쪽에 100-200이 적혀 있다."
+  choices:
+    - "현장용접으로 한다."
+    - "화살표 반대편에 필릿용접한다."
+    - "용접의 유효목두께는 8 mm로 한다."
+    - "용접길이는 100 mm, 용접간격은 200 mm로 한다."
+  passage: 2026-local9-cs-arch-struct-6
+  passageOnly: true
+format: choice
+answer:
+  value: "용접의 유효목두께는 8 mm로 한다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "용접 기호"
+    course2015: 건축구조
+related: []
+hint: "용접기호에서 기준선, 화살표, 기본기호, 치수, 보조기호가 각각 어떤 정보를 담는지 떠올린다."
+firstIdea: "깃발, 삼각형의 위치, 왼쪽 숫자, 오른쪽 숫자를 하나씩 읽는다."
+steps:
+  - title: "기호를 읽는다"
+    body: "깃발은 현장용접이다. 삼각형이 기준선 위에 있으면 화살표 반대쪽 용접이다. 100-200은 용접길이 100 mm, 간격 200 mm다."
+    why: "기호의 각 요소가 선지 하나씩에 대응한다."
+  - title: "치수의 뜻을 확인한다"
+    body: "삼각형 왼쪽의 8은 필릿 치수(다리길이) $s=8$ mm다. 유효목두께는\n$$\na = 0.7s = 5.6\\ \\text{mm}\n$$\n이므로 ③이 옳지 않다."
+    why: "유효목두께는 다리길이보다 작다."
+pitfalls:
+  - "다리길이와 유효목두께를 같은 값으로 보지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

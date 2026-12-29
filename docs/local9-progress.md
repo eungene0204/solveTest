@@ -23,5 +23,6 @@
 - [x] 2026 정보보호론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-infosec.pdf`(2쪽, gosi24 `…정보보호론지방9급-D.pdf`)
 - [x] 2026 간호관리 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 새 과목 키 `cs-nursing-mgmt`, 문제지 사본 `.cache/papers/2026-local9-cs-nursing-mgmt.pdf`(2쪽)
 - [x] 2026 건축계획 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-arch-plan.pdf`(2쪽)
+- [x] 2026 건축구조 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-arch-struct.pdf`(2쪽)
 - [ ] 2026 나머지 전문과목: 정답표 연번(가나다) 순으로 진행
 - [ ] 2025년도 이전(공통과목 → 전문과목)

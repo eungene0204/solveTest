@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 20
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.788, 0.988, 0.985]
+problem:
+  body: "프리캐스트콘크리트구조 설계기준에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "프리캐스트콘크리트 부재는 제작공장 또는 제작장에서 생산된 일정한 형태의 콘크리트 부재를 말한다."
+    - "프리캐스트콘크리트 부재의 설계기준압축강도는 21 MPa 이상으로 하여야 한다."
+    - "상호 연결된 구조 부재에 관한 영향을 포함하여 초기 및 장기처짐의 영향을 설계에 고려하여야 한다."
+    - "프리캐스트콘크리트 부재 및 구조에서 설계하중 조합에 의하여 계산된 소요강도는 부재의 설계강도보다 커야 한다."
+  passage: 2026-local9-cs-arch-struct-20
+  passageOnly: true
+format: choice
+answer:
+  value: "프리캐스트콘크리트 부재 및 구조에서 설계하중 조합에 의하여 계산된 소요강도는 부재의 설계강도보다 커야 한다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "강도설계법의 기본 조건"
+    course2015: 건축구조
+related: []
+hint: "프리캐스트콘크리트 부재가 현장타설 부재와 다른 점과, 구조 부재에 공통으로 적용되는 설계 원칙을 떠올린다."
+firstIdea: "각 설명이 정의, 재료, 설계 원칙 가운데 무엇에 관한 것인지 나눠 본다."
+steps:
+  - title: "두 강도의 뜻을 본다"
+    body: "소요강도는 계수하중이 부재에 요구하는 힘이고, 설계강도는 공칭강도에 강도감소계수를 곱한, 부재가 낼 수 있는 힘이다."
+    why: "부등호의 방향은 두 값의 뜻에서 나온다."
+  - title: "안전 조건을 적용한다"
+    body: "설계강도 $\\ge$ 소요강도여야 한다. 소요강도가 더 커야 한다고 한 ④가 옳지 않다."
+    why: "요구가 능력을 넘으면 부재는 안전하지 않다."
+pitfalls:
+  - "기준 이름이 낯설어도 강도설계법의 기본 부등식은 같다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

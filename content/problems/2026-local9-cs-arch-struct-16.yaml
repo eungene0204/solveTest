@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.503, 0.046, 0.988, 0.198]
+problem:
+  body: "강재 전단연결재를 갖는 철골－철근콘크리트 노출형 합성보에서 강재보와 슬래브 면 사이의 수평 전단력에 대한 한계상태로 옳지 않은 것은?"
+  choices:
+    - "콘크리트 압괴"
+    - "강재 웨브의 국부좌굴"
+    - "강재 단면의 인장항복"
+    - "강재 전단연결재의 파단"
+  passage: 2026-local9-cs-arch-struct-16
+  passageOnly: true
+format: choice
+answer:
+  value: "강재 웨브의 국부좌굴"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "합성보의 수평전단력"
+    course2015: 건축구조
+related: []
+hint: "강재보와 슬래브가 일체로 거동할 때 접합면에서 힘이 어떻게 전달되는지 떠올린다."
+firstIdea: "접합면으로 전달해야 하는 힘이 어디서 생기는지부터 생각한다."
+steps:
+  - title: "세 한계를 정리한다"
+    body: "정모멘트를 받는 합성보의 수평전단력은 콘크리트 압괴 $0.85 f_{ck} A_c$, 강재 단면의 인장항복 $F_y A_s$, 전단연결재 강도의 합 $\\Sigma Q_n$ 가운데 가장 작은 값이다."
+    why: "접합면이 전달할 힘은 어느 한 요소가 먼저 한계에 이르면 더 커지지 않는다."
+  - title: "포함되지 않는 것을 고른다"
+    body: "강재 웨브의 국부좌굴은 이 힘을 정하는 한계상태가 아니다. 따라서 ②다."
+    why: "웨브 국부좌굴은 강재 단면의 판폭두께비로 검토하는 별도 문제다."
+pitfalls:
+  - "보 전체의 한계상태와 접합면 수평전단의 한계상태를 구분한다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

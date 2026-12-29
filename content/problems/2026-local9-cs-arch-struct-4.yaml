@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.559, 0.497, 0.69]
+problem:
+  body: "기초판의 최대 계수휨모멘트를 계산할 때, 위험단면으로 옳지 않은 것은?"
+  choices:
+    - "콘크리트 기둥을 지지하는 기초판은 기둥의 외면이다."
+    - "콘크리트 벽체를 지지하는 기초판은 벽체의 외면이다."
+    - "조적조 벽체를 지지하는 기초판은 벽체 중심과 단부의 중간이다."
+    - "강재 밑판을 갖는 기둥을 지지하는 기초판은 강재 밑판 외면이다."
+  passage: 2026-local9-cs-arch-struct-4
+  passageOnly: true
+format: choice
+answer:
+  value: "강재 밑판을 갖는 기둥을 지지하는 기초판은 강재 밑판 외면이다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "기초판의 휨 위험단면"
+    course2015: 건축구조
+related: []
+hint: "휨 위험단면의 위치는 기초판이 받치는 부재의 종류와 재료에 따라 다르게 정한다."
+firstIdea: "지지 부재의 강성에 따라 위험단면의 위치를 정리한다."
+steps:
+  - title: "기준을 정리한다"
+    body: "콘크리트 기둥·받침대·벽체는 그 외면, 조적 벽체는 벽체 중심과 단부의 중간, 강재 밑판을 갖는 기둥은 기둥 외면과 강재 밑판 단부의 중간이 위험단면이다."
+    why: "지지부가 덜 단단할수록 위험단면은 외곽보다 안쪽에 잡는다."
+  - title: "틀린 설명을 찾는다"
+    body: "강재 밑판은 휘어질 수 있어 밑판 외면이 아니라 기둥 외면과 밑판 외면의 중간을 쓴다. 따라서 ④가 옳지 않다."
+    why: "밑판 외면을 쓰면 내민 길이가 짧아져 모멘트를 작게 계산하게 된다."
+pitfalls:
+  - "조적 벽체와 강재 밑판의 '중간' 기준은 서로 재는 두 지점이 다르다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

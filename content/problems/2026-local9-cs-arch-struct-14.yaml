@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 14
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.473, 0.497, 0.665]
+problem:
+  body: "그림과 같은 단순보에 A점으로부터 4 m 떨어진 C점에 20 kNㆍm의 외부 모멘트가 작용할 때 C점에서의 전단력[kN]은? (단, 보의 자중은 무시한다) 지점 A·B 사이의 길이는 10 m(AC 4 m, CB 6 m)이며 C점의 모멘트는 시계 방향이다. A는 이동지점, B는 회전지점이다."
+  choices:
+    - "0"
+    - "1"
+    - "2"
+    - "3"
+  passage: 2026-local9-cs-arch-struct-14
+  passageOnly: true
+format: choice
+answer:
+  value: "2"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "모멘트 하중과 전단력"
+    course2015: 건축구조
+related: []
+hint: "연직하중 없이 우력모멘트만 받으면 두 지점 반력은 크기가 같고 방향이 반대인 짝힘이 된다."
+firstIdea: "지점 반력부터 구한다."
+steps:
+  - title: "반력을 구한다"
+    body: "A점에 대한 모멘트 평형에서\n$$\nR_B = \\frac{20}{10} = 2\\ \\text{kN}\n$$\n$R_A$는 크기가 같고 방향이 반대다."
+    why: "우력모멘트는 작용 위치와 상관없이 경간 전체의 짝힘으로 저항한다."
+  - title: "C점의 전단력을 읽는다"
+    body: "C점에는 집중 연직력이 없어 전단력은 전 구간에서 크기 2 kN로 일정하다. 따라서 ③이다."
+    why: "모멘트 하중은 휨모멘트도에는 불연속을 만들지만 전단력도에는 만들지 않는다."
+pitfalls:
+  - "4 m나 6 m로 나누지 않고 경간 10 m로 나눈다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

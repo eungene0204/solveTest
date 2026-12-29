@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.012, 0.418, 0.497, 0.542]
+problem:
+  body: "강구조 압축재의 길이가 2 m이고, 지지조건이 양단 모두 고정인 경우, 이론상의 유효좌굴길이[m]의 값은?"
+  choices:
+    - "1"
+    - "1.4"
+    - "1.6"
+    - "2"
+  passage: 2026-local9-cs-arch-struct-3
+  passageOnly: true
+format: choice
+answer:
+  value: "1"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "유효좌굴길이"
+    course2015: 건축구조
+related: []
+hint: "유효좌굴길이는 실제 길이에 단부 조건에 따른 계수 $K$를 곱한 값이다. 좌굴한 모양에서 변곡점 사이 거리를 생각한다."
+firstIdea: "양끝이 돌아가지 않는 기둥이 휘는 모양을 그려 본다."
+steps:
+  - title: "유효좌굴길이계수를 정한다"
+    body: "양단 고정이면 좌굴 곡선의 변곡점이 양끝에서 $L/4$ 떨어진 곳에 생긴다. 두 변곡점 사이 거리는 $L/2$이므로 이론값은 $K=0.5$다."
+    why: "유효좌굴길이는 같은 좌굴 모양을 갖는 양단 힌지 기둥의 길이다."
+  - title: "길이를 계산한다"
+    body: "$$\nKL = 0.5 \\times 2 = 1\\ \\text{m}\n$$\n따라서 ①이다."
+    why: "이론값을 물었으므로 설계 권장값이 아닌 0.5를 쓴다."
+pitfalls:
+  - "설계 권장값 $K=0.65$와 이론값 $K=0.5$를 혼동하지 않는다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

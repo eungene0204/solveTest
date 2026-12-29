@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-arch-struct, part: elective}
+number: 12
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.046, 0.497, 0.275]
+problem:
+  body: "그림과 같은 구조물에서 부재 AC에 작용하는 압축력이 10 kN일 때 절점 A에 작용하는 수직하중 $P$의 값은? (단, 부재 AB와 AC는 힌지절점으로 연결되어 있으며, 각 부재의 자중은 무시한다) AB는 A에서 오른쪽 벽까지 수평이고, AC는 A에서 오른쪽 아래로 수평과 30°를 이룬다. P는 A에서 아래로 작용한다."
+  choices:
+    - "5 kN"
+    - "$5\\sqrt{2}$ kN"
+    - "$5\\sqrt{3}$ kN"
+    - "$10\\sqrt{3}$ kN"
+  passage: 2026-local9-cs-arch-struct-12
+  passageOnly: true
+format: choice
+answer:
+  value: "5 kN"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "절점의 평형"
+    course2015: 건축구조
+related: []
+hint: "절점 A만 떼어 내면, 수평인 부재는 연직 방향 평형식에 나타나지 않는다."
+firstIdea: "A점에서 연직 방향 힘의 합을 0으로 둔다."
+steps:
+  - title: "절점의 힘을 정한다"
+    body: "압축재 AC는 절점 A를 C에서 멀어지는 쪽, 즉 왼쪽 위로 민다. 그 연직 성분은 위쪽이다."
+    why: "부재력의 방향을 정해야 평형식의 부호가 맞는다."
+  - title: "연직 평형을 세운다"
+    body: "$$\nP = 10 \\sin 30^\\circ = 5\\ \\text{kN}\n$$\n따라서 ①이다."
+    why: "AB는 수평이라 연직 성분이 없다."
+pitfalls:
+  - "$\\cos 30^\\circ$를 쓰면 수평 성분을 구하게 된다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 건축구조 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
