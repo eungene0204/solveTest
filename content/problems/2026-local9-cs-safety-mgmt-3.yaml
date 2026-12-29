@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-safety-mgmt, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.022, 0.386, 0.500, 0.523]
+problem:
+  body: "하인리히(H. W. Heinrich)의 재해 코스트 평가 방식에서 치료비가 2천만 원이라면 간접비는?"
+  choices:
+    - "2천만 원"
+    - "4천만 원"
+    - "6천만 원"
+    - "8천만 원"
+  passage: 2026-local9-cs-safety-mgmt-3
+  passageOnly: true
+format: choice
+answer:
+  value: "8천만 원"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "하인리히 재해 코스트"
+    course2015: 안전관리론
+related: []
+hint: "치료비가 직접비인지 간접비인지부터 정한다."
+firstIdea: "직접비와 간접비의 비율을 세우고 주어진 금액을 대입한다."
+steps:
+  - title: "치료비를 분류한다"
+    body: "치료비(요양급여)는 피해자에게 직접 지급되는 직접비이다."
+    why: "비율을 쓰려면 주어진 금액이 어느 쪽인지 알아야 한다."
+  - title: "비율을 적용한다"
+    body: "하인리히 방식의 직접비 : 간접비는 1 : 4이므로 간접비는 2천만 원 × 4 = 8천만 원이다. 답은 ④이다."
+    why: "총재해비용이 아니라 간접비만 묻는다."
+pitfalls:
+  - "총비용(1억 원)이나 1 : 3 비율로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 안전관리론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문제지 텍스트만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
