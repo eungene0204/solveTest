@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 17
+paperType: d
+paperPage: 4
+paperCrop: [0.022, 0.050, 0.500, 0.246]
+problem:
+  body: "지간 5m씩인 2경간 연속보 A-C-B에 8kN/m의 등분포하중이 전 구간에 작용한다. 중간 지점 C의 휨모멘트 크기[kN·m]는? (단, EI는 일정하고, 자중은 무시한다)"
+  choices:
+    - "10"
+    - "16"
+    - "25"
+    - "40"
+  passage: 2026-local9-cs-applied-mech-17
+  passageOnly: true
+format: choice
+answer:
+  value: "25"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "연속보"
+    course2015: 응용역학개론
+related: []
+hint: "좌우가 같은 구조에서는 중간 지점의 처짐각이 어떻게 되는지 생각한다."
+firstIdea: "대칭이므로 C의 처짐각이 0이라 한 경간을 C가 고정단인 보로 볼 수 있다."
+steps:
+  - title: "한 경간으로 바꾼다"
+    body: "구조와 하중이 C에 대해 대칭이므로 C의 처짐각은 0이다. AC는 A가 힌지, C가 고정인 보와 같다."
+    why: "대칭축 위의 지점은 회전하지 않는다."
+  - title: "고정단 모멘트를 쓴다"
+    body: "한쪽 고정 한쪽 힌지인 보의 고정단 모멘트 크기는 $wL^2/8$이다."
+    why: "1차 부정정 보의 표준 결과이다."
+  - title: "값을 계산한다"
+    body: "$M_C = 8 \\times 5^2/8 = 25$kN·m이다. 답은 ③이다."
+    why: "L은 한 경간의 길이 5m이다."
+pitfalls:
+  - "L에 전체 길이 10m를 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

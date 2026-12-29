@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.500, 0.350, 0.978, 0.630]
+problem:
+  body: "핀으로 연결된 절점 C에 수평부재 AC와 수평과 60°를 이루는 경사부재 BC가 연결되어 있고, C에 아래 방향으로 $4\\sqrt{3}$kN이 작용한다. 부재 BC의 축력 크기[kN]는? (단, 자중은 무시한다)"
+  choices:
+    - "4"
+    - "$4\\sqrt{3}$"
+    - "8"
+    - "$8\\sqrt{3}$"
+  passage: 2026-local9-cs-applied-mech-5
+  passageOnly: true
+format: choice
+answer:
+  value: "8"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "절점법"
+    course2015: 응용역학개론
+related: []
+hint: "하중과 같은 방향의 성분을 가진 부재가 어느 것인지 본다."
+firstIdea: "수평부재는 연직 성분이 없으므로 절점 C의 연직 평형만으로 BC의 축력이 정해진다."
+steps:
+  - title: "연직 평형을 세운다"
+    body: "$F_{BC} \\sin 60^\\circ = 4\\sqrt{3}$"
+    why: "AC의 축력은 수평이라 이 식에 들어가지 않는다."
+  - title: "축력을 구한다"
+    body: "$F_{BC} = 4\\sqrt{3} \\div \\frac{\\sqrt{3}}{2} = 8$kN(인장)이다. 답은 ③이다."
+    why: "C가 B에 매달린 형태라 BC는 당겨진다."
+pitfalls:
+  - "sin 60° 대신 cos 60°를 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

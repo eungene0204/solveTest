@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 18
+paperType: d
+paperPage: 4
+paperCrop: [0.022, 0.498, 0.500, 0.700]
+problem:
+  body: "모아원(Mohr's circle)을 이용하여 평면응력을 구하는 방법에 대한 설명으로 옳지 않은 것은? (단, x축과 y축에서의 평면응력이며, 모아원의 반경 $R=\\sqrt{\\left(\\frac{\\sigma_x-\\sigma_y}{2}\\right)^2+(\\tau_{xy})^2}$이다)"
+  choices:
+    - "모아원의 중심은 $\\left(\\frac{\\sigma_x+\\sigma_y}{2},\\,0\\right)$이다."
+    - "주응력 $\\sigma_{1,2}=\\frac{\\sigma_x+\\sigma_y}{2}\\pm R$이다."
+    - "최대전단응력 $\\tau_{\\max}=R$이다."
+    - "주각 $\\theta_p=\\frac{1}{2}\\tan^{-1}\\left(\\sqrt{\\frac{2\\tau_{xy}}{\\sigma_x-\\sigma_y}}\\right)$이다."
+  passage: 2026-local9-cs-applied-mech-18
+  passageOnly: true
+format: choice
+answer:
+  value: "주각 $\\theta_p=\\frac{1}{2}\\tan^{-1}\\left(\\sqrt{\\frac{2\\tau_{xy}}{\\sigma_x-\\sigma_y}}\\right)$이다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "모아원과 평면응력"
+    course2015: 응용역학개론
+related: []
+hint: "원의 중심, 반지름, 회전각이 각각 어떤 식에서 나오는지 확인한다."
+firstIdea: "모아원에서 각도는 실제 각의 2배이며 탄젠트는 연직 성분을 수평 성분으로 나눈 값이다."
+steps:
+  - title: "중심과 반지름을 확인한다"
+    body: "중심은 평균 수직응력의 위치이고, 주응력은 중심에서 반지름만큼 좌우에 있다. 최대전단응력(평면 내)은 반지름이다."
+    why: "원의 가장 오른쪽·왼쪽 점이 주응력, 위·아래 점이 최대전단응력이다."
+  - title: "주각 식을 유도한다"
+    body: "$\\tan 2\\theta_p = \\dfrac{2\\tau_{xy}}{\\sigma_x-\\sigma_y}$이다."
+    why: "원 위의 점에서 세로 좌표 τ를 가로 거리 (σx-σy)/2로 나눈다."
+  - title: "잘못된 곳을 찾는다"
+    body: "$\\theta_p = \\dfrac{1}{2}\\tan^{-1}\\dfrac{2\\tau_{xy}}{\\sigma_x-\\sigma_y}$이므로 제곱근이 붙은 ④가 옳지 않다."
+    why: "탄젠트 값에 제곱근을 씌울 근거가 없다."
+pitfalls:
+  - "식의 분수 부분만 보고 제곱근을 지나치는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

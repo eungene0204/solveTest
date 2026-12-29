@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.500, 0.670, 0.978, 0.928]
+problem:
+  body: "지간 2m인 단순보에 4kN/m의 등분포하중이 전 구간에 작용한다. 최대수직처짐[kN·m³/EI]은? (단, 휨강성은 EI로 일정하고, 자중은 무시한다)"
+  choices:
+    - "$\\frac{1}{3}$"
+    - "$\\frac{5}{6}$"
+    - "$\\frac{5}{3}$"
+    - "$\\frac{5}{2}$"
+  passage: 2026-local9-cs-applied-mech-6
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\frac{5}{6}$"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "단순보의 처짐"
+    course2015: 응용역학개론
+related: []
+hint: "전 구간 등분포하중을 받는 단순보는 처짐 공식이 정해져 있고 위치는 대칭으로 알 수 있다."
+firstIdea: "중앙 처짐 공식 5wL⁴/(384EI)에 지간 전체 길이를 넣는다."
+steps:
+  - title: "공식을 고른다"
+    body: "대칭이므로 최대 처짐은 중앙 C에서 생기고 $\\delta = \\dfrac{5wL^4}{384EI}$이다."
+    why: "단순보 등분포하중의 표준 결과이다."
+  - title: "값을 넣는다"
+    body: "$w = 4$, $L = 2$를 넣으면 $\\delta = \\dfrac{5 \\times 4 \\times 16}{384EI} = \\dfrac{5}{6EI}$이다. 답은 ②이다."
+    why: "L은 반지간 1m가 아니라 전체 지간 2m이다."
+pitfalls:
+  - "L에 1m를 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

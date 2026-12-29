@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.022, 0.101, 0.500, 0.300]
+problem:
+  body: "그림의 내민보는 A(힌지)와 B(롤러)에 지지되고 AB는 3m, BC는 1m이다. 자유단 C에 6kN의 집중하중이 작용할 때, 지점 B의 수직반력 크기[kN]는? (단, 보의 자중은 무시한다)"
+  choices:
+    - "6"
+    - "8"
+    - "10"
+    - "12"
+  passage: 2026-local9-cs-applied-mech-1
+  passageOnly: true
+format: choice
+answer:
+  value: "8"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "내민보의 지점 반력"
+    course2015: 응용역학개론
+related: []
+hint: "구하지 않는 반력이 사라지는 점을 모멘트 중심으로 잡는다."
+firstIdea: "A점에 대한 모멘트 평형을 세우면 미지수가 B의 반력 하나만 남는다."
+steps:
+  - title: "A점에 대한 모멘트 평형을 세운다"
+    body: "하중의 팔 길이는 A에서 C까지 4m이고, B 반력의 팔 길이는 3m이다. $3R_B = 6 \\times 4$"
+    why: "A점의 반력은 A에 대한 모멘트가 0이어서 식에서 빠진다."
+  - title: "B 반력을 구한다"
+    body: "$R_B = 8$kN(상향)이다. 답은 ②이다."
+    why: "식 하나에 미지수가 하나라 바로 풀린다."
+pitfalls:
+  - "하중의 팔 길이를 AB 길이 3m로 잡는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,61 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 20
+paperType: d
+paperPage: 4
+paperCrop: [0.500, 0.498, 0.978, 0.810]
+problem:
+  body: "길이 L인 기둥의 하단은 고정이다. (가) x-z 평면에서는 상단이 롤러로 횡지지되고, (나) y-z 평면에서는 상단이 자유이다. 단면은 x방향 폭 b = 7cm, y방향 높이 h이다. 두 평면에서의 임계좌굴하중이 같을 때 h[cm]는? (단, E는 일정하고 자중은 무시한다)"
+  choices:
+    - "7"
+    - "14"
+    - "20"
+    - "28"
+  passage: 2026-local9-cs-applied-mech-20
+  passageOnly: true
+format: choice
+answer:
+  value: "20"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+  - label: "기둥의 좌굴"
+    course2015: 응용역학개론
+related: []
+hint: "평면마다 상단의 구속 조건과 휘는 축이 다르다."
+firstIdea: "평면별 유효길이계수와 그때 쓰는 단면2차모멘트를 짝지어 두 좌굴하중을 같게 놓는다."
+steps:
+  - title: "(가)를 정한다"
+    body: "하단 고정·상단 횡지지이므로 $K=0.7$이다. x방향으로 휘므로 y축에 대한 $I_y = hb^3/12$을 쓴다."
+    why: "x방향 처짐에는 x방향 치수 b가 세제곱으로 들어간다."
+  - title: "(나)를 정한다"
+    body: "상단이 자유이므로 $K=2$이다. y방향으로 휘므로 $I_x = bh^3/12$을 쓴다."
+    why: "y방향 처짐에는 y방향 치수 h가 세제곱으로 들어간다."
+  - title: "좌굴하중을 같게 놓는다"
+    body: "$P_{cr} = \\pi^2 EI/(KL)^2$이므로 $\\dfrac{hb^3}{0.7^2} = \\dfrac{bh^3}{2^2}$이다."
+    why: "공통인 π²E/(12L²)은 약분된다."
+  - title: "h를 구한다"
+    body: "$h = \\dfrac{2b}{0.7} = 20$cm이다. 답은 ③이다."
+    why: "양변을 bh로 나누면 $b^2/0.7^2 = h^2/2^2$이고, 제곱근을 취하면 $b/0.7 = h/2$이다."
+pitfalls:
+  - "(가)를 양단 힌지(K=1)로 보아 14cm를 고르거나 두 단면2차모멘트를 바꿔 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "해설을 보지 않은 새 맥락에서 문항 이미지만으로 재풀이해 ③(h = 20cm), 정답표와 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

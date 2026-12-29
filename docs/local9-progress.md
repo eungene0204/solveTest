@@ -31,5 +31,6 @@
 - [x] 2026 보건행정 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 새 과목 키 `cs-health-admin`, 문제지 사본 `.cache/papers/2026-local9-cs-health-admin.pdf`(2쪽)
 - [x] 2026 식용작물 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-food-crops.pdf`(2쪽)
 - [x] 2026 안전관리론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-safety-mgmt.pdf`(2쪽)
+- [x] 2026 응용역학개론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-applied-mech.pdf`(4쪽)
 - [ ] 2026 나머지 전문과목: 정답표 연번(가나다) 순으로 진행
 - [ ] 2025년도 이전(공통과목 → 전문과목)

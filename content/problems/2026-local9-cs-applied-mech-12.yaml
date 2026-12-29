@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 12
+paperType: d
+paperPage: 3
+paperCrop: [0.022, 0.050, 0.500, 0.600]
+problem:
+  body: "네 가지 보의 작용하중과 전단력선도(SFD) 중 옳지 않은 것은? ① 왼쪽 자유단에 P를 받고 오른쪽이 고정인 캔틸레버, SFD는 전 구간 -P. ② 왼쪽에서 L/3 지점에 시계방향 모멘트 M을 받는 단순보, SFD는 전 구간 -M/L. ③ L/3, 2L/3 지점에 P를 받는 단순보, SFD는 P, 0, -P. ④ 중앙값이 w인 삼각형 분포하중을 받는 단순보, SFD는 wL/4에서 -wL/4까지 직선. (단, 자중은 무시한다)"
+  choices:
+    - "①번 그림"
+    - "②번 그림"
+    - "③번 그림"
+    - "④번 그림"
+  passage: 2026-local9-cs-applied-mech-12
+  passageOnly: true
+format: choice
+answer:
+  value: "④번 그림"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "전단력선도"
+    course2015: 응용역학개론
+related: []
+hint: "전단력선도의 모양은 하중 분포식을 한 번 적분한 형태이다."
+firstIdea: "하중이 없으면 SFD는 일정, 분포하중이 일정하면 1차, 1차로 변하면 2차 곡선이다."
+steps:
+  - title: "①②를 확인한다"
+    body: "①은 자유단에서 P만 받으므로 $V=-P$로 일정하다. ②는 모멘트 평형에서 $R_A=-M/L$이고 하중이 없어 $V=-M/L$로 일정하다."
+    why: "집중 모멘트는 전단력선도에 불연속을 만들지 않는다."
+  - title: "③을 확인한다"
+    body: "대칭이라 $R_A=R_B=P$이고, SFD는 P, 0, -P의 계단 모양이다."
+    why: "집중하중마다 P만큼 내려간다."
+  - title: "④를 확인한다"
+    body: "삼각형 하중의 총량은 $wL/2$라서 양 끝 값 $\\pm wL/4$는 맞다. 그러나 하중 크기가 x에 따라 1차로 변하므로 SFD는 직선이 아니라 2차 곡선이어야 한다. 답은 ④이다."
+    why: "전단력의 기울기는 그 위치의 하중 크기에 음의 부호를 붙인 값이다."
+pitfalls:
+  - "양 끝 값만 맞는지 보고 선도의 모양을 확인하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

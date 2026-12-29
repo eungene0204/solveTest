@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 19
+paperType: d
+paperPage: 4
+paperCrop: [0.500, 0.050, 0.978, 0.275]
+problem:
+  body: "길이 5m 봉부재의 왼쪽은 고정되고 오른쪽 끝은 벽과 1.0mm 떨어져 있다. 온도가 40°C 상승해 압축응력 30MPa가 발생했을 때 탄성계수[MPa]는? (단, $\\alpha = 1.0\\times10^{-5}$/°C, 자중은 무시한다)"
+  choices:
+    - "$1.0\\times10^5$"
+    - "$1.2\\times10^5$"
+    - "$1.5\\times10^5$"
+    - "$2.0\\times10^5$"
+  passage: 2026-local9-cs-applied-mech-19
+  passageOnly: true
+format: choice
+answer:
+  value: "$1.5\\times10^5$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "온도응력"
+    course2015: 응용역학개론
+related: []
+hint: "늘어나려는 양 가운데 실제로 막히는 양만 응력을 만든다."
+firstIdea: "자유 팽창량에서 틈을 뺀 길이가 압축 변형이 된다."
+steps:
+  - title: "자유 팽창량을 구한다"
+    body: "$\\alpha \\Delta T L = 1.0\\times10^{-5} \\times 40 \\times 5000 = 2$mm이다."
+    why: "벽이 없다면 늘어날 길이이다."
+  - title: "구속된 변형률을 구한다"
+    body: "틈 1mm는 자유롭게 늘어나므로 막힌 양은 1mm이다. $\\varepsilon = 1/5000 = 2\\times10^{-4}$"
+    why: "벽에 닿은 뒤의 팽창만 압축된다."
+  - title: "탄성계수를 구한다"
+    body: "$E = \\sigma/\\varepsilon = 30/(2\\times10^{-4}) = 1.5\\times10^5$MPa이다. 답은 ③이다."
+    why: "후크의 법칙을 적용한다."
+pitfalls:
+  - "틈을 빼지 않고 자유 팽창량 2mm 전체로 변형률을 잡는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

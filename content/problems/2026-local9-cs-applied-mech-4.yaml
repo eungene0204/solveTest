@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.500, 0.050, 0.978, 0.315]
+problem:
+  body: "직경 d = 10mm인 원형단면의 길이 L인 강재 축부재가 인장력 P를 받는다. 부재 축강성의 크기[N]는? (단, E = 200GPa, π = 3으로 가정한다)"
+  choices:
+    - "$5\\times10^6$"
+    - "$10\\times10^6$"
+    - "$15\\times10^6$"
+    - "$20\\times10^6$"
+  passage: 2026-local9-cs-applied-mech-4
+  passageOnly: true
+format: choice
+answer:
+  value: "$15\\times10^6$"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "축강성"
+    course2015: 응용역학개론
+related: []
+hint: "답의 단위가 N이라는 점에서 어떤 두 값을 곱하는지 정해진다."
+firstIdea: "축강성 EA를 N과 mm 단위로 맞춰 계산한다."
+steps:
+  - title: "단면적을 구한다"
+    body: "$A = \\pi d^2/4 = 3 \\times 100/4 = 75$mm²이다."
+    why: "문제에서 π를 3으로 두라고 했다."
+  - title: "축강성을 계산한다"
+    body: "$EA = 200000 \\times 75 = 15 \\times 10^6$N이다. 답은 ③이다."
+    why: "200GPa는 200000N/mm²이므로 mm² 단위 면적과 곱하면 N이 된다."
+pitfalls:
+  - "EA/L(단위 길이당 강성, N/m)과 혼동하거나 GPa의 단위 환산을 틀리는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

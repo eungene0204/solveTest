@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.022, 0.350, 0.500, 0.548]
+problem:
+  body: "그림의 라멘은 기둥 4개가 수평보로 연결되어 있다. 첫째·둘째·넷째 기둥의 하단은 고정, 셋째 기둥의 하단은 힌지이고, 보의 오른쪽 끝은 힌지 지점이다. 보에는 내부 힌지가 2개 있다. 이 구조물의 부정정 차수는?"
+  choices:
+    - "8차"
+    - "9차"
+    - "10차"
+    - "11차"
+  passage: 2026-local9-cs-applied-mech-2
+  passageOnly: true
+format: choice
+answer:
+  value: "8차"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "라멘의 부정정 차수"
+    course2015: 응용역학개론
+related: []
+hint: "지점 반력수와 내부 힌지가 늘려 주는 조건식을 따로 센다."
+firstIdea: "닫힌 골조가 없으므로 차수는 전체 반력수에서 평형식 3개와 내부 힌지의 조건식을 뺀 값이다."
+steps:
+  - title: "반력수를 센다"
+    body: "고정 지점 3곳은 3개씩 9개, 힌지 지점 2곳(셋째 기둥 하단, 보 오른쪽 끝)은 2개씩 4개로 모두 13개이다."
+    why: "지점 종류마다 구속하는 성분의 수가 다르다."
+  - title: "내부 구속을 확인한다"
+    body: "보와 기둥만 보면 가지 모양이라 지반 없이 스스로 닫히는 골조가 없다. 내부 힌지 2개는 각각 조건식 1개를 더한다."
+    why: "닫힌 골조가 있으면 내적 부정정 3차를 더해야 하지만 여기에는 없다."
+  - title: "차수를 계산한다"
+    body: "$13 - 3 - 2 = 8$차이다. 답은 ①이다."
+    why: "미지수에서 쓸 수 있는 방정식 수를 뺀 것이 부정정 차수이다."
+pitfalls:
+  - "보 오른쪽 끝의 힌지 지점을 반력에서 빠뜨리거나 롤러로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

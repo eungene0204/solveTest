@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 7
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.050, 0.500, 0.240]
+problem:
+  body: "좌우 4m의 내민 부분에 50kN/m의 등분포하중이 각각 작용하고 지점 A, B 사이는 6m이다. AB 중앙 C점의 전단력[kN]은? (단, 자중은 무시한다)"
+  choices:
+    - "－200"
+    - "0"
+    - "100"
+    - "200"
+  passage: 2026-local9-cs-applied-mech-7
+  passageOnly: true
+format: choice
+answer:
+  value: "0"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "내민보의 전단력"
+    course2015: 응용역학개론
+related: []
+hint: "구조와 하중의 좌우 모양을 먼저 비교한다."
+firstIdea: "대칭이므로 각 지점 반력은 한쪽 내민 부분의 하중과 같다. C에서 왼쪽을 잘라 더한다."
+steps:
+  - title: "반력을 구한다"
+    body: "전체 하중은 $50 \\times 4 \\times 2 = 400$kN이고 대칭이므로 $R_A = R_B = 200$kN이다."
+    why: "좌우 대칭이면 반력이 똑같이 나뉜다."
+  - title: "C 왼쪽의 힘을 더한다"
+    body: "$V_C = -50 \\times 4 + 200 = 0$이다. 답은 ②이다."
+    why: "지점 사이에는 하중이 없어 전단력이 일정하게 0이다."
+pitfalls:
+  - "반력만 보고 200kN을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.500, 0.636, 0.978, 0.868]
+problem:
+  body: "폭 200mm, 높이 500mm인 직사각형 단면의 지간 10m 단순보에 2kN/m의 등분포하중이 전 구간에 작용한다. 최대휨응력의 크기[MPa]는? (단, 자중은 무시한다)"
+  choices:
+    - "1.5"
+    - "2.0"
+    - "2.5"
+    - "3.0"
+  passage: 2026-local9-cs-applied-mech-11
+  passageOnly: true
+format: choice
+answer:
+  value: "3.0"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "보의 휨응력"
+    course2015: 응용역학개론
+related: []
+hint: "가장 큰 휨모멘트와 단면의 단면계수를 같은 단위로 맞춘다."
+firstIdea: "중앙의 최대 휨모멘트 wL²/8을 단면계수 bh²/6으로 나눈다."
+steps:
+  - title: "최대 휨모멘트를 구한다"
+    body: "$M = wL^2/8 = 2 \\times 10^2/8 = 25$kN·m이다."
+    why: "단순보 등분포하중은 중앙에서 모멘트가 최대이다."
+  - title: "단면계수를 구한다"
+    body: "$Z = \\dfrac{200 \\times 500^2}{6} = \\dfrac{25}{3} \\times 10^6$mm³이다."
+    why: "휨응력은 M/Z이고 직사각형의 Z는 bh²/6이다."
+  - title: "응력을 계산한다"
+    body: "$\\sigma = \\dfrac{25 \\times 10^6}{Z} = 3.0$MPa이다. 답은 ④이다."
+    why: "N·mm를 mm³로 나누면 MPa가 된다."
+pitfalls:
+  - "지간을 3+4+3=10m가 아닌 일부 구간으로 읽는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

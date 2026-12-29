@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 15
+paperType: d
+paperPage: 3
+paperCrop: [0.500, 0.349, 0.978, 0.578]
+problem:
+  body: "내민보의 왼쪽 끝에서 A까지 L, A에서 B까지 2L, B에서 오른쪽 끝 C까지 L이다. 왼쪽 끝부터 길이 2L 구간에 등분포하중 w, 끝 C에 집중하중 P가 작용한다. A점과 B점의 수직반력이 같기 위한 P의 크기는? (단, 자중은 무시한다)"
+  choices:
+    - "$\\frac{wL}{2}$"
+    - "wL"
+    - "2wL"
+    - "4wL"
+  passage: 2026-local9-cs-applied-mech-15
+  passageOnly: true
+format: choice
+answer:
+  value: "wL"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "내민보의 지점 반력"
+    course2015: 응용역학개론
+related: []
+hint: "분포하중의 합력이 어느 위치에 오는지부터 본다."
+firstIdea: "분포하중의 합력 2wL은 A 위에 놓인다. 수직 평형과 A점 모멘트 평형을 함께 쓴다."
+steps:
+  - title: "합력의 위치를 찾는다"
+    body: "분포하중은 왼쪽 끝에서 길이 $2L$이므로 합력 $2wL$은 끝에서 L, 즉 A 위에 작용한다."
+    why: "합력은 분포 구간의 중앙에 온다."
+  - title: "A점에 대한 모멘트 평형을 세운다"
+    body: "$R_B \\times 2L = P \\times 3L$이므로 $R_B = 1.5P$이다."
+    why: "합력은 A에 대한 모멘트를 만들지 않는다."
+  - title: "두 반력이 같다는 조건을 쓴다"
+    body: "$R_A + R_B = 2wL + P$에서 $R_A = R_B$이면 $2R_B = 2wL + P$, 즉 $3P = 2wL + P$이므로 $P = wL$이다. 답은 ②이다."
+    why: "조건식 하나를 더하면 P가 정해진다."
+pitfalls:
+  - "C까지의 거리를 A에서 2L로 잘못 잡는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

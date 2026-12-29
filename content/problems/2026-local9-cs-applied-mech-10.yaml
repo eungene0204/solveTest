@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 10
+paperType: d
+paperPage: 2
+paperCrop: [0.500, 0.050, 0.978, 0.255]
+problem:
+  body: "게르버보에서 A는 고정단, A로부터 5m 지점의 C는 내부 힌지, B는 롤러이다. C에서 2m 지점에 10kN, 4m 지점에 시계방향 모멘트 4kN·m이 작용하고 CB는 6m이다. C점의 전단력 크기[kN]는? (단, 자중은 무시한다)"
+  choices:
+    - "5"
+    - "6"
+    - "7"
+    - "8"
+  passage: 2026-local9-cs-applied-mech-10
+  passageOnly: true
+format: choice
+answer:
+  value: "6"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "게르버보"
+    course2015: 응용역학개론
+related: []
+hint: "내부 힌지에서는 휨모멘트가 0이라 구조를 두 부분으로 나눌 수 있다."
+firstIdea: "CB를 떼어 단순보로 보고 B점에 대한 모멘트 평형으로 C의 힘을 구한다."
+steps:
+  - title: "CB를 분리한다"
+    body: "C는 힌지이므로 CB는 C와 B에서 받쳐진 지간 6m의 단순보가 된다."
+    why: "힌지는 힘은 전달하지만 모멘트는 전달하지 않는다."
+  - title: "B점에 대한 모멘트 평형을 세운다"
+    body: "10kN은 B에서 4m 떨어져 있다. 우력 4kN·m은 팔 길이를 곱하지 않고 그대로 넣되, 10kN이 만드는 모멘트와 방향이 반대라 뺀다. $6V_C = 10 \\times 4 - 4 = 36$"
+    why: "시계방향 우력은 10kN이 B에 대해 만드는 모멘트와 반대 방향이다."
+  - title: "C의 전단력을 구한다"
+    body: "$V_C = 6$kN이다. 답은 ②이다."
+    why: "C 바로 오른쪽의 전단력은 힌지에서 전달되는 힘과 같다."
+pitfalls:
+  - "우력 모멘트의 부호를 반대로 해 약 7.3kN으로 계산하거나 우력에 팔 길이를 곱하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

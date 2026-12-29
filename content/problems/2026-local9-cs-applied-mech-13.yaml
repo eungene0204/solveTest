@@ -1,0 +1,57 @@
+exam: {year: 2026, kind: local9, subject: cs-applied-mech, part: elective}
+number: 13
+paperType: d
+paperPage: 3
+paperCrop: [0.022, 0.658, 0.500, 0.900]
+problem:
+  body: "(가)는 지간 L인 단순보의 중앙에 P가 작용하고, (나)는 오른쪽이 고정된 길이 L의 캔틸레버 중앙에 P가 작용한다. 휨강성 EI가 같을 때 최대수직처짐의 비 $\\delta_{\\max,\\text{나}} / \\delta_{\\max,\\text{가}}$는? (단, 자중은 무시한다)"
+  choices:
+    - "3"
+    - "5"
+    - "7"
+    - "9"
+  passage: 2026-local9-cs-applied-mech-13
+  passageOnly: true
+format: choice
+answer:
+  value: "5"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "처짐의 비교"
+    course2015: 응용역학개론
+related: []
+hint: "캔틸레버에서 하중 바깥쪽 구간은 휘지 않지만 기울어진 채 이어진다."
+firstIdea: "(나)의 최대 처짐은 자유단에서 생기며, 하중점의 처짐에 그 처짐각이 남은 길이만큼 만든 처짐을 더한다."
+steps:
+  - title: "(가)의 처짐을 쓴다"
+    body: "$\\delta_{가} = \\dfrac{PL^3}{48EI}$이다."
+    why: "단순보 중앙 집중하중의 표준 결과이다."
+  - title: "(나)의 하중점 값을 구한다"
+    body: "고정단에서 하중까지의 길이 $a = L/2$를 쓴다. 처짐은 $\\dfrac{Pa^3}{3EI} = \\dfrac{PL^3}{24EI}$, 처짐각은 $\\dfrac{Pa^2}{2EI} = \\dfrac{PL^2}{8EI}$이다."
+    why: "하중점까지는 길이 a인 캔틸레버의 끝 하중 문제이다."
+  - title: "자유단까지 연장한다"
+    body: "$\\delta_{나} = \\dfrac{PL^3}{24EI} + \\dfrac{PL^2}{8EI}\\cdot\\dfrac{L}{2} = \\dfrac{5PL^3}{48EI}$이다."
+    why: "하중이 없는 구간은 직선으로 기울어진다."
+  - title: "비를 구한다"
+    body: "$\\delta_{나}/\\delta_{가} = 5$이다. 답은 ②이다."
+    why: "공통인 PL³/(48EI)가 약분된다."
+pitfalls:
+  - "(나)의 최대 처짐을 하중점의 처짐으로 보아 비를 2로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 응용역학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 문항 크롭 이미지만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
