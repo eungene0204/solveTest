@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-health-admin, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.012, 0.231, 0.500, 0.439]
+problem:
+  body: "건강보험의 급여형태 중 현금급여에 해당하는 것만을 모두 고르면? ㄱ. 피부양자의 건강검진 ㄴ. 임신ㆍ출산 진료비 ㄷ. 본인부담상한액 초과금액 ㄹ. 입원에 대한 요양급여"
+  choices:
+    - "ㄱ, ㄴ"
+    - "ㄱ, ㄹ"
+    - "ㄴ, ㄷ"
+    - "ㄷ, ㄹ"
+  passage: 2026-local9-cs-health-admin-13
+  passageOnly: true
+format: choice
+answer:
+  value: "ㄴ, ㄷ"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "건강보험의 현물급여와 현금급여"
+    course2015: 보건행정
+related: []
+hint: "건강보험 급여는 의료서비스 자체를 제공하는 형태와, 비용을 가입자에게 지급하거나 지원하는 형태로 나뉜다. 각 항목에서 가입자가 받는 것이 무엇인지 본다."
+firstIdea: "가입자가 받는 것이 서비스인지 비용인지 구분한다."
+steps:
+  - title: "현물급여를 가려낸다"
+    body: "요양급여와 건강검진은 요양기관이나 검진기관이 서비스를 직접 제공하므로 현물급여이다."
+    why: "가입자는 돈이 아니라 진료와 검사를 받는다."
+  - title: "현금급여를 확인한다"
+    body: "임신·출산 진료비는 이용권 형태의 비용 지원이고, 본인부담상한액 초과금은 공단이 돌려주는 돈이므로 현금급여로 분류한다. 현금급여는 ㄴ, ㄷ이므로 답은 ③이다."
+    why: "현금급여에는 요양비, 장애인 보조기기 급여비 등도 포함된다."
+pitfalls:
+  - "이용권으로 지원하는 임신·출산 진료비를 서비스 제공으로 분류하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 보건행정 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-29
+    note: "작성과 분리한 새 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
