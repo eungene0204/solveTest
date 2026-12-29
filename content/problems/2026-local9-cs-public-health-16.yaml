@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-public-health, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.022, 0.477, 0.497, 0.646]
+problem:
+  body: "다음 사업장의 도수율이 10일 때, 재해건수는? 연평균 근로자 수: 1,000명, 근로자당 일평균 작업시간: 10시간, 근로자당 연간 평균 작업 일수: 300일"
+  choices:
+    - "30"
+    - "33"
+    - "300"
+    - "330"
+  passage: 2026-local9-cs-public-health-16
+  passageOnly: true
+format: choice
+answer:
+  value: "30"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "산업재해 도수율"
+    course2015: 공중보건
+related: []
+hint: "도수율은 연근로시간 100만 시간당 재해건수다."
+firstIdea: "연근로시간 총합부터 계산한다."
+steps:
+  - title: "연근로시간을 구한다"
+    body: "$1000 \\times 10 \\times 300 = 3{,}000{,}000$시간이다."
+    why: "도수율의 분모는 전체 근로자의 연간 근로시간이다."
+  - title: "재해건수를 구한다"
+    body: "$\\dfrac{\\text{재해건수}}{3{,}000{,}000} \\times 1{,}000{,}000 = 10$이므로 재해건수는 30이다. 답은 ①이다."
+    why: "도수율의 정의식을 재해건수에 대해 푼다."
+pitfalls:
+  - "100만 대신 10만이나 1,000을 곱하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 공중보건 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 법령 일부는 과거 시행본·2차 자료로 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
