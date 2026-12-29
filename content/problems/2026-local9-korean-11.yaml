@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: korean, part: common}
+number: 11
+paperType: d
+paperPage: 3
+paperCrop: [0.015, 0.706, 0.497, 0.97]
+problem:
+  body: "(가)～(다)를 전제로 할 때 빈칸에 들어갈 결론으로 가장 적절한 것은?"
+  choices:
+    - "식물은 모두 도덕적 지위를 갖지만, 로봇은 모두 도덕적 지위를 갖지 않는다"
+    - "로봇은 모두 도덕적 지위를 갖지만, 식물은 모두 도덕적 지위를 갖지 않는다"
+    - "로봇과 식물 모두 도덕적 지위를 갖지 않는다"
+    - "로봇과 식물 모두 도덕적 지위를 갖는다"
+  passage: 2026-local9-korean-11
+  passageOnly: true
+format: choice
+answer:
+  value: "식물은 모두 도덕적 지위를 갖지만, 로봇은 모두 도덕적 지위를 갖지 않는다"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "논리 추론(동치 연결)"
+    course2015: 국어
+hint: "‘모두 ~하지만, 아닌 것은 ~하지 않는다’는 양쪽 방향이 모두 성립한다는 뜻이다. (가)와 (나)를 이어 보자."
+firstIdea: "(가)는 마음 ⇔ 감정적 소통, (나)는 소통 ⇔ 도덕적 지위다. 둘을 이으면 마음 ⇔ 도덕적 지위다."
+steps:
+  - title: "(가)를 정리한다"
+    body: "마음이 있으면 소통하고, 없으면 소통하지 않는다. 즉 마음이 있다 ⇔ 소통한다."
+    why: "양쪽 방향이 모두 주어졌다."
+  - title: "(나)를 이어 붙인다"
+    body: "소통한다 ⇔ 도덕적 지위가 있다. 따라서 마음이 있다 ⇔ 도덕적 지위가 있다."
+    why: "가운데 조건이 같아 이어진다."
+  - title: "(다)에 적용한다"
+    body: "식물은 모두 마음이 있으므로 지위가 있고, 로봇은 모두 마음이 없으므로 지위가 없다. 정답은 ①."
+    why: "동치이므로 ‘없음’도 그대로 따라온다."
+pitfalls:
+  - "(가)·(나)의 뒷부분(‘그렇지 않은 것은 …’)을 놓치면 로봇에 대한 결론을 낼 수 없다."
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: 2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 국어 D책형 행과 대조해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: 작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: 375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

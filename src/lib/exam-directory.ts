@@ -47,6 +47,13 @@ export function examDirectoryGroups() {
         .map((exam) => ({ href: examYearPath(exam), label: `${yearLabel(exam)} 국가직 9급 공채` })),
     },
     {
+      slug: 'local9',
+      title: '지방직 9급',
+      links: years
+        .filter((exam) => exam.kind === 'local9')
+        .map((exam) => ({ href: examYearPath(exam), label: `${yearLabel(exam)} 지방직 9급 공채` })),
+    },
+    {
       slug: 'history',
       title: '한국사능력검정시험',
       links: [

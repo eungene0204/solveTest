@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../components/Breadcrumbs';
-import { examPath, examYearPath, examYears, examYearTitle, problemRangeLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS } from '../../../lib/exams';
+import { examPath, examYearPath, examYears, examYearTitle, problemRangeLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS, isNineExam } from '../../../lib/exams';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
@@ -172,6 +172,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
         indexable={areas.some(({ publishedCount }) => publishedCount > 0)}
       />
       <h1>{title}</h1>
+      {examYear.kind === 'local9' && <p className="muted">지방직 9급 공채 필기시험의 과목별 문항 목록입니다. 과목별로 공개된 문항 수를 확인할 수 있습니다.</p>}
       {examYear.kind === 'grade9' && <p className="muted">공통과목 국어·영어·한국사와 직렬별 전문과목의 문항 목록입니다. 과목별로 공개된 문항 수를 확인할 수 있습니다.</p>}
       <div className="exam-subjects">
         {subjectSections.map(({ key, label }) => {
@@ -187,7 +188,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                 {sectionAreas.map(({ exam, publishedCount }) => (
                   <li key={examPath(exam)}>
                     <a className="card card-link" href={examPath(exam)}>
-                      <strong>{exam.kind !== 'grade9' && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
+                      <strong>{!isNineExam(exam.kind) && (key === 'korean' || key === 'math') ? areaLabel(exam) : SUBJECT_LABEL[exam.subject]} 문항</strong>
                       <div className="small muted">
                         {publishedCount === 0 && exam.paperUrl && exam.answerKeyUrl &&
                         ((exam.kind === 'ged-high-1' && exam.subject === 'korean') ||

@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: korean, part: common}
+number: 15
+paperType: d
+paperPage: 4
+paperCrop: [0.015, 0.638, 0.497, 0.897]
+problem:
+  body: "다음 대화의 빈칸에 들어갈 말로 가장 적절한 것은?"
+  choices:
+    - "전통시장에 방문한다면 주민도서관에도 방문해야 합니다"
+    - "아동돌봄센터에 방문한다면 다문화센터에도 방문해야 합니다"
+    - "다문화센터와 주민도서관 중 적어도 한 곳은 방문해야 합니다"
+    - "다문화센터는 방문하면서 아동돌봄센터는 방문하지 않는 일은 없어야 합니다"
+  passage: 2026-local9-korean-15
+  passageOnly: true
+format: choice
+answer:
+  value: "다문화센터와 주민도서관 중 적어도 한 곳은 방문해야 합니다"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "논리 추론(조건문)"
+    course2015: 국어
+hint: "‘전통시장은 반드시 방문’이라는 결론에서 거꾸로, 병의 조건에서 무엇이 더 필요한지 찾자."
+firstIdea: "병의 두 조건 가운데 이미 확정된 것과 아직 확정되지 않은 것을 나눈다."
+steps:
+  - title: "확정된 사실을 적는다"
+    body: "을: 아동돌봄센터 ✕, 주민도서관 ✕. 병: (아동돌봄 ✕ ∧ 다문화 ○) → 전통시장 ○."
+    why: "사실과 조건을 분리해야 빠진 것이 보인다."
+  - title: "필요한 것을 찾는다"
+    body: "전통시장을 끌어내려면 ‘다문화센터 방문’이 확정되어야 한다."
+    why: "병의 조건 중 남은 하나다."
+  - title: "선택지를 적용한다"
+    body: "③ ‘다문화 또는 주민도서관’은 주민도서관 ✕와 합치면 다문화 ○다. 따라서 전통시장 ○. 정답은 ③."
+    why: "①은 주민도서관에 가지 않으므로 전통시장에도 가지 않게 된다. ②는 새로 확정되는 것이 없고, ④는 다문화센터 ✕가 된다."
+pitfalls:
+  - "④의 이중 부정을 ‘다문화를 방문해야 한다’로 읽는 실수. 아동돌봄을 안 가므로 ④는 다문화를 가지 말라는 뜻이 된다."
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: 2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 국어 D책형 행과 대조해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: 작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: 375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음.
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

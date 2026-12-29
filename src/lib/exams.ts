@@ -8,7 +8,7 @@
 export const HIST_SESSIONS = [81, 80, 79, 78, 77, 76, 75, 74, 73] as const;
 /** 회차별 시행 연도(제73~76회는 2025년도, 제77회부터 2026년도) */
 export const HIST_SESSION_YEAR: Record<(typeof HIST_SESSIONS)[number], number> = { 81: 2026, 80: 2026, 79: 2026, 78: 2026, 77: 2026, 76: 2025, 75: 2025, 74: 2025, 73: 2025 };
-export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-march', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'grade3-march', 'grade3-oct', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'ged-elem-1', 'ged-elem-2', 'ged-middle-2', 'ged-high-2', 'grade9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
+export const EXAM_KINDS = ['suneung', 'june', 'sept', 'grade1-march', 'grade1-june', 'grade1-sept', 'grade2-sept', 'grade2-june', 'grade3-july', 'grade3-may', 'grade3-march', 'grade3-oct', 'hanyang-mock', 'sookmyung-mock', 'dongguk-mock', 'sogang-mock', 'skku-mock', 'ged-middle-1', 'ged-high-1', 'ged-elem-1', 'ged-elem-2', 'ged-middle-2', 'ged-high-2', 'grade9', 'local9', 'hist81', 'hist80', 'hist79', 'hist78', 'hist77', 'hist76', 'hist75', 'hist74', 'hist73'] as const;
 export type ExamKind = (typeof EXAM_KINDS)[number];
 
 /** 주소의 {과목} 조각이자 문항 id의 일부. 수학 공통은 기존 주소(math)를 쓰고, 선택과목(23~30번)은 math-prob·math-calc·math-geom이다. */
@@ -40,6 +40,7 @@ export const KIND_LABEL: Record<ExamKind, string> = {
   'ged-middle-2': '제2회 중졸 검정고시',
   'ged-high-2': '제2회 고졸 검정고시',
   grade9: '국가직 9급 공채 필기시험',
+  local9: '지방직 9급 공채 필기시험',
   hist81: '제81회 한국사능력검정시험 심화',
   hist80: '제80회 한국사능력검정시험 심화',
   hist79: '제79회 한국사능력검정시험 심화',
@@ -263,7 +264,10 @@ export const AREA_LABEL: Record<Subject, string> = {
 /** 9급 공통 국어에는 수능의 '국어 공통'이 어색하므로 과목 이름을 그대로 쓴다. 수능·한능검 표기는 AREA_LABEL을 따른다. */
 export const isSchoolSeptExam = (kind: ExamKind) => kind === 'grade1-march' || kind === 'grade1-june' || kind === 'grade1-sept' || kind === 'grade2-sept' || kind === 'grade2-june' || kind === 'grade3-july' || kind === 'grade3-may' || kind === 'grade3-march' || kind === 'grade3-oct';
 
-export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? (e.subject === 'math' ? '자연계열' : '인문계열') : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || e.kind === 'grade9' || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
+/** 국가직·지방직 9급 공채: 4지선다, 과목 20문항 */
+export const isNineExam = (kind: ExamKind) => kind === 'grade9' || kind === 'local9';
+
+export const areaLabel = (e: { kind: ExamKind; subject: Subject }) => e.kind === 'sogang-mock' ? (e.subject === 'math' ? '자연계열' : '인문계열') : e.kind === 'skku-mock' ? '수리형' : e.kind === 'sookmyung-mock' ? (e.subject === 'math' ? '자연계열(일반)' : '인문계열') : (isGedExam(e.kind) || isNineExam(e.kind) || e.kind === 'hanyang-mock' || e.kind === 'dongguk-mock' || isSchoolSeptExam(e.kind) ? SUBJECT_LABEL[e.subject] : AREA_LABEL[e.subject]);
 
 /** 평가원 수능 공식 공개 페이지 (문제·정답·저작권 안내). 2026-11-27 확인 시 접속 불가 — 현행 주소 확인 필요 */
 export const KICE_SUNEUNG_INDEX = 'https://cdn2.kice.re.kr/dev-27dae-suneung/index.html';
@@ -290,8 +294,8 @@ export interface Exam {
   first?: number;
   /** 문항이 출제된 교육과정 (2028학년도부터 2022 개정 교육과정) */
   curriculum: '2015' | '2022' | 'civil-service' | 'history-exam';
-  /** 국가직 9급 기준 책형. 생략하면 가책형 */
-  grade9PaperType?: 'ga' | 'na';
+  /** 9급 기준 책형. 생략하면 가책형. 지방직은 D책형('d') */
+  grade9PaperType?: 'ga' | 'na' | 'd';
   /** 공식 문제지 PDF. 비어 있으면 해당 회차 문항은 공개할 수 없다. */
   paperUrl?: string;
   /** 상세 화면에 해당 쪽을 표시할 때 사용하는 공식 PDF 주소 */
@@ -4176,6 +4180,18 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   })),
   {
+    year: 2026,
+    kind: 'local9',
+    subject: 'korean',
+    part: 'common',
+    count: 20,
+    curriculum: 'civil-service',
+    grade9PaperType: 'd',
+    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=6010',
+    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=6011',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2022,
     kind: 'grade9',
     subject: 'korean',
@@ -6660,7 +6676,7 @@ export const isGedExam = (kind: ExamKind) => kind.startsWith('ged-');
 
 /** 학년도가 아니라 연도로 부르는 시험(공무원, 한국사능력검정시험) */
 export const isHistExam = (kind: ExamKind) => kind.startsWith('hist');
-export const isCalendarYearExam = (kind: ExamKind) => kind === 'grade9' || isGedExam(kind) || isSchoolSeptExam(kind) || isHistExam(kind);
+export const isCalendarYearExam = (kind: ExamKind) => isNineExam(kind) || isGedExam(kind) || isSchoolSeptExam(kind) || isHistExam(kind);
 export const yearLabel = (e: ExamYearKey) => `${e.year}${isSchoolSeptExam(e.kind) ? '년' : isCalendarYearExam(e.kind) ? '년도' : '학년도'}`;
 export const examYearTitle = (e: ExamYearKey) => `${yearLabel(e)} ${KIND_LABEL[e.kind]}`;
 export const examTitle = (e: ExamKey) => `${examYearTitle(e)} ${SUBJECT_LABEL[e.subject]}`;

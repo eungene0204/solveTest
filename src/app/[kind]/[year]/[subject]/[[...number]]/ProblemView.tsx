@@ -5,7 +5,7 @@ import JsonLd from '../../../../../components/JsonLd';
 import OfficialProblemPage from '../../../../../components/OfficialProblemPage';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
 import ReportForm from '../../../../../components/ReportForm';
-import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam, problemNumberLabel } from '../../../../../lib/exams';
+import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam, problemNumberLabel, isNineExam } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
 import { pageMeta, SITE_URL } from '../../../../../lib/meta';
 import { SITE_NAME } from '../../../../../site';
@@ -116,7 +116,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const numberLabel = problemNumberLabel(d.exam, d.number);
   const inlinePaperUrl = exam.inlinePaperUrl ?? (exam.paperUrl?.endsWith('.pdf') ? exam.paperUrl : undefined);
   const noPaperType = d.paperType === 'shared' || d.exam.kind === 'sogang-mock' || isCalendarYearExam(d.exam.kind) || d.exam.kind === 'june' || d.exam.kind === 'sept';
-  const paperTypeLabel = d.paperType === 'ga' ? '가책형' : d.paperType === 'na' ? '나책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
+  const paperTypeLabel = d.paperType === 'ga' ? '가책형' : d.paperType === 'na' ? '나책형' : d.paperType === 'd' ? 'D책형' : noPaperType ? '' : d.paperType === 'odd' ? '홀수형' : '짝수형';
   const otherPaperLabel = d.paperType === 'odd' ? '짝수형' : '홀수형';
   const formatLabel = essayUniversity ? '논술형' : d.format === 'choice' ? `${d.problem?.choices?.length ?? 5}지선다형` : '단답형';
   const lastReviewed = d.reviews.map((r) => r.date).sort((a, b) => +b - +a)[0];
@@ -275,7 +275,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                 ? <>출처: {essayUniversity} {yearLabel(d.exam)} 모의논술 {areaLabel(d.exam)}</>
                 : isHistExam(d.exam.kind)
                 ? <>출처: 국사편찬위원회 {yearLabel(d.exam)} {KIND_LABEL[d.exam.kind]}</>
-                : d.exam.kind === 'grade9'
+                : isNineExam(d.exam.kind)
                   ? <>출처: 인사혁신처 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} {paperTypeLabel}</>
                   : <>출처: 한국교육과정평가원 {examYearTitle(d.exam)} {SUBJECT_LABEL[d.exam.subject]} 영역 {paperTypeLabel}</>}{pr.passage && (pr.passageOnly || pr.questionImage ? ' · 문제 이미지는 공식 문제지 일부' : ' · 지문은 공식 문제지 일부')}
               </p>
