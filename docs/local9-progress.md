@@ -16,5 +16,6 @@
 - [x] 2026 행정법총론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-admin-law.pdf`, `part: elective`
 - [x] 2026 행정학개론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-public-admin.pdf`(gosi24 `wp-content/uploads/2026/10/붙임-3.-시험문제한글-PDF-—-행정학개론지방행정-포함지방9급-D.pdf`, 다른 과목 주소는 `wp-json/wp/v2/media?search=<과목명>`으로 찾는다)
 - [x] 2026 교육학개론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-education.pdf`
+- [x] 2026 사회복지학개론 20문항 (2026-12-29 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2026-local9-cs-social-welfare.pdf`. 목록 검색 API는 `gosi24.com`(www 없이)
 - [ ] 2026 나머지 전문과목
 - [ ] 2025년도 이전(공통과목 → 전문과목)
