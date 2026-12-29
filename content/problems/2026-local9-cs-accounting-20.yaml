@@ -1,0 +1,56 @@
+exam: {year: 2026, kind: local9, subject: cs-accounting, part: elective}
+number: 20
+paperType: d
+paperPage: 4
+paperCrop: [0.503, 0.356, 0.992, 0.592]
+problem:
+  body: "20×1년 1월 1일 유통보통주식수 9,000주, 7월 1일 유상증자 2,000주, 12월 31일 11,000주이다. 유상증자는 주주우선배정으로 주당 500원에 발행되었으며, 직전 주당 공정가치 1,000원보다 현저히 낮다. 20×1년 가중평균유통보통주식수는? (월수로 계산)"
+  choices:
+    - "10,250주"
+    - "10,450주"
+    - "10,750주"
+    - "11,000주"
+  passage: 2026-local9-cs-accounting-20
+  passageOnly: true
+format: choice
+answer:
+  value: "10,450주"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: "주주우선배정 유상증자"
+    course2015: 회계학
+related: []
+hint: "시가보다 싸게 주주에게 배정하면 증자 안에 공짜로 나눠 준 몫이 섞인다."
+firstIdea: "권리락 이론가격을 구해 조정비율을 만든다."
+steps:
+  - title: "조정비율을 구한다"
+    body: "이론 권리락 주당가치는 (9,000 × 1,000 + 2,000 × 500) ÷ 11,000 = 10,000,000 ÷ 11,000원이다. 조정비율은 1,000을 이 값으로 나눈 1.1이다."
+    why: "낮은 발행가에 든 무상증자 요소를 비율로 분리한다."
+  - title: "가중평균한다"
+    body: "증자 전 주식수에 1.1을 곱해 9,000 × 1.1 × 6/12 + 11,000 × 6/12 = 4,950 + 5,500 = 10,450주다."
+    why: "무상증자 요소는 기초부터 있었던 것으로 소급 적용한다."
+pitfalls:
+  - "조정 없이 9,000 + 2,000 × 6/12 = 10,000주 방식으로 계산하는 실수."
+  - "증자 후 주식수에도 조정비율을 곱하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 회계학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 지방자치단체 회계기준에 관한 규칙은 국가법령정보센터 본문으로 확인, K-IFRS는 원문 조회 없이 검토."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-29
+    note: "해설과 정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 풀어 ②(10,450주)로 일치."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

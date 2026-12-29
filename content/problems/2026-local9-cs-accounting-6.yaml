@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-accounting, part: elective}
+number: 6
+paperType: d
+paperPage: 2
+paperCrop: [0.015, 0.047, 0.497, 0.35]
+problem:
+  body: "기초자산 200,000원, 기초부채 100,000원, 기말자산 300,000원, 기말부채 100,000원, 현금배당 150,000원(당기 중 결의·지급)인 (주)한국의 당기순이익은?"
+  choices:
+    - "100,000원"
+    - "150,000원"
+    - "200,000원"
+    - "250,000원"
+  passage: 2026-local9-cs-accounting-6
+  passageOnly: true
+format: choice
+answer:
+  value: "250,000원"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "자본 등식"
+    course2015: 회계학
+related: []
+hint: "자본은 자산에서 부채를 뺀 것이고, 이익 말고도 자본을 바꾸는 것이 있다."
+firstIdea: "기초자본과 기말자본을 구한 뒤 변동 원인을 나눈다."
+steps:
+  - title: "자본을 구한다"
+    body: "기초자본은 200,000 − 100,000 = 100,000원, 기말자본은 300,000 − 100,000 = 200,000원이다."
+    why: "자본의 변동을 알아야 이익을 거꾸로 구할 수 있다."
+  - title: "배당을 더해 이익을 구한다"
+    body: "기초자본 + 당기순이익 − 배당 = 기말자본이므로 100,000 + 당기순이익 − 150,000 = 200,000이고, 당기순이익은 250,000원이다."
+    why: "배당은 자본을 줄이므로 이익은 자본 증가분에 배당을 더한 값이다."
+pitfalls:
+  - "자본 증가분 100,000원을 그대로 이익으로 보는 실수."
+  - "배당을 비용처럼 빼서 이익을 더 줄이는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 회계학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 지방자치단체 회계기준에 관한 규칙은 국가법령정보센터 본문으로 확인, K-IFRS는 원문 조회 없이 검토."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

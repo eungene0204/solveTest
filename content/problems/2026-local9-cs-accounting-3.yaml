@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-accounting, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.015, 0.755, 0.497, 0.885]
+problem:
+  body: "(주)한국의 재무상태표상 기초 선수임대료는 30,000원이며, 당기 임대료 현금수취액은 50,000원이다. 포괄손익계산서의 임대료수익이 40,000원이라면 기말 선수임대료는?"
+  choices:
+    - "30,000원"
+    - "40,000원"
+    - "50,000원"
+    - "60,000원"
+  passage: 2026-local9-cs-accounting-3
+  passageOnly: true
+format: choice
+answer:
+  value: "40,000원"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "선수수익"
+    course2015: 회계학
+related: []
+hint: "먼저 받은 돈은 부채였다가 용역을 제공한 만큼 수익이 된다."
+firstIdea: "선수임대료 계정의 증가와 감소를 적어 본다."
+steps:
+  - title: "계정 흐름을 세운다"
+    body: "선수임대료는 부채다. 현금을 받으면 늘고, 임대료수익을 인식하면 그만큼 줄어든다."
+    why: "기초, 증가, 감소를 알면 기말 잔액이 정해진다."
+  - title: "기말 잔액을 구한다"
+    body: "30,000 + 50,000 − 40,000 = 40,000원이다."
+    why: "현금 수취액과 수익의 차이 10,000원만큼 기초보다 부채가 늘었다."
+pitfalls:
+  - "현금 수취액과 수익의 차이를 반대 방향으로 더하는 실수."
+  - "현금 수취액 전액을 수익으로 보고 기초 잔액을 빠뜨리는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 회계학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 지방자치단체 회계기준에 관한 규칙은 국가법령정보센터 본문으로 확인, K-IFRS는 원문 조회 없이 검토."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

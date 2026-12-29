@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-accounting, part: elective}
+number: 17
+paperType: d
+paperPage: 4
+paperCrop: [0.015, 0.356, 0.497, 0.621]
+problem:
+  body: "매출총이익률 20%, 당기 매출액 800,000원, 기말 재고자산 200,000원, 당기 재고자산 순매입액 720,000원일 때 재고자산 회전율은? (재고자산은 기초와 기말의 평균 사용)"
+  choices:
+    - "2.5회"
+    - "3회"
+    - "3.5회"
+    - "4회"
+  passage: 2026-local9-cs-accounting-17
+  passageOnly: true
+format: choice
+answer:
+  value: "4회"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "재고자산 회전율"
+    course2015: 회계학
+related: []
+hint: "회전율의 분자에 어떤 금액을 쓰는지, 기초재고는 어떻게 거꾸로 구하는지 떠올려 보자."
+firstIdea: "매출원가를 먼저 구한다."
+steps:
+  - title: "매출원가와 기초재고를 구한다"
+    body: "매출원가는 800,000 × (1 − 0.2) = 640,000원이다. 기초재고 + 720,000 − 200,000 = 640,000이므로 기초재고는 120,000원이다."
+    why: "매출원가 식을 거꾸로 풀면 기초재고가 나온다."
+  - title: "회전율을 구한다"
+    body: "평균재고는 (120,000 + 200,000) ÷ 2 = 160,000원이고, 회전율은 640,000 ÷ 160,000 = 4회다."
+    why: "재고는 원가로 측정하므로 분자도 매출원가를 쓴다."
+pitfalls:
+  - "매출액을 분자로 써서 5회를 구하는 실수."
+  - "평균을 내지 않고 기말재고로만 나누는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 회계학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 지방자치단체 회계기준에 관한 규칙은 국가법령정보센터 본문으로 확인, K-IFRS는 원문 조회 없이 검토."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
