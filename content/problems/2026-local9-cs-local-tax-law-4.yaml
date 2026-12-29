@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-local-tax-law, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.505, 0.042, 0.99, 0.167]
+problem:
+  body: "지방세법상 등록면허세의 납세지로 옳지 않은 것은? (단, 지방자치단체가 부과할 수 없는 경우는 제외함)"
+  choices:
+    - "부동산 등기: 부동산 소재지"
+    - "영업의 허가 등록: 주사무소 소재지"
+    - "광업권 및 조광권 등록: 광구 소재지"
+    - "상표, 서비스표 등록: 주사무소 소재지"
+  passage: 2026-local9-cs-local-tax-law-4
+  passageOnly: true
+format: choice
+answer:
+  value: "영업의 허가 등록: 주사무소 소재지"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "등록면허세의 납세지"
+    course2015: 지방세법
+related: []
+hint: "무엇을 등록하는지에 따라 그것과 가장 가까운 장소가 납세지가 된다."
+firstIdea: "등록의 대상마다 연결되는 장소를 하나씩 대응시킨다."
+steps:
+  - title: "부동산과 광업권을 본다"
+    body: "부동산 등기는 부동산 소재지, 광업권·조광권 등록은 광구 소재지가 납세지다. ①과 ③은 옳다."
+    why: "대상의 위치가 분명한 경우다."
+  - title: "영업 허가와 상표를 구별한다"
+    body: "상표·서비스표 등록은 주사무소 소재지지만, 영업의 허가 등록은 영업소 소재지다. ②가 옳지 않으므로 답은 ②다."
+    why: "영업 허가는 실제 영업이 이루어지는 곳을 기준으로 한다."
+pitfalls:
+  - "영업소와 주사무소를 같은 말로 읽는 실수."
+  - "상표 등록의 납세지까지 영업소 소재지로 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지방세법 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 법령 서술·힌트·숨은 텍스트를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개

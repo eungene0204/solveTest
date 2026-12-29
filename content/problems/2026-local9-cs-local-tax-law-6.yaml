@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-local-tax-law, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.505, 0.436, 0.99, 0.648]
+problem:
+  body: "지방세법상 표준세율이 적용되면서 신고납부하는 지방세 세목에 해당하는 것만을 모두 고르면? ㄱ. 지방소비세 ㄴ. 재산세 ㄷ. 부동산 등기에 대한 등록면허세 ㄹ. 레저세"
+  choices:
+    - "ㄷ"
+    - "ㄱ, ㄴ"
+    - "ㄷ, ㄹ"
+    - "ㄱ, ㄴ, ㄹ"
+  passage: 2026-local9-cs-local-tax-law-6
+  passageOnly: true
+format: choice
+answer:
+  value: "ㄷ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "지방세의 세율 구조와 징수 방법"
+    course2015: 지방세법
+related: []
+hint: "조례로 가감할 수 있는 세율을 쓰는 세목인지, 납세자가 스스로 신고하는 세목인지 두 가지를 따로 따져 보자."
+firstIdea: "네 세목에 \"표준세율인가\", \"신고납부인가\" 두 열의 표를 만든다."
+steps:
+  - title: "지방소비세를 본다"
+    body: "지방소비세의 세율은 1천분의 253으로 법에 고정되어 있어 조례로 가감하는 표준세율이 아니다. 부가가치세와 합쳐 신고·납부하더라도 표준세율 조건을 채우지 못하므로 ㄱ은 제외한다."
+    why: "부가가치세에 붙어 징수되는 세목이다."
+  - title: "재산세와 레저세를 본다"
+    body: "재산세는 표준세율을 쓰지만 보통징수한다. 레저세는 신고납부하지만 세율이 100분의 10으로 고정되어 있다. ㄴ과 ㄹ은 제외한다."
+    why: "두 조건을 모두 채워야 한다."
+  - title: "부동산 등기 등록면허세를 본다"
+    body: "부동산 등기의 등록면허세는 표준세율이 정해져 있고 신고납부한다. 해당하는 것은 ㄷ뿐이므로 답은 ①이다."
+    why: "조례로 세율의 100분의 50 범위에서 가감할 수 있다."
+pitfalls:
+  - "재산세를 신고납부 세목으로 보는 실수."
+  - "레저세의 고정 세율을 표준세율로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-29
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지방세법 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-29
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답 일치를 확인한 뒤 법령 서술·힌트·숨은 텍스트를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-29
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-29
+    note: 최초 공개
