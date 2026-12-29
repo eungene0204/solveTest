@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 13
+paperType: d
+paperPage: 3
+paperCrop: [0.012,0.277,0.497,0.595]
+problem:
+  body: "전압 $V_i$ 양단에 두 가지가 병렬이다. 첫째 가지는 위에서부터 다이오드(애노드가 아래), 저항 $R_1$(전류 $I_1$, 아래 방향), 직류전원 $V_A$(아래가 ＋)이고, 둘째 가지는 저항 $R_2$(전류 $I_2$, 아래 방향)이다. 다이오드는 이상적이고 $V_A>0$일 때 옳은 것은?"
+  choices:
+    - "$V_i>-V_A$이면 $I_1=-\\frac{V_i-V_A}{R_1}$"
+    - "$V_i>-V_A$이면 $I_2=-\\frac{V_i}{R_1\\parallel R_2}$"
+    - "$V_i<-V_A$이면 $I_1=\\frac{V_i+V_A}{R_1}$"
+    - "$V_i<-V_A$이면 $I_2=-\\frac{V_i}{R_2}$"
+  passage: 2026-local9-cs-electronics-13
+  passageOnly: true
+format: choice
+answer:
+  value: "$V_i<-V_A$이면 $I_1=\\frac{V_i+V_A}{R_1}$"
+  choice: 3
+status: published
+difficulty: hard
+concepts:
+  - label: "이상 다이오드 회로"
+    course2015: 전자공학개론
+related: []
+hint: "다이오드가 켜지는 입력 범위를 먼저 정한다."
+firstIdea: "아래 선을 0 V로 잡고 전원 윗단의 전위를 구한다."
+steps:
+  - title: "도통 조건을 정한다"
+    body: "아래 선이 0 V이면 $V_A$ 윗단은 $-V_A$이다. 다이오드는 전류를 위로만 통과시키므로 $V_i<-V_A$일 때 켜진다."
+    why: "꺼졌다고 가정하면 애노드는 $-V_A$, 캐소드는 $V_i$이다."
+  - title: "전류를 구한다"
+    body: "켜지면 $R_1$ 윗단이 $V_i$이므로 아래 방향 전류는 $I_1=\\frac{V_i-(-V_A)}{R_1}=\\frac{V_i+V_A}{R_1}$이다(값은 음수). $I_2=\\frac{V_i}{R_2}$는 다이오드와 무관하다. 답은 ③이다."
+    why: "$V_i>-V_A$에서는 다이오드가 꺼져 $I_1=0$이므로 ①은 틀리고, $I_2$는 항상 $V_i/R_2$라 ②④도 틀린다."
+pitfalls:
+  - "$I_1$의 기준 방향과 실제 전류 방향이 반대여도 식은 기준 방향으로 써야 한다는 점을 놓치는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 풀어 ③, 작성 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

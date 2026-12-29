@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 15
+paperType: d
+paperPage: 3
+paperCrop: [0.503,0.047,0.985,0.165]
+problem:
+  body: "단측파대(SSB) 변조의 특징으로 옳지 않은 것은?"
+  choices:
+    - "진폭 변조(AM) 방식에 속한다."
+    - "변조 후 상측파대와 하측파대 중 한쪽 신호만 남는다."
+    - "점유 주파수 대역폭은 변조할 신호가 가지는 대역폭의 2배이다."
+    - "반송파 억압 양측파대(DSB-SC) 변조 방식에 비해 송신기의 소비 전력이 적다."
+  passage: 2026-local9-cs-electronics-15
+  passageOnly: true
+format: choice
+answer:
+  value: "점유 주파수 대역폭은 변조할 신호가 가지는 대역폭의 2배이다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "단측파대 변조"
+    course2015: 전자공학개론
+related: []
+hint: "이름 그대로 측파대를 몇 개 보내는지 센다."
+firstIdea: "측파대 하나의 폭과 원신호 대역폭을 비교한다."
+steps:
+  - title: "대역폭을 구한다"
+    body: "측파대 하나의 폭은 원신호 대역폭 $B$와 같다. SSB는 하나만 보내므로 점유 대역폭은 $B$이다. ③이 옳지 않다."
+    why: "대역폭이 $2B$인 것은 양측파대(DSB) 방식이다."
+  - title: "나머지를 확인한다"
+    body: "SSB는 AM 계열이고 한쪽 측파대만 남기며, 같은 정보를 보낼 때 DSB-SC보다 송신 전력이 적다. 답은 ③이다."
+    why: "두 측파대는 같은 정보를 담고 있어 하나를 빼도 복원할 수 있다."
+pitfalls:
+  - "DSB의 대역폭 2배를 SSB에 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

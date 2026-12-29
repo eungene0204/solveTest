@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.503,0.283,0.985,0.645]
+problem:
+  body: "회로 (가)는 50 [V] 전원과 직렬 10 [Ω], 그 뒤 단자 $a$–$b$ 사이에 병렬로 20 [Ω] 두 개가 있다. (나)는 전류원 $I$와 저항 $R$의 병렬이다. 두 회로가 등가가 되는 $I$ [A], $R$ [Ω]은?"
+  choices:
+    - "2.5, 5"
+    - "2.5, 10"
+    - "5, 5"
+    - "5, 10"
+  passage: 2026-local9-cs-electronics-11
+  passageOnly: true
+format: choice
+answer:
+  value: "5, 5"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "테브난·노턴 등가"
+    course2015: 전자공학개론
+related: []
+hint: "노턴 등가는 단락 전류와 전원을 죽인 저항으로 정해진다."
+firstIdea: "단자 a, b를 단락해 전류를 구한다."
+steps:
+  - title: "단락 전류를 구한다"
+    body: "$a$–$b$를 단락하면 20 [Ω] 두 개는 전류가 흐르지 않으므로 $I=\\frac{50}{10}=5$ [A]이다."
+    why: "단락선에 병렬인 저항은 양단 전압이 0이다."
+  - title: "등가 저항을 구한다"
+    body: "전압원을 단락하면 $R=10\\parallel20\\parallel20=10\\parallel10=5$ [Ω]이다. 답은 ③이다."
+    why: "독립 전압원은 내부 저항이 0인 것으로 본다."
+pitfalls:
+  - "10 [Ω]을 빼고 20 [Ω] 두 개만 합성해 10 [Ω]으로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

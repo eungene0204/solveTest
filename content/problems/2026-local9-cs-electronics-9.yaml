@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 9
+paperType: d
+paperPage: 2
+paperCrop: [0.012,0.555,0.497,0.825]
+problem:
+  body: "구형파 전류는 $0\\le t<1$ s에서 0, $1\\le t<2$ s에서 $I_m$이며 2 s 주기로 반복된다. 평균값이 10 [A]일 때 실횻값 [A]은?"
+  choices:
+    - "5"
+    - "$\\frac{10}{\\sqrt2}$"
+    - "10"
+    - "$10\\sqrt2$"
+  passage: 2026-local9-cs-electronics-9
+  passageOnly: true
+format: choice
+answer:
+  value: "$10\\sqrt2$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "평균값과 실횻값"
+    course2015: 전자공학개론
+related: []
+hint: "파형이 켜져 있는 시간의 비율을 먼저 구한다."
+firstIdea: "평균값에서 최댓값을 구한 뒤 제곱평균제곱근을 계산한다."
+steps:
+  - title: "최댓값을 구한다"
+    body: "듀티비가 $\\frac12$이므로 평균값은 $\\frac{I_m}{2}=10$, 즉 $I_m=20$ [A]이다."
+    why: "평균값은 한 주기의 넓이를 주기로 나눈 것이다."
+  - title: "실횻값을 구한다"
+    body: "$I_{rms}=\\sqrt{\\frac12 I_m^2}=\\frac{20}{\\sqrt2}=10\\sqrt2$ [A]이다. 답은 ④이다."
+    why: "제곱한 파형의 평균에 제곱근을 취한다."
+pitfalls:
+  - "정현파의 관계식을 그대로 쓰거나 $I_m=10$으로 두는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

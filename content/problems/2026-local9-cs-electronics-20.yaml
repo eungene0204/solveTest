@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 20
+paperType: d
+paperPage: 4
+paperCrop: [0.503,0.047,0.985,0.7]
+problem:
+  body: "$x$가 D 플립플롭의 $D$에 들어가고 출력 $Q=s$, $y=x\\cdot s$인 회로이다. $CK$의 상승에지는 $t_1,t_3,t_5,t_7$이고, $x$는 $t_2$에서 1이 되어 $t_6$에서 0이 된다. D 플립플롭과 AND 게이트의 전파지연은 없다. 옳은 타이밍도는?"
+  choices:
+    - "$s$는 $t_3\\sim t_7$에서 1, $y$는 $t_3\\sim t_6$에서 1"
+    - "$s$는 $t_3\\sim t_7$에서 1, $y$는 $t_2\\sim t_6$에서 1"
+    - "$s$는 $t_2\\sim t_6$에서 1, $y$는 $t_2\\sim t_7$에서 1"
+    - "$s$와 $y$ 모두 $t_2\\sim t_6$에서 1"
+  passage: 2026-local9-cs-electronics-20
+  passageOnly: true
+format: choice
+answer:
+  value: "$s$는 $t_3\\sim t_7$에서 1, $y$는 $t_3\\sim t_6$에서 1"
+  choice: 1
+status: published
+difficulty: hard
+concepts:
+  - label: "D 플립플롭 타이밍도"
+    course2015: 전자공학개론
+related: []
+hint: "플립플롭 출력은 클록의 상승에지에서만 바뀐다."
+firstIdea: "상승에지마다 $x$의 값을 읽어 $s$부터 그린다."
+steps:
+  - title: "$s$를 구한다"
+    body: "$t_1$에서 $x=0$, $t_3$과 $t_5$에서 $x=1$, $t_7$에서 $x=0$이다. 따라서 $s$는 $t_3$에서 1이 되고 $t_7$에서 0이 된다."
+    why: "D 플립플롭은 상승에지의 입력을 다음 에지까지 유지한다."
+  - title: "$y$를 구한다"
+    body: "$y=x\\cdot s$는 둘 다 1인 $t_3\\sim t_6$에서만 1이다. 답은 ①이다."
+    why: "AND 게이트는 지연 없이 현재 값을 따른다."
+pitfalls:
+  - "$s$가 $x$의 변화를 바로 따라간다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 풀어 ①, 작성 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

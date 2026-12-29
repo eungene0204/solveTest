@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 18
+paperType: d
+paperPage: 4
+paperCrop: [0.012,0.047,0.497,0.295]
+problem:
+  body: "BJT 증폭회로에서 $R_B=2$ [MΩ]은 10 [V] 전원과 베이스 사이, $R_C=10$ [kΩ]은 전원과 컬렉터 사이에 있고 이미터는 접지이다. 다이오드의 순방향 전압강하는 0.7 [V], 저항성분은 무시하고, $\\beta_{DC}=100$일 때 $V_{CE}$ [V]는?"
+  choices:
+    - "5.35"
+    - "7.35"
+    - "8.65"
+    - "9.65"
+  passage: 2026-local9-cs-electronics-18
+  passageOnly: true
+format: choice
+answer:
+  value: "5.35"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "베이스 바이어스"
+    course2015: 전자공학개론
+related: []
+hint: "베이스 루프와 컬렉터 루프를 따로 세운다."
+firstIdea: "베이스 전류를 먼저 구한다."
+steps:
+  - title: "베이스 전류를 구한다"
+    body: "$I_B=\\frac{10-0.7}{2\\times10^6}=4.65$ [μA]이다."
+    why: "$R_B$ 양단에는 전원 전압에서 $V_{BE}$를 뺀 값이 걸린다."
+  - title: "컬렉터 전압을 구한다"
+    body: "$I_C=\\beta I_B=0.465$ [mA]이므로 $V_{CE}=10-0.465\\times10=5.35$ [V]이다. 답은 ①이다."
+    why: "$5.35$ V는 포화 전압보다 크므로 활성 영역 가정이 맞다."
+pitfalls:
+  - "0.7 [V]를 빼지 않거나 단위(MΩ, kΩ)를 혼동하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

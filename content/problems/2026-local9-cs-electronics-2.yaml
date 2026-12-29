@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.012,0.3,0.497,0.41]
+problem:
+  body: "논리식 $AB+ABC+\\overline{A}BC+\\overline{A}C$를 간략화하면?"
+  choices:
+    - "$AB+\\overline{A}\\,\\overline{C}$"
+    - "$AB+\\overline{A}C$"
+    - "$A\\overline{B}+\\overline{A}C$"
+    - "$\\overline{A}B+\\overline{A}C$"
+  passage: 2026-local9-cs-electronics-2
+  passageOnly: true
+format: choice
+answer:
+  value: "$AB+\\overline{A}C$"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "부울식 간소화"
+    course2015: 전자공학개론
+related: []
+hint: "어떤 항이 다른 항을 통째로 포함하면 긴 항은 지울 수 있다."
+firstIdea: "흡수 법칙을 적용할 짝을 찾는다."
+steps:
+  - title: "흡수 법칙을 쓴다"
+    body: "$AB+ABC=AB(1+C)=AB$이고, $\\overline{A}BC+\\overline{A}C=\\overline{A}C(B+1)=\\overline{A}C$이다."
+    why: "$1+X=1$이므로 공통 부분을 묶으면 긴 항이 사라진다."
+  - title: "결과를 합친다"
+    body: "따라서 $AB+\\overline{A}C$이다. 답은 ②이다."
+    why: "남은 두 항은 $A$와 $\\overline{A}$가 달라 더 흡수되지 않는다."
+pitfalls:
+  - "$\\overline{A}C$의 보수 기호를 $C$까지 씌워 읽는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

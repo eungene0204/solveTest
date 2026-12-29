@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 14
+paperType: d
+paperPage: 3
+paperCrop: [0.012,0.665,0.497,0.91]
+problem:
+  body: "(가)의 입력은 $\\pm10$ V 정현파이다. (나)는 입력에서 $D_1$(캐소드가 입력 쪽)을 지나 중간 마디가 있고, 다시 $D_2$(애노드가 중간 마디 쪽)를 지나 출력이 된다. 중간 마디는 $R$과 ＋5 V(위가 ＋) 전원으로, 출력 마디는 $R$과 $-5$ V(위가 －) 전원으로 접지에 연결된다. 다이오드는 이상적이다. 출력 $v_o$의 최솟값 [V]은?"
+  choices:
+    - "－10"
+    - "－5"
+    - "0"
+    - "5"
+  passage: 2026-local9-cs-electronics-14
+  passageOnly: true
+format: choice
+answer:
+  value: "－5"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: "다이오드 리미터"
+    course2015: 전자공학개론
+related: []
+hint: "입력이 낮아질 때 $D_1$과 $D_2$가 각각 어떻게 되는지 본다."
+firstIdea: "입력이 가장 낮은 $-10$ V일 때의 상태를 가정하고 검증한다."
+steps:
+  - title: "$D_1$을 판단한다"
+    body: "$v_i=-10$ V이면 $D_1$이 켜져 중간 마디가 $-10$ V가 된다."
+    why: "중간 마디는 +5 V 쪽으로 당겨지므로 캐소드가 낮으면 도통한다."
+  - title: "$D_2$를 판단한다"
+    body: "출력 마디는 $-5$ V로 당겨지고 중간 마디는 $-10$ V이므로 $D_2$는 꺼진다. 전류가 없어 $v_o=-5$ V이다. $v_i>-5$ V에서는 $v_o$가 이보다 높으므로 최솟값은 $-5$ V이다. 답은 ②이다."
+    why: "꺼진 다이오드 뒤의 $R$에는 전압강하가 없다."
+pitfalls:
+  - "출력이 입력을 그대로 따라 $-10$ V가 된다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 풀어 ②, 작성 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.012,0.098,0.497,0.195]
+problem:
+  body: "공통 베이스 증폭기에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "1보다 작은 전류 이득을 갖는다."
+    - "매우 작은 입력 저항을 갖는다."
+    - "공통 컬렉터 증폭기보다 큰 출력 저항을 갖는다."
+    - "입력은 컬렉터에 인가되고 출력은 이미터에서 얻는다."
+  passage: 2026-local9-cs-electronics-1
+  passageOnly: true
+format: choice
+answer:
+  value: "입력은 컬렉터에 인가되고 출력은 이미터에서 얻는다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "공통 베이스 증폭기"
+    course2015: 전자공학개론
+related: []
+hint: "공통 단자의 이름을 뺀 나머지 두 단자가 입력과 출력이 된다."
+firstIdea: "베이스가 공통일 때 입력 단자와 출력 단자를 먼저 정한다."
+steps:
+  - title: "입출력 단자를 확인한다"
+    body: "공통 베이스는 이미터에 입력을 넣고 컬렉터에서 출력을 얻는다. ④는 입력과 출력이 뒤바뀌었다."
+    why: "컬렉터는 큰 역방향 바이어스가 걸린 접합 쪽이라 신호를 넣는 단자로 쓰지 않는다."
+  - title: "나머지 특성을 확인한다"
+    body: "전류 이득은 $\\alpha=\\frac{I_C}{I_E}<1$이고, 입력 저항은 $r_e$ 정도로 작으며 출력 저항은 크다. 공통 컬렉터는 출력 저항이 작으므로 ①②③은 옳다. 답은 ④이다."
+    why: "세 접지 방식의 입출력 저항 크기를 비교하면 된다."
+pitfalls:
+  - "공통 베이스의 전류 이득이 1보다 작다고 해서 전압 이득도 없다고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

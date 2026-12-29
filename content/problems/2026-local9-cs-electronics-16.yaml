@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 16
+paperType: d
+paperPage: 3
+paperCrop: [0.503,0.277,0.985,0.57]
+problem:
+  body: "반전 증폭 회로에서 $v_i$는 10 [kΩ]을 거쳐 반전 입력에 연결되고, 귀환 저항은 30 [kΩ], 반전 입력과 접지 사이에 2 [kΩ]이 있으며 비반전 입력은 접지되어 있다. 연산증폭기는 이상적이다. $A_v=v_o/v_i$와 $R_{in}$ [kΩ]은?"
+  choices:
+    - "$-15$, $\\frac53$"
+    - "$-15$, 10"
+    - "$-3$, $\\frac53$"
+    - "$-3$, 10"
+  passage: 2026-local9-cs-electronics-16
+  passageOnly: true
+format: choice
+answer:
+  value: "$-3$, 10"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "반전 증폭기"
+    course2015: 전자공학개론
+related: []
+hint: "이상 연산증폭기의 반전 입력 전위를 먼저 정한다."
+firstIdea: "2 [kΩ] 양단 전압이 얼마인지 본다."
+steps:
+  - title: "가상 접지를 적용한다"
+    body: "비반전 입력이 0 V이므로 반전 입력도 0 V이다. 2 [kΩ] 양단이 모두 0 V라 전류가 흐르지 않는다."
+    why: "부귀환이 걸린 이상 연산증폭기는 두 입력 전위가 같다."
+  - title: "이득과 입력 저항을 구한다"
+    body: "$A_v=-\\frac{30}{10}=-3$이고, $v_i$에서 보면 10 [kΩ] 뒤가 가상 접지이므로 $R_{in}=10$ [kΩ]이다. 답은 ④이다."
+    why: "10 [kΩ]의 전류가 모두 귀환 저항으로 흐른다."
+pitfalls:
+  - "2 [kΩ]을 입력 저항처럼 써 $A_v=-30/2=-15$로 계산하거나, 10 [kΩ]과 병렬로 합성해 $R_{in}=\\frac53$ [kΩ]으로 답하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.87,0.985,0.992]
+problem:
+  body: "일반 정류 다이오드의 특성으로 옳은 것은?"
+  choices:
+    - "입력 신호를 증폭하는 기능만 수행한다."
+    - "전하를 저장하여 전압 변화를 완만하게 한다."
+    - "전류의 크기를 항상 일정하게 유지하는 소자이다."
+    - "전류가 한쪽 방향으로는 잘 흐르고, 반대 방향으로는 항복전압에 이르기 전까지 거의 흐르지 않는다."
+  passage: 2026-local9-cs-electronics-6
+  passageOnly: true
+format: choice
+answer:
+  value: "전류가 한쪽 방향으로는 잘 흐르고, 반대 방향으로는 항복전압에 이르기 전까지 거의 흐르지 않는다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "정류 다이오드"
+    course2015: 전자공학개론
+related: []
+hint: "PN 접합의 순방향과 역방향 동작을 떠올린다."
+firstIdea: "다이오드의 기본 기능은 한 방향 도통이다."
+steps:
+  - title: "접합의 동작을 확인한다"
+    body: "순방향 바이어스에서는 전류가 잘 흐르고, 역방향에서는 항복전압 전까지 작은 누설전류만 흐른다. 답은 ④이다."
+    why: "역방향에서는 공핍층이 넓어져 다수 캐리어가 넘지 못한다."
+  - title: "나머지를 배제한다"
+    body: "①은 트랜지스터 같은 능동소자, ②는 커패시터, ③은 정전류원에 해당하는 설명이다."
+    why: "각 설명이 가리키는 소자를 구분하면 된다."
+pitfalls:
+  - "커패시터를 함께 쓰는 평활 정류회로의 기능을 다이오드 자체의 기능으로 착각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

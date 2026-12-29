@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 7
+paperType: d
+paperPage: 2
+paperCrop: [0.012,0.047,0.497,0.145]
+problem:
+  body: "전기회로에 대한 설명으로 옳은 것은?"
+  choices:
+    - "저항이 병렬로 연결된 경우, 총저항은 증가한다."
+    - "인덕터가 병렬로 연결된 경우, 총인덕턴스는 증가한다."
+    - "커패시터가 병렬로 연결된 경우, 총커패시턴스는 증가한다."
+    - "굵기가 일정한 전선의 저항은 길이와 단면적에 비례한다."
+  passage: 2026-local9-cs-electronics-7
+  passageOnly: true
+format: choice
+answer:
+  value: "커패시터가 병렬로 연결된 경우, 총커패시턴스는 증가한다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "소자의 직렬·병렬"
+    course2015: 전자공학개론
+related: []
+hint: "세 소자 가운데 병렬 합성식이 덧셈인 것은 하나뿐이다."
+firstIdea: "병렬 합성식과 저항률 식을 차례로 적용한다."
+steps:
+  - title: "병렬 합성을 확인한다"
+    body: "저항과 인덕터는 병렬에서 역수의 합이 되어 감소하고, 커패시터는 $C=C_1+C_2$로 증가한다."
+    why: "병렬 커패시터는 같은 전압에서 전하를 나눠 더 저장한다."
+  - title: "전선 저항을 확인한다"
+    body: "$R=\\rho\\frac{l}{A}$이므로 단면적에는 반비례한다. 답은 ③이다."
+    why: "단면적이 크면 전류가 지나갈 길이 넓어진다."
+pitfalls:
+  - "커패시터의 합성식을 저항과 같은 꼴로 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

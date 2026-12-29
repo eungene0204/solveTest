@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.048,0.985,0.345]
+problem:
+  body: "그림의 직류 부하선($V_{CE}$–$I_C$)에는 왼쪽 위 포화점, 오른쪽 아래 차단점이 있고, (가)는 차단점 가까이에, (나)는 부하선 가운데 부근에 있다. 동작점을 (가)에서 (나)로 바꿀 때 특성 변화로 옳은 것은? 선지는 출력 파형 왜곡, 전력 효율 순이다."
+  choices:
+    - "감소, 감소"
+    - "감소, 증가"
+    - "증가, 감소"
+    - "증가, 증가"
+  passage: 2026-local9-cs-electronics-4
+  passageOnly: true
+format: choice
+answer:
+  value: "감소, 감소"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "직류 부하선과 동작점"
+    course2015: 전자공학개론
+related: []
+hint: "동작점이 가운데에 가까워지면 신호가 흔들릴 여유와 직류 전류가 함께 달라진다."
+firstIdea: "왜곡은 차단 영역까지의 여유로, 효율은 직류 소비 전력으로 판단한다."
+steps:
+  - title: "왜곡을 판단한다"
+    body: "(가)는 차단점에 가까워 신호의 한쪽이 잘리기 쉽다. (나)는 양쪽 여유가 커서 왜곡이 감소한다."
+    why: "출력은 동작점을 중심으로 부하선을 따라 움직이고, 끝에 닿으면 잘린다."
+  - title: "효율을 판단한다"
+    body: "(나)는 직류 전류 $I_{CQ}$가 더 커서 전원이 공급하는 전력 $V_{CC}I_{CQ}$가 늘어난다. 같은 신호 출력이라면 효율은 감소한다. 답은 ①이다."
+    why: "효율은 $\\eta=\\frac{P_{\\text{신호}}}{P_{\\text{직류}}}$이고 분모가 커진다. A급보다 B급에 가까운 바이어스가 효율이 높은 것과 같은 이유다."
+pitfalls:
+  - "왜곡이 줄면 효율도 좋아진다고 묶어서 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 17
+paperType: d
+paperPage: 3
+paperCrop: [0.503,0.665,0.985,0.875]
+problem:
+  body: "입력 $A,B,C$의 논리회로이다. 위쪽 3입력 NAND는 $A,B,C$를 받고, $C$를 두 입력에 함께 넣은 NAND의 출력이 $A$, $B$와 함께 아래쪽 3입력 NAND에 들어간다. 두 3입력 NAND의 출력을 2입력 NAND에 넣은 출력 $Y$의 논리식은?"
+  choices:
+    - "$AB+\\overline{C}$"
+    - "$\\overline{A}B+\\overline{C}$"
+    - "$AB$"
+    - "$AB\\overline{C}$"
+  passage: 2026-local9-cs-electronics-17
+  passageOnly: true
+format: choice
+answer:
+  value: "$AB$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "NAND 논리회로"
+    course2015: 전자공학개론
+related: []
+hint: "NAND 두 단은 AND를 OR로 묶은 꼴이 된다."
+firstIdea: "입력을 묶은 NAND가 어떤 게이트인지부터 본다."
+steps:
+  - title: "각 게이트를 쓴다"
+    body: "입력을 묶은 NAND는 $\\overline{C}$를 낸다. 3입력 NAND의 출력은 $\\overline{ABC}$와 $\\overline{AB\\overline{C}}$이다."
+    why: "$\\overline{C\\cdot C}=\\overline{C}$이다."
+  - title: "마지막 NAND를 정리한다"
+    body: "$Y=\\overline{\\overline{ABC}\\cdot\\overline{AB\\overline{C}}}=ABC+AB\\overline{C}=AB$이다. 답은 ③이다."
+    why: "드모르간 법칙을 쓰면 AND–OR 꼴이 되고, $C+\\overline{C}=1$이다."
+pitfalls:
+  - "$C$가 묶인 게이트를 $C$ 그대로 통과시키는 것으로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

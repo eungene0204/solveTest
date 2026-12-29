@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.012,0.51,0.497,0.872]
+problem:
+  body: "그림의 공통 이미터 증폭기(분압 바이어스 $R_1$, $R_2$, 컬렉터 저항 $R_C$, 바이패스 커패시터가 없는 이미터 저항 $R_E$)에서 $R_E$가 포함되어 나타나는 특성으로 옳지 않은 것은?"
+  choices:
+    - "동작점이 안정화된다."
+    - "입력 저항이 작아진다."
+    - "전압 이득이 감소한다."
+    - "전압 이득이 안정화된다."
+  passage: 2026-local9-cs-electronics-3
+  passageOnly: true
+format: choice
+answer:
+  value: "입력 저항이 작아진다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "이미터 저항의 부귀환"
+    course2015: 전자공학개론
+related: []
+hint: "$R_E$에 걸리는 전압은 입력 전압에서 $v_{be}$를 뺀 만큼이며 부귀환으로 작용한다."
+firstIdea: "베이스에서 들여다본 저항에 $R_E$가 어떻게 반영되는지 본다."
+steps:
+  - title: "베이스 쪽 저항을 구한다"
+    body: "베이스에서 본 저항은 $\\beta(r_e+R_E)$이다. $R_E$가 없을 때의 $\\beta r_e$보다 커지므로 입력 저항은 증가한다. ②가 옳지 않다."
+    why: "이미터 전류가 $(\\beta+1)i_b$라서 $R_E$가 베이스 쪽에서는 약 $\\beta$배로 보인다."
+  - title: "이득과 안정도를 확인한다"
+    body: "전압 이득은 $A_v\\approx-\\frac{R_C}{r_e+R_E}$로 작아지고, $r_e$의 영향이 줄어 안정해지며 직류 동작점도 안정해진다. 답은 ②이다."
+    why: "부귀환은 이득을 내주고 안정도를 얻는다."
+pitfalls:
+  - "$R_E$가 바이패스되어 교류에서 사라지는 경우와 혼동하는 실수. 그림에는 바이패스 커패시터가 없다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

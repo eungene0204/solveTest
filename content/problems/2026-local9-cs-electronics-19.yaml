@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-electronics, part: elective}
+number: 19
+paperType: d
+paperPage: 4
+paperCrop: [0.012,0.51,0.497,0.75]
+problem:
+  body: "입력 $A$, $B$의 비교기이다. $F_1$은 XNOR, $F_2$는 XOR, $F_3$은 $B$ 쪽 입력에 부정이 붙은 AND, $F_4$는 $A$ 쪽 입력에 부정이 붙은 AND의 출력이다. 출력의 기능으로 옳은 것은?"
+  choices:
+    - "$F_1$: $A\\ne B$"
+    - "$F_2$: $A=B$"
+    - "$F_3$: $A\\ge B$"
+    - "$F_4$: $A<B$"
+  passage: 2026-local9-cs-electronics-19
+  passageOnly: true
+format: choice
+answer:
+  value: "$F_4$: $A<B$"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "1비트 비교기"
+    course2015: 전자공학개론
+related: []
+hint: "각 출력이 1이 되는 입력 조합을 적어 본다."
+firstIdea: "게이트 모양과 작은 원(부정)의 위치를 확인한다."
+steps:
+  - title: "논리식을 쓴다"
+    body: "$F_1=\\overline{A\\oplus B}$, $F_2=A\\oplus B$, $F_3=A\\overline{B}$, $F_4=\\overline{A}B$이다."
+    why: "입력의 작은 원은 그 신호를 반전한다는 뜻이다."
+  - title: "의미를 읽는다"
+    body: "차례로 $A=B$, $A\\ne B$, $A>B$, $A<B$일 때 1이다. 답은 ④이다."
+    why: "$F_4$는 $A=0$, $B=1$일 때만 1이다. $F_3$은 $A=B$일 때 0이라 $A\\ge B$가 아니다."
+pitfalls:
+  - "$A>B$ 출력을 $A\\ge B$로 읽는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 전자공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
