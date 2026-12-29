@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-cultivation, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.015, 0.379, 0.500, 0.670]
+problem:
+  body: "다음 광합성 그래프에 대한 설명으로 옳지 않은 것은? (그래프: 가로축 x에 광보상점과 광포화점이 표시되고, 세로축 y의 곡선은 원점에서 올라가 광포화점부터 수평이 된다. 광보상점에서 곡선과 만나는 점선이 있으며, A는 이 점선부터 광포화점 이후 곡선 높이까지의 길이이다.)"
+  choices:
+    - "x축은 조사광량(광의 강도)을 나타낸 것이다."
+    - "A는 외견상광합성에서 이산화탄소의 방출량을 뺀 값이다."
+    - "음생(지)식물이 양생(지)식물보다 광보상점이 낮다."
+    - "y축은 이산화탄소의 흡수 및 방출 정도를 나타낸다."
+  passage: 2026-local9-cs-cultivation-16
+  passageOnly: true
+format: choice
+answer:
+  value: "A는 외견상광합성에서 이산화탄소의 방출량을 뺀 값이다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "광보상점과 광포화점"
+    course2015: 재배학개론
+related: []
+hint: "광합성 속도는 빛의 세기에 따라 달라지며, 식물은 빛이 없어도 호흡을 한다."
+firstIdea: "그래프의 점선 높이가 어떤 상태를 뜻하는지부터 정한다."
+steps:
+  - title: "기준선을 읽는다"
+    body: "x축은 광의 강도이고 y축은 CO₂의 흡수·방출 정도이다. 광보상점은 광합성에 의한 CO₂ 흡수량과 호흡에 의한 방출량이 같은 빛의 세기이므로, 그 높이의 점선은 겉보기 CO₂ 출입이 0인 선이다."
+    why: "그래프의 원점이 아니라 점선이 외견상광합성의 기준이 된다."
+  - title: "A의 뜻을 정한다"
+    body: "점선에서 광포화점의 높이까지인 A는 광포화 상태의 외견상광합성량이다. 여기서 호흡에 의한 방출량을 또 뺄 수 없으므로 답은 ②이다. 호흡량까지 더하면 진정광합성량이 된다."
+    why: "외견상광합성 = 진정광합성 − 호흡이다."
+  - title: "음생식물의 특성을 확인한다"
+    body: "음생식물은 호흡량이 적어 약한 빛에서도 흡수와 방출이 같아지므로 광보상점이 낮다."
+    why: "낮은 광보상점은 그늘에서 살아남는 데 유리하다."
+pitfalls:
+  - "A를 진정광합성량으로 읽거나, 외견상광합성량에서 호흡량을 한 번 더 뺀 값으로 읽는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 재배학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문제지(16번은 문항 크롭)만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
