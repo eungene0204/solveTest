@@ -16,6 +16,28 @@ async function verifyPassword(password, stored) {
   return timingSafeEqual(hash, Buffer.from(digest, 'hex'));
 }
 
+async function notifyNewPost(id, title, body) {
+  const { TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID } = process.env;
+  if (!TELEGRAM_BOT_TOKEN || !TELEGRAM_CHAT_ID) return;
+
+  try {
+    const response = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        chat_id: TELEGRAM_CHAT_ID,
+        text: `다풀어 새 문의 #${id}\n\n${title}\n\n${body}`,
+        link_preview_options: { is_disabled: true },
+      }),
+      signal: AbortSignal.timeout(3000),
+      redirect: 'error',
+    });
+    if (!response.ok) console.error('telegram board notification rejected', id, response.status);
+  } catch {
+    console.error('telegram board notification failed', id);
+  }
+}
+
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   if (!process.env.DATABASE_URL || !process.env.BOARD_RATE_SECRET) return res.status(503).json({ error: '게시판을 준비 중입니다.' });
@@ -60,7 +82,10 @@ export default async function handler(req, res) {
     if (isReply) {
       const result = await sql`INSERT INTO board_replies (post_id, body, password_hash) SELECT id, ${text}, ${passwordHash} FROM board_posts WHERE id = ${postId} RETURNING id`;
       if (!result.length) return res.status(404).json({ error: '문의 글을 찾을 수 없습니다.' });
-    } else await sql`INSERT INTO board_posts (title, body, password_hash) VALUES (${heading}, ${text}, ${passwordHash})`;
+    } else {
+      const [post] = await sql`INSERT INTO board_posts (title, body, password_hash) VALUES (${heading}, ${text}, ${passwordHash}) RETURNING id`;
+      await notifyNewPost(post.id, heading, text);
+    }
     return res.status(201).json({ ok: true });
   } catch (error) { console.error('board error', error); return res.status(500).json({ error: '처리하지 못했습니다. 잠시 후 다시 시도해 주세요.' }); }
 }
