@@ -63,4 +63,5 @@
 - [x] 2025 지방세법 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-local-tax-law.pdf`(3쪽, 공식 zip에서 추출), `part: elective`. 법령은 law.go.kr 현행 조문(`lsInfoR.do`에 lsiSeq·efYd POST)으로 확인
 - [x] 2025 정보보호론 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-infosec.pdf`(2쪽, 공식 zip에서 추출), `part: elective`
 - [x] 2025 간호관리 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-nursing-mgmt.pdf`(2쪽, 공식 zip에서 추출), `part: elective`
+- [x] 2025 건축계획 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-arch-plan.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 16번은 2027-03-09 시행 주택법 개정을 풀이에 안내
 - [ ] 2025 나머지 전문과목, 그 뒤 2024년도 이전

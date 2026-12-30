@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-plan, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.096, 0.497, 0.231]
+problem:
+  body: "치수와 모듈에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "기본모듈은 10 cm이며, 1 M으로 표시한다."
+    - "건축물의 수평 치수는 5 M(50 cm)의 배수로 한다."
+    - "모듈치수는 공칭치수(줄눈과 줄눈 간 중심길이)로 한다."
+    - "조립식 건축물은 각 부재의 줄눈 중심 간 거리가 모듈치수에 일치해야 한다."
+  passage: 2025-local9-cs-arch-plan-1
+  passageOnly: true
+format: choice
+answer:
+  value: "건축물의 수평 치수는 5 M(50 cm)의 배수로 한다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "치수 조정(MC)"
+    course2015: 건축계획
+related: []
+hint: "치수 조정(MC)은 기본 치수 단위와 그 배수, 부재를 맞추는 기준선 체계로 이루어진다."
+firstIdea: "선택지마다 나온 숫자와 ‘중심 간 길이’라는 기준이 맞는지 하나씩 확인한다."
+steps:
+  - title: "방향별 증대모듈을 떠올린다"
+    body: "기본모듈 1M은 10 cm이다. 일반적으로 수평(평면) 방향은 3M(30 cm), 수직(높이) 방향은 2M(20 cm)의 배수를 쓴다."
+    why: "수평과 수직은 서로 다른 증대모듈을 쓴다."
+  - title: "설명과 대조한다"
+    body: "②는 수평 치수를 5M의 배수로 한다고 했으므로 옳지 않다. 정답은 ②이다."
+    why: "모듈치수를 공칭치수로 잡고 부재의 줄눈 중심 간 거리를 맞춘다는 설명은 원칙에 맞는다."
+pitfalls:
+  - "수평 3M과 수직 2M을 서로 바꿔 외우는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축계획 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검하고 법령은 law.go.kr로 확인함. 힌트·첫 발상 노출과 15번 트랩 설명, 16번 개정 안내를 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
