@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 14
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.867,0.5,0.981]
+problem:
+  body: "「드론지적측량규정」상 지상기준점 및 검사점 측량에 따른 좌표 단위는?"
+  choices:
+    - "0.01 m 단위로 계산하고 0.1 m 단위로 결정한다."
+    - "0.001 m 단위로 계산하고 0.001 m 단위로 결정한다."
+    - "0.01 m 단위로 계산하고 0.01 m 단위로 결정한다."
+    - "0.001 m 단위로 계산하고 0.01 m 단위로 결정한다."
+  passage: 2026-local9-cs-cadastral-surveying-14
+  passageOnly: true
+format: choice
+answer:
+  value: "0.001 m 단위로 계산하고 0.01 m 단위로 결정한다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "드론 지상기준점의 좌표 단위"
+    course2015: 지적측량
+related: []
+hint: "계산하는 자리와 성과로 결정하는 자리를 규정이 각각 정한다."
+firstIdea: "계산 단위와 결정 단위를 따로 정한다."
+steps:
+  - title: "결정 단위"
+    body: "지상기준점과 검사점의 좌표는 센티미터(0.01 m) 단위로 결정한다."
+    why: "영상 측량의 정확도에 맞는 자리다."
+  - title: "계산 단위"
+    body: "계산은 한 자리 아래인 0.001 m 단위로 한다. 답은 ④다."
+    why: "중간 계산에서 반올림하면 오차가 쌓이므로 한 자리를 더 둔다."
+pitfalls:
+  - "계산 단위와 결정 단위를 같게 보아 ③을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

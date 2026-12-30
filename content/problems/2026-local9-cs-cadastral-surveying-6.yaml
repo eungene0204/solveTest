@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.047,0.988,0.345]
+problem:
+  body: "「지적측량 시행규칙」상 면적측정 방법에 관한 설명이다. (가)～(다)에 들어갈 내용을 바르게 연결한 것은? (면적이 (가) 이상인 필지를 분할하는 경우 분할 후의 면적이 분할 전 면적의 80 % 이상이 되는 필지의 면적을 측정할 때에는 분할 전 면적의 (나) 미만이 되는 필지의 면적을 먼저 측정한 후, 분할 전 면적에서 그 측정된 면적을 빼는 방법으로 할 수 있다. 다만, 동일한 (다)에서 측정할 수 있는 경우와 좌표면적계산법에 따라 면적을 측정하는 경우에는 그러하지 아니하다.)"
+  choices:
+    - "3,000 m², 10 %, 측량결과도"
+    - "3,000 m², 20 %, 측량준비도"
+    - "5,000 m², 20 %, 측량결과도"
+    - "5,000 m², 30 %, 측량준비도"
+  passage: 2026-local9-cs-cadastral-surveying-6
+  passageOnly: true
+format: choice
+answer:
+  value: "5,000 m², 20 %, 측량결과도"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "분할 필지의 면적측정"
+    course2015: 지적측량
+related: []
+hint: "큰 필지에서 작은 부분을 떼어 낼 때 작은 쪽을 재고 빼는 특례다."
+firstIdea: "특례를 두는 필지 규모와, 어느 쪽 필지를 먼저 재는지 따져 본다."
+steps:
+  - title: "비율"
+    body: "큰 필지가 분할 전 면적의 80 % 이상이면 작은 필지는 20 % 이하의 몫이다. 규칙은 20 % 미만인 필지를 먼저 측정하도록 한다."
+    why: "(나)는 80 %의 나머지인 20 %다."
+  - title: "규모와 도면"
+    body: "이 방법은 5,000 m² 이상인 필지를 분할할 때 쓸 수 있고, 동일한 측량결과도에서 측정할 수 있으면 적용하지 않는다. 답은 ③이다."
+    why: "면적 측정은 측량 성과를 그린 결과도에서 하며, 준비도는 측량 전에 만드는 자료다."
+pitfalls:
+  - "(다)에 측량 전 자료인 측량준비도를 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 15
+paperType: d
+paperPage: 2
+paperCrop: [0.503,0.048,0.988,0.264]
+problem:
+  body: "그림과 같은 폐합도선에서 DA측선의 방위는? (단, AB측선의 방위각은 150°이다) (그림: A, B, C, D 순의 사각형, 내각 B 130°, C 60°, D 100°)"
+  choices:
+    - "N 60° W"
+    - "N 80° W"
+    - "S 60° W"
+    - "S 80° W"
+  passage: 2026-local9-cs-cadastral-surveying-15
+  passageOnly: true
+format: choice
+answer:
+  value: "S 80° W"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "폐합도선의 방위각 계산"
+    course2015: 지적측량
+related: []
+hint: "다음 측선의 방위각은 앞 측선의 역방위각과 그 점의 교각으로 구한다."
+firstIdea: "AB에서 시작해 B, C, D를 차례로 돌며 방위각을 구한다."
+steps:
+  - title: "BC와 CD"
+    body: "BA의 방위각은 $150^\\circ+180^\\circ=330^\\circ$다. 그림에서 B의 내각은 BA에서 시계방향으로 BC까지이므로 $\\text{BC}=330^\\circ+130^\\circ-360^\\circ=100^\\circ$. CB는 $280^\\circ$이므로 $\\text{CD}=280^\\circ+60^\\circ=340^\\circ$다."
+    why: "같은 방향으로 도는 다각형에서는 '역방위각＋내각'을 일정하게 반복한다."
+  - title: "DA"
+    body: "DC는 $160^\\circ$이므로 $\\text{DA}=160^\\circ+100^\\circ=260^\\circ$다."
+    why: "같은 규칙을 D에 적용한다."
+  - title: "방위로 바꾸기"
+    body: "$260^\\circ$는 남쪽($180^\\circ$)에서 서쪽으로 $80^\\circ$이므로 S 80° W다. 답은 ④다."
+    why: "방위각이 $180^\\circ$와 $270^\\circ$ 사이면 남서 방향이다."
+pitfalls:
+  - "내각을 빼야 할지 더해야 할지 그림의 회전 방향을 확인하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

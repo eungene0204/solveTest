@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 8
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.505,0.988,0.683]
+problem:
+  body: "「지적재조사 측량규정」상 지적위성측량에 대한 기준이 아닌 것은?"
+  choices:
+    - "측정 중 수신기 표시장치 등을 통하여 측정 상태를 수시로 확인하고 이상 발생 시에는 다시 측정한다."
+    - "이동측량 시 위성수신기 초기화 시간이 3회 이상 3분을 초과할 경우 관측을 중지한다."
+    - "동시수신 위성 수는 정지측량에 의하는 경우 3개 이상, 이동측량에 의하는 경우 4개 이상이어야 한다."
+    - "이동측량 시 위성수신기에서 표시하는 PDOP이 3이상, 정밀도가 수평 ±3 cm 이상, 수직 ±5 cm 이상인 경우 관측을 중지한다."
+  passage: 2026-local9-cs-cadastral-surveying-8
+  passageOnly: true
+format: choice
+answer:
+  value: "동시수신 위성 수는 정지측량에 의하는 경우 3개 이상, 이동측량에 의하는 경우 4개 이상이어야 한다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "지적재조사 위성측량 기준"
+    course2015: 지적측량
+related: []
+hint: "관측 상태 확인, 중지 조건, 위성 조건의 수치를 항목별로 하나씩 따져 본다."
+firstIdea: "각 수치가 관측 품질을 확보하기에 맞는지 본다."
+steps:
+  - title: "위성 수"
+    body: "동시에 수신해야 하는 위성은 정지측량 4개 이상, 이동측량 5개 이상이다. ③은 3개·4개라고 했으므로 틀렸다. 답은 ③이다."
+    why: "3차원 위치와 수신기 시계오차 네 값을 풀려면 최소 4개가 필요하고, 이동측량은 여유를 더 둔다."
+  - title: "나머지 기준"
+    body: "수신 상태를 수시로 확인해 이상 시 다시 측정하고, 초기화 지연이나 PDOP·정밀도 초과 때 관측을 중지하는 것은 규정의 내용이다."
+    why: "모두 품질이 나쁜 관측을 걸러내는 장치다."
+pitfalls:
+  - "④의 PDOP·정밀도 수치가 복잡해 틀린 보기로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

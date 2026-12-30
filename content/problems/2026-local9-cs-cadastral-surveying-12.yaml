@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 12
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.33,0.5,0.605]
+problem:
+  body: "「GNSS에 의한 지적측량규정」상 다중기준국 실시간 이동측량으로 지적도근점측량을 실시할 때, 관측횟수 (가), 관측간격 (나), 데이터 취득간격 (다)를 바르게 연결한 것은?"
+  choices:
+    - "1회, 30분 이상, 1초"
+    - "1회, 60분 이상, 3초"
+    - "2회, 30분 이상, 3초"
+    - "2회, 60분 이상, 1초"
+  passage: 2026-local9-cs-cadastral-surveying-12
+  passageOnly: true
+format: choice
+answer:
+  value: "2회, 60분 이상, 1초"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "다중기준국 실시간 이동측량의 관측 기준"
+    course2015: 지적측량
+related: []
+hint: "지적기준점을 정하는 이동측량의 관측 조건을 횟수·간격·취득간격으로 나누어 떠올린다."
+firstIdea: "횟수, 간격, 취득간격을 차례로 정한다."
+steps:
+  - title: "반복 관측"
+    body: "지적도근점측량은 2회 관측하며 두 관측 사이를 60분 이상 띄운다."
+    why: "위성 배치와 대기 조건이 달라진 뒤에도 같은 값이 나오는지 확인하기 위해서다."
+  - title: "취득간격"
+    body: "데이터는 1초 간격으로 취득한다. 답은 ④다."
+    why: "실시간 이동측량은 짧은 시간 동안 관측하므로 촘촘하게 자료를 모은다."
+pitfalls:
+  - "관측간격 60분 이상을 30분 이상으로 기억해 ③을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.644,0.5,0.791]
+problem:
+  body: "지적도근점측량에서 A, B 두 점 간의 거리가 50 m, AB측선의 방위각이 30°일 때, A점의 좌표가 X＝100 m, Y＝100 m이면 B점의 좌표는? (단, sin30°＝0.5, cos30°＝0.9이다)"
+  choices:
+    - "X 55 m, Y 75 m"
+    - "X 75 m, Y 55 m"
+    - "X 125 m, Y 145 m"
+    - "X 145 m, Y 125 m"
+  passage: 2026-local9-cs-cadastral-surveying-4
+  passageOnly: true
+format: choice
+answer:
+  value: "X 145 m, Y 125 m"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "위거와 경거"
+    course2015: 지적측량
+related: []
+hint: "측량 좌표에서 X축은 북쪽, Y축은 동쪽이고 방위각은 북쪽에서 잰다."
+firstIdea: "거리를 북쪽 성분과 동쪽 성분으로 나눈다."
+steps:
+  - title: "위거·경거"
+    body: "위거는 $\\Delta X = 50\\cos30^\\circ = 45$ m, 경거는 $\\Delta Y = 50\\sin30^\\circ = 25$ m다."
+    why: "방위각의 기준이 북(X축)이므로 X에는 cos, Y에는 sin을 쓴다."
+  - title: "B점 좌표"
+    body: "$X_B = 100+45 = 145$ m, $Y_B = 100+25 = 125$ m다. 답은 ④다."
+    why: "방위각이 30°이면 북동쪽을 향하므로 두 좌표 모두 늘어난다."
+pitfalls:
+  - "수학 좌표처럼 X에 sin, Y에 cos를 써서 ③을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

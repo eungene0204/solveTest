@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 10
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.822,0.988,0.981]
+problem:
+  body: "「지적측량 시행규칙」상 전파기 또는 광파기측량방법에 따라 다각망도선법으로 지적삼각보조점측량을 할 때, 1도선의 거리 기준은? (단, 1도선의 거리는 기지점과 교점 또는 교점과 교점간의 점간거리의 총합계를 말한다)"
+  choices:
+    - "4 km 이하"
+    - "4 km 이상"
+    - "5 km 이하"
+    - "5 km 이상"
+  passage: 2026-local9-cs-cadastral-surveying-10
+  passageOnly: true
+format: choice
+answer:
+  value: "4 km 이하"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "다각망도선법의 도선 거리"
+    course2015: 지적측량
+related: []
+hint: "도선이 길수록 오차가 쌓이므로 거리에는 제한을 둔다."
+firstIdea: "상한인지 하한인지부터 정하고 수치를 떠올린다."
+steps:
+  - title: "상한 기준"
+    body: "관측 오차는 도선이 길수록 누적되므로 1도선의 거리는 '이하'로 제한한다."
+    why: "②·④의 '이상'은 정확도 확보와 맞지 않는다."
+  - title: "수치"
+    body: "지적삼각보조점측량의 다각망도선법에서 1도선의 거리는 4 km 이하다. 답은 ①이다."
+    why: "아울러 1도선의 점의 수는 기지점과 교점을 포함해 5점 이하로 제한한다."
+pitfalls:
+  - "점의 수 제한인 '5'를 거리 수치로 혼동해 ③을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

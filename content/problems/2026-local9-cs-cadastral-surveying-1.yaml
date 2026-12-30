@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-surveying, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.1,0.5,0.284]
+problem:
+  body: "「공간정보의 구축 및 관리 등에 관한 법률 시행령」상 지상 경계의 결정기준에 해당하지 않는 것은?"
+  choices:
+    - "연접되는 토지 간에 높낮이 차이가 없는 경우: 그 구조물 등의 중앙"
+    - "도로ㆍ구거 등의 토지에 절토(땅깎기)된 부분이 있는 경우: 그 경사면의 하단부"
+    - "토지가 해면 또는 수면에 접하는 경우: 최대만조위 또는 최대만수위가 되는 선"
+    - "공유수면매립지의 토지 중 제방 등을 토지에 편입하여 등록하는 경우: 바깥쪽 어깨부분"
+  passage: 2026-local9-cs-cadastral-surveying-1
+  passageOnly: true
+format: choice
+answer:
+  value: "도로ㆍ구거 등의 토지에 절토(땅깎기)된 부분이 있는 경우: 그 경사면의 하단부"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "지상 경계의 결정기준"
+    course2015: 지적측량
+related: []
+hint: "높낮이 차이, 절토, 수면, 매립지처럼 지형 상황마다 경계를 어디에 두는지 떠올린다."
+firstIdea: "각 상황에서 어느 지점까지가 그 토지인지 따진다."
+steps:
+  - title: "지형별 결정기준"
+    body: "시행령 제55조는 높낮이 차이가 없으면 구조물 등의 중앙, 높낮이 차이가 있으면 구조물 등의 하단부, 해면·수면에 접하면 최대만조위 또는 최대만수위선, 공유수면매립지의 제방 편입은 바깥쪽 어깨부분을 기준으로 한다."
+    why: "①·③·④는 이 기준 그대로다."
+  - title: "절토된 도로ㆍ구거"
+    body: "도로·구거 등의 토지에 절토된 부분이 있으면 그 경사면의 상단부가 경계다. ②는 하단부라고 했으므로 해당하지 않는다. 답은 ②다."
+    why: "땅을 깎아 생긴 비탈면은 도로·구거를 만들면서 생긴 부분이라 그 시설 부지에 포함되기 때문이다."
+pitfalls:
+  - "높낮이 차이가 있는 일반 토지의 '하단부' 기준을 절토된 도로·구거에도 그대로 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적측량 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 관련 법령·규정 조문은 law.go.kr에서 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
