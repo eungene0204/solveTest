@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-env-eng, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.771,0.495,0.985]
+problem:
+  body: "침전지로 하수가 10,000 m³/day 유입된다. 유입수의 부유물질(SS) 농도가 400 mg/L이고, 침전 후 유입수의 SS 농도는 50 mg/L이며, 침전슬러지의 함수율은 95 %이다. (단, 슬러지 비중은 1.0으로 가정하고 유기물 분해 등 기타 조건은 고려하지 않는다) 침전된 슬러지의 양[m³/day]은?"
+  choices:
+    - "3.5"
+    - "7"
+    - "35"
+    - "70"
+  passage: 2026-local9-cs-env-eng-19
+  passageOnly: true
+format: choice
+answer:
+  value: "70"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "침전 슬러지 발생량"
+    course2015: 환경공학개론
+related: []
+hint: "제거된 고형물 질량과 슬러지 전체 질량을 구분한다."
+firstIdea: "제거 SS 부하를 구한 뒤 고형물 비율로 나눈다."
+steps:
+  - title: "제거된 고형물"
+    body: "(400 − 50) mg/L × 10,000 m³/day = 350 g/m³ × 10,000 m³/day = 3,500 kg/day이다."
+    why: "mg/L는 g/m³와 같다."
+  - title: "슬러지 질량"
+    body: "함수율 95 %이면 고형물은 5 %이므로 슬러지는 3,500 ÷ 0.05 = 70,000 kg/day이다."
+    why: "슬러지에는 물이 대부분이다."
+  - title: "부피 환산"
+    body: "비중 1.0이므로 70,000 kg/day = 70 m³/day, 답은 ④이다."
+    why: "1 m³의 질량을 1,000 kg으로 본다."
+pitfalls:
+  - "고형물 3,500 kg을 그대로 3.5 m³로 답하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 환경공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(4·12번 힌트, 15번 이유)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-env-eng, part: elective}
+number: 13
+paperType: d
+paperPage: 1
+paperCrop: [0.495,0.823,0.99,0.985]
+problem:
+  body: "톨루엔(C₇H₈)이 완전 산화하면 CO₂와 H₂O가 된다. 폐수 100 m³에 92 g의 톨루엔이 포함되어 있을 때 폐수의 이론적 산소요구량[mg/L]은? (단, H, C, O의 원자량은 각각 1, 12, 16이다)"
+  choices:
+    - "0.92"
+    - "2.88"
+    - "4.25"
+    - "6.12"
+  passage: 2026-local9-cs-env-eng-13
+  passageOnly: true
+format: choice
+answer:
+  value: "2.88"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "이론적 산소요구량(ThOD)"
+    course2015: 환경공학개론
+related: []
+hint: "산화 반응식의 산소 계수부터 맞춘다."
+firstIdea: "톨루엔의 몰수를 구하고 산소 질량을 부피로 나눈다."
+steps:
+  - title: "반응식"
+    body: "C₇H₈ + 9O₂ → 7CO₂ + 4H₂O이므로 톨루엔 1 mol에 산소 9 mol이 필요하다."
+    why: "탄소 7개와 수소 8개를 맞추면 O 원자 18개가 된다."
+  - title: "산소 질량"
+    body: "톨루엔의 분자량은 92이므로 92 g은 1 mol이다. 필요한 산소는 9 × 32 = 288 g = 288,000 mg이다."
+    why: "몰비로 산소량을 구한다."
+  - title: "농도 환산"
+    body: "100 m³ = 100,000 L이므로 288,000 ÷ 100,000 = 2.88 mg/L, 답은 ②이다."
+    why: "mg을 L로 나눠야 단위가 맞는다."
+pitfalls:
+  - "m³를 L로 바꾸지 않아 자릿수를 틀리는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 환경공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(4·12번 힌트, 15번 이유)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

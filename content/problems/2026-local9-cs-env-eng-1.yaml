@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-env-eng, part: elective}
+number: 1
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.096,0.495,0.246]
+problem:
+  body: "대기오염물질의 방지를 위한 집진장치와 그 원리가 옳지 않게 짝지어진 것은?"
+  choices:
+    - "침강실 － 중력"
+    - "백필터 － 여과"
+    - "사이클론 － 흡수"
+    - "벤츄리 스크러버 － 세정"
+  passage: 2026-local9-cs-env-eng-1
+  passageOnly: true
+format: choice
+answer:
+  value: "사이클론 － 흡수"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "집진장치의 원리"
+    course2015: 환경공학개론
+related: []
+hint: "장치 이름이 가리키는 힘이나 작용을 하나씩 떠올린다."
+firstIdea: "각 장치에서 입자가 기체와 무엇 때문에 분리되는지 본다."
+steps:
+  - title: "장치별 분리 원리"
+    body: "침강실은 입자를 가라앉히는 중력, 백필터는 여과포로 거르는 여과, 벤츄리 스크러버는 액적과 접촉시키는 세정을 이용한다."
+    why: "①·②·④는 이름과 원리가 맞는다."
+  - title: "사이클론의 원리"
+    body: "사이클론은 함진가스를 회전시켜 입자를 벽면으로 밀어내는 원심력 집진장치다. 흡수는 가스상 물질을 액체에 녹이는 방법이다. 따라서 답은 ③이다."
+    why: "사이클론 안에는 흡수액이 없다."
+pitfalls:
+  - "사이클론을 가스를 처리하는 흡수탑과 혼동하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 환경공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(4·12번 힌트, 15번 이유)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

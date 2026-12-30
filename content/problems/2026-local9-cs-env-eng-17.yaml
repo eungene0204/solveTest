@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-env-eng, part: elective}
+number: 17
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.441,0.495,0.626]
+problem:
+  body: "혐기성 반응조 내의 가스 조성이 메탄 70 %, 이산화탄소 30 %이다. 표준상태에서의 가스 밀도[g/L]는? (단, 절대온도는 273 K, 이상기체 상수(R) ＝ 0.082 L·atm/mol·K이고, H, C, O의 원자량은 각각 1, 12, 16이며, 소수점 세 번째 자리에서 반올림한다)"
+  choices:
+    - "0.05"
+    - "0.16"
+    - "0.44"
+    - "1.09"
+  passage: 2026-local9-cs-env-eng-17
+  passageOnly: true
+format: choice
+answer:
+  value: "1.09"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "혼합기체의 밀도"
+    course2015: 환경공학개론
+related: []
+hint: "혼합기체의 평균 분자량을 먼저 구한다."
+firstIdea: "몰분율로 분자량을 가중평균하고 1몰의 부피로 나눈다."
+steps:
+  - title: "평균 분자량"
+    body: "M = 0.7 × 16 + 0.3 × 44 = 24.4 g/mol이다."
+    why: "기체의 부피비는 몰비와 같다."
+  - title: "1몰의 부피"
+    body: "표준상태에서 V = RT/P = 0.082 × 273 / 1 ≈ 22.39 L/mol이다."
+    why: "압력은 1 atm이다."
+  - title: "밀도"
+    body: "24.4 ÷ 22.39 ≈ 1.09 g/L이므로 답은 ④이다."
+    why: "밀도는 몰질량을 몰부피로 나눈 값이다."
+pitfalls:
+  - "두 기체의 분자량을 단순 평균해 30을 쓰는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 환경공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(4·12번 힌트, 15번 이유)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

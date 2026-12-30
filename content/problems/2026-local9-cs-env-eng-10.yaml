@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-env-eng, part: elective}
+number: 10
+paperType: d
+paperPage: 1
+paperCrop: [0.495,0.468,0.99,0.592]
+problem:
+  body: "자연수의 완충 현상에 대한 설명으로 옳은 것은?"
+  choices:
+    - "석회의 영향을 받지 않는다."
+    - "중탄산이온과 수소이온 반응은 완충 현상에 해당한다."
+    - "용존 이산화탄소의 영향을 받지 않는다."
+    - "탄산이온(CO₃²⁻)의 영향을 받지 않는다."
+  passage: 2026-local9-cs-env-eng-10
+  passageOnly: true
+format: choice
+answer:
+  value: "중탄산이온과 수소이온 반응은 완충 현상에 해당한다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "탄산계와 완충작용"
+    course2015: 환경공학개론
+related: []
+hint: "자연수의 pH를 붙잡아 두는 화학종이 무엇인지 떠올린다."
+firstIdea: "CO₂–HCO₃⁻–CO₃²⁻ 평형을 적고 산을 넣었을 때를 본다."
+steps:
+  - title: "탄산계 평형"
+    body: "자연수에서는 CO₂ + H₂O ⇌ H⁺ + HCO₃⁻, HCO₃⁻ ⇌ H⁺ + CO₃²⁻ 평형이 pH 변화를 줄인다. 석회(CaCO₃)는 녹아 HCO₃⁻와 CO₃²⁻를 공급한다."
+    why: "석회, CO₂, CO₃²⁻는 모두 이 평형에 참여한다."
+  - title: "산에 대한 반응"
+    body: "산이 들어오면 HCO₃⁻ + H⁺ → H₂CO₃(CO₂ + H₂O)로 수소이온이 소비되어 pH 하강이 억제된다. 따라서 답은 ②이다."
+    why: "알칼리도가 산을 중화하는 대표 반응이다."
+pitfalls:
+  - "완충을 pH가 전혀 변하지 않는 것으로 이해해 주변 화학종의 영향을 무시하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 환경공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(4·12번 힌트, 15번 이유)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

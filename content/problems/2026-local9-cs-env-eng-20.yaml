@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-env-eng, part: elective}
+number: 20
+paperType: d
+paperPage: 2
+paperCrop: [0.5,0.044,0.99,0.232]
+problem:
+  body: "「먹는물 수질기준 및 검사 등에 관한 규칙」상 소독제 및 소독부산물에 관한 수질기준에서 규제하지 않는 물질은? (단, 샘물·먹는샘물·염지하수·먹는염지하수·먹는해양심층수 및 먹는물공동시설의 물의 경우에는 제외한다)"
+  choices:
+    - "브로모디클로로메탄"
+    - "1,2-디브로모-3-클로로프로판"
+    - "디클로로아세토니트릴"
+    - "할로아세틱에시드"
+  passage: 2026-local9-cs-env-eng-20
+  passageOnly: true
+format: choice
+answer:
+  value: "1,2-디브로모-3-클로로프로판"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: "먹는물 소독부산물 기준"
+    course2015: 환경공학개론
+related: []
+hint: "염소 소독 과정에서 생길 수 있는 물질인지 따져 본다."
+firstIdea: "각 물질의 생성 원인과 법령상 분류를 확인한다."
+steps:
+  - title: "소독부산물"
+    body: "트리할로메탄류(브로모디클로로메탄 등), 할로아세토니트릴류(디클로로아세토니트릴 등), 할로아세틱에시드는 염소가 유기물과 반응해 생기며 소독부산물 기준에 들어 있다."
+    why: "①·③·④는 이 분류의 항목이다."
+  - title: "분류가 다른 물질"
+    body: "1,2-디브로모-3-클로로프로판은 토양 살선충제로 쓰이던 물질로, 소독부산물이 아니라 건강상 유해영향 유기물질로 규제한다. 답은 ②이다."
+    why: "할로겐이 있다고 모두 소독부산물은 아니다."
+pitfalls:
+  - "이름에 브로모·클로로가 있으면 모두 소독부산물로 보는 실수. ②도 먹는물 기준은 있지만 분류가 유기물질이다."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 환경공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(4·12번 힌트, 15번 이유)을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 풀어 ②, 작성 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

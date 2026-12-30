@@ -4418,6 +4418,18 @@ export const EXAMS: Exam[] = [
   {
     year: 2026,
     kind: 'local9',
+    subject: 'cs-env-eng',
+    part: 'elective',
+    count: 20,
+    curriculum: 'civil-service',
+    grade9PaperType: 'd',
+    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=6010',
+    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=6011',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
+    year: 2026,
+    kind: 'local9',
     subject: 'cs-comm-theory',
     part: 'elective',
     count: 20,

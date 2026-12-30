@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-env-eng, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.679,0.495,0.83]
+problem:
+  body: "폐기물 소각 시 다이옥신을 저감시킬 수 있는 방법으로 옳지 않은 것은?"
+  choices:
+    - "소각로를 벗어나는 비산재의 양이 적도록 제어한다."
+    - "다이옥신의 분해에 충분한 온도와 체류시간을 유지한다."
+    - "소각로로 투입되는 쓰레기의 양과 크기를 일정하게 한다."
+    - "유기물질의 파괴량을 최소화하기 위해 낮은 산소량을 유지한다."
+  passage: 2026-local9-cs-env-eng-5
+  passageOnly: true
+format: choice
+answer:
+  value: "유기물질의 파괴량을 최소화하기 위해 낮은 산소량을 유지한다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "다이옥신 저감"
+    course2015: 환경공학개론
+related: []
+hint: "다이옥신은 불완전연소에서 늘어난다는 점을 떠올린다."
+firstIdea: "연소가 완전히 일어나는 조건인지 확인한다."
+steps:
+  - title: "완전연소 조건"
+    body: "높은 온도, 충분한 체류시간, 난류 혼합(3T)과 균일한 투입은 다이옥신과 전구물질을 분해한다. 비산재 배출을 줄이면 재에 붙은 다이옥신과 재합성도 줄어든다."
+    why: "①·②·③은 저감 방법이다."
+  - title: "산소 조건"
+    body: "산소가 부족하면 불완전연소가 일어나 다이옥신 전구물질이 늘어난다. 유기물은 충분히 파괴해야 하므로 답은 ④이다."
+    why: "목표는 유기물 파괴를 최대화하는 것이다."
+pitfalls:
+  - "저산소 연소가 NOx 저감에 쓰인다는 사실을 다이옥신에도 적용하는 실수"
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 환경공학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(4·12번 힌트, 15번 이유)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
