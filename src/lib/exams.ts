@@ -4212,6 +4212,18 @@ export const EXAMS: Exam[] = [
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   },
   {
+    year: 2025,
+    kind: 'local9',
+    subject: 'english',
+    part: 'common',
+    count: 20,
+    curriculum: 'civil-service',
+    grade9PaperType: 'b',
+    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4738',
+    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4742',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
+  {
     year: 2026,
     kind: 'local9',
     subject: 'korean',
