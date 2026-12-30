@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 13
+paperType: d
+paperPage: 3
+paperCrop: [0.015,0.615,0.495,0.815]
+problem:
+  body: "폭 $b$는 200 mm, 유효깊이 $d$는 400 mm인 직사각형 단면의 철근콘크리트보에서 단면적 $A_v$는 150 mm²인 전단철근을 부재축에 직각으로 배근하려고 한다. 전단철근이 부담해야 할 전단력 $V_s$는 200 kN일 때, 전단철근 간격 $s$의 최댓값[mm]은? (단, 보통중량콘크리트를 사용하였고, 콘크리트의 설계기준압축강도 $f_{ck}$는 25 MPa, 전단철근의 설계기준항복강도 $f_{yt}$는 400 MPa이다)"
+  choices:
+    - "100"
+    - "200"
+    - "300"
+    - "400"
+  passage: 2026-local9-cs-civil-design-13
+  passageOnly: true
+format: choice
+answer:
+  value: "100"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "전단철근의 최대 간격"
+    course2015: 토목설계
+related: []
+hint: "필요한 전단강도로 구한 간격과 설계기준의 간격 제한을 모두 만족해야 한다."
+firstIdea: "$V_s$를 $\\dfrac13\\lambda\\sqrt{f_{ck}}b_wd$와 비교해 간격 제한을 먼저 정한다."
+steps:
+  - title: "강도에 필요한 간격"
+    body: "$s=\\dfrac{A_vf_{yt}d}{V_s}=\\dfrac{150\\times400\\times400}{200{,}000}=120$ mm다."
+    why: "수직 스터럽의 $V_s=A_vf_{yt}d/s$를 정리한 식이다."
+  - title: "간격 제한"
+    body: "$\\dfrac13\\sqrt{25}\\times200\\times400\\approx133$ kN이고 $V_s=200$ kN이 이보다 크므로 간격 제한은 $d/4=100$ mm와 300 mm 중 작은 값이다."
+    why: "전단력이 크면 일반 제한 $d/2$, 600 mm를 절반으로 줄인다."
+  - title: "최댓값"
+    body: "120 mm와 100 mm 중 작은 값인 100 mm가 최댓값이다. 답은 ①이다."
+    why: "두 조건을 동시에 만족해야 한다."
+pitfalls:
+  - "강도 계산값 120 mm만 구하고 간격 제한을 확인하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

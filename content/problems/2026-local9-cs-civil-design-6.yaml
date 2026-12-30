@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.358,0.988,0.473]
+problem:
+  body: "연속보 또는 1방향 슬래브의 구조해석 시 휨모멘트와 전단력 계산에 근사해법을 적용하기 위해 만족해야 하는 조건으로 옳지 않은 것은?"
+  choices:
+    - "2경간 이상인 경우"
+    - "집중하중이 작용하는 경우"
+    - "부재의 단면 크기가 일정한 경우"
+    - "활하중이 고정하중의 3배를 초과하지 않는 경우"
+  passage: 2026-local9-cs-civil-design-6
+  passageOnly: true
+format: choice
+answer:
+  value: "집중하중이 작용하는 경우"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "연속보·1방향 슬래브의 근사해법"
+    course2015: 토목설계
+related: []
+hint: "근사해법의 계수는 경간, 하중 형태, 단면이 규칙적이라고 가정해 만든 값이다."
+firstIdea: "경간 수, 경간 차, 하중 형태, 하중 비, 단면의 다섯 조건을 하나씩 대조한다."
+steps:
+  - title: "적용 조건"
+    body: "2경간 이상이고, 인접 경간의 차이가 짧은 경간의 20% 이하이며, 등분포하중이 작용하고, 활하중이 고정하중의 3배를 넘지 않으며, 부재 단면이 일정해야 한다."
+    why: "계수표는 규칙적인 연속 부재를 전제로 한다."
+  - title: "판정"
+    body: "조건은 등분포하중이므로 집중하중이 작용하는 경우는 해당하지 않는다. 답은 ②다."
+    why: "집중하중이 있으면 모멘트 분포가 계수표의 가정과 달라진다."
+pitfalls:
+  - "활하중 조건의 3배를 다른 값으로 기억해 ④를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

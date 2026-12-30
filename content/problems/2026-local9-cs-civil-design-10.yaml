@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 10
+paperType: d
+paperPage: 2
+paperCrop: [0.503,0.045,0.988,0.216]
+problem:
+  body: "옹벽 설계에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "부벽식 옹벽의 전면벽은 3변 지지된 2방향 슬래브로 설계할 수 있다."
+    - "앞부벽은 T형보로 설계하여야 하며, 뒷부벽은 직사각형보로 설계하여야 한다."
+    - "캔틸레버식 옹벽의 저판은 전면벽과의 접합부를 고정단으로 간주한 캔틸레버로 가정하여 단면을 설계할 수 있다."
+    - "부벽식 옹벽의 저판은 정밀한 해석이 사용되지 않는 한, 부벽 사이의 거리를 경간으로 가정한 고정보 또는 연속보로 설계할 수 있다."
+  passage: 2026-local9-cs-civil-design-10
+  passageOnly: true
+format: choice
+answer:
+  value: "앞부벽은 T형보로 설계하여야 하며, 뒷부벽은 직사각형보로 설계하여야 한다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "옹벽의 구조 설계"
+    course2015: 토목설계
+related: []
+hint: "옹벽의 전면벽·저판·부벽이 각각 무엇에 지지되는 어떤 구조 요소인지 떠올린다."
+firstIdea: "선지마다 부재와 가정한 지지 조건·단면 형태를 짝지어 확인한다."
+steps:
+  - title: "부벽의 거동"
+    body: "뒷부벽은 인장 쪽에 놓여 전면벽과 함께 T형 단면을 이루므로 T형보로 설계한다. 앞부벽은 압축을 받는 직사각형 단면이므로 직사각형보로 설계한다. ②는 둘을 바꾸었다."
+    why: "전면벽이 압축 플랜지로 작용할 수 있는지가 핵심이다."
+  - title: "나머지 확인"
+    body: "①, ③, ④는 설계기준의 옹벽 구조해석 규정과 일치한다. 답은 ②다."
+    why: "벽체와 저판의 지지 조건 가정을 함께 확인한다."
+pitfalls:
+  - "앞부벽과 뒷부벽의 단면 형태를 반대로 외우는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

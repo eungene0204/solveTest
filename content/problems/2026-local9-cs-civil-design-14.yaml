@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 14
+paperType: d
+paperPage: 3
+paperCrop: [0.503,0.045,0.988,0.227]
+problem:
+  body: "회전반경 $r$이 100 mm인 원형 단면을 갖는 횡구속 골조 기둥의 단부 계수휨모멘트 중 작은 값 $M_1$이 (＋)30 kN·m일 때, 장주효과를 무시하기 위한 단부 계수휨모멘트 중 큰 값 $M_2$의 최솟값[kN·m]은? (단, 기둥의 유효좌굴길이 계수 $k$는 1이고, 기둥의 비지지 길이 $l_u$는 3 m이다)"
+  choices:
+    - "50"
+    - "70"
+    - "90"
+    - "110"
+  passage: 2026-local9-cs-civil-design-14
+  passageOnly: true
+format: choice
+answer:
+  value: "90"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "횡구속 골조의 장주효과 무시 조건"
+    course2015: 토목설계
+related: []
+hint: "횡구속 골조 기둥의 세장비 한계는 단부 모멘트의 비 $M_1/M_2$에 따라 달라진다."
+firstIdea: "세장비를 먼저 구하고 한계식에 $M_1/M_2$를 부호와 함께 넣는다."
+steps:
+  - title: "세장비"
+    body: "$\\dfrac{kl_u}{r}=\\dfrac{1\\times3{,}000}{100}=30$이다."
+    why: "단위를 mm로 맞춘다."
+  - title: "무시 조건"
+    body: "$\\dfrac{kl_u}{r}\\le 34-12\\dfrac{M_1}{M_2}\\le 40$이어야 한다. $M_1/M_2$는 단일곡률이면 양(+)이다."
+    why: "횡구속 골조의 압축부재 규정이다."
+  - title: "$M_2$ 결정"
+    body: "$30\\le34-12\\times\\dfrac{30}{M_2}$에서 $M_2\\ge90$ kN·m다. 최솟값은 90이므로 답은 ③이다."
+    why: "$M_2$가 커질수록 $M_1/M_2$가 작아져 한계 세장비가 커진다."
+pitfalls:
+  - "$M_1/M_2$의 부호를 반대로 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

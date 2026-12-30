@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 20
+paperType: d
+paperPage: 4
+paperCrop: [0.503,0.478,0.988,0.734]
+problem:
+  body: "그림과 같은 프리스트레스트콘크리트 단순보에서 프리스트레스 힘 $P$는 400 kN일 때, 지간 중앙에서 휨모멘트의 크기[kN·m]는? (단, 지간 중앙에서의 편심 $e$는 300 mm이고, $\\sin\\theta\\simeq\\tan\\theta$이며, 보의 자중과 프리스트레스 손실은 무시한다) (그림: 지간 6 m, 양 끝에서 도심에 정착하고 중앙에서 아래로 꺾인 절선 긴장재)"
+  choices:
+    - "100"
+    - "110"
+    - "120"
+    - "130"
+  passage: 2026-local9-cs-civil-design-20
+  passageOnly: true
+format: choice
+answer:
+  value: "120"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "절선 긴장재의 등가하중"
+    course2015: 토목설계
+related: []
+hint: "꺾인 긴장재는 꺾이는 점에서 콘크리트에 집중력을 가한다."
+firstIdea: "중앙에서 위로 향하는 등가 집중력 $2P\\sin\\theta$를 구해 단순보의 모멘트를 계산한다."
+steps:
+  - title: "등가 상향력"
+    body: "$\\sin\\theta\\simeq\\tan\\theta=\\dfrac{0.3}{3}=0.1$이므로 $U=2P\\sin\\theta=2\\times400\\times0.1=80$ kN이다."
+    why: "좌우 긴장재의 연직 분력이 더해진다."
+  - title: "중앙 모멘트"
+    body: "$M=\\dfrac{UL}{4}=\\dfrac{80\\times6}{4}=120$ kN·m다. 답은 ③이다."
+    why: "$Pe=400\\times0.3=120$ kN·m와 일치한다."
+pitfalls:
+  - "한쪽 분력만 써서 절반인 값을 구하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

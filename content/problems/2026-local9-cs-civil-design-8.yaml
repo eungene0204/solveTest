@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 8
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.045,0.495,0.224]
+problem:
+  body: "철근콘크리트 부재의 설계에서 압축 이형철근의 기본정착길이 $l_{db}$는 $C_1\\dfrac{d_bf_y}{\\lambda\\sqrt{f_{ck}}}\\ge 0.043d_bf_y$으로 구할 수 있다. 상수 $C_1$은? (단, $d_b$는 철근의 공칭지름, $f_y$는 철근의 설계기준항복강도, $f_{ck}$는 콘크리트의 설계기준압축강도, $\\lambda$는 경량콘크리트계수이다)"
+  choices:
+    - "0.10"
+    - "0.15"
+    - "0.20"
+    - "0.25"
+  passage: 2026-local9-cs-civil-design-8
+  passageOnly: true
+format: choice
+answer:
+  value: "0.25"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "압축 이형철근의 기본정착길이"
+    course2015: 토목설계
+related: []
+hint: "인장, 압축, 표준갈고리의 기본정착길이 식은 모양이 같고 상수만 다르다."
+firstIdea: "세 가지 기본정착길이 식의 상수를 나란히 떠올린다."
+steps:
+  - title: "식 정리"
+    body: "압축 이형철근은 $l_{db}=\\dfrac{0.25d_bf_y}{\\lambda\\sqrt{f_{ck}}}\\ge0.043d_bf_y$다. 따라서 $C_1=0.25$이고 답은 ④다."
+    why: "KDS 14 20 52의 압축 이형철근 정착 규정이다."
+  - title: "구분해 두기"
+    body: "인장 이형철근은 $0.6$, 표준갈고리를 갖는 인장철근은 $0.24$(도막계수 $\\beta$와 함께)를 쓴다."
+    why: "비슷한 식끼리 비교해 두면 혼동이 줄어든다."
+pitfalls:
+  - "인장 정착식의 0.6이나 갈고리 식의 0.24와 섞는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

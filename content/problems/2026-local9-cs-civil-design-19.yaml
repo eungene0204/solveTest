@@ -1,0 +1,54 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 19
+paperType: d
+paperPage: 4
+paperCrop: [0.503,0.045,0.988,0.332]
+problem:
+  body: "그림과 같은 인장재 ㄱ형강 볼트 연결부의 순폭 $w_n$[mm]은? (단, 볼트구멍의 직경 $d_h$는 25 mm이며, 부재의 두께 $t$는 10 mm이다) (그림: 양쪽 다리가 45 mm와 55 mm의 합인 ㄱ형강, 두 다리에 엇모배치된 볼트 2개, 피치 100 mm)"
+  choices:
+    - "145"
+    - "150"
+    - "155"
+    - "165"
+  passage: 2026-local9-cs-civil-design-19
+  passageOnly: true
+format: choice
+answer:
+  value: "165"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "ㄱ형강의 순폭(엇모배치)"
+    course2015: 토목설계
+related: []
+hint: "ㄱ형강은 두 다리를 펼친 하나의 판으로 바꿔서 순폭을 구한다."
+firstIdea: "펼친 총폭과 두 볼트 사이의 게이지를 먼저 구하고, 지그재그 파단선과 직선 파단선을 비교한다."
+steps:
+  - title: "펼친 판"
+    body: "각 다리는 $45+55=100$ mm이므로 총폭은 $w_g=100+100-10=190$ mm, 볼트선 간 게이지는 $g=55+55-10=100$ mm다."
+    why: "두 다리를 펼 때 두께를 한 번 뺀다."
+  - title: "파단선 비교"
+    body: "구멍 1개를 지나는 직선 경로는 $190-25=165$ mm다. 구멍 2개를 지나는 경로는 $190-25-\\left(25-\\dfrac{100^2}{4\\times100}\\right)=190-25-0=165$ mm다."
+    why: "피치 $p=100$ mm이면 $p^2/4g=25$ mm로 둘째 구멍의 공제가 0이 된다."
+  - title: "결론"
+    body: "순폭은 165 mm다. 답은 ④다."
+    why: "가능한 파단선 중 가장 작은 값을 쓴다."
+pitfalls:
+  - "펼친 폭과 게이지에서 두께를 빼지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

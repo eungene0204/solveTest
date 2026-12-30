@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.046,0.988,0.189]
+problem:
+  body: "프리스트레스트콘크리트 휨부재에서 $f_t>1.0\\sqrt{f_{ck}}$일 때, 균열등급으로 옳은 것은? (단, $f_t$는 미리 압축을 가한 인장구역에서 사용하중에 의한 인장연단응력이며, $f_{ck}$는 콘크리트의 설계기준압축강도이다)"
+  choices:
+    - "비균열등급"
+    - "미세균열등급"
+    - "부분균열등급"
+    - "완전균열등급"
+  passage: 2026-local9-cs-civil-design-5
+  passageOnly: true
+format: choice
+answer:
+  value: "완전균열등급"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "프리스트레스트콘크리트의 균열등급"
+    course2015: 토목설계
+related: []
+hint: "설계기준은 사용하중에서의 인장연단응력 $f_t$ 크기로 등급을 나눈다."
+firstIdea: "등급을 가르는 두 경계값을 떠올리고 주어진 범위를 맞춘다."
+steps:
+  - title: "등급의 경계"
+    body: "KDS 14 20 60은 $f_t\\le 0.63\\sqrt{f_{ck}}$이면 비균열등급, $0.63\\sqrt{f_{ck}}<f_t\\le 1.0\\sqrt{f_{ck}}$이면 부분균열등급, $f_t>1.0\\sqrt{f_{ck}}$이면 완전균열등급으로 구분한다."
+    why: "인장응력이 클수록 사용상태에서 균열이 생긴다고 본다."
+  - title: "적용"
+    body: "주어진 조건은 $f_t>1.0\\sqrt{f_{ck}}$이므로 완전균열등급이다. 답은 ④다."
+    why: "경계값 1.0보다 큰 구간이다."
+pitfalls:
+  - "0.63과 1.0의 경계를 바꿔 부분균열등급으로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

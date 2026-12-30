@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.649,0.988,0.788]
+problem:
+  body: "슬래브와 보를 일체로 친 대칭형 T형보의 유효폭 $b$[mm]는? (단, 보의 복부폭 $b_w$는 400 mm, 플랜지 두께 $t_f$는 100 mm, 보의 경간 $l_n$은 10 m, 양쪽 슬래브의 중심 간 거리는 3 m이다)"
+  choices:
+    - "2,000"
+    - "2,500"
+    - "3,000"
+    - "3,500"
+  passage: 2026-local9-cs-civil-design-7
+  passageOnly: true
+format: choice
+answer:
+  value: "2,000"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "T형보의 플랜지 유효폭"
+    course2015: 토목설계
+related: []
+hint: "대칭형 T형보의 유효폭은 세 가지 값을 구해 비교한다."
+firstIdea: "플랜지 두께, 슬래브 중심 간 거리, 경간으로 정해지는 세 값을 계산한다."
+steps:
+  - title: "세 값 계산"
+    body: "$16t_f+b_w=16\\times100+400=2{,}000$ mm, 양쪽 슬래브의 중심 간 거리 $3{,}000$ mm, 경간의 $\\dfrac14$은 $2{,}500$ mm다."
+    why: "대칭형 T형보의 유효폭 규정이다."
+  - title: "최솟값 선택"
+    body: "세 값 중 가장 작은 $2{,}000$ mm를 쓴다. 답은 ①이다."
+    why: "플랜지가 복부와 함께 거동할 수 있는 폭을 보수적으로 잡는다."
+pitfalls:
+  - "세 값 중 최댓값을 고르거나 반T형보의 식을 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

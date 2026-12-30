@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.503,0.418,0.988,0.574]
+problem:
+  body: "균형철근비를 가지는 단철근 직사각형보가 극한 상태(휨파괴 시의 상태)일 때, 압축연단에서 중립축까지의 깊이 $c$[mm]는? (단, 유효깊이 $d$는 530 mm, 콘크리트의 극한변형률 $\\varepsilon_{cu}$는 0.0033, 철근의 설계기준 항복변형률 $\\varepsilon_y$는 0.002이다)"
+  choices:
+    - "330"
+    - "340"
+    - "350"
+    - "360"
+  passage: 2026-local9-cs-civil-design-11
+  passageOnly: true
+format: choice
+answer:
+  value: "330"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "균형단면의 중립축 깊이"
+    course2015: 토목설계
+related: []
+hint: "균형상태는 콘크리트가 극한변형률에 이르는 동시에 철근이 항복하는 상태다."
+firstIdea: "두 변형률을 동시에 만족하는 직선 변형률 분포를 그린다."
+steps:
+  - title: "변형률 적합조건"
+    body: "$\\dfrac{c}{d}=\\dfrac{\\varepsilon_{cu}}{\\varepsilon_{cu}+\\varepsilon_y}$"
+    why: "압축연단과 철근 위치의 변형률이 한 직선 위에 있다."
+  - title: "대입"
+    body: "$c=530\\times\\dfrac{0.0033}{0.0053}=330$ mm다. 답은 ①이다."
+    why: "$530/53=10$이므로 바로 계산된다."
+pitfalls:
+  - "$\\varepsilon_{cu}$를 0.003으로 바꿔 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

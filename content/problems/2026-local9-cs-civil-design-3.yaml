@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.558,0.495,0.657]
+problem:
+  body: "복철근보에서 압축철근의 효과로 옳지 않은 것은?"
+  choices:
+    - "보의 연성을 증가시킨다."
+    - "전단철근의 조립이 용이하다."
+    - "단면의 휨강도를 증가시킨다."
+    - "지속하중에 의한 처짐을 증가시킨다."
+  passage: 2026-local9-cs-civil-design-3
+  passageOnly: true
+format: choice
+answer:
+  value: "지속하중에 의한 처짐을 증가시킨다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "복철근보의 압축철근"
+    course2015: 토목설계
+related: []
+hint: "압축 쪽 철근이 단면의 힘 분담과 배근 작업에서 하는 역할을 떠올린다."
+firstIdea: "압축철근을 두는 목적을 연성, 시공, 강도, 장기처짐의 네 가지로 나눠 확인한다."
+steps:
+  - title: "장기처짐"
+    body: "압축철근은 콘크리트의 압축응력을 나눠 맡아 크리프와 건조수축에 의한 변형을 억제하므로 지속하중에 의한 처짐을 줄인다. 따라서 ④가 옳지 않다."
+    why: "장기처짐 계수 $\\lambda_\\Delta=\\dfrac{\\xi}{1+50\\rho'}$에서 압축철근비 $\\rho'$가 클수록 값이 작아진다."
+  - title: "나머지 확인"
+    body: "압축철근이 있으면 중립축 깊이가 얕아져 연성이 커지고, 스터럽을 걸어 고정할 수 있어 조립이 쉬우며, 휨강도도 늘어난다. 답은 ④다."
+    why: "옳은 효과를 함께 정리해 둔다."
+pitfalls:
+  - "'처짐'이 언급되었다는 이유로 증가·감소 방향을 확인하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

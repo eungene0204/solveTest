@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 9
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.417,0.495,0.754]
+problem:
+  body: "그림과 같이 정모멘트를 받는 단철근 콘크리트보에서 압축연단의 콘크리트 변형률 $\\varepsilon_c$가 0.001일 때, 철근의 인장변형률 $\\varepsilon_s$는? (단, 압축연단에서 중립축까지의 거리는 200 mm이다) (그림: 압축연단에서 철근 $A_s$ 중심까지 560 mm인 직사각형 단면과 직선 변형률 분포)"
+  choices:
+    - "0.0012"
+    - "0.0014"
+    - "0.0016"
+    - "0.0018"
+  passage: 2026-local9-cs-civil-design-9
+  passageOnly: true
+format: choice
+answer:
+  value: "0.0018"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "단면의 변형률 적합조건"
+    course2015: 토목설계
+related: []
+hint: "변형 전 평면인 단면은 변형 후에도 평면이므로 변형률은 중립축에서의 거리에 비례한다."
+firstIdea: "중립축에서 압축연단까지와 철근까지의 거리를 비교한다."
+steps:
+  - title: "거리 읽기"
+    body: "압축연단에서 중립축까지 $c=200$ mm, 압축연단에서 철근까지 $d=560$ mm이므로 중립축에서 철근까지는 $360$ mm다."
+    why: "그림의 560 mm는 철근 중심까지의 유효깊이다."
+  - title: "비례식"
+    body: "$\\varepsilon_s=\\varepsilon_c\\dfrac{d-c}{c}=0.001\\times\\dfrac{360}{200}=0.0018$이다. 답은 ④다."
+    why: "변형률 분포가 직선이므로 닮은 삼각형이 성립한다."
+pitfalls:
+  - "철근까지 거리를 $d$ 그대로 넣어 $d/c$로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

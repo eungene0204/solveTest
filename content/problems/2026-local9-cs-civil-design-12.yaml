@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 12
+paperType: d
+paperPage: 3
+paperCrop: [0.015,0.045,0.495,0.387]
+problem:
+  body: "그림과 같은 T형보가 직사각형보로 해석될 수 있는 인장철근량 $A_s$의 최댓값[mm²]은? (단, 콘크리트 압축응력 분포는 등가 직사각형 압축응력블록을 사용하고, 콘크리트의 설계기준압축강도 $f_{ck}$는 20 MPa, 철근의 설계기준항복강도 $f_y$는 400 MPa이다) (그림: 플랜지 폭 1,000 mm, 플랜지 두께 100 mm, 복부폭 200 mm, 유효깊이 600 mm)"
+  choices:
+    - "4,000"
+    - "4,250"
+    - "4,500"
+    - "4,750"
+  passage: 2026-local9-cs-civil-design-12
+  passageOnly: true
+format: choice
+answer:
+  value: "4,250"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "T형보의 직사각형보 해석 조건"
+    course2015: 토목설계
+related: []
+hint: "등가응력블록이 플랜지 안에 머무르면 압축 면적의 모양은 직사각형이다."
+firstIdea: "응력블록 깊이가 플랜지 두께와 같아지는 한계 상태를 세운다."
+steps:
+  - title: "한계 조건"
+    body: "$a\\le t_f$이면 폭 $b=1{,}000$ mm인 직사각형보로 해석할 수 있으므로 최댓값은 $a=100$ mm일 때다."
+    why: "압축을 받지 않는 복부의 모양은 휨강도에 영향을 주지 않는다."
+  - title: "힘의 평형"
+    body: "$A_sf_y=0.85f_{ck}ab$에서 $A_s=\\dfrac{0.85\\times20\\times100\\times1{,}000}{400}=4{,}250$ mm²다. 답은 ②다."
+    why: "압축력과 인장력이 같아야 한다."
+pitfalls:
+  - "폭에 복부폭 200 mm를 넣거나 0.85를 빠뜨리는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

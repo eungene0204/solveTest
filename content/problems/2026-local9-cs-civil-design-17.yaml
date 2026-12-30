@@ -1,0 +1,52 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 17
+paperType: d
+paperPage: 4
+paperCrop: [0.015,0.045,0.495,0.337]
+problem:
+  body: "철근의 이음 방법에 대한 설명으로 옳지 않은 것은? (단, $l_d$는 철근의 정착길이다)"
+  choices:
+    - "인장 이형철근의 A급 겹침이음길이는 1.0$l_d$ 이상 또한 300 mm 이상이어야 한다."
+    - "압축 이형철근의 겹침이음길이는 200 mm 이상이어야 하며, 콘크리트의 설계기준압축강도가 21 MPa 미만인 경우는 겹침이음길이를 $\\dfrac12$ 증가시켜야 한다."
+    - "서로 다른 크기의 철근을 인장 겹침이음하는 경우 이음길이는 크기가 큰 철근의 정착길이와 크기가 작은 철근의 겹침이음길이 중 큰 값 이상이어야 한다."
+    - "인장 이형철근의 겹침이음에서 A급 이음은 배치된 철근량이 이음부 전체 구간에서 해석결과 요구되는 소요 철근량의 2배 이상이고, 소요겹침이음길이 내 겹침이음된 철근량이 전체 철근량의 $\\dfrac12$ 이하인 경우이다."
+  passage: 2026-local9-cs-civil-design-17
+  passageOnly: true
+format: choice
+answer:
+  value: "압축 이형철근의 겹침이음길이는 200 mm 이상이어야 하며, 콘크리트의 설계기준압축강도가 21 MPa 미만인 경우는 겹침이음길이를 $\\dfrac12$ 증가시켜야 한다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "철근의 겹침이음"
+    course2015: 토목설계
+related: []
+hint: "인장과 압축의 겹침이음은 최소길이와 강도에 따른 할증 규정이 따로 있다."
+firstIdea: "각 선지의 수치를 인장이음과 압축이음 규정에 나눠 대조한다."
+steps:
+  - title: "압축 겹침이음"
+    body: "압축 이형철근의 겹침이음길이는 300 mm 이상이어야 하고, $f_{ck}$가 21 MPa 미만이면 $\\dfrac13$ 증가시킨다. ②는 최소길이(200 mm)와 할증 비율($\\dfrac12$)이 모두 틀렸다."
+    why: "저강도 콘크리트의 부착 저하를 반영한 할증이다."
+  - title: "나머지 확인"
+    body: "A급 인장이음 $1.0l_d$와 300 mm, 다른 지름 이음의 큰 값 규정, A급 이음의 두 조건은 옳다. 답은 ②다."
+    why: "B급은 $1.3l_d$다."
+pitfalls:
+  - "할증 비율 $1/3$을 확인하지 않고 지나치는 실수."
+  - "압축 정착길이의 최솟값 200 mm를 겹침이음 최솟값 300 mm와 섞는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

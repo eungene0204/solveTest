@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 18
+paperType: d
+paperPage: 4
+paperCrop: [0.015,0.478,0.495,0.802]
+problem:
+  body: "그림과 같은 인장재 ㄱ형강의 블록전단강도 산정 시, 전단파단에 대한 순단면적 $A_{nv}$[mm²]는? (단, 볼트구멍의 직경 $d_h$는 22 mm이고, 부재의 두께 $t$는 10 mm이다) (그림: 볼트 4개가 한 줄, 끝에서 첫 볼트까지 50 mm, 볼트 간격 80 mm 3칸, 볼트선에서 ㄱ형강 가장자리까지 50 mm)"
+  choices:
+    - "2,130"
+    - "2,150"
+    - "2,170"
+    - "2,190"
+  passage: 2026-local9-cs-civil-design-18
+  passageOnly: true
+format: choice
+answer:
+  value: "2,130"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "블록전단의 전단 순단면적"
+    course2015: 토목설계
+related: []
+hint: "블록전단은 하중 방향의 전단면과 하중에 직각인 인장면으로 나눠 본다."
+firstIdea: "하중 방향 전단선의 총길이를 구한 뒤 그 선이 지나는 구멍 수를 센다."
+steps:
+  - title: "전단선 길이"
+    body: "부재 끝에서 마지막 볼트까지 $50+80\\times3=290$ mm다."
+    why: "전단면은 하중 방향과 나란하다."
+  - title: "구멍 공제"
+    body: "이 선은 구멍 3개를 온전히 지나고 마지막 구멍은 절반을 지나므로 3.5개를 뺀다. $A_{nv}=(290-3.5\\times22)\\times10=2{,}130$ mm²다. 답은 ①이다."
+    why: "마지막 볼트 구멍 중심에서 전단선이 끝난다."
+pitfalls:
+  - "구멍을 4개 전부 빼거나 3개만 빼는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

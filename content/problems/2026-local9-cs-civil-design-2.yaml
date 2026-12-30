@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-civil-design, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.359,0.495,0.456]
+problem:
+  body: "강도설계법에서 강도감소계수를 사용하는 이유로 옳지 않은 것은?"
+  choices:
+    - "재료의 설계기준강도와 실제강도와의 차이"
+    - "부재 강도의 추정 및 해석에 관련된 불확실성"
+    - "하중의 공칭값과 실제 하중 간의 불가피한 차이"
+    - "부재를 제작 또는 시공할 때 설계도와 완성된 부재의 차이"
+  passage: 2026-local9-cs-civil-design-2
+  passageOnly: true
+format: choice
+answer:
+  value: "하중의 공칭값과 실제 하중 간의 불가피한 차이"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "강도설계법의 안전계수"
+    course2015: 토목설계
+related: []
+hint: "강도감소계수가 곱해지는 대상이 무엇인지 설계 조건식에서 떠올린다."
+firstIdea: "각 선지의 불확실성이 부재의 '강도'에 관한 것인지 따져 본다."
+steps:
+  - title: "두 계수의 역할"
+    body: "설계 조건은 $\\phi S_n \\ge U$다. 강도감소계수 $\\phi$는 부재의 강도 쪽 불확실성을, 계수하중 $U$의 하중계수는 하중 쪽 불확실성을 반영한다."
+    why: "어느 쪽의 불확실성인지가 판단 기준이다."
+  - title: "분류"
+    body: "재료 강도 차이, 강도 추정·해석의 불확실성, 치수·시공 오차는 모두 강도에 관한 것이다. 하중의 공칭값과 실제 하중의 차이는 하중계수로 고려하는 항목이므로 답은 ③이다."
+    why: "하중의 변동은 저항을 줄여서 다루지 않는다."
+pitfalls:
+  - "불확실성이면 모두 강도감소계수의 이유라고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 토목설계 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 설계기준은 KDS 14 20 게시본과 콘크리트구조기준 2012(law.go.kr)로 확인했으며, 일부 수식 이미지 조문과 강구조 조문(18·19번)은 원문 미확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
