@@ -36,7 +36,7 @@ export const problemFields = z.object({
   }),
   number: z.number().int().min(1).max(50),
   /** 정답 선택지 번호의 기준 시험지 유형 */
-  paperType: z.enum(['odd', 'even', 'ga', 'na', 'd', 'shared']).default('odd'),
+  paperType: z.enum(['odd', 'even', 'ga', 'na', 'b', 'd', 'shared']).default('odd'),
   /** 공식 PDF에서 이 문항이 있는 쪽 */
   paperPage: z.number().int().min(1).optional(),
   /** 입력 대조용 원문 이미지를 잘라낼 영역 (쪽 대비 비율 x0, y0, x1, y1). `npm run crop` 이 .cache/crops/ 에 저장한다. 자체 해설 문항에서는 공식 PDF의 문항 표시 범위로도 사용한다. */
@@ -138,8 +138,8 @@ export function publishBlockers(p: ProblemData): string[] {
     if (p.format === 'choice' && p.problem?.choices && p.problem.choices.length !== choiceCount)
       out.push(`선택형은 선택지 ${choiceCount}개 필요`);
     const grade9PaperType = exam.grade9PaperType ?? 'ga';
-    if (isNineExam(exam.kind) && p.paperType !== grade9PaperType) out.push(`9급 문항의 기준 책형은 ${{ ga: '가', na: '나', d: 'D' }[grade9PaperType]}책형이어야 함`);
-    if (!isNineExam(p.exam.kind) && (p.paperType === 'ga' || p.paperType === 'na' || p.paperType === 'd')) out.push('가·나·D책형은 9급 문항에만 사용 가능');
+    if (isNineExam(exam.kind) && p.paperType !== grade9PaperType) out.push(`9급 문항의 기준 책형은 ${{ ga: '가', na: '나', b: 'B', d: 'D' }[grade9PaperType]}책형이어야 함`);
+    if (!isNineExam(p.exam.kind) && (p.paperType === 'ga' || p.paperType === 'na' || p.paperType === 'b' || p.paperType === 'd')) out.push('가·나·B·D책형은 9급 문항에만 사용 가능');
     if (isNineExam(p.exam.kind) && p.answer.choiceOtherPaper != null) out.push('9급 문항에 수능 홀짝형 정답을 기록할 수 없음');
     if (!exam.paperUrl && !exam.noOfficialPaper) out.push('회차의 공식 문제지 링크(paperUrl) 없음');
     if (p.number < firstNumber(exam) || p.number > lastNumber(exam))

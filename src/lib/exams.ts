@@ -314,8 +314,8 @@ export interface Exam {
   first?: number;
   /** 문항이 출제된 교육과정 (2028학년도부터 2022 개정 교육과정) */
   curriculum: '2015' | '2022' | 'civil-service' | 'history-exam';
-  /** 9급 기준 책형. 생략하면 가책형. 지방직은 D책형('d') */
-  grade9PaperType?: 'ga' | 'na' | 'd';
+  /** 9급 기준 책형. 생략하면 가책형. 지방직은 2026년 D책형('d'), 2025년 B책형('b') */
+  grade9PaperType?: 'ga' | 'na' | 'b' | 'd';
   /** 공식 문제지 PDF. 비어 있으면 해당 회차 문항은 공개할 수 없다. */
   paperUrl?: string;
   /** 상세 화면에 해당 쪽을 표시할 때 사용하는 공식 PDF 주소 */
@@ -4199,6 +4199,18 @@ export const EXAMS: Exam[] = [
     answerKeyUrl: 'https://www.historyexam.go.kr/pst/list.do?bbs=dat',
     rights: { ...UNCHECKED, thirdPartyMaterial: true },
   })),
+  {
+    year: 2025,
+    kind: 'local9',
+    subject: 'korean',
+    part: 'common',
+    count: 20,
+    curriculum: 'civil-service',
+    grade9PaperType: 'b',
+    paperUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4738',
+    answerKeyUrl: 'https://gongmuwon.gosi.kr/oprut/EvmArPrblmCransGdDtl.do?bbsId=BBSMSTR_000000000138&pstId=4742',
+    rights: { ...UNCHECKED, thirdPartyMaterial: true },
+  },
   {
     year: 2026,
     kind: 'local9',

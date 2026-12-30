@@ -1,0 +1,54 @@
+exam: {year: 2025, kind: local9, subject: korean, part: common}
+number: 6
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.57, 0.497, 0.986]
+problem:
+  body: "(가)～(라)를 맥락에 맞추어 가장 적절하게 나열한 것은?"
+  choices:
+    - "(나)-(가)-(라)-(다)"
+    - "(나)-(다)-(가)-(라)"
+    - "(다)-(가)-(라)-(나)"
+    - "(다)-(라)-(가)-(나)"
+  passage: 2025-local9-korean-6
+  passageOnly: true
+format: choice
+answer:
+  value: "(다)-(가)-(라)-(나)"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "글의 순서"
+    course2015: 국어
+hint: "접속어와 되받는 말(‘하지만 현재는’, ‘높은 해상도의 구현’)을 앞 문장과 이어 보자."
+firstIdea: "처음 올 문단을 정한 뒤, 1비트 → 색상 확장 → 저장 용량의 흐름을 따라간다."
+steps:
+  - title: "첫 문단을 정한다"
+    body: "(다)는 이미지를 디지털로 바꾸어 픽셀 단위로 저장한다는 도입이다."
+    why: "(가)의 ‘픽셀 단위로 수치화된 이미지 데이터’가 (다)를 되받는다."
+  - title: "시간 흐름을 잇는다"
+    body: "(가)의 초기 1비트 저장 다음에 (라)의 ‘하지만 현재는’ 색상 정보를 더 담는다는 내용이 온다."
+    why: "(라)의 ‘초기 ~ 1비트’가 (가)를 정리해 대비한다."
+  - title: "마무리를 확인한다"
+    body: "(라) 끝의 ‘높은 해상도’를 (나)의 첫머리가 받아 저장 용량 문제로 이어진다. 순서는 (다)-(가)-(라)-(나), 정답은 ③."
+    why: "반복되는 말이 문단을 잇는 고리다."
+pitfalls:
+  - "(나)가 일반적인 말처럼 보여 첫머리로 두는 것. (나)의 ‘높은 해상도의 구현’은 앞에 나온 말을 받는다."
+related: []
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: 2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 국어 B책형 행과 대조해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: 작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: 375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음.
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
