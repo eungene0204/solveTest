@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-community-nursing, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.503,0.477,0.99,0.642]
+problem:
+  body: "보건지표에서 특정 연도의 전체 사망자 수 중 50세 이상의 사망자가 차지하는 분율은?"
+  choices:
+    - "조사망률"
+    - "표준화사망비"
+    - "비례사망지수"
+    - "비례사망률"
+  passage: 2026-local9-cs-community-nursing-19
+  passageOnly: true
+format: choice
+answer:
+  value: "비례사망지수"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "사망 관련 보건지표"
+    course2015: 지역사회간호
+related: []
+hint: "분모가 인구인지 사망자 수인지부터 가른다."
+firstIdea: "분자가 '50세 이상 사망자'로 정해진 지표를 찾는다."
+steps:
+  - title: "분모를 확인한다"
+    body: "분모가 전체 사망자 수이므로 인구를 분모로 하는 조사망률은 아니다. 표준화사망비는 관찰 사망수와 기대 사망수의 비이다."
+    why: "분모와 분자를 적으면 지표가 구분된다."
+  - title: "이름을 대응시킨다"
+    body: "전체 사망자 중 50세 이상 사망자의 분율은 비례사망지수(PMI)이다. 비례사망률은 특정 원인에 의한 사망이 차지하는 분율이다. 답은 ③이다."
+    why: "'지수'는 연령, '률'은 원인을 기준으로 외운다."
+pitfalls:
+  - "비례사망지수와 비례사망률의 분자를 바꿔 외우는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지역사회간호 D책형 행과 대조해 ③ 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 법령 내용은 조문을 새로 조회하지 않고 지식으로 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
