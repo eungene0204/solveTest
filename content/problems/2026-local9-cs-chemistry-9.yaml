@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 9
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.258,0.99,0.367]
+problem:
+  body: "산과 염기에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "순수한 물의 $[\\mathrm{H_3O^+}]$와 $[\\mathrm{OH^-}]$는 같다."
+    - "pOH의 정의는 $\\log[\\mathrm{H_3O^+}]$이다."
+    - "물은 브뢴스테드－로우리 산으로 작용할 수 있다."
+    - "물은 브뢴스테드－로우리 염기로 작용할 수 있다."
+  passage: 2026-local9-cs-chemistry-9
+  passageOnly: true
+format: choice
+answer:
+  value: "pOH의 정의는 $\\log[\\mathrm{H_3O^+}]$이다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "산·염기와 pH"
+    course2015: 화학
+related: []
+hint: "물의 자동 이온화, p 함수의 정의, 브뢴스테드－로우리 산·염기의 뜻을 떠올린다."
+firstIdea: "각 설명을 용어의 정의에 비추어 하나씩 판정한다."
+steps:
+  - title: "pOH의 정의"
+    body: "$\\mathrm{pOH}=-\\log[\\mathrm{OH^-}]$이다. ②는 부호와 이온이 모두 틀렸다."
+    why: "p는 '상용로그에 음의 부호'를 뜻하고, pOH는 수산화 이온 농도를 나타낸다."
+  - title: "나머지 확인"
+    body: "순수한 물은 자동 이온화로 두 이온이 같은 양 생기고, 물은 $\\mathrm{H^+}$를 주거나 받을 수 있는 양쪽성 물질이다. 따라서 답은 ②이다."
+    why: "$\\mathrm{2H_2O\\rightleftharpoons H_3O^++OH^-}$에서 한 분자는 산, 다른 분자는 염기로 작용한다."
+pitfalls:
+  - "온도가 달라지면 순수한 물의 $[\\mathrm{H_3O^+}]$와 $[\\mathrm{OH^-}]$가 서로 달라진다고 여겨 ①을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 12
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.671,0.99,0.74]
+problem:
+  body: "중심 원자가 $sp^2$ 혼성궤도함수를 갖는 화합물은?"
+  choices:
+    - "$\\mathrm{BF_3}$"
+    - "$\\mathrm{NH_3}$"
+    - "$\\mathrm{NH_4^+}$"
+    - "$\\mathrm{BeCl_2}$"
+  passage: 2026-local9-cs-chemistry-12
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\mathrm{BF_3}$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "혼성 오비탈"
+    course2015: 화학
+related: []
+hint: "중심 원자 주위의 전자 영역 수(결합과 비공유 전자쌍)로 혼성을 정한다."
+firstIdea: "네 화합물의 중심 원자 전자 영역 수를 센다."
+steps:
+  - title: "전자 영역 수"
+    body: "$\\mathrm{BF_3}$는 3, $\\mathrm{NH_3}$는 4(결합 3, 비공유 1), $\\mathrm{NH_4^+}$는 4, $\\mathrm{BeCl_2}$는 2이다."
+    why: "혼성 오비탈의 수는 전자 영역의 수와 같다."
+  - title: "혼성 판정"
+    body: "전자 영역이 3개면 $sp^2$이므로 $\\mathrm{BF_3}$가 해당한다. 답은 ①이다."
+    why: "2개는 $sp$, 4개는 $sp^3$이다."
+pitfalls:
+  - "결합 수만 세어 암모니아를 $sp^2$로 판단하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 17
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.776,0.495,0.985]
+problem:
+  body: "(가), (나)에 들어갈 입자를 바르게 연결한 것은? ${}^{59}_{26}\\mathrm{Fe}\\rightarrow{}^{59}_{27}\\mathrm{Co}+$ (가), ${}^{59}_{27}\\mathrm{Co}+$ (나) $\\rightarrow{}^{60}_{27}\\mathrm{Co}$"
+  choices:
+    - "전자, 중성자"
+    - "전자, 양성자"
+    - "양전자, 중성자"
+    - "양전자, 양성자"
+  passage: 2026-local9-cs-chemistry-17
+  passageOnly: true
+format: choice
+answer:
+  value: "전자, 중성자"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "핵반응식"
+    course2015: 화학
+related: []
+hint: "핵반응에서는 질량수의 합과 전하(원자 번호)의 합이 각각 보존된다."
+firstIdea: "빈칸 입자의 질량수와 전하를 계산한다."
+steps:
+  - title: "(가)"
+    body: "질량수 $59-59=0$, 전하 $26-27=-1$이므로 (가)는 전자($\\beta^-$ 입자)이다."
+    why: "베타 붕괴에서는 원자 번호가 1 늘고 질량수는 그대로다."
+  - title: "(나)"
+    body: "질량수 $60-59=1$, 전하 $27-27=0$이므로 (나)는 중성자이다. 답은 ①이다."
+    why: "중성자를 흡수하면 같은 원소의 무거운 동위원소가 된다."
+pitfalls:
+  - "원자 번호가 늘었다고 양성자가 관여했다고 판단하거나 전자와 양전자의 부호를 바꾸는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

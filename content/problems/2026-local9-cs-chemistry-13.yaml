@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 13
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.757,0.99,0.985]
+problem:
+  body: "주어진 엔탈피 변화($\\Delta H^\\circ$)를 고려할 때, $\\mathrm{3C}(s)+4\\mathrm{H_2}(g)\\rightarrow\\mathrm{C_3H_8}(g)$의 $\\Delta H^\\circ$[kJ]는? (단, 온도는 25 °C이다) $\\mathrm{C_3H_8}(g)+5\\mathrm{O_2}(g)\\rightarrow3\\mathrm{CO_2}(g)+4\\mathrm{H_2O}(g)$, $-2{,}000$ kJ; $\\mathrm{C}(s)+\\mathrm{O_2}(g)\\rightarrow\\mathrm{CO_2}(g)$, $-400$ kJ; $\\mathrm{2H_2}(g)+\\mathrm{O_2}(g)\\rightarrow2\\mathrm{H_2O}(g)$, $-500$ kJ; $\\mathrm{H_2O}(l)\\rightarrow\\mathrm{H_2O}(g)$, $40$ kJ"
+  choices:
+    - "－40"
+    - "－200"
+    - "－360"
+    - "－2860"
+  passage: 2026-local9-cs-chemistry-13
+  passageOnly: true
+format: choice
+answer:
+  value: "－200"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "헤스 법칙"
+    course2015: 화학
+related: []
+hint: "목표 반응식이 나오도록 주어진 식을 뒤집고 곱해서 더한다."
+firstIdea: "각 식에 곱할 수를 목표식의 C, H2, C3H8 계수에서 정한다."
+steps:
+  - title: "식 조합"
+    body: "탄소 연소식을 3배, 수소 연소식을 2배 하고, 프로페인 연소식은 뒤집는다. 산소 $3+2=5$ mol과 $\\mathrm{CO_2}$, $\\mathrm{H_2O}(g)$가 모두 상쇄된다."
+    why: "헤스 법칙에 따라 엔탈피 변화는 경로와 무관하다."
+  - title: "계산"
+    body: "$\\Delta H^\\circ=3(-400)+2(-500)+2000=-200$ kJ이므로 답은 ②이다. 두 연소식의 물이 모두 기체라서 $\\mathrm{H_2O}(l)$ 기화식은 쓰지 않는다."
+    why: "상태가 같은 물질끼리만 상쇄된다. 필요 없는 식이 함께 주어질 수 있다."
+pitfalls:
+  - "기화 엔탈피를 4몰분 더하거나 빼서 -360 또는 -40을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

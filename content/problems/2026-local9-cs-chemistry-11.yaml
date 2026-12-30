@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 11
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.511,0.99,0.653]
+problem:
+  body: "다음 균형 반응식에서 반응 계수의 합 $a+b+c$는? $\\mathrm{C_5H_{12}}(g)+a\\mathrm{H_2O}(g)\\rightarrow b\\mathrm{H_2}(g)+c\\mathrm{CO}(g)$"
+  choices:
+    - "15"
+    - "17"
+    - "19"
+    - "21"
+  passage: 2026-local9-cs-chemistry-11
+  passageOnly: true
+format: choice
+answer:
+  value: "21"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "화학 반응식의 균형"
+    course2015: 화학
+related: []
+hint: "반응 전후에 원소별 원자 수가 같아야 한다."
+firstIdea: "탄소, 산소, 수소의 순서로 계수를 정한다."
+steps:
+  - title: "탄소와 산소"
+    body: "탄소 5개이므로 $c=5$, 산소 수에서 $a=c=5$이다."
+    why: "한 물질에만 들어 있는 원소부터 맞추면 쉽다."
+  - title: "수소"
+    body: "$12+2a=2b$에서 $b=11$이다. $a+b+c=5+11+5=21$이므로 답은 ④이다."
+    why: "마지막으로 수소 원자 수를 맞춘다."
+pitfalls:
+  - "수소를 맞출 때 펜테인의 수소 12개를 빠뜨리는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

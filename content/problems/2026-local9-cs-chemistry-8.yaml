@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 8
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.173,0.99,0.241]
+problem:
+  body: "극성 분자가 아닌 것은?"
+  choices:
+    - "$\\mathrm{H_2O}$"
+    - "$\\mathrm{H_2S}$"
+    - "$\\mathrm{CO_2}$"
+    - "$\\mathrm{NH_3}$"
+  passage: 2026-local9-cs-chemistry-8
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\mathrm{CO_2}$"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "분자의 극성"
+    course2015: 화학
+related: []
+hint: "결합의 극성과 분자 구조를 함께 따져 쌍극자 모멘트의 합을 본다."
+firstIdea: "각 분자의 모양을 먼저 그린다."
+steps:
+  - title: "분자 모양"
+    body: "$\\mathrm{H_2O}$와 $\\mathrm{H_2S}$는 굽은형, $\\mathrm{NH_3}$는 삼각뿔, $\\mathrm{CO_2}$는 직선형이다."
+    why: "비공유 전자쌍이 있으면 결합이 한쪽으로 몰린다."
+  - title: "쌍극자 합"
+    body: "$\\mathrm{CO_2}$는 두 C=O 결합 쌍극자가 크기가 같고 방향이 반대여서 상쇄된다. 무극성 분자이므로 답은 ③이다."
+    why: "결합이 극성이어도 대칭 구조면 분자는 무극성일 수 있다."
+pitfalls:
+  - "C=O 결합이 극성이라서 분자도 극성이라고 판단하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

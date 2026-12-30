@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.046,0.99,0.156]
+problem:
+  body: "평면 구조를 갖는 분자는?"
+  choices:
+    - "에틸렌($\\mathrm{C_2H_4}$)"
+    - "에테인($\\mathrm{C_2H_6}$)"
+    - "암모니아($\\mathrm{NH_3}$)"
+    - "사이클로헥세인($\\mathrm{C_6H_{12}}$)"
+  passage: 2026-local9-cs-chemistry-7
+  passageOnly: true
+format: choice
+answer:
+  value: "에틸렌($\\mathrm{C_2H_4}$)"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "분자 구조"
+    course2015: 화학
+related: []
+hint: "각 분자에서 탄소나 질소 원자의 혼성과 주변 전자쌍 배치를 떠올린다."
+firstIdea: "중심 원자의 전자쌍 수로 국소 구조를 정한다."
+steps:
+  - title: "중심 원자의 구조"
+    body: "에틸렌의 두 탄소는 $sp^2$ 혼성이어서 주위가 평면 삼각형이고, 이중 결합이 회전하지 못해 여섯 원자가 한 평면에 놓인다."
+    why: "$\\pi$ 결합은 두 $p$ 오비탈이 평행해야 만들어진다."
+  - title: "나머지 분자"
+    body: "에테인과 사이클로헥세인의 탄소는 $sp^3$ 혼성(사면체)이고, 암모니아는 비공유 전자쌍 때문에 삼각뿔이다. 답은 ①이다."
+    why: "사면체 중심이 하나라도 있으면 모든 원자가 한 평면에 있기 어렵다."
+pitfalls:
+  - "고리 모양인 사이클로헥세인을 벤젠처럼 평면이라고 여기는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.505,0.234,0.99,0.492]
+problem:
+  body: "다음 반응 후 남아있는 $\\mathrm{K^+}$의 양[mol]은? (단, 한계반응물은 모두 반응한다) $3\\mathrm{K^+}(aq)+\\mathrm{PO_4^{3-}}(aq)+3\\mathrm{Ag^+}(aq)+3\\mathrm{NO_3^-}(aq)\\rightarrow\\mathrm{Ag_3PO_4}(s)+3\\mathrm{K^+}(aq)+3\\mathrm{NO_3^-}(aq)$. 초기 양[mol]: $\\mathrm{K^+}$ 6, $\\mathrm{PO_4^{3-}}$ 2, $\\mathrm{Ag^+}$ 2, $\\mathrm{NO_3^-}$ 2"
+  choices:
+    - "0"
+    - "2"
+    - "4"
+    - "6"
+  passage: 2026-local9-cs-chemistry-19
+  passageOnly: true
+format: choice
+answer:
+  value: "6"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "구경꾼 이온"
+    course2015: 화학
+related: []
+hint: "용액 속 반응에서는 실제로 반응에 참여하는 이온과 그렇지 않은 이온을 구분해야 한다."
+firstIdea: "알짜 이온 반응식을 써 본다."
+steps:
+  - title: "알짜 이온 반응식"
+    body: "$3\\mathrm{Ag^+}(aq)+\\mathrm{PO_4^{3-}}(aq)\\rightarrow\\mathrm{Ag_3PO_4}(s)$"
+    why: "양쪽에 같은 계수로 있는 $\\mathrm{K^+}$와 $\\mathrm{NO_3^-}$는 지워진다."
+  - title: "K⁺의 양"
+    body: "$\\mathrm{K^+}$는 구경꾼 이온이라 소모되지 않으므로 처음의 6 mol이 그대로 남는다. 답은 ④이다."
+    why: "침전에 참여하지 않는 이온은 용액에 남는다."
+pitfalls:
+  - "한계반응물 $\\mathrm{Ag^+}$ 2 mol에 맞춰 $\\mathrm{K^+}$도 2 mol 소모됐다고 보고 4 mol을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

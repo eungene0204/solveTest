@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 18
+paperType: d
+paperPage: 2
+paperCrop: [0.505,0.046,0.99,0.213]
+problem:
+  body: "475 °C, 1 atm에서 $\\mathrm{KClO_3}$ 0.4 g이 KCl과 $\\mathrm{O_2}$만으로 완전히 열분해될 때, 생성되는 $\\mathrm{O_2}$의 부피[mL]는? (단, 475 °C, 1 atm에서 $\\mathrm{O_2}$ 1 mol의 부피는 61.3 L, $\\mathrm{KClO_3}$의 분자량은 122.6, 온도와 압력은 일정하다)"
+  choices:
+    - "100"
+    - "200"
+    - "300"
+    - "400"
+  passage: 2026-local9-cs-chemistry-18
+  passageOnly: true
+format: choice
+answer:
+  value: "300"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "기체의 양적 관계"
+    course2015: 화학
+related: []
+hint: "균형 반응식의 계수비로 몰수를 구한 뒤 주어진 몰 부피를 곱한다."
+firstIdea: "분해 반응식부터 균형을 맞춘다."
+steps:
+  - title: "반응식과 몰수"
+    body: "$\\mathrm{2KClO_3\\rightarrow2KCl+3O_2}$이다. $\\mathrm{KClO_3}$는 $\\dfrac{0.4}{122.6}$ mol, $\\mathrm{O_2}$는 그 $\\dfrac32$배인 $\\dfrac{0.6}{122.6}$ mol이다."
+    why: "질량을 몰로 바꿔야 계수비를 쓸 수 있다."
+  - title: "부피"
+    body: "$\\dfrac{0.6}{122.6}\\times61.3=0.3$ L $=300$ mL이므로 답은 ③이다."
+    why: "$61.3/122.6=0.5$로 약분된다."
+pitfalls:
+  - "계수비 3/2를 빼먹어 200 mL를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

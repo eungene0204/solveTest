@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.85,0.495,0.983]
+problem:
+  body: "150 K, 1 atm에서 이상기체 A의 부피가 10 L일 때, 300 K, 2 atm에서 A의 부피[L]는?"
+  choices:
+    - "5"
+    - "10"
+    - "20"
+    - "40"
+  passage: 2026-local9-cs-chemistry-6
+  passageOnly: true
+format: choice
+answer:
+  value: "10"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "보일·샤를 법칙"
+    course2015: 화학
+related: []
+hint: "이상기체 상태방정식에서 몰수가 일정할 때 $P$, $V$, $T$의 관계를 떠올린다."
+firstIdea: "$\\dfrac{PV}{T}$가 일정하다는 식을 세운다."
+steps:
+  - title: "관계식"
+    body: "$\\dfrac{P_1V_1}{T_1}=\\dfrac{P_2V_2}{T_2}$"
+    why: "몰수가 같으므로 $PV/T=nR$은 일정하다."
+  - title: "계산"
+    body: "$V_2=10\\times\\dfrac{1}{2}\\times\\dfrac{300}{150}=10$ L이므로 답은 ②이다."
+    why: "온도가 2배가 되는 효과와 압력이 2배가 되는 효과가 상쇄된다."
+pitfalls:
+  - "온도 변화나 압력 변화 중 하나만 반영해 20 L나 5 L를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

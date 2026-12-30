@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.284,0.495,0.44]
+problem:
+  body: "0.3 mol의 $\\mathrm{O_2}(g)$와 0.7 mol의 $\\mathrm{N_2}(g)$만으로 구성된 혼합기체의 전체 압력이 2.0 atm일 때, $\\mathrm{O_2}(g)$의 부분 압력[atm]은? (단, 모든 기체는 이상기체이고 반응하지 않는다)"
+  choices:
+    - "0.6"
+    - "1.0"
+    - "1.4"
+    - "2.0"
+  passage: 2026-local9-cs-chemistry-2
+  passageOnly: true
+format: choice
+answer:
+  value: "0.6"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "돌턴의 부분 압력 법칙"
+    course2015: 화학
+related: []
+hint: "이상기체 혼합물에서 각 성분의 부분 압력과 몰 분율의 관계를 떠올린다."
+firstIdea: "산소의 몰 분율부터 구한다."
+steps:
+  - title: "몰 분율"
+    body: "$x_{\\mathrm{O_2}}=\\dfrac{0.3}{0.3+0.7}=0.3$"
+    why: "이상기체의 부분 압력은 입자 수에 비례한다."
+  - title: "부분 압력"
+    body: "$P_{\\mathrm{O_2}}=x_{\\mathrm{O_2}}P=0.3\\times2.0=0.6$ atm이므로 답은 ①이다."
+    why: "돌턴의 법칙에 따라 전체 압력을 몰 분율대로 나눈다."
+pitfalls:
+  - "질소의 부분 압력 1.4 atm을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

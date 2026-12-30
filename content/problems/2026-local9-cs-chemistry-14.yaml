@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 14
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.046,0.495,0.166]
+problem:
+  body: "공명 구조(resonance structure)를 갖지 않는 화합물은?"
+  choices:
+    - "벤젠($\\mathrm{C_6H_6}$)"
+    - "메탄올($\\mathrm{CH_3OH}$)"
+    - "탄산 이온($\\mathrm{CO_3^{2-}}$)"
+    - "아세트산 이온($\\mathrm{CH_3COO^-}$)"
+  passage: 2026-local9-cs-chemistry-14
+  passageOnly: true
+format: choice
+answer:
+  value: "메탄올($\\mathrm{CH_3OH}$)"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "공명 구조"
+    course2015: 화학
+related: []
+hint: "원자 배치는 그대로 두고 전자만 옮겨 다른 루이스 구조를 그릴 수 있는지 본다."
+firstIdea: "각 화합물의 루이스 구조에 다중 결합이 있는지 확인한다."
+steps:
+  - title: "비편재화 조건"
+    body: "벤젠은 이중 결합 위치가 두 가지, 탄산 이온은 C=O 위치가 세 가지, 아세트산 이온은 두 산소 사이에서 두 가지로 그릴 수 있다."
+    why: "다중 결합 옆에 $p$ 오비탈이 이어져 있으면 $\\pi$ 전자가 비편재화한다."
+  - title: "메탄올"
+    body: "메탄올은 모두 단일 결합이라 전자를 옮길 다중 결합이 없다. 답은 ②이다."
+    why: "산소의 비공유 전자쌍이 있어도 옆 탄소가 $sp^3$이면 공명에 참여할 자리가 없다."
+pitfalls:
+  - "산소가 있으면 공명이 생긴다고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

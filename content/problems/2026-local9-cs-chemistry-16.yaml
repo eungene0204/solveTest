@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chemistry, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.431,0.495,0.755]
+problem:
+  body: "다음 평형 상수($K$)의 온도($T$) 의존성을 고려할 때, 정반응의 표준 반응 엔탈피($\\Delta H^\\circ$)와 표준 반응 엔트로피($\\Delta S^\\circ$)의 부호가 옳은 것은? (가로축 $1/T$, 세로축 $\\ln K$인 그래프: 직선이 오른쪽 위로 올라가며 세로축 절편은 음수)"
+  choices:
+    - "$\\Delta H^\\circ<0$, $\\Delta S^\\circ<0$"
+    - "$\\Delta H^\\circ<0$, $\\Delta S^\\circ>0$"
+    - "$\\Delta H^\\circ>0$, $\\Delta S^\\circ<0$"
+    - "$\\Delta H^\\circ>0$, $\\Delta S^\\circ>0$"
+  passage: 2026-local9-cs-chemistry-16
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\Delta H^\\circ<0$, $\\Delta S^\\circ<0$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "반트호프 식"
+    course2015: 화학
+related: []
+hint: "$\\Delta G^\\circ=-RT\\ln K$와 $\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ$를 연결한다."
+firstIdea: "$\\ln K$를 $1/T$에 대한 일차식으로 바꿔 쓴다."
+steps:
+  - title: "직선의 식"
+    body: "$\\ln K=-\\dfrac{\\Delta H^\\circ}{R}\\cdot\\dfrac{1}{T}+\\dfrac{\\Delta S^\\circ}{R}$"
+    why: "두 식에서 $\\Delta G^\\circ$를 없애면 기울기와 절편이 드러난다."
+  - title: "기울기와 절편"
+    body: "기울기 $-\\Delta H^\\circ/R$가 양수이므로 $\\Delta H^\\circ<0$, 절편 $\\Delta S^\\circ/R$가 음수이므로 $\\Delta S^\\circ<0$이다. 답은 ①이다."
+    why: "$R$은 양수라 부호는 분자가 정한다."
+pitfalls:
+  - "기울기의 음의 부호를 빠뜨려 $\\Delta H^\\circ>0$으로 읽는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(9번 첫 발상·함정, 19번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
