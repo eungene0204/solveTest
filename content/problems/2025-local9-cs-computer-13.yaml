@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 13
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.347, 0.497, 0.469]
+problem:
+  body: "값이 (01100000)₂가 아닌 것은? (단, 오른쪽 괄호 밖의 아래 첨자는 진법을 의미하고, ＋는 덧셈, ×는 곱셈 연산을 의미한다)"
+  choices:
+    - "(60)₁₆"
+    - "(60)₈ ＋ (60)₈"
+    - "(00110000)₂ × (00000010)₂"
+    - "(46)₁₀에 대하여 왼쪽 산술 시프트 1회"
+  passage: 2025-local9-cs-computer-13
+  passageOnly: true
+format: choice
+answer:
+  value: "(46)₁₀에 대하여 왼쪽 산술 시프트 1회"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "진법 변환과 산술 시프트"
+    course2015: 컴퓨터일반
+related: []
+hint: "서로 다른 진법은 한 가지 진법으로 바꿔 놓고 비교한다."
+firstIdea: "기준 값과 네 선택지를 모두 10진수로 바꾼다."
+steps:
+  - title: "기준 값을 바꾼다"
+    body: "(01100000)₂ = 64 + 32 = 96이다."
+    why: "비교 기준을 하나로 정한다."
+  - title: "선택지를 계산한다"
+    body: "(60)₁₆ = 96, (60)₈ + (60)₈ = 48 + 48 = 96, 48 × 2 = 96이다. 46을 왼쪽으로 1회 시프트하면 92이므로 정답은 ④이다."
+    why: "왼쪽 산술 시프트 1회는 넘침이 없으면 2를 곱한 것과 같다."
+pitfalls:
+  - "8진수 60을 10진수 60으로 읽는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

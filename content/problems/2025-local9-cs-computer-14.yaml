@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 14
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.474, 0.497, 0.614]
+problem:
+  body: "크기가 32 Kbyte이고 4－방향 집합 연관 사상(4-way set associative mapping)을 따르는 캐시(cache)가 있다. 각 캐시 블록의 크기가 64바이트일 때, 캐시 집합의 개수는?"
+  choices:
+    - "32"
+    - "64"
+    - "128"
+    - "256"
+  passage: 2025-local9-cs-computer-14
+  passageOnly: true
+format: choice
+answer:
+  value: "128"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "집합 연관 사상 캐시"
+    course2015: 컴퓨터일반
+related: []
+hint: "캐시는 블록이 모여 집합을 이루고, 방향 수는 한 집합에 든 블록 수이다."
+firstIdea: "먼저 전체 블록 수를 구한다."
+steps:
+  - title: "블록 수를 구한다"
+    body: "32 × 1,024 ÷ 64 = 512개이다."
+    why: "캐시 크기를 블록 크기로 나눈다."
+  - title: "집합 수를 구한다"
+    body: "한 집합에 4블록이 들어가므로 512 ÷ 4 = 128개이다. 정답은 ③이다."
+    why: "4-way는 집합당 4개라는 뜻이다."
+pitfalls:
+  - "방향 수 4로 나누는 것을 빠뜨리거나 4를 집합 수로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

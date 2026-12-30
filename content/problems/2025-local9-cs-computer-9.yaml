@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 9
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.561, 0.992, 0.804]
+problem:
+  body: "다음 이진 트리를 중위 순회하는 경우 방문 순서는? 트리: 루트 A의 왼쪽 자식 B, 오른쪽 자식 C. B의 왼쪽 D, 오른쪽 E. E의 왼쪽 H, 오른쪽 I. C의 왼쪽 F, 오른쪽 G."
+  choices:
+    - "A, B, D, E, H, I, C, F, G"
+    - "A, B, D, E, H, I, F, C, G"
+    - "D, B, H, E, I, A, F, C, G"
+    - "D, H, I, E, B, F, G, C, A"
+  passage: 2025-local9-cs-computer-9
+  passageOnly: true
+format: choice
+answer:
+  value: "D, B, H, E, I, A, F, C, G"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "이진 트리의 중위 순회"
+    course2015: 컴퓨터일반
+related: []
+hint: "순회 이름의 전위·중위·후위는 부모 노드를 언제 방문하는지를 말한다."
+firstIdea: "왼쪽 부분 트리, 자신, 오른쪽 부분 트리의 순서를 재귀적으로 적용한다."
+steps:
+  - title: "왼쪽 부분 트리를 순회한다"
+    body: "B를 루트로 하면 D, B를 방문한 뒤 E의 부분 트리를 H, E, I 순으로 방문해 D, B, H, E, I가 된다."
+    why: "같은 규칙을 아래 단계에도 적용한다."
+  - title: "루트와 오른쪽을 잇는다"
+    body: "이어서 A를 방문하고 C의 부분 트리를 F, C, G 순으로 방문한다. 전체는 D, B, H, E, I, A, F, C, G이므로 정답은 ③이다."
+    why: "중위 순회는 루트가 가운데에 온다."
+pitfalls:
+  - "전위 순회(①)나 후위 순회(④)의 순서와 바꿔 기억하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

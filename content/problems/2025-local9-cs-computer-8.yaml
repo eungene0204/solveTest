@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 8
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.456, 0.992, 0.557]
+problem:
+  body: "컴퓨터 네트워크에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "TCP는 연결 지향적(connection-oriented)인 프로토콜이다."
+    - "ARP는 IP 주소로부터 MAC 주소를 구하기 위한 프로토콜이다."
+    - "ICMP는 MAC 주소로부터 IP 주소를 구하기 위한 프로토콜이다."
+    - "IPv4에서 클래스 B는 마지막 16비트를 호스트 주소로 사용한다."
+  passage: 2025-local9-cs-computer-8
+  passageOnly: true
+format: choice
+answer:
+  value: "ICMP는 MAC 주소로부터 IP 주소를 구하기 위한 프로토콜이다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "TCP/IP 프로토콜의 역할"
+    course2015: 컴퓨터일반
+related: []
+hint: "프로토콜마다 무엇을 받아 무엇을 알려 주는지 구별해 기억한다."
+firstIdea: "각 프로토콜의 입력과 출력을 한 줄씩 적어 본다."
+steps:
+  - title: "주소 변환 프로토콜을 정리한다"
+    body: "ARP는 IP 주소로 MAC 주소를, RARP는 MAC 주소로 IP 주소를 알아낸다."
+    why: "이름의 R은 reverse이다."
+  - title: "ICMP의 역할을 확인한다"
+    body: "ICMP는 오류 보고와 진단 메시지를 전달하는 프로토콜이므로 ③의 설명은 RARP의 것이다. 정답은 ③이다."
+    why: "ping이 ICMP를 사용한다."
+pitfalls:
+  - "MAC 주소에서 IP 주소를 구하는 것은 RARP인데, 이를 놓치고 ③을 옳은 설명으로 넘기는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

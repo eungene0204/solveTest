@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 12
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.172, 0.497, 0.341]
+problem:
+  body: "다음 12비트 명령어 형식에 대하여 직접 주소 지정 방식(direct addressing mode)으로 지정할 수 있는 메모리의 최대 크기는? (단, 하나의 주소공간 크기는 1바이트이다) 명령어 형식: 연산코드(5비트), 주소부(7비트)"
+  choices:
+    - "128바이트"
+    - "256바이트"
+    - "512바이트"
+    - "1,024바이트"
+  passage: 2025-local9-cs-computer-12
+  passageOnly: true
+format: choice
+answer:
+  value: "128바이트"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "직접 주소 지정 방식"
+    course2015: 컴퓨터일반
+related: []
+hint: "직접 주소 지정에서는 명령어의 주소부에 적힌 값이 곧 메모리 주소이다."
+firstIdea: "주소를 나타내는 비트가 몇 개인지만 센다."
+steps:
+  - title: "주소 비트를 확인한다"
+    body: "12비트 가운데 연산코드 5비트를 뺀 주소부 7비트가 주소이다."
+    why: "연산코드는 주소를 가리키지 않는다."
+  - title: "주소 공간을 구한다"
+    body: "2의 7제곱은 128개이고 한 주소가 1바이트이므로 128바이트이다. 정답은 ①이다."
+    why: "n비트로 2의 n제곱 개의 위치를 구별한다."
+pitfalls:
+  - "명령어 전체 12비트를 주소로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

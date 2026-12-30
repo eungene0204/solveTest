@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 16
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.044, 0.992, 0.3]
+problem:
+  body: "다음과 같이 준비 상태 큐에 프로세스가 도착했을 때, 타임 슬라이스가 4 ms인 라운드 로빈(round-robin) 스케줄링으로 실행하면 프로세스의 평균 대기 시간은? (단, 프로세스 간 문맥 교환에 따른 오버헤드는 무시하고, 주어진 4개 프로세스 외에 처리할 다른 프로세스는 없다) (도착 시간, 실행 시간) P1 (0, 8), P2 (1, 4), P3 (2, 6), P4 (3, 5), 단위는 ms"
+  choices:
+    - "4 ms"
+    - "11 ms"
+    - "18 ms"
+    - "44 ms"
+  passage: 2025-local9-cs-computer-16
+  passageOnly: true
+format: choice
+answer:
+  value: "11 ms"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "라운드 로빈 스케줄링의 평균 대기 시간"
+    course2015: 컴퓨터일반
+related: []
+hint: "대기 시간은 종료 시각에서 도착 시각과 실행 시간을 뺀 값이다."
+firstIdea: "4 ms 단위의 실행 순서표를 먼저 그린다."
+steps:
+  - title: "실행 순서를 정한다"
+    body: "P1(0~4), P2(4~8), P3(8~12), P4(12~16), P1(16~20), P3(20~22), P4(22~23) 순이다."
+    why: "P1이 첫 구간을 마치기 전에 P2, P3, P4가 모두 도착해 큐에 선다."
+  - title: "대기 시간을 구한다"
+    body: "종료 − 도착 − 실행은 P1 12, P2 3, P3 14, P4 15 ms이다."
+    why: "각 프로세스의 마지막 실행이 끝난 시각을 쓴다."
+  - title: "평균을 낸다"
+    body: "합 44 ms를 4로 나누면 11 ms이므로 정답은 ②이다."
+    why: "평균 대기 시간을 묻는다."
+pitfalls:
+  - "합계 44 ms를 그대로 답으로 고르는 실수."
+  - "도착 시간을 빼지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 15
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.62, 0.497, 0.985]
+problem:
+  body: "다음 C 프로그램의 출력 결과는? int x = 100, y = 200; int *px = &x, *py = &y, *tmp; (*px) -= 10; (*py) += 50; tmp = px; px = py; py = tmp; (*px) += 50; (*py) -= 10; printf(\"x: %d, y: %d \\n\", x, y);"
+  choices:
+    - "x: 80, y: 300"
+    - "x: 140, y: 240"
+    - "x: 240, y: 140"
+    - "x: 300, y: 80"
+  passage: 2025-local9-cs-computer-15
+  passageOnly: true
+format: choice
+answer:
+  value: "x: 80, y: 300"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "C 포인터의 교환"
+    course2015: 컴퓨터일반
+related: []
+hint: "포인터 변수끼리 대입하면 가리키는 대상이 바뀔 뿐 대상의 값은 그대로이다."
+firstIdea: "줄마다 px와 py가 어느 변수를 가리키는지 함께 적는다."
+steps:
+  - title: "교환 전 연산을 한다"
+    body: "px는 x, py는 y를 가리키므로 x = 90, y = 250이 된다."
+    why: "간접 참조는 가리키는 변수를 바꾼다."
+  - title: "교환 후 연산을 한다"
+    body: "주소를 맞바꿔 px는 y, py는 x를 가리킨다. 따라서 y = 300, x = 80이 되어 정답은 ①이다."
+    why: "변수의 값이 아니라 포인터의 방향만 바뀌었다."
+pitfalls:
+  - "tmp를 쓴 교환을 x와 y의 값 교환으로 오해하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

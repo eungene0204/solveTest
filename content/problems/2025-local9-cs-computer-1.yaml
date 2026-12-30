@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-computer, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.096, 0.497, 0.2]
+problem:
+  body: "데이터베이스에서 트랜잭션(transaction)의 성질이 아닌 것은?"
+  choices:
+    - "원자성(atomicity)"
+    - "일관성(consistency)"
+    - "독립성(isolation)"
+    - "의존성(dependency)"
+  passage: 2025-local9-cs-computer-1
+  passageOnly: true
+format: choice
+answer:
+  value: "의존성(dependency)"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "트랜잭션의 ACID 성질"
+    course2015: 컴퓨터일반
+related: []
+hint: "트랜잭션의 성질은 영문 머리글자 네 개로 묶어 외운다."
+firstIdea: "ACID의 각 글자가 무엇인지 먼저 적어 본다."
+steps:
+  - title: "네 가지 성질을 떠올린다"
+    body: "트랜잭션의 성질은 원자성(A), 일관성(C), 독립성·격리성(I), 지속성(D)이다."
+    why: "머리글자를 모으면 ACID이다."
+  - title: "선택지와 대조한다"
+    body: "의존성은 여기에 없고 D는 지속성(durability)이므로 정답은 ④이다."
+    why: "비슷한 낱말로 D를 바꿔 낸 선택지를 가려낸다."
+pitfalls:
+  - "영문 D를 dependency로 잘못 기억하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 컴퓨터일반 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
