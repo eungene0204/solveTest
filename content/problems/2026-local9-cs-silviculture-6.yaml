@@ -1,0 +1,55 @@
+exam: {year: 2026, kind: local9, subject: cs-silviculture, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.012,0.849,0.497,0.985]
+problem:
+  body: "ha당 2,500본을 정방형 식재하여 인공림을 조성하고자 할 때, 임목 간의 간격[m]은?"
+  choices:
+    - "1.4"
+    - "1.8"
+    - "2.0"
+    - "2.6"
+  passage: 2026-local9-cs-silviculture-6
+  passageOnly: true
+format: choice
+answer:
+  value: "2.0"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "식재본수 계산"
+    course2015: 조림
+related: []
+hint: "나무 한 그루가 차지하는 면적을 먼저 구한다."
+firstIdea: "1 ha를 $10000\\,\\mathrm{m^2}$로 바꾸고 본수로 나눈다."
+steps:
+  - title: "그루당 면적을 구한다"
+    body: "$1\\,\\mathrm{ha}=10000\\,\\mathrm{m^2}$이므로 그루당 면적은 $10000/2500=4\\,\\mathrm{m^2}$이다."
+    why: "본수는 면적을 그루당 면적으로 나눈 값이다."
+  - title: "간격을 구한다"
+    body: "정방형 식재에서는 그루당 면적이 간격의 제곱이므로 $a=\\sqrt4=2.0\\,\\mathrm{m}$이다. 답은 ③이다."
+    why: "가로와 세로 간격이 같다."
+pitfalls:
+  - "그루당 면적 4를 그대로 간격으로 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 조림 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이해 20문항 답이 모두 일치한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 풀어 ③, 작성 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
