@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 14
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.483, 0.497, 0.717]
+problem:
+  body: "다음은 강구조 부재 설계기준(하중저항계수설계법)에서 인장재 설계에 대한 내용이다. (가), (나)에 들어갈 내용을 바르게 연결한 것은? 총단면의 항복한계상태에서의 설계인장강도는 부재의 (가)과 강재의 항복강도를 곱하여 산정한 공칭인장강도에 인장저항계수 (나)을/를 곱하여 산정한다."
+  choices:
+    - "(가) 총단면적, (나) 0.90"
+    - "(가) 순단면적, (나) 0.90"
+    - "(가) 총단면적, (나) 0.75"
+    - "(가) 순단면적, (나) 0.75"
+  passage: 2025-local9-cs-arch-struct-14
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) 총단면적, (나) 0.90"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "강구조 인장재의 설계강도"
+    course2015: 건축구조
+related: []
+hint: "인장재는 총단면의 항복과 유효순단면의 파단, 두 한계상태를 검토한다."
+firstIdea: "발문의 한계상태가 둘 중 어느 쪽인지 확인하고, 그에 맞는 면적과 저항계수를 짝짓는다."
+steps:
+  - title: "면적을 정한다"
+    body: "총단면의 항복한계상태이므로 $P_n=F_y A_g$, 곧 총단면적을 쓴다."
+    why: "볼트 구멍을 빼는 순단면적은 파단 검토에 쓴다."
+  - title: "저항계수를 정한다"
+    body: "항복의 인장저항계수는 $\\phi_t=0.90$이다. 정답은 ①이다."
+    why: "유효순단면 파단은 $\\phi_t=0.75$를 쓴다."
+pitfalls:
+  - "항복과 파단의 저항계수(0.90, 0.75)를 바꾸는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 15
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.727, 0.497, 0.981]
+problem:
+  body: "콘크리트구조 설계(강도설계법) 일반사항에서 규정된 용어에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "옵셋굽힘철근(offset bent bar): 상하 기둥 연결부에서 단면치수가 변하는 경우에 구부린 주철근"
+    - "공칭강도(nominal strength): 하중에 대한 구조체나 구조부재 또는 단면의 저항능력을 말하며 강도감소계수 또는 저항계수를 적용하지 않은 강도"
+    - "크리프(creep): 응력을 작용시킨 상태에서 탄성변형 및 수축변형을 제외시킨 변형으로 시간이 경과함에 따라 변형이 증가되는 현상"
+    - "띠철근(tie reinforcement, tie bar): 보에서 종방향 철근의 위치를 확보하고 휨모멘트에 저항하도록 배근한 횡방향의 보강철근 또는 철선"
+  passage: 2025-local9-cs-arch-struct-15
+  passageOnly: true
+format: choice
+answer:
+  value: "띠철근(tie reinforcement, tie bar): 보에서 종방향 철근의 위치를 확보하고 휨모멘트에 저항하도록 배근한 횡방향의 보강철근 또는 철선"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "콘크리트구조 용어"
+    course2015: 건축구조
+related: []
+hint: "철근의 이름은 쓰이는 위치와 목적으로 구별한다."
+firstIdea: "각 설명을 용어의 정의와 한 구절씩 대조한다."
+steps:
+  - title: "맞는 정의를 확인한다"
+    body: "옵셋굽힘철근, 공칭강도, 크리프의 설명은 설계기준의 정의와 맞는다."
+    why: "공칭강도는 감소계수를 곱하기 전의 값이다."
+  - title: "틀린 정의를 고른다"
+    body: "띠철근은 기둥에서 종방향 철근의 위치를 확보하고 전단력에 저항하도록 정해진 간격으로 배치하는 횡방향 철근이다. ④는 보라고 했고 휨에 저항한다고 했으므로 틀렸다. 정답은 ④이다."
+    why: "휨모멘트에는 종방향 주철근이 저항한다. 보의 전단보강 횡철근은 스터럽이라 한다."
+pitfalls:
+  - "띠철근과 스터럽을 구분하지 않고 지나가는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

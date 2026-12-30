@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 11
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.686, 0.992, 0.981]
+problem:
+  body: "그림과 같이 정휨모멘트를 받는 철근콘크리트 단면에 대한 공칭휨모멘트를 산정하기 위해 필요한 유효깊이[mm]는? (단, 단면은 인장지배단면이고 인장철근의 종류는 동일하며 두 단에 3개씩 배치되어 있다. 보 폭 b = 400 mm, d1(위 단) = 570 mm, d2(두 단의 중간) = 600 mm, d3(아래 단) = 630 mm, d4(전체 높이) = 700 mm)"
+  choices:
+    - "570"
+    - "600"
+    - "630"
+    - "700"
+  passage: 2025-local9-cs-arch-struct-11
+  passageOnly: true
+format: choice
+answer:
+  value: "600"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "유효깊이"
+    course2015: 건축구조
+related: []
+hint: "휨강도 계산에 쓰는 유효깊이가 어디에서 어디까지의 거리인지 정의를 떠올린다."
+firstIdea: "두 단에 놓인 철근의 배치에서 어느 높이가 합력의 위치인지 본다."
+steps:
+  - title: "철근 배치를 읽는다"
+    body: "인장철근은 두 단에 3개씩 있고 종류가 같다. $d_1$은 위 단, $d_3$은 아래 단, $d_2$는 두 단의 가운데(도심)까지의 거리다."
+    why: "두 단의 철근 수가 같아 도심은 중간에 온다."
+  - title: "공칭휨모멘트의 기준을 고른다"
+    body: "인장지배단면에서는 두 단의 철근이 모두 항복하므로 인장력의 합력은 도심에 작용한다. 따라서 $d=d_2=600$ mm이다. 정답은 ②이다."
+    why: "$d_4$는 단면의 전체 높이이고, 가장 바깥 철근의 깊이 $d_3$은 순인장변형률을 확인할 때 쓴다."
+pitfalls:
+  - "가장 바깥 철근까지의 거리($d_t$)를 유효깊이로 쓰는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

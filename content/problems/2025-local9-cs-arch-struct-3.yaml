@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 3
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.381, 0.497, 0.582]
+problem:
+  body: "그림과 같은 구조물(2층 골조: 고정 지점 기둥 2개와 가로보 2개로 된 골조, 오른쪽으로 뻗은 보와 롤러 지점 기둥, 끝 캔틸레버)의 판별 결과로 옳은 것은? (단, 부재 간 접합은 모두 강절점이다)"
+  choices:
+    - "불안정"
+    - "7차 부정정"
+    - "8차 부정정"
+    - "9차 부정정"
+  passage: 2025-local9-cs-arch-struct-3
+  passageOnly: true
+format: choice
+answer:
+  value: "7차 부정정"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "구조물의 정정·부정정 판별"
+    course2015: 건축구조
+related: []
+hint: "부정정 차수는 반력의 수와 닫힌 뼈대의 수에서 구할 수 있다."
+firstIdea: "지점의 반력 수를 먼저 세고, 부재로 둘러싸인 닫힌 칸이 있는지 본다."
+steps:
+  - title: "지점 반력을 센다"
+    body: "고정단 2개가 각각 3개, 롤러 1개가 1개이므로 반력은 모두 $r=3+3+1=7$개다."
+    why: "평면의 평형식은 3개이므로 외적으로 4차 여분이 있다."
+  - title: "내적 부정정을 더한다"
+    body: "부재만으로 둘러싸인 닫힌 칸은 위쪽 사각형 하나다. 닫힌 칸 하나는 내적으로 3차 부정정이다. 따라서 $N=(7-3)+3\\times 1=7$차 부정정이다. 정답은 ②이다."
+    why: "모든 접합이 강절점이어서 닫힌 칸은 한 곳을 끊어야 풀 수 있고, 끊은 단면의 미지 단면력이 3개다. 오른쪽으로 뻗은 캔틸레버는 차수에 영향이 없다."
+pitfalls:
+  - "롤러의 반력을 2개나 3개로 세어 ③ 8차, ④ 9차 부정정을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

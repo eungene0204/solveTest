@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 20
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.771, 0.992, 0.981]
+problem:
+  body: "다음은 인장력을 받는 이형철근의 겹침이음설계에 대한 내용이다. (가), (나)에 들어갈 내용을 바르게 연결한 것은? 서로 다른 크기의 철근을 인장 겹침이음하는 경우 이음길이는 크기가 큰 철근의 (가)와 크기가 작은 철근의 (나) 중 큰 값 이상이어야 한다."
+  choices:
+    - "(가) 정착길이, (나) 정착길이"
+    - "(가) 정착길이, (나) 겹침이음길이"
+    - "(가) 겹침이음길이, (나) 정착길이"
+    - "(가) 겹침이음길이, (나) 겹침이음길이"
+  passage: 2025-local9-cs-arch-struct-20
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) 정착길이, (나) 겹침이음길이"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "인장 이형철근의 겹침이음"
+    course2015: 건축구조
+related: []
+hint: "굵기가 다른 철근을 이을 때는 두 철근에서 각각 필요한 길이를 구해 큰 값을 쓴다."
+firstIdea: "큰 철근과 작은 철근 가운데 어느 쪽이 힘의 전달 길이를 지배하는지 구분해 본다."
+steps:
+  - title: "두 값을 구분한다"
+    body: "작은 철근의 인장력만 이음으로 넘기면 되므로 작은 철근에는 겹침이음길이를 적용한다. 큰 철근은 적어도 자기 정착길이는 확보해야 한다."
+    why: "굵은 철근의 정착에 필요한 길이가 더 길 수 있다."
+  - title: "빈칸을 채운다"
+    body: "이음길이는 큰 철근의 정착길이와 작은 철근의 겹침이음길이 중 큰 값 이상이어야 한다. (가) 정착길이, (나) 겹침이음길이이므로 정답은 ②이다."
+    why: "콘크리트구조 정착 및 이음 설계기준의 규정이다."
+pitfalls:
+  - "(가)와 (나)를 바꿔 ③을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 18
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.452, 0.992, 0.56]
+problem:
+  body: "강구조에서 압축재의 좌굴을 방지하는 방법으로 옳은 것은?"
+  choices:
+    - "부재의 유효좌굴길이계수를 증가시킨다."
+    - "부재의 세장비를 증가시킨다."
+    - "부재의 비지지길이를 증가시킨다."
+    - "강재의 좌굴축에 대한 단면2차모멘트를 증가시킨다."
+  passage: 2025-local9-cs-arch-struct-18
+  passageOnly: true
+format: choice
+answer:
+  value: "강재의 좌굴축에 대한 단면2차모멘트를 증가시킨다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "압축재의 좌굴"
+    course2015: 건축구조
+related: []
+hint: "좌굴하중은 $P_{cr}=\\dfrac{\\pi^2 EI}{(KL)^2}$에서 어떤 값이 커져야 좋은지 본다."
+firstIdea: "각 방법이 좌굴하중의 분자를 키우는지 분모를 키우는지 따진다."
+steps:
+  - title: "분모를 키우는 방법을 거른다"
+    body: "유효좌굴길이계수 $K$나 비지지길이 $L$을 늘리면 $KL$이 커지고, 세장비 $\\dfrac{KL}{r}$가 커지면 좌굴이 더 쉽게 생긴다."
+    why: "좌굴하중은 $(KL)^2$에, 좌굴응력은 세장비의 제곱에 반비례한다."
+  - title: "분자를 키우는 방법을 고른다"
+    body: "좌굴축에 대한 단면2차모멘트 $I$를 늘리면 좌굴하중이 커진다. 정답은 ④이다."
+    why: "같은 면적이면 단면을 바깥쪽에 배치해 $I$를 키운다."
+pitfalls:
+  - "‘증가시킨다’는 말이 모두 보강이라고 생각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

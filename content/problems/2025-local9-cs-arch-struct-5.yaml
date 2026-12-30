@@ -1,0 +1,54 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 5
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.693, 0.497, 0.981]
+problem:
+  body: "그림과 같은 트러스에서 부재 AC와 BC에 작용하는 부재력[kN]의 절댓값을 바르게 연결한 것은? (A, B는 벽의 지점으로 AB 3 m, BC 수평 4 m, C에 연직 하향 120 kN. 부재의 자중은 무시한다)"
+  choices:
+    - "부재 AC 120, 부재 BC 150"
+    - "부재 AC 150, 부재 BC 120"
+    - "부재 AC 160, 부재 BC 200"
+    - "부재 AC 200, 부재 BC 160"
+  passage: 2025-local9-cs-arch-struct-5
+  passageOnly: true
+format: choice
+answer:
+  value: "부재 AC 200, 부재 BC 160"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "트러스 부재력"
+    course2015: 건축구조
+related: []
+hint: "하중이 걸린 절점에서 힘의 평형을 세우면 두 부재력이 바로 나온다."
+firstIdea: "절점 C에 모이는 힘을 수평·수직 성분으로 나눈다."
+steps:
+  - title: "경사 부재의 방향을 구한다"
+    body: "AC는 수평 4 m, 수직 3 m이므로 길이가 5 m이고, $\\sin\\theta=\\dfrac{3}{5}$, $\\cos\\theta=\\dfrac{4}{5}$이다."
+    why: "C점의 평형식을 세우려면 AC의 힘을 수평·수직 성분으로 나눠야 한다."
+  - title: "수직 평형을 세운다"
+    body: "C점에서 수직 하중 120 kN은 AC의 수직 성분이 받는다. $F_{AC}\\times\\dfrac{3}{5}=120$에서 $F_{AC}=200$ kN(인장)이다."
+    why: "미지수가 하나뿐인 식부터 세운다."
+  - title: "수평 평형을 세운다"
+    body: "$F_{BC}=F_{AC}\\times\\dfrac{4}{5}=160$ kN(압축)이다. AC는 200, BC는 160이므로 정답은 ④이다."
+    why: "수평 방향은 AC의 성분과 BC가 서로 상쇄한다."
+pitfalls:
+  - "AC와 BC의 값을 바꿔 ③을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

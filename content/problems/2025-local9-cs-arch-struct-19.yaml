@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-arch-struct, part: elective}
+number: 19
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.567, 0.992, 0.763]
+problem:
+  body: "그림과 같이 보의 길이(L), 등분포하중(ω)이 동일한 단순보(A)와 캔틸레버보(B)의 최대처짐비(δA : δB)는? (단, 두 보는 전 길이에 걸쳐 재질 및 단면의 성질이 동일하며, 선형 탄성 거동한다)"
+  choices:
+    - "1 : 8"
+    - "1 : 16"
+    - "5 : 48"
+    - "5 : 96"
+  passage: 2025-local9-cs-arch-struct-19
+  passageOnly: true
+format: choice
+answer:
+  value: "5 : 48"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "보의 최대처짐"
+    course2015: 건축구조
+related: []
+hint: "등분포하중을 받는 단순보와 캔틸레버보의 최대처짐 공식을 떠올린다."
+firstIdea: "두 식의 $\\dfrac{wL^4}{EI}$ 앞 계수만 비교하면 된다."
+steps:
+  - title: "각 처짐을 쓴다"
+    body: "단순보는 중앙에서 $\\delta_A=\\dfrac{5wL^4}{384EI}$, 캔틸레버보는 자유단에서 $\\delta_B=\\dfrac{wL^4}{8EI}$이다."
+    why: "$w$, $L$, $EI$가 같으므로 계수만 남는다."
+  - title: "비를 구한다"
+    body: "$\\delta_A:\\delta_B=\\dfrac{5}{384}:\\dfrac{1}{8}=5:48$이다. 정답은 ③이다."
+    why: "$\\dfrac{1}{8}=\\dfrac{48}{384}$로 통분한다."
+pitfalls:
+  - "캔틸레버의 처짐을 $\\dfrac{wL^4}{4EI}$ 등으로 잘못 기억해 ④를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 건축구조 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검하고 설계기준은 웹 전재본 등 2차 자료로 확인함. 힌트·첫 발상 노출, 이유 문장, 3번 함정을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
