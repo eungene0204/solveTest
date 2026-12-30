@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-ind-chem, part: elective}
+number: 20
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.51, 0.992, 0.9]
+problem:
+  body: "다음 E2 반응의 주 생성물은? 반응물은 CH₃(쐐기)와 Br(점선)이 이웃한 트랜스-1-브로모-2-메틸사이클로헥세인이고 시약은 (CH₃)₃CO⁻K⁺이다."
+  choices:
+    - "1-메틸사이클로헥센"
+    - "3-메틸사이클로헥센(CH₃ 쐐기)"
+    - "시스-1,2-다이메틸사이클로헥세인"
+    - "CH₃과 OC(CH₃)₃이 모두 쐐기인 사이클로헥세인"
+  passage: 2025-local9-cs-ind-chem-20
+  passageOnly: true
+format: choice
+answer:
+  value: "3-메틸사이클로헥센(CH₃ 쐐기)"
+  choice: 2
+status: published
+difficulty: hard
+concepts:
+  - label: "E2 반응의 입체 조건"
+    course2015: 공업화학
+related: []
+hint: "E2는 이탈기와 β-수소가 서로 반대쪽(anti)에 놓여야 일어난다."
+firstIdea: "Br과 트랜스 방향에 놓인 β-수소가 어느 탄소에 있는지 찾는다."
+steps:
+  - title: "β-수소의 방향을 본다"
+    body: "Br은 점선(뒤)이다. 메틸이 달린 탄소의 H는 CH₃(쐐기)의 반대인 뒤쪽이라 Br과 같은 쪽이므로 anti 배치가 되지 않는다. 반대쪽 β-탄소(CH₂)에는 Br과 anti인 H가 있다."
+    why: "고리에서는 Br과 β-수소가 서로 트랜스이고 둘 다 축 방향일 때 anti 배치가 된다."
+  - title: "생성물을 정한다"
+    body: "이중 결합은 CH₂ 쪽으로 생겨 3-메틸사이클로헥센이 되고, 메틸의 입체 배치는 유지된다. 부피가 큰 t-뷰톡사이드는 치환보다 제거를 일으킨다. 정답은 ②이다."
+    why: "더 치환된 1-메틸사이클로헥센은 입체 조건 때문에 만들어지지 않는다."
+pitfalls:
+  - "자이체프 규칙만 적용해 ①을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 공업화학 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상 노출, 표현, 이유 문장 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "해설·정답표를 주지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 ②, 공식 정답과 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

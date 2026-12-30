@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-ind-chem, part: elective}
+number: 16
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.582, 0.497, 0.694]
+problem:
+  body: "화합물의 분자식이 C₄H₉Br일 때, 이성질체의 총 개수는?"
+  choices:
+    - "4"
+    - "5"
+    - "6"
+    - "7"
+  passage: 2025-local9-cs-ind-chem-16
+  passageOnly: true
+format: choice
+answer:
+  value: "5"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "C₄H₉Br의 이성질체"
+    course2015: 공업화학
+related: []
+hint: "구조 이성질체를 먼저 세고, 그 가운데 입체 이성질체가 생기는 것을 확인한다."
+firstIdea: "탄소 골격 두 가지에 Br의 위치를 붙여 본 뒤 비대칭 탄소를 찾는다."
+steps:
+  - title: "구조 이성질체를 센다"
+    body: "곧은 사슬에서 1-브로모뷰테인, 2-브로모뷰테인, 가지 사슬에서 1-브로모-2-메틸프로페인, 2-브로모-2-메틸프로페인으로 4가지다."
+    why: "같은 위치를 반대쪽에서 센 것은 제외한다."
+  - title: "입체 이성질체를 더한다"
+    body: "2-브로모뷰테인은 비대칭 탄소가 있어 R, S 거울상 이성질체 2가지다. 총 4 + 1 = 5가지이므로 정답은 ②이다."
+    why: "발문이 ‘이성질체의 총 개수’이므로 입체 이성질체도 센다."
+pitfalls:
+  - "거울상 이성질체를 빠뜨리고 ① 4를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 공업화학 B책형 행과 20문항 대조해 일치. 16번은 입체 이성질체를 포함한 5개(②)."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상 노출, 표현, 이유 문장 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
