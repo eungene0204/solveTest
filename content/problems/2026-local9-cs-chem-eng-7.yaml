@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.332,0.99,0.488]
+problem:
+  body: "5 wt%의 식염수를 100 kg h⁻¹의 유속으로 증발기에 공급하여 20 wt%로 농축할 때, 증발수와 농축액 각각의 배출속도[kg h⁻¹]는?"
+  choices:
+    - "55, 45"
+    - "65, 35"
+    - "75, 25"
+    - "85, 15"
+  passage: 2026-local9-cs-chem-eng-7
+  passageOnly: true
+format: choice
+answer:
+  value: "75, 25"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "증발 공정의 물질수지"
+    course2015: 화학
+related: []
+hint: "증발하는 것은 물뿐이고 소금의 양은 변하지 않는다."
+firstIdea: "소금 성분의 수지를 먼저 세워 농축액 유량을 구한다."
+steps:
+  - title: "소금 수지"
+    body: "공급되는 소금은 $100\\times0.05=5$ kg h⁻¹이다. 모두 농축액에 남으므로 $0.20L=5$, $L=25$ kg h⁻¹이다."
+    why: "들어오고 나가는 곳이 하나씩인 성분부터 쓰면 미지수가 하나다."
+  - title: "전체 수지"
+    body: "증발수는 $100-25=75$ kg h⁻¹이다. 답은 ③이다."
+    why: "정상상태에서 총 질량 유입량과 유출량은 같다."
+pitfalls:
+  - "농축비 4배를 증발수 비율에 잘못 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

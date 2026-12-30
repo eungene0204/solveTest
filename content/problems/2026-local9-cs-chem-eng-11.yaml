@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 11
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.045,0.495,0.2]
+problem:
+  body: "25 °C에서 n-C₄H₁₀(g), CO₂(g), H₂O(l)의 표준생성열[kJ mol⁻¹]은 각각 －120, －390, －280이다. 25 °C에서 1몰의 n-C₄H₁₀(g)이 연소되어 CO₂(g)와 H₂O(l)이 생성되는 반응의 표준반응열[kJ]은?"
+  choices:
+    - "－770"
+    - "－1,540"
+    - "－2,840"
+    - "－5,680"
+  passage: 2026-local9-cs-chem-eng-11
+  passageOnly: true
+format: choice
+answer:
+  value: "－2,840"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "표준생성열과 반응열"
+    course2015: 화학
+related: []
+hint: "먼저 연소 반응식의 계수를 맞춘다."
+firstIdea: "생성물의 생성열 합에서 반응물의 생성열 합을 뺀다."
+steps:
+  - title: "반응식"
+    body: "$\\mathrm{C_4H_{10}}+\\tfrac{13}{2}\\mathrm{O_2}\\rightarrow4\\mathrm{CO_2}+5\\mathrm{H_2O}$이다. $\\mathrm{O_2}$의 생성열은 0이다."
+    why: "탄소 4개, 수소 10개를 기준으로 계수가 정해진다."
+  - title: "헤스 법칙"
+    body: "$\\Delta H^\\circ=4(-390)+5(-280)-(-120)=-2840$ kJ이다. 답은 ③이다."
+    why: "반응열은 생성물과 반응물의 생성열 차이다."
+pitfalls:
+  - "2몰 기준 반응식의 값 $-5680$ kJ을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

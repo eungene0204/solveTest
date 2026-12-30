@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 18
+paperType: d
+paperPage: 2
+paperCrop: [0.505,0.309,0.99,0.458]
+problem:
+  body: "25 °C, 1 atm의 공기에 대한 물질 A의 확산도가 0.2 cm² s⁻¹일 때, Schmidt수는? (단, 공기의 밀도와 점도는 각각 1.2 × 10⁻³ g cm⁻³, 1.8 × 10⁻⁴ g cm⁻¹ s⁻¹이다)"
+  choices:
+    - "0.60"
+    - "0.75"
+    - "0.90"
+    - "1.0"
+  passage: 2026-local9-cs-chem-eng-18
+  passageOnly: true
+format: choice
+answer:
+  value: "0.75"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "Schmidt수"
+    course2015: 화학
+related: []
+hint: "Schmidt수는 운동량 확산도와 물질 확산도의 비다."
+firstIdea: "동점도를 먼저 구한다."
+steps:
+  - title: "동점도"
+    body: "$\\nu=\\mu/\\rho=\\dfrac{1.8\\times10^{-4}}{1.2\\times10^{-3}}=0.15$ cm² s⁻¹이다."
+    why: "단위가 확산도와 같아야 무차원 수가 된다."
+  - title: "Schmidt수"
+    body: "$\\mathrm{Sc}=\\nu/D=0.15/0.2=0.75$이므로 답은 ②이다."
+    why: "기체의 Sc는 보통 1 근처다."
+pitfalls:
+  - "$D/\\nu$로 뒤집어 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.58,0.495,0.83]
+problem:
+  body: "반응기 내 위치에 따라 반응물 농도가 달라지는 것만을 고르면? (단, 반응기는 이상적 반응기로 운전된다) ㄱ. 충전층반응기(PBR) ㄴ. 회분식반응기(BR) ㄷ. 플러그흐름반응기(PFR) ㄹ. 연속교반탱크반응기(CSTR)"
+  choices:
+    - "ㄱ, ㄷ"
+    - "ㄱ, ㄹ"
+    - "ㄴ, ㄷ"
+    - "ㄴ, ㄹ"
+  passage: 2026-local9-cs-chem-eng-3
+  passageOnly: true
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "이상 반응기의 농도 분포"
+    course2015: 화학
+related: []
+hint: "완전 혼합을 가정하는 반응기와 흐름 방향으로 섞이지 않는 반응기를 나눈다."
+firstIdea: "농도가 위치의 함수인지, 시간의 함수인지, 상수인지 반응기별로 적어 본다."
+steps:
+  - title: "완전 혼합 반응기"
+    body: "BR과 CSTR은 내부가 완전히 섞인다고 가정하므로 어느 위치나 농도가 같다. BR의 농도는 위치가 아니라 시간에 따라 변한다."
+    why: "완전 혼합이면 공간 기울기가 생기지 않는다."
+  - title: "관형 흐름 반응기"
+    body: "PFR과 PBR은 유체가 흐름 방향으로 나아가며 반응하므로 입구에서 출구로 갈수록 반응물 농도가 낮아진다. ㄱ, ㄷ이므로 답은 ①이다."
+    why: "축 방향으로 섞이지 않아 위치마다 반응이 진행된 정도가 다르다."
+pitfalls:
+  - "BR의 '농도가 변한다'를 위치에 따른 변화로 착각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

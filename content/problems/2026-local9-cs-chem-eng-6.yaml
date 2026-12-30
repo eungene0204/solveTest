@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 6
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.19,0.99,0.325]
+problem:
+  body: "부피와 온도가 일정한 조건에서, 반응물의 반감기가 초기 농도에 반비례할 때, 반응 차수는?"
+  choices:
+    - "0"
+    - "0.5"
+    - "1"
+    - "2"
+  passage: 2026-local9-cs-chem-eng-6
+  passageOnly: true
+format: choice
+answer:
+  value: "2"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "반감기와 반응 차수"
+    course2015: 화학
+related: []
+hint: "$n$차 반응의 반감기가 초기 농도의 몇 제곱에 비례하는지 본다."
+firstIdea: "$t_{1/2}\\propto C_{A0}^{\\,1-n}$ 관계에서 지수를 맞춘다."
+steps:
+  - title: "반감기의 농도 의존성"
+    body: "$-r_A=kC_A^{\\,n}$을 적분하면 반감기는 $t_{1/2}\\propto C_{A0}^{\\,1-n}$이다."
+    why: "$n=1$일 때만 초기 농도와 무관하다."
+  - title: "지수 비교"
+    body: "반비례는 $C_{A0}^{-1}$이므로 $1-n=-1$, $n=2$다. 답은 ④이다."
+    why: "2차 반응은 $t_{1/2}=1/(kC_{A0})$다."
+pitfalls:
+  - "0차 반응(반감기가 초기 농도에 비례)과 방향을 뒤바꾸는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

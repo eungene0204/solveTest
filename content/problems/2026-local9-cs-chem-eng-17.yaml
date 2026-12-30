@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 17
+paperType: d
+paperPage: 2
+paperCrop: [0.505,0.045,0.99,0.305]
+problem:
+  body: "유입구와 배출구의 내경이 각각 2 cm, 4 cm인 원통형 연결관에서 비압축성 뉴턴유체(Newtonian fluid)가 정상상태로 흐를 때, 배출구 평균유속[m s⁻¹]/유입구 평균유속[m s⁻¹]은?"
+  choices:
+    - "1/16"
+    - "1/4"
+    - "9/16"
+    - "3/4"
+  passage: 2026-local9-cs-chem-eng-17
+  passageOnly: true
+format: choice
+answer:
+  value: "1/4"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "연속 방정식"
+    course2015: 화학
+related: []
+hint: "정상상태 비압축성 흐름에서는 체적유량이 일정하다."
+firstIdea: "단면적이 지름의 몇 제곱에 비례하는지 본다."
+steps:
+  - title: "연속 방정식"
+    body: "$v_1A_1=v_2A_2$이고 $A=\\pi D^2/4$이다."
+    why: "밀도가 일정하면 질량 보존이 유량 보존이 된다."
+  - title: "유속비"
+    body: "$\\dfrac{v_2}{v_1}=\\left(\\dfrac{D_1}{D_2}\\right)^2=\\left(\\dfrac{2}{4}\\right)^2=\\dfrac14$이므로 답은 ②이다."
+    why: "지름이 2배면 단면적은 4배다."
+pitfalls:
+  - "유속비를 지름비 $1/2$의 4제곱($1/16$)으로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

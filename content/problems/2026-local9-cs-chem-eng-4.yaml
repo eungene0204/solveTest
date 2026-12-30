@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.844,0.495,0.985]
+problem:
+  body: "주위 온도가 27 °C, 냉동 온도가 －33 °C인 카르노(Carnot) 냉동기의 성능계수는? (단, 0 °C는 273 K이다)"
+  choices:
+    - "0.2"
+    - "0.25"
+    - "4"
+    - "5"
+  passage: 2026-local9-cs-chem-eng-4
+  passageOnly: true
+format: choice
+answer:
+  value: "4"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "카르노 냉동기의 성능계수"
+    course2015: 화학
+related: []
+hint: "냉동기의 성능계수는 저온에서 빼낸 열을 투입한 일로 나눈 값이다."
+firstIdea: "온도를 K로 바꾸고, 분자에 어느 온도가 들어가는지 정한다."
+steps:
+  - title: "절대온도 환산"
+    body: "$T_H=27+273=300$ K, $T_C=-33+273=240$ K이다."
+    why: "카르노 식은 절대온도에서만 성립한다."
+  - title: "성능계수 계산"
+    body: "$\\mathrm{COP}=\\dfrac{Q_C}{W}=\\dfrac{T_C}{T_H-T_C}=\\dfrac{240}{60}=4$이므로 답은 ③이다."
+    why: "가역 과정에서는 $Q_C/T_C=Q_H/T_H$이고 $W=Q_H-Q_C$다."
+pitfalls:
+  - "열펌프의 성능계수 $T_H/(T_H-T_C)=5$를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

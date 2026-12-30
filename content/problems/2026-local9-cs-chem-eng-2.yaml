@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.34,0.495,0.565]
+problem:
+  body: "아레니우스(Arrhenius) 법칙에 근거하여, 서로 직선형 비례관계인 두 인자를 바르게 나열한 것은? (단, k와 T는 각각 속도 상수, 절대 온도이다)"
+  choices:
+    - "k, 1/T"
+    - "k, ln(1/T)"
+    - "ln k, 1/T"
+    - "ln k, ln(1/T)"
+  passage: 2026-local9-cs-chem-eng-2
+  passageOnly: true
+format: choice
+answer:
+  value: "ln k, 1/T"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "아레니우스 식"
+    course2015: 화학
+related: []
+hint: "아레니우스 식의 양변에 자연로그를 취해 본다."
+firstIdea: "지수 안에 무엇이 들어 있는지 보고, 직선식 $y=ax+b$ 꼴로 바꾼다."
+steps:
+  - title: "로그 취하기"
+    body: "$k=A\\exp(-E_a/RT)$의 양변에 자연로그를 취하면 $\\ln k=\\ln A-\\dfrac{E_a}{R}\\cdot\\dfrac{1}{T}$이다."
+    why: "지수함수는 로그를 취해야 직선식이 된다."
+  - title: "직선 관계 읽기"
+    body: "$y=\\ln k$, $x=1/T$로 놓으면 기울기 $-E_a/R$, 절편 $\\ln A$인 직선이다. 답은 ③이다."
+    why: "이 직선의 기울기로 활성화 에너지를 구하는 것이 아레니우스 도시다."
+pitfalls:
+  - "$k$ 자체가 $1/T$에 직선으로 변한다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

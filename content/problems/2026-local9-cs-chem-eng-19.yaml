@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 19
+paperType: d
+paperPage: 2
+paperCrop: [0.505,0.463,0.99,0.8]
+problem:
+  body: "물이 8 m s⁻¹의 유속으로 펌프에 공급되어 20 m 위의 높이에서 2 m s⁻¹의 유속으로 배출된다. 물의 절대압력은 유입구와 배출구에서 각각 300 kPa, 250 kPa이다. 물 1 kg당 펌프로 공급해야 하는 에너지[J]는? (단, 물의 흐름은 마찰손실이 없는 플러그 유동으로 베르누이(Bernoulli)식을 만족한다. 물의 밀도는 1,000 kg m⁻³이고, 중력가속도 g는 10 m s⁻²이다)"
+  choices:
+    - "120"
+    - "180"
+    - "220"
+    - "280"
+  passage: 2026-local9-cs-chem-eng-19
+  passageOnly: true
+format: choice
+answer:
+  value: "120"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "베르누이 식과 펌프 일"
+    course2015: 화학
+related: []
+hint: "펌프 일은 압력, 운동, 위치 에너지의 변화를 합한 값이다."
+firstIdea: "각 항을 '배출구 − 유입구'로 부호까지 계산한다."
+steps:
+  - title: "에너지 수지"
+    body: "$W=\\dfrac{P_2-P_1}{\\rho}+\\dfrac{v_2^2-v_1^2}{2}+g(z_2-z_1)$이다."
+    why: "마찰손실이 없으므로 펌프 일은 세 항의 변화에만 쓰인다."
+  - title: "각 항 계산"
+    body: "압력 항 $-50000/1000=-50$, 운동 항 $(4-64)/2=-30$, 위치 항 $10\\times20=200$ J kg⁻¹이다. 합은 $120$ J이므로 답은 ①이다."
+    why: "압력과 유속이 줄어 생기는 에너지는 올리는 데 보태진다."
+pitfalls:
+  - "압력 항이나 운동 항의 부호를 반대로 넣어 220·180·280을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

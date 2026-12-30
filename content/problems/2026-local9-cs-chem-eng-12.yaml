@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 12
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.208,0.495,0.385]
+problem:
+  body: "서로 동일한 등온 연속교반탱크반응기(CSTR) 2개를 직렬로 연결하여 액상 비가역 1차 반응 A → B를 진행할 때, 첫 번째 반응기의 출구에서 전환율이 0.60이면 두 번째 반응기의 출구에서 최종 전환율은? (단, 반응기는 정상상태로 운전된다)"
+  choices:
+    - "0.60"
+    - "0.72"
+    - "0.80"
+    - "0.84"
+  passage: 2026-local9-cs-chem-eng-12
+  passageOnly: true
+format: choice
+answer:
+  value: "0.84"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "직렬 CSTR의 전환율"
+    course2015: 화학
+related: []
+hint: "두 반응기는 온도와 부피, 유량이 같다."
+firstIdea: "각 반응기를 지날 때 남는 반응물의 비율이 같은지 확인한다."
+steps:
+  - title: "단일 CSTR"
+    body: "1차 반응의 CSTR에서 $C_{A,out}/C_{A,in}=1/(1+k\\tau)$이다. 첫 반응기에서 이 비율은 $0.40$이다."
+    why: "$k$와 $\\tau$가 같으면 비율은 입구 농도와 무관하다."
+  - title: "직렬 연결"
+    body: "두 번째도 0.40배가 되므로 남는 비율은 $0.40^2=0.16$, 최종 전환율은 $0.84$다. 답은 ④이다."
+    why: "직렬 CSTR의 잔류 비율은 곱해진다."
+pitfalls:
+  - "전환율을 더해 $0.6+0.6$처럼 생각하거나 두 번째 반응기의 증가분을 다시 0.6으로 두는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

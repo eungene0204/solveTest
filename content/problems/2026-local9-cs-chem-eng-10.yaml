@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 10
+paperType: d
+paperPage: 1
+paperCrop: [0.505,0.856,0.99,0.985]
+problem:
+  body: "물리량의 SI 단위 표현에서 시간 차원의 차수가 나머지 셋과 다른 것은?"
+  choices:
+    - "힘"
+    - "동력"
+    - "압력"
+    - "표면장력"
+  passage: 2026-local9-cs-chem-eng-10
+  passageOnly: true
+format: choice
+answer:
+  value: "동력"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "SI 단위와 차원"
+    course2015: 화학
+related: []
+hint: "각 물리량을 kg, m, s로 풀어 쓴다."
+firstIdea: "힘을 $\\mathrm{kg\\,m\\,s^{-2}}$로 놓고 나머지를 그로부터 만든다."
+steps:
+  - title: "기본 단위로 풀기"
+    body: "힘은 $\\mathrm{kg\\,m\\,s^{-2}}$, 압력은 힘/면적이라 $\\mathrm{kg\\,m^{-1}s^{-2}}$, 표면장력은 힘/길이라 $\\mathrm{kg\\,s^{-2}}$다."
+    why: "면적과 길이로 나누어도 시간 차수는 바뀌지 않는다."
+  - title: "동력 확인"
+    body: "동력은 일/시간이므로 $\\mathrm{kg\\,m^2s^{-3}}$이다. 시간 차수가 $-3$인 것은 동력뿐이므로 답은 ②이다."
+    why: "시간으로 한 번 더 나누기 때문이다."
+pitfalls:
+  - "동력과 에너지를 혼동해 시간 차수를 $-2$로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

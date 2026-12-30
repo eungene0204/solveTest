@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-chem-eng, part: elective}
+number: 16
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.86,0.495,0.985]
+problem:
+  body: "저분자량 용질이 농도 구배에 의해 확산함으로써 용매로부터 제거되는 분리공정은?"
+  choices:
+    - "추출"
+    - "흡착"
+    - "투석"
+    - "역삼투"
+  passage: 2026-local9-cs-chem-eng-16
+  passageOnly: true
+format: choice
+answer:
+  value: "투석"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "막분리 공정"
+    course2015: 화학
+related: []
+hint: "각 공정에서 물질을 이동시키는 구동력이 무엇인지 비교한다."
+firstIdea: "압력 차로 움직이는 공정과 농도 차로 움직이는 공정을 나눈다."
+steps:
+  - title: "구동력 구분"
+    body: "역삼투는 삼투압보다 큰 압력을 걸어 용매를 막으로 통과시킨다. 추출은 다른 용매에 대한 분배, 흡착은 고체 표면에의 부착을 이용한다."
+    why: "문제의 열쇠는 '용질'이 '농도 구배'로 '확산'한다는 점이다."
+  - title: "투석"
+    body: "투석은 반투막 양쪽의 농도 차로 작은 용질이 확산해 빠져나가고 큰 분자는 남는다. 답은 ③이다."
+    why: "혈액 투석이 대표 예다."
+pitfalls:
+  - "막을 쓴다는 점만 보고 역삼투를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 화학공학일반 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(16·20번 힌트)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
