@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-computing, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.012,0.333,0.497,0.44]
+problem:
+  body: "공간상의 선형 연결 상태를 분석하여 최단·최적경로 설정에 효과적으로 적용할 수 있는 공간분석 방법은?"
+  choices:
+    - "중첩분석"
+    - "버퍼분석"
+    - "최근린분석"
+    - "네트워크분석"
+  passage: 2026-local9-cs-cadastral-computing-3
+  passageOnly: true
+format: choice
+answer:
+  value: "네트워크분석"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "네트워크분석"
+    course2015: 지적전산학개론
+related: []
+hint: "도로망처럼 선이 서로 이어진 자료를 다루는 분석을 생각한다."
+firstIdea: "'선형 연결'과 '경로'가 핵심 단서다."
+steps:
+  - title: "단서 읽기"
+    body: "선형 객체의 연결 관계를 이용해 경로를 구하는 것이 문제의 요구다."
+    why: "분석 방법은 어떤 자료 구조를 이용하는지로 구별된다."
+  - title: "방법 대응"
+    body: "노드와 링크의 연결을 분석해 최단·최적경로를 찾는 것은 네트워크분석이다. 중첩은 레이어를 겹치고, 버퍼는 일정 거리의 영역을 만들며, 최근린분석은 점 분포를 본다. 답은 ④이다."
+    why: "경로 계산에는 연결성 정보가 필요하다."
+pitfalls:
+  - "'가까운'을 떠올려 최근린분석을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적전산학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이(18번만 불일치, 이후 규정 원문으로 공식 정답 확인)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 원문 조회 없이 전공 지식으로 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

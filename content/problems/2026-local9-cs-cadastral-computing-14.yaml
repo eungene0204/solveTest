@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-computing, part: elective}
+number: 14
+paperType: d
+paperPage: 2
+paperCrop: [0.012,0.312,0.497,0.445]
+problem:
+  body: "격자형 자료구조의 장점으로 옳지 않은 것은?"
+  choices:
+    - "수치이미지의 조작이 효율적이다."
+    - "자료구조가 간단하며, 중첩에 대한 조작이 쉽다."
+    - "데이터의 용량이 적고, 위상적인 관계 설정이 수월하다."
+    - "격자의 크기와 형태가 동일하여 시뮬레이션이 용이하다."
+  passage: 2026-local9-cs-cadastral-computing-14
+  passageOnly: true
+format: choice
+answer:
+  value: "데이터의 용량이 적고, 위상적인 관계 설정이 수월하다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "격자(래스터) 자료구조"
+    course2015: 지적전산학개론
+related: []
+hint: "벡터 자료구조의 장점이 섞여 있는지 살핀다."
+firstIdea: "격자와 벡터의 장단점을 맞바꿔 놓은 설명을 찾는다."
+steps:
+  - title: "격자의 특징"
+    body: "격자 구조는 단순해 중첩과 시뮬레이션, 영상 처리에 유리하지만 모든 칸에 값을 저장해 용량이 크다."
+    why: "저장 방식이 장점과 단점을 함께 만든다."
+  - title: "틀린 설명"
+    body: "용량이 적고 위상관계를 설정하기 쉬운 것은 벡터 자료구조의 특징이다. 답은 ③이다."
+    why: "위상관계는 점·선·면 객체를 기준으로 정의한다."
+pitfalls:
+  - "압축하면 용량이 줄 수 있다는 점을 격자 구조의 기본 장점으로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적전산학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이(18번만 불일치, 이후 규정 원문으로 공식 정답 확인)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 원문 조회 없이 전공 지식으로 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

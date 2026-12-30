@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-computing, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.012,0.441,0.497,0.546]
+problem:
+  body: "「지적원도 데이터베이스 구축 작업기준」상 지적원도 전산파일 중 행정경계 전산파일의 저장형식이 아닌 것은?"
+  choices:
+    - "JPG"
+    - "DWG"
+    - "DXF"
+    - "SHP"
+  passage: 2026-local9-cs-cadastral-computing-4
+  passageOnly: true
+format: choice
+answer:
+  value: "JPG"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "지적원도 전산파일의 형식"
+    course2015: 지적전산학개론
+related: []
+hint: "행정경계가 어떤 종류의 자료인지 먼저 생각한다."
+firstIdea: "이미지(래스터) 형식과 도형(벡터) 형식을 나눈다."
+steps:
+  - title: "자료의 성격"
+    body: "행정경계 전산파일은 좌표를 가진 선·면 자료이므로 벡터 형식으로 저장한다."
+    why: "경계를 좌표로 다루려면 도형 형식이 필요하다."
+  - title: "형식 분류"
+    body: "DWG, DXF, SHP는 벡터 도형 형식이고 JPG는 이미지파일 형식이다. 답은 ①이다."
+    why: "JPG는 지적원도를 스캔한 이미지파일에 쓰는 형식이다."
+pitfalls:
+  - "지적원도 작업에 JPG가 쓰인다는 기억만으로 모든 파일에 가능하다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적전산학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이(18번만 불일치, 이후 규정 원문으로 공식 정답 확인)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 작업기준(국토교통부예규 제305호) 제5조 원문 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

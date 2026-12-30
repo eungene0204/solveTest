@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-computing, part: elective}
+number: 7
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.044,0.988,0.226]
+problem:
+  body: "「공간정보의 구축 및 관리 등에 관한 법률 시행령」상 직각좌표의 기준에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "원점축척계수는 1.0000이다."
+    - "동해좌표계의 적용 구역은 동경 130°～132°이다."
+    - "서부좌표계 원점의 경위도는 동경 125°00′, 북위 38°00′이다."
+    - "세계측지계를 따르는 투영원점의 가산수치는 X(N) 200,000 m, Y(E) 600,000 m이다."
+  passage: 2026-local9-cs-cadastral-computing-7
+  passageOnly: true
+format: choice
+answer:
+  value: "세계측지계를 따르는 투영원점의 가산수치는 X(N) 200,000 m, Y(E) 600,000 m이다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "직각좌표의 기준"
+    course2015: 지적전산학개론
+related: []
+hint: "원점의 위치, 적용 구역, 계수, 가산수치를 하나씩 대조한다."
+firstIdea: "법령이 정한 값과 각 설명의 숫자·방향이 맞게 놓였는지 본다."
+steps:
+  - title: "직각좌표원점"
+    body: "서부·중부·동부·동해의 네 원점은 북위 38°이고 경도는 125°, 127°, 129°, 131°이며 원점축척계수는 1.0000이다. 각 원점은 동서로 2° 폭의 구역을 맡는다."
+    why: "①~③이 이 기준과 일치하는지 확인한다."
+  - title: "가산수치"
+    body: "세계측지계를 따르는 경우 투영원점의 가산수치는 X(N) 600,000 m, Y(E) 200,000 m이다. ④는 두 값이 바뀌어 있다. 답은 ④이다."
+    why: "측량 좌표에서 X는 북쪽, Y는 동쪽 방향이다."
+pitfalls:
+  - "200,000과 600,000이라는 숫자만 확인하고 X, Y의 자리를 보지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적전산학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이(18번만 불일치, 이후 규정 원문으로 공식 정답 확인)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 시행령 별표 2 원문 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

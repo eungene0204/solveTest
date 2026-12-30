@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-computing, part: elective}
+number: 20
+paperType: d
+paperPage: 2
+paperCrop: [0.503,0.209,0.988,0.52]
+problem:
+  body: "원격탐측 데이터의 해상도에 대한 설명으로 옳은 것은?"
+  choices:
+    - "방사해상도는 수치영상을 기록하는 비트(bit) 수에 의해 결정되는데, 비트 수가 높을수록 많은 양의 정보를 가지고 있다."
+    - "분광해상도는 파장 간격을 정의할 수 있는 센서의 민감도로, 보다 좋은 분광해상도는 특정한 밴드의 더 넓은 파장영역을 의미한다."
+    - "공간해상도는 영상 내에서 인식할 수 있는 가장 작은 크기로, 공간해상도를 높이기 위해서는 센서의 순간시야각을 늘려서 크게 해야 한다."
+    - "주기해상도는 동일지역에 대한 영상을 획득할 수 있는 최장기간으로, A 위성의 방문주기가 5일, B 위성의 방문주기가 3일이라면 A 위성이 B 위성보다 주기해상도가 높다."
+  passage: 2026-local9-cs-cadastral-computing-20
+  passageOnly: true
+format: choice
+answer:
+  value: "방사해상도는 수치영상을 기록하는 비트(bit) 수에 의해 결정되는데, 비트 수가 높을수록 많은 양의 정보를 가지고 있다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "원격탐측의 해상도"
+    course2015: 지적전산학개론
+related: []
+hint: "각 해상도가 좋아지려면 어떤 값이 커져야 하고 어떤 값이 작아져야 하는지 본다."
+firstIdea: "크고 작음의 방향이 뒤집힌 설명을 걸러낸다."
+steps:
+  - title: "틀린 방향"
+    body: "분광해상도는 밴드 폭이 좁을수록, 공간해상도는 순간시야각이 작을수록, 주기해상도는 방문주기가 짧을수록 좋다. ②~④는 모두 반대다."
+    why: "해상도는 더 잘게 구별하는 능력이다."
+  - title: "옳은 설명"
+    body: "방사해상도는 기록 비트 수로 정해지며, 비트 수가 많을수록 밝기 단계가 늘어 정보가 많다. 답은 ①이다."
+    why: "8비트는 256단계, 11비트는 2048단계를 구분한다."
+pitfalls:
+  - "방문주기의 숫자가 클수록 주기해상도가 높다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적전산학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이(18번만 불일치, 이후 규정 원문으로 공식 정답 확인)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 원문 조회 없이 전공 지식으로 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

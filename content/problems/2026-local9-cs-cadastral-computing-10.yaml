@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-computing, part: elective}
+number: 10
+paperType: d
+paperPage: 1
+paperCrop: [0.503,0.615,0.988,0.774]
+problem:
+  body: "카메라 센서를 사용하여 취득한 항공사진의 해상도를 의미하는 용어는?"
+  choices:
+    - "FOV(Field Of View)"
+    - "GSD(Ground Sample Distance)"
+    - "RMSE(Root Mean Square Error)"
+    - "SIFT(Scale Invariant Feature Transform)"
+  passage: 2026-local9-cs-cadastral-computing-10
+  passageOnly: true
+format: choice
+answer:
+  value: "GSD(Ground Sample Distance)"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "지상표본거리"
+    course2015: 지적전산학개론
+related: []
+hint: "사진의 한 화소가 땅에서 얼마만 한 거리인지를 나타내는 말을 찾는다."
+firstIdea: "항공사진의 해상도는 지상 거리로 표현한다."
+steps:
+  - title: "해상도의 표현"
+    body: "디지털 항공사진의 해상도는 화소 하나가 나타내는 지상의 거리로 말한다. 이것이 GSD(지상표본거리)다."
+    why: "값이 작을수록 더 세밀한 영상이다."
+  - title: "다른 용어"
+    body: "FOV는 촬영 범위의 각, RMSE는 정확도 지표, SIFT는 영상 특징점 추출 알고리즘이다. 답은 ②이다."
+    why: "해상도를 뜻하는 것은 GSD뿐이다."
+pitfalls:
+  - "시야각(FOV)을 해상도와 같은 말로 여기는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적전산학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이(18번만 불일치, 이후 규정 원문으로 공식 정답 확인)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 원문 조회 없이 전공 지식으로 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

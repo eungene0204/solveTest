@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-cadastral-computing, part: elective}
+number: 13
+paperType: d
+paperPage: 2
+paperCrop: [0.012,0.156,0.497,0.311]
+problem:
+  body: "스파이크(spike), 슬리버 폴리곤(sliver polygon), 중복입력과 관련 있는 것은?"
+  choices:
+    - "벡터 편집"
+    - "정사영상 제작"
+    - "수치표고모형 제작"
+    - "포인트클라우드 생성"
+  passage: 2026-local9-cs-cadastral-computing-13
+  passageOnly: true
+format: choice
+answer:
+  value: "벡터 편집"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "벡터 자료의 입력 오류"
+    course2015: 지적전산학개론
+related: []
+hint: "점·선·면을 직접 그려 넣을 때 생기는 오류들이다."
+firstIdea: "세 용어가 어떤 자료의 오류인지 생각한다."
+steps:
+  - title: "오류의 종류"
+    body: "스파이크는 선에서 튀어나온 점, 슬리버 폴리곤은 경계가 어긋나 생긴 가늘고 작은 면, 중복입력은 같은 객체를 두 번 넣은 것이다."
+    why: "모두 도형 객체를 디지타이징할 때 생긴다."
+  - title: "관련 작업"
+    body: "이런 오류는 벡터 자료를 편집해 바로잡는다. 답은 ①이다."
+    why: "래스터 영상 제작에서는 이런 객체 오류를 말하지 않는다."
+pitfalls:
+  - "점이 튄다는 말만 보고 포인트클라우드를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 지적전산학개론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭 합본만으로 먼저 재풀이(18번만 불일치, 이후 규정 원문으로 공식 정답 확인)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. 원문 조회 없이 전공 지식으로 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
