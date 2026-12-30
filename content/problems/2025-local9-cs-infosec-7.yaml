@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-infosec, part: elective}
+number: 7
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.154, 0.992, 0.381]
+problem:
+  body: "윈도우 운영체제에서 SAM이 사용자의 로그인 입력 정보(사용자 계정과 패스워드)와 SAM 데이터베이스 정보의 일치 여부를 확인하여 SRM에게 알리면 인증된 사용자에게 고유한 (가)가 부여된다. 또 SRM은 (가)를 기반으로 파일이나 디렉토리에 접근을 허용할지 여부를 결정하고 이에 대한 감사 메시지를 생성한다. (가)에 들어갈 용어는?"
+  choices:
+    - "GID"
+    - "SID"
+    - "SetUID"
+    - "SSID"
+  passage: 2025-local9-cs-infosec-7
+  passageOnly: true
+format: choice
+answer:
+  value: "SID"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "윈도우 인증과 SID"
+    course2015: 정보보호론
+related: []
+hint: "윈도우 로그인은 LSA, SAM, SRM이 역할을 나눠 처리한다."
+firstIdea: "빈칸이 로그인 뒤 사용자를 식별해 접근 여부를 판단하는 데 쓰이는 값임을 읽는다."
+steps:
+  - title: "인증 흐름"
+    body: "LSA가 로그인 정보를 받고 SAM이 계정 데이터베이스와 대조한다. 확인되면 SRM이 사용자에게 고유한 식별자를 부여한다."
+    why: "빈칸은 인증된 사용자에게 붙는 고유 값이다."
+  - title: "식별자를 정한다"
+    body: "윈도우에서 계정을 식별하는 값은 SID(Security Identifier)다. SRM은 SID를 바탕으로 접근 허용 여부를 정하고 감사 메시지를 만든다. 정답은 ②이다."
+    why: "GID·SetUID는 유닉스 계열 개념이고 SSID는 무선랜 이름이다."
+pitfalls:
+  - "SID와 SSID를 글자 모양으로 혼동하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보보호론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검함. 2·6·13·14·15·17·19번 힌트·첫 발상의 정답 노출과 20번 표현 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음. 18번 표 크롭 가독성 확인."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

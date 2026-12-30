@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-infosec, part: elective}
+number: 4
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.595, 0.497, 0.793]
+problem:
+  body: "(가)에 들어갈 용어는? ○ (가) 은/는 1989년에 처음 등장한 것으로 알려져 있고 이후 2006년경에 GPCode라는 (가) 이/가 등장하였다. ○ 최근의 (가) 은/는 공격자의 개인키를 모르면 사실상 풀 수 없는 암호 알고리즘을 사용한다."
+  choices:
+    - "웜"
+    - "바이러스"
+    - "랜섬웨어"
+    - "DDoS"
+  passage: 2025-local9-cs-infosec-4
+  passageOnly: true
+format: choice
+answer:
+  value: "랜섬웨어"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "랜섬웨어"
+    course2015: 정보보호론
+related: []
+hint: "악성코드는 전파 방식과 피해 방식에 따라 이름이 나뉜다."
+firstIdea: "등장 연도와 사례 이름, 그리고 암호 알고리즘이 어떤 행위에 쓰이는지를 읽는다."
+steps:
+  - title: "단서를 읽는다"
+    body: "1989년 처음 나타난 것으로 알려진 사례는 AIDS 트로이목마이고, 2006년의 GPCode는 파일을 암호화해 금전을 요구했다."
+    why: "파일을 암호화하고 대가를 요구하는 계열이다."
+  - title: "용어를 정한다"
+    body: "공개키 암호를 이용해 공격자의 개인키 없이는 복구하기 어렵게 만드는 악성코드는 랜섬웨어다. 정답은 ③이다."
+    why: "웜·바이러스·DDoS는 암호화 후 금전 요구를 특징으로 하지 않는다."
+pitfalls:
+  - "전파 방식(웜·바이러스)과 피해 방식(랜섬웨어)을 같은 분류로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보보호론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검함. 2·6·13·14·15·17·19번 힌트·첫 발상의 정답 노출과 20번 표현 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음. 18번 표 크롭 가독성 확인."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-infosec, part: elective}
+number: 3
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.411, 0.497, 0.589]
+problem:
+  body: "메일 내용에 암호를 적용함으로써 (가)을 제공할 수 있고, 메일에 전자서명을 적용함으로써 (나)을/를 제공할 수 있다. (가), (나)에 해당하는 정보보호 서비스를 바르게 연결한 것은?"
+  choices:
+    - "(가) 기밀성, (나) 가용성"
+    - "(가) 기밀성, (나) 부인방지"
+    - "(가) 가용성, (나) 기밀성"
+    - "(가) 가용성, (나) 인증"
+  passage: 2025-local9-cs-infosec-3
+  passageOnly: true
+format: choice
+answer:
+  value: "(가) 기밀성, (나) 부인방지"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "암호화와 전자서명의 보안 서비스"
+    course2015: 정보보호론
+related: []
+hint: "암호화와 전자서명은 각각 보장하려는 보안 목표가 다르다."
+firstIdea: "내용을 감추는 일과 작성 사실을 증명하는 일이 각각 어떤 서비스인지 대응시킨다."
+steps:
+  - title: "암호화가 주는 것"
+    body: "메일 내용을 암호화하면 허가되지 않은 사람이 내용을 읽을 수 없다. 즉 (가)는 기밀성이다."
+    why: "암호화의 목적은 내용의 비밀 유지다."
+  - title: "전자서명이 주는 것"
+    body: "전자서명은 서명자의 개인키로만 만들 수 있어 나중에 보낸 사실을 부인하기 어렵게 한다. (나)는 부인방지다. 정답은 ②이다."
+    why: "서명은 인증·무결성·부인방지를 제공한다."
+pitfalls:
+  - "가용성을 암호화의 효과로 착각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보보호론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검함. 2·6·13·14·15·17·19번 힌트·첫 발상의 정답 노출과 20번 표현 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음. 18번 표 크롭 가독성 확인."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

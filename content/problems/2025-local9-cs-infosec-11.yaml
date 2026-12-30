@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-infosec, part: elective}
+number: 11
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.82, 0.992, 0.981]
+problem:
+  body: "다음 문제가 모두 해결된 블록암호 운용 모드는? ○ 평문 블록이 동일하면 암호문 블록이 같아지는 문제 ○ 암호문 블록에 오류가 발생하면 다음 블록의 복호화에 오류가 전파되는 문제"
+  choices:
+    - "ECB(Electronic CodeBook)"
+    - "OFB(Output FeedBack)"
+    - "CFB(Cipher FeedBack)"
+    - "CBC(Cipher Block Chaining)"
+  passage: 2025-local9-cs-infosec-11
+  passageOnly: true
+format: choice
+answer:
+  value: "OFB(Output FeedBack)"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "블록암호 운용 모드"
+    course2015: 정보보호론
+related: []
+hint: "운용 모드는 앞 블록과의 연결 방식에 따라 패턴 노출과 오류 전파 성질이 달라진다."
+firstIdea: "두 문제를 각각 조건으로 삼아 모드마다 참·거짓을 적어 본다."
+steps:
+  - title: "첫째 문제"
+    body: "ECB는 같은 평문 블록이 같은 암호문 블록이 되는 방식이므로 제외된다. CBC·CFB·OFB는 연쇄나 키스트림 덕분에 이 문제가 없다."
+    why: "패턴이 드러나는 것은 ECB뿐이다."
+  - title: "둘째 문제"
+    body: "CBC와 CFB는 암호문 블록의 오류가 다음 블록의 복호화에도 영향을 준다. OFB는 키스트림을 평문·암호문과 무관하게 만들어 XOR하므로 오류가 해당 비트에만 남는다. 정답은 ②이다."
+    why: "OFB는 피드백이 암호문이 아니라 암호기 출력이다."
+pitfalls:
+  - "CFB의 피드백과 OFB의 피드백을 같다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보보호론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검함. 2·6·13·14·15·17·19번 힌트·첫 발상의 정답 노출과 20번 표현 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음. 18번 표 크롭 가독성 확인."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

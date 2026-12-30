@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-infosec, part: elective}
+number: 2
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.244, 0.497, 0.405]
+problem:
+  body: "포트 스캔에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "분석 대상 시스템에 어떤 서비스가 제공되고 있는지 확인하기 위한 정보수집 방법이다."
+    - "포트 번호는 0 ～ 65,535까지이며, 이 중 0 ～ 1,023은 잘 알려진 포트(well-known port)라고 한다."
+    - "Nmap은 오픈소스 기반 포트 스캔 도구이다."
+    - "TCP 포트 스캔 시 닫혀 있는 포트로부터 ICMP port Unreachable 패킷이 수신된다."
+  passage: 2025-local9-cs-infosec-2
+  passageOnly: true
+format: choice
+answer:
+  value: "TCP 포트 스캔 시 닫혀 있는 포트로부터 ICMP port Unreachable 패킷이 수신된다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "포트 스캔과 TCP 응답"
+    course2015: 정보보호론
+related: []
+hint: "포트 스캔은 대상에 패킷을 보내고 돌아오는 반응으로 서비스 상태를 판단한다."
+firstIdea: "각 선택지를 목적, 번호 범위, 도구, 응답 방식으로 나눠 하나씩 확인한다."
+steps:
+  - title: "포트 스캔의 기본"
+    body: "포트 스캔은 열려 있는 서비스를 알아보는 정보수집 방법이고 Nmap이 대표 도구다. 포트 번호는 0~65,535이며 0~1,023이 well-known port다."
+    why: "①②③은 기본 사실과 일치한다."
+  - title: "닫힌 포트의 응답"
+    body: "TCP에서 닫힌 포트는 RST(보통 RST/ACK) 세그먼트로 응답한다. ICMP Port Unreachable은 닫힌 UDP 포트로 데이터그램을 보냈을 때 돌아오는 응답이다. 따라서 ④가 옳지 않다. 정답은 ④이다."
+    why: "TCP와 UDP의 오류 통지 방식을 바꿔 쓴 진술이다."
+pitfalls:
+  - "TCP와 UDP의 닫힌 포트 응답을 섞어 외우는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보보호론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검함. 2·6·13·14·15·17·19번 힌트·첫 발상의 정답 노출과 20번 표현 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음. 18번 표 크롭 가독성 확인."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-infosec, part: elective}
+number: 20
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.879, 0.992, 0.981]
+problem:
+  body: "S/MIME에서 사용하는 암호 알고리즘과 기능을 옳게 짝지은 것은?"
+  choices:
+    - "DSS － 전자서명"
+    - "ElGamal － 메시지 인증"
+    - "AES － 전자서명과 세션키 암호화"
+    - "RSA － 메시지 암호화"
+  passage: 2025-local9-cs-infosec-20
+  passageOnly: true
+format: choice
+answer:
+  value: "DSS － 전자서명"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "S/MIME의 암호 알고리즘"
+    course2015: 정보보호론
+related: []
+hint: "S/MIME은 서명, 세션키 암호화, 메시지 암호화에 각각 알맞은 알고리즘을 쓴다."
+firstIdea: "알고리즘마다 공개키 방식인지 대칭키 방식인지 먼저 구분하고 기능과 맞춘다."
+steps:
+  - title: "알고리즘의 성격"
+    body: "DSS는 전자서명 표준이고, ElGamal과 RSA는 공개키 알고리즘으로 S/MIME에서 세션키 암호화(RSA는 서명에도)에 쓴다. AES는 메시지 본문을 암호화하는 대칭키 알고리즘이다."
+    why: "S/MIME의 무결성·인증은 해시 함수와 전자서명이 맡는다."
+  - title: "짝을 판정한다"
+    body: "DSS－전자서명만 옳다. ElGamal은 메시지 인증이 아니고, AES는 서명용이 아니며, RSA는 긴 메시지 본문 암호화용이 아니다. 정답은 ①이다."
+    why: "역할을 알고리즘의 성격에 맞춰야 한다."
+pitfalls:
+  - "RSA가 메시지 본문을 직접 암호화한다고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보보호론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검함. 2·6·13·14·15·17·19번 힌트·첫 발상의 정답 노출과 20번 표현 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음. 18번 표 크롭 가독성 확인."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-infosec, part: elective}
+number: 16
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.828, 0.497, 0.981]
+problem:
+  body: "다중문자 암호 방식에 해당하는 것만을 모두 고르면? ㄱ. 비즈네르(Vigenère) 암호 ㄴ. 시저(Caesar) 암호 ㄷ. 플레이페어(Playfair) 암호 ㄹ. 아핀(Affine) 암호"
+  choices:
+    - "ㄱ, ㄷ"
+    - "ㄱ, ㄹ"
+    - "ㄴ, ㄷ"
+    - "ㄴ, ㄹ"
+  passage: 2025-local9-cs-infosec-16
+  passageOnly: true
+format: choice
+answer:
+  value: "ㄱ, ㄷ"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "단일문자 치환과 다중문자 치환"
+    course2015: 정보보호론
+related: []
+hint: "치환 암호는 평문 한 글자가 항상 같은 글자로 바뀌는지에 따라 나뉜다."
+firstIdea: "암호마다 같은 평문자가 여러 암호문자로 바뀔 수 있는지 확인한다."
+steps:
+  - title: "항상 같은 대응"
+    body: "시저 암호와 아핀 암호는 한 글자를 정해진 식으로 다른 한 글자에 대응시키는 단일문자 치환이다."
+    why: "ㄴ, ㄹ은 제외된다."
+  - title: "대응이 달라지는 방식"
+    body: "비즈네르 암호는 키워드에 따라 이동량이 바뀌고, 플레이페어는 두 글자 묶음을 함께 바꾸므로 같은 글자가 상황에 따라 다르게 암호화된다. 문제의 분류에서 이 둘을 다중문자 방식으로 본다. 정답은 ①이다."
+    why: "플레이페어는 교재에 따라 다중문자(digraphic) 치환으로 분류한다."
+pitfalls:
+  - "플레이페어를 키 표 하나만 쓴다는 이유로 단일문자 치환이라고 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보보호론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 풀이를 점검함. 2·6·13·14·15·17·19번 힌트·첫 발상의 정답 노출과 20번 표현 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음. 18번 표 크롭 가독성 확인."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
