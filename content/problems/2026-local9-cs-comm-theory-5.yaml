@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 5
+paperType: d
+paperPage: 1
+paperCrop: [0.502,0.554,0.985,0.67]
+problem:
+  body: "메시지 신호와 PN(pseudo noise) 신호를 곱하여 대역을 확산시키는 방식은?"
+  choices:
+    - "주파수 도약(frequency hopping)"
+    - "시간 도약(time hopping)"
+    - "시분할 다중화(time division multiplexing)"
+    - "직접 부호열(direct sequence)"
+  passage: 2026-local9-cs-comm-theory-5
+  passageOnly: true
+format: choice
+answer:
+  value: "직접 부호열(direct sequence)"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "대역확산 통신"
+    course2015: 통신이론
+related: []
+hint: "대역확산 방식마다 PN 부호를 무엇을 바꾸는 데 쓰는지 구분한다."
+firstIdea: "PN 부호가 신호에 직접 곱해지는지, 주파수나 시간 위치를 고르는 데 쓰이는지 본다."
+steps:
+  - title: "PN 부호의 쓰임"
+    body: "주파수 도약은 PN 부호로 반송파 주파수를, 시간 도약은 전송 시간 슬롯을 고른다."
+    why: "부호가 신호에 곱해지는 구조가 아니다."
+  - title: "직접 확산"
+    body: "데이터에 칩률이 훨씬 높은 PN 신호를 직접 곱하는 방식이 직접 부호열(DS) 방식이다. 답은 ④다."
+    why: "빠른 칩과 곱하면 스펙트럼이 칩률만큼 넓어진다."
+pitfalls:
+  - "PN 부호를 쓴다는 이유만으로 주파수 도약을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

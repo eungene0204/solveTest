@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 13
+paperType: d
+paperPage: 3
+paperCrop: [0.015,0.675,0.495,0.797]
+problem:
+  body: "메시지 신호가 정현파일 때, AM 신호의 변조지수 $m$이 $\\dfrac{\\sqrt7}{3}$이고 송출전력이 $100$ [kW]이면, 전송효율 $\\mu$ [%]는?"
+  choices:
+    - "22"
+    - "24"
+    - "26"
+    - "28"
+  passage: 2026-local9-cs-comm-theory-13
+  passageOnly: true
+format: choice
+answer:
+  value: "28"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "AM의 전력 효율"
+    course2015: 통신이론
+related: []
+hint: "AM 전력은 반송파 전력과 측파대 전력으로 나뉜다."
+firstIdea: "정보를 싣는 측파대 전력이 전체 전력에서 차지하는 비율을 $m$으로 나타낸다."
+steps:
+  - title: "전력 분배"
+    body: "$P_t=P_c\\left(1+\\dfrac{m^2}{2}\\right)$이고 측파대 전력은 $P_c\\dfrac{m^2}{2}$다."
+    why: "정현파 한 톤이면 양 측파대가 각각 $P_cm^2/4$다."
+  - title: "효율"
+    body: "$\\mu=\\dfrac{m^2}{2+m^2}=\\dfrac{7/9}{2+7/9}=\\dfrac{7}{25}=28\\%$다. 답은 ④다."
+    why: "비율이므로 송출전력 100 kW는 결과에 영향을 주지 않는다."
+pitfalls:
+  - "$m^2/2$를 그대로 효율로 계산하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

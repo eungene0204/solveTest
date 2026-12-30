@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 18
+paperType: d
+paperPage: 4
+paperCrop: [0.015,0.65,0.495,0.846]
+problem:
+  body: "메시지 신호는 $m(t)=2\\cos(2\\pi f_mt)$이고, 양측파대 반송파억압(DSB-SC) 방식을 이용하여 변조할 때, 상측파대 신호의 스펙트럼은? (단, 반송파는 $\\cos(2\\pi f_ct)$이고, $f_c\\gg f_m$이다)"
+  choices:
+    - "$\\tfrac12[\\delta(f-f_c-f_m)+\\delta(f+f_c+f_m)]$"
+    - "$\\tfrac12[\\delta(f-f_c+f_m)+\\delta(f+f_c-f_m)]$"
+    - "$\\tfrac12[\\delta(f+f_c+f_m)+\\delta(f+f_c-f_m)]$"
+    - "$\\tfrac12[\\delta(f-f_c-f_m)+\\delta(f+f_c-f_m)]$"
+  passage: 2026-local9-cs-comm-theory-18
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\tfrac12[\\delta(f-f_c-f_m)+\\delta(f+f_c+f_m)]$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "DSB-SC의 스펙트럼"
+    course2015: 통신이론
+related: []
+hint: "두 코사인의 곱은 합 주파수와 차 주파수 성분으로 풀어 쓸 수 있다."
+firstIdea: "곱을 전개한 뒤 $|f|>f_c$인 성분만 남긴다."
+steps:
+  - title: "곱을 합으로"
+    body: "$m(t)\\cos(2\\pi f_ct)=\\cos 2\\pi(f_c+f_m)t+\\cos 2\\pi(f_c-f_m)t$다."
+    why: "$2\\cos A\\cos B=\\cos(A+B)+\\cos(A-B)$를 쓴다."
+  - title: "상측파대"
+    body: "상측파대는 $\\cos 2\\pi(f_c+f_m)t$이고 그 변환은 $\\tfrac12[\\delta(f-f_c-f_m)+\\delta(f+f_c+f_m)]$이다. 답은 ①이다."
+    why: "상측파대는 주파수의 크기가 $f_c+f_m$인 성분이며 음의 주파수에도 대칭으로 나타난다."
+pitfalls:
+  - "음의 주파수 쪽 임펄스의 위치를 부호를 바꾸지 않고 적는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 9
+paperType: d
+paperPage: 2
+paperCrop: [0.502,0.052,0.985,0.199]
+problem:
+  body: "대역 제한 AWGN 채널의 채널용량 $C=B\\times\\log_2\\left(1+\\dfrac{S}{N}\\right)$의 설명으로 옳지 않은 것은?"
+  choices:
+    - "$B$는 채널의 대역폭으로 단위는 [Hz]이다."
+    - "$S$는 신호의 평균 전력으로 단위는 [W]이다."
+    - "$N$은 잡음의 전력밀도 스펙트럼으로 단위는 [W/Hz]이다."
+    - "$C$는 주어진 채널을 통해 오류 없이 정보를 전송할 수 있는 최대 전송율로 단위는 [bps]이다."
+  passage: 2026-local9-cs-comm-theory-9
+  passageOnly: true
+format: choice
+answer:
+  value: "$N$은 잡음의 전력밀도 스펙트럼으로 단위는 [W/Hz]이다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "샤논의 채널용량"
+    course2015: 통신이론
+related: []
+hint: "샤논–하틀리 정리와 AWGN 채널 모형에 나오는 물리량의 정의를 떠올린다."
+firstIdea: "$S/N$의 단위가 약분되는지 차원으로 확인한다."
+steps:
+  - title: "차원 확인"
+    body: "$S$가 [W]이면 $S/N$이 무차원이 되기 위해 $N$도 [W]여야 한다."
+    why: "서로 같은 종류의 양의 비만 로그에 넣을 수 있다."
+  - title: "잡음전력"
+    body: "$N$은 대역 $B$ 안의 잡음 평균 전력이고, 전력밀도 스펙트럼 $N_0$와는 $N=N_0B$ 관계다. ③이 옳지 않으므로 답은 ③이다."
+    why: "밀도에 대역폭을 곱해야 전력이 된다."
+pitfalls:
+  - "$N$과 $N_0$를 같은 양으로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

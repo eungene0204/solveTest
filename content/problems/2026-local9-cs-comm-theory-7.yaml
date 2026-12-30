@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 7
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.351,0.495,0.518]
+problem:
+  body: "모든 시간 $t$에 대하여 다음 조건을 만족하는 신호 $x(t)$에 대한 설명으로 옳지 않은 것은? (단, $x(t)=0$인 신호는 제외한다) 조건: $x(t+T)=x(t)$ ($T$는 유한 시간 상수), $x(t)=-x(-t)$"
+  choices:
+    - "주기신호이다."
+    - "우함수 신호이다."
+    - "전력신호이다."
+    - "신호의 전체 에너지는 무한대이다."
+  passage: 2026-local9-cs-comm-theory-7
+  passageOnly: true
+format: choice
+answer:
+  value: "우함수 신호이다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "신호의 분류"
+    course2015: 통신이론
+related: []
+hint: "주기성, 대칭성, 에너지·전력 신호의 정의를 각각 떠올린다."
+firstIdea: "두 조건식이 각각 어떤 성질의 정의인지 대응시킨다."
+steps:
+  - title: "대칭성"
+    body: "$x(t)=-x(-t)$는 기함수의 정의다. 우함수라면 $x(t)=x(-t)$여야 한다. ②가 옳지 않으므로 답은 ②다."
+    why: "부호가 뒤집히는 원점 대칭이 기함수다."
+  - title: "나머지 선지"
+    body: "첫 조건에서 주기신호이며, 0이 아닌 주기신호는 한 주기의 에너지가 반복되어 전체 에너지는 무한대, 평균 전력은 유한인 전력신호다."
+    why: "평균 전력은 한 주기 평균으로 구해진다."
+pitfalls:
+  - "기함수와 우함수의 정의를 바꿔 기억하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

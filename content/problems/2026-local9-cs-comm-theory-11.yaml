@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 11
+paperType: d
+paperPage: 3
+paperCrop: [0.015,0.046,0.495,0.169]
+problem:
+  body: "이진 랜덤변수 $X$의 발생확률이 각각 $p$ 및 $(1-p)$일 때, 이진 무기억 정보원의 엔트로피 $H(X)$에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "최솟값은 0이다."
+    - "최댓값은 1이다."
+    - "정보원의 평균 정보량이다."
+    - "$H(X)=p\\log_2p+(1-p)\\log_2(1-p)$이다."
+  passage: 2026-local9-cs-comm-theory-11
+  passageOnly: true
+format: choice
+answer:
+  value: "$H(X)=p\\log_2p+(1-p)\\log_2(1-p)$이다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "이진 엔트로피"
+    course2015: 통신이론
+related: []
+hint: "자기정보량의 정의와, 엔트로피가 자기정보량의 평균이라는 점을 떠올린다."
+firstIdea: "선지의 식에 $p=0.5$를 넣어 값의 부호를 확인한다."
+steps:
+  - title: "엔트로피의 정의"
+    body: "자기정보량 $-\\log_2 p$의 평균이므로 $H(X)=-p\\log_2p-(1-p)\\log_2(1-p)$다. ④는 음의 부호가 빠져 있으므로 답은 ④다."
+    why: "$p=0.5$를 넣으면 ④의 식은 $-1$이 되어 음의 정보량이 나온다."
+  - title: "범위"
+    body: "$p=0$ 또는 $1$에서 $0$, $p=0.5$에서 최댓값 $1$비트다."
+    why: "결과가 확실하면 정보가 없고, 반반일 때 가장 불확실하다."
+pitfalls:
+  - "식의 모양만 보고 음의 부호를 확인하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

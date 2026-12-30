@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 2
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.389,0.495,0.547]
+problem:
+  body: "푸리에 변환 관계식으로 옳지 않은 것은? (단, $F[\\,]$는 푸리에 변환, $\\delta(t)$는 단위 임펄스 함수, $u(t)$는 단위 계단 함수, $a$, $b$는 상수, $*$는 컨벌루션 연산, $X(f)=F[x(t)]$)"
+  choices:
+    - "$F[\\delta(t)]=\\infty$"
+    - "$F[ax_1(t)+bx_2(t)]=aX_1(f)+bX_2(f)$"
+    - "$F[x_1(t)*x_2(t)]=X_1(f)X_2(f)$"
+    - "$F[u(t)]=\\dfrac{1}{j2\\pi f}+\\dfrac12\\delta(f)$"
+  passage: 2026-local9-cs-comm-theory-2
+  passageOnly: true
+format: choice
+answer:
+  value: "$F[\\delta(t)]=\\infty$"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "푸리에 변환의 기본 성질"
+    course2015: 통신이론
+related: []
+hint: "푸리에 변환의 정의식과 기본 성질(선형성, 컨벌루션 정리)을 떠올린다."
+firstIdea: "선지마다 정의식이나 기본 성질로 직접 확인한다."
+steps:
+  - title: "임펄스의 변환"
+    body: "$F[\\delta(t)]=\\int_{-\\infty}^{\\infty}\\delta(t)e^{-j2\\pi ft}\\,dt=e^0=1$이다. ①이 옳지 않으므로 답은 ①이다."
+    why: "임펄스는 적분 안에서 $t=0$의 값만 골라낸다."
+  - title: "나머지 선지"
+    body: "선형성과 컨벌루션 정리는 옳고, 계단 함수의 변환도 직류 성분 $\\tfrac12\\delta(f)$를 포함한 식이 맞다."
+    why: "$u(t)$의 평균값이 $\\tfrac12$이라서 $f=0$에 임펄스가 생긴다."
+pitfalls:
+  - "임펄스의 '높이가 무한대'라는 이미지를 변환값으로 착각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

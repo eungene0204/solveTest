@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 10
+paperType: d
+paperPage: 2
+paperCrop: [0.502,0.533,0.985,0.65]
+problem:
+  body: "$M$진 QAM 방식에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "$M$이 증가할수록 비트 오율이 감소한다."
+    - "진폭과 위상을 변화시켜 변조를 수행한다."
+    - "그레이 코드를 이용하여 비트 오율을 줄일 수 있다."
+    - "직교위상 반송파 $\\cos(2\\pi f_ct)$와 $-\\sin(2\\pi f_ct)$를 이용하여 QAM 신호를 생성할 수 있다."
+  passage: 2026-local9-cs-comm-theory-10
+  passageOnly: true
+format: choice
+answer:
+  value: "$M$이 증가할수록 비트 오율이 감소한다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "QAM"
+    course2015: 통신이론
+related: []
+hint: "QAM의 성상도, 직교 반송파를 이용한 송신 구조, 비트 사상 방법을 떠올린다."
+firstIdea: "전송률과 오류 성능이 서로 맞바뀌는 관계를 생각한다."
+steps:
+  - title: "성상점 간격"
+    body: "평균 에너지를 일정하게 두고 $M$을 늘리면 성상점이 촘촘해져 최소 거리가 줄어든다."
+    why: "거리가 줄면 잡음에 의해 다른 점으로 판정되기 쉽다."
+  - title: "오류 성능"
+    body: "같은 $E_b/N_0$에서 비트 오율은 커진다. ①이 옳지 않으므로 답은 ①이다."
+    why: "QAM은 대역 효율을 높이는 대신 오류 성능을 내준다."
+pitfalls:
+  - "심볼당 비트 수가 늘어나는 이점을 오율 개선으로 착각하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

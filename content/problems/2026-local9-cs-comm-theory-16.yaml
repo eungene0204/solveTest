@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 16
+paperType: d
+paperPage: 4
+paperCrop: [0.015,0.046,0.495,0.166]
+problem:
+  body: "위성통신 시스템에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "저궤도 위성의 고도는 정지궤도 위성보다 낮다."
+    - "동시에 여러 지구국에 정보를 전달할 수 있다."
+    - "C 밴드에서 상향 링크의 주파수는 하향 링크보다 낮다."
+    - "정지궤도 위성의 공전 주기는 지구의 자전 주기와 같아, 일정 지역에 지속적으로 서비스를 제공할 수 있다."
+  passage: 2026-local9-cs-comm-theory-16
+  passageOnly: true
+format: choice
+answer:
+  value: "C 밴드에서 상향 링크의 주파수는 하향 링크보다 낮다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "위성통신"
+    course2015: 통신이론
+related: []
+hint: "위성의 궤도 종류와 주파수 대역별 상·하향 링크 배정을 떠올린다."
+firstIdea: "전파 손실이 큰 높은 주파수를 전력 여유가 있는 쪽에 배정한다는 원리를 떠올린다."
+steps:
+  - title: "주파수 배정"
+    body: "C 밴드는 상향 약 6 GHz, 하향 약 4 GHz를 쓴다. 상향 주파수가 더 높으므로 ③이 옳지 않고 답은 ③이다."
+    why: "주파수가 높을수록 경로 손실이 크고, 지구국은 위성보다 큰 송신 전력을 낼 수 있다."
+  - title: "나머지 선지"
+    body: "저궤도는 고도가 훨씬 낮고, 위성은 넓은 영역에 방송할 수 있으며, 정지위성은 자전 주기와 같은 주기로 돈다."
+    why: "지상에서 보면 정지위성은 한 자리에 고정되어 있다."
+pitfalls:
+  - "상향과 하향의 주파수 순서를 반대로 외우는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

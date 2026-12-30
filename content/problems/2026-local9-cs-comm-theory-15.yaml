@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 15
+paperType: d
+paperPage: 3
+paperCrop: [0.502,0.518,0.985,0.63]
+problem:
+  body: "$(7,4)$ Hamming 부호에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "오류정정 가능 비트 수는 1이다."
+    - "최소 Hamming 거리는 3이다."
+    - "패리티 비트 수는 4이다."
+    - "부호율은 $\\dfrac47$이다."
+  passage: 2026-local9-cs-comm-theory-15
+  passageOnly: true
+format: choice
+answer:
+  value: "패리티 비트 수는 4이다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "해밍 부호"
+    course2015: 통신이론
+related: []
+hint: "$(n,k)$ 선형 블록 부호의 표기와, 최소 거리와 정정 능력의 관계를 떠올린다."
+firstIdea: "$(n,k)=(7,4)$에서 패리티 비트 수와 부호율을 계산한다."
+steps:
+  - title: "비트 구성"
+    body: "$n=7$은 부호어 길이, $k=4$는 메시지 비트 수이므로 패리티 비트는 $n-k=3$개다. ③이 옳지 않으므로 답은 ③이다."
+    why: "4는 패리티가 아니라 정보 비트 수다."
+  - title: "나머지 선지"
+    body: "해밍 부호의 최소 거리는 3이라 $\\lfloor(3-1)/2\\rfloor=1$비트를 정정하고, 부호율은 $k/n=4/7$이다."
+    why: "정정 능력은 최소 거리로 정해진다."
+pitfalls:
+  - "$(7,4)$의 4를 패리티 비트 수로 읽는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

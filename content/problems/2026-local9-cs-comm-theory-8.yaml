@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 8
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.689,0.495,0.805]
+problem:
+  body: "MIMO 시스템에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "OFDM 기술과 혼용하여 사용하지 않는다."
+    - "공간 다이버시티를 통해 전송의 신뢰성을 향상시킬 수 있다."
+    - "빔 형성(beam forming)으로 수신 신호 이득을 증가시킬 수 있다."
+    - "신호대잡음비(SNR)가 높은 채널 환경에서, 공간 다중화를 통해 전송속도를 높일 수 있다."
+  passage: 2026-local9-cs-comm-theory-8
+  passageOnly: true
+format: choice
+answer:
+  value: "OFDM 기술과 혼용하여 사용하지 않는다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "MIMO"
+    course2015: 통신이론
+related: []
+hint: "다중 안테나로 얻을 수 있는 이득의 종류를 떠올린다."
+firstIdea: "MIMO의 세 가지 이득(다이버시티, 빔 형성, 공간 다중화)과 다른 기술과의 결합을 나눠 본다."
+steps:
+  - title: "MIMO의 이득"
+    body: "다중 안테나로 다이버시티(신뢰성), 빔 형성(수신 이득), 공간 다중화(전송속도)를 얻는다."
+    why: "②~④는 각각 이 세 가지를 설명한 것이다."
+  - title: "OFDM과의 결합"
+    body: "MIMO-OFDM은 LTE와 무선랜(802.11n 이후)의 핵심 조합이다. ①이 옳지 않으므로 답은 ①이다."
+    why: "OFDM은 광대역 채널을 평탄한 부채널로 나눠 MIMO 처리를 간단하게 해 준다."
+pitfalls:
+  - "MIMO와 OFDM을 서로 대체 관계로 여기는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 17
+paperType: d
+paperPage: 4
+paperCrop: [0.015,0.337,0.495,0.48]
+problem:
+  body: "주파수 변조(FM)에 대한 설명으로 옳은 것은?"
+  choices:
+    - "포락선 검파기를 이용하여 복조할 수 있다."
+    - "메시지 신호의 주파수에 따라 변조된 신호의 진폭이 변한다."
+    - "반송파가 $\\sqrt2A_c\\cos(2\\pi f_ct)$일 때, FM 신호의 평균 전력은 $\\dfrac{A_c^2}{2}$이다."
+    - "메시지 신호의 주파수 대역폭이 $f_m$일 때, 광대역 FM 신호의 주파수 대역폭은 $2f_m$이다."
+  passage: 2026-local9-cs-comm-theory-17
+  passageOnly: true
+format: choice
+answer:
+  value: "포락선 검파기를 이용하여 복조할 수 있다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "주파수 변조"
+    course2015: 통신이론
+related: []
+hint: "FM 신호의 진폭·전력 특성, 카슨 법칙, 복조기의 종류를 떠올린다."
+firstIdea: "수식으로 확인되는 선지(전력, 대역폭)부터 계산해 본다."
+steps:
+  - title: "전력과 대역폭"
+    body: "진폭 $\\sqrt2A_c$인 정현파의 평균 전력은 $(\\sqrt2A_c)^2/2=A_c^2$이므로 ③은 틀렸다. 광대역 FM의 대역폭은 카슨 법칙 $2(\\Delta f+f_m)$로 $2f_m$보다 훨씬 넓어 ④도 틀렸다."
+    why: "FM은 진폭이 일정해 전력이 반송파 전력과 같고, $2f_m$은 협대역 근사값이다."
+  - title: "복조 방법"
+    body: "②는 진폭이 일정하므로 틀렸다. FM 신호를 미분하면 진폭이 순시 주파수에 비례하게 되어 포락선 검파기로 메시지를 복원할 수 있다. 따라서 답은 ①이다."
+    why: "포락선 검파기만으로는 안 되고, 미분기(기울기 검파기) 같은 FM-AM 변환이 앞에 필요하다."
+pitfalls:
+  - "'FM은 진폭이 일정하니 포락선 검파를 전혀 쓸 수 없다'고 단정하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

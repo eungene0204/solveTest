@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 19
+paperType: d
+paperPage: 4
+paperCrop: [0.502,0.046,0.985,0.19]
+problem:
+  body: "입력 신호가 $x(t)$이고 출력 신호가 $y(t)$일 때, 입출력 관계가 $y(t)=\\displaystyle\\int_0^{t+1}x(\\tau)\\,d\\tau$인 시스템에 대한 설명으로 옳은 것은?"
+  choices:
+    - "선형(linear) 시스템이다."
+    - "시불변(time-invariant) 시스템이다."
+    - "인과(causal) 시스템이다."
+    - "무기억(memoryless) 시스템이다."
+  passage: 2026-local9-cs-comm-theory-19
+  passageOnly: true
+format: choice
+answer:
+  value: "선형(linear) 시스템이다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "시스템의 분류"
+    course2015: 통신이론
+related: []
+hint: "선형, 시불변, 인과, 무기억의 정의를 하나씩 적용한다."
+firstIdea: "적분 구간의 위끝과 아래끝이 시간에 대해 어떻게 정해지는지 살핀다."
+steps:
+  - title: "선형성"
+    body: "적분은 $ax_1+bx_2$의 출력이 $ay_1+by_2$가 되므로 선형이다. 답은 ①이다."
+    why: "중첩 원리가 성립한다."
+  - title: "나머지 성질"
+    body: "입력을 $t_0$만큼 늦추면 출력은 $\\int_{-t_0}^{t+1-t_0}x\\,d\\tau$가 되어 $y(t-t_0)$와 아래끝이 다르다. 또 $t+1$의 미래 값을 쓰므로 비인과이고, 과거 값을 적분하므로 기억이 있다."
+    why: "아래끝이 0에 고정되어 있어 시불변이 깨진다."
+pitfalls:
+  - "적분 시스템이면 시불변이라고 바로 판단하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

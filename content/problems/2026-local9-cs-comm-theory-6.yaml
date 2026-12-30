@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 6
+paperType: d
+paperPage: 2
+paperCrop: [0.015,0.048,0.495,0.18]
+problem:
+  body: "랜덤변수 $X$는 평균 $m_X$, 분산 $\\sigma_X^2$인 정규분포를 따른다. 랜덤변수 $Y=2X+1$이라고 할 때, 옳지 않은 것은?"
+  choices:
+    - "$Y$의 평균은 $2m_X+1$이다."
+    - "$Y$의 분산은 $2\\sigma_X^2$이다."
+    - "$Y$는 정규분포를 따른다."
+    - "$X$와 $Y$의 상관계수는 $\\rho_{XY}=1$이다."
+  passage: 2026-local9-cs-comm-theory-6
+  passageOnly: true
+format: choice
+answer:
+  value: "$Y$의 분산은 $2\\sigma_X^2$이다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "랜덤변수의 선형변환"
+    course2015: 통신이론
+related: []
+hint: "정규분포의 선형변환과 평균·분산·상관계수의 정의를 떠올린다."
+firstIdea: "분산은 평균에서 벗어난 양의 제곱 평균이라는 정의에서 출발한다."
+steps:
+  - title: "평균과 분산"
+    body: "$E[Y]=2m_X+1$, $\\mathrm{Var}(Y)=E[(2X-2m_X)^2]=4\\sigma_X^2$다. ②가 옳지 않으므로 답은 ②다."
+    why: "상수항은 편차에서 사라지고 계수는 제곱된다."
+  - title: "나머지 선지"
+    body: "정규 랜덤변수의 선형변환은 다시 정규분포이고, 기울기가 양수인 선형관계이므로 $\\rho_{XY}=1$이다."
+    why: "완전한 양의 선형관계의 상관계수는 1이다."
+pitfalls:
+  - "분산에 계수를 제곱하지 않고 곱하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

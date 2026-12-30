@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 12
+paperType: d
+paperPage: 3
+paperCrop: [0.015,0.358,0.495,0.477]
+problem:
+  body: "현재의 입력뿐만 아니라 과거의 입력이나 상태를 참조하여 부호화하는 채널부호는?"
+  choices:
+    - "BCH 부호"
+    - "CRC 부호"
+    - "Convolutional 부호"
+    - "Reed Solomon 부호"
+  passage: 2026-local9-cs-comm-theory-12
+  passageOnly: true
+format: choice
+answer:
+  value: "Convolutional 부호"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "채널부호의 분류"
+    course2015: 통신이론
+related: []
+hint: "채널부호를 블록 부호와 메모리를 갖는 부호로 나눠 본다."
+firstIdea: "부호화기에 메모리(시프트 레지스터 상태)가 있어 출력이 과거 입력에 의존하는 부류를 찾는다."
+steps:
+  - title: "블록 부호"
+    body: "BCH, CRC, Reed Solomon 부호는 메시지 블록 하나만으로 부호어(검사 비트)를 만든다."
+    why: "블록과 블록 사이에 기억이 없다."
+  - title: "길쌈 부호"
+    body: "Convolutional(길쌈) 부호는 현재 입력과 이전 입력이 저장된 상태를 함께 써서 출력을 만든다. 답은 ③이다."
+    why: "구속장이 길쌈 부호의 메모리 크기를 나타낸다."
+pitfalls:
+  - "CRC가 시프트 레지스터로 구현된다는 이유로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

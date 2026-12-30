@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 14
+paperType: d
+paperPage: 3
+paperCrop: [0.502,0.046,0.985,0.148]
+problem:
+  body: "디지털 변조에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "OOK에서 심볼당 비트 수는 1이다."
+    - "QPSK에서 심볼당 비트 수는 2이다."
+    - "BFSK에서 비동기식 복조기를 사용할 수 있다."
+    - "BPSK는 심볼 오율과 비트 오율이 다르다."
+  passage: 2026-local9-cs-comm-theory-14
+  passageOnly: true
+format: choice
+answer:
+  value: "BPSK는 심볼 오율과 비트 오율이 다르다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "디지털 변조 방식"
+    course2015: 통신이론
+related: []
+hint: "변조 방식별로 심볼 하나가 몇 비트를 나르는지 먼저 정리한다."
+firstIdea: "심볼 오류 한 번이 비트 오류 몇 개에 해당하는지를 따져 본다."
+steps:
+  - title: "심볼과 비트의 관계"
+    body: "OOK와 BPSK는 심볼당 1비트, QPSK는 2비트다."
+    why: "신호점 수 $M$에 대해 $\\log_2M$비트다."
+  - title: "BPSK의 오율"
+    body: "BPSK는 심볼 하나가 곧 비트 하나이므로 심볼 오율과 비트 오율이 같다. ④가 옳지 않으므로 답은 ④다. ③의 BFSK는 두 주파수의 포락선 크기를 비교하는 비동기 검파가 가능하다."
+    why: "심볼 하나에 비트가 하나뿐이라 심볼 판정 오류가 곧 비트 오류다."
+pitfalls:
+  - "QPSK에서 성립하는 오율 구분을 BPSK에도 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

@@ -45,5 +45,6 @@
 - [x] 2026 지적전산학개론 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 새 과목 키 `cs-cadastral-computing`, 문제지 사본 `.cache/papers/2026-local9-cs-cadastral-computing.pdf`(2쪽). 19번 운영규정은 2026-12-03 전부개정(풀이에 표시)
 - [x] 2026 지적측량 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 새 과목 키 `cs-cadastral-surveying`, 문제지 사본 `.cache/papers/2026-local9-cs-cadastral-surveying.pdf`(2쪽)
 - [x] 2026 토목설계 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 과목 키 `cs-civil-design`, 문제지 사본 `.cache/papers/2026-local9-cs-civil-design.pdf`(4쪽). 17번 선지 ②는 200 mm와 1/2 둘 다 틀림(풀이에 표시)
+- [x] 2026 통신이론 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 새 과목 키 `cs-comm-theory`, 문제지 사본 `.cache/papers/2026-local9-cs-comm-theory.pdf`(4쪽). 17번은 ①이 ‘미분기 뒤 포락선 검파’를 전제해야 성립(풀이에 표시)
 - [ ] 2026 나머지 전문과목: 정답표 연번(가나다) 순으로 진행
 - [ ] 2025년도 이전(공통과목 → 전문과목)

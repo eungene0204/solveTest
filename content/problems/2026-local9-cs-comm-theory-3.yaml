@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 3
+paperType: d
+paperPage: 1
+paperCrop: [0.015,0.717,0.495,0.815]
+problem:
+  body: "비트 구간의 중간에서 펄스의 극성이 반전되는 라인코드는?"
+  choices:
+    - "쌍극성(bipolar) RZ"
+    - "맨체스터"
+    - "단극성(unipolar) RZ"
+    - "극성(polar) NRZ"
+  passage: 2026-local9-cs-comm-theory-3
+  passageOnly: true
+format: choice
+answer:
+  value: "맨체스터"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "라인코드"
+    course2015: 통신이론
+related: []
+hint: "RZ, NRZ, 그리고 위상 부호화 방식이 한 비트 구간 안에서 어떤 모양인지 그려 본다."
+firstIdea: "'극성 반전'은 양에서 음, 음에서 양으로 바뀌는 것이므로 0으로 돌아가는 것과 구별한다."
+steps:
+  - title: "각 파형의 모양"
+    body: "RZ 방식은 비트 중간에 0으로 돌아오고, NRZ 방식은 비트 구간 동안 레벨이 그대로다."
+    why: "0으로 복귀하는 것은 극성 반전이 아니다."
+  - title: "맨체스터 부호"
+    body: "맨체스터 부호는 모든 비트의 중간에서 $+$와 $-$ 사이를 전환한다. 답은 ②다."
+    why: "이 전환 덕분에 수신기가 비트 동기를 뽑아낼 수 있다."
+pitfalls:
+  - "0으로 복귀하는 RZ를 극성 반전으로 보는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

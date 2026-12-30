@@ -1,0 +1,51 @@
+exam: {year: 2026, kind: local9, subject: cs-comm-theory, part: elective}
+number: 4
+paperType: d
+paperPage: 1
+paperCrop: [0.502,0.046,0.985,0.202]
+problem:
+  body: "OFDM 방식에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "IDFT 연산으로 변조기를 구현할 수 있다."
+    - "단일 반송파를 사용하는 변조 방식보다 전송 신호의 PAPR(peak to average power ratio)이 낮다."
+    - "입력 데이터열을 다수의 저속 데이터열로 분할하여, 서로 다른 부반송파(subcarrier)에 실어 전송한다."
+    - "각 부반송파 간의 직교성을 이용해 스펙트럼을 중첩시켜 주파수를 효율적으로 사용한다."
+  passage: 2026-local9-cs-comm-theory-4
+  passageOnly: true
+format: choice
+answer:
+  value: "단일 반송파를 사용하는 변조 방식보다 전송 신호의 PAPR(peak to average power ratio)이 낮다."
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "OFDM"
+    course2015: 통신이론
+related: []
+hint: "OFDM의 구조(직교 부반송파, IFFT/FFT 구현)와 대표적인 장단점을 떠올린다."
+firstIdea: "여러 정현파를 더했을 때 순간 진폭이 어떻게 되는지 생각한다."
+steps:
+  - title: "다중 반송파의 합"
+    body: "부반송파들이 어떤 순간에 같은 위상으로 겹치면 큰 첨두값이 생긴다."
+    why: "첨두 전력은 커지는데 평균 전력은 그만큼 커지지 않는다."
+  - title: "PAPR 비교"
+    body: "그래서 OFDM의 PAPR은 단일 반송파 방식보다 높다. ②가 옳지 않으므로 답은 ②다."
+    why: "높은 PAPR은 선형성이 좋은 전력증폭기를 요구하는 OFDM의 대표적인 단점이다."
+pitfalls:
+  - "OFDM의 장점을 나열하다가 PAPR도 장점으로 넘기는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2026년도 지방공무원 9급 최종정답표(6월 20일 시행) 통신이론 D책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-30
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이(20문항 정답 일치)한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항(힌트 10개, 14번 해설)을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
