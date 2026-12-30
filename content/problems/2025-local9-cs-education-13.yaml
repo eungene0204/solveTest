@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-education, part: elective}
+number: 13
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.245, 0.5, 0.476]
+problem:
+  body: "다음 설명에 해당하는 강화계획은?\n\n○ 강화물은 일정한 시간 간격이 경과한 후 제공된다.\n○ 다음 강화물이 주어질 시간을 예측할 수 있다.\n○ 적용 사례로 기말고사에 대한 성적을 제공하는 것을 들 수 있다."
+  choices:
+    - "고정간격"
+    - "변동간격"
+    - "고정비율"
+    - "변동비율"
+  passage: 2025-local9-cs-education-13
+  passageOnly: true
+format: choice
+answer:
+  value: "고정간격"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "강화계획"
+    course2015: 교육학개론
+related: []
+hint: "강화계획을 나누는 두 축, 곧 기준이 시간인지 반응 수인지와 일정한지 변하는지를 떠올려 보자."
+firstIdea: "설명에서 기준(시간/횟수)과 규칙성(고정/변동)을 각각 찾는다."
+steps:
+  - title: "두 축을 읽는다"
+    body: "‘시간 간격이 경과한 후’이므로 간격계획이고, ‘일정한’ 간격이라 시간을 예측할 수 있으므로 고정계획이다."
+    why: "비율계획은 반응 횟수가 기준이다."
+  - title: "이름을 붙인다"
+    body: "따라서 고정간격 강화계획이며 정답은 ①이다. 기말고사 성적이 정해진 시기에 나오는 것이 예이다."
+    why: "고정간격에서는 강화 시점이 다가올 때 반응이 몰리는 경향이 있다."
+pitfalls:
+  - "성적이 문제 수에 따라 매겨진다고 생각해 고정비율을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: 2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 교육학개론 B책형 행과 대조해 일치.
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: 작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함.
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: 375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음.
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
