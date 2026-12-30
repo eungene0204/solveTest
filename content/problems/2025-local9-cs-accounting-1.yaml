@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-accounting, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.187, 0.497, 0.353]
+problem:
+  body: "(주)한국이 원가 ￦60,000의 재고자산을 ￦100,000에 외상판매하였을 경우, 옳은 분개는? (단, 재고자산은 계속기록법을 적용하고 있다)"
+  choices:
+    - "(차) 현금 ￦100,000 (대) 매출 ￦100,000"
+    - "(차) 매출원가 ￦60,000 (대) 매출 ￦60,000"
+    - "(차) 매출채권 ￦100,000 (대) 매출 ￦100,000"
+    - "(차) 매출채권 ￦100,000 (대) 매출 ￦100,000, (차) 매출원가 ￦60,000 (대) 재고자산 ￦60,000"
+  passage: 2025-local9-cs-accounting-1
+  passageOnly: true
+format: choice
+answer:
+  value: "(차) 매출채권 ￦100,000 (대) 매출 ￦100,000, (차) 매출원가 ￦60,000 (대) 재고자산 ￦60,000"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "외상매출의 분개(계속기록법)"
+    course2015: 회계학
+related: []
+hint: "계속기록법과 실지재고조사법이 재고 장부를 언제 갱신하는지 떠올려 보자."
+firstIdea: "판매 대가를 받는 쪽과 상품이 나가는 쪽을 나눠서 본다."
+steps:
+  - title: "수익 쪽을 기록한다"
+    body: "외상으로 팔았으므로 현금이 아니라 받을 권리인 매출채권이 ￦100,000 늘고, 같은 금액의 매출이 생긴다."
+    why: "대금을 아직 받지 않았다."
+  - title: "원가 쪽을 함께 기록한다"
+    body: "계속기록법은 판매할 때마다 재고를 줄이므로 매출원가 ￦60,000을 인식하고 재고자산을 ￦60,000 감소시킨다. 두 분개를 모두 담은 ④가 정답이다."
+    why: "실지재고조사법이라면 이 원가 분개는 결산 때 한꺼번에 한다."
+pitfalls:
+  - "매출 분개만 있는 ③에서 멈추고 원가 분개를 빠뜨리는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 회계학 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. K-IFRS 원문은 조회하지 않고 검토."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개

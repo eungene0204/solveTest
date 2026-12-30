@@ -58,4 +58,5 @@
 - [x] 2025 행정학개론 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-public-admin.pdf`(2쪽, 공식 zip에서 추출), `part: elective`
 - [x] 2025 교육학개론 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-education.pdf`(2쪽, 공식 zip에서 추출), `part: elective`
 - [x] 2025 사회복지학개론 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-social-welfare.pdf`(2쪽, 공식 zip에서 추출), `part: elective`
+- [x] 2025 회계학 20문항 (2026-12-30 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-accounting.pdf`(4쪽, 공식 zip에서 추출), `part: elective`
 - [ ] 2025 나머지 전문과목, 그 뒤 2024년도 이전

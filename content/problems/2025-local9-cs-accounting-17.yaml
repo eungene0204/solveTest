@@ -1,0 +1,54 @@
+exam: {year: 2025, kind: local9, subject: cs-accounting, part: elective}
+number: 17
+paperType: b
+paperPage: 3
+paperCrop: [0.503, 0.625, 0.992, 0.888]
+problem:
+  body: "(주)한국은 보조부문(S1, S2)과 제조부문(P1, P2)을 가지고 있고, 보조부문 원가들을 제조부문으로 배부한다. 다음 자료에 의하여 보조부문원가를 단계배부법으로 배부할 경우, 배부 후 제조부문 P1의 원가합계는? (단, S1을 먼저 배부한다) 부문원가: S1 ￦100,000, S2 ￦200,000, P1 ￦300,000, P2 ￦400,000. 서비스 제공 비율: S1은 S2 30 %, P1 40 %, P2 30 %, S2는 S1 40 %, P1 30 %, P2 30 %."
+  choices:
+    - "￦309,000"
+    - "￦400,000"
+    - "￦409,000"
+    - "￦455,000"
+  passage: 2025-local9-cs-accounting-17
+  passageOnly: true
+format: choice
+answer:
+  value: "￦455,000"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "단계배부법"
+    course2015: 회계학
+related: []
+hint: "먼저 배부를 마친 보조부문은 다시 원가를 받는지 생각해 보자."
+firstIdea: "정해진 순서대로 배부하면서 두 번째 부문의 비율을 다시 계산한다."
+steps:
+  - title: "S1을 배부한다"
+    body: "S1의 100,000을 S2에 30,000, P1에 40,000, P2에 30,000 배부한다."
+    why: "첫 번째 부문은 다른 보조부문에도 배부한다."
+  - title: "S2를 배부한다"
+    body: "S2는 200,000 + 30,000 = 230,000이다. S1에는 되돌려 보내지 않으므로 P1과 P2에 30 : 30으로 나눠 각각 115,000이다."
+    why: "배부가 끝난 S1의 40 %는 무시하고 남은 비율로 나눈다."
+  - title: "P1을 합산한다"
+    body: "300,000 + 40,000 + 115,000 = ￦455,000이므로 정답은 ④이다."
+    why: "자기 원가에 두 번의 배부액을 더한다."
+pitfalls:
+  - "S2 원가의 30 %만 P1에 배부해 ￦409,000을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-30
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 회계학 B책형 행과 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-30
+    note: "작성과 분리한 새 Claude 맥락이 원문 크롭만으로 먼저 재풀이해 20문항 정답이 일치함을 확인한 뒤 숨은 텍스트·힌트·풀이를 점검했고 지적 사항을 반영함. K-IFRS 원문은 조회하지 않고 검토."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-30
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-30
+    note: 최초 공개
