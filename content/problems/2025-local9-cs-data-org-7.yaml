@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-data-org, part: elective}
+number: 7
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.55, 0.992, 0.981]
+problem:
+  body: "한국목록규칙 제4판을 적용하여 KORMARC 형식(통합서지용, 2023)으로 레코드를 작성할 때, 필드의 기술이 옳은 것은? (표제면: 딥러닝: 반드시 알아야 할 101가지 사항들, 스티브 하터 저, 송인석 역. 판권기: 원제 Deep Learning 101 Things You Must Know by Steve Harter, 딥러닝, 2021년 9월 5일 1판 1쇄 인쇄, 2021년 9월 10일 1판 1쇄 발행, 발행인 이종석, 발행처 도서출판 청람, 서울특별시 ○○구 ○○로 239)"
+  choices:
+    - "245 ▾a딥러닝 :▾b반드시 알아야 할 101가지 사항들 =▾xDeep learning : 101 things you must know /▾d스티브 하터; ▾e송인석"
+    - "260 ▾a서울 :▾b도서출판 청람,▾c2021"
+    - "700 ▾a하터, 스티브"
+    - "711 ▾a송인석"
+  passage: 2025-local9-cs-data-org-7
+  passageOnly: true
+format: choice
+answer:
+  value: "700 ▾a하터, 스티브"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "KCR4 단행본 기술과 접근점"
+    course2015: 자료조직개론
+related: []
+hint: "표제면과 판권기의 정보가 각각 어느 필드에 가는지 떠올린다."
+firstIdea: "필드마다 표시기호의 쓰임과 기재 형식을 함께 확인한다."
+steps:
+  - title: "표제와 발행사항을 점검한다"
+    body: "원제는 표제면에 없으므로 245의 대등표제(▾x)로 적지 않고 원표제로 따로 다룬다. 책임표시 ▾d, ▾e에는 ‘저’, ‘역’ 같은 역할어까지 적는다. 발행처의 ‘도서출판’ 같은 말은 생략해 ‘청람’으로 적는다."
+    why: "①은 대등표제와 책임표시의 처리가, ②는 발행처명의 기재 형식이 잘못되었다."
+  - title: "접근점을 점검한다"
+    body: "원저자는 개인명 부출표목 700에 성, 이름 순으로 적으므로 ③이 옳다. 711은 회의명 부출표목이어서 개인인 역자에게 쓸 수 없다. 정답은 ③이다."
+    why: "개인명은 700 필드를 쓴다."
+pitfalls:
+  - "판권기의 발행처 표시를 그대로 옮겨 적는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 자료조직개론 B책형 행(연번 17)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문과 풀이를 문항 크롭·국립중앙도서관 안내 등과 대조해 점검함. 7·13·18·20번 서술과 힌트·첫 발상의 답 노출 지적을 반영함. 2·11·17번 등 일부 규칙 원문은 1차 자료로 확인하지 못함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

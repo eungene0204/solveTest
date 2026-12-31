@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-data-org, part: elective}
+number: 16
+paperType: b
+paperPage: 3
+paperCrop: [0.015, 0.624, 0.497, 0.801]
+problem:
+  body: "도서관 참조모형(LRM)에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "개체, 속성, 관계를 근간으로 한다."
+    - "기존 3개로 구분된 FR모형(FRBR, FRAD, FRSAD)을 대체하고자 개발되었다."
+    - "링크드 데이터 환경에서 서지데이터 사용을 지원하고 증진하기 위해 설계되었다."
+    - "레(Res)의 직접적인 하위 클래스는 저작, 표현형, 구현형, 개별자료, 에이전트, 노멘 총 6개의 개체가 있다."
+  passage: 2025-local9-cs-data-org-16
+  passageOnly: true
+format: choice
+answer:
+  value: "레(Res)의 직접적인 하위 클래스는 저작, 표현형, 구현형, 개별자료, 에이전트, 노멘 총 6개의 개체가 있다."
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "IFLA 도서관 참조모형"
+    course2015: 자료조직개론
+related: []
+hint: "LRM의 개체 전체와 상하위 관계를 그려 본다."
+firstIdea: "선지를 모형의 구성, 개발 목적, 개체 계층으로 나눠 확인한다."
+steps:
+  - title: "개체 구조를 정리한다"
+    body: "LRM은 최상위 개체 Res 아래에 Work, Expression, Manifestation, Item, Agent, Nomen, Place, Time-span을 둔다. Person과 Collective Agent는 Agent의 하위이다."
+    why: "계층에서 직접 하위와 그 아래를 구별해야 한다."
+  - title: "설명을 판정한다"
+    body: "Res의 직접 하위 개체에는 장소(Place)와 시간범위(Time-span)도 있어 6개가 아니라 8개이다. ④가 옳지 않으며 정답은 ④이다."
+    why: "두 개체가 빠졌다."
+pitfalls:
+  - "FRBR의 3집단에 있던 장소를 LRM에서 사라진 것으로 보는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 자료조직개론 B책형 행(연번 17)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문과 풀이를 문항 크롭·국립중앙도서관 안내 등과 대조해 점검함. 7·13·18·20번 서술과 힌트·첫 발상의 답 노출 지적을 반영함. 2·11·17번 등 일부 규칙 원문은 1차 자료로 확인하지 못함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

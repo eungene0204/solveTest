@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-data-org, part: elective}
+number: 13
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.309, 0.992, 0.794]
+problem:
+  body: "DDC 제23판의 본표와 보조표 일부를 발췌한 것이다. 이를 적용한 2인 이상의 작가가 쓴 20세기 미국문학전집의 분류기호로 옳은 것은? (810 American literature in English; .1-.9: base number 810에 Table 3B의 01-09에서 0 뒤 숫자를 더함. 시대구분표: 5 1900-1999, 6 2000-. Table 3B: -08 Collections in more than one form, -08001-08009 Specific periods: base number -0800에 시대구분 번호를 더함)"
+  choices:
+    - "810.08005"
+    - "810.0806"
+    - "810.8005"
+    - "810.806"
+  passage: 2025-local9-cs-data-org-13
+  passageOnly: true
+format: choice
+answer:
+  value: "810.8005"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "DDC 문학 전집의 번호 합성"
+    course2015: 자료조직개론
+related: []
+hint: "본표의 지시에서 보조표 기호의 어느 부분을 떼고 붙이는지 차례로 따라간다."
+firstIdea: "base number와 덧붙일 기호에서 0이 몇 개가 되는지 순서대로 적어 본다."
+steps:
+  - title: "기본 기호를 만든다"
+    body: "여러 문학형식의 작품집은 Table 3B의 -08이다. 특정 시대의 작품집은 -0800에 시대번호를 더하므로 20세기는 -08005이다."
+    why: "시대번호는 미국문학 시대구분표의 5이다."
+  - title: "본표에 결합한다"
+    body: "810에는 -08005에서 앞의 0을 뺀 8005를 더한다. 결과는 810.8005이며 정답은 ③이다."
+    why: "본표가 0 뒤의 숫자를 더하도록 지시한다."
+pitfalls:
+  - "Table 3B의 기호를 0까지 그대로 붙여 810.08005로 만드는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 자료조직개론 B책형 행(연번 17)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문과 풀이를 문항 크롭·국립중앙도서관 안내 등과 대조해 점검함. 7·13·18·20번 서술과 힌트·첫 발상의 답 노출 지적을 반영함. 2·11·17번 등 일부 규칙 원문은 1차 자료로 확인하지 못함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

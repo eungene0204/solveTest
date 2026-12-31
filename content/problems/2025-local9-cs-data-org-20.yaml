@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-data-org, part: elective}
+number: 20
+paperType: b
+paperPage: 3
+paperCrop: [0.503, 0.547, 0.992, 0.77]
+problem:
+  body: "KORMARC 형식(통합서지용, 2023)의 필드에 대한 설명으로 옳은 것은?"
+  choices:
+    - "521(반복/재량)은 자료를 이용하는 데 제한이 있는 경우, 그 접근제한에 관한 내용을 기술한다."
+    - "752(반복/해당시 필수)는 해당자료가 번역자료(수평적 관계)인 경우 원저자료에 관한 사항을 기술한다."
+    - "856(반복/재량)은 전자 자원의 위치 식별과 접근에 필요한 정보를 기술한다."
+    - "930(반복/재량)은 자료를 소장하고 있는 기관명에 대한 부호를 기술한다."
+  passage: 2025-local9-cs-data-org-20
+  passageOnly: true
+format: choice
+answer:
+  value: "856(반복/재량)은 전자 자원의 위치 식별과 접근에 필요한 정보를 기술한다."
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "KORMARC 주요 필드"
+    course2015: 자료조직개론
+related: []
+hint: "필드 번호대(5XX 주기, 7XX 연관저록·부출, 8XX, 9XX)의 성격을 떠올린다."
+firstIdea: "번호가 비슷한 다른 필드와 내용이 바뀌지 않았는지 확인한다."
+steps:
+  - title: "바뀐 설명을 걸러낸다"
+    body: "접근제한 주기는 506이고 521은 이용대상자 주기이다. 번역서의 원저자료는 연관저록 765에 적으며 752는 계층적 지명 부출표목이다."
+    why: "비슷한 번호의 필드와 내용이 섞였다."
+  - title: "남은 설명을 판정한다"
+    body: "856은 전자적 위치와 접속 필드이므로 ③이 옳다. 930은 로컬표목(통일표제) 필드로, 소장기관 부호를 적는 곳이 아니다. 정답은 ③이다."
+    why: "856은 URL 같은 접속 정보를 담는다."
+pitfalls:
+  - "521과 506의 내용을 바꿔 기억하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 자료조직개론 B책형 행(연번 17)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문과 풀이를 문항 크롭·국립중앙도서관 안내 등과 대조해 점검함. 7·13·18·20번 서술과 힌트·첫 발상의 답 노출 지적을 반영함. 2·11·17번 등 일부 규칙 원문은 1차 자료로 확인하지 못함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
