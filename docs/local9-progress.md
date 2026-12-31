@@ -66,4 +66,5 @@
 - [x] 2025 건축계획 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-arch-plan.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 16번은 2027-03-09 시행 주택법 개정을 풀이에 안내
 - [x] 2025 건축구조 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-arch-struct.pdf`(2쪽, 공식 zip에서 추출), `part: elective`
 - [x] 2025 공업화학 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-ind-chem.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 16번은 입체 이성질체를 포함한 5개. 다음은 공중보건
+- [x] 2025 공중보건 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-public-health.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 15번은 제5차 계획 기준임을 풀이에 안내. 다음은 기계설계
 - [ ] 2025 나머지 전문과목, 그 뒤 2024년도 이전

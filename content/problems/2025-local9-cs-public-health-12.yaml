@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-public-health, part: elective}
+number: 12
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.044, 0.497, 0.177]
+problem:
+  body: "작업장에서 1일 4시간 동안 노출될 수 있는 소음(충격소음 제외)의 최대 허용기준은?"
+  choices:
+    - "85 dB(A)"
+    - "90 dB(A)"
+    - "95 dB(A)"
+    - "100 dB(A)"
+  passage: 2025-local9-cs-public-health-12
+  passageOnly: true
+format: choice
+answer:
+  value: "95 dB(A)"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "소음 노출기준"
+    course2015: 공중보건
+related: []
+hint: "우리나라 소음 노출기준은 8시간 기준값에서 시작해 시간이 절반이 될 때마다 일정 크기씩 올라간다."
+firstIdea: "8시간 기준값과 교환율을 떠올려 4시간 값을 구한다."
+steps:
+  - title: "기준과 교환율을 정한다"
+    body: "1일 8시간 노출기준은 90 dB(A)이고, 노출시간이 절반이 될 때마다 5 dB씩 높아진다."
+    why: "고용노동부 소음 노출기준은 5 dB 교환율을 쓴다."
+  - title: "4시간 값을 구한다"
+    body: "4시간은 8시간의 절반이므로 $90 + 5 = 95$ dB(A)이다. 정답은 ③이다."
+    why: "2시간이면 100 dB(A), 1시간이면 105 dB(A)다."
+pitfalls:
+  - "ACGIH의 85 dB(A), 3 dB 교환율을 적용해 88 dB를 찾거나 8시간 값인 90 dB(A)를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 공중보건 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 첫 발상 노출, 이유 문장, 계획 개정 안내 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
