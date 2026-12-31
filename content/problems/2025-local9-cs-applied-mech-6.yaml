@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 6
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.633, 0.992, 0.929]
+problem:
+  body: "A와 B에서 지지된 보의 AB 길이는 L이고 중앙 C에 P, B에서 오른쪽으로 x만큼 내민 끝에 3P가 아래로 작용한다. C점의 휨모멘트가 0이 되는 x는?"
+  choices:
+    - "L/6"
+    - "L/4"
+    - "L/3"
+    - "L/2"
+  passage: 2025-local9-cs-applied-mech-6
+  passageOnly: true
+format: choice
+answer:
+  value: "L/6"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "내민보의 휨모멘트"
+    course2015: 응용역학개론
+related: []
+hint: "C점의 휨모멘트는 A의 반력만으로 표현된다."
+firstIdea: "C의 왼쪽을 잘라 보면 어떤 힘이 남는지 본다."
+steps:
+  - title: "조건을 바꿔 쓴다"
+    body: "C의 왼쪽에는 A의 반력만 있으므로 $M_C = R_A \\cdot L/2$이다. $M_C = 0$이면 $R_A = 0$이다."
+    why: "C에 작용하는 P는 팔 길이가 0이다."
+  - title: "B점 모멘트 평형을 세운다"
+    body: "$R_A = 0$이면 B에 대해 $P \\cdot L/2 = 3P \\cdot x$이므로 $x = L/6$이다. 정답은 ①이다."
+    why: "B의 반력은 B에 대한 모멘트에서 빠진다."
+pitfalls:
+  - "AC 구간의 길이 L/2를 L로 잡는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 15
+paperType: b
+paperPage: 3
+paperCrop: [0.503, 0.044, 0.992, 0.18]
+problem:
+  body: "직경 d인 강봉을 P로 인장할 때 직경 감소량이 $\\alpha \\, P\\mu/(\\pi d E)$이다. μ는 푸아송비, E는 탄성계수이다. α는?"
+  choices:
+    - "1"
+    - "2"
+    - "3"
+    - "4"
+  passage: 2025-local9-cs-applied-mech-15
+  passageOnly: true
+format: choice
+answer:
+  value: "4"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "푸아송비와 직경 변화"
+    course2015: 응용역학개론
+related: []
+hint: "가로 변형률은 세로 변형률에 푸아송비를 곱한 값이다."
+firstIdea: "축응력을 원형 단면적으로 나타낸다."
+steps:
+  - title: "세로 변형률을 구한다"
+    body: "$\\varepsilon = \\dfrac{P}{AE} = \\dfrac{4P}{\\pi d^2 E}$이다."
+    why: "원형 단면적은 $\\pi d^2/4$이다."
+  - title: "직경 감소량을 구한다"
+    body: "$\\Delta d = \\mu \\varepsilon d = \\dfrac{4P\\mu}{\\pi dE}$이므로 α는 4이다. 정답은 ④이다."
+    why: "직경 방향 변형량은 가로 변형률에 직경을 곱한다."
+pitfalls:
+  - "단면적을 $\\pi d^2$으로 두어 α를 1로 답하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

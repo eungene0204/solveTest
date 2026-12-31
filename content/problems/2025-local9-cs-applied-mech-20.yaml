@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 20
+paperType: b
+paperPage: 4
+paperCrop: [0.503, 0.522, 0.992, 0.844]
+problem:
+  body: "지름 d인 원형 강봉을 반지름 R인 강체 드럼에 감아 구부린다. 미소변위이론을 적용할 때 강봉에 발생하는 최대 인장변형률의 크기는?"
+  choices:
+    - "2d/R"
+    - "d/(2R)"
+    - "2d/(R+2d)"
+    - "d/(2R+d)"
+  passage: 2025-local9-cs-applied-mech-20
+  passageOnly: true
+format: choice
+answer:
+  value: "d/(2R+d)"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "굽힘 변형률"
+    course2015: 응용역학개론
+related: []
+hint: "굽힘 변형률은 중립축에서의 거리를 곡률반지름으로 나눈 값이다."
+firstIdea: "곡률반지름은 드럼 표면이 아니라 강봉의 중심선까지 잰다."
+steps:
+  - title: "곡률반지름을 정한다"
+    body: "중립축은 강봉 중심선이므로 $\\rho = R + d/2$이다."
+    why: "강봉의 안쪽 면이 드럼에 닿는다."
+  - title: "최대 변형률을 구한다"
+    body: "$\\varepsilon = \\dfrac{d/2}{R + d/2} = \\dfrac{d}{2R+d}$이다. 정답은 ④이다."
+    why: "인장 최대는 중립축에서 d/2인 바깥 면이다."
+pitfalls:
+  - "곡률반지름을 R로 두어 d/(2R)를 고르는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.096, 0.497, 0.313]
+problem:
+  body: "그림의 무게 30 kN 직사각형 블록이 수평면에 놓여 수평력 F를 받는다. 정지마찰계수가 0.5일 때 미끄러짐이 발생하기 직전의 F의 크기[kN]는?"
+  choices:
+    - "10"
+    - "15"
+    - "20"
+    - "30"
+  passage: 2025-local9-cs-applied-mech-1
+  passageOnly: true
+format: choice
+answer:
+  value: "15"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "최대 정지마찰력"
+    course2015: 응용역학개론
+related: []
+hint: "미끄러지기 직전에는 마찰력이 가질 수 있는 가장 큰 값이 된다."
+firstIdea: "연직 방향 평형에서 수직항력부터 정한다."
+steps:
+  - title: "수직항력을 구한다"
+    body: "연직 방향에는 무게와 수직항력만 있으므로 $N = 30$ kN이다."
+    why: "F는 수평이라 수직항력을 바꾸지 않는다."
+  - title: "최대 마찰력과 평형시킨다"
+    body: "$F = \\mu N = 0.5 \\times 30 = 15$ kN이다. 정답은 ②이다."
+    why: "미끄러지기 직전까지는 수평 방향 힘이 평형이다."
+pitfalls:
+  - "마찰계수를 곱하지 않고 무게 30 kN을 그대로 고르는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

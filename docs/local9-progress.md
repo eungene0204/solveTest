@@ -72,4 +72,5 @@
 - [x] 2025 보건행정 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-health-admin.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 다음은 식용작물
 - [x] 2025 식용작물 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-food-crops.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 다음은 안전관리론
 - [x] 2025 안전관리론 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-safety-mgmt.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 6번은 2027-04-14 시행 소방기본법 개정을 풀이에 안내. 다음은 정답표 연번 15 응용역학개론
+- [x] 2025 응용역학개론 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-applied-mech.pdf`(4쪽, 공식 zip에서 추출), `part: elective`. 다음은 정답표 연번 16 (2026 순서상 임업경영)
 - [ ] 2025 나머지 전문과목, 그 뒤 2024년도 이전

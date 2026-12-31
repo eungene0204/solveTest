@@ -1,0 +1,58 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 8
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.406, 0.497, 0.72]
+problem:
+  body: "지간 L인 단순보의 중앙에 집중하중 P가 작용하고 단면은 폭 b, 높이 h인 직사각형이다. $\\tau_{max}/\\sigma_{max}$는?"
+  choices:
+    - "h/(3L)"
+    - "L/(4h)"
+    - "h/(2L)"
+    - "h/L"
+  passage: 2025-local9-cs-applied-mech-8
+  passageOnly: true
+format: choice
+answer:
+  value: "h/(2L)"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "전단응력과 휨응력의 비"
+    course2015: 응용역학개론
+related: []
+hint: "최대 전단력과 최대 휨모멘트를 각각 구한다."
+firstIdea: "직사각형 단면의 최대전단응력은 평균의 1.5배이다."
+steps:
+  - title: "최대전단응력을 구한다"
+    body: "$V = P/2$이므로 $\\tau_{max} = \\dfrac{3}{2} \\cdot \\dfrac{V}{bh} = \\dfrac{3P}{4bh}$이다."
+    why: "직사각형 단면은 중립축에서 평균의 1.5배가 된다."
+  - title: "최대휨응력을 구한다"
+    body: "$M = PL/4$이므로 $\\sigma_{max} = \\dfrac{3PL}{2bh^2}$이다."
+    why: "단면계수는 $bh^2/6$이다."
+  - title: "비를 구한다"
+    body: "두 값을 나누면 $h/(2L)$이다. 정답은 ③이다."
+    why: "P와 b가 약분된다."
+pitfalls:
+  - "전단응력에 1.5를 곱하지 않는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

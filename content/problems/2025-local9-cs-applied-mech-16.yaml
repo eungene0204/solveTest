@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 16
+paperType: b
+paperPage: 3
+paperCrop: [0.503, 0.56, 0.992, 0.768]
+problem:
+  body: "A가 롤러, C가 내부힌지, D가 고정단인 보에서 AB, BC는 2 m, CD는 6 m이다. B에 10 kN이 아래로 작용할 때 지점 D의 휨모멘트 크기[kN·m]는?"
+  choices:
+    - "10"
+    - "20"
+    - "30"
+    - "40"
+  passage: 2025-local9-cs-applied-mech-16
+  passageOnly: true
+format: choice
+answer:
+  value: "30"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "내부힌지 보의 고정단 모멘트"
+    course2015: 응용역학개론
+related: []
+hint: "내부힌지에서 보를 나눠 지지되는 부분부터 푼다."
+firstIdea: "AC 부분은 단순보처럼 볼 수 있다."
+steps:
+  - title: "AC 부분의 힌지력을 구한다"
+    body: "AC의 중앙에 10 kN이 작용하므로 C에서의 힘은 5 kN이다."
+    why: "힌지는 모멘트를 전달하지 않는다."
+  - title: "CD 부분에 전달한다"
+    body: "C에 5 kN이 아래로 작용하는 길이 6 m의 캔틸레버이므로 $M_D = 5 \\times 6 = 30$ kN·m이다. 정답은 ③이다."
+    why: "힌지력은 반대 방향으로 옆 부분에 작용한다."
+pitfalls:
+  - "10 kN 전체에 거리를 곱하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

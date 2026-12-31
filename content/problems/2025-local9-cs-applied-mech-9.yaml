@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 9
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.044, 0.992, 0.331]
+problem:
+  body: "A(롤러)와 D(힌지)에 지지된 트러스의 절점 B에 오른쪽 40 kN과 아래 20 kN이 작용한다. 절점 C는 수평 부재 BC와 연직 부재 CD만 연결되고 하중이 없다. 부재 BC의 부재력 크기[kN]는?"
+  choices:
+    - "0"
+    - "20"
+    - "40"
+    - "60"
+  passage: 2025-local9-cs-applied-mech-9
+  passageOnly: true
+format: choice
+answer:
+  value: "0"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "트러스의 0부재"
+    course2015: 응용역학개론
+related: []
+hint: "하중이 없는 절점에 부재가 두 개만 모이면 특별한 성질이 있다."
+firstIdea: "반력을 구하기 전에 C절점만 따로 본다."
+steps:
+  - title: "C절점을 분리한다"
+    body: "C에는 수평인 BC와 연직인 CD만 연결되고 외력이 없다."
+    why: "두 부재는 일직선이 아니다."
+  - title: "평형 조건을 적용한다"
+    body: "수평 방향 평형에서 BC의 부재력은 0이다. 정답은 ①이다."
+    why: "수평 방향 힘을 낼 수 있는 것이 BC뿐이다."
+pitfalls:
+  - "B에 작용하는 40 kN이 BC로 전달된다고 보는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

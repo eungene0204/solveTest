@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-applied-mech, part: elective}
+number: 10
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.406, 0.992, 0.636]
+problem:
+  body: "왼쪽이 고정된 봉의 앞 구간은 길이 L, 단면적 2A이고 뒤 구간은 길이 L, 단면적 A이다. 끝 D를 P로 당길 때 D점의 변형량이 $\\alpha \\, PL/(EA)$이면 α는?"
+  choices:
+    - "0.5"
+    - "1.0"
+    - "1.5"
+    - "2.0"
+  passage: 2025-local9-cs-applied-mech-10
+  passageOnly: true
+format: choice
+answer:
+  value: "1.5"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "단면이 다른 봉의 변형량"
+    course2015: 응용역학개론
+related: []
+hint: "구간마다 축력과 단면적을 확인해 따로 계산한다."
+firstIdea: "두 구간의 축력은 같다."
+steps:
+  - title: "구간별 변형량을 구한다"
+    body: "두 구간 모두 축력은 P이다. 앞 구간은 $\\dfrac{PL}{2EA}$, 뒤 구간은 $\\dfrac{PL}{EA}$이다."
+    why: "변형량은 단면적에 반비례한다."
+  - title: "더한다"
+    body: "합은 $1.5\\dfrac{PL}{EA}$이다. 정답은 ③이다."
+    why: "직렬로 연결된 봉의 변형량은 합해진다."
+pitfalls:
+  - "단면적을 평균해 한 번에 계산하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 응용역학개론 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 크롭과 대조해 점검함. 11번 지점 표기, 13번 첫 발상, 18번 이유 문구, 20번 누락 조건 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이해 정답 일치 확인."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
