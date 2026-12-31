@@ -69,4 +69,5 @@
 - [x] 2025 공중보건 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-public-health.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 15번은 제5차 계획 기준임을 풀이에 안내. 다음은 기계설계
 - [x] 2025 기계설계 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-mech-design.pdf`(3쪽, 공식 zip에서 추출), `part: elective`. 다음은 기계일반
 - [x] 2025 기계일반 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-mech-general.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 다음은 보건행정
+- [x] 2025 보건행정 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-health-admin.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 다음은 식용작물
 - [ ] 2025 나머지 전문과목, 그 뒤 2024년도 이전
