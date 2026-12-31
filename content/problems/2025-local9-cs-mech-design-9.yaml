@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 9
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.044, 0.497, 0.327]
+problem:
+  body: "그림과 같은 겹치기 리벳이음에서 편심하중 $F$가 작용할 때 4개의 리벳 중 가장 큰 전단하중을 받는 것은?"
+  choices:
+    - "$a$"
+    - "$b$"
+    - "$c$"
+    - "$d$"
+  passage: 2025-local9-cs-mech-design-9
+  passageOnly: true
+format: choice
+answer:
+  value: "$c$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "편심하중을 받는 리벳이음"
+    course2015: 기계설계
+related: []
+hint: "편심하중은 도심에 옮긴 힘과 모멘트로 나눠 생각한다."
+firstIdea: "리벳마다 직접 전단력과 모멘트 전단력의 방향을 화살표로 그려 본다."
+steps:
+  - title: "하중을 나눈다"
+    body: "네 리벳의 도심에 하중 $F$와 모멘트 $FL$을 둔다. 직접 전단력은 모두 아래 방향으로 $F/4$이고, 모멘트는 시계 방향이다."
+    why: "도심에서 네 리벳까지의 거리가 $l$로 같아 모멘트 전단력의 크기도 같다."
+  - title: "방향을 더한다"
+    body: "시계 방향 모멘트가 만드는 힘은 오른쪽 리벳 $c$에서 아래, 왼쪽 $b$에서 위, $a$와 $d$에서는 수평이다. 두 힘이 같은 방향인 $c$가 가장 크다. 정답은 ③이다."
+    why: "크기가 같은 두 힘의 합은 방향이 일치할 때 최대다."
+pitfalls:
+  - "하중 작용점에 가깝다는 이유만 대고 방향 합성을 생략하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

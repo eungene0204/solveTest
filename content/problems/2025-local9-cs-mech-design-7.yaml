@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 7
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.532, 0.992, 0.673]
+problem:
+  body: "비틀림각이 30°인 헬리컬 기어 한 쌍이 있다. 원동축 기어의 잇수가 20, 치직각 모듈은 4 mm, 두 기어의 중심거리가 $80\\sqrt3$ mm일 때 종동축 기어의 잇수는?"
+  choices:
+    - "20"
+    - "30"
+    - "40"
+    - "50"
+  passage: 2025-local9-cs-mech-design-7
+  passageOnly: true
+format: choice
+answer:
+  value: "40"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "헬리컬 기어의 중심거리"
+    course2015: 기계설계
+related: []
+hint: "중심거리는 축직각 모듈로 계산한다."
+firstIdea: "치직각 모듈을 비틀림각으로 바꿔 축직각 모듈을 구한다."
+steps:
+  - title: "축직각 모듈을 구한다"
+    body: "$m_s=\\dfrac{m_n}{\\cos30^\\circ}=\\dfrac{8}{\\sqrt3}$ mm이다."
+    why: "피치원은 축에 수직한 면에서 정해진다."
+  - title: "중심거리 식을 푼다"
+    body: "$\\dfrac{m_s(20+z_2)}{2}=80\\sqrt3$에서 $20+z_2=60$, $z_2=40$이다. 정답은 ③이다."
+    why: "중심거리는 두 피치원 지름의 합의 절반이다."
+pitfalls:
+  - "치직각 모듈 4를 그대로 중심거리 식에 넣는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

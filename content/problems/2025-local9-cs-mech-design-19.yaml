@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 19
+paperType: b
+paperPage: 3
+paperCrop: [0.503, 0.408, 0.992, 0.645]
+problem:
+  body: "잇수가 $Z$개인 스프로킷 휠이 일정한 회전속도[rpm]로 롤러체인에 동력을 전달하고 있다. 체인의 최대속도 $v_{max}$와 최소속도 $v_{min}$를 이용한 체인의 속도 변동률[%]은? (단, $Z>10$이고, 속도 변동률은 $(v_{max}-v_{min})/v_{max}\\times100$이다)"
+  choices:
+    - "$\\left(1-\\sin\\frac{180^\\circ}{Z}\\right)\\times100$"
+    - "$\\left(1-\\cos\\frac{180^\\circ}{Z}\\right)\\times100$"
+    - "$\\left(1-\\tan\\frac{180^\\circ}{Z}\\right)\\times100$"
+    - "$\\left(1-\\cot\\frac{180^\\circ}{Z}\\right)\\times100$"
+  passage: 2025-local9-cs-mech-design-19
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\left(1-\\cos\\frac{180^\\circ}{Z}\\right)\\times100$"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "롤러체인의 속도 변동률"
+    course2015: 기계설계
+related: []
+hint: "체인은 스프로킷에 다각형 모양으로 감기므로 작용 반지름이 주기적으로 변한다."
+firstIdea: "정다각형의 중심에서 꼭짓점과 변까지의 거리를 비교한다."
+steps:
+  - title: "최대·최소 반지름을 정한다"
+    body: "피치원 반지름을 $R$이라 하면 작용 반지름은 최대 $R$, 최소 $R\\cos\\dfrac{180^\\circ}{Z}$이다."
+    why: "한 변에 대한 중심각의 절반이 $180^\\circ/Z$다."
+  - title: "변동률을 구한다"
+    body: "속도는 반지름에 비례하므로 $\\left(1-\\cos\\dfrac{180^\\circ}{Z}\\right)\\times100$이다. 정답은 ②이다."
+    why: "회전속도가 일정해 $R$과 각속도가 약분된다."
+pitfalls:
+  - "중심각 $360^\\circ/Z$를 그대로 써서 절반각을 놓치는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

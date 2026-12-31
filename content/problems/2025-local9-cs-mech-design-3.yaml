@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 3
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.531, 0.497, 0.653]
+problem:
+  body: "압축 코일 스프링이 축방향 하중을 받을 때 소선의 단면에 작용하는 가장 큰 응력은?"
+  choices:
+    - "압축응력"
+    - "인장응력"
+    - "전단응력"
+    - "굽힘응력"
+  passage: 2025-local9-cs-mech-design-3
+  passageOnly: true
+format: choice
+answer:
+  value: "전단응력"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "코일 스프링의 응력"
+    course2015: 기계설계
+related: []
+hint: "스프링 전체의 하중 방향과 소선 단면에 걸리는 하중은 다를 수 있다."
+firstIdea: "소선을 한 곳에서 잘라 그 단면에 필요한 힘과 모멘트를 생각한다."
+steps:
+  - title: "소선 단면의 하중을 구한다"
+    body: "하중 $P$, 코일 평균지름 $D$이면 소선 단면에는 비틀림 모멘트 $T=PD/2$와 직접 전단력 $P$가 작용한다."
+    why: "하중의 작용선이 코일 중심축이라 단면 중심에서 $D/2$ 떨어져 있다."
+  - title: "주된 응력을 고른다"
+    body: "비틀림과 직접 전단은 모두 전단응력을 만든다. 정답은 ③이다."
+    why: "압축 스프링이라는 이름은 스프링 전체의 하중 방향을 뜻한다."
+pitfalls:
+  - "압축 코일 스프링이라는 이름 때문에 압축응력을 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

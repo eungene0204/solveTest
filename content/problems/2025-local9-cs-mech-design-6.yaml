@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 6
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.244, 0.992, 0.46]
+problem:
+  body: "플랜지 커플링에서 전체 볼트의 전단저항력으로 전달할 수 있는 최대 토크는? (단, $D_b/2$는 축중심으로부터 볼트 중심까지의 거리, $a$는 볼트의 골지름, $z$는 볼트의 개수, $\\tau_b$는 볼트의 허용 전단응력이다)"
+  choices:
+    - "$\\frac{1}{2}(\\tau_b\\pi a^2D_bz)$"
+    - "$\\frac{1}{4}(\\tau_b\\pi a^2D_bz)$"
+    - "$\\frac{1}{8}(\\tau_b\\pi a^2D_bz)$"
+    - "$\\frac{1}{16}(\\tau_b\\pi a^2D_bz)$"
+  passage: 2025-local9-cs-mech-design-6
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\frac{1}{8}(\\tau_b\\pi a^2D_bz)$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "플랜지 커플링"
+    course2015: 기계설계
+related: []
+hint: "토크는 볼트 전체의 전단력에 작용 반지름을 곱한 값이다."
+firstIdea: "볼트 한 개의 단면적부터 지름으로 나타낸다."
+steps:
+  - title: "볼트 전체의 전단력을 구한다"
+    body: "한 개의 단면적은 $\\pi a^2/4$이므로 전체 허용 전단력은 $F=z\\tau_b\\dfrac{\\pi a^2}{4}$이다."
+    why: "볼트가 $z$개이고 각각 같은 힘을 나눠 받는다."
+  - title: "반지름을 곱한다"
+    body: "$T=F\\cdot\\dfrac{D_b}{2}=\\dfrac{1}{8}\\tau_b\\pi a^2D_bz$이다. 정답은 ③이다."
+    why: "$D_b$는 볼트 중심원의 지름이므로 반지름은 절반이다."
+pitfalls:
+  - "반지름 대신 지름 $D_b$를 곱해 2배로 구하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

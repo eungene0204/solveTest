@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 5
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.044, 0.992, 0.184]
+problem:
+  body: "동력 2 PS를 전달하기 위해 원주속도 10 m/s인 두 원통 마찰차를 밀어붙이는 힘[kgf]은? (단, 마찰차의 마찰계수는 0.2이고, 미끄럼은 없다고 가정한다)"
+  choices:
+    - "15"
+    - "30"
+    - "50"
+    - "75"
+  passage: 2025-local9-cs-mech-design-5
+  passageOnly: true
+format: choice
+answer:
+  value: "75"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "마찰차의 전달동력"
+    course2015: 기계설계
+related: []
+hint: "전달동력은 접선력과 원주속도의 곱이고, 접선력은 마찰력이다."
+firstIdea: "1 PS가 몇 kgf·m/s인지 떠올려 접선력부터 구한다."
+steps:
+  - title: "접선력을 구한다"
+    body: "$1\\ \\mathrm{PS}=75\\ \\mathrm{kgf\\cdot m/s}$이므로 동력은 150 kgf·m/s이고, 접선력은 $F=150/10=15$ kgf이다."
+    why: "동력은 힘과 속도의 곱이다."
+  - title: "밀어붙이는 힘을 구한다"
+    body: "마찰력 $F=\\mu Q$에서 $Q=15/0.2=75$ kgf이다. 정답은 ④이다."
+    why: "접선력은 누르는 힘에 마찰계수를 곱한 값이 한계다."
+pitfalls:
+  - "접선력 15 kgf를 답으로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

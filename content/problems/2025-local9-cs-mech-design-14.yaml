@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 14
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.731, 0.992, 0.917]
+problem:
+  body: "평벨트를 150°의 접촉각으로 풀리에 감아 동력을 전달하고 있다. 벨트와 풀리 사이 마찰계수가 0.2이고 이완측 장력이 10 N이라고 할 때, 긴장측 장력[N]은? (단, 벨트의 원심력은 무시한다)"
+  choices:
+    - "$10e^{\\pi/6}$"
+    - "$10e^{5\\pi/6}$"
+    - "$20e^{\\pi/6}$"
+    - "$20e^{5\\pi/6}$"
+  passage: 2025-local9-cs-mech-design-14
+  passageOnly: true
+format: choice
+answer:
+  value: "$10e^{\\pi/6}$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "벨트의 장력비"
+    course2015: 기계설계
+related: []
+hint: "긴장측과 이완측 장력의 비는 마찰계수와 접촉각의 지수함수다."
+firstIdea: "접촉각을 라디안으로 바꾼 뒤 지수를 계산한다."
+steps:
+  - title: "접촉각을 바꾼다"
+    body: "$150^\\circ=\\dfrac{5\\pi}{6}$ rad이다."
+    why: "장력비 식의 각도는 라디안이다."
+  - title: "장력비를 적용한다"
+    body: "$T_1=T_2e^{\\mu\\theta}=10e^{0.2\\times5\\pi/6}=10e^{\\pi/6}$이다. 정답은 ①이다."
+    why: "원심력을 무시하므로 아이텔바인 식을 그대로 쓴다."
+pitfalls:
+  - "지수에서 마찰계수 0.2를 곱하지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

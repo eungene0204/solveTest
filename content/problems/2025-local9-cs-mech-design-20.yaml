@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 20
+paperType: b
+paperPage: 3
+paperCrop: [0.503, 0.699, 0.992, 0.821]
+problem:
+  body: "도면에서 부품 치수가 φ30h5와 φ30h7로 주어졌을 때, 이에 대한 설명으로 옳은 것은?"
+  choices:
+    - "축기준 치수이며, h5공차가 h7공차보다 더 크다."
+    - "축기준 치수이며, h7공차가 h5공차보다 더 크다."
+    - "구멍기준 치수이며, h5공차가 h7공차보다 더 크다."
+    - "구멍기준 치수이며, h7공차가 h5공차보다 더 크다."
+  passage: 2025-local9-cs-mech-design-20
+  passageOnly: true
+format: choice
+answer:
+  value: "축기준 치수이며, h7공차가 h5공차보다 더 크다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "끼워맞춤 공차"
+    course2015: 기계설계
+related: []
+hint: "공차 기호는 영문자의 대소문자와 뒤의 등급 숫자가 각각 다른 뜻을 가진다."
+firstIdea: "문자가 대문자인지 소문자인지, 숫자가 커지면 정밀도가 어떻게 되는지 나눠 본다."
+steps:
+  - title: "문자를 읽는다"
+    body: "소문자는 축, 대문자는 구멍의 공차역이다. h는 위 치수허용차가 0인 축으로, 축기준 끼워맞춤의 기준축이다."
+    why: "H는 구멍기준, h는 축기준의 기준이 된다."
+  - title: "등급을 비교한다"
+    body: "IT 등급 숫자가 클수록 공차가 크므로 h7이 h5보다 크다. 정답은 ②이다."
+    why: "작은 등급일수록 더 정밀하다."
+pitfalls:
+  - "등급 숫자가 작을수록 공차가 크다고 거꾸로 기억하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

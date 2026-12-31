@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 4
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.749, 0.497, 0.87]
+problem:
+  body: "원통형 박판 압력용기에 내압이 작용하고 있다. 원통 길이방향 응력이 100 MPa일 때, 원주방향 응력[MPa]은?"
+  choices:
+    - "50"
+    - "100"
+    - "150"
+    - "200"
+  passage: 2025-local9-cs-mech-design-4
+  passageOnly: true
+format: choice
+answer:
+  value: "200"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "박판 원통의 응력"
+    course2015: 기계설계
+related: []
+hint: "박판 원통의 두 방향 응력은 내압, 안지름, 두께로 나타낼 수 있다."
+firstIdea: "두 응력의 공식을 적고 비를 구한다."
+steps:
+  - title: "두 응력의 식을 쓴다"
+    body: "원주방향은 $\\sigma_t=\\dfrac{pd}{2t}$, 길이방향은 $\\sigma_a=\\dfrac{pd}{4t}$이다."
+    why: "원통을 자르는 방향에 따라 내압을 버티는 단면이 다르다."
+  - title: "비를 적용한다"
+    body: "$\\sigma_t=2\\sigma_a=200$ MPa이다. 정답은 ④이다."
+    why: "두 식의 분모만 2배 차이 난다."
+pitfalls:
+  - "두 응력의 2배 관계를 거꾸로 적용하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

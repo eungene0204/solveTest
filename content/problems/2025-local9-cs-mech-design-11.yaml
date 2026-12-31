@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 11
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.731, 0.497, 0.87]
+problem:
+  body: "외접하는 두 평기어의 중심거리가 250 mm이고 회전속도가 각각 1,200 rpm과 800 rpm일 때, 두 기어의 잇수 차는? (단, 모듈은 5 mm이다)"
+  choices:
+    - "20"
+    - "25"
+    - "30"
+    - "35"
+  passage: 2025-local9-cs-mech-design-11
+  passageOnly: true
+format: choice
+answer:
+  value: "20"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "평기어의 속도비와 중심거리"
+    course2015: 기계설계
+related: []
+hint: "중심거리에서 잇수의 합을, 속도비에서 잇수의 비를 얻는다."
+firstIdea: "두 조건을 각각 식으로 적어 연립한다."
+steps:
+  - title: "잇수의 합을 구한다"
+    body: "$\\dfrac{5(z_1+z_2)}{2}=250$에서 $z_1+z_2=100$이다."
+    why: "외접 기어의 중심거리는 피치원 지름 합의 절반이다."
+  - title: "비를 적용한다"
+    body: "잇수는 속도에 반비례하므로 $z_1:z_2=800:1200=2:3$이다. $z_1=40$, $z_2=60$이라 차는 20이다. 정답은 ①이다."
+    why: "맞물리는 두 기어는 분당 지나가는 잇수가 같다."
+pitfalls:
+  - "중심거리 식의 2로 나누기를 빠뜨려 잇수 합을 50으로 두는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

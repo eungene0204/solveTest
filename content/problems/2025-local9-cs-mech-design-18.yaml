@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-design, part: elective}
+number: 18
+paperType: b
+paperPage: 3
+paperCrop: [0.503, 0.044, 0.992, 0.224]
+problem:
+  body: "유효지름이 $d$, 피치가 $p$인 한줄 사각나사의 자립상태를 유지하기 위한 최소 마찰계수는?"
+  choices:
+    - "$\\frac{\\pi d}{p}$"
+    - "$\\frac{\\pi d}{2p}$"
+    - "$\\frac{p}{\\pi d}$"
+    - "$\\frac{2p}{\\pi d}$"
+  passage: 2025-local9-cs-mech-design-18
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\frac{p}{\\pi d}$"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "나사의 자립조건"
+    course2015: 기계설계
+related: []
+hint: "자립은 마찰각과 리드각의 크기 관계로 정한다."
+firstIdea: "나사산을 한 바퀴 펼친 직각삼각형을 그린다."
+steps:
+  - title: "리드각을 구한다"
+    body: "한줄 나사의 리드는 $p$이므로 $\\tan\\lambda=\\dfrac{p}{\\pi d}$이다."
+    why: "펼친 빗면의 밑변은 $\\pi d$, 높이는 리드다."
+  - title: "자립조건을 적용한다"
+    body: "마찰각이 리드각 이상이면 스스로 풀리지 않으므로 최소 마찰계수는 $\\mu=\\tan\\lambda=\\dfrac{p}{\\pi d}$이다. 정답은 ③이다."
+    why: "마찰계수는 마찰각의 탄젠트다."
+pitfalls:
+  - "밑변과 높이를 바꿔 역수를 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계설계 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출, 근거 없는 이유 문장, 표 행 누락 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
