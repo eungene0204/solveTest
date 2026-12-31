@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 12
+paperType: b
+paperPage: 2
+paperCrop: [0.500, 0.366, 0.990, 0.570]
+problem:
+  body: "어떤 공장에서 100 [kVA], 1.0 역률로 운전하는 3상 동기전동기와 500 [kVA], 0.8 지상 역률로 운전하는 3상 유도전동기가 있다. 두 전동기에 의한 부하의 전체 역률은?"
+  choices:
+    - "$\\dfrac{300}{\\sqrt{300^2+300^2}}$"
+    - "$\\dfrac{400}{\\sqrt{400^2+300^2}}$"
+    - "$\\dfrac{500}{\\sqrt{500^2+300^2}}$"
+    - "$\\dfrac{600}{\\sqrt{600^2+300^2}}$"
+  passage: 2025-local9-cs-elec-machines-12
+  passageOnly: true
+format: choice
+answer:
+  value: "$\\dfrac{500}{\\sqrt{500^2+300^2}}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "합성 역률"
+    course2015: 전기기기
+related: []
+hint: "피상전력은 그대로 더할 수 없다. 유효전력과 무효전력을 따로 더한다."
+firstIdea: "각 전동기의 $P$, $Q$를 구한 뒤 합성한다."
+steps:
+  - title: "전동기별 전력을 구한다"
+    body: "동기전동기: $P=100$ kW, $Q=0$. 유도전동기: $P=500\\times0.8=400$ kW, $Q=500\\times0.6=300$ kvar."
+    why: "역률 0.8이면 무효율은 0.6이다."
+  - title: "합성한다"
+    body: "$P=500$, $Q=300$이므로 $\\cos\\theta = \\dfrac{500}{\\sqrt{500^2+300^2}} \\approx 0.857$. 답은 ③이다."
+    why: "$\\cos\\theta = P/\\sqrt{P^2+Q^2}$이다."
+pitfalls:
+  - "피상전력 100과 500을 그대로 더해 600을 유효전력처럼 써 ④를 고르는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

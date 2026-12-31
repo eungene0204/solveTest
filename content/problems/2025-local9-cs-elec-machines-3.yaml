@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 3
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.689, 0.502, 0.821]
+problem:
+  body: "3상변압기 Δ-Δ 결선방식의 특징으로 옳지 않은 것은?"
+  choices:
+    - "제3고조파 전류가 순환한다."
+    - "지락 사고의 검출이 어렵다."
+    - "중성점을 접지시키면 제3고조파에 의해 통신장애가 일어날 수 있다."
+    - "단상변압기 3대 중 1대가 고장났을 경우 나머지 2대로 V결선할 수 있다."
+  passage: 2025-local9-cs-elec-machines-3
+  passageOnly: true
+format: choice
+answer:
+  value: "중성점을 접지시키면 제3고조파에 의해 통신장애가 일어날 수 있다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "Δ-Δ 결선"
+    course2015: 전기기기
+related: []
+hint: "Δ 결선의 모양을 직접 그려, 각 선택지가 전제하는 요소가 실제로 있는지 확인한다."
+firstIdea: "접지할 중성점이 있어야 접지에 관한 설명이 성립한다."
+steps:
+  - title: "Δ-Δ의 장점을 확인한다"
+    body: "제3고조파 여자전류는 Δ 안에서 순환하므로 기전력 파형이 일그러지지 않는다. 1대가 고장 나면 V결선으로 운전할 수 있다. ①과 ④는 옳다."
+    why: "제3고조파는 세 상이 동상이라 폐회로를 돈다."
+  - title: "중성점을 확인한다"
+    body: "Δ 결선에는 중성점이 없어 직접 접지할 수 없다. 그래서 지락 검출이 어렵고(②는 옳다), 중성점 접지에 의한 통신장애를 말한 ③은 옳지 않다. 이 설명은 Y-Y 결선의 특징이다."
+    why: "Y-Y에서 중성점을 접지하면 제3고조파가 선로로 흘러 통신선에 유도장해를 준다."
+pitfalls:
+  - "‘제3고조파’라는 낱말만 보고 Δ-Δ와 Y-Y의 성질을 섞는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

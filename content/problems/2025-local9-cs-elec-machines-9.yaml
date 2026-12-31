@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 9
+paperType: b
+paperPage: 2
+paperCrop: [0.012, 0.300, 0.502, 0.396]
+problem:
+  body: "철심의 와전류 손실에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "철심을 성층하여 손실을 저감한다."
+    - "자속변화에 의해 철심내부에 발생한다."
+    - "자속밀도를 낮게 하여 손실을 저감한다."
+    - "철심의 고유저항을 높게 하면 손실이 증가한다."
+  passage: 2025-local9-cs-elec-machines-9
+  passageOnly: true
+format: choice
+answer:
+  value: "철심의 고유저항을 높게 하면 손실이 증가한다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "와전류손"
+    course2015: 전기기기
+related: []
+hint: "와전류는 철심에 유도된 전압이 철심 저항을 통해 흘리는 전류다."
+firstIdea: "저항이 커지면 전류와 손실이 어떻게 되는지 따진다."
+steps:
+  - title: "손실식을 확인한다"
+    body: "$P_e \\propto \\dfrac{(f\\,t\\,B_m)^2}{\\rho}$. 여기서 $t$는 강판 두께, $\\rho$는 고유저항이다."
+    why: "유도전압 $E$가 같으면 손실은 $E^2/R$이다."
+  - title: "선지를 판정한다"
+    body: "성층($t$ 감소)과 자속밀도 감소는 손실을 줄인다. 고유저항을 높이면 손실은 줄어드므로 ④가 옳지 않다."
+    why: "규소를 넣어 저항률을 높이는 이유가 이것이다."
+pitfalls:
+  - "규소강판(저항률 증가)과 성층(두께 감소)의 효과 방향을 헷갈리는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

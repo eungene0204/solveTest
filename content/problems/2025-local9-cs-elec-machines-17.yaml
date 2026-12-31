@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 17
+paperType: b
+paperPage: 3
+paperCrop: [0.012, 0.681, 0.502, 0.832]
+problem:
+  body: "정격 6.6 [kW], 220 [V]의 타여자 직류발전기가 있다. 전기자저항 0.2 [Ω]이고 브러시 접촉저항에 의한 전압강하가 2 [V]일 때, 무부하시 전압과 정격전압과의 전압차[V]는? (단, 전기자 반작용에 의한 전압강하는 무시한다)"
+  choices:
+    - "8"
+    - "10"
+    - "12"
+    - "14"
+  passage: 2025-local9-cs-elec-machines-17
+  passageOnly: true
+format: choice
+answer:
+  value: "8"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "타여자 발전기의 전압강하"
+    course2015: 전기기기
+related: []
+hint: "타여자 발전기는 부하전류가 곧 전기자전류다."
+firstIdea: "정격전류를 먼저 구한 뒤 내부 전압강하를 모두 더한다."
+steps:
+  - title: "정격전류를 구한다"
+    body: "$I = \\dfrac{6600}{220} = 30$ A."
+    why: "타여자이므로 $I_a = I$이다."
+  - title: "전압강하를 더한다"
+    body: "$E - V = I_a R_a + e_b = 30\\times0.2 + 2 = 8$ V. 답은 ①이다."
+    why: "무부하 전압은 유기기전력 $E$와 같다."
+pitfalls:
+  - "브러시 전압강하 2 V를 빼먹고 6 V를 구하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

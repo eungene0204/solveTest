@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 10
+paperType: b
+paperPage: 2
+paperCrop: [0.012, 0.554, 0.502, 0.789]
+problem:
+  body: "다음 회로도와 같은 단상 유도전동기는? (회로도: 단상 전원에 주권선이 연결되고, 보조권선에는 콘덴서와 원심력 스위치가 직렬로 연결되어 있다.)"
+  choices:
+    - "분상 기동형"
+    - "셰이딩 코일형"
+    - "콘덴서 기동형"
+    - "콘덴서 구동(운전)형"
+  passage: 2025-local9-cs-elec-machines-10
+  passageOnly: true
+format: choice
+answer:
+  value: "콘덴서 기동형"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "단상 유도전동기의 기동 방식"
+    course2015: 전기기기
+related: []
+hint: "보조권선 쪽에 무엇이 직렬로 들어 있는지, 운전 중에도 연결된 채인지를 본다."
+firstIdea: "콘덴서와 원심력 스위치가 함께 있는지 확인한다."
+steps:
+  - title: "보조권선 회로를 읽는다"
+    body: "보조권선에 콘덴서와 원심력 스위치가 직렬로 들어 있다."
+    why: "콘덴서는 보조권선 전류의 위상을 앞서게 해 회전자계를 만든다."
+  - title: "형식을 정한다"
+    body: "원심력 스위치는 정격속도 부근(약 75~80%)에서 열려 콘덴서와 보조권선을 분리한다. 콘덴서를 기동할 때만 쓰므로 콘덴서 기동형, 답은 ③이다."
+    why: "운전 중에도 콘덴서가 연결되면(스위치 없음) 콘덴서 운전형이다."
+pitfalls:
+  - "콘덴서만 보고 콘덴서 운전형을 고르는 것."
+  - "원심력 스위치만 보고 분상 기동형을 고르는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

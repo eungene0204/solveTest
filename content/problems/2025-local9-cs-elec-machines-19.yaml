@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 19
+paperType: b
+paperPage: 3
+paperCrop: [0.500, 0.355, 0.990, 0.520]
+problem:
+  body: "단상다이오드 정류회로에 대한 설명으로 옳은 것은? (단, 입력전압은 동일하고 저항 부하를 가진 정류회로이며, 다이오드는 이상적이다)"
+  choices:
+    - "단상전파회로의 출력전압 평균값은 단상반파회로의 2배이다."
+    - "단상반파회로의 정류효율은 단상전파회로 정류효율의 $\\dfrac{1}{\\sqrt{2}}$배이다."
+    - "단상전파회로의 직류전류 평균값은 단상반파회로의 평균값과 같다."
+    - "단상반파회로의 출력전압의 실횻값은 입력 교류전압 최댓값의 $\\dfrac{1}{\\sqrt{2}}$배이다."
+  passage: 2025-local9-cs-elec-machines-19
+  passageOnly: true
+format: choice
+answer:
+  value: "단상전파회로의 출력전압 평균값은 단상반파회로의 2배이다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "단상 정류회로"
+    course2015: 전기기기
+related: []
+hint: "반파와 전파의 평균값·실횻값·효율 값을 표로 정리해 비교한다."
+firstIdea: "최댓값 $V_m$을 기준으로 각 값을 적는다."
+steps:
+  - title: "평균값과 실횻값을 쓴다"
+    body: "반파: $V_{dc}=V_m/\\pi$, $V_{rms}=V_m/2$. 전파: $V_{dc}=2V_m/\\pi$, $V_{rms}=V_m/\\sqrt{2}$. 따라서 ①은 옳고 ③, ④는 틀렸다."
+    why: "전파는 음의 반주기까지 양으로 뒤집어 쓴다."
+  - title: "효율을 비교한다"
+    body: "효율 $(V_{dc}/V_{rms})^2$은 반파 $4/\\pi^2 \\approx 40.6\\%$, 전파 $8/\\pi^2 \\approx 81.2\\%$로 반파가 전파의 $1/2$배다. ②도 틀렸으므로 답은 ①이다."
+    why: "저항 부하에서는 전류 파형이 전압 파형과 같다."
+pitfalls:
+  - "반파의 실횻값을 정현파의 $V_m/\\sqrt{2}$로 착각하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 2
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.453, 0.502, 0.549]
+problem:
+  body: "단상변압기의 병렬운전 조건으로 옳지 않은 것은?"
+  choices:
+    - "각 변압기의 극성이 같아야 한다."
+    - "각 변압기의 권수비가 같아야 한다."
+    - "각 변압기의 상회전방향이 같아야 한다."
+    - "각 변압기의 1차 및 2차 정격전압이 같아야 한다."
+  passage: 2025-local9-cs-elec-machines-2
+  passageOnly: true
+format: choice
+answer:
+  value: "각 변압기의 상회전방향이 같아야 한다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "변압기 병렬운전"
+    course2015: 전기기기
+related: []
+hint: "문제가 ‘단상’ 변압기를 묻는다는 점에 주목한다."
+firstIdea: "3상에서만 의미가 있는 조건을 찾는다."
+steps:
+  - title: "단상의 병렬운전 조건을 정리한다"
+    body: "극성이 같고, 권수비(1·2차 정격전압)가 같아야 순환전류가 흐르지 않는다. 또 %임피던스 강하가 같아야 부하를 용량에 비례해 분담한다."
+    why: "조건이 어긋나면 두 변압기 사이에 순환전류가 흐르거나 부하 분담이 치우친다."
+  - title: "3상 전용 조건을 골라낸다"
+    body: "상회전방향과 각 변위는 3상 변압기를 병렬로 할 때 필요한 조건이다. 단상에는 상회전이 없으므로 ③이 옳지 않다."
+    why: "단상은 상이 하나라 회전 순서가 정의되지 않는다."
+pitfalls:
+  - "3상 병렬운전 조건(상회전, 각 변위)을 단상에도 그대로 적용하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

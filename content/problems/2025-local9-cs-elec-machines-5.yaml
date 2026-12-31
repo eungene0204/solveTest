@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 5
+paperType: b
+paperPage: 1
+paperCrop: [0.500, 0.246, 0.990, 0.360]
+problem:
+  body: "변압기에서 자기 인덕턴스 $L_1$, $L_2$가 각각 8 [mH], 32 [mH]인 코일이 결합하는 경우, 상호 인덕턴스[mH]는? (단, 결합계수 $K = 1$이다)"
+  choices:
+    - "16"
+    - "24"
+    - "40"
+    - "256"
+  passage: 2025-local9-cs-elec-machines-5
+  passageOnly: true
+format: choice
+answer:
+  value: "16"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "상호 인덕턴스와 결합계수"
+    course2015: 전기기기
+related: []
+hint: "누설자속이 없을 때 상호 인덕턴스가 두 자기 인덕턴스와 어떤 관계인지 떠올려 본다."
+firstIdea: "$M = K\\sqrt{L_1 L_2}$에 값을 넣는다."
+steps:
+  - title: "공식을 세운다"
+    body: "$M = K\\sqrt{L_1 L_2}$"
+    why: "누설자속이 없으면($K=1$) 상호 인덕턴스는 최댓값 $\\sqrt{L_1L_2}$가 된다."
+  - title: "값을 대입한다"
+    body: "$M = \\sqrt{8 \\times 32} = \\sqrt{256} = 16$ [mH]이다. 답은 ①이다."
+    why: "제곱근을 빠뜨리면 256이 되어 ④를 고르게 된다."
+pitfalls:
+  - "제곱근을 씌우지 않고 곱 256을 답하는 것."
+  - "두 값의 합 40을 답하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

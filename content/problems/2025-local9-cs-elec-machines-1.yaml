@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.098, 0.502, 0.313]
+problem:
+  body: "직류기에서 정류를 양호하게 하는 방법에 대한 설명으로 옳은 것만을 모두 고르면? ㄱ. 보극을 설치한다. ㄴ. 정류주기를 작게 한다. ㄷ. 브러시의 접촉저항을 작게 한다. ㄹ. 리액턴스전압과 반대의 전압을 정류중인 코일에 유도시켜 역기전력을 없앤다."
+  choices:
+    - "ㄱ, ㄷ"
+    - "ㄱ, ㄹ"
+    - "ㄴ, ㄷ"
+    - "ㄴ, ㄹ"
+  passage: 2025-local9-cs-elec-machines-1
+  passageOnly: true
+format: choice
+answer:
+  value: "ㄱ, ㄹ"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "직류기 정류 개선"
+    course2015: 전기기기
+related: []
+hint: "정류를 방해하는 것은 정류 코일에 생기는 리액턴스전압 $e_L = L\\dfrac{2I_c}{T_c}$이다. 이 전압을 줄이거나 상쇄하는 방법이 좋은 방법이다."
+firstIdea: "리액턴스전압 식에서 정류주기 $T_c$가 분모에 있다는 점과, 저항정류에는 접촉저항이 커야 한다는 점을 확인한다."
+steps:
+  - title: "리액턴스전압을 줄이는 조건을 본다"
+    body: "$e_L = L\\dfrac{2I_c}{T_c}$이므로 인덕턴스 $L$은 작게, 정류주기 $T_c$는 크게 해야 한다. ㄴ은 반대이므로 틀렸다."
+    why: "$e_L$이 클수록 정류 끝에서 불꽃이 생기기 쉽다."
+  - title: "상쇄하는 방법과 저항정류를 본다"
+    body: "보극은 정류 코일에 리액턴스전압과 반대 방향의 전압을 유도해 상쇄한다(전압정류). ㄱ과 ㄹ은 옳다. 저항정류는 접촉저항이 큰 탄소 브러시를 쓰므로 ㄷ은 틀렸다. 답은 ②이다."
+    why: "접촉저항이 크면 단락전류가 억제되어 정류가 좋아진다."
+pitfalls:
+  - "브러시는 전류가 잘 흘러야 좋다고 생각해 접촉저항을 작게 고르는 것."
+  - "정류주기를 작게 해야 빨리 정류된다고 착각하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

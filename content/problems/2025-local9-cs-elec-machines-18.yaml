@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 18
+paperType: b
+paperPage: 3
+paperCrop: [0.500, 0.046, 0.990, 0.214]
+problem:
+  body: "이상적인 단상변압기의 1차측에 60 [Hz], 300 [V]의 전압을 인가하였을 때에 2차측 전압은 200 [V]였다. 1차측 전압이 120 [Hz], 600 [V]로 변화할 때, 2차측 전압[V]과 이 때의 자속은 몇 배가 되는지 바르게 연결한 것은? (선택지는 2차측 전압[V], 자속 순서)"
+  choices:
+    - "200, 1배"
+    - "200, 2배"
+    - "400, 1배"
+    - "400, 2배"
+  passage: 2025-local9-cs-elec-machines-18
+  passageOnly: true
+format: choice
+answer:
+  value: "400, 1배"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "변압기 유도기전력"
+    course2015: 전기기기
+related: []
+hint: "2차 전압은 권수비로, 자속은 $V/f$로 정해진다."
+firstIdea: "$E = 4.44fN\\Phi_m$에서 전압과 주파수가 함께 2배가 되는 상황이다."
+steps:
+  - title: "2차 전압을 구한다"
+    body: "권수비 $a = 300/200 = 1.5$는 변하지 않으므로 $V_2 = 600/1.5 = 400$ V."
+    why: "이상 변압기의 전압비는 권수비와 같다."
+  - title: "자속을 비교한다"
+    body: "$\\Phi_m = \\dfrac{V_1}{4.44 f N_1} \\propto \\dfrac{V_1}{f}$. $600/120 = 300/60 = 5$이므로 자속은 1배다. 답은 ③이다."
+    why: "$V/f$가 일정하면 자속이 일정하다."
+pitfalls:
+  - "전압이 2배가 되니 자속도 2배라고 보는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-machines, part: elective}
+number: 6
+paperType: b
+paperPage: 1
+paperCrop: [0.500, 0.453, 0.990, 0.567]
+problem:
+  body: "3상 6,600 [V], 60 [Hz]인 동기발전기의 회전자가 동기속도 900 [rpm]으로 회전하고 있다. 이 동기발전기의 극수는?"
+  choices:
+    - "8"
+    - "10"
+    - "11"
+    - "15"
+  passage: 2025-local9-cs-elec-machines-6
+  passageOnly: true
+format: choice
+answer:
+  value: "8"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "동기속도와 극수"
+    course2015: 전기기기
+related: []
+hint: "동기속도는 주파수와 극수만으로 정해진다. 전압 값은 필요 없다."
+firstIdea: "$N_s = \\dfrac{120f}{p}$를 극수 $p$에 대해 푼다."
+steps:
+  - title: "동기속도 식을 쓴다"
+    body: "$N_s = \\dfrac{120f}{p}$에서 $p = \\dfrac{120f}{N_s}$이다."
+    why: "한 쌍의 극을 지날 때 전기적으로 한 주기가 된다."
+  - title: "값을 대입한다"
+    body: "$p = \\dfrac{120 \\times 60}{900} = 8$극이다. 답은 ①이다."
+    why: "6,600 V는 극수 계산에 쓰이지 않는 조건이다."
+pitfalls:
+  - "극쌍수 $60 \\times 60 / 900 = 4$를 극수로 답하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기기기 B책형 행(연번 20)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 3·4·5·8·12·13·16·20번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
