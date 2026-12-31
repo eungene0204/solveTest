@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 2
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.317, 0.496, 0.545]
+problem:
+  body: "다음 회로에서 저항 2 [Ω]의 소비전력[W]은? (20 V 전압원과 12 Ω이 직렬인 가지, 2 Ω, 위쪽 방향 3 A 전류원이 병렬)"
+  choices:
+    - "32"
+    - "50"
+    - "72"
+    - "98"
+  passage: 2025-local9-cs-elec-theory-2
+  passageOnly: true
+format: choice
+answer:
+  value: "32"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "마디 해석법과 소비전력"
+    course2015: 전기이론
+related: []
+hint: "전압원과 전류원이 함께 있으면 2 Ω 양단의 마디 전압 하나를 미지수로 두고 전류의 합을 쓴다."
+firstIdea: "2 Ω 위쪽 마디의 전압을 $V$로 두고 키르히호프의 전류 법칙을 적용한다."
+steps:
+  - title: "마디 방정식을 세운다"
+    body: "아래 선을 기준으로 $\\dfrac{V-20}{12}+\\dfrac{V}{2}=3$이다. 이를 풀면 $V=8$ V이다."
+    why: "마디에서 저항 가지로 나가는 전류의 합이 전류원이 넣는 전류와 같다."
+  - title: "전력을 구한다"
+    body: "$P=\\dfrac{V^2}{R}=\\dfrac{8^2}{2}=32$ W이다. 답은 ①이다."
+    why: "2 Ω 양단 전압이 곧 마디 전압이다."
+pitfalls:
+  - "두 전원이 만드는 전력을 따로 계산해 더하는 것."
+  - "전류원의 3 A가 모두 2 Ω으로 흐른다고 보는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 3
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.622, 0.496, 0.924]
+problem:
+  body: "전압 $E$ [V]인 2개의 직류전원과 정전용량 $C$ [F]인 2개의 커패시터를 연결한 (가)회로, (나)회로가 있다. (가)는 두 전원과 두 커패시터가 모두 병렬이고, (나)는 직렬로 연결한 두 전원에 직렬로 연결한 두 커패시터를 접속한 회로이다. 각 회로의 총 정전에너지 $W_1$, $W_2$의 비 $\\frac{W_1}{W_2}$는?"
+  choices:
+    - "1/3"
+    - "1/2"
+    - "1"
+    - "3/2"
+  passage: 2025-local9-cs-elec-theory-3
+  passageOnly: true
+format: choice
+answer:
+  value: "1"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "커패시터의 정전에너지"
+    course2015: 전기이론
+related: []
+hint: "커패시터 하나에 저장되는 에너지는 $\\dfrac12CV^2$이다. 회로마다 커패시터 하나에 걸리는 전압을 먼저 구한다."
+firstIdea: "전원을 병렬로 연결하면 전압이 그대로이고, 직렬로 연결하면 전압이 더해진다."
+steps:
+  - title: "커패시터 하나의 전압을 구한다"
+    body: "(가)는 모두 병렬이므로 각 커패시터에 $E$가 걸린다. (나)는 전원 전압 $2E$를 같은 용량의 두 커패시터가 나누어 각각 $E$가 걸린다."
+    why: "직렬 커패시터는 전하량이 같으므로 용량이 같으면 전압도 같다."
+  - title: "에너지의 비를 구한다"
+    body: "$W_1=2\\times\\dfrac12CE^2=CE^2$, $W_2=2\\times\\dfrac12CE^2=CE^2$이므로 비는 1이다. 답은 ③이다."
+    why: "커패시터별 전압과 용량이 두 회로에서 모두 같다."
+pitfalls:
+  - "(가)에서 병렬 전원의 전압을 $2E$로 더하는 것."
+  - "(나)에서 커패시터 하나에 $2E$가 걸린다고 보는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 12
+paperType: b
+paperPage: 3
+paperCrop: [0.012, 0.512, 0.496, 0.782]
+problem:
+  body: "그림 (가)의 단자 $a$, $b$에 대한 테브난 등가회로가 그림 (나)이다. 전압 $V_{th}$ [V]와 저항 $R_{th}$ [Ω]의 합 $(V_{th}+R_{th})$은? ((가)는 3 A 전류원, $a$–$b$ 사이의 4 Ω과 6 Ω 병렬, 4 Ω이 직렬. (나)의 부하는 6 Ω)"
+  choices:
+    - "14"
+    - "16"
+    - "18"
+    - "20"
+  passage: 2025-local9-cs-elec-theory-12
+  passageOnly: true
+format: choice
+answer:
+  value: "16"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "테브난 등가회로"
+    course2015: 전기이론
+related: []
+hint: "(나)에서 6 Ω은 테브난 등가회로에 연결한 부하이다. (가)에서도 그 저항을 떼어 내고 생각한다."
+firstIdea: "6 Ω을 뗀 상태에서 $a$–$b$의 개방전압을 구하고, 전류원을 개방해 등가저항을 구한다."
+steps:
+  - title: "개방전압을 구한다"
+    body: "6 Ω을 떼면 3 A가 모두 $a$–$b$ 사이의 4 Ω으로 흐르므로 $V_{th}=3\\times4=12$ V이다."
+    why: "전류원 때문에 직렬 고리의 전류는 3 A로 정해진다."
+  - title: "등가저항을 구한다"
+    body: "전류원을 개방하면 오른쪽 4 Ω은 끊어진 경로에 놓여 $R_{th}=4$ Ω이다. 합은 16이므로 답은 ②이다."
+    why: "독립 전류원의 내부저항은 무한대이다."
+pitfalls:
+  - "6 Ω을 포함한 채로 $a$–$b$ 전압을 구하는 것."
+  - "직렬로 놓인 다른 4 Ω까지 더해 $R_{th}=8$ Ω으로 두는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

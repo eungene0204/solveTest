@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.1, 0.496, 0.236]
+problem:
+  body: "전류 $i(t)=10+10\\sqrt2\\sin(\\omega t-\\frac{\\pi}{6})-5\\sqrt2\\sin(3\\omega t-\\frac{\\pi}{3})$ [A]의 실횻값 [A]은?"
+  choices:
+    - "$10-5\\sqrt2$"
+    - "10"
+    - "15"
+    - "$15+10\\sqrt2$"
+  passage: 2025-local9-cs-elec-theory-1
+  passageOnly: true
+format: choice
+answer:
+  value: "15"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "비정현파의 실횻값"
+    course2015: 전기이론
+related: []
+hint: "주파수가 다른 성분이 섞인 파형의 실횻값은 각 성분의 실횻값을 제곱해 더한 뒤 제곱근을 취한다."
+firstIdea: "직류분, 기본파, 3고조파의 실횻값을 따로 구한다. 정현파의 실횻값은 최댓값을 $\\sqrt2$로 나눈 값이다."
+steps:
+  - title: "성분별 실횻값을 구한다"
+    body: "직류분은 10 A, 기본파는 $10\\sqrt2/\\sqrt2=10$ A, 3고조파는 $5\\sqrt2/\\sqrt2=5$ A이다."
+    why: "실횻값은 크기만 보므로 위상각과 앞의 음의 부호는 영향을 주지 않는다."
+  - title: "제곱합의 제곱근을 구한다"
+    body: "$I=\\sqrt{10^2+10^2+5^2}=\\sqrt{225}=15$ A이다. 답은 ③이다."
+    why: "서로 다른 주파수 성분의 곱은 한 주기 평균이 0이 되기 때문이다."
+pitfalls:
+  - "성분의 실횻값을 그대로 더하거나 빼는 것."
+  - "직류분까지 $\\sqrt2$로 나누는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

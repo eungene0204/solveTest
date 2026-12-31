@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 9
+paperType: b
+paperPage: 2
+paperCrop: [0.5, 0.394, 0.988, 0.531]
+problem:
+  body: "내부저항 15 [Ω], 인덕턴스 20 [mH]인 코일의 양단 전압은 $v(t)=250\\cos(\\omega t)$ [V]이고, 코일에 흐르는 전류는 $i(t)=10\\cos(\\omega t-53.13^\\circ)$ [A]이다. 이때 각주파수 $\\omega$ [rad/s]는?"
+  choices:
+    - "1"
+    - "10"
+    - "100"
+    - "1,000"
+  passage: 2025-local9-cs-elec-theory-9
+  passageOnly: true
+format: choice
+answer:
+  value: "1,000"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "R-L 직렬회로의 임피던스"
+    course2015: 전기이론
+related: []
+hint: "전압과 전류의 최댓값 비가 임피던스의 크기이고, 위상차가 임피던스의 각이다."
+firstIdea: "임피던스를 구해 허수부를 $\\omega L$과 같게 둔다."
+steps:
+  - title: "임피던스를 구한다"
+    body: "$|Z|=250/10=25$ Ω, 각은 $53.13^\\circ$이므로 $Z=25(0.6+j0.8)=15+j20$ Ω이다."
+    why: "전류가 전압보다 뒤지는 만큼이 임피던스의 양의 각이다."
+  - title: "각주파수를 구한다"
+    body: "$\\omega L=20$에서 $\\omega=20/0.02=1{,}000$ rad/s이다. 답은 ④이다."
+    why: "실수부 15 Ω이 내부저항과 일치하는 것으로 검산할 수 있다."
+pitfalls:
+  - "20 mH를 0.2 H나 20 H로 바꾸는 것."
+  - "리액턴스를 25 Ω으로 두는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -78,4 +78,5 @@
 - [x] 2025 재난관리론 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-disaster-mgmt.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 19번은 2025-08-19 시행 개정(60일→120일)을 풀이에 안내. 다음은 정답표 연번 19 재배학개론
 - [x] 2025 재배학개론 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-cultivation.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 전 과목 zip은 `.cache/local9-2025-zip/download.zip`(게시글 4738). 다음은 정답표 연번 20
 - [x] 2025 전기기기 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-elec-machines.pdf`(3쪽, 공식 zip에서 추출), `part: elective`. 다음은 정답표 연번 21
+- [x] 2025 전기이론 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-elec-theory.pdf`(4쪽, 공식 zip에서 추출), `part: elective`. 다음은 정답표 연번 22
 - [ ] 2025 나머지 전문과목, 그 뒤 2024년도 이전

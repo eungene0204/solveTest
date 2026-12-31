@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 7
+paperType: b
+paperPage: 2
+paperCrop: [0.012, 0.46, 0.496, 0.797]
+problem:
+  body: "저항 $R$과 유도성 리액턴스 $X$로 이루어진 Y 결선된 평형 3상부하(역률 0.8)를 선간전압이 $V_L=220$ [V]인 평형 3상 교류전원에 연결할 때, 선전류는 $I_L=22/\\sqrt3$ [A]이다. 이때 저항 $R$ [Ω]과 리액턴스 $X$ [Ω]는? (단, 전압과 전류는 실횻값)"
+  choices:
+    - "$R=6$, $X=8$"
+    - "$R=6$, $X=10$"
+    - "$R=8$, $X=6$"
+    - "$R=8$, $X=10$"
+  passage: 2025-local9-cs-elec-theory-7
+  passageOnly: true
+format: choice
+answer:
+  value: "$R=8$, $X=6$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "평형 3상 Y결선"
+    course2015: 전기이론
+related: []
+hint: "Y 결선에서는 상전압이 선간전압의 $1/\\sqrt3$이고 상전류가 선전류와 같다."
+firstIdea: "한 상의 임피던스 크기를 구한 뒤 역률로 저항분과 리액턴스분을 나눈다."
+steps:
+  - title: "한 상의 임피던스 크기를 구한다"
+    body: "$|Z|=\\dfrac{V_p}{I_p}=\\dfrac{220/\\sqrt3}{22/\\sqrt3}=10$ Ω이다."
+    why: "3상 회로는 한 상만 떼어 단상처럼 계산한다."
+  - title: "저항과 리액턴스를 나눈다"
+    body: "$R=|Z|\\cos\\theta=8$ Ω, $X=|Z|\\sin\\theta=6$ Ω이다. 답은 ③이다."
+    why: "역률 0.8이면 $\\sin\\theta=0.6$이다."
+pitfalls:
+  - "선간전압 220 V를 그대로 상전압으로 쓰는 것."
+  - "$R$과 $X$의 값을 서로 바꾸는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

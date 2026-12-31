@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 13
+paperType: b
+paperPage: 3
+paperCrop: [0.5, 0.046, 0.988, 0.267]
+problem:
+  body: "두 코일 $L_1$, $L_2$의 자기인덕턴스가 각각 2 [H], 5 [H]이고, 상호인덕턴스 $M=1$ [H]이다. 두 코일을 직렬로 연결하고(점은 두 코일 모두 전류가 들어가는 쪽) 합성코일 양단 $a$, $b$에서 측정한 전압이 90 [V]일 때, 코일 $L_2$ 양단에 걸리는 전압[V]은? (단, 전압과 전류는 실횻값)"
+  choices:
+    - "30"
+    - "50"
+    - "60"
+    - "90"
+  passage: 2025-local9-cs-elec-theory-13
+  passageOnly: true
+format: choice
+answer:
+  value: "60"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "상호유도 직렬 결합"
+    course2015: 전기이론
+related: []
+hint: "점의 위치로 가동 결합인지 차동 결합인지 먼저 판단한다. 각 코일 전압에도 상호유도분이 들어간다."
+firstIdea: "$L_2$ 양단의 유효 인덕턴스는 $L_2\\pm M$이고 직렬이므로 전압은 유효 인덕턴스에 비례한다."
+steps:
+  - title: "결합 방향을 판단한다"
+    body: "전류가 두 코일 모두 점이 있는 단자로 들어가므로 가동 결합이다. 각 코일의 유효 인덕턴스는 $L_1+M=3$ H, $L_2+M=6$ H이다."
+    why: "가동 결합에서는 상호유도 전압이 자기유도 전압과 같은 방향이다."
+  - title: "전압을 나눈다"
+    body: "$V_2=90\\times\\dfrac{6}{3+6}=60$ V이다. 답은 ③이다."
+    why: "두 코일에 같은 전류가 흐르므로 전압은 유효 인덕턴스에 비례한다."
+pitfalls:
+  - "상호인덕턴스를 빼고 $2:5$로 나누는 것."
+  - "차동 결합으로 판단해 $L-M$을 쓰는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

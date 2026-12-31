@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 11
+paperType: b
+paperPage: 3
+paperCrop: [0.012, 0.046, 0.496, 0.32]
+problem:
+  body: "$\\dot Z_1=8+j6$ [Ω]과 $\\dot Z_2=24+j18$ [Ω]을 각각 Y, Δ로 구성한 후 평형 3상 전원과 연결하였다. 선간전압이 $V_L=100\\sqrt3$ [V]일 때, 선전류 $I_L$ [A]은? (단, 전압과 전류는 실횻값)"
+  choices:
+    - "20"
+    - "24"
+    - "28"
+    - "30"
+  passage: 2025-local9-cs-elec-theory-11
+  passageOnly: true
+format: choice
+answer:
+  value: "20"
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "Y·Δ 병렬부하의 선전류"
+    course2015: 전기이론
+related: []
+hint: "Δ 부하를 등가 Y 부하로 바꾸면 임피던스가 3분의 1이 된다."
+firstIdea: "두 부하를 모두 Y로 놓고 한 상의 전류를 구한다."
+steps:
+  - title: "부하를 등가 Y로 바꾼다"
+    body: "Δ 부하의 등가 Y 임피던스는 $\\dot Z_2/3=8+j6$ Ω이다. 상전압은 $100\\sqrt3/\\sqrt3=100$ V이다."
+    why: "평형 부하의 Δ→Y 변환은 임피던스를 3으로 나눈다."
+  - title: "선전류를 합한다"
+    body: "각 부하의 전류는 $100/10=10$ A이고 위상이 같으므로 $I_L=20$ A이다. 답은 ①이다."
+    why: "두 임피던스의 각이 같아 크기를 바로 더할 수 있다."
+pitfalls:
+  - "Δ 부하의 임피던스를 바꾸지 않고 상전압 100 V를 적용하는 것."
+  - "Δ 부하의 상전류를 선전류로 착각하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

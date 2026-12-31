@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 4
+paperType: b
+paperPage: 1
+paperCrop: [0.5, 0.046, 0.988, 0.232]
+problem:
+  body: "진공 중에 무한히 긴 두 평행 직선도선의 간격이 2 [cm]이고, 각각 4 [A]와 2 [A]의 전류가 서로 반대 방향으로 흐르고 있다. 두 도선 간에 작용하는 단위 길이당 힘 $F$ [N/m]의 크기와 종류를 바르게 연결한 것은? (단, 진공 중 투자율 $\\mu_0=4\\pi\\times10^{-7}$ [H/m])"
+  choices:
+    - "$8\\times10^{-5}$, 반발력"
+    - "$4\\times10^{-4}$, 흡인력"
+    - "$8\\times10^{-4}$, 반발력"
+    - "$4\\times10^{-3}$, 흡인력"
+  passage: 2025-local9-cs-elec-theory-4
+  passageOnly: true
+format: choice
+answer:
+  value: "$8\\times10^{-5}$, 반발력"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "평행 도선 사이의 힘"
+    course2015: 전기이론
+related: []
+hint: "한 도선이 만드는 자계 속에서 다른 도선이 힘을 받는다. 거리는 m 단위로 바꾼다."
+firstIdea: "$F=\\dfrac{\\mu_0I_1I_2}{2\\pi d}$에 $d=0.02$ m를 넣고, 전류의 방향으로 힘의 종류를 정한다."
+steps:
+  - title: "힘의 크기를 계산한다"
+    body: "$F=\\dfrac{2\\times10^{-7}\\times4\\times2}{0.02}=8\\times10^{-5}$ N/m이다."
+    why: "$\\mu_0/2\\pi=2\\times10^{-7}$을 쓰면 계산이 간단하다."
+  - title: "힘의 방향을 정한다"
+    body: "두 전류가 반대 방향이므로 서로 밀어내는 반발력이다. 답은 ①이다."
+    why: "두 도선 사이에서 자계가 서로 더해져 바깥쪽으로 힘이 생긴다."
+pitfalls:
+  - "2 cm를 2 m로 넣거나 0.2 m로 바꾸는 것."
+  - "같은 방향 전류와 반대 방향 전류의 힘 방향을 바꾸는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

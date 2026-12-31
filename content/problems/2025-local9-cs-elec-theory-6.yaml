@@ -1,0 +1,56 @@
+exam: {year: 2025, kind: local9, subject: cs-elec-theory, part: elective}
+number: 6
+paperType: b
+paperPage: 2
+paperCrop: [0.012, 0.046, 0.496, 0.267]
+problem:
+  body: "다음 회로에서 단자 $a$, $b$에서 바라본 합성 임피던스 $\\dot Z_{ab}$ [Ω]는? (3 Ω, 4 Ω과 $j2$ Ω의 병렬, $-j5$ Ω이 직렬)"
+  choices:
+    - "$3.8-j3.4$"
+    - "$3.8+j3.4$"
+    - "$4.6-j4.2$"
+    - "$4.6+j4.2$"
+  passage: 2025-local9-cs-elec-theory-6
+  passageOnly: true
+format: choice
+answer:
+  value: "$3.8-j3.4$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "직·병렬 합성 임피던스"
+    course2015: 전기이론
+related: []
+hint: "병렬 부분을 먼저 하나의 복소수로 만든 뒤 직렬 성분을 더한다."
+firstIdea: "4 Ω과 $j2$ Ω의 병렬 합성은 곱을 합으로 나눈 뒤 분모를 실수화한다."
+steps:
+  - title: "병렬 부분을 합성한다"
+    body: "$\\dfrac{4\\times j2}{4+j2}=\\dfrac{j8(4-j2)}{20}=0.8+j1.6$ Ω이다."
+    why: "분모의 켤레를 곱하면 분모가 $4^2+2^2=20$인 실수가 된다."
+  - title: "직렬 성분을 더한다"
+    body: "$\\dot Z_{ab}=3+(0.8+j1.6)-j5=3.8-j3.4$ Ω이다. 답은 ①이다."
+    why: "3 Ω과 $-j5$ Ω은 병렬 부분과 직렬이다."
+pitfalls:
+  - "4 Ω과 $j2$ Ω의 병렬을 $4+j2$로 더하는 것."
+  - "분모를 실수화할 때 허수부 부호를 틀리는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전기이론 B책형 행(연번 21)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검했고, 2·12·19번 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
