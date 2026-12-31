@@ -1,3 +1,4 @@
+- 2026-12-31 | 실패 원인: 문항 YAML에 `difficulty: advanced`를 적었는데 `npm test`·`check`는 통과하고 `build:preview`에서야 실패함(2025 지방직 재난관리론 19번) → 재발 방지: 난이도는 `basic`·`standard`·`hard`만 쓴다. | 검색어: difficulty, advanced, 검사 실패
 - 2026-12-31 | 실패 원인: law.go.kr `법령/<이름>` 페이지에서 `lsiSeq=` 정규식으로 일련번호를 못 찾음(값이 `name="lsiSeq" value="…"` 숨은 입력에 있음) → 재발 방지: 숨은 입력의 `lsiSeq`·`efYd` 값을 읽어 `LSW/lsInfoR.do`에 POST한다. | 검색어: law.go.kr, lsiSeq, 법령 조문 받기
 - 2026-12-31 | 실패 원인: 2025 지방직 9급 기계일반을 `src/lib/exams.ts`에 등록하지 않은 채 공개해 `build:preview`가 '등록되지 않은 회차'로 실패함(`npm test`·`check`는 통과) → 재발 방지: 새 과목은 YAML 생성 전에 `exams.ts`의 해당 연도·과목 항목이 있는지 확인한다. | 검색어: 등록되지 않은 회차, exams.ts, local9
 - 2026-12-30 | 실패 원인: 9급 크롭 생성기가 번호만 따로 떨어진 글줄("2.")을 문항 시작으로 못 잡았고, macOS sed의 `\b`가 동작하지 않아 하단 한계 0.93이 그대로 남아 단 끝 문항이 잘릴 뻔함(2025 지방직 지방세법) → 재발 방지: 시작 정규식은 `\d+\.( |$)`, 하단 한계는 sed 치환 뒤 crop 좌표 출력으로 반영을 확인한다. | 검색어: 9급, 크롭 생성, sed 단어 경계
