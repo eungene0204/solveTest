@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-general, part: elective}
+number: 8
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.044, 0.992, 0.153]
+problem:
+  body: "두께 10 mm인 연강판을 두께 8 mm로 압연할 때 압하율[%]은?"
+  choices:
+    - "10"
+    - "20"
+    - "30"
+    - "40"
+  passage: 2025-local9-cs-mech-general-8
+  passageOnly: true
+format: choice
+answer:
+  value: "20"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "압연"
+    course2015: 기계일반
+related: []
+hint: "압하율은 줄어든 두께를 어느 두께에 대한 비율로 나타내는지가 핵심이다."
+firstIdea: "압연 전후 두께의 차를 먼저 구한다."
+steps:
+  - title: "압하율의 정의를 쓴다"
+    body: "압하율은 $\\dfrac{H_0-H_1}{H_0}\\times100$ [%]이며 $H_0$는 압연 전, $H_1$은 압연 후 두께이다."
+    why: "변형의 크기는 원래 두께를 기준으로 비교한다."
+  - title: "값을 대입한다"
+    body: "$\\dfrac{10-8}{10}\\times100=20$ %이다. 정답은 ②이다."
+    why: "두께 감소량 2 mm를 처음 두께 10 mm로 나눈다."
+pitfalls:
+  - "감소량을 압연 후 두께 8 mm로 나누는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계일반 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출과 19번 숨은 본문 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

@@ -1,0 +1,51 @@
+exam: {year: 2025, kind: local9, subject: cs-mech-general, part: elective}
+number: 3
+paperType: b
+paperPage: 1
+paperCrop: [0.015, 0.336, 0.497, 0.468]
+problem:
+  body: "지름 20 mm인 환봉을 회전속도 300 rpm으로 선삭할 때 절삭속도 [m/min]는?"
+  choices:
+    - "$6\\pi$"
+    - "$10\\pi$"
+    - "$12\\pi$"
+    - "$18\\pi$"
+  passage: 2025-local9-cs-mech-general-3
+  passageOnly: true
+format: choice
+answer:
+  value: "$6\\pi$"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "절삭속도"
+    course2015: 기계일반
+related: []
+hint: "절삭속도는 공작물 표면의 한 점이 1분 동안 지나가는 거리이다."
+firstIdea: "한 바퀴에 지나는 거리를 먼저 구하고 단위를 m로 바꾼다."
+steps:
+  - title: "절삭속도 식을 세운다"
+    body: "$V=\\dfrac{\\pi DN}{1000}$ [m/min]이며 $D$는 mm, $N$은 rpm이다."
+    why: "원둘레에 분당 회전수를 곱하면 분당 이동 거리가 되고, 1000으로 나누어 mm를 m로 바꾼다."
+  - title: "값을 넣는다"
+    body: "$V=\\dfrac{\\pi\\times20\\times300}{1000}=6\\pi$ [m/min]이다. 정답은 ①이다."
+    why: "주어진 지름과 회전수를 그대로 대입하면 된다."
+pitfalls:
+  - "지름 대신 반지름을 넣거나, 1000으로 나누는 단위 환산을 빠뜨리는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 기계일반 B책형 행과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 문항 크롭만으로 먼저 재풀이(20문항 일치)한 뒤 숨은 본문과 풀이를 점검함. 힌트·첫 발상의 답 노출과 19번 숨은 본문 지적을 반영함."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 20쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
