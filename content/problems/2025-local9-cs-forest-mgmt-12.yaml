@@ -1,0 +1,58 @@
+exam: {year: 2025, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 12
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.17, 0.497, 0.38]
+problem:
+  body: "원구단면적 0.12 m², 중앙단면적 0.07 m², 말구직경 0.2 m, 재장 4 m인 벌채목에서 가장 적은 재적이 산출되는 구적식은? (단, π=3.14이다)"
+  choices:
+    - "Huber식"
+    - "Smalian식"
+    - "Newton식"
+    - "국산재의 말구직경자승법"
+  passage: 2025-local9-cs-forest-mgmt-12
+  passageOnly: true
+format: choice
+answer:
+  value: "국산재의 말구직경자승법"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "구적식별 재적 비교"
+    course2015: 임업경영
+related: []
+hint: "네 식으로 각각 재적을 계산해 비교한다."
+firstIdea: "말구단면적을 먼저 구한다."
+steps:
+  - title: "말구단면적을 구한다"
+    body: "$g_u=3.14\\times0.1^2=0.0314$ m²이다."
+    why: "직경이 0.2 m이므로 반지름은 0.1 m이다."
+  - title: "세 단면적식을 계산한다"
+    body: "Huber $0.07\\times4=0.28$, Smalian $\\dfrac{0.12+0.0314}{2}\\times4=0.3028$, Newton $\\dfrac{0.12+4\\times0.07+0.0314}{6}\\times4=0.2876$ m³이다."
+    why: "식마다 쓰는 단면적이 다르다."
+  - title: "말구직경자승법과 비교한다"
+    body: "재장 6 m 미만이므로 $0.2^2\\times4=0.16$ m³이다. 가장 적으므로 정답은 ④이다."
+    why: "말구직경만 쓰므로 굵은 원구 쪽 부피가 반영되지 않는다."
+pitfalls:
+  - "말구직경 0.2를 반지름으로 써서 단면적을 4배로 구하는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 임업경영 B책형 행(연번 16)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문·풀이를 문항 크롭과 법령·서식 원문(law.go.kr 현행, 2026-12-31 조회)에 대조. 4·5·6·9·13·14·16·17번 서술 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이. 5번을 뺀 19문항이 일치했고, 5번은 별지 제1호 서식 원문 대조로 ④ 확인. 7번은 표준 시장가역산식 값(466.7만 원)이 선지에 없음을 지적."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 19쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

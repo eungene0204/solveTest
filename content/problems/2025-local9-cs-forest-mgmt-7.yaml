@@ -1,0 +1,49 @@
+exam: {year: 2025, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 7
+paperType: b
+paperPage: 1
+paperCrop: [0.503, 0.313, 0.992, 0.443]
+problem:
+  body: "벌기 이상의 삼나무림에서 100 m³ 임목을 산주가 직영으로 생산하고자 한다. 원목의 단위재적당 시장가격은 14만 원/m³, 총비용은 700만 원, 투하자본회수기간 4개월, 월이율 5 %일 때 임목평가액[만 원]은?"
+  choices:
+    - "450"
+    - "500"
+    - "560"
+    - "620"
+  passage: 2025-local9-cs-forest-mgmt-7
+  passageOnly: true
+format: choice
+answer:
+  value: "560"
+  choice: 3
+status: draft
+difficulty: standard
+concepts:
+  - label: "시장가역산에 의한 임목평가"
+    course2015: 임업경영
+related: []
+hint: "원목 매출에서 생산비와 그 이자를 뺀다."
+firstIdea: "비용에 회수기간 동안의 이자를 어떻게 붙이는지 본다."
+steps:
+  - title: "매출과 이자를 구한다"
+    body: "매출은 $14\\times100=1{,}400$만 원이고, 비용 700만 원의 4개월 단리 이자는 $700\\times0.05\\times4=140$만 원이다."
+    why: "직영 생산이므로 기업이익은 따로 두지 않는다."
+  - title: "공식 정답의 계산을 확인한다"
+    body: "$1{,}400-700\\times1.2=560$만 원으로, 공식 정답은 ③이다. 매출을 $1.2$로 할인하는 일반 시장가역산식 $1{,}400/1.2-700$은 약 466.7만 원이어서 선지에 없다."
+    why: "두 식은 이자를 붙이는 대상이 다르다."
+pitfalls:
+  - "매출과 비용의 차액에 이율을 적용하는 방식을 확인하지 않고 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 임업경영 B책형 행(연번 16)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문·풀이를 문항 크롭과 법령·서식 원문(law.go.kr 현행, 2026-12-31 조회)에 대조. 4·5·6·9·13·14·16·17번 서술 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "재풀이에서 표준 시장가역산식 값(466.7만 원)이 선지에 없고 공식 정답 560만 원은 A−B(1+lp) 식을 써야 함을 확인."
+changelog: []

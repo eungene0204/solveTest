@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 11
+paperType: b
+paperPage: 2
+paperCrop: [0.015, 0.044, 0.497, 0.167]
+problem:
+  body: "매년 연말에 r원씩 n년간 얻을 수 있는 이자의 전가합계식은? (단, K는 전가합계, P는 백분율로 표시한 이율이다)"
+  choices:
+    - "$K=\\dfrac{1.0P^n\\times0.0P}{r\\times(1.0P^n-1)}$"
+    - "$K=\\dfrac{r\\times(1.0P^n-1)}{1.0P^n\\times0.0P}$"
+    - "$K=\\dfrac{0.0P}{r\\times(1.0P^n-1)}$"
+    - "$K=\\dfrac{r\\times(1.0P^n-1)}{0.0P}$"
+  passage: 2025-local9-cs-forest-mgmt-11
+  passageOnly: true
+format: choice
+answer:
+  value: "$K=\\dfrac{r\\times(1.0P^n-1)}{1.0P^n\\times0.0P}$"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "연년 이자의 전가합계"
+    course2015: 임업경영
+related: []
+hint: "전가(前價)는 현재가이고 후가(後價)는 미래가이다."
+firstIdea: "연년 수입의 후가합계식을 현재로 할인한다."
+steps:
+  - title: "후가합계를 쓴다"
+    body: "매년 말 $r$원의 $n$년 후가합계는 $\\dfrac{r(1.0P^n-1)}{0.0P}$이다."
+    why: "등비급수의 합이다."
+  - title: "현재가로 바꾼다"
+    body: "$1.0P^n$으로 나누면 $K=\\dfrac{r(1.0P^n-1)}{1.0P^n\\times0.0P}$이다. 정답은 ②이다."
+    why: "전가는 미래 값을 현재로 할인한 것이다."
+pitfalls:
+  - "후가합계식인 ④를 전가합계식으로 고르는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 임업경영 B책형 행(연번 16)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문·풀이를 문항 크롭과 법령·서식 원문(law.go.kr 현행, 2026-12-31 조회)에 대조. 4·5·6·9·13·14·16·17번 서술 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이. 5번을 뺀 19문항이 일치했고, 5번은 별지 제1호 서식 원문 대조로 ④ 확인. 7번은 표준 시장가역산식 값(466.7만 원)이 선지에 없음을 지적."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 19쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개

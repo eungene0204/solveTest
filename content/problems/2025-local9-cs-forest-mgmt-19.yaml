@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-forest-mgmt, part: elective}
+number: 19
+paperType: b
+paperPage: 2
+paperCrop: [0.503, 0.562, 0.992, 0.708]
+problem:
+  body: "계통적 추출법으로 표본점을 추출하려고 한다. 조사 대상 산림면적이 800 ha이고 표본점 추출 간격이 400 m일 때 표본점 개수[개]는?"
+  choices:
+    - "25"
+    - "50"
+    - "275"
+    - "300"
+  passage: 2025-local9-cs-forest-mgmt-19
+  passageOnly: true
+format: choice
+answer:
+  value: "50"
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "계통적 표본추출"
+    course2015: 임업경영
+related: []
+hint: "간격이 가로·세로 같으면 표본점 하나가 대표하는 면적은 간격의 제곱이다."
+firstIdea: "면적 단위를 맞춘다."
+steps:
+  - title: "한 점의 대표 면적을 구한다"
+    body: "$400\\times400=160{,}000$ m², 곧 16 ha이다."
+    why: "1 ha는 10,000 m²이다."
+  - title: "개수를 구한다"
+    body: "$800/16=50$개이다. 정답은 ②이다."
+    why: "전체 면적을 점 하나의 대표 면적으로 나눈다."
+pitfalls:
+  - "간격 400 m로 면적을 바로 나누는 등 단위를 맞추지 않는 실수."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2026-12-31
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 임업경영 B책형 행(연번 16)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude
+    date: 2026-12-31
+    note: "작성과 분리한 새 Claude 맥락이 숨은 본문·풀이를 문항 크롭과 법령·서식 원문(law.go.kr 현행, 2026-12-31 조회)에 대조. 4·5·6·9·13·14·16·17번 서술 지적을 반영함."
+  - step: independent-resolve
+    by: Claude
+    date: 2026-12-31
+    note: "작성 해설·정답표를 보지 않은 새 Claude 맥락이 문항 크롭만으로 재풀이. 5번을 뺀 19문항이 일치했고, 5번은 별지 제1호 서식 원문 대조로 ④ 확인. 7번은 표준 시장가역산식 값(466.7만 원)이 선지에 없음을 지적."
+  - step: mobile-preview
+    by: Claude
+    date: 2026-12-31
+    note: "375px 헤드리스 검사(npm run overflow) 19쪽 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2026-12-31
+    note: 최초 공개
