@@ -50,6 +50,11 @@ steps:
     why: 두 사건의 확률을 더하면 교집합을 두 번 세므로 한 번 빼 준다.
 pitfalls:
   - 교집합을 빼지 않고 $\frac12+\frac25$만 계산하면 ⑤가 나온다.
+choiceNotes:
+  4: |
+    $\mathrm{P}(A\mid B)=\dfrac12$ 을 $\mathrm{P}(B)$ 로 착각하면 $\dfrac12+\dfrac12-\dfrac15=\dfrac45$ 가 된다.
+  5: |
+    교집합을 빼지 않고 $\mathrm{P}(A)+\mathrm{P}(B)=\dfrac12+\dfrac25$ 로 계산하면 $\dfrac9{10}$ 이 된다.
 related: []
 reviews:
   - step: answer-check
@@ -64,6 +69,11 @@ reviews:
     by: Codex
     date: 2026-12-05
     note: Chrome 375px에서 본문·수식·상자와 선택지 폭, 힌트·풀이 접기 및 단계 링크, 공식 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ④·⑤ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-05
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

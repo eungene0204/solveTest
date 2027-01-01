@@ -40,6 +40,9 @@ steps:
     why: 괄호를 고르는 방식마다 같은 항이 하나씩 생기므로 그 계수를 모두 더한다.
 pitfalls:
   - $\binom{5}{2}$만 구하면 $2$를 세 번 곱해 생기는 계수 $2^3$이 빠진다.
+choiceNotes:
+  1: |
+    $2$ 를 고르는 괄호는 세 개인데 $2$ 의 지수를 $x^3$ 을 고른 횟수와 같은 2로 두면 $\binom{5}{2}\times2^2=40$ 이 된다.
 related: []
 reviews:
   - step: answer-check
@@ -54,6 +57,11 @@ reviews:
     by: Codex
     date: 2026-12-05
     note: Chrome 375px에서 본문·수식·상자와 선택지 폭, 힌트·풀이 접기 및 단계 링크, 공식 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ① 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-05
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

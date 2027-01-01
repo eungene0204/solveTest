@@ -46,6 +46,9 @@ steps:
     why: $g(h(x))=x$를 미분하면 $g'(h(x))h'(x)=1$이다.
 pitfalls:
   - $h'(8)$을 구할 때 $g'(8)$이 아니라 $g$의 값이 $8$이 되는 입력에서의 기울기를 써야 한다.
+choiceNotes:
+  3: |
+    $g'(x)=3(e^x-1)^2e^x$ 에서 속함수의 도함수 $e^x$ 를 빠뜨리면 $g'(\ln3)=3\times2^2=12$ 가 되어 $h'(8)=\dfrac{1}{12}$ 이 된다.
 related: []
 reviews:
   - step: answer-check
@@ -64,6 +67,11 @@ reviews:
     by: Codex
     date: 2026-12-05
     note: Chrome 375px에서 본문·수식·선택지 폭, 힌트·풀이 접기와 단계 링크, 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ③ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-05
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
