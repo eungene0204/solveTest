@@ -1,12 +1,13 @@
 // 완료 기준 검사 묶음: npm test, npm run check, 미리보기·배포 빌드 각각 뒤에 375px 검사.
 // 사용법: node scripts/hist/verify-site.mjs <회차> [연도=2026] [--quick]
 //   --quick: 테스트·타입 검사·빌드를 건너뛰고 현재 out/ 만 검사한다.
-// 375px 검사: 1~50번 가로 넘침, 이미지 팝업이 열리고 이미지가 로드되는지, 페이지 오류(favicon 404 제외).
+// 375px 검사: 1~50번 가로 넘침, YAML의 지문 이미지가 본문에 표시되고 로드되는지, 페이지 오류(favicon 404 제외).
 import { execSync } from 'node:child_process';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
 import { extname, join } from 'node:path';
+import { parse } from 'yaml';
 
 const args = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const quick = process.argv.includes('--quick');
@@ -35,7 +36,7 @@ async function check375(label) {
   const b = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' });
   const p = await b.newPage({ viewport: { width: 375, height: 800 } });
   const problems = [];
-  let popups = 0;
+  let images = 0;
   p.on('pageerror', (e) => problems.push(`페이지 오류 ${p.url()}: ${e}`));
   p.on('response', (r) => { if (r.status() >= 400 && !r.url().endsWith('/favicon.ico')) problems.push(`${r.status()} ${r.url()}`); });
   for (let n = 1; n <= 50; n++) {
@@ -43,17 +44,19 @@ async function check375(label) {
     for (const s of await p.$$('summary')) await s.click().catch(() => {});
     const o = await p.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: innerWidth }));
     if (o.sw > o.iw) problems.push(`${n}번 가로 넘침 ${o.sw}>${o.iw}`);
-    const pop = await p.$('.passage-control button');
-    if (pop) {
-      popups++;
-      await pop.click().catch(() => {});
-      await p.waitForTimeout(600);
-      const w = await p.evaluate(() => document.querySelector('dialog img')?.naturalWidth ?? -1);
-      if (w <= 0) problems.push(`${n}번 팝업 이미지 로드 실패(너비 ${w})`);
-    }
+    const pr = parse(readFileSync(join(ROOT, `content/problems/${year}-hist${session}-history-${n}.yaml`), 'utf8')).problem;
+    const want = pr?.passage ? (pr.questionImage ? 2 : 1) : 0;
+    const widths = await p.$$eval('img.problem-passage', (els) => Promise.all(els.map(async (el) => {
+      el.scrollIntoView();
+      await el.decode().catch(() => {});
+      return el.getBoundingClientRect().width > 0 ? el.naturalWidth : 0;
+    })));
+    images += widths.length;
+    if (widths.length !== want) problems.push(`${n}번 지문 이미지 ${widths.length}개(기대 ${want}개)`);
+    if (widths.some((w) => w <= 0)) problems.push(`${n}번 지문 이미지 표시 실패(너비 ${widths.join(',')})`);
   }
   await b.close();
-  console.log(`[${label}] 50문항 검사, 팝업 ${popups}개, 문제 ${problems.length}건`);
+  console.log(`[${label}] 50문항 검사, 지문 이미지 ${images}개, 문제 ${problems.length}건`);
   for (const x of problems) console.log('  -', x);
   return problems.length;
 }
