@@ -58,6 +58,19 @@ choiceNotes:
     $a=4$ 를 넣어 확인하면 $\overline{\mathrm{AB}}=\log_4 64=3$ 이므로 $4$ 가 아니다.
   5: |
     $a=4\sqrt2=2^{\frac52}$ 를 넣어 확인하면 $\overline{\mathrm{AB}}=\log_a 64=\dfrac{12}{5}$ 이므로 $4$ 가 아니다.
+altSolution: |
+  두 곡선은 $y=a^x$ 를 $x$ 축 방향으로 평행이동한 것이다.
+
+  $$
+  \begin{aligned}
+  16a^x&=a^{x+\log_a16}\\
+  \frac14a^x&=a^{x-\log_a4}
+  \end{aligned}
+  $$
+
+  따라서 같은 높이에서 두 곡선의 가로 간격은 항상 $\log_a16+\log_a4=\log_a64$ 이다. $\log_a64=4$ 에서 $a^4=64$, $a=2\sqrt2$ 이다.
+checkMethod: |
+  $a=2\sqrt2=2^{\frac32}$ 이면 두 점의 $x$ 좌표는 $\dfrac23\left(\log_2 7-4\right)$, $\dfrac23\left(\log_2 7+2\right)$ 이다. 차는 $\dfrac23\times6=4$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -76,6 +89,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: 1·2번의 잘못 푼 식을 따라 a값을 재계산하고, 4·5번 값을 대입해 AB가 3, 12/5임을 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-12-01, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

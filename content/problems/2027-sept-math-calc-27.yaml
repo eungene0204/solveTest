@@ -44,6 +44,17 @@ steps:
 pitfalls:
   - |-
     $h(x)=x^2$이라고 보고 $h'(1)=2$로 답하는 실수. $g(f(t))=t^2$은 $t\ge e$에서만 주어졌다.
+altSolution: |
+  $g$ 를 따로 미분하지 않고 푼다. $h(x)=\{t(x)\}^2$ 이고 $t$ 는 $f(t)=f(x)$, $t\ge e$ 를 만족시킨다. $u=\ln t$, $y=\ln x$ 로 두면 $u^3-3u=y^3-3y$ 이다. $x=1$ 에서 $y=0$, $u=\sqrt3$ 이고 양변을 $x$ 로 미분하면 $6\dfrac{du}{dx}=-3$ 이다. $h=e^{2u}$ 이므로
+
+  $$
+  \begin{aligned}
+  h'(1)&=2e^{2\sqrt3}\times\left(-\frac12\right)\\
+  &=-e^{2\sqrt3}
+  \end{aligned}
+  $$
+checkMethod: |
+  계산기로 $h(0.999)$, $h(1.001)$ 을 구해 차를 $0.002$ 로 나누면 약 $-31.9$ 이고, $-e^{2\sqrt3}\approx-31.9$ 와 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -58,6 +69,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

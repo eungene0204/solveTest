@@ -51,6 +51,10 @@ pitfalls:
 choiceNotes:
   3: |
     D에서 지름 A$'$C까지의 거리를 $\dfrac12\overline{\mathrm{CD}}=\sqrt6$ 으로 두면 $\overline{\mathrm{DK}}=\sqrt{6+9}=\sqrt{15}$ 가 되어 $3\sqrt{15}$ 가 나온다. C는 지름의 끝점이므로 CD는 지름 A$'$C에 의해 수직이등분되는 현이 아니다.
+altSolution: |
+  좌표로 풀 수도 있다. A$(-3,0,0)$, B$(3,0,0)$, C$(3,0,3)$ 으로 두고 D$(x,y,3)$ 라 하자. $x^2+y^2=9$, $(x-3)^2+y^2=24$ 에서 $x=-1$, $y^2=8$ 이다. D에서 AB($x$ 축)까지의 거리는 $\sqrt{8+9}=\sqrt{17}$ 이므로 넓이는 $3\sqrt{17}$ 이다.
+checkMethod: |
+  $\overline{\mathrm{AD}}^2=9+12=21$, $\overline{\mathrm{BD}}^2=9+24=33$, $\overline{\mathrm{AB}}=6$ 에서 $\cos(\angle\mathrm{BAD})=\dfrac{2}{\sqrt{21}}$ 이다. 이 값으로 삼각형의 넓이를 구해도 $3\sqrt{17}$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -69,7 +73,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: ③의 거리 √6 대입 계산이 3√15임을 확인하고, CD가 지름에 수직인 현이 아닌 이유를 보강함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

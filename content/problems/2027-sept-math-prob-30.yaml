@@ -49,6 +49,8 @@ steps:
 pitfalls:
   - |-
     합을 $\mathrm{E}(\overline{X}^2)$로 착각해 $25$를 빠뜨리는 실수. $k$는 $\overline{X}$가 아니라 $5\overline{X}$이다.
+checkMethod: |
+  다섯 수의 합이 $0,1,\cdots,10$ 인 경우의 수는 $1,5,15,30,45,51,45,30,15,5,1$ 이다. 합의 제곱을 곱해 더하면 $6885$ 이고, $\dfrac{6885}{3^5}=\dfrac{85}{3}$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -67,6 +69,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

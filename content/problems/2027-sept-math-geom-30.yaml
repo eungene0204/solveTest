@@ -57,6 +57,18 @@ pitfalls:
     (나)의 $\overrightarrow{\mathrm{BC}}$ 방향을 $(d,h)$로 잡아 부호를 틀리는 실수.
   - |-
     두 원의 교점 중 하나만 구하고 합을 구하지 않는 실수.
+altSolution: |
+  두 점 $\mathrm{X_1}$, $\mathrm{X_2}$ 를 따로 계산하지 않고 중점 N으로 합칠 수 있다. 두 원의 반지름이 같으므로 공통현의 중점은 두 중심의 중점 N$\left(12,\dfrac{17}{2}\right)$ 이다. 따라서
+
+  $$
+  \begin{aligned}
+  &\overrightarrow{\mathrm{AD}}\cdot(\overrightarrow{\mathrm{AX_1}}+\overrightarrow{\mathrm{AX_2}})\\
+  &=2\,\overrightarrow{\mathrm{AD}}\cdot\overrightarrow{\mathrm{AN}}\\
+  &=2\left(84+\frac{289}{2}\right)=457
+  \end{aligned}
+  $$
+checkMethod: |
+  D$(7,17)$, C$(17,17)$ 이면 $\overrightarrow{\mathrm{AB}}\cdot\overrightarrow{\mathrm{DC}}$ 와 $\overrightarrow{\mathrm{AD}}\cdot\overrightarrow{\mathrm{BC}}$ 가 모두 $240$ 이다. X$(12,12)$, X$(12,5)$ 를 넣으면 두 내적 $\overrightarrow{\mathrm{XA}}\cdot\overrightarrow{\mathrm{XD}}$, $\overrightarrow{\mathrm{XB}}\cdot\overrightarrow{\mathrm{XC}}$ 가 모두 $0$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -75,6 +87,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

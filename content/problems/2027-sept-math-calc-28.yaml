@@ -58,6 +58,22 @@ pitfalls:
     $f(t)$를 $t$로 직접 나타내려다 막히는 실수. 공통 변수 $\theta$를 두고 연쇄법칙을 쓴다.
   - |-
     $\angle\mathrm{OPQ}$ 대신 $\angle\mathrm{OPA}$의 탄젠트를 $\dfrac32$로 놓는 실수.
+altSolution: |
+  $\angle\mathrm{OPQ}$ 는 삼각형 OAP의 꼭짓점 P에서의 외각이므로 $\alpha=\angle\mathrm{OAP}$ 라 하면 $f=\theta+\alpha$ 이다.
+
+  $$
+  \tan\alpha=\frac{2\sin\theta}{5-2\cos\theta}
+  $$
+
+  를 미분해 정리하면
+
+  $$
+  \frac{d\alpha}{d\theta}=\frac{10\cos\theta-4}{\overline{\mathrm{AP}}^2}=\frac{4}{13}
+  $$
+
+  이다. 따라서 $\dfrac{df}{d\theta}=\dfrac{17}{13}$ 이고, $\dfrac{dt}{d\theta}=2$ 로 나누면 $\dfrac{17}{26}$ 이다.
+checkMethod: |
+  $\cos\theta=\dfrac45$ 이면 P$\left(\dfrac85,\dfrac65\right)$ 이고 $\overline{\mathrm{AP}}=\sqrt{13}$ 이다. $\overrightarrow{\mathrm{PO}}$ 와 $\overrightarrow{\mathrm{PA}}$ 의 내적은 $-4$, 외적의 크기는 $6$ 이므로 보각인 $\angle\mathrm{OPQ}$ 의 탄젠트는 $\dfrac32$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -76,6 +92,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

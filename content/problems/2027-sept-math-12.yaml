@@ -54,6 +54,17 @@ pitfalls:
     $\overline{\mathrm{BD}}$ 의 대각은 $\angle\mathrm{BCD}$ 다. $\angle\mathrm{DBC}$ 나 $\angle\mathrm{BDC}$ 의 사인을 곱하면 틀린다.
   - |
     $\cos A=\frac18$ 에서 $\sin A$ 를 $\frac78$ 로 쓰는 실수. $\sin^2A=1-\frac1{64}=\frac{63}{64}$ 다.
+checkMethod: |
+  $\cos(\angle\mathrm{BCD})=\dfrac{\sqrt2}{4}$ 이고 $\angle\mathrm{CBD}=\angle\mathrm{BAC}-\angle\mathrm{BCD}$ 이므로 $\sin(\angle\mathrm{CBD})=\dfrac{\sqrt{14}}{16}$ 이고, 사인법칙으로 $\overline{\mathrm{CD}}=\sqrt2$ 이다. $\angle\mathrm{BDC}=\pi-\angle\mathrm{BAC}$ 이므로 삼각형 BCD에서
+
+  $$
+  \begin{aligned}
+  \overline{\mathrm{BC}}^2&=32+2+2\cdot4\sqrt2\cdot\sqrt2\cdot\frac18\\
+  &=36
+  \end{aligned}
+  $$
+
+  으로 $\overline{\mathrm{BC}}=6$ 과 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -68,5 +79,10 @@ reviews:
     by: Claude
     date: 2026-12-01
     note: 375px 헤드리스 검사(힌트·풀이·정답을 펼친 상태)에서 가로 넘침·수식 가로 스크롤·JS 오류 없음. 긴 별도 줄 수식은 aligned로 분리.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-12-01, note: 최초 공개 }
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

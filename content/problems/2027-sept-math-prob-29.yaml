@@ -51,6 +51,16 @@ steps:
 pitfalls:
   - |-
     $d=1$일 때 $c<1$이 불가능하므로 전부 제외해야 한다는 점을 놓치는 실수.
+altSolution: |
+  여사건 대신 $d$ 의 값에 따라 직접 셀 수도 있다.
+
+  - $d=2$: $c\le3$ 이고 $a+b=12-c$ 이므로 $10+9+8=27$ 가지
+  - $d=3$: $c\le8$ 이고 $a+b=11-c$ 이므로 $9+8+\cdots+2=44$ 가지
+  - $4\le d\le10$: 두 조건이 항상 성립하므로 ${}_{13-d}\mathrm{C}_2$ 의 합 $36+28+21+15+10+6+3=119$ 가지
+
+  합하면 $27+44+119=190$ 이다.
+checkMethod: |
+  $d$ 를 고정한 전체 개수에서 $c\ge d^2$ 인 경우를 빼 본다. $d=2$ 는 ${}_{11}\mathrm{C}_2-28=27$, $d=3$ 은 ${}_{10}\mathrm{C}_2-1=44$ 로 직접 센 값과 같다.
 related: []
 reviews:
   - step: answer-check
@@ -69,6 +79,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

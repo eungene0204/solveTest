@@ -66,7 +66,7 @@ steps:
     body: |
       $\mathrm{C}\left(\frac52,\frac54\right)$, $\mathrm{D}\left(\frac74,\frac12\right)$ 은 $l$ 에 대한 B, A 의 대칭점이다. $\overrightarrow{\mathrm{AB}}=\left(\frac34,\frac34\right)=\overrightarrow{\mathrm{DC}}$, $\overrightarrow{\mathrm{BC}}=(1,-1)$ 로 $\overrightarrow{\mathrm{AB}}\cdot\overrightarrow{\mathrm{BC}}=0$ 이므로 ABCD는 직사각형이고, C, D 가 $y=\log_a(x-\frac14)-\frac14$ 과 $y=2x^2-\frac{15}2x+\frac{15}2$ 위에 있음도 대입으로 확인된다.
     why: |
-      설계한 대로 풀었어도 모든 조건을 다시 만족하는지 보아야 유일한 답임을 보증할 수 있다.
+      설계한 대로 풀었어도 모든 조건을 만족하는지 다시 확인해야 한다.
 pitfalls:
   - |
     $y=a^x$ 와 $y=\log_a x$ 의 대칭축은 $y=x$ 이고, (나)의 곡선은 평행이동되어 대칭축이 $y=x-\frac14$ 로 바뀐다.
@@ -74,6 +74,8 @@ pitfalls:
     A, B 의 순서: $a>1$ 이면 $a^x$ 가 증가하므로 $x$ 가 작은 A 가 $y$ 도 작다.
   - |
     $a^{3/4}=\frac32$ 에서 $a^3=\left(\frac32\right)^{4}$ 이지 $\left(\frac32\right)^3$ 이 아니다. 지수 $\frac34$ 를 3으로 만들려면 4제곱을 해야 한다.
+checkMethod: |
+  $a^{\frac34}=\dfrac32$ 을 로그 곡선에 넣는다. $\log_a\dfrac94=\dfrac32$, $\log_a\dfrac32=\dfrac34$ 이므로 C, D의 $y$ 좌표가 $\dfrac54$, $\dfrac12$ 로 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -92,5 +94,10 @@ reviews:
     by: Claude
     date: 2026-12-01
     note: 375px 헤드리스 검사(힌트·풀이·정답을 펼친 상태)에서 가로 넘침·수식 가로 스크롤·JS 오류 없음. 긴 별도 줄 수식은 aligned로 분리.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-12-01, note: 최초 공개 }
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

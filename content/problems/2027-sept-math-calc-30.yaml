@@ -66,6 +66,8 @@ pitfalls:
     $I$를 직접 계산하려고 시도하는 실수. $2^{\cos\pi u}$ 꼴은 초등적으로 적분되지 않으므로 상쇄를 노려야 한다.
   - |-
     $f(1)$, $f(3)$에서 $\cos\pi=-1$을 $1$로 넣는 실수.
+checkMethod: |
+  핵심 치환식 $f(v+1)=\dfrac{4\cdot2^{4v}}{f(v)}$ 을 $v=0$ 에서 확인한다. $f(0)=\sqrt2$, $f(1)=2\sqrt2=\dfrac{4}{\sqrt2}$ 로 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -84,6 +86,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

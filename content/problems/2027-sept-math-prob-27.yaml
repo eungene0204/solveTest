@@ -63,6 +63,8 @@ choiceNotes:
     이 값이 답이면 $\dfrac{3}{7\sigma}=1$, 즉 $\dfrac1\sigma=\dfrac{7}{3}$ 이다. 그러면 주어진 구간은 $\left[-\dfrac56,\,-\dfrac13\right]$ 이 되는데, $[-1,\,-0.5]$ 보다 $0$ 에 가까워 $0.3413-0.1915=0.1498$ 보다 크므로 확률이 $0.044$ 일 수 없다.
   5: |
     이 값이 답이면 $\dfrac{3}{7\sigma}=0.5$, 즉 $\dfrac1\sigma=\dfrac{7}{6}$ 이다. 그러면 주어진 구간은 $\left[\dfrac13,\,\dfrac56\right]$ 이 되는데, $[0.5,\,1]$ 보다 $0$ 에 가까워 $0.3413-0.1915=0.1498$ 보다 크므로 확률이 $0.044$ 일 수 없다.
+checkMethod: |
+  $\sigma=\dfrac27$ 이면 $\dfrac32\sigma=\dfrac37$, $2\sigma=\dfrac47$ 이다. 표준화하면 $-2\le Z\le-1.5$ 이고 확률은 $0.4772-0.4332=0.044$ 로 조건과 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -81,7 +83,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: ①②④⑤의 σ·구간 계산과 확률 크기 비교를 파이썬 정규분포 값으로 확인함. 모두 성립함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - date: 2026-12-21
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

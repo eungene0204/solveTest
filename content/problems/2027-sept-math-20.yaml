@@ -105,6 +105,17 @@ pitfalls:
     (나)는 D의 $x$ 좌표다. $\pi-a$ 인지 $\pi+a$ 인지는 B와 같은 점을 피하는 것으로 결정한다.
   - |
     $p(\alpha)$ 와 $q(\alpha)$ 에서 $\alpha=\frac{7\pi}{10}$ 을 넣을 때 $\pi+\frac{7\pi}{10}=\frac{17\pi}{10}$ 의 계산 실수.
+altSolution: |
+  삼각형 AOD의 넓이는 좌표 공식 없이 구할 수 있다. A$(a,\sin a)$, D$(\pi-a,-\sin a)$ 의 중점이 M$\left(\dfrac\pi2,0\right)$ 이므로 선분 AD는 $x$ 축과 M에서 만난다. 선분 OM을 공통 밑변으로 하는 두 삼각형으로 나누면
+
+  $$
+  \begin{aligned}
+  \triangle\mathrm{AOD}&=2\times\frac12\times\frac\pi2\times\sin a\\
+  &=\frac\pi2\sin a
+  \end{aligned}
+  $$
+checkMethod: |
+  $a\approx2.199$ 에서 A, B, C, D의 좌표를 구해 넓이를 직접 계산하면 삼각형 CDB는 약 $3.56$, 삼각형 AOD는 약 $1.27$ 이다. 그 비는 $14:5$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -119,5 +130,10 @@ reviews:
     by: Claude
     date: 2026-12-01
     note: 375px 헤드리스 검사(힌트·풀이·정답을 펼친 상태)에서 가로 넘침·수식 가로 스크롤·JS 오류 없음. 긴 별도 줄 수식은 aligned로 분리.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-12-01, note: 최초 공개 }
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }
