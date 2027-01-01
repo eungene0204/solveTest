@@ -55,6 +55,9 @@ pitfalls:
     $f(a)=5$ 와 $f(-3a)=5$ 중 하나만 확인하고 넘어가는 실수. $f(a)=5$ 는 $a^3<0$ 이 되어 $a>0$ 에 어긋난다는 것까지 확인한다.
   - |
     $f(-3a)$ 를 계산할 때 $-9a^2\times(-3a)=+27a^3$ 의 부호 실수가 잦다.
+choiceNotes:
+  5: |
+    $f(2)=12+12a-18a^2=14-18\left(a-\dfrac{1}{3}\right)^2$ 이다. $a$ 가 어떤 값이어도 $f(2)$ 는 14를 넘을 수 없다.
 related: [2027-suneung-math-7]
 reviews:
   - step: answer-check
@@ -69,5 +72,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용하거나 배제 근거를 계산해 Python으로 확인하고 선택지 번호·값과 대조했다. ⑤의 배제 근거는 f(2) 를 a 의 식으로 전개해 최댓값이 14임을 확인했다.'
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
