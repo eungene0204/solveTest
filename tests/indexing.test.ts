@@ -26,6 +26,14 @@ describe('색인 기준', () => {
     expect(isIndexable(make('d', { status: 'draft' }))).toBe(false);
   });
 
+  it('다른 풀이·검산·선택지 오답 이유도 해설 길이에 넣는다', () => {
+    const steps = Array(2).fill({ title: '', body: '짧다', why: '' });
+    const text = '가'.repeat(MIN_EXPLANATION_LENGTH);
+    for (const over of [{ altSolution: text }, { checkMethod: text }, { choiceNotes: { 1: text } }]) {
+      expect(isIndexable(make('a', { steps, ...over }))).toBe(true);
+    }
+  });
+
   it('관련 기출은 자기 자신을 빼고 색인 대상에서 제한된 수만 채운다', () => {
     const list = ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => make(id));
     list.push(make('short', { steps: [] }));

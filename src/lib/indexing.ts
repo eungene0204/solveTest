@@ -9,9 +9,9 @@ const INDEXED_KINDS: readonly string[] = ['suneung', 'june', 'sept'];
 export const MIN_STEPS = 2;
 export const MIN_EXPLANATION_LENGTH = 500;
 
-/** 힌트·첫 발상·단계·함정을 합친 자체 해설의 글자 수(마크다운·LaTeX 원문 기준). */
+/** 힌트·첫 발상·단계·함정·다른 풀이·검산·오답 이유를 합친 자체 해설의 글자 수(마크다운·LaTeX 원문 기준). */
 export function explanationLength(d: ProblemData): number {
-  return [d.hint, d.firstIdea, ...(d.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(d.pitfalls ?? [])]
+  return [d.hint, d.firstIdea, ...(d.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(d.pitfalls ?? []), d.altSolution, d.checkMethod, ...Object.values(d.choiceNotes ?? {})]
     .filter(Boolean)
     .join(' ').length;
 }
