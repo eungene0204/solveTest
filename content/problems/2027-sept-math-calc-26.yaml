@@ -34,7 +34,10 @@ steps:
     body: |-
       $1\le x\le2$에서 곡선이 접선보다 위에 있으므로
       $$
-      S=\int_1^2\left\{\frac2{x^2+x}-\left(-\frac32x+\frac52\right)\right\}dx
+      \begin{aligned}
+      S=\int_1^2\Big\{&\frac2{x^2+x}\\
+      &-\left(-\frac32x+\frac52\right)\Big\}dx
+      \end{aligned}
       $$
     why: |-
       곡선은 아래로 볼록이라 접선보다 위에 있다. 위 그래프에서 아래 그래프를 빼면 $x$축 아래 부분도 함께 계산된다.
@@ -50,6 +53,15 @@ steps:
 pitfalls:
   - |-
     직선이 $x$축 아래로 내려가는 구간을 따로 나누다가 부호를 틀리는 실수. 두 그래프의 차를 한 번에 적분하면 된다.
+choiceNotes:
+  1: |
+    곡선 아래 넓이에서 $x$ 축 위의 삼각형 넓이 $\dfrac13$ 만 빼고, 직선이 $x$ 축 아래로 내려간 부분 $\dfrac1{12}$ 을 더해 주지 않으면 $2\ln\dfrac43-\dfrac13$ 이 된다.
+  3: |
+    곡선과 직선의 차 $\dfrac{2}{x^2+x}+\dfrac32x-\dfrac52$ 는 아래로 볼록하고 $x=1$ 에서 $0$, $x=2$ 에서 $\dfrac56$ 이다. 넓이는 삼각형 넓이 $\dfrac{5}{12}$ 보다 작아야 하는데 이 값(약 $0.45$)은 더 크다.
+  4: |
+    곡선과 직선의 차 $\dfrac{2}{x^2+x}+\dfrac32x-\dfrac52$ 는 아래로 볼록하고 $x=1$ 에서 $0$, $x=2$ 에서 $\dfrac56$ 이다. 넓이는 삼각형 넓이 $\dfrac{5}{12}$ 보다 작아야 하는데 이 값(약 $0.56$)은 더 크다.
+  5: |
+    곡선과 직선의 차 $\dfrac{2}{x^2+x}+\dfrac32x-\dfrac52$ 는 아래로 볼록하고 $x=1$ 에서 $0$, $x=2$ 에서 $\dfrac56$ 이다. 넓이는 삼각형 넓이 $\dfrac{5}{12}$ 보다 작아야 하는데 이 값(약 $0.69$)은 더 크다.
 related: []
 reviews:
   - step: answer-check
@@ -64,6 +76,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: ①의 삼각형 넓이 계산과 ③④⑤의 볼록성 상한 5/12 및 수치를 파이썬으로 확인함. ①의 문장을 다듬음."
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

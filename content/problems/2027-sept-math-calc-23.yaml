@@ -33,6 +33,15 @@ steps:
 pitfalls:
   - |-
     분모의 $2x$에 맞추지 않고 극한값을 $1$이나 $2$로 답하는 실수.
+choiceNotes:
+  1: |
+    $x>0$ 에서 $\ln(1+2x)<2x$ 이므로 $\dfrac{x}{\ln(1+2x)}>\dfrac12$ 이다. 따라서 극한값은 $\dfrac15$ 이 될 수 없다.
+  2: |
+    $x>0$ 에서 $\ln(1+2x)<2x$ 이므로 $\dfrac{x}{\ln(1+2x)}>\dfrac12$ 이다. 따라서 극한값은 $\dfrac14$ 이 될 수 없다.
+  3: |
+    $x>0$ 에서 $\ln(1+2x)<2x$ 이므로 $\dfrac{x}{\ln(1+2x)}>\dfrac12$ 이다. 따라서 극한값은 $\dfrac13$ 이 될 수 없다.
+  5: |
+    $\ln(2x+1)$ 을 $x$ 처럼 보고 계산하면(계수 $2$ 를 빠뜨림) $1$ 이 된다. $\ln(2x+1)$ 에 맞춰야 하는 것은 $2x$ 다.
 related: []
 reviews:
   - step: answer-check
@@ -47,6 +56,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: ①②③의 부등식 ln(1+2x)<2x(x>0) 배제 근거와 ⑤의 계수 누락 계산을 확인함. 모두 성립함."
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

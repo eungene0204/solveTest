@@ -35,6 +35,15 @@ steps:
 pitfalls:
   - |-
     $c$만 구하고 $\overline{\mathrm{FF'}}=2c$를 놓치는 실수.
+choiceNotes:
+  1: |
+    $\overline{\mathrm{FF'}}=4\sqrt2$ 이면 $c^2=8$, $a^2=c^2+9=17$ 이다. 그런데 $\dfrac{16}{17}+\dfrac59>1$ 이라 타원이 점 $(4,\sqrt5)$ 를 지나지 않는다.
+  2: |
+    $\overline{\mathrm{FF'}}=4\sqrt3$ 이면 $c^2=12$, $a^2=c^2+9=21$ 이다. 그런데 $\dfrac{16}{21}+\dfrac59>1$ 이라 타원이 점 $(4,\sqrt5)$ 를 지나지 않는다.
+  3: |
+    $\overline{\mathrm{FF'}}=6\sqrt2$ 이면 $c^2=18$, $a^2=c^2+9=27$ 이다. 그런데 $\dfrac{16}{27}+\dfrac59>1$ 이라 타원이 점 $(4,\sqrt5)$ 를 지나지 않는다.
+  5: |
+    $\overline{\mathrm{FF'}}=8\sqrt2$ 이면 $c^2=32$, $a^2=c^2+9=41$ 이다. 그런데 $\dfrac{16}{41}+\dfrac59<1$ 이라 타원이 점 $(4,\sqrt5)$ 를 지나지 않는다.
 related: []
 reviews:
   - step: answer-check
@@ -49,6 +58,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: ①②③⑤의 a² 값과 점 (4,√5) 대입 부등호를 계산으로 확인함. 모두 성립함."
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

@@ -42,6 +42,9 @@ steps:
 pitfalls:
   - |-
     $\mathrm{P}(A^C)=\dfrac25$를 $\mathrm{P}(A)$로 착각해 $\dfrac25\times\dfrac23=\dfrac4{15}$로 계산하는 실수.
+choiceNotes:
+  2: |
+    $\mathrm{P}(B\mid A)$ 대신 $1-\dfrac23=\dfrac13$ 을 곱하면 $\dfrac35\times\dfrac13=\dfrac15$ 이다. 이것은 $\mathrm{P}(A\cap B^C)$ 의 값이다.
 related: []
 reviews:
   - step: answer-check
@@ -56,6 +59,11 @@ reviews:
     by: "Claude"
     date: 2026-12-21
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 24쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 문항 크롭은 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: ②의 여확률 대입 계산이 1/5(=P(A∩B^C))임을 확인함."
 changelog:
   - date: 2026-12-21
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
