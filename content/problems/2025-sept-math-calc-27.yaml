@@ -41,6 +41,9 @@ steps:
     why: $\sin\pi=0$, $\cos\pi=-1$이다.
 pitfalls:
   - 합성함수 안의 $\dfrac12\cos x$를 곱하는 것을 빠뜨리지 않는다.
+choiceNotes:
+  3: |
+    합성함수를 미분할 때 $\dfrac12$ 을 빠뜨리면 $f'(0)=\dfrac12$, $f'(\pi)=f'(0)-1=-\dfrac12$ 이 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -54,6 +57,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ③ 이유의 실수를 따라 계산해 값을 확인. 교체안 ''자주 틀리는 지점''은 풀이 반복이라 기존 문장으로 되돌림. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

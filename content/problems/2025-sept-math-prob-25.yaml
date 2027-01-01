@@ -38,6 +38,9 @@ steps:
     why: 모든 두 수의 선택은 같은 정도로 일어난다.
 pitfalls:
   - "'$7$ 이상의 수'와 '$7$ 이상의 홀수'를 혼동해 $8,10$까지 넣지 않는다."
+choiceNotes:
+  2: |
+    $7,9,11$ 중 정확히 하나만 고르는 $3\times8=24$가지만 세면 이 값이 된다. 둘 다 고르는 $3$가지도 포함해야 한다.
 reviews:
   - step: answer-check
     by: Claude
@@ -51,6 +54,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ② 이유의 경우의 수와 확률을 확인. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

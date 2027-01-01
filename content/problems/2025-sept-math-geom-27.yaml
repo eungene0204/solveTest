@@ -41,6 +41,9 @@ steps:
     why: 정사영의 넓이는 원래 넓이에 코사인을 곱한다.
 pitfalls:
   - 옆면이 밑면과 이루는 각의 코사인을 그대로 곱하지 않는다.
+choiceNotes:
+  5: |
+    $\cos2\alpha=1-2\sin^2\alpha$ 에서 $2$ 를 빠뜨려 $\dfrac{14}{15}$ 를 곱하면 $\dfrac{14}{3}\sqrt{15}$ 가 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -54,6 +57,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ⑤ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 확인. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

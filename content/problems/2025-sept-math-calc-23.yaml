@@ -34,7 +34,11 @@ steps:
     body: $\dfrac{\sin5x}{x}=5\cdot\dfrac{\sin5x}{5x}$이므로 극한값은 $5$이다.
     why: $x\to0$이면 $5x\to0$이다.
 pitfalls:
-  - 계수를 맞추지 않고 극한을 $1$로 두면 틀린다.
+  - |
+    $\sin5x$ 를 $5\sin x$ 로 바꾸면 안 된다. 이 문항에서는 우연히 같은 극한값이 나오지만 두 식은 다르다. 분모를 $5x$ 로 맞춘다.
+choiceNotes:
+  1: |
+    분모를 $5x$ 로 맞추면서 앞에 곱해야 할 $5$ 를 빠뜨리면 극한값이 $1$ 이 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -48,6 +52,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ① 이유의 값을 확인하고 교체한 ''자주 틀리는 지점''의 표현 수정. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

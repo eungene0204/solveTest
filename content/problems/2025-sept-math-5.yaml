@@ -39,6 +39,9 @@ steps:
     why: 각 인수와 그 도함수를 동일한 점 $x=2$에서 계산한다.
 pitfalls:
   - 두 인수의 도함수를 곱하면 곱의 미분법에 필요한 두 항이 빠진다.
+choiceNotes:
+  1: |
+    곱의 미분에서 $(x+1)(2x+1)$ 항만 쓰고 $x^2+x-5$ 항을 빠뜨리면 $3\times5=15$ 가 된다.
 reviews:
   - step: answer-check
     by: Codex
@@ -52,6 +55,15 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ① 이유의 실수를 따라 계산해 선택지 값과 일치함을 확인.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

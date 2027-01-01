@@ -41,7 +41,8 @@ steps:
     body: $x_1''(6)=2$, $x_2''(6)=14-36=-22$이므로 차는 $24$다.
     why: 위치의 첫 도함수는 속도, 둘째 도함수는 가속도다.
 pitfalls:
-  - 위치가 같아지는 조건이 두 점의 속도까지 같다는 뜻은 아니다.
+  - |
+    $x_2''(6)=-22$ 는 음수다. $p-q=2-(-22)$ 의 빼기와 음수 부호를 모두 살린다.
 reviews:
   - step: answer-check
     by: Codex
@@ -55,6 +56,15 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 교체한 ''자주 틀리는 지점''의 p, q와 p-q 계산을 확인.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-01, note: 자주 틀리는 지점 수정 }

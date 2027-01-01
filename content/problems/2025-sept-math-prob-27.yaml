@@ -38,6 +38,9 @@ steps:
     why: 확률의 합과 기댓값 조건으로 두 문자를 정한다.
 pitfalls:
   - $\mathrm{E}(X^2)$을 $\{\mathrm{E}(X)\}^2$으로 바꿔 쓰지 않는다.
+choiceNotes:
+  2: |
+    확률의 합에서 $\mathrm{P}(X=0)$ 을 빠뜨려 $2a+2b=1$ 로 두면 $20a+10b=\dfrac{35}{6}$ 과 연립해 $a=\dfrac1{12}$ 이 된다. 값 $0,2,4$ 는 세 개이므로 $3a+2b=1$ 이다.
 reviews:
   - step: answer-check
     by: Claude
@@ -51,6 +54,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ② 이유의 연립방정식 해를 확인하고 표현 수정. 교체안 ''자주 틀리는 지점''은 기존보다 낫지 않아 되돌림. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

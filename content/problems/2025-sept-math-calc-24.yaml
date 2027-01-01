@@ -38,6 +38,9 @@ steps:
     why: $\ln e=1$이다.
 pitfalls:
   - $4e^{2x}$의 적분에서 $\dfrac12$을 빠뜨리지 않는다.
+choiceNotes:
+  3: |
+    적분상수를 빠뜨리고 $f(x)=\ln x+2e^{2x}$ 로 두면 $f(e)=2e^{2e}+1$ 이 된다. 이 식은 $f(1)=2e^2$ 이라 조건에 맞지 않는다.
 reviews:
   - step: answer-check
     by: Claude
@@ -51,6 +54,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ③ 이유의 식과 f(1), f(e) 값을 확인. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

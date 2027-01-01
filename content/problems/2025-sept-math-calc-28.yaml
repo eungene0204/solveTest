@@ -44,6 +44,9 @@ steps:
     why: $dx=\dfrac12dt$이다.
 pitfalls:
   - 치환할 때 생기는 $\dfrac12$을 빠뜨리면 값이 절반 또는 두 배가 된다.
+choiceNotes:
+  1: |
+    $\int_0^1x\,dx=\dfrac12$ 을 빠뜨리고 $\int_0^1g=I$ 로 두면 $1-I=2I+\dfrac14$, $I=\dfrac14$ 이 되어 $-\dfrac1\pi$ 이 나온다.
 reviews:
   - step: answer-check
     by: Claude
@@ -61,6 +64,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ① 이유의 실수를 따라 계산해 값이 선택지와 일치함을 확인. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

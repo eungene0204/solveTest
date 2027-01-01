@@ -39,6 +39,9 @@ steps:
     why: 같은 밑의 거듭제곱의 몫에서는 분자의 지수에서 분모의 지수를 뺀다.
 pitfalls:
   - 분모의 근호를 $2^{1/8}$로 읽으면 안 된다. 근호 안의 $4$에 이미 지수 $2$가 들어 있다.
+choiceNotes:
+  3: |
+    몫의 지수를 뺄 자리에서 더하면 $2^{5/4+1/4}=2^{3/2}=2\sqrt2$ 가 된다.
 reviews:
   - step: answer-check
     by: Codex
@@ -52,6 +55,15 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ③ 이유의 실수를 따라 계산해 선택지 값과 일치함을 확인.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

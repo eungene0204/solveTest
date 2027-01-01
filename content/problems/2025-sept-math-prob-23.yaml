@@ -35,6 +35,9 @@ steps:
     why: $2$가 두 개, $3$이 두 개이므로 각각의 자리 바꿈 $2!$가지는 같은 나열이다.
 pitfalls:
   - $2$의 중복만 나누고 $3$의 중복을 빠뜨리면 두 배가 된다.
+choiceNotes:
+  1: |
+    $2$ 가 들어갈 두 자리를 고른 ${}_5\mathrm{C}_2=10$ 에서 멈추면 남은 세 자리에 $1,3,3$ 을 놓는 $3$가지를 빠뜨린다.
 reviews:
   - step: answer-check
     by: Claude
@@ -48,6 +51,15 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ① 이유의 값과 빠뜨린 배열 수를 확인. 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

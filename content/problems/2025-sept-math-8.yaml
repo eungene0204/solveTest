@@ -39,6 +39,9 @@ steps:
     why: $a>2$이므로 $t=1$은 제외한다.
 pitfalls:
   - $t=3$은 $a=3$이 아니라 $a=2^3$을 뜻한다.
+choiceNotes:
+  2: |
+    $\log_2a=3$ 에서 밑과 지수를 바꿔 $a=3^2=9$ 로 두면 $a+k=9+3=12$ 가 된다.
 reviews:
   - step: answer-check
     by: Codex
@@ -52,6 +55,15 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px에서 본문·수식 넘침과 힌트·풀이 펼치기·단계 이동·정답 표시 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수(Python 계산 대조). 선택지 ② 이유의 실수를 따라 계산해 선택지 값과 일치함을 확인.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
