@@ -177,6 +177,9 @@ export function missingBogi(problem: ProblemData['problem']): string[] {
   return letters.filter((letter) => !new RegExp(`(^|\\s)${letter}\\s*[.．]`).test(shown));
 }
 
+// 지문·자료 이미지는 본문에 바로 보인다. 없는 팝업을 안내하는 문구를 막되, 원문의 "팝업 안내문·팝업 정원"은 허용한다.
+const POPUP_NOTICE = /팝업\s*(이미지|참고|창|에서)/;
+
 /** 공개를 막는 사유 목록. 비어 있으면 공개 가능하다. 미리보기 배너에서도 사용한다. */
 export function publishBlockers(p: ProblemData): string[] {
   const out: string[] = [];
@@ -249,6 +252,7 @@ export function publishBlockers(p: ProblemData): string[] {
   const text = [...problemText, p.translation ?? '', p.hint ?? '', p.firstIdea ?? '', ...(p.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(p.pitfalls ?? []), ...Object.values(p.choiceNotes ?? {}), p.answer.value];
   if (pr?.passageOnly && !pr.passage) out.push('passageOnly인데 문항 이미지(problem.passage) 없음');
   if (pr?.questionImage && (!pr.passage || pr.passageOnly)) out.push('questionImage는 공통 지문(problem.passage)과 함께 쓰고 passageOnly와 겹치지 않아야 함');
+  if ([...problemText, pr?.boxTitle ?? '', pr?.boxTitle2 ?? ''].some((t) => POPUP_NOTICE.test(t))) out.push('화면에 없는 팝업을 안내하는 문구가 있음(이미지는 본문에 바로 보임)');
   if (text.some((t) => TODO.test(t))) out.push('본문에 TODO가 남아 있음');
   if (p.changelog.length === 0) out.push('수정 기록(changelog) 없음');
   return out;

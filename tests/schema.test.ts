@@ -82,6 +82,12 @@ describe('공개 조건', () => {
     const p = problemFields.parse({ ...base, format: 'choice' });
     expect(publishBlockers(p)).toContain('선택형인데 정답 선택지 번호(answer.choice) 없음');
   });
+  it('없는 팝업을 안내하는 발문은 공개 불가, 원문의 팝업 안내문은 허용', () => {
+    const blockers = (body: string) => publishBlockers(problemFields.parse({ ...base, problem: { body } }));
+    expect(blockers('설명으로 옳은 것은? (표는 팝업 이미지에서 확인한다.)')).toContainEqual(expect.stringContaining('팝업'));
+    expect(blockers('그림(팝업 참고)')).toContainEqual(expect.stringContaining('팝업'));
+    expect(blockers('팝업 안내문과 팝업 정원')).toEqual([]);
+  });
   it('TODO가 남으면 공개 불가', () => {
     const p = problemFields.parse({ ...base, hint: 'TODO: 힌트' });
     expect(publishBlockers(p)).toContain('본문에 TODO가 남아 있음');
