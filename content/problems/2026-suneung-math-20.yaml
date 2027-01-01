@@ -120,6 +120,8 @@ pitfalls:
     (나)에서 $a_1=7$ 을 좌변에 넣는 것을 잊고 $\displaystyle\sum_{k=1}^{2}a_k$ 를 $a_2$ 로 쓰는 실수.
   - |
     ㉠을 $n=1$ 에도 쓰는 실수. 주어진 식이 $n\ge2$ 에서만 성립하므로 ㉠도 $n\ge2$ 에서만 쓸 수 있다. 그래서 $a_1, a_2$ 는 따로 더한다.
+checkMethod: |
+  ㉠에서 $a_{n+1}=n-2a_n$ 이다. $a_2=10$ 에서 항을 차례로 구하면 $a_{12}=9675$ 이고, $\displaystyle\sum_{k=1}^{12}a_k=\dfrac23a_{12}+32=6482$ 이다. 또 $\displaystyle\sum_{k=1}^{5}a_{2k+1}=-6430$ 이므로 합은 $52$ 로 (다)와 같다.
 related: [2026-suneung-math-3]
 reviews:
   - step: answer-check
@@ -134,5 +136,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

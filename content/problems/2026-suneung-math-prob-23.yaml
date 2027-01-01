@@ -37,6 +37,8 @@ pitfalls:
     서로 다른 문자 3개를 나열하는 ${}_4\mathrm{P}_3=24$ 로 계산하는 실수. 중복을 허락한다는 조건을 놓친 것이다.
   - |
     중복조합 ${}_4\mathrm{H}_3=20$ 과 혼동하는 실수. 문제는 "일렬로 나열"하므로 순서가 다르면 다른 경우다.
+checkMethod: |
+  문자의 종류로 나눠 세면 모두 다른 경우 $4\times3\times2=24$, 두 개만 같은 경우 $4\times3\times3=36$, 모두 같은 경우 4이다. 합은 64이다.
 related: []
 reviews:
   - step: answer-check
@@ -51,5 +53,10 @@ reviews:
     by: Claude
     date: 2026-11-30
     note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-30, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

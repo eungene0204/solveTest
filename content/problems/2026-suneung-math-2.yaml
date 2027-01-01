@@ -42,6 +42,19 @@ choiceNotes:
     $3x^3$ 을 미분할 때 지수 3을 계수에 곱하지 않고 $3x^2$ 으로 쓰면 $f'(1)=3+4=7$ 이 된다.
   2: |
     $4x$ 를 미분한 4를 빠뜨려 $f'(x)=9x^2$ 으로 두면 9가 된다.
+altSolution: |
+  분자를 직접 전개해도 된다.
+
+  $$
+  \begin{aligned}
+  &f(1+h)-f(1)\\
+  &=13h+9h^2+3h^3
+  \end{aligned}
+  $$
+
+  $h$ 로 나누면 $13+9h+3h^2$ 이고, $h\to0$ 일 때 13이다.
+checkMethod: |
+  $h=0.01$ 을 넣어 평균변화율을 계산하면 $13+0.09+0.0003=13.0903$ 으로 13에 가깝다.
 related: [2027-suneung-math-2]
 reviews:
   - step: answer-check
@@ -60,6 +73,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용하거나 배제 근거를 계산해 Python으로 확인하고 선택지 번호·값과 대조했다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

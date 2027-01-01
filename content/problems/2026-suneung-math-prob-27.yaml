@@ -67,6 +67,18 @@ pitfalls:
     $\mathrm{P}(X=0)=\dfrac{|2\times0-1|}{12}$ 에서 절댓값을 놓쳐 $-\dfrac1{12}$ 로 계산하는 실수. 확률은 음수가 될 수 없다.
   - |
     $\mathrm{V}(cX)=c\,\mathrm{V}(X)$ 로 써서 $6\times\dfrac54=\dfrac{15}2$ 로 계산하는 실수. 분산은 상수의 제곱배가 된다.
+checkMethod: |
+  분산을 편차로 다시 계산한다. $\mathrm E(X)=\dfrac52$ 이므로
+
+  $$
+  \begin{aligned}
+  12\,\mathrm V(X)&=\frac{25}4+\frac94+\frac34\\
+  &\quad+\frac54+\frac92=15\\
+  \mathrm V(X)&=\frac54
+  \end{aligned}
+  $$
+
+  이고 $36\times\dfrac54=45$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -81,5 +93,10 @@ reviews:
     by: Claude
     date: 2026-11-30
     note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-30, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

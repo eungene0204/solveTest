@@ -40,6 +40,8 @@ pitfalls:
     최댓값 12만 보고 $k=12$ 로 답하는 실수. 아래쪽 조건 $-15\ge-k$ 도 확인한다.
   - |
     $p(1)$ 을 계산할 때 $2+3-12-8=-15$ 의 부호 실수.
+checkMethod: |
+  $k=15$ 이면 $p(x)+15=(x-1)^2(2x+7)\ge0$ 이고, $p(x)\le12<15$ 이므로 부등식이 성립한다. $k<15$ 이면 $p(1)=-15<-k$ 여서 성립하지 않는다.
 related: [2027-suneung-math-19, 2026-suneung-math-9]
 reviews:
   - step: answer-check
@@ -54,5 +56,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

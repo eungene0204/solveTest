@@ -42,6 +42,10 @@ pitfalls:
 choiceNotes:
   1: |
     $\displaystyle\lim_{\theta\to0}\dfrac{\tan\theta}{\theta}=1$ 만 떠올리고 $\dfrac{6x}{2x}=3$ 을 곱하지 않으면 1이 된다.
+altSolution: |
+  미분계수로 볼 수도 있다. $f(x)=\tan6x$ 라 하면 $f(0)=0$ 이므로 구하는 값은 $\dfrac12f'(0)$ 이다. $f'(x)=6\sec^26x$ 에서 $f'(0)=6$ 이므로 값은 3이다.
+checkMethod: |
+  $x=0.01$ 이면 $\dfrac{\tan0.06}{0.02}\approx3.004$ 로 3에 가깝다.
 related: []
 reviews:
   - step: answer-check
@@ -60,6 +64,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유의 실수를 문제에 적용해 Python으로 계산하고 해당 선택지 번호·값과 대조했다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-30, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

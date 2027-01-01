@@ -77,6 +77,16 @@ choiceNotes:
     ㄱ은 참이다. $\displaystyle\int_0^1(t^2+4)\,dt=\dfrac{13}{3}$ 이므로 ㄱ이 빠진 선택지는 답이 아니다.
   5: |
     ㄱ, ㄷ은 참이지만 ㄴ이 거짓이다. $k=3$ 일 때 $v(t)=t^2-3t+4$ 는 0이 되지 않아 부호가 바뀌지 않는다.
+altSolution: |
+  ㄴ은 판별식 대신 완전제곱식으로 봐도 된다.
+
+  $$
+  t^2-3t+4=\left(t-\frac32\right)^2+\frac74>0
+  $$
+
+  속도가 항상 양수이므로 운동 방향은 바뀌지 않는다.
+checkMethod: |
+  ㄷ의 거리는 변위로도 확인된다. $0$ 에서 $2$ 까지의 변위는 $\dfrac23$ 이고 뒤로 움직인 거리는 $\dfrac76$ 이므로, 움직인 거리는 $\dfrac23+2\times\dfrac76=3$ 이다.
 related: [2027-suneung-math-9]
 reviews:
   - step: answer-check
@@ -95,6 +105,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용하거나 배제 근거를 계산해 Python으로 확인하고 선택지 번호·값과 대조했다. 보기별 참·거짓을 적분과 판별식으로 확인해 배제 근거를 대조하고 ⑤ 문장을 다듬었다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

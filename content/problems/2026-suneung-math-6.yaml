@@ -55,6 +55,16 @@ pitfalls:
 choiceNotes:
   1: |
     $ab=a\times a^3$ 에서 앞의 $a$ 의 지수 1을 빠뜨려 $a^3$ 으로 계산하면 $\log_9 a^3=\dfrac{3}{2}\times\dfrac{1}{4}=\dfrac{3}{8}$ 이 된다.
+altSolution: |
+  밑을 3으로 통일할 수도 있다. $\log_3 a=x$ 라 하면 $\log_a b=3$ 에서 $\log_3 b=3x$ 이다. $\log_3\dfrac ba=2x=\dfrac12$ 에서 $x=\dfrac14$ 이고,
+
+  $$
+  \log_9 ab=\frac{x+3x}{2}=2x=\frac12
+  $$
+
+  이다.
+checkMethod: |
+  $\log_3 a=\dfrac14$ 이므로 $a=3^{\frac14}$, $b=a^3=3^{\frac34}$ 이다. $\dfrac ba=3^{\frac12}$ 이라 둘째 조건이 맞고, $ab=3$ 이므로 $\log_9 3=\dfrac12$ 이다.
 related: [2027-suneung-math-8]
 reviews:
   - step: answer-check
@@ -73,6 +83,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용하거나 배제 근거를 계산해 Python으로 확인하고 선택지 번호·값과 대조했다. ① 설명은 실제로 생길 만한 지수 계산 실수로 고쳤다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

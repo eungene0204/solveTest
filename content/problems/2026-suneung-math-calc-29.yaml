@@ -78,6 +78,8 @@ pitfalls:
     부등식을 쓰기 전에 $k$ 가 자연수라는 조건을 쓰지 않아 $b_1$ 의 값을 못 정하는 실수. $b_{k+1}=3$ 에서 $b_1=3^{k+1}$ 이 정해지고, 범위와 비교해 $k=2$ 로 정해진다.
   - |
     $\displaystyle\sum_{n=1}^{\infty}\dfrac{1}{a_na_{n+1}}$ 에서 $\dfrac{16}{n(n+1)}$ 의 계수 $16$ 을 빠뜨려 $1$ 로 계산하는 실수.
+checkMethod: |
+  $a_1,\,a_2,\,a_3$ 이 $\dfrac14,\,\dfrac12,\,\dfrac34$ 이므로 $\dfrac1{a_i}-1$ 은 $3,\,1,\,\dfrac13$ 으로 등비수열이다. $b_1=27$ 이면 $\displaystyle\sum_{n=1}^{\infty}b_n=\dfrac{81}2$ 이고 $16$ 을 빼면 $\dfrac{49}2$ 로 0과 30 사이에 있다.
 related: []
 reviews:
   - step: answer-check
@@ -96,5 +98,10 @@ reviews:
     by: Claude
     date: 2026-11-30
     note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-30, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

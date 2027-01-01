@@ -79,6 +79,14 @@ choiceNotes:
     이 값이 되려면 $\displaystyle\int_1^2(x+x\ln x)\,dx$ 가 약 $2.39$ 이어야 한다. 그런데 피적분함수 $x+x\ln x$ 의 그래프는 아래로 볼록해 적분값이 사다리꼴 넓이 $\dfrac{3+2\ln2}{2}\approx2.19$ 보다 작아야 한다.
   5: |
     이 값이 되려면 $\displaystyle\int_1^2(x+x\ln x)\,dx$ 가 약 $2.41$ 이어야 한다. 그런데 피적분함수 $x+x\ln x$ 의 그래프는 아래로 볼록해 적분값이 사다리꼴 넓이 $\dfrac{3+2\ln2}{2}\approx2.19$ 보다 작아야 한다.
+checkMethod: |
+  $F(x)=\dfrac{x^2}2\ln x+\dfrac{x^2}4$ 를 미분하면 $x\ln x+x$ 이다.
+
+  $$
+  F(2)-F(1)=2\ln2+\frac34
+  $$
+
+  여기에 $\dfrac{\sqrt3}4$ 를 곱하면 부피와 같다.
 related: []
 reviews:
   - step: answer-check
@@ -97,6 +105,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 2~5에 필요한 적분값과 사다리꼴 넓이를 Python으로 계산해 대소를 확인하고, 피적분함수의 이계도함수가 양수임을 확인했으며 설명 문장을 다듬었다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-30, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

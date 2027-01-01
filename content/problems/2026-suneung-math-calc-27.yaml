@@ -80,6 +80,22 @@ pitfalls:
     $\dfrac{d}{dt}\sin^2\pi t$ 를 $2\sin\pi t$ 로만 쓰고 $\pi\cos\pi t$ 를 빠뜨리는 실수(합성함수 미분 누락). $\pi\sin2\pi t$ 가 나와야 한다.
   - |
     $e^{4t}$ 의 도함수 $4e^{4t}$ 에서 계수 $4$ 를 $2$ 로 잘못 쓰거나 빠뜨려 $\dfrac{3\pi-1}{\pi+3}$ 같은 값이 나오는 실수. 곱의 미분에서 $e^{4t}$ 를 미분한 항을 $4\,e^{4t}(\cdots)$ 로 정확히 포함한다.
+altSolution: |
+  모든 $t$ 에서 $y-3x=-5e^{4t}$ 이다. 양변을 $t$ 로 미분하고 $\dfrac{dx}{dt}$ 로 나누면
+
+  $$
+  \frac{dy}{dx}-3=-\frac{20e^{4t}}{dx/dt}
+  $$
+
+  $t=\dfrac14$ 에서 $\dfrac{dx}{dt}=e(6+\pi)$ 이므로
+
+  $$
+  \frac{dy}{dx}=3-\frac{20}{6+\pi}=\frac{3\pi-2}{\pi+6}
+  $$
+
+  이다. $\dfrac{dy}{dt}$ 를 따로 구하지 않아도 된다.
+checkMethod: |
+  $t=\dfrac14$ 에서 $x=\dfrac{3e}2$, $y=-\dfrac e2$ 이다. $3x-5e=-\dfrac e2$ 이므로 P는 직선 위의 점이다.
 related: []
 reviews:
   - step: answer-check
@@ -94,5 +110,10 @@ reviews:
     by: Claude
     date: 2026-11-30
     note: "375px에서 힌트·풀이·정답을 펼쳐 가로 넘침과 수식 오류가 없고 단계 링크가 동작함을 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-30, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

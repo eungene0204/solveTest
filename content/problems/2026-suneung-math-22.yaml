@@ -54,6 +54,14 @@ pitfalls:
     두 곡선이 서로 역함수라고 착각하는 실수. 두 번째 곡선은 역함수를 2배 확대한 것이다.
   - |
     B의 좌표를 미지수 두 개로 따로 두고 지수·로그 방정식을 직접 풀려고 하면 막힌다. 곡선 사이의 관계로 B를 $a, b$ 로 나타내는 것이 핵심이다.
+altSolution: |
+  $a$, $b$ 를 따로 구하지 않고 곱을 바로 얻을 수 있다. $a+2b=\dfrac{77}4$, $2a+b=\dfrac{133}4$ 를 더하고 빼면 $a+b=\dfrac{35}2$, $a-b=14$ 이다.
+
+  $$
+  ab=\frac{(a+b)^2-(a-b)^2}{4}=\frac{441}{16}
+  $$
+checkMethod: |
+  $\log_{16}\left(8\times\dfrac{63}4+2\right)=\log_{16}128=\dfrac74$ 이므로 A는 첫째 곡선 위에 있고, $4^{\frac52}-\dfrac12=\dfrac{63}2$ 이므로 $\mathrm B\left(\dfrac72,\,\dfrac{63}2\right)$ 는 둘째 곡선 위에 있다. B는 $\mathrm A'\left(\dfrac74,\,\dfrac{63}4\right)$ 의 두 배이므로 세 점 O, A′, B는 한 직선 위에 있고, AB의 중점은 $\left(\dfrac{77}{8},\,\dfrac{133}{8}\right)$ 이다.
 related: [2026-suneung-math-10]
 reviews:
   - step: answer-check
@@ -72,5 +80,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

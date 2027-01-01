@@ -73,6 +73,8 @@ pitfalls:
 choiceNotes:
   5: |
     $T$ 의 반지름을 구의 반지름 $\dfrac{2\sqrt3}{3}$ 으로 잡으면 $\pi\times\dfrac43\times\dfrac14=\dfrac{\pi}{3}$ 가 된다. $T$ 는 접점들이 이루는 반지름 1인 원이다.
+checkMethod: |
+  CD의 중점 H를 원점으로 하면 $\mathrm C(-2,0,0)$, $\mathrm B(0,4,0)$, $\mathrm A(0,2,2\sqrt3)$ 이다. 평면 ABC의 법선벡터 $(-2\sqrt3,\,\sqrt3,\,1)$ 은 $\overrightarrow{\mathrm{AB}}$, $\overrightarrow{\mathrm{AC}}$ 와의 내적이 모두 0이다. $T$ 의 중심에서 G까지의 거리는 $\dfrac{r^2}{\overline{\mathrm{AG}}}=\dfrac1{\sqrt3}$ 이므로 반지름의 제곱은 $\dfrac43-\dfrac13=1$ 이다. AG는 $z$ 축과 평행하므로 두 평면이 이루는 각의 코사인은 $\dfrac14$ 이고 넓이는 $\dfrac\pi4$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -95,6 +97,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유의 실수를 문제에 적용해 Python으로 계산하고 해당 선택지 번호·값과 대조했다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-30, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }
