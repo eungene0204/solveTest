@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-info-service, part: elective}
+number: 13
+paperType: b
+paperPage: 2
+paperCrop: [0.012, 0.364, 0.498, 0.538]
+problem:
+  body: "정보검색에서 용어가중치에 대한 설명으로 옳은 것은?"
+  choices:
+    - "역문헌빈도가 큰 용어는 보편적으로 사용되는 용어일 가능성이 크다."
+    - "역문헌빈도는 상대적으로 적은 문헌에 출현한 용어의 가중치를 높게 만든다."
+    - "긴 문헌에 출현한 용어의 가중치를 높이기 위해 문헌길이 정규화를 적용할 수 있다."
+    - "용어출현빈도를 가중치로 적용하면 용어의 출현횟수가 적을수록 용어가중치가 높게 부여된다."
+  passage: 2025-local9-cs-info-service-13
+  passageOnly: true
+format: choice
+answer:
+  value: "역문헌빈도는 상대적으로 적은 문헌에 출현한 용어의 가중치를 높게 만든다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "용어빈도와 역문헌빈도"
+    course2015: 정보봉사개론
+related: []
+hint: "TF, IDF, 문헌길이 정규화가 각각 어떤 편향을 조정하는지 떠올린다."
+firstIdea: "식에서 문헌빈도와 출현횟수가 분모와 분자 중 어디에 있는지 확인한다."
+steps:
+  - title: "역문헌빈도를 확인한다"
+    body: "$$\n\\mathrm{idf}=\\log\\frac{N}{\\mathrm{df}}\n$$\n\n$N$은 전체 문헌 수, $\\mathrm{df}$는 그 용어가 나타난 문헌 수이다. $\\mathrm{df}$가 작을수록 값이 크므로 ②가 옳다."
+    why: "드문 용어일수록 문헌을 잘 구별한다."
+  - title: "나머지를 가려낸다"
+    body: "역문헌빈도가 큰 용어는 드문 용어이다. 길이 정규화는 긴 문헌이 지나치게 유리해지지 않도록 낮추는 것이다. 용어출현빈도는 많이 나올수록 가중치가 크다."
+    why: "세 설명은 방향이 거꾸로이다."
+pitfalls:
+  - "문헌길이 정규화를 긴 문헌에 가산점을 주는 장치로 아는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보봉사개론 B책형 행(연번 24)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-info-service, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.098, 0.498, 0.278]
+problem:
+  body: "여러 텍스트에 공통으로 자주 나타나 색인과 검색에서 주제어로서 가치가 없는 단어들(한국어의 조사·어미, 영어의 관사·전치사·대명사·접속사 등)을 가리키는 용어는?"
+  choices:
+    - "불용어(stop words)"
+    - "스테밍(stemming)"
+    - "형태소(morpheme)"
+    - "통제어휘(controlled vocabulary)"
+  passage: 2025-local9-cs-info-service-1
+  passageOnly: true
+format: choice
+answer:
+  value: "불용어(stop words)"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "자동색인의 전처리 용어"
+    course2015: 정보봉사개론
+related: []
+hint: "자동색인에서 색인어를 뽑기 전에 어떤 전처리를 거치는지 떠올려 본다."
+firstIdea: "설명이 단어를 가공하는 방법을 말하는지, 단어의 부류를 말하는지 먼저 구분한다."
+steps:
+  - title: "설명의 핵심을 잡는다"
+    body: "자주 나타나지만 주제를 구별해 주지 못해 색인어에서 제외하는 단어들의 묶음을 묻는다."
+    why: "색인어는 문헌을 서로 구별할 수 있어야 가치가 있다."
+  - title: "용어를 대응시킨다"
+    body: "이런 단어가 불용어(stop words)이다. 스테밍은 어간을 추출하는 처리, 형태소는 뜻을 가진 최소 단위, 통제어휘는 색인에 쓰도록 미리 정한 어휘이다. 답은 ①이다."
+    why: "나머지 셋은 제외 대상이 되는 단어의 부류를 뜻하지 않는다."
+pitfalls:
+  - "조사·어미가 예로 나와 형태소를 고르는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보봉사개론 B책형 행(연번 24)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

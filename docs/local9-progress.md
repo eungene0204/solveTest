@@ -80,4 +80,5 @@
 - [x] 2025 전기기기 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-elec-machines.pdf`(3쪽, 공식 zip에서 추출), `part: elective`. 다음은 정답표 연번 21
 - [x] 2025 전기이론 20문항 (2026-12-31 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-elec-theory.pdf`(4쪽, 공식 zip에서 추출), `part: elective`. 다음은 정답표 연번 22
 - [x] 2025 전자공학개론 20문항 (2027-01-01 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-electronics.pdf`(4쪽, 공식 zip에서 추출), `part: elective`. 다음은 정답표 연번 24 정보봉사개론(연번 23 정보보호론은 완료)
+- [x] 2025 정보봉사개론 20문항 (2027-01-01 공개, 분리 검수·375px 통과). 문제지 사본 `.cache/papers/2025-local9-cs-info-service.pdf`(2쪽, 공식 zip에서 추출), `part: elective`. 15번(번기·셰라)은 원전 도해 미확인. 다음은 정답표 연번 25 이후 과목
 - [ ] 2025 나머지 전문과목, 그 뒤 2024년도 이전

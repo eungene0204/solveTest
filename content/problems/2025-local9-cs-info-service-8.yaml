@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-info-service, part: elective}
+number: 8
+paperType: b
+paperPage: 1
+paperCrop: [0.502, 0.404, 0.99, 0.603]
+problem:
+  body: "전체 문헌 500개, 전체 적합 문헌 200개, 검색된 적합 문헌 120개, 검색된 부적합 문헌 150개일 때 재현율[%]은?"
+  choices:
+    - "30"
+    - "40"
+    - "60"
+    - "75"
+  passage: 2025-local9-cs-info-service-8
+  passageOnly: true
+format: choice
+answer:
+  value: "60"
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "재현율과 정확률"
+    course2015: 정보봉사개론
+related: []
+hint: "재현율의 분모가 무엇인지 정확률과 비교해 떠올린다."
+firstIdea: "네 수치 중 재현율 식에 필요한 두 값만 고른다."
+steps:
+  - title: "식을 세운다"
+    body: "$$\n\\text{재현율}=\\frac{\\text{검색된 적합 문헌}}{\\text{전체 적합 문헌}}\\times100\n$$"
+    why: "재현율은 찾아야 할 것 중 실제로 찾은 비율이다."
+  - title: "값을 대입한다"
+    body: "$120/200\\times100=60$이므로 답은 ③이다."
+    why: "전체 문헌 수와 부적합 문헌 수는 재현율에 쓰이지 않는다."
+pitfalls:
+  - "검색된 문헌 270개를 분모로 써 정확률을 계산하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 정보봉사개론 B책형 행(연번 24)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이를 점검했고 지적 사항을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개
