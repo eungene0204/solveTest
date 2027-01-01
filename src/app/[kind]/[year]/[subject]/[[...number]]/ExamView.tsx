@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../../../components/Breadcrumbs';
 import ExamAnalysis from '../../../../../components/ExamAnalysis';
+import ExamReport from '../../../../../components/ExamReport';
 import { isIndexable } from '../../../../../lib/indexing';
 import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, isSchoolSeptExam, lastNumber, problemNumberLabel, problemRangeLabel } from '../../../../../lib/exams';
 import { pageMeta } from '../../../../../lib/meta';
@@ -98,6 +99,7 @@ export default function ExamView({ params }: { params: ExamParams }) {
         <p className="small muted">듣기 문항은 대본이 공개되지 않아 문제와 정답만 제공합니다.</p>
       )}
       <ExamAnalysis exam={exam} path={examPath(exam)} problems={listed} />
+      <ExamReport exam={exam} path={examPath(exam)} problems={listed} />
     </>
   );
 }

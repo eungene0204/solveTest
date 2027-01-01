@@ -1,8 +1,9 @@
 import { EXAM_OVERVIEWS } from '../lib/editorial';
 import { problemNumberLabel, type Exam } from '../lib/exams';
 import { urlOf, type Problem } from '../lib/problems';
+import { DIFFICULTY_LABELS } from './ExamReport';
 
-const LEVELS = [['basic', '기본'], ['standard', '중간'], ['hard', '어려움']] as const;
+const LEVELS = ['basic', 'standard', 'hard'] as const;
 
 /** 회차 목록 아래의 분석. 수치는 공개 문항의 난도·개념 기록에서 센 것이다. */
 export default function ExamAnalysis({ exam, path, problems }: { exam: Exam; path: string; problems: Problem[] }) {
@@ -15,12 +16,15 @@ export default function ExamAnalysis({ exam, path, problems }: { exam: Exam; pat
   const hard = solved.filter((p) => p.data.difficulty === 'hard');
   return (
     <section aria-labelledby="exam-analysis">
-      <h2 id="exam-analysis">회차 분석</h2>
+      <h2 id="exam-analysis">{EXAM_OVERVIEWS[path] ? '총평' : '회차 분석'}</h2>
       {EXAM_OVERVIEWS[path]?.map((text) => <p key={text}>{text}</p>)}
-      <p>
-        풀이를 공개한 {solved.length}문항의 다풀어 난도 판정:{' '}
-        {LEVELS.map(([key, label]) => `${label} ${solved.filter((p) => p.data.difficulty === key).length}문항`).join(', ')}.
-      </p>
+      {/* 판정이 모두 같으면 분포가 알려 주는 것이 없다. */}
+      {new Set(solved.map((p) => p.data.difficulty)).size > 1 && (
+        <p>
+          풀이를 공개한 {solved.length}문항의 다풀어 난도 판정:{' '}
+          {LEVELS.map((key) => `${DIFFICULTY_LABELS[key]} ${solved.filter((p) => p.data.difficulty === key).length}문항`).join(', ')}.
+        </p>
+      )}
       {hard.length > 0 && (
         <p>
           어려움으로 판정한 문항:{' '}
