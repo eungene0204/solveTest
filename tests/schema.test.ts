@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { EXAMS } from '../src/lib/exams';
-import { problemFields, problemSchema, publishBlockers } from '../src/lib/schema';
+import { problemFields, missingBogi, problemSchema, publishBlockers } from '../src/lib/schema';
 
 const base = {
   exam: { year: 2027, kind: 'suneung', subject: 'math', part: 'common' },
@@ -130,5 +130,19 @@ describe('공개 조건', () => {
   });
   it('초안은 조건을 검사하지 않는다', () => {
     expect(problemSchema.safeParse({ ...base, status: 'draft', reviews: [] }).success).toBe(true);
+  });
+});
+
+describe('<보기> 문장 누락', () => {
+  const problem = { body: '옳은 것만을 <보기>에서 고른 것은?', choices: ['ㄱ', 'ㄴ', 'ㄱ, ㄷ', 'ㄴ, ㄷ', 'ㄱ, ㄴ, ㄷ'] };
+
+  it('선택지가 가리키는 라벨의 문장이 없으면 막는다', () => {
+    expect(missingBogi(problem)).toEqual(['ㄱ', 'ㄴ', 'ㄷ']);
+    expect(missingBogi({ ...problem, conditions: ['ㄱ. 가', 'ㄴ. 나'] })).toEqual(['ㄷ']);
+  });
+
+  it('한 줄로 이어 쓴 문장과 문항 이미지는 통과시킨다', () => {
+    expect(missingBogi({ ...problem, conditions: ['ㄱ. 가　ㄴ. 나 ㄷ. 다'] })).toEqual([]);
+    expect(missingBogi({ ...problem, passage: 'x', passageOnly: true })).toEqual([]);
   });
 });

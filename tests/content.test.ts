@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
-import { brokenMathFields } from '../src/lib/schema';
+import { brokenMathFields, missingBogi } from '../src/lib/schema';
 
 /** 풀이 단계의 '이유'가 이보다 짧으면 "ㄱ, ㄴ"·"④"처럼 답만 적은 것으로 본다. */
 const MIN_WHY_LENGTH = 12;
@@ -15,6 +15,14 @@ describe('문항 콘텐츠', () => {
       .filter((file) => file.endsWith('.yaml') && !file.startsWith('_'))
       .flatMap((file) => brokenMathFields(parse(readFileSync(`${dir}/${file}`, 'utf8'))).map((field) => `${file} ${field}`));
     expect(broken).toEqual([]);
+  }, 120_000);
+
+  it('선택지가 가리키는 <보기> 문장이 화면에 있다', () => {
+    const dir = 'content/problems';
+    const missing = readdirSync(dir)
+      .filter((file) => file.endsWith('.yaml') && !file.startsWith('_'))
+      .flatMap((file) => missingBogi(parse(readFileSync(`${dir}/${file}`, 'utf8'))?.problem).map((letter) => `${file} ${letter}`));
+    expect(missing).toEqual([]);
   }, 120_000);
 
   it('새 풀이의 이유를 답만 적고 비워 두지 않는다', () => {

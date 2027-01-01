@@ -163,6 +163,20 @@ export function brokenMathFields(p: Partial<Pick<ProblemData, 'hint' | 'firstIde
     .map(([name]) => name);
 }
 
+const LETTER_COMBO = /^[ㄱ-ㅎ](\s*,\s*[ㄱ-ㅎ])*$/;
+
+/**
+ * 선택지가 가리키는데 화면에 문장이 없는 <보기> 라벨(ㄱ·ㄴ…). 문장은 상자나 본문에 "ㄱ. …" 꼴로 적는다.
+ * 문항 전체를 이미지로 보여주는 문항(passageOnly·questionImage)은 크롭을 눈으로 확인하므로 검사하지 않는다.
+ */
+export function missingBogi(problem: ProblemData['problem']): string[] {
+  if (!problem?.choices || problem.passageOnly || problem.questionImage) return [];
+  if (!problem.choices.every((c) => LETTER_COMBO.test(c))) return [];
+  const shown = [problem.body, ...(problem.conditions ?? []), problem.middle, ...(problem.conditions2 ?? []), problem.after].join('\n');
+  const letters = [...new Set(problem.choices.join('').match(/[ㄱ-ㅎ]/g))];
+  return letters.filter((letter) => !new RegExp(`(^|\\s)${letter}\\s*[.．]`).test(shown));
+}
+
 /** 공개를 막는 사유 목록. 비어 있으면 공개 가능하다. 미리보기 배너에서도 사용한다. */
 export function publishBlockers(p: ProblemData): string[] {
   const out: string[] = [];
@@ -224,6 +238,9 @@ export function publishBlockers(p: ProblemData): string[] {
     if (picked != null && bare(picked) !== bare(p.answer.value))
       out.push(`정답 값(${p.answer.value})과 ${p.answer.choice}번 선택지(${picked})가 다름`);
   }
+
+  const missing = missingBogi(p.problem);
+  if (missing.length) out.push(`<보기> 문장이 화면에 없음: ${missing.join(', ')}`);
 
   const pr = p.problem;
   const problemText = pr
