@@ -36,6 +36,8 @@ steps:
     why: "세 경우는 서로 겹치지 않는다."
 pitfalls:
   - "$f(1)\\le f(2)+2$에서 $f(1)\\le5$인 상한을 함께 적용하지 않는 실수."
+altSolution: |
+  $u=f(3)$ 을 기준으로 다시 센다. 홀수 $f(2)\le u+1$ 마다 $f(1)$ 의 가짓수를 더하면 $u=1,2,3,4$ 에서 각각 $3,\,8,\,8,\,13$ 이다. $(f(4),f(5))$ 의 가짓수 $10,\,6,\,3,\,1$ 을 곱해 더하면 $30+48+24+13=115$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -54,6 +56,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이) }

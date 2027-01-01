@@ -32,6 +32,10 @@ steps:
   why: "$a=6$, $b=-8$"
 pitfalls:
 - "$t$의 범위를 $[0,1]$로 두지 않는다. $s\\ge0$에서 $t\\le\\dfrac13$이다."
+altSolution: |
+  $|\overrightarrow{\mathrm{OP}}|$ 의 최솟값은 넓이로 구할 수 있다. $\mathrm{P}$는 $\mathrm{A}$와 $\overrightarrow{\mathrm{OD}}=\dfrac13\overrightarrow{\mathrm{OB}}$ 인 점 $\mathrm{D}$를 잇는 선분 위를 움직인다. $\overline{\mathrm{AD}}=\dfrac{2\sqrt5}{3}$ 이고 삼각형 $\mathrm{OAD}$의 넓이가 $\dfrac{\sqrt{15}}{6}$ 이므로 $\mathrm{O}$에서 직선 $\mathrm{AD}$까지의 거리는 $\dfrac{\sqrt3}{2}$ 이다. 수선의 발 $\left(t=\dfrac14\right)$ 은 선분 $\mathrm{AD}$ 위에 있으므로 이 거리가 최솟값이다. 최댓값은 끝점 $\mathrm{A}$에서의 $\sqrt2$ 이다.
+checkMethod: |
+  $t=\dfrac14$ 이면 $\overrightarrow{\mathrm{OP}}\cdot\overrightarrow{\mathrm{AD}}=0$ 이다($\overrightarrow{\mathrm{OD}}=\dfrac13\overrightarrow{\mathrm{OB}}$). 곧 이 점이 $\mathrm{O}$에서 내린 수선의 발이므로 $|\overrightarrow{\mathrm{OP}}|=\dfrac{\sqrt3}{2}$ 이 최솟값이 맞다.
 reviews:
   - step: answer-check
     by: Claude
@@ -49,6 +53,11 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

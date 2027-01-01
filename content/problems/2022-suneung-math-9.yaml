@@ -38,6 +38,8 @@ steps:
   why: "$\\mathrm{P}$가 직선 위에 있다."
 pitfalls:
 - "$x$좌표의 차를 $\\sqrt5$로 두지 않는다. $\\sqrt5$는 빗변의 길이이다."
+checkMethod: |
+  $k=\dfrac{17}{3}$ 이면 $\mathrm{P}\left(-2,\dfrac53\right)$, $\mathrm{Q}\left(-1,\dfrac{11}{3}\right)$ 이다. $\left(\dfrac23\right)^{1}+1=\dfrac53$ 이므로 $\mathrm{P}$ 는 첫째 그래프 위의 점이다. $\left(\dfrac23\right)^{0}+\dfrac83=\dfrac{11}{3}$ 이므로 $\mathrm{Q}$ 는 둘째 그래프 위의 점이고, $\overline{\mathrm{PQ}}=\sqrt{1^2+2^2}=\sqrt5$ 이다.
 reviews:
   - step: answer-check
     by: Claude
@@ -51,6 +53,11 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

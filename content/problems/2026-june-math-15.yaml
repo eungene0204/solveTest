@@ -49,6 +49,8 @@ steps:
     why: 함숫값에는 $k$가 포함되지 않은 원래 삼차함수를 쓴다.
 pitfalls:
   - 조건 (가)는 우극한만 묻기 때문에 $x=-1$에서 좌극한과 함수값을 같게 놓을 필요가 없다.
+checkMethod: |
+  $f(x)=-2x^3+6x-9$, $k=10$ 이면 $g(1)=5$ 이고 $x=1$의 우극한도 $5$ 이다. $g(-1)=13$, $x=-1$의 좌극한은 $-3$ 이므로 $-3<t\le13$ 에서 근이 $2$개이고, $t>13$ 에서는 $1$개이다.
 reviews:
   - step: answer-check
     by: Codex
@@ -66,6 +68,11 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인. 해당 그림·조건 상자 캡처 대조.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

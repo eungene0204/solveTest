@@ -38,6 +38,19 @@ steps:
   why: "$p=4$, $q=139$"
 pitfalls:
 - "$f(x)=x$라고 가정하면 $\\displaystyle\\int_1^2f=\\dfrac32$이 되어 (가)에 어긋난다."
+altSolution: |
+  $f(2f(x))=2x$ 에서 $f(2)=2$, $f(4)=4$, $f(8)=8$ 이다. $y=f(x)$ 로 치환하면 $\displaystyle\int_1^8xf'(x)\,dx=\int_1^8g(y)\,dy$ 이다. $\displaystyle\int_1^2g=[xf(x)]_1^2-\int_1^2f=3-\dfrac54=\dfrac74$ 이다. 또 같은 치환으로 $\displaystyle\int_2^4f=4\int_1^2xf'(x)\,dx=7$ 이므로 $\displaystyle\int_1^4f=\dfrac{33}{4}$ 이다. $g(2x)=2f(x)$ 이므로
+
+  $$
+  \begin{aligned}
+  \int_2^8g(y)\,dy&=2\int_1^4g(2x)\,dx\\
+  &=4\int_1^4f(x)\,dx=33
+  \end{aligned}
+  $$
+
+  따라서 값은 $\dfrac74+33=\dfrac{139}{4}$ 이다.
+checkMethod: |
+  $f$ 가 증가하므로 $[1,2]$에서 $1\le f\le2$, $[2,4]$에서 $2\le f\le4$, $[4,8]$에서 $4\le f\le8$ 이다. 주어진 $\dfrac54$ 와 구한 $7$, $20$ 은 각각 $(1,2)$, $(4,8)$, $(16,32)$ 안에 있다.
 reviews:
   - step: answer-check
     by: Claude
@@ -59,7 +72,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: "작성과 분리된 새 맥락에서 보강한 단계별 이유와 고친 풀이를 문제 자료와 대조해 검수"
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-23
     note: 최초 공개
   - { date: 2027-01-01, note: 단계별 풀이 이유 보강 }
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

@@ -38,6 +38,19 @@ steps:
     why: $k>1$이므로 직선의 상수항은 양수다. AB를 밑변으로 삼으면 원점에서 직선까지의 거리가 높이다.
 pitfalls:
   - $3$은 두 점의 가로 차이고 실제 선분 AB의 길이는 $3\sqrt2$다.
+altSolution: |
+  원점을 한 꼭짓점으로 하는 삼각형의 넓이 공식을 쓰면 직선까지의 거리를 구하지 않아도 된다. $\mathrm{A}(m,k)$, $\mathrm{B}(m+3,k-3)$ 이라 하면
+
+  $$
+  \begin{aligned}
+  S&=\frac12\left|m(k-3)-(m+3)k\right|\\
+  &=\frac32(m+k)
+  \end{aligned}
+  $$
+
+  이다. $m=\log_2k-1$ 이고 $S=16$ 이므로 $k+\log_2k=\dfrac{35}{3}$ 이다.
+checkMethod: |
+  $k+\log_2k=\dfrac{35}{3}$ 이면 $\mathrm{A}$의 $x$좌표 $m=\log_2k-1$ 에 대해 $m+k=\dfrac{32}{3}$ 이다. 직선 $\mathrm{AB}$의 $x$절편이 $\dfrac{32}{3}$ 이고 $\mathrm{A}$, $\mathrm{B}$의 $y$좌표의 차가 $3$ 이므로 넓이는 $\dfrac12\cdot\dfrac{32}{3}\cdot3=16$ 이다.
 reviews:
   - step: answer-check
     by: Codex
@@ -55,6 +68,11 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

@@ -33,6 +33,8 @@ steps:
     why: "$\\overrightarrow{\\mathrm{MQ}}$가 $\\overrightarrow{\\mathrm{AE}}$와 반대 방향일 때 최소이다."
 pitfalls:
   - "원의 중심을 $(t,3)$으로, 즉 $\\overrightarrow{\\mathrm{AB}}$의 방향을 위로 두는 실수."
+checkMethod: |
+  $t=0$ 에서 최소인 점은 $\mathrm{Q}\left(-\dfrac{12}{5},-\dfrac65\right)$ 이다. $\overrightarrow{\mathrm{AQ}}=\left(-\dfrac{12}{5},-\dfrac{36}{5}\right)$ 이므로 $\overrightarrow{\mathrm{AE}}\cdot\overrightarrow{\mathrm{AQ}}=-\dfrac{144}{5}+\dfrac{324}{5}=36$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -51,6 +53,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

@@ -35,6 +35,8 @@ steps:
   why: "$p=3$, $q=20$"
 pitfalls:
 - "$\\mathrm{Q_1}$이 $\\mathrm{O}$의 반대쪽으로 거리 $2$까지만 가므로 거리 $8$인 쪽을 골라야 한다."
+checkMethod: |
+  풀이의 $(u,n,z)$ 좌표에서 $\mathrm{R}$를 직선 $\mathrm{OC'}$의 반대쪽 점 $(3,-5,5)$ 로 잡아도 삼각형 $\mathrm{OQ_1R_1}$의 넓이는 $20$ 이다. 이때 평면 $\mathrm{PQR}$의 법선 방향은 $(1,-1,-2)$ 이므로 코사인의 크기가 $\dfrac{2}{\sqrt6}$ 로 같아 답은 하나로 정해진다.
 reviews:
   - step: answer-check
     by: Claude
@@ -52,6 +54,11 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

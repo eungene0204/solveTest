@@ -42,6 +42,10 @@ steps:
   why: "$p^2=\\dfrac89$이다."
 pitfalls:
 - "이차방정식의 두 근 중 $3k$를 버리지 않으면 (다)를 잘못 정한다."
+altSolution: |
+  (다)는 수선의 발로도 구할 수 있다. $\mathrm{B}$에서 직선 $\mathrm{O_2C}$에 내린 수선의 발을 $\mathrm{H}$라 하면 $\overline{\mathrm{O_2H}}=2\sqrt2k\cdot\dfrac{2\sqrt2}{3}=\dfrac83k$, $\overline{\mathrm{BH}}=2\sqrt2k\cdot\dfrac13=\dfrac{2\sqrt2}{3}k$ 이다. $\overline{\mathrm{BC}}=k$ 이므로 $\overline{\mathrm{CH}}=\sqrt{k^2-\dfrac89k^2}=\dfrac k3$ 이고, $\overline{\mathrm{O_2C}}$ 는 $\dfrac83k\pm\dfrac13k$ 이다. $3k$는 지름이므로 $\dfrac73k$ 이다.
+checkMethod: |
+  $k=1$ 로 두면 $\overline{\mathrm{AO_2}}=3$, $\overline{\mathrm{BO_2}}=2\sqrt2$, $\overline{\mathrm{O_2C}}=\dfrac73$, $\overline{\mathrm{BC}}=1$ 이다. $\cos(\angle\mathrm{CO_2B})=\dfrac{8+\frac{49}{9}-1}{2\cdot2\sqrt2\cdot\frac73}=\dfrac{2\sqrt2}{3}$ 으로 (나)의 값과 같다.
 reviews:
   - step: answer-check
     by: Claude
@@ -59,6 +63,11 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

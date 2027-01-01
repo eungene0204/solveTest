@@ -37,6 +37,8 @@ steps:
     why: "$d>1$이라 $(0,\\pm1)$은 $C_2$의 꼭짓점이 될 수 없어 $C_2$가 지나는 것은 $(\\pm\\sqrt2,0)$이다. 타원 위의 점에서 두 초점까지 거리의 합은 장축의 길이이다."
 pitfalls:
   - "$C_2$의 장축을 $x$축 방향으로 두는 실수. 초점이 $y$축 위에 있다."
+checkMethod: |
+  $d^2=\dfrac72$ 이면 $\mathrm{P}\left(\dfrac12,\dfrac{\sqrt{14}}{4}\right)$ 이고 $\overline{\mathrm{GP}}=\overline{\mathrm{PF}}=\dfrac{3}{2\sqrt2}$, $\overline{\mathrm{PF'}}=\dfrac{5}{2\sqrt2}$ 이다. 합이 $2\sqrt2$ 로 조건과 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -55,6 +57,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

@@ -43,6 +43,8 @@ steps:
     why: "$h(x_0)=0$을 쓴다."
 pitfalls:
   - "$f'(2)>0$을 확인하지 않고 $a=\\dfrac23$을 택하는 실수."
+checkMethod: |
+  $a=-\dfrac23$ 이면 $h'(x)=\dfrac{2(x+2)^2}{3\left(x^2+x+\frac52\right)}\ge0$ 이다. $h'$은 $x=-2$ 에서만 $0$이므로 $h$는 증가한다. $h(-2)=0$이며, $f(-3)<0<f(3)$ 과 $f'(2)>0$ 이 모두 성립한다.
 related: []
 reviews:
   - step: answer-check
@@ -61,6 +63,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

@@ -41,6 +41,8 @@ steps:
   why: "정삼각형의 넓이 공식이다."
 pitfalls:
 - "$\\tan$의 주기를 $2a$나 $\\pi$로 착각하지 않는다."
+checkMethod: |
+  $a=\dfrac{4}{\sqrt3}$ 이면 $\mathrm{A}\left(-\dfrac{1}{\sqrt3},-1\right)$, $\mathrm{B}\left(\dfrac{1}{\sqrt3},1\right)$, $\mathrm{C}(\sqrt3,-1)$ 이다. 세 변의 길이가 모두 $\dfrac{4}{\sqrt3}$ 이므로 정삼각형이다.
 reviews:
   - step: answer-check
     by: Claude
@@ -54,6 +56,11 @@ reviews:
     by: Claude
     date: 2026-12-23
     note: "375px npm run overflow 통과(가로 넘침·JS 오류·실패 리소스 없음). 문항 크롭은 줄인 사본으로 전부 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-23
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(검산법) }

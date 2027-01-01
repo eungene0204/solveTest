@@ -33,6 +33,10 @@ steps:
     why: "유리수 부분과 $\\sqrt{13}$의 계수를 비교한다."
 pitfalls:
   - "주축의 길이 $2A$ 대신 $A$를 쓰는 실수."
+altSolution: |
+  $c=3$ 을 얻은 뒤에는 쌍곡선의 정의만으로 주축을 구할 수 있다. $\mathrm{OQ}$는 삼각형 $\mathrm{PF'F}$의 두 변의 중점을 이은 선분이므로 $\overline{\mathrm{PF}}=4$ 이고, $\overline{\mathrm{PF'}}=\sqrt{6^2+4^2}=2\sqrt{13}$ 이다. 주축의 길이는 $\overline{\mathrm{PF'}}-\overline{\mathrm{PF}}=-4+2\sqrt{13}$ 이다.
+checkMethod: |
+  직선 $\mathrm{F'P}$는 $2x-3y+6=0$ 이고, 이와 평행한 $\mathrm{OR}$까지의 거리는 $\dfrac{6}{\sqrt{13}}$ 이다. $\overline{\mathrm{PQ}}=\sqrt{13}$ 이므로 삼각형 $\mathrm{PQR}$의 넓이는 $3$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -51,6 +55,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-02, note: 해설 보강(다른 풀이·검산법) }

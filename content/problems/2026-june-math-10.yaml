@@ -45,6 +45,8 @@ choiceNotes:
     높이를 한 변 $4$의 절반인 $2$에 $\frac{\sqrt3}2$를 곱한 $\sqrt3$으로 잡으면 $\log_a3=\sqrt3$에서 $a=3^{\frac{\sqrt3}3}$이 된다.
   5: |
     $\tan60^\circ$ 대신 $\tan30^\circ$를 써 높이를 $\frac2{\sqrt3}$으로 잡으면 $a=3^{\frac{\sqrt3}2}$이 된다.
+checkMethod: |
+  $a=3^{\frac{\sqrt3}{6}}$ 이면 $\log_a3=\dfrac{6}{\sqrt3}=2\sqrt3$ 이다. $\overline{\mathrm{AB}}=\sqrt{2^2+(2\sqrt3)^2}=4=\overline{\mathrm{BC}}$ 이고, $y$축 대칭에서 $\overline{\mathrm{AC}}=\overline{\mathrm{AB}}$ 이므로 정삼각형이다.
 reviews:
   - step: answer-check
     by: Codex
@@ -62,7 +64,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ③·⑤ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토하고 지적 사항을 반영"
 changelog:
   - date: 2026-12-02
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-02, note: 해설 보강(검산법) }
