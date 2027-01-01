@@ -28,6 +28,9 @@ steps:
     why: "도함수의 부호가 양에서 음으로 바뀌는 곳이 최대이다."
 pitfalls:
   - "B의 $x$좌표 $t+a^{2t}\\ln a$ 전체를 $\\overline{\\mathrm{AB}}$의 수평 거리로 쓰면 틀린다. 수평 거리는 $a^{2t}\\ln a$이다."
+choiceNotes:
+  5: |
+    $a^{-2t}$ 을 미분할 때 지수의 $2$ 를 빠뜨리면 $1-t\ln a=0$ 이 되고, $t=1$ 을 넣어 $a=e$ 가 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -41,6 +44,15 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ⑤ 이유를 문항 크롭의 조건·선택지 순서와 대조하고 Python 계산으로 값·배제 근거를 확인.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

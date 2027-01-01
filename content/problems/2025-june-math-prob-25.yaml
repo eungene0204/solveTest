@@ -22,6 +22,13 @@ steps:
     why: "$x^2$을 세 번 고르면 차수가 $6$이다."
 pitfalls:
   - "$(-2)^2$의 부호를 음수로 두면 틀린다."
+choiceNotes:
+  1: |
+    $x^6$ 항에는 $-2$ 가 두 번 곱해지므로 계수는 양수다.
+  2: |
+    $x^6$ 항에는 $-2$ 가 두 번 곱해지므로 계수는 양수다.
+  3: |
+    ${}_5\mathrm C_3=10$ 만 쓰고 $(-2)^2=4$ 를 곱하지 않으면 $10$ 이 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -35,6 +42,15 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①②③ 이유를 문항 크롭의 조건·선택지 순서와 대조하고 Python 계산으로 값·배제 근거를 확인.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

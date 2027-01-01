@@ -25,6 +25,9 @@ steps:
     why: "거듭제곱의 거듭제곱은 지수를 곱한다."
 pitfalls:
   - "$\\sqrt[3]{25}$를 $5^{\\frac32}$로 쓰면 지수의 분자와 분모가 뒤바뀐 것이다."
+choiceNotes:
+  2: |
+    지수를 거꾸로 빼서 $\dfrac{5}{\sqrt[3]{25}}=5^{\frac23-1}=5^{-\frac13}$ 으로 두면, $\dfrac32$ 제곱한 값이 $5^{-\frac12}=\dfrac{\sqrt5}{5}$ 가 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -38,6 +41,15 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ② 이유를 문항 크롭의 조건·선택지 순서와 대조하고 Python 계산으로 값·배제 근거를 확인. ②에 $\frac32$ 제곱 단계를 보충.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

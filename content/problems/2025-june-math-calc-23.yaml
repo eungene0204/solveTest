@@ -22,6 +22,9 @@ steps:
     why: "작은 밑의 항은 $0$으로 간다."
 pitfalls:
   - "분모의 $\\frac12$를 빠뜨리면 $1$이 된다."
+choiceNotes:
+  1: |
+    분모의 $\left(\dfrac12\right)^{n+1}=\dfrac12\left(\dfrac12\right)^n$ 에서 $\dfrac12$ 을 빠뜨리면 $1$ 이 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -35,6 +38,15 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ① 이유를 문항 크롭의 조건·선택지 순서와 대조하고 Python 계산으로 값·배제 근거를 확인. ① 문장을 다듬음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

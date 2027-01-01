@@ -28,6 +28,11 @@ steps:
     why: "$k=4,5$는 $n=13$도 가능해 개수가 $12$를 넘는다."
 pitfalls:
   - "$75-kn>0$을 빠뜨리면 $k=6$을 놓친다."
+choiceNotes:
+  1: |
+    $75-kn>0$ 이 $n$ 의 개수를 정하는 $k=6$ 만 찾으면 $6$ 이 된다. $n<10+k$ 가 개수를 정하는 $k=3$ 도 있다.
+  3: |
+    값이 $0$ 인 경우까지 넣어 $n\le 10+k$ 로 풀면 $k=2,\ 6$ 이 되어 합이 $8$ 이 된다.
 reviews:
   - step: answer-check
     by: Claude
@@ -41,6 +46,15 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①③ 이유를 문항 크롭의 조건·선택지 순서와 대조하고 Python 계산으로 값·배제 근거를 확인. ①③ 이유의 문장을 다듬음.'
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
