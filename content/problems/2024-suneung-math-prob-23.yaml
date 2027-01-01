@@ -38,6 +38,9 @@ steps:
     why: $x$끼리와 $y$끼리 각각 순서를 바꾼 네 배열은 번호를 떼면 같다.
 pitfalls:
   - $z$는 하나뿐이므로 중복을 제거할 때 별도 인수가 생기지 않는다.
+choiceNotes:
+  1: |
+    $x$ 두 개의 자리를 고르는 ${}_5\mathrm C_2=10$ 까지만 센 값이다. 남은 세 자리에 $y,y,z$ 를 놓는 $3$ 가지를 곱해야 한다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

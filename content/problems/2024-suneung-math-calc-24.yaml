@@ -38,6 +38,11 @@ steps:
     why: $x'(1)\ne0$이므로 $t$에 대한 두 미분계수의 비가 $x$에 대한 $y$의 미분계수다.
 pitfalls:
   - $\cos\pi=-1$이고 $\sin(\pi t)$를 미분하면 $\pi$가 곱해진다.
+choiceNotes:
+  1: |
+    $\ln(t^3+1)$ 을 미분할 때 $\dfrac{1}{t^3+1}$ 을 빠뜨려 $\dfrac{dx}{dt}=3t^2$ 으로 두면 $-\dfrac{\pi}{3}$ 가 된다.
+  3: |
+    $t=1$ 에서의 $\dfrac{dy}{dt}=\pi\cos\pi=-\pi$ 까지만 구한 값이다. $\dfrac{dx}{dt}=\dfrac32$ 로 나눠야 $\dfrac{dy}{dx}$ 가 된다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +57,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①·③의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

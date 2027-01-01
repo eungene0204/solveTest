@@ -38,6 +38,9 @@ steps:
     why: 타원 접선 공식에서 $x^2,y^2$를 각각 접점 좌표와 변수의 곱으로 바꾼다.
 pitfalls:
   - 접점의 $y$좌표가 음수라 접선의 기울기는 양수다.
+choiceNotes:
+  1: |
+    $a^2=9$ 를 구한 뒤 접선의 식 $x$ 항의 분모에 $a=3$ 을 넣어 $\dfrac{\sqrt3x}{3}-\dfrac{y}{3}=1$ 로 쓰면 기울기가 $\sqrt3$ 이 된다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

@@ -38,6 +38,9 @@ steps:
     why: 기울기 $-e^{-s}$의 $s$에 대한 도함수를 $t$의 $s$에 대한 도함수로 나눈다.
 pitfalls:
   - 접선의 기울기 $f(a)$와 그 기울기의 변화율 $f'(a)$를 구별한다.
+choiceNotes:
+  2: |
+    $e^t=-(s+1)e^{-s}$ 의 우변을 $s$ 로 미분할 때 곱의 미분에서 $e^{-s}$ 의 도함수 항을 빠뜨리면 $\dfrac{dt}{ds}=-2$ 가 되어 $-\dfrac12e\sqrt e$ 가 나온다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ②의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

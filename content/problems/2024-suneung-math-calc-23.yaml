@@ -38,6 +38,9 @@ steps:
     why: 기본 극한으로 묶은 두 인수의 비는 $1$로 수렴한다.
 pitfalls:
   - 분자와 분모가 각각 $0$에 가까워져도 그 비는 $0$이나 $1$로 정해지지 않는다.
+choiceNotes:
+  5: |
+    분자와 분모의 $\ln$ 을 약분해 $\dfrac{1+3x}{1+5x}$ 로 바꾸면 극한이 $1$ 이 된다. $\ln$ 은 약분할 수 있는 인수가 아니다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ⑤의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
