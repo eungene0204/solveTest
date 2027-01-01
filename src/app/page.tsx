@@ -94,6 +94,12 @@ export default function Home() {
           </ExamDirectory>
         </nav>
       </div>
+
+      <section aria-labelledby="home-about-heading">
+        <h2 id="home-about-heading">{SITE_NAME}는 이렇게 씁니다</h2>
+        <p>답을 바로 보지 말고 힌트를 먼저 펼쳐 보세요. 그래도 막히면 첫 발상에서 문제의 어느 조건부터 써야 하는지 확인한 뒤, 단계별 풀이를 한 단계씩 따라갑니다. 각 단계에는 그렇게 하는 이유를 적었습니다.</p>
+        <p>풀이를 만들고 확인하는 방식과 한계는 <a href="/about/">소개와 검수 방식</a>에 정리했습니다.</p>
+      </section>
     </div>
   );
 }

@@ -1,0 +1,25 @@
+/**
+ * 검색엔진에 색인시킬 문항의 기준(ADR 0008). 사이트맵·noindex·자동 관련 기출이 모두 이 파일만 본다.
+ * 기준에 못 미쳐도 페이지는 그대로 공개되고 사이트 안 목록·검색에도 나온다.
+ */
+import type { Problem } from './problems';
+import type { ProblemData } from './schema';
+
+const INDEXED_KINDS: readonly string[] = ['suneung', 'june', 'sept'];
+export const MIN_STEPS = 2;
+export const MIN_EXPLANATION_LENGTH = 500;
+
+/** 힌트·첫 발상·단계·함정을 합친 자체 해설의 글자 수(마크다운·LaTeX 원문 기준). */
+export function explanationLength(d: ProblemData): number {
+  return [d.hint, d.firstIdea, ...(d.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(d.pitfalls ?? [])]
+    .filter(Boolean)
+    .join(' ').length;
+}
+
+export function isIndexable({ data: d }: Problem): boolean {
+  return d.status === 'published'
+    && !d.answerOnly
+    && INDEXED_KINDS.includes(d.exam.kind)
+    && (d.steps?.length ?? 0) >= MIN_STEPS
+    && explanationLength(d) >= MIN_EXPLANATION_LENGTH;
+}

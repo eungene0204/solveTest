@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import { examPath, examYearPath, examYears, examYearTitle, problemRangeLabel, areaLabel, isHistExam, SUBJECT_LABEL, SUBJECTS, isNineExam } from '../../../lib/exams';
+import { isIndexable } from '../../../lib/indexing';
 import { pageMeta } from '../../../lib/meta';
 import { allProblems, inExam } from '../../../lib/problems';
 
@@ -123,6 +124,7 @@ function load({ kind, year }: Params) {
   const areas = examYear.exams.map((exam) => ({
     exam,
     publishedCount: inExam(published, exam).length,
+    indexable: inExam(published, exam).some(isIndexable),
   }));
   return { examYear, title: examYearTitle(examYear), areas };
 }
@@ -133,7 +135,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
     title: `${title} 기출문제`,
     description: `${title} 영역별 기출문항과 풀이를 찾아보세요.`,
     path: examYearPath(examYear),
-    noindex: areas.every(({ publishedCount }) => publishedCount === 0),
+    noindex: !areas.some(({ indexable }) => indexable),
   });
 }
 
@@ -169,7 +171,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
       <Breadcrumbs
         parents={isHistExam(examYear.kind) ? [{ label: '한국사능력검정시험', href: '/history-exam/2026/' }] : []}
         current={{ label: title, href: examYearPath(examYear) }}
-        indexable={areas.some(({ publishedCount }) => publishedCount > 0)}
+        indexable={areas.some(({ indexable }) => indexable)}
       />
       <h1>{title}</h1>
       {examYear.kind === 'local9' && <p className="muted">지방직 9급 공채 필기시험의 과목별 문항 목록입니다. 과목별로 공개된 문항 수를 확인할 수 있습니다.</p>}

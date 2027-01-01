@@ -4,6 +4,9 @@ import Breadcrumbs from '../../../../../components/Breadcrumbs';
 import JsonLd from '../../../../../components/JsonLd';
 import OfficialProblemPage from '../../../../../components/OfficialProblemPage';
 import OpenSolutionOnHash from '../../../../../components/OpenSolutionOnHash';
+import { CONCEPT_NOTES } from '../../../../../lib/editorial';
+import { isIndexable } from '../../../../../lib/indexing';
+import { relatedProblems } from '../../../../../lib/related';
 import ReportForm from '../../../../../components/ReportForm';
 import { examPath, examYearPath, examYearTitle, areaLabel, findExam, KIND_LABEL, SUBJECT_LABEL, yearLabel, isCalendarYearExam, isHistExam, isSchoolSeptExam, problemNumberLabel, isNineExam } from '../../../../../lib/exams';
 import { renderInline, renderMarkdown } from '../../../../../lib/markdown';
@@ -56,6 +59,9 @@ const withNumber = (n: number, body: string) => {
 /** 빌드 시점에 렌더링한 HTML(마크다운·KaTeX·SVG)을 넣는다. 원시 HTML은 renderMarkdown 단계에서 이미 막혀 있다. */
 const html = (__html: string) => ({ dangerouslySetInnerHTML: { __html } });
 
+/** 색인·관련 기출이 같은 배열을 재사용하게 해 2만 쪽 빌드가 느려지지 않게 한다. */
+let listedCache: WeakMap<Problem[], Problem[]> | undefined;
+
 export function problemStaticParams(): ProblemParams[] {
   return allProblems()
     .filter(hasPage)
@@ -90,7 +96,7 @@ export function problemMetadata(params: ProblemParams) {
       : answerOnly ? `${title} 듣기 문항의 문제와 공식 정답을 확인할 수 있습니다.`
         : `${title} 기출문제와 힌트, 단계별 풀이를 확인할 수 있습니다.`,
     path: urlOf(problem),
-    noindex: status !== 'published',
+    noindex: !isIndexable(problem),
     type: 'article',
   });
 }
@@ -103,11 +109,14 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
   const withdrawn = d.status === 'withdrawn';
   const published = d.status === 'published';
 
-  const list = allProblems().filter(isListed);
+  const all = allProblems();
+  const list = (listedCache ??= new WeakMap()).get(all) ?? all.filter(isListed);
+  listedCache.set(all, list);
   const siblings = inExam(list, exam).sort((a, b) => a.data.number - b.data.number);
   const prev = siblings.filter((p) => p.data.number < d.number).at(-1);
   const next = siblings.find((p) => p.data.number > d.number);
-  const related = d.related.map((id) => list.find((p) => p.id === id)).filter((p): p is Problem => !!p);
+  const related = relatedProblems(problem, list);
+  const notes = d.exam.subject.startsWith('math') ? d.concepts.filter((c) => CONCEPT_NOTES[c.label]) : [];
 
   const blockers = PREVIEW && !published ? publishBlockers(d) : [];
   const essayUniversity = d.exam.kind === 'skku-mock' ? '성균관대학교'
@@ -338,6 +347,19 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                   {answer}
                   {pitfalls}
                   {tags}
+                  {notes.length > 0 && (
+                    <>
+                      <h2 className="solution-heading">쓰인 개념</h2>
+                      <dl>
+                        {notes.map(({ label }) => (
+                          <div key={label}>
+                            <dt><strong>{label}</strong></dt>
+                            <dd>{CONCEPT_NOTES[label]}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    </>
+                  )}
                 </div>
               </details>
             )}

@@ -1,5 +1,7 @@
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '../../../../../components/Breadcrumbs';
+import ExamAnalysis from '../../../../../components/ExamAnalysis';
+import { isIndexable } from '../../../../../lib/indexing';
 import { areaLabel, EXAMS, examPath, examYearPath, examYearTitle, firstNumber, isSchoolSeptExam, lastNumber, problemNumberLabel, problemRangeLabel } from '../../../../../lib/exams';
 import { pageMeta } from '../../../../../lib/meta';
 import { allProblems, inExam, isListed, urlOf } from '../../../../../lib/problems';
@@ -19,12 +21,12 @@ function load(params: ExamParams) {
 }
 
 export function examMetadata(params: ExamParams) {
-  const { exam, publishedCount } = load(params);
+  const { exam, listed, publishedCount } = load(params);
   return pageMeta({
     title: `${examYearTitle(exam)} ${areaLabel(exam)} 기출문제와 해설`,
     description: `${examYearTitle(exam)} ${areaLabel(exam)} ${problemRangeLabel(exam)}번 문항 목록입니다. 공개된 문항의 해설과 정답을 확인할 수 있습니다.`,
     path: examPath(exam),
-    noindex: publishedCount === 0,
+    noindex: !listed.some(isIndexable),
   });
 }
 
@@ -36,7 +38,7 @@ export default function ExamView({ params }: { params: ExamParams }) {
       <Breadcrumbs
         parents={[{ label: examYearTitle(exam), href: examYearPath(exam) }]}
         current={{ label: areaLabel(exam), href: examPath(exam) }}
-        indexable={publishedCount > 0}
+        indexable={listed.some(isIndexable)}
       />
       <h1>{examYearTitle(exam)} {areaLabel(exam)}</h1>
       <p className="muted small">
@@ -95,6 +97,7 @@ export default function ExamView({ params }: { params: ExamParams }) {
       {listed.some((p) => p.data.answerOnly) && (
         <p className="small muted">듣기 문항은 대본이 공개되지 않아 문제와 정답만 제공합니다.</p>
       )}
+      <ExamAnalysis exam={exam} path={examPath(exam)} problems={listed} />
     </>
   );
 }
