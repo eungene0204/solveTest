@@ -40,7 +40,8 @@ concepts:
     course2015: 확률과 통계
     course2022: 확률과 통계
 hint: 합사건의 확률을 구하는 데 필요한 값 중 아직 주어지지 않은 것이 무엇인지 찾아보자.
-firstIdea: $\mathrm{P}(B)$가 주어지지 않았지만, 조건부확률의 분모에 이 값이 들어 있다.
+firstIdea: |
+  합사건의 확률에는 $\mathrm P(B)$ 가 필요한데 주어지지 않았다. 대신 $\mathrm P(A\mid B)$ 와 $\mathrm P(A\cap B)$ 가 있으므로 조건부확률의 정의를 거꾸로 써서 $\mathrm P(B)$ 를 구한다.
 steps:
   - title: $B$가 일어날 확률 구하기
     body: $\mathrm{P}(B)=\dfrac{\mathrm{P}(A\cap B)}{\mathrm{P}(A\mid B)}=\dfrac{1/5}{1/2}=\dfrac25$이다.
@@ -55,6 +56,10 @@ choiceNotes:
     $\mathrm{P}(A\mid B)=\dfrac12$ 을 $\mathrm{P}(B)$ 로 착각하면 $\dfrac12+\dfrac12-\dfrac15=\dfrac45$ 가 된다.
   5: |
     교집합을 빼지 않고 $\mathrm{P}(A)+\mathrm{P}(B)=\dfrac12+\dfrac25$ 로 계산하면 $\dfrac9{10}$ 이 된다.
+altSolution: |
+  $\mathrm P(A\mid B)=\mathrm P(A)$ 이므로 두 사건은 독립이다. $\mathrm P(B)=\dfrac25$ 를 구한 뒤 여사건으로 계산하면 $1-\dfrac12\times\dfrac35=\dfrac7{10}$ 이다.
+checkMethod: |
+  겹치지 않는 세 부분으로 나눠 더한다. $A$ 만 일어날 확률은 $\dfrac3{10}$, 둘 다는 $\dfrac15$, $B$ 만은 $\dfrac15$ 이고 합은 $\dfrac7{10}$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -73,7 +78,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ④·⑤ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-05
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

@@ -41,6 +41,10 @@ pitfalls:
     $\log\dfrac{1}{\sqrt{10}}$ 을 $-\dfrac{1}{2}$ 이 아니라 $-2$ 나 $\dfrac{1}{2}$ 로 계산하는 실수.
   - |
     $\log_2 20\times\log2$ 를 $\log40$ 처럼 진수끼리 곱하는 실수. 밑 변환으로 바꿔야 한다.
+altSolution: |
+  $a$ 를 먼저 하나의 로그로 합쳐도 된다. $-1=\log_2\dfrac12$ 이므로 $a=\log_2 10$ 이다. $a=\log_2 10$ 과 $b=\log_{10}2$ 는 밑과 진수를 서로 바꾼 로그라서 곱이 1이다.
+checkMethod: |
+  어림하면 $a=-1+\log_2 20\approx3.32$, $b=\log2\approx0.301$ 이고 곱은 약 $1.00$ 이다.
 related: [2027-suneung-math-8, 2026-suneung-math-6]
 reviews:
   - step: answer-check
@@ -55,5 +59,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

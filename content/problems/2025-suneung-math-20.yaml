@@ -49,6 +49,10 @@ pitfalls:
     $5^{-9}<k$ 이므로 $f\left(5^{-9}\right)$ 에 $\left(\dfrac{1}{5}\right)^{x-3}$ 식을 그대로 쓰는 실수. 그 식은 $x>k$ 에서만 성립한다.
   - |
     $k$ 의 값을 직접 구하려고 하면 막힌다. 필요한 것은 $k\times5^k=125$ 라는 관계뿐이다.
+altSolution: |
+  $0<x<k$ 에서의 $f$ 를 식으로 구해도 된다. $t>k$ 에서 $x=\left(\dfrac15\right)^{t-3}$ 은 $0<x<k$ 의 모든 값을 한 번씩 가진다. $t=3-\log_5 x$ 이므로 $f(x)=3t=9-3\log_5 x$ 이고, $x=5^{-9}$ 을 넣으면 $9+27=36$ 이다.
+checkMethod: |
+  $k\times5^k$ 은 $k=2$ 에서 50, $k=3$ 에서 375이므로 $k$ 는 2와 3 사이다. 거꾸로 $0<x<k$ 에서 $f(x)=9-3\log_5 x$ 로 두면, $t>k$ 에서 $f\big(f(t)\big)=9-3\log_5 5^{3-t}=3t$ 가 되어 조건과 맞는다. $x=5^{-9}$ 을 넣으면 $9+27=36$ 이다.
 related: [2026-suneung-math-22]
 reviews:
   - step: answer-check
@@ -63,5 +67,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

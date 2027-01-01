@@ -77,6 +77,10 @@ pitfalls:
 choiceNotes:
   3: |
     선분 BA의 A 쪽 연장선이 원 $O$ 와 만나는 점을 P로 잡으면 $\overline{\mathrm{BP}}=8\sqrt{3}$, $\angle\mathrm{B}=60^\circ$ 이므로 삼각형 PBC의 넓이가 $48\sqrt{3}\approx83.1$ 이다. $30+25\sqrt{3}\approx73.3$ 은 이보다 작아 최댓값이 될 수 없다.
+altSolution: |
+  A에서 BC까지의 거리는 넓이 대신 각 B로 구해도 된다. 세 변의 비 $5:8:7$ 에 코사인법칙을 쓰면 $\cos B=\dfrac{25+64-49}{80}=\dfrac12$ 이므로 $\angle\mathrm B=60^\circ$ 이다. 거리는 $\overline{\mathrm{AB}}\sin60^\circ=5\sqrt3\times\dfrac{\sqrt3}{2}=\dfrac{15}2$ 이다.
+checkMethod: |
+  세 변 $5\sqrt3,\,7\sqrt3,\,8\sqrt3$ 과 넓이 $30\sqrt3$ 으로 외접원의 반지름을 다시 구하면 $\dfrac{5\sqrt3\times7\sqrt3\times8\sqrt3}{4\times30\sqrt3}=7$ 이다. 넓이의 비도 $\dfrac{(3\sqrt3)^2}{5\sqrt3\times7\sqrt3}=\dfrac9{35}$ 로 맞는다.
 related: [2026-suneung-math-14, 2027-suneung-math-10]
 reviews:
   - step: answer-check
@@ -99,6 +103,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ③ 배제 근거의 점 P, BP, ∠B, 넓이를 Python 좌표 계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조. 표현 수정.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

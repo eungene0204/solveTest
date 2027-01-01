@@ -51,6 +51,8 @@ pitfalls:
 choiceNotes:
   4: |
     $v(t)=3t^2-3t-6$ 에서 3을 묶으면서 상수항을 나누지 않고 $3(t^2-t-6)$ 으로 두면 $t=3$ 이 나와 가속도가 $6\times3-3=15$ 가 된다.
+checkMethod: |
+  위치를 직접 계산하면 $x(1.9)\approx-9.956$, $x(2)=-10$, $x(2.1)\approx-9.954$ 이다. $t=2$ 앞에서는 줄고 뒤에서는 늘므로 이때 운동 방향이 바뀐다.
 related: [2026-suneung-math-11, 2027-suneung-math-9]
 reviews:
   - step: answer-check
@@ -69,6 +71,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ④ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

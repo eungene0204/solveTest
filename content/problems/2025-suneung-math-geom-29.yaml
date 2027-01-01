@@ -21,7 +21,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: 쌍곡선 위에서 두 초점까지의 거리 차를 이용해, 공통 직선 위에 있는 선분의 길이를 한 문자로 나타내 보자.
-firstIdea: P가 오른쪽 가지에 있으므로 먼 초점은 F′이다. 닮은 두 삼각형에서 F′에 만나는 변들을 짝지으면 거리 하나를 정할 수 있다.
+firstIdea: |
+  쌍곡선 위의 점과 두 초점이 나오면 두 거리의 차가 2라는 정의를 먼저 쓴다. $\mathrm{PQ}=\mathrm{PF}$ 이므로 $\mathrm{PF}=r$ 하나로 $\mathrm{F'P}$, $\mathrm{F'Q}$ 가 모두 표현된다. 두 삼각형은 각 $\mathrm F'$ 을 함께 쓰므로, 닮음은 그 각을 낀 변의 비례식 하나가 된다.
 steps:
   - title: 초점에서의 거리 표현하기
     body: $c=\sqrt{1+35}=6$이므로 $\mathrm{F'F}=12$이다. $\mathrm{PF}=r$이라 놓으면 쌍곡선의 정의에 따라 $\mathrm{F'P}=r+2$이다. Q는 F′에서 P를 지나 연장한 쪽에 있으므로 $\mathrm{F'Q}=2r+2$이다.
@@ -34,6 +35,10 @@ steps:
     why: 같은 높이를 갖는 두 삼각형의 넓이의 비는 밑변 길이의 비와 같다.
 pitfalls:
   - P에서 F′ 쪽으로 Q를 잡으면 거리의 대소 조건을 만족하지 않는다.
+altSolution: |
+  좌표를 구하지 않고 코사인법칙으로 넓이를 구해도 된다. 삼각형 FF′P의 세 변은 $12,\,9,\,7$ 이므로 $\cos F'=\dfrac{22}{27}$, $\sin F'=\dfrac{7\sqrt5}{27}$ 이고 넓이는 $14\sqrt5$ 이다. 삼각형 QF′F의 넓이는 닮음비 $4:3$ 의 제곱을 곱한 $\dfrac{16}9\times14\sqrt5$ 이므로, 두 넓이의 차는 $\dfrac79\times14\sqrt5=\dfrac{98}9\sqrt5$ 이다.
+checkMethod: |
+  $r=7$ 이면 $\mathrm{F'Q}:\mathrm{F'F}=16:12$, $\mathrm{F'F}:\mathrm{F'P}=12:9$ 로 모두 $4:3$ 이다. 끼인각 $\mathrm F'$ 이 공통이므로 두 삼각형은 닮음이다.
 related: []
 reviews:
   - step: answer-check
@@ -56,8 +61,13 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-05
     note: 최초 공개
   - date: 2026-12-12
     note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

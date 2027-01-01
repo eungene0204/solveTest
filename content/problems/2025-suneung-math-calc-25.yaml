@@ -33,7 +33,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: 주어진 극한에서 분자와 분모를 같은 거듭제곱으로 나누어 보자. 구하려는 식에는 켤레식을 이용해 보자.
-firstIdea: $a_n$이 $n$에 비해 얼마나 큰지 알면 유리화한 분모의 각 항을 $n$으로 나누어 극한을 구할 수 있다.
+firstIdea: |
+  구하는 식은 $\infty-\infty$ 꼴의 무리식이라 켤레식으로 유리화하면 $\dfrac{n}{\sqrt{a_n^2+n}+a_n}$ 이 된다. 이 식에는 $\dfrac{a_n}{n}$ 의 극한만 있으면 되고, 주어진 극한 $\dfrac{na_n}{n^2+3}$ 이 바로 그 값을 알려 준다.
 steps:
   - title: 주어진 극한에서 비율 얻기
     body: $\dfrac{a_n}{n}=\dfrac{na_n}{n^2+3}\left(1+\dfrac3{n^2}\right)$이므로 $\dfrac{a_n}{n}\to1$이다.
@@ -50,6 +51,10 @@ steps:
     why: 두 제곱의 차가 $n$이고 자연수 $n$은 양수이므로 근호 안의 항을 $n^2$으로 나눌 수 있다.
 pitfalls:
   - 유리화한 뒤 $n/n^2$은 $1/n$이다. 이 항의 극한을 $1$로 두면 분모가 달라진다.
+altSolution: |
+  $a_n$ 이 $n$ 과 비슷한 크기라는 것을 알면 근삿값으로도 볼 수 있다. $h=\dfrac{n}{a_n^2}$ 로 두면 $h\to0$ 이고 $\displaystyle\lim_{h\to0}\dfrac{\sqrt{1+h}-1}{h}=\dfrac12$ 이다. 주어진 식은 $\dfrac{n}{a_n}\times\dfrac{\sqrt{1+h}-1}{h}$ 이므로 극한은 $1\times\dfrac12=\dfrac12$ 이다.
+checkMethod: |
+  조건을 만족하는 가장 간단한 예 $a_n=n$ 을 넣어 본다. $\sqrt{n^2+n}-n=\dfrac{n}{\sqrt{n^2+n}+n}$ 은 $\dfrac12$ 로 수렴한다.
 related: []
 reviews:
   - step: answer-check
@@ -64,6 +69,11 @@ reviews:
     by: Codex
     date: 2026-12-05
     note: Chrome 375px에서 본문·수식·선택지 폭, 힌트·풀이 접기와 단계 링크, 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-05
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

@@ -61,6 +61,10 @@ pitfalls:
     Q의 좌표를 구해 $A$ 와 $B$ 를 따로 계산하려 하면 무리수 계산이 길어진다.
   - |
     $B+A$ 처럼 두 넓이를 더하는 식으로 합치는 실수. 빼야 피적분함수가 같아진다.
+altSolution: |
+  $B-A=\displaystyle\int_0^3 4x\,dx-\int_0^3 f(x)\,dx$ 로 나눠 계산할 수도 있다. 앞은 밑변 3, 높이 12인 삼각형의 넓이 18이고, 뒤는 $\dfrac{81}4-\dfrac{63}2+18=\dfrac{27}4$ 이다. 따라서 $18-\dfrac{27}4=\dfrac{45}4$ 이다.
+checkMethod: |
+  $q=\dfrac{-3+\sqrt{17}}{2}\approx0.562$ 를 넣어 두 넓이를 따로 어림하면 $A\approx1.66$, $B\approx12.91$ 이고 $B-A\approx11.25=\dfrac{45}4$ 이다.
 related: [2026-suneung-math-7]
 reviews:
   - step: answer-check
@@ -75,5 +79,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

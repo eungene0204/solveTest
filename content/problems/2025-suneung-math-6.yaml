@@ -39,6 +39,8 @@ pitfalls:
 choiceNotes:
   1: |
     $\cos\left(\dfrac{\pi}{2}+\theta\right)=\sin\theta$ 로 부호를 놓치면 $\sin\theta=-\dfrac{1}{5}$ 이 되어 $\dfrac{1}{\sin\theta}=-5$ 가 된다.
+checkMethod: |
+  $\sin\theta=\dfrac15$ 이면 $\cos^2\theta=\dfrac{24}{25}$ 이고 $1-\cos^2\theta=\dfrac1{25}$ 이다. 원래 식에 그대로 넣으면 $\dfrac15\div\dfrac1{25}=5$ 이다.
 related: [2026-suneung-math-8]
 reviews:
   - step: answer-check
@@ -57,6 +59,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ① 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

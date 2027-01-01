@@ -32,7 +32,8 @@ concepts:
     course2015: 확률과 통계
     course2022: 확률과 통계
 hint: 첫 번째 등식에서 양쪽 경계가 만나는 값을 찾아 보자. 두 번째 등식은 두 분포의 위치에 대해 무엇을 알려 줄까?
-firstIdea: $x=20$을 대입하면 $X$의 확률이 좌우 절반으로 나뉜다. $Y$의 누적확률은 $X$의 누적확률을 왼쪽으로 옮겼을 때와 같다.
+firstIdea: |
+  두 식은 확률 계산이 아니라 분포의 모양을 알려 주는 조건이다. 앞의 식은 $X$ 의 분포가 $x=20$ 에 대해 대칭이라는 뜻이고, 뒤의 식은 $Y$ 가 $X$ 를 왼쪽으로 10만큼 옮긴 분포라는 뜻이다. 그래서 평균과 표준편차의 관계를 먼저 정한다.
 steps:
   - title: 평균과 표준편차의 관계 구하기
     body: $\mathrm{P}(X\le20)=\mathrm{P}(X\ge20)$이므로 $m_1=20$이다. 또 $\mathrm{P}(Y\le x)=\mathrm{P}(X-10\le x)$이므로 $Y$와 $X-10$의 분포가 같아서 $\sigma_2=\sigma_1$이다.
@@ -45,6 +46,10 @@ steps:
     why: 표의 확률은 양의 경계가 커질수록 증가하므로 해당하는 경계가 하나로 정해진다.
 pitfalls:
   - $Y$의 구간을 $X$의 구간으로 바꿀 때 양 끝에 $10$을 더해야 한다.
+altSolution: |
+  두 확률을 각각 표준화해도 된다. $Y$ 의 평균은 10이므로 $\mathrm P(15\le Y\le20)=\mathrm P\left(\dfrac5\sigma\le Z\le\dfrac{10}\sigma\right)$ 이고, $\mathrm P(15\le X\le20)=\mathrm P\left(0\le Z\le\dfrac5\sigma\right)$ 이다. 두 구간을 이으면 $\mathrm P\left(0\le Z\le\dfrac{10}\sigma\right)$ 이다.
+checkMethod: |
+  $m_1=20$, $\sigma=5$ 이면 $Y$ 의 평균은 10이다. $\mathrm P(15\le X\le20)=0.3413$, $\mathrm P(15\le Y\le20)=\mathrm P(1\le Z\le2)=0.1359$ 이고 합은 $0.4772$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -63,6 +68,11 @@ reviews:
     by: Codex
     date: 2026-12-05
     note: Chrome 375px에서 본문·수식·상자와 선택지 폭, 힌트·풀이 접기 및 단계 링크, 공식 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-05
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

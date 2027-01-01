@@ -33,7 +33,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: 접선의 방정식에서 접점의 높이와 기울기를 각각 읽고, 역함수가 존재한다는 조건을 함께 써 보자.
-firstIdea: $e^0=1$이므로 접선 조건을 삼차식 $P(u)=f(u)+u$의 $u=1$에서의 값과 기울기에 대한 조건으로 옮길 수 있다.
+firstIdea: |
+  $g$ 는 $e^x$ 에 대한 삼차식 $P(u)=f(u)+u$ 꼴이다. 접선이 $x$ 축이라는 말은 $u=1$ 이 $P$ 의 중근이라는 뜻이고, 역함수가 있다는 말은 그곳에서 부호가 바뀌어야 한다는 뜻이다. 두 조건을 합치면 삼중근이 떠오른다.
 steps:
   - title: 삼차식의 중근 찾기
     body: $g(0)=0$, $g'(0)=0$이다. $g(x)=P(e^x)$와 $g'(x)=e^xP'(e^x)$에서 $P(1)=P'(1)=0$이므로 $P(u)=(u-1)^2(u-1+c)$로 쓸 수 있다.
@@ -49,6 +50,16 @@ pitfalls:
 choiceNotes:
   3: |
     $g'(x)=3(e^x-1)^2e^x$ 에서 속함수의 도함수 $e^x$ 를 빠뜨리면 $g'(\ln3)=3\times2^2=12$ 가 되어 $h'(8)=\dfrac{1}{12}$ 이 된다.
+altSolution: |
+  역함수를 직접 구할 수 있다. $y=(e^x-1)^3$ 을 풀면 $h(x)=\ln\left(1+\sqrt[3]{x}\right)$ 이다.
+
+  $$
+  h'(x)=\frac{1}{1+\sqrt[3]{x}}\times\frac{1}{3\sqrt[3]{x^2}}
+  $$
+
+  $x=8$ 을 넣으면 $\dfrac13\times\dfrac1{12}=\dfrac1{36}$ 이다.
+checkMethod: |
+  $g(x)=(e^x-1)^3$ 이면 $f(u)=(u-1)^3-u=u^3-3u^2+2u-1$ 로 최고차항의 계수가 1인 삼차함수다. $g(0)=g'(0)=0$ 이고 $g(\ln3)=2^3=8$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -71,7 +82,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ③ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-05
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }
