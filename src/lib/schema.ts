@@ -124,12 +124,47 @@ const TODO = /TODO/;
 /** 선택지와 정답 값 비교용: $, 공백, \dfrac/\frac 차이를 무시한다. */
 const bare = (s: string) => s.replace(/\$/g, '').replace(/\\dfrac/g, '\\frac').replace(/\s+/g, '');
 
+/**
+ * 금액($5, $60(⑤))과 기호 설명($ 금지). 수식의 여는 `$`와 구별하려고 뒤에 수식 기호나 닫는 `$`가 오면
+ * 금액으로 보지 않는다.
+ */
+const PRICE = /\$\d[\d,.]*(?![\d,.$\\=^_<>+*/|{[a-zA-Z°-]|\([\x21-\x7e])|\$(?= [가-힣])/g;
+const TEX_COMMAND = /\\(?:d?frac|sqrt|vec|overline|sum|int|lim|sin|cos|tan|log|le|ge|cdot|times|left|right|mathrm)(?![a-zA-Z])/;
+
+/**
+ * 풀이 문장이 중간에 잘린 흔적이 있는 필드 이름. 원고를 `|`로 나눠 옮기면 절댓값 기호에서 잘려
+ * 수식의 `$`가 짝을 잃거나 TeX 명령이 수식 밖에 남는다.
+ */
+export function brokenMathFields(p: Partial<Pick<ProblemData, 'hint' | 'firstIdea' | 'steps' | 'pitfalls' | 'choiceNotes'>>): string[] {
+  const fields: [string, string | undefined][] = [
+    ['hint', p.hint],
+    ['firstIdea', p.firstIdea],
+    ...(p.steps ?? []).flatMap((s, i): [string, string][] => [
+      [`steps.${i}.title`, s.title],
+      [`steps.${i}.body`, s.body],
+      [`steps.${i}.why`, s.why],
+    ]),
+    ...(p.pitfalls ?? []).map((t, i): [string, string] => [`pitfalls.${i}`, t]),
+    ...Object.entries(p.choiceNotes ?? {}).map(([k, t]): [string, string] => [`choiceNotes.${k}`, t]),
+  ];
+  const odd = (t: string) => (t.match(/\$/g)?.length ?? 0) % 2 === 1;
+  return fields
+    .filter(([, text]) => {
+      const t = (text ?? '').replace(/\\\$/g, '');
+      if (odd(t) && odd(t.replace(PRICE, ''))) return true;
+      return TEX_COMMAND.test(t.replace(/\$\$[\s\S]*?\$\$|\$[^$]*\$|`[^`]*`/g, ''));
+    })
+    .map(([name]) => name);
+}
+
 /** 공개를 막는 사유 목록. 비어 있으면 공개 가능하다. 미리보기 배너에서도 사용한다. */
 export function publishBlockers(p: ProblemData): string[] {
   const out: string[] = [];
   const done = new Set(p.reviews.map((r) => r.step));
   const required: ReviewStep[] = p.answerOnly ? ['answer-check', 'mobile-preview'] : ['answer-check', 'solution-review', 'mobile-preview'];
   if (!p.answerOnly && (!p.hint || !p.firstIdea || !p.steps?.length || !p.pitfalls?.length)) out.push('힌트·첫 발상·풀이·함정 중 빠진 항목 있음');
+  const broken = brokenMathFields(p);
+  if (broken.length) out.push(`풀이 수식이 잘림: ${broken.join(', ')}`);
   if (p.difficulty === 'hard') required.push('independent-resolve');
   for (const step of required) if (!done.has(step)) out.push(`${REVIEW_LABEL[step]} 기록 없음`);
 

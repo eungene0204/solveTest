@@ -53,6 +53,11 @@ describe('공개 조건', () => {
   it('모든 단계를 마친 문항은 공개 가능', () => {
     expect(problemSchema.safeParse(base).success).toBe(true);
   });
+  it('절댓값 기호에서 잘린 풀이를 막고 금액 표기는 허용한다', () => {
+    const withBody = (body: string) => problemSchema.safeParse({ ...base, steps: [{ title: '1단계', body, why: '이유' }] }).success;
+    for (const body of ['$', '$r+s=2rs$다. $u=', '$s>0$마다 $', '최대 고도는 $90°-', '\\vec a-\\vec b', '넓이는 $\\frac12']) expect(withBody(body), body).toBe(false);
+    for (const body of ['$70 미만이다.', '$30×2, $20×1로 $80이다.', '$|a|=1$이고 값은 $5입니다.', '합계 $110, 답은 ④이다.', '할인 전 $60(⑤)이다.', '비영리($ 금지) 표시다.']) expect(withBody(body), body).toBe(true);
+  });
   it('선택지 오답 이유는 오답 번호에만 쓸 수 있다', () => {
     const choice = { ...grade9, choiceNotes: { 1: '부호를 빠뜨린 값' } };
     expect(problemSchema.safeParse(choice).success).toBe(true);

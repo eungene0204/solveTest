@@ -30,14 +30,21 @@ concepts:
 hint: 두 벡터의 길이로 아직 정해지지 않는 내적을 찾아보자.
 firstIdea: 길이의 제곱을 전개하면 주어진 식과 구할 식에 같은 내적이 들어간다.
 steps:
-  - title: 내적 결정하기
-    body: $17=4\cdot11-4\vec a\cdot\vec b+9$에서 $\vec a\cdot\vec b=9$다.
-    why: 벡터 길이의 제곱은 그 벡터와 자기 자신의 내적이다.
-  - title: 길이 복원하기
-    body: $
-    why: \vec a-\vec b
+  - title: 내적 구하기
+    body: |-
+      $|2\vec a-\vec b|^2=17$의 좌변을 전개하면
+
+      $$4|\vec a|^2-4\vec a\cdot\vec b+|\vec b|^2=17$$
+
+      $44-4\vec a\cdot\vec b+9=17$이므로 $\vec a\cdot\vec b=9$다.
+    why: 벡터의 크기의 제곱은 그 벡터와 자기 자신의 내적이라 전개할 수 있다.
+  - title: 구하는 크기 계산하기
+    body: >-
+      $|\vec a-\vec b|^2=|\vec a|^2-2\vec a\cdot\vec b+|\vec b|^2=11-18+9=2$이다.
+      크기는 음수가 아니므로 $|\vec a-\vec b|=\sqrt2$, 답은 ②다.
+    why: 같은 방법으로 전개한 뒤 앞에서 구한 내적을 대입하면 된다.
 pitfalls:
-  - $2\vec a-\vec b$의 교차항은 $-4\vec a\cdot\vec b$다.
+  - $|2\vec a-\vec b|^2$의 가운데 항은 $-4\vec a\cdot\vec b$다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +59,16 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: 잘린 풀이를 다시 쓴 뒤 새 맥락에서 해설 없이 재풀이해 정답 일치를 확인하고, 원문 크롭과 풀이를 대조·재계산함. 지적 사항 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 풀이 복원 후 375px 헤드리스 검사에서 가로 넘침 없음.
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - date: 2027-01-01
+    note: 중간에 잘려 있던 풀이를 다시 작성

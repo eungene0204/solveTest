@@ -30,17 +30,27 @@ concepts:
 hint: 직선 위의 점을 $\mathrm B$에서 $\mathrm F$ 쪽으로 움직이는 비율로 표현해 보자.
 firstIdea: 직선 위에서는 거리의 비를 매개변수의 차로 바꿀 수 있어 교점 조건과 중점 조건을 함께 쓸 수 있다.
 steps:
-  - title: 두 교점의 매개변수 구하기
-    body: $\mathrm B=(-2,b)$, $\mathrm F=(2,0)$이므로 직선 위 점은 $(-2+4t,b(1-t))$다. 대입하면 교점의 두 매개변수 합은 $2+32/b^2$, 곱은 $1+16/b^2$다.
-    why: 포물선 식에 대입하면 $b^2(1-t)^2=8(-2+4t)$인 이차방정식이 된다. $b\ne0$이다.
+  - title: 직선 BF 위의 점 나타내기
+    body: >-
+      $\mathrm F=(2,0)$이고 준선은 $x=-2$이므로 $\mathrm B=(-2,b)$로 놓는다($b\ne0$).
+      직선 $\mathrm{BF}$ 위의 점은 $(-2+4t,\,b(1-t))$이고, $t=0$이 $\mathrm B$, $t=1$이 $\mathrm F$다.
+      포물선의 식에 대입하면 $b^2(1-t)^2=8(-2+4t)$이다.
+    why: 한 직선 위의 거리의 비는 매개변수 차의 비와 같다.
   - title: 중점 조건 적용하기
-    body: $\mathrm F$는 두 교점 사이에 있고 $t=1$이다. $\mathrm{BC}=\mathrm{CD}$와 $\mathrm{CF}<\mathrm{DF}$에서 두 근을 $u,2u$로 놓으면 $3u=4u^2$이므로 $u=\frac34$다.
-    why: 두 근은 양수이며, 가까운 교점 $\mathrm C$는 작은 근이다. $\mathrm D$가 작은 근이라면 $\mathrm{BC}>\mathrm{CD}$가 된다.
+    body: >-
+      위 식은 $b^2t^2-(2b^2+32)t+b^2+16=0$이고, 두 근의 합은 $2+\dfrac{32}{b^2}$, 곱은 $1+\dfrac{16}{b^2}$이다.
+      $\overline{\mathrm{BC}}=\overline{\mathrm{CD}}$에서 $\mathrm C$가 $\mathrm{BD}$의 중점이므로 두 근을 $\mathrm C$는 $u$,
+      $\mathrm D$는 $2u$로 놓는다. 합은 곱의 2배이므로 $3u=4u^2$, 즉 $u=\dfrac34$이다.
+    why: $\mathrm B$에서 $t=0$이므로 중점 $\mathrm C$의 $t$는 $\mathrm D$의 절반이다. $\mathrm C$가 $\dfrac34$, $\mathrm D$가 $\dfrac32$이므로 $\overline{\mathrm{CF}}<\overline{\mathrm{DF}}$도 만족한다.
   - title: 넓이 계산하기
-    body: 근의 곱이 $\frac98$이어서 $b^2=128$이다. $\mathrm A=(16,b)$이고 $\mathrm D$의 높이 좌표는 $-b/2$이므로 넓이는 $\frac12\cdot18\cdot\frac32
-    why: b
+    body: >-
+      두 근의 곱 $2u^2=\dfrac98=1+\dfrac{16}{b^2}$에서 $b^2=128$이다.
+      $\mathrm A=(16,b)$이므로 $\overline{\mathrm{AB}}=18$이다.
+      $\mathrm D$의 $y$좌표는 $b\left(1-\dfrac32\right)=-\dfrac b2$이므로 밑변 $\mathrm{AB}$에 대한 높이는 $\dfrac32|b|=12\sqrt2$다.
+      넓이는 $\dfrac12\cdot18\cdot12\sqrt2=108\sqrt2$, 답은 ③이다.
+    why: $\mathrm{AB}$가 $x$축에 평행하므로 높이는 두 점 $\mathrm B,\mathrm D$의 $y$좌표의 차다.
 pitfalls:
-  - $\mathrm A$가 준선 위에 있는 점은 $\mathrm B$이므로 밑변을 정할 때 준선 좌표 $-2$를 사용한다.
+  - $\mathrm B$는 준선 위의 점이므로 $\overline{\mathrm{AB}}$는 $16$이 아니라 $16-(-2)=18$이다.
 related: []
 reviews:
   - step: answer-check
@@ -55,6 +65,16 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: 잘린 풀이를 다시 쓴 뒤 새 맥락에서 해설 없이 재풀이해 정답 일치를 확인하고, 원문 크롭과 풀이를 대조·재계산함. 지적 사항 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 풀이 복원 후 375px 헤드리스 검사에서 가로 넘침 없음.
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - date: 2027-01-01
+    note: 중간에 잘려 있던 풀이를 다시 작성

@@ -23,14 +23,29 @@ concepts:
 hint: 부분수열을 이루는 항들의 첫째항과 공비를 각각 적어 보자.
 firstIdea: 조건의 급수들을 공비로 표현하면 첫째항을 소거할 수 있다.
 steps:
-  - title: 공비 찾기
-    body: 공비를 $r,s$라 하면 $(1-r)(1-s)=1-rs$이어서 $r+s=2rs$다. $u=
-    why: r
-  - title: 두 급수의 합 구하기
-    body: $r=\frac12$이면 $r+s=2rs$가 불가능하므로 $r=-\frac12$이고 $s=\frac14$다. $S=\frac1{1-s}+\frac{s^3}{1-s^2}=\frac{27}{20}$이므로 $120S=162$다.
-    why: 각 분수를 나누면 $s^{n-1}+s^{2n+1}$이고 이 두 등비급수의 첫째항은 $1,s^3$이다.
+  - title: 첫 번째 조건으로 공비의 관계 찾기
+    body: >-
+      두 수열의 첫째항을 $a,b$, 공비를 $r,s$라 하면 급수가 수렴하므로 $|r|<1$, $|s|<1$이다.
+      $\dfrac{ab}{1-rs}=\dfrac{a}{1-r}\cdot\dfrac{b}{1-s}$에서 $(1-r)(1-s)=1-rs$이므로 $r+s=2rs$다.
+    why: 두 수열의 곱 $\{a_nb_n\}$은 첫째항이 $ab$, 공비가 $rs$인 등비수열이고, $ab\ne0$이라 양변에서 약분할 수 있다.
+  - title: 두 번째 조건으로 공비의 절댓값 구하기
+    body: |-
+      $u=|r|$라 하면 $0<u<1$이고
+
+      $$\begin{aligned}\frac{3u}{1-u^2}&=\frac{7u^2}{1-u^3}\end{aligned}$$
+
+      $1-u$를 약분해 정리하면 $4u^2+4u-3=0$, 즉 $(2u-1)(2u+3)=0$이므로 $u=\dfrac12$이다.
+    why: $\{|a_{2n}|\}$은 첫째항 $|a|u$, 공비 $u^2$이고 $\{|a_{3n}|\}$은 첫째항 $|a|u^2$, 공비 $u^3$인 등비수열이다.
+  - title: 부호를 정하고 합 구하기
+    body: |-
+      $r=\dfrac12$이면 $\dfrac12+s=s$가 되어 모순이다. 따라서 $r=-\dfrac12$이고 $-\dfrac12+s=-s$에서 $s=\dfrac14$이다.
+
+      $$\begin{aligned}S&=\sum_{n=1}^{\infty}\left(s^{n-1}+s^{2n+1}\right)\\&=\frac{1}{1-s}+\frac{s^3}{1-s^2}\\&=\frac43+\frac1{60}=\frac{27}{20}\end{aligned}$$
+
+      따라서 $120S=162$다.
+    why: $\dfrac{b_{2n-1}}{b_n}=s^{n-1}$, $\dfrac{b_{3n+1}}{b_n}=s^{2n+1}$이므로 두 등비급수의 합이 된다.
 pitfalls:
-  - $|r|$에서 $r$의 두 부호를 모두 확인한다.
+  - $|r|=\dfrac12$에서 멈추지 말고 $r+s=2rs$에 넣어 $r$의 부호를 정해야 한다.
 related: []
 reviews:
   - step: answer-check
@@ -49,6 +64,16 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: 잘린 풀이를 다시 쓴 뒤 새 맥락에서 해설 없이 재풀이해 정답 일치를 확인하고, 원문 크롭과 풀이를 대조·재계산함. 지적 사항 반영.
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: 풀이 복원 후 375px 헤드리스 검사에서 가로 넘침 없음.
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - date: 2027-01-01
+    note: 중간에 잘려 있던 풀이를 다시 작성
