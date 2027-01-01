@@ -37,6 +37,13 @@ steps:
     why: 곱을 미분하면 첫째 인자만 미분한 항과 둘째 인자만 미분한 항을 더한다.
 pitfalls:
   - $xf(x)$를 미분할 때 $x$를 미분해서 생기는 $f(x)$를 빠뜨리기 쉽다.
+choiceNotes:
+  1: |
+    $xf(x)$의 미분을 $f'(x)$로만 두면 $g'(3)=30+f'(3)=31$이다.
+  2: |
+    $xf(x)$의 미분에서 $xf'(x)$를 빠뜨리면 $g'(3)=30+f(3)=32$다.
+  3: |
+    $xf(x)$의 미분에서 $f(x)$를 빠뜨리면 $g'(3)=30+3f'(3)=33$이다.
 reviews:
   - step: answer-check
     by: Codex
@@ -50,6 +57,11 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①·②·③ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인.'
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

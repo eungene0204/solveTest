@@ -37,6 +37,11 @@ steps:
     why: 기함수 $x^3$의 적분은 대칭 구간에서 0이고, $x^2$의 적분은 $2\cdot3^3/3=18$이다.
 pitfalls:
   - $f(x)$의 홀수 차수 항 $ax$는 $x$를 곱한 뒤 짝수 차수 항이 된다.
+choiceNotes:
+  1: |
+    $\int_{-3}^3 ax^2\,dx$를 $2\int_{-3}^3 ax^2\,dx=36a$로 계산하면 $36a=36$에서 $a=1$이 된다.
+  4: |
+    $\int_{-3}^3 ax^2\,dx$를 $\int_0^3 ax^2\,dx=9a$로만 계산하면 $9a=36$에서 $a=4$가 된다.
 reviews:
   - step: answer-check
     by: Codex
@@ -50,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①·④ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인.'
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

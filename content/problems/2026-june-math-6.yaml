@@ -32,6 +32,11 @@ steps:
     why: 코사인의 최댓값은 1이고 입력 $bx$가 $2\pi$만큼 변하면 한 주기가 된다.
 pitfalls:
   - 최댓값에는 바깥의 상수항 $+1$이 들어간다.
+choiceNotes:
+  1: |
+    주기를 $2\pi b=\pi$로 잘못 놓으면 $b=\frac12$이고 $a+b=\frac{15}2$다.
+  2: |
+    주기를 $\frac{\pi}{b}$로 놓으면 $b=1$이고 $a+b=8$이다.
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-02
     note: 375px Chrome에서 가로 넘침, 힌트·풀이 토글, 단계 링크와 정답 표시를 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ①·② 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인.'
 changelog:
   - date: 2026-12-02
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

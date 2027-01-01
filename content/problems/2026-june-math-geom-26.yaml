@@ -37,6 +37,9 @@ steps:
     why: "점 $(x_0,1)$은 쌍곡선 위에 있다."
 pitfalls:
   - "$\\dfrac ba=\\dfrac12$를 $a=\\dfrac b2$로 거꾸로 두는 실수."
+choiceNotes:
+  5: |
+    $y=1$을 대입할 때 $x_0^2=a^2\left(1-\frac1{b^2}\right)$로 부호를 틀리면 $b^2=5$, $a^2=20$이 되어 합이 $25$다.
 related: []
 reviews:
   - step: answer-check
@@ -51,6 +54,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ⑤ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인. 크롭에서 번호 대응 확인. x₀²을 a²으로 두는 선택지 ③ 이유는 y=1 위의 점을 꼭짓점으로 보는 억지 실수라 삭제.'
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

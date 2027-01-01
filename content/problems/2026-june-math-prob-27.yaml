@@ -34,6 +34,9 @@ steps:
     why: "서로 다른 5명의 원순열은 $4!$가지이다."
 pitfalls:
   - "원순열인데 $5!$을 곱하는 실수."
+choiceNotes:
+  5: |
+    남학생 $4$명을 먼저 뽑고 남은 $4$명 중 $1$명을 고르면 ${}_5\mathrm{C}_4\times4=20$이 되어 $20\times4!=480$이다. 남학생 $5$명인 경우가 겹쳐 세어진다.
 related: []
 reviews:
   - step: answer-check
@@ -48,6 +51,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 폭에서 `npm run overflow`로 문항 페이지 가로 넘침·수식 가로 스크롤·JS 오류·실패 리소스 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리해 검수. 선택지 ⑤ 이유의 실수를 따라 계산해 값이 선택지와 일치함을 Python과 손계산으로 확인. 크롭에서 번호 대응 확인.'
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
