@@ -1,0 +1,58 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 18
+paperType: b
+paperPage: 4
+paperCrop: [0.012, 0.454, 0.498, 0.771]
+problem:
+  body: "전류원 $i_s$와 저항 $R_S$가 병렬로 반전 입력에 연결되고, 비반전 입력은 접지, 귀환저항 $R_F$, 출력에 접지된 부하 $R_L$($i_L$은 위에서 아래 방향)이 있는 회로의 전류 이득 $i_L/i_s$은? (단, 연산증폭기는 이상적이다)"
+  choices:
+    - "$\\dfrac{R_F}{R_L}$"
+    - "$\\dfrac{R_F}{R_S}$"
+    - "$-\\dfrac{R_F}{R_L}$"
+    - "$-\\dfrac{R_F}{R_S}$"
+  passage: 2025-local9-cs-electronics-18
+  passageOnly: true
+format: choice
+answer:
+  value: "$-\\dfrac{R_F}{R_L}$"
+  choice: 3
+status: published
+difficulty: standard
+concepts:
+  - label: "연산증폭기 전류증폭 해석"
+    course2015: 전자공학개론
+related: []
+hint: "반전 입력 단자의 전압부터 정한다."
+firstIdea: "$R_S$에 흐르는 전류를 구한 뒤 반전 입력에서 전류 법칙을 쓴다."
+steps:
+  - title: "가상접지를 적용한다"
+    body: "반전 입력 전압은 0이므로 $R_S$에는 전류가 흐르지 않고, $i_s$는 모두 $R_F$를 지난다."
+    why: "이상 연산증폭기의 입력 단자로는 전류가 들어가지 않는다."
+  - title: "출력전압을 구한다"
+    body: "$v_o=0-i_sR_F=-i_sR_F$이다."
+    why: "전류가 가상접지에서 출력 쪽으로 흐른다."
+  - title: "부하 전류를 구한다"
+    body: "$i_L=v_o/R_L$이므로 $i_L/i_s=-R_F/R_L$이다. 답은 ③이다."
+    why: "부하 전류는 연산증폭기 출력이 공급한다."
+pitfalls:
+  - "$R_S$가 이득에 들어간다고 생각하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

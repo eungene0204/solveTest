@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 9
+paperType: b
+paperPage: 2
+paperCrop: [0.502, 0.045, 0.992, 0.185]
+problem:
+  body: "필터회로 출력신호를 측정했을 때 직류전압이 100 [V], 교류 맥동 전압이 $10\\sqrt{2}\\cos(\\omega t)$ [V]인 경우, 이 신호의 맥동률(ripple factor) [%]은? (단, $\\omega$는 각주파수이다)"
+  choices:
+    - "5"
+    - "10"
+    - "14"
+    - "15"
+  passage: 2025-local9-cs-electronics-9
+  passageOnly: true
+format: choice
+answer:
+  value: "10"
+  choice: 2
+status: published
+difficulty: standard
+concepts:
+  - label: "정류 출력의 맥동률"
+    course2015: 전자공학개론
+related: []
+hint: "맥동률은 어떤 값을 직류 성분으로 나눈 것인지 정의를 떠올린다."
+firstIdea: "교류 성분의 실횻값을 먼저 구한다."
+steps:
+  - title: "맥동 전압의 실횻값을 구한다"
+    body: "진폭이 $10\\sqrt2$ V인 정현파의 실횻값은 $10\\sqrt2/\\sqrt2=10$ V이다."
+    why: "맥동률은 교류 성분의 실횻값으로 정의한다."
+  - title: "직류 성분과 비교한다"
+    body: "맥동률은 $\\dfrac{10}{100}\\times100=10$ %이다. 답은 ②이다."
+    why: "분모는 평균값인 직류전압이다."
+pitfalls:
+  - "최댓값 $10\\sqrt2$를 그대로 나눠 약 14 %로 계산하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

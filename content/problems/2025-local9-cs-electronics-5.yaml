@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 5
+paperType: b
+paperPage: 1
+paperCrop: [0.502, 0.455, 0.992, 0.594]
+problem:
+  body: "저항 $R=10$ [Ω], 커패시터 $C=4$ [μF]인 RLC 직렬회로에 각주파수가 $10^5$ [rad/sec]인 정현파 전압이 인가될 때, 공진이 발생하기 위한 인덕터 $L$ [μH]은?"
+  choices:
+    - "25"
+    - "50"
+    - "100"
+    - "250"
+  passage: 2025-local9-cs-electronics-5
+  passageOnly: true
+format: choice
+answer:
+  value: "25"
+  choice: 1
+status: published
+difficulty: basic
+concepts:
+  - label: "RLC 직렬공진"
+    course2015: 전자공학개론
+related: []
+hint: "직렬공진에서는 두 리액턴스가 서로 상쇄된다."
+firstIdea: "$\\omega L=1/(\\omega C)$를 $L$에 대해 푼다."
+steps:
+  - title: "공진 조건을 세운다"
+    body: "$\\omega L=\\dfrac{1}{\\omega C}$이므로 $L=\\dfrac{1}{\\omega^2 C}$이다."
+    why: "저항값은 공진 주파수에 영향을 주지 않는다."
+  - title: "값을 대입한다"
+    body: "$L=\\dfrac{1}{10^{10}\\times4\\times10^{-6}}=2.5\\times10^{-5}$ H, 즉 25 μH이다. 답은 ①이다."
+    why: "단위를 H에서 μH로 바꾼다."
+pitfalls:
+  - "$\\omega$를 제곱하지 않거나 μ 접두어를 빠뜨리는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

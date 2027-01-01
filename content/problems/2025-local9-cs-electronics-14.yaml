@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 14
+paperType: b
+paperPage: 3
+paperCrop: [0.012, 0.731, 0.498, 0.852]
+problem:
+  body: "변조에 대한 설명으로 옳지 않은 것은?"
+  choices:
+    - "변조를 하면 수신 안테나의 길이를 줄일 수 있다."
+    - "변조를 하면 주파수 분할 다중 통신을 할 수 있다."
+    - "변조지수는 정보신호 진폭과 반송파 진폭의 합이다."
+    - "변조는 반송파의 진폭, 주파수, 또는 위상 등에 정보 신호를 실어 보내는 것이다."
+  passage: 2025-local9-cs-electronics-14
+  passageOnly: true
+format: choice
+answer:
+  value: "변조지수는 정보신호 진폭과 반송파 진폭의 합이다."
+  choice: 3
+status: published
+difficulty: basic
+concepts:
+  - label: "변조의 목적과 변조지수"
+    course2015: 전자공학개론
+related: []
+hint: "변조의 정의, 목적, 지표를 차례로 떠올린다."
+firstIdea: "각 선지를 AM 신호를 예로 들어 확인한다."
+steps:
+  - title: "변조지수의 정의를 확인한다"
+    body: "AM의 변조지수는 $m=A_m/A_c$로, 정보신호 진폭을 반송파 진폭으로 나눈 비이다. 합이 아니다."
+    why: "$m>1$이면 과변조가 되므로 비율로 정의한다."
+  - title: "변조의 목적을 확인한다"
+    body: "높은 반송파 주파수를 쓰면 파장이 짧아져 안테나가 작아지고, 반송파를 서로 다르게 잡아 주파수 분할 다중화를 할 수 있다. 답은 ③이다."
+    why: "안테나 길이는 파장 $\\lambda=c/f$에 비례한다."
+pitfalls:
+  - "변조지수를 두 진폭의 합이나 차로 외우는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

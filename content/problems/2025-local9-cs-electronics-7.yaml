@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 7
+paperType: b
+paperPage: 2
+paperCrop: [0.012, 0.423, 0.498, 0.543]
+problem:
+  body: "차동증폭기의 특성으로 옳지 않은 것은?"
+  choices:
+    - "연산증폭기의 입력단으로 사용된다."
+    - "공통모드 이득이 클수록 증폭기의 성능이 우수하다."
+    - "두 개의 입력단에 유입되는 잡음을 제거하는 효과가 있다."
+    - "공통모드 제거비(CMRR)는 차동모드 이득과 공통모드 이득의 비이다."
+  passage: 2025-local9-cs-electronics-7
+  passageOnly: true
+format: choice
+answer:
+  value: "공통모드 이득이 클수록 증폭기의 성능이 우수하다."
+  choice: 2
+status: published
+difficulty: basic
+concepts:
+  - label: "차동증폭기와 CMRR"
+    course2015: 전자공학개론
+related: []
+hint: "차동증폭기가 키우려는 신호와 없애려는 신호를 구분한다."
+firstIdea: "$\\text{CMRR}=|A_d/A_c|$의 의미를 생각한다."
+steps:
+  - title: "두 모드를 구분한다"
+    body: "차동증폭기는 두 입력의 차이는 크게 증폭하고, 두 입력에 공통으로 실린 성분은 억제한다. 이 성질 때문에 연산증폭기 입력단에 쓰인다."
+    why: "잡음은 두 입력선에 거의 같은 크기로 실리는 경우가 많다."
+  - title: "성능 지표를 본다"
+    body: "$\\text{CMRR}=|A_d/A_c|$가 클수록 좋으므로 공통모드 이득 $A_c$는 작아야 한다. 답은 ②이다."
+    why: "$A_c$는 분모에 있다."
+pitfalls:
+  - "차동모드 이득과 공통모드 이득의 바람직한 크기를 서로 바꾸는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

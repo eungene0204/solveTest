@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 1
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.097, 0.498, 0.323]
+problem:
+  body: "두 입력 $A$, $B$와 출력 $F$의 진리표가 $(0,0)\\to0$, $(0,1)\\to1$, $(1,0)\\to1$, $(1,1)\\to0$인 논리 게이트는?"
+  choices:
+    - "AND 게이트"
+    - "NAND 게이트"
+    - "NOR 게이트"
+    - "XOR 게이트"
+  passage: 2025-local9-cs-electronics-1
+  passageOnly: true
+format: choice
+answer:
+  value: "XOR 게이트"
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "논리 게이트의 진리표"
+    course2015: 전자공학개론
+related: []
+hint: "출력이 1인 행에서 두 입력이 어떤 관계인지 살펴본다."
+firstIdea: "네 행의 입력을 같은 경우와 다른 경우로 나눈다."
+steps:
+  - title: "출력이 1인 조건을 찾는다"
+    body: "$F=1$인 행은 $(0,1)$과 $(1,0)$이다. 두 입력이 서로 다를 때만 1이다."
+    why: "진리표는 출력이 1인 조건만 모으면 논리식이 된다."
+  - title: "게이트를 정한다"
+    body: "$F=A\\overline{B}+\\overline{A}B=A\\oplus B$이므로 XOR 게이트이다. 답은 ④이다."
+    why: "입력이 다를 때 1을 내는 것이 배타적 OR의 정의이다."
+pitfalls:
+  - "마지막 행 $(1,1)$의 출력이 0인 것을 놓치고 OR 계열로 판단하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

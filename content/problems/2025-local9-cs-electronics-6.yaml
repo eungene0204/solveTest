@@ -1,0 +1,58 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 6
+paperType: b
+paperPage: 2
+paperCrop: [0.012, 0.045, 0.498, 0.290]
+problem:
+  body: "입력 $v_i$가 저항 $R_1$을 거쳐 반전 입력 단자에 인가되고, 반전 입력 단자와 출력 $v_o$ 사이의 $R_2$, 두 다이오드 $D_1$, $D_2$로 구성된 연산증폭기 회로가 있다. $D_1$은 증폭기 출력에서 $v_o$ 방향, $D_2$는 반전 입력 단자에서 증폭기 출력 방향으로 연결되고 비반전 입력은 접지, $v_o$에는 부하 $R_L$이 접지로 연결된다. 이 회로의 출력특성을 나타내는 회로는? (단, 다이오드와 연산증폭기는 이상적이다)"
+  choices:
+    - "클램프회로"
+    - "정전압회로"
+    - "전파정류회로"
+    - "반파정류회로"
+  passage: 2025-local9-cs-electronics-6
+  passageOnly: true
+format: choice
+answer:
+  value: "반파정류회로"
+  choice: 4
+status: published
+difficulty: standard
+concepts:
+  - label: "연산증폭기 정밀 정류회로"
+    course2015: 전자공학개론
+related: []
+hint: "입력의 부호에 따라 어느 다이오드가 켜지는지 나눠 본다."
+firstIdea: "$v_i>0$과 $v_i<0$인 두 경우에 $v_o$를 각각 구한다."
+steps:
+  - title: "$v_i>0$인 경우"
+    body: "증폭기 출력이 음으로 내려가 $D_2$가 켜지고 $D_1$은 꺼진다. 반전 입력은 가상접지이고 $R_2$에는 전류를 공급할 전원이 없으므로 $v_o=0$이다."
+    why: "$D_2$가 귀환 경로를 만들어 가상접지를 유지한다."
+  - title: "$v_i<0$인 경우"
+    body: "증폭기 출력이 양으로 올라가 $D_1$이 켜지고 $D_2$는 꺼진다. $R_2$를 통한 반전증폭이 되어 $v_o=-\\dfrac{R_2}{R_1}v_i>0$이다."
+    why: "$D_1$을 지나 $R_2$로 귀환이 걸린다."
+  - title: "회로를 정한다"
+    body: "한쪽 반주기만 출력에 나타나므로 반파정류회로이다. 답은 ④이다."
+    why: "전파정류라면 두 반주기 모두 출력이 나와야 한다."
+pitfalls:
+  - "다이오드가 두 개라는 이유로 전파정류로 판단하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함. 숨은 본문의 입력 경로 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

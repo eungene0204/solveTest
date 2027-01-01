@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 16
+paperType: b
+paperPage: 3
+paperCrop: [0.502, 0.492, 0.992, 0.762]
+problem:
+  body: "연산증폭기의 비반전 입력은 한쪽이 접지된 $R_1$과 출력에 연결된 $R_2$의 접점에 연결되고, 반전 입력에 $v_i$가 인가되는 회로에 대한 설명으로 옳지 않은 것은? (단, 연산증폭기는 이상적이다)"
+  choices:
+    - "단안정 멀티바이브레이터 회로이다."
+    - "정귀환(positive feedback) 루프를 가진다."
+    - "히스테리시스(hysteresis) 특성을 가진다."
+    - "귀환율(feedback factor)은 $\\dfrac{R_1}{R_1+R_2}$이다."
+  passage: 2025-local9-cs-electronics-16
+  passageOnly: true
+format: choice
+answer:
+  value: "단안정 멀티바이브레이터 회로이다."
+  choice: 1
+status: published
+difficulty: standard
+concepts:
+  - label: "슈미트 트리거"
+    course2015: 전자공학개론
+related: []
+hint: "출력이 어느 입력 단자로 되돌아오는지 먼저 확인한다."
+firstIdea: "출력 상태에 따라 기준 전압이 어떻게 달라지는지 본다."
+steps:
+  - title: "귀환 방식을 확인한다"
+    body: "출력이 $R_2$를 거쳐 비반전 입력으로 돌아오므로 정귀환이고, 귀환 전압은 $\\dfrac{R_1}{R_1+R_2}v_o$이다."
+    why: "분압비가 귀환율이다."
+  - title: "동작을 판단한다"
+    body: "$v_o$가 $\\pm V_{sat}$ 중 어느 쪽인지에 따라 문턱전압이 $\\pm\\dfrac{R_1}{R_1+R_2}V_{sat}$로 달라져 히스테리시스가 생긴다. 두 상태 모두 안정하므로 슈미트 트리거(쌍안정)이며 단안정이 아니다. 답은 ①이다."
+    why: "단안정 회로에는 일정 시간 뒤 원래 상태로 돌아오게 하는 타이밍 소자가 필요하다."
+pitfalls:
+  - "정귀환 회로를 모두 발진기나 타이머로 보는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함. 숨은 본문의 접속 설명 지적을 반영함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개

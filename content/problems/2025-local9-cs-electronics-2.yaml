@@ -1,0 +1,55 @@
+exam: {year: 2025, kind: local9, subject: cs-electronics, part: elective}
+number: 2
+paperType: b
+paperPage: 1
+paperCrop: [0.012, 0.457, 0.498, 0.578]
+problem:
+  body: "JK 플립플롭에서 출력 $Q$의 동작으로 옳지 않은 것은? (단, 클록 신호는 계속 인가된다)"
+  choices:
+    - "$J=1$, $K=0$일 때 $Q$는 1이 된다."
+    - "$J=0$, $K=1$일 때 $Q$는 0이 된다."
+    - "$J=0$, $K=0$일 때 $Q$는 현재 값을 유지한다."
+    - "$J=1$, $K=1$일 때 $Q$는 현재 값을 유지한다."
+  passage: 2025-local9-cs-electronics-2
+  passageOnly: true
+format: choice
+answer:
+  value: "$J=1$, $K=1$일 때 $Q$는 현재 값을 유지한다."
+  choice: 4
+status: published
+difficulty: basic
+concepts:
+  - label: "JK 플립플롭의 특성표"
+    course2015: 전자공학개론
+related: []
+hint: "특성 방정식을 떠올려 네 가지 입력 조합을 차례로 대입한다."
+firstIdea: "$Q^+=J\\overline{Q}+\\overline{K}Q$를 이용한다."
+steps:
+  - title: "특성 방정식을 세운다"
+    body: "JK 플립플롭의 다음 상태는 $Q^+=J\\overline{Q}+\\overline{K}Q$이다."
+    why: "네 조합의 동작이 이 식 하나에서 나온다."
+  - title: "네 조합을 대입한다"
+    body: "$(1,0)$은 $Q^+=1$, $(0,1)$은 $Q^+=0$, $(0,0)$은 $Q^+=Q$, $(1,1)$은 $Q^+=\\overline{Q}$이다. 마지막 조합은 유지가 아니라 반전(토글)이므로 답은 ④이다."
+    why: "SR 플립플롭의 금지 입력을 JK에서는 토글로 활용한다."
+pitfalls:
+  - "$J=K=1$을 SR 플립플롭처럼 금지 상태로 보거나 유지로 착각하는 것."
+reviews:
+  - step: answer-check
+    by: Claude
+    date: 2027-01-01
+    note: "2025년도 지방공무원 9급 최종정답표(6월 21일 시행, 게시글 4742 첨부) 전자공학개론 B책형 행(연번 22)과 20문항 대조해 일치."
+  - step: solution-review
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성과 분리한 새 맥락이 문항 크롭만으로 먼저 재풀이한 뒤 숨은 본문·힌트·풀이·수식을 점검함."
+  - step: independent-resolve
+    by: Claude (별도 검수 에이전트)
+    date: 2027-01-01
+    note: "작성 해설·정답표를 보지 않은 새 맥락이 문항 크롭만으로 재풀이해 20문항 답 일치."
+  - step: mobile-preview
+    by: Claude
+    date: 2027-01-01
+    note: "375px 헤드리스 검사(npm run overflow) 가로 넘침·JS 오류·이미지 로드 실패 없음."
+changelog:
+  - date: 2027-01-01
+    note: 최초 공개
