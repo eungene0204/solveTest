@@ -28,7 +28,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: 길이가 정사영 전후에 같으면 그 선분은 평면에 대해 어떻게 놓이는지 보자.
-firstIdea: 두 밑변이 평행이므로 중점을 지나는 수직 단면에서 두 평면 사이의 각을 읽을 수 있다.
+firstIdea: |
+  $\overline{\mathrm{AB}}=\overline{\mathrm{A'B'}}$ 이면 선분 AB가 평면 $\alpha$ 와 평행하다는 뜻이다. 그러면 두 평면의 교선이 AB와 평행하므로, 정사영 넓이의 조건은 교선에 수직인 단면의 각으로 바꿔 읽으면 된다.
 steps:
   - title: 넓이로 각 구하기
     body: $\mathrm{AB}$는 $\alpha$와 평행하다. $\triangle\mathrm{A'B'P}$의 넓이는 $18$이어서 두 평면 사이 각의 코사인은 $\frac{9/2}{18}=\frac14$이다.
@@ -38,6 +39,8 @@ steps:
     why: 교선은 $\mathrm P$를 지나 $\mathrm{AB}$와 평행하며, $\mathrm{PMM'}$은 $\mathrm M'$에서 직각인 삼각형이다.
 pitfalls:
   - $18$은 투영 전 넓이이며 두 넓이의 비는 $\frac14$다.
+checkMethod: |
+  $\overline{\mathrm{PM}}=24$ 이면 두 평면 사이 각의 코사인은 $\dfrac{6}{24}=\dfrac14$ 이다. 삼각형 A′B′P의 넓이 18에 곱하면 $\dfrac92$ 로 조건과 같다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

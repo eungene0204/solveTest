@@ -28,7 +28,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: 접점의 $x$좌표로 기울기와 원점을 지나는 조건을 표시해 보자.
-firstIdea: 접점의 좌표를 $s$라 놓으면 기울기와 $t$를 모두 $s$로 표현할 수 있다.
+firstIdea: |
+  접선이 지나는 점(원점)은 알지만 접점은 모른다. 그럴 때는 접점의 $x$ 좌표를 $s$ 로 두면 기울기와 $t$ 가 모두 $s$ 의 식이 되고, $f'(t)$ 는 두 식을 $s$ 로 미분해 비를 구하면 된다.
 steps:
   - title: 접점 찾기
     body: 기울기는 $-e^{-s}$다. 절편이 $0$이므로 $e^t=-(s+1)e^{-s}$이고, $t=a$에서 $s=-\frac32$다.
@@ -41,6 +42,18 @@ pitfalls:
 choiceNotes:
   2: |
     $e^t=-(s+1)e^{-s}$ 의 우변을 $s$ 로 미분할 때 곱의 미분에서 $e^{-s}$ 의 도함수 항을 빠뜨리면 $\dfrac{dt}{ds}=-2$ 가 되어 $-\dfrac12e\sqrt e$ 가 나온다.
+altSolution: |
+  $s$ 를 지우고 $f$ 와 $t$ 의 관계식을 만든다. $f=-e^{-s}$ 에서 $s=-\ln(-f)$ 이므로 $e^t=(s+1)f=f\{1-\ln(-f)\}$ 이다. 양변을 $t$ 로 미분하면
+
+  $$
+  e^t=-f'(t)\ln(-f)
+  $$
+
+  $t=a$ 에서 $\ln(-f)=\dfrac32$, $e^a=\dfrac12e\sqrt e$ 이므로 $f'(a)=-\dfrac13e\sqrt e$ 이다.
+checkMethod: |
+  $s=-\dfrac32$, $e^a=\dfrac12e\sqrt e$ 를 접선에 넣어 확인한다. 접점의 높이는 $e^{-s}+e^a=\dfrac32e\sqrt e$ 이고, 원점을 지나는 직선 $y=-e\sqrt e\,x$ 도 $x=-\dfrac32$ 에서 $\dfrac32e\sqrt e$ 이다.
+
+  $f'(a)$ 는 $s$ 를 $-1.51$ 에서 $-1.49$ 로 바꿔 확인한다. $t=\ln(-s-1)-s$ 는 약 $0.060$ 줄고 $f=-e^{-s}$ 는 약 $0.0896$ 늘어, 그 비는 약 $-1.49$ 로 $-\dfrac13e\sqrt e$ 와 맞다.
 related: []
 reviews:
   - step: answer-check
@@ -59,7 +72,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ②의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

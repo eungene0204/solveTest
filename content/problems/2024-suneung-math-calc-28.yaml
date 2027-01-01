@@ -28,7 +28,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: 같은 높이에 있는 두 점의 $x$좌표가 어떤 관계인지 먼저 보자.
-firstIdea: 음수 쪽에서 모든 양의 높이를 한 번씩 지나므로 실근 관계를 이용하면 나머지 가지가 정해진다.
+firstIdea: |
+  조건 $2g(t)+h(t)=k$ 는 같은 높이의 두 점을 잇는 규칙이다. 왼쪽 가지는 식이 주어졌으니 $h(t)=k-2g(t)$ 로 옮기면 오른쪽 가지를 알 수 있다. $f(x)\ge0$ 과 연속성으로 $0$ 과 $k$ 사이의 모양까지 정한다.
 steps:
   - title: 두 가지 연결하기
     body: 왼쪽 가지는 음수 전체에서 감소하며 값의 범위가 $(0,\infty)$다. 작은 근은 음수, 큰 근은 양수이므로 $h(t)=k-2g(t)$의 범위는 $(k,\infty)$이고 $k\ge0$이다.
@@ -41,6 +42,19 @@ steps:
     why: $e^{(x-k)^2}$를 미분하면 $x>k$에서 $f(x)$가 나온다.
 pitfalls:
   - $7-k$는 양수이므로 제곱식을 풀 때 음의 값을 택하지 않는다.
+altSolution: |
+  오른쪽 식을 구하지 않고 넓이가 2배라는 사실로 적분값을 구할 수도 있다. 큰 근은 $h=k-2g$ 이므로 $x>k$ 쪽 그래프는 $x<0$ 쪽 그래프를 좌우로 뒤집어 가로로 2배 늘인 뒤 $x=k$ 에서 시작하게 옮긴 것이다. $7=k+2p$ 라 하면
+
+  $$
+  \begin{aligned}
+  \int_0^7 f(x)\,dx&=2\int_{-p}^{0}f(x)\,dx\\
+  &=e^{4p^2}-1
+  \end{aligned}
+  $$
+
+  이므로 $p=1$, $k=5$ 이다.
+checkMethod: |
+  $k=5$ 이면 $[0,\,5]$ 에서 $f(x)=0$, $x>5$ 에서 $f(x)=2(x-5)e^{(x-5)^2}$ 이다. 따라서 $\displaystyle\int_0^7 f(x)\,dx=\left[e^{(x-5)^2}\right]_5^7=e^4-1$ 로 주어진 값과 같다.
 related: []
 reviews:
   - step: answer-check
@@ -59,6 +73,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

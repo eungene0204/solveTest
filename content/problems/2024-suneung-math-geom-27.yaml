@@ -28,7 +28,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: 직선 위의 점을 $\mathrm B$에서 $\mathrm F$ 쪽으로 움직이는 비율로 표현해 보자.
-firstIdea: 직선 위에서는 거리의 비를 매개변수의 차로 바꿀 수 있어 교점 조건과 중점 조건을 함께 쓸 수 있다.
+firstIdea: |
+  점 B는 준선 위에, 점 C, D는 직선 BF 위에 있어 거리의 비가 여러 번 나온다. B에서 $t=0$, F에서 $t=1$ 이 되도록 직선 위의 점을 나타내면 $\overline{\mathrm{BC}}=\overline{\mathrm{CD}}$ 는 C, D의 $t$ 값이 $u$, $2u$ 라는 간단한 조건이 된다.
 steps:
   - title: 직선 BF 위의 점 나타내기
     body: >-
@@ -51,6 +52,16 @@ steps:
     why: $\mathrm{AB}$가 $x$축에 평행하므로 높이는 두 점 $\mathrm B,\mathrm D$의 $y$좌표의 차다.
 pitfalls:
   - $\mathrm B$는 준선 위의 점이므로 $\overline{\mathrm{AB}}$는 $16$이 아니라 $16-(-2)=18$이다.
+altSolution: |
+  초점을 지나는 직선을 $x=my+2$ 로 두고 $y^2=8x$ 에 넣으면 $y^2-8my-16=0$ 이므로, 근과 계수의 관계에서 $y_Cy_D=-16$ 이다. C가 BD의 중점이므로 $y_D=2y_C-b$, $x_D=2x_C+2$ 이고, $y_D^2=8x_D$ 에서 $y_D^2=2y_C^2+16$ 이다. $y_D=-\dfrac{16}{y_C}$ 를 대입해 $Y=y_C^2$ 로 두면
+
+  $$
+  Y^2+8Y-128=0
+  $$
+
+  에서 $Y=8$ 이다. $b>0$ 으로 두면 $y_C=2\sqrt2$, $y_D=-4\sqrt2$, $b=8\sqrt2$ 가 되어 같은 넓이를 얻는다.
+checkMethod: |
+  $b=8\sqrt2$ 이면 $\mathrm C(1,\,2\sqrt2)$, $\mathrm D(4,\,-4\sqrt2)$ 이고 둘 다 $y^2=8x$ 위의 점이다. 또 C는 $\mathrm B(-2,\,8\sqrt2)$ 와 D의 중점이고, 직선 BD의 방정식 $y=-2\sqrt2(x-2)$ 는 $\mathrm F(2,\,0)$ 을 지난다.
 related: []
 reviews:
   - step: answer-check
@@ -73,8 +84,13 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: 풀이 복원 후 375px 헤드리스 검사에서 가로 넘침 없음.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
   - date: 2027-01-01
     note: 중간에 잘려 있던 풀이를 다시 작성
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

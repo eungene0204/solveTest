@@ -53,6 +53,19 @@ pitfalls:
     $d=-4$ 도 답으로 두는 실수. $a_8=d$ 가 절댓값과 같으므로 양수여야 한다.
   - |
     부분분수의 마지막 항을 $a_5$ 로 두는 실수. $k=5$ 일 때 분모는 $a_5a_6$ 이라 남는 항은 $\dfrac{1}{a_6}$ 이다.
+altSolution: |
+  절댓값 조건은 양변을 제곱해 풀 수도 있다. $(a_1+5d)^2=(a_1+7d)^2$ 을 전개하면 $4d(a_1+6d)=0$ 이고, $d\ne0$ 이므로 $a_1=-6d$, 즉 $a_7=0$ 이다. 이때 $a_8=d$ 이고 $a_8=|a_6|\ge0$, $d\ne0$ 이므로 $d>0$ 이다.
+checkMethod: |
+  $d=4$ 이면 $a_1,\dots,a_6$ 은 $-24,-20,-16,-12,-8,-4$ 다. 이 값으로 다섯 분수를 직접 더하면
+
+  $$
+  \begin{aligned}
+  &\frac1{480}+\frac1{320}+\frac1{192}+\frac1{96}+\frac1{32}\\
+  &=\frac{5}{96}
+  \end{aligned}
+  $$
+
+  이고 $|a_6|=a_8=4$ 도 성립한다.
 related: [2025-suneung-math-12, 2027-suneung-math-3]
 reviews:
   - step: answer-check
@@ -67,5 +80,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

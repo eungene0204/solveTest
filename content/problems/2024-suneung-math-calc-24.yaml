@@ -28,7 +28,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: $t$가 변할 때 $x,y$가 각각 얼마나 변하는지 구해 보자.
-firstIdea: 두 좌표를 모두 $t$로 미분할 수 있으므로 변화율의 비로 접선 기울기를 얻는다.
+firstIdea: |
+  $x$, $y$ 가 모두 $t$ 의 식으로 주어졌다. 이럴 때는 $y$ 를 $x$ 의 식으로 바꾸지 않고 $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}$ 로 두 변화율의 비를 구한다.
 steps:
   - title: 두 도함수 구하기
     body: $x'(t)=\frac{3t^2}{t^3+1}$, $y'(t)=\pi\cos\pi t$다.
@@ -43,6 +44,10 @@ choiceNotes:
     $\ln(t^3+1)$ 을 미분할 때 $\dfrac{1}{t^3+1}$ 을 빠뜨려 $\dfrac{dx}{dt}=3t^2$ 으로 두면 $-\dfrac{\pi}{3}$ 가 된다.
   3: |
     $t=1$ 에서의 $\dfrac{dy}{dt}=\pi\cos\pi=-\pi$ 까지만 구한 값이다. $\dfrac{dx}{dt}=\dfrac32$ 로 나눠야 $\dfrac{dy}{dx}$ 가 된다.
+altSolution: |
+  $t$ 를 $x$ 로 나타내 합성함수로 미분할 수도 있다. $t=(e^x-1)^{\frac13}$ 이므로 $\dfrac{dt}{dx}=\dfrac{e^x}{3t^2}$ 이고, $t=1$ 에서 $e^x=2$ 라 값은 $\dfrac23$ 이다. 따라서 $\dfrac{dy}{dx}=\pi\cos\pi\times\dfrac23=-\dfrac23\pi$ 이다.
+checkMethod: |
+  $t$ 가 $0.99$ 에서 $1.01$ 로 변할 때 $y$ 의 변화량은 약 $-0.0628$, $x$ 의 변화량은 약 $0.0300$ 이다. 그 비는 약 $-2.09$ 로 $-\dfrac23\pi$ 와 맞다.
 related: []
 reviews:
   - step: answer-check
@@ -61,7 +66,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ①·③의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

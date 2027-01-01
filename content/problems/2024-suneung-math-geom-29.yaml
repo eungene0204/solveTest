@@ -21,7 +21,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: $\mathrm F'$에서 직선 $\mathrm{F'P}$를 따라 움직이며 두 초점까지 거리의 차를 비교해 보자.
-firstIdea: 쌍곡선 위에서는 두 초점까지의 거리 차가 $6$이므로 직선을 따라 그 차가 $\pm6$이 되는 위치를 가려낼 수 있다.
+firstIdea: |
+  Q가 직선 PF' 위에 있고 쌍곡선 위에 있으므로 거리 차의 정의를 Q와 P에 각각 쓴다. Q가 P와 F' 사이의 왼쪽 가지에 있으면 $\overline{\mathrm{QF}}=\overline{\mathrm{QF'}}+6$ 이라 둘레가 $\overline{\mathrm{PF'}}+\overline{\mathrm{PF}}+6$ 이 되고, P에서 $\overline{\mathrm{PF}}=\overline{\mathrm{PF'}}-6$ 이므로 $\overline{\mathrm{PF'}}$ 만 남는다.
 steps:
   - title: 교점 순서 밝히기
     body: 쌍곡선은 $\frac{x^2}{9}-\frac{y^2}{c^2-9}=1$이다. $\mathrm{F}'$과 $\mathrm P$를 잇는 선분이 $y$축에 닿기 전에 왼쪽 가지를 지난다. 그 교점이 $\mathrm Q$다.
@@ -34,6 +35,8 @@ steps:
     why: 두 원의 교점은 위쪽에 하나 있고, 오른쪽 초점과의 거리가 더 짧으므로 그 점의 $x$좌표가 양수다.
 pitfalls:
   - 초점까지 두 거리는 서로 다르므로 밑변 후보를 하나로 제한하지 않는다.
+checkMethod: |
+  $c=4$ 이면 세 변이 $\overline{\mathrm{PF'}}=14$, $\overline{\mathrm{PF}}=8$, $\overline{\mathrm{FF'}}=8$ 이고, $c=7$ 이면 $14,8,14$ 다. 두 경우 모두 삼각형이 되고, 코사인법칙으로 $\overline{\mathrm{QF'}}$ 을 구하면 각각 $\dfrac{14}{13}$, $\dfrac{140}{31}$ 로 14보다 작다. 따라서 Q는 선분 PF′ 위에 있고, 둘레는 $\overline{\mathrm{PF'}}+6+\overline{\mathrm{PF}}=28$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

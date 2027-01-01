@@ -46,6 +46,10 @@ steps:
 pitfalls:
   - |
     $f(2-x)$ 를 $-\cos\dfrac{\pi}{4}x$ 로 바꿔 좌변을 $-\cos^2$ 으로 두는 실수. 그러면 모든 $x$ 가 해가 된다.
+altSolution: |
+  $x$ 가 자연수이면 $\cos^2\dfrac{\pi}{4}x$ 는 4를 주기로 반복한다. $x=1,2,3,4$ 에서 값이 $\dfrac12,\ 0,\ \dfrac12,\ 1$ 이므로 $\dfrac14$ 보다 작은 것은 $x=2$ 의 꼴뿐이다. 따라서 $x=2,6,10,14$ 이다.
+checkMethod: |
+  $x=2$ 이면 $f(4)f(0)=0<\dfrac14$ 로 성립하고, $x=4$ 이면 $f(6)f(-2)=1$ 이라 성립하지 않는다. 또 해 $2,6,10,14$ 는 $x=8$ 에 대해 대칭이라 합은 $8\times4=32$ 이다.
 related: [2025-suneung-math-10]
 reviews:
   - step: answer-check
@@ -60,5 +64,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

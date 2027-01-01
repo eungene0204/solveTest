@@ -21,7 +21,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: 부분수열을 이루는 항들의 첫째항과 공비를 각각 적어 보자.
-firstIdea: 조건의 급수들을 공비로 표현하면 첫째항을 소거할 수 있다.
+firstIdea: |
+  등비급수는 첫째항과 공비로 모두 쓸 수 있다. 급수의 곱에 대한 조건과 부분수열의 합에 대한 조건은 양변에 첫째항이 같은 횟수로 들어가 약분되므로, 공비만 남는 식을 만들 수 있는지 먼저 본다.
 steps:
   - title: 첫 번째 조건으로 공비의 관계 찾기
     body: >-
@@ -46,6 +47,8 @@ steps:
     why: $\dfrac{b_{2n-1}}{b_n}=s^{n-1}$, $\dfrac{b_{3n+1}}{b_n}=s^{2n+1}$이므로 두 등비급수의 합이 된다.
 pitfalls:
   - $|r|=\dfrac12$에서 멈추지 말고 $r+s=2rs$에 넣어 $r$의 부호를 정해야 한다.
+checkMethod: |
+  $r=-\dfrac12$, $s=\dfrac14$ 를 조건에 넣는다. $r+s=-\dfrac14=2rs$ 이고, $|a_{2n}|$, $|a_{3n}|$ 의 합은 각각 첫째항의 절댓값의 $\dfrac23$ 배, $\dfrac27$ 배이므로 $3\times\dfrac23=7\times\dfrac27=2$ 로 같다.
 related: []
 reviews:
   - step: answer-check
@@ -72,8 +75,13 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: 풀이 복원 후 375px 헤드리스 검사에서 가로 넘침 없음.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
   - date: 2027-01-01
     note: 중간에 잘려 있던 풀이를 다시 작성
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

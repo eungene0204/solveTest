@@ -21,7 +21,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: $h'(x)$의 부호를 그래프와 접선의 높이 차로 읽어 보자.
-firstIdea: $h'(a)=0$이고 $(h')'(x)=f'(x)-f'(a)$이므로, $a$의 양옆에서 $f'$이 같은 쪽인지 살피면 $h'$의 부호 변화를 알 수 있다.
+firstIdea: |
+  $h(x)$ 를 직접 계산하기보다 두 번 미분해 본다. $h'(x)=f(x)-g(x)$, $h''(x)=f'(x)-f'(a)$ 이고 $h'(a)=0$ 이다. 그러므로 $h'$ 의 부호가 바뀌는지는 $a$ 가 $f'$ 의 그래프에서 극점인지에 달려 있다.
 steps:
   - title: 극값의 조건 정리하기
     body: $f'$이 $a$의 양옆에서 모두 $f'(a)$보다 크거나 모두 작으면 $h'$은 $a$를 지나며 부호를 바꾼다. $f'$이 $a$ 근방에서 단조라면 $h'$은 양옆에서 같은 부호다.
@@ -34,6 +35,8 @@ steps:
     why: 삼각함수 내부에서 나온 후보와 $\sin x=0$인 후보를 한 수열로 합쳐 정렬한다.
 pitfalls:
   - $\sin x=0$에서 $f'$이 미분가능한지 가정하면 $n\pi$를 빠뜨릴 수 있다.
+checkMethod: |
+  $y=f'(x)$ 의 그래프를 그려 확인한다. $(0,\pi)$ 에서 $\dfrac12\sin2x$, $(\pi,2\pi)$ 에서 $-\dfrac12\sin2x$ 이므로 극값은 $\dfrac{\pi}{4},\dfrac{3\pi}{4},\pi,\dfrac{5\pi}{4},\dfrac{7\pi}{4},2\pi$ 에서 생긴다. 특히 $\pi$ 는 양옆이 음수인 극대, $2\pi$ 는 양옆이 양수인 극소다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

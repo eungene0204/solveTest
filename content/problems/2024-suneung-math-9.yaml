@@ -39,6 +39,8 @@ steps:
 pitfalls:
   - |
     내분점 공식을 $m\log_5 3+(1-m)\log_5 12$ 로 거꾸로 쓰는 실수. 그러면 $4^{1-m}=\dfrac{5}{3}$ 이 된다.
+checkMethod: |
+  $4^m=\dfrac53$ 이면 $1<4^m<4$ 이므로 $0<m<1$ 이다. 내분점의 좌표는 $\log_5 3+m\log_5 4=\log_5(3\times4^m)=\log_5 5=1$ 이다.
 related: [2025-suneung-math-8]
 reviews:
   - step: answer-check
@@ -53,5 +55,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

@@ -28,7 +28,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: $\mathrm H$에서 교선까지의 거리와 $\mathrm{HQ}$의 길이를 각각 읽어 보자.
-firstIdea: 두 거리가 모두 $4$이므로 직선 $\mathrm{FH}$ 위에서 $\mathrm Q$의 위치가 정해지고, 타원의 초점 거리 합을 쓸 수 있다.
+firstIdea: |
+  이면각은 교선에 수직인 두 선분의 길이의 비로 읽는다. P와 H에서 각각 교선에 내린 수선의 발이 같으므로, 교선까지의 거리 두 개만 구하면 된다. H 쪽 거리는 원의 접선 조건이, F'Q와 FQ는 타원의 정의가 알려 준다.
 steps:
   - title: 초점 거리 구하기
     body: $\mathrm H$의 교선까지 거리는 $4$라서 $\mathrm{FH}=8$이다. $\mathrm{HQ}=4$이고 $\mathrm{FQ}>\mathrm{FH}$이므로 $\mathrm{FQ}=12$, $\mathrm{F'Q}=6$이다.
@@ -44,6 +45,8 @@ pitfalls:
 choiceNotes:
   2: |
     $\sqrt{9^2-d^2}$ 의 $d$ 는 원의 중심($\mathrm{AB}$ 의 중점)에서 $\mathrm H$ 의 수선의 발까지의 거리 $\sqrt3$ 이다. 초점 $\mathrm F'$ 에서 잰 $2\sqrt3$ 을 넣으면 $\cos\theta=\dfrac{4\sqrt{69}}{69}$ 가 된다.
+checkMethod: |
+  장축의 중점을 원점, AB를 $x$ 축으로 두면 $\mathrm F(3\sqrt3,\,0)$, $\mathrm H(-\sqrt3,\,4)$, $\mathrm Q(-3\sqrt3,\,6)$ 이다. Q를 타원 $\dfrac{x^2}{81}+\dfrac{y^2}{54}=1$ 에 넣으면 $\dfrac13+\dfrac23=1$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -66,7 +69,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리해 검수. 선택지 ②의 이유를 따라 계산해 값이 선택지와 일치함을 Python 수치 계산과 손계산으로 확인하고, 문제지 크롭의 번호·선택지 값과 대조. 표현 수정.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

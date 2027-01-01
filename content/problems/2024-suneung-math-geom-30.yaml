@@ -21,7 +21,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: $\overrightarrow{\mathrm{PB}}$를 $\mathrm D$를 거치는 두 벡터의 합으로 바꿔 보자.
-firstIdea: 변을 따라가는 고정 벡터의 합이 사라지면 길이 $1$인 세 벡터의 합만 남는다.
+firstIdea: |
+  점 P, Q, R는 각각 D, E, F를 중심으로 하는 반지름 1인 원 위를 움직인다. $\overrightarrow{\mathrm{PB}}$ 를 $\overrightarrow{\mathrm{PD}}+\overrightarrow{\mathrm{DB}}$ 처럼 중심을 거쳐 나누면 움직이는 부분과 고정된 부분이 갈라진다.
 steps:
   - title: 최대가 되는 배치 찾기
     body: $\overrightarrow{\mathrm{DB}}+\overrightarrow{\mathrm{EC}}+\overrightarrow{\mathrm{FA}}=\vec0$이므로 $\overrightarrow{\mathrm{AX}}=-(\overrightarrow{\mathrm{DP}}+\overrightarrow{\mathrm{EQ}}+\overrightarrow{\mathrm{FR}})$이다. 길이의 최댓값 $3$은 세 벡터가 같은 방향일 때 얻는다.
@@ -31,6 +32,8 @@ steps:
     why: $\mathrm{DB}=3$, $\mathrm{BE}=1$, $\angle\mathrm{DBE}=60^\circ$이므로 코사인법칙을 적용할 수 있다.
 pitfalls:
   - 세 이동 벡터가 독립적으로 최대를 만드는 조건은 방향까지 일치하는 것이다.
+checkMethod: |
+  삼각형 DEF는 ABC에서 합동인 작은 삼각형 세 개를 뺀 것이다. 작은 삼각형 하나의 넓이는 ABC의 $\dfrac34\times\dfrac14=\dfrac{3}{16}$ 이므로 $S=4\sqrt3\times\dfrac{7}{16}=\dfrac{7\sqrt3}{4}$, $16S^2=147$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -49,6 +52,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: Chrome 375px에서 원문 이미지, 접기·펼치기, 정답, 단계 링크 및 가로 넘침 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(검산법) }

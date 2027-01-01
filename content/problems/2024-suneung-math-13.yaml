@@ -64,6 +64,19 @@ pitfalls:
     $\overline{\mathrm{AD}}$, $\overline{\mathrm{CD}}$ 를 각각 구하려 하면 계산이 길어진다. 필요한 것은 곱과 사인값뿐이다.
   - |
     $\dfrac{R}{\sin(\angle\mathrm{ADC})}$ 를 사인법칙의 $2R$ 이나 $\dfrac{\overline{\mathrm{AC}}}{\sin}$ 과 혼동하는 실수.
+altSolution: |
+  $R$ 은 세 변의 곱과 넓이로도 구할 수 있다.
+
+  $$
+  \begin{aligned}
+  R&=\frac{\overline{\mathrm{AD}}\times\overline{\mathrm{CD}}\times\overline{\mathrm{AC}}}{4S_2}\\
+  &=\frac{9\times4}{10\sqrt3}=\frac{6\sqrt3}{5}
+  \end{aligned}
+  $$
+
+  $\sin(\angle\mathrm{ADC})=\dfrac{\overline{\mathrm{AC}}}{2R}=\dfrac{5\sqrt3}{9}$ 이므로 두 값의 비는 $\dfrac{54}{25}$ 이다.
+checkMethod: |
+  $R=\dfrac{\overline{\mathrm{AC}}}{2\sin(\angle\mathrm{ADC})}$ 이므로 구하는 값은 $\dfrac{\overline{\mathrm{AC}}}{2\sin^2(\angle\mathrm{ADC})}$ 이다. $\sin^2(\angle\mathrm{ADC})=\dfrac{25}{27}$ 을 넣으면 $\dfrac{2}{25/27}=\dfrac{54}{25}$ 이다.
 related: [2025-suneung-math-14, 2026-suneung-math-14]
 reviews:
   - step: answer-check
@@ -78,5 +91,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }
