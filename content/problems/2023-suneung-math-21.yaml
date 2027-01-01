@@ -56,6 +56,8 @@ pitfalls:
     $x<0$ 쪽의 범위를 $(0,9]$ 로 잡아 $n=9$ 를 포함하는 실수. $x=0$ 은 로그 쪽에 속한다.
   - |
     로그 쪽의 범위를 $(0,\infty)$ 로 잡는 실수. $x\ge0$ 이라 $\log_2(x+4)\ge2$ 다.
+checkMethod: |
+  양 끝을 확인한다. $n=3$, $t=1$ 이면 $2,\,4$ 가, $n=8$, $t=0.5$ 이면 $7.5,\,8.5$ 가 두 범위에 모두 들어간다. $n=2$ 나 $n=9$ 는 그런 양수 $t$ 가 없다.
 related: [2025-suneung-math-20, 2024-suneung-math-21]
 reviews:
   - step: answer-check
@@ -74,5 +76,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유·다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(선택지 오답 이유·다른 풀이·검산법) }

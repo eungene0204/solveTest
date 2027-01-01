@@ -21,7 +21,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: 외심을 원점에 놓고 $P$의 좌표를 구해 보자.
-firstIdea: 정사영의 넓이에는 삼각형 $PQR$의 넓이와 두 평면이 이루는 각의 코사인이 필요하다.
+firstIdea: |
+  정사영의 넓이는 (도형의 넓이)$\times\cos$(두 평면의 각)이다. 구의 중심이 정사면체의 대칭축(점 $A$ 와 밑면의 외심을 잇는 직선) 위에 있어 $\triangle PQR$ 는 밑면에 평행한 정삼각형이다. 접평면의 법선은 **접점과 구의 중심을 잇는 직선**이므로 점 $P$ 의 위치만 알면 각까지 나온다.
 steps:
   - title: 좌표 설정
     body: 외심을 $O$라 하고 $B(6,0,0)$으로 두면 정사면체의 한 변은 $6\sqrt3$, 높이는 $6\sqrt2$이므로 $A(0,0,6\sqrt2)$이다.
@@ -37,6 +38,19 @@ steps:
     why: 구의 접평면은 접점을 지나는 반지름에 수직이다.
 pitfalls:
   - 접평면 $\alpha$를 정사면체의 옆면으로 착각하지 않는다.
+altSolution: |
+  점 $P$ 는 좌표식 없이 방멱으로도 구할 수 있다. 구의 중심을 $O$ 라 하면
+
+  $$
+  \begin{aligned}
+  \overline{\mathrm{AP}}\cdot\overline{\mathrm{AB}}&=\overline{\mathrm{AO}}^2-6^2\\
+  &=72-36=36
+  \end{aligned}
+  $$
+
+  $\overline{\mathrm{AB}}=6\sqrt3$ 이므로 $\overline{\mathrm{AP}}=2\sqrt3$, 한 변의 $\dfrac13$ 이다.
+checkMethod: |
+  $P(2,\,0,\,4\sqrt2)$ 는 $4+32=36$ 이라 구 위에 있다. 정사영의 넓이 $2\sqrt6\approx4.9$ 는 $\triangle PQR$ 의 넓이 $3\sqrt3\approx5.2$ 보다 작다.
 related: []
 reviews:
   - step: answer-check
@@ -55,6 +69,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유·다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(선택지 오답 이유·다른 풀이·검산법) }

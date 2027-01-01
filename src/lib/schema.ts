@@ -108,6 +108,10 @@ export const problemFields = z.object({
   pitfalls: z.array(md).optional(),
   /** 선택지별 오답 이유. 키는 paperType 기준 선택지 번호(1~5)이고 정답 번호에는 쓰지 않는다. 풀이 안에 보인다. */
   choiceNotes: z.record(z.string().regex(/^[1-5]$/), md).optional(),
+  /** 본 풀이와 접근이 다른 풀이. 풀이 안에 보인다. */
+  altSolution: md.optional(),
+  /** 답을 다시 확인하는 방법. 풀이 안에 보인다. */
+  checkMethod: md.optional(),
   /** 개념이 실제로 이어지는 문항 id. 공개된 문항만 화면에 표시된다. */
   related: z.array(z.string()).default([]),
   reviews: z
@@ -135,10 +139,12 @@ const TEX_COMMAND = /\\(?:d?frac|sqrt|vec|overline|sum|int|lim|sin|cos|tan|log|l
  * 풀이 문장이 중간에 잘린 흔적이 있는 필드 이름. 원고를 `|`로 나눠 옮기면 절댓값 기호에서 잘려
  * 수식의 `$`가 짝을 잃거나 TeX 명령이 수식 밖에 남는다.
  */
-export function brokenMathFields(p: Partial<Pick<ProblemData, 'hint' | 'firstIdea' | 'steps' | 'pitfalls' | 'choiceNotes'>>): string[] {
+export function brokenMathFields(p: Partial<Pick<ProblemData, 'hint' | 'firstIdea' | 'steps' | 'pitfalls' | 'choiceNotes' | 'altSolution' | 'checkMethod'>>): string[] {
   const fields: [string, string | undefined][] = [
     ['hint', p.hint],
     ['firstIdea', p.firstIdea],
+    ['altSolution', p.altSolution],
+    ['checkMethod', p.checkMethod],
     ...(p.steps ?? []).flatMap((s, i): [string, string][] => [
       [`steps.${i}.title`, s.title],
       [`steps.${i}.body`, s.body],

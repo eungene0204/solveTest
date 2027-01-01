@@ -28,7 +28,8 @@ concepts:
     course2015: 확률과 통계
     course2022: 확률과 통계
 hint: 전체 넓이와 $b$에서 나뉜 두 삼각형의 넓이를 식으로 써 보자.
-firstIdea: 확률이 곧 넓이이므로 전체 넓이 $1$과 주어진 차에서 왼쪽 삼각형의 넓이가 정해진다.
+firstIdea: |
+  확률밀도함수에서 확률은 곧 그래프 아래의 넓이다. 두 확률의 합이 1이므로 차 $\dfrac14$ 만으로 왼쪽 삼각형의 넓이가 $\dfrac58$ 로 정해진다. $P(X\le\sqrt5)=\dfrac12$ 은 이보다 작으니 $\sqrt5$ 는 $b$ 왼쪽에 있다.
 steps:
   - title: 두 넓이 정하기
     body: $P(X\le b)+P(X\ge b)=1$과 차 $\frac14$에서 $P(X\le b)=\frac58$이다. 따라서 $\frac12ac=1$, $\frac12bc=\frac58$이다.
@@ -41,6 +42,16 @@ steps:
     why: 확률밀도함수의 값과 $b$는 양수다.
 pitfalls:
   - $\sqrt5$가 $b$의 어느 쪽인지 확인하지 않고 일차함수의 식을 고르지 않는다.
+altSolution: |
+  $\sqrt5<b$ 이므로($\dfrac12<\dfrac58$), 원점에서 $x=\sqrt5$ 까지와 $x=b$ 까지의 두 삼각형은 닮음이고 넓이의 비는 밑변 비의 제곱이다.
+
+  $$
+  \frac{1/2}{5/8}=\left(\frac{\sqrt5}{b}\right)^2
+  $$
+
+  여기서 $b=\dfrac52$ 다. 왼쪽 삼각형과 전체 삼각형은 높이가 $c$ 로 같으므로 $\dfrac ba=\dfrac58$ 에서 $a=4$, $\dfrac12ac=1$ 에서 $c=\dfrac12$ 이다. 따라서 $a+b+c=7$ 이다.
+checkMethod: |
+  $x=\sqrt5$ 에서 높이는 $\dfrac cb\sqrt5=\dfrac{\sqrt5}{5}$ 라 그 왼쪽 넓이가 $\dfrac12$ 이다. $b$ 의 좌우 넓이는 $\dfrac58$, $\dfrac38$ 로 차가 $\dfrac14$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -59,6 +70,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유·다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(선택지 오답 이유·다른 풀이·검산법) }

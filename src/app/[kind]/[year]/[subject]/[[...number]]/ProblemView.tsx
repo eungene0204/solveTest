@@ -365,7 +365,19 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                       </ol>
                     </>
                   )}
+                  {d.altSolution && (
+                    <>
+                      <h2 className="solution-heading">다른 풀이</h2>
+                      <div {...html(renderMarkdown(d.altSolution))} />
+                    </>
+                  )}
                   {answer}
+                  {d.checkMethod && (
+                    <>
+                      <h2 className="solution-heading">검산하기</h2>
+                      <div {...html(renderMarkdown(d.checkMethod))} />
+                    </>
+                  )}
                   {pitfalls}
                   {choiceNotes}
                   {tags}

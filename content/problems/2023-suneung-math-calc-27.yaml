@@ -28,7 +28,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: $O$를 원점에 놓고 $P_1$, $Q_1$의 좌표를 구해 보자.
-firstIdea: 첫 삼각형의 넓이와 다음 부채꼴의 반지름의 비만 알면 등비급수가 된다.
+firstIdea: |
+  같은 방법으로 작아지는 그림이 반복되므로 답은 등비급수다. 따라서 필요한 것은 **첫 넓이**와 **반지름의 비** 두 가지뿐이다. 직사각형의 $3:4$ 비와 반지름 1에서 점 $P_1$ 의 좌표가 바로 정해지니 좌표로 두는 편이 빠르다.
 steps:
   - title: 첫 삼각형
     body: $P_1\left(\frac35,\frac45\right)$, $A_1(1,0)$이므로 $\overline{P_1A_1}^2=\frac45$이고 삼각형의 넓이는 $\frac15$이다.
@@ -41,6 +42,8 @@ steps:
     why: 첫째항이 $\frac15$, 공비가 $\frac15$인 등비급수다.
 pitfalls:
   - 넓이의 공비를 길이의 비 $\frac1{\sqrt5}$로 두지 않는다.
+checkMethod: |
+  $Q_1\left(\dfrac25,\,\dfrac15\right)$ 이면 $\overline{P_1Q_1}^2=\overline{A_1Q_1}^2=\dfrac25$ 이고 둘의 합이 $\overline{P_1A_1}^2=\dfrac45$ 라 직각이등변삼각형이 맞다. 또 답 $S=\dfrac14$ 은 $S=\dfrac15+\dfrac15S$ 를 만족한다.
 related: []
 reviews:
   - step: answer-check
@@ -55,6 +58,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유·다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(선택지 오답 이유·다른 풀이·검산법) }

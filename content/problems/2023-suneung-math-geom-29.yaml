@@ -25,7 +25,8 @@ concepts:
     course2015: 기하
     course2022: 기하
 hint: (가)로 $P$의 위치를 구한 뒤 세 점 $P$, $B$, $A$의 관계를 살펴보자.
-firstIdea: $B$를 원점에 놓으면 (가)에서 $P$가 바로 정해지고, (다)의 각 조건은 외각으로 해석된다.
+firstIdea: |
+  (가)는 $P$ 를 제외한 점이 모두 알려진 벡터식이라 $P$ 가 바로 정해진다. (나)의 내적이 일정하다는 조건은 $Q$ 가 $AC$ 에 수직인 직선 위에 있다는 뜻이다. (다)는 각의 조건이므로 삼각형 $ABQ$ 의 각으로 바꿔 길이를 얻는다. 사다리꼴이 $60^\circ$ 로 이루어져 좌표도 깔끔하다.
 steps:
   - title: $P$의 위치
     body: $B(0,0)$, $C(4,0)$, $A(1,\sqrt3)$, $D(3,\sqrt3)$이다. (가)에서 $P\left(-\frac12,-\frac{\sqrt3}2\right)$이다.
@@ -41,6 +42,8 @@ steps:
     why: 성분끼리 곱해 더한다.
 pitfalls:
   - 교점 두 개 중 (다)의 예각 조건을 확인하지 않고 $(2,0)$을 고르지 않는다.
+checkMethod: |
+  $Q(1,\,-\sqrt3)$ 에서 $\angle PBQ=60^\circ$, $\angle BQA=30^\circ$ 라 (다)가 맞고, $\overrightarrow{AC}\cdot\overrightarrow{PQ}=\dfrac92+\dfrac32=6$ 으로 (나)도 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -59,6 +62,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유·다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(선택지 오답 이유·다른 풀이·검산법) }

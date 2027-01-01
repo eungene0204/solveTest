@@ -54,6 +54,17 @@ steps:
 pitfalls:
   - |
     AC를 지름처럼 보고 $R=\dfrac{3\sqrt{5}}{2}$ 로 두는 실수. AC가 지름이라는 조건은 없다.
+altSolution: |
+  $\overline{\mathrm{BD}}$ 를 구해 삼각형 ABD에 사인법칙을 써도 된다. $\cos\theta=\dfrac{2}{\sqrt{5}}$ 에서 $\cos2\theta=\dfrac35$, $\sin2\theta=\dfrac45$ 다.
+
+  $$
+  \begin{aligned}
+  \overline{\mathrm{BD}}^2&=25+49-70\cdot\frac35=32\\
+  R&=\frac{4\sqrt{2}}{2\cdot\frac45}=\frac{5\sqrt{2}}{2}
+  \end{aligned}
+  $$
+checkMethod: |
+  $R=\dfrac{5\sqrt{2}}{2}$, $\sin\theta=\dfrac{1}{\sqrt{5}}$ 이면 $\overline{\mathrm{BC}}=2R\sin\theta=\sqrt{10}$ 이다. 코사인법칙으로도 $\overline{\mathrm{BC}}^2=25+45-60=10$, $\overline{\mathrm{CD}}^2=49+45-84=10$ 이라 서로 맞는다.
 related: [2024-suneung-math-13, 2025-suneung-math-14]
 reviews:
   - step: answer-check
@@ -68,5 +79,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유·다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(선택지 오답 이유·다른 풀이·검산법) }

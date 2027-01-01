@@ -28,7 +28,8 @@ concepts:
     course2015: 미적분
     course2022: 미적분Ⅱ
 hint: 선분 $CQ$가 선분 $AP$와 어떤 위치 관계인지 먼저 확인하자.
-firstIdea: 현의 길이가 같으면 중심각이 같다. $Q$의 위치가 $\theta$로 정해지면 $CQ$의 방향이 보인다.
+firstIdea: |
+  $\overline{\mathrm{PB}}=\overline{\mathrm{QC}}$ 는 같은 원의 두 현이 같다는 조건이라 **중심각이 같다**는 뜻이다. 그러면 $Q$ 까지 $\theta$ 로 정해지고 선분 $CQ$ 와 $AP$ 가 평행해진다. 또 $\dfrac{1}{\theta^2}$ 의 극한이므로 $\theta$ 의 1차 항은 지워지고 2차 항까지 살려야 한다.
 steps:
   - title: 점의 위치
     body: $\angle POB=2\theta$이므로 $f(\theta)=\frac12\sin2\theta$이다. 원점을 $O$로 두면 $Q(-\sin2\theta,\cos2\theta)$, $C(0,1)$, $S(0,\tan\theta)$이다.
@@ -44,6 +45,11 @@ steps:
     why: 일차항 $3\theta$가 서로 지워지므로 $g$는 이차항까지 남겨야 한다.
 pitfalls:
   - $g(\theta)$를 $\frac32\theta$로만 근사하면 이차항이 사라진다.
+choiceNotes:
+  3: |
+    $\overline{\mathrm{RS}}=\sin\theta(1+\tan\theta)$ 에서 $\tan\theta$ 항을 버리면 3이 나온다. 분모가 $\theta^2$ 이라 $\sin\theta\tan\theta$ 같은 2차 항도 남겨야 한다.
+checkMethod: |
+  $\theta=0.01$ 을 넣으면 $3f(\theta)\approx0.029998$, $2g(\theta)\approx0.029797$ 이다. 차 $0.000201$ 을 $0.0001$ 로 나누면 약 $2.01$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -62,6 +68,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px 헤드리스 검사에서 가로 넘침·수식 스크롤·오류 없음. 원문 크롭 이미지는 대조표로 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유·다른 풀이·검산법·첫 발상을 다시 계산해 검토"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(선택지 오답 이유·다른 풀이·검산법) }
