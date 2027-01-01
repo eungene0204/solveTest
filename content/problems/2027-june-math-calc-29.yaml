@@ -60,6 +60,8 @@ pitfalls:
     공차가 홀수일 때 $a_n$의 홀짝이 번갈아 바뀐다는 점을 놓치고 모든 경우를 $\sum b_n$으로 계산하는 실수.
   - |-
     $j=2$에서 $a$가 정수가 되기 위한 조건($e$ 짝수)을 확인하지 않는 실수.
+checkMethod: |
+  $e=1$, $a=9$ 인 예를 직접 확인한다. $a_n=10-n$, $b_n=9\left(\dfrac23\right)^{n-1}$ 이면 $a_4=6=b_2$, $a_6=4=b_3$ 이다. $\cos(a_n\pi)$ 는 $-1,1,-1,\dots$ 이므로 합의 절댓값은 $\dfrac9{1+2/3}=\dfrac{27}5$ 다.
 related: []
 reviews:
   - step: answer-check
@@ -78,6 +80,11 @@ reviews:
     by: "Claude"
     date: 2026-12-20
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-20
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

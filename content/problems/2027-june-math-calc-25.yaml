@@ -47,6 +47,8 @@ choiceNotes:
     처음 두 항의 합만 해도 $\dfrac1{28}+\dfrac1{70}=\dfrac1{20}$ 이다. 모든 항이 양수이므로 합은 $\dfrac1{24}$ 보다 크다.
   3: |
     $(3n+1)(3n+4)>9n(n+1)$ 이므로 합은 $\displaystyle\sum_{n=1}^{\infty}\frac{1}{9n(n+1)}=\frac19$ 보다 작다. $\dfrac18$ 은 $\dfrac19$ 보다 크므로 답이 될 수 없다.
+checkMethod: |
+  처음 세 항까지의 합은 $\dfrac1{28}+\dfrac1{70}+\dfrac1{130}$ 이고 $\dfrac13\left(\dfrac14-\dfrac1{13}\right)=\dfrac3{52}$ 과 같다. 일반 부분합 $\dfrac13\left(\dfrac14-\dfrac1{3N+4}\right)$ 는 $\dfrac1{12}$ 에 가까워진다.
 related: []
 reviews:
   - step: answer-check
@@ -65,7 +67,12 @@ reviews:
     by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
     date: 2027-01-01
     note: "choiceNotes를 파이썬으로 확인함(첫 두 항의 합 1/20, 부등식 (3n+1)(3n+4)>9n(n+1), 합의 상계 1/9). ③과 같은 문장을 반복한 ④·⑤는 삭제함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-20
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

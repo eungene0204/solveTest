@@ -65,6 +65,8 @@ pitfalls:
     세제곱근의 미분가능성을 고려하지 않고 $f$를 임의의 삼차식으로 놓는 실수.
   - |-
     $q$가 중근을 갖는 경우를 확인하지 않고 곧바로 $q>0$이라 단정하는 실수.
+checkMethod: |
+  $q(x)=x^2-8x+19$ 라 하고 $g(x)^3=x^3q(x)^2$ 을 미분해 확인한다. 도함수는 $x^2q(x)\{3q(x)+2xq'(x)\}=x^2q(x)(7x-19)(x-3)$ 이다. $q(x)>0$ 이므로 $g$ 의 극값은 $x=\dfrac{19}7,\,3$ 에서만 생긴다.
 related: []
 reviews:
   - step: answer-check
@@ -83,6 +85,11 @@ reviews:
     by: "Claude"
     date: 2026-12-20
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-20
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

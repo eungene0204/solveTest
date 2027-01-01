@@ -38,6 +38,10 @@ choiceNotes:
     $5$ 가 뽑히는 경우만 세고 $10$ 도 $5$ 의 배수라는 점을 놓치면 $\dfrac{\binom93}{\binom{10}4}=\dfrac25$ 가 나온다.
   3: |
     $5$ 와 $10$ 중 정확히 하나만 뽑히는 경우만 세면 $\dfrac{2\binom83}{\binom{10}4}=\dfrac8{15}$ 이 된다. 둘 다 뽑히는 경우도 곱이 $5$ 의 배수다.
+altSolution: |
+  두 공이 모두 빠질 확률을 차례로 곱해도 된다. 꺼내지 않는 공은 $6$ 개다. 공 $5$ 가 그 안에 들 확률은 $\dfrac6{10}$ 이고, 그때 공 $10$ 도 남은 $5$ 자리에 들 확률은 $\dfrac59$ 다. 둘 다 빠질 확률은 $\dfrac6{10}\cdot\dfrac59=\dfrac13$ 이므로 구하는 확률은 $\dfrac23$ 다.
+checkMethod: |
+  $5$ 또는 $10$ 이 뽑히는 경우를 직접 세면 하나만 뽑히는 경우 $2\binom83=112$, 둘 다 뽑히는 경우 $\binom82=28$ 로 $140$ 가지다. $\dfrac{140}{210}=\dfrac23$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -56,7 +60,12 @@ reviews:
     by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
     date: 2027-01-01
     note: "choiceNotes ①·③의 조합 값 2/5, 8/15를 파이썬으로 확인함. 수정 없음."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-04
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

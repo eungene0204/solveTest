@@ -36,6 +36,8 @@ steps:
 pitfalls:
   - |-
     양 끝 구간을 빼먹으면 검은 공이 첫 자리나 끝 자리에 없는 나열을 놓친다.
+checkMethod: |
+  보라색 공을 다르게 센다. 노란색 구간이 $a$개면 노란색을 놓는 방법은 $\binom5a\binom3{a-1}$ 가지다. 보라색 공 $4$개는 남은 $5-a$곳에 $0$개를 허용해 나누므로 $\binom{8-a}4$ 가지다. $a=1,2,3,4$ 에서 두 수의 곱을 더하면 $175+450+150+5=780$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -54,6 +56,11 @@ reviews:
     by: Codex
     date: 2026-12-04
     note: 문제지 12쪽만 본 별도 Codex 맥락에서 사용 구간 수별로 계산하고 색 배치를 전수 열거해 780 확인.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-04
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

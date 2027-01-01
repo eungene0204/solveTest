@@ -35,6 +35,16 @@ steps:
 pitfalls:
   - |-
     $|\vec c|$를 $|\vec b|=4$로 착각하는 실수. 마름모의 네 변이 $6$이고 $4$는 대각선 OB의 길이이다.
+altSolution: |
+  좌표로 풀 수도 있다. 대각선의 교점을 원점으로 잡으면 $\overline{\mathrm{OB}}=4$ 이므로 O$(0,2)$, B$(0,-2)$ 이고, 변의 길이가 $6$ 이므로 A$(-4\sqrt2,0)$, C$(4\sqrt2,0)$ 이다. 그러면 $\vec b=(0,-4)$, $\vec c=(4\sqrt2,-2)$, $\vec b-\vec c=(-4\sqrt2,-2)$ 이다.
+
+  $$
+  (\vec b-\vec c)\cdot(\vec b+t\vec c)=8-28t=0
+  $$
+
+  에서 $t=\dfrac27$ 이다.
+checkMethod: |
+  $t=\dfrac27$ 이면 $(\vec b-\vec c)\cdot(\vec b+t\vec c)=|\vec b|^2+(t-1)\vec b\cdot\vec c-t|\vec c|^2$ 이다. $\vec b\cdot\vec c=\vec a\cdot\vec c+|\vec c|^2=8$ 이므로 $16-\dfrac57\cdot8-\dfrac27\cdot36=16-\dfrac{112}7=0$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -49,6 +59,11 @@ reviews:
     by: "Claude"
     date: 2026-12-20
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-20
     note: 최초 공개
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }
