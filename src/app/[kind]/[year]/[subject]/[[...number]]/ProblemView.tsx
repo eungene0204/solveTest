@@ -184,6 +184,27 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
     </>
   );
 
+  const choiceNotes = d.choiceNotes && (
+    <>
+      <h2 className="solution-heading">오답 선택지가 틀린 이유</h2>
+      {paperTypeLabel && <p className="small muted">선택지 번호는 {paperTypeLabel} 기준입니다.</p>}
+      <dl className="choice-notes">
+        {Object.entries(d.choiceNotes).map(([n, note]) => {
+          const value = d.problem?.choices?.[Number(n) - 1];
+          return (
+            <div key={n}>
+              <dt>
+                {CIRCLED[Number(n) - 1]}
+                {value && value !== CIRCLED[Number(n) - 1] && <> <span {...html(renderInline(value))} /></>}
+              </dt>
+              <dd {...html(renderInline(note))} />
+            </div>
+          );
+        })}
+      </dl>
+    </>
+  );
+
   // 개념 라벨은 정답을 드러낼 수 있어 풀이를 펼친 뒤(듣기는 정답 아래)에만 보인다.
   const tags = (
     <ul className="tags" aria-label="개념">
@@ -346,6 +367,7 @@ export default function ProblemView({ params }: { params: ProblemParams }) {
                   )}
                   {answer}
                   {pitfalls}
+                  {choiceNotes}
                   {tags}
                   {notes.length > 0 && (
                     <>

@@ -41,6 +41,11 @@ steps:
 pitfalls:
   - |
     $ab\le4$ 에서 $(2,2)$ 를 빠뜨려 7가지로 세는 실수.
+choiceNotes:
+  3: |
+    $a=3,4,5,6$ 인 경우만 세어도 조건에 맞는 것이 $19$ 가지다. 따라서 확률이 $\dfrac{17}{36}$ 일 수는 없다.
+  4: |
+    $a=3,4,5,6$ 에서 $19$ 가지, $a=2$ 에서 $4$ 가지로 이미 $23$ 가지다. 따라서 확률이 $\dfrac{21}{36}$ 일 수는 없다.
 related: []
 reviews:
   - step: answer-check
@@ -55,5 +60,10 @@ reviews:
     by: Claude
     date: 2026-11-29
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: 36가지를 python으로 세어 하한을 확인하고, 같은 문장을 반복한 ①·② 항목을 삭제함"
 changelog:
   - { date: 2026-11-29, note: 최초 공개 }
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

@@ -106,6 +106,8 @@ export const problemFields = z.object({
   steps: z.array(z.object({ title: z.string().trim().min(1), body: md, why: md })).optional(),
   /** 자주 틀리는 지점. 모든 해설에서 같은 위치에 보인다. */
   pitfalls: z.array(md).optional(),
+  /** 선택지별 오답 이유. 키는 paperType 기준 선택지 번호(1~5)이고 정답 번호에는 쓰지 않는다. 풀이 안에 보인다. */
+  choiceNotes: z.record(z.string().regex(/^[1-5]$/), md).optional(),
   /** 개념이 실제로 이어지는 문항 id. 공개된 문항만 화면에 표시된다. */
   related: z.array(z.string()).default([]),
   reviews: z
@@ -159,6 +161,13 @@ export function publishBlockers(p: ProblemData): string[] {
   }
 
 
+  for (const key of Object.keys(p.choiceNotes ?? {})) {
+    const n = Number(key);
+    if (p.format !== 'choice') out.push('선택형이 아닌데 선택지 오답 이유(choiceNotes)가 있음');
+    else if (p.problem?.choices && n > p.problem.choices.length) out.push(`오답 이유 번호(${n})가 선택지 개수를 벗어남`);
+    else if (n === p.answer.choice || p.answer.additionalChoices?.includes(n)) out.push(`정답 ${n}번에 오답 이유가 있음`);
+  }
+
   if (exam?.solutionOnly) {
     if (p.problem || p.translation) out.push('자체 해설 전용 회차에는 원문과 전체 해석을 싣지 않음');
     if (!exam.paperUrl) out.push('자체 해설 전용 회차의 공식 문제지 링크 없음');
@@ -179,7 +188,7 @@ export function publishBlockers(p: ProblemData): string[] {
   const problemText = pr
     ? [pr.body, pr.middle ?? '', pr.after ?? '', ...(pr.conditions ?? []), ...(pr.conditions2 ?? []), ...(pr.choices ?? [])]
     : [];
-  const text = [...problemText, p.translation ?? '', p.hint ?? '', p.firstIdea ?? '', ...(p.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(p.pitfalls ?? []), p.answer.value];
+  const text = [...problemText, p.translation ?? '', p.hint ?? '', p.firstIdea ?? '', ...(p.steps ?? []).flatMap((s) => [s.title, s.body, s.why]), ...(p.pitfalls ?? []), ...Object.values(p.choiceNotes ?? {}), p.answer.value];
   if (pr?.passageOnly && !pr.passage) out.push('passageOnly인데 문항 이미지(problem.passage) 없음');
   if (pr?.questionImage && (!pr.passage || pr.passageOnly)) out.push('questionImage는 공통 지문(problem.passage)과 함께 쓰고 passageOnly와 겹치지 않아야 함');
   if (text.some((t) => TODO.test(t))) out.push('본문에 TODO가 남아 있음');

@@ -53,6 +53,13 @@ describe('공개 조건', () => {
   it('모든 단계를 마친 문항은 공개 가능', () => {
     expect(problemSchema.safeParse(base).success).toBe(true);
   });
+  it('선택지 오답 이유는 오답 번호에만 쓸 수 있다', () => {
+    const choice = { ...grade9, choiceNotes: { 1: '부호를 빠뜨린 값' } };
+    expect(problemSchema.safeParse(choice).success).toBe(true);
+    expect(problemSchema.safeParse({ ...grade9, choiceNotes: { 3: '정답' } }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...grade9, choiceNotes: { 5: '없는 번호' } }).success).toBe(false);
+    expect(problemSchema.safeParse({ ...base, choiceNotes: { 1: '단답형' } }).success).toBe(false);
+  });
   it('검수 기록이 빠지면 공개 불가', () => {
     const r = problemSchema.safeParse({ ...base, reviews: base.reviews.slice(0, 1) });
     expect(r.success).toBe(false);

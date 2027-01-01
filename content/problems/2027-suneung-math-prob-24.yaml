@@ -43,6 +43,13 @@ steps:
 pitfalls:
   - |
     분모를 12로 통분할 때 $\tfrac34=\tfrac{9}{12}$ 를 $\tfrac{8}{12}$ 로 잘못 바꾸는 계산 실수.
+choiceNotes:
+  3: |
+    $\mathrm{P}(A\cup B)-\mathrm{P}(A)$ 를 계산하면 나오는데, 이는 $B$ 만 일어날 확률이다. 교집합은 $\mathrm{P}(A)+\mathrm{P}(B)-\mathrm{P}(A\cup B)$ 이다.
+  4: |
+    $\mathrm{P}(A\cup B)-\mathrm{P}(B)$ 를 계산하면 나오는데, 이는 $A$ 만 일어날 확률이다. 교집합은 $\mathrm{P}(A)+\mathrm{P}(B)-\mathrm{P}(A\cup B)$ 이다.
+  5: |
+    교집합이 $\dfrac5{12}=\mathrm{P}(B)$ 이면 $B$ 가 $A$ 에 포함되어 $\mathrm{P}(A\cup B)=\dfrac12$ 이 된다. 조건 $\dfrac34$ 와 맞지 않는다.
 related: []
 reviews:
   - step: answer-check
@@ -57,5 +64,10 @@ reviews:
     by: Claude
     date: 2026-11-29
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: 확률 값을 다시 계산해 정보가 없는 ① 항목을 삭제하고 ③의 실수 설명을 P(A∪B)−P(A)로 고침"
 changelog:
   - { date: 2026-11-29, note: 최초 공개 }
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
