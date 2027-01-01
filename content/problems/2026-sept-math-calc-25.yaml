@@ -34,6 +34,11 @@ steps:
     why: "지수가 양수면 발산하고 음수면 $0$ 이 된다."
 pitfalls:
   - "분모를 최고차항만 남겨 $n^2-n^2=0$ 으로 처리하는 실수. 낮은 차수의 항이 극한을 결정한다."
+choiceNotes:
+  3: |
+    분모가 $\dfrac3{2n}$ 처럼 줄어들 때 주어진 식은 $\dfrac{2a}3n^{b+1}$ 이다. 이를 $n^{b-1}$ 로 잘못 정리하면 $b=1$, $a=9$ 가 되어 $10$ 이 나온다.
+  5: |
+    유리화한 분자 $(n^4+4n)-(n^4+n)$ 에서 괄호 앞의 부호를 놓쳐 $5n$ 으로 계산하면 분모는 $\dfrac5{2n}$ 처럼 줄어든다. $\dfrac{2a}5=6$, $b=-1$ 에서 $a=15$ 이므로 $14$ 가 나온다.
 related: []
 reviews:
   - step: answer-check
@@ -48,6 +53,11 @@ reviews:
     by: "Claude"
     date: 2026-12-22
     note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용하거나 배제 근거를 계산해 Python으로 확인하고 선택지 번호·값과 대조했다. ⑤에 분자 부호 실수를 추가했다.'
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

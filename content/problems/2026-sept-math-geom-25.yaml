@@ -34,6 +34,9 @@ steps:
     why: "두 점의 $z$ 좌표가 같아 평면의 거리와 같다."
 pitfalls:
   - "$xy$평면 대칭에서 $x$, $y$ 의 부호를 바꾸는 실수."
+choiceNotes:
+  5: |
+    $xy$평면 대칭에서 $z$ 대신 $x$, $y$ 의 부호를 바꾸면 B$(-4,-3,-9)$ 가 된다. 그러면 C$(-4,-3,9)$ 와 $z$ 좌표만 달라 $\overline{\mathrm{BC}}=18$ 이 나온다.
 related: []
 reviews:
   - step: answer-check
@@ -48,6 +51,11 @@ reviews:
     by: "Claude"
     date: 2026-12-22
     note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용하거나 배제 근거를 계산해 Python으로 확인하고 선택지 번호·값과 대조했다.'
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

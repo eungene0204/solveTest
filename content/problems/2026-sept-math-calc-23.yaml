@@ -30,7 +30,7 @@ steps:
     body: "$f(x)=e^x$ 라 하면 주어진 식은 $f'(1)$ 이다. $f'(x)=e^x$ 이므로 $e$. 정답은 ①."
     why: "$\\dfrac{f(x)-f(1)}{x-1}$ 의 극한은 미분계수의 정의이다."
 pitfalls:
-  - "$x\\to1$ 인데 $\\dfrac{e^x-1}{x}\\to1$ 공식을 그대로 써서 $1$ 로 답하는 실수."
+  - "$e^x-e=e(e^{x-1}-1)$ 로 묶은 뒤 앞에 곱한 $e$ 를 빠뜨려 $1$ 로 답하는 실수."
 related: []
 reviews:
   - step: answer-check
@@ -45,6 +45,11 @@ reviews:
     by: "Claude"
     date: 2026-12-22
     note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 자주 틀리는 지점이 실제로 생길 수 있는 실수인지 확인했다. 함정 서술을 공통인수 $e$ 를 빠뜨리는 실수로 바꿨다.'
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 자주 틀리는 지점 수정 }

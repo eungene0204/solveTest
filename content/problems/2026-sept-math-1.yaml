@@ -32,7 +32,7 @@ pitfalls:
   - |
     $\left(\dfrac15\right)^{\sqrt2}$ 의 부호를 놓쳐 $5^{\sqrt2}$ 로 두면 $5^{2\sqrt2+1}$ 이 되어 선택지에 없는 값이 나온다.
   - |
-    $\sqrt2$ 가 무리수라고 계산을 포기하기 쉽다. 지수가 $\sqrt2$ 인 채로 서로 소거된다.
+    밑이 같은 거듭제곱의 곱에서 지수를 더하지 않고 곱해 $5^{(\sqrt2+1)(-\sqrt2)}=5^{-2-\sqrt2}$ 로 두는 실수.
 related: []
 reviews:
   - step: answer-check
@@ -47,5 +47,10 @@ reviews:
     by: Claude
     date: 2026-12-01
     note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 검수. 억지 실수인 선택지 ② 이유를 삭제하고, 자주 틀리는 지점 둘째 항목을 지수를 곱하는 실수로 교체(지수 전개를 Python으로 확인).'
 changelog:
   - { date: 2026-12-01, note: 최초 공개 }
+  - { date: 2027-01-01, note: 자주 틀리는 지점 수정 }

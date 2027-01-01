@@ -34,6 +34,11 @@ steps:
     why: "$\\dfrac{1}{x-1}$ 의 부정적분은 $\\ln|x-1|$ 이다."
 pitfalls:
   - "곡선에서 직선을 빼 부호를 반대로 구하는 실수."
+choiceNotes:
+  3: |
+    두 점 A, B에서의 접선은 각각 $y=-\dfrac13x+\dfrac73$, $y=-3x+9$ 이다. 곡선은 아래로 볼록해 접선보다 위에 있으므로, 구하는 영역은 선분 AB와 두 접선이 만드는 삼각형(넓이 $1$) 안에 있다. $4-2\ln3>1$ 이다.
+  4: |
+    구하는 영역은 선분 AB와 두 직선 $x=2$, $y=1$ 로 둘러싸인 직각삼각형 안에 있다. 그 넓이는 $2$ 인데 $3+3\ln2>2$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -48,6 +53,11 @@ reviews:
     by: "Claude"
     date: 2026-12-22
     note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용하거나 배제 근거를 계산해 Python으로 확인하고 선택지 번호·값과 대조했다.'
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

@@ -30,7 +30,7 @@ steps:
     body: "두 방향벡터는 $(2,1)$, $(8,a)$ 이다. $(8,a)=4(2,1)$ 이므로 $a=4$. 정답은 ④."
     why: "$y-4$ 는 $\\dfrac{y-4}1$ 이므로 $y$ 성분은 $1$ 이다."
 pitfalls:
-  - "분모가 없는 $y-4$ 의 방향 성분을 $0$ 으로 두는 실수."
+  - "방향벡터의 성분을 엇갈려 대응시켜 $\\dfrac28=\\dfrac a1$ 로 세우는 실수. $x$ 성분끼리, $y$ 성분끼리의 비가 같아야 한다."
 related: []
 reviews:
   - step: answer-check
@@ -45,6 +45,11 @@ reviews:
     by: "Claude"
     date: 2026-12-22
     note: "375px Chrome(scripts/check-overflow.mjs)에서 가로 넘침·수식 스크롤·JS 오류·실패 리소스 없음. 문항 크롭은 합본으로 번호부터 마지막 선택지까지 확인."
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 자주 틀리는 지점이 실제로 생길 수 있는 실수인지 확인했다. 조건 $a\ne0$ 때문에 생기기 어려운 함정을 성분 대응 실수로 바꿨다.'
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 자주 틀리는 지점 수정 }

@@ -59,7 +59,7 @@ pitfalls:
   - |
     삼각형의 높이를 A의 $y$ 좌표 $u$ 로 잡는 실수. BC가 수직이므로 높이는 수평 거리 $t$ 다.
   - |
-    $u^2-u=\pm u$ 를 모두 남겨 $u=0$ 같은 해를 처리하지 못하는 실수. $a>1$ 이면 $u>1$ 이다.
+    선분 BC의 길이를 B의 $y$ 좌표 $u^2=4$ 가 아니라 $u=2$ 로 두어 $t=8$ 로 구하는 실수.
 related: []
 reviews:
   - step: answer-check
@@ -74,5 +74,10 @@ reviews:
     by: Claude
     date: 2026-12-01
     note: 375px 헤드리스 검사(힌트·풀이 펼친 상태) 가로 넘침·수식 스크롤·JS 오류 없음.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: '작성과 분리된 새 맥락에서 검수. 생기기 어려운 자주 틀리는 지점 둘째 항목을 BC의 길이를 u로 두는 실수(t=8)로 교체하고 Python으로 확인.'
 changelog:
   - { date: 2026-12-01, note: 최초 공개 }
+  - { date: 2027-01-01, note: 자주 틀리는 지점 수정 }
