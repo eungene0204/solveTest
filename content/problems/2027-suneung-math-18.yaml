@@ -37,6 +37,16 @@ steps:
 pitfalls:
   - |
     $\displaystyle\sum_{k=1}^{5}a$ 를 $a$ 로 쓰는 실수. 그러면 $a=25$ 가 나온다.
+altSolution: |
+  식을 $5a$ 에 대해 한 번에 정리해도 된다.
+
+  $$
+  5a=\sum_{k=1}^{5}(k^2-2k)
+  $$
+
+  항은 $-1,\,0,\,3,\,8,\,15$ 이고 합이 25이므로 $a=5$ 다.
+checkMethod: |
+  $a=5$ 이면 좌변의 항은 $7,\,9,\,11,\,13,\,15$ 로 합이 55다. 우변 $1+4+9+16+25$ 도 55다.
 related: [2027-suneung-math-22]
 reviews:
   - step: answer-check
@@ -51,5 +61,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

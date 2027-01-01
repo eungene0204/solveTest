@@ -128,6 +128,16 @@ pitfalls:
     (나)에서 $x_1<b$ 조건을 놓쳐 $\dfrac{11}{6}$ 을 고르는 실수. $\dfrac{11b}{6}$ 은 $x_2$ 쪽이다.
   - |
     (다)에서 $\sin\dfrac{\pi}{6}=\dfrac{1}{2}$ 을 넣지 않고 $a=\dfrac{5b}{3}$ 으로 쓰는 실수.
+altSolution: |
+  (나)는 $x_1=b-bs$ $(s>0)$ 로 두면 간단해진다.
+
+  $$
+  \frac{4(b-x_1)^2}{x_1(2b-x_1)}=\frac{4s^2}{1-s^2}
+  $$
+
+  이 값이 $\dfrac{100}{11}$ 이면 $s^2=\dfrac{25}{36}$ 이다. $s=\dfrac56$ 이므로 $x_1=\dfrac b6$ 이다.
+checkMethod: |
+  $x_1=\dfrac b6$ 이면 A$\left(\dfrac b6,\,\dfrac{5b}{3}\right)$, B$\left(\dfrac{11b}{6},\,-\dfrac{5b}{3}\right)$ 이다. 직선 OA, OB의 기울기는 $10$, $-\dfrac{10}{11}$ 이고 합이 $\dfrac{100}{11}$ 로 맞는다.
 related: [2027-suneung-math-6]
 reviews:
   - step: answer-check
@@ -142,5 +152,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침 없음, 문제 화면 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

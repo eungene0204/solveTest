@@ -61,6 +61,16 @@ pitfalls:
     $S_2$ 의 반지름을 D에서 평면 $\alpha$ 까지의 거리 $4\sqrt5$ 로 잡는 실수. $S_2$ 가 접하는 것은 평면 OAB다.
   - |
     $\cos\theta$ 를 OD와 $\alpha$ 가 이루는 각의 코사인으로 잡아 $\dfrac{\sqrt5}{3}$ 를 쓰는 실수. 원의 평면과 $\alpha$ 의 각은 두 법선의 각이다.
+altSolution: |
+  $C_2$ 의 반지름은 삼각형 $\mathrm{ODX}$ ($\mathrm{X}$ 는 $C_2$ 위의 점)로도 구할 수 있다. $\overline{\mathrm{OD}}=\overline{\mathrm{OX}}=3\sqrt5$, $\overline{\mathrm{DX}}=2\sqrt6$ 이므로
+
+  $$
+  \cos(\angle\mathrm{ODX})=\frac{\sqrt6}{3\sqrt5}
+  $$
+
+  이다. 반지름 $r$ 은 $\mathrm{X}$ 에서 직선 OD까지의 거리이므로 $r^2=24\left(1-\dfrac{6}{45}\right)=\dfrac{104}{5}$ 다.
+checkMethod: |
+  H를 원점, 직선 AB를 $x$ 축, 직선 HO를 $z$ 축으로 두면 C$(1,\,2\sqrt6,\,0)$, D$(1,\,2\sqrt6,\,4\sqrt5)$ 이다. $\overline{\mathrm{OD}}^2=1+24+20=45$ 로 D는 $S_1$ 위에 있고, 평면 OAB($y=0$)까지의 거리는 $2\sqrt6$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -79,5 +89,10 @@ reviews:
     by: Claude
     date: 2026-11-29
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-29, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

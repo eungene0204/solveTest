@@ -58,6 +58,16 @@ pitfalls:
 choiceNotes:
   5: |
     코사인법칙에서 $c=\sqrt{17}k$ 이므로 $a<b<c$, 따라서 $A<60^\circ$ 다. 그러면 $a=2R\sin A<\sqrt{51}$ 인데 $3\sqrt{6}=\sqrt{54}$ 는 이보다 크다.
+altSolution: |
+  $k$ 를 거치지 않고 $\sin A$ 를 구할 수도 있다. $a:b=3:4$ 와 $\cos C=\dfrac13$ 에서 $a:c=3:\sqrt{17}$ 이다. 사인법칙에서
+
+  $$
+  \sin A=\frac{3}{\sqrt{17}}\sin C=\frac{2\sqrt2}{\sqrt{17}}
+  $$
+
+  이므로 $\overline{\mathrm{BC}}=2R\sin A=4\sqrt2$ 다.
+checkMethod: |
+  외접원의 반지름 $\sqrt{17}$ 과 $\sin C=\dfrac{2\sqrt2}{3}$ 로 $c=2R\sin C$ 를 구하면 $c^2=\dfrac{544}{9}$ 이다. 이 $c$ 와 $a=4\sqrt2$, $b=\dfrac{16\sqrt2}{3}$ 로 $\dfrac{a^2+b^2-c^2}{2ab}$ 를 계산하면 $\dfrac13$ 이 되어 $\cos C$ 의 조건과 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -76,6 +86,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: 변의 대소와 부등식을 다시 확인하고 a<b<c의 근거를 보충함"
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

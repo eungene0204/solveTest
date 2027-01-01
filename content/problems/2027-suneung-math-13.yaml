@@ -106,6 +106,25 @@ choiceNotes:
     ㄱ에서 절댓값 없이 $\int_0^2(1-x)\,dx=0$ 으로 계산하고 ㄷ을 참으로 보면 나온다. 실제로는 $g(0)=1$ 이고, ㄷ은 $\alpha=f(1)$ 뿐이라 거짓이다.
   5: |
     ㄷ을 참으로 판정한 경우다. ㄷ의 우변은 $g$ 의 최솟값 $g(f(1))$ 이고 최솟값은 한 점에서만 나온다. 따라서 $\alpha=f(1)$ 이라 $\alpha<f(1)$ 은 거짓이다.
+altSolution: |
+  ㄷ은 두 점을 짝지어 한 번에 볼 수 있다. $0\le x\le1$ 에서 $f(x)\ge f(x+1)$ 이므로
+
+  $$
+  \begin{aligned}
+  &|f(x)-t|+|f(x+1)-t|\\
+  &\quad\ge f(x)-f(x+1)
+  \end{aligned}
+  $$
+
+  이다. 양변을 $0$ 부터 $1$ 까지 적분하면
+
+  $$
+  g(t)\ge\int_0^1 f\,dx-\int_1^2 f\,dx
+  $$
+
+  이다. 등호는 모든 $x$ 에서 $t$ 가 두 함숫값 사이에 있을 때, 곧 $t=f(1)$ 일 때만 성립한다. 따라서 $\alpha=f(1)$ 이어야 한다.
+checkMethod: |
+  ㄴ의 양변을 따로 계산한다. $g(-3)=\dfrac43+\dfrac23=2$ 이고, $\displaystyle\int_0^1 f\,dx-\int_1^2 f\,dx$ $=-\dfrac53+\dfrac{11}{3}=2$ 로 같다.
 related: [2027-suneung-math-9]
 reviews:
   - step: answer-check
@@ -124,6 +143,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: ㄱ·ㄴ·ㄷ의 참·거짓 근거를 다시 따지고 수치 적분으로 ㄴ·ㄷ을 대조해 수정 없이 유지함"
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

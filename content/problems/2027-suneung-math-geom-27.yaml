@@ -63,6 +63,16 @@ pitfalls:
 choiceNotes:
   2: |
     넓이가 $\dfrac{29\sqrt3}{2}$ 이면 $\overline{\mathrm{GI}}=4\sqrt3$ 이므로 M에서 GI까지의 거리는 $\dfrac{29}{4}=7.25$ 이어야 한다. 하지만 이 거리는 $\overline{\mathrm{MG}}=\sqrt{28+24}=\sqrt{52}\approx7.21$ 을 넘을 수 없다.
+altSolution: |
+  세 변의 길이로 구해도 된다. $\overline{\mathrm{MG}}^2=52$, $\overline{\mathrm{MI}}^2=76$, $\overline{\mathrm{GI}}^2=48$ 이므로
+
+  $$
+  \overrightarrow{\mathrm{GM}}\cdot\overrightarrow{\mathrm{GI}}=\frac{52+48-76}{2}=12
+  $$
+
+  이다. 따라서 넓이는 $\dfrac12\sqrt{52\times48-12^2}=14\sqrt3$ 이다.
+checkMethod: |
+  M에서 GI에 내린 수선의 발을 N이라 하면 $\overline{\mathrm{GN}}=\sqrt3$ 이다. $\overline{\mathrm{MN}}^2=\overline{\mathrm{MG}}^2-\overline{\mathrm{GN}}^2=52-3=49$ 로 높이 7이 다시 나온다.
 related: []
 reviews:
   - step: answer-check
@@ -81,6 +91,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유의 상한 근거를 좌표로 직접 유도해 Python으로 각 선택지의 거리와 비교했으며, 상한의 근거 길이 $\overline{\mathrm{MG}}$ 를 유도해 문장에 넣었다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-29, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

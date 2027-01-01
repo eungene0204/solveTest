@@ -90,6 +90,8 @@ pitfalls:
     $x=n\pi$ 에서도 부호를 바꿀 수 있다고 보는 실수. 그러면 $|x|$ 처럼 꺾여 미분 불가능하다.
   - |
     두 번째 적분 구간 $\left[\tfrac\pi2,\pi\right]$ 에서 $f=-h$ 임을 잊고 $-J$ 로 더하는 실수.
+checkMethod: |
+  $J$ 는 어림으로 확인할 수 있다. $u=0,\ \dfrac12,\ 1$ 에서 $u\left(\sqrt{1+3u^2}-1\right)$ 은 약 $0,\ 0.161,\ 1$ 이고, 이 세 값으로 어림한 적분은 약 $0.274$ 다. $\dfrac{5}{18}\approx0.278$ 과 가깝다.
 related: []
 reviews:
   - step: answer-check
@@ -108,5 +110,10 @@ reviews:
     by: Claude
     date: 2026-11-29
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음. 긴 수식은 aligned로 나누고 그림 캡처 확인
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-29, note: 최초 공개 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

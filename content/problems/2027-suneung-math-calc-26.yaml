@@ -59,6 +59,8 @@ pitfalls:
 choiceNotes:
   2: |
     단면인 정삼각형의 절반(직각삼각형)의 넓이 $\dfrac{\sqrt3}{8}s^2$ 을 쓰면 나온다. 정삼각형 전체는 $\dfrac{\sqrt3}{4}s^2$ 이다.
+checkMethod: |
+  $\{(2x-1)e^x\}'=(2x+1)e^x$ 로 부정적분이 맞다. 또 $x=0,1,2$ 의 값으로 어림하면 $\int_0^2(2x+1)e^x dx$ 는 약 $23.5$ 이고, 구한 $3e^2+1\approx23.2$ 와 가깝다.
 related: []
 reviews:
   - step: answer-check
@@ -81,8 +83,13 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용해 Python으로 계산하고 해당 선택지 값과 대조해 일치를 확인했고 고친 것은 없다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-29, note: 최초 공개 }
   - date: 2026-12-12
     note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

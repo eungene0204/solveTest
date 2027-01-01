@@ -55,6 +55,16 @@ choiceNotes:
     $axy$ 를 미분할 때 $axy'$ 을 빠뜨리고 $ay$ 만 쓰면 나온다. 곱의 미분으로 $ay+axy'$ 이어야 한다.
   5: |
     $e^{y^2-1}$ 을 미분할 때 $2y$ 를 빠뜨리고 $e^{y^2-1}y'$ 만 쓰면 나온다. 합성함수 미분으로 $2y\,y'e^{y^2-1}$ 이다.
+altSolution: |
+  R의 좌표를 구하지 않고 높이만 구할 수 있다. 높이를 $h$ 라 하면 두 접선을 따라 $h$ 만큼 올라갈 때 $x$ 가 각각 $\dfrac{h}{y'}$ 만큼 변하고, 그 차가 $\overline{\mathrm{PQ}}$ 다.
+
+  $$
+  h\left(\frac{4}{5a}-\frac{1}{5a}\right)=\frac5a
+  $$
+
+  에서 $h=\dfrac{25}{3}$ 이다.
+checkMethod: |
+  $a=\dfrac{25}{6}$ 이면 $\overline{\mathrm{PQ}}=\dfrac5a=\dfrac65$ 이다. 넓이는 $\dfrac12\times\dfrac65\times\dfrac{25}{3}=5$ 로 조건과 맞는다.
 related: []
 reviews:
   - step: answer-check
@@ -73,6 +83,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: '작성과 분리된 새 맥락에서 선택지 오답 이유를 설명한 실수를 문제에 적용해 Python으로 계산하고 해당 선택지 값과 대조해 일치를 확인했고 고친 것은 없다.'
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-29, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }

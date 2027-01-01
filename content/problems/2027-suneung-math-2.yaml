@@ -44,6 +44,19 @@ choiceNotes:
     $f'(x)=8x^3$ 으로 두고 $2x$ 의 미분을 빠뜨리면 8이 된다. $2x$ 의 도함수는 2다.
   4: |
     $2x$ 를 미분해 1로 쓰면 $f'(1)=8+1=9$ 가 된다. 계수 2는 그대로 남는다.
+altSolution: |
+  분자를 직접 전개해도 된다.
+
+  $$
+  \begin{aligned}
+  &f(1+h)-f(1)\\
+  &=10h+12h^2+8h^3+2h^4
+  \end{aligned}
+  $$
+
+  $h$ 로 나누고 $h\to0$ 으로 보내면 10이 남는다.
+checkMethod: |
+  $h=0.01$ 일 때의 평균변화율은 위 전개식에서 약 $10.12$ 이다. $h$ 를 줄이면 10에 가까워진다.
 related: []
 reviews:
   - step: answer-check
@@ -62,6 +75,11 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: "작성과 분리된 새 맥락에서 선택지 오답 이유를 검토: 각 미분 실수를 python으로 적용해 선택지 값과 일치함을 확인하고 수정 없이 유지함"
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 추가한 다른 풀이·검산법을 다시 계산해 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 해설 보강(다른 풀이·검산법) }
