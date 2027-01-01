@@ -28,7 +28,7 @@ steps:
     why: "$f'(x)=(x-a-2)(x-a)e^x$이다."
   - title: "비를 구한다"
     body: "$\\dfrac{1/9}{1/(72e^6)}=8e^6$이다."
-    why: "두 값을 나눈다."
+    why: "두 미분계수는 $g$가 서로 다른 구간(직선 부분과 $x>a+2$ 부분)을 따라갈 때의 값이라, 각각 따로 구한 뒤 문제에서 요구한 순서대로 분자와 분모에 놓는다."
 pitfalls:
   - "$g'(f(a+2))$를 $\\dfrac{1}{f'(a+2)}$로 계산하면 분모가 $0$이 된다."
 choiceNotes:
@@ -63,7 +63,12 @@ reviews:
     by: Claude
     date: 2027-01-01
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 보강한 단계별 이유와 고친 풀이를 문제 자료와 대조해 검수"
 changelog:
   - date: 2026-12-22
     note: 최초 공개
   - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
+  - { date: 2027-01-01, note: 단계별 풀이 이유 보강 }

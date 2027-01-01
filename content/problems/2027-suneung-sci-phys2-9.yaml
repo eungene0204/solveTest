@@ -35,12 +35,12 @@ steps:
     body: |
       A는 p, B는 q를 지나는 원 궤도이므로 반지름은 각각 $r_p$, $r_q$이다. $\left(\dfrac{r_q}{r_p}\right)^{3/2}=\dfrac{T_B}{T_A}=5\sqrt5=5^{3/2}$에서 $r_q=5r_p$이다.
     why: |
-      $r_q=5r_p$
+      A와 B는 같은 행성을 도는 원 궤도이므로 케플러 제3법칙 $T^2\propto r^3$을 적용하면 주기의 비만으로 두 반지름의 비를 알 수 있다.
   - title: "<보기>를 판정한다"
     body: |
       ㄱ 타원 궤도에서 행성에 가까운 p에서 속력이 더 크다. ㄴ 중력 $\dfrac{GMm}{r^2}$의 비 $\dfrac{m_B}{m_A}\cdot\dfrac1{25}=2$에서 $m_B=50m_A$이다. ㄷ C의 긴반지름은 $\dfrac{r_p+r_q}2=3r_p$이므로 $\dfrac{T_C}{T_B}=\left(\dfrac{3r_p}{5r_p}\right)^{3/2}=\dfrac{3\sqrt3}{5\sqrt5}=\dfrac{3\sqrt{15}}{25}$이다. 모두 옳다. 정답은 ⑤.
     why: |
-      ㄱ, ㄴ, ㄷ
+      중력의 비에는 질량과 거리가 함께 들어가므로 반지름 비를 넣어야 질량비가 나온다. C의 p, q까지 거리는 두 원의 반지름과 같아 긴반지름과 주기를 구할 수 있다.
 pitfalls:
   - |
     타원 궤도의 공전 주기는 반지름이 아니라 긴반지름으로 계산한다. 긴반지름은 $\dfrac{r_p+r_q}2$이다.
@@ -60,5 +60,10 @@ reviews:
     by: Claude
     date: 2026-11-27
     note: 375px 헤드리스 검사(힌트·풀이·정답 펼친 상태) 가로 넘침·안쪽 스크롤 없음
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 보강한 단계별 이유와 고친 풀이를 문제 자료와 대조해 검수"
 changelog:
   - { date: 2026-11-27, note: 최초 공개 }
+  - { date: 2027-01-01, note: 단계별 풀이 이유 보강 }

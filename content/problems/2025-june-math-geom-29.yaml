@@ -18,7 +18,7 @@ firstIdea: "$|y|\\le1$ 부분은 타원, 바깥은 쌍곡선이다."
 steps:
   - title: "타원"
     body: "$\\dfrac{x^2}{a^2}+y^2=1$의 거리의 합이 $\\sqrt5$이므로 $a=\\dfrac{\\sqrt5}2$, $c^2=a^2-1=\\dfrac14$, $c=\\dfrac12$이다."
-    why: "C, D가 초점이다."
+    why: "$|y|\\le1$이면 식이 타원이 되고, 그 위의 모든 점에서 C, D까지 거리의 합이 일정하다고 했으므로 C, D는 초점, $\\sqrt5$는 장축의 길이이다."
   - title: "쌍곡선"
     body: "$y^2-\\dfrac{x^2}{a^2}=1$의 초점은 $\\left(0,\\pm\\dfrac32\\right)$이므로 A, B와 일치한다."
     why: "$\\sqrt{1+a^2}=\\dfrac32=c+1$이다."
@@ -44,6 +44,11 @@ reviews:
     by: Claude
     date: 2026-12-22
     note: 375px 자동 검사(npm run overflow)에서 가로 넘침·JS 오류 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-01
+    note: "작성과 분리된 새 맥락에서 보강한 단계별 이유와 고친 풀이를 문제 자료와 대조해 검수"
 changelog:
   - date: 2026-12-22
     note: 최초 공개
+  - { date: 2027-01-01, note: 단계별 풀이 이유 보강 }
