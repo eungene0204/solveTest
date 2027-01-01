@@ -42,6 +42,11 @@ steps:
 pitfalls:
   - |-
     앞의 $\dfrac13$을 빠뜨려 답을 $\dfrac14$로 하는 실수.
+choiceNotes:
+  1: |
+    처음 두 항의 합만 해도 $\dfrac1{28}+\dfrac1{70}=\dfrac1{20}$ 이다. 모든 항이 양수이므로 합은 $\dfrac1{24}$ 보다 크다.
+  3: |
+    $(3n+1)(3n+4)>9n(n+1)$ 이므로 합은 $\displaystyle\sum_{n=1}^{\infty}\frac{1}{9n(n+1)}=\frac19$ 보다 작다. $\dfrac18$ 은 $\dfrac19$ 보다 크므로 답이 될 수 없다.
 related: []
 reviews:
   - step: answer-check
@@ -56,6 +61,11 @@ reviews:
     by: "Claude"
     date: 2026-12-20
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2027-01-01
+    note: "choiceNotes를 파이썬으로 확인함(첫 두 항의 합 1/20, 부등식 (3n+1)(3n+4)>9n(n+1), 합의 상계 1/9). ③과 같은 문장을 반복한 ④·⑤는 삭제함."
 changelog:
   - date: 2026-12-20
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

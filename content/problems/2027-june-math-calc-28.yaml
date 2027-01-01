@@ -71,6 +71,9 @@ pitfalls:
     $f''$을 구할 때 $p'(t)$를 한 번 더 곱하지 않는 실수.
   - |-
     분자가 $0$이 됨을 확인하지 않고 $f'(1)$, $g'(1)$만 계산하는 실수.
+choiceNotes:
+  5: |
+    $f''(1)$ 을 구할 때 $p'(1)=\dfrac13$ 을 곱하지 않고 $\dfrac{df'}{dp}=\dfrac23$ 를 그대로 쓰면 $9\cdot\dfrac23+3=9$ 가 나온다.
 related: []
 reviews:
   - step: answer-check
@@ -89,6 +92,11 @@ reviews:
     by: "Claude"
     date: 2026-12-20
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2027-01-01
+    note: "choiceNotes ⑤의 실수대로 계산해 9가 나옴을 확인함. 수정 없음."
 changelog:
   - date: 2026-12-20
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

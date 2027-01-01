@@ -33,6 +33,9 @@ steps:
 pitfalls:
   - |-
     $Y$로 가는 함수에서 함숫값은 반복될 수 있다. $(1,1)$이나 $(3,3)$도 허용된다.
+choiceNotes:
+  2: |
+    $f(3)$, $f(4)$, $f(5)$ 는 자유롭게 정하므로 함수의 개수는 $3^3=27$ 의 배수여야 한다. $198$ 은 $27$ 의 배수가 아니다.
 related: []
 reviews:
   - step: answer-check
@@ -47,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-04
     note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2027-01-01
+    note: "함수 243개를 전수 확인해 216개임을 확인하고 choiceNotes ②의 27의 배수 근거를 검산함. 8가지 설명을 되풀이한 ①과 ②와 같은 논증인 ③·⑤는 삭제함."
 changelog:
   - date: 2026-12-04
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

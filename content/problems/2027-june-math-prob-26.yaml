@@ -33,6 +33,11 @@ steps:
 pitfalls:
   - |-
     5가 뽑히는 경우와 10이 뽑히는 경우를 그대로 더하면 두 공이 모두 뽑힌 경우를 두 번 센다.
+choiceNotes:
+  1: |
+    $5$ 가 뽑히는 경우만 세고 $10$ 도 $5$ 의 배수라는 점을 놓치면 $\dfrac{\binom93}{\binom{10}4}=\dfrac25$ 가 나온다.
+  3: |
+    $5$ 와 $10$ 중 정확히 하나만 뽑히는 경우만 세면 $\dfrac{2\binom83}{\binom{10}4}=\dfrac8{15}$ 이 된다. 둘 다 뽑히는 경우도 곱이 $5$ 의 배수다.
 related: []
 reviews:
   - step: answer-check
@@ -47,6 +52,11 @@ reviews:
     by: Codex
     date: 2026-12-04
     note: 375px Chrome에서 가로 넘침, 힌트와 풀이 접기·펼치기, 단계 링크, 정답 표시를 확인함.
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2027-01-01
+    note: "choiceNotes ①·③의 조합 값 2/5, 8/15를 파이썬으로 확인함. 수정 없음."
 changelog:
   - date: 2026-12-04
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

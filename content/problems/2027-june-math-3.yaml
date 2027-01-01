@@ -38,6 +38,9 @@ steps:
     why: 각 $k$에서 $(2a_k+b_k)-(a_k+b_k)=a_k$이므로 합의 차에 그대로 적용할 수 있다.
 pitfalls:
   - 합을 빼고 나서 5로 나누면 문항에서 묻는 합 대신 평균을 구하게 된다.
+choiceNotes:
+  5: |
+    $10$ 은 $\displaystyle\sum_{k=1}^5(a_k+b_k)$ 의 값이다. $\sum a_k=10$ 이면 $\sum b_k=0$ 이 되어 $\sum(2a_k+b_k)=20$ 이므로 $19$ 에 어긋난다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +55,11 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2027-01-01
+    note: "선택지 오답 이유 검수: 5번 값 10을 대입하면 Σb=0, Σ(2a+b)=20이 되어 조건 19와 어긋남을 재계산. 고친 것 없음."
 changelog:
   - date: 2026-12-01
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

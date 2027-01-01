@@ -38,6 +38,11 @@ steps:
 pitfalls:
   - |-
     분모 $1+m_1m_2$에서 $m_1m_2=-\dfrac14$의 부호를 놓쳐 분모를 $\dfrac54$로 계산하는 실수.
+choiceNotes:
+  1: |
+    두 접선이 $x$ 축과 이루는 예각은 서로 같으므로 이를 $\alpha$ 라 하면 $\tan\alpha=\dfrac12$, $\theta=2\alpha$ 이다. $\tan2\alpha=\dfrac{2\tan\alpha}{1-\tan^2\alpha}>2\tan\alpha=1$ 이므로 $\dfrac23$ 는 될 수 없다.
+  3: |
+    분모 $1+m_1m_2$ 에서 $m_1m_2$ 를 빠뜨려 $|m_1-m_2|$ 만 계산하면 $1$ 이 나온다.
 related: []
 reviews:
   - step: answer-check
@@ -52,6 +57,11 @@ reviews:
     by: "Claude"
     date: 2026-12-20
     note: "Chrome 375px(scripts/check-overflow.mjs)에서 27쪽 가로 넘침·수식 스크롤·JS 오류·실패 리소스 0건을 수치로 확인함. 처음 검사에서 넘친 긴 별도 줄 수식 9곳을 aligned·문장 이동으로 고쳐 재검사 통과. 문항 크롭은 4장 합본으로 번호부터 마지막 선택지·그림까지 확인함."
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2027-01-01
+    note: "choiceNotes ①의 배각 부등식과 ③의 실수 계산값 1을 확인함. ①과 같은 논증을 반복한 ②는 삭제하고 ①·③의 문장을 다듬음."
 changelog:
   - date: 2026-12-20
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }

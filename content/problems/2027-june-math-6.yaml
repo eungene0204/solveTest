@@ -33,6 +33,15 @@ steps:
     why: $\sin^2\theta+\cos^2\theta=1$을 $\cos^2\theta$로 나누면 탄젠트와 코사인의 관계가 나온다.
 pitfalls:
   - 제곱근을 양수만 취하면 제4사분면 조건을 놓친다.
+choiceNotes:
+  2: |
+    $\tan\theta=-2$ 이면 $\cos^2\theta=\dfrac1{1+\tan^2\theta}=\dfrac15$ 이므로 $\dfrac1{10}$ 에 어긋난다.
+  3: |
+    $\tan\theta=-1$ 이면 $\cos^2\theta=\dfrac1{1+\tan^2\theta}=\dfrac12$ 이므로 $\dfrac1{10}$ 에 어긋난다.
+  4: |
+    $\theta$ 는 제4사분면의 각이므로 $\tan\theta<0$ 이다. 양수는 될 수 없다.
+  5: |
+    $\tan^2\theta=9$ 에서 양의 제곱근을 택한 값이다. 제4사분면에서는 $\tan\theta<0$ 이다.
 related: []
 reviews:
   - step: answer-check
@@ -47,6 +56,11 @@ reviews:
     by: Codex
     date: 2026-12-01
     note: 375px Chrome에서 가로 넘침, 힌트·풀이 접기와 펼치기, 단계 링크와 정답 표시 확인.
+  - step: solution-review
+    by: "Claude(작성과 분리된 별도 맥락 검수 에이전트)"
+    date: 2027-01-01
+    note: "선택지 오답 이유 검수: 2·3번의 tanθ 값에서 cos²θ가 1/5, 1/2임을 재계산하고 4·5번의 사분면 부호 근거 확인. 고친 것 없음."
 changelog:
   - date: 2026-12-01
     note: 최초 공개
+  - { date: 2027-01-01, note: 선택지별 오답 이유 추가 }
