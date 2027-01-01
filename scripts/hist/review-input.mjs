@@ -14,7 +14,6 @@ const text = qs.map((q) => [
   q.conditions ? `자료: ${q.conditions.join(' / ').replace(/\n+/g, ' ')}` : '',
   q.after ? `덧붙임: ${q.after}` : '',
   `선택지: ${q.choices.map((c, i) => `${C[i]} ${c}`).join(' ')}`,
-  q.img ? `이미지 자료 ${q.img.length}개(내용은 보이지 않음)` : '',
   `힌트: ${q.hint}`, `첫 발상: ${q.first}`,
   ...q.steps.map(([t, b, w], i) => `풀이${i + 1} ${t}: ${b} (왜: ${w})`),
   `함정: ${q.pitfalls.join(' | ')}`,
