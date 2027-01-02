@@ -35,6 +35,11 @@ steps:
     why: 각 연도의 실질 GDP를 같은 기준으로 계산해야 성장률 부호를 알 수 있다.
 pitfalls:
   - 명목 GDP가 증가하더라도 실질 GDP가 증가하는 것은 아니다.
+choiceNotes:
+  1: "t년의 실질 GDP는 25억 달러로 명목 GDP보다 작다. 따라서 명목 GDP가 실질 GDP보다 작지 않다."
+  2: "디플레이터가 바뀌었으므로 t+1년의 명목 GDP 증가율과 실질 GDP 증가율은 같지 않다."
+  3: "화폐 가치의 하락은 물가 상승을 뜻하는데, t+2년의 디플레이터는 그렇게 움직이지 않았다."
+  4: "실질 GDP는 t+1년 100억 달러, t+2년 300억 달러이므로 t+2년이 더 크다."
 reviews:
   - step: answer-check
     by: Codex
@@ -48,6 +53,11 @@ reviews:
     by: Codex
     date: 2026-12-07
     note: Chrome 375px에서 목록·상세 이동, 힌트·풀이 열기, 정답 표시, 가로 넘침과 문항 자료 캡처를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-07
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

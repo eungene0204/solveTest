@@ -38,6 +38,11 @@ steps:
     why: 같은 온도에서 $K_a$는 같으며 $[\mathrm H_3\mathrm O^+]=K_a[\mathrm{HA}]/[\mathrm A^-]$이다.
 pitfalls:
   - 농도비에서 두 성분의 부피는 서로 약분된다. 용액의 부피만 보고 pH를 비교하지 않는다.
+choiceNotes:
+  1: "NaOH를 넣으면 A⁻가 증가하지만 [A⁻]/[HA]가 큰 (나)의 [H₃O⁺]가 작으므로 x<y다."
+  3: "두 수용액의 [A⁻]/[HA]가 다르므로 x=y가 아니다."
+  4: "OH⁻가 HA와 반응해 A⁻가 늘어나며 x<y다."
+  5: "OH⁻가 HA와 반응하면 A⁻는 감소하지 않고 증가한다."
 reviews:
   - step: answer-check
     by: Codex
@@ -55,8 +60,13 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-07
     note: 최초 공개
   - date: 2026-12-12
     note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

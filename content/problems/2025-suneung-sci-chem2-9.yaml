@@ -38,6 +38,8 @@ steps:
     why: 같은 전체 몰수에서 같은 양의 B를 빼면 남은 A와 C의 몰수가 서로 같다.
 pitfalls:
   - 밀도비를 부피비의 역수로만 처리하면 전체 질량이 4:5라는 조건이 빠진다.
+choiceNotes:
+  1: "M_A/M_B를 구한 값이다. 묻는 값은 M_B/M_A다."
 reviews:
   - step: answer-check
     by: Codex
@@ -55,8 +57,13 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 바꾼 뒤 375px에서 발문부터 마지막 선택지까지 잘림 없이 보이고 가로 넘침이 없음을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-07
     note: 최초 공개
   - date: 2026-12-12
     note: 깨지거나 잘린 자료를 공식 문제지에서 자른 문항 전체 이미지로 교체
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }
