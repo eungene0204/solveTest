@@ -27,6 +27,11 @@ steps:
     why: 특정 사건의 연도를 다른 사건에 관한 질문의 답으로 가져올 수 없다.
 pitfalls:
   - 킬은 태어난 곳으로 나오므로 사망 장소를 묻는 선택지의 정답 근거로 삼을 수 없다.
+choiceNotes:
+  1: "글에는 Kiel에서 태어났다(kam ... zur Welt)는 말만 있고 어디에서 죽었는지는 없다."
+  2: "물리학을 공부했다(Er studierte Physik)고 했지만 공부한 기간은 나오지 않는다."
+  3: "Kiel과 Berlin 대학의 교수였다고만 했고 교수가 된 시점은 없다."
+  5: "Max-Planck 연구소가 여러 나라에 있다고만 했고 언제부터 있었는지는 없다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

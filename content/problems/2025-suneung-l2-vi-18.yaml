@@ -24,6 +24,11 @@ steps:
     why: chụp ảnh이 ‘사진을 찍다’, đang은 진행 중임을 나타낸다.
 pitfalls:
   - 그림의 사람 수나 장소보다 동작을 비교한다.
+choiceNotes:
+  1: "낚시를 하는 그림이다. 여동생은 chụp ảnh(사진 찍기)을 하고 있다."
+  3: "책을 읽는 그림이어서 chụp ảnh(사진을 찍다)과 다르다."
+  4: "피아노를 치는 그림이어서 chụp ảnh(사진을 찍다)과 다르다."
+  5: "음악을 듣는 그림이어서 chụp ảnh(사진을 찍다)과 다르다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,5 +42,10 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 원문 렌더링, 힌트와 풀이 펼치기, 정답과 가로 너비를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-12-12, note: 최초 공개 }
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

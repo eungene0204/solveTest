@@ -27,6 +27,11 @@ steps:
     why: 이 비교들은 각 선택지의 부등 방향과 도표의 값이 일치한다.
 pitfalls:
   - zu Fuß를 교통수단의 이름처럼 놓치거나, als 앞뒤를 바꿔 비교하면 정답을 놓치기 쉽다.
+choiceNotes:
+  1: "Bus는 5%로 가장 낮으므로 Die wenigsten Leute kommen mit dem Bus(버스로 오는 사람이 가장 적다)는 도표와 맞는다."
+  3: "Auto가 67,8%이므로 Über 50%(50% 넘게)가 자동차를 탄다는 설명은 맞는다."
+  4: "Bahn 10%가 Fahrrad 9%보다 많으므로 철도를 타는 사람이 더 많다는 설명은 맞는다."
+  5: "zu Fuß 8,2%가 Fahrrad 9%보다 적으므로 걸어오는 사람이 더 적다는 설명은 맞는다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

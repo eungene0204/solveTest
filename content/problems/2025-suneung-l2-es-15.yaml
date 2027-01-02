@@ -27,6 +27,11 @@ steps:
     why: personas를 동반한 cuántas가 인원을 묻고 뒤의 직원도 세 사람 자리를 확인한다.
 pitfalls:
   - 숫자가 포함된 두 선지를 시간과 인원으로 구별하지 않고 순서를 정하면 바뀌기 쉽다.
+choiceNotes:
+  1: "a(내일 9시)가 첫 빈칸에 오면 '무엇을 도와드릴까요'에 날짜를 답하게 된다. 첫 빈칸은 c(예약하고 싶어요)다."
+  2: "b(세 명이에요)가 첫 빈칸에 올 수 없다. 인원은 ¿Para cuántas personas?에 답하는 마지막 빈칸의 말이다."
+  3: "b(세 명이에요)가 첫 빈칸에 오고 c가 둘째에 온다. ¿Para cuándo la quiere?(언제로 원하세요?)에는 a가 와야 한다."
+  5: "둘째 빈칸에 b(세 명), 셋째에 a(내일 9시)가 와서 질문과 답이 뒤바뀐다. cuándo에는 시간, cuántas personas에는 인원이 와야 한다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 문제지와 그림, 힌트·풀이 펼치기, 정답, 단계 이동 및 가로 넘침을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 공식 문제지와 자체 힌트·풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

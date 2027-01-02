@@ -27,6 +27,11 @@ steps:
     why: 메일에 레나의 확정된 일정이나 호텔에서 마중한다는 내용은 없다.
 pitfalls:
   - 제안한 만남과 이미 잡힌 일정을 같은 사건으로 읽으면 도착 시각까지 뒤바뀐다.
+choiceNotes:
+  1: "Max는 화요일 저녁을 제안하며 Sonst geht auch ein anderer Tag(아니면 다른 날도 괜찮아)라고 했다. Lena가 언제 시간이 되는지는 글에 없다."
+  2: "화요일 정오는 Max가 도착하는 때(komme ... an)다. 일정(Termin)은 수요일(am Mittwoch)에 있다."
+  3: "토요일(bis Samstag)은 Max가 뒤셀도르프에 머무는 마지막 날이다. Lena가 토요일에 온다는 말은 없다."
+  4: "호텔 Marie는 Max가 묵는 곳(wohne ich im Hotel)이다. Lena를 거기서 데려가겠다는 말은 없다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

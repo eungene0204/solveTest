@@ -24,6 +24,11 @@ steps:
     why: nắng가 햇빛이 비치는 상태를 알려 준다.
 pitfalls:
   - 날씨를 묻는 첫 문장에는 정답이 되는 기상 상태가 없다.
+choiceNotes:
+  1: "눈이 오는 날씨 그림이다. B는 nắng đẹp lắm(햇살이 아주 좋다)이라고 했다."
+  2: "비를 나타내는 우산 그림이다. nắng은 비(mưa)가 아니라 햇볕이 난다는 말이다."
+  4: "구름이 낀 흐린 날씨 그림이어서 nắng(맑고 햇볕이 남)과 맞지 않는다."
+  5: "바람이 부는 그림이다. 대답에는 바람(gió) 이야기가 없고 nắng이라고 했다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,5 +42,10 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 원문 렌더링, 힌트와 풀이 펼치기, 정답과 가로 너비를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-12-12, note: 최초 공개 }
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

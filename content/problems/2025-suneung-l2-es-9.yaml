@@ -27,6 +27,11 @@ steps:
     why: 이 말은 내일도 날씨가 좋을지 묻는 뒤의 응답이다.
 pitfalls:
   - 마지막에 비가 나온다는 이유로 ‘오늘’에 우산 그림을 고르지 않는다.
+choiceNotes:
+  1: "구름 낀 그림이다. 오늘은 hace mucho sol(햇볕이 강하다)이라고 했다."
+  2: "바람이 부는 그림이다. 대화에는 바람 이야기가 없고 오늘은 hace mucho sol이다."
+  3: "눈이 오는 그림이다. 대화에는 눈 이야기가 없고 오늘은 햇볕이 강해 해변에 간다고 했다."
+  4: "비가 오는 그림이다. va a llover mucho(비가 많이 올 것이다)는 오늘이 아니라 내일(mañana) 날씨다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 문제지와 그림, 힌트·풀이 펼치기, 정답, 단계 이동 및 가로 넘침을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 공식 문제지와 자체 힌트·풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

@@ -24,6 +24,11 @@ steps:
     why: 이름을 알아듣지 못했다는 말과 글자를 하나씩 읽는 응답 사이를 이 요청이 이어 준다.
 pitfalls:
   - Was kann ich für Sie tun은 일반적인 도움을 묻는 표현이라 철자를 알려 주는 응답을 직접 이끌지 못한다.
+choiceNotes:
+  1: "Sind Sie verheiratet(결혼하셨나요)은 결혼 여부를 묻는다. 대답은 이름 철자 H-W-A-N-G이다."
+  2: "Wo wollen Sie arbeiten(어디에서 일하고 싶나요)은 장소를 묻는 말이라 철자를 부르는 대답과 맞지 않는다."
+  3: "Was kann ich für Sie tun(무엇을 도와드릴까요)은 용건을 묻는 말이다. 이름을 못 알아들은 상황에서 철자를 요청하지 않는다."
+  4: "Wie sind Sie hierher gekommen(여기 어떻게 오셨나요)은 이동 방법을 묻는 말이라 이름 철자로 답할 수 없다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,6 +42,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

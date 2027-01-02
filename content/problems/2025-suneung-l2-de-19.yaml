@@ -24,6 +24,11 @@ steps:
     why: 요금을 더 내지 않는다는 답이나 허락하는 답은 아쉬워하는 반응을 설명하지 못한다.
 pitfalls:
   - leider를 놓치거나 nicht를 빠뜨리면 허락 여부를 반대로 읽을 수 있다.
+choiceNotes:
+  1: "Ich glaube schon(그럴 것 같아요)은 가능하다는 쪽의 대답이다. 뒤의 Oh, schade(아, 아쉽네요)와 맞지 않는다."
+  2: "Das kostet nichts mehr(추가 요금은 없어요)는 손님에게 유리한 말이라 아쉬워할 이유가 없다."
+  3: "Das können Sie machen(그러셔도 됩니다)은 허락이다. 뒤의 Oh, schade(아쉽네요)와 반대다."
+  5: "Sie müssen nichts dafür bezahlen(돈을 내실 필요 없어요)은 무료라는 뜻이라 아쉬움의 반응이 나올 수 없다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,6 +42,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

@@ -27,6 +27,11 @@ steps:
     why: 슬래시 뒤의 heure가 요금의 기준 단위다.
 pitfalls:
   - 19시를 종료 시각으로 읽으면 à partir de의 뜻을 뒤집게 된다.
+choiceNotes:
+  1: "à partir de 19 heures는 '저녁 7시부터'라는 뜻이다. 7시는 시작 시각이며 끝나는 시각은 나와 있지 않다."
+  3: "Seulement mardi et jeudi는 '화요일과 목요일에만' 수업한다는 뜻이다. 그 요일에 수업이 있다."
+  4: "추가 정보는 téléphonez au(…로 전화하세요)라고 전화로 문의하게 되어 있다. 메일 안내는 없다."
+  5: "Étudiant coréen donne des cours는 한국인 학생이 수업을 해 준다는 뜻이다. 도와줄 학생을 구하는 글이 아니다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 문제지 영역과 확대, 힌트·풀이 열기, 정답 및 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 공식 문제지와 자체 힌트·풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

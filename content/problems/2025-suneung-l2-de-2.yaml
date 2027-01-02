@@ -27,6 +27,11 @@ steps:
     why: 뜻만 고르는 문제지만 정답을 결정하는 것은 해당 독일어 단어의 철자다.
 pitfalls:
   - 빈칸이 M으로 시작한다는 조건만 보고 끝 글자 K를 빠뜨리기 쉽다.
+choiceNotes:
+  1: "사과는 Apfel로 A로 시작해 L로 끝난다. RAUM 뒤에 필요한 첫 글자 M도, KATZE 앞에 필요한 끝 글자 K도 맞지 않는다."
+  2: "은행은 Bank로 K로 끝나지만 B로 시작한다. RAUM의 끝 글자 M을 이어받지 못한다."
+  4: "정원은 Garten으로 G로 시작해 N으로 끝난다. M으로 시작해 K로 끝나야 한다는 두 조건에 모두 어긋난다."
+  5: "학생은 Student나 Schüler로 S로 시작한다. M으로 시작해야 하는 자리에 올 수 없다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

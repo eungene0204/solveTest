@@ -27,6 +27,11 @@ steps:
     why: desde el mes나 hasta el mes는 시작이나 끝 시점을 말한다.
 pitfalls:
   - en el mes는 특정한 달 안을 가리킬 수 있지만, 여기서는 매달 반복되는 요금 단위가 필요하다.
+choiceNotes:
+  2: "en el mes는 '그 달에'라는 뜻으로 특정한 달 안을 가리킨다. /mes는 '한 달당'이라는 단위다."
+  3: "desde el mes는 '그 달부터'라는 시작 시점이다. 월세 단위를 뜻하지 않는다."
+  4: "hasta el mes는 '그 달까지'라는 끝 시점이다. 950유로가 한 달 요금이라는 뜻이 아니다."
+  5: "antes del mes는 '그 달 전에'라는 뜻이다. /mes의 '한 달마다'와 다르다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 문제지와 그림, 힌트·풀이 펼치기, 정답, 단계 이동 및 가로 넘침을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 공식 문제지와 자체 힌트·풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

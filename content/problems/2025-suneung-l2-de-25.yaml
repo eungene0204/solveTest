@@ -24,6 +24,11 @@ steps:
     why: 두 종류의 단서가 함께 맞는 선택지를 고르면 인접 국가와 헷갈리지 않는다.
 pitfalls:
   - 독일어권과 알프스만 보고 오스트리아를 고르면 레토로망스어와 도시 목록을 놓친다.
+choiceNotes:
+  1: "Belgien(벨기에)에는 Basel, Bern, Genf, Zürich가 없고, 알프스처럼 높은 산도 없다."
+  3: "Luxemburg(룩셈부르크)는 제시된 네 도시가 있는 나라가 아니며 레토로망스어를 공용어로 쓰지 않는다."
+  4: "Österreich(오스트리아)도 알프스와 독일어가 해당하지만, Bern과 Zürich 등의 도시와 네 공용어 조건이 맞지 않는다."
+  5: "Liechtenstein(리히텐슈타인)의 공용어는 독일어 하나이고, 제시된 네 도시도 이 나라에 있지 않다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,6 +42,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

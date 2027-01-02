@@ -24,6 +24,11 @@ steps:
     why: gửi thường이 일반 발송을 뜻한다.
 pitfalls:
   - 메뉴나 주문 표현은 우체국의 질문에 답하지 못한다.
+choiceNotes:
+  1: "Thực đơn đây ạ는 ‘메뉴 여기 있습니다’라는 뜻으로 식당 종업원의 말이다."
+  3: "Anh cần đi thẳng mau는 ‘얼른 곧장 가야 해요’라는 뜻으로 길 안내에 가깝다. 속달과 일반 중에서 고르는 대답이 아니다."
+  4: "Cho tôi một cốc cà phê는 ‘커피 한 잔 주세요’라는 뜻이어서 소포 발송과 관계가 없다."
+  5: "Anh đừng giặt áo sơ mi는 ‘셔츠를 빨지 마세요’라는 뜻이다. gửi nhanh hay gửi thường에 대한 답이 아니다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,5 +42,10 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 원문 렌더링, 힌트와 풀이 펼치기, 정답과 가로 너비를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-12-12, note: 최초 공개 }
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

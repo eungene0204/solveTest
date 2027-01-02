@@ -24,6 +24,11 @@ steps:
     why: sống ở는 거주하는 장소를 직접 알려 준다.
 pitfalls:
   - 한국에 간다는 계획을 현재 거주지로 읽지 않는다.
+choiceNotes:
+  1: "글에는 Lan의 나이를 알려 주는 말(tuổi 등)이 없다."
+  2: "글에는 Lan의 생일이 나오지 않는다. Hè năm sau(내년 여름)는 한국 여행 시기이다."
+  3: "Lan의 가족이나 가족 수에 관한 문장은 없다."
+  5: "Lan은 nhân viên công ti(회사원)라고 했을 뿐 대학 전공은 언급되지 않았다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,5 +42,10 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 원문 렌더링, 힌트와 풀이 펼치기, 정답과 가로 너비를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - { date: 2026-12-12, note: 최초 공개 }
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

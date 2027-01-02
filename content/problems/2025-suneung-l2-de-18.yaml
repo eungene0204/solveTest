@@ -24,6 +24,11 @@ steps:
     why: 요청과 응답이 모두 짧은 대기를 가리킨다.
 pitfalls:
   - Auf Wiederhören은 통화를 끝낼 때 하는 말이므로 기다리겠다는 응답과 맞지 않는다.
+choiceNotes:
+  1: "Viele Grüße(안부 전해요)는 편지 끝이나 안부를 전할 때의 말이다. Müller 씨를 바꿔 달라는 요청의 대답이 아니다."
+  2: "Das bin ich(그게 접니다)라면 곧바로 통화가 되므로 A가 ich warte(기다리겠습니다)라고 할 이유가 없다."
+  3: "Sie ist nicht da(그분은 안 계세요)를 들었다면 Danke, ich warte(감사합니다, 기다리겠습니다)라고 받기 어렵다."
+  4: "Auf Wiederhören(안녕히 계세요)은 전화를 끊을 때의 인사라 기다리겠다는 말과 맞지 않는다."
 reviews:
   - step: answer-check
     by: Codex
@@ -37,6 +42,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

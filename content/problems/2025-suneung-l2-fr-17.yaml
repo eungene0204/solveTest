@@ -27,6 +27,11 @@ steps:
     why: 정차 시간은 열차가 멈춰 있는 기간이다. 예정과 실제 도착의 차이를 알려 주지 않는다.
 pitfalls:
   - ‘5분 정차’를 ‘5분 늦게 도착’으로 읽지 않는다.
+choiceNotes:
+  1: "Le train 564 pour Lyon은 Lyon행 열차라는 뜻이므로 방송 내용과 일치한다."
+  3: "Il s'arrête cinq minutes(5분간 정차합니다)와 일치한다."
+  4: "Il va partir à 15 heures 30(15시 30분에 출발합니다)과 일치한다."
+  5: "entre en gare, au quai numéro 7(7번 승강장으로 들어오고 있다)과 일치한다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 문제지 영역과 확대, 힌트·풀이 열기, 정답 및 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 공식 문제지와 자체 힌트·풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

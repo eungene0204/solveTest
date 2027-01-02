@@ -27,6 +27,11 @@ steps:
     why: 이 네 항목은 사물과 상태가 그림과 모두 일치한다.
 pitfalls:
   - Lampen이 그림에 보인다는 이유만으로 위치와 동작까지 맞는 진술로 처리하기 쉽다.
+choiceNotes:
+  1: "그림의 탁자 위에 꽃병에 꽂힌 꽃이 있으므로 Auf dem Tisch sind Blumen(탁자 위에 꽃이 있다)은 맞는 설명이다."
+  2: "벽에 시계가 걸려 있으므로 An der Wand hängt eine Uhr(벽에 시계가 걸려 있다)는 맞는 설명이다."
+  3: "점원이 안경을 쓰고 있으므로 Der Verkäufer trägt eine Brille(점원이 안경을 쓰고 있다)는 맞는 설명이다."
+  5: "선반에 여러 종류의 빵이 놓여 있으므로 Im Regal liegen verschiedene Brote(선반에 여러 빵이 있다)는 맞는 설명이다."
 reviews:
   - step: answer-check
     by: Codex
@@ -40,6 +45,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px Chrome에서 힌트·풀이 열기, 정답, 과목 목록 링크, 가로 넘침과 제공되는 단계 이동을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 자체 힌트와 풀이 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }
