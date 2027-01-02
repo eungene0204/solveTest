@@ -16,10 +16,17 @@ export function explanationLength(d: ProblemData): number {
     .join(' ').length;
 }
 
-export function isIndexable({ data: d }: Problem): boolean {
+/** 보강 여부를 뺀 기준. 보강 대상을 고를 때도 쓴다(docs/choice-notes-progress.md). */
+export function meetsBaseCriteria({ data: d }: Problem): boolean {
   return d.status === 'published'
     && !d.answerOnly
     && INDEXED_KINDS.includes(d.exam.kind)
     && (d.steps?.length ?? 0) >= MIN_STEPS
     && explanationLength(d) >= MIN_EXPLANATION_LENGTH;
+}
+
+/** 선택지 오답 이유·다른 풀이·검산 가운데 하나라도 있는 보강 문항만 색인한다. */
+export function isIndexable(p: Problem): boolean {
+  const { choiceNotes, altSolution, checkMethod } = p.data;
+  return meetsBaseCriteria(p) && Boolean(choiceNotes || altSolution || checkMethod);
 }

@@ -12,6 +12,7 @@ const make = (id: string, over: Record<string, unknown> = {}) => ({
     status: 'published',
     exam: { year: 2027, kind: 'suneung', subject: 'math' },
     steps: Array(2).fill({ title: '', body: '가'.repeat(MIN_EXPLANATION_LENGTH), why: '' }),
+    checkMethod: '검산',
     concepts: [{ label: '지수법칙' }],
     related: [],
     ...over,
@@ -26,11 +27,16 @@ describe('색인 기준', () => {
     expect(isIndexable(make('d', { status: 'draft' }))).toBe(false);
   });
 
+  it('보강 항목이 없는 문항은 해설이 길어도 색인하지 않는다', () => {
+    expect(isIndexable(make('a', { checkMethod: undefined }))).toBe(false);
+  });
+
   it('다른 풀이·검산·선택지 오답 이유도 해설 길이에 넣는다', () => {
     const steps = Array(2).fill({ title: '', body: '짧다', why: '' });
+    const checkMethod = undefined;
     const text = '가'.repeat(MIN_EXPLANATION_LENGTH);
     for (const over of [{ altSolution: text }, { checkMethod: text }, { choiceNotes: { 1: text } }]) {
-      expect(isIndexable(make('a', { steps, ...over }))).toBe(true);
+      expect(isIndexable(make('a', { steps, checkMethod, ...over }))).toBe(true);
     }
   });
 
