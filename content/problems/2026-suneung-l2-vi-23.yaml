@@ -45,6 +45,11 @@ steps:
     why: 태어난 해를 묻는 질문의 답이 아니다.
 pitfalls:
   - 숫자가 들어간 ④를 고르기 쉽다. 8 giờ는 8시라는 시각이다.
+choiceNotes:
+  1: "là kĩ sư는 직업을 말한다. sinh năm bao nhiêu는 태어난 해를 묻는다."
+  2: "cao hơn mình은 ‘나보다 키가 크다’이다. 출생 연도가 아니다."
+  4: "về nhà lúc 8 giờ는 귀가 시각이다. 숫자가 있어도 năm(해)이 아니라 giờ(시)이다."
+  5: "đang sống ở Huế는 사는 곳을 말한다. 태어난 해에 대한 답이 아니다."
 reviews:
   - step: answer-check
     by: Claude
@@ -58,6 +63,11 @@ reviews:
     by: Claude
     date: 2026-12-13
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

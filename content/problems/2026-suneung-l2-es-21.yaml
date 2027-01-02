@@ -51,6 +51,11 @@ steps:
     why: conozco una buena에서 생략된 명사를 앞의 질문이 알려 준다.
 pitfalls:
   - a와 c는 모두 Sí로 답할 수 있다. 미용실 이야기가 나오기 전에 가까운지 물을 수는 없으므로 c가 a보다 먼저이다.
+choiceNotes:
+  1: "첫 빈칸에 a(여기서 가까워?)를 넣으면 ‘머리를 잘라야 해’라는 대답과 맞지 않는다."
+  2: "a로 시작하면 무엇이 가까운지 알 수 없고 B의 ‘머리를 잘라야 해’가 대답이 되지 않는다."
+  4: "c로 시작하면 미용실을 추천해 달라는 물음에 ‘머리를 잘라야 해’라고 답하게 되어 어색하다."
+  5: "c-b-a도 첫 물음이 c라 B의 대답과 맞지 않고, conozco una buena 앞에는 b가 아니라 추천 부탁이 와야 한다."
 reviews:
   - step: answer-check
     by: Claude
@@ -64,6 +69,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

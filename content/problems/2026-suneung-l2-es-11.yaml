@@ -45,6 +45,11 @@ steps:
     why: 모두 이가 아프다는 대답을 끌어낼 수 없다.
 pitfalls:
   - ④에도 le가 있어 미겔에 관한 질문처럼 보인다. tocar는 여기서 ‘차례가 되다’라는 뜻이다.
+choiceNotes:
+  1: "Cuánto es는 ‘얼마예요?’라고 값을 묻는 말이다. 대답은 치과에 간 사정이지 금액이 아니다."
+  2: "De dónde es는 출신지를 묻는다. 대답에는 미겔이 어디 사람인지가 아니라 이가 아프다는 내용이 나온다."
+  4: "A quién le toca는 ‘누구 차례야?’라는 뜻이다. 대답이 사람 이름이 아니므로 맞지 않는다."
+  5: "Cómo quedamos는 ‘(약속을) 어떻게 정할까?’라고 만날 방법을 묻는 말이라 결석 사유를 묻지 못한다."
 reviews:
   - step: answer-check
     by: Claude
@@ -58,6 +63,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

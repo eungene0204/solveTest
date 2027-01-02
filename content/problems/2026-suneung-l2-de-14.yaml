@@ -44,6 +44,11 @@ steps:
     why: morgen wird es sonnig는 내일 날씨이므로 해 그림은 답이 아니다.
 pitfalls:
   - 대화의 마지막에 남는 sonnig만 기억하면 ⑤를 고르게 된다. 묻는 시점이 현재인지 확인한다.
+choiceNotes:
+  1: "바람에 흔들리는 나무 그림이다. 대화에는 바람(Wind)이 나오지 않고 지금은 눈이 온다(Jetzt schneit es stark)고 했다."
+  2: "구름 그림은 흐린 날씨를 나타낸다. B는 흐리다고 하지 않고 눈이 많이 온다(schneit)고 말했다."
+  4: "비와 우산 그림이다. schneien은 ‘눈이 오다’이고 ‘비가 오다’는 regnen이다."
+  5: "해 그림은 morgen wird es sonnig, 곧 내일 날씨이다. 문제는 jetzt의 현재 날씨를 묻는다."
 reviews:
   - step: answer-check
     by: Claude
@@ -57,6 +62,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

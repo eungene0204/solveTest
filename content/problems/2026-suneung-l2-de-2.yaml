@@ -36,6 +36,11 @@ steps:
     why: Wand와 Lied는 d로 끝나지만 첫 글자가 다르고, Meer와 Mantel은 M으로 시작하지만 끝 글자가 다르다.
 pitfalls:
   - 첫 글자만 맞추면 Meer나 Mantel도 가능해 보인다. 다음 칸의 DOSE와 이어지는지도 확인한다.
+choiceNotes:
+  2: "벽은 Wand이다. d로 끝나지만 W로 시작해 DATUM의 끝 글자 M을 이어받지 못한다."
+  3: "노래는 Lied이다. 끝 글자 d는 DOSE와 이어지지만 첫 글자가 L이라 앞의 DATUM(M)과 이어지지 않는다."
+  4: "바다는 Meer이다. M으로 시작하지만 r로 끝나 D로 시작하는 DOSE에 이어지지 않는다."
+  5: "외투는 Mantel이다. M으로 시작하지만 l로 끝나 DOSE의 D와 맞지 않는다."
 reviews:
   - step: answer-check
     by: Claude
@@ -49,6 +54,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

@@ -12,12 +12,7 @@ problem:
   middle: 이 자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3점]
   passage: 2026-suneung-sci-earth2-10
   passageOnly: true
-  choices:
-    - ㄱ
-    - ㄴ
-    - ㄱ, ㄴ
-    - ㄴ, ㄷ
-    - ㄱ, ㄴ, ㄷ
+  choices: ["ㄱ", "ㄷ", "ㄱ, ㄴ", "ㄴ, ㄷ", "ㄱ, ㄴ, ㄷ"]
   boxTitle2: 보 기
   conditions2:
     - ㄱ. A는 각섬석이다.
@@ -43,6 +38,11 @@ steps:
     why: 판상 구조에서는 사면체 사이에 공유하는 산소가 더 많아 Si 1개당 계산되는 O 수가 적어진다.
 pitfalls:
   - 비에 나온 숫자를 각각 따로 비교하지 말고 분수로 바꿔 Si/O를 비교한다.
+choiceNotes:
+  1: "ㄴ도 옳다. B는 판상 구조의 흑운모로, 판 사이의 결합이 약해 한 방향으로 쪼개진다."
+  2: "$\\text{Si/O}$는 A가 $4/11$, B가 $2/5$이다. B가 더 크므로 ㄷ은 반대로 말한 것이다."
+  4: "ㄱ이 빠지고 ㄷ이 틀렸다. A는 복사슬 구조의 각섬석이며, Si/O는 산소를 더 많이 공유하는 B가 크다."
+  5: "ㄷ이 틀렸다. $4/11\\approx0.36$, $2/5=0.40$이므로 A가 B보다 작다."
 reviews:
   - step: answer-check
     by: Codex
@@ -57,6 +57,12 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 공식 원문 이미지와 마지막 선택지, 목록 이동, 힌트·풀이 열기, 공식 정답 표시와 가로 넘침을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 화면의 선택지를 공식 문제지와 같게 고침 }
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

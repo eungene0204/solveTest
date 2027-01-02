@@ -46,6 +46,11 @@ steps:
     why: million은 100만이므로 12를 곱하면 1,200만이 된다.
 pitfalls:
   - comprendre를 ‘이해하다’로만 알고 있으면 c를 판단하기 어렵다. 지역이 주어일 때는 ‘포함하다’이다.
+choiceNotes:
+  1: "b는 맞지만 a가 틀렸다. 12 millions은 12만이 아니라 1,200만이다."
+  2: "a는 12 millions(1,200만)을 잘못 옮겼고, c는 comprend Paris(파리를 포함한다)와 반대이다."
+  3: "b는 맞지만 c가 틀렸다. Cette région comprend Paris는 파리가 포함된다는 뜻이다."
+  5: "d는 맞지만 c가 틀렸다. comprendre는 여기서 ‘이해하다’가 아니라 ‘포함하다’이다."
 reviews:
   - step: answer-check
     by: Claude
@@ -59,6 +64,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

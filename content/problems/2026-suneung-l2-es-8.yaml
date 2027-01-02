@@ -45,6 +45,11 @@ steps:
     why: 모두 1시 30분이라는 대답과 맞지 않는다.
 pitfalls:
   - 날짜와 시각 모두 es로 답할 수 있어 ④와 헷갈릴 수 있다. media(30분)가 시각의 단서이다.
+choiceNotes:
+  1: "cómo es는 사람이나 사물이 어떻게 생겼는지, 어떤 성격인지를 묻는다. 대답은 시각인 la una y media다."
+  3: "quién habla는 ‘누구세요(누가 말하나요)?’라고 전화 등에서 묻는 말이라 시각으로 대답할 수 없다."
+  4: "qué fecha es hoy는 오늘 날짜를 묻는다. Es la una y media는 날짜가 아니라 1시 30분이라는 시각이다."
+  5: "de dónde viene는 어디에서 오는지를 묻는 말이므로 장소가 아닌 시각을 답한 B의 말과 맞지 않는다."
 reviews:
   - step: answer-check
     by: Claude
@@ -58,6 +63,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

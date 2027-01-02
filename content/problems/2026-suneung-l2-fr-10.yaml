@@ -40,6 +40,11 @@ steps:
     why: Bon appétit는 식사, Bon voyage는 여행, Joyeux Noël은 성탄절, Bonne soirée는 저녁 시간에 하는 인사이다.
 pitfalls:
   - 연말연시라는 이유로 Joyeux Noël과 헷갈리기 쉽다. 날짜가 1월 1일이다.
+choiceNotes:
+  1: "Bon appétit는 ‘맛있게 드세요’라는 식사 인사이다. 새해 인사가 아니다."
+  2: "Bon voyage는 여행을 떠나는 사람에게 하는 인사이다."
+  4: "Joyeux Noël은 성탄절 인사이다. 문제의 날짜는 1월 1일(Nouvel An)이다."
+  5: "Bonne soirée는 ‘좋은 저녁 보내’라는 헤어질 때 인사이다. année(해)가 아니라 저녁에 대한 말이다."
 reviews:
   - step: answer-check
     by: Claude
@@ -53,6 +58,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

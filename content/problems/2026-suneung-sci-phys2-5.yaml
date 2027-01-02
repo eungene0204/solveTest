@@ -43,6 +43,11 @@ steps:
     why: 밝은 무늬는 경로차가 파장의 정수배일 때, 어두운 무늬는 그 중간일 때 생긴다.
 pitfalls:
   - 중앙의 밝은 무늬는 경로차 0이다. 첫 번째 어두운 무늬부터 세면 두 번째 어두운 무늬는 3λ₂/2이다.
+choiceNotes:
+  1: "$\\frac12$은 (나)의 P를 두 번째 밝은 무늬(경로차 $2\\lambda_2$)로 본 값이다. 두 번째 어두운 무늬의 경로차는 $\\frac32\\lambda_2$이다."
+  3: "$\\frac{\\lambda_2}{\\lambda_1}=\\frac34$이면 P의 경로차 $\\lambda_1$이 $\\frac43\\lambda_2$가 되어 어두운 무늬 조건(반파장의 홀수 배)에 맞지 않는다."
+  4: "$\\frac{\\lambda_2}{\\lambda_1}=\\frac45$이면 P의 경로차가 $\\frac54\\lambda_2$가 되어 두 번째 어두운 무늬의 $\\frac32\\lambda_2$와 다르다."
+  5: "$\\frac{\\lambda_2}{\\lambda_1}=\\frac56$이면 P의 경로차가 $\\frac65\\lambda_2$가 되어 두 번째 어두운 무늬의 $\\frac32\\lambda_2$와 다르다."
 reviews:
   - step: answer-check
     by: Codex
@@ -56,6 +61,11 @@ reviews:
     by: Codex
     date: 2026-12-12
     note: 375px에서 공식 문항 이미지의 발문부터 마지막 선지까지와 목록 이동, 힌트·풀이 열기, 정답 표시 및 가로 넘침을 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

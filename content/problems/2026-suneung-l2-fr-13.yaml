@@ -55,6 +55,11 @@ steps:
     why: Avec ceci?는 ‘이것과 함께 (또 무엇을 드릴까요)?’라는 점원의 말이다.
 pitfalls:
   - b와 c에는 모두 combien이 있다. Je vous en mets combien은 양, Ça fait combien은 값을 묻는다.
+choiceNotes:
+  1: "첫 빈칸에 a(Avec ceci, 또 필요한 것은?)를 넣으면 대답 2 kg과 맞지 않는다. 먼저 토마토의 양을 물어야 한다."
+  2: "a를 첫 빈칸에 넣으면 2 kg이 ‘더 필요한 것’의 답이 된다. 또 c가 둘째에 오면 달걀 6개 상자와 어긋난다."
+  3: "b(Ça fait combien)는 값을 묻는 손님의 말이다. 첫 빈칸의 답은 가격이 아니라 2 kg이다."
+  5: "b를 둘째에 넣으면 값을 물었는데 달걀을 주문하는 꼴이 되고, 마지막 a에는 8 euros로 답할 수 없다."
 reviews:
   - step: answer-check
     by: Claude
@@ -68,6 +73,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

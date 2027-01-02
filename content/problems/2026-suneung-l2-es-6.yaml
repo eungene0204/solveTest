@@ -43,6 +43,11 @@ steps:
     why: 모두 첫인사에 대한 대답으로 맞지 않는다.
 pitfalls:
   - En efectivo는 ‘효과적으로’처럼 보이지만 물건값을 ‘현금으로’ 낸다는 뜻이다.
+choiceNotes:
+  2: "Ni hablar는 ‘말도 안 돼, 절대 안 돼’라고 강하게 거절하는 말이라 처음 만나 반갑다는 인사에 대한 답이 아니다."
+  3: "Es posible는 ‘그럴 수 있어’라며 가능성을 말하는 표현이다. Mucho gusto에는 가능한지 따질 내용이 없다."
+  4: "En efectivo는 ‘현금으로’라는 뜻으로 계산할 때 지불 방법을 말하는 표현이다."
+  5: "Claro que no는 ‘당연히 아니지’라는 부정의 대답이다. 웃으며 자기 이름을 소개하는 상황에 맞지 않는다."
 reviews:
   - step: answer-check
     by: Claude
@@ -56,6 +61,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

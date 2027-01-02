@@ -46,6 +46,11 @@ steps:
     why: ①은 일요일 날씨이다. ②는 흐림, ③은 나쁜 날씨, ⑤는 비가 계속 온다는 뜻이다.
 pitfalls:
   - 예보의 마지막 칸을 내일로 보면 ①을 고르게 된다. 오늘이 어느 칸인지부터 정한다.
+choiceNotes:
+  1: "Il neige(눈이 온다)는 Dimanche의 날씨이다. 오늘이 금요일이므로 내일은 토요일이다."
+  2: "Il fait gris는 ‘흐리다’이다. 토요일 칸에는 구름이 아니라 해가 그려져 있다."
+  3: "Il fait mauvais는 날씨가 나쁘다는 뜻이다. 토요일은 해가 나는 날씨이다."
+  5: "encore de la pluie는 비가 계속 온다는 뜻이다. 비는 금요일(오늘)이고 토요일은 해이다."
 reviews:
   - step: answer-check
     by: Claude
@@ -59,6 +64,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

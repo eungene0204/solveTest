@@ -53,6 +53,11 @@ steps:
     why: 머리가 아프다는 말은 옷이나 원하는 것에 대한 답이 될 수 없다.
 pitfalls:
   - Qu’est-ce qu’il a를 ‘그는 무엇을 가지고 있어?’로만 해석하면 a를 빼게 된다.
+choiceNotes:
+  1: "a는 맞지만 b(Qu’est-ce qu’il met)는 ‘그가 무엇을 입니?’이다. 머리가 아프다는 답과 맞지 않는다."
+  3: "c는 맞지만 b의 met(mettre, 입다·놓다)는 증상을 묻는 말이 아니다. a가 빠졌다."
+  4: "b는 ‘무엇을 입니’, d는 ‘무엇을 원하니’이다. Il a mal à la tête는 옷이나 바라는 것에 대한 답이 아니다."
+  5: "c는 맞지만 d(Qu’est-ce qu’il veut)는 ‘그가 무엇을 원해?’이다. 원하는 것이 아니라 상태를 물어야 한다."
 reviews:
   - step: answer-check
     by: Claude
@@ -66,6 +71,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

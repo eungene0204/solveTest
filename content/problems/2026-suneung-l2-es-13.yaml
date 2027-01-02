@@ -44,6 +44,11 @@ steps:
     why: Después de 뒤에 나오는 행동이 먼저 일어난다.
 pitfalls:
   - 대화에서는 책 이야기가 커피보다 먼저 나온다. 말한 순서가 아니라 계획한 순서를 묻는다.
+choiceNotes:
+  1: "a-b-c는 영화(c)를 맨 끝에 두었다. Después de ver la película는 영화를 먼저 보고 나서 다른 일을 한다는 뜻이다."
+  2: "a-c-b는 커피를 영화보다 먼저 마시는 순서다. 커피는 영화를 본 다음의 일이다."
+  3: "b-c-a는 마리아가 먼저 꺼낸 책 이야기를 따라 서점을 앞에 둔 것이다. 서점은 luego(그다음에) 뒤에 나오는 마지막 일정이다."
+  5: "c-b-a는 영화 다음에 서점에 간다. 실제로는 커피를 마시고(tomamos un café) 그 뒤에 서점에 들른다."
 reviews:
   - step: answer-check
     by: Claude
@@ -57,6 +62,11 @@ reviews:
     by: Claude
     date: 2026-12-12
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-12
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

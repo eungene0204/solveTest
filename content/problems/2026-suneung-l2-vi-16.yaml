@@ -51,6 +51,11 @@ steps:
     why: 가겠다는 뒤 문장과 서로 맞지 않는다.
 pitfalls:
   - d의 Không được đâu에도 được이 있어 승낙으로 읽기 쉽다. không ～ đâu는 강한 부정이다.
+choiceNotes:
+  1: "a(좋지)는 승낙이지만 b Để lần sau는 ‘다음에 하자’라는 거절이라 ‘갈게’와 어긋난다."
+  3: "c는 승낙이지만 b는 다음으로 미루는 말이다. 남은 승낙 a Được chứ가 빠졌다."
+  4: "b는 미루는 말, d는 ‘안 돼’라는 거절이다. 둘 다 tớ sẽ đến(갈게)과 맞지 않는다."
+  5: "c는 승낙이지만 d Không được đâu는 ‘안 돼’이다. được이 있어도 không이 부정한다."
 reviews:
   - step: answer-check
     by: Claude
@@ -64,6 +69,11 @@ reviews:
     by: Claude
     date: 2026-12-13
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

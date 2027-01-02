@@ -49,6 +49,11 @@ steps:
     why: ①, ②, ④는 책상 수, 물건 수령, 공원의 거리를 묻는 말이라 환전과 관계가 없다.
 pitfalls:
   - 돈 이야기라는 점만 보고 ③을 고르기 쉽다. 빈칸은 손님 B의 말이고, 바로 뒤에 환율이 나온다.
+choiceNotes:
+  1: "Lớp có mấy cái bàn은 교실의 책상 수를 묻는다. 은행에서 환전하는 상황과 관계없다."
+  2: "Anh nhận hàng chưa는 물건을 받았는지 묻는다. 다음 대답은 환율이다."
+  3: "Anh cần loại tiền nào는 은행 직원이 손님에게 할 말이다. 빈칸은 손님 B의 말이고, 바꿀 돈도 이미 말했다."
+  4: "Công viên có gần không은 공원이 가까운지 묻는다. 대답 ‘1달러=26,300동’과 맞지 않는다."
 reviews:
   - step: answer-check
     by: Claude
@@ -62,6 +67,11 @@ reviews:
     by: Claude
     date: 2026-12-13
     note: 미리보기 빌드의 375px 화면에서 가로 넘침, 문제 이미지 로드, 힌트·풀이 펼치기와 정답 표시를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }
