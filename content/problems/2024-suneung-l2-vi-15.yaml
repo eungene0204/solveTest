@@ -27,6 +27,11 @@ steps:
     why: 작은 치수를 찾는 이유다.
 pitfalls:
   - 가격이나 색깔 문제는 치수 질문과 이어지지 않는다.
+choiceNotes:
+  2: "c가 틀렸고 b가 빠졌다. 더 작은 치수를 묻는 것으로 보아 문제는 가격(đắt tiền quá)이 아니라 크기다."
+  3: "c가 틀렸고 a가 빠졌다. b(không vừa, 안 맞는다)는 맞지만 비싸다는 말은 치수를 묻는 것과 이어지지 않는다."
+  4: "d가 틀렸고 a가 빠졌다. 색이 마음에 안 드는(không thích màu) 것이면 더 작은 치수를 찾을 이유가 없다."
+  5: "c와 d가 모두 틀렸다. 더 작은 치수를 찾으므로 비싸거나 색이 싫다는 이유는 맞지 않는다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

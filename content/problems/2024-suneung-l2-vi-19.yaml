@@ -27,6 +27,11 @@ steps:
     why: Mình cũng thế는 ‘나도 그래’다.
 pitfalls:
   - 축구·요리는 대화에 없다.
+choiceNotes:
+  1: "B가 한가할 때 하는 일은 영화 보기(xem phim)이며 축구를 좋아한다는 말은 없다."
+  3: "A와 B는 여가 활동을 이야기할 뿐 졸업 사진을 보고 있지 않다."
+  4: "A는 Mình cũng thế(나도 그래)라며 영화를 본다고 했고 요리 이야기는 없다."
+  5: "액션 영화를 좋아한다고 말한 사람은 B다. A가 액션 영화를 싫어한다는 말은 없다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

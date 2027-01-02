@@ -27,6 +27,11 @@ steps:
     why: 부모는 동갑이 아니고 어머니는 회사원이며 거주지는 나오지 않는다.
 pitfalls:
   - 대학 2학년을 졸업으로 읽지 않는다.
+choiceNotes:
+  2: "아버지는 49세, 어머니는 46세(46 tuổi)라서 동갑이 아니다."
+  3: "Dũng은 대학 2학년생(sinh viên năm thứ 2)이라 아직 졸업하지 않았다."
+  4: "부모님 두 분은 모두 회사원(nhân viên công ti)이라 어머니가 간호사라는 말은 틀렸다."
+  5: "하노이에 있다고 한 것은 Dũng이 다니는 대학이다. 가족이 어디 사는지는 글에 없다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

@@ -28,6 +28,11 @@ steps:
     why: Was fehlt Ihnen?은 진료에서 어디가 불편한지 묻는 말로 쓰인다.
 pitfalls:
   - Was fehlt Ihnen?은 진료에서 어디가 불편한지 묻는 말로 쓰인다.
+choiceNotes:
+  1: "Was fehlt Ihnen?(어디가 불편하세요?)은 의사가 증상을 묻는 말이므로 복통이라는 대답에 알맞다."
+  2: "Was haben Sie denn?(어디가 안 좋으세요?)은 증상을 묻는 말이라 빈칸에 알맞다."
+  3: "Wo tut es Ihnen weh?(어디가 아프세요?)는 아픈 부위를 묻는 말이라 배가 아프다는 대답과 맞는다."
+  4: "Wo haben Sie Schmerzen?(어디에 통증이 있으세요?)은 통증 부위를 묻는 말이라 빈칸에 알맞다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

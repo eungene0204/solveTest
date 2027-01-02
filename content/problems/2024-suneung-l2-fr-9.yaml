@@ -28,6 +28,11 @@ steps:
     why: De rien은 감사에 대한 답이다. Merci는 빈칸 뒤에서 처음 나온다.
 pitfalls:
   - De rien은 감사에 대한 답이다. Merci는 빈칸 뒤에서 처음 나온다.
+choiceNotes:
+  1: "De rien(천만에요)은 감사를 받고 하는 말이다. 빈칸은 안내서를 가져가도 되느냐는 요청에 답하는 자리이고, Merci는 그 뒤에 나온다."
+  3: "Vous avez tort(당신이 틀렸어요)는 앞의 Oui, bien sûr(네, 물론이죠)와 맞지 않고 요청에 대한 답도 아니다."
+  4: "C'est interdit(금지예요)는 '네, 물론이죠'라고 허락한 말과 모순된다."
+  5: "Je suis désolée(죄송해요)는 거절하거나 사과할 때의 말이라 허락한 뒤에 이어지지 않는다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

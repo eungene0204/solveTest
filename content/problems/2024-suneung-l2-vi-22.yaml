@@ -27,6 +27,11 @@ steps:
     why: 여권 번호가 필요하다.
 pitfalls:
   - 병원 진료나 냉장고 수리는 은행 업무가 아니다.
+choiceNotes:
+  1: "sống ở quê(시골에서 살다)는 은행 창구에서 이름과 여권 번호를 적게 할 용건이 아니다."
+  2: "khám bệnh cho chị(진찰하다)는 병원에서 하는 일이며, 그림과 간판은 은행이다."
+  3: "sửa tủ lạnh cho bố mẹ(냉장고 고치기)는 은행에 요청할 일이 아니다."
+  4: "trở thành diễn viên hài(코미디언이 되다)는 은행 업무와 관계없다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

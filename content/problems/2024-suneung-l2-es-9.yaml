@@ -28,6 +28,11 @@ steps:
     why: ¿Cuánto tarda?는 cuánto가 들어가도 요금이 아닌 소요 시간을 묻는다.
 pitfalls:
   - ¿Cuánto tarda?는 cuánto가 들어가도 요금이 아닌 소요 시간을 묻는다.
+choiceNotes:
+  1: "Cómo le va는 '어떻게 지내세요'라는 안부 인사이다. '20유로입니다'라는 대답이 이어지지 않는다."
+  2: "Cuánto tarda는 '얼마나 걸리나요'라고 시간을 묻는 말이다. 대답은 시간이 아니라 금액(veinte euros)이다."
+  3: "Cuál le gusta는 '어느 것이 마음에 드세요'라는 뜻이다. 금액으로 답할 수 없다."
+  4: "Cómo le sienta는 옷이나 음식 따위가 '잘 맞는지, 어떤지'를 묻는 말이다. 요금을 묻지 않는다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

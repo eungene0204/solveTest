@@ -27,6 +27,11 @@ steps:
     why: 인원·조식·객실·할인은 없다.
 pitfalls:
   - 2 đêm을 객실 종류로 읽지 않는다.
+choiceNotes:
+  2: "광고에는 가격이 1인(/ khách)당이라고만 있고 신청 인원 수(Số người đăng kí)는 없다."
+  3: "광고에 아침 식사 메뉴(Thực đơn bữa sáng)는 나오지 않는다."
+  4: "광고의 3 ngày 2 đêm(2박 3일)은 일정이며 호텔 객실 종류(Loại phòng)는 적혀 있지 않다."
+  5: "광고에는 1인당 가격 6.050.000동만 적혀 있을 뿐 할인 행사(Chương trình giảm giá)에 관한 말은 없다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

@@ -27,6 +27,11 @@ steps:
     why: 판매가·교환·수상·유통 기한은 없다.
 pitfalls:
   - 재료 설명을 다른 항목으로 착각하지 않는다.
+choiceNotes:
+  1: "액젓의 판매 가격은 글에 나오지 않는다."
+  2: "글은 액젓의 재료와 생산지를 소개할 뿐 교환 방법은 말하지 않는다."
+  3: "수상 이력은 글에 언급되지 않는다."
+  4: "유통 기한은 글에 언급되지 않는다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

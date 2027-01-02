@@ -27,6 +27,11 @@ steps:
     why: 우산이 비를 나타낸다.
 pitfalls:
   - 오늘의 맑은 날씨를 고르지 않는다.
+choiceNotes:
+  1: "눈 그림이다. 예보에서 내일은 비(mưa)가 온다고 했고 눈 이야기는 없다."
+  2: "바람 부는 그림이다. 바람은 예보에 나오지 않는다."
+  4: "구름 그림이다. 예보는 흐림이 아니라 비(sẽ có mưa)를 말한다."
+  5: "맑은 해 그림은 오늘(hôm nay nắng đẹp) 날씨다. 묻는 것은 내일 날씨다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

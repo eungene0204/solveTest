@@ -39,6 +39,11 @@ steps:
   why: 1 atm의 끓는점은 증기 압력이 1 atm과 같아지는 온도이며, 같은 온도에서 인력이 클수록 증기 압력이 작다.
 pitfalls:
 - t₂를 Y의 끓는점으로 읽거나 끓는점 t₃에서 증기 압력을 1 atm 미만으로 판단하기 쉽다.
+choiceNotes:
+  1: "ㄱ이 틀렸다. t₁에서 X의 증기 압력이 Y보다 크므로 분자 사이의 인력은 Y(l)가 X(l)보다 크다."
+  3: "ㄷ이 틀렸다. t₃은 1 atm에서 Y의 끓는점이므로 Y(l)의 증기 압력은 1 atm이다."
+  4: "ㄱ이 틀렸다. 증기 압력이 더 큰 X가 분자 사이의 인력이 더 작다."
+  5: "ㄷ이 틀렸다. 끓는점에서는 증기 압력이 외부 압력 1 atm과 같으므로 1 atm보다 작지 않다."
 reviews:
 - step: answer-check
   by: Codex
@@ -52,6 +57,11 @@ reviews:
   by: Codex
   date: "2026-12-13"
   note: 375px Chrome에서 문항 이미지와 원문 자료 표시, 가로 넘침, 힌트·풀이 열기와 정답을 확인함.
+- step: solution-review
+  by: Claude
+  date: 2027-01-02
+  note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

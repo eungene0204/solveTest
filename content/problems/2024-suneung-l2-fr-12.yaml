@@ -28,6 +28,11 @@ steps:
     why: 내일 점심이라는 예약 시점은 첫 말에서 이미 제시했다.
 pitfalls:
   - 내일 점심이라는 예약 시점은 첫 말에서 이미 제시했다.
+choiceNotes:
+  1: "À quelle heure ?(몇 시에요?)라고 물으면 시각을 답해야 한다. Nous sommes trois는 인원수이다."
+  2: "C'est pour quand ?(언제로 하시겠어요?)은 날짜나 때를 묻는다. 대답은 인원을 말한다."
+  4: "Vous venez quel jour ?(무슨 요일에 오세요?)은 날을 묻는 말이라 '세 명'으로 답할 수 없다."
+  5: "C'est de la part de qui ?(누구시라고 전할까요?)는 전화한 사람의 이름을 묻는다. 인원수는 답이 되지 않는다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

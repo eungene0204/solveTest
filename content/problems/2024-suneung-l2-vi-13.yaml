@@ -27,6 +27,11 @@ steps:
     why: 기원에는 감사로 답한다.
 pitfalls:
   - Mặn quá는 ‘너무 짜’라서 관계가 없다.
+choiceNotes:
+  1: "Mặn quá(너무 짜)는 음식 맛에 대한 말이라 여행 잘 다녀오라는 인사의 답이 아니다."
+  3: "Xin hãy trả lời(대답해 주세요)는 대답을 요청하는 말이라 기원의 말에 대한 답이 아니다."
+  4: "Tớ bán đúng giá(나는 정가대로 팔아)는 가격 흥정에 관한 말이다."
+  5: "Cách đây 5 năm rồi(벌써 5년 전이야)는 지난 시점을 말할 뿐 인사에 대한 답이 아니다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

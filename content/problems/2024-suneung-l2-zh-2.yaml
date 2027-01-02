@@ -27,6 +27,11 @@ steps:
     why: 明天은 뒤 글자만 1성이고 电影은 4-3이다.
 pitfalls:
   - 明天처럼 둘째 글자만 1성인 낱말에 속지 않는다.
+choiceNotes:
+  1: "a가 틀렸다. 手机 shǒujī는 3성-1성인데 明天 míngtiān은 2성-1성이다. b의 电影 diànyǐng도 4성-3성이다."
+  2: "a가 틀렸다. c의 火车 huǒchē는 3성-1성이지만 明天 míngtiān은 2성-1성이다."
+  3: "b가 틀렸다. 电影 diànyǐng은 4성-3성이라 手机(3성-1성)와 다르다."
+  4: "b가 틀렸다. d의 老师 lǎoshī는 3성-1성이지만 电影 diànyǐng은 4성-3성이다."
 reviews:
   - step: answer-check
     by: Claude
@@ -40,6 +45,11 @@ reviews:
     by: Claude
     date: 2026-12-14
     note: 375px Chrome에서 문제지 표시, 가로 넘침, 힌트·풀이 펼치기와 정답 표시를 자동 확인하고 표시 범위를 확인함.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-14
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

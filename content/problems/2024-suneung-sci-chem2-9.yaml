@@ -36,6 +36,11 @@ steps:
   why: 결합 에너지는 기체에서 결합을 끊는 엔탈피이며, 반응 엔탈피는 생성물의 생성 엔탈피 합에서 반응물의 합을 뺀 값이다.
 pitfalls:
 - 그래프에서 음수인 CH₄의 생성 엔탈피 a는 반응물 항이라 a를 뺀다.
+choiceNotes:
+  2: "H(g)의 생성 엔탈피에 2를 곱한 것이 틀렸다. CH₄ 1 mol을 분해하면 H(g)가 4 mol 생기므로 4b이다."
+  3: "H(g)는 4 mol이라 4b여야 하고, C(g)는 생성물이므로 c를 더해야 한다."
+  4: "반응물인 CH₄(g)의 생성 엔탈피는 빼야 하므로 a가 아니라 -a이다."
+  5: "CH₄(g)의 생성 엔탈피 a는 빼야 하고, H(g)는 4 mol이므로 4b여야 한다."
 reviews:
 - step: answer-check
   by: Codex
@@ -49,6 +54,11 @@ reviews:
   by: Codex
   date: "2026-12-13"
   note: 375px Chrome에서 문항 이미지와 원문 자료 표시, 가로 넘침, 힌트·풀이 열기와 정답을 확인함.
+- step: solution-review
+  by: Claude
+  date: 2027-01-02
+  note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

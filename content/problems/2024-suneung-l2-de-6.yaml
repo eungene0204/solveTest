@@ -28,6 +28,11 @@ steps:
     why: 질문은 Sven 한 명의 나이나 사는 곳을 묻는 흐름이 아니다.
 pitfalls:
   - 질문은 Sven 한 명의 나이나 사는 곳을 묻는 흐름이 아니다.
+choiceNotes:
+  1: "Wie alt ist er?는 '그는 몇 살이야?'라는 나이 질문이다. 대답의 drei는 여동생(누나)까지 합친 사람 수이다."
+  2: "Wie groß seid ihr?는 '너희는 키가 얼마야?'라는 뜻이다. 대답은 키가 아니라 형제자매의 수를 말한다."
+  3: "Wo wohnt er denn?은 '그는 대체 어디 살아?'라는 거주지 질문이다. 대답에는 장소가 없다."
+  4: "Seit wann lebt ihr zusammen?은 '너희는 언제부터 같이 살아?'라는 뜻이다. sind wir drei는 기간이 아니라 인원을 말한다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

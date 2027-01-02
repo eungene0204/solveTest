@@ -28,6 +28,11 @@ steps:
     why: 세 번째 빈칸 앞에서 수강 희망자가 요가 강좌라고 답했고, 빈칸 뒤에서는 직원이 수업 시간을 알려 준다.
 pitfalls:
   - Qué horario tiene는 ‘어느 강좌’가 아니라 ‘시간표가 어떻게 되는지’를 묻는다.
+choiceNotes:
+  1: "a-b-c는 인사하자마자 '어느 것에 관심 있으세요(Cuál le interesa)'라고 묻게 된다. 아직 강좌 이야기가 나오기 전이라 c(무엇을 도와드릴까요)가 먼저 와야 한다."
+  2: "b-a-c는 안내 직원의 첫 말이 '시간표가 어떻게 되나요(Qué horario tiene)'가 되어 맞지 않는다. 시간표 질문은 수강 희망자가 마지막에 해야 한다."
+  3: "b-c-a는 첫 빈칸에 시간표를 묻는 b가 들어가 인사말이 되지 않고, 마지막 빈칸의 a에 '화요일 6시부터 7시'라고 답하게 되어 어긋난다."
+  5: "c-b-a는 둘째 빈칸이 b(시간표)가 되어 El curso de yoga(요가 강좌)라는 대답과 맞지 않는다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

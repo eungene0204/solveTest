@@ -28,6 +28,11 @@ steps:
     why: Ça fait combien ?은 보통 구체적인 가격이나 합계를 묻는다. 여기서는 모델도 가격도 정해지지 않았다.
 pitfalls:
   - Ça fait combien ?은 보통 구체적인 가격이나 합계를 묻는다. 여기서는 모델도 가격도 정해지지 않았다.
+choiceNotes:
+  1: "Ça fait combien ?(얼마예요?)은 물건값이나 합계를 묻는 말이다. 아직 고른 물건이 없고, '800에서 1000유로 사이'라는 대답은 손님의 예산이다."
+  2: "On est le combien ?(오늘 며칠이에요?)은 날짜를 묻는 말이라 금액으로 답할 수 없다."
+  3: "Je vous dois combien ?(얼마를 드려야 하죠?)은 손님이 값을 물을 때 쓰는 말이다. 점원 A의 질문으로 맞지 않는다."
+  4: "Vous en avez combien ?(몇 개 가지고 계세요?)은 수량을 묻는다. 800~1000유로라는 예산은 답이 되지 않는다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }

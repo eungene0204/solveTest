@@ -28,6 +28,11 @@ steps:
     why: Escrito hace una semana는 후기를 쓴 시점이다. 방문 날짜는 Fecha de la visita에서 확인한다.
 pitfalls:
   - Escrito hace una semana는 후기를 쓴 시점이다. 방문 날짜는 Fecha de la visita에서 확인한다.
+choiceNotes:
+  1: "작성자는 화면에 Elena라고 나와 있다."
+  2: "접근성은 El restaurante queda cerca del metro(식당이 지하철에서 가깝다)에서 알 수 있다."
+  4: "방문 일자는 Fecha de la visita: 8 de abril de 2023에 나와 있다."
+  5: "식당 분위기는 El ambiente es moderno y agradable(분위기가 현대적이고 쾌적하다)에서 알 수 있다."
 reviews:
   - step: answer-check
     by: Codex
@@ -45,6 +50,11 @@ reviews:
     by: Codex
     date: 2026-12-13
     note: 375px Chrome에서 문제지 캔버스와 공통 자료 범위, 가로 넘침, 힌트와 풀이 펼치기, 공식 정답을 확인했다.
+  - step: solution-review
+    by: Claude
+    date: 2027-01-02
+    note: "작성과 분리된 새 맥락에서 추가한 선택지 오답 이유를 검토하고 지적 사항 반영"
 changelog:
   - date: 2026-12-13
     note: 최초 공개
+  - { date: 2027-01-02, note: 선택지별 오답 이유 추가 }
